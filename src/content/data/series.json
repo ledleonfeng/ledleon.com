@@ -13,7 +13,113 @@
       "es": "Siete series de 0,36 W a 4 W. Encapsulado total, haz de 160°+, IP65–IP68."
     },
     "featured": "TH-A4514",
-    "applications": ["channel-letters", "light-boxes"]
+    "applications": ["channel-letters", "light-boxes"],
+    "intro": {
+      "en": "Seven injection-moulded series from 0.36 W to 4 W — the range that actually builds channel letters and light boxes. Every module leaves the mould fully encapsulated: lens, PCB and cable exit are one sealed part, not three glued ones.",
+      "de": "Sieben spritzgegossene Serien von 0,36 W bis 4 W — genau der Bereich, aus dem Leuchtbuchstaben und Leuchtkästen wirklich gebaut werden. Jedes Modul verlässt die Form vollvergossen: Linse, Platine und Kabelaustritt sind ein abgedichtetes Teil, nicht drei verklebte.",
+      "es": "Siete series inyectadas de 0,36 W a 4 W — el rango con el que realmente se construyen letras corpóreas y cajas de luz. Cada módulo sale del molde totalmente encapsulado: lente, placa y salida de cable son una sola pieza sellada, no tres piezas pegadas."
+    },
+    "overview": {
+      "en": "The matrix is built on SMD 2835 chips at 12 V or 24 V constant voltage, with beam angles from 160° upward and 3000 K, 4000 K and 6500 K as standard colours at CRI 80. Because we mould the lens and pot the housing in the same building, a colour shift between batches is caught at the mould rather than on your assembly line. IP65 to IP68 covers everything from an indoor light box to a pylon sign standing in monsoon rain.",
+      "de": "Die Matrix basiert auf SMD-2835-Chips mit 12 V oder 24 V Konstantspannung, Ausstrahlungswinkeln ab 160° und 3000 K, 4000 K sowie 6500 K als Standardfarben bei CRI 80. Weil wir Linse und Gehäuse im selben Haus fertigen und vergießen, fällt eine Farbabweichung zwischen Chargen an der Form auf — nicht an Ihrer Montagelinie. IP65 bis IP68 deckt alles ab, vom Innen-Leuchtkasten bis zum Pylon im Monsunregen.",
+      "es": "La matriz se construye sobre chips SMD 2835 a 12 V o 24 V de tensión constante, con ángulos de haz desde 160° y 3000 K, 4000 K y 6500 K como colores estándar con CRI 80. Como moldeamos la lente y encapsulamos la carcasa en la misma planta, un desvío de color entre lotes se detecta en el molde y no en su línea de montaje. De IP65 a IP68 cubre desde una caja de luz interior hasta un monolito a la intemperie."
+    },
+    "highlights": [
+      {
+        "title": {
+          "en": "Full encapsulation",
+          "de": "Vollvergossen",
+          "es": "Encapsulado total"
+        },
+        "text": {
+          "en": "Lens, PCB and cable exit potted as one part. No capillary path for water, no adhesive line to fail after two summers.",
+          "de": "Linse, Platine und Kabelaustritt in einem Teil vergossen. Kein Kapillarweg für Wasser, keine Klebefuge, die nach zwei Sommern aufgibt.",
+          "es": "Lente, placa y salida de cable encapsuladas en una pieza. Sin camino capilar para el agua ni línea de adhesivo que falle tras dos veranos."
+        }
+      },
+      {
+        "title": {
+          "en": "160°+ beam, no hot spot",
+          "de": "160°+ Ausstrahlung, kein Hotspot",
+          "es": "Haz de 160°+, sin punto caliente"
+        },
+        "text": {
+          "en": "The moulded lens spreads light across the letter face instead of projecting a bright circle onto it.",
+          "de": "Die gegossene Linse verteilt das Licht über die Buchstabenfläche, statt einen hellen Kreis darauf zu projizieren.",
+          "es": "La lente moldeada reparte la luz por la cara de la letra en lugar de proyectar un círculo brillante."
+        }
+      },
+      {
+        "title": {
+          "en": "Colour held batch to batch",
+          "de": "Farbe chargenstabil",
+          "es": "Color estable entre lotes"
+        },
+        "text": {
+          "en": "Bins are selected against a fixed reference, so a re-order in March matches the sign you shipped in November.",
+          "de": "Bins werden gegen eine feste Referenz ausgewählt, damit eine Nachbestellung im März zum Schild vom November passt.",
+          "es": "Los bins se seleccionan contra una referencia fija, para que un pedido de marzo coincida con el rótulo de noviembre."
+        }
+      },
+      {
+        "title": {
+          "en": "L70 > 50,000 h",
+          "de": "L70 > 50.000 h",
+          "es": "L70 > 50.000 h"
+        },
+        "text": {
+          "en": "Rated to 50,000 hours at 70 % lumen maintenance, with a three-year warranty behind it.",
+          "de": "Ausgelegt auf 50.000 Stunden bei 70 % Lichtstromerhalt, mit drei Jahren Garantie dahinter.",
+          "es": "Valorado a 50.000 horas con el 70 % del flujo luminoso, respaldado por tres años de garantía."
+        }
+      }
+    ],
+    "specs": {
+      "power": "0.36 – 4 W",
+      "voltage": "12 / 24 V DC",
+      "efficacy": "up to 180 lm/W",
+      "beam": "160°+",
+      "ip": "IP65 – IP68",
+      "cct": "3000 / 4000 / 6500 K"
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "Which series fits a 60 mm deep channel letter?",
+          "de": "Welche Serie passt in einen 60 mm tiefen Leuchtbuchstaben?",
+          "es": "¿Qué serie encaja en una letra corpórea de 60 mm de fondo?"
+        },
+        "a": {
+          "en": "Depth is set by the beam, not the wattage. Tell us the letter depth and face material and we will return two or three models to test in that cavity.",
+          "de": "Die Tiefe bestimmt der Abstrahlwinkel, nicht die Leistung. Nennen Sie Tiefe und Frontmaterial — wir schlagen zwei bis drei Modelle zum Test in diesem Hohlraum vor.",
+          "es": "El fondo lo determina el haz, no la potencia. Indíquenos el fondo y el material de la cara y le propondremos dos o tres modelos para probar en esa cavidad."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I mix 12 V and 24 V on one sign?",
+          "de": "Kann ich 12 V und 24 V an einem Schild mischen?",
+          "es": "¿Puedo mezclar 12 V y 24 V en un mismo rótulo?"
+        },
+        "a": {
+          "en": "Not on the same driver circuit. 24 V halves the current for the same wattage, which is why long runs and large letters are usually specified at 24 V.",
+          "de": "Nicht am selben Netzteilkreis. 24 V halbiert den Strom bei gleicher Leistung — deshalb werden lange Ketten und große Buchstaben meist in 24 V ausgelegt.",
+          "es": "No en el mismo circuito de fuente. 24 V reduce a la mitad la corriente para la misma potencia, por eso las tiradas largas y las letras grandes suelen especificarse en 24 V."
+        }
+      },
+      {
+        "q": {
+          "en": "What is the minimum order?",
+          "de": "Wie hoch ist die Mindestbestellmenge?",
+          "es": "¿Cuál es el pedido mínimo?"
+        },
+        "a": {
+          "en": "Standard modules start at 1,000 pcs per model. Mixed-model orders are counted together, and small quantities can be quoted from stock.",
+          "de": "Standardmodule beginnen bei 1.000 Stück pro Modell. Gemischte Modelle werden zusammengezählt, kleine Mengen können aus Lagerbestand angeboten werden.",
+          "es": "Los módulos estándar empiezan en 1.000 uds. por modelo. Los pedidos mixtos se suman y las cantidades pequeñas pueden cotizarse desde stock."
+        }
+      }
+    ]
   },
   {
     "id": "light-box-bars",
@@ -28,7 +134,110 @@
       "de": "Diffuse Sekundäroptik, 178° Abstrahlung, DC24V Konstantspannung.",
       "es": "Óptica secundaria difusa, salida de 178°, DC24V tensión constante."
     },
-    "applications": ["light-boxes"]
+    "applications": ["light-boxes"],
+    "intro": {
+      "en": "Bars for light boxes where the face sits close to the light source and a point module would print its own shadow on the acrylic. Diffused secondary optics and a 178° output spread the light instead of aiming it.",
+      "de": "Leisten für Leuchtkästen, bei denen die Front nah an der Lichtquelle sitzt und ein Punktmodul seinen eigenen Schatten auf das Acryl zeichnen würde. Diffuse Sekundäroptik und 178° Abstrahlung verteilen das Licht, statt es zu bündeln.",
+      "es": "Barras para cajas de luz en las que la cara queda cerca de la fuente y un módulo puntual imprimiría su propia sombra sobre el acrílico. La óptica secundaria difusa y una salida de 178° reparten la luz en lugar de dirigirla."
+    },
+    "overview": {
+      "en": "Two families: TH-BG-T1 for single-sided boxes, TH-BG-T4 for double-sided boxes that must read the same on both faces. DC24V constant voltage means a long run can share one supply instead of carrying a driver per bar. The diffuser and the housing come from our own moulds, which is why the fall-off at the frame edge stays soft rather than banded.",
+      "de": "Zwei Familien: TH-BG-T1 für einseitige Kästen, TH-BG-T4 für doppelseitige, die auf beiden Seiten gleich wirken müssen. DC24V Konstantspannung erlaubt eine lange Kette an einem Netzteil, statt pro Leiste ein eigenes. Diffusor und Gehäuse stammen aus eigenen Formen — deshalb bleibt der Abfall an der Rahmenkante weich statt streifig.",
+      "es": "Dos familias: TH-BG-T1 para cajas de una cara, TH-BG-T4 para cajas de doble cara que deben leerse igual por ambos lados. La tensión constante DC24V permite alimentar una tirada larga con una sola fuente. El difusor y la carcasa salen de moldes propios, por eso la caída en el borde del marco queda suave y no escalonada."
+    },
+    "highlights": [
+      {
+        "title": {
+          "en": "178° output",
+          "de": "178° Abstrahlung",
+          "es": "Salida de 178°"
+        },
+        "text": {
+          "en": "Light reaches the frame edge without a bright band across the middle of the face.",
+          "de": "Das Licht erreicht die Rahmenkante, ohne ein helles Band in der Mitte der Front zu ziehen.",
+          "es": "La luz llega al borde del marco sin una banda brillante en el centro de la cara."
+        }
+      },
+      {
+        "title": {
+          "en": "Even on shallow boxes",
+          "de": "Gleichmäßig auch bei flachen Kästen",
+          "es": "Uniforme en cajas poco profundas"
+        },
+        "text": {
+          "en": "Diffused secondary optics keep the face uniform at depths where bare modules would show.",
+          "de": "Diffuse Sekundäroptik hält die Front auch in Tiefen gleichmäßig, in denen nackte Module sichtbar würden.",
+          "es": "La óptica difusa mantiene uniforme la cara en fondos donde los módulos desnudos se notarían."
+        }
+      },
+      {
+        "title": {
+          "en": "One supply per run",
+          "de": "Ein Netzteil pro Kette",
+          "es": "Una fuente por tirada"
+        },
+        "text": {
+          "en": "DC24V constant voltage lets a long bar run share a single supply, cutting driver count and junction boxes.",
+          "de": "DC24V Konstantspannung lässt eine lange Leistenkette an einem Netzteil laufen — weniger Treiber, weniger Abzweigdosen.",
+          "es": "La tensión constante DC24V permite que una tirada larga comparta una sola fuente, con menos drivers y cajas de conexión."
+        }
+      },
+      {
+        "title": {
+          "en": "Moulded in-house",
+          "de": "Im Haus geformt",
+          "es": "Moldeado en casa"
+        },
+        "text": {
+          "en": "Diffuser and housing come from our own moulds, so optical performance does not drift between production lots.",
+          "de": "Diffusor und Gehäuse stammen aus eigenen Formen, damit die Optik zwischen Produktionslosen nicht wandert.",
+          "es": "Difusor y carcasa salen de moldes propios, para que el rendimiento óptico no derive entre lotes."
+        }
+      }
+    ],
+    "specs": {
+      "voltage": "DC 24 V",
+      "beam": "178°",
+      "efficacy": "diffused secondary optics"
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "Can these replace modules in an existing box?",
+          "de": "Können diese Leisten Module in einem bestehenden Kasten ersetzen?",
+          "es": "¿Pueden sustituir a los módulos en una caja existente?"
+        },
+        "a": {
+          "en": "Usually yes, if the box runs on 24 V. Send the internal depth and the face material — bar spacing changes with both.",
+          "de": "Meist ja, wenn der Kasten mit 24 V läuft. Senden Sie Innentiefe und Frontmaterial — der Leistenabstand hängt von beidem ab.",
+          "es": "Normalmente sí, si la caja funciona a 24 V. Envíe el fondo interior y el material de la cara: la separación depende de ambos."
+        }
+      },
+      {
+        "q": {
+          "en": "Single-sided or double-sided?",
+          "de": "Einseitig oder doppelseitig?",
+          "es": "¿Una cara o doble cara?"
+        },
+        "a": {
+          "en": "T1 for single-face boxes, T4 where both faces must match. Mixing them in one box leaves one face visibly brighter.",
+          "de": "T1 für einseitige Kästen, T4 wo beide Seiten übereinstimmen müssen. Gemischt im selben Kasten bleibt eine Seite sichtbar heller.",
+          "es": "T1 para cajas de una cara, T4 cuando ambas caras deben coincidir. Mezclarlas deja una cara visiblemente más brillante."
+        }
+      },
+      {
+        "q": {
+          "en": "Do you supply the driver?",
+          "de": "Liefern Sie das Netzteil mit?",
+          "es": "¿Suministran la fuente?"
+        },
+        "a": {
+          "en": "Yes. 24 V rainproof and waterproof supplies are in the same catalogue, so the bar run and the driver are sized together before shipping.",
+          "de": "Ja. Regengeschützte und wasserdichte 24-V-Netzteile stehen im selben Katalog, damit Leistenkette und Treiber vor dem Versand gemeinsam dimensioniert werden.",
+          "es": "Sí. Las fuentes de 24 V resistentes a la lluvia y estancas están en el mismo catálogo, así la tirada y la fuente se dimensionan juntas antes de enviar."
+        }
+      }
+    ]
   },
   {
     "id": "led-strips",
@@ -43,7 +252,110 @@
       "de": "Einfarbig, RGB, COB ohne Lichtpunkte und flexibles Neon. IP20 bis IP67.",
       "es": "Monocolor, RGB, COB sin puntos y neón flexible. IP20 a IP67."
     },
-    "applications": ["facade-lighting", "retail-signage"]
+    "applications": ["facade-lighting", "retail-signage"],
+    "intro": {
+      "en": "Single colour, RGB, COB dot-free and flexible neon, IP20 to IP67. Specified when the light itself is the visible element: coves, edges, outlines, and letters built with an exposed tube.",
+      "de": "Einfarbig, RGB, COB ohne Lichtpunkte und flexibles Neon, IP20 bis IP67. Ausgewählt, wenn das Licht selbst das sichtbare Element ist: Lichtkehlen, Kanten, Konturen und Buchstaben mit offenliegendem Rohr.",
+      "es": "Monocolor, RGB, COB sin puntos y neón flexible, IP20 a IP67. Se eligen cuando la luz es el elemento visible: cornisas, cantos, contornos y letras con tubo expuesto."
+    },
+    "overview": {
+      "en": "The range splits by what the eye sees. Standard strips go inside a box where they are never looked at directly. COB is for continuous lines that must show no dots at close range. Flexible neon is where the light is the sign, outdoors, and has to survive cleaning and weather. Cut marks, adhesive backing and connectors share the same pitch as the strip, so a run can be extended on site without soldering.",
+      "de": "Die Auswahl richtet sich danach, was das Auge sieht. Standardstreifen verschwinden im Kasten und werden nie direkt betrachtet. COB ist für durchgehende Linien, die aus der Nähe keine Punkte zeigen dürfen. Flexibles Neon ist dort, wo das Licht das Schild ist — draußen, und muss Reinigung und Wetter überstehen. Schnittmarken, Kleberücken und Stecker haben denselben Rastermaß wie der Streifen, sodass sich eine Kette vor Ort ohne Löten verlängern lässt.",
+      "es": "La gama se divide por lo que ve el ojo. Las tiras estándar van dentro de la caja y nunca se miran de frente. El COB es para líneas continuas que no deben mostrar puntos de cerca. El neón flexible es para cuando la luz es el rótulo, en exterior, y tiene que resistir limpieza y clima. Las marcas de corte, el adhesivo y los conectores comparten el mismo paso que la tira, así una tirada se amplía en obra sin soldar."
+    },
+    "highlights": [
+      {
+        "title": {
+          "en": "Dot-free COB",
+          "de": "COB ohne Lichtpunkte",
+          "es": "COB sin puntos"
+        },
+        "text": {
+          "en": "A continuous phosphor layer instead of discrete chips — no dots at close viewing distance.",
+          "de": "Eine durchgehende Phosphorschicht statt einzelner Chips — keine Punkte aus der Nähe.",
+          "es": "Una capa continua de fósforo en lugar de chips discretos: sin puntos a corta distancia."
+        }
+      },
+      {
+        "title": {
+          "en": "IP20 to IP67",
+          "de": "IP20 bis IP67",
+          "es": "IP20 a IP67"
+        },
+        "text": {
+          "en": "Indoor coves and outdoor neon from one supplier, so colour matches across a project instead of across three vendors.",
+          "de": "Innen-Lichtkehlen und Außen-Neon von einem Lieferanten — die Farbe passt im Projekt, nicht nur zwischen drei Anbietern.",
+          "es": "Cornisas interiores y neón exterior de un solo proveedor, para que el color coincida en todo el proyecto y no entre tres vendedores."
+        }
+      },
+      {
+        "title": {
+          "en": "Cut and connect on site",
+          "de": "Vor Ort schneiden und verbinden",
+          "es": "Cortar y conectar en obra"
+        },
+        "text": {
+          "en": "Cut marks and connectors share one pitch, so installers extend runs without a soldering iron.",
+          "de": "Schnittmarken und Stecker teilen ein Rastermaß — Monteure verlängern Ketten ohne Lötkolben.",
+          "es": "Marcas de corte y conectores comparten un paso, así los instaladores amplían tiradas sin soldador."
+        }
+      },
+      {
+        "title": {
+          "en": "RGB and single colour",
+          "de": "RGB und einfarbig",
+          "es": "RGB y monocolor"
+        },
+        "text": {
+          "en": "Both built on the same PCB width, so a mixed scheme uses one profile and one clip set.",
+          "de": "Beide auf derselben Platinenbreite — ein gemischtes Konzept braucht ein Profil und ein Clip-Set.",
+          "es": "Ambos sobre el mismo ancho de placa, así un esquema mixto usa un perfil y un juego de clips."
+        }
+      }
+    ],
+    "specs": {
+      "ip": "IP20 – IP67",
+      "efficacy": "single colour / RGB / COB",
+      "beam": "flexible neon: 360° or side-bend"
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "COB or standard strip for a cove?",
+          "de": "COB oder Standardstreifen für eine Lichtkehle?",
+          "es": "¿COB o tira estándar para una cornisa?"
+        },
+        "a": {
+          "en": "If the cove is deep enough that you only see reflected light, standard strip is the cheaper choice. If the strip face is visible, use COB — dots are the first thing a client notices.",
+          "de": "Ist die Kehle so tief, dass man nur reflektiertes Licht sieht, ist der Standardstreifen günstiger. Ist die Streifenfläche sichtbar, nehmen Sie COB — Punkte fallen Kunden zuerst auf.",
+          "es": "Si la cornisa es lo bastante profunda y solo se ve luz reflejada, la tira estándar es más económica. Si la cara de la tira queda a la vista, use COB: los puntos son lo primero que nota un cliente."
+        }
+      },
+      {
+        "q": {
+          "en": "Can flexible neon be bent on site?",
+          "de": "Lässt sich flexibles Neon vor Ort biegen?",
+          "es": "¿Se puede curvar el neón flexible en obra?"
+        },
+        "a": {
+          "en": "It bends in one plane down to the radius on the datasheet. Tight corners are better made with a moulded corner piece than forced.",
+          "de": "Es biegt sich in einer Ebene bis zum Radius im Datenblatt. Enge Ecken fertigt man besser mit einem Formecken als mit Gewalt.",
+          "es": "Se curva en un plano hasta el radio del datasheet. Las esquinas cerradas se resuelven mejor con una pieza de esquina moldeada que forzando."
+        }
+      },
+      {
+        "q": {
+          "en": "Is IP67 submersible?",
+          "de": "Ist IP67 tauchfähig?",
+          "es": "¿IP67 es sumergible?"
+        },
+        "a": {
+          "en": "IP67 survives temporary immersion. For permanent underwater use, specify IP68 and tell us the depth so the seal is chosen for it.",
+          "de": "IP67 übersteht zeitweiliges Eintauchen. Für dauerhaften Unterwassereinsatz fordern Sie IP68 an und nennen Sie die Tiefe, damit die Dichtung danach gewählt wird.",
+          "es": "IP67 soporta inmersión temporal. Para uso permanente bajo el agua, pida IP68 e indique la profundidad para elegir el sellado adecuado."
+        }
+      }
+    ]
   },
   {
     "id": "power-supplies",
@@ -58,7 +370,110 @@
       "de": "Wasserdichte, regengeschützte und Gehäuse-Netzteile. 12V/24V, 300–400 W.",
       "es": "Fuentes estancas, resistentes a la lluvia y de caja. 12V/24V, 300–400 W."
     },
-    "applications": ["channel-letters", "light-boxes"]
+    "applications": ["channel-letters", "light-boxes"],
+    "intro": {
+      "en": "Waterproof, rainproof and box-type drivers at 12 V and 24 V, 300 W to 400 W. Supplied as part of the same system as the modules, so the load is calculated before the order ships rather than after a failure.",
+      "de": "Wasserdichte, regengeschützte und Gehäuse-Netzteile mit 12 V und 24 V, 300 W bis 400 W. Sie gehören zum selben System wie die Module — die Last wird vor dem Versand gerechnet, nicht nach einem Ausfall.",
+      "es": "Fuentes estancas, resistentes a la lluvia y de caja a 12 V y 24 V, de 300 W a 400 W. Se suministran como parte del mismo sistema que los módulos, así la carga se calcula antes de enviar y no después de un fallo."
+    },
+    "overview": {
+      "en": "Three housings for three installation realities: fully potted for exterior signs where rain hits the housing directly, rainproof for sheltered canopies, and ventilated box type for plant rooms where heat has somewhere to go. Output is constant voltage. Because the driver and the module come from one supplier, a warranty claim cannot be passed between two companies.",
+      "de": "Drei Gehäuse für drei Einbausituationen: vollvergossen für Außenschilder im direkten Regen, regengeschützt für Überdachungen und belüftete Gehäusebauform für Technikräume, in denen Wärme abziehen kann. Der Ausgang ist Konstantspannung. Weil Treiber und Modul von einem Lieferanten kommen, lässt sich ein Garantiefall nicht zwischen zwei Firmen hin- und herschieben.",
+      "es": "Tres carcasas para tres realidades de instalación: totalmente encapsulada para rótulos exteriores donde la lluvia golpea la carcasa, resistente a la lluvia para marquesinas y de caja ventilada para salas técnicas donde el calor puede evacuar. La salida es de tensión constante. Como fuente y módulo vienen del mismo proveedor, una garantía no se puede pasar de una empresa a otra."
+    },
+    "highlights": [
+      {
+        "title": {
+          "en": "300–400 W",
+          "de": "300–400 W",
+          "es": "300–400 W"
+        },
+        "text": {
+          "en": "One supply carries a full sign face, reducing driver count and the junction boxes that go with them.",
+          "de": "Ein Netzteil trägt eine ganze Schildfront — weniger Treiber und weniger Abzweigdosen.",
+          "es": "Una fuente alimenta toda la cara de un rótulo, con menos drivers y menos cajas de conexión."
+        }
+      },
+      {
+        "title": {
+          "en": "12 V and 24 V",
+          "de": "12 V und 24 V",
+          "es": "12 V y 24 V"
+        },
+        "text": {
+          "en": "Match the module voltage exactly. 24 V halves the current for the same wattage on long runs.",
+          "de": "Passend zur Modulspannung wählen. 24 V halbiert den Strom bei gleicher Leistung auf langen Ketten.",
+          "es": "Coincida exactamente con la tensión del módulo. 24 V reduce a la mitad la corriente en tiradas largas."
+        }
+      },
+      {
+        "title": {
+          "en": "Three housings",
+          "de": "Drei Gehäuse",
+          "es": "Tres carcasas"
+        },
+        "text": {
+          "en": "Potted, rainproof and box type for exterior, canopy and plant-room installation.",
+          "de": "Vergossen, regengeschützt und Gehäuseform für außen, Überdachung und Technikraum.",
+          "es": "Encapsulada, resistente a la lluvia y de caja para exterior, marquesina y sala técnica."
+        }
+      },
+      {
+        "title": {
+          "en": "Sized to the load",
+          "de": "Auf die Last dimensioniert",
+          "es": "Dimensionada a la carga"
+        },
+        "text": {
+          "en": "We size the driver against the actual module count and leave headroom for inrush at switch-on.",
+          "de": "Wir dimensionieren den Treiber gegen die tatsächliche Modulzahl und lassen Reserve für den Einschaltstrom.",
+          "es": "Dimensionamos la fuente según el número real de módulos y dejamos margen para la corriente de arranque."
+        }
+      }
+    ],
+    "specs": {
+      "power": "300 – 400 W",
+      "voltage": "12 / 24 V DC",
+      "ip": "potted / rainproof / box type"
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "How much headroom should I leave?",
+          "de": "Wie viel Reserve soll ich einplanen?",
+          "es": "¿Cuánto margen debo dejar?"
+        },
+        "a": {
+          "en": "Plan for about 20 % above the connected load. Drivers dislike running at 100 % in a closed box, and inrush on switch-on is higher than the steady figure.",
+          "de": "Planen Sie rund 20 % über der angeschlossenen Last. Treiber laufen ungern bei 100 % im geschlossenen Kasten, und der Einschaltstrom liegt über dem Dauerwert.",
+          "es": "Prevea un 20 % por encima de la carga conectada. Las fuentes no toleran bien el 100 % en caja cerrada y el arranque supera el valor continuo."
+        }
+      },
+      {
+        "q": {
+          "en": "Waterproof or rainproof?",
+          "de": "Wasserdicht oder regengeschützt?",
+          "es": "¿Estanca o resistente a la lluvia?"
+        },
+        "a": {
+          "en": "Waterproof where rain can hit the housing directly. Rainproof only under a canopy — the difference is the gasket and the potted output.",
+          "de": "Wasserdicht, wo Regen das Gehäuse direkt trifft. Regengeschützt nur unter einer Überdachung — der Unterschied liegt in Dichtung und vergossenem Ausgang.",
+          "es": "Estanca donde la lluvia golpea la carcasa directamente. Resistente a la lluvia solo bajo marquesina: la diferencia está en la junta y la salida encapsulada."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I use a 220 V unit in a 110 V market?",
+          "de": "Kann ich ein 220-V-Gerät in einem 110-V-Markt einsetzen?",
+          "es": "¿Puedo usar una unidad de 220 V en un mercado de 110 V?"
+        },
+        "a": {
+          "en": "No. Input voltage is fixed at order time and cannot be converted in the field, so state the destination market when you request the quotation.",
+          "de": "Nein. Die Eingangsspannung wird bei der Bestellung festgelegt und lässt sich vor Ort nicht ändern — nennen Sie den Zielmarkt bei der Anfrage.",
+          "es": "No. La tensión de entrada se fija al pedir y no se puede convertir en campo, así que indique el mercado destino al solicitar la cotización."
+        }
+      }
+    ]
   },
   {
     "id": "lenses-accessories",
@@ -73,7 +488,110 @@
       "de": "Optische Linsen aus eigener Fertigung, dazu Kabelbäume, Kleberücken und Montagesets.",
       "es": "Lentes ópticas fabricadas en casa, además de arneses, adhesivo y kits de montaje."
     },
-    "applications": ["channel-letters"]
+    "applications": ["channel-letters"],
+    "intro": {
+      "en": "Optical lenses moulded in-house, plus harnesses, adhesive backing and mounting kits. These are the parts that decide whether a module reads as a component or as a finished light.",
+      "de": "Optische Linsen aus eigener Fertigung, dazu Kabelbäume, Kleberücken und Montagesets. Diese Teile entscheiden, ob ein Modul als Bauteil oder als fertiges Licht wirkt.",
+      "es": "Lentes ópticas moldeadas en casa, además de arneses, adhesivo y kits de montaje. Son las piezas que deciden si un módulo se lee como componente o como luz terminada."
+    },
+    "overview": {
+      "en": "A lens is designed around the chip, not around a catalogue number: beam angle, uniformity and the cut-off at the edge of a letter face are all set by the profile. Because the mould is ours, a custom angle is a tooling decision rather than a sourcing project. Harnesses, connectors, double-sided backing and clip sets come from the same building, so a kit arrives complete and nobody stops the line for a missing bracket.",
+      "de": "Eine Linse wird um den Chip herum konstruiert, nicht um eine Katalognummer: Abstrahlwinkel, Gleichmäßigkeit und der Abriss an der Buchstabenkante ergeben sich aus dem Profil. Weil die Form uns gehört, ist ein kundenspezifischer Winkel eine Werkzeugentscheidung und kein Beschaffungsprojekt. Kabelbäume, Stecker, doppelseitige Kleberücken und Clip-Sets kommen aus demselben Haus — das Set ist vollständig, niemand stoppt die Linie wegen eines fehlenden Halters.",
+      "es": "Una lente se diseña alrededor del chip, no de un número de catálogo: el ángulo, la uniformidad y el corte en el borde de la letra los fija el perfil. Como el molde es nuestro, un ángulo a medida es una decisión de utillaje y no un proyecto de compras. Arneses, conectores, adhesivo de doble cara y juegos de clips salen de la misma planta, así el kit llega completo y nadie para la línea por una pieza de sujeción."
+    },
+    "highlights": [
+      {
+        "title": {
+          "en": "Own moulds",
+          "de": "Eigene Formen",
+          "es": "Moldes propios"
+        },
+        "text": {
+          "en": "A beam angle change is a mould change here, not a supplier negotiation.",
+          "de": "Eine Winkeländerung ist hier eine Formänderung, keine Lieferantenverhandlung.",
+          "es": "Cambiar el ángulo es aquí un cambio de molde, no una negociación con proveedor."
+        }
+      },
+      {
+        "title": {
+          "en": "Complete kit",
+          "de": "Vollständiges Set",
+          "es": "Kit completo"
+        },
+        "text": {
+          "en": "Lens, harness, backing and clips ship together — no missing part on the assembly line.",
+          "de": "Linse, Kabelbaum, Kleberücken und Clips kommen gemeinsam — kein fehlendes Teil an der Montagelinie.",
+          "es": "Lente, arnés, adhesivo y clips salen juntos: ninguna pieza falta en la línea de montaje."
+        }
+      },
+      {
+        "title": {
+          "en": "Uniformity at the edge",
+          "de": "Gleichmäßigkeit an der Kante",
+          "es": "Uniformidad en el borde"
+        },
+        "text": {
+          "en": "Profiles tuned for letter faces, where the fall-off at the return is what the eye catches first.",
+          "de": "Profile für Buchstabenflächen abgestimmt — dort fällt der Abfall an der Umrandung zuerst auf.",
+          "es": "Perfiles ajustados a caras de letras, donde la caída en el retorno es lo que primero se nota."
+        }
+      },
+      {
+        "title": {
+          "en": "Custom angle",
+          "de": "Individueller Winkel",
+          "es": "Ángulo a medida"
+        },
+        "text": {
+          "en": "From a drawing to a sample without leaving the factory.",
+          "de": "Vom Zeichnungssatz zum Muster, ohne das Werk zu verlassen.",
+          "es": "Del plano a la muestra sin salir de la fábrica."
+        }
+      }
+    ],
+    "specs": {
+      "beam": "160° – 178° and custom profiles",
+      "efficacy": "PC optics, UV stabilised",
+      "ip": "matched to the module housing"
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "Can you match a lens to our existing module?",
+          "de": "Können Sie eine Linse an unser bestehendes Modul anpassen?",
+          "es": "¿Pueden adaptar una lente a nuestro módulo actual?"
+        },
+        "a": {
+          "en": "Send the module footprint and the chip position. If an existing mould is close we adjust the profile; if not, we quote a new tool.",
+          "de": "Senden Sie Footprint und Chip-Position. Ist eine vorhandene Form nah genug, passen wir das Profil an; sonst kalkulieren wir ein neues Werkzeug.",
+          "es": "Envíe el footprint del módulo y la posición del chip. Si un molde existente está cerca, ajustamos el perfil; si no, cotizamos un utillaje nuevo."
+        }
+      },
+      {
+        "q": {
+          "en": "Do you sell lenses on their own?",
+          "de": "Verkaufen Sie Linsen einzeln?",
+          "es": "¿Venden lentes por separado?"
+        },
+        "a": {
+          "en": "Yes, as spares or to customers who assemble elsewhere. A minimum quantity applies because they are moulded in runs.",
+          "de": "Ja, als Ersatzteil oder an Kunden, die selbst montieren. Eine Mindestmenge gilt, weil sie in Losen geformt werden.",
+          "es": "Sí, como repuesto o para clientes que montan por su cuenta. Se aplica un mínimo porque se moldean por tandas."
+        }
+      },
+      {
+        "q": {
+          "en": "How long does a new lens take?",
+          "de": "Wie lange dauert eine neue Linse?",
+          "es": "¿Cuánto tarda una lente nueva?"
+        },
+        "a": {
+          "en": "A new mould is quoted with its own sample schedule — it runs longer than a production order and is priced as tooling, separately from the parts.",
+          "de": "Eine neue Form wird mit eigenem Musterzeitplan angeboten — sie dauert länger als ein Fertigungsauftrag und wird als Werkzeug separat bepreist.",
+          "es": "Un molde nuevo se cotiza con su propio calendario de muestras: tarda más que un pedido de producción y se factura como utillaje, aparte de las piezas."
+        }
+      }
+    ]
   },
   {
     "id": "custom-oem",
@@ -88,6 +606,110 @@
       "de": "Private-Label-Siebdruck, individuelle Lichtfarbe und Leistung, eigene Verpackung.",
       "es": "Serigrafía de marca propia, CCT y potencia a medida, embalaje personalizado."
     },
-    "applications": ["channel-letters", "light-boxes"]
+    "applications": ["channel-letters", "light-boxes"],
+    "intro": {
+      "en": "Private-label silkscreen, custom CCT and wattage, bespoke packaging. For distributors and sign companies who need the product to carry their name, not ours.",
+      "de": "Private-Label-Siebdruck, individuelle Lichtfarbe und Leistung, eigene Verpackung. Für Distributoren und Werbetechniker, deren Name auf dem Produkt stehen soll — nicht unserer.",
+      "es": "Serigrafía de marca propia, CCT y potencia a medida, embalaje personalizado. Para distribuidores y empresas de rotulación que necesitan que el producto lleve su nombre y no el nuestro."
+    },
+    "overview": {
+      "en": "OEM work starts with the drawing, not the catalogue: a housing, a chip, an angle and a label. Tooling is quoted separately from production, so the cost of a custom part is visible instead of buried in the unit price. Packaging, manuals and barcodes are produced to your artwork, and a pre-production sample is approved before the run starts. Your brand appears on the part; ours does not.",
+      "de": "OEM beginnt mit der Zeichnung, nicht mit dem Katalog: Gehäuse, Chip, Winkel und Etikett. Werkzeuge werden getrennt von der Fertigung kalkuliert, damit die Kosten eines Sonderteils sichtbar bleiben und nicht im Stückpreis verschwinden. Verpackung, Anleitungen und Barcodes entstehen nach Ihren Daten, und ein Vorserienmuster wird vor Produktionsstart freigegeben. Ihr Name steht auf dem Teil, unserer nicht.",
+      "es": "El OEM empieza por el plano, no por el catálogo: una carcasa, un chip, un ángulo y una etiqueta. El utillaje se cotiza aparte de la producción, para que el coste de una pieza a medida sea visible y no quede escondido en el precio unitario. Embalaje, manuales y códigos de barras se producen según su arte, y se aprueba una muestra de preproducción antes de arrancar. Su marca aparece en la pieza; la nuestra, no."
+    },
+    "highlights": [
+      {
+        "title": {
+          "en": "Your name on the part",
+          "de": "Ihr Name auf dem Teil",
+          "es": "Su nombre en la pieza"
+        },
+        "text": {
+          "en": "Silkscreen, label and packaging carry your brand. Ours does not appear anywhere on the product.",
+          "de": "Siebdruck, Etikett und Verpackung tragen Ihre Marke. Unsere erscheint nirgends auf dem Produkt.",
+          "es": "Serigrafía, etiqueta y embalaje llevan su marca. La nuestra no aparece en el producto."
+        }
+      },
+      {
+        "title": {
+          "en": "Custom CCT and wattage",
+          "de": "Individuelle Lichtfarbe und Leistung",
+          "es": "CCT y potencia a medida"
+        },
+        "text": {
+          "en": "A specific Kelvin or a specific wattage, built to the drawing rather than to the nearest catalogue item.",
+          "de": "Ein bestimmtes Kelvin oder eine bestimmte Leistung, gebaut nach Zeichnung statt nach dem nächstbesten Katalogartikel.",
+          "es": "Un Kelvin concreto o una potencia concreta, construidos según el plano y no según el artículo más parecido del catálogo."
+        }
+      },
+      {
+        "title": {
+          "en": "Tooling quoted openly",
+          "de": "Werkzeug offen kalkuliert",
+          "es": "Utillaje cotizado aparte"
+        },
+        "text": {
+          "en": "Mould cost is its own line, so the unit price stays comparable with the standard part.",
+          "de": "Formkosten stehen als eigene Position, damit der Stückpreis mit dem Standardteil vergleichbar bleibt.",
+          "es": "El coste del molde es una línea propia, así el precio unitario sigue siendo comparable con la pieza estándar."
+        }
+      },
+      {
+        "title": {
+          "en": "Sample before the run",
+          "de": "Muster vor der Serie",
+          "es": "Muestra antes de la serie"
+        },
+        "text": {
+          "en": "A pre-production sample is approved in writing before mass production starts.",
+          "de": "Ein Vorserienmuster wird schriftlich freigegeben, bevor die Serienfertigung beginnt.",
+          "es": "Se aprueba por escrito una muestra de preproducción antes de iniciar la producción en serie."
+        }
+      }
+    ],
+    "specs": {
+      "power": "per drawing",
+      "voltage": "12 / 24 V DC",
+      "cct": "custom Kelvin on request",
+      "ip": "per housing"
+    },
+    "faq": [
+      {
+        "q": {
+          "en": "What is the minimum for private label?",
+          "de": "Was ist das Minimum für Private Label?",
+          "es": "¿Cuál es el mínimo para marca propia?"
+        },
+        "a": {
+          "en": "Silkscreen on a standard module starts at the standard MOQ. A new housing or a new lens is a tooling project with its own minimum.",
+          "de": "Siebdruck auf einem Standardmodul startet bei der üblichen Mindestmenge. Ein neues Gehäuse oder eine neue Linse ist ein Werkzeugprojekt mit eigenem Minimum.",
+          "es": "La serigrafía sobre un módulo estándar parte del MOQ habitual. Una carcasa o una lente nuevas son un proyecto de utillaje con su propio mínimo."
+        }
+      },
+      {
+        "q": {
+          "en": "Do you sign an NDA?",
+          "de": "Unterschreiben Sie eine Geheimhaltungsvereinbarung?",
+          "es": "¿Firman un acuerdo de confidencialidad?"
+        },
+        "a": {
+          "en": "Yes, before any drawings are exchanged. Your artwork and drawings are not shown to other customers.",
+          "de": "Ja, bevor Zeichnungen ausgetauscht werden. Ihre Daten und Zeichnungen werden anderen Kunden nicht gezeigt.",
+          "es": "Sí, antes de intercambiar planos. Sus artes y planos no se muestran a otros clientes."
+        }
+      },
+      {
+        "q": {
+          "en": "Who owns the mould?",
+          "de": "Wem gehört die Form?",
+          "es": "¿De quién es el molde?"
+        },
+        "a": {
+          "en": "Agreed at quotation. Tooling can be customer-owned, in which case it is never used for another buyer.",
+          "de": "Das wird im Angebot geregelt. Werkzeuge können Kundeigentum sein — dann werden sie nie für andere Käufer genutzt.",
+          "es": "Se acuerda en la cotización. El utillaje puede ser propiedad del cliente y, en ese caso, nunca se usa para otro comprador."
+        }
+      }
+    ]
   }
 ]

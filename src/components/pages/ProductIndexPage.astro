@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import { t } from '../../i18n/ui';
+import { st } from '../../i18n/series';
+import { localizePath, type Lang } from '../../i18n/routes';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+
+<section class="s-hero s-hero-index">
+  <div class="wrap">
+    <span class="eyebrow">{st(lang, 'series.eyebrow')}</span>
+    <h1>{t(lang, 'nav.products')}</h1>
+    <p class="s-tagline">{t(lang, 'products.lead')}</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="pgrid">
+      {
+        series.map((s) => (
+          <a class="pcard" href={localizePath(`/products/${s.id}/`, lang)}>
+            <span class="pcard-no">{pad(s.data.order)}</span>
+            <h3>{s.data.name[lang] ?? s.data.name.en}</h3>
+            <p>{s.data.tagline[lang] ?? s.data.tagline.en}</p>
+            <span class="tag">
+              <span>
+                {s.data.applications.length
+                  ? s.data.applications.slice(0, 2).map((a) => t(lang, `app.${a}`)).join(' · ')
+                  : 'OEM / ODM'}
+              </span>
+              <i>→</i>
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />

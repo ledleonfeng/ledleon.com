@@ -1,0 +1,35 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SeriesPage from '../../../components/pages/SeriesPage.astro';
+import type { Lang } from '../../../i18n/routes';
+
+export const getStaticPaths = (async () => {
+  const langs: Lang[] = ['de', 'es'];
+  const series = await getCollection('series');
+  const all = series.sort((a, b) => a.data.order - b.data.order);
+  return langs.flatMap((lang) =>
+    all.map((entry) => ({ params: { lang, series: entry.id }, props: { entry, all, lang } }))
+  );
+}) satisfies GetStaticPaths;
+
+interface Props {
+  entry: CollectionEntry<'series'>;
+  all: CollectionEntry<'series'>[];
+  lang: Lang;
+}
+const { entry, all, lang } = Astro.props;
+const d = entry.data;
+const name = d.name[lang] ?? d.name.en;
+const tagline = d.tagline[lang] ?? d.tagline.en;
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${name} — LEDLEON`}
+  description={tagline}
+  path={`/products/${entry.id}/`}
+>
+  <SeriesPage lang={lang} entry={entry} all={all} />
+</BaseLayout>

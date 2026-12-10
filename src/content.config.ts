@@ -12,6 +12,30 @@ const series = defineCollection({
     tagline: loc,
     featured: z.string().optional(),
     applications: z.array(z.string()).default([]),
+    /** Long-form copy for the series landing page. Optional so a new series can ship before copy is written. */
+    intro: loc.optional(),
+    overview: loc.optional(),
+    highlights: z
+      .array(z.object({ title: loc, text: loc }))
+      .default([]),
+    /** Only fill fields with a documented source. Leave undefined rather than estimate. */
+    specs: z
+      .object({
+        power: z.string().optional(),
+        voltage: z.string().optional(),
+        efficacy: z.string().optional(),
+        beam: z.string().optional(),
+        ip: z.string().optional(),
+        cct: z.string().optional(),
+      })
+      .optional(),
+    faq: z.array(z.object({ q: loc, a: loc })).default([]),
+    seo: z
+      .object({
+        title: loc.optional(),
+        description: loc.optional(),
+      })
+      .optional(),
   }),
 });
 

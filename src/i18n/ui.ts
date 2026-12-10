@@ -5,6 +5,7 @@ type Dict = Record<string, string>;
 export const ui: Record<Lang, Dict> = {
   en: {
     'brand.sub': 'LED SIGN MODULES',
+    'nav.home': 'Home',
     'nav.products': 'Products',
     'nav.applications': 'Applications',
     'nav.solutions': 'Solutions',
@@ -65,6 +66,7 @@ export const ui: Record<Lang, Dict> = {
   },
   de: {
     'brand.sub': 'LED SIGN MODULES',
+    'nav.home': 'Start',
     'nav.products': 'Produkte',
     'nav.applications': 'Anwendungen',
     'nav.solutions': 'Lösungen',
@@ -125,6 +127,7 @@ export const ui: Record<Lang, Dict> = {
   },
   es: {
     'brand.sub': 'LED SIGN MODULES',
+    'nav.home': 'Inicio',
     'nav.products': 'Productos',
     'nav.applications': 'Aplicaciones',
     'nav.solutions': 'Soluciones',

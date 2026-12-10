@@ -1,0 +1,243 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { t } from '../../i18n/ui';
+import { st } from '../../i18n/series';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+  entry: CollectionEntry<'series'>;
+  all: CollectionEntry<'series'>[];
+}
+
+const { lang, entry, all } = Astro.props;
+const d = entry.data;
+
+const home = localizePath('/', lang);
+const productsIndex = localizePath('/products/', lang);
+const selfPath = localizePath(`/products/${entry.id}/`, lang);
+const pad = (n: number) => String(n).padStart(2, '0');
+
+const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en) : '');
+const intro = pick(d.intro);
+const overview = pick(d.overview);
+
+const rawSpecs: Array<[string, string | undefined]> = [
+  ['power', d.specs?.power],
+  ['voltage', d.specs?.voltage],
+  ['efficacy', d.specs?.efficacy],
+  ['beam', d.specs?.beam],
+  ['ip', d.specs?.ip],
+  ['cct', d.specs?.cct],
+];
+const specRows = rawSpecs.filter((row): row is [string, string] => Boolean(row[1]));
+
+const others = all.filter((s) => s.id !== entry.id);
+
+const crumbs = [
+  { name: t(lang, 'nav.home'), url: localizePath('/', lang) },
+  { name: t(lang, 'nav.products'), url: productsIndex },
+  { name: pick(d.name), url: selfPath },
+];
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.name,
+    item: `${SITE}${c.url}`,
+  })),
+};
+
+const faqLd = d.faq.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: d.faq.map((f) => ({
+        '@type': 'Question',
+        name: pick(f.q),
+        acceptedAnswer: { '@type': 'Answer', text: pick(f.a) },
+      })),
+    }
+  : null;
+
+const collectionLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: pick(d.name),
+  description: pick(d.tagline),
+  url: `${SITE}${selfPath}`,
+  inLanguage: lang,
+  isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+  about: { '@type': 'Thing', name: pick(d.name) },
+};
+---
+
+<section class="s-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      {
+        crumbs.map((c, i) => (
+          <>
+            {i > 0 && <span class="sep">/</span>}
+            {i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.url}>{c.name}</a>}
+          </>
+        ))
+      }
+    </nav>
+
+    <div class="s-hero-grid">
+      <div>
+        <span class="eyebrow">{st(lang, 'series.eyebrow')} {pad(d.order)}</span>
+        <h1>{pick(d.name)}</h1>
+        <p class="s-tagline">{pick(d.tagline)}</p>
+        {intro && <p class="s-intro">{intro}</p>}
+        <div class="hero-cta">
+          <a class="btn btn-gold" href={`${home}#rfq`}>{st(lang, 'series.introCta')} →</a>
+          <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">WhatsApp · +1 206 226 9807</a>
+        </div>
+      </div>
+
+      {
+        specRows.length > 0 && (
+          <aside class="s-spec-card">
+            <dl>
+              {specRows.map(([k, v]) => (
+                <div class="s-spec-row">
+                  <dt>{st(lang, `spec.${k}`)}</dt>
+                  <dd>{v}</dd>
+                </div>
+              ))}
+            </dl>
+          </aside>
+        )
+      }
+    </div>
+  </div>
+</section>
+
+{
+  overview && (
+    <section class="sec s-overview">
+      <div class="wrap s-overview-grid">
+        <div>
+          <span class="eyebrow">{st(lang, 'series.overviewEyebrow')}</span>
+          <h2>{st(lang, 'series.overviewTitle')}</h2>
+        </div>
+        <div>
+          <p class="s-body">{overview}</p>
+          {d.applications.length > 0 && (
+            <div class="appline">
+              {d.applications.map((a) => (
+                <a href={`${home}#applications`}>{t(lang, `app.${a}`)}</a>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+{
+  d.highlights.length > 0 && (
+    <section class="sec s-hl-sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">{st(lang, 'series.hlEyebrow')}</span>
+            <h2>{st(lang, 'series.hlTitle')}</h2>
+          </div>
+        </div>
+        <div class="hl-grid">
+          {d.highlights.map((h, i) => (
+            <div class="hl">
+              <b>{pad(i + 1)}</b>
+              <h3>{pick(h.title)}</h3>
+              <p>{pick(h.text)}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+{
+  specRows.length > 0 && (
+    <section class="sec s-spec-sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">{st(lang, 'series.specEyebrow')}</span>
+            <h2>{st(lang, 'series.specTitle')}</h2>
+          </div>
+          <p>{st(lang, 'series.specNote')}</p>
+        </div>
+        <table class="spec-table">
+          <tbody>
+            {specRows.map(([k, v]) => (
+              <tr>
+                <th scope="row">{st(lang, `spec.${k}`)}</th>
+                <td>{v}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
+{
+  d.faq.length > 0 && (
+    <section class="sec s-faq-sec">
+      <div class="wrap s-faq-grid">
+        <div>
+          <span class="eyebrow">{st(lang, 'series.faqEyebrow')}</span>
+          <h2>{st(lang, 'series.faqTitle')}</h2>
+        </div>
+        <div class="faq">
+          {d.faq.map((f) => (
+            <details>
+              <summary>{pick(f.q)}</summary>
+              <p>{pick(f.a)}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+<section class="sec s-next-sec">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:26px">
+      <div>
+        <span class="eyebrow">{st(lang, 'series.nextEyebrow')}</span>
+        <h2>{st(lang, 'series.nextTitle')}</h2>
+      </div>
+      <a class="mono" style="font-size:12px;color:var(--muted)" href={productsIndex}>{st(lang, 'series.allProducts')}</a>
+    </div>
+    <div class="s-next">
+      {
+        others.map((o) => (
+          <a class="s-next-card" href={localizePath(`/products/${o.id}/`, lang)}>
+            <b>{pad(o.data.order)}</b>
+            <span>{pick(o.data.name)}</span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(collectionLd)} />
+{faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}

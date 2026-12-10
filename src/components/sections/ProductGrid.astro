@@ -27,7 +27,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
     <div class="pgrid">
       {
         series.map((s) => (
-          <a class="pcard" href={`${home}#rfq`}>
+          <a class="pcard" href={localizePath(`/products/${s.id}/`, lang)}>
             <span class="pcard-no">{pad(s.data.order)}</span>
             <h3>{s.data.name[lang] ?? s.data.name.en}</h3>
             <p>{s.data.tagline[lang] ?? s.data.tagline.en}</p>
