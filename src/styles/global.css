@@ -1291,9 +1291,17 @@ span[id] {
 }
 
 .rfq-alt {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
   margin-top: 16px;
   font-size: 12px;
   color: var(--muted);
+}
+
+.rfq-alt .sep {
+  color: #3d4c5e;
 }
 
 .rfq-alt a {

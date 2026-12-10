@@ -112,9 +112,9 @@ const errMap = Object.fromEntries(errKeys.map((k) => [k, rt(lang, `err.${k}`)]))
   </div>
 
   <p class="rfq-alt">
-    {rt(lang, 'rfq.or')}
+    <span>{rt(lang, 'rfq.or')}</span>
     <a href="mailto:leon@ledleon.com?subject=RFQ%20LEDLEON">leon@ledleon.com</a>
-    ·
+    <span class="sep" aria-hidden="true">·</span>
     <a href="https://wa.me/12062269807" rel="noopener">WhatsApp +1 206 226 9807</a>
   </p>
 </form>
@@ -122,7 +122,10 @@ const errMap = Object.fromEntries(errKeys.map((k) => [k, rt(lang, `err.${k}`)]))
 <div class="rfq-panel rfq-ok" data-ok hidden tabindex="-1">
   <b>{rt(lang, 'rfq.ok.title')}</b>
   <p>{rt(lang, 'rfq.ok.body')}</p>
-  <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">WhatsApp +1 206 226 9807</a>
+  <div class="rfq-fail-links">
+    <a class="btn btn-gold" href="mailto:leon@ledleon.com?subject=RFQ%20LEDLEON">leon@ledleon.com</a>
+    <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">WhatsApp +1 206 226 9807</a>
+  </div>
 </div>
 
 <div class="rfq-panel rfq-fail" data-fail hidden tabindex="-1">
