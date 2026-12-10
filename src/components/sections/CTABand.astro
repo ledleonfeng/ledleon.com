@@ -1,12 +1,14 @@
 ---
 import { t } from '../../i18n/ui';
-import { localizePath, type Lang } from '../../i18n/routes';
+import type { Lang } from '../../i18n/routes';
+import RfqForm from './RfqForm.astro';
 
 interface Props {
   lang: Lang;
+  /** When the band sits on a series page, pre-select that series in the form. */
+  defaultSeries?: string;
 }
-const { lang } = Astro.props;
-const home = localizePath('/', lang);
+const { lang, defaultSeries } = Astro.props;
 
 const steps = [
   {
@@ -64,13 +66,8 @@ const steps = [
       }
     </div>
 
-    <div style="margin-top:34px;display:flex;gap:14px;flex-wrap:wrap">
-      <a class="btn btn-gold" href={`mailto:leon@ledleon.com?subject=RFQ%20LEDLEON`}>
-        {t(lang, 'cta.button')} →
-      </a>
-      <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">
-        {t(lang, 'cta.whatsapp')} · +1 206 226 9807
-      </a>
+    <div class="rfq-shell">
+      <RfqForm lang={lang} defaultSeries={defaultSeries} source={Astro.url.pathname} />
     </div>
   </div>
 </section>

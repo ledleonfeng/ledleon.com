@@ -11,6 +11,12 @@
  *   LARK_BITABLE_APP_TOKEN
  *   LARK_BITABLE_TABLE_ID
  *   TURNSTILE_SECRET   （可选）Cloudflare Turnstile 人机校验
+ *   RFQ_KV             （可选）KV 命名空间绑定，用于跨 isolate 限流
+ *
+ * 设计原则：
+ *   1. 绝不假装成功 —— 没有送达通道时返回 500，而不是 200。
+ *   2. 前端拿到字段级错误（field 名 + 文案 key），能直接标红。
+ *   3. 无 JS 也能提交（urlencoded + 303 跳回）。
  */
 
 type Env = {
@@ -20,109 +26,343 @@ type Env = {
   LARK_BITABLE_APP_TOKEN?: string;
   LARK_BITABLE_TABLE_ID?: string;
   TURNSTILE_SECRET?: string;
+  RFQ_KV?: KVNamespace;
 };
 
-const json = (data: unknown, status = 200) =>
-  new Response(JSON.stringify(data), {
-    status,
-    headers: { 'content-type': 'application/json; charset=utf-8' },
-  });
+type KVNamespace = {
+  get(key: string): Promise<string | null>;
+  put(key: string, value: string, opts?: { expirationTtl?: number }): Promise<void>;
+};
+
+type Fields = {
+  name?: string;
+  company?: string;
+  email?: string;
+  whatsapp?: string;
+  country?: string;
+  product?: string;
+  quantity?: string;
+  message?: string;
+  source?: string;
+  locale?: string;
+  intent?: string;
+  turnstile?: string;
+  form_ts?: string;
+  company_website?: string; // honeypot
+};
+
+const JSON_HEADERS = { 'content-type': 'application/json; charset=utf-8' } as const;
+
+const json = (data: unknown, status = 200, extra: Record<string, string> = {}) =>
+  new Response(JSON.stringify(data), { status, headers: { ...JSON_HEADERS, ...extra } });
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+/** 宽松的国际号码：允许 + 空格 括号 连字符，至少 6 位数字 */
+const PHONE_RE = /^[+()\d\s-]{6,}$/;
 
-function clean(v: unknown, max = 2000): string {
-  return typeof v === 'string' ? v.trim().slice(0, max) : '';
+const clean = (v: unknown, max = 2000): string =>
+  typeof v === 'string' ? v.trim().replace(/\s+/g, ' ').slice(0, max) : '';
+
+const longText = (v: unknown, max = 3000): string =>
+  typeof v === 'string' ? v.trim().slice(0, max) : '';
+
+/* ------------------------------------------------------------------ */
+/* 限流：优先 KV（跨实例准确），没有 KV 时退化为 isolate 内计数（尽力而为） */
+/* ------------------------------------------------------------------ */
+
+const memoryHits = new Map<string, number[]>();
+const WINDOW_MS = 10 * 60 * 1000;
+const MAX_PER_WINDOW = 6;
+
+async function rateLimited(env: Env, ip: string): Promise<boolean> {
+  const key = `rfq:${ip}`;
+  if (env.RFQ_KV) {
+    const raw = await env.RFQ_KV.get(key);
+    const n = raw ? Number(raw) || 0 : 0;
+    if (n >= MAX_PER_WINDOW) return true;
+    await env.RFQ_KV.put(key, String(n + 1), { expirationTtl: 600 });
+    return false;
+  }
+  const now = Date.now();
+  const list = (memoryHits.get(key) ?? []).filter((t) => now - t < WINDOW_MS);
+  list.push(now);
+  memoryHits.set(key, list);
+  if (memoryHits.size > 5000) memoryHits.clear(); // 防止 isolate 长期运行内存膨胀
+  return list.length > MAX_PER_WINDOW;
 }
 
-export const onRequestPost = async (context: { request: Request; env: Env }) => {
-  const { request, env } = context;
+/* ------------------------------------------------------------------ */
+/* 人机校验（可选，配置了 TURNSTILE_SECRET 才生效）                      */
+/* ------------------------------------------------------------------ */
 
-  let body: Record<string, unknown>;
+async function turnstilePassed(env: Env, token: string, ip: string): Promise<boolean> {
+  if (!env.TURNSTILE_SECRET) return true;
+  if (!token) return false;
+  const body = new FormData();
+  body.append('secret', env.TURNSTILE_SECRET);
+  body.append('response', token);
+  if (ip) body.append('remoteip', ip);
+  const res = await fetch('https://challenges.cloudflare.com/turnstile/v0/siteverify', {
+    method: 'POST',
+    body,
+  });
+  const out = (await res.json()) as { success?: boolean };
+  return out.success === true;
+}
+
+/* ------------------------------------------------------------------ */
+/* 送达通道                                                            */
+/* ------------------------------------------------------------------ */
+
+type Lead = {
+  name: string;
+  company: string;
+  email: string;
+  whatsapp: string;
+  country: string;
+  product: string;
+  quantity: string;
+  message: string;
+  source: string;
+  locale: string;
+  intent: string;
+  ip: string;
+  cfCountry: string;
+  userAgent: string;
+};
+
+function feishuText(lead: Lead, id: string): string {
+  const ref = id.slice(0, 8).toUpperCase();
+  const contact = [lead.email, lead.whatsapp].filter(Boolean).join(' / ');
+  return [
+    `【新询盘】#${ref}`,
+    `姓名：${lead.name}`,
+    lead.company ? `公司：${lead.company}` : '',
+    `联系：${contact}`,
+    `市场：${lead.country || lead.cfCountry || '-'}`,
+    `产品线：${lead.product || '-'}`,
+    `数量：${lead.quantity || '-'}`,
+    `来源页：${lead.source || '-'}`,
+    `语言：${lead.locale || '-'}${lead.intent ? ` · 意图分 ${lead.intent}` : ''}`,
+    `留言：${lead.message || '-'}`,
+    `时间：${new Date().toISOString()}`,
+  ]
+    .filter(Boolean)
+    .join('\n');
+}
+
+async function sendFeishu(env: Env, lead: Lead, id: string): Promise<boolean> {
+  if (!env.LARK_WEBHOOK_URL) return false;
   try {
-    body = (await request.json()) as Record<string, unknown>;
-  } catch {
-    return json({ ok: false, error: 'invalid_json' }, 400);
-  }
-
-  // Honeypot: real users never fill a hidden field.
-  if (clean(body.company_website)) {
-    return json({ ok: true, id: 'ignored' });
-  }
-
-  const name = clean(body.name, 120);
-  const email = clean(body.email, 160);
-  const whatsapp = clean(body.whatsapp, 60);
-  const country = clean(body.country, 60);
-  const product = clean(body.product, 160);
-  const quantity = clean(body.quantity, 60);
-  const message = clean(body.message, 3000);
-  const source = clean(body.source, 300);
-  const intent = clean(body.intent, 10);
-
-  if (!name || !EMAIL_RE.test(email)) {
-    return json({ ok: false, error: 'invalid_name_or_email' }, 422);
-  }
-
-  const record = {
-    name,
-    email,
-    whatsapp,
-    country,
-    product,
-    quantity,
-    message,
-    source,
-    intent,
-    received_at: new Date().toISOString(),
-    user_agent: request.headers.get('user-agent') ?? '',
-    cf_country: request.headers.get('cf-ipcountry') ?? '',
-  };
-
-  // 1) 首选：飞书自定义机器人（无需应用凭证，最快落地）
-  if (env.LARK_WEBHOOK_URL) {
-    const text =
-      `【新询盘】\n` +
-      `姓名：${name}\n邮箱：${email}\nWhatsApp：${whatsapp || '-'}\n` +
-      `国家：${country || '-'}\n产品：${product || '-'}\n数量：${quantity || '-'}\n` +
-      `意图分：${intent || '-'}\n来源页：${source || '-'}\n留言：${message || '-'}`;
-
     const res = await fetch(env.LARK_WEBHOOK_URL, {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ msg_type: 'text', content: { text } }),
+      body: JSON.stringify({ msg_type: 'text', content: { text: feishuText(lead, id) } }),
     });
-
-    if (!res.ok) return json({ ok: false, error: 'notify_failed' }, 502);
-    return json({ ok: true, channel: 'webhook' });
+    if (!res.ok) return false;
+    const out = (await res.json()) as { code?: number; StatusCode?: number };
+    // 飞书机器人成功返回 code/StatusCode = 0；非 0 视为未送达（关键词不匹配等）
+    return out.code === 0 || out.StatusCode === 0;
+  } catch {
+    return false;
   }
+}
 
-  // 2) 可选：写入飞书多维表格
-  if (env.LARK_APP_ID && env.LARK_APP_SECRET && env.LARK_BITABLE_APP_TOKEN && env.LARK_BITABLE_TABLE_ID) {
+async function sendBitable(env: Env, lead: Lead, id: string): Promise<boolean> {
+  const { LARK_APP_ID, LARK_APP_SECRET, LARK_BITABLE_APP_TOKEN, LARK_BITABLE_TABLE_ID } = env;
+  if (!LARK_APP_ID || !LARK_APP_SECRET || !LARK_BITABLE_APP_TOKEN || !LARK_BITABLE_TABLE_ID) return false;
+  try {
     const tokenRes = await fetch('https://open.feishu.cn/open-apis/auth/v3/tenant_access_token/internal', {
       method: 'POST',
       headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ app_id: env.LARK_APP_ID, app_secret: env.LARK_APP_SECRET }),
+      body: JSON.stringify({ app_id: LARK_APP_ID, app_secret: LARK_APP_SECRET }),
     });
     const tokenJson = (await tokenRes.json()) as { tenant_access_token?: string };
-    if (!tokenJson.tenant_access_token) return json({ ok: false, error: 'lark_auth_failed' }, 502);
+    if (!tokenJson.tenant_access_token) return false;
 
     const writeRes = await fetch(
-      `https://open.feishu.cn/open-apis/bitable/v1/apps/${env.LARK_BITABLE_APP_TOKEN}/tables/${env.LARK_BITABLE_TABLE_ID}/records`,
+      `https://open.feishu.cn/open-apis/bitable/v1/apps/${LARK_BITABLE_APP_TOKEN}/tables/${LARK_BITABLE_TABLE_ID}/records`,
       {
         method: 'POST',
         headers: {
           'content-type': 'application/json',
           authorization: `Bearer ${tokenJson.tenant_access_token}`,
         },
-        body: JSON.stringify({ fields: record }),
+        body: JSON.stringify({
+          fields: {
+            'ID': id.slice(0, 8).toUpperCase(),
+            '姓名': lead.name,
+            '公司': lead.company,
+            '邮箱': lead.email,
+            'WhatsApp': lead.whatsapp,
+            '市场': lead.country || lead.cfCountry,
+            '产品线': lead.product,
+            '数量': lead.quantity,
+            '留言': lead.message,
+            '来源页': lead.source,
+            '语言': lead.locale,
+            '意图分': lead.intent,
+            '收到时间': new Date().toISOString(),
+          },
+        }),
       }
     );
-    if (!writeRes.ok) return json({ ok: false, error: 'bitable_write_failed' }, 502);
-    return json({ ok: true, channel: 'bitable' });
+    return writeRes.ok;
+  } catch {
+    return false;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* 校验                                                                */
+/* ------------------------------------------------------------------ */
+
+function validate(f: Fields): { errors: Record<string, string>; lead?: Omit<Lead, 'ip' | 'cfCountry' | 'userAgent'> } {
+  const errors: Record<string, string> = {};
+
+  const name = clean(f.name, 120);
+  const email = clean(f.email, 160);
+  const whatsapp = clean(f.whatsapp, 40);
+  const company = clean(f.company, 120);
+  const country = clean(f.country, 60);
+  const product = clean(f.product, 80);
+  const quantity = clean(f.quantity, 40);
+  const message = longText(f.message, 3000);
+
+  if (name.length < 2) errors.name = 'name_required';
+  if (name.length > 120) errors.name = 'name_too_long';
+  if (email && !EMAIL_RE.test(email)) errors.email = 'email_invalid';
+  if (whatsapp && !PHONE_RE.test(whatsapp)) errors.whatsapp = 'phone_invalid';
+  // 邮箱和 WhatsApp 至少给一个 —— 外贸场景里很多买家只留 WhatsApp
+  if (!email && !whatsapp) {
+    errors.email = 'contact_required';
+    errors.whatsapp = 'contact_required';
+  }
+  if (company.length > 120) errors.company = 'company_too_long';
+  if (quantity && !/^[\d.,\s-]{1,20}$/.test(quantity)) errors.quantity = 'quantity_invalid';
+
+  if (Object.keys(errors).length) return { errors };
+
+  return {
+    errors,
+    lead: {
+      name,
+      company,
+      email,
+      whatsapp,
+      country,
+      product,
+      quantity,
+      message,
+      source: clean(f.source, 300),
+      locale: clean(f.locale, 12),
+      intent: clean(f.intent, 10),
+    },
+  };
+}
+
+/* ------------------------------------------------------------------ */
+/* 入口                                                                */
+/* ------------------------------------------------------------------ */
+
+export const onRequestPost = async (context: { request: Request; env: Env }) => {
+  const { request, env } = context;
+  const wantsHtml = (request.headers.get('accept') ?? '').includes('text/html');
+
+  const fail = (error: string, status: number, fields?: Record<string, string>) =>
+    wantsHtml
+      ? Response.redirect(new URL('/?rfq=error#rfq', request.url).toString(), 303)
+      : json({ ok: false, error, fields }, status);
+
+  const ctype = request.headers.get('content-type') ?? '';
+  let raw: Record<string, unknown> = {};
+
+  try {
+    if (ctype.includes('application/json')) {
+      raw = (await request.json()) as Record<string, unknown>;
+    } else if (ctype.includes('application/x-www-form-urlencoded') || ctype.includes('multipart/form-data')) {
+      const fd = await request.formData();
+      raw = Object.fromEntries([...fd.entries()].map(([k, v]) => [k, typeof v === 'string' ? v : '']));
+    } else {
+      return fail('unsupported_content_type', 415);
+    }
+  } catch {
+    return fail('invalid_json', 400);
   }
 
-  // 没有配置任何落库通道时，明确报错，绝不假装成功
-  return json({ ok: false, error: 'no_delivery_channel_configured' }, 500);
+  const f = raw as Fields;
+
+  // 蜜罐：真人永远看不到这个字段。命中就静默成功，不给爬虫任何信号。
+  if (clean(f.company_website)) {
+    return wantsHtml
+      ? Response.redirect(new URL('/?rfq=ok#rfq', request.url).toString(), 303)
+      : json({ ok: true, id: crypto.randomUUID(), filtered: 'honeypot' });
+  }
+
+  // 时间陷阱：表单渲染不足 2.5 秒即提交，视为脚本自动填表
+  const ts = Number(f.form_ts);
+  if (Number.isFinite(ts) && ts > 0) {
+    const age = Date.now() - ts;
+    if (age < 2500) {
+      return wantsHtml
+        ? Response.redirect(new URL('/?rfq=ok#rfq', request.url).toString(), 303)
+        : json({ ok: true, id: crypto.randomUUID(), filtered: 'too_fast' });
+    }
+  }
+
+  const ip = request.headers.get('cf-connecting-ip') ?? '';
+
+  if (await rateLimited(env, ip || 'unknown')) {
+    return fail('rate_limited', 429);
+  }
+
+  const { errors, lead } = validate(f);
+  if (!lead) {
+    return fail('validation_failed', 422, errors);
+  }
+
+  if (!(await turnstilePassed(env, clean(f.turnstile, 2048), ip))) {
+    return fail('captcha_failed', 403);
+  }
+
+  const full: Lead = {
+    ...lead,
+    ip,
+    cfCountry: request.headers.get('cf-ipcountry') ?? '',
+    userAgent: (request.headers.get('user-agent') ?? '').slice(0, 300),
+  };
+
+  const id = crypto.randomUUID();
+
+  // 双通道：任一成功即算送达；全失败才报错（宁可我这边报错，也不能吞掉客户）
+  const webhookOk = await sendFeishu(env, full, id);
+  if (webhookOk) {
+    return wantsHtml
+      ? Response.redirect(new URL('/?rfq=ok#rfq', request.url).toString(), 303)
+      : json({ ok: true, id, channel: 'webhook' });
+  }
+
+  const bitableOk = await sendBitable(env, full, id);
+  if (bitableOk) {
+    return wantsHtml
+      ? Response.redirect(new URL('/?rfq=ok#rfq', request.url).toString(), 303)
+      : json({ ok: true, id, channel: 'bitable' });
+  }
+
+  const configured = Boolean(env.LARK_WEBHOOK_URL) || Boolean(env.LARK_APP_ID);
+  if (!configured) {
+    return fail('no_delivery_channel_configured', 500);
+  }
+  return fail('notify_failed', 502);
 };
 
-export const onRequestGet = () => json({ ok: false, error: 'method_not_allowed' }, 405);
+export const onRequestGet = () =>
+  json({ ok: false, error: 'method_not_allowed', hint: 'POST name, contact and message here.' }, 405, {
+    allow: 'POST, OPTIONS',
+  });
+
+export const onRequestOptions = () =>
+  new Response(null, {
+    status: 204,
+    headers: { allow: 'POST, OPTIONS', 'access-control-allow-methods': 'POST, OPTIONS', 'access-control-allow-headers': 'content-type' },
+  });

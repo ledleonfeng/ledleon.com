@@ -1,0 +1,259 @@
+---
+import { getCollection } from 'astro:content';
+import { rt } from '../../i18n/rfq';
+import type { Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+  /** Pre-select the series when the form sits on a series page. */
+  defaultSeries?: string;
+  /** Recorded with the lead so sales knows which page produced it. */
+  source?: string;
+}
+
+const { lang, defaultSeries, source = '' } = Astro.props;
+const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+
+const errKeys = [
+  'name_required',
+  'name_too_long',
+  'email_invalid',
+  'contact_required',
+  'phone_invalid',
+  'quantity_invalid',
+  'company_too_long',
+  'rate_limited',
+  'captcha_failed',
+  'generic',
+];
+const errMap = Object.fromEntries(errKeys.map((k) => [k, rt(lang, `err.${k}`)]));
+---
+
+<form class="rfq" data-rfq novalidate>
+  <div class="rfq-head">
+    <h3>{rt(lang, 'rfq.title')}</h3>
+    <span class="rfq-req-note"><i>*</i> {rt(lang, 'rfq.required')}</span>
+  </div>
+
+  <div class="rfq-grid">
+    <div class="field" data-field="name">
+      <label for="rfq-name">{rt(lang, 'rfq.name')} <i>*</i></label>
+      <input id="rfq-name" name="name" type="text" autocomplete="name" maxlength="120" required placeholder={rt(lang, 'rfq.ph.name')} />
+      <small class="err" data-err></small>
+    </div>
+
+    <div class="field" data-field="company">
+      <label for="rfq-company">{rt(lang, 'rfq.company')}</label>
+      <input id="rfq-company" name="company" type="text" autocomplete="organization" maxlength="120" placeholder={rt(lang, 'rfq.ph.company')} />
+      <small class="err" data-err></small>
+    </div>
+
+    <div class="field" data-field="email">
+      <label for="rfq-email">{rt(lang, 'rfq.email')}</label>
+      <input id="rfq-email" name="email" type="email" autocomplete="email" maxlength="160" inputmode="email" placeholder={rt(lang, 'rfq.ph.email')} />
+      <small class="err" data-err></small>
+    </div>
+
+    <div class="field" data-field="whatsapp">
+      <label for="rfq-whatsapp">{rt(lang, 'rfq.whatsapp')}</label>
+      <input id="rfq-whatsapp" name="whatsapp" type="tel" autocomplete="tel" maxlength="40" placeholder={rt(lang, 'rfq.ph.whatsapp')} />
+      <small class="err" data-err></small>
+    </div>
+
+    <div class="field" data-field="country">
+      <label for="rfq-country">{rt(lang, 'rfq.country')}</label>
+      <input id="rfq-country" name="country" type="text" autocomplete="country-name" maxlength="60" placeholder={rt(lang, 'rfq.ph.country')} />
+      <small class="err" data-err></small>
+    </div>
+
+    <div class="field" data-field="product">
+      <label for="rfq-product">{rt(lang, 'rfq.product')}</label>
+      <select id="rfq-product" name="product">
+        <option value="">{rt(lang, 'rfq.select.none')}</option>
+        {
+          series.map((s) => (
+            <option value={s.data.name.en} selected={defaultSeries === s.id}>
+              {s.data.name[lang] ?? s.data.name.en}
+            </option>
+          ))
+        }
+      </select>
+      <small class="err" data-err></small>
+    </div>
+
+    <div class="field field-wide" data-field="quantity">
+      <label for="rfq-quantity">{rt(lang, 'rfq.quantity')}</label>
+      <input id="rfq-quantity" name="quantity" type="text" inputmode="numeric" maxlength="40" placeholder={rt(lang, 'rfq.ph.quantity')} />
+      <small class="err" data-err></small>
+    </div>
+
+    <div class="field field-full" data-field="message">
+      <label for="rfq-message">{rt(lang, 'rfq.message')}</label>
+      <textarea id="rfq-message" name="message" rows="4" maxlength="3000" placeholder={rt(lang, 'rfq.ph.message')}></textarea>
+      <small class="err" data-err></small>
+    </div>
+  </div>
+
+  <!-- honeypot: invisible to humans, irresistible to bots -->
+  <div class="hp" aria-hidden="true">
+    <label for="rfq-website">Website</label>
+    <input id="rfq-website" name="company_website" type="text" tabindex="-1" autocomplete="off" />
+  </div>
+
+  <input type="hidden" name="form_ts" value={Date.now()} />
+  <input type="hidden" name="source" value={source} />
+  <input type="hidden" name="locale" value={lang} />
+
+  <div class="rfq-actions">
+    <button class="btn btn-gold" type="submit" data-submit>
+      <span data-label data-sending={rt(lang, 'rfq.sending')}>{rt(lang, 'rfq.submit')}</span>
+    </button>
+    <p class="rfq-note">{rt(lang, 'rfq.note')}</p>
+  </div>
+
+  <p class="rfq-alt">
+    {rt(lang, 'rfq.or')}
+    <a href="mailto:leon@ledleon.com?subject=RFQ%20LEDLEON">leon@ledleon.com</a>
+    ·
+    <a href="https://wa.me/12062269807" rel="noopener">WhatsApp +1 206 226 9807</a>
+  </p>
+</form>
+
+<div class="rfq-panel rfq-ok" data-ok hidden tabindex="-1">
+  <b>{rt(lang, 'rfq.ok.title')}</b>
+  <p>{rt(lang, 'rfq.ok.body')}</p>
+  <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">WhatsApp +1 206 226 9807</a>
+</div>
+
+<div class="rfq-panel rfq-fail" data-fail hidden tabindex="-1">
+  <b>{rt(lang, 'rfq.err.title')}</b>
+  <p>{rt(lang, 'rfq.err.body')}</p>
+  <div class="rfq-fail-links">
+    <a class="btn btn-gold" href="mailto:leon@ledleon.com?subject=RFQ%20LEDLEON">leon@ledleon.com</a>
+    <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">WhatsApp</a>
+  </div>
+</div>
+
+<script type="application/json" id="rfq-err-map" set:html={JSON.stringify(errMap)} />
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('form[data-rfq]');
+  const errNode = document.getElementById('rfq-err-map');
+  const errMap = errNode ? (JSON.parse(errNode.textContent || '{}') as Record<string, string>) : {};
+
+  if (form) {
+    const okPanel = document.querySelector<HTMLElement>('[data-ok]');
+    const failPanel = document.querySelector<HTMLElement>('[data-fail]');
+    const submitBtn = form.querySelector<HTMLButtonElement>('[data-submit]');
+    const label = form.querySelector<HTMLElement>('[data-label]');
+    const renderedAt = Date.now();
+    let sending = false;
+
+    const clearErrors = () => {
+      form.querySelectorAll('.field').forEach((f) => {
+        f.classList.remove('invalid');
+        const e = f.querySelector('[data-err]');
+        if (e) e.textContent = '';
+      });
+    };
+
+    const setError = (field: string, msg: string) => {
+      const box = form.querySelector(`.field[data-field="${field}"]`);
+      if (!box) return;
+      box.classList.add('invalid');
+      const e = box.querySelector('[data-err]');
+      if (e) e.textContent = msg;
+    };
+
+    const showPanel = (el: HTMLElement | null) => {
+      if (!el) return;
+      el.hidden = false;
+      el.focus?.();
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    };
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (sending) return;
+      clearErrors();
+
+      const data = new FormData(form);
+      const payload: Record<string, string> = {};
+      data.forEach((v, k) => {
+        if (typeof v === 'string') payload[k] = v;
+      });
+      payload.form_ts = String(renderedAt);
+
+      // 先做本地必填检查，省掉一次无意义的往返
+      if (!payload.name || payload.name.trim().length < 2) {
+        setError('name', errMap.name_required || 'Required');
+        form.querySelector<HTMLInputElement>('#rfq-name')?.focus();
+        return;
+      }
+      if (!payload.email && !payload.whatsapp) {
+        setError('email', errMap.contact_required || 'Required');
+        form.querySelector<HTMLInputElement>('#rfq-email')?.focus();
+        return;
+      }
+
+      sending = true;
+      form.setAttribute('aria-busy', 'true');
+      if (submitBtn) submitBtn.disabled = true;
+      const original = label?.textContent ?? '';
+      if (label) label.textContent = label.dataset.sending || original;
+
+      try {
+        const res = await fetch('/api/rfq', {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        const out = (await res.json().catch(() => ({}))) as {
+          ok?: boolean;
+          error?: string;
+          fields?: Record<string, string>;
+        };
+
+        if (res.ok && out.ok) {
+          form.hidden = true;
+          showPanel(okPanel);
+          return;
+        }
+
+        if (out.fields && Object.keys(out.fields).length) {
+          Object.entries(out.fields).forEach(([k, v]) => setError(k, errMap[v] || errMap.generic || 'Error'));
+          const first = Object.keys(out.fields)[0];
+          form.querySelector<HTMLElement>(`.field[data-field="${first}"] input, .field[data-field="${first}"] textarea`)?.focus();
+          return;
+        }
+
+        if (out.error && (errMap[out.error] || out.error === 'rate_limited')) {
+          form.hidden = true;
+          showPanel(failPanel);
+          return;
+        }
+
+        form.hidden = true;
+        showPanel(failPanel);
+      } catch {
+        form.hidden = true;
+        showPanel(failPanel);
+      } finally {
+        sending = false;
+        form.removeAttribute('aria-busy');
+        if (submitBtn) submitBtn.disabled = false;
+        if (label) label.textContent = original;
+      }
+    });
+
+    // 无 JS 提交回来时（?rfq=ok / ?rfq=error），直接显示对应面板
+    const param = new URLSearchParams(location.search).get('rfq');
+    if (param === 'ok') {
+      form.hidden = true;
+      showPanel(okPanel);
+    } else if (param === 'error') {
+      form.hidden = true;
+      showPanel(failPanel);
+    }
+  }
+</script>
