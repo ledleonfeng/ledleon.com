@@ -67,12 +67,33 @@ const longText = (v: unknown, max = 3000): string =>
   typeof v === 'string' ? v.trim().slice(0, max) : '';
 
 /* ------------------------------------------------------------------ */
-/* 限流：优先 KV（跨实例准确），没有 KV 时退化为 isolate 内计数（尽力而为） */
+/* 限流：KV（全局准确） → Cache API（同机房跨实例） → 内存（最后兜底）    */
 /* ------------------------------------------------------------------ */
 
 const memoryHits = new Map<string, number[]>();
 const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 6;
+
+/** 同机房共享计数器：Workers 的 caches.default 在同一 colo 内跨 isolate 可见 */
+async function cacheCounter(key: string): Promise<'ok' | 'limited' | 'unavailable'> {
+  const store = (globalThis as any).caches?.default;
+  if (!store) return 'unavailable';
+  try {
+    const req = new Request(`https://rfq-counter.internal/${encodeURIComponent(key)}`);
+    const hit = await store.match(req);
+    const n = hit ? Number(await hit.text()) || 0 : 0;
+    if (n >= MAX_PER_WINDOW) return 'limited';
+    await store.put(
+      req,
+      new Response(String(n + 1), {
+        headers: { 'cache-control': `max-age=${Math.floor(WINDOW_MS / 1000)}` },
+      })
+    );
+    return 'ok';
+  } catch {
+    return 'unavailable';
+  }
+}
 
 async function rateLimited(env: Env, ip: string): Promise<boolean> {
   const key = `rfq:${ip}`;
@@ -83,6 +104,9 @@ async function rateLimited(env: Env, ip: string): Promise<boolean> {
     await env.RFQ_KV.put(key, String(n + 1), { expirationTtl: 600 });
     return false;
   }
+  const cached = await cacheCounter(key);
+  if (cached !== 'unavailable') return cached === 'limited';
+
   const now = Date.now();
   const list = (memoryHits.get(key) ?? []).filter((t) => now - t < WINDOW_MS);
   list.push(now);
