@@ -187,15 +187,19 @@ const errMap = Object.fromEntries(errKeys.map((k) => [k, rt(lang, `err.${k}`)]))
       });
       payload.form_ts = String(renderedAt);
 
-      // 先做本地必填检查，省掉一次无意义的往返
+      // 先做本地必填检查，省掉一次无意义的往返；一次把问题都标出来，别让客户来回猜
+      let blocked = false;
       if (!payload.name || payload.name.trim().length < 2) {
         setError('name', errMap.name_required || 'Required');
-        form.querySelector<HTMLInputElement>('#rfq-name')?.focus();
-        return;
+        blocked = true;
       }
       if (!payload.email && !payload.whatsapp) {
         setError('email', errMap.contact_required || 'Required');
-        form.querySelector<HTMLInputElement>('#rfq-email')?.focus();
+        setError('whatsapp', errMap.contact_required || 'Required');
+        blocked = true;
+      }
+      if (blocked) {
+        form.querySelector<HTMLElement>('.field.invalid input, .field.invalid textarea')?.focus();
         return;
       }
 
