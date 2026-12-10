@@ -79,7 +79,7 @@ async function cacheCounter(key: string): Promise<'ok' | 'limited' | 'unavailabl
   const store = (globalThis as any).caches?.default;
   if (!store) return 'unavailable';
   try {
-    const req = new Request(`https://rfq-counter.internal/${encodeURIComponent(key)}`);
+    const req = new Request(`https://ledleon.com/__rfq_rl/${encodeURIComponent(key)}`);
     const hit = await store.match(req);
     const n = hit ? Number(await hit.text()) || 0 : 0;
     if (n >= MAX_PER_WINDOW) return 'limited';
@@ -381,7 +381,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
 };
 
 export const onRequestGet = () =>
-  json({ ok: false, error: 'method_not_allowed', hint: 'POST name, contact and message here.' }, 405, {
+  json({ ok: false, error: 'method_not_allowed', build: 'r2c', hint: 'POST name, contact and message here.' }, 405, {
     allow: 'POST, OPTIONS',
   });
 
