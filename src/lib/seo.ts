@@ -44,7 +44,7 @@ export function organizationSchema() {
         '@type': 'ContactPoint',
         contactType: 'sales',
         telephone: '+1-206-226-9807',
-        email: 'ledleonfeng@gmail.com',
+        email: 'leon@ledleon.com',
         availableLanguage: ['English', 'Chinese', 'German', 'Spanish'],
       },
     ],
