@@ -1,0 +1,93 @@
+[
+  {
+    "id": "led-modules",
+    "order": 1,
+    "name": {
+      "en": "LED Injection Modules",
+      "de": "Spritzguss-LED-Module",
+      "es": "Módulos LED inyectados"
+    },
+    "tagline": {
+      "en": "Seven series from 0.36 W to 4 W. Full encapsulation, 160°+ beam, IP65–IP68.",
+      "de": "Sieben Serien von 0,36 W bis 4 W. Vollvergossen, 160°+ Ausstrahlung, IP65–IP68.",
+      "es": "Siete series de 0,36 W a 4 W. Encapsulado total, haz de 160°+, IP65–IP68."
+    },
+    "featured": "TH-A4514",
+    "applications": ["channel-letters", "light-boxes"]
+  },
+  {
+    "id": "light-box-bars",
+    "order": 2,
+    "name": {
+      "en": "Light Box Bars",
+      "de": "Leuchtkastenleisten",
+      "es": "Barras para cajas de luz"
+    },
+    "tagline": {
+      "en": "Diffused secondary optics, 178° output, DC24V constant voltage.",
+      "de": "Diffuse Sekundäroptik, 178° Abstrahlung, DC24V Konstantspannung.",
+      "es": "Óptica secundaria difusa, salida de 178°, DC24V tensión constante."
+    },
+    "applications": ["light-boxes"]
+  },
+  {
+    "id": "led-strips",
+    "order": 3,
+    "name": {
+      "en": "LED Strips & Neon",
+      "de": "LED-Streifen & Neon",
+      "es": "Tiras LED y neón"
+    },
+    "tagline": {
+      "en": "Single colour, RGB, COB dot-free and flexible neon. IP20 to IP67.",
+      "de": "Einfarbig, RGB, COB ohne Lichtpunkte und flexibles Neon. IP20 bis IP67.",
+      "es": "Monocolor, RGB, COB sin puntos y neón flexible. IP20 a IP67."
+    },
+    "applications": ["facade-lighting", "retail-signage"]
+  },
+  {
+    "id": "power-supplies",
+    "order": 4,
+    "name": {
+      "en": "Power Supplies",
+      "de": "LED-Netzteile",
+      "es": "Fuentes de alimentación"
+    },
+    "tagline": {
+      "en": "Waterproof, rainproof and box-type drivers. 12V/24V, 300–400 W.",
+      "de": "Wasserdichte, regengeschützte und Gehäuse-Netzteile. 12V/24V, 300–400 W.",
+      "es": "Fuentes estancas, resistentes a la lluvia y de caja. 12V/24V, 300–400 W."
+    },
+    "applications": ["channel-letters", "light-boxes"]
+  },
+  {
+    "id": "lenses-accessories",
+    "order": 5,
+    "name": {
+      "en": "Lenses & Accessories",
+      "de": "Linsen & Zubehör",
+      "es": "Lentes y accesorios"
+    },
+    "tagline": {
+      "en": "Optical lenses moulded in-house, plus harnesses, adhesive backing and mounting kits.",
+      "de": "Optische Linsen aus eigener Fertigung, dazu Kabelbäume, Kleberücken und Montagesets.",
+      "es": "Lentes ópticas fabricadas en casa, además de arneses, adhesivo y kits de montaje."
+    },
+    "applications": ["channel-letters"]
+  },
+  {
+    "id": "custom-oem",
+    "order": 6,
+    "name": {
+      "en": "Custom OEM / ODM",
+      "de": "Individuelles OEM / ODM",
+      "es": "OEM / ODM personalizado"
+    },
+    "tagline": {
+      "en": "Private label silkscreen, custom CCT and wattage, bespoke packaging.",
+      "de": "Private-Label-Siebdruck, individuelle Lichtfarbe und Leistung, eigene Verpackung.",
+      "es": "Serigrafía de marca propia, CCT y potencia a medida, embalaje personalizado."
+    },
+    "applications": ["channel-letters", "light-boxes"]
+  }
+]

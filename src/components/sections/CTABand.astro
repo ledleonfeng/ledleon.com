@@ -1,0 +1,76 @@
+---
+import { t } from '../../i18n/ui';
+import { localizePath, type Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const home = localizePath('/', lang);
+
+const steps = [
+  {
+    n: 'STEP 01',
+    h: lang === 'de' ? 'Was brauchen Sie' : lang === 'es' ? 'Qué necesita' : 'What do you need',
+    p:
+      lang === 'de'
+        ? 'Modulserie oder „noch unklar" — wir empfehlen.'
+        : lang === 'es'
+          ? 'Serie de módulo, o «aún no lo sé» — le recomendamos.'
+          : 'Module series, or “not sure yet” — we will recommend.',
+  },
+  {
+    n: 'STEP 02',
+    h: lang === 'de' ? 'Ihr Projekt' : lang === 'es' ? 'Su proyecto' : 'Your project',
+    p:
+      lang === 'de'
+        ? 'Anwendung, Menge, Zielmarkt, geforderte Zertifizierung.'
+        : lang === 'es'
+          ? 'Aplicación, cantidad, mercado destino, certificación requerida.'
+          : 'Application, quantity, target market, required certification.',
+  },
+  {
+    n: 'STEP 03',
+    h: lang === 'de' ? 'Kontakt' : lang === 'es' ? 'Cómo contactarle' : 'How to reach you',
+    p:
+      lang === 'de'
+        ? 'Name, E-Mail, WhatsApp. Antwort binnen eines Werktags.'
+        : lang === 'es'
+          ? 'Nombre, email, WhatsApp. Respuesta en un día laborable.'
+          : 'Name, email, WhatsApp. Reply within one business day.',
+  },
+];
+---
+
+<section class="sec cta-band" id="solutions">
+  <div class="wrap" id="rfq">
+    <div class="sec-head" style="margin-bottom:0">
+      <div>
+        <span class="eyebrow">{t(lang, 'cta.eyebrow')}</span>
+        <h2>{t(lang, 'cta.title')}</h2>
+      </div>
+      <p>{t(lang, 'cta.lead')}</p>
+    </div>
+
+    <div class="steps">
+      {
+        steps.map((s) => (
+          <div class="step">
+            <b>{s.n}</b>
+            <h4>{s.h}</h4>
+            <p>{s.p}</p>
+          </div>
+        ))
+      }
+    </div>
+
+    <div style="margin-top:34px;display:flex;gap:14px;flex-wrap:wrap">
+      <a class="btn btn-gold" href={`mailto:ledleonfeng@gmail.com?subject=RFQ%20LEDLEON`}>
+        {t(lang, 'cta.button')} →
+      </a>
+      <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">
+        {t(lang, 'cta.whatsapp')} · +1 206 226 9807
+      </a>
+    </div>
+  </div>
+</section>

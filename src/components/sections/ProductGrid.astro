@@ -1,0 +1,46 @@
+---
+import { getCollection } from 'astro:content';
+import { t } from '../../i18n/ui';
+import { localizePath, type Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const home = localizePath('/', lang);
+const pad = (n: number) => String(n).padStart(2, '0');
+---
+
+<section class="sec" id="products">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{t(lang, 'products.eyebrow')}</span>
+        <h2>{t(lang, 'products.title')}</h2>
+      </div>
+      <p>{t(lang, 'products.lead')}</p>
+    </div>
+
+    <div class="pgrid">
+      {
+        series.map((s) => (
+          <a class="pcard" href={`${home}#rfq`}>
+            <span class="pcard-no">{pad(s.data.order)}</span>
+            <h3>{s.data.name[lang] ?? s.data.name.en}</h3>
+            <p>{s.data.tagline[lang] ?? s.data.tagline.en}</p>
+            <span class="tag">
+              <span>
+                {s.data.applications.length
+                  ? s.data.applications.slice(0, 2).map((a) => t(lang, `app.${a}`)).join(' · ')
+                  : 'OEM / ODM'}
+              </span>
+              <i>→</i>
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

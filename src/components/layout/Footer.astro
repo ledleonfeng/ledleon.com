@@ -1,0 +1,70 @@
+---
+import { getCollection } from 'astro:content';
+import { t } from '../../i18n/ui';
+import { localizePath, type Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const home = localizePath('/', lang);
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="fgrid">
+      <div class="fcol">
+        <div class="brand" style="margin-bottom:18px">
+          <span class="brand-mark"><span>L</span></span>
+          <span class="brand-txt">
+            <b>LEDLEON</b>
+            <small>{t(lang, 'brand.sub')}</small>
+          </span>
+        </div>
+        <p style="font-size:13px;color:#9FB0C4;max-width:280px">{t(lang, 'footer.about')}</p>
+        <p style="margin-top:16px;font-size:12px;color:var(--gold);letter-spacing:.06em">
+          {t(lang, 'footer.slogan')}
+        </p>
+      </div>
+
+      <div class="fcol">
+        <h5>{t(lang, 'footer.products')}</h5>
+        <ul>
+          {
+            series.slice(0, 5).map((s) => (
+              <li>
+                <a href={`${home}#products`}>{s.data.name[lang] ?? s.data.name.en}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div class="fcol">
+        <h5>{t(lang, 'footer.resources')}</h5>
+        <ul>
+          <li><a href={`${home}#trust`}>{t(lang, 'nav.factory')}</a></li>
+          <li><a href={`${home}#countries`}>{t(lang, 'countries.eyebrow')}</a></li>
+          <li><a href={`${home}#rfq`}>{t(lang, 'nav.quote')}</a></li>
+        </ul>
+      </div>
+
+      <div class="fcol">
+        <h5>{t(lang, 'footer.company')}</h5>
+        <ul>
+          <li><a href="mailto:ledleonfeng@gmail.com">ledleonfeng@gmail.com</a></li>
+          <li><a href="https://wa.me/12062269807">WhatsApp +1 206 226 9807</a></li>
+          <li><a href={`${home}#about`}>{t(lang, 'nav.about')}</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="fbot">
+      <span>© {year} LEDLEON. {t(lang, 'footer.rights')}</span>
+      <span class="mono">{t(lang, 'footer.slogan')}</span>
+    </div>
+  </div>
+</footer>

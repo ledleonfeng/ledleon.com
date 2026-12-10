@@ -1,0 +1,51 @@
+---
+import { Image } from 'astro:assets';
+import heroImg from '../../assets/products/modules-hero.jpg';
+import { t } from '../../i18n/ui';
+import { localizePath, type Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const home = localizePath('/', lang);
+---
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">{t(lang, 'hero.eyebrow')}</span>
+      <h1>
+        {t(lang, 'hero.title1')} <em>{t(lang, 'hero.titleAccent')}</em><br />{t(lang, 'hero.title2')}
+      </h1>
+      <p class="hero-lead">{t(lang, 'hero.lead')}</p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href={`${home}#rfq`}>{t(lang, 'hero.cta')} →</a>
+        <a class="btn btn-ghost" href={`${home}#products`}>{t(lang, 'hero.cta2')}</a>
+      </div>
+      <div class="hero-note">
+        <span><i class="dot"></i>{t(lang, 'hero.note1')}</span>
+        <span><i class="dot"></i>{t(lang, 'hero.note2')}</span>
+        <span><i class="dot"></i>{t(lang, 'hero.note3')}</span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <span class="hero-glow"></span>
+      <div class="hero-frame">
+        <Image
+          src={heroImg}
+          alt="LEDLEON injection LED modules with SMD 2835 chips and optical lenses"
+          widths={[500, 900]}
+          sizes="(max-width: 860px) 90vw, 500px"
+          format="avif"
+          loading="eager"
+          fetchpriority="high"
+        />
+      </div>
+      <div class="chip c1"><b>180 lm/W</b><small>{t(lang, 'chip.efficacy')}</small></div>
+      <div class="chip c2"><b>IP67</b><small>{t(lang, 'chip.protection')}</small></div>
+      <div class="chip c3"><b>50,000 h</b><small>{t(lang, 'chip.lifetime')}</small></div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import HomePage from '../../components/pages/HomePage.astro';
+import { homeMeta } from '../../i18n/meta';
+import type { Lang } from '../../i18n/routes';
+
+export const getStaticPaths = (() => [{ params: { lang: 'de' } }, { params: { lang: 'es' } }]) satisfies GetStaticPaths;
+
+const { lang } = Astro.params as { lang: Lang };
+const meta = homeMeta[lang] ?? homeMeta.en;
+---
+
+<BaseLayout lang={lang} title={meta.title} description={meta.description} path="/">
+  <HomePage lang={lang} />
+</BaseLayout>

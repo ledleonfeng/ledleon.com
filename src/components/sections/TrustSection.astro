@@ -1,0 +1,38 @@
+---
+import { Image } from 'astro:assets';
+import litImg from '../../assets/products/modules-lit.jpg';
+import { t } from '../../i18n/ui';
+import { getCollection } from 'astro:content';
+import type { Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const certs = await getCollection('certifications');
+---
+
+<section class="sec" id="trust" style="background:var(--navy-800);border-top:1px solid var(--line)">
+  <span id="about"></span>
+  <div class="wrap split">
+    <div>
+      <span class="eyebrow">{t(lang, 'trust.eyebrow')}</span>
+      <h2 style="font-size:32px;margin:16px 0 14px">{t(lang, 'trust.title')}</h2>
+      <p class="muted" style="font-size:14px;max-width:520px">{t(lang, 'trust.body')}</p>
+      <div class="certs">
+        {certs.map((c) => <span class="cert">{c.data.name}</span>)}
+        <span class="cert">33 PATENTS</span>
+      </div>
+    </div>
+    <div>
+      <Image
+        src={litImg}
+        alt="LEDLEON LED modules lit in a production batch"
+        widths={[600, 1100]}
+        sizes="(max-width: 1080px) 90vw, 560px"
+        format="avif"
+        loading="lazy"
+      />
+    </div>
+  </div>
+</section>

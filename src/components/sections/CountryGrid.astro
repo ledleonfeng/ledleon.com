@@ -1,0 +1,42 @@
+---
+import { getCollection } from 'astro:content';
+import { t } from '../../i18n/ui';
+import { localizePath, type Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const countries = (await getCollection('countries'))
+  .filter((c) => c.data.featured)
+  .sort((a, b) => (a.data.order ?? 99) - (b.data.order ?? 99));
+const home = localizePath('/', lang);
+---
+
+<section class="sec" id="countries" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{t(lang, 'countries.eyebrow')}</span>
+        <h2>{t(lang, 'countries.title')}</h2>
+      </div>
+      <p>{t(lang, 'countries.lead')}</p>
+    </div>
+
+    <div class="cgrid">
+      {
+        countries.map((c) => (
+          <a class="ccard" href={`${home}#rfq`}>
+            <span class="code">{c.data.id.toUpperCase()}</span>
+            <span class="nm">{c.data.name[lang] ?? c.data.name.en}</span>
+            <span class="meta">
+              {c.data.currency} · {c.data.transit}
+            </span>
+            {c.data.trustedClients > 0 && <span class="meta">{c.data.trustedClients} clients</span>}
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

@@ -1,0 +1,74 @@
+---
+import '../styles/global.css';
+import { canonical, buildAlternates, organizationSchema, websiteSchema, type Alternate } from '../lib/seo';
+import type { Lang } from '../i18n/routes';
+import Header from '../components/layout/Header.astro';
+import Footer from '../components/layout/Footer.astro';
+
+interface Props {
+  lang: Lang;
+  title: string;
+  description: string;
+  /** Logical path without language prefix, e.g. "/products/" */
+  path: string;
+  alternates?: Alternate[];
+  noindex?: boolean;
+  ogImage?: string;
+}
+
+const {
+  lang,
+  title,
+  description,
+  path,
+  alternates = buildAlternates(path),
+  noindex = false,
+  ogImage = 'https://ledleon.com/og-default.jpg',
+} = Astro.props;
+
+const canonicalUrl = canonical(path, lang);
+const schema = [organizationSchema(), websiteSchema(lang)];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    {noindex && <meta name="robots" content="noindex,follow" />}
+
+    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="LEDLEON" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:locale" content={lang} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://miaoda.feishu.cn" />
+    <link
+      rel="stylesheet"
+      href="https://miaoda.feishu.cn/fonts/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap"
+    />
+
+    {schema.map((s) => (
+      <script type="application/ld+json" set:html={JSON.stringify(s)} />
+    ))}
+  </head>
+  <body>
+    <Header lang={lang} />
+    <main>
+      <slot />
+    </main>
+    <Footer lang={lang} />
+  </body>
+</html>

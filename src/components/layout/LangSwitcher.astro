@@ -1,0 +1,64 @@
+---
+import { localizePath, LANGS, type Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const labels: Record<Lang, string> = { en: 'EN', de: 'DE', es: 'ES' };
+---
+
+<details class="lang-switch">
+  <summary class="locale">
+    <span class="mono">{labels[lang]}</span>
+    <span aria-hidden="true" style="opacity:.5">▾</span>
+  </summary>
+  <ul class="lang-list">
+    {
+      LANGS.map((l) => (
+        <li>
+          <a href={localizePath('/', l)} hreflang={l} aria-current={l === lang ? 'true' : undefined}>
+            {labels[l]}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</details>
+
+<style>
+  .lang-switch {
+    position: relative;
+  }
+  .lang-switch summary {
+    list-style: none;
+  }
+  .lang-switch summary::-webkit-details-marker {
+    display: none;
+  }
+  .lang-list {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    background: #0b1725;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 6px;
+    min-width: 88px;
+    list-style: none;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+  }
+  .lang-list a {
+    display: block;
+    padding: 7px 12px;
+    font-size: 12.5px;
+    border-radius: 3px;
+    font-family: var(--font-mono);
+  }
+  .lang-list a:hover,
+  .lang-list a[aria-current='true'] {
+    background: rgba(255, 183, 3, 0.1);
+    color: var(--gold);
+  }
+</style>

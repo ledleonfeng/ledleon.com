@@ -1,0 +1,29 @@
+---
+import { t } from '../../i18n/ui';
+import type { Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const stats = [
+  { value: '9', label: t(lang, 'stat.buildings') },
+  { value: '100+', label: t(lang, 'stat.lines') },
+  { value: '1M', label: t(lang, 'stat.capacity') },
+  { value: '60+', label: t(lang, 'stat.countries') },
+];
+---
+
+<div class="trustbar">
+  <div class="trustbar-in">
+    {
+      stats.map((s) => (
+        <div class="trust-cell">
+          <b>{s.value}</b>
+          <span>{s.label}</span>
+        </div>
+      ))
+    }
+  </div>
+</div>

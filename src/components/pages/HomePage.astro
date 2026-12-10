@@ -1,0 +1,21 @@
+---
+import SectionHero from '../sections/Hero.astro';
+import TrustBar from '../sections/TrustBar.astro';
+import ProductGrid from '../sections/ProductGrid.astro';
+import CountryGrid from '../sections/CountryGrid.astro';
+import TrustSection from '../sections/TrustSection.astro';
+import CTABand from '../sections/CTABand.astro';
+import type { Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+---
+
+<SectionHero lang={lang} />
+<TrustBar lang={lang} />
+<ProductGrid lang={lang} />
+<CountryGrid lang={lang} />
+<TrustSection lang={lang} />
+<CTABand lang={lang} />

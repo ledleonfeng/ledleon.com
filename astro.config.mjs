@@ -1,0 +1,27 @@
+// @ts-check
+import { defineConfig } from 'astro/config';
+import mdx from '@astrojs/mdx';
+import sitemap from '@astrojs/sitemap';
+
+// https://astro.build/config
+export default defineConfig({
+  site: 'https://ledleon.com',
+  output: 'static',
+  trailingSlash: 'always',
+  i18n: {
+    defaultLocale: 'en',
+    locales: ['en', 'de', 'es'],
+    routing: { prefixDefaultLocale: false },
+  },
+  image: { service: { entrypoint: 'astro/assets/services/sharp' } },
+  integrations: [
+    mdx(),
+    sitemap({
+      i18n: {
+        defaultLocale: 'en',
+        locales: { en: 'en-US', de: 'de-DE', es: 'es-ES' },
+      },
+    }),
+  ],
+  build: { inlineStylesheets: 'auto' },
+});

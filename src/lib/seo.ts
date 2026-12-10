@@ -1,0 +1,75 @@
+import { LANGS, localizePath, hreflangOf, type Lang } from '../i18n/routes';
+
+export const SITE = 'https://ledleon.com';
+
+export type Alternate = { hreflang: string; href: string };
+
+/**
+ * Builds a complete hreflang cluster for a logical page.
+ * Only languages that actually exist for this page should be passed in `available`,
+ * otherwise the cluster would point search engines at 404s.
+ */
+export function buildAlternates(path: string, available: Lang[] = [...LANGS]): Alternate[] {
+  const list: Alternate[] = available.map((lang) => ({
+    hreflang: hreflangOf(lang),
+    href: `${SITE}${localizePath(path, lang)}`,
+  }));
+  list.push({ hreflang: 'x-default', href: `${SITE}${localizePath(path, 'en')}` });
+  return list;
+}
+
+export function canonical(path: string, lang: Lang): string {
+  return `${SITE}${localizePath(path, lang)}`;
+}
+
+export function organizationSchema() {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'LEDLEON',
+    alternateName: 'LED亮哥Leon',
+    url: SITE,
+    logo: `${SITE}/logo.svg`,
+    description:
+      'Manufacturer of injection LED modules, light box bars and LED strips for signage. Factory direct, global delivery.',
+    slogan: 'Light of Trust Worldwide',
+    founder: { '@type': 'Person', name: 'Leon Feng' },
+    sameAs: [
+      'https://www.linkedin.com/company/ledleon',
+      'https://www.tiktok.com/@ledleon',
+      'https://www.instagram.com/ledleon',
+    ],
+    contactPoint: [
+      {
+        '@type': 'ContactPoint',
+        contactType: 'sales',
+        telephone: '+1-206-226-9807',
+        email: 'ledleonfeng@gmail.com',
+        availableLanguage: ['English', 'Chinese', 'German', 'Spanish'],
+      },
+    ],
+  };
+}
+
+export function websiteSchema(lang: Lang) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'LEDLEON',
+    url: `${SITE}${localizePath('/', lang)}`,
+    inLanguage: lang,
+  };
+}
+
+export function breadcrumbSchema(items: { name: string; url: string }[]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: items.map((it, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: it.name,
+      item: `${SITE}${it.url}`,
+    })),
+  };
+}

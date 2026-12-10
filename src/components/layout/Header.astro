@@ -1,0 +1,63 @@
+---
+import { getCollection } from 'astro:content';
+import { t } from '../../i18n/ui';
+import { localizePath, type Lang } from '../../i18n/routes';
+import LangSwitcher from './LangSwitcher.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const home = localizePath('/', lang);
+---
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href={home} aria-label="LEDLEON home">
+      <span class="brand-mark"><span>L</span></span>
+      <span class="brand-txt">
+        <b>LEDLEON</b>
+        <small>{t(lang, 'brand.sub')}</small>
+      </span>
+    </a>
+
+    <ul class="menu" id="menu">
+      <li>
+        <a href={`${home}#products`}>{t(lang, 'nav.products')} ▾</a>
+        <ul class="mega">
+          {
+            series.map((s) => (
+              <li>
+                <a href={`${home}#products`}>
+                  <b>{s.data.name[lang] ?? s.data.name.en}</b>
+                  <em>{s.data.tagline[lang] ?? s.data.tagline.en}</em>
+                </a>
+              </li>
+            ))
+          }
+        </ul>
+      </li>
+      <li><a href={`${home}#applications`}>{t(lang, 'nav.applications')}</a></li>
+      <li><a href={`${home}#solutions`}>{t(lang, 'nav.solutions')}</a></li>
+      <li><a href={`${home}#trust`}>{t(lang, 'nav.factory')}</a></li>
+      <li><a href={`${home}#about`}>{t(lang, 'nav.about')}</a></li>
+    </ul>
+
+    <div class="nav-right">
+      <LangSwitcher lang={lang} />
+      <a class="btn btn-gold" href={`${home}#rfq`}>{t(lang, 'nav.quote')}</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<script>
+  const burger = document.getElementById('burger');
+  const menu = document.getElementById('menu');
+  burger?.addEventListener('click', () => {
+    const open = menu?.classList.toggle('open');
+    burger.setAttribute('aria-expanded', String(Boolean(open)));
+  });
+</script>

@@ -1,0 +1,111 @@
+[
+  {
+    "id": "us",
+    "order": 1,
+    "lang": "en",
+    "name": {
+      "en": "United States",
+      "de": "USA",
+      "es": "EE. UU."
+    },
+    "currency": "USD",
+    "voltage": "120 V",
+    "certs": [
+      "ul",
+      "fcc"
+    ],
+    "transit": "30–35 days",
+    "duty": "HTS 9405.42 · verify current rate at build time",
+    "trustedClients": 0
+  },
+  {
+    "id": "de",
+    "order": 2,
+    "lang": "de",
+    "name": {
+      "en": "Germany",
+      "de": "Deutschland",
+      "es": "Alemania"
+    },
+    "currency": "EUR",
+    "voltage": "230 V",
+    "certs": [
+      "ce",
+      "rohs"
+    ],
+    "transit": "28–32 days",
+    "duty": "TARIC 9405.42 · EU import duty applies",
+    "trustedClients": 0
+  },
+  {
+    "id": "uk",
+    "order": 3,
+    "lang": "en",
+    "name": {
+      "en": "United Kingdom",
+      "de": "Vereinigtes Königreich",
+      "es": "Reino Unido"
+    },
+    "currency": "GBP",
+    "voltage": "230 V",
+    "certs": [
+      "ce",
+      "rohs"
+    ],
+    "transit": "28–32 days",
+    "trustedClients": 0
+  },
+  {
+    "id": "ae",
+    "order": 4,
+    "lang": "en",
+    "name": {
+      "en": "United Arab Emirates",
+      "de": "VAE",
+      "es": "EAU"
+    },
+    "currency": "AED",
+    "voltage": "230 V",
+    "certs": [
+      "ce"
+    ],
+    "transit": "18–22 days",
+    "trustedClients": 0
+  },
+  {
+    "id": "au",
+    "order": 5,
+    "lang": "en",
+    "name": {
+      "en": "Australia",
+      "de": "Australien",
+      "es": "Australia"
+    },
+    "currency": "AUD",
+    "voltage": "230 V",
+    "certs": [
+      "ce",
+      "rohs"
+    ],
+    "transit": "16–20 days",
+    "trustedClients": 0
+  },
+  {
+    "id": "ca",
+    "order": 6,
+    "lang": "en",
+    "name": {
+      "en": "Canada",
+      "de": "Kanada",
+      "es": "Canadá"
+    },
+    "currency": "CAD",
+    "voltage": "120 V",
+    "certs": [
+      "ul",
+      "fcc"
+    ],
+    "transit": "32–38 days",
+    "trustedClients": 0
+  }
+]
