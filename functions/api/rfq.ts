@@ -394,13 +394,17 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
 };
 
 export const onRequestGet = async ({ request }: { request: Request }) => {
-  const ip = request.headers.get('cf-connecting-ip') ?? 'unknown';
-  const res = json(
+  // 运维自查用：GET /api/rfq?probe=1 返回本机出口的限流计数（不外泄他人数据）
+  const wantProbe = new URL(request.url).searchParams.get('probe') === '1';
+  const headers: Record<string, string> = { allow: 'POST, OPTIONS' };
+  if (wantProbe) {
+    headers['x-rfq-rl'] = await rlProbe(request.headers.get('cf-connecting-ip') ?? 'unknown');
+  }
+  return json(
     { ok: false, error: 'method_not_allowed', build: 'r2d', hint: 'POST name, contact and message here.' },
     405,
-    { allow: 'POST, OPTIONS', 'x-rfq-rl': await rlProbe(ip) }
+    headers
   );
-  return res;
 };
 
 export const onRequestOptions = () =>
