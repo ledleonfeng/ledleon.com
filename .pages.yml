@@ -1,0 +1,138 @@
+# Pages CMS 配置——浏览器里改内容，保存即提交到 Git，Cloudflare 自动重建。
+# 用法：https://app.pagescms.org 用 GitHub 授权，选中本仓库即可。
+
+media:
+  input: public/uploads
+  output: /uploads
+
+content:
+  - name: products
+    label: 产品 SKU
+    type: collection
+    path: src/content/products
+    extensions: [mdx, md]
+    format: yaml-frontmatter
+    view:
+      fields: [model, series, moq]
+    fields:
+      - name: model
+        label: 型号（全站唯一，永不翻译）
+        type: string
+        required: true
+      - name: series
+        label: 所属产品线
+        type: select
+        options:
+          values: [led-modules, light-box-bars, led-strips, power-supplies, lenses-accessories, custom-oem]
+      - name: title
+        label: 标题
+        type: object
+        fields:
+          - { name: en, label: English, type: string, required: true }
+          - { name: de, label: Deutsch, type: string }
+          - { name: es, label: Español, type: string }
+      - name: summary
+        label: 一句话卖点
+        type: object
+        fields:
+          - { name: en, label: English, type: rich-text }
+          - { name: de, label: Deutsch, type: rich-text }
+          - { name: es, label: Español, type: rich-text }
+      - name: specs
+        label: 技术参数（无原件依据的字段留空）
+        type: object
+        fields:
+          - { name: voltage, label: 电压, type: list, field: { type: string } }
+          - { name: powerW, label: 功率 W, type: number }
+          - { name: efficacyLmW, label: 光效 lm/W, type: number }
+          - { name: lumens, label: 光通量 lm, type: number }
+          - { name: cri, label: CRI, type: number }
+          - { name: cctK, label: 色温 K, type: list, field: { type: number } }
+          - { name: beamDeg, label: 发光角度 °, type: number }
+          - { name: ip, label: 防护等级, type: list, field: { type: string } }
+          - { name: chip, label: 灯珠, type: string }
+          - { name: dimensionsMm, label: 尺寸 mm, type: string, required: true }
+          - { name: warrantyYears, label: 质保年, type: number }
+          - { name: l70Hours, label: L70 小时, type: number }
+      - name: certifications
+        label: 已获认证
+        type: list
+        field: { type: string }
+      - name: moq
+        label: MOQ
+        type: number
+      - name: leadTimeDays
+        label: 交期（天）
+        type: number
+      - name: applications
+        label: 适用场景
+        type: list
+        field: { type: string }
+      - name: related
+        label: 关联型号
+        type: list
+        field: { type: string }
+      - name: body
+        label: 正文
+        type: rich-text
+
+  - name: series
+    label: 产品线
+    type: file
+    path: src/content/data/series.json
+    format: json
+    fields:
+      - name: '*'
+        label: 条目
+        type: object
+        list: true
+        fields:
+          - { name: id, label: ID, type: string }
+          - { name: order, label: 排序, type: number }
+          - name: name
+            label: 名称
+            type: object
+            fields:
+              - { name: en, type: string, label: English }
+              - { name: de, type: string, label: Deutsch }
+              - { name: es, type: string, label: Español }
+          - name: tagline
+            label: 卖点
+            type: object
+            fields:
+              - { name: en, type: string, label: English }
+              - { name: de, type: string, label: Deutsch }
+              - { name: es, type: string, label: Español }
+
+  - name: countries
+    label: 国别市场
+    type: file
+    path: src/content/data/countries.json
+    format: json
+    fields:
+      - name: '*'
+        label: 条目
+        type: object
+        list: true
+        fields:
+          - { name: id, label: 代码, type: string }
+          - { name: order, label: 排序, type: number }
+          - { name: currency, label: 货币, type: string }
+          - { name: transit, label: 海运时效, type: string }
+          - { name: trustedClients, label: 已服务客户数（无数据填 0）, type: number }
+
+  - name: certifications
+    label: 认证
+    type: file
+    path: src/content/data/certifications.json
+    format: json
+    fields:
+      - name: '*'
+        label: 条目
+        type: object
+        list: true
+        fields:
+          - { name: id, label: ID, type: string }
+          - { name: name, label: 名称, type: string }
+          - { name: standard, label: 标准号, type: string }
+          - { name: scope, label: 适用范围, type: string }

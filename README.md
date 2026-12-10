@@ -34,6 +34,24 @@ DNS：在 Cloudflare 里把 `ledleon.com` 与 `www` 指向 Pages 项目。
 | `src/i18n/ui.ts` | 界面文案字典（en/de/es） |
 | `src/lib/seo.ts` | canonical / hreflang / Schema 生成器 |
 | `src/styles/global.css` | 设计令牌，组件只引用变量，禁止写死色值 |
+| `functions/api/rfq.ts` | 询盘接口（Cloudflare Pages Function，唯一运行时） |
+| `.pages.yml` | Pages CMS 配置：浏览器里改内容，保存即 commit |
+
+## 内容怎么改：三条路，不建后台
+
+1. **改文案 / 加 SKU / 调参数** → Pages CMS（app.pagescms.org，GitHub 授权后可视化表单，改完自动构建上线）。
+2. **批量改 / 结构调整** → CodeBuddy 或 AI 直接改仓库。
+3. **看询盘 / 跟客户** → 飞书多维表格（询盘落表 + 看板），GSC/GA4 看流量。
+
+## 询盘接口的环境变量
+
+Cloudflare Pages → Settings → Environment variables 里至少配一项：
+
+- `LARK_WEBHOOK_URL`：飞书群自定义机器人地址（最快，5 分钟可用）
+- 或 `LARK_APP_ID` / `LARK_APP_SECRET` / `LARK_BITABLE_APP_TOKEN` / `LARK_BITABLE_TABLE_ID`：写入多维表格
+
+未配置任何通道时，接口返回 500 并明确报错，**不会假装提交成功**。
+
 
 ## 当前进度
 
