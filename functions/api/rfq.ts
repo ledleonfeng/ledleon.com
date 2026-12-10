@@ -75,11 +75,24 @@ const WINDOW_MS = 10 * 60 * 1000;
 const MAX_PER_WINDOW = 6;
 
 /** 同机房共享计数器：Workers 的 caches.default 在同一 colo 内跨 isolate 可见 */
+const rlCacheUrl = (key: string) => `https://ledleon.com/__rfq_rl/${encodeURIComponent(key)}`;
+
+async function rlProbe(ip: string): Promise<string> {
+  const store = (globalThis as any).caches?.default;
+  if (!store) return 'no-caches';
+  try {
+    const hit = await store.match(new Request(rlCacheUrl(`rfq:${ip}`)));
+    return hit ? `cache:${await hit.text()}` : 'cache:empty';
+  } catch (e) {
+    return `cache:error:${String(e).slice(0, 80)}`;
+  }
+}
+
 async function cacheCounter(key: string): Promise<'ok' | 'limited' | 'unavailable'> {
   const store = (globalThis as any).caches?.default;
   if (!store) return 'unavailable';
   try {
-    const req = new Request(`https://ledleon.com/__rfq_rl/${encodeURIComponent(key)}`);
+    const req = new Request(rlCacheUrl(key));
     const hit = await store.match(req);
     const n = hit ? Number(await hit.text()) || 0 : 0;
     if (n >= MAX_PER_WINDOW) return 'limited';
@@ -380,10 +393,15 @@ export const onRequestPost = async (context: { request: Request; env: Env }) => 
   return fail('notify_failed', 502);
 };
 
-export const onRequestGet = () =>
-  json({ ok: false, error: 'method_not_allowed', build: 'r2c', hint: 'POST name, contact and message here.' }, 405, {
-    allow: 'POST, OPTIONS',
-  });
+export const onRequestGet = async ({ request }: { request: Request }) => {
+  const ip = request.headers.get('cf-connecting-ip') ?? 'unknown';
+  const res = json(
+    { ok: false, error: 'method_not_allowed', build: 'r2d', hint: 'POST name, contact and message here.' },
+    405,
+    { allow: 'POST, OPTIONS', 'x-rfq-rl': await rlProbe(ip) }
+  );
+  return res;
+};
 
 export const onRequestOptions = () =>
   new Response(null, {
