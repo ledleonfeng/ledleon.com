@@ -8,6 +8,21 @@ interface Props {
 }
 const { lang, langs } = Astro.props;
 const available = langs ?? LANGS;
+
+/* Keep the reader on the same page when the language changes: strip the current
+   locale prefix and re-prefix for the target language. English carries no prefix. */
+const here = Astro.url.pathname;
+const inner =
+  lang === 'en'
+    ? here
+    : here === `/${lang}`
+      ? '/'
+      : here.startsWith(`/${lang}/`)
+        ? here.slice(lang.length + 1)
+        : here;
+/* The 404 page exists only at the root, so it falls back to the home page. */
+const safeInner = inner.startsWith('/404') ? '/' : inner;
+const hrefFor = (l: Lang) => localizePath(safeInner, l);
 ---
 
 <details class="lang-switch">
@@ -20,7 +35,7 @@ const available = langs ?? LANGS;
       available.map((l) => (
         <li>
           <a
-            href={localizePath('/', l)}
+            href={hrefFor(l)}
             hreflang={LANG_META[l].hreflang}
             lang={l}
             aria-current={l === lang ? 'true' : undefined}

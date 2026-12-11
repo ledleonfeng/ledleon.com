@@ -1,5 +1,6 @@
 ---
 import { vd } from '../../i18n/vdrop';
+import { cs } from '../../i18n/csize';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
@@ -27,6 +28,11 @@ const tools = [
     href: localizePath('/tools/power-supply/', lang),
     name: vd(lang, 'tools.t3name'),
     desc: vd(lang, 'tools.t3desc'),
+  },
+  {
+    href: localizePath('/tools/cable-size/', lang),
+    name: cs(lang, 'tools.t4name'),
+    desc: cs(lang, 'tools.t4desc'),
   },
 ];
 
@@ -71,7 +77,6 @@ const breadcrumbLd = {
 
 <section class="sec">
   <div class="wrap tool-grid">
-<div>
     {
       tools.map((t, i) => (
         <a class="tool-card" href={t.href}>
@@ -84,7 +89,6 @@ const breadcrumbLd = {
         </a>
       ))
     }
-  </div>
   </div>
   <div class="wrap">
     <p class="tools-note">{vd(lang, 'tools.note')}</p>

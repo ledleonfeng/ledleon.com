@@ -1,0 +1,319 @@
+---
+import { CS_FAQ, cs } from '../../i18n/csize';
+import { vd } from '../../i18n/vdrop';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const pct = lang === 'ar' ? '٪' : '%';
+const home = localizePath('/', lang);
+const toolsHome = localizePath('/tools/', lang);
+const selfPath = localizePath('/tools/cable-size/', lang);
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: CS_FAQ.map((f) => ({
+    '@type': 'Question',
+    name: f.q[lang],
+    acceptedAnswer: { '@type': 'Answer', text: f.a[lang] },
+  })),
+};
+
+const appLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: cs(lang, 'cs.h1'),
+  url: `${SITE}${selfPath}`,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Any',
+  inLanguage: lang,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  description: cs(lang, 'cs.desc'),
+};
+
+const howLd = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  name: cs(lang, 'cs.h1'),
+  description: cs(lang, 'cs.desc'),
+  inLanguage: lang,
+  step: [
+    { '@type': 'HowToStep', name: cs(lang, 'cs.voltage'), text: cs(lang, 'cs.lead') },
+    { '@type': 'HowToStep', name: cs(lang, 'cs.rPick'), text: cs(lang, 'cs.s1p') },
+  ],
+  tool: [{ '@type': 'HowToTool', name: cs(lang, 'tools.t4name') }],
+};
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `${SITE}${home}` },
+    { '@type': 'ListItem', position: 2, name: vd(lang, 'tools.crumb'), item: `${SITE}${toolsHome}` },
+    { '@type': 'ListItem', position: 3, name: cs(lang, 'cs.h1'), item: `${SITE}${selfPath}` },
+  ],
+};
+---
+
+<section class="s-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={home}>LEDLEON</a>
+      <span class="sep">/</span>
+      <a href={toolsHome}>{vd(lang, 'tools.crumb')}</a>
+      <span class="sep">/</span>
+      <span aria-current="page">{cs(lang, 'cs.h1')}</span>
+    </nav>
+
+    <h1 style="max-width:26ch">{cs(lang, 'cs.h1')}</h1>
+    <p class="s-intro" style="max-width:70ch">{cs(lang, 'cs.lead')}</p>
+  </div>
+</section>
+
+<section class="sec calc-sec">
+  <div class="wrap calc-grid">
+    <form class="calc-form" id="cs-form">
+      <label>
+        <span>{cs(lang, 'cs.voltage')}</span>
+        <select id="cv">
+          <option value="12">12</option>
+          <option value="24" selected>24</option>
+        </select>
+      </label>
+      <label>
+        <span>{cs(lang, 'cs.length')}</span>
+        <input id="cl" type="number" inputmode="decimal" min="0.5" max="200" step="0.5" value="10" />
+      </label>
+      <label>
+        <span>{cs(lang, 'cs.current')}</span>
+        <input id="ci" type="number" inputmode="decimal" min="0.1" max="40" step="0.1" value="3" />
+      </label>
+      <label>
+        <span>{cs(lang, 'cs.limit')}</span>
+        <select id="cp">
+          <option value="3">3{pct}</option>
+          <option value="5" selected>5{pct}</option>
+          <option value="10">10{pct}</option>
+        </select>
+      </label>
+    </form>
+
+    <div class="calc-out">
+      <span class="eyebrow">{cs(lang, 'cs.results')}</span>
+      <dl class="s-spec-card">
+        <div class="s-spec-row">
+          <dt>{cs(lang, 'cs.rMin')}</dt>
+          <dd><bdi dir="ltr"><b id="o-min">—</b> mm²</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{cs(lang, 'cs.rPick')}</dt>
+          <dd><bdi dir="ltr"><b id="o-pick">—</b> mm²</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{cs(lang, 'cs.rDrop')}</dt>
+          <dd><bdi dir="ltr"><b id="o-d">—</b> V</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{cs(lang, 'cs.rPct')}</dt>
+          <dd><bdi dir="ltr"><b id="o-p">—</b> %</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{cs(lang, 'cs.rVerdict')}</dt>
+          <dd><b id="o-v" class="cs-badge">—</b></dd>
+        </div>
+      </dl>
+      <p class="cs-verdict" id="o-vd" aria-live="polite"></p>
+      <p class="calc-note">{cs(lang, 'cs.note')}</p>
+      <p class="calc-rel">
+        <a href={localizePath('/resources/cable-gauge/', lang)}>{cs(lang, 'cs.related')}</a>
+      </p>
+      <a class="btn btn-gold" href="#rfq">{cs(lang, 'cs.cta')} →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec cs-read">
+  <div class="wrap cs-read-grid">
+    <div>
+      <span class="eyebrow">{vd(lang, 'tools.crumb')}</span>
+      <h2>{cs(lang, 'cs.s1h')}</h2>
+      <p>{cs(lang, 'cs.s1p')}</p>
+    </div>
+    <div>
+      <h2>{cs(lang, 'cs.s2h')}</h2>
+      <p>{cs(lang, 'cs.s2p')}</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec s-faq-sec">
+  <div class="wrap s-faq-grid">
+    <div>
+      <span class="eyebrow">{vd(lang, 'tools.crumb')}</span>
+      <h2>{cs(lang, 'cs.faqTitle')}</h2>
+    </div>
+    <div class="faq">
+      {
+        CS_FAQ.map((f) => (
+          <details>
+            <summary>{f.q[lang]}</summary>
+            <p>{f.a[lang]}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(appLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(howLd)} />
+
+<script is:inline define:vars={{ loc: lang, bOk: cs(lang, 'cs.badgeOk'), bWarn: cs(lang, 'cs.badgeWarn'), bBad: cs(lang, 'cs.badgeBad'), msgOk: cs(lang, 'cs.ok'), msgWarn: cs(lang, 'cs.warn'), msgBad: cs(lang, 'cs.bad') }}>
+  (() => {
+    const $ = (id) => document.getElementById(id);
+    const RHO = 0.0172;
+    const SIZES = [0.5, 0.75, 1, 1.5, 2.5, 4, 6];
+    const nf = new Intl.NumberFormat(loc, { maximumFractionDigits: 2 });
+
+    const calc = () => {
+      const v = parseFloat($('cv').value) || 24;
+      const l = Math.max(0.5, parseFloat($('cl').value) || 10);
+      const i = Math.max(0.1, parseFloat($('ci').value) || 3);
+      const limit = parseFloat($('cp').value) || 5;
+
+      const allowed = (v * limit) / 100;
+      const min = (2 * RHO * l * i) / allowed;
+      const pick = SIZES.find((s) => s >= min) || SIZES[SIZES.length - 1];
+      const drop = (2 * RHO * l * i) / pick;
+      const pct = (drop / v) * 100;
+
+      $('o-min').textContent = nf.format(min);
+      $('o-pick').textContent = nf.format(pick);
+      $('o-d').textContent = nf.format(drop);
+      $('o-p').textContent = nf.format(pct);
+
+      const badge = $('o-v');
+      const state = pick <= 2.5 ? 'ok' : pick <= 4 ? 'warn' : 'bad';
+      badge.textContent = state === 'ok' ? bOk : state === 'warn' ? bWarn : bBad;
+      badge.dataset.state = state;
+      $('o-vd').textContent = state === 'ok' ? msgOk : state === 'warn' ? msgWarn : msgBad;
+    };
+
+    ['cv', 'cl', 'ci', 'cp'].forEach((id) => $(id).addEventListener('input', calc));
+    calc();
+  })();
+</script>
+
+<style>
+  .calc-grid {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1.1fr);
+    gap: 56px;
+    align-items: start;
+  }
+  .calc-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .calc-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .calc-form label span {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+  }
+  .calc-form input,
+  .calc-form select {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    color: #eef4fa;
+    font-family: var(--font-mono);
+    font-size: 15px;
+    width: 100%;
+  }
+  .calc-form input:focus,
+  .calc-form select:focus {
+    outline: none;
+    border-color: var(--gold-line);
+  }
+  .calc-out .s-spec-card {
+    margin-top: 16px;
+  }
+  .calc-out .s-spec-row dd b {
+    font-size: 19px;
+  }
+  .cs-badge {
+    font-family: var(--font-mono);
+    font-size: 12px !important;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+  }
+  .cs-badge[data-state='ok'] {
+    color: #7fd1a6;
+    border-color: rgba(127, 209, 166, 0.45);
+  }
+  .cs-badge[data-state='warn'] {
+    color: var(--gold);
+    border-color: var(--gold-line);
+  }
+  .cs-badge[data-state='bad'] {
+    color: #e08a72;
+    border-color: rgba(224, 138, 114, 0.45);
+  }
+  .cs-verdict {
+    margin: 14px 0 0;
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: #c7d3de;
+    max-width: 56ch;
+  }
+  .cs-read-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 56px;
+    border-top: 1px solid var(--line);
+    padding-top: 40px;
+  }
+  .cs-read-grid h2 {
+    font-size: 21px;
+    margin: 0 0 14px;
+  }
+  .cs-read-grid p {
+    color: #a9b8c6;
+    font-size: 14.5px;
+    line-height: 1.75;
+    max-width: 56ch;
+  }
+  @media (max-width: 860px) {
+    .calc-grid {
+      grid-template-columns: 1fr;
+      gap: 34px;
+    }
+    .cs-read-grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+  }
+</style>

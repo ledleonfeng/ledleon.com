@@ -6,6 +6,7 @@ import { gl } from '../../i18n/glossary';
 import { cm } from '../../i18n/commerce';
 import { cl } from '../../i18n/calc';
 import { vd } from '../../i18n/vdrop';
+import { cs } from '../../i18n/csize';
 import { localizePath, type Lang } from '../../i18n/routes';
 
 interface Props {
@@ -59,6 +60,7 @@ const year = new Date().getFullYear();
           <li><a href={localizePath('/tools/', lang)}>{cl(lang, 'calc.crumb')}</a></li>
           <li><a href={localizePath('/tools/voltage-drop/', lang)}>{vd(lang, 'tools.t2name')}</a></li>
           <li><a href={localizePath('/tools/power-supply/', lang)}>{vd(lang, 'tools.t3name')}</a></li>
+          <li><a href={localizePath('/tools/cable-size/', lang)}>{cs(lang, 'tools.t4name')}</a></li>
           <li><a href={`${home}#trust`}>{t(lang, 'nav.factory')}</a></li>
           <li><a href={`${home}#countries`}>{t(lang, 'countries.eyebrow')}</a></li>
           <li><a href={`${home}#rfq`}>{t(lang, 'nav.quote')}</a></li>
