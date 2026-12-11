@@ -63,7 +63,7 @@ const schema = [organizationSchema(), websiteSchema(lang)];
   </head>
   <body>
     <Header lang={lang} />
-    <main>
+    <main data-pagefind-body data-pagefind-ignore={noindex ? '' : undefined}>
       <slot />
     </main>
     <Footer lang={lang} />

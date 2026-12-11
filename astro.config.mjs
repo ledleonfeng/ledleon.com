@@ -17,6 +17,7 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
+      filter: (page) => !page.includes('/search/'),
       i18n: {
         defaultLocale: 'en',
         locales: { en: 'en-US', de: 'de-DE', es: 'es-ES' },

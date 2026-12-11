@@ -1,0 +1,172 @@
+---
+import { sq } from '../../i18n/search';
+import { localizePath, type Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const home = localizePath('/', lang);
+const products = localizePath('/products/', lang);
+---
+
+<section class="s-hero s-hero-index">
+  <div class="wrap">
+    <span class="eyebrow">{sq(lang, 'search.eyebrow')}</span>
+    <h1>{sq(lang, 'search.title')}</h1>
+    <p class="s-tagline">{sq(lang, 'search.lead')}</p>
+
+    <form class="search-form" role="search" action={localizePath('/search/', lang)} method="get">
+      <label class="sr-only" for="q">{sq(lang, 'search.aria')}</label>
+      <input
+        id="q"
+        name="q"
+        type="search"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder={sq(lang, 'search.placeholder')}
+        aria-describedby="search-hint"
+      />
+      <button class="btn btn-gold" type="submit">{sq(lang, 'search.submit')}</button>
+    </form>
+    <p class="search-hint" id="search-hint">{sq(lang, 'search.hint')}</p>
+  </div>
+</section>
+
+<section class="sec search-sec">
+  <div class="wrap">
+    <p class="search-status" data-search-status aria-live="polite"></p>
+    <ol class="search-results" data-search-results></ol>
+    <div hidden data-pagefind-ignore>
+      <span data-ui="count">{sq(lang, 'search.count')}</span>
+      <span data-ui="one">{sq(lang, 'search.one')}</span>
+      <span data-ui="empty">{sq(lang, 'search.empty')}</span>
+      <span data-ui="loading">{sq(lang, 'search.loading')}</span>
+    </div>
+    <noscript>
+      <p class="search-empty">
+        {sq(lang, 'search.nojs')} <a href={products}>{lang === 'en' ? 'Product series' : lang === 'de' ? 'Produktserien' : 'Series de producto'} →</a>
+      </p>
+    </noscript>
+  </div>
+</section>
+
+<script>
+  type Hit = { url: string; title: string; excerpt: string };
+
+  const form = document.querySelector<HTMLFormElement>('.search-form');
+  const input = document.getElementById('q') as HTMLInputElement | null;
+  const statusEl = document.querySelector<HTMLElement>('[data-search-status]');
+  const listEl = document.querySelector<HTMLOListElement>('[data-search-results]');
+  const lang = (document.documentElement.lang || 'en').slice(0, 2);
+  const prefix = lang === 'en' ? '' : `/${lang}/`;
+  const MAX = 12;
+
+  const ui = (key: string): string => {
+    const el = document.querySelector<HTMLElement>(`[data-ui="${key}"]`);
+    return el?.textContent ?? '';
+  };
+
+  let pagefind: any = null;
+  let loading: Promise<any> | null = null;
+
+  const ensure = async () => {
+    if (pagefind) return pagefind;
+    if (!loading) {
+      loading = import(/* @vite-ignore */ '/pagefind/pagefind.js').then(async (mod: any) => {
+        await mod.init();
+        pagefind = mod;
+        return mod;
+      });
+    }
+    return loading;
+  };
+
+  const clean = (html: string) => html.replace(/<(?!\/?mark\b)[^>]*>/g, '');
+
+  const inLocale = (url: string) => {
+    const path = url.replace(/^https?:\/\/[^/]+/, '');
+    if (lang === 'en') return !path.startsWith('/de/') && !path.startsWith('/es/');
+    return path.startsWith(prefix);
+  };
+
+  const render = (q: string, hits: Hit[]) => {
+    if (!statusEl || !listEl) return;
+    listEl.innerHTML = '';
+    if (!hits.length) {
+      statusEl.textContent = ui('empty').replace('{q}', q);
+      return;
+    }
+    statusEl.textContent =
+      hits.length === 1 ? ui('one').replace('{q}', q) : ui('count').replace('{n}', String(hits.length)).replace('{q}', q);
+    for (const hit of hits) {
+      const li = document.createElement('li');
+      li.className = 'search-hit';
+      const a = document.createElement('a');
+      a.href = hit.url;
+      const t = document.createElement('b');
+      t.textContent = hit.title;
+      const p = document.createElement('span');
+      p.className = 'search-excerpt';
+      p.innerHTML = clean(hit.excerpt);
+      a.append(t, p);
+      li.append(a);
+      listEl.append(li);
+    }
+  };
+
+  let seq = 0;
+  const run = async (raw: string) => {
+    if (!statusEl || !input) return;
+    const q = raw.trim();
+    const mine = ++seq;
+    if (q.length < 2) {
+      statusEl.textContent = '';
+      listEl && (listEl.innerHTML = '');
+      return;
+    }
+    statusEl.textContent = ui('loading');
+    try {
+      const pf = await ensure();
+      const res = await pf.search(q);
+      const hits: Hit[] = [];
+      for (const r of res.results) {
+        if (hits.length >= MAX) break;
+        const data = await r.data();
+        if (!data || !inLocale(data.url)) continue;
+        hits.push({
+          url: data.url,
+          title: (data.meta && data.meta.title) || data.url,
+          excerpt: data.excerpt || '',
+        });
+      }
+      if (mine !== seq) return;
+      render(q, hits);
+    } catch (err) {
+      if (mine === seq) statusEl.textContent = 'Search index unavailable.';
+    }
+  };
+
+  let timer: number | undefined;
+  const schedule = (value: string) => {
+    window.clearTimeout(timer);
+    timer = window.setTimeout(() => run(value), 240);
+  };
+
+  const url = new URL(window.location.href);
+  const initial = url.searchParams.get('q') || '';
+  if (input) {
+    input.value = initial;
+    input.addEventListener('input', () => schedule(input.value));
+    form?.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const q = input.value.trim();
+      const next = new URL(window.location.href);
+      if (q) next.searchParams.set('q', q);
+      else next.searchParams.delete('q');
+      history.replaceState(null, '', next);
+      run(q);
+    });
+  }
+  if (initial) run(initial);
+</script>

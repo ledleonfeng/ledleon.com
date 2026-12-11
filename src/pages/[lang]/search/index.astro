@@ -1,0 +1,32 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SearchPage from '../../../components/pages/SearchPage.astro';
+import { LANGS, type Lang } from '../../../i18n/routes';
+
+export const getStaticPaths = (() =>
+  LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const copy: Record<string, { title: string; description: string }> = {
+  de: {
+    title: 'Modelle, Serien und Anwendungen suchen — LEDLEON',
+    description:
+      'Durchsuchen Sie den LEDLEON-Index: Modellnummern, Serienseiten, Anwendungsseiten und Datenblattwerte wie Schutzart, Leistung und Abstrahlwinkel.',
+  },
+  es: {
+    title: 'Buscar modelos, series y aplicaciones — LEDLEON',
+    description:
+      'Busque en el índice de LEDLEON: referencias, páginas de serie, páginas de aplicación y datos de ficha como grado de protección, potencia y ángulo de haz.',
+  },
+};
+const c = copy[lang] ?? copy.de;
+---
+
+<BaseLayout lang={lang} title={c.title} description={c.description} path="/search/" noindex>
+  <SearchPage lang={lang} />
+</BaseLayout>

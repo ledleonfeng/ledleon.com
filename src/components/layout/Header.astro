@@ -3,11 +3,14 @@ import { getCollection } from 'astro:content';
 import { t } from '../../i18n/ui';
 import { localizePath, type Lang } from '../../i18n/routes';
 import LangSwitcher from './LangSwitcher.astro';
+import { sq } from '../../i18n/search';
 
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
+
+const searchLabel = sq(lang, 'search.aria');
 
 const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
 const home = localizePath('/', lang);
@@ -43,9 +46,16 @@ const home = localizePath('/', lang);
       <li><a href={`${home}#solutions`}>{t(lang, 'nav.solutions')}</a></li>
       <li><a href={`${home}#trust`}>{t(lang, 'nav.factory')}</a></li>
       <li><a href={`${home}#about`}>{t(lang, 'nav.about')}</a></li>
+      <li class="menu-search"><a href={localizePath('/search/', lang)}>{searchLabel}</a></li>
     </ul>
 
     <div class="nav-right">
+      <a class="nav-search" href={localizePath('/search/', lang)} aria-label={searchLabel}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle>
+          <path d="M20 20l-3.6-3.6"></path>
+        </svg>
+      </a>
       <LangSwitcher lang={lang} />
       <a class="btn btn-gold" href={`${home}#rfq`}>{t(lang, 'nav.quote')}</a>
       <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">☰</button>
