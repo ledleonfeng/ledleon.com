@@ -1,0 +1,39 @@
+---
+# 参数来源：02.工程部/01_研发资料/A-资料图纸/A4.模组规格书DC12+24V/转-模组规格书DC12+24V_PDF档
+# 逐项抄自该型号规格书 PDF。「未在规格书中出现的字段一律 null，不得估算」是硬规则。
+model: 'TH-A3628-2835'
+slug: 'th-a3628'
+series: 'led-modules'
+specs:
+  voltage: ['DC12/24V']
+  current: null
+  powerW: 1.4
+  lumensLow: 115.0
+  lumensHigh: 125.0
+  efficacyLmW: 90.0
+  cri: 80.0
+  beamDeg: '160°'
+  ip: ['IP67']
+  dimensionsMm: '40*28*6.5 mm'
+  weightG: 8.0
+  l70Hours: 50000.0
+  warrantyYears: 5
+  operatingTemp: '-10℃ to +50℃'
+  storageTemp: '-40℃ to +80℃'
+colors: ['WW', 'NW', 'PW', 'CW', 'G', 'B']
+scopeCm: { min: 6, max: 16 }
+colorOptions:
+  - { code: 'CW', cct: '>10000K', flux: '125 lm' }
+  - { code: 'PW', cct: '6000-6500K', flux: '125 lm' }
+  - { code: 'NW', cct: '4000-4500K', flux: '125 lm' }
+  - { code: 'WW', cct: '2800-3200K', flux: '125 lm' }
+  - { code: 'G', cct: '520 nm', flux: '70 lm' }
+  - { code: 'B', cct: '455 nm', flux: '11 lm' }
+highlight: { key: 'slim', mm: 6.5 }
+cascade: { std: 30, max: 90 }
+applications: ['channel-letters', 'light-boxes']
+certifications: []
+moq: null
+leadTimeDays: null
+images: []
+---

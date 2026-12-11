@@ -1,0 +1,71 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import SkuPage from '../../../../components/pages/SkuPage.astro';
+import { sk } from '../../../../i18n/sku';
+import type { Lang } from '../../../../i18n/routes';
+
+export const getStaticPaths = (async () => {
+  const langs: Lang[] = ['de', 'es'];
+  const products = await getCollection('products');
+  const series = await getCollection('series');
+  const byId = new Map(series.map((s) => [s.id, s]));
+
+  return langs.flatMap((lang) =>
+    products
+      .filter((p) => byId.has(p.data.series))
+      .map((entry) => {
+        const seriesEntry = byId.get(entry.data.series) as CollectionEntry<'series'>;
+        const siblings = products
+          .filter((p) => p.data.series === entry.data.series)
+          .sort((a, b) => (b.data.specs.powerW ?? 1000) - (a.data.specs.powerW ?? 1000));
+        return {
+          params: { lang, series: entry.data.series, model: entry.data.slug },
+          props: { entry, seriesEntry, siblings, lang },
+        };
+      })
+  );
+}) satisfies GetStaticPaths;
+
+interface Props {
+  entry: CollectionEntry<'products'>;
+  seriesEntry: CollectionEntry<'series'>;
+  siblings: CollectionEntry<'products'>[];
+  lang: Lang;
+}
+const { entry, seriesEntry, siblings, lang } = Astro.props;
+const d = entry.data;
+const s = d.specs;
+
+const power = s.powerW === null || s.powerW === undefined ? null : String(Number(s.powerW.toFixed(1)));
+const parts = [
+  power ? `${power} W` : null,
+  s.ip.join('/'),
+  s.beamDeg,
+  s.dimensionsMm,
+].filter(Boolean);
+const title = `${d.model} — ${parts.join(' · ')} | LEDLEON`;
+const description = sktDescription();
+
+function sktDescription(): string {
+  const bits = [
+    power ? `${power} W` : null,
+    s.lumensHigh ? `${s.lumensLow ?? s.lumensHigh}–${s.lumensHigh} lm` : null,
+    s.efficacyLmW ? `${s.efficacyLmW} lm/W` : null,
+    s.beamDeg,
+    s.ip.join('/'),
+    s.dimensionsMm,
+  ].filter(Boolean);
+  return `${d.model}: ${bits.join(' · ')} — ${sk(lang, 'sku.datasheet')}`;
+}
+---
+
+<BaseLayout
+  lang={lang}
+  title={title}
+  description={description}
+  path={`/products/${d.series}/${d.slug}/`}
+>
+  <SkuPage lang={lang} entry={entry} seriesEntry={seriesEntry} siblings={siblings} />
+</BaseLayout>

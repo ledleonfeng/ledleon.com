@@ -1,0 +1,371 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { t } from '../../i18n/ui';
+import { sk, skt } from '../../i18n/sku';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+  entry: CollectionEntry<'products'>;
+  seriesEntry: CollectionEntry<'series'>;
+  siblings: CollectionEntry<'products'>[];
+}
+
+const { lang, entry, seriesEntry, siblings } = Astro.props;
+const d = entry.data;
+const s = d.specs;
+
+const home = localizePath('/', lang);
+const productsIndex = localizePath('/products/', lang);
+const seriesPath = localizePath(`/products/${d.series}/`, lang);
+const selfPath = localizePath(`/products/${d.series}/${d.slug}/`, lang);
+
+const seriesName = seriesEntry.data.name[lang] ?? seriesEntry.data.name.en;
+
+const locale = lang === 'de' ? 'de-DE' : lang === 'es' ? 'es-ES' : 'en-US';
+const numFmt = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 });
+const intFmt = new Intl.NumberFormat(locale);
+
+/** 1.2 -> "1.2" (de: "1,2"), 3 -> "3", null -> null */
+const n = (v: number | null | undefined, digits = 1): string | null =>
+  v === null || v === undefined ? null : numFmt.format(Number(v.toFixed(digits)));
+
+const na = sk(lang, 'sku.na');
+const dash = (v: string | null | undefined) => (v && v.length ? v : na);
+
+const fmtInt = (v: number | null | undefined) => (v === null || v === undefined ? null : intFmt.format(v));
+
+const power = n(s.powerW);
+const flux =
+  s.lumensLow !== null && s.lumensLow !== undefined && s.lumensHigh !== null && s.lumensHigh !== undefined
+    ? s.lumensLow === s.lumensHigh
+      ? `${n(s.lumensLow)} ${sk(lang, 'sku.unit.lm')}`
+      : `${n(s.lumensLow)}–${n(s.lumensHigh)} ${sk(lang, 'sku.unit.lm')}`
+    : null;
+const efficacy = n(s.efficacyLmW) ? `${n(s.efficacyLmW)} ${sk(lang, 'sku.unit.lmw')}` : null;
+const beam = s.beamDeg ?? null;
+const size = s.dimensionsMm ?? null;
+const ip = d.specs.ip.length ? d.specs.ip.join(' / ') : null;
+
+const vars = {
+  power: power ?? na,
+  ip: ip ?? na,
+  beam: beam ?? na,
+  size: size ?? na,
+  l70: fmtInt(s.l70Hours) ?? na,
+  warranty: n(s.warrantyYears, 0) ?? na,
+  optemp: s.operatingTemp ?? na,
+  stemp: s.storageTemp ?? na,
+};
+
+const summaryLine = skt(lang, 'sku.summary', vars);
+
+/** Hero stat strip: only values the datasheet actually states. */
+const stats: Array<{ label: string; value: string }> = [];
+if (power) stats.push({ label: sk(lang, 'sku.lbl.power'), value: `${power} ${sk(lang, 'sku.unit.w')}` });
+if (flux) stats.push({ label: sk(lang, 'sku.lbl.flux'), value: flux });
+if (efficacy) stats.push({ label: sk(lang, 'sku.lbl.efficacy'), value: efficacy });
+if (beam) stats.push({ label: sk(lang, 'sku.lbl.beam'), value: beam });
+if (ip) stats.push({ label: sk(lang, 'sku.lbl.ip'), value: ip });
+if (s.l70Hours) stats.push({ label: sk(lang, 'sku.lbl.l70'), value: `${fmtInt(s.l70Hours)} ${sk(lang, 'sku.unit.h')}` });
+
+/** Full table: every row present in the datasheet, dash when it is not. */
+const specRows: Array<[string, string]> = [
+  [sk(lang, 'sku.lbl.model'), d.model],
+  [sk(lang, 'sku.lbl.voltage'), dash(s.voltage.join(' / '))],
+  [sk(lang, 'sku.lbl.current'), dash(s.current)],
+  [sk(lang, 'sku.lbl.power'), power ? `${power} ${sk(lang, 'sku.unit.w')}` : na],
+  [sk(lang, 'sku.lbl.flux'), dash(flux)],
+  [sk(lang, 'sku.lbl.efficacy'), dash(efficacy)],
+  [sk(lang, 'sku.lbl.cri'), s.cri ? `Ra > ${n(s.cri, 0)}` : na],
+  [sk(lang, 'sku.lbl.beam'), dash(beam)],
+  [sk(lang, 'sku.lbl.ip'), dash(ip)],
+  [sk(lang, 'sku.lbl.size'), dash(size)],
+  [sk(lang, 'sku.lbl.weight'), s.weightG ? `${n(s.weightG)} ${sk(lang, 'sku.unit.g')}` : na],
+  [sk(lang, 'sku.lbl.l70'), s.l70Hours ? `${fmtInt(s.l70Hours)} ${sk(lang, 'sku.unit.h')}` : na],
+  [sk(lang, 'sku.lbl.warranty'), s.warrantyYears ? `${n(s.warrantyYears, 0)} ${sk(lang, 'sku.unit.y')}` : na],
+  [sk(lang, 'sku.lbl.optemp'), dash(s.operatingTemp)],
+  [sk(lang, 'sku.lbl.stemp'), dash(s.storageTemp)],
+  [sk(lang, 'sku.lbl.colors'), dash(d.colors.join(' · '))],
+  [
+    sk(lang, 'sku.lbl.scope'),
+    d.scopeCm ? `${d.scopeCm.min}–${d.scopeCm.max} ${sk(lang, 'sku.unit.cm')}` : na,
+  ],
+  [
+    sk(lang, 'sku.lbl.cascade'),
+    d.cascade ? `${d.cascade.std} · max ${d.cascade.max} ${sk(lang, 'sku.unit.pcs')}` : na,
+  ],
+];
+
+const highlight = d.highlight
+  ? skt(lang, `hl.${d.highlight.key}`, { mm: d.highlight.mm ?? na })
+  : null;
+
+const bodyScope = d.scopeCm
+  ? skt(lang, 'sku.bodyScope', { min: d.scopeCm.min, max: d.scopeCm.max })
+  : null;
+const bodyCascade = d.cascade
+  ? skt(lang, 'sku.bodyCascade', { std: d.cascade.std, max: d.cascade.max })
+  : null;
+const bodyQuality = skt(lang, 'sku.bodyQuality', {
+  l70: fmtInt(s.l70Hours) ?? na,
+  warranty: n(s.warrantyYears, 0) ?? na,
+  optemp: s.operatingTemp ?? na,
+  stemp: s.storageTemp ?? na,
+});
+
+const faq = [
+  {
+    q: sk(lang, 'sku.faq1q'),
+    a: d.cascade
+      ? skt(lang, 'sku.faq1a', { std: d.cascade.std, max: d.cascade.max })
+      : sk(lang, 'sku.bodyNoEstimate'),
+  },
+  {
+    q: sk(lang, 'sku.faq2q'),
+    a: d.scopeCm
+      ? skt(lang, 'sku.faq2a', { min: d.scopeCm.min, max: d.scopeCm.max })
+      : sk(lang, 'sku.bodyNoEstimate'),
+  },
+  { q: sk(lang, 'sku.faq3q'), a: sk(lang, 'sku.faq3a') },
+];
+
+const others = siblings.filter((x) => x.data.slug !== d.slug).slice(0, 3);
+
+const crumbs = [
+  { name: t(lang, 'nav.home'), url: home },
+  { name: t(lang, 'nav.products'), url: productsIndex },
+  { name: seriesName, url: seriesPath },
+  { name: d.model, url: selfPath },
+];
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.name,
+    item: `${SITE}${c.url}`,
+  })),
+};
+
+const productLd: Record<string, unknown> = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: `${d.model} — ${seriesName}`,
+  sku: d.model,
+  description: summaryLine,
+  category: seriesName,
+  brand: { '@type': 'Brand', name: 'LEDLEON' },
+  url: `${SITE}${selfPath}`,
+  additionalProperty: specRows
+    .filter(([, v]) => v !== na)
+    .map(([name, value]) => ({ '@type': 'PropertyValue', name, value })),
+};
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faq.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<section class="s-hero m-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      {
+        crumbs.map((c, i) => (
+          <>
+            {i > 0 && <span class="sep">/</span>}
+            {i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.url}>{c.name}</a>}
+          </>
+        ))
+      }
+    </nav>
+
+    <div class="m-hero-grid">
+      <div>
+        <span class="eyebrow">{sk(lang, 'sku.eyebrow')} · {seriesName}</span>
+        <h1>{d.model}</h1>
+        <p class="m-summary">{summaryLine}</p>
+        {highlight && <p class="m-highlight">{highlight}</p>}
+        <div class="hero-cta">
+          <a class="btn btn-gold" href={`${selfPath}#rfq`}>{sk(lang, 'sku.datasheet')} →</a>
+          <a class="btn btn-ghost" href={seriesPath}>{sk(lang, 'sku.backSeries')}</a>
+        </div>
+      </div>
+
+      {
+        stats.length > 0 && (
+          <ul class="m-stats">
+            {stats.map((x) => (
+              <li>
+                <span>{x.label}</span>
+                <b>{x.value}</b>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </div>
+  </div>
+</section>
+
+<section class="sec m-overview">
+  <div class="wrap m-two-col">
+    <div>
+      <span class="eyebrow">{sk(lang, 'sku.overviewEyebrow')}</span>
+      <h2>{sk(lang, 'sku.overviewTitle')}</h2>
+    </div>
+    <div class="m-prose">
+      <p>{skt(lang, 'sku.bodyEncapsulation', vars)}</p>
+      {bodyScope && <p>{bodyScope}</p>}
+      {bodyCascade && <p>{bodyCascade}</p>}
+      <p class="m-muted">{sk(lang, 'sku.bodyNoEstimate')}</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec m-spec-sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{sk(lang, 'sku.specEyebrow')}</span>
+        <h2>{sk(lang, 'sku.specTitle')}</h2>
+      </div>
+      <p>{sk(lang, 'sku.specNote')}</p>
+    </div>
+    <table class="spec-table m-spec-table">
+      <tbody>
+        {
+          specRows.map(([k, v]) => (
+            <tr class={v === na ? 'is-na' : ''}>
+              <th scope="row">{k}</th>
+              <td>{v}</td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+  </div>
+</section>
+
+{
+  d.colorOptions.length > 0 && (
+    <section class="sec m-colour-sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">{sk(lang, 'sku.colourEyebrow')}</span>
+            <h2>{sk(lang, 'sku.colourTitle')}</h2>
+          </div>
+          <p>{sk(lang, 'sku.colourNote')}</p>
+        </div>
+        <table class="spec-table m-colour-table">
+          <thead>
+            <tr>
+              <th scope="col">{sk(lang, 'sku.lbl.code')}</th>
+              <th scope="col">{sk(lang, 'sku.lbl.cct')}</th>
+              <th scope="col">{sk(lang, 'sku.lbl.fluxopt')}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {d.colorOptions.map((c) => (
+              <tr>
+                <td>{c.code}</td>
+                <td>{c.cct}</td>
+                <td>{c.flux}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </section>
+  )
+}
+
+<section class="sec m-quality-sec">
+  <div class="wrap m-two-col">
+    <div>
+      <span class="eyebrow">{sk(lang, 'sku.qualityEyebrow')}</span>
+      <h2>{sk(lang, 'sku.qualityTitle')}</h2>
+    </div>
+    <div class="m-prose">
+      <p>{bodyQuality}</p>
+      <h3>{sk(lang, 'sku.docTitle')}</h3>
+      <p>{sk(lang, 'sku.bodyDocs')}</p>
+    </div>
+  </div>
+</section>
+
+{
+  d.applications.length > 0 && (
+    <section class="sec m-app-sec">
+      <div class="wrap">
+        <div class="appline m-appline">
+          {d.applications.map((a) => (
+            <a href={`${home}#applications`}>{t(lang, `app.${a}`)}</a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+<section class="sec m-faq-sec">
+  <div class="wrap m-two-col">
+    <div>
+      <span class="eyebrow">{sk(lang, 'sku.faqEyebrow')}</span>
+      <h2>{sk(lang, 'sku.faqTitle')}</h2>
+    </div>
+    <div class="faq">
+      {faq.map((f) => (
+        <details>
+          <summary>{f.q}</summary>
+          <p>{f.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>
+
+{
+  others.length > 0 && (
+    <section class="sec m-related-sec">
+      <div class="wrap">
+        <div class="sec-head" style="margin-bottom:22px">
+          <div>
+            <span class="eyebrow">{sk(lang, 'sku.relatedEyebrow')}</span>
+            <h2>{sk(lang, 'sku.relatedTitle')}</h2>
+          </div>
+          <a class="mono" style="font-size:12px;color:var(--muted)" href={seriesPath}>
+            {sk(lang, 'sku.allModels')}
+          </a>
+        </div>
+        <div class="m-rel">
+          {others.map((o) => (
+            <a class="m-rel-card" href={localizePath(`/products/${o.data.series}/${o.data.slug}/`, lang)}>
+              <b>{o.data.model}</b>
+              <span>
+                {n(o.data.specs.powerW)} {sk(lang, 'sku.unit.w')} · {o.data.specs.ip.join(' / ')}
+              </span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+<CTABand lang={lang} defaultSeries={d.series} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(productLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(faqLd)} />

@@ -71,28 +71,44 @@ const products = defineCollection({
   loader: glob({ pattern: '**/*.mdx', base: './src/content/products' }),
   schema: z.object({
     model: z.string(),
+    /** URL segment, lowercase, no slashes: th-a4514 */
+    slug: z.string(),
     series: z.string(),
-    title: loc,
-    summary: loc,
+    /**
+     * Every number below is copied from that model's datasheet PDF.
+     * null means "not stated on the datasheet" — never estimate, never round.
+     */
     specs: z.object({
-      voltage: z.array(z.string()),
-      powerW: z.number().nullable().optional(),
+      voltage: z.array(z.string()).default([]),
+      current: z.string().nullable().optional(),
+      powerW: z.number().nullable(),
+      lumensLow: z.number().nullable().optional(),
+      lumensHigh: z.number().nullable().optional(),
       efficacyLmW: z.number().nullable().optional(),
-      lumens: z.number().nullable().optional(),
       cri: z.number().nullable().optional(),
-      cctK: z.array(z.number()).default([]),
-      beamDeg: z.number().nullable().optional(),
-      ip: z.array(z.string()),
-      chip: z.string().optional(),
-      dimensionsMm: z.string(),
-      warrantyYears: z.number().nullable().optional(),
+      beamDeg: z.string().nullable().optional(),
+      ip: z.array(z.string()).default([]),
+      dimensionsMm: z.string().nullable().optional(),
+      weightG: z.number().nullable().optional(),
       l70Hours: z.number().nullable().optional(),
+      warrantyYears: z.number().nullable().optional(),
+      operatingTemp: z.string().nullable().optional(),
+      storageTemp: z.string().nullable().optional(),
     }),
+    colors: z.array(z.string()).default([]),
+    /** Datasheet "suitable for X–Y cm deep" range, in centimetres */
+    scopeCm: z.object({ min: z.number(), max: z.number() }).nullable().optional(),
+    colorOptions: z
+      .array(z.object({ code: z.string(), cct: z.string(), flux: z.string() }))
+      .default([]),
+    /** Factual differentiator, rendered by templates in i18n/sku.ts */
+    highlight: z.object({ key: z.string(), mm: z.number().optional() }).optional(),
+    /** Max modules per power feed, as stated on the datasheet */
+    cascade: z.object({ std: z.number(), max: z.number() }).nullable().optional(),
+    applications: z.array(z.string()).default([]),
     certifications: z.array(z.string()).default([]),
     moq: z.number().nullable().optional(),
     leadTimeDays: z.number().nullable().optional(),
-    applications: z.array(z.string()).default([]),
-    related: z.array(z.string()).default([]),
     images: z
       .array(
         z.object({

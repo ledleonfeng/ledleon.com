@@ -8,18 +8,23 @@ import type { Lang } from '../../../i18n/routes';
 export const getStaticPaths = (async () => {
   const langs: Lang[] = ['de', 'es'];
   const series = await getCollection('series');
+  const products = await getCollection('products');
   const all = series.sort((a, b) => a.data.order - b.data.order);
   return langs.flatMap((lang) =>
-    all.map((entry) => ({ params: { lang, series: entry.id }, props: { entry, all, lang } }))
+    all.map((entry) => ({
+      params: { lang, series: entry.id },
+      props: { entry, all, lang, models: products.filter((p) => p.data.series === entry.id) },
+    }))
   );
 }) satisfies GetStaticPaths;
 
 interface Props {
   entry: CollectionEntry<'series'>;
   all: CollectionEntry<'series'>[];
+  models: CollectionEntry<'products'>[];
   lang: Lang;
 }
-const { entry, all, lang } = Astro.props;
+const { entry, all, models, lang } = Astro.props;
 const d = entry.data;
 const name = d.name[lang] ?? d.name.en;
 const tagline = d.tagline[lang] ?? d.tagline.en;
@@ -31,5 +36,5 @@ const tagline = d.tagline[lang] ?? d.tagline.en;
   description={tagline}
   path={`/products/${entry.id}/`}
 >
-  <SeriesPage lang={lang} entry={entry} all={all} />
+  <SeriesPage lang={lang} entry={entry} all={all} models={models} />
 </BaseLayout>

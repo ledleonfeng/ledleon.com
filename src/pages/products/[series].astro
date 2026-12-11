@@ -8,15 +8,20 @@ import type { Lang } from '../../i18n/routes';
 
 export const getStaticPaths = (async () => {
   const series = await getCollection('series');
+  const products = await getCollection('products');
   const all = series.sort((a, b) => a.data.order - b.data.order);
-  return all.map((entry) => ({ params: { series: entry.id }, props: { entry, all } }));
+  return all.map((entry) => ({
+    params: { series: entry.id },
+    props: { entry, all, models: products.filter((p) => p.data.series === entry.id) },
+  }));
 }) satisfies GetStaticPaths;
 
 interface Props {
   entry: CollectionEntry<'series'>;
   all: CollectionEntry<'series'>[];
+  models: CollectionEntry<'products'>[];
 }
-const { entry, all } = Astro.props;
+const { entry, all, models } = Astro.props;
 const lang: Lang = 'en';
 const d = entry.data;
 const title = `${d.name.en} — LEDLEON`;
@@ -30,5 +35,5 @@ const description = d.tagline.en;
   path={`/products/${entry.id}/`}
   ogImage={`${SITE}/og-default.jpg`}
 >
-  <SeriesPage lang={lang} entry={entry} all={all} />
+  <SeriesPage lang={lang} entry={entry} all={all} models={models} />
 </BaseLayout>

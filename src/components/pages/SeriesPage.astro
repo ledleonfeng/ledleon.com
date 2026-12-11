@@ -2,6 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import { t } from '../../i18n/ui';
 import { st } from '../../i18n/series';
+import { sk, skt } from '../../i18n/sku';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
@@ -10,10 +11,36 @@ interface Props {
   lang: Lang;
   entry: CollectionEntry<'series'>;
   all: CollectionEntry<'series'>[];
+  models?: CollectionEntry<'products'>[];
 }
 
-const { lang, entry, all } = Astro.props;
+const { lang, entry, all, models = [] } = Astro.props;
 const d = entry.data;
+
+const fmt = (v: number | null | undefined, digits = 1): string | null =>
+  v === null || v === undefined ? null : String(Number(v.toFixed(digits)));
+
+const modelCards = models
+  .slice()
+  .sort((a, b) => (b.data.specs.powerW ?? 1000) - (a.data.specs.powerW ?? 1000))
+  .map((m) => {
+    const p = m.data.specs;
+    const flux =
+      p.lumensLow !== null && p.lumensHigh !== null && p.lumensLow !== undefined && p.lumensHigh !== undefined
+        ? p.lumensLow === p.lumensHigh
+          ? `${fmt(p.lumensLow)} ${sk(lang, 'sku.unit.lm')}`
+          : `${fmt(p.lumensLow)}–${fmt(p.lumensHigh)} ${sk(lang, 'sku.unit.lm')}`
+        : null;
+    return {
+      model: m.data.model,
+      href: localizePath(`/products/${m.data.series}/${m.data.slug}/`, lang),
+      power: fmt(p.powerW) ? `${fmt(p.powerW)} ${sk(lang, 'sku.unit.w')}` : null,
+      flux,
+      beam: p.beamDeg,
+      ip: p.ip.length ? p.ip.join(' / ') : null,
+      size: p.dimensionsMm,
+    };
+  });
 
 const home = localizePath('/', lang);
 const productsIndex = localizePath('/products/', lang);
@@ -188,6 +215,61 @@ const collectionLd = {
             ))}
           </tbody>
         </table>
+      </div>
+    </section>
+  )
+}
+
+{
+  modelCards.length > 0 && (
+    <section class="sec m-models-sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">{sk(lang, 'models.eyebrow')}</span>
+            <h2>{sk(lang, 'models.title')}</h2>
+          </div>
+          <p>
+            {skt(lang, 'models.count', { n: modelCards.length })} · {sk(lang, 'models.note')}
+          </p>
+        </div>
+        <div class="m-models">
+          {modelCards.map((m) => (
+            <a class="m-card" href={m.href}>
+              <div class="m-card-head">
+                <b>{m.model}</b>
+                {m.power && <span class="m-card-power">{m.power}</span>}
+              </div>
+              <dl>
+                {m.flux && (
+                  <>
+                    <dt>{sk(lang, 'sku.lbl.flux')}</dt>
+                    <dd>{m.flux}</dd>
+                  </>
+                )}
+                {m.beam && (
+                  <>
+                    <dt>{sk(lang, 'sku.lbl.beam')}</dt>
+                    <dd>{m.beam}</dd>
+                  </>
+                )}
+                {m.ip && (
+                  <>
+                    <dt>{sk(lang, 'sku.lbl.ip')}</dt>
+                    <dd>{m.ip}</dd>
+                  </>
+                )}
+                {m.size && (
+                  <>
+                    <dt>{sk(lang, 'sku.lbl.size')}</dt>
+                    <dd>{m.size}</dd>
+                  </>
+                )}
+              </dl>
+              <span class="m-card-go">{sk(lang, 'models.view')} →</span>
+            </a>
+          ))}
+        </div>
       </div>
     </section>
   )
