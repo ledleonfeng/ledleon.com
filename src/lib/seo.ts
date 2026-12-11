@@ -1,4 +1,4 @@
-import { LANGS, localizePath, hreflangOf, type Lang } from '../i18n/routes';
+import { CORE_LANGS, LANGS, LANG_META, localizePath, hreflangOf, type Lang } from '../i18n/routes';
 
 export const SITE = 'https://ledleon.com';
 
@@ -7,9 +7,10 @@ export type Alternate = { hreflang: string; href: string };
 /**
  * Builds a complete hreflang cluster for a logical page.
  * Only languages that actually exist for this page should be passed in `available`,
- * otherwise the cluster would point search engines at 404s.
+ * otherwise the cluster would point search engines at 404s. Defaults to the fully
+ * translated set, not every registered language.
  */
-export function buildAlternates(path: string, available: Lang[] = [...LANGS]): Alternate[] {
+export function buildAlternates(path: string, available: Lang[] = [...CORE_LANGS]): Alternate[] {
   const list: Alternate[] = available.map((lang) => ({
     hreflang: hreflangOf(lang),
     href: `${SITE}${localizePath(path, lang)}`,
@@ -45,7 +46,7 @@ export function organizationSchema() {
         contactType: 'sales',
         telephone: '+1-206-226-9807',
         email: 'leon@ledleon.com',
-        availableLanguage: ['English', 'Chinese', 'German', 'Spanish'],
+        availableLanguage: LANGS.map((l) => LANG_META[l].english),
       },
     ],
   };

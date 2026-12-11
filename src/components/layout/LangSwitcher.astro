@@ -1,25 +1,32 @@
 ---
-import { localizePath, LANGS, type Lang } from '../../i18n/routes';
+import { localizePath, LANGS, LANG_META, type Lang } from '../../i18n/routes';
 
 interface Props {
   lang: Lang;
+  /** Languages the current page exists in. Inner pages still ship 3; the home page ships 9. */
+  langs?: Lang[];
 }
-const { lang } = Astro.props;
-
-const labels: Record<Lang, string> = { en: 'EN', de: 'DE', es: 'ES' };
+const { lang, langs } = Astro.props;
+const available = langs ?? LANGS;
 ---
 
 <details class="lang-switch">
   <summary class="locale">
-    <span class="mono">{labels[lang]}</span>
+    <span class="mono">{LANG_META[lang].code}</span>
     <span aria-hidden="true" style="opacity:.5">▾</span>
   </summary>
   <ul class="lang-list">
     {
-      LANGS.map((l) => (
+      available.map((l) => (
         <li>
-          <a href={localizePath('/', l)} hreflang={l} aria-current={l === lang ? 'true' : undefined}>
-            {labels[l]}
+          <a
+            href={localizePath('/', l)}
+            hreflang={LANG_META[l].hreflang}
+            lang={l}
+            aria-current={l === lang ? 'true' : undefined}
+            title={LANG_META[l].english}
+          >
+            {LANG_META[l].native}
           </a>
         </li>
       ))
@@ -39,15 +46,21 @@ const labels: Record<Lang, string> = { en: 'EN', de: 'DE', es: 'ES' };
   }
   .lang-list {
     position: absolute;
+    /* anchored to the physical right edge in both directions: in RTL the trigger sits
+       near the left edge, so a logical-end anchor would push the list into the header */
+    inset-inline-end: auto;
     right: 0;
     top: calc(100% + 8px);
     background: #0b1725;
     border: 1px solid var(--line);
     border-radius: 4px;
     padding: 6px;
-    min-width: 88px;
+    min-width: 148px;
+    max-height: min(70vh, 420px);
+    overflow-y: auto;
     list-style: none;
     box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    z-index: 60;
   }
   .lang-list a {
     display: block;
@@ -55,6 +68,7 @@ const labels: Record<Lang, string> = { en: 'EN', de: 'DE', es: 'ES' };
     font-size: 12.5px;
     border-radius: 3px;
     font-family: var(--font-mono);
+    white-space: nowrap;
   }
   .lang-list a:hover,
   .lang-list a[aria-current='true'] {
@@ -72,6 +86,14 @@ const labels: Record<Lang, string> = { en: 'EN', de: 'DE', es: 'ES' };
       min-height: 44px;
       display: flex;
       align-items: center;
+    }
+  }
+  /* RTL + narrow: the trigger is only a few px from the left edge, so anchoring the
+     list to its right edge would clip it off-screen. Anchor to the left edge instead. */
+  @media (max-width: 900px) {
+    :global([dir='rtl']) .lang-list {
+      right: auto;
+      left: 0;
     }
   }
 </style>

@@ -6,14 +6,44 @@ export const homeMeta: Record<Lang, { title: string; description: string }> = {
     description:
       'Injection-moulded LED modules for channel letters and light boxes. IP65–IP68, up to 180 lm/W, L70 > 50,000 h. Nine factory buildings, 100+ lines, UL / CE / RoHS.',
   },
-  de: {
-    title: 'LEDLEON — Spritzguss-LED-Module & Lichtwerbung vom Hersteller',
+  zh: {
+    title: 'LEDLEON — 注塑 LED 模组与标识照明制造商',
     description:
-      'Spritzgegossene LED-Module für Leuchtbuchstaben und Leuchtkästen. IP65–IP68, bis 180 lm/W, L70 > 50.000 h. Neun Werksgebäude, 100+ Linien, UL / CE / RoHS.',
+      '用于发光字与灯箱的注塑 LED 模组。IP65–IP68，光效最高 180 lm/W，L70 寿命超过 50,000 小时。九栋厂房、100 多条产线，UL / CE / RoHS。',
+  },
+  ar: {
+    title: 'LEDLEON — وحدات LED مصنوعة بالحقن ومصنّع إضاءة اللوحات',
+    description:
+      'وحدات LED مصنوعة بالحقن لحروف اللوحات والصناديق المضيئة. IP65–IP68، كفاءة تصل إلى 180 lm/W، عمر L70 يتجاوز 50,000 ساعة. تسعة مبانٍ و100+ خط إنتاج وUL / CE / RoHS.',
   },
   es: {
     title: 'LEDLEON — Módulos LED inyectados y fabricante de iluminación para rótulos',
     description:
       'Módulos LED inyectados para letras corpóreas y cajas de luz. IP65–IP68, hasta 180 lm/W, L70 > 50.000 h. Nueve naves, más de 100 líneas, UL / CE / RoHS.',
+  },
+  ru: {
+    title: 'LEDLEON — литьевые LED-модули и освещение для вывесок',
+    description:
+      'Литьевые LED-модули для объёмных букв и световых коробов. IP65–IP68, до 180 лм/Вт, ресурс L70 более 50 000 ч. Девять корпусов, более 100 линий, UL / CE / RoHS.',
+  },
+  de: {
+    title: 'LEDLEON — Spritzguss-LED-Module & Lichtwerbung vom Hersteller',
+    description:
+      'Spritzgegossene LED-Module für Leuchtbuchstaben und Leuchtkästen. IP65–IP68, bis 180 lm/W, L70 > 50.000 h. Neun Werksgebäude, 100+ Linien, UL / CE / RoHS.',
+  },
+  fr: {
+    title: 'LEDLEON — Modules LED injectés et éclairage d’enseignes',
+    description:
+      'Modules LED injectés pour lettres découpées et caissons lumineux. IP65–IP68, jusqu’à 180 lm/W, L70 > 50 000 h. Neuf bâtiments, plus de 100 lignes, UL / CE / RoHS.',
+  },
+  ja: {
+    title: 'LEDLEON — 射出成型 LED モジュールとサイン照明の製造',
+    description:
+      'チャンネルレター・灯箱向け射出成型 LED モジュール。IP65–IP68、最大 180 lm/W、L70 寿命 50,000 時間以上。工場 9 棟、100 ライン以上、UL / CE / RoHS。',
+  },
+  ko: {
+    title: 'LEDLEON — 사출 LED 모듈 및 사인 조명 제조사',
+    description:
+      '채널 레터와 라이트박스용 사출 LED 모듈. IP65–IP68, 최대 180 lm/W, L70 수명 50,000시간 이상. 공장 9개 동, 100개 이상 라인, UL / CE / RoHS.',
   },
 };

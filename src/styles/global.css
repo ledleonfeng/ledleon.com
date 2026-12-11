@@ -19,7 +19,8 @@
   --line-gold: rgba(255, 183, 3, 0.28);
   --radius: 4px;
   --max: 1280px;
-  --font-sans: 'Inter', 'Noto Sans SC', -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+  --font-sans: 'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans', 'Yu Gothic',
+    'Malgun Gothic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans Arabic', 'Segoe UI', Roboto, Arial, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
@@ -577,7 +578,7 @@ span[id] {
 .pcard::after {
   content: '';
   position: absolute;
-  left: 0;
+  inset-inline-start: 0;
   top: 0;
   width: 2px;
   height: 0;
@@ -904,7 +905,7 @@ span[id] {
   font-family: var(--font-mono);
   font-size: 13px;
   color: var(--gold);
-  text-align: right;
+  text-align: end;
 }
 
 .s-overview-grid,
@@ -1012,7 +1013,7 @@ span[id] {
 }
 
 .spec-table th {
-  text-align: left;
+  text-align: start;
   font-size: 11px;
   letter-spacing: 0.16em;
   text-transform: uppercase;
@@ -1244,7 +1245,7 @@ span[id] {
 
 .field select {
   appearance: none;
-  padding-right: 34px;
+  padding-inline-end: 34px;
   background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%),
     linear-gradient(135deg, var(--muted) 50%, transparent 50%);
   background-position: calc(100% - 18px) calc(50% + 1px), calc(100% - 13px) calc(50% + 1px);
@@ -1295,10 +1296,14 @@ span[id] {
 
 .hp {
   position: absolute;
-  left: -9999px;
+  inset-block-start: 0;
+  inset-inline-start: 0;
   width: 1px;
   height: 1px;
   overflow: hidden;
+  clip-path: inset(50%);
+  opacity: 0;
+  pointer-events: none;
 }
 
 .rfq-actions {
@@ -1456,7 +1461,7 @@ span[id] {
 
 .m-stats li {
   padding: 16px 18px;
-  border-right: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   display: flex;
   flex-direction: column;
@@ -1464,7 +1469,7 @@ span[id] {
 }
 
 .m-stats li:nth-child(2n) {
-  border-right: 0;
+  border-inline-end: 0;
 }
 
 .m-stats li:nth-last-child(-n + 2) {
@@ -1517,8 +1522,8 @@ span[id] {
 .m-muted {
   font-size: 12.5px !important;
   color: #74849a !important;
-  border-left: 2px solid var(--line-gold);
-  padding-left: 14px;
+  border-inline-start: 2px solid var(--line-gold);
+  padding-inline-start: 14px;
 }
 
 .m-spec-sec,
@@ -1646,7 +1651,7 @@ span[id] {
   margin: 0;
   font-family: var(--font-mono);
   color: #c3d1e0;
-  text-align: right;
+  text-align: end;
 }
 
 .m-card-go {
@@ -1839,12 +1844,12 @@ span[id] {
   letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--muted);
-  margin-right: 4px;
+  margin-inline-end: 4px;
 }
 
 .a-note {
   margin-top: 30px;
-  border-left: 2px solid var(--line-gold);
+  border-inline-start: 2px solid var(--line-gold);
   padding: 2px 0 2px 16px;
   max-width: 420px;
 }
@@ -2207,7 +2212,7 @@ span[id] {
 }
 
 .search-hit a:hover {
-  padding-left: 10px;
+  padding-inline-start: 10px;
 }
 
 .search-hit b {
@@ -2268,3 +2273,75 @@ span[id] {
     display: block;
   }
 }
+
+
+/* ==========================================================================
+   RTL (Arabic) and non-Latin script adjustments
+   ========================================================================== */
+
+/* Arabic is a connected script: letter-spacing breaks the joins. */
+html[lang='ar'],
+html[lang='ar'] h1,
+html[lang='ar'] h2,
+html[lang='ar'] h3,
+html[lang='ar'] .eyebrow,
+html[lang='ar'] .mono,
+html[lang='ar'] .btn,
+html[lang='ar'] .pcard .tag,
+html[lang='ar'] .a-seriesline-label {
+  letter-spacing: normal;
+}
+
+/* Arabic ascenders and descenders need a little more room than Latin caps. */
+html[lang='ar'] body {
+  line-height: 1.8;
+}
+
+html[lang='ar'] .hero h1 {
+  line-height: 1.25;
+}
+
+html[lang='ar'] .eyebrow {
+  font-size: 11.5px;
+}
+
+/* Mirror the micro-interactions that carry a direction. */
+[dir='rtl'] .pcard .tag i {
+  transform: translateX(6px);
+}
+
+[dir='rtl'] .pcard:hover .tag i {
+  transform: none;
+}
+
+/* Latin model codes and figures stay isolated inside RTL text. */
+[dir='rtl'] .mono,
+[dir='rtl'] .spec-table td,
+[dir='rtl'] .s-spec-row dd {
+  unicode-bidi: isolate;
+}
+
+/* Figures that carry a unit or a plus sign ("50,000 h", "60+") must keep Latin order. */
+[dir='rtl'] .chip b,
+[dir='rtl'] .trust-cell b,
+[dir='rtl'] .ccard .code,
+[dir='rtl'] .ccard .meta {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* CJK (zh/ja) does not space words. The headline keeps a real word space in the DOM
+   for correct screen-reader/SEO output; collapse it visually only where it is wrong. */
+html[lang='zh'] .hero h1,
+html[lang='ja'] .hero h1 {
+  word-spacing: -0.26em;
+}
+
+/* Language menu is long in 9 languages: keep it inside the viewport on phones. */
+@media (max-width: 520px) {
+  .lang-list {
+    min-width: 168px;
+    max-height: min(60vh, 360px);
+  }
+}
+

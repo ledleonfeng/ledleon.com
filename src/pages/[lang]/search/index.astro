@@ -2,10 +2,10 @@
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SearchPage from '../../../components/pages/SearchPage.astro';
-import { LANGS, type Lang } from '../../../i18n/routes';
+import { CORE_LANGS, type Lang } from '../../../i18n/routes';
 
 export const getStaticPaths = (() =>
-  LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
+  CORE_LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
 
 interface Props {
   lang: Lang;

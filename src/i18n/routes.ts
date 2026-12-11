@@ -1,5 +1,50 @@
-export const LANGS = ['en', 'de', 'es'] as const;
+/**
+ * Language registry.
+ *
+ * Order is the switch order used in the language menu and in hreflang output:
+ * English → Chinese → Arabic → Spanish → Russian → German → French → Japanese → Korean.
+ */
+export const LANGS = ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'] as const;
 export type Lang = (typeof LANGS)[number];
+
+/** Languages written right-to-left. Everything else is LTR. */
+export const RTL_LANGS: readonly Lang[] = ['ar'];
+
+/**
+ * Languages whose full page set is translated. Everything outside this list currently
+ * only ships the home page; inner pages fall back to English there, so their hreflang
+ * cluster must not advertise the extra locales.
+ */
+export const CORE_LANGS: Lang[] = ['en', 'de', 'es'];
+
+export type LangMeta = {
+  /** Short code shown in the switcher. */
+  code: string;
+  /** Name in that language. */
+  native: string;
+  /** Name in English, for tooltips and the schema. */
+  english: string;
+  /** BCP-47 value for hreflang. */
+  hreflang: string;
+  /** Open Graph locale. */
+  ogLocale: string;
+};
+
+export const LANG_META: Record<Lang, LangMeta> = {
+  en: { code: 'EN', native: 'English', english: 'English', hreflang: 'en', ogLocale: 'en_US' },
+  zh: { code: '中文', native: '简体中文', english: 'Chinese', hreflang: 'zh-Hans', ogLocale: 'zh_CN' },
+  ar: { code: 'AR', native: 'العربية', english: 'Arabic', hreflang: 'ar', ogLocale: 'ar_AR' },
+  es: { code: 'ES', native: 'Español', english: 'Spanish', hreflang: 'es', ogLocale: 'es_ES' },
+  ru: { code: 'RU', native: 'Русский', english: 'Russian', hreflang: 'ru', ogLocale: 'ru_RU' },
+  de: { code: 'DE', native: 'Deutsch', english: 'German', hreflang: 'de', ogLocale: 'de_DE' },
+  fr: { code: 'FR', native: 'Français', english: 'French', hreflang: 'fr', ogLocale: 'fr_FR' },
+  ja: { code: 'JP', native: '日本語', english: 'Japanese', hreflang: 'ja', ogLocale: 'ja_JP' },
+  ko: { code: 'KR', native: '한국어', english: 'Korean', hreflang: 'ko', ogLocale: 'ko_KR' },
+};
+
+export function dirOf(lang: Lang): 'ltr' | 'rtl' {
+  return RTL_LANGS.includes(lang) ? 'rtl' : 'ltr';
+}
 
 /** Country prefixes that are NOT also language prefixes. */
 export const COUNTRIES = ['us', 'uk', 'ca', 'au', 'ae'] as const;
@@ -37,7 +82,16 @@ export function localizePath(path: string, lang: Lang): string {
   return `/${lang}${clean}`;
 }
 
+/**
+ * Path that is guaranteed to exist for a language.
+ * Inner pages (products / applications / search) still ship in CORE_LANGS only, so a
+ * link from a /zh/ or /ar/ home page must fall back to the English page instead of 404.
+ */
+export function innerPath(path: string, lang: Lang): string {
+  return localizePath(path, CORE_LANGS.includes(lang) ? lang : 'en');
+}
+
 /** hreflang value used in <link rel="alternate">. */
 export function hreflangOf(lang: Lang): string {
-  return { en: 'en', de: 'de', es: 'es' }[lang];
+  return LANG_META[lang].hreflang;
 }

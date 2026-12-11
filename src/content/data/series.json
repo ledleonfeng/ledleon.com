@@ -5,15 +5,30 @@
     "name": {
       "en": "LED Injection Modules",
       "de": "Spritzguss-LED-Module",
-      "es": "Módulos LED inyectados"
+      "es": "Módulos LED inyectados",
+      "zh": "注塑 LED 模组",
+      "ar": "وحدات LED بالحقن",
+      "ru": "Литьевые LED-модули",
+      "fr": "Modules LED injectés",
+      "ja": "射出成型 LED モジュール",
+      "ko": "사출 LED 모듈"
     },
     "tagline": {
       "en": "Seven series from 0.36 W to 4 W. Full encapsulation, 160°+ beam, IP65–IP68.",
       "de": "Sieben Serien von 0,36 W bis 4 W. Vollvergossen, 160°+ Ausstrahlung, IP65–IP68.",
-      "es": "Siete series de 0,36 W a 4 W. Encapsulado total, haz de 160°+, IP65–IP68."
+      "es": "Siete series de 0,36 W a 4 W. Encapsulado total, haz de 160°+, IP65–IP68.",
+      "zh": "七个系列，功率 0.36 W 至 4 W。全灌封，160°+ 出光，IP65–IP68。",
+      "ar": "سبع سلاسل من 0.36 واط إلى 4 واط. تغليف كامل، زاوية 160°+، IP65–IP68.",
+      "ru": "Семь серий от 0,36 до 4 Вт. Полная герметизация, угол 160°+, IP65–IP68.",
+      "fr": "Sept séries de 0,36 W à 4 W. Encapsulation totale, faisceau 160°+, IP65–IP68.",
+      "ja": "0.36 W〜4 W の 7 シリーズ。完全封止、160°+ 配光、IP65–IP68。",
+      "ko": "0.36 W~4 W 7개 시리즈. 완전 몰딩, 160°+ 배광, IP65–IP68."
     },
     "featured": "TH-A4514",
-    "applications": ["channel-letters", "light-boxes"],
+    "applications": [
+      "channel-letters",
+      "light-boxes"
+    ],
     "intro": {
       "en": "Seven injection-moulded series from 0.36 W to 4 W — the range that actually builds channel letters and light boxes. Every module leaves the mould fully encapsulated: lens, PCB and cable exit are one sealed part, not three glued ones.",
       "de": "Sieben spritzgegossene Serien von 0,36 W bis 4 W — genau der Bereich, aus dem Leuchtbuchstaben und Leuchtkästen wirklich gebaut werden. Jedes Modul verlässt die Form vollvergossen: Linse, Platine und Kabelaustritt sind ein abgedichtetes Teil, nicht drei verklebte.",
@@ -127,14 +142,28 @@
     "name": {
       "en": "Light Box Bars",
       "de": "Leuchtkastenleisten",
-      "es": "Barras para cajas de luz"
+      "es": "Barras para cajas de luz",
+      "zh": "灯箱灯条",
+      "ar": "قضبان الصناديق المضيئة",
+      "ru": "Линейки для световых коробов",
+      "fr": "Barres pour caissons lumineux",
+      "ja": "灯箱用バー",
+      "ko": "라이트박스 바"
     },
     "tagline": {
       "en": "Diffused secondary optics, 178° output, DC24V constant voltage.",
       "de": "Diffuse Sekundäroptik, 178° Abstrahlung, DC24V Konstantspannung.",
-      "es": "Óptica secundaria difusa, salida de 178°, DC24V tensión constante."
+      "es": "Óptica secundaria difusa, salida de 178°, DC24V tensión constante.",
+      "zh": "二次配光扩散，178° 出光，DC24V 恒压。",
+      "ar": "بصريات ثانوية منتشرة، خروج 178°، جهد ثابت DC24V.",
+      "ru": "Диффузная вторичная оптика, угол 178°, постоянное напряжение DC24V.",
+      "fr": "Optique secondaire diffusante, sortie 178°, tension constante DC24V.",
+      "ja": "拡散二次光学系、178° 配光、DC24V 定電圧。",
+      "ko": "확산 2차 광학, 178° 배광, DC24V 정전압."
     },
-    "applications": ["light-boxes"],
+    "applications": [
+      "light-boxes"
+    ],
     "intro": {
       "en": "Bars for light boxes where the face sits close to the light source and a point module would print its own shadow on the acrylic. Diffused secondary optics and a 178° output spread the light instead of aiming it.",
       "de": "Leisten für Leuchtkästen, bei denen die Front nah an der Lichtquelle sitzt und ein Punktmodul seinen eigenen Schatten auf das Acryl zeichnen würde. Diffuse Sekundäroptik und 178° Abstrahlung verteilen das Licht, statt es zu bündeln.",
@@ -245,14 +274,29 @@
     "name": {
       "en": "LED Strips & Neon",
       "de": "LED-Streifen & Neon",
-      "es": "Tiras LED y neón"
+      "es": "Tiras LED y neón",
+      "zh": "LED 灯带与霓虹",
+      "ar": "شرائط LED ونيون",
+      "ru": "LED-ленты и неон",
+      "fr": "Rubans LED et néon",
+      "ja": "LED テープ・ネオン",
+      "ko": "LED 스트립·네온"
     },
     "tagline": {
       "en": "Single colour, RGB, COB dot-free and flexible neon. IP20 to IP67.",
       "de": "Einfarbig, RGB, COB ohne Lichtpunkte und flexibles Neon. IP20 bis IP67.",
-      "es": "Monocolor, RGB, COB sin puntos y neón flexible. IP20 a IP67."
+      "es": "Monocolor, RGB, COB sin puntos y neón flexible. IP20 a IP67.",
+      "zh": "单色、RGB、COB 无光斑与柔性霓虹。IP20 至 IP67。",
+      "ar": "لون واحد، RGB، COB بدون نقاط ونيون مرن. من IP20 إلى IP67.",
+      "ru": "Один цвет, RGB, COB без точек и гибкий неон. От IP20 до IP67.",
+      "fr": "Monochrome, RGB, COB sans points et néon flexible. De IP20 à IP67.",
+      "ja": "単色・RGB・COB ドットレス・フレキシブルネオン。IP20〜IP67。",
+      "ko": "단색, RGB, COB 무점광, 플렉시블 네온. IP20~IP67."
     },
-    "applications": ["facade-lighting", "retail-signage"],
+    "applications": [
+      "facade-lighting",
+      "retail-signage"
+    ],
     "intro": {
       "en": "Single colour, RGB, COB dot-free and flexible neon, IP20 to IP67. Specified when the light itself is the visible element: coves, edges, outlines, and letters built with an exposed tube.",
       "de": "Einfarbig, RGB, COB ohne Lichtpunkte und flexibles Neon, IP20 bis IP67. Ausgewählt, wenn das Licht selbst das sichtbare Element ist: Lichtkehlen, Kanten, Konturen und Buchstaben mit offenliegendem Rohr.",
@@ -363,14 +407,29 @@
     "name": {
       "en": "Power Supplies",
       "de": "LED-Netzteile",
-      "es": "Fuentes de alimentación"
+      "es": "Fuentes de alimentación",
+      "zh": "电源",
+      "ar": "مصادر القدرة",
+      "ru": "Блоки питания",
+      "fr": "Alimentations",
+      "ja": "電源",
+      "ko": "전원장치"
     },
     "tagline": {
       "en": "Waterproof, rainproof and box-type drivers. 12V/24V, 300–400 W.",
       "de": "Wasserdichte, regengeschützte und Gehäuse-Netzteile. 12V/24V, 300–400 W.",
-      "es": "Fuentes estancas, resistentes a la lluvia y de caja. 12V/24V, 300–400 W."
+      "es": "Fuentes estancas, resistentes a la lluvia y de caja. 12V/24V, 300–400 W.",
+      "zh": "防水、防雨与箱式驱动电源。12V/24V，300–400 W。",
+      "ar": "مصادر قدرة مقاومة للماء وللمطر وللتركيب في صندوق. 12V/24V، 300–400 واط.",
+      "ru": "Влагозащищённые, дождезащищённые и корпусные драйверы. 12/24 В, 300–400 Вт.",
+      "fr": "Alimentations étanches, sous auvent et en boîtier. 12V/24V, 300–400 W.",
+      "ja": "防水・防雨・ボックス型ドライバー。12V/24V、300–400 W。",
+      "ko": "방수·방우·박스형 드라이버. 12V/24V, 300~400 W."
     },
-    "applications": ["channel-letters", "light-boxes"],
+    "applications": [
+      "channel-letters",
+      "light-boxes"
+    ],
     "intro": {
       "en": "Waterproof, rainproof and box-type drivers at 12 V and 24 V, 300 W to 400 W. Supplied as part of the same system as the modules, so the load is calculated before the order ships rather than after a failure.",
       "de": "Wasserdichte, regengeschützte und Gehäuse-Netzteile mit 12 V und 24 V, 300 W bis 400 W. Sie gehören zum selben System wie die Module — die Last wird vor dem Versand gerechnet, nicht nach einem Ausfall.",
@@ -481,14 +540,28 @@
     "name": {
       "en": "Lenses & Accessories",
       "de": "Linsen & Zubehör",
-      "es": "Lentes y accesorios"
+      "es": "Lentes y accesorios",
+      "zh": "透镜与配件",
+      "ar": "عدسات وملحقات",
+      "ru": "Линзы и аксессуары",
+      "fr": "Lentilles et accessoires",
+      "ja": "レンズ・付属品",
+      "ko": "렌즈·액세서리"
     },
     "tagline": {
       "en": "Optical lenses moulded in-house, plus harnesses, adhesive backing and mounting kits.",
       "de": "Optische Linsen aus eigener Fertigung, dazu Kabelbäume, Kleberücken und Montagesets.",
-      "es": "Lentes ópticas fabricadas en casa, además de arneses, adhesivo y kits de montaje."
+      "es": "Lentes ópticas fabricadas en casa, además de arneses, adhesivo y kits de montaje.",
+      "zh": "自产光学透镜，以及线束、背胶与安装配件。",
+      "ar": "عدسات بصرية تُصنع داخليًا، إضافة إلى الضفائر واللاصق وأطقم التركيب.",
+      "ru": "Оптические линзы собственного производства, жгуты, клейкая основа и крепёж.",
+      "fr": "Lentilles optiques moulées en interne, faisceaux, adhésif et kits de fixation.",
+      "ja": "自社成型の光学レンズ、ハーネス、粘着シート、取付キット。",
+      "ko": "자체 성형 광학 렌즈와 배선 하네스, 접착면, 설치 키트."
     },
-    "applications": ["channel-letters"],
+    "applications": [
+      "channel-letters"
+    ],
     "intro": {
       "en": "Optical lenses moulded in-house, plus harnesses, adhesive backing and mounting kits. These are the parts that decide whether a module reads as a component or as a finished light.",
       "de": "Optische Linsen aus eigener Fertigung, dazu Kabelbäume, Kleberücken und Montagesets. Diese Teile entscheiden, ob ein Modul als Bauteil oder als fertiges Licht wirkt.",
@@ -599,14 +672,29 @@
     "name": {
       "en": "Custom OEM / ODM",
       "de": "Individuelles OEM / ODM",
-      "es": "OEM / ODM personalizado"
+      "es": "OEM / ODM personalizado",
+      "zh": "定制 OEM / ODM",
+      "ar": "تخصيص OEM / ODM",
+      "ru": "OEM / ODM под заказ",
+      "fr": "OEM / ODM sur mesure",
+      "ja": "OEM / ODM 受託",
+      "ko": "OEM / ODM 맞춤"
     },
     "tagline": {
       "en": "Private label silkscreen, custom CCT and wattage, bespoke packaging.",
       "de": "Private-Label-Siebdruck, individuelle Lichtfarbe und Leistung, eigene Verpackung.",
-      "es": "Serigrafía de marca propia, CCT y potencia a medida, embalaje personalizado."
+      "es": "Serigrafía de marca propia, CCT y potencia a medida, embalaje personalizado.",
+      "zh": "丝印贴牌、定制色温与功率、专属包装。",
+      "ar": "طباعة بالعلامة الخاصة، حرارة لون وقدرة مخصصة، وتغليف خاص.",
+      "ru": "Своя маркировка, индивидуальная CCT и мощность, собственная упаковка.",
+      "fr": "Marquage en marque blanche, CCT et puissance sur mesure, emballage dédié.",
+      "ja": "プライベートブランド印刷、CCT・ワット数カスタム、専用梱包。",
+      "ko": "자체 브랜드 인쇄, 맞춤 CCT·와트, 전용 포장."
     },
-    "applications": ["channel-letters", "light-boxes"],
+    "applications": [
+      "channel-letters",
+      "light-boxes"
+    ],
     "intro": {
       "en": "Private-label silkscreen, custom CCT and wattage, bespoke packaging. For distributors and sign companies who need the product to carry their name, not ours.",
       "de": "Private-Label-Siebdruck, individuelle Lichtfarbe und Leistung, eigene Verpackung. Für Distributoren und Werbetechniker, deren Name auf dem Produkt stehen soll — nicht unserer.",

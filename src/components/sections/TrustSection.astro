@@ -21,7 +21,7 @@ const certs = await getCollection('certifications');
       <p class="muted" style="font-size:14px;max-width:520px">{t(lang, 'trust.body')}</p>
       <div class="certs">
         {certs.map((c) => <span class="cert">{c.data.name}</span>)}
-        <span class="cert">33 PATENTS</span>
+        <span class="cert">{t(lang, 'trust.patents')}</span>
       </div>
     </div>
     <div>

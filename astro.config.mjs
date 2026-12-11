@@ -10,7 +10,7 @@ export default defineConfig({
   trailingSlash: 'always',
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'de', 'es'],
+    locales: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
     routing: { prefixDefaultLocale: false },
   },
   image: { service: { entrypoint: 'astro/assets/services/sharp' } },
@@ -20,7 +20,17 @@ export default defineConfig({
       filter: (page) => !page.includes('/search/'),
       i18n: {
         defaultLocale: 'en',
-        locales: { en: 'en-US', de: 'de-DE', es: 'es-ES' },
+        locales: {
+          en: 'en',
+          zh: 'zh-Hans',
+          ar: 'ar',
+          es: 'es',
+          ru: 'ru',
+          de: 'de',
+          fr: 'fr',
+          ja: 'ja',
+          ko: 'ko',
+        },
       },
     }),
   ],

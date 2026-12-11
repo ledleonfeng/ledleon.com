@@ -10,38 +10,11 @@ interface Props {
 }
 const { lang, defaultSeries } = Astro.props;
 
-const steps = [
-  {
-    n: 'STEP 01',
-    h: lang === 'de' ? 'Was brauchen Sie' : lang === 'es' ? 'Qué necesita' : 'What do you need',
-    p:
-      lang === 'de'
-        ? 'Modulserie oder „noch unklar" — wir empfehlen.'
-        : lang === 'es'
-          ? 'Serie de módulo, o «aún no lo sé» — le recomendamos.'
-          : 'Module series, or “not sure yet” — we will recommend.',
-  },
-  {
-    n: 'STEP 02',
-    h: lang === 'de' ? 'Ihr Projekt' : lang === 'es' ? 'Su proyecto' : 'Your project',
-    p:
-      lang === 'de'
-        ? 'Anwendung, Menge, Zielmarkt, geforderte Zertifizierung.'
-        : lang === 'es'
-          ? 'Aplicación, cantidad, mercado destino, certificación requerida.'
-          : 'Application, quantity, target market, required certification.',
-  },
-  {
-    n: 'STEP 03',
-    h: lang === 'de' ? 'Kontakt' : lang === 'es' ? 'Cómo contactarle' : 'How to reach you',
-    p:
-      lang === 'de'
-        ? 'Name, E-Mail, WhatsApp. Antwort binnen eines Werktags.'
-        : lang === 'es'
-          ? 'Nombre, email, WhatsApp. Respuesta en un día laborable.'
-          : 'Name, email, WhatsApp. Reply within one business day.',
-  },
-];
+const steps = [1, 2, 3].map((n) => ({
+  n: `${t(lang, 'cta.stepLabel')} ${String(n).padStart(2, '0')}`,
+  h: t(lang, `cta.step${n}h`),
+  p: t(lang, `cta.step${n}p`),
+}));
 ---
 
 <section class="sec cta-band" id="solutions">

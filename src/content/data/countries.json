@@ -6,7 +6,13 @@
     "name": {
       "en": "United States",
       "de": "USA",
-      "es": "EE. UU."
+      "es": "EE. UU.",
+      "zh": "美国",
+      "ar": "الولايات المتحدة",
+      "ru": "США",
+      "fr": "États-Unis",
+      "ja": "アメリカ",
+      "ko": "미국"
     },
     "currency": "USD",
     "voltage": "120 V",
@@ -14,7 +20,7 @@
       "ul",
       "fcc"
     ],
-    "transit": "30–35 days",
+    "transit": "30–35",
     "duty": "HTS 9405.42 · verify current rate at build time",
     "trustedClients": 0
   },
@@ -25,7 +31,13 @@
     "name": {
       "en": "Germany",
       "de": "Deutschland",
-      "es": "Alemania"
+      "es": "Alemania",
+      "zh": "德国",
+      "ar": "ألمانيا",
+      "ru": "Германия",
+      "fr": "Allemagne",
+      "ja": "ドイツ",
+      "ko": "독일"
     },
     "currency": "EUR",
     "voltage": "230 V",
@@ -33,7 +45,7 @@
       "ce",
       "rohs"
     ],
-    "transit": "28–32 days",
+    "transit": "28–32",
     "duty": "TARIC 9405.42 · EU import duty applies",
     "trustedClients": 0
   },
@@ -44,7 +56,13 @@
     "name": {
       "en": "United Kingdom",
       "de": "Vereinigtes Königreich",
-      "es": "Reino Unido"
+      "es": "Reino Unido",
+      "zh": "英国",
+      "ar": "المملكة المتحدة",
+      "ru": "Великобритания",
+      "fr": "Royaume-Uni",
+      "ja": "イギリス",
+      "ko": "영국"
     },
     "currency": "GBP",
     "voltage": "230 V",
@@ -52,7 +70,7 @@
       "ce",
       "rohs"
     ],
-    "transit": "28–32 days",
+    "transit": "28–32",
     "trustedClients": 0
   },
   {
@@ -62,14 +80,20 @@
     "name": {
       "en": "United Arab Emirates",
       "de": "VAE",
-      "es": "EAU"
+      "es": "EAU",
+      "zh": "阿联酋",
+      "ar": "الإمارات العربية المتحدة",
+      "ru": "ОАЭ",
+      "fr": "Émirats arabes unis",
+      "ja": "UAE",
+      "ko": "아랍에미리트"
     },
     "currency": "AED",
     "voltage": "230 V",
     "certs": [
       "ce"
     ],
-    "transit": "18–22 days",
+    "transit": "18–22",
     "trustedClients": 0
   },
   {
@@ -79,7 +103,13 @@
     "name": {
       "en": "Australia",
       "de": "Australien",
-      "es": "Australia"
+      "es": "Australia",
+      "zh": "澳大利亚",
+      "ar": "أستراليا",
+      "ru": "Австралия",
+      "fr": "Australie",
+      "ja": "オーストラリア",
+      "ko": "호주"
     },
     "currency": "AUD",
     "voltage": "230 V",
@@ -87,7 +117,7 @@
       "ce",
       "rohs"
     ],
-    "transit": "16–20 days",
+    "transit": "16–20",
     "trustedClients": 0
   },
   {
@@ -97,7 +127,13 @@
     "name": {
       "en": "Canada",
       "de": "Kanada",
-      "es": "Canadá"
+      "es": "Canadá",
+      "zh": "加拿大",
+      "ar": "كندا",
+      "ru": "Канада",
+      "fr": "Canada",
+      "ja": "カナダ",
+      "ko": "캐나다"
     },
     "currency": "CAD",
     "voltage": "120 V",
@@ -105,7 +141,7 @@
       "ul",
       "fcc"
     ],
-    "transit": "32–38 days",
+    "transit": "32–38",
     "trustedClients": 0
   }
 ]

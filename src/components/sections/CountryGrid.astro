@@ -31,9 +31,9 @@ const home = localizePath('/', lang);
             <span class="code">{c.data.id.toUpperCase()}</span>
             <span class="nm">{c.data.name[lang] ?? c.data.name.en}</span>
             <span class="meta">
-              {c.data.currency} · {c.data.transit}
+              {c.data.currency} · {c.data.transit} {t(lang, 'countries.days')}
             </span>
-            {c.data.trustedClients > 0 && <span class="meta">{c.data.trustedClients} clients</span>}
+            {c.data.trustedClients > 0 && <span class="meta">{c.data.trustedClients} {t(lang, 'countries.clients')}</span>}
           </a>
         ))
       }

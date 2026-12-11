@@ -2,8 +2,9 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HomePage from '../components/pages/HomePage.astro';
 import { homeMeta } from '../i18n/meta';
+import { LANGS } from '../i18n/routes';
 ---
 
-<BaseLayout lang="en" title={homeMeta.en.title} description={homeMeta.en.description} path="/">
+<BaseLayout lang="en" title={homeMeta.en.title} description={homeMeta.en.description} path="/" langs={[...LANGS]}>
   <HomePage lang="en" />
 </BaseLayout>

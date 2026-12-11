@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { canonical, buildAlternates, organizationSchema, websiteSchema, type Alternate } from '../lib/seo';
-import type { Lang } from '../i18n/routes';
+import { dirOf, LANG_META, type Lang } from '../i18n/routes';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
 
@@ -14,6 +14,8 @@ interface Props {
   alternates?: Alternate[];
   noindex?: boolean;
   ogImage?: string;
+  /** Languages this page actually exists in — drives the hreflang cluster. */
+  langs?: Lang[];
 }
 
 const {
@@ -21,17 +23,19 @@ const {
   title,
   description,
   path,
-  alternates = buildAlternates(path),
+  alternates = undefined as Alternate[] | undefined,
   noindex = false,
   ogImage = 'https://ledleon.com/og-default.jpg',
+  langs,
 } = Astro.props;
 
 const canonicalUrl = canonical(path, lang);
+const alternateList = alternates ?? buildAlternates(path, langs);
 const schema = [organizationSchema(), websiteSchema(lang)];
 ---
 
 <!doctype html>
-<html lang={lang}>
+<html lang={lang} dir={dirOf(lang)}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -40,7 +44,7 @@ const schema = [organizationSchema(), websiteSchema(lang)];
     <link rel="canonical" href={canonicalUrl} />
     {noindex && <meta name="robots" content="noindex,follow" />}
 
-    {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
+    {alternateList.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LEDLEON" />
@@ -48,7 +52,7 @@ const schema = [organizationSchema(), websiteSchema(lang)];
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={ogImage} />
-    <meta property="og:locale" content={lang} />
+    <meta property="og:locale" content={LANG_META[lang].ogLocale} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
@@ -62,7 +66,7 @@ const schema = [organizationSchema(), websiteSchema(lang)];
     ))}
   </head>
   <body>
-    <Header lang={lang} />
+    <Header lang={lang} langs={langs} />
     <main data-pagefind-body data-pagefind-ignore={noindex ? '' : undefined}>
       <slot />
     </main>
