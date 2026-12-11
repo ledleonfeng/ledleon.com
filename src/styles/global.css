@@ -1379,6 +1379,16 @@ span[id] {
   padding: 26px 0 46px;
 }
 
+.m-hero-grid > * {
+  min-width: 0;
+}
+
+.m-hero .hero-cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
 .m-hero h1 {
   font-family: var(--font-mono);
   font-size: 40px;
@@ -1605,13 +1615,14 @@ span[id] {
   margin: 0;
   display: grid;
   grid-template-columns: auto 1fr;
-  gap: 6px 12px;
-  font-size: 11.5px;
+  gap: 7px 12px;
+  font-size: 11px;
 }
 
 .m-card dt {
   color: #6d7f94;
   letter-spacing: 0.02em;
+  white-space: nowrap;
 }
 
 .m-card dd {
@@ -1682,6 +1693,20 @@ span[id] {
 
   .m-spec-table th {
     width: 42%;
+  }
+
+  .m-spec-table,
+  .m-colour-table {
+    table-layout: fixed;
+  }
+
+  .m-spec-table th,
+  .m-spec-table td {
+    padding: 13px 14px;
+  }
+
+  .m-two-col > * {
+    min-width: 0;
   }
 }
 

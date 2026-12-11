@@ -25,11 +25,12 @@ const selfPath = localizePath(`/products/${d.series}/${d.slug}/`, lang);
 const seriesName = seriesEntry.data.name[lang] ?? seriesEntry.data.name.en;
 
 const locale = lang === 'de' ? 'de-DE' : lang === 'es' ? 'es-ES' : 'en-US';
-const numFmt = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 });
+/** Two decimals so 0.36 W stays 0.36 W instead of rounding to 0.4 W. */
+const numFmt = new Intl.NumberFormat(locale, { maximumFractionDigits: 2 });
 const intFmt = new Intl.NumberFormat(locale);
 
-/** 1.2 -> "1.2" (de: "1,2"), 3 -> "3", null -> null */
-const n = (v: number | null | undefined, digits = 1): string | null =>
+/** 1.2 -> "1.2" (de: "1,2"), 0.36 -> "0.36", 3 -> "3", null -> null */
+const n = (v: number | null | undefined, digits = 2): string | null =>
   v === null || v === undefined ? null : numFmt.format(Number(v.toFixed(digits)));
 
 const na = sk(lang, 'sku.na');
