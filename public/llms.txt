@@ -70,6 +70,7 @@ asks for, the import code, and the realistic port-to-port time. Eight markets, a
 - [Tools](https://ledleon.com/tools/): two browser-only calculators, no sign-up and no email gate.
 - [Module count calculator](https://ledleon.com/tools/module-count/): width, height, depth in, and out come the pitch (mm ≈ depth for 160° optics, editable), the module count, the 30-module string count, the load in watts and the driver size at 20% headroom. Arithmetic only — lux on the acrylic still needs the diffuser and the face material.
 - [Voltage drop calculator](https://ledleon.com/tools/voltage-drop/): supply voltage, cable section (0.5 to 2.5 mm²), one-way length and load current in, and out come the loop resistance (2 × 0.0172 × L / A), the volts lost, the share of supply and the voltage at the last module, with a verdict at the 5% and 10% thresholds. Pure copper at 20 °C, so the result is a floor.
+- [Power supply sizing calculator](https://ledleon.com/tools/power-supply/): watts per module, module count, driver size (60 to 400 W) and mounting (open air at 80%, sealed at 65%) in, and out come the total load, the usable capacity per driver, how many drivers the load needs, the load per driver and the share of installed capacity, with a light / balanced / tight verdict. Steady state only — inrush is a separate question.
 
 ## Reference
 

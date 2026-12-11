@@ -1,0 +1,321 @@
+---
+import { PS_FAQ, ps } from '../../i18n/psu';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const home = localizePath('/', lang);
+const toolsHome = localizePath('/tools/', lang);
+const selfPath = localizePath('/tools/power-supply/', lang);
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: PS_FAQ.map((f) => ({
+    '@type': 'Question',
+    name: f.q[lang],
+    acceptedAnswer: { '@type': 'Answer', text: f.a[lang] },
+  })),
+};
+
+const appLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: ps(lang, 'ps.h1'),
+  url: `${SITE}${selfPath}`,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Any',
+  inLanguage: lang,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  description: ps(lang, 'ps.desc'),
+};
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `${SITE}${home}` },
+    { '@type': 'ListItem', position: 2, name: ps(lang, 'tools.crumb'), item: `${SITE}${toolsHome}` },
+    { '@type': 'ListItem', position: 3, name: ps(lang, 'ps.h1'), item: `${SITE}${selfPath}` },
+  ],
+};
+---
+
+<section class="s-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={home}>LEDLEON</a>
+      <span class="sep">/</span>
+      <a href={toolsHome}>{ps(lang, 'tools.crumb')}</a>
+      <span class="sep">/</span>
+      <span aria-current="page">{ps(lang, 'ps.h1')}</span>
+    </nav>
+
+    <h1 style="max-width:26ch">{ps(lang, 'ps.h1')}</h1>
+    <p class="s-intro" style="max-width:70ch">{ps(lang, 'ps.lead')}</p>
+  </div>
+</section>
+
+<section class="sec calc-sec">
+  <div class="wrap calc-grid">
+    <form class="calc-form" id="ps-form">
+      <label>
+        <span>{ps(lang, 'ps.watt')}</span>
+        <input id="pw" type="number" inputmode="decimal" min="0.05" max="9" step="0.01" value="0.72" />
+      </label>
+      <label>
+        <span>{ps(lang, 'ps.count')}</span>
+        <input id="pn" type="number" inputmode="numeric" min="1" max="5000" step="1" value="400" />
+      </label>
+      <label>
+        <span>{ps(lang, 'ps.driver')}</span>
+        <select id="pd">
+          <option value="60">60</option>
+          <option value="100">100</option>
+          <option value="150">150</option>
+          <option value="200">200</option>
+          <option value="300" selected>300</option>
+          <option value="400">400</option>
+        </select>
+      </label>
+      <label>
+        <span>{ps(lang, 'ps.enclosure')}</span>
+        <select id="pe">
+          <option value="0.8">{ps(lang, 'ps.open')}</option>
+          <option value="0.65" selected>{ps(lang, 'ps.sealed')}</option>
+        </select>
+      </label>
+    </form>
+
+    <div class="calc-out">
+      <span class="eyebrow">{ps(lang, 'ps.results')}</span>
+      <dl class="s-spec-card">
+        <div class="s-spec-row">
+          <dt>{ps(lang, 'ps.rLoad')}</dt>
+          <dd><bdi dir="ltr"><b id="o-l">—</b> W</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{ps(lang, 'ps.rUsable')}</dt>
+          <dd><bdi dir="ltr"><b id="o-u">—</b> W</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{ps(lang, 'ps.rDrivers')}</dt>
+          <dd><bdi dir="ltr"><b id="o-n">—</b></bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{ps(lang, 'ps.rPerDriver')}</dt>
+          <dd><bdi dir="ltr"><b id="o-per">—</b> W</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{ps(lang, 'ps.rUtil')}</dt>
+          <dd><bdi dir="ltr"><b id="o-t">—</b> %</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{ps(lang, 'ps.rVerdict')}</dt>
+          <dd><b id="o-v" class="vd-badge">—</b></dd>
+        </div>
+      </dl>
+      <p class="vd-verdict" id="o-msg" aria-live="polite"></p>
+      <p class="calc-note">{ps(lang, 'ps.note')}</p>
+      <p class="calc-rel">
+        <a href={localizePath('/resources/power-supply-matching/', lang)}>{ps(lang, 'ps.related')}</a>
+      </p>
+      <a class="btn btn-gold" href="#rfq">{ps(lang, 'ps.cta')} →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec vd-read">
+  <div class="wrap vd-read-grid">
+    <div>
+      <span class="eyebrow">{ps(lang, 'tools.crumb')}</span>
+      <h2>{ps(lang, 'ps.s1h')}</h2>
+      <p>{ps(lang, 'ps.s1p')}</p>
+    </div>
+    <div>
+      <h2>{ps(lang, 'ps.s2h')}</h2>
+      <p>{ps(lang, 'ps.s2p')}</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec s-faq-sec">
+  <div class="wrap s-faq-grid">
+    <div>
+      <span class="eyebrow">{ps(lang, 'tools.crumb')}</span>
+      <h2>{ps(lang, 'ps.faqTitle')}</h2>
+    </div>
+    <div class="faq">
+      {
+        PS_FAQ.map((f) => (
+          <details>
+            <summary>{f.q[lang]}</summary>
+            <p>{f.a[lang]}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(appLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+<script
+  is:inline
+  define:vars={{
+    loc: lang,
+    bLight: ps(lang, 'ps.badgeLight'),
+    bBalanced: ps(lang, 'ps.badgeBalanced'),
+    bTight: ps(lang, 'ps.badgeTight'),
+    mLight: ps(lang, 'ps.msgLight'),
+    mBalanced: ps(lang, 'ps.msgBalanced'),
+    mTight: ps(lang, 'ps.msgTight'),
+  }}
+>
+  (() => {
+    const $ = (id) => document.getElementById(id);
+    const nf = new Intl.NumberFormat(loc, { maximumFractionDigits: 1 });
+
+    const calc = () => {
+      const w = Math.max(0.05, parseFloat($('pw').value) || 0.72);
+      const n = Math.max(1, Math.round(parseFloat($('pn').value) || 1));
+      const d = parseFloat($('pd').value) || 300;
+      const e = parseFloat($('pe').value) || 0.65;
+
+      const load = w * n;
+      const usable = d * e;
+      const drivers = Math.max(1, Math.ceil(load / usable));
+      const per = load / drivers;
+      const util = (load / (drivers * d)) * 100;
+
+      $('o-l').textContent = nf.format(Math.round(load * 10) / 10);
+      $('o-u').textContent = nf.format(Math.round(usable * 10) / 10);
+      $('o-n').textContent = nf.format(drivers);
+      $('o-per').textContent = nf.format(Math.round(per * 10) / 10);
+      $('o-t').textContent = nf.format(Math.round(util * 10) / 10);
+
+      const state = util < 45 ? 'light' : util <= 70 ? 'balanced' : 'tight';
+      const badge = $('o-v');
+      badge.textContent = state === 'light' ? bLight : state === 'balanced' ? bBalanced : bTight;
+      badge.dataset.state = state === 'balanced' ? 'ok' : state === 'light' ? 'warn' : 'bad';
+      $('o-msg').textContent = state === 'light' ? mLight : state === 'balanced' ? mBalanced : mTight;
+    };
+
+    ['pw', 'pn', 'pd', 'pe'].forEach((id) => $(id).addEventListener('input', calc));
+    calc();
+  })();
+</script>
+
+<style>
+  .calc-grid {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1.1fr);
+    gap: 56px;
+    align-items: start;
+  }
+  .calc-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .calc-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .calc-form label span {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+  }
+  .calc-form input,
+  .calc-form select {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    color: #eef4fa;
+    font-family: var(--font-mono);
+    font-size: 15px;
+    width: 100%;
+  }
+  .calc-form input:focus,
+  .calc-form select:focus {
+    outline: none;
+    border-color: var(--gold-line);
+  }
+  .calc-out .s-spec-card {
+    margin-top: 16px;
+  }
+  .calc-out .s-spec-row dd b {
+    font-size: 19px;
+  }
+  .vd-badge {
+    font-family: var(--font-mono);
+    font-size: 12px !important;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+  }
+  .vd-badge[data-state='ok'] {
+    color: #7fd1a6;
+    border-color: rgba(127, 209, 166, 0.45);
+  }
+  .vd-badge[data-state='warn'] {
+    color: var(--gold);
+    border-color: var(--gold-line);
+  }
+  .vd-badge[data-state='bad'] {
+    color: #e08a72;
+    border-color: rgba(224, 138, 114, 0.45);
+  }
+  .vd-verdict {
+    margin: 14px 0 0;
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: #c7d3de;
+    max-width: 56ch;
+  }
+  .vd-read-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 56px;
+    border-top: 1px solid var(--line);
+    padding-top: 40px;
+  }
+  .vd-read-grid h2 {
+    font-size: 21px;
+    margin: 0 0 14px;
+  }
+  .vd-read-grid p {
+    color: #a9b8c6;
+    font-size: 14.5px;
+    line-height: 1.75;
+    max-width: 56ch;
+  }
+  @media (max-width: 860px) {
+    .calc-grid {
+      grid-template-columns: 1fr;
+      gap: 34px;
+    }
+    .vd-read-grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+  }
+</style>
+

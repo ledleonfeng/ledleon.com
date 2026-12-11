@@ -23,6 +23,11 @@ const tools = [
     name: vd(lang, 'tools.t2name'),
     desc: vd(lang, 'tools.t2desc'),
   },
+  {
+    href: localizePath('/tools/power-supply/', lang),
+    name: vd(lang, 'tools.t3name'),
+    desc: vd(lang, 'tools.t3desc'),
+  },
 ];
 
 const listLd = {
@@ -66,6 +71,7 @@ const breadcrumbLd = {
 
 <section class="sec">
   <div class="wrap tool-grid">
+<div>
     {
       tools.map((t, i) => (
         <a class="tool-card" href={t.href}>
@@ -78,6 +84,7 @@ const breadcrumbLd = {
         </a>
       ))
     }
+  </div>
   </div>
   <div class="wrap">
     <p class="tools-note">{vd(lang, 'tools.note')}</p>
