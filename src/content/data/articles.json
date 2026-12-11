@@ -6290,5 +6290,791 @@
         }
       }
     ]
+  },
+  {
+    "id": "cri-and-white",
+    "order": 25,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "led-modules",
+      "light-box-bars"
+    ],
+    "title": {
+      "en": "White is three numbers, not one",
+      "zh": "「白」是三个数，不是一个数",
+      "ar": "الأبيض ثلاثة أرقام لا رقم واحد",
+      "es": "El blanco son tres números, no uno",
+      "ru": "Белый — это три числа, а не одно",
+      "de": "Weiß sind drei Zahlen, nicht eine",
+      "fr": "Le blanc, ce sont trois chiffres, pas un",
+      "ja": "「白」は 3 つの数値で決まります",
+      "ko": "흰색은 숫자 하나가 아니라 세 개입니다"
+    },
+    "standfirst": {
+      "en": "Colour temperature says warm or cool, CRI says how honest colours look underneath, and tint decides whether the white reads clean or slightly ill. Order all three or you are ordering a surprise.",
+      "zh": "色温说冷暖，显色指数说这光下颜色真不真，色偏说这块白看起来干净还是有点发乌。三样都写进订单，不然就是订一个惊喜。",
+      "ar": "حرارة اللون تقول دافئ أم بارد، ومعامل الإظهار يقول كم تبدو الألوان صادقة تحته، والصبغة تحدد هل يُقرأ الأبيض نظيفاً أم مريضاً قليلاً. اطلب الثلاثة وإلا طلبت مفاجأة.",
+      "es": "La temperatura dice cálido o frío, el CRI dice cuán honestos se ven los colores debajo, y el tinte decide si el blanco se lee limpio o algo enfermo. Pida los tres o está pidiendo una sorpresa.",
+      "ru": "Цветовая температура говорит тепло или холодно, CRI — насколько честно выглядят цвета под ним, а оттенок решает, читается ли белый чистым или слегка болезненным. Заказывайте все три, иначе заказываете сюрприз.",
+      "de": "Die Farbtemperatur sagt warm oder kalt, der CRI sagt, wie ehrlich Farben darunter wirken, und der Farbstich entscheidet, ob das Weiß sauber oder leicht krank wirkt. Bestellen Sie alle drei, sonst bestellen Sie eine Überraschung.",
+      "fr": "La température dit chaud ou froid, le CRI dit si les couleurs sont honnêtes dessous, et la teinte décide si le blanc paraît propre ou un peu malade. Commandez les trois, sinon vous commandez une surprise.",
+      "ja": "色温度は暖かいか冷たいか、演色評価数はその下で色がどれだけ正直に見えるか、色かぶりは白が清潔に見えるかを決めます。3 つとも指定しないと、驚きを注文することになります。",
+      "ko": "색온도는 따뜻함·차가움, 연색성은 그 아래에서 색이 얼마나 정직한지, 색조는 흰색이 깨끗해 보이는지를 정합니다. 세 가지를 모두 적지 않으면 놀라움을 주문하는 것입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Three numbers, three different jobs",
+          "zh": "三个数，各管一件事",
+          "ar": "ثلاثة أرقام لثلاث وظائف",
+          "es": "Tres números, tres trabajos",
+          "ru": "Три числа, три задачи",
+          "de": "Drei Zahlen, drei Aufgaben",
+          "fr": "Trois chiffres, trois rôles",
+          "ja": "3 つの数値、3 つの役割",
+          "ko": "세 숫자, 세 가지 역할"
+        },
+        "p": {
+          "en": "Colour temperature puts the light on the warm-to-cool axis and says nothing about quality. CRI describes how colours look under that light compared with a reference. Tint — the small green or magenta offset from the pure curve, written as a Duv value — is what makes a white face look clean, slightly green, or slightly pink. A sign can hit 3000 K exactly, have a decent CRI, and still look wrong because nobody specified the tint.",
+          "zh": "色温只把光放在冷暖这条轴上，不说明质量。显色指数说的是在这光下颜色相比参照看起来如何。色偏——偏离纯正曲线的那点绿或洋红，写成 Duv——才决定白面看起来干净、发绿还是发粉。一块灯箱可以色温精准落在 3000K、显色也还过得去，却仍然看着不对，因为没人指定色偏。",
+          "ar": "حرارة اللون تضع الضوء على محور دافئ-بارد ولا تقول شيئاً عن الجودة. ومعامل الإظهار يصف كيف تبدو الألوان تحت ذلك الضوء مقارنةً بمرجع. والصبغة — الإزاحة الصغيرة نحو الأخضر أو الأرجواني عن المنحنى الصافي، وتُكتب كقيمة Duv — هي ما يجعل الوجه يبدو نظيفاً أو مخضرّاً أو وردياً قليلاً. لافتة يمكن أن تضبط 3000 كلفن بدقة ويكون إظهارها مقبولاً وتبدو خاطئة لأن أحداً لم يحدد الصبغة.",
+          "es": "La temperatura de color sitúa la luz en el eje cálido-frío y no dice nada de la calidad. El CRI describe cómo se ven los colores bajo esa luz frente a una referencia. El tinte —el pequeño desvío verde o magenta respecto a la curva pura, escrito como Duv— es lo que hace que una cara blanca se vea limpia, algo verde o algo rosada. Una enseña puede dar 3000 K exactos, tener un CRI aceptable y verse mal porque nadie especificó el tinte.",
+          "ru": "Цветовая температура ставит свет на ось тепло-холодно и о качестве не говорит. CRI описывает, как выглядят цвета под этим светом по сравнению с эталоном. Оттенок — малое смещение в зелень или пурпур от чистой кривой, записывается как Duv, — и есть то, что делает белое лицо чистым, зеленоватым или розоватым. Вывеска может точно попасть в 3000 K, иметь приличный CRI и всё равно выглядеть неправильно, потому что оттенок никто не задал.",
+          "de": "Die Farbtemperatur legt das Licht auf die Achse warm-kalt und sagt nichts über Qualität. Der CRI beschreibt, wie Farben unter diesem Licht gegenüber einer Referenz wirken. Der Farbstich — die kleine Grün- oder Magenta-Abweichung von der reinen Kurve, als Duv geschrieben — entscheidet, ob eine weiße Fläche sauber, leicht grün oder leicht rosa wirkt. Ein Schild kann exakt 3000 K treffen, einen ordentlichen CRI haben und trotzdem falsch aussehen, weil niemand den Stich spezifiziert hat.",
+          "fr": "La température de couleur place la lumière sur l’axe chaud-froid et ne dit rien de la qualité. Le CRI décrit comment les couleurs apparaissent sous cette lumière par rapport à une référence. La teinte — le petit écart vert ou magenta par rapport à la courbe pure, noté Duv — décide si une face blanche paraît propre, un peu verte ou un peu rose. Une enseigne peut être exactement à 3000 K, avoir un CRI correct et paraître fausse parce que personne n’a spécifié la teinte.",
+          "ja": "色温度は暖色-寒色の軸に光を置くだけで、品質は語りません。演色評価数は基準と比べて色がどう見えるかを示します。色かぶり — 純粋な曲線からのわずかな緑・マゼンタのずれで、Duv として書きます — が、白い面を清潔に見せるか、少し緑っぽく、少し赤っぽく見せるかを決めます。3000K に正確に合い、演色もまずまずでも、色かぶりを指定していないために不自然に見えることがあります。",
+          "ko": "색온도는 빛을 따뜻함-차가움 축에 놓을 뿐 품질은 말하지 않습니다. 연색성은 기준 대비 그 빛 아래에서 색이 어떻게 보이는지를 설명합니다. 색조 — 순수 곡선에서 벗어난 작은 녹색·자홍 편차로 Duv로 적습니다 — 가 흰 면을 깨끗하게, 약간 녹색으로, 약간 분홍으로 보이게 합니다. 3000K에 정확히 맞고 연색도 괜찮은데 색조를 지정하지 않아 이상해 보이는 간판이 있습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What Ra measures, and what it skips",
+          "zh": "Ra 量的是什么，漏掉了什么",
+          "ar": "ما يقيسه Ra وما يغفله",
+          "es": "Qué mide Ra y qué omite",
+          "ru": "Что измеряет Ra и что пропускает",
+          "de": "Was Ra misst und was es auslässt",
+          "fr": "Ce que mesure le Ra et ce qu’il omet",
+          "ja": "Ra が測るもの、測らないもの",
+          "ko": "Ra가 재는 것과 빠뜨리는 것"
+        },
+        "p": {
+          "en": "Ra averages eight pastel test colours against a reference lamp, so it is a good general number and a poor judge of reds. Saturated red — R9 — is reported separately and is often low even when Ra reads 80. That is why food, skin and warm brand colours can look dull under a lamp with a respectable Ra. A Ra of 90 costs more and is worth it where the content is coloured; on a plain white face it is mostly invisible. The newer TM-30 method uses many more samples and reports fidelity and gamut separately, which is more informative but harder to compare across suppliers.",
+          "zh": "Ra 是把八个淡色试验色与参照灯比较后取平均，所以它是个不错的通用值，却是红颜色的差裁判。饱和红（R9）另算，而且常常在 Ra 写着 80 的时候很低。这就是为什么食物、肤色、暖色品牌色在一个「Ra 还不错」的灯下会发闷。Ra 90 更贵，内容有颜色的场合值得；纯白面上基本看不出来。更新的 TM-30 用多得多的样本，把保真度和色域分开报，信息更多，但跨供应商更难比。",
+          "ar": "يعدّ Ra ثمانية ألوان فاتحة مقابل مصباح مرجعي، فهو رقم عام جيد وحكم سيئ على الأحمر. الأحمر المشبع R9 يُبلَّغ عنه منفصلاً وغالباً منخفض حتى حين يقرأ Ra ثمانين. لهذا تبدو الأطعمة والبشرة وألوان العلامة الدافئة باهتة تحت مصباح بـ Ra محترم. وRa 90 أغلى ويستحق حيث المحتوى ملوّن؛ وعلى وجه أبيض بسيط يكاد لا يُرى. وطريقة TM-30 الأحدث تستخدم عينات أكثر بكثير وتفصل الأمانة عن نطاق اللون، وهي أغنى معلومات لكن أصعب في المقارنة بين المورّدين.",
+          "es": "El Ra promedia ocho colores pastel frente a una lámpara de referencia: es un buen número general y un mal juez de los rojos. El rojo saturado —R9— se informa aparte y suele ser bajo aunque el Ra marque 80. Por eso la comida, la piel y los colores cálidos de marca pueden verse apagados bajo una lámpara de Ra respetable. Un Ra de 90 cuesta más y vale la pena donde el contenido tiene color; en una cara blanca lisa apenas se nota. El método TM-30 usa muchas más muestras y separa fidelidad y gama: más informativo, más difícil de comparar entre proveedores.",
+          "ru": "Ra усредняет восемь пастельных тест-цветов против эталонной лампы: хорошее общее число и плохой судья для красного. Насыщенный красный — R9 — сообщается отдельно и часто низок даже при Ra 80. Поэтому еда, кожа и тёплые брендовые цвета могут выглядеть тускло под лампой с приличным Ra. Ra 90 дороже и оправдан там, где в содержании есть цвет; на ровном белом лице он почти не виден. Метод TM-30 использует куда больше образцов и раздельно даёт точность и охват: информативнее, но сложнее сравнивать между поставщиками.",
+          "de": "Ra mittelt acht pastellfarbene Testfarben gegen eine Referenzlampe: eine gute allgemeine Zahl und ein schlechter Richter über Rot. Gesättigtes Rot — R9 — wird getrennt berichtet und ist oft niedrig, selbst wenn Ra 80 steht. Darum können Essen, Haut und warme Markenfarben unter einer Lampe mit respektablem Ra matt wirken. Ra 90 kostet mehr und lohnt, wo der Inhalt Farbe hat; auf einer schlichten weißen Fläche ist er kaum sichtbar. Das neuere TM-30 nutzt viel mehr Muster und trennt Treue und Farbumfang: informativer, aber schwerer zwischen Anbietern zu vergleichen.",
+          "fr": "Le Ra moyenne huit couleurs pastel face à une lampe de référence : bon chiffre général, mauvais juge des rouges. Le rouge saturé — R9 — est déclaré séparément et reste souvent bas même quand le Ra affiche 80. C’est pourquoi aliments, peau et couleurs de marque chaudes peuvent paraître ternes sous une lampe au Ra respectable. Un Ra de 90 coûte plus et vaut le coup quand le contenu est coloré ; sur une face blanche unie, il est presque invisible. La méthode TM-30 utilise bien plus d’échantillons et sépare fidélité et gamut : plus informatif, plus difficile à comparer entre fournisseurs.",
+          "ja": "Ra は 8 色の淡いテスト色を基準ランプと比べた平均で、一般的な数字としては良いものの、赤の判定には不向きです。彩度の高い赤 — R9 — は別に報告され、Ra が 80 でも低いことが多い。だから食べ物・肌・暖色のブランド色が、Ra のまずまずなランプ下で沈んで見えます。Ra 90 は高価で、内容に色がある場面では価値がありますが、無地の白い面ではほぼ見えません。新しい TM-30 はるかに多くのサンプルを使い、忠実性と色域を分けて報告します。情報量は多いが、供給者間の比較は難しくなります。",
+          "ko": "Ra는 8가지 파스텔 테스트 색을 기준 램프와 비교한 평균이라, 일반 수치로는 좋지만 빨강의 심판으로는 나쁩니다. 채도 높은 빨강 — R9 — 은 따로 보고되고 Ra가 80이어도 낮은 경우가 많습니다. 그래서 음식, 피부, 따뜻한 브랜드 색이 Ra가 괜찮은 램프 아래에서 칙칙해 보입니다. Ra 90은 비싸고 내용에 색이 있을 때 값어치가 있으며, 무지 흰 면에서는 거의 보이지 않습니다. 최신 TM-30은 훨씬 많은 샘플로 충실도와 색역을 분리 보고해 정보는 많지만 공급사 간 비교는 어렵습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Where the number decides the job",
+          "zh": "什么场合这个数才决定成败",
+          "ar": "أين يحسم الرقم المهمة",
+          "es": "Dónde la cifra decide el trabajo",
+          "ru": "Где число решает задачу",
+          "de": "Wo die Zahl die Aufgabe entscheidet",
+          "fr": "Où le chiffre décide du résultat",
+          "ja": "どの場面でこの数値が効くか",
+          "ko": "어떤 현장에서 이 숫자가 결정하는가"
+        },
+        "p": {
+          "en": "A plain white light box with no printed content: consistency between modules and the right CCT matter, and a CRI above 80 is rarely visible through the diffuser. A backlit graphic with faces, food or a brand red: Ra 90 and a stated R9 minimum are worth paying for. A jewellery or cosmetics counter: tint matters more than CRI, because a green-shifted white makes metal and skin look wrong before anyone notices colour fidelity. Decide which of the three cases you are in before the quotation, not after the install.",
+          "zh": "纯白、没有印刷内容的灯箱：重要的是模组之间的一致性，以及色温对不对，Ra 80 以上透过扩散板基本看不出来。带人物、食物、品牌红的灯箱画面：Ra 90 加一个写明的 R9 下限值得付钱。珠宝或化妆品柜台：色偏比显色更重要，因为偏绿的白会先让金属和皮肤看着不对，还没轮到有人注意到显色。报价之前先判断自己属于哪一种。",
+          "ar": "صندوق أبيض بسيط بلا محتوى مطبوع: المهم تساوي الوحدات وحرارة اللون الصحيحة، وRa فوق الثمانين نادراً ما يُرى عبر الناشر. صورة مضاءة من الخلف فيها وجوه أو طعام أو أحمر علامة: Ra 90 مع حد أدنى مكتوب لـ R9 يستحق الدفع. واجهة مجوهرات أو مستحضرات: الصبغة أهم من الإظهار، لأن أبيض مائل للأخضر يجعل المعدن والبشرة يبدوان خطأً قبل أن يلاحظ أحد أمانة اللون. حدّد أي الحالات أنت قبل العرض لا بعده.",
+          "es": "Una caja blanca lisa sin contenido impreso: importan la consistencia entre módulos y el CCT correcto, y un CRI por encima de 80 rara vez se ve a través del difusor. Un gráfico retroiluminado con caras, comida o un rojo de marca: Ra 90 y un mínimo de R9 escrito valen el dinero. Un mostrador de joyería o cosmética: el tinte importa más que el CRI, porque un blanco verdoso hace ver mal el metal y la piel antes de que nadie note la fidelidad. Decida en cuál de los tres casos está antes del presupuesto.",
+          "ru": "Простой белый лайтбокс без печати: важны совпадение модулей и правильная CCT, а Ra выше 80 через рассеиватель почти не виден. Подсвеченное изображение с лицами, едой или брендовым красным: Ra 90 и записанный минимум R9 стоят своих денег. Витрина ювелирки или косметики: оттенок важнее CRI, потому что зелёный белый сначала делает металл и кожу неправильными, а уж потом кто-то замечает точность цвета. Определите свой случай до сметы, а не после монтажа.",
+          "de": "Eine schlichte weiße Lichtbox ohne Druckinhalt: Konstanz zwischen den Modulen und die richtige CCT zählen, ein CRI über 80 ist durch den Diffusor selten zu sehen. Ein hinterleuchtetes Motiv mit Gesichtern, Essen oder Markenrot: Ra 90 und ein geschriebenes R9-Minimum sind ihr Geld wert. Ein Schmuck- oder Kosmetikcounter: der Stich zählt mehr als der CRI, denn ein grünstichiges Weiß lässt Metall und Haut falsch wirken, bevor jemand die Farbtreue bemerkt. Entscheiden Sie vor dem Angebot, welcher der drei Fälle gilt.",
+          "fr": "Un caisson blanc uni sans visuel imprimé : la constance entre modules et la bonne CCT comptent, un CRI au-dessus de 80 se voit rarement à travers le diffuseur. Un visuel rétroéclairé avec visages, aliments ou un rouge de marque : Ra 90 et un minimum de R9 écrit valent la dépense. Un comptoir de bijoux ou de cosmétique : la teinte compte plus que le CRI, car un blanc verdâtre rend métal et peau faux avant que quiconque remarque la fidélité. Décidez du cas avant le devis, pas après la pose.",
+          "ja": "印刷のない無地の白い灯箱：モジュール間の均一性と正しい色温度が重要で、Ra 80 以上は拡散板を通すとほぼ見えません。人物・食べ物・ブランドの赤を含む背面照明のグラフィック：Ra 90 と明記された R9 下限は支払う価値があります。宝飾・化粧品のカウンター：演色より色かぶりが重要で、緑に寄った白は色の忠実性に気づく前に金属と肌を不自然に見せます。見積もりの前に、どのケースかを決めてください。",
+          "ko": "인쇄 없는 무지 흰 라이트박스: 모듈 간 일관성과 정확한 색온도가 중요하고 Ra 80 이상은 확산판을 통해 거의 보이지 않습니다. 인물·음식·브랜드 빨강이 있는 배면 그래픽: Ra 90과 명시된 R9 하한은 값을 합니다. 주얼리·화장품 카운터: 연색보다 색조가 중요합니다. 녹색으로 치우친 흰색은 색 충실도를 알아차리기 전에 금속과 피부를 이상하게 만듭니다. 견적 전에 세 경우 중 어디인지 정하십시오."
+        }
+      },
+      {
+        "h": {
+          "en": "How to write it on the order",
+          "zh": "怎么写在订单上",
+          "ar": "كيف تكتبه في الطلب",
+          "es": "Cómo escribirlo en el pedido",
+          "ru": "Как записать это в заказе",
+          "de": "Wie man es in die Bestellung schreibt",
+          "fr": "Comment l’écrire sur la commande",
+          "ja": "注文書への書き方",
+          "ko": "주문서에 적는 방법"
+        },
+        "p": {
+          "en": "Temperature with its bin, Ra with a floor, R9 with a floor if colour matters, and a tint preference stated as neutral or a Duv limit. Then verify on the real face: measure at the actual current and temperature, photograph against a grey card, and keep that photo with the batch record. The last step is the one that settles arguments, because a spectrometer reading taken on the finished sign beats any number printed on a datasheet.",
+          "zh": "色温带分档、Ra 写下限、内容有颜色就再写 R9 下限、色偏写成「中性」或给一个 Duv 界限。然后在真实面上验证：在实际电流和温度下测，对着灰卡拍一张，把这张照片和批次记录放在一起。最后这一步才是能终结争论的，因为在成品灯箱上测出来的光谱读数，胜过数据表上印的任何数字。",
+          "ar": "حرارة اللون مع فئتها، وRa بحد أدنى، وR9 بحد أدنى إن كان اللون مهماً، وتفضيل صبغة مكتوب كـ«محايد» أو كحد Duv. ثم تحقّق على الوجه الحقيقي: قِس على التيار والحرارة الفعليين، وصوّر أمام بطاقة رمادية، واحفظ الصورة مع سجل الدفعة. الخطوة الأخيرة هي التي تحسم الجدل، لأن قراءة مطياف على لافتة منتهية تتجاوز أي رقم مطبوع في ورقة بيانات.",
+          "es": "Temperatura con su bin, Ra con un mínimo, R9 con un mínimo si el color importa, y una preferencia de tinte escrita como neutro o un límite de Duv. Luego verifique en la cara real: mida a la corriente y temperatura reales, fotografíe contra una carta gris y guarde esa foto con el registro del lote. Ese último paso es el que zanja discusiones: una lectura de espectrómetro sobre la enseña terminada vale más que cualquier número de la ficha.",
+          "ru": "Температура с бином, Ra с минимумом, R9 с минимумом, если важен цвет, и предпочтение по оттенку — «нейтральный» или предел Duv. Потом проверка на реальном лице: измерение при фактическом токе и температуре, фото на серой карте и хранение этого фото вместе с записью партии. Именно последний шаг гасит споры: показание спектрометра на готовой вывеске сильнее любой цифры из даташита.",
+          "de": "Temperatur mit Bin, Ra mit Untergrenze, R9 mit Untergrenze, wenn Farbe zählt, und eine Stichvorgabe als neutral oder als Duv-Grenze. Dann am echten Gesicht prüfen: bei tatsächlichem Strom und tatsächlicher Temperatur messen, gegen eine Graukarte fotografieren und das Foto zur Chargenakte legen. Der letzte Schritt beendet Diskussionen: ein Spektrometerwert am fertigen Schild schlägt jede Zahl im Datenblatt.",
+          "fr": "Température avec son bin, Ra avec un plancher, R9 avec un plancher si la couleur compte, et une préférence de teinte écrite comme neutre ou une limite de Duv. Puis vérifiez sur la face réelle : mesurez au courant et à la température réels, photographiez devant une charte grise et gardez la photo avec le dossier de lot. Cette dernière étape tranche les débats : une mesure au spectromètre sur l’enseigne finie vaut mieux que tout chiffre de fiche technique.",
+          "ja": "色温度とビン、Ra の下限、色が重要な場合は R9 の下限、色かぶりは「中立」または Duv の上限として明記します。そして実面で検証を。実際の電流・温度で測り、グレーカードと一緒に撮影し、その写真をロット記録と一緒に保管します。最後の一手が議論を終わらせます。完成した看板での分光測定は、データシートの数字に勝ります。",
+          "ko": "색온도와 빈, Ra 하한, 색이 중요하면 R9 하한, 색조는 '중성' 또는 Duv 한계로 적습니다. 그리고 실제 면에서 검증하십시오. 실제 전류와 온도에서 측정하고, 그레이 카드와 함께 촬영해 로트 기록과 함께 보관합니다. 마지막 단계가 논쟁을 끝냅니다. 완성 간판에서의 분광 측정값은 데이터시트 숫자를 이깁니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "CCT",
+        "text": {
+          "en": "warm or cool; says nothing about colour honesty",
+          "zh": "冷暖，不说明颜色真不真",
+          "ar": "دافئ أو بارد؛ لا يقول شيئاً عن أمانة اللون",
+          "es": "cálido o frío; no dice nada de la fidelidad",
+          "ru": "тепло или холодно; о честности цвета молчит",
+          "de": "warm oder kalt; über Farbtreue sagt es nichts",
+          "fr": "chaud ou froid ; ne dit rien de la fidélité",
+          "ja": "暖かいか冷たいか。色の正直さは語らない",
+          "ko": "따뜻함·차가움. 색의 정직함은 말하지 않음"
+        }
+      },
+      {
+        "code": "Ra",
+        "text": {
+          "en": "the average of eight pastel samples; a general score",
+          "zh": "八个淡色样本的平均值，一个通用分",
+          "ar": "متوسط ثماني عينات فاتحة؛ درجة عامة",
+          "es": "media de ocho muestras pastel; una nota general",
+          "ru": "среднее по восьми пастельным образцам; общая оценка",
+          "de": "Mittel aus acht Pastellproben; eine allgemeine Note",
+          "fr": "moyenne de huit pastels ; une note générale",
+          "ja": "8 色の淡色サンプル平均。一般的な点数",
+          "ko": "파스텔 8색 평균. 일반 점수"
+        }
+      },
+      {
+        "code": "R9",
+        "text": {
+          "en": "saturated red, reported on its own and often low",
+          "zh": "饱和红，单独报，常常偏低",
+          "ar": "الأحمر المشبع، يُبلَّغ منفصلاً وغالباً منخفض",
+          "es": "rojo saturado, aparte y a menudo bajo",
+          "ru": "насыщенный красный, отдельно и часто низок",
+          "de": "gesättigtes Rot, separat und oft niedrig",
+          "fr": "rouge saturé, à part et souvent bas",
+          "ja": "彩度の高い赤。別報告で低いことが多い",
+          "ko": "채도 높은 빨강. 따로 보고되며 대개 낮음"
+        }
+      },
+      {
+        "code": "Duv",
+        "text": {
+          "en": "the tint offset; what makes white look clean or green",
+          "zh": "色偏量，决定白是干净还是发绿",
+          "ar": "إزاحة الصبغة؛ ما يجعل الأبيض نظيفاً أو مخضرّاً",
+          "es": "el desvío de tinte; decide si el blanco es limpio o verde",
+          "ru": "смещение оттенка; от него белый чистый или зелёный",
+          "de": "der Farbstich; er macht Weiß sauber oder grün",
+          "fr": "l’écart de teinte ; il rend le blanc propre ou vert",
+          "ja": "色かぶりの量。白が清潔か緑かに効く",
+          "ko": "색조 편차. 흰색이 깨끗한지 녹색인지를 결정"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Is a higher CRI always better?",
+          "zh": "显色指数越高越好吗？",
+          "ar": "هل الأعلى في الإظهار أفضل دائماً؟",
+          "es": "¿Un CRI más alto es siempre mejor?",
+          "ru": "Чем выше CRI, тем лучше?",
+          "de": "Ist ein höherer CRI immer besser?",
+          "fr": "Un CRI plus élevé est-il toujours meilleur ?",
+          "ja": "演色評価数は高ければ高いほど良いですか。",
+          "ko": "연색성이 높을수록 항상 좋은가요?"
+        },
+        "a": {
+          "en": "Not on a plain white face: you pay for something the diffuser hides. On coloured content it is worth it, and even then R9 matters as much as the average. Buy the CRI the content needs, not the one the brochure leads with.",
+          "zh": "纯白面上不是：你付的钱被扩散板挡住了。有彩色内容时值得，而且即便如此，R9 和平均值一样重要。买内容需要的显色，不是宣传页上最前面那个数。",
+          "ar": "ليس على وجه أبيض بسيط: تدفع مقابل ما يخفيه الناشر. وعلى محتوى ملوّن يستحق، وحتى حينها R9 لا يقل أهمية عن المتوسط. اشترِ الإظهار الذي يحتاجه المحتوى لا الذي يتصدّر الكتيّب.",
+          "es": "En una cara blanca lisa, no: pagas algo que el difusor esconde. Con contenido coloreado vale, y aun así el R9 importa tanto como la media. Compre el CRI que pide el contenido, no el que encabeza el folleto.",
+          "ru": "На ровном белом лице — нет: вы платите за то, что скрывает рассеиватель. На цветном содержании — да, и даже там R9 не менее важен, чем среднее. Покупайте CRI под содержание, а не тот, что стоит первым в буклете.",
+          "de": "Auf einer schlichten weißen Fläche nicht: Sie zahlen für etwas, das der Diffusor verdeckt. Bei farbigem Inhalt lohnt es, und selbst dann zählt R9 so viel wie der Mittelwert. Kaufen Sie den CRI, den der Inhalt braucht, nicht den aus der Broschüre.",
+          "fr": "Pas sur une face blanche unie : vous payez ce que le diffuseur cache. Sur un contenu coloré, oui, et même là le R9 compte autant que la moyenne. Achetez le CRI qu’exige le contenu, pas celui en tête de la brochure.",
+          "ja": "無地の白い面では違います。拡散板が隠すものに払うことになります。色のある内容なら価値があり、その場合も R9 は平均と同じくらい重要です。内容が必要とする演色を買ってください。",
+          "ko": "무지 흰 면에서는 아닙니다. 확산판이 가리는 것에 돈을 내는 셈입니다. 색이 있는 내용에서는 값을 하며, 그때도 R9는 평균만큼 중요합니다. 브로슈어 첫 숫자가 아니라 내용이 요구하는 연색을 사십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Does the diffuser change the colour?",
+          "zh": "扩散板会改变颜色吗？",
+          "ar": "هل يغيّر الناشر اللون؟",
+          "es": "¿El difusor cambia el color?",
+          "ru": "Рассеиватель меняет цвет?",
+          "de": "Ändert der Diffusor die Farbe?",
+          "fr": "Le diffuseur change-t-il la couleur ?",
+          "ja": "拡散板で色は変わりますか。",
+          "ko": "확산판이 색을 바꾸나요?"
+        },
+        "a": {
+          "en": "Somewhat. Every white diffuser absorbs unevenly across the spectrum, and thicker or more pigmented sheet shifts the tint more than the colour temperature. That is why the final check belongs on the finished face, not on a bare module on a bench.",
+          "zh": "会有一点。任何白色扩散板在光谱上吸收都不均匀，越厚、颜料越多的板，改变色偏比改变色温更明显。所以最终检查要在成品面上做，不是在桌子上一颗裸模组。",
+          "ar": "قليلاً. كل ناشر أبيض يمتصّ بشكل غير متساوٍ عبر الطيف، واللوح الأسمك أو الأكثر صباغاً يزيح الصبغة أكثر من حرارة اللون. لهذا الفحص النهائي على الوجه المنتهي لا على وحدة عارية على طاولة.",
+          "es": "Algo. Todo difusor blanco absorbe de forma desigual en el espectro, y una plancha más gruesa o con más pigmento desplaza más el tinte que la temperatura. Por eso la comprobación final va en la cara terminada, no en un módulo desnudo sobre una mesa.",
+          "ru": "Немного. Любой белый рассеиватель поглощает по спектру неравномерно, и более толстый или насыщенный пигментом лист смещает оттенок сильнее, чем температуру. Поэтому финальная проверка — на готовом лице, а не на голом модуле на столе.",
+          "de": "Etwas. Jeder weiße Diffusor absorbiert über das Spektrum ungleich, und dickere oder stärker pigmentierte Ware verschiebt den Stich stärker als die Temperatur. Darum gehört die Endprüfung auf die fertige Fläche, nicht auf ein nacktes Modul auf dem Tisch.",
+          "fr": "Un peu. Tout diffuseur blanc absorbe inégalement dans le spectre, et une plaque plus épaisse ou plus pigmentée décale la teinte plus que la température. D’où le contrôle final sur la face finie, pas sur un module nu sur un établi.",
+          "ja": "多少変わります。白い拡散板はスペクトル上むらなく吸収せず、厚い・顔料の多い板は色温度より色かぶりを動かします。だから最終確認は完成した面で行い、机上の裸のモジュールでは行いません。",
+          "ko": "조금 바뀝니다. 모든 흰 확산판은 스펙트럼에서 불균일하게 흡수하고, 두껍거나 안료가 많은 판은 색온도보다 색조를 더 밀어냅니다. 그래서 최종 확인은 완성된 면에서 합니다. 책상 위 맨 모듈이 아닙니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Why does the white look slightly green?",
+          "zh": "白为什么有点发绿？",
+          "ar": "لماذا يبدو الأبيض مخضرّاً قليلاً؟",
+          "es": "¿Por qué el blanco se ve algo verde?",
+          "ru": "Почему белый слегка зеленоватый?",
+          "de": "Warum wirkt das Weiß leicht grün?",
+          "fr": "Pourquoi le blanc paraît-il un peu vert ?",
+          "ja": "白が少し緑っぽく見えるのはなぜですか。",
+          "ko": "흰색이 약간 녹색으로 보이는 이유는?"
+        },
+        "a": {
+          "en": "A positive Duv — the light sits above the pure curve, on the green side — and it is a phosphor and bin question, not a defect. Say neutral or a Duv limit in the order, and compare two reels under the same conditions before rejecting a whole batch.",
+          "zh": "正的 Duv——光落在纯正曲线上方的绿色一侧——这是荧光粉和分档的问题，不是缺陷。订单里写「中性」或给 Duv 上限，退整批之前先在同一条件下比两盘料。",
+          "ar": "Duv موجب — الضوء يقع فوق المنحنى الصافي في جهة الأخضر — وهي مسألة فوسفور وفئة لا عيب. اكتب «محايد» أو حد Duv في الطلب، وقارن بكرتين تحت الظروف نفسها قبل رفض دفعة كاملة.",
+          "es": "Un Duv positivo: la luz está por encima de la curva pura, del lado verde. Es cuestión de fósforo y bin, no un defecto. Escriba neutro o un límite de Duv, y compare dos bobinas en las mismas condiciones antes de rechazar un lote.",
+          "ru": "Положительный Duv — свет выше чистой кривой, со стороны зелени — это вопрос люминофора и бина, а не дефект. Пишите «нейтральный» или предел Duv и сравните две катушки в одинаковых условиях, прежде чем браковать партию.",
+          "de": "Ein positiver Duv — das Licht liegt über der reinen Kurve, auf der Grünseite — ist eine Leuchtstoff- und Bin-Frage, kein Defekt. Schreiben Sie neutral oder eine Duv-Grenze, und vergleichen Sie zwei Rollen unter gleichen Bedingungen, bevor Sie eine Charge ablehnen.",
+          "fr": "Un Duv positif — la lumière est au-dessus de la courbe pure, côté vert —, c’est une question de phosphore et de bin, pas un défaut. Écrivez neutre ou une limite de Duv, et comparez deux bobines à conditions égales avant de refuser un lot.",
+          "ja": "Duv が正 — 光が純粋な曲線より上、緑側にある — という蛍光体とビンの問題で、不具合ではありません。「中立」または Duv 上限を書き、ロット全体を拒否する前に同じ条件で 2 本を比較してください。",
+          "ko": "양의 Duv — 빛이 순수 곡선 위, 녹색 쪽에 있음 — 는 형광체와 빈의 문제이지 결함이 아닙니다. '중성' 또는 Duv 한계를 적고, 로트 전체를 거절하기 전에 같은 조건에서 두 릴을 비교하십시오."
+        }
+      }
+    ]
+  },
+  {
+    "id": "ip68-conditions",
+    "order": 26,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "led-modules",
+      "buying"
+    ],
+    "title": {
+      "en": "IP68 is a blank line until conditions are written",
+      "zh": "IP68 是一行空白，直到写上条件",
+      "ar": "IP68 سطر فارغ حتى تُكتب الشروط",
+      "es": "IP68 es una línea en blanco hasta que se escriben las condiciones",
+      "ru": "IP68 — пустая строка, пока не вписаны условия",
+      "de": "IP68 ist eine leere Zeile, bis Bedingungen stehen",
+      "fr": "IP68 est une ligne vide tant que les conditions ne sont pas écrites",
+      "ja": "IP68 は条件が書かれるまで空欄です",
+      "ko": "IP68은 조건이 적히기 전까지 빈칸입니다"
+    },
+    "standfirst": {
+      "en": "The eight has no fixed depth and no fixed time — the maker supplies both. Unless those two numbers are in your contract, you have bought a word.",
+      "zh": "这个 8 没有固定深度、没有固定时长，两个数都由厂家给。这两个数不写进合同，你买到的就是一个词。",
+      "ar": "الثمانية بلا عمق ثابت ولا مدة ثابتة — المصنّع يقدّم الاثنين. وما لم يكن الرقمان في عقدك فأنت اشتريت كلمة.",
+      "es": "El ocho no tiene profundidad ni tiempo fijos: los aporta el fabricante. Si esas dos cifras no están en su contrato, ha comprado una palabra.",
+      "ru": "У восьмёрки нет фиксированной глубины и срока — оба даёт изготовитель. Если этих двух чисел нет в контракте, вы купили слово.",
+      "de": "Die Acht hat keine feste Tiefe und keine feste Zeit — beides liefert der Hersteller. Stehen diese zwei Zahlen nicht im Vertrag, haben Sie ein Wort gekauft.",
+      "fr": "Le huit n’a ni profondeur ni durée fixes : c’est le fabricant qui les fournit. Si ces deux chiffres ne sont pas au contrat, vous avez acheté un mot.",
+      "ja": "8 には決まった深さも時間もなく、どちらもメーカーが示します。その 2 つの数値が契約になければ、買ったのは言葉だけです。",
+      "ko": "8에는 정해진 깊이도 시간도 없고 제조사가 둘 다 제시합니다. 그 두 숫자가 계약에 없으면 단어를 산 것입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Eight is the level that asks you a question back",
+          "zh": "8 是唯一会反问你一句的等级",
+          "ar": "الثمانية الدرجة التي تسألك سؤالاً",
+          "es": "El ocho es el nivel que te devuelve una pregunta",
+          "ru": "Восьмёрка — уровень, который задаёт встречный вопрос",
+          "de": "Die Acht ist die Stufe, die zurückfragt",
+          "fr": "Le huit est le niveau qui vous renvoie une question",
+          "ja": "8 は、こちらに質問を返してくる等級です",
+          "ko": "8은 되묻는 등급입니다"
+        },
+        "p": {
+          "en": "Levels five, six and seven are fixed: a defined jet, or one metre for thirty minutes. Level eight is continuous immersion, and the standard deliberately leaves the depth and duration to the manufacturer, because continuous service covers everything from a fountain fitting to a harbour light. So a bare IP68 on a datasheet is not a specification, it is an invitation to ask. A usable one reads like a sentence: two metres, twenty-four hours, fresh water, new sample, tested to the immersion clause of the ingress standard.",
+          "zh": "五级、六级、七级都是固定的：规定的喷流，或一米三十分钟。八级是持续浸水，而标准特意把深度和时长留给厂家，因为「持续」可以是从喷泉灯具到港口灯的一切。所以数据表上光秃秃一个 IP68 不是规格，是一个让你提问的邀请。能用的写法像一句话：两米、二十四小时、清水、新样品、按防护等级标准的浸水条款测试。",
+          "ar": "الدرجات خمس وست وسبع ثابتة: نفّاث محدد، أو متر لثلاثين دقيقة. والدرجة ثمانية غمر مستمر، والمعيار يترك العمق والمدة للمصنّع عمداً، لأن الخدمة المستمرة تشمل كل شيء من تجهيزة نافورة إلى ضوء ميناء. فـIP68 عارية على ورقة بيانات ليست مواصفة بل دعوة للسؤال. والكتابة الصالحة جملة: متران، أربع وعشرون ساعة، ماء عذب، عيّنة جديدة، مختبرة وفق بند الغمر في معيار النفاذية.",
+          "es": "Los niveles cinco, seis y siete son fijos: un chorro definido, o un metro durante treinta minutos. El ocho es inmersión continua, y la norma deja deliberadamente la profundidad y la duración al fabricante, porque el servicio continuo va desde una fuente hasta una luz de puerto. Un IP68 desnudo en una ficha no es una especificación, es una invitación a preguntar. Uno usable se lee como una frase: dos metros, veinticuatro horas, agua dulce, muestra nueva, ensayado según el apartado de inmersión de la norma de estanqueidad.",
+          "ru": "Уровни пять, шесть и семь фиксированы: заданная струя или метр на тридцать минут. Восьмёрка — непрерывное погружение, и стандарт намеренно оставляет глубину и срок изготовителю, потому что «непрерывно» покрывает всё от фонтана до портового огня. Голое IP68 в даташите — не спецификация, а приглашение спросить. Рабочая запись читается как фраза: два метра, двадцать четыре часа, пресная вода, новый образец, испытано по пункту о погружении в стандарте защиты.",
+          "de": "Die Stufen fünf, sechs und sieben sind fest: ein definierter Strahl oder ein Meter für dreißig Minuten. Die Acht ist dauerhaftes Tauchen, und die Norm überlässt Tiefe und Dauer bewusst dem Hersteller, weil Dauerbetrieb vom Brunnenbis zur Hafenleuchte alles umfasst. Ein nacktes IP68 im Datenblatt ist also keine Spezifikation, sondern eine Einladung zu fragen. Verwendbar liest es sich als Satz: zwei Meter, vierundzwanzig Stunden, Süßwasser, neues Muster, geprüft nach dem Tauchabschnitt der Schutzartnorm.",
+          "fr": "Les niveaux cinq, six et sept sont fixes : un jet défini, ou un mètre pendant trente minutes. Le huit, c’est l’immersion continue, et la norme laisse délibérément la profondeur et la durée au fabricant, car le service continu va de la fontainerie au feu de port. Un IP68 nu sur une fiche n’est pas une spécification, c’est une invitation à demander. Un énoncé utilisable se lit comme une phrase : deux mètres, vingt-quatre heures, eau douce, échantillon neuf, essayé selon l’article immersion de la norme d’étanchéité.",
+          "ja": "等級 5・6・7 は固定です。規定の噴流、または 1 m で 30 分。8 は連続浸漬で、規格は深さと時間を意図的にメーカーに委ねます。連続使用は噴水器具から港湾灯まで幅広いからです。データシートの裸の IP68 は仕様ではなく、質問の招待状です。使える書き方は一文になります。2 m、24 時間、真水、新品サンプル、保護等級規格の浸漬条項で試験。",
+          "ko": "5·6·7등급은 고정입니다. 규정된 분사, 또는 1m에서 30분. 8은 연속 담금이고, 규격은 깊이와 시간을 의도적으로 제조사에 맡깁니다. 연속 사용이 분수 조명부터 항만 등까지 모두 포함하기 때문입니다. 데이터시트의 맨 IP68은 규격이 아니라 질문 초대장입니다. 쓸 수 있는 문장은 이렇습니다. 2m, 24시간, 담수, 새 샘플, 방진·방수 규격의 담금 조항으로 시험."
+        }
+      },
+      {
+        "h": {
+          "en": "What a usable IP68 line contains",
+          "zh": "一行能用的 IP68 里有什么",
+          "ar": "ما يحتويه سطر IP68 صالح",
+          "es": "Qué contiene una línea IP68 usable",
+          "ru": "Что содержит рабочая строка IP68",
+          "de": "Was eine brauchbare IP68-Zeile enthält",
+          "fr": "Ce que contient une ligne IP68 utilisable",
+          "ja": "使える IP68 の一行の中身",
+          "ko": "쓸 수 있는 IP68 한 줄의 내용"
+        },
+        "p": {
+          "en": "Depth, duration, water type, sample condition, and the test clause. Add temperature if the sign sits in sun or in a cold room, because pressure and expansion change with it. Add the acceptance rule: no harmful ingress, and the function still within tolerance after the soak, not just a dry interior. If a supplier cannot produce these five items in writing, the number they are quoting is marketing, and the price should be compared on that basis.",
+          "zh": "深度、时长、水质、样品状态、所依据的试验条款。灯箱在日晒下或冷库里就再加温度，因为压力和膨胀都随温度变。再加验收判据：不是「里面没水」就算过，而是浸泡后无有害进水、功能仍在容差内。供应商写不出这五样，他报的这个数就是营销，比价要按营销来比。",
+          "ar": "العمق والمدة ونوع الماء وحالة العيّنة وبند الاختبار. وأضف الحرارة إن كانت اللافتة في الشمس أو في غرفة باردة، لأن الضغط والتمدد يتغيران بها. وأضف قاعدة القبول: لا دخول ضار، والوظيفة ضمن السماحية بعد الغمر لا مجرد داخل جاف. وإن لم يقدّم المورّد هذه الخمسة كتابةً فالرقم تسويق، وقارن السعر على هذا الأساس.",
+          "es": "Profundidad, duración, tipo de agua, estado de la muestra y el apartado de ensayo. Añada temperatura si la enseña está al sol o en cámara fría, porque presión y dilatación cambian con ella. Añada la regla de aceptación: sin entrada perjudicial y función dentro de tolerancia tras el baño, no solo interior seco. Si un proveedor no entrega estos cinco puntos por escrito, el número es marketing y el precio debe compararse como tal.",
+          "ru": "Глубина, длительность, тип воды, состояние образца и пункт испытания. Добавьте температуру, если вывеска на солнце или в холодильной камере: давление и расширение меняются с ней. Добавьте критерий приёмки: нет вредного проникновения, и функция в допуске после выдержки, а не просто сухая внутренность. Если поставщик не даёт эти пять пунктов письменно, число — маркетинг, и цену надо сравнивать как маркетинг.",
+          "de": "Tiefe, Dauer, Wasserart, Musterzustand und die Prüfklausel. Ergänzen Sie die Temperatur, wenn das Schild in der Sonne oder in einer Kühlzelle sitzt, denn Druck und Ausdehnung ändern sich damit. Ergänzen Sie die Abnahmeregel: kein schädlicher Zutritt und Funktion innerhalb der Toleranz nach dem Bad, nicht nur trockenes Inneres. Liefert ein Anbieter diese fünf Punkte nicht schriftlich, ist die Zahl Marketing, und der Preis ist so zu vergleichen.",
+          "fr": "Profondeur, durée, type d’eau, état de l’échantillon et l’article d’essai. Ajoutez la température si l’enseigne est au soleil ou en chambre froide : pression et dilatation varient avec elle. Ajoutez la règle d’acceptation : pas de pénétration nuisible et fonctionnement dans la tolérance après le bain, pas seulement un intérieur sec. Si un fournisseur ne fournit pas ces cinq points par écrit, le chiffre est du marketing, et le prix se compare comme tel.",
+          "ja": "深さ、時間、水の種類、サンプル状態、試験条項。日射や冷凍室にあるなら温度も加えます。圧力と膨張が温度で変わるからです。合格判定も加えます。内部が乾いているだけでなく、浸漬後に有害な浸入がなく、機能が許容内であること。この 5 点を書面で出せないなら、その数字は販促で、価格もそう比較すべきです。",
+          "ko": "깊이, 시간, 물 종류, 샘플 상태, 시험 조항. 햇빛이나 냉동실에 있으면 온도도 더하십시오. 압력과 팽창이 온도에 따라 변합니다. 합격 기준도 더하십시오. 내부가 건조한 것만이 아니라, 담금 후 유해한 침입이 없고 기능이 허용 범위 안이어야 합니다. 이 다섯 가지를 서면으로 못 내면 그 숫자는 마케팅이고, 가격도 그 기준으로 비교해야 합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Where an IP68 sign still fails",
+          "zh": "IP68 的灯箱还会在哪里坏",
+          "ar": "أين تفشل لافتة IP68 رغم ذلك",
+          "es": "Dónde falla todavía una enseña IP68",
+          "ru": "Где вывеска IP68 всё равно отказывает",
+          "de": "Wo ein IP68-Schild trotzdem versagt",
+          "fr": "Où une enseigne IP68 échoue quand même",
+          "ja": "IP68 の看板がそれでも壊れる場所",
+          "ko": "IP68 간판이 그래도 실패하는 곳"
+        },
+        "p": {
+          "en": "At the cable entry, at the gasket after a few summers of compression set, and at the joint where salt has crystallised and prised the seal open. The immersion test is done at one temperature and does not cycle it, so a housing that passes at room temperature can still pump water when it heats in the sun and cools at night. And an IP68 housing is usually sealed with no vent, which means the condensation that ruins an IP67 sign has even fewer ways out of an IP68 one.",
+          "zh": "进线口；几个夏天压缩变形之后的密封条；以及盐结晶把密封顶开的接缝。浸水试验在一个温度下做，不做冷热循环，所以常温通过了的壳体，在太阳下晒热、夜里凉下来时仍可能「泵」水。而且 IP68 的壳体通常封死、不装透气阀，这意味着毁掉 IP67 灯箱的凝露，在 IP68 里更没处跑。",
+          "ar": "عند مدخل الكابل، وعند الحشوة بعد عدة صيفيات من التحمّل الدائم للضغط، وعند وصلة تبلّغ فيها الملح ففتحت الإحكام. اختبار الغمر يُجرى على حرارة واحدة ولا يدوّرها، فعلبة تنجح في حرارة الغرفة قد تضخّ الماء حين تسخن في الشمس وتبرد ليلاً. وعلبة IP68 عادةً محكمة بلا صمام تنفّس، أي أن التكاثف الذي يتلف لافتة IP67 يجد في IP68 مخارج أقل.",
+          "es": "En la entrada de cable, en la junta tras varios veranos de endurecimiento por compresión y en la unión donde la sal ha cristalizado y ha abierto el sello. El ensayo de inmersión se hace a una temperatura y no la cicla, así que una caja que pasa a temperatura ambiente puede bombear agua cuando se calienta al sol y enfría de noche. Y una caja IP68 suele ir sellada sin respiradero: la condensación que arruina una IP67 tiene aún menos salidas en una IP68.",
+          "ru": "На вводе кабеля, на прокладке после нескольких летних сезонов остаточной деформации и на стыке, где соль кристаллизовалась и приподняла уплотнение. Тест на погружение проводят при одной температуре и не циклируют её, поэтому корпус, прошедший при комнатной, может «качать» воду, нагреваясь на солнце и остывая ночью. И корпус IP68 обычно закрыт без клапана: конденсату, который губит IP67, из IP68 выходить ещё труднее.",
+          "de": "An der Kabeleinführung, an der Dichtung nach einigen Sommern Druckverformung und an der Fuge, in der Salz auskristallisiert ist und die Dichtung aufgedrückt hat. Der Tauchtest läuft bei einer Temperatur ohne Zyklus, ein Gehäuse, das bei Raumtemperatur besteht, kann also Wasser pumpen, wenn es in der Sonne heiß wird und nachts abkühlt. Und ein IP68-Gehäuse ist meist dicht ohne Entlüftung — das Kondensat, das ein IP67-Schild ruiniert, findet aus einem IP68 noch weniger Wege hinaus.",
+          "fr": "À l’entrée de câble, au joint après quelques étés de déformation rémanente, et à la jonction où le sel a cristallisé et a soulevé le joint. L’essai d’immersion se fait à une seule température, sans cycle : un boîtier qui passe à température ambiante peut pomper de l’eau en chauffant au soleil et en refroidissant la nuit. Et un boîtier IP68 est souvent scellé sans clapet : la condensation qui ruine une IP67 a encore moins d’issue dans une IP68.",
+          "ja": "ケーブル入口、数回の夏を経た圧縮永久ひずみ後のガスケット、塩が結晶化してシールを押し上げた継ぎ目。浸漬試験は 1 つの温度で行われ、サイクルしません。室温で合格した筐体でも、日中に温まり夜に冷えると水を汲み上げることがあります。そして IP68 の筐体はベントなしで密閉されることが多く、IP67 を駄目にする結露は IP68 ではさらに逃げ場がありません。",
+          "ko": "케이블 인입부, 여러 여름의 압축 영구 줄음 뒤 개스킷, 소금이 결정화되어 밀봉을 들어올린 이음부. 담금 시험은 한 온도에서 하고 반복하지 않아, 상온에서 통과한 하우징도 낮에 데워지고 밤에 식으면서 물을 퍼올릴 수 있습니다. 그리고 IP68 하우징은 대개 밴트 없이 밀봉되어, IP67을 망치는 결로가 IP68에서는 나갈 곳이 더 적습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "How to put it in the contract",
+          "zh": "怎么把它写进合同",
+          "ar": "كيف تُدخله في العقد",
+          "es": "Cómo meterlo en el contrato",
+          "ru": "Как вписать это в контракт",
+          "de": "Wie man es in den Vertrag bringt",
+          "fr": "Comment l’inscrire au contrat",
+          "ja": "契約に入れる方法",
+          "ko": "계약에 넣는 방법"
+        },
+        "p": {
+          "en": "Write the line with depth and time, name the test clause, and add a first-article soak test for the project plus a per-batch sample soak for repeat orders. Require spares: one gasket and one gland per ten units is cheap insurance. Attach a mounting drawing with the entry facing down and a drip loop, and state what voids the rating — cut leads, an added hole, a gland of the wrong size. Then the number has a meaning you can enforce, instead of a word you can only repeat.",
+          "zh": "把这行写成带深度和时长，标注试验条款，加一条「首件浸水」和「批量抽检浸水」（返单时按批抽一件）。要求备件：每十台配一条密封条、一个接头，是很便宜的保险。附一张安装图：进线口朝下、电缆留滴水弯，并写明什么会让这个等级失效——剪线、自己多开一个孔、装错尺寸的接头。这样这个数字才有你能执行的含义，而不是一个只能复述的词。",
+          "ar": "اكتب السطر بالعمق والمدة، وسمِّ بند الاختبار، وأضف غمر العيّنة الأولى للمشروع وغمر عيّنة لكل دفعة للطلبات المتكررة. واطلب قطع غيار: حشوة وغدة لكل عشر وحدات تأمين رخيص. وأرفق رسم تركيب بمدخل للأسفل وانحناء تصريف، وبيّن ما يُبطل التصنيف — قصّ الأسلاك، أو ثقب مضاف، أو غدة بمقاس خاطئ. حينها للرقم معنى قابل للتنفيذ لا كلمة تُكرَّر.",
+          "es": "Escriba la línea con profundidad y tiempo, nombre el apartado de ensayo y añada un baño de primera pieza para el proyecto y un baño por lote para pedidos repetidos. Exija repuestos: una junta y un prensaestopas por cada diez unidades es un seguro barato. Adjunte un plano de montaje con la entrada hacia abajo y bucle de goteo, y diga qué anula la clasificación: cables cortados, un agujero añadido, un prensaestopas de medida equivocada. Así el número tiene un significado exigible, no una palabra repetible.",
+          "ru": "Запишите строку с глубиной и временем, назовите пункт испытания и добавьте погружение первого изделия для проекта и выборочное погружение от партии для повторов. Требуйте ЗИП: одна прокладка и один гермоввод на десять штук — дешёвая страховка. Приложите монтажный чертёж с вводом вниз и капельной петлёй и укажите, что аннулирует класс: обрезка проводов, лишнее отверстие, гермоввод не того размера. Тогда у числа есть исполнимый смысл, а не слово для пересказа.",
+          "de": "Schreiben Sie die Zeile mit Tiefe und Zeit, nennen Sie die Prüfklausel und ergänzen Sie ein Tauchbad am Erstmuster für das Projekt sowie ein Stichprobenbad je Charge bei Wiederholungen. Fordern Sie Ersatzteile: eine Dichtung und eine Verschraubung je zehn Einheiten ist eine billige Versicherung. Legen Sie eine Montagezeichnung bei, Eingang nach unten und Tropfschleife, und nennen Sie, was die Schutzart aufhebt: gekürzte Leitungen, ein zusätzliches Loch, eine falsch dimensionierte Verschraubung. Dann hat die Zahl eine durchsetzbare Bedeutung statt eines nachsprechbaren Wortes.",
+          "fr": "Écrivez la ligne avec profondeur et durée, nommez l’article d’essai, et ajoutez un bain de première pièce pour le projet plus un bain par lot pour les commandes répétées. Exigez des rechanges : un joint et un presse-étoupe pour dix unités, c’est une assurance bon marché. Joignez un plan de pose avec entrée vers le bas et boucle d’égouttage, et dites ce qui annule l’indice : câbles coupés, trou ajouté, presse-étoupe de mauvaise taille. Le chiffre a alors un sens opposable, pas un mot à répéter.",
+          "ja": "深さと時間を書いた行にし、試験条項を明記し、案件ごとの初品浸漬と、リピート時はロットごとの抜取浸漬を加えます。予備品も要求してください。10 台につきガスケット 1 本とグランド 1 個は安い保険です。取付図を添付し、入口は下向き・水切りループ、等級を無効にする行為を明記します。リード線の切断、穴の追加、サイズ違いのグランド。これで数字に実行できる意味が生まれ、復唱する言葉でなくなります。",
+          "ko": "깊이와 시간이 있는 줄로 쓰고, 시험 조항을 명시하고, 프로젝트 초도품 담금과 반복 주문 시 로트별 샘플 담금을 더하십시오. 예비품도 요구하십시오. 10대당 개스킷 1개와 글랜드 1개는 싼 보험입니다. 설치 도면을 첨부해 인입부는 아래로, 물떼기 루프, 등급을 무효로 하는 행위를 명시하십시오. 리드선 절단, 구멍 추가, 규격이 다른 글랜드. 그래야 숫자에 집행 가능한 의미가 생기고, 되풀이하는 단어가 되지 않습니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Spec",
+        "text": {
+          "en": "depth and duration are supplied by the maker, not by the standard",
+          "zh": "深度和时长由厂家给，不由标准给",
+          "ar": "العمق والمدة من المصنّع لا من المعيار",
+          "es": "profundidad y duración las da el fabricante, no la norma",
+          "ru": "глубину и срок даёт изготовитель, а не стандарт",
+          "de": "Tiefe und Dauer liefert der Hersteller, nicht die Norm",
+          "fr": "profondeur et durée viennent du fabricant, pas de la norme",
+          "ja": "深さと時間は規格ではなくメーカーが示す",
+          "ko": "깊이와 시간은 규격이 아니라 제조사가 제시"
+        }
+      },
+      {
+        "code": "Clause",
+        "text": {
+          "en": "name the immersion test clause, or the report cannot be checked",
+          "zh": "写明浸水试验条款，否则报告无法核对",
+          "ar": "سمِّ بند اختبار الغمر وإلا تعذّر التحقق من التقرير",
+          "es": "nombre el apartado de inmersión o el informe no se puede verificar",
+          "ru": "назовите пункт испытания, иначе протокол не проверить",
+          "de": "nennen Sie die Tauchklausel, sonst ist der Bericht nicht prüfbar",
+          "fr": "nommez l’article d’immersion, sinon le rapport n’est pas vérifiable",
+          "ja": "浸漬条項を明記しないと報告書を照合できない",
+          "ko": "담금 조항을 명시하지 않으면 성적서를 검증할 수 없음"
+        }
+      },
+      {
+        "code": "Soak",
+        "text": {
+          "en": "first article plus one sample per batch, not one test ever",
+          "zh": "首件加每批抽一件，不是只测过一次",
+          "ar": "العيّنة الأولى وعيّنة لكل دفعة، لا اختبار واحد أبد الدهر",
+          "es": "primera pieza más una muestra por lote, no un ensayo para siempre",
+          "ru": "первое изделие плюс образец от партии, а не один тест навсегда",
+          "de": "Erstmuster plus ein Muster je Charge, nicht ein Test für immer",
+          "fr": "première pièce plus un échantillon par lot, pas un essai unique",
+          "ja": "初品＋ロットごとに 1 個。一度きりの試験ではない",
+          "ko": "초도품 + 로트별 1개. 한 번뿐인 시험이 아님"
+        }
+      },
+      {
+        "code": "Void",
+        "text": {
+          "en": "cut leads, an extra hole or a wrong gland ends the rating",
+          "zh": "剪线、多开孔、装错接头，等级就作废",
+          "ar": "قصّ الأسلاك أو ثقب إضافي أو غدة خاطئة يُبطل التصنيف",
+          "es": "cables cortados, un agujero extra o un prensaestopas erróneo anulan el grado",
+          "ru": "обрезка проводов, лишнее отверстие или не тот гермоввод снимают класс",
+          "de": "gekürzte Leitungen, ein Extra-Loch oder falsche Verschraubung heben die Schutzart auf",
+          "fr": "câbles coupés, trou ajouté ou presse-étoupe erroné annulent l’indice",
+          "ja": "リード線切断・穴の追加・誤ったグランドで等級は無効",
+          "ko": "리드선 절단, 구멍 추가, 잘못된 글랜드면 등급 무효"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I specify IP68 at ten metres?",
+          "zh": "能指定十米深的 IP68 吗？",
+          "ar": "هل يمكن تحديد IP68 على عشرة أمتار؟",
+          "es": "¿Puedo especificar IP68 a diez metros?",
+          "ru": "Можно заказать IP68 на десять метров?",
+          "de": "Kann ich IP68 auf zehn Metern verlangen?",
+          "fr": "Peut-on spécifier IP68 à dix mètres ?",
+          "ja": "10 m の IP68 を指定できますか。",
+          "ko": "10m IP68을 지정할 수 있나요?"
+        },
+        "a": {
+          "en": "Yes, but the design changes: thicker walls, fully potted electronics, no vent, heavier glands, and a real test at that depth. Expect the price and the lead time to move, and expect serviceability to drop. If the depth is only occasional, a properly built IP67 with good drainage is usually the better buy.",
+          "zh": "可以，但设计会变：壁更厚、电路全灌封、不装透气阀、更重的接头，并且要在那个深度真测。价格和交期都会动，可维修性会下降。如果只是偶尔泡到，做扎实的 IP67 加好的排水，通常更划算。",
+          "ar": "نعم، لكن التصميم يتغير: جدران أسمك، إلكترونيات محشوّة بالكامل، بلا صمام، وغدد أثقل، واختبار حقيقي على ذلك العمق. توقّع تغيّر السعر والمدة، وانخفاض قابلية الصيانة. وإن كان العمق عارضاً فـIP67 مبني جيداً مع تصريف جيد غالباً أفضل شراءً.",
+          "es": "Sí, pero el diseño cambia: paredes más gruesas, electrónica totalmente encapsulada, sin respiradero, prensaestopas más robustos y un ensayo real a esa profundidad. Espere movimiento en precio y plazo, y menos mantenibilidad. Si la profundidad es ocasional, una IP67 bien construida con buen drenaje suele ser mejor compra.",
+          "ru": "Да, но конструкция меняется: толще стенки, полная заливка электроники, без клапана, более массивные гермовводы и реальный тест на этой глубине. Ждите изменения цены и срока и падения ремонтопригодности. Если глубина эпизодическая, хорошо сделанный IP67 с хорошим водоотводом обычно выгоднее.",
+          "de": "Ja, aber die Konstruktion ändert sich: dickere Wände, voll vergossene Elektronik, keine Entlüftung, massivere Verschraubungen und ein echter Test in dieser Tiefe. Preis und Lieferzeit bewegen sich, die Wartbarkeit sinkt. Ist die Tiefe selten, ist ein gut gebautes IP67 mit guter Entwässerung meist der bessere Kauf.",
+          "fr": "Oui, mais la conception change : parois plus épaisses, électronique entièrement enrobée, pas de clapet, presse-étoupes renforcés et un essai réel à cette profondeur. Prix et délai bougent, la maintenabilité baisse. Si la profondeur n’est qu’occasionnelle, une IP67 bien construite avec un bon drainage est souvent le meilleur achat.",
+          "ja": "可能ですが設計が変わります。肉厚、電子部品の完全ポッティング、ベントなし、頑丈なグランド、その深さでの実試験。価格と納期は動き、保守性は下がります。深さが一時的なら、しっかりした IP67 と良好な排水のほうが通常は有利です。",
+          "ko": "가능하지만 설계가 바뀝니다. 두꺼운 벽, 전자부 완전 포팅, 밴트 없음, 더 견고한 글랜드, 그 깊이에서의 실제 시험. 가격과 납기가 움직이고 정비성이 떨어집니다. 깊이가 일시적이면 잘 만든 IP67과 좋은 배수가 보통 더 낫습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does IP68 mean I can bury it?",
+          "zh": "IP68 是不是就能埋进土里？",
+          "ar": "هل يعني IP68 أنه يمكن دفنها؟",
+          "es": "¿IP68 significa que puedo enterrarla?",
+          "ru": "IP68 значит, что её можно закопать?",
+          "de": "Heißt IP68, dass ich es vergraben kann?",
+          "fr": "IP68 signifie-t-il que je peux l’enterrer ?",
+          "ja": "IP68 なら埋設できますか。",
+          "ko": "IP68이면 땅에 묻어도 되나요?"
+        },
+        "a": {
+          "en": "No. Immersion in clean water says nothing about soil pressure, drainage, roots or ground chemistry. Burial is a different design problem and needs its own specification, usually a higher protection class plus mechanical protection.",
+          "zh": "不能。清水中浸泡，不说明土压、排水、根系和土壤化学。埋地是另一个设计问题，要单独定规格，通常是更高的防护等级加机械保护。",
+          "ar": "لا. الغمر في ماء نظيف لا يقول شيئاً عن ضغط التربة أو التصريف أو الجذور أو كيمياء الأرض. الدفن مسألة تصميم أخرى تحتاج مواصفتها، وعادةً درجة أعلى مع حماية ميكانيكية.",
+          "es": "No. La inmersión en agua limpia no dice nada de la presión del suelo, el drenaje, las raíces ni la química del terreno. Enterrar es otro problema de diseño y necesita su propia especificación, normalmente una clase superior más protección mecánica.",
+          "ru": "Нет. Погружение в чистую воду ничего не говорит о давлении грунта, дренаже, корнях и химии земли. Заглубление — другая задача, со своей спецификацией, обычно выше класс плюс механическая защита.",
+          "de": "Nein. Tauchen in klarem Wasser sagt nichts über Bodendruck, Entwässerung, Wurzeln oder Bodenchemie. Vergraben ist ein anderes Konstruktionsproblem mit eigener Spezifikation, meist höhere Schutzart plus mechanischer Schutz.",
+          "fr": "Non. L’immersion en eau claire ne dit rien de la pression du sol, du drainage, des racines ni de la chimie du terrain. L’enfouissement est un autre problème de conception, avec sa propre spécification, en général une classe supérieure plus une protection mécanique.",
+          "ja": "いいえ。清水中の浸漬は、土圧・排水・根・土壌の化学を何も語りません。埋設は別の設計課題で、独自の仕様が必要です。通常はより高い保護等級と機械的保護です。",
+          "ko": "아니요. 깨끗한 물 담금은 토압, 배수, 뿌리, 토양 화학을 말하지 않습니다. 매설은 다른 설계 문제이고 자체 규격이 필요합니다. 보통 더 높은 등급과 기계적 보호입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Why is IP68 so much more expensive?",
+          "zh": "IP68 为什么贵这么多？",
+          "ar": "لماذا IP68 أغلى بكثير؟",
+          "es": "¿Por qué es tanto más caro el IP68?",
+          "ru": "Почему IP68 намного дороже?",
+          "de": "Warum ist IP68 so viel teurer?",
+          "fr": "Pourquoi l’IP68 coûte-t-il tellement plus cher ?",
+          "ja": "IP68 はなぜそんなに高いのですか。",
+          "ko": "IP68은 왜 이렇게 비싼가요?"
+        },
+        "a": {
+          "en": "Because the housing, the potting, the glands and the testing all change, and each batch usually gets a soak sample instead of a one-off certificate. Part of the price is the design, part is the evidence. Ask which one you are paying for — the second part is what makes the claim usable.",
+          "zh": "因为壳体、灌封、接头、测试都变了，而且通常每批要抽一件做浸水，而不是一张一次性证书。价钱里一部分是设计，一部分是证据。问清你在为哪部分付钱——第二部分才让这个主张能用。",
+          "ar": "لأن العلبة والحشو والغدد والاختبار كلها تتغير، وكل دفعة عادةً تأخذ عيّنة غمر بدل شهادة لمرة واحدة. جزء من السعر تصميم وجزء دليل. اسأل لأي جزء تدفع — الجزء الثاني هو ما يجعل الادّعاء قابلاً للاستخدام.",
+          "es": "Porque cambian carcasa, encapsulado, prensaestopas y ensayos, y cada lote suele llevar una muestra sumergida en vez de un certificado único. Parte del precio es diseño y parte es evidencia. Pregunte por cuál paga: la segunda parte es la que hace usable la afirmación.",
+          "ru": "Потому что меняются корпус, заливка, гермовводы и испытания, и каждая партия обычно получает образец на погружение вместо разового сертификата. Часть цены — конструкция, часть — доказательства. Спросите, за что платите: вторая часть и делает заявление пригодным.",
+          "de": "Weil Gehäuse, Verguss, Verschraubungen und Prüfung sich ändern, und jede Charge meist ein Tauchmuster bekommt statt eines Einmalzertifikats. Ein Teil des Preises ist Konstruktion, ein Teil Nachweis. Fragen Sie, wofür Sie zahlen — der zweite Teil macht die Aussage brauchbar.",
+          "fr": "Parce que boîtier, enrobage, presse-étoupes et essais changent, et chaque lot reçoit souvent un échantillon immergé au lieu d’un certificat unique. Une part du prix est la conception, une part la preuve. Demandez laquelle vous payez : c’est la seconde qui rend l’affirmation utilisable.",
+          "ja": "筐体・ポッティング・グランド・試験がすべて変わり、各ロットは通常、一度きりの証明書ではなく浸漬サンプルを取るからです。価格の一部は設計、一部は証拠です。どちらに払うのか確認を。使える主張になるのは後者です。",
+          "ko": "하우징, 포팅, 글랜드, 시험이 모두 바뀌고, 각 로트는 보통 일회성 인증서 대신 담금 샘플을 취하기 때문입니다. 가격의 일부는 설계, 일부는 증거입니다. 어느 쪽에 돈을 내는지 확인하십시오. 주장을 쓸 수 있게 만드는 것은 두 번째입니다."
+        }
+      }
+    ]
+  },
+  {
+    "id": "batch-traceability",
+    "order": 27,
+    "date": "2026-12-12",
+    "reading": 4,
+    "series": [
+      "buying",
+      "led-modules"
+    ],
+    "title": {
+      "en": "The label is the only handle you get",
+      "zh": "标签是唯一留给你的把手",
+      "ar": "الملصق هو المقبض الوحيد الذي تحصل عليه",
+      "es": "La etiqueta es el único asidero que recibe",
+      "ru": "Ярлык — единственная ручка, которая вам досталась",
+      "de": "Das Etikett ist der einzige Griff, den Sie bekommen",
+      "fr": "L’étiquette est la seule poignée que vous recevez",
+      "ja": "ラベルは、あなたに残された唯一の取っ手です",
+      "ko": "라벨은 당신에게 남은 유일한 손잡이입니다"
+    },
+    "standfirst": {
+      "en": "Lot code, bin, date, quantity. If they are not printed, a failure in year three cannot be traced to a batch, a reel or a machine — and it becomes an argument instead of an analysis.",
+      "zh": "批次码、分档、日期、数量。不印上去，第三年出的问题就追不到哪批、哪盘、哪台机器，索赔就从「分析」变成「争论」。",
+      "ar": "رمز الدفعة والفئة والتاريخ والكمية. وإن لم تُطبع، لا يمكن تتبّع عطل السنة الثالثة إلى دفعة أو بكرة أو آلة — فيصبح جدالاً لا تحليلاً.",
+      "es": "Código de lote, bin, fecha, cantidad. Si no están impresos, un fallo del tercer año no se puede rastrear a un lote, una bobina o una máquina, y se convierte en discusión en vez de análisis.",
+      "ru": "Номер партии, бин, дата, количество. Если их не напечатали, отказ на третий год не отследить до партии, катушки или станка — и он превращается в спор вместо анализа.",
+      "de": "Chargencode, Bin, Datum, Menge. Stehen sie nicht gedruckt, lässt sich ein Ausfall im dritten Jahr nicht auf Charge, Rolle oder Maschine zurückführen — und wird zum Streit statt zur Analyse.",
+      "fr": "Code de lot, bin, date, quantité. S’ils ne sont pas imprimés, une panne de la troisième année ne se rattache ni à un lot, ni à une bobine, ni à une machine : elle devient une discussion au lieu d’une analyse.",
+      "ja": "ロット番号、ビン、日付、数量。印字がなければ 3 年目の故障をロット・リール・機械に紐づけられず、分析ではなく言い争いになります。",
+      "ko": "로트 번호, 빈, 날짜, 수량. 인쇄되어 있지 않으면 3년 차 고장을 로트·릴·설비에 연결할 수 없고, 분석이 아니라 말다툼이 됩니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "What has to be on the reel",
+          "zh": "卷盘上必须有什么",
+          "ar": "ما يجب أن يكون على البكرة",
+          "es": "Qué debe llevar la bobina",
+          "ru": "Что должно быть на катушке",
+          "de": "Was auf der Rolle stehen muss",
+          "fr": "Ce qui doit figurer sur la bobine",
+          "ja": "リールに必要な表示",
+          "ko": "릴에 반드시 있어야 하는 것"
+        },
+        "p": {
+          "en": "A lot or batch code, a production date, the bin code, the quantity and the model. That is the minimum that lets one failed module be connected to the reels used on that face, the day they were made, and the machine that ran them. Without it, a complaint can only be phrased as 'some of them failed', which is a sentence no engineer can act on. Ask for the code scheme in Latin letters and digits even when the label is otherwise in Chinese — a code nobody can retype is not a code.",
+          "zh": "批次码、生产日期、分档码、数量、型号。这是让「一颗坏件」能连回「那面用的那几盘料、哪天做的、哪台机器跑的」的最低要求。没有它，投诉只能写成「有几颗坏了」，而这句话工程师没法处理。即使标签其他部分是中文，也要让编码用拉丁字母和数字——没人能重新打出来的编码，不算编码。",
+          "ar": "رمز الدفعة أو التشغيلة، وتاريخ الإنتاج، ورمز الفئة، والكمية، والطراز. هذا الحد الأدنى الذي يربط وحدة معطلة بالبكرات المستخدمة على ذلك الوجه ويوم صنعها والآلة التي شغّلتها. وبدونه لا يمكن صياغة الشكوى إلا كـ«بعضها تعطّل»، وهي جملة لا يستطيع مهندس العمل بها. اطلب نظام الترميز بحروف لاتينية وأرقام حتى لو كان بقية الملصق بالصينية — رمز لا يستطيع أحد إعادة كتابته ليس رمزاً.",
+          "es": "Código de lote, fecha de producción, código de bin, cantidad y modelo. Es el mínimo que permite conectar un módulo fallido con las bobinas usadas en esa cara, el día en que se hicieron y la máquina que las corrió. Sin eso, una queja solo puede formularse como «fallaron algunos», una frase con la que ningún ingeniero puede trabajar. Pida el esquema de codificación en letras latinas y dígitos aunque el resto de la etiqueta esté en chino: un código que nadie puede reescribir no es un código.",
+          "ru": "Номер партии, дата производства, код бина, количество и модель. Это минимум, который связывает отказавший модуль с катушками на этом лице, днём изготовления и станком. Без него претензию можно сформулировать только как «некоторые отказали», а с такой фразой инженеру нечего делать. Просите схему кодировки латиницей и цифрами, даже если остальная этикетка на китайском: код, который никто не может перепечатать, — не код.",
+          "de": "Chargencode, Produktionsdatum, Bin-Code, Menge und Modell. Das ist das Minimum, das ein defektes Modul mit den Rollen dieser Fläche, dem Herstellungstag und der Maschine verbindet. Ohne das lässt sich eine Reklamation nur als „einige sind ausgefallen“ formulieren — ein Satz, mit dem kein Ingenieur arbeiten kann. Verlangen Sie das Kodierschema in lateinischen Buchstaben und Ziffern, auch wenn das übrige Etikett chinesisch ist: ein Code, den niemand abtippen kann, ist kein Code.",
+          "fr": "Code de lot, date de production, code de bin, quantité et modèle. C’est le minimum qui relie un module défaillant aux bobines de cette face, au jour de fabrication et à la machine. Sans cela, une réclamation ne peut s’écrire que « certains sont tombés en panne », phrase inexploitable pour un ingénieur. Demandez le schéma de codage en lettres latines et chiffres même si le reste de l’étiquette est en chinois : un code que personne ne peut retaper n’est pas un code.",
+          "ja": "ロット番号、製造日、ビンコード、数量、型番。これが最低限で、不良モジュールをその面に使ったリール、製造日、稼働した機械に結びつけます。なければクレームは「いくつか壊れた」としか書けず、技術者は動けません。ラベルの他が中国語でも、コード体系はラテン文字と数字で求めてください。誰も打ち直せないコードはコードではありません。",
+          "ko": "로트 번호, 생산일, 빈 코드, 수량, 모델. 이것이 불량 모듈을 그 면에 쓴 릴, 제조일, 가동 설비에 연결하는 최소 요건입니다. 없으면 클레임은 '몇 개가 고장났다'로만 쓸 수 있고, 기술자는 움직일 수 없습니다. 라벨 나머지가 중국어여도 코드 체계는 라틴 문자와 숫자로 요구하십시오. 아무도 다시 칠 수 없는 코드는 코드가 아닙니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What to keep, and until when",
+          "zh": "要留什么，留到什么时候",
+          "ar": "ماذا تحتفظ ومتى",
+          "es": "Qué guardar y hasta cuándo",
+          "ru": "Что хранить и до каких пор",
+          "de": "Was aufbewahren, und bis wann",
+          "fr": "Quoi garder, et jusqu’à quand",
+          "ja": "何を、いつまで保管するか",
+          "ko": "무엇을, 언제까지 보관하는가"
+        },
+        "p": {
+          "en": "One golden module taped to its own label, one square of the actual face material, a photograph of the reel label, a commissioning record with voltage, current and colour measured at the far end, and the signed specification. Keep them until the warranty ends plus one year, in a dry drawer, not on a shelf in the workshop where the sun reaches. The whole set costs less than one replacement module and it is the only thing that answers 'what did we actually install' two years later.",
+          "zh": "一颗封样模组连同它自己的标签、一小块实际用过的面板料、卷盘标签照片、带末端电压电流与颜色的调试记录、签字版规格书。留到质保结束再加一年，放干燥抽屉，不要放在车间能被太阳晒到的架子上。这一套的成本不到一颗替换模组，却是两年后唯一能回答「我们当时到底装了什么」的东西。",
+          "ar": "وحدة مرجعية واحدة ملصقة على ملصقها، ومربّع من مادة الوجه الفعلية، وصورة لملصق البكرة، وسجل تشغيل بالجهد والتيار واللون مقيسة عند الطرف البعيد، والمواصفة الموقّعة. احفظها حتى نهاية الضمان وسنة إضافية، في درج جاف لا على رفّ في الورشة تصل إليه الشمس. كلفة المجموعة أقل من وحدة بديلة، وهي الشيء الوحيد الذي يجيب «ماذا ركّبنا فعلاً» بعد سنتين.",
+          "es": "Un módulo patrón pegado a su etiqueta, un trozo del material real de la cara, una foto de la etiqueta de la bobina, un registro de puesta en marcha con tensión, corriente y color medidos en el extremo, y la especificación firmada. Guárdelos hasta el fin de la garantía más un año, en un cajón seco, no en una estantería del taller donde llega el sol. El conjunto cuesta menos que un módulo de repuesto y es lo único que responde «qué instalamos realmente» dos años después.",
+          "ru": "Один эталонный модуль, приклеенный к своей этикетке, кусок реального материала лица, фото этикетки катушки, пусковой протокол с напряжением, током и цветом на дальнем конце и подписанная спецификация. Храните до конца гарантии плюс год, в сухом ящике, а не на полке в цеху, куда достаёт солнце. Весь набор дешевле одного запасного модуля и это единственное, что через два года ответит «что мы на самом деле поставили».",
+          "de": "Ein Referenzmodul an seinem eigenen Etikett, ein Stück des tatsächlichen Flächenmaterials, ein Foto des Rollenetiketts, ein Inbetriebnahmeprotokoll mit Spannung, Strom und Farbe am fernen Ende und die unterschriebene Spezifikation. Aufbewahren bis ein Jahr nach Garantieende, in einer trockenen Schublade, nicht im Regal der Werkstatt in der Sonne. Das Set kostet weniger als ein Ersatzmodul und ist das Einzige, das zwei Jahre später beantwortet, was wirklich verbaut wurde.",
+          "fr": "Un module de référence collé à sa propre étiquette, un carré du matériau réel de la face, une photo de l’étiquette de bobine, un procès-verbal de mise en service avec tension, courant et couleur mesurés en bout de ligne, et la spécification signée. Gardez jusqu’à un an après la garantie, dans un tiroir sec, pas sur une étagère d’atelier au soleil. L’ensemble coûte moins qu’un module de rechange et c’est la seule chose qui répond, deux ans plus tard, à « qu’avons-nous vraiment posé ».",
+          "ja": "基準モジュール 1 個を自分のラベルごと、実際の面板材の小片、リールラベルの写真、末端での電圧・電流・色を記した試運転記録、署名済み仕様書。保証終了後 1 年まで、日の当たらない乾燥した引き出しに保管します。一式は交換モジュール 1 個より安く、2 年後に「実際に何を付けたか」に答える唯一のものです。",
+          "ko": "기준 모듈 1개를 라벨째, 실제 면재 조각, 릴 라벨 사진, 말단 전압·전류·색을 적은 시운전 기록, 서명된 규격서. 보증 종료 후 1년까지, 햇빛이 들지 않는 건조한 서랍에 보관하십시오. 한 세트가 교체 모듈 하나보다 싸고, 2년 뒤 '우리가 실제로 무엇을 설치했나'에 답하는 유일한 것입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "How a code shortens a complaint",
+          "zh": "一个编码怎么缩短一次投诉",
+          "ar": "كيف يختصر الرمز شكوى",
+          "es": "Cómo un código acorta una reclamación",
+          "ru": "Как код сокращает претензию",
+          "de": "Wie ein Code eine Reklamation verkürzt",
+          "fr": "Comment un code raccourcit une réclamation",
+          "ja": "コードがクレームを短くする理由",
+          "ko": "코드가 클레임을 줄이는 방식"
+        },
+        "p": {
+          "en": "With a lot code the supplier can check what else went out from that batch, whether the complaint repeats, and whether the failure is in the module or upstream of it. Without one, the only safe answer is to replace everything, which either wastes good stock or leaves the real cause in place. A code also protects you from the opposite: condemning a whole order because of one bad cable joint that happened to be in the first box opened.",
+          "zh": "有批次码，供应商能查到同批还发给了谁、这个投诉是否重复、失效在模组里还是在模组上游。没有批次码，唯一安全的回答是「全换」，结果要么浪费好料，要么把真正的原因留在现场。编码也在保护你不走另一个极端：因为第一个开箱里恰好有一个接头做坏了，就把整单判死。",
+          "ar": "برمز الدفعة يستطيع المورّد معرفة ما خرج من تلك الدفعة أيضاً، وهل تتكرر الشكوى، وهل العطل في الوحدة أم قبلها. وبدونه الجواب الآمن الوحيد هو استبدال كل شيء، وهذا إما يهدر مخزوناً جيداً أو يُبقي السبب الحقيقي. والرمز يحميك من النقيض: إدانة طلب كامل بسبب وصلة كابل سيئة صادف أنها في أول صندوق فُتح.",
+          "es": "Con código de lote el proveedor puede ver qué más salió de ese lote, si la queja se repite y si el fallo está en el módulo o aguas arriba. Sin él, la única respuesta segura es sustituirlo todo, lo que desperdicia stock bueno o deja la causa real en su sitio. El código también le protege de lo contrario: condenar un pedido entero por una mala conexión de cable que estaba en la primera caja abierta.",
+          "ru": "С номером партии поставщик видит, что ещё ушло из неё, повторяется ли жалоба и в модуле ли отказ или выше по цепочке. Без него единственный безопасный ответ — заменить всё, а это либо выбрасывает годный запас, либо оставляет настоящую причину. Код защищает и от обратного: не забраковать весь заказ из-за одного плохого стыка кабеля, оказавшегося в первой открытой коробке.",
+          "de": "Mit Chargencode sieht der Lieferant, was sonst aus dieser Charge kam, ob sich die Reklamation wiederholt und ob der Fehler im Modul oder davor liegt. Ohne ihn ist die einzig sichere Antwort, alles zu ersetzen — das verschwendet guten Bestand oder lässt die echte Ursache stehen. Der Code schützt auch vor dem Gegenteil: eine ganze Bestellung zu verurteilen wegen einer schlechten Kabelverbindung in der ersten geöffneten Kiste.",
+          "fr": "Avec un code de lot, le fournisseur voit ce qui est sorti de ce lot, si la réclamation se répète, et si la panne est dans le module ou en amont. Sans lui, la seule réponse sûre est de tout remplacer : on gaspille du bon stock ou on laisse la vraie cause en place. Le code protège aussi de l’inverse : condamner toute une commande à cause d’une mauvaise jonction de câble dans la première caisse ouverte.",
+          "ja": "ロット番号があれば、同じロットから他に出たもの、クレームの再発、故障がモジュール内か上流かが分かります。なければ安全な答えは全数交換だけで、良品を捨てるか真因を残すかのどちらかです。逆の保護にもなります。最初に開けた箱のケーブル接続が悪いだけで、注文全体を不良と決めることを防ぎます。",
+          "ko": "로트 번호가 있으면 같은 로트에서 나간 다른 것, 클레임 재발 여부, 고장이 모듈 안인지 상류인지를 알 수 있습니다. 없으면 안전한 답은 전량 교체뿐이고, 좋은 재고를 버리거나 진짜 원인을 남깁니다. 반대쪽도 보호합니다. 처음 연 상자에 있던 케이블 접속 불량 하나로 주문 전체를 불량으로 몰지 않게 합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Make it a habit on site",
+          "zh": "在现场把它变成习惯",
+          "ar": "اجعلها عادة في الموقع",
+          "es": "Hágalo costumbre en obra",
+          "ru": "Сделайте это привычкой на объекте",
+          "de": "Machen Sie es zur Gewohnheit auf der Baustelle",
+          "fr": "Faites-en une habitude sur le chantier",
+          "ja": "現場での習慣にする",
+          "ko": "현장의 습관으로 만들기"
+        },
+        "p": {
+          "en": "Four habits cover almost everything: photograph the reel label before the first module goes up, mark module positions on the drawing by lot, keep the empty reel label in the project folder, and write the measured numbers down on the day of commissioning. None of them takes more than a minute, and together they turn a future argument into a lookup. If your supplier cannot print a usable code, that is itself information about how a claim will go.",
+          "zh": "四个习惯几乎能覆盖全部：上第一颗模组之前拍卷盘标签、在图纸上按批次标出模组位置、把空卷盘标签放进项目夹、调试当天把实测数字写下来。每个动作都不超过一分钟，合起来能把将来的争吵变成查表。如果供应商印不出能用的编码，这件事本身就说明将来的索赔会怎么走。",
+          "ar": "أربع عادات تغطي كل شيء تقريباً: صوّر ملصق البكرة قبل تركيب أول وحدة، وعلّم مواقع الوحدات على الرسم بالدفعة، واحفظ ملصق البكرة الفارغ في ملف المشروع، واكتب الأرقام المقيسة يوم التشغيل. لا يستغرق أي منها دقيقة، ومجتمعة تحوّل جدالاً مستقبلياً إلى بحث في سجل. وإن لم يستطع مورّدك طباعة رمز صالح فهذه بحد ذاتها معلومة عن مسار المطالبة.",
+          "es": "Cuatro hábitos cubren casi todo: fotografiar la etiqueta de la bobina antes de subir el primer módulo, marcar posiciones en el plano por lote, guardar la etiqueta vacía en la carpeta del proyecto y anotar los valores medidos el día de la puesta en marcha. Ninguno lleva más de un minuto y juntos convierten una futura discusión en una consulta. Si su proveedor no puede imprimir un código usable, eso ya dice cómo irá una reclamación.",
+          "ru": "Четыре привычки закрывают почти всё: снять этикетку катушки до первого модуля, отметить позиции на чертеже по партиям, положить пустую этикетку в папку проекта и записать измеренные числа в день пусконаладки. Каждая занимает меньше минуты, а вместе они превращают будущий спор в справку. Если поставщик не может напечатать рабочий код — это само по себе говорит, как пойдёт претензия.",
+          "de": "Vier Gewohnheiten decken fast alles: das Rollenetikett fotografieren, bevor das erste Modul sitzt; Positionen im Plan nach Charge markieren; das leere Etikett in den Projektordner legen; die Messwerte am Tag der Inbetriebnahme notieren. Nichts dauert länger als eine Minute, zusammen machen sie aus einem künftigen Streit ein Nachschlagen. Kann Ihr Lieferant keinen brauchbaren Code drucken, ist das schon eine Information darüber, wie eine Reklamation laufen wird.",
+          "fr": "Quatre habitudes couvrent presque tout : photographier l’étiquette de bobine avant le premier module, repérer les positions sur le plan par lot, garder l’étiquette vide dans le dossier projet, noter les valeurs mesurées le jour de la mise en service. Aucune ne prend plus d’une minute, et ensemble elles transforment une future dispute en consultation. Si votre fournisseur ne peut pas imprimer un code utilisable, c’est déjà une information sur le déroulé d’une réclamation.",
+          "ja": "4 つの習慣でほぼ足ります。最初のモジュールを付ける前にリールラベルを撮る、図面にロット別に位置を記す、空のリールラベルを案件フォルダに入れる、試運転当日に実測値を書く。どれも 1 分以内で、合わせると将来の言い争いが照会になります。使えるコードを印字できない供給者なら、それはクレームの行方を示す情報です。",
+          "ko": "네 가지 습관이면 거의 다 됩니다. 첫 모듈을 올리기 전 릴 라벨 촬영, 도면에 로트별 위치 표시, 빈 릴 라벨을 프로젝트 폴더에 보관, 시운전 당일 실측값 기록. 하나도 1분을 넘지 않고, 합치면 미래의 말다툼이 조회가 됩니다. 공급사가 쓸 수 있는 코드를 인쇄하지 못한다면, 그것 자체가 클레임의 향방을 알려주는 정보입니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Lot",
+        "text": {
+          "en": "the code that connects a failed module to its reels and date",
+          "zh": "把坏件连回哪盘料、哪一天的那个码",
+          "ar": "الرمز الذي يربط الوحدة المعطلة ببكراتها وتاريخها",
+          "es": "el código que une un módulo fallido con sus bobinas y su fecha",
+          "ru": "код, связывающий отказ с катушками и датой",
+          "de": "der Code, der ein defektes Modul mit Rollen und Datum verbindet",
+          "fr": "le code qui relie un module défaillant à ses bobines et sa date",
+          "ja": "不良品をリールと日付に結ぶコード",
+          "ko": "불량품을 릴과 날짜에 연결하는 코드"
+        }
+      },
+      {
+        "code": "Golden",
+        "text": {
+          "en": "one approved module, taped to its own label",
+          "zh": "一颗已确认的封样，和它自己的标签贴在一起",
+          "ar": "وحدة معتمدة واحدة ملصقة على ملصقها",
+          "es": "un módulo aprobado, pegado a su etiqueta",
+          "ru": "один утверждённый модуль, приклеенный к своей этикетке",
+          "de": "ein freigegebenes Modul, an seinem Etikett",
+          "fr": "un module validé, collé à son étiquette",
+          "ja": "承認済み 1 個を、そのラベルごと",
+          "ko": "승인된 1개를 라벨째"
+        }
+      },
+      {
+        "code": "Record",
+        "text": {
+          "en": "voltage, current and colour measured on the finished face",
+          "zh": "在成品面上实测的电压、电流、颜色",
+          "ar": "الجهد والتيار واللون مقيسة على الوجه المنتهي",
+          "es": "tensión, corriente y color medidos en la cara terminada",
+          "ru": "напряжение, ток и цвет, измеренные на готовом лице",
+          "de": "Spannung, Strom und Farbe am fertigen Gesicht gemessen",
+          "fr": "tension, courant et couleur mesurés sur la face finie",
+          "ja": "完成した面で測った電圧・電流・色",
+          "ko": "완성된 면에서 측정한 전압·전류·색"
+        }
+      },
+      {
+        "code": "Photo",
+        "text": {
+          "en": "label shot before the first module goes up — one minute",
+          "zh": "上第一颗之前拍标签，一分钟的事",
+          "ar": "صورة الملصق قبل أول وحدة — دقيقة واحدة",
+          "es": "foto de la etiqueta antes del primer módulo: un minuto",
+          "ru": "фото этикетки до первого модуля — минута",
+          "de": "Etikett foto vor dem ersten Modul — eine Minute",
+          "fr": "photo de l’étiquette avant le premier module : une minute",
+          "ja": "最初の 1 個の前にラベル撮影。1 分",
+          "ko": "첫 모듈 전 라벨 촬영. 1분"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Do I really need to keep a sample for years?",
+          "zh": "封样真的要留好几年吗？",
+          "ar": "هل أحتاج فعلاً للاحتفاظ بعيّنة سنوات؟",
+          "es": "¿De verdad hay que guardar una muestra años?",
+          "ru": "Правда нужно хранить образец годами?",
+          "de": "Muss ich wirklich jahrelang ein Muster behalten?",
+          "fr": "Faut-il vraiment garder un échantillon des années ?",
+          "ja": "サンプルを何年も保管する必要がありますか。",
+          "ko": "샘플을 몇 년씩 보관해야 하나요?"
+        },
+        "a": {
+          "en": "One module and one square of face material, in a drawer, costs almost nothing and settles 'this is not what we approved' instantly. Without it, both sides argue from memory, and memory always favours the person who is speaking.",
+          "zh": "一颗模组加一小块面板料，放抽屉里几乎不花钱，却能在「这不是我们确认过的」这句话上立刻定案。没有它，双方只能凭记忆争，而记忆总是偏向正在说话的那个人。",
+          "ar": "وحدة واحدة ومربّع من مادة الوجه في درج لا يكلفان شيئاً تقريباً ويحسمان «هذا ليس ما اعتمدناه» فوراً. وبدونهما يتحاجج الطرفان من الذاكرة، والذاكرة تحابي من يتكلم.",
+          "es": "Un módulo y un trozo de material de cara, en un cajón, casi no cuesta nada y zanja al instante «esto no es lo que aprobamos». Sin eso, ambos lados discuten de memoria, y la memoria siempre favorece a quien habla.",
+          "ru": "Один модуль и кусок материала лица в ящике почти ничего не стоят и мгновенно закрывают «это не то, что мы утверждали». Без них обе стороны спорят по памяти, а память всегда на стороне говорящего.",
+          "de": "Ein Modul und ein Stück Flächenmaterial in einer Schublade kosten fast nichts und klären „das ist nicht das Freigegebene“ sofort. Ohne sie streiten beide aus dem Gedächtnis, und das Gedächtnis begünstigt immer den, der gerade spricht.",
+          "fr": "Un module et un carré de matériau dans un tiroir ne coûtent presque rien et tranchent aussitôt « ce n’est pas ce que nous avons validé ». Sans cela, les deux camps discutent de mémoire, et la mémoire favorise toujours celui qui parle.",
+          "ja": "モジュール 1 個と面板材の小片を引き出しに。ほぼ費用はかからず、「承認したものと違う」を即座に決着できます。なければ双方が記憶で争い、記憶は話している側に有利です。",
+          "ko": "모듈 1개와 면재 조각을 서랍에 두면 거의 비용이 없고 '승인한 것과 다르다'를 즉시 정리합니다. 없으면 양쪽이 기억으로 다투고, 기억은 말하는 쪽에 유리합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "The label is only in Chinese — is that a problem?",
+          "zh": "标签只有中文，有问题吗？",
+          "ar": "الملصق بالصينية فقط — هل هذا مشكلة؟",
+          "es": "La etiqueta solo está en chino, ¿es un problema?",
+          "ru": "Этикетка только на китайском — это проблема?",
+          "de": "Das Etikett ist nur chinesisch — ein Problem?",
+          "fr": "L’étiquette est uniquement en chinois : un problème ?",
+          "ja": "ラベルが中国語だけだと問題ですか。",
+          "ko": "라벨이 중국어뿐이면 문제인가요?"
+        },
+        "a": {
+          "en": "Not if the code itself is Latin letters and digits, and you have a photo of it. What breaks traceability is a code that cannot be retyped into an email or a spreadsheet. Ask for the code scheme once, write it into the spec, and photograph every reel label instead of transcribing it.",
+          "zh": "只要编码本身是拉丁字母加数字，而且你拍了照，就不算问题。真正破坏可追溯性的，是没法重新打进邮件或表格的编码。把编码规则问一次、写进规格书，然后每个卷盘标签都拍照，不要靠手抄。",
+          "ar": "لا، إن كان الرمز نفسه بحروف لاتينية وأرقام ولديك صورته. الذي يهدم التتبّع هو رمز لا يمكن إعادة كتابته في بريد أو جدول. اسأل عن نظام الترميز مرة، واكتبه في المواصفة، وصوّر كل ملصق بكرة بدل نسخه.",
+          "es": "No, si el código en sí son letras latinas y dígitos y tiene una foto. Lo que rompe la trazabilidad es un código que no se puede reescribir en un correo o una hoja. Pida el esquema una vez, escríbalo en la especificación y fotografíe cada etiqueta en vez de transcribirla.",
+          "ru": "Нет, если сам код — латиница и цифры, и у вас есть фото. Прослеживаемость ломает код, который нельзя перепечатать в письмо или таблицу. Спросите схему один раз, впишите в спецификацию и фотографируйте каждую этикетку вместо переписывания.",
+          "de": "Nein, wenn der Code selbst lateinische Buchstaben und Ziffern hat und Sie ein Foto davon. Was die Rückverfolgbarkeit bricht, ist ein Code, den man nicht in eine Mail oder Tabelle tippen kann. Fragen Sie das Schema einmal, schreiben Sie es in die Spezifikation und fotografieren Sie jedes Etikett, statt es abzuschreiben.",
+          "fr": "Non, si le code lui-même est en lettres latines et chiffres et que vous en avez la photo. Ce qui casse la traçabilité, c’est un code impossible à retaper dans un mail ou un tableur. Demandez le schéma une fois, inscrivez-le à la spécification, et photographiez chaque étiquette plutôt que de la recopier.",
+          "ja": "コード自体がラテン文字と数字で、写真があれば問題ありません。追跡を壊すのは、メールや表に打ち直せないコードです。体系を一度確認して仕様書に書き、ラベルは転記せず撮影してください。",
+          "ko": "코드 자체가 라틴 문자와 숫자이고 사진이 있으면 문제 없습니다. 추적을 깨는 것은 메일이나 표에 다시 칠 수 없는 코드입니다. 체계를 한 번 확인해 규격서에 적고, 라벨은 옮겨 적지 말고 촬영하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Does this help when the sign is sold on?",
+          "zh": "灯箱转手卖出时这些还有用吗？",
+          "ar": "هل يفيد هذا إن بيعت اللافتة لاحقاً؟",
+          "es": "¿Ayuda si la enseña se revende?",
+          "ru": "Это поможет, если вывеску перепродают?",
+          "de": "Hilft das, wenn das Schild weiterverkauft wird?",
+          "fr": "Cela aide-t-il si l’enseigne est revendue ?",
+          "ja": "看板を転売する場合に役立ちますか。",
+          "ko": "간판을 다시 팔 때 도움이 되나요?"
+        },
+        "a": {
+          "en": "Yes. A folder with the spec, the batch codes and the commissioning numbers is what lets a warranty transfer or a second owner make a claim at all. Most warranties die in a move, not in a failure.",
+          "zh": "有用。一个装着规格书、批次码和调试数字的文件夹，是质保能被转让、或者第二任业主还能索赔的前提。多数质保不是死在失效上，是死在搬家上。",
+          "ar": "نعم. ملف فيه المواصفة ورموز الدفعات وأرقام التشغيل هو ما يسمح بنقل الضمان أو بمطالبة مالك ثانٍ. معظم الضمانات تموت في الانتقال لا في العطل.",
+          "es": "Sí. Una carpeta con la especificación, los códigos de lote y los números de puesta en marcha es lo que permite transferir la garantía o que un segundo propietario reclame. La mayoría de garantías mueren en una mudanza, no en un fallo.",
+          "ru": "Да. Папка со спецификацией, номерами партий и пусковыми числами — то, что позволяет передать гарантию или заявить второму владельцу. Большинство гарантий умирает при переезде, а не при отказе.",
+          "de": "Ja. Ein Ordner mit Spezifikation, Chargencodes und Inbetriebnahmewerten ermöglicht die Übertragung der Garantie oder die Reklamation eines Zweitbesitzers. Die meisten Garantien sterben beim Umzug, nicht am Ausfall.",
+          "fr": "Oui. Un dossier avec la spécification, les codes de lot et les valeurs de mise en service permet de transférer la garantie ou à un second propriétaire de réclamer. La plupart des garanties meurent dans un déménagement, pas dans une panne.",
+          "ja": "はい。仕様書・ロット番号・試運転値のフォルダが、保証の譲渡や第二所有者の請求を可能にします。多くの保証は故障ではなく移設で死にます。",
+          "ko": "네. 규격서, 로트 번호, 시운전 값이 든 폴더가 보증 양도나 두 번째 소유자의 청구를 가능하게 합니다. 대부분의 보증은 고장이 아니라 이전 과정에서 죽습니다."
+        }
+      }
+    ]
   }
 ]
