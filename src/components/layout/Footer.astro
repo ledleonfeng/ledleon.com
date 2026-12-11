@@ -3,6 +3,8 @@ import { getCollection } from 'astro:content';
 import { t } from '../../i18n/ui';
 import { mk } from '../../i18n/market';
 import { gl } from '../../i18n/glossary';
+import { cm } from '../../i18n/commerce';
+import { cl } from '../../i18n/calc';
 import { localizePath, type Lang } from '../../i18n/routes';
 
 interface Props {
@@ -51,6 +53,9 @@ const year = new Date().getFullYear();
           <li><a href={localizePath('/resources/', lang)}>{t(lang, 'nav.resources')}</a></li>
           <li><a href={localizePath('/markets/', lang)}>{mk(lang, 'mk.crumb')}</a></li>
           <li><a href={localizePath('/glossary/', lang)}>{gl(lang, 'gl.crumb')}</a></li>
+          <li><a href={localizePath('/how-to-buy/', lang)}>{cm(lang, 'buy.crumb')}</a></li>
+          <li><a href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')}</a></li>
+          <li><a href={localizePath('/tools/module-count/', lang)}>{cl(lang, 'calc.crumb')}</a></li>
           <li><a href={`${home}#trust`}>{t(lang, 'nav.factory')}</a></li>
           <li><a href={`${home}#countries`}>{t(lang, 'countries.eyebrow')}</a></li>
           <li><a href={`${home}#rfq`}>{t(lang, 'nav.quote')}</a></li>

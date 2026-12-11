@@ -1,0 +1,22 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import ModuleCountPage from '../../../../components/pages/ModuleCountPage.astro';
+import { LANGS, type Lang } from '../../../../i18n/routes';
+import { cl } from '../../../../i18n/calc';
+
+/** English lives at /tools/module-count/; every other registered language is prefixed. */
+export const getStaticPaths = (() =>
+  LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }))) satisfies GetStaticPaths;
+
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${cl(lang, 'calc.title')} — LEDLEON`}
+  description={cl(lang, 'calc.desc')}
+  path="/tools/module-count/"
+>
+  <ModuleCountPage lang={lang} />
+</BaseLayout>

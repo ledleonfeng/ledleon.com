@@ -1,0 +1,262 @@
+---
+import { CALC_FAQ, cl } from '../../i18n/calc';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const home = localizePath('/', lang);
+const selfPath = localizePath('/tools/module-count/', lang);
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: CALC_FAQ.map((f) => ({
+    '@type': 'Question',
+    name: f.q[lang],
+    acceptedAnswer: { '@type': 'Answer', text: f.a[lang] },
+  })),
+};
+
+const appLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: cl(lang, 'calc.h1'),
+  url: `${SITE}${selfPath}`,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Any',
+  inLanguage: lang,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  description: cl(lang, 'calc.desc'),
+};
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `${SITE}${home}` },
+    { '@type': 'ListItem', position: 2, name: cl(lang, 'calc.crumb'), item: `${SITE}${selfPath}` },
+  ],
+};
+---
+
+<section class="s-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={home}>LEDLEON</a>
+      <span class="sep">/</span>
+      <span aria-current="page">{cl(lang, 'calc.crumb')}</span>
+    </nav>
+
+    <h1 style="max-width:26ch">{cl(lang, 'calc.h1')}</h1>
+    <p class="s-intro" style="max-width:70ch">{cl(lang, 'calc.lead')}</p>
+  </div>
+</section>
+
+<section class="sec calc-sec">
+  <div class="wrap calc-grid">
+    <form class="calc-form" id="calc-form">
+      <label>
+        <span>{cl(lang, 'calc.w')}</span>
+        <input id="cw" type="number" inputmode="decimal" min="50" max="20000" step="1" value="1200" />
+      </label>
+      <label>
+        <span>{cl(lang, 'calc.h')}</span>
+        <input id="ch" type="number" inputmode="decimal" min="50" max="20000" step="1" value="800" />
+      </label>
+      <label>
+        <span>{cl(lang, 'calc.depth')}</span>
+        <input id="cd" type="number" inputmode="decimal" min="20" max="600" step="1" value="120" />
+      </label>
+      <label>
+        <span>{cl(lang, 'calc.pitch')}</span>
+        <input id="cp" type="number" inputmode="decimal" min="10" max="600" step="1" value="120" />
+      </label>
+      <label>
+        <span>{cl(lang, 'calc.watt')}</span>
+        <input id="ct" type="number" inputmode="decimal" min="0.05" max="9" step="0.01" value="0.72" />
+      </label>
+    </form>
+
+    <div class="calc-out">
+      <span class="eyebrow">{cl(lang, 'calc.results')}</span>
+      <dl class="s-spec-card">
+        <div class="s-spec-row">
+          <dt>{cl(lang, 'calc.rPitch')}</dt>
+          <dd><bdi dir="ltr"><b id="o-pitch">—</b> mm</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{cl(lang, 'calc.rModules')}</dt>
+          <dd><bdi dir="ltr"><b id="o-mod">—</b></bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{cl(lang, 'calc.rStrings')}</dt>
+          <dd><bdi dir="ltr"><b id="o-str">—</b></bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{cl(lang, 'calc.rWatts')}</dt>
+          <dd><bdi dir="ltr"><b id="o-w">—</b> W</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{cl(lang, 'calc.rPsu')}</dt>
+          <dd><bdi dir="ltr"><b id="o-psu">—</b></bdi></dd>
+        </div>
+      </dl>
+      <p class="calc-note">{cl(lang, 'calc.note')}</p>
+      <p class="calc-rel">
+        <a href={localizePath('/resources/depth-sets-pitch/', lang)}>{cl(lang, 'calc.related')}</a>
+      </p>
+      <a class="btn btn-gold" href="#rfq">{cl(lang, 'calc.cta')} →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec s-faq-sec">
+  <div class="wrap s-faq-grid">
+    <div>
+      <span class="eyebrow">{cl(lang, 'calc.crumb')}</span>
+      <h2>{cl(lang, 'calc.faqTitle')}</h2>
+    </div>
+    <div class="faq">
+      {
+        CALC_FAQ.map((f) => (
+          <details>
+            <summary>{f.q[lang]}</summary>
+            <p>{f.a[lang]}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(appLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+<script is:inline define:vars={{ loc: lang }}>
+  (() => {
+    const $ = (id) => document.getElementById(id);
+    const num = (id, dflt) => {
+      const v = parseFloat($(id).value);
+      return Number.isFinite(v) && v > 0 ? v : dflt;
+    };
+    const nf = new Intl.NumberFormat(loc, { maximumFractionDigits: 1 });
+
+    const sync = (e) => {
+      // depth drives the starting pitch, unless the visitor has typed their own
+      if (e && e.target.id === 'cd' && !$('cp').dataset.touched) {
+        $('cp').value = $('cd').value;
+      }
+    };
+
+    const calc = () => {
+      const w = num('cw', 1200);
+      const h = num('ch', 800);
+      const d = num('cd', 120);
+      const p = Math.max(10, num('cp', d));
+      const t = num('ct', 0.72);
+
+      const cols = Math.ceil(w / p);
+      const rows = Math.ceil(h / p);
+      const mod = cols * rows;
+      const str = Math.ceil(mod / 30);
+      const watts = mod * t;
+      const need = watts / 0.8;
+      const psu = need <= 300 ? '300 W' : need <= 400 ? '400 W' : `${Math.ceil(need / 400)} × 400 W`;
+
+      $('o-pitch').textContent = nf.format(p);
+      $('o-mod').textContent = nf.format(mod);
+      $('o-str').textContent = nf.format(str);
+      $('o-w').textContent = nf.format(Math.round(watts));
+      $('o-psu').textContent = psu;
+    };
+
+    $('cp').addEventListener('input', () => {
+      $('cp').dataset.touched = '1';
+      calc();
+    });
+    ['cw', 'ch', 'cd', 'ct'].forEach((id) => {
+      $(id).addEventListener('input', (e) => {
+        sync(e);
+        calc();
+      });
+    });
+    calc();
+  })();
+</script>
+
+<style>
+  .calc-grid {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1.1fr);
+    gap: 56px;
+    align-items: start;
+  }
+  .calc-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .calc-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .calc-form span {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .calc-form input {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    color: #eef4fa;
+    font-family: var(--font-mono);
+    font-size: 15px;
+    width: 100%;
+  }
+  .calc-form input:focus {
+    outline: none;
+    border-color: var(--gold-line);
+  }
+  .calc-out .s-spec-card {
+    margin-top: 16px;
+  }
+  .calc-out .s-spec-row dd b {
+    font-size: 19px;
+  }
+  .calc-note {
+    margin: 20px 0 24px;
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: #8d9dae;
+    max-width: 62ch;
+  }
+  .calc-rel {
+    margin: -8px 0 24px;
+    font-size: 12.5px;
+  }
+  .calc-rel a {
+    color: var(--gold);
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold-line);
+    padding-bottom: 2px;
+  }
+  @media (max-width: 860px) {
+    .calc-grid {
+      grid-template-columns: 1fr;
+      gap: 34px;
+    }
+  }
+</style>

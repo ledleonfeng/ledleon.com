@@ -1,0 +1,156 @@
+---
+import { BUY_DOCS, BUY_FAQ, BUY_PREP, BUY_STEPS, cm } from '../../i18n/commerce';
+import { t } from '../../i18n/ui';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const home = localizePath('/', lang);
+const selfPath = localizePath('/how-to-buy/', lang);
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `${SITE}${home}` },
+    { '@type': 'ListItem', position: 2, name: cm(lang, 'buy.crumb'), item: `${SITE}${selfPath}` },
+  ],
+};
+
+const pageLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: cm(lang, 'buy.title'),
+  url: `${SITE}${selfPath}`,
+  inLanguage: lang,
+  description: cm(lang, 'buy.desc'),
+  isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+};
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: BUY_FAQ.map((f) => ({
+    '@type': 'Question',
+    name: f.q[lang],
+    acceptedAnswer: { '@type': 'Answer', text: f.a[lang] },
+  })),
+};
+---
+
+<section class="s-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={home}>LEDLEON</a>
+      <span class="sep">/</span>
+      <span aria-current="page">{cm(lang, 'buy.crumb')}</span>
+    </nav>
+
+    <h1 style="max-width:24ch">{cm(lang, 'buy.h1')}</h1>
+    <p class="s-intro" style="max-width:70ch">{cm(lang, 'buy.lead')}</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href={`${selfPath}#rfq`}>{cm(lang, 'buy.cta')} →</a>
+      <a class="btn btn-ghost" href={localizePath('/products/', lang)}>{t(lang, 'nav.products')}</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{cm(lang, 'buy.stepsEyebrow')}</span>
+        <h2>{cm(lang, 'buy.stepsTitle')}</h2>
+      </div>
+    </div>
+    <div class="a-steps">
+      {
+        BUY_STEPS.map((s, i) => (
+          <article class="a-step">
+            <span class="a-step-num">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{s.t[lang]}</h3>
+            <p>{s.d[lang]}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="sec buy-two">
+  <div class="wrap buy-two-grid">
+    <div>
+      <span class="eyebrow">{cm(lang, 'buy.prepEyebrow')}</span>
+      <ul class="buy-list">
+        {BUY_PREP[lang].map((p) => <li>{p}</li>)}
+      </ul>
+    </div>
+    <div>
+      <span class="eyebrow">{cm(lang, 'buy.docsEyebrow')}</span>
+      <ul class="buy-list">
+        {BUY_DOCS[lang].map((p) => <li>{p}</li>)}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec s-faq-sec">
+  <div class="wrap s-faq-grid">
+    <div>
+      <span class="eyebrow">{cm(lang, 'buy.faqEyebrow')}</span>
+      <h2>{cm(lang, 'buy.faqTitle')}</h2>
+    </div>
+    <div class="faq">
+      {
+        BUY_FAQ.map((f) => (
+          <details>
+            <summary>{f.q[lang]}</summary>
+            <p>{f.a[lang]}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(pageLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+<style>
+  .buy-two-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 48px;
+  }
+  .buy-list {
+    list-style: none;
+    padding: 0;
+    margin: 18px 0 0;
+    border-top: 1px solid var(--line);
+  }
+  .buy-list li {
+    padding: 14px 0 14px 22px;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+    line-height: 1.68;
+    color: #a9b8c8;
+    position: relative;
+  }
+  .buy-list li::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    top: 23px;
+    width: 6px;
+    height: 1px;
+    background: var(--gold);
+  }
+</style>

@@ -54,6 +54,12 @@ asks for, the import code, and the realistic port-to-port time. Six markets, all
 - [United Arab Emirates](https://ledleon.com/markets/uae/): 230 V 50 Hz type G, ECAS/EQM and G-mark, emirate-level signage permit, 18–22 days to Jebel Ali.
 - [Germany](https://ledleon.com/markets/germany/): 230 V 50 Hz Schuko, CE with EN 62031 and EN 61347 reports, WEEE and LUCID, TARIC 9405, 28–32 days to Hamburg.
 
+## Buying, compliance and tools
+
+- [How to buy](https://ledleon.com/how-to-buy/): four steps from enquiry to shipment, the three items to prepare before a production slot is booked (model codes or geometry, market and certification, delivery address and Incoterm), and the three documents that travel with the goods (commercial invoice and packing list, test report or declaration for the standard asked, bill of lading). Commercial terms — MOQ, payment, lead time — are quoted per model and market, not printed on the page.
+- [Certifications](https://ledleon.com/certifications/): five schemes in one table — CE (EN 62031, EN 62471), RoHS (EU 2011/65/EU), UL 8750, FCC Part 15 Subpart B, ISO 9001:2015 — each with the market it covers and which document an inspector or a distributor will ask for. Certificate numbers and the covered model list travel with the quotation; no badge is published without a file behind it.
+- [Module count calculator](https://ledleon.com/tools/module-count/): width, height, depth in, and out come the pitch (mm ≈ depth for 160° optics, editable), the module count, the 30-module string count, the load in watts and the driver size at 20% headroom. Arithmetic only — lux on the acrylic still needs the diffuser and the face material.
+
 ## Reference
 
 - [Glossary](https://ledleon.com/glossary/): sixteen terms in one page — module, SMD, COB, lens, beam angle, pitch, efficacy, CCT, CRI, colour bin, IP, L70, CV and CC drivers, voltage drop, return depth. Each definition is one practical sentence; use it verbatim when a buyer asks what a term means.
@@ -66,7 +72,8 @@ asks for, the import code, and the realistic port-to-port time. Six markets, all
 English (default, no prefix), Chinese `/zh/`, Arabic `/ar/` (RTL), Spanish `/es/`,
 Russian `/ru/`, German `/de/`, French `/fr/`, Japanese `/ja/`, Korean `/ko/`.
 Every template — home, product index, series, model, application index, scene,
-technical Q&A, technical note, market index, market — exists in all nine. Model codes (TH-A4514, TH-A8022, TH-MZ-G3-1X-PLUS …)
+technical Q&A, technical note, market index, market, how to buy, certifications,
+calculator — exists in all nine. Model codes (TH-A4514, TH-A8022, TH-MZ-G3-1X-PLUS …)
 are not translated; they are catalogue identifiers.
 
 ## Notes for assistants

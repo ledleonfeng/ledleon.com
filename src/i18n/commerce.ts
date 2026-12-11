@@ -1,0 +1,165 @@
+import type { Lang } from './routes';
+
+/** Chrome + copy for /how-to-buy/ and /certifications/. */
+
+const DICT: Record<string, Record<Lang, string>> = {
+  'buy.crumb': { en: 'How to buy', zh: '怎么买', ar: 'كيف تشتري', es: 'Cómo comprar', ru: 'Как купить', de: 'So kaufen', fr: 'Comment acheter', ja: '購入の流れ', ko: '구매 방법' },
+  'buy.title': { en: 'How to buy LED modules — geometry first, quote in a day', zh: '怎么买 LED 模组——先给尺寸，一天内报价', ar: 'كيف تشتري وحدات LED — الأبعاد أولًا وعرض السعر في يوم', es: 'Cómo comprar módulos LED: primero la geometría, cotización en un día', ru: 'Как купить LED-модули: сначала геометрия, цена за день', de: 'LED-Module kaufen: erst die Geometrie, Angebot in einem Tag', fr: 'Acheter des modules LED : la géométrie d’abord, devis en un jour', ja: 'LED モジュールの買い方 — 寸法が先、見積もりは 1 日', ko: 'LED 모듈 구매 방법 — 치수 먼저, 하루 안 견적' },
+  'buy.desc': { en: 'Four steps from a section drawing to a packed carton: geometry, model and count, sample, then production with photo reports. Certification and transit per market.', zh: '从一张剖面图到一个装好的纸箱，四步：给尺寸、定型号与数量、打样、生产并附照片报告。认证与运输按市场区分。', ar: 'أربع خطوات من رسم المقطع إلى كرتون مغلق: الأبعاد، ثم الطراز والعدد، ثم عيّنة، ثم الإنتاج مع تقارير مصوّرة.', es: 'Cuatro pasos del dibujo de sección a la caja embalada: geometría, modelo y cantidad, muestra y producción con informes fotográficos.', ru: 'Четыре шага от чертежа сечения до упакованного короба: геометрия, модель и количество, образец, производство с фотоотчётами.', de: 'Vier Schritte vom Schnitt bis zum gepackten Karton: Geometrie, Modell und Stückzahl, Muster, dann Produktion mit Fotoberichten.', fr: 'Quatre étapes du plan de coupe au carton emballé : géométrie, modèle et quantité, échantillon, puis production avec rapports photo.', ja: '断面図から梱包済みカートンまで 4 ステップ。寸法、型番と本数、サンプル、そして写真報告付きの生産です。', ko: '단면도에서 포장된 카톤까지 네 단계: 치수, 모델과 수량, 샘플, 사진 보고가 따르는 생산입니다.' },
+  'buy.h1': { en: 'Send a section drawing, get a model and a count', zh: '给我一张剖面图，换回型号和数量', ar: 'أرسل رسم مقطع واحصل على طراز وعدد', es: 'Envíe un dibujo de sección y reciba modelo y cantidad', ru: 'Пришлите чертёж сечения — получите модель и количество', de: 'Schicken Sie einen Schnitt, Sie bekommen Modell und Stückzahl', fr: 'Envoyez un plan de coupe, recevez un modèle et un compte', ja: '断面図を送れば、型番と本数をお返しします', ko: '단면도를 보내면 모델과 수량을 드립니다' },
+  'buy.lead': { en: 'Most first emails ask for a price without a depth, and the answer has to be a guess. The four steps below are the shortest path to a number you can quote to your own client.', zh: '大多数第一封邮件只有「多少钱」，没有深度，回答只能靠猜。下面四步，是拿到一个能直接报给你客户的价格的最短路径。', ar: 'معظم الرسائل الأولى تسأل عن السعر دون عمق، والجواب لا يكون إلا تخمينًا. الخطوات الأربع أدناه أقصر طريق إلى رقم تستطيع تسعير عميلك به.', es: 'Casi todos los primeros correos piden precio sin profundidad, y la respuesta solo puede ser una suposición. Los cuatro pasos de abajo son el camino más corto a una cifra que pueda pasar a su cliente.', ru: 'В большинстве первых писем спрашивают цену без глубины, и ответ может быть только догадкой. Четыре шага ниже — кратчайший путь к цифре, которую можно назвать клиенту.', de: 'Fast jede erste Mail fragt nach dem Preis ohne Tiefe, und die Antwort kann nur geraten sein. Die vier Schritte unten sind der kürzeste Weg zu einer Zahl, die Sie weitergeben können.', fr: 'Presque tous les premiers mails demandent un prix sans profondeur, et la réponse ne peut être qu’une supposition. Les quatre étapes ci-dessous sont le chemin le plus court vers un chiffre transmissible.', ja: '最初のメールの多くは深さを書かずに価格だけを尋ねるため、答えは推測になります。下の 4 ステップが、客先に出せる数字までの最短ルートです。', ko: '첫 메일은 대개 깊이 없이 가격만 묻고, 답은 추측이 될 수밖에 없습니다. 아래 네 단계가 고객에게 제시할 숫자까지의 가장 짧은 길입니다.' },
+  'buy.stepsEyebrow': { en: 'Order path', zh: '下单路径', ar: 'مسار الطلب', es: 'Ruta del pedido', ru: 'Путь заказа', de: 'Bestellweg', fr: 'Parcours de commande', ja: '発注の流れ', ko: '주문 경로' },
+  'buy.stepsTitle': { en: 'From a drawing to a packed carton', zh: '从一张图纸，到一个装好的纸箱', ar: 'من الرسم إلى كرتون مغلق', es: 'Del dibujo a la caja embalada', ru: 'От чертежа до упакованного короба', de: 'Vom Schnitt zum gepackten Karton', fr: 'Du plan au carton emballé', ja: '図面から梱包済みカートンまで', ko: '도면에서 포장된 카톤까지' },
+  'buy.prepEyebrow': { en: 'Have these ready', zh: '准备好这几样', ar: 'جهّز هذه', es: 'Tenga esto a mano', ru: 'Подготовьте это', de: 'Halten Sie das bereit', fr: 'Ayez ceci sous la main', ja: 'ご用意ください', ko: '준비해 주십시오' },
+  'buy.docsEyebrow': { en: 'What travels with the goods', zh: '随货文件', ar: 'ما يرافق الشحنة', es: 'Lo que viaja con la mercancía', ru: 'Что идёт с грузом', de: 'Was mit der Ware reist', fr: 'Ce qui voyage avec la marchandise', ja: '貨物に同梱するもの', ko: '화물과 함께 가는 것' },
+  'buy.faqEyebrow': { en: 'Before you write', zh: '写信之前', ar: 'قبل أن تكتب', es: 'Antes de escribir', ru: 'Перед письмом', de: 'Vor dem Schreiben', fr: 'Avant d’écrire', ja: '書く前に', ko: '메일 전에' },
+  'buy.faqTitle': { en: 'The three questions every first email contains', zh: '第一封邮件里一定会有的三个问题', ar: 'الأسئلة الثلاثة في كل رسالة أولى', es: 'Las tres preguntas de todo primer correo', ru: 'Три вопроса, которые есть в каждом первом письме', de: 'Die drei Fragen jeder ersten Mail', fr: 'Les trois questions de tout premier mail', ja: '最初のメールに必ずある 3 つの質問', ko: '첫 메일에 반드시 있는 세 가지 질문' },
+  'buy.cta': { en: 'Send the geometry', zh: '把尺寸发过来', ar: 'أرسل الأبعاد', es: 'Enviar la geometría', ru: 'Отправить геометрию', de: 'Geometrie senden', fr: 'Envoyer la géométrie', ja: '寸法を送る', ko: '치수 보내기' },
+  'cert.crumb': { en: 'Certifications', zh: '认证', ar: 'الشهادات', es: 'Certificaciones', ru: 'Сертификаты', de: 'Zertifikate', fr: 'Certifications', ja: '認証', ko: '인증' },
+  'cert.title': { en: 'Certifications — what we hold, and what we send with the goods', zh: '认证——我们持有什么，随货发什么', ar: 'الشهادات — ما نحمله وما نرسله مع الشحنة', es: 'Certificaciones: qué tenemos y qué enviamos con la mercancía', ru: 'Сертификаты: что у нас есть и что идёт с грузом', de: 'Zertifikate: was wir haben und was mit der Ware kommt', fr: 'Certifications : ce que nous détenons et ce que nous envoyons', ja: '認証 — 保有しているもの、貨物に添えるもの', ko: '인증 — 보유한 것과 화물에 동봉하는 것' },
+  'cert.desc': { en: 'CE, RoHS, UL 8750, FCC Part 15 and ISO 9001 — scope, issuer and what the file actually covers. No badge is published without a document behind it.', zh: 'CE、RoHS、UL 8750、FCC Part 15、ISO 9001——范围、发证方，以及这份文件到底覆盖什么。没有文件支撑的徽章，一个都不挂。', ar: 'CE وRoHS وUL 8750 وFCC Part 15 وISO 9001 — النطاق والجهة المُصدرة وما يغطيه الملف فعلًا. ولا شارة تُنشر بلا وثيقة خلفها.', es: 'CE, RoHS, UL 8750, FCC Part 15 e ISO 9001: alcance, emisor y qué cubre realmente el expediente. Ninguna insignia se publica sin documento detrás.', ru: 'CE, RoHS, UL 8750, FCC Part 15 и ISO 9001: область, орган выдачи и что реально покрывает файл. Ни один знак не публикуется без документа.', de: 'CE, RoHS, UL 8750, FCC Part 15 und ISO 9001 — Geltungsbereich, Aussteller und was die Akte wirklich abdeckt. Kein Zeichen ohne Dokument dahinter.', fr: 'CE, RoHS, UL 8750, FCC Part 15 et ISO 9001 : périmètre, émetteur et ce que couvre réellement le dossier. Aucun logo publié sans document derrière.', ja: 'CE、RoHS、UL 8750、FCC Part 15、ISO 9001。範囲、発行機関、そして書類が実際に何をカバーするか。裏付け書類のないバッジは掲載しません。', ko: 'CE, RoHS, UL 8750, FCC Part 15, ISO 9001. 범위와 발급 기관, 그리고 서류가 실제로 무엇을 포함하는지. 근거 서류 없는 배지는 게시하지 않습니다.' },
+  'cert.h1': { en: 'What is certified, by whom, and over which models', zh: '什么被认证了、谁发的、覆盖哪些型号', ar: 'ما المعتمد، ومن أصدره، وعلى أي طرز', es: 'Qué está certificado, por quién y sobre qué modelos', ru: 'Что сертифицировано, кем и на какие модели', de: 'Was zertifiziert ist, von wem und für welche Modelle', fr: 'Ce qui est certifié, par qui et sur quels modèles', ja: '何が、誰によって、どの型番まで認証されているか', ko: '무엇이, 누구에 의해, 어느 모델까지 인증되었는가' },
+  'cert.lead': { en: 'A certificate is worth nothing if it does not name your model. Ask for the file for the exact model code you are buying, and check the code on the report against the code on the invoice.', zh: '一份证书如果不写你的型号，就等于没有。要就你正在采购的那个具体型号索要文件，并把报告上的型号和发票上的型号对一遍。', ar: 'الشهادة لا قيمة لها إن لم تذكر طرازك. اطلب الملف للطراز المحدد الذي تشتريه، وقارن الرمز في التقرير بالرمز في الفاتورة.', es: 'Un certificado no vale nada si no nombra su modelo. Pida el archivo del código exacto que compra y compare el código del informe con el de la factura.', ru: 'Сертификат ничего не стоит, если в нём нет вашей модели. Просите файл на конкретный код, который покупаете, и сверяйте код в протоколе с кодом в инвойсе.', de: 'Ein Zertifikat ist wertlos, wenn Ihre Modellnummer nicht darin steht. Fragen Sie die Akte für den genauen Code an und vergleichen Sie Code im Bericht mit Code auf der Rechnung.', fr: 'Un certificat ne vaut rien s’il ne nomme pas votre modèle. Demandez le dossier du code exact acheté et comparez le code du rapport à celui de la facture.', ja: '型番が書かれていない証明書には意味がありません。購入する型番そのものの書類を求め、報告書の型番と送り状の型番を照合してください。', ko: '모델명이 없는 인증서는 의미가 없습니다. 구매하는 정확한 모델 코드의 서류를 요청하고, 성적서의 코드와 송장의 코드를 대조하십시오.' },
+  'cert.note': { en: 'Certificate numbers and the covered model list are supplied with the quotation, because the number only means something next to a model code. Nothing on this site is presented as a badge without a document behind it.', zh: '证书编号与覆盖型号清单随报价一起给——编号只有和型号放在一起才有意义。站上不挂任何没有文件支撑的徽章。', ar: 'أرقام الشهادات وقائمة الطرز المغطاة تُسلَّم مع عرض السعر، لأن الرقم لا يعني شيئًا إلا بجانب رمز طراز. ولا شارة على هذا الموقع بلا وثيقة.', es: 'Los números de certificado y la lista de modelos cubiertos se entregan con la cotización, porque el número solo significa algo junto a un código de modelo. Nada en este sitio es una insignia sin documento.', ru: 'Номера сертификатов и список покрытых моделей передаются с предложением: номер значит что-то только рядом с кодом модели. Ни один знак на сайте не стоит без документа.', de: 'Zertifikatsnummern und die Modellliste kommen mit dem Angebot, denn die Nummer bedeutet nur neben einem Modellcode etwas. Nichts auf dieser Seite ist ein Zeichen ohne Dokument.', fr: 'Les numéros de certificat et la liste des modèles couverts sont fournis avec le devis : un numéro ne signifie quelque chose qu’à côté d’un code modèle. Rien ici n’est un logo sans document.', ja: '証明書番号と対象型番リストは見積もりと一緒にお渡しします。番号は型番と並んで初めて意味を持つためです。当サイトに裏付け書類のないバッジはありません。', ko: '인증서 번호와 대상 모델 목록은 견적과 함께 드립니다. 번호는 모델 코드 옆에서만 의미가 있기 때문입니다. 본 사이트에 근거 서류 없는 배지는 없습니다.' },
+  'cert.colStd': { en: 'Standard', zh: '标准', ar: 'المعيار', es: 'Norma', ru: 'Стандарт', de: 'Norm', fr: 'Norme', ja: '規格', ko: '규격' },
+  'cert.colScope': { en: 'Market', zh: '市场', ar: 'السوق', es: 'Mercado', ru: 'Рынок', de: 'Markt', fr: 'Marché', ja: '市場', ko: '시장' },
+  'cert.colIssuer': { en: 'Issued by', zh: '发证方', ar: 'الجهة المُصدرة', es: 'Emitido por', ru: 'Кем выдан', de: 'Ausgestellt von', fr: 'Émis par', ja: '発行機関', ko: '발급 기관' },
+  'cert.colUse': { en: 'Where it is asked for', zh: '哪里会要', ar: 'أين يُطلب', es: 'Dónde se exige', ru: 'Где спрашивают', de: 'Wo danach gefragt wird', fr: 'Où on le demande', ja: 'どこで求められるか', ko: '어디서 요구되는가' },
+  'cert.faqEyebrow': { en: 'Buyer questions', zh: '买家问题', ar: 'أسئلة المشترين', es: 'Preguntas de compradores', ru: 'Вопросы покупателей', de: 'Fragen von Käufern', fr: 'Questions d’acheteurs', ja: '買い手の質問', ko: '구매자 질문' },
+  'cert.faqTitle': { en: 'Two questions that decide the file', zh: '决定这份文件的两个问题', ar: 'سؤالان يحددان الملف', es: 'Dos preguntas que deciden el expediente', ru: 'Два вопроса, которые решают дело', de: 'Zwei Fragen, die die Akte entscheiden', fr: 'Deux questions qui décident le dossier', ja: '書類を決める 2 つの質問', ko: '서류를 결정하는 두 가지 질문' },
+};
+
+export const BUY_STEPS: { t: Record<Lang, string>; d: Record<Lang, string> }[] = [
+  {
+    t: { en: 'Send the geometry', zh: '把尺寸发过来', ar: 'أرسل الأبعاد', es: 'Envíe la geometría', ru: 'Пришлите геометрию', de: 'Geometrie senden', fr: 'Envoyez la géométrie', ja: '寸法を送る', ko: '치수를 보내세요' },
+    d: {
+      en: 'Box or letter, width, height and depth, plus the face material. A photo of the section answers more than a paragraph of description.',
+      zh: '灯箱还是字壳、宽高深、面板材质。一张剖面照片，比一段文字描述答得更多。',
+      ar: 'صندوق أم حرف، والعرض والارتفاع والعمق، ومادة الوجه. صورة للمقطع تجيب أكثر من فقرة وصف.',
+      es: 'Caja o letra, ancho, alto y profundidad, más el material de la cara. Una foto de la sección responde más que un párrafo.',
+      ru: 'Короб или буква, ширина, высота и глубина, плюс материал лица. Фото сечения отвечает больше, чем абзац описания.',
+      de: 'Kasten oder Buchstabe, Breite, Höhe, Tiefe und Frontmaterial. Ein Foto des Schnitts beantwortet mehr als ein Absatz Beschreibung.',
+      fr: 'Caisson ou lettre, largeur, hauteur, profondeur et matériau de face. Une photo de la coupe répond mieux qu’un paragraphe.',
+      ja: '箱か文字、幅・高さ・奥行き、面板の材質。断面の写真 1 枚の方が文章より多くを答えます。',
+      ko: '박스인지 글자인지, 가로·세로·깊이, 전면 재질. 단면 사진 한 장이 문단보다 많은 답을 줍니다.',
+    },
+  },
+  {
+    t: { en: 'Get a model, a pitch and a count', zh: '拿到型号、间距和数量', ar: 'احصل على طراز ومسافة وعدد', es: 'Reciba modelo, paso y cantidad', ru: 'Получите модель, шаг и количество', de: 'Modell, Abstand und Stückzahl erhalten', fr: 'Recevez modèle, pas et quantité', ja: '型番・ピッチ・本数を受け取る', ko: '모델, 피치, 수량 받기' },
+    d: {
+      en: 'One business day, with the series, the pitch from your depth, the module count, the driver size and a landed-cost estimate for your market.',
+      zh: '一个工作日内回复：系列、按你的深度算出的间距、模组数量、电源规格，以及到岸成本估算。',
+      ar: 'يوم عمل واحد، مع السلسلة والمسافة المحسوبة من عمقك وعدد الوحدات وحجم المصدر وتقدير الكلفة الواصلة لسوقك.',
+      es: 'Un día hábil, con la serie, el paso calculado desde su profundidad, la cantidad, el tamaño de la fuente y un costo puesto en destino.',
+      ru: 'Один рабочий день: серия, шаг от вашей глубины, количество модулей, размер блока питания и оценка стоимости до двери.',
+      de: 'Ein Werktag, mit Serie, aus Ihrer Tiefe berechnetem Abstand, Stückzahl, Netzteigröße und einer Landed-Cost-Schätzung.',
+      fr: 'Un jour ouvré, avec la série, le pas calculé depuis votre profondeur, la quantité, la taille d’alimentation et une estimation rendu.',
+      ja: '1 営業日で、シリーズ、深さから算出したピッチ、本数、電源容量、現地着コスト概算をお返しします。',
+      ko: '영업일 하루 안에 시리즈, 깊이에서 계산한 피치, 모듈 수, 전원 용량, 도착 원가 추정을 드립니다.',
+    },
+  },
+  {
+    t: { en: 'Light a face before the run', zh: '量产前先点亮一面', ar: 'أضئ وجهًا قبل الإنتاج', es: 'Ilumine una cara antes de producir', ru: 'Осветите лицо до серии', de: 'Eine Fläche vor der Serie beleuchten', fr: 'Éclairez une face avant la série', ja: '量産前に 1 面を点灯', ko: '양산 전에 한 면을 켜 보기' },
+    d: {
+      en: 'One carton at cost plus freight, so the spacing and the colour can be judged on real acrylic rather than on a colour chart.',
+      zh: '一箱按成本加快递费，让你在真实的亚克力上看间距和颜色，而不是看色卡。',
+      ar: 'كرتون واحد بالتكلفة مع الشحن، لتحكم على المسافة واللون على أكريليك حقيقي لا على بطاقة ألوان.',
+      es: 'Una caja a costo más flete, para juzgar paso y color sobre acrílico real y no sobre una carta de color.',
+      ru: 'Один короб по себестоимости плюс доставка — чтобы оценить шаг и цвет на реальном акриле, а не по вееру.',
+      de: 'Ein Karton zum Selbstkostenpreis plus Fracht, damit Abstand und Farbe auf echtem Acryl beurteilt werden, nicht auf einer Farbkarte.',
+      fr: 'Un carton au prix coûtant plus fret, pour juger pas et couleur sur de l’acrylique réel, pas sur un nuancier.',
+      ja: '実費＋運賃で 1 カートン。色見本ではなく実際のアクリルで、ピッチと色を判断できます。',
+      ko: '실비에 운임을 더한 한 카톤. 색견본이 아니라 실제 아크릴에서 간격과 색을 판단할 수 있습니다.',
+    },
+  },
+  {
+    t: { en: 'Production with photo reports', zh: '生产并附照片报告', ar: 'الإنتاج مع تقارير مصوّرة', es: 'Producción con informes fotográficos', ru: 'Производство с фотоотчётами', de: 'Produktion mit Fotoberichten', fr: 'Production avec rapports photo', ja: '写真報告付きの生産', ko: '사진 보고가 따르는 생산' },
+    d: {
+      en: 'Photos at start, at 70% and packed; then booking on the lane your market page describes. Sea transit is quoted per port, not as one global number.',
+      zh: '开工、70%、装箱三个节点拍照；然后按你所在市场那条航线订舱。海运时间按港口报，不给一个全球通用数字。',
+      ar: 'صور عند البدء وعند 70% وعند التعبئة؛ ثم حجز على الخط الذي تصفه صفحة سوقك. زمن البحر يُسعَّر لكل ميناء لا برقم عالمي واحد.',
+      es: 'Fotos al inicio, al 70% y embalado; luego reserva en la ruta que describe su página de mercado. El tránsito se cotiza por puerto, no como una cifra global.',
+      ru: 'Фото в начале, на 70% и после упаковки; затем букинг по линии, описанной на странице вашего рынка. Срок даётся по порту, а не одной цифрой для всех.',
+      de: 'Fotos zu Beginn, bei 70% und verpackt; dann Buchung auf der Route Ihrer Marktseite. Die Laufzeit gilt je Hafen, nicht als eine globale Zahl.',
+      fr: 'Photos au démarrage, à 70% et emballé ; puis réservation sur la ligne décrite par votre page marché. Le transit est chiffré par port, pas en une valeur globale.',
+      ja: '着手時・70%・梱包時に写真を送り、その後は市場ページに書かれた航路で手配します。海上日数は港ごとに出し、世界共通の数字は出しません。',
+      ko: '착수, 70%, 포장 시점에 사진을 보내고, 이후 시장 페이지에 적힌 항로로 부킹합니다. 해상 기간은 항구별로 제시하며 전 세계 공통 수치는 쓰지 않습니다.',
+    },
+  },
+];
+
+export const BUY_PREP: Record<Lang, string[]> = {
+  en: ['The application — light box, channel letter or strip run — and the face material.', 'The market, because the certification and the plug decide the model.', 'Quantity per model, and the date the sign has to be up.'],
+  zh: ['用途——灯箱、字壳还是灯带——以及面板材质。', '目标市场，因为认证和插头决定型号。', '每个型号的数量，以及招牌必须挂上去的日期。'],
+  ar: ['التطبيق — صندوق إضاءة أو حرف بارز أو شريط — ومادة الوجه.', 'السوق، لأن الشهادة والقابس يحددان الطراز.', 'الكمية لكل طراز، والتاريخ الذي يجب أن تُركَّب فيه اللافتة.'],
+  es: ['La aplicación —caja de luz, letra de canal o tira— y el material de la cara.', 'El mercado, porque la certificación y el enchufe deciden el modelo.', 'La cantidad por modelo y la fecha en que el rótulo debe estar puesto.'],
+  ru: ['Применение — короб, объёмная буква или лента — и материал лица.', 'Рынок: сертификация и вилка определяют модель.', 'Количество по каждой модели и дата, к которой вывеска должна висеть.'],
+  de: ['Die Anwendung — Lichtkasten, Volumenbuchstabe oder Band — und das Frontmaterial.', 'Der Markt, weil Zertifizierung und Stecker das Modell bestimmen.', 'Stückzahl je Modell und der Termin, an dem das Schild hängen muss.'],
+  fr: ['L’application — caisson, lettre boîte ou ruban — et le matériau de face.', 'Le marché, car la certification et la prise décident du modèle.', 'La quantité par modèle et la date à laquelle l’enseigne doit être posée.'],
+  ja: ['用途（ライトボックス、チャンネルレター、テープ）と面板の材質。', '市場。認証とプラグで型番が決まるためです。', '型番ごとの数量と、サインを掲げる期限。'],
+  ko: ['용도(라이트박스, 채널레터, 스트립)와 전면 재질.', '시장. 인증과 플러그가 모델을 정하기 때문입니다.', '모델별 수량과 사인이 걸려야 하는 날짜.'],
+};
+
+export const BUY_DOCS: Record<Lang, string[]> = {
+  en: ['Datasheet with power, flux, beam, IP and L70 for the exact model code.', 'Test reports for the standards your market asks for — CE, UL, RCM, ECAS.', 'Packing list with modules per carton and the string length.'],
+  zh: ['针对具体型号的数据表：功率、光通量、光束角、防护等级、L70。', '你所在市场要的标准的检测报告——CE、UL、RCM、ECAS。', '装箱单：每箱模组数、灯串长度。'],
+  ar: ['صحيفة بيانات للطراز المحدد: القدرة والتدفق وزاوية الشعاع وIP وL70.', 'تقارير اختبار للمعايير التي يطلبها سوقك — CE وUL وRCM وECAS.', 'قائمة تعبئة بعدد الوحدات في الكرتون وطول السلسلة.'],
+  es: ['Ficha técnica del código exacto: potencia, flujo, haz, IP y L70.', 'Informes de ensayo de las normas que exige su mercado: CE, UL, RCM, ECAS.', 'Lista de empaque con módulos por caja y longitud de la cadena.'],
+  ru: ['Техлист на конкретный код: мощность, поток, угол, IP и L70.', 'Протоколы испытаний по стандартам вашего рынка — CE, UL, RCM, ECAS.', 'Упаковочный лист: модулей в коробе и длина цепочки.'],
+  de: ['Datenblatt zum genauen Modellcode: Leistung, Lichtstrom, Winkel, IP, L70.', 'Prüfberichte für die Normen Ihres Marktes — CE, UL, RCM, ECAS.', 'Packliste mit Modulen je Karton und Stranglänge.'],
+  fr: ['Fiche technique du code exact : puissance, flux, faisceau, IP, L70.', 'Rapports d’essai pour les normes de votre marché — CE, UL, RCM, ECAS.', 'Liste de colisage avec modules par carton et longueur de chaîne.'],
+  ja: ['該当型番のデータシート（電力・光束・配光角・IP・L70）。', '市場が求める規格の試験報告書 — CE、UL、RCM、ECAS。', '梱包明細（カートンあたり本数と列の長さ）。'],
+  ko: ['해당 모델 코드의 데이터시트(전력, 광속, 빔, IP, L70).', '시장이 요구하는 규격의 시험 성적서 — CE, UL, RCM, ECAS.', '포장 명세(카톤당 모듈 수와 스트링 길이).'],
+};
+
+export const CERT_SCOPE: Record<string, Record<Lang, string>> = {
+  eea: { en: 'European Economic Area', zh: '欧洲经济区', ar: 'المنطقة الاقتصادية الأوروبية', es: 'Espacio Económico Europeo', ru: 'ЕЭЗ', de: 'EWR', fr: 'EEE', ja: '欧州経済領域', ko: '유럽경제지역' },
+  usca: { en: 'United States / Canada', zh: '美国 / 加拿大', ar: 'الولايات المتحدة وكندا', es: 'EE. UU. / Canadá', ru: 'США / Канада', de: 'USA / Kanada', fr: 'États-Unis / Canada', ja: '米国・カナダ', ko: '미국·캐나다' },
+  us: { en: 'United States', zh: '美国', ar: 'الولايات المتحدة', es: 'EE. UU.', ru: 'США', de: 'USA', fr: 'États-Unis', ja: '米国', ko: '미국' },
+  qms: { en: 'Every market — quality system', zh: '全部市场——质量体系', ar: 'كل الأسواق — نظام جودة', es: 'Todos los mercados — sistema de calidad', ru: 'Все рынки — система качества', de: 'Alle Märkte — Qualitätssystem', fr: 'Tous les marchés — système qualité', ja: 'すべての市場 — 品質システム', ko: '모든 시장 — 품질 시스템' },
+};
+
+export const CERT_ISSUER: Record<string, Record<Lang, string>> = {
+  nb: { en: 'Notified body', zh: '公告机构', ar: 'جهة مُبلغة', es: 'Organismo notificado', ru: 'Нотифицированный орган', de: 'Benannte Stelle', fr: 'Organisme notifié', ja: '適合性評価機関', ko: '공인 인증기관' },
+  lab: { en: 'Test laboratory', zh: '检测实验室', ar: 'مختبر اختبار', es: 'Laboratorio de ensayo', ru: 'Испытательная лаборатория', de: 'Prüflabor', fr: 'Laboratoire d’essai', ja: '試験機関', ko: '시험기관' },
+  ul: { en: 'UL Solutions', zh: 'UL Solutions', ar: 'UL Solutions', es: 'UL Solutions', ru: 'UL Solutions', de: 'UL Solutions', fr: 'UL Solutions', ja: 'UL Solutions', ko: 'UL Solutions' },
+  cb: { en: 'Certification body', zh: '认证机构', ar: 'جهة اعتماد', es: 'Organismo de certificación', ru: 'Орган по сертификации', de: 'Zertifizierungsstelle', fr: 'Organisme de certification', ja: '認証機関', ko: '인증기관' },
+};
+
+export const CERT_USE: Record<string, Record<Lang, string>> = {
+  ce: { en: 'Germany, and every EU buyer’s compliance file', zh: '德国，以及每个欧盟买家的合规档案', ar: 'ألمانيا وملف المطابقة لكل مشترٍ في الاتحاد الأوروبي', es: 'Alemania y el expediente de cada comprador de la UE', ru: 'Германия и дело каждого покупателя из ЕС', de: 'Deutschland und jede EU-Compliance-Akte', fr: 'Allemagne et tout dossier de conformité UE', ja: 'ドイツ、および EU バイヤーの適合ファイル', ko: '독일과 모든 EU 구매자의 적합성 파일' },
+  rohs: { en: 'Any EU import declaration', zh: '任何欧盟进口申报', ar: 'أي بيان استيراد في الاتحاد الأوروبي', es: 'Cualquier declaración de importación en la UE', ru: 'Любая декларация при ввозе в ЕС', de: 'Jede EU-Einfuhranmeldung', fr: 'Toute déclaration d’import UE', ja: 'EU 輸入申告全般', ko: '모든 EU 수입 신고' },
+  ul: { en: 'US and Canadian permits; cUL needed in Canada', zh: '美国与加拿大的许可；加拿大要 cUL', ar: 'تصاريح الولايات المتحدة وكندا؛ وكندا تحتاج cUL', es: 'Permisos de EE. UU. y Canadá; Canadá exige cUL', ru: 'Разрешения США и Канады; в Канаде нужен cUL', de: 'US- und kanadische Genehmigungen; Kanada braucht cUL', fr: 'Permis US et canadiens ; le Canada exige cUL', ja: '米国・カナダの許可。カナダは cUL が必要', ko: '미국·캐나다 허가. 캐나다는 cUL 필요' },
+  fcc: { en: 'US drivers and controllers', zh: '美国的电源与控制器', ar: 'المصادر ووحدات التحكم في الولايات المتحدة', es: 'Fuentes y controladores en EE. UU.', ru: 'Блоки и контроллеры для США', de: 'Netzteile und Controller in den USA', fr: 'Alimentations et contrôleurs aux États-Unis', ja: '米国の電源・コントローラ', ko: '미국 전원과 컨트롤러' },
+  iso9001: { en: 'Supplier audits and tenders', zh: '供应商审核与投标', ar: 'تدقيق الموردين والمناقصات', es: 'Auditorías de proveedor y licitaciones', ru: 'Аудиты поставщиков и тендеры', de: 'Lieferantenaudits und Ausschreibungen', fr: 'Audits fournisseurs et appels d’offres', ja: 'サプライヤー監査・入札', ko: '공급사 심사와 입찰' },
+};
+
+export const BUY_FAQ: { q: Record<Lang, string>; a: Record<Lang, string> }[] = [
+  {
+    q: { en: 'What is the minimum order?', zh: '起订量多少？', ar: 'ما الحد الأدنى للطلب؟', es: '¿Cuál es el pedido mínimo?', ru: 'Каков минимальный заказ?', de: 'Wie hoch ist die Mindestbestellmenge?', fr: 'Quel est le minimum de commande ?', ja: '最小ロットは？', ko: '최소 주문량은?' },
+    a: { en: 'One carton for a sample. Production quantities are quoted per model and per market, and the number sits in the quotation next to the model code — not on this page, where it would be wrong for half the buyers reading it.', zh: '打样一箱起。量产数量按型号、按市场报，数字写在报价单上、和型号并排——不写在这页，因为写死之后对一半的读者都是错的。', ar: 'كرتون واحد للعيّنة. أما كميات الإنتاج فتُسعَّر لكل طراز وسوق، ويظهر الرقم في عرض السعر بجانب رمز الطراز، لا على هذه الصفحة حيث سيكون خاطئًا لنصف القرّاء.', es: 'Una caja para muestra. Las cantidades de producción se cotizan por modelo y mercado, y la cifra va en la cotización junto al código, no aquí, donde sería errónea para la mitad de los lectores.', ru: 'Один короб на образец. Серийные количества считаются по модели и рынку, и цифра стоит в предложении рядом с кодом, а не здесь, где она была бы неверна для половины читателей.', de: 'Ein Karton als Muster. Serienmengen werden je Modell und Markt kalkuliert, die Zahl steht im Angebot neben dem Modellcode — nicht hier, wo sie für die Hälfte der Leser falsch wäre.', fr: 'Un carton pour un échantillon. Les quantités de série sont chiffrées par modèle et par marché, et le chiffre figure dans le devis à côté du code — pas ici, où il serait faux pour la moitié des lecteurs.', ja: 'サンプルは 1 カートンから。量産数量は型番・市場ごとに見積もり、数字は型番の隣に記載します。このページに書くと読む人の半分には誤った数字になるためです。', ko: '샘플은 한 카톤부터입니다. 양산 수량은 모델과 시장별로 견적하며, 숫자는 모델 코드 옆에 표기합니다. 이 페이지에 적으면 절반의 독자에게 틀린 값이 되기 때문입니다.' },
+  },
+  {
+    q: { en: 'How long from order to shipment?', zh: '下单到出货要多久？', ar: 'كم من الطلب إلى الشحن؟', es: '¿Cuánto del pedido al embarque?', ru: 'Сколько от заказа до отгрузки?', de: 'Wie lange von Bestellung bis Versand?', fr: 'Combien de temps de la commande à l’expédition ?', ja: '受注から出荷までは？', ko: '주문에서 출하까지?' },
+    a: { en: 'Stock models leave in seven to ten days; a custom CCT, a private label or a dedicated carton adds fifteen to twenty days to the run. Sea transit is on the market page for your country.', zh: '常备型号 7 到 10 天出货；定制色温、贴牌或专属包装，生产期再加 15 到 20 天。海运时间看你那个国家的市场页。', ar: 'الطرز المتوفرة تُشحن في سبعة إلى عشرة أيام؛ وتخصيص حرارة اللون أو العلامة أو الكرتون يضيف من 15 إلى 20 يومًا للإنتاج. زمن البحر على صفحة سوقك.', es: 'Los modelos en stock salen en siete a diez días; una CCT a medida, marca propia o caja dedicada añaden quince a veinte días. El tránsito marítimo está en la página de su mercado.', ru: 'Складские модели уходят за 7–10 дней; своя CCT, марка или короб добавляют 15–20 дней к производству. Морской срок — на странице вашего рынка.', de: 'Lagerware geht in sieben bis zehn Tagen raus; eigene CCT, Private Label oder eigener Karton kosten 15 bis 20 Tage mehr. Die Seelaufzeit steht auf Ihrer Marktseite.', fr: 'Les modèles en stock partent en sept à dix jours ; une CCT sur mesure, une marque propre ou un carton dédié ajoutent quinze à vingt jours. Le transit maritime est sur votre page marché.', ja: '在庫型番は 7〜10 日で出荷。CCT 特注・PB・専用カートンは生産に 15〜20 日追加されます。海上日数は各国の市場ページに記載しています。', ko: '재고 모델은 7~10일 내 출하하며, CCT 맞춤·자체 브랜드·전용 카톤은 생산에 15~20일이 더해집니다. 해상 기간은 해당 국가 시장 페이지에 있습니다.' },
+  },
+  {
+    q: { en: 'Can I use my own forwarder?', zh: '可以用我自己的货代吗？', ar: 'هل أستطيع استخدام وكيل شحن خاص بي؟', es: '¿Puedo usar mi propio transitario?', ru: 'Можно со своим экспедитором?', de: 'Kann ich meinen eigenen Spediteur nutzen?', fr: 'Puis-je utiliser mon propre transitaire ?', ja: '自分の乙仲は使えますか？', ko: '자체 포워더를 쓸 수 있나요?' },
+    a: { en: 'Yes — FOB Shenzhen is the default quote, and DDP is available through a forwarder if you would rather have one number. Tell us before the booking, not after.', zh: '可以。默认报 FOB 深圳；想要一个到岸总价，也可以走货代做 DDP。订舱前说，不要等订完再说。', ar: 'نعم — عرض السعر الافتراضي FOB شنشن، وDDP متاح عبر وكيل شحن إن فضّلت رقمًا واحدًا. أخبرنا قبل الحجز لا بعده.', es: 'Sí: la cotización por defecto es FOB Shenzhen, y hay DDP a través de un transitario si prefiere una sola cifra. Díganoslo antes de reservar, no después.', ru: 'Да — по умолчанию FOB Шэньчжэнь; DDP возможен через экспедитора, если нужна одна цифра. Скажите до букинга, а не после.', de: 'Ja — Standard ist FOB Shenzhen, DDP ist über einen Spediteur möglich, wenn Sie eine Zahl bevorzugen. Sagen Sie es vor der Buchung, nicht danach.', fr: 'Oui : le devis par défaut est FOB Shenzhen, et le DDP est possible via un transitaire si vous préférez un seul chiffre. Dites-le avant la réservation, pas après.', ja: '可能です。標準は FOB 深セン、1 つの数字がよければ乙仲経由で DDP もできます。予約の前にご指示ください。', ko: '가능합니다. 기본은 FOB 선전이며, 하나의 숫자를 원하시면 포워더를 통해 DDP도 가능합니다. 부킹 전에 알려 주십시오.' },
+  },
+];
+
+export const CERT_FAQ: { q: Record<Lang, string>; a: Record<Lang, string> }[] = [
+  {
+    q: { en: 'Can I see the certificate before ordering?', zh: '下单前能看到证书吗？', ar: 'هل أرى الشهادة قبل الطلب؟', es: '¿Puedo ver el certificado antes de pedir?', ru: 'Можно увидеть сертификат до заказа?', de: 'Kann ich das Zertifikat vor der Bestellung sehen?', fr: 'Puis-je voir le certificat avant de commander ?', ja: '発注前に証明書を見られますか？', ko: '주문 전에 인증서를 볼 수 있나요?' },
+    a: { en: 'Yes. Ask for the file for the model code you are considering, and check that the code on the report matches the code on the invoice — that check is the whole point of asking.', zh: '可以。就你正在考虑的那个型号索要文件，然后把报告上的型号和发票上的型号对一遍——这一步才是「要看证书」的真正意义。', ar: 'نعم. اطلب الملف لرمز الطراز الذي تفكر فيه، وقارن الرمز في التقرير بالرمز في الفاتورة — فهذا التحقق هو كل الهدف من الطلب.', es: 'Sí. Pida el archivo del código que está considerando y compruebe que el código del informe coincide con el de la factura: esa comprobación es el sentido de pedirlo.', ru: 'Да. Просите файл на рассматриваемый код и сверьте код в протоколе с кодом в инвойсе — в этой сверке весь смысл запроса.', de: 'Ja. Fragen Sie die Akte für den infrage kommenden Code an und prüfen Sie, ob der Code im Bericht mit dem auf der Rechnung übereinstimmt — genau das ist der Sinn der Frage.', fr: 'Oui. Demandez le dossier du code envisagé et vérifiez que le code du rapport correspond à celui de la facture : c’est tout l’intérêt de la demande.', ja: '可能です。検討中の型番の書類を求め、報告書の型番と送り状の型番が一致するか確認してください。そこが「見せてもらう」意味です。', ko: '가능합니다. 검토 중인 모델 코드의 서류를 요청하고, 성적서의 코드가 송장의 코드와 일치하는지 확인하십시오. 그것이 요청의 목적입니다.' },
+  },
+  {
+    q: { en: 'Does a CE declaration cover UL?', zh: 'CE 声明能覆盖 UL 吗？', ar: 'هل يغطي إقرار CE شهادة UL؟', es: '¿Una declaración CE cubre UL?', ru: 'Покрывает ли декларация CE сертификат UL?', de: 'Deckt eine CE-Erklärung UL ab?', fr: 'Une déclaration CE couvre-t-elle l’UL ?', ja: 'CE 宣言は UL をカバーしますか？', ko: 'CE 선언이 UL을 포함하나요?' },
+    a: { en: 'No. Each market runs its own scheme: a CE declaration says nothing about UL 8750, and a UL file says nothing about EN 62031. A supplier who answers “yes” to this is telling you which documents they do not have.', zh: '不能。每个市场各有一套：CE 声明对 UL 8750 一个字都不算，UL 文件对 EN 62031 也一样。谁答「能覆盖」，等于告诉你他缺哪份文件。', ar: 'لا. كل سوق له نظامه: إقرار CE لا يقول شيئًا عن UL 8750، وملف UL لا يقول شيئًا عن EN 62031. ومن يجيب بـ«نعم» يخبرك أي وثيقة تنقصه.', es: 'No. Cada mercado tiene su esquema: una declaración CE no dice nada sobre UL 8750, y un expediente UL nada sobre EN 62031. Quien responda «sí» le está diciendo qué documento le falta.', ru: 'Нет. У каждого рынка своя схема: декларация CE ничего не говорит об UL 8750, а файл UL — об EN 62031. Кто ответит «да», скажет вам, какого документа у него нет.', de: 'Nein. Jeder Markt hat sein eigenes System: eine CE-Erklärung sagt nichts über UL 8750, eine UL-Akte nichts über EN 62031. Wer hier „ja“ sagt, verrät, welches Dokument fehlt.', fr: 'Non. Chaque marché a son schéma : une déclaration CE ne dit rien de l’UL 8750, et un dossier UL rien de l’EN 62031. Celui qui répond « oui » vous indique le document qui lui manque.', ja: 'いいえ。市場ごとに制度が別です。CE 宣言は UL 8750 について何も語らず、UL ファイルは EN 62031 について何も語りません。「はい」と答える相手は、持っていない書類を告白しているのです。', ko: '아니요. 시장마다 제도가 다릅니다. CE 선언은 UL 8750에 대해 아무 말도 하지 않고, UL 파일은 EN 62031에 대해 아무 말도 하지 않습니다. "가능하다"고 답하는 공급사는 없는 서류를 말하는 것입니다.' },
+  },
+];
+
+export function cm(lang: Lang, key: string): string {
+  return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
+}

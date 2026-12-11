@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ModuleCountPage from '../../../components/pages/ModuleCountPage.astro';
+import type { Lang } from '../../../i18n/routes';
+import { cl } from '../../../i18n/calc';
+
+const lang: Lang = 'en';
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${cl(lang, 'calc.title')} — LEDLEON`}
+  description={cl(lang, 'calc.desc')}
+  path="/tools/module-count/"
+>
+  <ModuleCountPage lang={lang} />
+</BaseLayout>
+

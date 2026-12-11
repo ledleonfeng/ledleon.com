@@ -1,0 +1,22 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import CertificationsPage from '../../../components/pages/CertificationsPage.astro';
+import { LANGS, type Lang } from '../../../i18n/routes';
+import { cm } from '../../../i18n/commerce';
+
+/** English lives at /certifications/; every other registered language is prefixed. */
+export const getStaticPaths = (() =>
+  LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }))) satisfies GetStaticPaths;
+
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${cm(lang, 'cert.title')} — LEDLEON`}
+  description={cm(lang, 'cert.desc')}
+  path="/certifications/"
+>
+  <CertificationsPage lang={lang} />
+</BaseLayout>

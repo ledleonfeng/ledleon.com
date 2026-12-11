@@ -1,0 +1,204 @@
+---
+import { getCollection } from 'astro:content';
+import { CERT_FAQ, CERT_ISSUER, CERT_SCOPE, CERT_USE, cm } from '../../i18n/commerce';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { mk } from '../../i18n/market';
+import { SITE } from '../../lib/seo';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const home = localizePath('/', lang);
+const selfPath = localizePath('/certifications/', lang);
+
+const certs = (await getCollection('certifications')).sort((a, b) => a.data.id.localeCompare(b.data.id));
+
+const scopeKey: Record<string, string> = {
+  ce: 'eea',
+  rohs: 'eea',
+  ul: 'usca',
+  fcc: 'us',
+  iso9001: 'qms',
+};
+
+const issuerKey: Record<string, string> = {
+  ce: 'nb',
+  rohs: 'lab',
+  ul: 'ul',
+  fcc: 'lab',
+  iso9001: 'cb',
+};
+
+const rows = certs.map((c) => ({
+  id: c.data.id,
+  name: c.data.name,
+  standard: c.data.standard,
+  scope: CERT_SCOPE[scopeKey[c.data.id]]?.[lang] ?? c.data.scope,
+  issuer: CERT_ISSUER[issuerKey[c.data.id]]?.[lang] ?? c.data.issuer,
+  use: CERT_USE[c.data.id]?.[lang] ?? '',
+}));
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `${SITE}${home}` },
+    { '@type': 'ListItem', position: 2, name: cm(lang, 'cert.crumb'), item: `${SITE}${selfPath}` },
+  ],
+};
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: CERT_FAQ.map((f) => ({
+    '@type': 'Question',
+    name: f.q[lang],
+    acceptedAnswer: { '@type': 'Answer', text: f.a[lang] },
+  })),
+};
+---
+
+<section class="s-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={home}>LEDLEON</a>
+      <span class="sep">/</span>
+      <span aria-current="page">{cm(lang, 'cert.crumb')}</span>
+    </nav>
+
+    <h1 style="max-width:26ch">{cm(lang, 'cert.h1')}</h1>
+    <p class="s-intro" style="max-width:70ch">{cm(lang, 'cert.lead')}</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href={localizePath('/how-to-buy/', lang)}>{cm(lang, 'buy.crumb')} →</a>
+      <a class="btn btn-ghost" href={localizePath('/markets/', lang)}>{mk(lang, 'mk.crumb')}</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec cert-sec">
+  <div class="wrap">
+    <div class="cert-table">
+      <div class="cert-row cert-head">
+        <span>{cm(lang, 'cert.colStd')}</span>
+        <span>{cm(lang, 'cert.colScope')}</span>
+        <span>{cm(lang, 'cert.colIssuer')}</span>
+        <span>{cm(lang, 'cert.colUse')}</span>
+      </div>
+      {
+        rows.map((r) => (
+          <div class="cert-row">
+            <span class="cert-name" data-l={cm(lang, 'cert.colStd')}>
+              {r.name}
+              <bdi class="mono cert-std" dir="ltr">{r.standard}</bdi>
+            </span>
+            <span data-l={cm(lang, 'cert.colScope')}>{r.scope}</span>
+            <span data-l={cm(lang, 'cert.colIssuer')}>{r.issuer}</span>
+            <span class="cert-use" data-l={cm(lang, 'cert.colUse')}>{r.use}</span>
+          </div>
+        ))
+      }
+    </div>
+
+    <p class="cert-note">{cm(lang, 'cert.note')}</p>
+  </div>
+</section>
+
+<section class="sec s-faq-sec">
+  <div class="wrap s-faq-grid">
+    <div>
+      <span class="eyebrow">{cm(lang, 'cert.faqEyebrow')}</span>
+      <h2>{cm(lang, 'cert.faqTitle')}</h2>
+    </div>
+    <div class="faq">
+      {
+        CERT_FAQ.map((f) => (
+          <details>
+            <summary>{f.q[lang]}</summary>
+            <p>{f.a[lang]}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+<style>
+  .cert-table {
+    border-top: 1px solid var(--line);
+  }
+  .cert-row {
+    display: grid;
+    grid-template-columns: minmax(180px, 1.2fr) minmax(140px, 1fr) minmax(140px, 1fr) minmax(200px, 1.4fr);
+    gap: 24px;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 13.5px;
+    color: #a9b8c8;
+    align-items: baseline;
+  }
+  .cert-head {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .cert-name {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #e8eff7;
+  }
+  .cert-std {
+    font-weight: 400;
+    font-size: 11px;
+    color: #8d9dae;
+    letter-spacing: 0.03em;
+  }
+  .cert-use {
+    color: #96a7b8;
+  }
+  .cert-note {
+    margin: 26px 0 0;
+    padding: 16px 18px;
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius);
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: #c9d6e2;
+    max-width: 88ch;
+  }
+  @media (max-width: 860px) {
+    .cert-head {
+      display: none;
+    }
+    .cert-row {
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding: 18px 0;
+    }
+    .cert-row > span[data-l]::before {
+      content: attr(data-l);
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 9.5px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .cert-name[data-l]::before {
+      display: none;
+    }
+  }
+</style>
