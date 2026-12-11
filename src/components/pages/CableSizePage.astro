@@ -132,6 +132,8 @@ const breadcrumbLd = {
       <p class="calc-note">{cs(lang, 'cs.note')}</p>
       <p class="calc-rel">
         <a href={localizePath('/resources/cable-gauge/', lang)}>{cs(lang, 'cs.related')}</a>
+        <span class="rel-sep">·</span>
+        <a href={localizePath('/tools/voltage-drop/', lang)}>{vd(lang, 'tools.t2name')} {lang === "ar" ? "←" : "→"}</a>
       </p>
       <a class="btn btn-gold" href="#rfq">{cs(lang, 'cs.cta')} →</a>
     </div>
@@ -306,7 +308,28 @@ const breadcrumbLd = {
     line-height: 1.75;
     max-width: 56ch;
   }
-  @media (max-width: 860px) {
+.calc-note {
+    margin: 20px 0 24px;
+    font-size: 12.5px;
+    line-height: 1.7;
+    color: #8d9dae;
+    max-width: 62ch;
+  }
+  .calc-rel {
+    margin: -8px 0 24px;
+    font-size: 12.5px;
+  }
+  .rel-sep {
+    margin: 0 6px;
+    opacity: 0.45;
+  }
+  .calc-rel a {
+    color: var(--gold);
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold-line);
+    padding-bottom: 2px;
+  }
+    @media (max-width: 860px) {
     .calc-grid {
       grid-template-columns: 1fr;
       gap: 34px;
