@@ -37,6 +37,8 @@ Long-form notes on the numbers buyers argue about, one question per page, same n
 - [12 V or 24 V — where the decision is actually made](https://ledleon.com/resources/12v-vs-24v/): same watts at double the voltage halve the current; with the same cable the percentage drop at 24 V is about a quarter of the drop at 12 V, which is what sets run length.
 - [Moulded or potted — the lens decides the seal](https://ledleon.com/resources/moulded-vs-potted/): injection-moulded lens-and-housing versus resin-filled shell: tooling cost, ageing, and which one can be serviced.
 - [Depth sets the pitch — sizing a light box](https://ledleon.com/resources/depth-sets-pitch/): the lens-to-acrylic distance decides module spacing; starting ratio pitch (mm) ≈ depth (mm) for 160° optics, with the counting and voltage-drop arithmetic worked through.
+- [Colour consistency — what binning buys](https://ledleon.com/resources/colour-consistency/): same-CCT is not same-colour; MacAdam steps, what a bin code actually fixes, and why a single-bin face and a mixed-bin face look different when one module is swapped.
+- [L70 and warranty — two different numbers](https://ledleon.com/resources/l70-and-warranty/): L70 is an LM-80/TM-21 projection of lumen depreciation, not a test length; warranty covers failures, not dimming; both depend on case temperature.
 
 ## Reference
 

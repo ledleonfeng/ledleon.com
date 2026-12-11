@@ -1049,5 +1049,531 @@
         }
       }
     ]
+  },
+  {
+    "id": "colour-consistency",
+    "order": 5,
+    "date": "2026-12-11",
+    "reading": 4,
+    "series": [
+      "led-modules",
+      "led-strips",
+      "lenses-accessories"
+    ],
+    "title": {
+      "en": "One face, one bin — how colour consistency is actually held",
+      "zh": "一个面一个档——色一致到底是怎么守住的",
+      "ar": "وجه واحد ودرجة واحدة — كيف يُحفظ تناسق اللون فعلًا",
+      "es": "Una cara, un bin: cómo se sostiene de verdad la consistencia de color",
+      "ru": "Одно полотно — один бин: как на самом деле держится цвет",
+      "de": "Eine Fläche, ein Bin — wie Farbe wirklich konstant gehalten wird",
+      "fr": "Une face, un bin — comment la constance de couleur tient vraiment",
+      "ja": "1 つの面に 1 つのビン — 色の均一性はどう守られているか",
+      "ko": "한 면에 한 빈 — 색 일관성은 실제로 어떻게 지켜지는가"
+    },
+    "standfirst": {
+      "en": "Two modules can both be \"3000 K\" and still read as two different whites on the same acrylic. The number on the label is a nominal centre; what decides the face is the bin, and the bin is a region, not a point.",
+      "zh": "两颗模组都可以标「3000 K」，打在同一块亚克力上却是两种白。标签上的数字只是标称中心；决定整个面的是「档」，而档是一片区域，不是一个点。",
+      "ar": "قد تحمل وحدتان تصنيف «3000 K» ومع ذلك تظهران أبيضين مختلفين على الأكريليك نفسه. الرقم على الملصق مركز اسمي، والذي يحسم الوجه هو الدرجة، والدرجة منطقة لا نقطة.",
+      "es": "Dos módulos pueden ser «3000 K» y aun así leerse como dos blancos distintos sobre el mismo acrílico. El número de la etiqueta es un centro nominal; lo que decide la cara es el bin, y el bin es una región, no un punto.",
+      "ru": "Два модуля могут оба быть «3000 K» и всё равно читаться как два разных белых на одном акриле. Число на этикетке — номинальный центр; полотно решает бин, а бин — это область, а не точка.",
+      "de": "Zwei Module können beide »3000 K« sein und auf demselben Acryl trotzdem als zwei verschiedene Weiß erscheinen. Die Zahl auf dem Etikett ist ein nomineller Mittelpunkt; über die Fläche entscheidet das Bin — und ein Bin ist eine Region, kein Punkt.",
+      "fr": "Deux modules peuvent afficher « 3000 K » et se lire comme deux blancs différents sur le même acrylique. Le chiffre de l’étiquette est un centre nominal ; ce qui décide de la face, c’est le bin — et un bin est une région, pas un point.",
+      "ja": "2 つのモジュールがどちらも「3000 K」でも、同じアクリル上では別の白に見えることがあります。ラベルの数字は公称の中心にすぎず、面を決めるのはビンです。そしてビンは点ではなく領域です。",
+      "ko": "두 모듈이 모두 「3000 K」라도 같은 아크릴 위에서 서로 다른 흰색으로 보일 수 있습니다. 라벨의 숫자는 공칭 중심일 뿐이고, 면을 결정하는 것은 빈입니다. 빈은 점이 아니라 영역입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "A bin is a box on the colour map, and boxes have corners",
+          "zh": "档是色度图上的一只盒子，盒子有角",
+          "ar": "الدرجة صندوق على خريطة اللون، وللصندوق زوايا",
+          "es": "Un bin es una caja en el mapa de color, y las cajas tienen esquinas",
+          "ru": "Бин — это прямоугольник на цветовой карте, и у него есть углы",
+          "de": "Ein Bin ist eine Box auf der Farbkarte, und Boxen haben Ecken",
+          "fr": "Un bin est une boîte sur la carte des couleurs, et une boîte a des coins",
+          "ja": "ビンは色度図上の箱で、箱には角がある",
+          "ko": "빈은 색도 지도의 상자이고, 상자에는 모서리가 있다"
+        },
+        "p": {
+          "en": "White LEDs are sorted by their chromaticity coordinates into bins: a bounded region on the CIE map, usually a quadrilateral a few steps wide and slightly taller than wide. Two modules in the same bin can sit in opposite corners of that box and still be called 3000 K — one slightly greener, one slightly pinker. Flux and forward voltage are binned the same way, which is why a reel can be colour-matched and still have a spread of brightness. The label states the bin family; only the bin code states the corner.",
+          "zh": "白光 LED 按色度坐标分档：CIE 图上的一小块封闭区域，通常是个四边形，横向几步、纵向略高一点。同一个档里的两颗模组可以分别落在这只盒子的对角，却都叫 3000 K——一颗偏绿、一颗偏粉。光通量与正向电压也是同样分档，所以一盘料可以颜色对得上、亮度却有分布。标签写的是档的族名，只有档号才说明它落在哪个角。",
+          "ar": "تُفرز وحدات LED البيضاء حسب إحداثيات اللون إلى درجات: منطقة محدودة على خريطة CIE، عادة رباعية الأضلاع بعرض خطوات قليلة وارتفاع أكبر قليلًا. ووحدتان في الدرجة نفسها قد تقعان في زاويتين متقابلتين من الصندوق وتُسمّيان معًا 3000 K — إحداهما أميل للأخضر والأخرى أميل للوردي. والتدفق والجهد الأمامي يُفرزان بالطريقة نفسها، ولهذا قد تتطابق البكرة لونًا ويبقى فيها توزيع في السطوع. الملصق يذكر عائلة الدرجة، ورمز الدرجة وحده يحدد الزاوية.",
+          "es": "Los LED blancos se clasifican por sus coordenadas de cromaticidad en bins: una región acotada del mapa CIE, normalmente un cuadrilátero de pocos pasos de ancho y algo más alto que ancho. Dos módulos del mismo bin pueden estar en esquinas opuestas de esa caja y llamarse ambos 3000 K: uno algo más verde, otro algo más rosado. El flujo y la tensión directa se clasifican igual, por eso una bobina puede coincidir en color y tener dispersión de brillo. La etiqueta indica la familia; solo el código de bin indica la esquina.",
+          "ru": "Белые светодиоды сортируют по координатам цветности на бины: ограниченная область на карте CIE, обычно четырёхугольник шириной в несколько шагов и чуть выше, чем шире. Два модуля из одного бина могут стоять в противоположных углах этого прямоугольника и оба называться 3000 K — один чуть зеленее, другой чуть розовее. Поток и прямое напряжение сортируются так же, поэтому катушка может совпадать по цвету и иметь разброс по яркости. На этикетке — семейство бина; какой именно угол, говорит только код бина.",
+          "de": "Weiße LEDs werden nach ihren Farbkoordinaten in Bins sortiert: eine begrenzte Region auf der CIE-Karte, meist ein Viereck von wenigen Schritten Breite und etwas höher als breit. Zwei Module im selben Bin können in gegenüberliegenden Ecken dieser Box sitzen und beide 3000 K heißen — eines etwas grüner, eines etwas rosiger. Lichtstrom und Flussspannung werden genauso sortiert, deshalb kann eine Rolle farblich passen und trotzdem eine Helligkeitsstreuung haben. Das Etikett nennt die Bin-Familie; nur der Bin-Code nennt die Ecke.",
+          "fr": "Les LED blanches sont triées par coordonnées de chromaticité en bins : une région bornée de la carte CIE, généralement un quadrilatère de quelques pas de large et un peu plus haut que large. Deux modules du même bin peuvent occuper des coins opposés de cette boîte et s’appeler tous deux 3000 K — l’un un peu plus vert, l’autre un peu plus rose. Le flux et la tension directe se trient de la même façon : une bobine peut donc être raccord en couleur et présenter une dispersion de luminosité. L’étiquette donne la famille ; seul le code de bin donne le coin.",
+          "ja": "白色 LED は色度座標でビンに分けられます。CIE 図上の限られた領域で、通常は幅数ステップ、縦が少し長い四角形です。同じビンの 2 個が箱の対角に位置しても、どちらも 3000 K と呼ばれます。片方はやや緑寄り、片方はやや桃寄りです。光束と順方向電圧も同じように分けるため、同じリールで色が合っていても明るさに幅が出ます。ラベルはビンの系列を示すだけで、どの角かはビンコードにしか書かれていません。",
+          "ko": "백색 LED는 색도 좌표로 빈에 분류됩니다. CIE 지도 위의 제한된 영역이며 보통 폭 몇 단계, 세로가 조금 더 긴 사각형입니다. 같은 빈의 두 모듈이 상자의 반대 모서리에 있어도 둘 다 3000 K로 불립니다. 하나는 조금 녹색, 하나는 조금 분홍 쪽입니다. 광속과 순방향 전압도 같은 방식으로 나누므로 같은 릴이 색은 맞아도 밝기 분포가 있을 수 있습니다. 라벨은 빈 계열을 알려 줄 뿐, 어느 모서리인지는 빈 코드만 말합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Tint drift is more visible than colour temperature",
+          "zh": "色偏比色温更容易被看见",
+          "ar": "انزياح الصبغة أظهر من حرارة اللون",
+          "es": "El desvío de tinte se ve más que la temperatura de color",
+          "ru": "Сдвиг оттенка заметнее, чем цветовая температура",
+          "de": "Farbstich fällt stärker auf als die Farbtemperatur",
+          "fr": "La dérive de teinte se voit plus que la température de couleur",
+          "ja": "色温度より色味のずれの方が目につく",
+          "ko": "색온도보다 색조 이탈이 더 눈에 띈다"
+        },
+        "p": {
+          "en": "A buyer asked to compare two panels will forgive 200 K of difference and will point at a green patch immediately. The eye is far more sensitive to distance from the blackbody locus — the green–pink axis — than to position along it. That is why two reels can both measure 4000 K and still fail side by side. On a large white face, and especially at low dimming levels where colour shift is largest, adjacent modules from different duv regions read as stains rather than as light. Ask for the duv tolerance, not only the CCT.",
+          "zh": "让人比对两块面板，200 K 的色温差他能接受，但会立刻指着一块发绿的地方。人眼对「离黑体轨迹多远」（绿—粉这条轴）远比「沿轨迹走到哪」敏感。所以两盘料都能测出 4000 K，并排还是不行。在大面积白光面上，尤其是低亮度调光时色偏最大的那一段，相邻模组只要 duv 分区不同，看上去就是污渍而不是光。要问 duv 公差，不能只问色温。",
+          "ar": "من يُطلب منه مقارنة لوحين سيتجاوز فرق 200 K ويشير فورًا إلى بقعة خضراء. العين أشد حساسية للمسافة عن مسار الجسم الأسود — محور الأخضر والوردي — من موقعها عليه. ولهذا قد يقيس بكرة وبكرة 4000 K وتفشلان جنبًا إلى جنب. وعلى وجه أبيض كبير، وخصوصًا في التعتيم المنخفض حيث يكون انزياح اللون أكبر، تظهر الوحدات المتجاورة من مناطق duv مختلفة كبقع لا كضوء. اطلب تفاوت duv لا حرارة اللون وحدها.",
+          "es": "A quien se le pide comparar dos paneles perdonará 200 K de diferencia y señalará de inmediato una mancha verde. El ojo es mucho más sensible a la distancia al locus del cuerpo negro —el eje verde-rosa— que a la posición sobre él. Por eso dos bobinas pueden medir 4000 K y fallar puestas una al lado de otra. En una cara blanca grande, y sobre todo en regulación baja donde el desvío es mayor, módulos contiguos de regiones duv distintas se leen como manchas, no como luz. Pida la tolerancia de duv, no solo la CCT.",
+          "ru": "Человека, которого просят сравнить две панели, 200 K разницы не смутят, а зелёное пятно он покажет сразу. Глаз гораздо чувствительнее к расстоянию от линии чёрного тела — оси зелёный–розовый — чем к положению вдоль неё. Поэтому две катушки могут обе давать 4000 K и провалиться рядом. На большом белом полотне, особенно при низком диммировании, где сдвиг максимален, соседние модули из разных областей duv читаются как пятна, а не как свет. Спрашивайте допуск duv, а не только CCT.",
+          "de": "Wer zwei Paneele vergleichen soll, verzeiht 200 K Unterschied und zeigt sofort auf eine grüne Stelle. Das Auge reagiert weit empfindlicher auf den Abstand vom Planckschen Kurvenzug — die Grün-Rosa-Achse — als auf die Lage darauf. Deshalb können zwei Rollen beide 4000 K messen und nebeneinander versagen. Auf einer großen weißen Fläche, besonders bei niedriger Dimmung, wo die Verschiebung am größten ist, lesen sich benachbarte Module aus verschiedenen duv-Bereichen als Flecken statt als Licht. Fragen Sie die duv-Toleranz ab, nicht nur die CCT.",
+          "fr": "Celui à qui l’on demande de comparer deux panneaux pardonnera 200 K d’écart et désignera aussitôt une tache verte. L’œil est bien plus sensible à la distance au corps noir — l’axe vert-rose — qu’à la position dessus. C’est pourquoi deux bobines peuvent mesurer 4000 K et échouer côte à côte. Sur une grande face blanche, et surtout en gradation basse où le décalage est maximal, des modules voisins issus de régions duv différentes se lisent comme des taches, non comme de la lumière. Demandez la tolérance duv, pas seulement la CCT.",
+          "ja": "2 枚のパネルを比べるよう言われた人は 200 K の差は許しますが、緑の斑はすぐ指さします。目は黒体軌跡からの距離 — 緑と桃の軸 — に、軌跡上の位置よりはるかに敏感です。だから 2 本のリールがどちらも 4000 K でも並べると合いません。大きな白い面、とくに色ずれが最大になる低調光では、duv 領域の違う隣接モジュールが光ではなく汚れに見えます。CCT だけでなく duv の許容差を確認してください。",
+          "ko": "두 패널을 비교해 달라는 사람은 200 K 차이는 넘어가도 녹색 얼룩은 바로 지적합니다. 눈은 흑체 궤적에서의 거리 — 녹색·분홍 축 — 에 궤적 위 위치보다 훨씬 민감합니다. 그래서 두 릴이 모두 4000 K로 측정되어도 나란히 두면 어긋납니다. 큰 흰 면, 특히 색 이동이 가장 큰 저조도 디밍에서 duv 영역이 다른 인접 모듈은 빛이 아니라 얼룩으로 보입니다. CCT만 묻지 말고 duv 허용차를 확인하십시오."
+        }
+      },
+      {
+        "h": {
+          "en": "What we do to keep a face even",
+          "zh": "我们怎么把一个面守住",
+          "ar": "ما نفعله لإبقاء الوجه منتظمًا",
+          "es": "Lo que hacemos para que una cara quede pareja",
+          "ru": "Что мы делаем, чтобы полотно было ровным",
+          "de": "Was wir tun, damit eine Fläche gleichmäßig bleibt",
+          "fr": "Ce que nous faisons pour garder une face régulière",
+          "ja": "面を均一に保つためにしていること",
+          "ko": "면을 고르게 유지하기 위해 하는 일"
+        },
+        "p": {
+          "en": "One face gets one bin, one lot where the order allows it, and we state the bin code on the packing list rather than \"3000 K\". Where a job is too large for a single lot we measure and sort: modules are grouped by measured chromaticity before they go on the panel, and the groups are kept to separate letters or separate faces rather than mixed inside one. The acrylic is part of the colour: a diffuser with a slight tint shifts the whole face, so the mock-up uses the actual sheet, not a white sample.",
+          "zh": "一个面只用一个档、在订单允许时只用一批，装箱单上写档号而不是「3000 K」。活儿大到一批料不够时，我们实测再分选：上板之前按实测色度分组，各组分别用在不同的字或不同的面，不混在同一个面里。亚克力本身也是颜色的一部分：扩散板带一点点色就会把整个面推走，所以打样用的是实际那张板，不是白样。",
+          "ar": "الوجه الواحد يأخذ درجة واحدة، ودفعة واحدة حيث يسمح الطلب، ونكتب رمز الدرجة في قائمة التعبئة لا عبارة «3000 K». وحين يكون المشروع أكبر من دفعة واحدة نقيس ونفرز: تُجمَّع الوحدات حسب اللون المقيس قبل الصعود على اللوح، وتُحفظ المجموعات لحروف منفصلة أو أوجه منفصلة بدل خلطها في وجه واحد. والأكريليك جزء من اللون: ناشر بميل بسيط يدفع الوجه كله، لذا يستخدم النموذج الصفيحة الفعلية لا عيّنة بيضاء.",
+          "es": "Una cara lleva un bin, y un lote cuando el pedido lo permite, y el código de bin va en el packing list en lugar de «3000 K». Cuando la obra excede un lote, medimos y clasificamos: los módulos se agrupan por cromaticidad medida antes de montarlos, y los grupos se destinan a letras o caras distintas en vez de mezclarse en una. El acrílico forma parte del color: un difusor con un leve tinte desplaza toda la cara, así que la maqueta usa la plancha real, no una muestra blanca.",
+          "ru": "Одно полотно — один бин, и по возможности одна партия, а в упаковочном листе мы пишем код бина, а не «3000 K». Если заказ больше одной партии, мы измеряем и сортируем: перед монтажом модули группируются по измеренной цветности, и группы уходят на разные буквы или разные полотна, а не смешиваются внутри одного. Акрил — часть цвета: диффузор с лёгким оттенком сдвигает всё полотно, поэтому макет делается на реальном листе, а не на белом образце.",
+          "de": "Eine Fläche bekommt ein Bin, und wo der Auftrag es zulässt eine Charge, und wir schreiben den Bin-Code auf die Packliste statt »3000 K«. Ist ein Auftrag größer als eine Charge, messen und sortieren wir: Module werden vor dem Aufbau nach gemessener Farbkoordinate gruppiert, und die Gruppen gehen an getrennte Buchstaben oder getrennte Flächen statt in eine gemischt zu werden. Das Acryl gehört zur Farbe: ein Diffusor mit leichtem Stich verschiebt die ganze Fläche, deshalb nutzt das Muster die echte Platte, nicht ein weißes Musterstück.",
+          "fr": "Une face reçoit un bin, et une seule charge quand la commande le permet, et nous inscrivons le code de bin sur le packing list plutôt que « 3000 K ». Si l’affaire dépasse une charge, nous mesurons et trions : les modules sont groupés par chromaticité mesurée avant la pose, et les groupes partent sur des lettres ou des faces distinctes au lieu d’être mélangés dans une. L’acrylique fait partie de la couleur : un diffuseur légèrement teinté décale toute la face, donc la maquette utilise la plaque réelle, pas un échantillon blanc.",
+          "ja": "1 つの面には 1 つのビン、受注が許す限り 1 ロットとし、梱包明細には「3000 K」ではなくビンコードを書きます。1 ロットを超える案件では測定して選別します。取り付け前に実測色度でまとめ、その群を別の文字や別の面に割り当て、1 つの面で混ぜません。アクリルも色の一部です。わずかに色の付いた拡散板は面全体をずらすため、試作は白い見本ではなく実板で行います。",
+          "ko": "한 면에는 한 빈, 주문이 허락하는 한 한 로트를 쓰고, 포장 명세에는 「3000 K」가 아니라 빈 코드를 적습니다. 한 로트로 부족한 현장은 측정해 선별합니다. 장착 전에 실측 색도로 묶고, 그 그룹을 다른 글자나 다른 면에 배정하며 한 면 안에서 섞지 않습니다. 아크릴도 색의 일부입니다. 살짝 색이 있는 확산판은 면 전체를 밀기 때문에 시제품은 흰 샘플이 아니라 실제 판으로 만듭니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What to put in the purchase order",
+          "zh": "订单上该写什么",
+          "ar": "ما يُكتب في أمر الشراء",
+          "es": "Qué poner en la orden de compra",
+          "ru": "Что вписать в заказ",
+          "de": "Was in die Bestellung gehört",
+          "fr": "Ce qu’il faut écrire dans la commande",
+          "ja": "発注書に書くこと",
+          "ko": "발주서에 적어야 할 것"
+        },
+        "p": {
+          "en": "Write the bin code, the duv tolerance, the CCT and the CRI, and add one sentence: all modules for one face from a single lot. Ask for the chromaticity range in writing, not \"warm white\". If the job is a facade with several faces that will be seen together, say so at quoting stage — it changes how we pull material, and it is far cheaper to plan than to re-shoot. And keep a few spare modules from the same lot: a replacement from next year's production will not match, no matter whose module it is.",
+          "zh": "写档号、duv 公差、色温、显指，再加一句：同一面的模组必须同一批。要书面的色度范围，不要「暖白」两个字。如果是一面立面、几个面会被同时看到，报价阶段就说——这会影响我们怎么备料，提前安排远比事后返工便宜。再留几颗同批的备品：明年产的替换件对不上色，不管是谁家的模组。",
+          "ar": "اكتب رمز الدرجة وتفاوت duv وحرارة اللون ومعامل التلوين، وأضف جملة: كل وحدات الوجه من دفعة واحدة. واطلب نطاق اللون مكتوبًا لا عبارة «أبيض دافئ». وإن كان المشروع واجهة بعدة أوجه تُرى معًا فاذكر ذلك في مرحلة العرض — فهو يغيّر طريقة سحب المواد، والتخطيط أرخص بكثير من إعادة العمل. واحتفظ بوحدات احتياطية من الدفعة نفسها: بديل من إنتاج العام القادم لن يتطابق، أيًّا كان المصنّع.",
+          "es": "Escriba el código de bin, la tolerancia de duv, la CCT y el CRI, y añada una frase: todos los módulos de una cara, de un solo lote. Pida el rango de cromaticidad por escrito, no «blanco cálido». Si es una fachada con varias caras que se verán juntas, dígalo al cotizar: cambia cómo se retira material y planificarlo es mucho más barato que rehacerlo. Y guarde unos módulos de repuesto del mismo lote: un recambio de la producción del año siguiente no coincidirá, sea de quien sea.",
+          "ru": "Пишите код бина, допуск duv, CCT и CRI и добавьте фразу: все модули на одно полотно — из одной партии. Просите диапазон цветности письменно, а не «тёплый белый». Если это фасад с несколькими плоскостями, которые видно вместе, скажите об этом на этапе предложения: от этого зависит, как мы тянем материал, и планировать куда дешевле, чем переделывать. И оставьте несколько запасных модулей из той же партии: замена из производства следующего года не совпадёт, чей бы модуль ни был.",
+          "de": "Schreiben Sie Bin-Code, duv-Toleranz, CCT und CRI, und ergänzen Sie einen Satz: alle Module für eine Fläche aus einer Charge. Verlangen Sie den Farbbereich schriftlich, nicht »warmweiß«. Ist es eine Fassade mit mehreren Flächen, die zusammen gesehen werden, sagen Sie es beim Angebot — das ändert, wie wir Material ziehen, und ist viel billiger zu planen als nachzuarbeiten. Und legen Sie ein paar Ersatzmodule aus derselben Charge zurück: ein Ersatz aus der Produktion des nächsten Jahres passt nicht, gleich von wem das Modul stammt.",
+          "fr": "Écrivez le code de bin, la tolérance duv, la CCT et le CRI, puis une phrase : tous les modules d’une face issus d’une seule charge. Demandez la plage de chromaticité par écrit, pas « blanc chaud ». S’il s’agit d’une façade à plusieurs faces vues ensemble, dites-le au devis : cela change la façon dont nous tirons la matière, et se planifie bien plus économiquement que de refaire. Gardez quelques modules de rechange de la même charge : un remplacement de la production de l’année suivante ne correspondra pas, quel que soit le fabricant.",
+          "ja": "ビンコード、duv 許容差、CCT、CRI を書き、さらに一文を加えます。「1 つの面のモジュールはすべて同一ロット」。色度範囲は「温白色」ではなく書面で求めてください。複数の面を同時に見るファサードなら、見積段階で伝えてください。材料の引き方が変わり、後から直すよりはるかに安く済みます。同じロットの予備モジュールを数個確保してください。翌年生産の代替品は、どこのメーカーでも色が合いません。",
+          "ko": "빈 코드, duv 허용차, CCT, CRI를 쓰고 한 문장을 더합니다. 한 면의 모듈은 모두 같은 로트. 색도 범위는 「온백색」이 아니라 서면으로 요청하십시오. 여러 면을 함께 보는 파사드라면 견적 단계에서 말하십시오. 자재를 끌어오는 방식이 달라지고, 나중에 다시 하는 것보다 훨씬 저렴합니다. 같은 로트의 예비 모듈을 몇 개 남겨 두십시오. 다음 해 생산의 교체품은 어느 제조사든 색이 맞지 않습니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Bin",
+        "text": {
+          "en": "a bounded colour region, not a single point; the code defines the corner",
+          "zh": "一片封闭色域而非一个点；档号决定它落在哪个角",
+          "ar": "منطقة لون محدودة لا نقطة؛ والرمز يحدد الزاوية",
+          "es": "una región de color acotada, no un punto; el código fija la esquina",
+          "ru": "ограниченная область цвета, а не точка; код задаёт угол",
+          "de": "eine begrenzte Farbregion, kein Punkt; der Code bestimmt die Ecke",
+          "fr": "une région de couleur bornée, pas un point ; le code fixe le coin",
+          "ja": "限られた色領域で点ではない。角はコードが決める",
+          "ko": "점이 아닌 제한된 색 영역. 모서리는 코드가 정한다"
+        }
+      },
+      {
+        "code": "CCT",
+        "text": {
+          "en": "position along the blackbody locus — the label value",
+          "zh": "在黑体轨迹上的位置——标签上的那个数",
+          "ar": "الموقع على مسار الجسم الأسود — القيمة على الملصق",
+          "es": "posición sobre el locus del cuerpo negro: el valor de etiqueta",
+          "ru": "положение на линии чёрного тела — то самое число с этикетки",
+          "de": "Lage auf dem Planckschen Kurvenzug — der Etikettwert",
+          "fr": "position sur le corps noir — la valeur d’étiquette",
+          "ja": "黒体軌跡上の位置。ラベルの値",
+          "ko": "흑체 궤적 위 위치. 라벨 값"
+        }
+      },
+      {
+        "code": "duv",
+        "text": {
+          "en": "distance from the locus, the green–pink axis the eye catches first",
+          "zh": "离轨迹的距离，绿—粉这条轴，眼睛最先抓到",
+          "ar": "المسافة عن المسار، محور الأخضر والوردي الذي تلتقطه العين أولًا",
+          "es": "distancia al locus, el eje verde-rosa que el ojo capta primero",
+          "ru": "расстояние до линии, ось зелёный–розовый, её глаз замечает первой",
+          "de": "Abstand zum Kurvenzug, die Grün-Rosa-Achse, die das Auge zuerst fängt",
+          "fr": "distance au locus, l’axe vert-rose que l’œil capte d’abord",
+          "ja": "軌跡からの距離。目が最初に捉える緑と桃の軸",
+          "ko": "궤적에서의 거리. 눈이 가장 먼저 잡는 녹색·분홍 축"
+        }
+      },
+      {
+        "code": "Lot",
+        "text": {
+          "en": "one face, one lot; replacements must come from the same lot",
+          "zh": "一个面一批料；备品必须同批",
+          "ar": "وجه واحد دفعة واحدة؛ والبدائل من الدفعة نفسها",
+          "es": "una cara, un lote; los repuestos del mismo lote",
+          "ru": "одно полотно — одна партия; запас из неё же",
+          "de": "eine Fläche, eine Charge; Ersatz aus derselben Charge",
+          "fr": "une face, une charge ; le rechange vient de la même charge",
+          "ja": "1 面 1 ロット。予備も同じロットから",
+          "ko": "한 면 한 로트. 예비품도 같은 로트에서"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I mix two batches on one face?",
+          "zh": "两个批次的料能混在一个面上吗？",
+          "ar": "هل أخلط دفعتين في وجه واحد؟",
+          "es": "¿Puedo mezclar dos lotes en una cara?",
+          "ru": "Можно ли смешать две партии на одном полотне?",
+          "de": "Kann ich zwei Chargen auf einer Fläche mischen?",
+          "fr": "Puis-je mélanger deux charges sur une face ?",
+          "ja": "2 つのロットを 1 つの面で混ぜられますか。",
+          "ko": "두 로트를 한 면에 섞어도 되나요?"
+        },
+        "a": {
+          "en": "Not if the face will be seen as one surface. Different lots are different bins in practice even when both are labelled 3000 K. Split them by letter or by face, or measure and sort before mounting.",
+          "zh": "只要这个面会被当成一整块看，就不能。不同批次实际就是不同档，哪怕都写着 3000 K。按字、按面分开用，或者上板前实测分选。",
+          "ar": "لا، إن كان الوجه سيُرى سطحًا واحدًا. الدفعات المختلفة درجات مختلفة عمليًا ولو كُتب على الجميع 3000 K. افصلها بالحرف أو بالوجه، أو قِس وافرز قبل التركيب.",
+          "es": "No si la cara se va a ver como una sola superficie. Distintos lotes son distintos bins en la práctica, aunque ambos digan 3000 K. Sepárelos por letra o por cara, o mida y clasifique antes de montar.",
+          "ru": "Нет, если полотно будет восприниматься как одна поверхность. Разные партии на практике — разные бины, даже если обе помечены 3000 K. Делите по буквам или плоскостям либо измеряйте и сортируйте до монтажа.",
+          "de": "Nicht, wenn die Fläche als eine Oberfläche gesehen wird. Verschiedene Chargen sind praktisch verschiedene Bins, auch wenn beide 3000 K tragen. Teilen Sie sie nach Buchstabe oder Fläche, oder messen und sortieren Sie vor der Montage.",
+          "fr": "Pas si la face doit se voir comme une seule surface. Des charges différentes sont en pratique des bins différents, même étiquetées 3000 K. Séparez-les par lettre ou par face, ou mesurez et triez avant la pose.",
+          "ja": "1 つの面として見えるなら不可です。別ロットは、どちらも 3000 K と書かれていても実際には別ビンです。文字や面で分けるか、取り付け前に測定して選別してください。",
+          "ko": "한 면으로 보이는 경우에는 안 됩니다. 다른 로트는 둘 다 3000 K라 적혀 있어도 실제로는 다른 빈입니다. 글자나 면으로 나누거나, 장착 전에 측정해 선별하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a high CRI fix this?",
+          "zh": "高显指能解决这个问题吗？",
+          "ar": "هل يحل معامل التلوين العالي هذه المشكلة؟",
+          "es": "¿Lo arregla un CRI alto?",
+          "ru": "Помогает ли высокий CRI?",
+          "de": "Löst ein hoher CRI das Problem?",
+          "fr": "Un CRI élevé règle-t-il cela ?",
+          "ja": "高演色（CRI）で解決しますか。",
+          "ko": "높은 CRI가 해결하나요?"
+        },
+        "a": {
+          "en": "No. CRI describes how a light renders other colours, not where its own white sits. A 90 CRI module can be far off the locus and still be 90 CRI. The two numbers answer different questions and both belong in the specification.",
+          "zh": "不能。显指说的是这束光照别的颜色像不像，不是它自己的白落在哪里。一颗 90 显指的模组可能离轨迹很远，仍然是 90 显指。两个数回答的是两个问题，规格里都要写。",
+          "ar": "لا. معامل التلوين يصف كيف يعرض الضوء ألوانًا أخرى، لا أين يقع أبيضه هو. وحدة بـ90 CRI قد تكون بعيدة عن المسار وتبقى 90. الرقمان يجيبان عن سؤالين مختلفين وكلاهما مكانه المواصفة.",
+          "es": "No. El CRI describe cómo reproduce otros colores, no dónde está su propio blanco. Un módulo de CRI 90 puede estar muy lejos del locus y seguir siendo CRI 90. Son dos preguntas distintas y ambos números van en la especificación.",
+          "ru": "Нет. CRI описывает, как свет передаёт другие цвета, а не где находится его собственный белый. Модуль с CRI 90 может быть далеко от линии и оставаться CRI 90. Это два разных вопроса, и оба числа должны быть в спецификации.",
+          "de": "Nein. Der CRI beschreibt, wie das Licht andere Farben wiedergibt, nicht wo sein eigenes Weiß liegt. Ein Modul mit CRI 90 kann weit vom Kurvenzug entfernt sein und bleibt CRI 90. Zwei Zahlen, zwei Fragen — beide gehören in die Spezifikation.",
+          "fr": "Non. Le CRI décrit la restitution des autres couleurs, pas la position de son propre blanc. Un module à CRI 90 peut être loin du locus et rester CRI 90. Deux nombres, deux questions : les deux ont leur place dans la spécification.",
+          "ja": "いいえ。CRI は他の色の見え方を示すもので、自身の白の位置ではありません。CRI 90 のモジュールが軌跡から大きく外れることもあります。2 つの数字は別の問いへの答えで、どちらも仕様に書くべきものです。",
+          "ko": "아니요. CRI는 다른 색의 재현을 말하지 자기 흰색의 위치를 말하지 않습니다. CRI 90 모듈이 궤적에서 멀리 있을 수도 있습니다. 두 숫자는 다른 질문의 답이고 둘 다 사양에 들어가야 합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Is 3000 K the same from every supplier?",
+          "zh": "每家的 3000 K 是一样的吗？",
+          "ar": "هل 3000 K نفسها عند كل مورّد؟",
+          "es": "¿Es el mismo 3000 K en todos los proveedores?",
+          "ru": "3000 K у всех поставщиков одинаковы?",
+          "de": "Ist 3000 K bei jedem Lieferanten gleich?",
+          "fr": "Le 3000 K est-il le même chez tous les fournisseurs ?",
+          "ja": "3000 K はどのサプライヤーでも同じですか。",
+          "ko": "3000 K는 공급사마다 같은가요?"
+        },
+        "a": {
+          "en": "No. 3000 K is a nominal point; the bin around it, and the duv tolerance allowed inside that bin, are commercial choices. Two suppliers can both be accurate and still not match each other. Compare samples side by side, on the real acrylic.",
+          "zh": "不一样。3000 K 只是一个标称点；围绕它的档、以及这个档允许的 duv 公差，都是各家自己的商业选择。两家都可能没错，但彼此对不上。并排比样，而且要打在真实的亚克力上比。",
+          "ar": "لا. 3000 K نقطة اسمية؛ والدرجة حولها وتفاوت duv المسموح داخلها اختيارات تجارية. قد يكون المورّدان دقيقين ولا يتطابقان. قارن العيّنات جنبًا إلى جنب على الأكريليك الحقيقي.",
+          "es": "No. 3000 K es un punto nominal; el bin a su alrededor y la tolerancia de duv admitida dentro de ese bin son decisiones comerciales. Dos proveedores pueden ser exactos y no coincidir entre sí. Compare muestras en paralelo, sobre el acrílico real.",
+          "ru": "Нет. 3000 K — номинальная точка; бин вокруг неё и допуск duv внутри этого бина — коммерческий выбор. Два поставщика могут быть точны и всё равно не совпадать друг с другом. Сравнивайте образцы рядом и на реальном акриле.",
+          "de": "Nein. 3000 K ist ein nomineller Punkt; das Bin darum und die darin erlaubte duv-Toleranz sind kaufmännische Entscheidungen. Zwei Lieferanten können beide korrekt sein und trotzdem nicht zueinander passen. Vergleichen Sie Muster nebeneinander, auf dem echten Acryl.",
+          "fr": "Non. 3000 K est un point nominal ; le bin autour et la tolérance duv admise dedans sont des choix commerciaux. Deux fournisseurs peuvent être exacts et ne pas s’accorder entre eux. Comparez les échantillons côte à côte, sur l’acrylique réel.",
+          "ja": "いいえ。3000 K は公称の点で、その周りのビンと、ビン内で許される duv 許容差は各社の商習慣です。2 社とも正確でも互いに合わないことがあります。実アクリルの上でサンプルを並べて比較してください。",
+          "ko": "아니요. 3000 K는 공칭 점이고, 그 주변의 빈과 빈 안에서 허용되는 duv 허용차는 각사의 상업적 선택입니다. 두 공급사가 모두 정확해도 서로 맞지 않을 수 있습니다. 실제 아크릴 위에서 샘플을 나란히 비교하십시오."
+        }
+      }
+    ]
+  },
+  {
+    "id": "l70-and-warranty",
+    "order": 6,
+    "date": "2026-12-11",
+    "reading": 4,
+    "series": [
+      "led-modules",
+      "power-supplies",
+      "custom-oem"
+    ],
+    "title": {
+      "en": "L70 is a projection, a warranty is a promise — and they are not the same number",
+      "zh": "L70 是推算，质保是承诺——两者不是同一个数",
+      "ar": "L70 تقدير والضمان وعد — وليسا الرقم نفسه",
+      "es": "L70 es una proyección y la garantía una promesa: no son el mismo número",
+      "ru": "L70 — это прогноз, гарантия — обещание, и это не одно и то же число",
+      "de": "L70 ist eine Hochrechnung, Garantie ein Versprechen — und beides ist nicht dieselbe Zahl",
+      "fr": "L70 est une projection, la garantie une promesse — et ce n’est pas le même chiffre",
+      "ja": "L70 は推定、保証は約束 — 両者は同じ数字ではない",
+      "ko": "L70은 추정이고 보증은 약속 — 같은 숫자가 아니다"
+    },
+    "standfirst": {
+      "en": "\"L70 50,000 h\" on a datasheet is not a test that ran for six years, and a five-year warranty does not promise the face will still be bright at year five. Read the two numbers separately, and ask at what case temperature the first one was claimed.",
+      "zh": "规格书上的「L70 50,000 h」不是一场跑了六年的试验，五年质保也不承诺第五年这个面还亮。两个数要分开读，而且要问清第一个数是在什么壳温下标出来的。",
+      "ar": "«L70 لخمسين ألف ساعة» في صحيفة البيانات ليست اختبارًا دام ست سنوات، والضمان خمس سنوات لا يعد بأن الوجه سيظل ساطعًا في السنة الخامسة. اقرأ الرقمين منفصلين، واسأل عند أي حرارة جسم صُرّح بالرقم الأول.",
+      "es": "Un «L70 50.000 h» en la ficha no es un ensayo de seis años, y una garantía de cinco años no promete que la cara siga brillante al quinto. Lea los dos números por separado y pregunte a qué temperatura de cápsula se declaró el primero.",
+      "ru": "«L70 50 000 ч» в паспорте — не испытание длиной шесть лет, а гарантия на пять лет не обещает, что полотно будет ярким на пятый год. Читайте эти два числа отдельно и спросите, при какой температуре корпуса заявлено первое.",
+      "de": "»L70 50.000 h« im Datenblatt ist kein sechsjähriger Test, und eine Fünfjahresgarantie verspricht nicht, dass die Fläche im fünften Jahr noch hell ist. Lesen Sie die beiden Zahlen getrennt und fragen Sie, bei welcher Gehäusetemperatur die erste gilt.",
+      "fr": "« L70 50 000 h » sur une fiche n’est pas un essai de six ans, et une garantie de cinq ans ne promet pas que la face sera encore lumineuse la cinquième année. Lisez les deux chiffres séparément et demandez à quelle température de boîtier le premier est déclaré.",
+      "ja": "データシートの「L70 50,000 h」は 6 年走らせた試験ではなく、5 年保証も 5 年目に面が明るいことを約束するものではありません。2 つの数字は別々に読み、前者がどのケース温度での値かを確認してください。",
+      "ko": "데이터시트의 「L70 50,000 h」는 6년짜리 시험이 아니고, 5년 보증도 5년째에 면이 밝다는 약속이 아닙니다. 두 숫자를 따로 읽고, 첫 번째가 어느 케이스 온도에서 나온 값인지 물으십시오."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "What L70 measures, and what it does not",
+          "zh": "L70 量的是什么，不量什么",
+          "ar": "ما يقيسه L70 وما لا يقيسه",
+          "es": "Qué mide L70 y qué no",
+          "ru": "Что измеряет L70, а что нет",
+          "de": "Was L70 misst — und was nicht",
+          "fr": "Ce que mesure L70, et ce qu’il ne mesure pas",
+          "ja": "L70 が測るもの、測らないもの",
+          "ko": "L70이 측정하는 것과 하지 않는 것"
+        },
+        "p": {
+          "en": "L70 is the point where a module is projected to have fallen to 70% of its initial light output. It describes depreciation, not failure: a module at L70 still works, it is simply dimmer than the drawing assumed. That matters on a sign because the whole face ages together, so it stays even — the loss is brightness, not uniformity. Life claims also assume a case temperature; the same module run hotter will not reach the same figure. L70 tells you when to expect a face to look tired, not when something will break.",
+          "zh": "L70 指模组被推算落到初始光通量 70% 的那个点。它讲的是衰减，不是失效：走到 L70 的模组照样能亮，只是比图纸假设的更暗。这在招牌上意味着整面一起老，所以仍然匀——丢的是亮度，不是均匀度。寿命声明还绑着一个壳温；同一颗模组跑得更热，就到不了那个数。L70 告诉你这个面什么时候开始显旧，不告诉你什么时候会坏。",
+          "ar": "L70 هي النقطة التي يُقدَّر عندها أن الوحدة هبطت إلى 70% من تدفقها الأولي. فهي تصف التدهور لا العطل: الوحدة عند L70 ما زالت تعمل، لكنها أخفت مما افترضه الرسم. وهذا يهم في اللافتة لأن الوجه يشيخ كله معًا فيبقى منتظمًا — الخسارة في السطوع لا في الانتظام. كما أن ادعاءات العمر تفترض حرارة جسم معينة؛ والوحدة نفسها إن عملت أسخن فلن تبلغ الرقم ذاته. L70 تخبرك متى يبدو الوجه متعبًا لا متى سيتعطل.",
+          "es": "L70 es el punto en el que se proyecta que un módulo ha caído al 70% de su flujo inicial. Describe depreciación, no fallo: un módulo en L70 sigue funcionando, solo que más apagado de lo que suponía el plano. En un rótulo importa porque la cara envejece entera, así que se mantiene pareja: se pierde brillo, no uniformidad. Las cifras de vida además suponen una temperatura de cápsula; el mismo módulo más caliente no llegará a esa cifra. L70 dice cuándo empezará a verse cansada la cara, no cuándo se romperá algo.",
+          "ru": "L70 — точка, в которой прогнозируется падение до 70% начального светового потока. Это про деградацию, а не про отказ: модуль на уровне L70 работает, просто тусклее, чем предполагал чертёж. Для вывески это значит, что полотно стареет целиком и остаётся ровным — теряется яркость, а не равномерность. Заявленный ресурс ещё и привязан к температуре корпуса: тот же модуль в более горячем режиме до этой цифры не дойдёт. L70 говорит, когда полотно начнёт выглядеть уставшим, а не когда что-то сломается.",
+          "de": "L70 ist der Punkt, an dem ein Modul hochgerechnet auf 70% seines anfänglichen Lichtstroms gefallen ist. Es beschreibt Degradation, nicht Ausfall: ein Modul bei L70 funktioniert noch, es ist nur dunkler als die Zeichnung annahm. Auf einer Leuchtschrift ist das wichtig, weil die ganze Fläche gemeinsam altert und damit gleichmäßig bleibt — verloren geht Helligkeit, nicht Gleichmäßigkeit. Lebensangaben setzen außerdem eine Gehäusetemperatur voraus; dasselbe Modul heißer betrieben erreicht diese Zahl nicht. L70 sagt, wann eine Fläche müde aussieht, nicht wann etwas kaputtgeht.",
+          "fr": "L70 est le point où l’on projette qu’un module est tombé à 70% de son flux initial. Cela décrit une dégradation, pas une panne : un module à L70 fonctionne encore, il est simplement plus sombre que ne le supposait le plan. Sur une enseigne, cela compte parce que toute la face vieillit ensemble et reste donc régulière : on perd de la luminosité, pas de l’uniformité. Les données de durée supposent aussi une température de boîtier ; le même module poussé plus chaud n’atteindra pas ce chiffre. L70 dit quand une face paraîtra fatiguée, pas quand quelque chose cassera.",
+          "ja": "L70 は、モジュールが初期光束の 70% まで低下すると推定される点です。これは劣化を表し、故障ではありません。L70 のモジュールはまだ点灯しており、図面の想定より暗いだけです。サインでは面全体が一緒に劣化するため均一性は保たれ、失うのは明るさです。寿命の主張はケース温度を前提にしており、同じモジュールをより高温で使えばその値には届きません。L70 は面がくたびれて見え始める時期を示すもので、壊れる時期ではありません。",
+          "ko": "L70은 모듈이 초기 광속의 70%로 떨어질 것으로 추정되는 지점입니다. 열화를 말하지 고장을 말하지 않습니다. L70 모듈은 여전히 켜지며, 도면이 가정한 것보다 어두울 뿐입니다. 사인에서는 면 전체가 함께 늙어 균일성은 유지되고, 잃는 것은 밝기입니다. 수명 주장은 케이스 온도를 전제로 하며, 같은 모듈을 더 뜨겁게 쓰면 그 숫자에 이르지 못합니다. L70은 면이 지쳐 보이기 시작하는 시점이지 고장 시점이 아닙니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Where the 50,000 hours come from",
+          "zh": "50000 小时是怎么来的",
+          "ar": "من أين تأتي الخمسون ألف ساعة",
+          "es": "De dónde salen las 50.000 horas",
+          "ru": "Откуда берутся 50 000 часов",
+          "de": "Woher die 50.000 Stunden kommen",
+          "fr": "D’où viennent les 50 000 heures",
+          "ja": "50,000 時間の根拠",
+          "ko": "50,000시간은 어디서 나오는가"
+        },
+        "p": {
+          "en": "Nobody runs a six-year test before printing a datasheet. The usual route is LM-80: a sample lot is aged for a defined number of hours at several case temperatures, with flux measured at intervals. TM-21 then fits that measured curve and extrapolates — and the method bounds how far it may extrapolate, which is why a 6,000-hour dataset supports a claim in the tens of thousands, not a hundred thousand. So the number is a model output. It is only as good as the samples, the temperatures and whether the production module matches the tested one.",
+          "zh": "没有人在印规格书之前先跑六年试验。通常的路径是 LM-80：取一组样品，在几个壳温下老化规定的时长，中途按间隔测光通量。再由 TM-21 拟合这条实测曲线往外推——而这个方法本身规定了最多能推多远，所以 6000 小时的数据撑出的是几万小时，不是十万。也就是说，这个数是模型的输出，它的可信度取决于样品、温度，以及量产件与送检件是否一致。",
+          "ar": "لا أحد يشغّل اختبارًا لست سنوات قبل طباعة صحيفة بيانات. الطريق المعتاد هو LM-80: تُعتَّق دفعة عيّنات لعدد محدد من الساعات عند عدة حرارات جسم، ويُقاس التدفق على فترات. ثم يلائم TM-21 المنحنى المقيس ويستقرئ — والطريقة نفسها تحدّ مدى الاستقراء، ولهذا تدعم بيانات 6000 ساعة رقمًا بعشرات الآلاف لا بمئة ألف. فالرقم مخرَج نموذج، وجودته بقدر جودة العيّنات والحرارات ومطابقة وحدة الإنتاج للوحدة المختبرة.",
+          "es": "Nadie corre un ensayo de seis años antes de imprimir una ficha. La vía habitual es LM-80: un lote de muestras se envejece un número definido de horas a varias temperaturas de cápsula, midiendo el flujo por intervalos. Luego TM-21 ajusta esa curva medida y extrapola, y el método acota hasta dónde puede extrapolar: por eso un conjunto de 6.000 horas sostiene una cifra de decenas de miles, no de cien mil. El número es salida de un modelo. Vale lo que valgan las muestras, las temperaturas y que el módulo de producción coincida con el ensayado.",
+          "ru": "Никто не гоняет шестилетнее испытание перед печатью паспорта. Обычный путь — LM-80: партию образцов старят заданное число часов при нескольких температурах корпуса, измеряя поток через интервалы. Затем TM-21 подгоняет измеренную кривую и экстраполирует, и метод ограничивает, насколько далеко можно уйти: поэтому набор на 6000 часов поддерживает цифру в десятки тысяч, а не в сотню. То есть число — выход модели. Оно не лучше, чем образцы, температуры и совпадение серийного модуля с испытанным.",
+          "de": "Niemand fährt einen sechsjährigen Test, bevor ein Datenblatt gedruckt wird. Der übliche Weg ist LM-80: Eine Mustercharge altert eine definierte Stundenzahl bei mehreren Gehäusetemperaturen, der Lichtstrom wird in Intervallen gemessen. TM-21 passt dann diese Messkurve an und extrapoliert — und die Methode begrenzt, wie weit extrapoliert werden darf; deshalb trägt ein Datensatz von 6.000 Stunden eine Angabe in Zehntausenden, nicht in Hunderttausenden. Die Zahl ist also Modellausgabe. Sie ist nur so gut wie die Muster, die Temperaturen und die Übereinstimmung von Serien- und Prüfmodul.",
+          "fr": "Personne ne lance un essai de six ans avant d’imprimer une fiche. La voie habituelle est LM-80 : un lot d’échantillons vieillit un nombre d’heures défini à plusieurs températures de boîtier, le flux étant mesuré par intervalles. TM-21 ajuste ensuite cette courbe mesurée et extrapole — et la méthode borne la distance d’extrapolation, ce qui explique qu’un jeu de 6 000 heures soutienne une valeur en dizaines de milliers, pas en centaines de milliers. Le chiffre est donc une sortie de modèle. Il vaut ce que valent les échantillons, les températures et la concordance entre module de série et module essayé.",
+          "ja": "データシートを印刷する前に 6 年の試験を回す人はいません。通常は LM-80 です。サンプルロットを複数のケース温度で規定時間だけ劣化させ、定期的に光束を測ります。次に TM-21 がその実測曲線を当てはめて外挿します。この方法は外挿できる範囲を制限しており、6,000 時間のデータが支えるのは数万時間であって十万時間ではありません。つまり数字はモデルの出力です。サンプル、温度、そして量産品が試験品と一致しているかで価値が決まります。",
+          "ko": "데이터시트를 인쇄하기 전에 6년 시험을 돌리는 사람은 없습니다. 보통은 LM-80입니다. 시료 로트를 여러 케이스 온도에서 정해진 시간만큼 노화시키고 일정 간격으로 광속을 측정합니다. 그다음 TM-21이 그 실측 곡선을 맞추어 외삽합니다. 이 방법은 외삽 가능 범위를 제한하므로 6,000시간 데이터가 지지하는 것은 수만 시간이지 십만 시간이 아닙니다. 숫자는 모델의 출력입니다. 시료, 온도, 그리고 양산품이 시험품과 일치하는지에 따라 가치가 달라집니다."
+        }
+      },
+      {
+        "h": {
+          "en": "A warranty covers failure, not dimming",
+          "zh": "质保管的是坏，不管暗",
+          "ar": "الضمان يغطي العطل لا الخفوت",
+          "es": "La garantía cubre el fallo, no el apagado gradual",
+          "ru": "Гарантия покрывает отказ, а не потускнение",
+          "de": "Garantie deckt Ausfall, nicht Abdunkeln",
+          "fr": "La garantie couvre la panne, pas l’assombrissement",
+          "ja": "保証は故障をカバーし、暗くなることはカバーしない",
+          "ko": "보증은 고장을 덮고, 어두워짐은 덮지 않는다"
+        },
+        "p": {
+          "en": "Warranty terms are written around failures you can point at: a module that stops working, water inside the lens, a driver that dies, a batch that will not match. Gradual loss of brightness is normally excluded, because it is a design property rather than a defect — otherwise every mature installation would be a claim. Read the exclusions before comparing two warranties: whether labour and freight are covered matters more than the number of years. A five-year warranty on the module and a two-year one on the driver is a common, honest split; a five-year warranty that only replaces the part, on your freight, is worth less than it sounds.",
+          "zh": "质保条款是围着「指得出来」的失效写的：模组不亮、透镜进水、电源烧掉、一批料对不上色。亮度逐渐下降通常被排除，因为它是设计属性而不是缺陷——不然每个老项目都会变成索赔。比两家的质保，先看免责条款：含不含人工与运费，比写几年更重要。模组五年、电源两年的拆分很常见，也诚实；而「五年只换件、运费你出」，实际价值比听起来小得多。",
+          "ar": "تُكتب شروط الضمان حول أعطال يمكن الإشارة إليها: وحدة تتوقف، ماء داخل العدسة، مشغّل يحترق، دفعة لا تتطابق. أما الفقد التدريجي للسطوع فيُستثنى عادة لأنه خاصية تصميم لا عيب — وإلا لصار كل تركيب قديم مطالبة. اقرأ الاستثناءات قبل مقارنة ضمانين: تغطية الأيدي العاملة والشحن أهم من عدد السنوات. وضمان خمس سنوات للوحدة وسنتين للمشغّل تقسيم شائع وصادق؛ أما «خمس سنوات لاستبدال القطعة فقط وعلى شحنتك» فقيمته أقل بكثير مما يبدو.",
+          "es": "Las condiciones de garantía se escriben sobre fallos señalables: un módulo que deja de funcionar, agua dentro de la lente, un driver que muere, un lote que no coincide. La pérdida gradual de brillo se excluye normalmente, porque es una propiedad de diseño y no un defecto; si no, toda instalación madura sería una reclamación. Lea las exclusiones antes de comparar dos garantías: que cubran mano de obra y flete importa más que los años. Cinco años para el módulo y dos para el driver es un reparto común y honesto; cinco años que solo reponen la pieza, con flete a tu cargo, valen mucho menos de lo que suena.",
+          "ru": "Гарантийные условия пишутся вокруг отказов, на которые можно показать: модуль перестал работать, вода внутри линзы, сгорел драйвер, партия не совпадает по цвету. Постепенная потеря яркости обычно исключена, потому что это свойство конструкции, а не дефект — иначе каждая зрелая установка стала бы рекламацией. Читайте исключения до сравнения гарантий: покрыты ли работа и доставка, важнее числа лет. Пять лет на модуль и два на драйвер — распространённое и честное деление; «пять лет, только замена детали и доставка за ваш счёт» стоит куда меньше, чем звучит.",
+          "de": "Garantiebedingungen sind um Ausfälle herum geschrieben, auf die man zeigen kann: ein Modul, das nicht mehr zündet, Wasser in der Linse, ein Treiber, der stirbt, eine Charge, die nicht passt. Allmählicher Helligkeitsverlust ist normalerweise ausgeschlossen, weil er eine Designeigenschaft und kein Defekt ist — sonst wäre jede gereifte Anlage ein Garantiefall. Lesen Sie die Ausschlüsse, bevor Sie zwei Garantien vergleichen: ob Arbeit und Fracht gedeckt sind, wiegt mehr als die Jahreszahl. Fünf Jahre auf das Modul und zwei auf den Treiber ist eine übliche, ehrliche Teilung; fünf Jahre, die nur das Teil ersetzen, auf Ihrer Fracht, sind deutlich weniger wert, als sie klingen.",
+          "fr": "Les conditions de garantie s’écrivent autour de pannes désignables : un module qui ne s’allume plus, de l’eau dans la lentille, un driver qui meurt, un lot qui ne correspond pas. La perte progressive de luminosité est normalement exclue, car c’est une propriété de conception et non un défaut — sinon toute installation mûre serait une réclamation. Lisez les exclusions avant de comparer deux garanties : la couverture de la main-d’œuvre et du fret pèse plus que le nombre d’années. Cinq ans sur le module et deux sur le driver est un partage courant et honnête ; cinq ans qui ne remplacent que la pièce, fret à votre charge, valent bien moins que ce que cela sonne.",
+          "ja": "保証条件は、指させる故障を中心に書かれます。点かなくなったモジュール、レンズ内の浸水、壊れた電源、色が合わないロットなどです。徐々の明るさ低下は通常除外されます。設計上の性質であって不具合ではなく、そうでなければ成熟した案件がすべてクレームになるからです。2 つの保証を比べる前に除外条項を読んでください。工賃と輸送が含まれるかは年数より重い要素です。モジュール 5 年・電源 2 年という分け方はよくある誠実な形で、「5 年だが部品交換のみ、送料は客負担」は響きよりずっと価値が低いです。",
+          "ko": "보증 조건은 지적할 수 있는 고장을 중심으로 쓰입니다. 켜지지 않는 모듈, 렌즈 안의 물, 죽은 전원, 색이 맞지 않는 로트 등입니다. 점진적 밝기 저하는 보통 제외됩니다. 설계 속성이지 결함이 아니며, 그렇지 않으면 성숙한 현장이 모두 클레임이 되기 때문입니다. 두 보증을 비교하기 전에 면책 조항을 읽으십시오. 공임과 운송비 포함 여부가 연수보다 무겁습니다. 모듈 5년, 전원 2년은 흔하고 정직한 구분이며, 「5년이지만 부품 교체만, 운송비 고객 부담」은 들리는 것보다 훨씬 값이 낮습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The two things that actually shorten life",
+          "zh": "真正缩短寿命的两件事",
+          "ar": "الأمران اللذان يقصّران العمر فعلًا",
+          "es": "Las dos cosas que de verdad acortan la vida",
+          "ru": "Две вещи, которые действительно сокращают ресурс",
+          "de": "Die zwei Dinge, die Lebensdauer wirklich verkürzen",
+          "fr": "Les deux choses qui raccourcissent vraiment la vie",
+          "ja": "実際に寿命を縮める 2 つ",
+          "ko": "실제로 수명을 줄이는 두 가지"
+        },
+        "p": {
+          "en": "Heat and current. Lumen maintenance is driven by junction temperature, and junction temperature follows the current you drive the module at plus the air it sits in; industry rule of thumb is that roughly every 10 °C cooler doubles the time to a given depreciation — an approximation, not a specification. A sealed box with a driver inside runs hotter than the same parts in open air, and a box with no vent on a sunlit facade hotter still. So the practical move is unglamorous: keep the driver below its rated load, give the box a way to breathe, and if a job must be sealed, put the driver outside it.",
+          "zh": "热和电流。光衰由结温决定，而结温取决于你驱动它的电流，加上它所在的那口气；业界经验是「结温每低约 10 °C，衰减到同一水平的时间大致翻倍」——这是估算，不是规格。把电源封在箱里的密闭箱，比同样零件敞着放更热；再赶上向阳立面又没有透气，就更热。所以实际的招很不花哨：电源别跑满、箱体给条透气路、非封不可时把电源放到箱外。",
+          "ar": "الحرارة والتيار. صيانة التدفق تحكمها حرارة الوصلة، وحرارة الوصلة تتبع التيار الذي تشغّل به الوحدة مضافًا إليه الهواء المحيط؛ والقاعدة الصناعية أن كل انخفاض نحو 10 °م يضاعف تقريبًا الزمن للوصول إلى التدهور نفسه — تقدير لا مواصفة. والصندوق المحكم الذي بداخله مشغّل أسخن من الأجزاء نفسها في الهواء الطلق، وأسخن منه صندوق بلا تهوية على واجهة مشمسة. لذا الخطوة العملية غير مبهرة: أبقِ المشغّل دون حمولته المقننة، وامنح الصندوق متنفسًا، وإن لزم الإحكام فضع المشغّل خارجه.",
+          "es": "Calor y corriente. El mantenimiento del flujo lo manda la temperatura de unión, y esa sigue a la corriente con que manejas el módulo más el aire en que vive; la regla de la industria es que cada 10 °C menos aproximadamente duplica el tiempo hasta una depreciación dada: una aproximación, no una especificación. Una caja cerrada con el driver dentro está más caliente que las mismas piezas al aire, y una caja sin ventilación en una fachada soleada, más todavía. Así que la medida práctica es poco glamurosa: driver por debajo de su carga nominal, dar respiradero a la caja y, si hay que sellar, poner el driver fuera.",
+          "ru": "Тепло и ток. Сохранение потока определяется температурой перехода, а она следует за током, на котором работает модуль, плюс воздух вокруг; отраслевое правило — примерно каждые 10 °C ниже удваивают время до заданной деградации, и это приближение, а не спецификация. Герметичный короб с драйвером внутри горячее тех же деталей на открытом воздухе, а короб без вентиляции на солнечном фасаде — ещё горячее. Практический шаг поэтому неэффектен: держать драйвер ниже номинала, дать коробу дышать и, если герметизировать обязательно, вынести драйвер наружу.",
+          "de": "Wärme und Strom. Die Lichtstromerhaltung folgt der Sperrschichttemperatur, und die folgt dem Strom, mit dem Sie das Modul treiben, plus der Luft, in der es sitzt; als Branchenfaustregel verdoppelt etwa alle 10 °C kühler die Zeit bis zu einer gegebenen Degradation — eine Näherung, keine Spezifikation. Ein geschlossener Kasten mit Treiber darin läuft heißer als dieselben Teile an offener Luft, und ein Kasten ohne Entlüftung an einer sonnigen Fassade noch heißer. Die praktische Maßnahme ist unspektakulär: Treiber unter seiner Nennlast halten, dem Kasten Luft lassen und, wo versiegelt werden muss, den Treiber nach außen legen.",
+          "fr": "La chaleur et le courant. Le maintien du flux suit la température de jonction, qui suit le courant appliqué au module plus l’air dans lequel il vit ; la règle empirique du métier veut qu’environ 10 °C de moins doublent le temps jusqu’à une dégradation donnée — une approximation, pas une spécification. Un caisson fermé avec driver à l’intérieur chauffe plus que les mêmes pièces à l’air libre, et un caisson sans ventilation sur une façade ensoleillée davantage. Le geste pratique est peu glorieux : garder le driver sous sa charge nominale, laisser le caisson respirer et, s’il faut sceller, mettre le driver dehors.",
+          "ja": "熱と電流です。光束維持は接合温度で決まり、接合温度は駆動電流と周囲の空気で決まります。業界の経験則では、約 10 °C 低いごとに所定の劣化までの時間がほぼ倍になります。これは近似であり仕様ではありません。電源を内蔵した密閉箱は、同じ部品を開放空気に置くより高温になり、日当たりの良いファサードで通気のない箱はさらに高温になります。実務的な対策は地味です。電源を定格以下で使い、箱に空気の道を残し、密閉が必要なら電源を箱の外に置くことです。",
+          "ko": "열과 전류입니다. 광속 유지는 접합 온도가 결정하고, 접합 온도는 모듈 구동 전류와 주변 공기가 결정합니다. 업계 경험칙으로 약 10 °C 낮을 때마다 주어진 열화까지의 시간이 거의 두 배가 됩니다. 이것은 근사이지 사양이 아닙니다. 전원을 넣은 밀폐 박스는 같은 부품을 개방 공기에 둔 것보다 뜨겁고, 햇볕 받는 파사드에서 통풍이 없는 박스는 더 뜨겁습니다. 실무적 조치는 화려하지 않습니다. 전원을 정격 이하로 쓰고, 박스에 공기 길을 두고, 밀폐가 필요하면 전원을 밖에 두십시오."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "L70",
+        "text": {
+          "en": "70% of initial flux — a depreciation threshold, not a failure point",
+          "zh": "初始光通的 70%——衰减阈值，不是失效点",
+          "ar": "70% من التدفق الأولي — عتبة تدهور لا نقطة عطل",
+          "es": "70% del flujo inicial: umbral de depreciación, no de fallo",
+          "ru": "70% начального потока — порог деградации, а не отказа",
+          "de": "70% des Anfangslichtstroms — eine Degradationsschwelle, kein Ausfallpunkt",
+          "fr": "70% du flux initial — un seuil de dégradation, pas de panne",
+          "ja": "初期光束の 70%。劣化のしきい値で故障点ではない",
+          "ko": "초기 광속의 70%. 열화 임계값이지 고장점이 아님"
+        }
+      },
+      {
+        "code": "LM-80",
+        "text": {
+          "en": "the measured part: hours at defined case temperatures",
+          "zh": "实测那一段：规定壳温下的老化小时数",
+          "ar": "الجزء المقيس: ساعات عند حرارات جسم محددة",
+          "es": "la parte medida: horas a temperaturas de cápsula definidas",
+          "ru": "измеренная часть: часы при заданных температурах корпуса",
+          "de": "der gemessene Teil: Stunden bei definierten Gehäusetemperaturen",
+          "fr": "la partie mesurée : des heures à températures de boîtier définies",
+          "ja": "実測部分。規定ケース温度での時間",
+          "ko": "실측 부분. 정해진 케이스 온도에서의 시간"
+        }
+      },
+      {
+        "code": "TM-21",
+        "text": {
+          "en": "the extrapolation method, with a cap on how far it may go",
+          "zh": "外推方法，且规定了最远能推多远",
+          "ar": "طريقة الاستقراء، بحدّ لما يمكن بلوغه",
+          "es": "el método de extrapolación, con tope de hasta dónde llega",
+          "ru": "метод экстраполяции с ограничением дальности",
+          "de": "die Extrapolationsmethode, mit Obergrenze für die Reichweite",
+          "fr": "la méthode d’extrapolation, avec un plafond de portée",
+          "ja": "外挿手法。到達範囲に上限あり",
+          "ko": "외삽 방법. 도달 범위에 상한이 있음"
+        }
+      },
+      {
+        "code": "Ts",
+        "text": {
+          "en": "the case temperature at which the claim is made — always ask for it",
+          "zh": "声明成立时的壳温——一定要问",
+          "ar": "حرارة الجسم التي عندها يُعلن الرقم — اطلبها دائمًا",
+          "es": "la temperatura de cápsula del dato: pídala siempre",
+          "ru": "температура корпуса, при которой сделано заявление — спрашивайте всегда",
+          "de": "die Gehäusetemperatur der Angabe — immer erfragen",
+          "fr": "la température de boîtier du chiffre — à demander toujours",
+          "ja": "その値のケース温度。必ず確認する",
+          "ko": "그 값의 케이스 온도. 항상 확인할 것"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Does 50,000 h mean it dies at 50,000 h?",
+          "zh": "50000 小时是指到点就坏吗？",
+          "ar": "هل تعني 50,000 ساعة أنها تتعطل عندها؟",
+          "es": "¿50.000 h significa que muere a las 50.000 h?",
+          "ru": "50 000 ч — значит, на этом он умрёт?",
+          "de": "Heißt 50.000 h, dass es bei 50.000 h stirbt?",
+          "fr": "50 000 h signifie-t-il une mort à 50 000 h ?",
+          "ja": "50,000 時間で壊れるという意味ですか。",
+          "ko": "50,000시간이면 죽는다는 뜻인가요?"
+        },
+        "a": {
+          "en": "No. It means the module is projected to be at 70% of its first-day output. At 50,000 hours it is still lighting the sign, at about two-thirds of the brightness the drawing assumed. Plan the installation so that a dimmer face is acceptable, or plan a replacement.",
+          "zh": "不是。它指的是模组被推算落到出厂第一天 70% 的位置。到 50000 小时它还在亮，只是约相当于图纸假设的三分之二亮度。要么在设计时接受「面会变暗」，要么把更换排进计划。",
+          "ar": "لا. تعني أن الوحدة يُقدَّر لها أن تكون عند 70% من إنتاجها في أول يوم. وعند 50,000 ساعة تظل تضيء اللافتة بنحو ثلثي السطوع الذي افترضه الرسم. خطّط بحيث يكون الوجه الأخفت مقبولًا، أو خطّط للاستبدال.",
+          "es": "No. Significa que se proyecta al 70% de su salida del primer día. A las 50.000 horas sigue iluminando el rótulo, a unos dos tercios del brillo supuesto. Planifique para que una cara más apagada sea aceptable, o planifique el recambio.",
+          "ru": "Нет. Это значит, что прогнозируется 70% от первого дня. На 50 000 часах он всё ещё светит — примерно на две трети яркости, которую предполагал чертёж. Планируйте так, чтобы более тусклое полотно было приемлемо, либо планируйте замену.",
+          "de": "Nein. Es heißt, dass das Modul hochgerechnet bei 70% seiner Leistung vom ersten Tag liegt. Bei 50.000 Stunden leuchtet es noch, bei etwa zwei Dritteln der Helligkeit, die die Zeichnung annahm. Planen Sie so, dass eine dunklere Fläche akzeptabel ist, oder planen Sie den Austausch.",
+          "fr": "Non. Cela signifie que le module est projeté à 70% de sa sortie du premier jour. À 50 000 heures, il éclaire encore, à environ deux tiers de la luminosité supposée par le plan. Concevez pour qu’une face plus sombre soit acceptable, ou planifiez le remplacement.",
+          "ja": "いいえ。初日の 70% に達すると推定されるという意味です。50,000 時間でも点灯しており、図面の想定のおよそ 3 分の 2 の明るさです。暗くなった面が許容される設計にするか、交換を計画してください。",
+          "ko": "아니요. 첫날의 70%에 이른다고 추정된다는 뜻입니다. 50,000시간에도 켜져 있으며 도면 가정의 약 3분의 2 밝기입니다. 어두워진 면이 허용되도록 설계하거나 교체를 계획하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Is a five-year warranty the same as L70?",
+          "zh": "五年质保等于 L70 吗？",
+          "ar": "هل ضمان خمس سنوات يساوي L70؟",
+          "es": "¿Una garantía de cinco años equivale a L70?",
+          "ru": "Гарантия пять лет — это то же, что L70?",
+          "de": "Ist eine Fünfjahresgarantie dasselbe wie L70?",
+          "fr": "Une garantie de cinq ans équivaut-elle à L70 ?",
+          "ja": "5 年保証は L70 と同じですか。",
+          "ko": "5년 보증이 L70과 같은가요?"
+        },
+        "a": {
+          "en": "No, and they are measured differently. The warranty covers failure within the term; L70 describes projected depreciation over tens of thousands of hours. A module can be inside warranty and already well below its original brightness, and a module out of warranty can still be running at 80%.",
+          "zh": "不是，而且量法都不一样。质保管的是期限内坏不坏；L70 描述的是几万小时尺度上的推算衰减。一颗模组可以在质保期内、亮度早就掉下去；也可以在质保期外、还跑在 80%。",
+          "ar": "لا، ويُقاسان بطريقتين. الضمان يغطي العطل خلال المدة، وL70 تصف تدهورًا مقدَّرًا على عشرات الآلاف من الساعات. فقد تكون الوحدة داخل الضمان وسطوعها أدنى بكثير من الأصل، وأخرى خارج الضمان وتعمل عند 80%.",
+          "es": "No, y se miden distinto. La garantía cubre el fallo dentro del plazo; L70 describe depreciación proyectada a decenas de miles de horas. Un módulo puede estar en garantía y muy por debajo de su brillo original, y otro fuera de garantía seguir al 80%.",
+          "ru": "Нет, и измеряются они по-разному. Гарантия покрывает отказ в срок; L70 описывает прогноз деградации на десятки тысяч часов. Модуль может быть на гарантии и уже далеко ниже исходной яркости, а может быть вне гарантии и работать на 80%.",
+          "de": "Nein, und sie werden anders gemessen. Die Garantie deckt Ausfälle innerhalb der Frist; L70 beschreibt hochgerechnete Degradation über Zehntausende Stunden. Ein Modul kann in der Garantie sein und längst weit unter seiner Ausgangshelligkeit liegen, ein anderes außerhalb und noch bei 80% laufen.",
+          "fr": "Non, et ils ne se mesurent pas pareil. La garantie couvre la panne dans le délai ; L70 décrit une dégradation projetée sur des dizaines de milliers d’heures. Un module peut être sous garantie et déjà bien sous sa luminosité d’origine, un autre hors garantie et tourner à 80%.",
+          "ja": "いいえ、測り方も違います。保証は期間内の故障をカバーし、L70 は数万時間の推定劣化を表します。保証期間内でも初期の明るさを大きく下回ることはあり、保証外でも 80% で動いていることもあります。",
+          "ko": "아니요, 측정 방식도 다릅니다. 보증은 기간 내 고장을 덮고, L70은 수만 시간 규모의 추정 열화를 말합니다. 보증 기간 안이면서 초기 밝기보다 크게 낮을 수 있고, 보증 밖이면서 80%로 돌아갈 수도 있습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "How much does a hot box cost me?",
+          "zh": "箱子热一点，代价有多大？",
+          "ar": "كم يكلّفني صندوق ساخن؟",
+          "es": "¿Cuánto me cuesta una caja caliente?",
+          "ru": "Насколько дорог горячий короб?",
+          "de": "Was kostet mich ein heißer Kasten?",
+          "fr": "Combien me coûte un caisson chaud ?",
+          "ja": "高温の箱はどれくらいのコストですか。",
+          "ko": "뜨거운 박스는 얼마의 대가인가요?"
+        },
+        "a": {
+          "en": "In projection, a lot: around every 10 °C of extra case temperature roughly halves the time to the same depreciation. In practice the cheapest fix is to keep the driver out of the sealed volume and leave a vent path, which usually costs less than one extra module per face.",
+          "zh": "按推算，代价很大：壳温每高约 10 °C，衰减到同一水平的时间大致减半。实际最便宜的修法是把电源挪出密闭腔、留一条透气路径，通常比每个面多买一颗模组还便宜。",
+          "ar": "بالتقدير كثير: كل زيادة نحو 10 °م في حرارة الجسم تنصّف تقريبًا الزمن للوصول إلى التدهور نفسه. وعمليًا أرخص حل هو إخراج المشغّل من الحجم المحكم وترك مسار تهوية، وهو عادة أرخص من وحدة إضافية لكل وجه.",
+          "es": "En proyección, mucho: cada 10 °C extra de cápsula reduce a la mitad, aproximadamente, el tiempo hasta la misma depreciación. En la práctica lo más barato es sacar el driver del volumen sellado y dejar una vía de ventilación, que suele costar menos que un módulo extra por cara.",
+          "ru": "По прогнозу — много: каждые лишние 10 °C корпуса примерно вдвое сокращают время до той же деградации. На практике дешевле всего вынести драйвер из герметичного объёма и оставить путь воздуху — обычно это дешевле одного лишнего модуля на полотно.",
+          "de": "In der Hochrechnung viel: rund alle 10 °C zusätzlicher Gehäusetemperatur halbieren die Zeit bis zur gleichen Degradation. Praktisch ist die billigste Maßnahme, den Treiber aus dem versiegelten Volumen zu holen und einen Luftweg zu lassen — meist billiger als ein zusätzliches Modul pro Fläche.",
+          "fr": "En projection, beaucoup : environ 10 °C de boîtier en plus divisent par deux le temps jusqu’à la même dégradation. En pratique, le correctif le moins cher est de sortir le driver du volume scellé et de laisser un chemin d’air — souvent moins cher qu’un module supplémentaire par face.",
+          "ja": "推定では大きな差です。ケース温度が約 10 °C 上がるごとに、同じ劣化までの時間はほぼ半分になります。実際に最も安い対策は、電源を密閉体積の外に出し、空気の道を残すことです。面あたりモジュールを 1 個追加するより安く済むのが普通です。",
+          "ko": "추정으로는 큽니다. 케이스 온도가 약 10 °C 오를 때마다 같은 열화까지의 시간이 거의 절반이 됩니다. 실제로 가장 싼 조치는 전원을 밀폐 체적 밖으로 빼고 공기 길을 두는 것이며, 면당 모듈 한 개를 더 사는 것보다 보통 저렴합니다."
+        }
+      }
+    ]
   }
 ]
