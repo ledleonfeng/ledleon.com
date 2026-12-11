@@ -4980,5 +4980,267 @@
         }
       }
     ]
+  },
+  {
+    "id": "acrylic-grade",
+    "order": 20,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "light-box-bars",
+      "led-modules"
+    ],
+    "title": {
+      "en": "The diffuser is a second product, not a sheet",
+      "zh": "扩散板是第二个产品，不是一张板",
+      "ar": "الناشر منتج ثانٍ وليس لوحاً",
+      "es": "El difusor es un segundo producto, no una plancha",
+      "ru": "Рассеиватель — второй продукт, а не лист",
+      "de": "Der Diffusor ist ein zweites Produkt, kein Blech",
+      "fr": "Le diffuseur est un second produit, pas une plaque",
+      "ja": "拡散板は板ではなく、もう 1 つの製品です",
+      "ko": "확산판은 판재가 아니라 두 번째 제품입니다"
+    },
+    "standfirst": {
+      "en": "Acrylic or polystyrene, cast or extruded, 3 mm or 5 mm — three choices that decide transmission, haze and how long the face stays white.",
+      "zh": "亚克力还是聚苯乙烯、浇铸还是挤出、3 mm 还是 5 mm——三个选择决定透光、雾度和这张脸能白多久。",
+      "ar": "أكريليك أم بوليسترين، مصبوب أم مبثوق، 3 مم أم 5 مم — ثلاثة خيارات تحدد النفاذية والضباب ومدة بقاء الوجه أبيض.",
+      "es": "Acrílico o poliestireno, colado o extruido, 3 mm o 5 mm: tres decisiones que fijan transmisión, turbidez y cuánto tiempo sigue blanca la cara.",
+      "ru": "Акрил или полистирол, литьевой или экструзионный, 3 мм или 5 мм — три выбора, определяющие пропускание, мутность и как долго лицо остаётся белым.",
+      "de": "Acryl oder Polystyrol, gegossen oder extrudiert, 3 mm oder 5 mm — drei Entscheidungen, die Transmission, Trübung und Weißdauer festlegen.",
+      "fr": "Acrylique ou polystyrène, coulé ou extrudé, 3 mm ou 5 mm : trois choix qui fixent la transmission, le voile et la durée du blanc.",
+      "ja": "アクリルかポリスチレンか、注型か押し出しか、3 mm か 5 mm か。透過率・ヘイズ・白さの持続を決める 3 つの選択です。",
+      "ko": "아크릴이냐 폴리스티렌이냐, 캐스트냐 압출이냐, 3mm냐 5mm냐. 투과율, 헤이즈, 흰색 유지 기간을 정하는 세 가지 선택입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "It sets the light before the module does",
+          "zh": "它比模组更早决定光的样子",
+          "ar": "هو يحدد الضوء قبل الوحدة",
+          "es": "Fija la luz antes que el módulo",
+          "ru": "Он задаёт свет раньше модуля",
+          "de": "Er bestimmt das Licht vor dem Modul",
+          "fr": "Il fixe la lumière avant le module",
+          "ja": "光を決めるのはモジュールより先にこれです",
+          "ko": "빛은 모듈보다 이 판이 먼저 정합니다"
+        },
+        "p": {
+          "en": "The face is where the customer looks, and every property they judge it by — evenness, whiteness, how well the modules hide, how wide the viewing cone feels — is set by the sheet, not by the LED. A good module behind a cheap diffuser reads as a cheap sign. Put the diffuser into the quotation as a specified part with a grade and a thickness, not as 'white acrylic'.",
+          "zh": "客户看的是这张面，而他们用来判断的每一项——均匀度、白度、模组藏得好不好、视角宽不宽——都由这张板决定，不由灯珠决定。好模组配便宜扩散板，看起来就是便宜灯箱。报价里要把扩散板当成有牌号、有厚度的指定件写进去，不要写成「白色亚克力」。",
+          "ar": "الوجه هو ما ينظر إليه العميل، وكل ما يحكم به عليه — التساوي والبياض ومدى اختفاء الوحدات واتساع زاوية النظر — يحدده اللوح لا الصمام. وحدة جيدة خلف ناشر رخيص تبدو لافتة رخيصة. اكتب الناشر في العرض كقطعة محددة بنوع وسماكة، لا كـ«أكريليك أبيض».",
+          "es": "La cara es lo que mira el cliente, y cada propiedad con la que la juzga —uniformidad, blancura, cuánto se esconden los módulos, amplitud del ángulo— la fija la plancha, no el LED. Un buen módulo tras un difusor barato se lee como cartel barato. En el presupuesto, el difusor va como pieza especificada con grado y espesor, no como «acrílico blanco».",
+          "ru": "Лицо — то, на что смотрит клиент, и все свойства, по которым он судит, — равномерность, белизна, скрытность модулей, ширина угла — задаёт лист, а не светодиод. Хороший модуль за дешёвым рассеивателем выглядит дешёвой вывеской. В смете рассеиватель должен быть указанной деталью с маркой и толщиной, а не «белым акрилом».",
+          "de": "Die Fläche ist das, was der Kunde ansieht, und jede Eigenschaft, nach der er urteilt — Gleichmäßigkeit, Weiß, wie gut die Module verschwinden, wie breit der Blickwinkel wirkt —, bestimmt die Platte, nicht die LED. Ein gutes Modul hinter billigem Diffusor liest sich als billiges Schild. Der Diffusor gehört mit Typ und Dicke ins Angebot, nicht als „weißes Acryl“.",
+          "fr": "La face est ce que le client regarde, et chaque critère dont il juge — uniformité, blancheur, disparition des modules, largeur d’angle — est fixé par la plaque, pas par la LED. Un bon module derrière un diffuseur bon marché se lit comme une enseigne bon marché. Au devis, le diffuseur est une pièce spécifiée avec grade et épaisseur, pas « de l’acrylique blanc ».",
+          "ja": "客が見るのは面であり、均一性・白さ・モジュールの隠れ方・視野角の広さという判断材料はすべて板が決めます。LED ではありません。良いモジュールの後ろに安い拡散板を置くと、安い看板に見えます。見積もりでは「白いアクリル」ではなく、グレードと厚みを指定した部品として書きます。",
+          "ko": "고객이 보는 것은 면이고, 균일도·흰색·모듈이 얼마나 숨는지·시야각은 모두 판이 정합니다. LED가 아닙니다. 좋은 모듈 뒤에 싼 확산판을 두면 싼 간판으로 보입니다. 견적에는 '흰 아크릴'이 아니라 등급과 두께를 지정한 부품으로 적습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Acrylic or polystyrene, and cast or extruded",
+          "zh": "亚克力还是聚苯乙烯，浇铸还是挤出",
+          "ar": "أكريليك أم بوليسترين، ومصبوب أم مبثوق",
+          "es": "Acrílico o poliestireno, y colado o extruido",
+          "ru": "Акрил или полистирол, литьевой или экструзионный",
+          "de": "Acryl oder Polystyrol, gegossen oder extrudiert",
+          "fr": "Acrylique ou polystyrène, coulé ou extrudé",
+          "ja": "アクリルかポリスチレンか、注型か押し出しか",
+          "ko": "아크릴이냐 폴리스티렌이냐, 캐스트냐 압출이냐"
+        },
+        "p": {
+          "en": "Polystyrene is cheaper and, in an outdoor face, yellows sooner under UV and heat; it also goes brittle in cold. Acrylic (PMMA) costs more and keeps its colour far longer, which is why it is the default for anything the sun reaches. Within acrylic, cast sheet is optically more even and resists solvents and cleaning agents; extruded sheet is cheaper and usually good enough indoors. Ask which one is in the quote — the price difference is real, and so is the difference in five years.",
+          "zh": "聚苯乙烯更便宜，但在户外面上受紫外线和热，黄得更快，冷天也发脆。亚克力（PMMA）贵一些，保色久得多，所以凡是被太阳照到的面，默认就是它。亚克里克里还分浇铸与挤出：浇铸板光学更均匀、耐溶剂和清洁剂；挤出板便宜，室内通常够用。报价里要问清楚是哪种——差价是真的，五年后的差别也是真的。",
+          "ar": "البوليسترين أرخص، لكنه على وجه خارجي يصفر أسرع تحت الأشعة والحرارة، ويصبح هشاً في البرد. والأكريليك (PMMA) أغلى ويحفظ لونه أطول بكثير، ولهذا هو الافتراضي لكل وجه تصل إليه الشمس. وداخل الأكريليك، اللوح المصبوب أكثر تساوياً بصرياً ويقاوم المذيبات ومنظفات التنظيف، والمبثوق أرخص ويكفي عادةً في الداخل. اسأل أيّهما في العرض؛ فرق السعر حقيقي وفرق خمس سنوات حقيقي أيضاً.",
+          "es": "El poliestireno es más barato y, en una cara exterior, amarillea antes con el UV y el calor; además se vuelve frágil con el frío. El acrílico (PMMA) cuesta más y conserva el color mucho más tiempo: por eso es el estándar en todo lo que ve el sol. Dentro del acrílico, la plancha colada es ópticamente más uniforme y resiste disolventes y limpiadores; la extruida es más barata y suele bastar en interior. Pregunte cuál va en el presupuesto: la diferencia de precio es real, y la de cinco años también.",
+          "ru": "Полистирол дешевле, но на уличном лице быстрее желтеет от УФ и тепла, а на холоде становится хрупким. Акрил (PMMA) дороже и куда дольше держит цвет — поэтому он норма для всего, куда попадает солнце. Внутри акрила литьевой лист оптически ровнее и стойче к растворителям и моющим средствам; экструзионный дешевле и обычно достаточен в помещении. Спросите, какой в смете: разница в цене реальна, и разница через пять лет тоже.",
+          "de": "Polystyrol ist billiger und vergilbt auf einer Außenfläche unter UV und Hitze schneller; bei Kälte wird es spröde. Acryl (PMMA) kostet mehr und hält die Farbe deutlich länger — deshalb ist es der Standard für alles, wohin die Sonne kommt. Innerhalb von Acryl ist gegossene Ware optisch gleichmäßiger und beständig gegen Lösemittel und Reiniger; extrudierte ist billiger und drinnen meist ausreichend. Fragen Sie, welche im Angebot steht: der Preisunterschied ist real, der Unterschied nach fünf Jahren auch.",
+          "fr": "Le polystyrène est moins cher et, sur une face extérieure, jaunit plus vite sous UV et chaleur ; il devient cassant au froid. L’acrylique (PMMA) coûte plus et tient sa couleur bien plus longtemps : c’est pourquoi il est la norme dès que le soleil atteint la face. Dans l’acrylique, la plaque coulée est optiquement plus régulière et résiste aux solvants et nettoyants ; l’extrudée coûte moins et suffit souvent en intérieur. Demandez laquelle figure au devis : l’écart de prix est réel, celui à cinq ans aussi.",
+          "ja": "ポリスチレンは安価ですが、屋外の面では紫外線と熱で早く黄ばみ、寒さで脆くなります。アクリル（PMMA）は高価ですが色持ちがはるかに長く、日が当たる面ではこれが標準です。アクリルの中でも注型板は光学的に均一で溶剤や洗剤に強く、押し出し板は安価で屋内なら十分なことが多いです。見積もりがどちらかを必ず確認してください。価格差は現実で、5 年後の差も現実です。",
+          "ko": "폴리스티렌은 싸지만 옥외 면에서 자외선과 열에 더 빨리 누렇게 되고 추위에 약해집니다. 아크릴(PMMA)은 비싸지만 색을 훨씬 오래 유지해, 햇빛이 닿는 면의 기본입니다. 아크릴 안에서도 캐스트판은 광학적으로 더 균일하고 용제·세정제에 강하며, 압출판은 싸고 실내에서는 대개 충분합니다. 견적서에 어느 쪽인지 확인하십시오. 가격 차이는 실제이고 5년 뒤 차이도 실제입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What thickness buys and what it costs",
+          "zh": "厚度买到了什么，又付出了什么",
+          "ar": "ماذا تشتري السماكة وماذا تكلّف",
+          "es": "Qué compra el espesor y qué cuesta",
+          "ru": "Что даёт толщина и чем платит",
+          "de": "Was Dicke bringt und was sie kostet",
+          "fr": "Ce que l’épaisseur apporte et ce qu’elle coûte",
+          "ja": "厚みが買うもの、厚みが奪うもの",
+          "ko": "두께가 사는 것과 치르는 것"
+        },
+        "p": {
+          "en": "Thicker sheet hides the modules better, spreads each hot spot wider, and holds a large face flatter. It also eats light: every extra millimetre and every point of pigment load takes a few percent off transmission, and the module has to make it back. Three millimetres is the common light-box face; five is for wide spans, deep boxes and faces that must stay flat in the sun. Going thicker to fix a pitch problem is the expensive way round — fix the pitch first.",
+          "zh": "板越厚，模组藏得越好、每个热点摊得越开、大面积越平。但它也吃光：每多一毫米、每多一点颜料，透光就掉几个百分点，得由模组补回来。3 mm 是灯箱面的常规厚度，5 mm 用于大跨度、深箱体和必须在太阳下保持平整的面。想靠加厚来解决间距问题，是贵的那条路——先改间距。",
+          "ar": "اللوح الأسمك يخفي الوحدات أفضل ويوزّع كل نقطة سخونة على مساحة أوسع ويحفظ الوجه الكبير مستوياً. لكنه يأكل الضوء: كل مليمتر إضافي وكل زيادة في الصباغ تأخذ عدة بالمئة من النفاذية، وعلى الوحدة تعويضها. ثلاث سماكات هي الشائعة لوجه الصندوق، والخمسة للبحور الواسعة والصناديق العميقة والأوجه التي يجب أن تبقى مستوية تحت الشمس. وزيادة السماكة لمعالجة مشكلة المسافة هي الطريق الغالي؛ عدّل المسافة أولاً.",
+          "es": "Una plancha más gruesa esconde mejor los módulos, reparte cada punto caliente y mantiene plana una cara grande. También se come luz: cada milímetro extra y cada punto de pigmento restan unos por ciento de transmisión, y el módulo tiene que recuperarlo. Tres milímetros es el espesor habitual de cara de caja; cinco, para grandes luces, cajas profundas y caras que deben quedar planas al sol. Engrosar para arreglar un problema de paso es el camino caro: corrija el paso primero.",
+          "ru": "Более толстый лист лучше скрывает модули, шире размазывает горячие точки и держит большую плоскость ровной. Но он ест свет: каждый лишний миллиметр и каждая порция пигмента отнимают несколько процентов пропускания, и модуль должен это вернуть. Три миллиметра — обычная толщина лица лайтбокса; пять — для широких пролётов, глубоких коробов и плоскостей, которые должны оставаться ровными на солнце. Утолщать, чтобы исправить шаг, — дорогой путь: сначала шаг.",
+          "de": "Dickere Ware versteckt die Module besser, verteilt jeden Hotspot breiter und hält eine große Fläche planer. Sie frisst aber Licht: jeder zusätzliche Millimeter und jeder Punkt Pigment kosten einige Prozent Transmission, und das Modul muss es zurückholen. Drei Millimeter ist die übliche Kastenfläche, fünf für breite Spannweiten, tiefe Kästen und Flächen, die in der Sonne plan bleiben müssen. Dicker werden, um ein Abstandsproblem zu lösen, ist der teure Weg — erst den Abstand korrigieren.",
+          "fr": "Une plaque plus épaisse cache mieux les modules, étale chaque point chaud et garde une grande face plane. Elle mange aussi de la lumière : chaque millimètre et chaque point de pigment retirent quelques pour cent de transmission, que le module doit rattraper. Trois millimètres est l’épaisseur courante d’une face de caisson ; cinq pour les grandes portées, les caissons profonds et les faces qui doivent rester planes au soleil. Épaissir pour corriger un problème de pas est la voie chère : corrigez le pas d’abord.",
+          "ja": "厚い板はモジュールをよく隠し、ホットスポットを広く拡散し、大きな面を平坦に保ちます。一方で光を奪います。1 mm 増えるごと、顔料が増えるごとに透過率が数 % 落ち、モジュールがそれを補う必要があります。3 mm が灯箱の面の標準、5 mm は大スパン・深い箱・日射でも平坦を保つ面向けです。ピッチの問題を厚みで解決するのは高くつく道で、まずピッチを直すべきです。",
+          "ko": "두꺼운 판은 모듈을 더 잘 숨기고 핫스폿을 넓게 퍼뜨리며 큰 면을 평평하게 유지합니다. 대신 빛을 먹습니다. 1mm 늘 때마다, 안료가 늘 때마다 투과율이 몇 % 떨어지고 모듈이 이를 메워야 합니다. 3mm가 라이트박스 면의 표준이고, 5mm는 넓은 경간, 깊은 박스, 햇빛에서도 평평해야 하는 면에 씁니다. 피치 문제를 두께로 풀려는 것은 비싼 길입니다. 피치를 먼저 고치십시오."
+        }
+      },
+      {
+        "h": {
+          "en": "The three things to put in the enquiry",
+          "zh": "询价时必须写清的三件事",
+          "ar": "ثلاثة أشياء تُكتب في الاستفسار",
+          "es": "Las tres cosas que hay que poner en la consulta",
+          "ru": "Три вещи, которые надо указать в запросе",
+          "de": "Drei Angaben, die in die Anfrage gehören",
+          "fr": "Les trois choses à mettre dans la demande",
+          "ja": "問い合わせに書くべき 3 つ",
+          "ko": "문의에 반드시 적을 세 가지"
+        },
+        "p": {
+          "en": "Grade (PMMA or PS, cast or extruded), thickness, and measured transmission and haze on that thickness. Add whether it is UV-stabilised if the face sees sun, and whether it ships with masking film on both sides. A supplier who can answer all four is selling a diffuser; one who answers 'white, 3 mm' is selling a sheet, and the difference shows up on the wall at night.",
+          "zh": "写清牌号（PMMA 还是 PS、浇铸还是挤出）、厚度，以及在该厚度下实测的透光率与雾度。面要见太阳就再加一条是否抗紫外，以及是否双面贴保护膜发货。四样都答得上的供应商卖的是扩散板，只答「白色、3 mm」的卖的是板材，而差别会在夜里亮起来的那面墙上显形。",
+          "ar": "النوع (PMMA أم PS، مصبوب أم مبثوق) والسماكة والنفاذية والضباب مقيسين على تلك السماكة. وأضف إن كان مقاوماً للأشعة إن كان الوجه يرى الشمس، وإن كان يُشحن بغشاء حماية على الوجهين. المورّد الذي يجيب عن الأربعة يبيع ناشراً، والذي يجيب «أبيض 3 مم» يبيع لوحاً، والفرق يظهر على الحائط ليلاً.",
+          "es": "Grado (PMMA o PS, colado o extruido), espesor y transmisión y turbidez medidas en ese espesor. Añada si es estabilizado UV cuando la cara ve el sol, y si llega con film de protección en ambas caras. El proveedor que responde a las cuatro vende un difusor; el que contesta «blanco, 3 mm» vende una plancha, y la diferencia se ve en la pared de noche.",
+          "ru": "Марка (PMMA или PS, литьевой или экструзионный), толщина и измеренные на этой толщине пропускание и мутность. Добавьте, стабилизирован ли он от УФ, если лицо видит солнце, и идёт ли он с защитной плёнкой с двух сторон. Поставщик, отвечающий на все четыре, продаёт рассеиватель; отвечающий «белый, 3 мм» продаёт лист, и разница видна на стене ночью.",
+          "de": "Typ (PMMA oder PS, gegossen oder extrudiert), Dicke und die auf dieser Dicke gemessene Transmission und Trübung. Dazu, ob UV-stabilisiert, wenn die Fläche Sonne sieht, und ob beidseitig mit Schutzfolie geliefert. Wer alle vier beantwortet, verkauft einen Diffusor; wer „weiß, 3 mm“ antwortet, verkauft eine Platte — und der Unterschied zeigt sich nachts an der Wand.",
+          "fr": "Grade (PMMA ou PS, coulé ou extrudé), épaisseur, et transmission et voile mesurés sur cette épaisseur. Ajoutez la stabilisation UV si la face voit le soleil, et la présence d’un film de protection sur les deux faces. Le fournisseur qui répond aux quatre vend un diffuseur ; celui qui répond « blanc, 3 mm » vend une plaque, et la différence se voit sur le mur la nuit.",
+          "ja": "グレード（PMMA か PS、注型か押し出し）、厚み、その厚みで実測した透過率とヘイズ。日が当たる面なら UV 安定化の有無、両面マスキングフィルム付きかどうかも加えます。4 つに答えられる相手は拡散板を売っており、「白、3 mm」とだけ答える相手は板材を売っています。違いは夜の壁に出ます。",
+          "ko": "등급(PMMA인지 PS인지, 캐스트인지 압출인지), 두께, 그 두께에서 측정한 투과율과 헤이즈. 햇빛이 닿는 면이면 UV 안정화 여부, 양면 마스킹 필름 동봉 여부도 적습니다. 네 가지에 답하는 공급사는 확산판을 팔고, '흰색 3mm'만 답하는 곳은 판재를 팝니다. 차이는 밤의 벽에서 드러납니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "PMMA",
+        "text": {
+          "en": "acrylic: keeps its colour outdoors, costs more than PS",
+          "zh": "亚克力：户外保色，比聚苯乙烯贵",
+          "ar": "أكريليك: يحفظ لونه في الخارج وأغلى من البوليسترين",
+          "es": "acrílico: conserva el color a la intemperie y cuesta más que el PS",
+          "ru": "акрил: держит цвет на улице, дороже полистирола",
+          "de": "Acryl: hält die Farbe draußen, teurer als PS",
+          "fr": "acrylique : tient sa couleur dehors, plus cher que le PS",
+          "ja": "アクリル。屋外で色持ちし、PS より高い",
+          "ko": "아크릴. 옥외에서 색을 유지하고 PS보다 비쌉니다"
+        }
+      },
+      {
+        "code": "PS",
+        "text": {
+          "en": "polystyrene: cheaper, yellows sooner under UV and heat",
+          "zh": "聚苯乙烯：更便宜，紫外线和热下黄得更快",
+          "ar": "بوليسترين: أرخص ويصفر أسرع تحت الأشعة والحرارة",
+          "es": "poliestireno: más barato, amarillea antes con UV y calor",
+          "ru": "полистирол: дешевле, быстрее желтеет от УФ и тепла",
+          "de": "Polystyrol: billiger, vergilbt schneller unter UV und Hitze",
+          "fr": "polystyrène : moins cher, jaunit plus vite sous UV et chaleur",
+          "ja": "ポリスチレン。安価だが紫外線と熱で早く黄ばむ",
+          "ko": "폴리스티렌. 싸지만 자외선과 열에 더 빨리 누렇게 됨"
+        }
+      },
+      {
+        "code": "Cast",
+        "text": {
+          "en": "cast sheet: more even optically, resists solvents and cleaners",
+          "zh": "浇铸板：光学更均匀，耐溶剂与清洁剂",
+          "ar": "اللوح المصبوب: أكثر تساوياً بصرياً ويقاوم المذيبات والمنظفات",
+          "es": "plancha colada: más uniforme ópticamente, resiste disolventes",
+          "ru": "литьевой лист: оптически ровнее, стойче к растворителям",
+          "de": "gegossene Ware: optisch gleichmäßiger, beständig gegen Lösemittel",
+          "fr": "plaque coulée : plus régulière optiquement, résiste aux solvants",
+          "ja": "注型板。光学的に均一で溶剤・洗剤に強い",
+          "ko": "캐스트판. 광학적으로 균일하고 용제·세정제에 강함"
+        }
+      },
+      {
+        "code": "Haze",
+        "text": {
+          "en": "the number that decides whether modules show through",
+          "zh": "决定模组会不会透出来的那个数",
+          "ar": "الرقم الذي يحدد إن كانت الوحدات تُرى من خلاله",
+          "es": "la cifra que decide si se ven los módulos",
+          "ru": "число, решающее, видны ли модули",
+          "de": "die Zahl, die entscheidet, ob Module durchscheinen",
+          "fr": "le chiffre qui décide si les modules se voient",
+          "ja": "モジュールが透けるかどうかを決める数値",
+          "ko": "모듈이 비치는지를 정하는 숫자"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Does thicker acrylic make the sign dimmer?",
+          "zh": "亚克力越厚灯箱就越暗吗？",
+          "ar": "هل يجعل الأكريليك الأسمك اللافتة أخفت؟",
+          "es": "¿El acrílico más grueso oscurece el cartel?",
+          "ru": "Более толстый акрил делает вывеску тусклее?",
+          "de": "Macht dickeres Acryl das Schild dunkler?",
+          "fr": "Un acrylique plus épais rend-il l’enseigne plus terne ?",
+          "ja": "アクリルが厚いと看板は暗くなりますか。",
+          "ko": "아크릴이 두꺼우면 간판이 어두워지나요?"
+        },
+        "a": {
+          "en": "Yes, by a few percent per millimetre, and the pigment load matters as much as the thickness. It is rarely the reason a face looks dim — a wrong pitch or an under-sized module usually is. Measure both before blaming the sheet.",
+          "zh": "会，每毫米掉几个百分点，而颜料浓度的影响和厚度一样大。但它很少是面变暗的真正原因——多半是间距不对或模组选小了。先量这两样，再怪板材。",
+          "ar": "نعم، بعدة بالمئة لكل مليمتر، ونسبة الصباغ لا تقل أهمية عن السماكة. لكنه نادراً سبب خفوت الوجه؛ السبب عادةً مسافة خاطئة أو وحدة أصغر من اللازم. قِس الاثنين قبل لوم اللوح.",
+          "es": "Sí, unos pocos por ciento por milímetro, y la carga de pigmento importa tanto como el espesor. Rara vez es la causa de que una cara se vea apagada: suele ser un paso equivocado o un módulo corto. Mida ambas cosas antes de culpar a la plancha.",
+          "ru": "Да, на несколько процентов за миллиметр, и количество пигмента важно не меньше толщины. Но это редко причина тусклого лица — обычно неверный шаг или слабый модуль. Измерьте оба, прежде чем винить лист.",
+          "de": "Ja, einige Prozent pro Millimeter, und der Pigmentanteil zählt genauso wie die Dicke. Selten ist sie der Grund für eine dunkle Fläche — meist sind es falscher Abstand oder zu schwache Module. Messen Sie beides, bevor Sie die Platte beschuldigen.",
+          "fr": "Oui, quelques pour cent par millimètre, et la charge de pigment compte autant que l’épaisseur. C’est rarement la cause d’une face terne : c’est plutôt un pas faux ou un module trop faible. Mesurez les deux avant d’accuser la plaque.",
+          "ja": "はい、1 mm あたり数 % 落ち、顔料の量も厚みと同じくらい効きます。ただし面が暗い原因になることは稀で、多くはピッチの誤りか能力不足のモジュールです。板を疑う前に両方を測ってください。",
+          "ko": "네, 1mm당 몇 % 떨어지고 안료량도 두께만큼 중요합니다. 다만 면이 어두운 원인인 경우는 드물고, 대개 피치 오류나 출력 부족입니다. 판을 탓하기 전에 둘 다 재 보십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I use polycarbonate instead?",
+          "zh": "能不能改用聚碳酸酯（PC）？",
+          "ar": "هل يمكن استخدام البولي كربونات بدلاً منه؟",
+          "es": "¿Puedo usar policarbonato?",
+          "ru": "Можно взять поликарбонат?",
+          "de": "Geht auch Polycarbonat?",
+          "fr": "Puis-je utiliser du polycarbonate ?",
+          "ja": "ポリカーボネートでもいいですか。",
+          "ko": "폴리카보네이트를 써도 되나요?"
+        },
+        "a": {
+          "en": "For vandal resistance, yes — it takes an impact acrylic does not. But it yellows faster, costs more, and its optical grade is harder to specify. Use it where the face will be hit; do not use it where the colour has to stay white for years.",
+          "zh": "要防砸可以——PC 扛得住亚克力扛不住的冲击。但它黄得更快、更贵，光学等级的规格也更难写清。会被砸的面用它；要多年保持白的面不要用。",
+          "ar": "لمقاومة التخريب نعم — يتحمل صدمات لا يتحملها الأكريليك. لكنه يصفر أسرع وأغلى، وتحديد درجته البصرية أصعب. استخدمه حيث يُضرب الوجه، لا حيث يجب أن يبقى البياض سنوات.",
+          "es": "Para resistencia al vandalismo, sí: aguanta impactos que el acrílico no. Pero amarillea antes, cuesta más y su grado óptico es más difícil de especificar. Úselo donde la cara recibe golpes, no donde el blanco debe durar años.",
+          "ru": "Для защиты от вандализма — да: он держит удары, которых акрил не держит. Но желтеет быстрее, дороже, и его оптический класс сложнее описать. Ставьте там, где бьют, а не там, где белизна должна держаться годами.",
+          "de": "Für Vandalismusschutz ja — es hält Stöße aus, die Acryl nicht aushält. Aber es vergilbt schneller, kostet mehr, und seine optische Qualität ist schwerer zu spezifizieren. Dorthin, wo getroffen wird — nicht dorthin, wo das Weiß Jahre halten muss.",
+          "fr": "Pour la résistance au vandalisme, oui : il encaisse des chocs que l’acrylique ne prend pas. Mais il jaunit plus vite, coûte plus cher, et son grade optique est plus difficile à spécifier. À réserver aux faces frappées, pas à celles qui doivent rester blanches des années.",
+          "ja": "耐衝撃なら可能です。アクリルが耐えない衝撃に耐えます。ただし黄ばみが早く、高価で、光学グレードの指定が難しい。叩かれる面には使い、白さを何年も保つ面には使わないでください。",
+          "ko": "내충격이면 가능합니다. 아크릴이 못 견디는 충격을 견딥니다. 다만 더 빨리 누렇게 되고 비싸며 광학 등급 지정이 어렵습니다. 맞는 면에는 쓰고, 흰색을 수년 유지해야 하는 면에는 쓰지 마십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "How do I judge a sample without a lab?",
+          "zh": "没有实验室，怎么判断样品？",
+          "ar": "كيف أحكم على عيّنة بلا مختبر؟",
+          "es": "¿Cómo juzgo una muestra sin laboratorio?",
+          "ru": "Как оценить образец без лаборатории?",
+          "de": "Wie beurteile ich ein Muster ohne Labor?",
+          "fr": "Comment juger un échantillon sans laboratoire ?",
+          "ja": "実験室なしでサンプルをどう判断しますか。",
+          "ko": "실험실 없이 샘플을 어떻게 판단하나요?"
+        },
+        "a": {
+          "en": "Put one module of the real type behind it at the real depth, in a dark room, and photograph both grades side by side with the same exposure. Then leave both in the sun for two weeks and compare again. Two samples and one camera settle more than a datasheet.",
+          "zh": "把真实型号的一颗模组、按真实深度放在它后面，在暗房里用同一曝光把两个牌号并排拍下来。再把两块一起放到太阳下晒两周，重新比。两块样品加一台相机，比一页数据表管用。",
+          "ar": "ضع وحدة واحدة من النوع الحقيقي خلفه على العمق الحقيقي، في غرفة مظلمة، وصوّر النوعين جنباً إلى جنب بنفس التعريض. ثم اترك الاثنين في الشمس أسبوعين وقارن مرة أخرى. عيّنتان وكاميرا تحسمان أكثر من ورقة بيانات.",
+          "es": "Ponga un módulo real detrás, a la profundidad real, en una sala oscura, y fotografíe ambos grados lado a lado con la misma exposición. Luego deje los dos al sol dos semanas y compare otra vez. Dos muestras y una cámara resuelven más que una hoja de datos.",
+          "ru": "Поставьте один настоящий модуль за образец на реальной глубине, в тёмной комнате, и снимите оба класса рядом с одинаковой экспозицией. Потом оставьте оба на солнце на две недели и сравните снова. Два образца и камера решают больше, чем даташит.",
+          "de": "Ein echtes Modul in echter Tiefe dahinter, in einem dunklen Raum, beide Typen mit gleicher Belichtung nebeneinander fotografieren. Dann beide zwei Wochen in die Sonne legen und erneut vergleichen. Zwei Muster und eine Kamera klären mehr als ein Datenblatt.",
+          "fr": "Placez un module réel derrière, à la profondeur réelle, dans une pièce sombre, et photographiez les deux grades côte à côte à exposition égale. Puis laissez les deux au soleil deux semaines et comparez. Deux échantillons et un appareil tranchent plus qu’une fiche technique.",
+          "ja": "実際のモジュールを実際の奥行きで後ろに置き、暗い部屋で同じ露出で 2 つのグレードを並べて撮影します。そのまま 2 週間日光に当てて再度比較します。サンプル 2 枚とカメラ 1 台は、データシート 1 枚より多くを決めます。",
+          "ko": "실제 모듈을 실제 깊이로 뒤에 두고 어두운 방에서 같은 노출로 두 등급을 나란히 촬영합니다. 그대로 2주 햇빛에 두고 다시 비교합니다. 샘플 두 장과 카메라 한 대가 데이터시트 한 장보다 많이 결정합니다."
+        }
+      }
+    ]
   }
 ]
