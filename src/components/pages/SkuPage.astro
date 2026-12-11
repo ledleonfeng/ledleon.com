@@ -2,7 +2,7 @@
 import type { CollectionEntry } from 'astro:content';
 import { t } from '../../i18n/ui';
 import { sk, skt } from '../../i18n/sku';
-import { localizePath, type Lang } from '../../i18n/routes';
+import { localizePath, innerPath, type Lang } from '../../i18n/routes';
 import { sceneIdForTag } from '../../lib/scene';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
@@ -19,13 +19,24 @@ const d = entry.data;
 const s = d.specs;
 
 const home = localizePath('/', lang);
-const productsIndex = localizePath('/products/', lang);
-const seriesPath = localizePath(`/products/${d.series}/`, lang);
+const productsIndex = innerPath('/products/', lang);
+const seriesPath = innerPath(`/products/${d.series}/`, lang);
 const selfPath = localizePath(`/products/${d.series}/${d.slug}/`, lang);
 
 const seriesName = seriesEntry.data.name[lang] ?? seriesEntry.data.name.en;
 
-const locale = lang === 'de' ? 'de-DE' : lang === 'es' ? 'es-ES' : 'en-US';
+const LOCALES: Record<string, string> = {
+  en: 'en-US',
+  zh: 'zh-CN',
+  ar: 'ar-EG-u-nu-latn',
+  es: 'es-ES',
+  ru: 'ru-RU',
+  de: 'de-DE',
+  fr: 'fr-FR',
+  ja: 'ja-JP',
+  ko: 'ko-KR',
+};
+const locale = LOCALES[lang] ?? 'en-US';
 /** Two decimals so 0.36 W stays 0.36 W instead of rounding to 0.4 W. */
 const numFmt = new Intl.NumberFormat(locale, { maximumFractionDigits: 2 });
 const intFmt = new Intl.NumberFormat(locale);
@@ -35,6 +46,8 @@ const n = (v: number | null | undefined, digits = 2): string | null =>
   v === null || v === undefined ? null : numFmt.format(Number(v.toFixed(digits)));
 
 const na = sk(lang, 'sku.na');
+/** Datasheet values that mix digits and Latin letters must not be reordered by bidi. */
+const iso = (v: string) => (lang === 'ar' && /[A-Za-z]/.test(v) ? `<bdi dir="ltr">${v}</bdi>` : v);
 const dash = (v: string | null | undefined) => (v && v.length ? v : na);
 
 const fmtInt = (v: number | null | undefined) => (v === null || v === undefined ? null : intFmt.format(v));
@@ -63,6 +76,13 @@ const vars = {
 };
 
 const summaryLine = skt(lang, 'sku.summary', vars);
+/** Same line with each figure isolated, so bidi cannot reverse "49*14*7.2 mm". */
+const summaryHtml = skt(lang, 'sku.summary', {
+  power: `<bdi>${vars.power}</bdi>`,
+  ip: `<bdi>${vars.ip}</bdi>`,
+  beam: `<bdi>${vars.beam}</bdi>`,
+  size: `<bdi>${vars.size}</bdi>`,
+});
 
 /** Hero stat strip: only values the datasheet actually states. */
 const stats: Array<{ label: string; value: string }> = [];
@@ -196,7 +216,7 @@ const faqLd = {
       <div>
         <span class="eyebrow">{sk(lang, 'sku.eyebrow')} · {seriesName}</span>
         <h1>{d.model}</h1>
-        <p class="m-summary">{summaryLine}</p>
+        <p class="m-summary" set:html={summaryHtml} />
         {highlight && <p class="m-highlight">{highlight}</p>}
         <div class="hero-cta">
           <a class="btn btn-gold" href={`${selfPath}#rfq`}>{sk(lang, 'sku.datasheet')} →</a>
@@ -210,7 +230,7 @@ const faqLd = {
             {stats.map((x) => (
               <li>
                 <span>{x.label}</span>
-                <b>{x.value}</b>
+                <b set:html={iso(x.value)} />
               </li>
             ))}
           </ul>
@@ -236,7 +256,7 @@ const faqLd = {
           <div class="appline">
             {d.applications.map((a) =>
               sceneIdForTag(a) ? (
-                <a href={localizePath(`/applications/${sceneIdForTag(a)}/`, lang)}>{t(lang, `app.${a}`)}</a>
+                <a href={innerPath(`/applications/${sceneIdForTag(a)}/`, lang)}>{t(lang, `app.${a}`)}</a>
               ) : (
                 <span class="appline-label">{t(lang, `app.${a}`)}</span>
               )
@@ -263,7 +283,7 @@ const faqLd = {
           specRows.map(([k, v]) => (
             <tr class={v === na ? 'is-na' : ''}>
               <th scope="row">{k}</th>
-              <td>{v}</td>
+              <td set:html={iso(v)} />
             </tr>
           ))
         }

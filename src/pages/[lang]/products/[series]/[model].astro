@@ -4,10 +4,10 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import SkuPage from '../../../../components/pages/SkuPage.astro';
 import { sk } from '../../../../i18n/sku';
-import type { Lang } from '../../../../i18n/routes';
+import { LANGS, type Lang } from '../../../../i18n/routes';
 
 export const getStaticPaths = (async () => {
-  const langs: Lang[] = ['de', 'es'];
+  const langs: Lang[] = LANGS.filter((l) => l !== 'en');
   const products = await getCollection('products');
   const series = await getCollection('series');
   const byId = new Map(series.map((s) => [s.id, s]));
@@ -68,6 +68,7 @@ function sktDescription(): string {
   title={title}
   description={description}
   path={`/products/${d.series}/${d.slug}/`}
+  langs={LANGS}
 >
   <SkuPage lang={lang} entry={entry} seriesEntry={seriesEntry} siblings={siblings} />
 </BaseLayout>

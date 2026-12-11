@@ -2330,6 +2330,15 @@ html[lang='ar'] .eyebrow {
   unicode-bidi: isolate;
 }
 
+/* Datasheet values ("100–110 lm", "49*14*7.2 mm", "IP67") start with a figure, so
+   plaintext lets each cell pick its own direction instead of inheriting RTL. */
+[dir='rtl'] .m-stats b,
+[dir='rtl'] .spec-table td,
+[dir='rtl'] .m-csum b,
+[dir='rtl'] .m-summary {
+  unicode-bidi: plaintext;
+}
+
 /* CJK (zh/ja) does not space words. The headline keeps a real word space in the DOM
    for correct screen-reader/SEO output; collapse it visually only where it is wrong. */
 html[lang='zh'] .hero h1,
