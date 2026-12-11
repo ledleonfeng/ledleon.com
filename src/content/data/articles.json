@@ -7076,5 +7076,529 @@
         }
       }
     ]
+  },
+  {
+    "id": "sign-retrofit",
+    "order": 28,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "led-modules",
+      "power-supplies"
+    ],
+    "title": {
+      "en": "A retrofit starts with a tape measure, not a catalogue",
+      "zh": "改造从卷尺开始，不是从目录开始",
+      "ar": "التجديد يبدأ بشريط قياس، لا بكتالوج",
+      "es": "Una reforma empieza con una cinta métrica, no con un catálogo",
+      "ru": "Ретрофит начинается с рулетки, а не с каталога",
+      "de": "Ein Retrofit beginnt mit dem Maßband, nicht mit dem Katalog",
+      "fr": "Une rénovation commence par un mètre, pas par un catalogue",
+      "ja": "改修はカタログではなくメジャーから始まる",
+      "ko": "개조는 카탈로그가 아니라 줄자에서 시작됩니다"
+    },
+    "standfirst": {
+      "en": "Before quoting new modules for an old box, four measurements decide everything: usable depth, the state of the face, where the driver can sit, and how the old light was actually spread. Skip them and the new light is either dimmer than the old one or visibly dotted.",
+      "zh": "给旧灯箱报价之前，四个测量决定了全部：可用深度、面板状态、电源能放哪、旧光实际是怎么铺开的。跳过这四步，新灯要么比原来暗，要么面上能看见一颗一颗的点。",
+      "ar": "قبل تسعير وحدات جديدة لصندوق قديم، أربعة قياسات تحسم كل شيء: العمق المتاح، وحالة الوجه، وأين يمكن أن يجلس المشغّل، وكيف كان الضوء القديم موزّعاً فعلاً. وإن تُركت، فالضوء الجديد إمّا أخفت من القديم وإمّا منقّط بشكل ظاهر.",
+      "es": "Antes de cotizar módulos nuevos para una caja vieja, cuatro medidas deciden todo: la profundidad útil, el estado de la cara, dónde puede ir el driver y cómo se repartía realmente la luz anterior. Si se saltan, la luz nueva sale más apagada que la vieja o visiblemente punteada.",
+      "ru": "Прежде чем считать цену новых модулей для старого короба, всё решают четыре измерения: полезная глубина, состояние лица, место для драйвера и то, как старый свет был распределён на самом деле. Пропустите их — и новый свет окажется либо тусклее старого, либо в точку.",
+      "de": "Bevor neue Module für einen alten Kasten angeboten werden, entscheiden vier Messungen alles: nutzbare Tiefe, Zustand der Fläche, Platz für den Treiber und wie das alte Licht tatsächlich verteilt war. Wer sie überspringt, bekommt entweder dunkleres Licht als vorher oder eine sichtbar gepunktete Fläche.",
+      "fr": "Avant de chiffrer des modules neufs pour un caisson ancien, quatre mesures décident de tout : la profondeur utile, l’état de la face, la place du driver et la façon dont l’ancienne lumière était réellement répartie. Sans elles, le nouveau sera plus sombre que l’ancien ou visiblement pointillé.",
+      "ja": "古い筐体に新しいモジュールを提案する前に、4 つの実測がすべてを決めます。使える奥行き、面材の状態、ドライバを置ける場所、そして以前の光が実際にどう配られていたか。これを飛ばすと、以前より暗いか、点が見える面になります。",
+      "ko": "오래된 박스에 새 모듈을 견적하기 전에 네 가지 실측이 모든 것을 정합니다. 쓸 수 있는 깊이, 면재 상태, 드라이버를 놓을 자리, 그리고 예전 빛이 실제로 어떻게 퍼졌는지입니다. 이걸 건너뛰면 예전보다 어둡거나 점이 보이는 면이 됩니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Four numbers before the catalogue",
+          "zh": "看目录之前的四个数",
+          "ar": "أربعة أرقام قبل الكتالوج",
+          "es": "Cuatro números antes del catálogo",
+          "ru": "Четыре числа до каталога",
+          "de": "Vier Zahlen vor dem Katalog",
+          "fr": "Quatre chiffres avant le catalogue",
+          "ja": "カタログより先に 4 つの数字",
+          "ko": "카탈로그보다 먼저 네 개의 숫자"
+        },
+        "p": {
+          "en": "Usable depth from the back plate to the face; the material and age of the face; the route and cross-section of the existing cable; and the position of the old supply point. Depth sets how far the modules can sit from the diffuser and therefore the pitch. Face age matters because yellowed or hazed acrylic eats the extra light you are paying for. The cable decides whether 24 V still arrives at the far end. The supply point decides whether the driver fits inside the box at all, or needs an adjacent enclosure with a gland.",
+          "zh": "背板到面板的可用深度；面板是什么料、用了多久；旧线的走向和线径；旧供电点在什么位置。深度决定模组能离扩散板多远，也就决定了间距。面板用久了发黄发雾，会把你花钱买的那点余量吃掉。线径决定 24V 到末端还剩多少。供电点决定电源能不能塞进箱体，还是要在旁边加一个带进线口的箱子。",
+          "ar": "العمق المتاح من اللوح الخلفي إلى الوجه؛ ومادة الوجه وعمره؛ ومسار الكابل القائم ومقطعته؛ وموضع نقطة التغذية القديمة. العمق يحدّد كم تبعد الوحدات عن الناشر وبالتالي المسافة بينها. وعمر الوجه مهم لأن الأكريليك المصفرّ أو الضبابي يأكل الضوء الإضافي الذي تدفع ثمنه. والكابل يحدّد هل يصل 24 فولت إلى الطرف البعيد أم لا. ونقطة التغذية تحدّد هل يدخل المشغّل داخل الصندوق أصلاً، أم يحتاج علبة مجاورة بغلاف إدخال.",
+          "es": "Profundidad útil del fondo a la cara; material y edad de la cara; recorrido y sección del cable existente; y posición del punto de alimentación antiguo. La profundidad fija a qué distancia pueden ir los módulos del difusor y, por tanto, el paso. La edad de la cara importa porque un acrílico amarillento o turbio se come la luz extra que está pagando. El cable decide si los 24 V llegan al extremo. El punto de alimentación decide si el driver cabe dentro de la caja o necesita un envolvente contiguo con prensaestopas.",
+          "ru": "Полезная глубина от задней стенки до лица; материал лица и его возраст; трасса и сечение существующего кабеля; положение старой точки питания. Глубина задаёт, насколько модули могут отстоять от рассеивателя, а значит и шаг. Возраст лица важен: пожелтевший или замутнённый акрил съедает тот лишний свет, за который вы платите. Кабель решает, дойдут ли 24 В до дальнего конца. Точка питания решает, влезет ли драйвер внутрь короба или нужен соседний бокс с вводом.",
+          "de": "Nutzbare Tiefe von der Rückwand zur Fläche; Material und Alter der Fläche; Weg und Querschnitt des vorhandenen Kabels; Lage des alten Einspeisepunkts. Die Tiefe bestimmt, wie weit die Module vom Diffusor entfernt sitzen dürfen und damit den Abstand. Das Alter der Fläche zählt, weil vergilbtes oder trübes Acryl genau das Zusatzlicht schluckt, das Sie bezahlen. Das Kabel entscheidet, ob 24 V am fernen Ende noch ankommen. Der Einspeisepunkt entscheidet, ob der Treiber überhaupt in den Kasten passt oder ein Gehäuse daneben mit Verschraubung braucht.",
+          "fr": "La profondeur utile du fond à la face ; le matériau de la face et son âge ; le chemin et la section du câble existant ; la position de l’ancien point d’alimentation. La profondeur fixe la distance possible entre modules et diffuseur, donc le pas. L’âge de la face compte : un acrylique jauni ou voilé mange la lumière supplémentaire que vous payez. Le câble décide si les 24 V arrivent encore au bout. Le point d’alimentation décide si le driver entre dans le caisson ou s’il faut un coffret voisin avec presse-étoupe.",
+          "ja": "背板から面材までの使える奥行き。面材の種類と年数。既存ケーブルの経路と断面積。そして以前の電源位置。奥行きはモジュールを拡散板からどれだけ離せるかを決め、それがピッチを決めます。面材の年数が効くのは、黄ばんだ・曇ったアクリルが、あなたが払う余分な光を吸うからです。ケーブルは 24 V が末端まで届くかを決めます。電源位置は、ドライバが筐体に入るのか、隣にグランド付きの箱が要るのかを決めます。",
+          "ko": "배면판에서 면재까지의 쓸 수 있는 깊이, 면재의 재질과 연식, 기존 케이블의 경로와 단면적, 예전 전원 지점의 위치입니다. 깊이는 모듈을 확산판에서 얼마나 띄울 수 있는지를 정하고 그것이 피치를 정합니다. 면재 연식이 중요한 이유는 누렇게 변하거나 뿌옇게 된 아크릴이 당신이 돈을 낸 여분의 빛을 먹기 때문입니다. 케이블은 24 V가 끝까지 도달하는지를 정합니다. 전원 지점은 드라이버가 박스 안에 들어가는지, 옆에 글랜드가 있는 함체가 필요한지를 정합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The old wattage is not the target",
+          "zh": "旧瓦数不是目标",
+          "ar": "القدرة القديمة ليست الهدف",
+          "es": "Los vatios viejos no son el objetivo",
+          "ru": "Старые ватты — не цель",
+          "de": "Die alten Watt sind nicht das Ziel",
+          "fr": "Les anciens watts ne sont pas la cible",
+          "ja": "古いワット数は目標ではない",
+          "ko": "예전 와트는 목표가 아닙니다"
+        },
+        "p": {
+          "en": "A box built around fluorescent tubes was sized by watts per square metre, not by light on the face. Those watts do not translate: the same face at the same brightness often needs less than half the electrical power in LED, which is why 'keep the same wattage' produces a box that is far too bright and a driver that runs hot. Measure the old face if it still works, or take the customer's 'about this bright' and write the multiplier into the quote. Then set the target in lumens per square metre and let the pitch follow it, not the other way round.",
+          "zh": "当年按灯管做的箱子，是按每平米多少瓦定的，不是按面上有多少光定的。瓦数换不过来：同样的面、同样的亮度，用 LED 常常一半电都不到，所以「照旧瓦数配」只会做出一个亮得过头、电源发烫的箱子。旧灯还能亮就实测，不能亮就听客户说「大概这么亮」，把倍数写进报价单。然后按每平米流明定目标，让间距跟着目标走，而不是反过来。",
+          "ar": "الصندوق المبني حول أنابيب الفلورسنت كان يُقاس بالواط لكل متر مربع، لا بالضوء على الوجه. وتلك الواطات لا تُترجم: الوجه نفسه وبالسطوع نفسه يحتاج عادة أقل من نصف القدرة الكهربائية في LED، ولهذا فإن الحفاظ على القدرة نفسها ينتج صندوقاً أسطع بكثير ومشغّلاً يسخن. قِس الوجه القديم بجهاز إن كان ما زال يعمل، أو خذ كلمة العميل «بهذا السطوع تقريباً» واكتب المعامل في العرض. ثم اضبط الهدف باللومن لكل متر مربع ودع المسافة تتبعه، لا العكس.",
+          "es": "Una caja hecha para tubos fluorescentes se dimensionaba en vatios por metro cuadrado, no en luz sobre la cara. Esos vatios no se traducen: la misma cara con el mismo brillo suele necesitar menos de la mitad de potencia eléctrica en LED, y por eso «mantener los mismos vatios» produce una caja demasiado brillante y un driver que trabaja caliente. Mida la cara vieja con un equipo si aún funciona, o acepte el «más o menos así de brillante» del cliente y escriba el multiplicador en la cotización. Después fije el objetivo en lúmenes por metro cuadrado y deje que el paso lo siga, no al revés.",
+          "ru": "Короб под люминесцентные лампы считали в ваттах на квадратный метр, а не в свете на лице. Эти ватты не пересчитываются: тому же лицу с той же яркостью обычно нужно меньше половины электрической мощности на LED, поэтому «оставить те же ватты» даёт слишком яркий короб и горячий драйвер. Измерьте старое лицо прибором, если оно ещё работает, или примите от клиента «примерно так же ярко» и впишите коэффициент в предложение. Затем задайте цель в люменах на квадратный метр, и пусть шаг следует за ней, а не наоборот.",
+          "de": "Ein Kasten für Leuchtstoffröhren wurde in Watt pro Quadratmeter bemessen, nicht in Licht auf der Fläche. Diese Watt lassen sich nicht übersetzen: dieselbe Fläche mit derselben Helligkeit braucht in LED meist weniger als die halbe elektrische Leistung, weshalb gleich bleibende Watt einen viel zu hellen Kasten und einen heißen Treiber ergeben. Messen Sie die alte Fläche, wenn sie noch läuft, oder nehmen Sie das «etwa so hell» des Kunden und schreiben den Faktor ins Angebot. Dann setzen Sie das Ziel in Lumen pro Quadratmeter und lassen den Abstand folgen, nicht umgekehrt.",
+          "fr": "Un caisson conçu pour des tubes fluorescents se dimensionnait en watts par mètre carré, pas en lumière sur la face. Ces watts ne se traduisent pas : la même face à la même luminosité demande souvent moins de la moitié de la puissance électrique en LED, et c’est pourquoi conserver les mêmes watts donne un caisson bien trop lumineux et un driver qui chauffe. Mesurez l’ancienne face si elle fonctionne encore, ou retenez le « à peu près aussi lumineux » du client et inscrivez le coefficient au devis. Puis fixez la cible en lumens par mètre carré et laissez le pas suivre, pas l’inverse.",
+          "ja": "蛍光灯前提の筐体は、面の明るさではなく 1 平方メートルあたりのワットで決められていました。そのワットは換算できません。同じ面を同じ明るさにするのに、LED では電気的には半分以下で足りることが多く、同じワットで揃えると明るすぎる筐体と熱いドライバになります。まだ点くなら照度計で測り、点かないならお客様の「これくらいの明るさ」を聞いて倍率を見積に書き込みます。そのうえで目標を 1 平方メートルあたりのルーメンで決め、ピッチをそれに従わせます。逆にしないことです。",
+          "ko": "형광등 기준으로 만든 박스는 면의 밝기가 아니라 제곱미터당 와트로 정해졌습니다. 그 와트는 환산되지 않습니다. 같은 면을 같은 밝기로 하려면 LED에서는 전기적으로 절반 이하로 충분한 경우가 많고, 그래서 같은 와트로 맞추면 너무 밝은 박스와 뜨거운 드라이버가 됩니다. 아직 켜진다면 조도계로 재고, 아니라면 고객의 '이 정도 밝기'를 받아 배수를 견적서에 적으십시오. 그다음 목표를 제곱미터당 루멘으로 정하고 피치를 거기에 따르게 하십시오. 반대로 하지 마십시오."
+        }
+      },
+      {
+        "h": {
+          "en": "Depth sets the pitch, distance sets the dots",
+          "zh": "深度定间距，距离定点",
+          "ar": "العمق يحدّد التباعد، والمسافة تحدّد النقاط",
+          "es": "La profundidad fija el paso; la distancia, los puntos",
+          "ru": "Глубина задаёт шаг, расстояние — точки",
+          "de": "Die Tiefe bestimmt den Abstand, der Abstand die Punkte",
+          "fr": "La profondeur fait le pas, la distance fait les points",
+          "ja": "奥行きがピッチを、距離が点を決める",
+          "ko": "깊이는 피치를, 거리는 점을 정합니다"
+        },
+        "p": {
+          "en": "Modules closer to the diffuser need a tighter pitch to look even; modules further away can be spread out, but only if the diffuser has enough separation to blend them. In a shallow box the honest options are a side-lit layout, a denser pitch, or accepting a slightly textured face. In a deep box the risk moves to the other side: too much spread, hot spots directly above each module and dark corners. Draw one cross-section at scale before ordering; most retrofit mistakes are visible in that drawing.",
+          "zh": "模组离扩散板越近，间距就得越密才看不出格子；离得远可以拉开，但前提是扩散板有足够距离把光混开。浅箱体里只有三个老实选择：侧发光、加密、或者接受面上有一点纹理感。深箱体的风险换到另一头：拉得太开，每颗模组正上方一块亮斑，四角发黑。下单前先按比例画一张剖面图，改造的错大多在这张图上就能看出来。",
+          "ar": "الوحدات الأقرب إلى الناشر تحتاج تباعداً أضيق لتبدو متساوية؛ والأبعد يمكن توزيعها على مساحة أوسع، لكن فقط إن كان للناشر فصل كافٍ لدمجها. في صندوق ضحل تكون الخيارات الصادقة تخطيطاً جانبياً، أو تباعداً أكثف، أو قبول وجه بملمس خفيف. وفي صندوق عميق ينتقل الخطر إلى الجهة الأخرى: انتشار زائد، وبقع ساخنة فوق كل وحدة، وزوايا داكنة. ارسم مقطعاً واحداً بمقياس قبل الطلب؛ معظم أخطاء التجديد تُرى في ذلك الرسم.",
+          "es": "Los módulos más cerca del difusor necesitan un paso más cerrado para verse uniformes; los más lejos se pueden repartir, pero solo si el difusor tiene separación suficiente para mezclarlos. En una caja poco profunda las opciones honestas son un montaje lateral, un paso más denso o aceptar una cara algo texturada. En una caja profunda el riesgo pasa al otro lado: demasiada dispersión, puntos calientes sobre cada módulo y esquinas oscuras. Dibuje un corte a escala antes de pedir; casi todos los errores de reforma se ven en ese dibujo.",
+          "ru": "Модули ближе к рассеивателю требуют более частого шага, чтобы лицо выглядело ровным; дальше — можно разредить, но только если у рассеивателя хватает отступа, чтобы смешать свет. В мелком коробе честные варианты — боковая схема, более плотный шаг или лицо с лёгкой фактурой. В глубоком коробе риск уходит на другую сторону: слишком большой разброс, горячие пятна над каждым модулем и тёмные углы. Нарисуйте один разрез в масштабе до заказа: почти все ошибки ретрофита видны на этом чертеже.",
+          "de": "Module näher am Diffusor brauchen engere Abstände, um gleichmäßig zu wirken; weiter entfernte dürfen weiter auseinander, aber nur wenn der Diffusor genug Abstand zum Mischen hat. Im flachen Kasten sind die ehrlichen Optionen eine seitliche Anordnung, ein dichterer Abstand oder eine leicht strukturierte Fläche. Im tiefen Kasten wandert das Risiko auf die andere Seite: zu viel Streuung, Hotspots direkt über jedem Modul und dunkle Ecken. Zeichnen Sie vor der Bestellung einen Schnitt im Maßstab; fast alle Retrofit-Fehler sind in dieser Zeichnung zu sehen.",
+          "fr": "Les modules proches du diffuseur demandent un pas plus serré pour paraître réguliers ; les plus éloignés peuvent être espacés, mais seulement si le diffuseur a assez de recul pour les mélanger. Dans un caisson peu profond, les options honnêtes sont un montage latéral, un pas plus dense ou une face légèrement texturée. Dans un caisson profond, le risque passe de l’autre côté : trop de dispersion, des points chauds au-dessus de chaque module et des coins sombres. Dessinez une coupe à l’échelle avant de commander ; presque toutes les erreurs de rénovation se voient sur ce dessin.",
+          "ja": "拡散板に近いモジュールは、むらなく見せるためにより詰めたピッチが要ります。遠いものは間引けますが、混ぜるだけの距離が拡散板側に必要です。浅い筐体での正直な選択肢は、側面発光の配置、より密なピッチ、少し質感のある面を受け入れることのいずれかです。深い筐体では危険が反対側に移ります。広げすぎ、各モジュール直上のホットスポット、暗い隅。発注前に断面を 1 枚、縮尺どおりに描いてください。改修の失敗はほぼすべてその図に出ます。",
+          "ko": "확산판에 가까운 모듈은 고르게 보이려면 더 촘촘한 피치가 필요합니다. 먼 모듈은 띄울 수 있지만 섞을 만큼 확산판 쪽 여유가 있어야 합니다. 얕은 박스에서 정직한 선택은 측면 발광 배치, 더 촘촘한 피치, 약간 결이 있는 면을 받아들이는 것입니다. 깊은 박스에서는 위험이 반대쪽으로 갑니다. 과도한 확산, 각 모듈 바로 위의 핫스폿, 어두운 모서리입니다. 발주 전에 단면을 한 장 축척대로 그리십시오. 개조 실패는 거의 모두 그 그림에서 보입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The four parts everyone forgets",
+          "zh": "大家都会漏掉的四件事",
+          "ar": "الأربعة التي ينساها الجميع",
+          "es": "Las cuatro piezas que todos olvidan",
+          "ru": "Четыре детали, которые забывают все",
+          "de": "Die vier Teile, die alle vergessen",
+          "fr": "Les quatre pièces que tout le monde oublie",
+          "ja": "誰もが忘れる 4 つの部品",
+          "ko": "모두가 잊는 네 가지 부품"
+        },
+        "p": {
+          "en": "Where the driver sits and how it is cooled — a sealed box has no airflow, so a driver rated for open air has to be derated or moved outside. How the new cable enters — the old hole has no gland and no seal, and the first rain finds it. Whether the back plate is flat and rust-free enough to stick or screw to; a warped plate turns into a face with waves. And how the next person services it: leave a hatch or a removable panel, otherwise the first failure means removing the whole face.",
+          "zh": "电源放哪、怎么散热：密封箱体里没有风，按敞开环境标定的电源必须降额或者挪到箱外。新线怎么进：旧孔既没有密封芯也没有密封胶，第一场雨就能找到它。背板够不够平、够不够干净：翘了的背板贴上去就是一面波浪。还有下一个人怎么修：留一个检修口或者可拆板，不然第一次坏就得整面拆下来。",
+          "ar": "أين يجلس المشغّل وكيف يُبرَّد — الصندوق المحكم بلا تدفق هواء، فمشغّل مصمّم للهواء المفتوح يجب تخفيض حمولته أو نقله خارجاً. وكيف يدخل الكابل الجديد — الثقب القديم بلا غلاف ولا مانع تسرب، وأول مطر يجده. وهل اللوح الخلفي مستوٍ وخالٍ من الصدأ بما يكفي للصق أو التثبيت؛ اللوح الملتوِي يصنع وجهاً مموّجاً. وكيف سيصونه الشخص التالي: اترك فتحة أو لوحاً قابلاً للفك، وإلا فأول عطل يعني فك الوجه كله.",
+          "es": "Dónde va el driver y cómo se refrigera: una caja estanca no tiene flujo de aire, así que un driver previsto para aire abierto hay que desclasificarlo o sacarlo. Cómo entra el cable nuevo: el agujero viejo no tiene prensaestopas ni sellado, y la primera lluvia lo encuentra. Si el fondo está lo bastante plano y sin óxido para pegar o atornillar: un fondo alabeado se convierte en una cara ondulada. Y cómo lo mantendrá el siguiente: deje una trampilla o un panel desmontable, o el primer fallo obligará a quitar toda la cara.",
+          "ru": "Где стоит драйвер и как он охлаждается: в герметичном коробе нет потока воздуха, поэтому драйвер, рассчитанный на открытый воздух, надо либо дератировать, либо вынести наружу. Как входит новый кабель: в старом отверстии нет ни ввода, ни уплотнения, и первый дождь его найдёт. Достаточно ли задняя стенка плоская и без ржавчины, чтобы клеить или крепить: кривая стенка превращается в волнистое лицо. И как это будет обслуживать следующий: оставьте люк или съёмную панель, иначе первый отказ будет означать снятие всего лица.",
+          "de": "Wo der Treiber sitzt und wie er gekühlt wird — ein geschlossener Kasten hat keine Luftströmung, also muss ein für offene Luft ausgelegter Treiber entlastet oder nach außen verlegt werden. Wie das neue Kabel hineinkommt — das alte Loch hat weder Verschraubung noch Dichtung, und der erste Regen findet es. Ob die Rückwand flach und rostfrei genug zum Kleben oder Schrauben ist; eine verzogene Wand wird zur welligen Fläche. Und wie der Nächste daran arbeitet: Lassen Sie eine Klappe oder ein abnehmbares Paneel, sonst bedeutet der erste Ausfall das Abnehmen der ganzen Fläche.",
+          "fr": "Où se loge le driver et comment il refroidit : un caisson fermé n’a aucun flux d’air, donc un driver prévu pour l’air libre doit être déclassé ou sorti. Comment entre le nouveau câble : l’ancien trou n’a ni presse-étoupe ni joint, et la première pluie le trouve. Si le fond est assez plat et sans rouille pour coller ou visser ; un fond voilé devient une face ondulée. Et comment le suivant l’entretiendra : laissez une trappe ou un panneau démontable, sinon la première panne signifie déposer toute la face.",
+          "ja": "ドライバをどこに置き、どう冷やすか。密閉筐体には気流がないので、開放空気向けのドライバは定格を落とすか外に出します。新しいケーブルをどう入れるか。古い穴にはグランドもシールもなく、最初の雨が見つけます。背板が接着やねじ止めに足る平坦さで錆びていないか。反った背板は波打つ面になります。そして次に触る人がどう整備するか。点検口か取り外せるパネルを残してください。なければ最初の故障で面を全部外すことになります。",
+          "ko": "드라이버를 어디에 두고 어떻게 식히는가. 밀폐 박스에는 기류가 없으므로 개방 공기용 드라이버는 정격을 낮추거나 밖으로 빼야 합니다. 새 케이블이 어떻게 들어가는가. 옛 구멍에는 글랜드도 실도 없고 첫비가 그것을 찾습니다. 배면판이 붙이거나 조일 만큼 평평하고 녹이 없인가. 휜 판은 물결치는 면이 됩니다. 그리고 다음 사람이 어떻게 정비하는가. 점검구나 분리 가능한 패널을 남기십시오. 없으면 첫 고장에 면 전체를 떼야 합니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Depth",
+        "text": {
+          "en": "usable depth, back plate to face — measured, not guessed",
+          "zh": "可用深度，从背板量到面板，量出来的不是估的",
+          "ar": "العمق المتاح من اللوح الخلفي إلى الوجه — بالقياس لا بالتخمين",
+          "es": "profundidad útil, del fondo a la cara: medida, no supuesta",
+          "ru": "полезная глубина от стенки до лица — измеренная, не предположенная",
+          "de": "nutzbare Tiefe von Rückwand zu Fläche — gemessen, nicht geschätzt",
+          "fr": "profondeur utile, du fond à la face : mesurée, pas supposée",
+          "ja": "背板から面までの使える奥行き。推測ではなく実測",
+          "ko": "배면판에서 면까지의 쓸 수 있는 깊이. 추정이 아니라 실측"
+        }
+      },
+      {
+        "code": "Target",
+        "text": {
+          "en": "lumens per square metre, agreed in writing before the pitch",
+          "zh": "每平米流明先书面定下，再定间距",
+          "ar": "لومن لكل متر مربع، متفق عليه كتابةً قبل التباعد",
+          "es": "lúmenes por metro cuadrado, acordados por escrito antes del paso",
+          "ru": "люмены на квадратный метр, согласованные письменно до шага",
+          "de": "Lumen pro Quadratmeter, schriftlich vereinbart vor dem Abstand",
+          "fr": "lumens par mètre carré, convenus par écrit avant le pas",
+          "ja": "1 平方メートルあたりのルーメン。ピッチより先に書面で合意",
+          "ko": "제곱미터당 루멘. 피치보다 먼저 서면 합의"
+        }
+      },
+      {
+        "code": "Pitch",
+        "text": {
+          "en": "follows depth and diffuser distance, never the old wattage",
+          "zh": "跟着深度和扩散距离走，不跟旧瓦数走",
+          "ar": "يتبع العمق ومسافة الناشر، لا القدرة القديمة",
+          "es": "sale de la profundidad y de la distancia al difusor, nunca de los vatios viejos",
+          "ru": "следует из глубины и отступа до рассеивателя, никогда из старых ватт",
+          "de": "folgt aus Tiefe und Diffusorabstand, nie aus den alten Watt",
+          "fr": "découle de la profondeur et du recul au diffuseur, jamais des anciens watts",
+          "ja": "奥行きと拡散板までの距離から決まる。古いワット数ではない",
+          "ko": "깊이와 확산판까지의 거리에서 나옴. 예전 와트가 아님"
+        }
+      },
+      {
+        "code": "Driver",
+        "text": {
+          "en": "position, airflow and derating decided before the order",
+          "zh": "位置、散热、降额三项在下单前定下来",
+          "ar": "الموضع والتهوية وتخفيض الحمل تُحسم قبل الطلب",
+          "es": "posición, ventilación y desclasificación decididas antes del pedido",
+          "ru": "место, обдув и дератирование решены до заказа",
+          "de": "Ort, Luft und Entlastung vor der Bestellung entschieden",
+          "fr": "emplacement, air et déclassement décidés avant la commande",
+          "ja": "位置・通気・定格低減を発注前に決める",
+          "ko": "위치·통기·정격 하향을 발주 전에 결정"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I keep the old power supply?",
+          "zh": "旧电源能留着用吗？",
+          "ar": "هل يمكنني الاحتفاظ بمصدر الطاقة القديم؟",
+          "es": "¿Puedo conservar la fuente vieja?",
+          "ru": "Можно оставить старый блок питания?",
+          "de": "Kann ich das alte Netzteil behalten?",
+          "fr": "Puis-je garder l’ancienne alimentation ?",
+          "ja": "古い電源はそのまま使えますか。",
+          "ko": "예전 전원을 그대로 써도 되나요?"
+        },
+        "a": {
+          "en": "Only if it is a constant-voltage driver with the right output and enough headroom for the new load, and only if it is not the age of the box. Old fluorescent ballasts cannot be reused at all; old LED drivers usually cannot either, because the new load and the old rating rarely match. Price a new driver in from the start — it is the cheapest part of the job and the most common cause of a callback.",
+          "zh": "只有当它是恒压电源、输出对得上、余量够新负载用，而且年头不跟箱体一样老，才留。旧电感镇流器完全不能再用；旧 LED 电源通常也不行，因为新负载和旧标称很少对得上。一开始就把新电源算进报价：它是整个活里最便宜的件，也是最常见的返工原因。",
+          "ar": "فقط إن كان مشغّل جهد ثابت بالخرج الصحيح وبهامش كافٍ للحمل الجديد، وفقط إن لم يكن بعمر الصندوق. كوابح الفلورسنت القديمة لا تُعاد أبداً؛ ومشغّلات LED القديمة عادة لا، لأن الحمل الجديد والتصنيف القديم نادراً ما يتطابقان. سعّر مشغّلاً جديداً من البداية — فهو أرخص جزء في العمل وأشيع سبب لزيارة ثانية.",
+          "es": "Solo si es un driver de tensión constante con la salida correcta y margen suficiente para la carga nueva, y solo si no tiene la edad de la caja. Las balastas fluorescentes no se reutilizan de ninguna manera; los drivers LED viejos normalmente tampoco, porque la carga nueva y el valor antiguo rara vez coinciden. Presupueste un driver nuevo desde el principio: es la pieza más barata del trabajo y la causa más común de una segunda visita.",
+          "ru": "Только если это драйвер постоянного напряжения с нужным выходом и достаточным запасом под новую нагрузку, и только если он не ровесник короба. Старые люминесцентные балласты не переиспользуются вообще; старые LED-драйверы обычно тоже, потому что новая нагрузка и старое значение редко совпадают. Заложите новый драйвер сразу: это самая дешёвая часть работы и самая частая причина повторного выезда.",
+          "de": "Nur wenn es ein Konstantspannungs-Treiber mit passendem Ausgang und genug Reserve für die neue Last ist, und nur wenn er nicht so alt ist wie der Kasten. Alte Vorschaltgeräte für Leuchtstoff lassen sich gar nicht weiterverwenden; alte LED-Treiber meist auch nicht, weil neue Last und alte Angabe selten zusammenpassen. Kalkulieren Sie einen neuen Treiber von Anfang an: das billigste Teil der Arbeit und die häufigste Ursache für einen zweiten Besuch.",
+          "fr": "Seulement si c’est un driver à tension constante avec la bonne sortie et assez de marge pour la nouvelle charge, et seulement s’il n’a pas l’âge du caisson. Les ballasts fluorescents ne se réutilisent pas du tout ; les anciens drivers LED généralement pas non plus, car la nouvelle charge et l’ancienne valeur coïncident rarement. Chiffrez un driver neuf dès le départ : c’est la pièce la moins chère du chantier et la cause la plus fréquente d’un second passage.",
+          "ja": "新しい負荷に対して出力が合い、余裕のある定電圧ドライバで、しかも筐体と同じ年数でなければ使えます。蛍光灯用の安定器は再利用できません。古い LED ドライバも通常は不可です。新しい負荷と古い定格が合うことはまれだからです。最初から新しいドライバを計上してください。仕事で最も安い部品であり、再訪問の最も多い原因です。",
+          "ko": "새 부하에 맞는 출력과 여유가 있는 정전압 드라이버이고, 박스와 같은 연식이 아니라면 가능합니다. 형광등용 안정기는 재사용할 수 없습니다. 예전 LED 드라이버도 보통 안 됩니다. 새 부하와 예전 정격이 맞는 경우가 드물기 때문입니다. 처음부터 새 드라이버를 계상하십시오. 작업에서 가장 싼 부품이고 재방문의 가장 흔한 원인입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "The face has yellowed — does it have to be replaced?",
+          "zh": "面板发黄了，必须换吗？",
+          "ar": "الوجه اصفرّ — هل يجب استبداله؟",
+          "es": "La cara está amarillenta, ¿hay que cambiarla?",
+          "ru": "Лицо пожелтело — обязательно менять?",
+          "de": "Die Fläche ist vergilbt — muss sie neu?",
+          "fr": "La face a jauni, faut-il la remplacer ?",
+          "ja": "面材が黄ばんでいます。交換は必須ですか。",
+          "ko": "면재가 누렇게 변했습니다. 교체해야 하나요?"
+        },
+        "a": {
+          "en": "Measure it against a new sheet of the same thickness, or compare a cleaned corner with the middle. If the difference is visible in daylight, the new modules will be working through a filter, and the customer will judge the retrofit by the face, not by the module. Replacing the face is often what makes the job look new; leaving it makes even a correct installation look tired.",
+          "zh": "拿一块同厚度的新板对比，或者把角落擦干净跟中间比。白天看着就有差别，新模组就是在隔着滤镜干活，客户评判这套改造看的是面，不是模组。换面板常常才是让这个活看起来「新了」的那一步；不换，装得再对也显旧。",
+          "ar": "قِسه مقابل لوح جديد من السماكة نفسها، أو قارن زاوية منظّفة بالوسط. إن كان الفرق مرئياً في ضوء النهار، فالوحدات الجديدة تعمل عبر مرشّح، والعميل سيحكم على التجديد بالوجه لا بالوحدة. استبدال الوجه غالباً هو ما يجعل العمل يبدو جديداً؛ وتركه يجعل حتى التركيب الصحيح يبدو متعباً.",
+          "es": "Compárela con una plancha nueva del mismo espesor, o una esquina limpia con el centro. Si la diferencia se ve a la luz del día, los módulos nuevos trabajarán a través de un filtro y el cliente juzgará la reforma por la cara, no por el módulo. Cambiar la cara suele ser lo que hace que el trabajo parezca nuevo; dejarla hace que incluso una instalación correcta parezca cansada.",
+          "ru": "Сравните с новым листом той же толщины или чистый угол с серединой. Если разница видна при дневном свете, новые модули работают через фильтр, и клиент будет судить ретрофит по лицу, а не по модулю. Замена лица часто и делает работу новой; если оставить — даже правильный монтаж выглядит уставшим.",
+          "de": "Vergleichen Sie sie mit einer neuen Platte gleicher Dicke oder eine gereinigte Ecke mit der Mitte. Ist der Unterschied bei Tageslicht sichtbar, arbeiten die neuen Module durch einen Filter, und der Kunde beurteilt den Retrofit nach der Fläche, nicht nach dem Modul. Eine neue Fläche ist oft das, was die Arbeit neu aussehen lässt; bleibt sie, wirkt auch eine korrekte Montage müde.",
+          "fr": "Comparez-la à une plaque neuve de même épaisseur, ou un coin nettoyé avec le centre. Si la différence se voit en lumière du jour, les nouveaux modules travaillent à travers un filtre et le client jugera la rénovation sur la face, pas sur le module. Remplacer la face est souvent ce qui rend le travail neuf ; la garder fait paraître fatiguée même une pose correcte.",
+          "ja": "同じ厚みの新品と比べるか、掃除した隅と中央を比べてください。日中に見えて違うなら、新しいモジュールはフィルタ越しに働き、お客様はモジュールではなく面で改修を判断します。面を替えることが「新しくなった」を作ります。残すと、正しい施工でも古びて見えます。",
+          "ko": "같은 두께의 새 판과 비교하거나, 닦은 모서리와 중앙을 비교하십시오. 낮에 봐도 차이가 나면 새 모듈은 필터를 통해 일하고, 고객은 모듈이 아니라 면으로 개조를 판단합니다. 면을 바꾸는 것이 '새로워졌다'를 만듭니다. 남기면 올바른 시공도 낡아 보입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "The customer says 'same as before' — how does that go into a quote?",
+          "zh": "客户说「跟原来一样亮」，报价里怎么写？",
+          "ar": "العميل يقول «مثل السابق» — كيف يدخل ذلك في العرض؟",
+          "es": "El cliente dice «igual que antes», ¿cómo entra eso en la cotización?",
+          "ru": "Клиент говорит «как было» — как это вписать в предложение?",
+          "de": "Der Kunde sagt «wie vorher» — wie kommt das ins Angebot?",
+          "fr": "Le client dit « comme avant » : comment l’écrire au devis ?",
+          "ja": "お客様が「前と同じ」と言います。見積にはどう書きますか。",
+          "ko": "고객이 '예전과 같게'라고 합니다. 견적에 어떻게 쓰나요?"
+        },
+        "a": {
+          "en": "As a number, or as a phrase with a stated multiplier. 'Same as existing, measured at a recorded lux value on the face on the day of survey' or 'one and a half times the existing brightness' are both workable. 'Same as before' on its own is not: it cannot be checked at handover and it will be renegotiated at handover.",
+          "zh": "写成一个数，或者写成一个带倍数的说法。「与现状相同，以勘查当日实测的面亮度为基准」或者「为现状的一点五倍」，两种都能用。只写「跟原来一样」不行：交付时没法核，交付时就一定重新谈。",
+          "ar": "كرقم، أو كعبارة بمعامل مذكور. «مثل القائم، مقيساً بعدد محدد من اللوكس على الوجه يوم المسح» أو «واحد ونصف ضعف سطوع القائم» كلاهما قابل للعمل. «مثل السابق» وحده لا: لا يمكن التحقق منه عند التسليم، وسيُعاد التفاوض عند التسليم.",
+          "es": "Como número, o como frase con un multiplicador declarado. «Igual que lo existente, medido en lux sobre la cara el día del levantamiento» o «una vez y media el brillo existente» sirven ambos. «Igual que antes» solo, no: no se puede verificar en la entrega y se renegociará en la entrega.",
+          "ru": "Числом или фразой с указанным коэффициентом. «Как существующее, измеренное в люксах на лице в день обследования» и «в полтора раза ярче существующего» — оба варианта рабочие. «Как было» само по себе — нет: это нельзя проверить при сдаче, и это пересмотрят при сдаче.",
+          "de": "Als Zahl oder als Satz mit genanntem Faktor. «Wie bestehend, gemessen bei einem dokumentierten Luxwert auf der Fläche am Tag der Aufnahme» und «anderthalbmal so hell wie bestehend» funktionieren beide. «Wie vorher» allein nicht: es ist bei der Übergabe nicht prüfbar und wird bei der Übergabe neu verhandelt.",
+          "fr": "En chiffre, ou en phrase avec un coefficient annoncé. « Comme l’existant, mesuré à une valeur de lux relevée sur la face le jour du relevé » et « une fois et demie la luminosité existante » fonctionnent tous deux. « Comme avant » seul, non : ce n’est pas vérifiable à la réception et ce sera renégocié à la réception.",
+          "ja": "数字にするか、倍率を明記した表現にします。「現状同等、調査日に面で実測したルクス値」または「現状の 1.5 倍の明るさ」はどちらも機能します。「前と同じ」だけでは不可です。引き渡し時に検証できず、引き渡し時に再交渉になります。",
+          "ko": "숫자로 쓰거나 배수를 명시한 문장으로 씁니다. '기존 동일, 조사일 면에서 실측한 룩스 값' 또는 '기존 밝기의 1.5배'는 둘 다 작동합니다. '예전과 같게'만으로는 안 됩니다. 인도 시점에 검증할 수 없고, 인도할 때 재협상됩니다."
+        }
+      }
+    ]
+  },
+  {
+    "id": "module-cleaning",
+    "order": 29,
+    "date": "2026-12-12",
+    "reading": 4,
+    "series": [
+      "led-modules",
+      "lenses-accessories"
+    ],
+    "title": {
+      "en": "Cleaning a lit face without taking the panel with it",
+      "zh": "擦亮面，别把面板一起擦掉",
+      "ar": "تنظيف وجه مضيء دون أن تأخذ اللوح معك",
+      "es": "Limpiar una cara iluminada sin llevarse el panel",
+      "ru": "Как мыть светящееся лицо и не испортить панель",
+      "de": "Eine leuchtende Fläche reinigen, ohne das Paneel mitzunehmen",
+      "fr": "Nettoyer une face éclairée sans emporter le panneau",
+      "ja": "光る面を、パネルごと傷めずに掃除する",
+      "ko": "빛나는 면을 패널까지 망치지 않고 닦는 법"
+    },
+    "standfirst": {
+      "en": "Most panel damage is done by the cloth, not by the dirt. Acrylic and polycarbonate are soft, they hold a static charge, and the solvents in ordinary glass cleaner attack them slowly enough that the crack appears weeks later, when the light is on and the customer is looking.",
+      "zh": "面板的伤，多半是抹布造成的，不是灰尘造成的。亚克力和 PC 本来就软、还带静电，而普通玻璃水里的溶剂攻击得足够慢，慢到裂纹是几周后才出现——那时灯亮着，客户正在看。",
+      "ar": "معظم أضرار اللوح تأتي من القماش لا من الغبار. الأكريليك والبولي كربونات طريان ويحملان شحنة ساكنة، ومذيبات منظّف الزجاج العادي تهجم عليهما ببطء يكفي ليظهر التشقق بعد أسابيع، والضوء مضاء والعميل ينظر.",
+      "es": "Casi todo el daño del panel lo hace el paño, no la suciedad. El acrílico y el policarbonato son blandos, acumulan carga estática, y los disolventes del limpiavidrios común los atacan tan despacio que la grieta aparece semanas después, con la luz encendida y el cliente mirando.",
+      "ru": "Почти весь вред панели наносит тряпка, а не грязь. Акрил и поликарбонат мягкие, держат статический заряд, а растворители из обычного средства для стёкол атакуют их так медленно, что трещина появляется через недели — когда свет включён и клиент смотрит.",
+      "de": "Den meisten Schaden am Paneel macht das Tuch, nicht der Schmutz. Acryl und Polycarbonat sind weich, laden sich statisch auf, und die Lösemittel im üblichen Glasreiniger greifen sie so langsam an, dass der Riss Wochen später erscheint — wenn das Licht an ist und der Kunde hinsieht.",
+      "fr": "L’essentiel des dégâts vient du chiffon, pas de la saleté. L’acrylique et le polycarbonate sont tendres, se chargent d’électricité statique, et les solvants du nettoyant à vitres courant les attaquent assez lentement pour que la fissure apparaisse des semaines plus tard, lumière allumée, sous les yeux du client.",
+      "ja": "パネルの傷は汚れではなく布が作ります。アクリルとポリカーボネートは柔らかく、静電気を帯び、通常のガラスクリーナーの溶剤はゆっくり侵すので、ひびは数週間後に、照明が点いてお客様が見ているときに現れます。",
+      "ko": "패널 손상은 대부분 때가 아니라 천이 만듭니다. 아크릴과 폴리카보네이트는 무르고 정전기를 띠며, 일반 유리 세정제의 용제는 아주 천천히 공격해서 균열이 몇 주 뒤에, 조명이 켜지고 고객이 보고 있을 때 나타납니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Dust is charged, and a dry cloth only moves it",
+          "zh": "灰是带电的，干布只是把它推开",
+          "ar": "الغبار مشحون، والقماش الجاف ينقله فقط",
+          "es": "El polvo está cargado y el paño seco solo lo mueve",
+          "ru": "Пыль заряжена, и сухая тряпка её только переносит",
+          "de": "Staub ist geladen, ein trockenes Tuch verschiebt ihn nur",
+          "fr": "La poussière est chargée, un chiffon sec la déplace",
+          "ja": "ホコリは帯電していて、乾いた布は動かすだけ",
+          "ko": "먼지는 대전되어 있고 마른 천은 옮기기만 합니다"
+        },
+        "p": {
+          "en": "A plastic face builds a static charge in dry weather and holds dust the way a screen does. Wiping it dry drags grit across a surface that is far softer than glass, so the first pass is where most fine scratches are made. Blow or brush first — a soft brush or a blower lifts what is loose. Then a microfibre cloth wrung almost dry, working top to bottom. A second dry microfibre takes the water film off. Two cloths and one bucket beat one cloth and a spray bottle, every time.",
+          "zh": "干燥天气里塑料面板会积静电，像屏幕一样吸灰。干擦等于把砂粒按在比玻璃软得多的表面上拖，第一遍就是细划痕产生的地方。先吹或先刷：软毛刷、吹气球把浮灰带走。然后一块拧到几乎不滴水的超细纤维布，自上而下走。再用第二块干布把水膜收掉。两块布配一桶水，永远比一块布配一瓶喷剂管用。",
+          "ar": "الوجه البلاستيكي يبني شحنة ساكنة في الجو الجاف ويحمل الغبار كما يفعل الشاش. والمسح الجاف يسحب الحبيبات على سطح أطرى بكثير من الزجاج، فالمرور الأول هو حيث تُصنع معظم الخدوش الدقيقة. انفخ أو افرش أولاً — فرشاة ناعمة أو منفاخ يرفع السائب. ثم قماش ميكروفايبر مُعصَر حتى يكاد يجف، من الأعلى إلى الأسفل. ثم قماش ثانٍ جاف يأخذ طبقة الماء. قماشان ودلو واحد أفضل من قماش واحد وزجاجة رشّ، في كل مرة.",
+          "es": "Una cara plástica acumula carga estática en tiempo seco y retiene el polvo como una pantalla. Pasarla en seco arrastra granos sobre una superficie mucho más blanda que el vidrio, así que en la primera pasada nacen casi todas las micro rayas. Sople o cepille primero: un cepillo suave o un soplador levantan lo suelto. Después un paño de microfibra escurrido casi hasta secarse, de arriba abajo. Un segundo paño seco retira la película de agua. Dos paños y un cubo ganan a un paño y un pulverizador, siempre.",
+          "ru": "Пластиковое лицо в сухую погоду набирает статический заряд и держит пыль, как экран. Сухое протирание тащит песчинки по поверхности, которая куда мягче стекла, поэтому почти все мелкие царапины появляются на первом проходе. Сначала сдуть или смести — мягкая кисть или груша поднимают незакреплённое. Затем микрофибра, отжатая почти насухо, сверху вниз. Вторая сухая микрофибра снимает плёнку воды. Две тряпки и одно ведро всегда лучше одной тряпки и распылителя.",
+          "de": "Eine Kunststofffläche lädt sich bei trockenem Wetter statisch auf und hält Staub wie ein Bildschirm. Trocken wischen zieht Körner über eine Oberfläche, die viel weicher ist als Glas — im ersten Durchgang entstehen fast alle feinen Kratzer. Erst blasen oder kehren: ein weicher Pinsel oder ein Gebläse hebt das Lose. Dann ein fast ausgewrungenes Mikrofasertuch, von oben nach unten. Ein zweites trockenes Mikrofasertuch nimmt den Wasserfilm ab. Zwei Tücher und ein Eimer schlagen ein Tuch und eine Sprühflasche — jedes Mal.",
+          "fr": "Une face plastique se charge en temps sec et retient la poussière comme un écran. L’essuyage à sec traîne des grains sur une surface bien plus tendre que le verre : c’est la première passe qui fait presque toutes les micro-rayures. Soufflez ou brossez d’abord : une brosse douce ou une poire soulèvent ce qui est libre. Puis une microfibre essorée presque à sec, de haut en bas. Une seconde microfibre sèche enlève le film d’eau. Deux chiffons et un seau valent mieux qu’un chiffon et un spray, à chaque fois.",
+          "ja": "プラスチックの面は乾燥時に帯電し、画面のようにホコリを保持します。乾拭きはガラスよりずっと柔らかい面で砂粒を引きずるので、細かい傷は最初の一拭きでほぼ決まります。まずブロワーか柔らかい刷毛で浮いたものを上げます。次にほぼ絞ったマイクロファイバーで上から下へ。最後に乾いたマイクロファイバーで水膜を取ります。布 2 枚とバケツ 1 個は、布 1 枚とスプレーに常に勝ります。",
+          "ko": "플라스틱 면은 건조한 날씨에 정전기를 띠고 화면처럼 먼지를 붙듭니다. 마른 천으로 닦으면 유리보다 훨씬 무른 면 위로 모래알을 끌고 가므로, 잔 흠집은 첫 번째 닦기에서 거의 다 생깁니다. 먼저 불거나 솔질하십시오. 부드러운 붓이나 블로어가 들뜬 것을 들어 올립니다. 그다음 거의 짜서 마른 극세사 천으로 위에서 아래로. 마지막으로 마른 극세사 천이 물막을 걷어냅니다. 천 두 장과 양동이 하나가 천 한 장과 스프레이보다 항상 낫습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What actually attacks the panel",
+          "zh": "真正伤面板的是什么",
+          "ar": "ما الذي يهاجم اللوح فعلاً",
+          "es": "Qué ataca de verdad al panel",
+          "ru": "Что на самом деле атакует панель",
+          "de": "Was das Paneel wirklich angreift",
+          "fr": "Ce qui attaque vraiment le panneau",
+          "ja": "パネルを実際に傷めるもの",
+          "ko": "패널을 실제로 공격하는 것"
+        },
+        "p": {
+          "en": "Alcohol, acetone, ammonia and the detergent in ordinary glass cleaner are the usual suspects. On acrylic they relieve moulding stress and produce crazing — a web of fine cracks that is nearly invisible under room light and very visible the moment the modules behind it come on. Polycarbonate is attacked more by alkalis and by repeated wiping that wears its UV-hardened skin, after which it yellows faster than it should. High-pressure water is a separate problem: it does not clean a seal, it tests it, and it usually wins at the gland and at the joint.",
+          "zh": "酒精、丙酮、氨水，还有玻璃水里那些表面活性剂，就是常见的几个凶手。它们会让亚克力释放成型应力，产生「龟裂」——细密的网纹，室内光下几乎看不见，背后模组一亮就特别清楚。PC 更怕碱，也怕反复擦：表面那层抗紫外的硬化层被磨掉之后，它会比该有的速度更快发黄。高压水是另一个问题：它不是清洁密封，是在试验密封，而结果通常是进线口和接缝先失守。",
+          "ar": "الكحول والأسيتون والأمونيا والمنظّفات في سائل تنظيف الزجاج هي المشتبه بهم المعتادون. على الأكريليك تُحرّر إجهاد القولبة وتُنتج تشققات شبكية دقيقة، تكاد لا تُرى في ضوء الغرفة وتظهر جداً لحظة تشغيل الوحدات خلفها. والبولي كربونات يهاجمه القلوي أكثر، والمسح المتكرر الذي يبلي طبقته المقاومة للأشعة، فيصفرّ أسرع مما ينبغي. والماء عالي الضغط مشكلة أخرى: لا ينظّف المانع، بل يختبره، وغالباً يفوز عند غلاف الإدخال وعند الوصلة.",
+          "es": "Alcohol, acetona, amoníaco y los tensoactivos del limpiavidrios común son los sospechosos habituales. Sobre el acrílico liberan tensiones de moldeo y producen craquelado: una red de grietas finas casi invisible con luz de sala y muy visible en cuanto encienden los módulos detrás. El policarbonato sufre más con álcalis y con el frotado repetido que gasta su capa endurecida contra UV, y después amarillea más rápido de lo que debería. El agua a presión es otro problema: no limpia el sellado, lo pone a prueba, y suele ganar en el prensaestopas y en la junta.",
+          "ru": "Спирт, ацетон, аммиак и ПАВ из обычного средства для стёкол — обычные подозреваемые. На акриле они снимают литейные напряжения и дают сетку мелких трещин: днём почти не видно, а в момент включения модулей за панелью — очень. Поликарбонат сильнее страдает от щелочей и от многократного протирания, которое стирает его УФ-слой, после чего он желтеет быстрее положенного. Вода под давлением — отдельная проблема: она не чистит уплотнение, а испытывает его, и обычно выигрывает у ввода и у стыка.",
+          "de": "Alkohol, Aceton, Ammoniak und die Tenside im üblichen Glasreiniger sind die üblichen Verdächtigen. Auf Acryl lösen sie Formspannungen und erzeugen Craquelé — ein Netz feiner Risse, bei Raumlicht kaum sichtbar und in dem Moment sehr deutlich, in dem die Module dahinter angehen. Polycarbonat leidet mehr unter Laugen und unter wiederholtem Wischen, das seine UV-harte Haut abträgt; danach vergilbt es schneller als nötig. Hochdruckwasser ist ein eigenes Problem: Es reinigt die Dichtung nicht, es prüft sie — und gewinnt meist an der Verschraubung und am Stoss.",
+          "fr": "Alcool, acétone, ammoniaque et les tensioactifs du nettoyant à vitres classique sont les suspects habituels. Sur l’acrylique, ils libèrent les contraintes de moulage et produisent un faïençage : un réseau de fines fissures presque invisible à la lumière de la pièce et très visible dès que les modules derrière s’allument. Le polycarbonate souffre davantage des bases et du frottement répété qui use sa couche durcie anti-UV ; ensuite il jaunit plus vite que nécessaire. L’eau sous pression est un autre problème : elle ne nettoie pas le joint, elle l’éprouve, et elle gagne en général au presse-étoupe et à l’assemblage.",
+          "ja": "アルコール、アセトン、アンモニア、そして通常のガラスクリーナーの界面活性剤が常連です。アクリルでは成形ひずみを解放し、クレーズ（細かいひびの網目）を作ります。室内光ではほぼ見えず、背後のモジュールが点いた瞬間によく見えます。ポリカーボネートはアルカリと、UV 硬化層を削る繰り返しの拭きに弱く、その後は本来より早く黄ばみます。高圧水は別問題です。シールを洗うのではなく試す行為で、たいていグランドと継ぎ目で勝ちます。",
+          "ko": "알코올, 아세톤, 암모니아, 일반 유리 세정제의 계면활성제가 단골입니다. 아크릴에서는 성형 응력을 풀어 미세 균열망을 만듭니다. 실내 조명에서는 거의 안 보이고, 뒤의 모듈이 켜지는 순간 아주 잘 보입니다. 폴리카보네이트는 알칼리와, UV 경화층을 닳게 하는 반복 닦기에 더 약하고, 그 뒤로는 원래보다 빨리 누렇게 됩니다. 고압수는 별개 문제입니다. 실을 씻는 것이 아니라 시험하는 것이고, 대개 글랜드와 이음부에서 이깁니다."
+        }
+      },
+      {
+        "h": {
+          "en": "A routine that fits on a maintenance sheet",
+          "zh": "能写进维护单的一套流程",
+          "ar": "روتين يصلح لورقة صيانة",
+          "es": "Una rutina que cabe en una hoja de mantenimiento",
+          "ru": "Порядок, который помещается в лист обслуживания",
+          "de": "Eine Routine, die auf ein Wartungsblatt passt",
+          "fr": "Une routine qui tient sur une fiche d’entretien",
+          "ja": "保守票に書ける手順",
+          "ko": "정비 시트에 적을 수 있는 절차"
+        },
+        "p": {
+          "en": "Switch off, let the modules cool, work in shade if possible. Brush or blow from the top down. Wash with a neutral soap and water, one panel section at a time, and rinse before the soap dries. Take the water off with a clean microfibre, not with a squeegee and not with a scraper. Never steam, never a scouring pad, never a cloth that has been dropped on the floor. If the inside of the box has to be cleaned, use a brush and a vacuum rather than a wet cloth, and do it in the dry season so moisture has somewhere to go.",
+          "zh": "断电，等模组降温，尽量在背阴面做。自上而下刷或吹。用中性皂液加清水，一次做一段，趁皂液没干就冲掉。用干净的超细纤维布把水收走，不用刮水器、不用刮刀。不上蒸汽、不用百洁布、不用掉过地上的布。如果箱体内部也要清，用刷子加吸尘器，不要用湿布，并且挑干燥季节做，让水汽有地方走。",
+          "ar": "أطفئ واترك الوحدات تبرد، واعمل في الظل إن أمكن. افرش أو انفخ من الأعلى إلى الأسفل. اغسل بصابون محايد وماء، قسماً واحداً في كل مرة، واشطف قبل أن يجف الصابون. أزل الماء بقطعة ميكروفايبر نظيفة، لا بممسحة ولا بمكشطة. لا بخار، ولا إسفنج جلي، ولا قماش سقط على الأرض. وإن لزم تنظيف داخل الصندوق، استخدم فرشاة ومكنسة كهربائية لا قماشاً مبللاً، وافعلها في الموسم الجاف ليجد البخار مخرجاً.",
+          "es": "Apague, deje enfriar los módulos y trabaje en sombra si puede. Cepille o sople de arriba abajo. Lave con jabón neutro y agua, un tramo cada vez, y aclare antes de que el jabón se seque. Retire el agua con una microfibra limpia, no con un escurridor ni con una espátula. Nunca vapor, nunca estropajo, nunca un paño que se cayó al suelo. Si hay que limpiar el interior de la caja, use cepillo y aspiradora y no un paño húmedo, y hágalo en temporada seca para que la humedad tenga salida.",
+          "ru": "Выключить, дать модулям остыть, работать в тени, если можно. Смести или сдуть сверху вниз. Мыть нейтральным мылом с водой, участок за участком, и смывать до того, как мыло высохнет. Воду снимать чистой микрофиброй, не сгонкой и не скребком. Никакого пара, никакой металлической губки, никакой тряпки, упавшей на пол. Если нужно мыть внутри короба — кисть и пылесос, а не мокрая тряпка, и в сухой сезон, чтобы влаге было куда уйти.",
+          "de": "Ausschalten, Module abkühlen lassen, möglichst im Schatten arbeiten. Von oben nach unten kehren oder blasen. Mit neutraler Seife und Wasser waschen, Abschnitt für Abschnitt, und spülen, bevor die Seife trocknet. Das Wasser mit einer sauberen Mikrofaser abnehmen, nicht mit einem Abzieher und nicht mit einem Schaber. Nie Dampf, nie ein Scheuerschwamm, nie ein Tuch, das auf den Boden gefallen ist. Muss das Innere des Kastens gereinigt werden, dann mit Bürste und Staubsauger statt mit nassem Tuch, und in der trockenen Jahreszeit, damit die Feuchte irgendwohin kann.",
+          "fr": "Couper, laisser refroidir les modules, travailler à l’ombre si possible. Brosser ou souffler de haut en bas. Laver au savon neutre et à l’eau, une section à la fois, et rincer avant que le savon sèche. Retirer l’eau avec une microfibre propre, pas avec une raclette ni un grattoir. Jamais de vapeur, jamais de tampon abrasif, jamais un chiffon tombé au sol. S’il faut nettoyer l’intérieur du caisson, brosse et aspirateur plutôt que chiffon humide, et en saison sèche pour que l’humidité puisse partir.",
+          "ja": "電源を切り、モジュールを冷まし、できれば日陰で作業します。上から下へ刷毛かブロワー。中性洗剤と水で、区画ごとに洗い、洗剤が乾く前にすすぎます。水は清潔なマイクロファイバーで取り、スクイジーやヘラは使いません。スチーム厳禁、研磨スポンジ厳禁、床に落ちた布は使わない。筐体内部を清掃する場合は、濡れ布ではなく刷毛と掃除機で、湿気の逃げる乾季に行います。",
+          "ko": "전원을 끄고 모듈을 식힌 뒤 가능하면 그늘에서 작업합니다. 위에서 아래로 솔질하거나 불어냅니다. 중성 세제와 물로 구역별로 닦고, 세제가 마르기 전에 헹굽니다. 물은 깨끗한 극세사로 걷어내고 스퀴지나 스크래퍼는 쓰지 않습니다. 스팀 금지, 수세미 금지, 바닥에 떨어진 천 금지. 박스 내부를 청소해야 한다면 젖은 천 대신 솔과 진공청소기로, 습기가 빠져나갈 건조한 계절에 합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Where cleaning turns into a claim",
+          "zh": "清洁什么时候变成索赔",
+          "ar": "متى يتحوّل التنظيف إلى مطالبة",
+          "es": "Cuándo la limpieza se convierte en reclamación",
+          "ru": "Когда уборка превращается в претензию",
+          "de": "Wann Reinigen zur Reklamation wird",
+          "fr": "Quand le nettoyage devient une réclamation",
+          "ja": "清掃がクレームになるとき",
+          "ko": "청소가 클레임이 되는 순간"
+        },
+        "p": {
+          "en": "Scratches, crazing, a hazy patch where someone rubbed too hard, water inside after a wash: each of these ends in the same conversation, and the outcome depends on what was written before anyone picked up a cloth. Put the method, the products, the interval and the person responsible into the maintenance sheet, and have it signed with the handover. Coastal sites, food outlets and construction-adjacent faces need a shorter interval than an office street. A one-line cleaning log — date, who, what was used — costs nothing and settles most of these arguments in the first minute.",
+          "zh": "划痕、龟裂、被用力擦出来的一块雾、洗完进水：这几种最后都落到同一场对话里，而结果取决于在有人拿起抹布之前写了什么。把方法、用什么、周期、谁负责写进维护单，交接时一起签字。沿海、餐饮、工地旁边的面，周期要比写字楼街区短。一行清洁记录——日期、谁做的、用了什么——不花钱，却能在第一分钟就把这类争论结束掉。",
+          "ar": "خدوش، وتشققات شبكية، وبقعة ضبابية من فرك زائد، وماء في الداخل بعد الغسل: كلها تنتهي إلى المحادثة نفسها، والنتيجة تعتمد على ما كُتب قبل أن يمسك أحد قماشاً. اكتب الطريقة والمواد والدورية والشخص المسؤول في ورقة الصيانة، ووقّعها مع التسليم. المواقع الساحلية والمطاعم والوجوه الملاصقة لورش البناء تحتاج دورية أقصر من شارع مكاتب. وسجل تنظيف من سطر واحد — التاريخ ومن قام وبماذا — لا يكلّف شيئاً ويحسم معظم هذه الجدالات في الدقيقة الأولى.",
+          "es": "Rayas, craquelado, una zona turbia por frotar de más, agua dentro después de un lavado: todo termina en la misma conversación, y el resultado depende de lo que se escribió antes de que alguien cogiera un paño. Ponga el método, los productos, el intervalo y el responsable en la hoja de mantenimiento, y fírmela con la entrega. Las ubicaciones costeras, los locales de comida y las caras junto a obra necesitan un intervalo más corto que una calle de oficinas. Un registro de una línea —fecha, quién, con qué— no cuesta nada y zanja casi todas estas discusiones en el primer minuto.",
+          "ru": "Царапины, сетка трещин, мутное пятно от слишком сильного трения, вода внутри после мойки: всё это заканчивается одним и тем же разговором, и исход зависит от того, что было написано до того, как кто-то взял тряпку. Впишите метод, средства, интервал и ответственного в лист обслуживания и подпишите его при сдаче. Морские площадки, точки питания и лица рядом со стройкой требуют более короткого интервала, чем офисная улица. Журнал в одну строку — дата, кто, чем — не стоит ничего и закрывает почти все такие споры на первой минуте.",
+          "de": "Kratzer, Craquelé, eine trübe Stelle vom zu starken Reiben, Wasser innen nach dem Waschen: All das endet im selben Gespräch, und das Ergebnis hängt davon ab, was geschrieben war, bevor jemand zum Tuch griff. Schreiben Sie Methode, Mittel, Intervall und Verantwortlichen ins Wartungsblatt und lassen Sie es bei der Übergabe unterschreiben. Küstenstandorte, Gastronomie und Flächen neben Baustellen brauchen kürzere Intervalle als eine Bürostraße. Ein einzeiliges Reinigungsprotokoll — Datum, wer, womit — kostet nichts und klärt die meisten dieser Streitigkeiten in der ersten Minute.",
+          "fr": "Rayures, faïençage, une zone trouble après un frottement trop fort, de l’eau à l’intérieur après un lavage : tout finit dans la même conversation, et l’issue dépend de ce qui était écrit avant que quelqu’un prenne un chiffon. Inscrivez la méthode, les produits, l’intervalle et le responsable sur la fiche d’entretien, et faites-la signer à la réception. Les sites côtiers, la restauration et les faces près d’un chantier demandent un intervalle plus court qu’une rue de bureaux. Un journal d’une ligne — date, qui, avec quoi — ne coûte rien et règle la plupart de ces discussions dès la première minute.",
+          "ja": "傷、クレーズ、強く擦った跡の白濁、洗浄後の内部浸水。どれも同じ会話で終わり、結果は誰かが布を持つ前に何が書かれていたかで決まります。方法、使うもの、周期、担当者を保守票に書き、引き渡し時に署名します。沿岸部、飲食店、工事現場の隣の面は、オフィス街より短い周期が必要です。日付・作業者・使用物の 1 行記録は費用ゼロで、こうした議論のほとんどを最初の 1 分で片づけます。",
+          "ko": "흠집, 미세 균열, 너무 세게 문질러 생긴 뿌연 자국, 세척 후 내부 물: 모두 같은 대화로 끝나고, 결과는 누군가 천을 들기 전에 무엇이 적혀 있었는지에 달렸습니다. 방법, 사용 제품, 주기, 담당자를 정비 시트에 적고 인도 시 서명을 받으십시오. 해안, 음식점, 공사장 옆 면은 사무실 거리보다 짧은 주기가 필요합니다. 날짜·작업자·사용 제품의 한 줄 기록은 비용이 없고 이런 논쟁의 대부분을 첫 1분에 정리합니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Static",
+        "text": {
+          "en": "dust is charged — blow or brush before any cloth touches it",
+          "zh": "灰带电，布碰之前先吹或先刷",
+          "ar": "الغبار مشحون — انفخ أو افرش قبل أن يلمسه أي قماش",
+          "es": "el polvo está cargado: sople o cepille antes de que un paño lo toque",
+          "ru": "пыль заряжена — сдуть или смести до того, как тряпка коснётся",
+          "de": "Staub ist geladen — blasen oder kehren, bevor ein Tuch ihn berührt",
+          "fr": "la poussière est chargée : souffler ou brosser avant tout chiffon",
+          "ja": "ホコリは帯電。布が触る前に吹くか刷く",
+          "ko": "먼지는 대전됨. 천이 닿기 전에 불거나 솔질"
+        }
+      },
+      {
+        "code": "Solvent",
+        "text": {
+          "en": "alcohol, acetone, ammonia: crazing that shows only when lit",
+          "zh": "酒精、丙酮、氨水：裂纹要等灯亮才看得见",
+          "ar": "كحول وأسيتون وأمونيا: تشققات لا تُرى إلا عند الإضاءة",
+          "es": "alcohol, acetona, amoníaco: craquelado que solo se ve encendido",
+          "ru": "спирт, ацетон, аммиак: сетка трещин видна только под светом",
+          "de": "Alkohol, Aceton, Ammoniak: Craquelé, das erst im Licht sichtbar wird",
+          "fr": "alcool, acétone, ammoniaque : un faïençage visible seulement allumé",
+          "ja": "アルコール・アセトン・アンモニア。点灯して初めて見えるひび",
+          "ko": "알코올·아세톤·암모니아. 켜야 보이는 균열"
+        }
+      },
+      {
+        "code": "Cloth",
+        "text": {
+          "en": "two microfibres, one almost dry — never a scraper or a pad",
+          "zh": "两块超细纤维，一块拧到半干，不用刮刀不用百洁布",
+          "ar": "قماشان ميكروفايبر، أحدهما شبه جاف — لا مكشطة ولا إسفنج",
+          "es": "dos microfibras, una casi seca: nunca espátula ni estropajo",
+          "ru": "две микрофибры, одна почти сухая — никаких скребков и губок",
+          "de": "zwei Mikrofasern, eine fast trocken — nie Schaber oder Scheuerschwamm",
+          "fr": "deux microfibres, une presque sèche : jamais grattoir ni tampon",
+          "ja": "マイクロファイバー 2 枚、片方はほぼ乾き。ヘラも研磨材も不可",
+          "ko": "극세사 두 장, 하나는 거의 건조. 스크래퍼·수세미 금지"
+        }
+      },
+      {
+        "code": "Cycle",
+        "text": {
+          "en": "interval depends on salt, grease and dust — written, not assumed",
+          "zh": "周期看盐、油、灰，写下来不要凭感觉",
+          "ar": "الدورية تعتمد على الملح والدهون والغبار — مكتوبة لا مفترضة",
+          "es": "el intervalo depende de sal, grasa y polvo: escrito, no supuesto",
+          "ru": "интервал зависит от соли, жира и пыли — записан, не предположен",
+          "de": "Intervall hängt an Salz, Fett und Staub — geschrieben, nicht geschätzt",
+          "fr": "l’intervalle dépend du sel, de la graisse et de la poussière : écrit",
+          "ja": "周期は塩分・油・ホコリで決まる。想定ではなく明記",
+          "ko": "주기는 염분·기름·먼지에 따름. 추정이 아니라 명시"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I just use alcohol?",
+          "zh": "直接用酒精擦行不行？",
+          "ar": "هل أستخدم الكحول مباشرة؟",
+          "es": "¿Puedo usar alcohol sin más?",
+          "ru": "Можно просто спиртом?",
+          "de": "Kann ich einfach Alkohol nehmen?",
+          "fr": "Puis-je simplement utiliser de l’alcool ?",
+          "ja": "アルコールをそのまま使ってもいいですか。",
+          "ko": "그냥 알코올을 써도 되나요?"
+        },
+        "a": {
+          "en": "On polycarbonate, a quick wipe with a little alcohol is usually tolerated. On acrylic it is a gamble: it relieves stress and the crazing can appear weeks later, which means the damage lands after you have left the site. For everyday cleaning, neutral soap and water does the job at no risk. Keep solvent for removing adhesive residue, on a small area, and test on an off-cut first.",
+          "zh": "PC 上少量酒精快速擦一下通常没事。亚克力上就是赌：它会释放应力，龟裂可能几周后才出来，也就是说责任会落在你已经离场之后。日常清洁用中性皂液加清水就够了，零风险。溶剂留给除胶，小面积用，并且先在一块边角料上试。",
+          "ar": "على البولي كربونات، مسحة سريعة بكحول قليل مقبولة عادة. وعلى الأكريليك هي مغامرة: تُحرّر الإجهاد وقد تظهر التشققات بعد أسابيع، أي أن الضرر يقع بعد أن تكون قد غادرت الموقع. للتنظيف اليومي، الصابون المحايد والماء يكفيان بلا خطر. واحتفظ بالمذيب لإزالة بقايا اللاصق، على مساحة صغيرة، وبعد تجربة على قصاصة.",
+          "es": "Sobre policarbonato, un repaso rápido con poco alcohol suele tolerarse. Sobre acrílico es una apuesta: libera tensiones y el craquelado puede aparecer semanas después, es decir, cuando usted ya se fue. Para la limpieza diaria, jabón neutro y agua bastan y no arriesgan nada. Reserve el disolvente para quitar restos de adhesivo, en una zona pequeña y probando antes en un recorte.",
+          "ru": "На поликарбонате быстрый проход небольшим количеством спирта обычно терпим. На акриле это лотерея: он снимает напряжения, и сетка может появиться через недели — то есть ущерб случится, когда вы уже уехали. Для ежедневной уборки хватает нейтрального мыла с водой и без риска. Растворитель оставьте для клея, на небольшом участке, с пробой на обрезке.",
+          "de": "Auf Polycarbonat wird ein kurzer Wisch mit wenig Alkohol meist toleriert. Auf Acryl ist es ein Glücksspiel: er löst Spannungen, und das Craquelé kann Wochen später erscheinen — also nachdem Sie die Baustelle verlassen haben. Für die tägliche Reinigung genügen neutrale Seife und Wasser ohne Risiko. Lösemittel bleibt für Klebereste, klein dosiert, mit Vorprobe am Verschnitt.",
+          "fr": "Sur le polycarbonate, un passage rapide avec peu d’alcool est généralement toléré. Sur l’acrylique, c’est un pari : il libère les contraintes et le faïençage peut apparaître des semaines plus tard, donc après votre départ. Pour l’entretien courant, savon neutre et eau suffisent sans risque. Gardez le solvant pour les résidus de colle, sur une petite zone, après essai sur une chute.",
+          "ja": "ポリカーボネートなら少量のアルコールで素早く拭く程度は通常許容されます。アクリルでは賭けです。ひずみを解放し、クレーズが数週間後に出ることがあり、つまりあなたが現場を離れた後に損害が確定します。日常清掃は中性洗剤と水で十分、リスクはありません。溶剤は粘着残りを小面積で落とすときだけ、端材で試してから使います。",
+          "ko": "폴리카보네이트는 소량의 알코올로 빠르게 닦는 정도는 보통 괜찮습니다. 아크릴은 도박입니다. 응력을 풀어 균열이 몇 주 뒤에 나타날 수 있고, 즉 당신이 현장을 떠난 뒤에 손상이 확정됩니다. 일상 청소는 중성 세제와 물로 충분하고 위험이 없습니다. 용제는 접착 잔여물을 작은 면적에 지울 때만, 자투리로 먼저 시험한 뒤 쓰십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Can it be washed with a pressure washer?",
+          "zh": "能用高压水枪冲吗？",
+          "ar": "هل يمكن غسله بمنظّف ضغط عالٍ؟",
+          "es": "¿Se puede lavar con hidrolimpiadora?",
+          "ru": "Можно мыть мойкой высокого давления?",
+          "de": "Kann man es mit dem Hochdruckreiniger waschen?",
+          "fr": "Peut-on le laver au nettoyeur haute pression ?",
+          "ja": "高圧洗浄機で洗えますか。",
+          "ko": "고압 세척기로 씻어도 되나요?"
+        },
+        "a": {
+          "en": "From a distance, with a wide fan and never aimed at a joint, a gland or a vent, it will usually survive. Aimed at a seal it becomes a test the seal was never certified for, and water finds the gland first because that is where the tolerance between cable and insert lives. If the face is near a road or a coast and needs real washing, budget for the seal replacement rather than promising it will not happen.",
+          "zh": "离得远、用扇形、不冲接缝不进线口不冲透气阀，一般扛得住。对着密封冲，就成了这密封从来没做过的试验，而水会先进线口，因为电缆和密封芯之间的公差就在那里。如果这个面靠马路或靠海、需要真正冲洗，就把换密封条的钱算进去，别承诺不会进。",
+          "ar": "من بعيد، بمروحة واسعة، ودون توجيه إلى وصلة أو غلاف إدخال أو صمام تنفّس، يصمد عادة. أما توجيهه إلى مانع تسرب فيحوّله إلى اختبار لم يُعتمد له، والماء يجد غلاف الإدخال أولاً لأن التفاوت بين الكابل والحشوة هناك. وإن كان الوجه قرب طريق أو ساحل ويحتاج غسلاً حقيقياً، فاحسب كلفة استبدال المانع بدل أن تعِد بأنه لن يحدث.",
+          "es": "De lejos, con abanico amplio y sin apuntar a una junta, un prensaestopas o una válvula, normalmente aguanta. Apuntada a un sellado se convierte en un ensayo para el que ese sellado no está certificado, y el agua encuentra primero el prensaestopas porque ahí vive la tolerancia entre cable e inserto. Si la cara está junto a una carretera o una costa y necesita lavado real, presupueste la sustitución del sellado en lugar de prometer que no pasará.",
+          "ru": "Издалека, широким факелом, не направляя на стык, ввод или клапан, обычно выдерживает. Направленная в уплотнение, она становится испытанием, на которое это уплотнение не сертифицировано, и вода находит ввод первым, потому что именно там живёт допуск между кабелем и вставкой. Если лицо у дороги или у моря и нужна настоящая мойка, закладывайте замену уплотнения, а не обещание, что этого не случится.",
+          "de": "Aus der Distanz, mit breitem Fächer und nie auf Stoss, Verschraubung oder Ventil gerichtet, übersteht es das meist. Auf eine Dichtung gerichtet wird es zur Prüfung, für die diese Dichtung nie zugelassen war, und das Wasser findet zuerst die Verschraubung, weil dort die Toleranz zwischen Kabel und Einsatz sitzt. Steht die Fläche an Straße oder Küste und braucht echte Wäsche, kalkulieren Sie den Dichtungstausch ein, statt zu versprechen, dass nichts passiert.",
+          "fr": "À distance, en jet large et sans viser un assemblage, un presse-étoupe ou un clapet, cela tient généralement. Visée sur un joint, l’eau devient un essai pour lequel ce joint n’est pas certifié, et elle trouve d’abord le presse-étoupe parce que c’est là que vit la tolérance entre câble et insert. Si la face borde une route ou une côte et doit être vraiment lavée, budgétez le remplacement du joint plutôt que de promettre que rien n’arrivera.",
+          "ja": "距離を取り、扇状で、継ぎ目・グランド・ベントに向けなければ通常は持ちます。シールに当てれば、そのシールが認証されていない試験になり、水はまずグランドを見つけます。ケーブルとインサートの公差がそこにあるからです。道路や海岸沿いで本当に洗う必要があるなら、浸水しないと約束するのではなく、シール交換の費用を計上してください。",
+          "ko": "거리를 두고 넓은 분사로, 이음부·글랜드·벤트를 향하지 않으면 보통 견딥니다. 실에 직접 대면 그 실이 인증받지 않은 시험이 되고, 물은 글랜드를 먼저 찾습니다. 케이블과 인서트의 공차가 거기 있기 때문입니다. 도로나 해안 옆이라 실제 세척이 필요하면 '안 들어간다'고 약속하는 대신 실 교체 비용을 계상하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "How often should it be cleaned?",
+          "zh": "多久清一次？",
+          "ar": "كم مرة يُنظَّف؟",
+          "es": "¿Cada cuánto hay que limpiarlo?",
+          "ru": "Как часто мыть?",
+          "de": "Wie oft reinigen?",
+          "fr": "À quelle fréquence nettoyer ?",
+          "ja": "どのくらいの頻度で掃除しますか。",
+          "ko": "얼마나 자주 닦아야 하나요?"
+        },
+        "a": {
+          "en": "Judge by what settles on it, not by a calendar. A face under trees collects sap and pollen; one over a kitchen flue collects grease that turns into a dull film; a coastal face collects salt that holds moisture. In those places a monthly rinse may be right, and in a clean inland street twice a year is enough. What matters more than the number is that the interval is written into the maintenance sheet, so cleaning stops being someone's decision on the day.",
+          "zh": "看落上去的是什么，不看日历。树下的面会落树胶和花粉；厨房排烟口上方的面会积油，最后变成一层雾；海边的面积盐，盐又留水。这些地方一个月冲一次可能才合适，干净的内陆街道一年两次就够。比数字更重要的是把周期写进维护单，这样清洁就不再是某个人当天的决定。",
+          "ar": "احكم بما يستقر عليه لا بالتقويم. الوجه تحت الأشجار يجمع الصمغ واللقاح؛ وفوق مدخنة مطبخ يجمع دهوناً تصير طبقة باهتة؛ والساحلي يجمع ملحاً يحتفظ بالرطوبة. في هذه المواضع قد يكون الشطف الشهري هو الصواب، وفي شارع داخلي نظيف يكفي مرتان في السنة. والأهم من الرقم أن تُكتب الدورية في ورقة الصيانة، فيكفّ التنظيف عن أن يكون قراراً شخصياً في اليوم.",
+          "es": "Juzgue por lo que se deposita, no por el calendario. Una cara bajo árboles recoge savia y polen; una sobre una salida de cocina recoge grasa que acaba en película opaca; una cara costera recoge sal que retiene humedad. Ahí puede que un aclarado mensual sea lo correcto, y en una calle interior limpia bastan dos al año. Más importante que el número es que el intervalo quede escrito en la hoja de mantenimiento, para que limpiar deje de ser la decisión de alguien ese día.",
+          "ru": "Смотрите на то, что оседает, а не на календарь. Лицо под деревьями собирает смолу и пыльцу; над кухонной вытяжкой — жир, который превращается в матовую плёнку; у моря — соль, которая держит влагу. Там ежемесячный смыв может быть в самый раз, а на чистой улице в глубине города хватит двух раз в год. Важнее цифры — вписать интервал в лист обслуживания, чтобы мытьё перестало быть чьим-то решением в конкретный день.",
+          "de": "Urteilen Sie nach dem, was sich absetzt, nicht nach dem Kalender. Eine Fläche unter Bäumen sammelt Harz und Pollen; über einer Küchenabluft sammelt sie Fett, das zu einem matten Film wird; an der Küste Salz, das Feuchte hält. Dort kann ein monatliches Abspülen richtig sein, in einer sauberen Innenstadtstraße genügen zwei Mal im Jahr. Wichtiger als die Zahl ist, dass das Intervall im Wartungsblatt steht — dann ist Reinigen keine Tagesentscheidung mehr.",
+          "fr": "Jugez à ce qui se dépose, pas au calendrier. Une face sous des arbres retient sève et pollen ; au-dessus d’une extraction de cuisine, des graisses qui finissent en film terne ; une face côtière, du sel qui garde l’humidité. Là, un rinçage mensuel peut être juste ; dans une rue intérieure propre, deux fois par an suffisent. Plus que le chiffre, ce qui compte est que l’intervalle soit écrit sur la fiche d’entretien, pour que nettoyer cesse d’être une décision du jour.",
+          "ja": "カレンダーではなく、何が堆積するかで決めます。木の下の面は樹脂と花粉、厨房排気の上は油が薄い膜に、海岸の面は湿気を保つ塩が付きます。そこでは月 1 回のすすぎが適切かもしれません。きれいな内陸の街路なら年 2 回で足ります。数字より大事なのは周期を保守票に書くことです。そうすれば清掃はその日の誰かの判断ではなくなります。",
+          "ko": "달력이 아니라 무엇이 쌓이는지로 판단하십시오. 나무 아래 면은 수지와 꽃가루, 주방 배기 위는 기름이 얇은 막으로, 해안 면은 습기를 머금는 염분이 붙습니다. 그런 곳은 월 1회 헹굼이 맞을 수 있고, 깨끗한 내륙 거리는 연 2회로 충분합니다. 숫자보다 중요한 것은 주기를 정비 시트에 적는 것입니다. 그래야 청소가 그날 누군가의 판단이 아니게 됩니다."
+        }
+      }
+    ]
   }
 ]
