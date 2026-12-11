@@ -5242,5 +5242,267 @@
         }
       }
     ]
+  },
+  {
+    "id": "ip-test-reality",
+    "order": 21,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "led-modules",
+      "light-box-bars"
+    ],
+    "title": {
+      "en": "IP67 is a laboratory result, not a field promise",
+      "zh": "IP67 是实验室结论，不是现场承诺",
+      "ar": "IP67 نتيجة مختبرية وليس وعداً ميدانياً",
+      "es": "IP67 es un resultado de laboratorio, no una promesa de campo",
+      "ru": "IP67 — результат лаборатории, а не обещание в поле",
+      "de": "IP67 ist ein Laborergebnis, kein Versprechen im Feld",
+      "fr": "IP67 est un résultat de laboratoire, pas une promesse de terrain",
+      "ja": "IP67 は実験室の結果で、現場の約束ではありません",
+      "ko": "IP67은 실험실 결과이지 현장의 약속이 아닙니다"
+    },
+    "standfirst": {
+      "en": "The two digits describe one dust test and one water test on a new sample. Everything that kills a sign outdoors — sun, salt, heat cycling, a pressure washer — happens after the test ends.",
+      "zh": "两个数字说的是：一块新样品做过一次防尘测试、一次防水测试。而户外真正弄坏灯箱的那些事——日晒、盐雾、冷热循环、高压水枪——都发生在测试结束之后。",
+      "ar": "الرقمان يصفان اختبار غبار واحداً واختبار ماء واحداً على عيّنة جديدة. وكل ما يُتلف اللافتة في الخارج — الشمس والملح ودورات الحرارة ومسدس الماء — يحدث بعد انتهاء الاختبار.",
+      "es": "Los dos dígitos describen un ensayo de polvo y uno de agua sobre una muestra nueva. Todo lo que mata una enseña en exterior —sol, sal, ciclos térmicos, hidrolimpiadora— ocurre después del ensayo.",
+      "ru": "Две цифры описывают один тест на пыль и один на воду, на новом образце. Всё, что убивает вывеску на улице — солнце, соль, термоциклы, мойка высокого давления, — происходит после теста.",
+      "de": "Die zwei Ziffern beschreiben einen Staub- und einen Wassertest an einem neuen Muster. Alles, was ein Schild draußen zerstört — Sonne, Salz, Temperaturwechsel, Hochdruckreiniger —, kommt nach dem Test.",
+      "fr": "Les deux chiffres décrivent un essai poussière et un essai eau sur un échantillon neuf. Tout ce qui tue une enseigne dehors — soleil, sel, cycles thermiques, nettoyeur haute pression — arrive après l’essai.",
+      "ja": "2 桁が示すのは、新品サンプル 1 個に対する粉塵試験 1 回と水試験 1 回です。屋外で看板を壊すもの — 日射・塩分・温度サイクル・高圧洗浄 — はすべて試験の後に起きます。",
+      "ko": "두 자리는 새 샘플 하나에 대한 방진 시험 한 번, 방수 시험 한 번을 뜻합니다. 옥외에서 간판을 망가뜨리는 것 — 햇빛, 염분, 온도 반복, 고압 세척 — 은 모두 시험이 끝난 뒤에 일어납니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "What the digits actually put the sample through",
+          "zh": "这两个数字，到底把样品怎么了",
+          "ar": "ما الذي يُجرى على العيّنة فعلاً",
+          "es": "A qué somete realmente la muestra",
+          "ru": "Через что на самом деле проходит образец",
+          "de": "Wodurch das Muster wirklich geht",
+          "fr": "Ce que l’échantillon subit vraiment",
+          "ja": "この 2 桁が実際に何をしているか",
+          "ko": "이 두 자리가 실제로 하는 시험"
+        },
+        "p": {
+          "en": "The first digit is dust: a six means the housing sat in a dust chamber with a vacuum pulling air through it, and no dust got in. The second is water, and each level is a different test, not a stronger version of the last. A six is a powerful jet from a twelve and a half millimetre nozzle at three metres for three minutes. A seven is immersion in fresh water at one metre for thirty minutes. Both are done on a clean, new, unaged sample, in a laboratory, once.",
+          "zh": "第一位是防尘：6 表示外壳放在粉尘箱里、内部抽真空，试验后没有粉尘进入。第二位是防水，而每一级是不同的试验，不是上一级的加强版。6 是用直径十二点五毫米的喷嘴、在三米外、以强水流冲三分钟。7 是把样品浸在一米深的清水里三十分钟。两项都在实验室里、用干净未老化过的新样品、做一次。",
+          "ar": "الرقم الأول للغبار: الستة تعني أن العلبة وُضعت في غرفة غبار مع شفط هواء إلى داخلها فلم يدخل غبار. والثاني للماء، وكل درجة اختبار مختلف وليست نسخة أقوى من سابقتها. الستة نفّاث قوي من فوهة بقطر اثني عشر ونصف مليمتر من ثلاثة أمتار لثلاث دقائق. والسبعة غمر في ماء عذب على عمق متر لثلاثين دقيقة. والاثنان يُجريان في مختبر، على عيّنة نظيفة جديدة غير معتّقة، مرة واحدة.",
+          "es": "El primer dígito es polvo: un seis significa que la carcasa estuvo en una cámara de polvo con vacío aspirando aire a través y no entró polvo. El segundo es agua, y cada nivel es un ensayo distinto, no una versión más fuerte del anterior. Un seis es un chorro potente de boquilla de doce milímetro y medio a tres metros durante tres minutos. Un siete es inmersión en agua dulce a un metro durante treinta minutos. Ambos se hacen en laboratorio, sobre una muestra limpia, nueva y sin envejecer, una vez.",
+          "ru": "Первая цифра — пыль: шестёрка означает, что корпус стоял в пылевой камере с вакуумом внутри, и пыль не проникла. Вторая — вода, и каждый уровень это отдельный тест, а не усиленная версия предыдущего. Шестёрка — мощная струя из сопла двенадцать с половиной миллиметров с трёх метров в течение трёх минут. Семёрка — погружение в пресную воду на метр на тридцать минут. И то и другое делают в лаборатории, на чистом новом несостаренном образце, один раз.",
+          "de": "Die erste Ziffer ist Staub: eine Sechs heißt, das Gehäuse stand in einer Staubkammer mit Unterdruck, und kein Staub drang ein. Die zweite ist Wasser, und jede Stufe ist ein anderer Test, keine stärkere Version der vorigen. Eine Sechs ist ein starker Strahl aus einer Düse von zwölfeinhalb Millimetern aus drei Metern für drei Minuten. Eine Sieben ist Tauchen in Süßwasser auf einem Meter für dreißig Minuten. Beides im Labor, an einem sauberen, neuen, ungealterten Muster, einmal.",
+          "fr": "Le premier chiffre, c’est la poussière : un six signifie que le boîtier est resté dans une chambre à poussière avec une dépression aspirant l’air, sans qu’aucune poussière n’entre. Le second, c’est l’eau, et chaque niveau est un essai différent, pas une version renforcée du précédent. Un six, c’est un jet puissant par buse de douze millimètres et demi à trois mètres pendant trois minutes. Un sept, une immersion en eau douce à un mètre pendant trente minutes. Les deux en laboratoire, sur un échantillon propre, neuf et non vieilli, une fois.",
+          "ja": "1 桁目は粉塵です。6 は、内部を減圧した粉塵槽に筐体を置き、粉塵が入らなかったという意味です。2 桁目は水で、各等級は別の試験であり、前の等級の強化版ではありません。6 は直径 12.5 mm のノズルから 3 m 離して 3 分間の強力な噴流。7 は真水に 1 m、30 分間の浸漬です。どちらも実験室で、清浄な新品・未劣化のサンプルに、1 回だけ行われます。",
+          "ko": "첫 자리는 방진입니다. 6은 내부를 감압한 분진 챔버에 넣어 분진이 들어오지 않았다는 뜻입니다. 둘째 자리는 방수이고, 각 등급은 서로 다른 시험이지 이전 등급의 강화판이 아닙니다. 6은 지름 12.5mm 노즐로 3m 거리에서 3분간 강한 분사. 7은 담수 1m에 30분 담금입니다. 둘 다 실험실에서, 깨끗하고 새것이며 노화되지 않은 샘플로 한 번만 합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Seven does not mean deeper, it means briefly",
+          "zh": "7 不代表更深，只代表更短",
+          "ar": "السبعة لا تعني أعمق بل أقصر",
+          "es": "Siete no significa más profundo, sino breve",
+          "ru": "Семёрка — не глубже, а недолго",
+          "de": "Sieben heißt nicht tiefer, sondern kurz",
+          "fr": "Sept ne veut pas dire plus profond, mais bref",
+          "ja": "7 は「より深く」ではなく「短時間」",
+          "ko": "7은 더 깊이가 아니라 짧은 시간"
+        },
+        "p": {
+          "en": "Immersion at one metre for thirty minutes is the whole claim of a seven. A sign in a pit, a planter base that holds rain, a footing below the water table — all of those sit in water deeper and longer than the test. An eight is continuous immersion, but at the depth and duration the maker states, so the two digits alone tell you almost nothing: the number after them matters more. When a supplier writes IP68 with no conditions, there is no claim to check.",
+          "zh": "7 的全部主张就是：一米深、三十分钟。装在坑里的灯箱、积雨的底座、地下水位以下的基座，泡得比这更深、更久。8 是持续浸水，但深度和时长由厂家自己声明，所以光看两个数字几乎什么也说明不了——后面的条件比数字更重要。供应商只写 IP68 不写条件，就等于没有可核的主张。",
+          "ar": "الغمر على متر لثلاثين دقيقة هو كل ما تدّعيه السابعة. لافتة في حفرة، أو قاعدة تختزن المطر، أو أساس تحت منسوب الماء — كلها تغرق أعمق وأطول من الاختبار. والثمانية غمر مستمر لكن بالعمق والمدة التي يعلنها المصنّع، لذا الرقمان وحدهما لا يقولان شيئاً تقريباً: الشرط بعدهما أهم. ومورّد يكتب IP68 بلا شروط لا يقدّم ادّعاءً قابلاً للفحص.",
+          "es": "Inmersión a un metro durante treinta minutos: eso es toda la afirmación de un siete. Una enseña en un foso, una base que retiene lluvia, un cimiento bajo el nivel freático: todo eso está en agua más profunda y más tiempo que el ensayo. Un ocho es inmersión continua, pero a la profundidad y duración que declare el fabricante, así que los dos dígitos solos casi no dicen nada: importa más lo que va detrás. Un proveedor que escribe IP68 sin condiciones no está afirmando nada comprobable.",
+          "ru": "Погружение на метр на тридцать минут — это всё, что заявляет семёрка. Вывеска в приямке, основание, где стоит дождевая вода, фундамент ниже уровня грунтовых вод — всё это в воде глубже и дольше теста. Восьмёрка — непрерывное погружение, но на глубине и срок, которые заявляет изготовитель, поэтому сами две цифры почти ничего не говорят: важнее то, что после них. Поставщик, пишущий IP68 без условий, не даёт проверяемого утверждения.",
+          "de": "Tauchen auf einem Meter für dreißig Minuten ist die ganze Aussage einer Sieben. Ein Schild in einer Grube, ein Sockel, in dem Regen steht, ein Fundament unter dem Grundwasser — alles liegt tiefer und länger im Wasser als der Test. Eine Acht ist dauerhaftes Tauchen, aber in der Tiefe und Dauer, die der Hersteller angibt; die zwei Ziffern allein sagen also fast nichts: Was dahinter steht, zählt mehr. Wer IP68 ohne Bedingungen schreibt, behauptet nichts Prüfbares.",
+          "fr": "L’immersion à un mètre pendant trente minutes, c’est toute l’affirmation d’un sept. Une enseigne dans une fosse, un socle qui retient la pluie, une fondation sous la nappe : tout cela baigne plus profond et plus longtemps que l’essai. Un huit, c’est l’immersion continue, mais à la profondeur et pour la durée que déclare le fabricant ; les deux chiffres seuls ne disent donc presque rien : ce qui suit compte davantage. Un fournisseur qui écrit IP68 sans conditions n’affirme rien de vérifiable.",
+          "ja": "1 m で 30 分の浸漬が、7 の主張のすべてです。ピット内の看板、雨水が溜まる台座、地下水位下の基礎は、試験より深く長く水に浸かります。8 は連続浸漬ですが、深さと時間はメーカーの申告値なので、2 桁だけではほぼ何も分かりません。後ろに続く条件のほうが重要です。条件なしの IP68 は、検証できる主張になっていません。",
+          "ko": "1m에서 30분 담금이 7의 주장 전부입니다. 구덩이 안 간판, 빗물이 고이는 받침, 지하수면 아래 기초는 시험보다 더 깊고 오래 물에 잠깁니다. 8은 연속 담금이지만 깊이와 시간은 제조사가 선언한 값이라, 두 자리만으로는 거의 아무것도 알 수 없습니다. 뒤에 붙는 조건이 더 중요합니다. 조건 없이 IP68만 쓰는 공급사는 검증할 주장을 하지 않는 것입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The test stops before the hard part starts",
+          "zh": "测试在难的部分开始之前就停了",
+          "ar": "الاختبار يتوقف قبل أن يبدأ الصعب",
+          "es": "El ensayo termina antes de que empiece lo difícil",
+          "ru": "Тест заканчивается до начала сложного",
+          "de": "Der Test endet, bevor das Schwere beginnt",
+          "fr": "L’essai s’arrête avant le difficile",
+          "ja": "試験は難しい部分の手前で終わります",
+          "ko": "시험은 어려운 부분이 시작되기 전에 끝납니다"
+        },
+        "p": {
+          "en": "No IP test applies ultraviolet, salt spray, or a hundred thermal cycles. It does not age the gasket, it does not hang the module by its cable, and it does not fire a pressure washer at it — which is a jet far beyond a six and the most common way a sealed sign fills up on a cleaning day. And the failure people actually see is condensation: warm moist air gets in during the day, cools at night, water forms inside, and the sign is 'leaking' without any leak at all. That is why a breather vent and a proper gland torque do more for a five-year face than another digit on the label.",
+          "zh": "IP 测试不加紫外线、不喷盐雾、不做上百次冷热循环。它不让密封条老化，不把模组吊在电线上，也不用水枪冲——而水枪远强于 6 级，是密封灯箱在清洗日进水最常见的原因。而现场真正看到的那种失效是凝露：白天暖湿空气进去，夜里降温，水在里面结出来，灯箱就「漏水」了，可根本没有任何漏点。所以一个透气阀和正确的防水接头扭矩，比标签上多一位数字更能保住五年后的面。",
+          "ar": "لا اختبار IP يطبّق أشعة فوق بنفسجية ولا رشّ ملح ولا مئة دورة حرارية. لا يعتّق الحشوة، ولا يعلّق الوحدة من كابلها، ولا يوجّه مسدس ماء عليها — وهو نفّاث يتجاوز الستة بكثير وأشهر سبب لامتلاء لافتة محكمة يوم التنظيف. والعطل الذي يراه الناس فعلاً هو التكاثف: هواء دافئ رطب يدخل نهاراً ويبرد ليلاً فيتشكل ماء في الداخل، فتبدو اللافتة «تسرّب» بلا أي تسريب. لهذا صمام تنفّس وإحكام صحيح للغدة يفعلان لوجه خمس سنوات أكثر من رقم إضافي على الملصق.",
+          "es": "Ningún ensayo IP aplica ultravioleta, niebla salina ni cien ciclos térmicos. No envejece la junta, no cuelga el módulo del cable ni dispara una hidrolimpiadora, que es un chorro muy superior a un seis y la forma más común de que una enseña estanca se llene un día de limpieza. Y el fallo que la gente ve de verdad es condensación: entra aire cálido y húmedo de día, enfría de noche, el agua se forma dentro y la enseña «gotea» sin ninguna fuga. Por eso un respiradero y un par de apriete correcto del prensaestopas hacen más por una cara a cinco años que otro dígito en la etiqueta.",
+          "ru": "Ни один тест IP не даёт ультрафиолета, соляного тумана и сотни термоциклов. Он не старит прокладку, не подвешивает модуль за кабель и не бьёт мойкой высокого давления — а её струя куда сильнее шестёрки, и это самая частая причина, по которой герметичная вывеска наполняется водой в день уборки. А отказ, который реально видят, — конденсат: днём внутрь попадает тёплый влажный воздух, ночью остывает, вода образуется изнутри, и вывеска «течёт» без единой течи. Поэтому клапан и правильный момент затяжки гермоввода дают пятилетнему лицу больше, чем ещё одна цифра на этикетке.",
+          "de": "Kein IP-Test bringt UV, Salzsprühnebel oder hundert Temperaturzyklen. Er altert die Dichtung nicht, hängt das Modul nicht am Kabel, und er schießt keinen Hochdruckreiniger darauf — dessen Strahl liegt weit über einer Sechs und ist der häufigste Grund, warum ein dichtes Schild am Putztag vollläuft. Und der Ausfall, den man wirklich sieht, ist Kondensat: tagsüber kommt warme feuchte Luft hinein, nachts kühlt sie ab, innen bildet sich Wasser, und das Schild „leck“ ohne jedes Leck. Darum leisten eine Membranentlüftung und korrektes Anzugsmoment der Kabelverschraubung für eine Fünf-Jahres-Fläche mehr als eine weitere Ziffer auf dem Etikett.",
+          "fr": "Aucun essai IP n’applique d’ultraviolet, de brouillard salin ni cent cycles thermiques. Il ne vieillit pas le joint, ne suspend pas le module par son câble, et ne tire pas au nettoyeur haute pression — un jet très au-delà d’un six, et la première cause d’un caisson étanche qui se remplit un jour de nettoyage. Et la panne que l’on voit vraiment, c’est la condensation : l’air chaud et humide entre le jour, refroidit la nuit, l’eau se forme à l’intérieur, et l’enseigne « fuit » sans aucune fuite. C’est pourquoi un presse-étoupe bien serré et un clapet respirant font plus pour une face à cinq ans qu’un chiffre de plus sur l’étiquette.",
+          "ja": "IP 試験は紫外線も塩水噴霧も 100 回の温度サイクルも与えません。ガスケットを劣化させず、モジュールをケーブルで吊るしもせず、高圧洗浄も当てません。その噴流は 6 をはるかに超え、密閉看板が清掃の日に浸水する最大の原因です。そして実際に見える故障は結露です。昼に暖かく湿った空気が入り、夜に冷えて内側に水が生まれ、漏れがないのに「漏れて」見えます。だから 5 年後の面を守るのは、ラベルの数字 1 桁より、ブリーザーベントとケーブルグランドの正しい締付トルクです。",
+          "ko": "IP 시험은 자외선, 염수 분무, 100회 온도 반복을 가하지 않습니다. 개스킷을 노화시키지 않고, 모듈을 케이블로 매달지도 않으며, 고압 세척을 쏘지도 않습니다. 그 분사는 6을 훨씬 넘고, 밀폐 간판이 청소하는 날 물이 차는 가장 흔한 원인입니다. 그리고 실제로 보이는 고장은 결로입니다. 낮에 따뜻하고 습한 공기가 들어오고 밤에 식으면서 안쪽에 물이 생겨, 새는 곳이 없는데도 '새는' 것처럼 보입니다. 그래서 5년 뒤 면을 지키는 것은 라벨의 숫자 하나보다 브리더 밴트와 케이블 글랜드의 정확한 조임 토크입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What to ask for instead of the label",
+          "zh": "与其看标签，不如要这几样",
+          "ar": "ما تطلبه بدل الملصق",
+          "es": "Qué pedir en vez de la etiqueta",
+          "ru": "Что просить вместо этикетки",
+          "de": "Was man statt des Etiketts verlangt",
+          "fr": "Ce qu’il faut demander au lieu de l’étiquette",
+          "ja": "ラベルの代わりに求めるもの",
+          "ko": "라벨 대신 요구할 것"
+        },
+        "p": {
+          "en": "Four things: the test report, with depth, duration, laboratory and date, on a sample of the same construction; the gasket material, because silicone outlasts EPDM in sun and heat; the gland specification and the torque it was tightened to; and whether the housing has a breather vent. Then the mounting: gland down, a drip loop in the cable, nothing trapped where water stands. Those five items decide whether the number survives two winters, and none of them appear in the two digits.",
+          "zh": "要四样：测试报告（写清深度、时长、实验室、日期，样品结构与量产一致）；密封条材质（日晒和高温下硅胶比三元乙丙耐用）；防水接头的规格和拧紧扭矩；壳体上有没有透气阀。再加装法：接头朝下、电缆留滴水弯、别让水有地方积。这五项决定这个数字能不能熬过两个冬天，而它们一个都不在那两个数字里。",
+          "ar": "أربعة أشياء: تقرير الاختبار بالعمق والمدة والمختبر والتاريخ، على عيّنة بنفس التركيب؛ ومادة الحشوة، لأن السيليكون يعمّر أطول من EPDM تحت الشمس والحرارة؛ ومواصفات الغدة وعزم شدّها؛ وهل في العلبة صمام تنفّس. ثم التركيب: الغدة للأسفل، وانحناء تصريف في الكابل، ولا شيء يحتجز الماء. هذه الخمسة تحدد إن كان الرقم يصمد شتاءين، ولا واحد منها في الرقمين.",
+          "es": "Cuatro cosas: el informe de ensayo, con profundidad, duración, laboratorio y fecha, sobre una muestra de la misma construcción; el material de la junta, porque el silicona dura más que el EPDM al sol y al calor; la especificación del prensaestopas y el par al que se apretó; y si la carcasa lleva respiradero. Y el montaje: prensaestopas hacia abajo, un bucle de goteo en el cable, nada donde el agua se quede. Esos cinco puntos deciden si el número sobrevive dos inviernos, y ninguno está en los dos dígitos.",
+          "ru": "Четыре вещи: протокол испытаний с глубиной, длительностью, лабораторией и датой, на образце той же конструкции; материал прокладки, потому что силикон на солнце и в тепле живёт дольше EPDM; спецификация гермоввода и момент затяжки; есть ли в корпусе клапан. И монтаж: гермоввод вниз, капельная петля на кабеле, нигде не должно застаиваться воде. Эти пять пунктов решают, переживёт ли цифра две зимы, и ни одного из них нет в двух знаках.",
+          "de": "Vier Dinge: der Prüfbericht mit Tiefe, Dauer, Labor und Datum, an einem Muster gleicher Bauart; das Dichtungsmaterial, denn Silikon hält in Sonne und Hitze länger als EPDM; die Spezifikation der Kabelverschraubung und ihr Anzugsmoment; und ob das Gehäuse eine Membranentlüftung hat. Dazu die Montage: Verschraubung nach unten, Tropfschleife im Kabel, nichts, worin Wasser steht. Diese fünf Punkte entscheiden, ob die Ziffer zwei Winter übersteht — und keiner steht in den zwei Ziffern.",
+          "fr": "Quatre choses : le rapport d’essai, avec profondeur, durée, laboratoire et date, sur un échantillon de même construction ; la matière du joint, le silicone tenant plus longtemps que l’EPDM au soleil et à la chaleur ; la spécification du presse-étoupe et son couple de serrage ; et la présence d’un clapet respirant. Puis la pose : presse-étoupe vers le bas, une boucle d’égouttage sur le câble, rien où l’eau stagne. Ces cinq points décident si le chiffre survit à deux hivers, et aucun n’est dans les deux chiffres.",
+          "ja": "4 つです。同じ構造のサンプルでの試験報告書（深さ・時間・試験所・日付）。ガスケット材質（シリコーンは太陽と熱で EPDM より長持ち）。ケーブルグランドの仕様と締付トルク。筐体にブリーザーベントがあるか。さらに取付：グランドは下向き、ケーブルに水切りループ、水が溜まる場所を作らない。この 5 点が数字が 2 冬を越えるかを決め、2 桁には 1 つも入っていません。",
+          "ko": "네 가지입니다. 같은 구조 샘플의 시험 성적서(깊이·시간·시험소·날짜). 개스킷 재질(실리콘은 햇빛과 열에서 EPDM보다 오래감). 케이블 글랜드 사양과 조임 토크. 하우징에 브리더 밴트가 있는지. 그리고 설치: 글랜드는 아래로, 케이블에 물떼기 루프, 물이 고일 곳을 만들지 않기. 이 다섯 가지가 그 숫자가 두 겨울을 버티는지를 정하고, 두 자리 안에는 하나도 없습니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "X6",
+        "text": {
+          "en": "jets: strong spray from three metres, three minutes",
+          "zh": "喷水：三米外强水流，三分钟",
+          "ar": "نفّاث: رشّ قوي من ثلاثة أمتار، ثلاث دقائق",
+          "es": "chorros: pulverización fuerte a tres metros, tres minutos",
+          "ru": "струи: сильный поток с трёх метров, три минуты",
+          "de": "Strahl: starker Regen aus drei Metern, drei Minuten",
+          "fr": "jets : jet fort à trois mètres, trois minutes",
+          "ja": "噴流。3 m から 3 分間の強い噴射",
+          "ko": "분사. 3m에서 3분간 강한 분사"
+        }
+      },
+      {
+        "code": "X7",
+        "text": {
+          "en": "immersion: fresh water, one metre, thirty minutes, new sample",
+          "zh": "浸水：清水、一米、三十分钟、新样品",
+          "ar": "غمر: ماء عذب، متر، ثلاثون دقيقة، عيّنة جديدة",
+          "es": "inmersión: agua dulce, un metro, treinta minutos, muestra nueva",
+          "ru": "погружение: пресная вода, метр, тридцать минут, новый образец",
+          "de": "Tauchen: Süßwasser, ein Meter, dreißig Minuten, neues Muster",
+          "fr": "immersion : eau douce, un mètre, trente minutes, échantillon neuf",
+          "ja": "浸漬。真水 1 m・30 分・新品",
+          "ko": "담금. 담수 1m·30분·새 샘플"
+        }
+      },
+      {
+        "code": "X8",
+        "text": {
+          "en": "continuous immersion, but only at the maker’s stated depth and time",
+          "zh": "持续浸水，但只在厂家声明的深度与时长内",
+          "ar": "غمر مستمر، لكن بالعمق والمدة المعلنة من المصنّع فقط",
+          "es": "inmersión continua, pero solo en la profundidad y tiempo declarados",
+          "ru": "непрерывное погружение, но лишь на заявленных глубине и сроке",
+          "de": "dauerhaftes Tauchen, aber nur bei angegebener Tiefe und Dauer",
+          "fr": "immersion continue, mais seulement à la profondeur et durée déclarées",
+          "ja": "連続浸漬。ただしメーカー申告の深さと時間のみ",
+          "ko": "연속 담금. 단 제조사 선언 깊이·시간에 한함"
+        }
+      },
+      {
+        "code": "Vent",
+        "text": {
+          "en": "a breather equalises pressure, so condensation forms less inside",
+          "zh": "透气阀平衡压差，里面结的凝露更少",
+          "ar": "صمام تنفّس يوازن الضغط فيقل التكاثف داخلاً",
+          "es": "un respiradero iguala presión y se condensa menos dentro",
+          "ru": "клапан выравнивает давление, и конденсата внутри меньше",
+          "de": "eine Entlüftung gleicht Druck aus, innen kondensiert weniger",
+          "fr": "un clapet équilibre la pression, il condense moins dedans",
+          "ja": "ベントが差圧を逃がし、内部結露が減る",
+          "ko": "밴트가 압력차를 풀어 내부 결로가 줄어듦"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can an IP67 sign sit in standing water?",
+          "zh": "IP67 的灯箱能泡在积水里吗？",
+          "ar": "هل تستطيع لافتة IP67 الجلوس في ماء راكد؟",
+          "es": "¿Una enseña IP67 puede estar en agua estancada?",
+          "ru": "Может ли вывеска IP67 стоять в стоячей воде?",
+          "de": "Kann ein IP67-Schild in stehendem Wasser stehen?",
+          "fr": "Une enseigne IP67 peut-elle rester dans l’eau stagnante ?",
+          "ja": "IP67 の看板は溜まった水に浸けて大丈夫ですか。",
+          "ko": "IP67 간판이 고인 물에 잠겨도 되나요?"
+        },
+        "a": {
+          "en": "No. The claim is thirty minutes at one metre, in fresh water, once. Standing water is deeper, longer, and often not fresh. If the mounting can hold water, fix the mounting before buying a higher digit.",
+          "zh": "不能。主张只有一次：一米、清水、三十分钟。积水更深、更久，而且常常不是清水。如果安装位置会积水，先改安装，别去买更高的等级。",
+          "ar": "لا. الادّعاء ثلاثون دقيقة على متر في ماء عذب، مرة واحدة. والماء الراكد أعمق وأطول وغالباً ليس عذباً. إن كان التركيب يحتجز الماء فأصلح التركيب قبل شراء رقم أعلى.",
+          "es": "No. La afirmación es treinta minutos a un metro, en agua dulce, una vez. El agua estancada es más profunda, más duradera y a menudo no es dulce. Si el montaje retiene agua, corrija el montaje antes de comprar un dígito más alto.",
+          "ru": "Нет. Заявлено тридцать минут на метре, в пресной воде, один раз. Стоячая вода глубже, дольше и часто не пресная. Если монтаж удерживает воду, исправьте монтаж, а не покупайте цифру повыше.",
+          "de": "Nein. Die Aussage sind dreißig Minuten auf einem Meter in Süßwasser, einmal. Stehendes Wasser ist tiefer, länger und oft nicht süß. Wenn die Montage Wasser hält, ändern Sie die Montage, statt eine höhere Ziffer zu kaufen.",
+          "fr": "Non. L’affirmation, c’est trente minutes à un mètre, en eau douce, une fois. L’eau stagnante est plus profonde, plus longue et souvent pas douce. Si la pose retient l’eau, corrigez la pose avant d’acheter un chiffre de plus.",
+          "ja": "いいえ。主張は真水 1 m で 30 分、1 回だけです。溜まった水はより深く長く、多くの場合真水でもありません。取付が水を溜めるなら、等級を上げる前に取付を直してください。",
+          "ko": "아니요. 주장은 담수 1m에서 30분, 한 번입니다. 고인 물은 더 깊고 오래이며 대개 담수가 아닙니다. 설치가 물을 담으면 등급을 올리기 전에 설치를 고치십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I pressure-wash a sealed sign?",
+          "zh": "密封灯箱能用水枪冲吗？",
+          "ar": "هل يمكن غسل لافتة محكمة بمسدس ماء؟",
+          "es": "¿Puedo limpiar con hidrolimpiadora una enseña estanca?",
+          "ru": "Можно мыть герметичную вывеску мойкой высокого давления?",
+          "de": "Darf ich ein dichtes Schild mit dem Hochdruckreiniger spülen?",
+          "fr": "Puis-je nettoyer une enseigne étanche au nettoyeur haute pression ?",
+          "ja": "密閉看板を高圧洗浄してもいいですか。",
+          "ko": "밀폐 간판을 고압 세척해도 되나요?"
+        },
+        "a": {
+          "en": "Assume it will get in. A pressure washer is far beyond a six, and the gland and gasket are the weak points. Wash by hand at low pressure, keep the nozzle off the joints, and check the gasket afterwards.",
+          "zh": "按会进水来准备。水枪远强于 6 级，弱点在接头和密封条。低压力手工清洗，别对着接缝冲，洗完检查密封条。",
+          "ar": "افترض أنه سيدخل. مسدس الماء يتجاوز الستة بكثير، ونقطتا الضعف هما الغدة والحشوة. اغسل يدوياً بضغط منخفض، وأبعد الفوهة عن الوصلات، وافحص الحشوة بعدها.",
+          "es": "Dé por hecho que entrará. La hidrolimpiadora supera con creces un seis, y los puntos débiles son el prensaestopas y la junta. Lave a mano y baja presión, no apunte a las juntas y revise la junta después.",
+          "ru": "Считайте, что вода попадёт. Мойка куда сильнее шестёрки, а слабые места — гермоввод и прокладка. Мойте вручную на низком давлении, не бейте по стыкам и проверьте прокладку после этого.",
+          "de": "Gehen Sie davon aus, dass es eindringt. Ein Hochdruckreiniger liegt weit über einer Sechs, Schwachstellen sind Verschraubung und Dichtung. Von Hand mit wenig Druck waschen, nicht auf die Fugen halten, danach die Dichtung prüfen.",
+          "fr": "Partez du principe que l’eau entrera. Le nettoyeur dépasse largement un six, et les points faibles sont le presse-étoupe et le joint. Lavez à la main, basse pression, sans viser les jonctions, et vérifiez le joint ensuite.",
+          "ja": "入ると考えてください。高圧洗浄は 6 をはるかに超え、弱点はグランドとガスケットです。低圧で手洗いし、継ぎ目に当てず、後でガスケットを点検します。",
+          "ko": "들어온다고 보십시오. 고압 세척은 6을 훨씬 넘고 약점은 글랜드와 개스킷입니다. 저압으로 손세척하고 이음부에 쏘지 말며, 끝나고 개스킷을 확인하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Why did a sealed sign fog up after two winters?",
+          "zh": "密封灯箱过了两个冬天怎么起雾了？",
+          "ar": "لماذا تعبّرت لافتة محكمة بعد شتاءين؟",
+          "es": "¿Por qué se empañó una enseña estanca tras dos inviernos?",
+          "ru": "Почему герметичная вывеска запотела через две зимы?",
+          "de": "Warum beschlägt ein dichtes Schild nach zwei Wintern?",
+          "fr": "Pourquoi une enseigne étanche s’est-elle embuée après deux hivers ?",
+          "ja": "密閉看板が 2 冬で曇ったのはなぜですか。",
+          "ko": "밀폐 간판이 두 겨울 뒤 왜 흐려졌나요?"
+        },
+        "a": {
+          "en": "Almost always condensation, not a leak: moist air entered, cooled, and gave the water back on the inside of the face. The fix is a vent plus a breathable path, not more sealant. The full diagnosis is in the note on why a sealed sign still fogs.",
+          "zh": "几乎总是凝露，不是漏水：湿空气进去了，降温后把水交还到面板内侧。解法是透气阀加透气路径，不是再加密封胶。完整诊断在「密封灯箱为什么还会起雾」那篇。",
+          "ar": "غالباً تكاثف وليس تسريباً: دخل هواء رطب، وبرد، فأعاد الماء على السطح الداخلي للوجه. الحل صمام تنفّس ومسار تهوية، لا مزيد من المادة السادة. التشخيص الكامل في مقالة لماذا يتعبّر الصندوق المحكم.",
+          "es": "Casi siempre condensación, no fuga: entró aire húmedo, se enfrió y devolvió el agua en la cara interior. La solución es un respiradero y un camino de aire, no más sellador. El diagnóstico completo está en la nota sobre por qué se empaña un cajón estanco.",
+          "ru": "Почти всегда конденсат, а не течь: влажный воздух вошёл, остыл и отдал воду на внутренней стороне лица. Лечится клапаном и путём для воздуха, а не новым герметиком. Полный разбор — в заметке о том, почему герметичный короб всё равно потеет.",
+          "de": "Fast immer Kondensat, kein Leck: feuchte Luft kam hinein, kühlte ab und gab das Wasser innen an der Fläche ab. Die Lösung ist eine Entlüftung plus Luftweg, kein zusätzlicher Dichtstoff. Die ganze Diagnose steht in der Notiz, warum ein dichter Kasten trotzdem beschlägt.",
+          "fr": "Presque toujours de la condensation, pas une fuite : l’air humide est entré, a refroidi et a rendu l’eau à l’intérieur de la face. La solution est un clapet et un chemin d’air, pas plus de mastic. Le diagnostic complet est dans la note sur le caisson étanche qui s’embue.",
+          "ja": "ほとんどの場合、漏れではなく結露です。湿った空気が入り、冷えて、面の内側に水を戻したのです。解決はベントと空気の通り道で、シーラント増しではありません。詳しい診断は「密閉灯箱が曇る理由」の記事にあります。",
+          "ko": "거의 항상 결로이고 누수가 아닙니다. 습한 공기가 들어와 식으면서 물을 면 안쪽에 돌려놓은 것입니다. 해법은 밴트와 공기 통로이지 실리콘 추가가 아닙니다. 전체 진단은 '밀폐 라이트박스가 흐려지는 이유' 글에 있습니다."
+        }
+      }
+    ]
   }
 ]
