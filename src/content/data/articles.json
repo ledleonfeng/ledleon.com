@@ -3932,5 +3932,529 @@
         }
       }
     ]
+  },
+  {
+    "id": "moisture-in-sign",
+    "order": 16,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "led-modules",
+      "light-box-bars"
+    ],
+    "title": {
+      "en": "Why a sealed sign still fogs inside",
+      "zh": "密封的灯箱，里面为什么还是起雾",
+      "ar": "لماذا يتكاثف البخار داخل لافتة محكمة",
+      "es": "Por qué se empaña una enseña sellada",
+      "ru": "Почему герметичная вывеска всё равно потеет",
+      "de": "Warum ein dichtes Schild innen beschlägt",
+      "fr": "Pourquoi une enseigne étanche s’embue à l’intérieur",
+      "ja": "密閉した看板の内側が曇る理由",
+      "ko": "밀폐 간판 내부가 흐려지는 이유"
+    },
+    "standfirst": {
+      "en": "IP67 on the module says nothing about the box. What condenses, where the air gets in, and four fixes in the order that works.",
+      "zh": "模组上的 IP67 不代表箱体密封。什么在凝、空气从哪进来，以及四条按有效顺序排的修法。",
+      "ar": "IP67 على الوحدة لا تقول شيئاً عن الصندوق. ما الذي يتكاثف، ومن أين يدخل الهواء، وأربعة حلول بترتيب مجدٍ.",
+      "es": "El IP67 del módulo no dice nada del cajón: qué condensa, por dónde entra el aire y cuatro arreglos en orden útil.",
+      "ru": "IP67 на модуле ничего не говорит о коробе: что конденсируется, откуда приходит воздух и четыре решения по порядку.",
+      "de": "IP67 am Modul sagt nichts über den Kasten: was kondensiert, wo Luft eindringt und vier Abhilfen in sinnvoller Reihenfolge.",
+      "fr": "L’IP67 du module ne dit rien du caisson : ce qui condense, par où l’air entre, et quatre correctifs dans l’ordre utile.",
+      "ja": "モジュールの IP67 は箱体の密閉性ではありません。何が結露し、どこから空気が入り、どの順で直すか。",
+      "ko": "모듈의 IP67은 박스 밀폐를 뜻하지 않습니다. 무엇이 맺히고, 공기가 어디로 들어오며, 어떤 순서로 고칠지."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Where the water comes from",
+          "zh": "水是从哪来的",
+          "ar": "من أين يأتي الماء",
+          "es": "De dónde sale el agua",
+          "ru": "Откуда берётся вода",
+          "de": "Woher das Wasser kommt",
+          "fr": "D’où vient l’eau",
+          "ja": "水はどこから来るのか",
+          "ko": "물은 어디서 오는가"
+        },
+        "p": {
+          "en": "Warm air carries water; cold air cannot. At 30 °C and 80% relative humidity a cubic metre holds about 24 g of vapour; cooled to 15 °C it holds about 13 g. The difference lands on the coldest surface inside — usually the aluminium back plate and the acrylic, not the module. A box closed on a humid afternoon starts with that water already inside.",
+          "zh": "暖空气含水，冷空气含不住。30 °C、相对湿度 80% 时，一立方米空气约带 24 g 水汽；降到 15 °C 只能含约 13 g。差额落在箱内最冷的表面上——通常是铝背板和亚克力，不是模组。潮气重的下午合上的箱子，一开始就把水关在了里面。",
+          "ar": "الهواء الدافئ يحمل ماءً والبارد لا يستطيع. عند 30 درجة و80٪ رطوبة يحمل المتر المكعب نحو 24 غراماً من البخار، وعند 15 درجة نحو 13 غراماً. الفرق يستقر على أبرد سطح داخل الصندوق، وهو عادةً الصفيحة الخلفية والأكريليك لا الوحدة. الصندوق الذي يُغلق بعد ظهر رطب يبدأ والماء فيه.",
+          "es": "El aire cálido lleva agua; el frío no puede. A 30 °C y 80% de humedad, un metro cúbico lleva unos 24 g de vapor; a 15 °C admite unos 13 g. La diferencia se deposita en la superficie más fría: la placa trasera y el acrílico, no el módulo. Un cajón cerrado una tarde húmeda ya empieza con esa agua dentro.",
+          "ru": "Тёплый воздух держит воду, холодный — нет. При 30 °C и 80% влажности кубометр несёт около 24 г пара; при 15 °C — около 13 г. Разница оседает на самой холодной поверхности: обычно на алюминиевой задней панели и акриле, а не на модуле. Короб, закрытый в сырой день, уже содержит эту воду.",
+          "de": "Warme Luft trägt Wasser, kalte nicht. Bei 30 °C und 80% relativer Feuchte enthält ein Kubikmeter etwa 24 g Wasserdampf, bei 15 °C nur etwa 13 g. Die Differenz schlägt sich auf der kältesten Fläche nieder — meist Rückwand und Acryl, nicht das Modul. Ein an einem feuchten Nachmittag geschlossener Kasten hat dieses Wasser schon drin.",
+          "fr": "L’air chaud porte de l’eau, l’air froid non. À 30 °C et 80% d’humidité, un mètre cube contient environ 24 g de vapeur ; à 15 °C, environ 13 g. La différence se dépose sur la surface la plus froide : la plaque arrière et l’acrylique, pas le module. Un caisson fermé un après-midi humide commence avec cette eau dedans.",
+          "ja": "暖かい空気は水を抱え、冷たい空気は抱えきれません。30 °C・相対湿度 80% では 1 m³ に約 24 g の水蒸気、15 °C では約 13 g。差が箱内で最も冷たい面、多くの場合アルミ背板とアクリルに付きます。湿った午後に閉じた箱は、その水を最初から抱えています。",
+          "ko": "따뜻한 공기는 물을 머금고 차가운 공기는 머금지 못합니다. 30 °C·상대습도 80%에서 1 m³에 약 24 g의 수증기, 15 °C에서는 약 13 g. 차이는 박스 안 가장 차가운 면, 대개 알루미늄 배면과 아크릴에 맺힙니다. 습한 오후에 닫은 박스는 그 물을 처음부터 안고 시작합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Why IP67 does not save you",
+          "zh": "为什么 IP67 救不了",
+          "ar": "لماذا لا تنقذك IP67",
+          "es": "Por qué el IP67 no te salva",
+          "ru": "Почему IP67 не спасает",
+          "de": "Warum IP67 nicht rettet",
+          "fr": "Pourquoi l’IP67 ne sauve pas",
+          "ja": "IP67 では防げない理由",
+          "ko": "IP67로 막을 수 없는 이유"
+        },
+        "p": {
+          "en": "IP67 rates the module against dust and temporary immersion. It does not rate the enclosure, and says nothing about the pressure cycle that pushes air in and out twice a day. Air enters through cable glands, gaskets that took a set, unsealed screw holes, and along the strands of a cable that ends in a wet junction box.",
+          "zh": "IP67 评的是模组本身防尘与短时浸水，不是箱体，更不涉及每天两次把空气推入又吸出的压力循环。空气从电缆接头、被压扁定了型的密封条、没封的螺丝孔进来，也会顺着线束从潮湿的接线盒一路吸进来。",
+          "ar": "IP67 تقيّم الوحدة ضد الغبار والغمر المؤقت، لا تقيّم الصندوق، ولا تقول شيئاً عن دورة الضغط التي تدفع الهواء وتخرجه مرتين يومياً. يدخل الهواء من غدد الكابل والحشوات التي أخذت شكلها والفتحات غير المسدودة، وعلى طول شعيرات كابل ينتهي في صندوق توصيل رطب.",
+          "es": "El IP67 califica el módulo contra polvo e inmersión temporal, no el cajón, y no dice nada del ciclo de presión que empuja aire dentro y fuera dos veces al día. Entra por prensaestopas, juntas que tomaron forma, agujeros sin sellar y por los hilos de un cable que termina en una caja húmeda.",
+          "ru": "IP67 оценивает модуль на пыль и кратковременное погружение, а не короб, и ничего не говорит о цикле давления, который дважды в сутки вгоняет и выгоняет воздух. Воздух идёт через кабельные вводы, «севшие» уплотнители, незакрытые отверстия под винты и по жилам кабеля, кончающегося в сырой коробке.",
+          "de": "IP67 bewertet das Modul gegen Staub und zeitweiliges Untertauchen, nicht den Kasten, und sagt nichts über den Druckzyklus, der zweimal täglich Luft hinein- und hinausdrückt. Luft kommt über Kabelverschraubungen, gesetzte Dichtungen, offene Schraublöcher und entlang der Adern eines Kabels, das in einer feuchten Dose endet.",
+          "fr": "L’IP67 qualifie le module contre la poussière et l’immersion temporaire, pas le caisson, et ne dit rien du cycle de pression qui fait entrer et sortir l’air deux fois par jour. L’air passe par les presse-étoupes, les joints écrasés, les trous de vis non bouchés et le long des brins d’un câble qui finit dans une boîte humide.",
+          "ja": "IP67 はモジュールの防塵・短時間浸水の格付けで、箱体の評価ではなく、1 日 2 回空気を出し入れする圧力サイクルにも触れていません。空気はケーブルグランド、へたったパッキン、塞いでいないビス穴、そして湿った端子箱で終わるケーブルの素線伝いに侵入します。",
+          "ko": "IP67은 모듈의 방진·단시간 침수 등급이며 박스 평가가 아니고, 하루 두 번 공기를 밀어내고 빨아들이는 압력 사이클과도 무관합니다. 공기는 케이블 글랜드, 눌려 굳은 개스킷, 막지 않은 나사 구멍, 그리고 습한 정션박스에서 끝나는 케이블 심을 타고 들어옵니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Four fixes, in this order",
+          "zh": "四条修法，按这个顺序",
+          "ar": "أربعة حلول بهذا الترتيب",
+          "es": "Cuatro arreglos, en este orden",
+          "ru": "Четыре решения по порядку",
+          "de": "Vier Abhilfen, in dieser Reihenfolge",
+          "fr": "Quatre correctifs, dans cet ordre",
+          "ja": "4 つの手当て、この順で",
+          "ko": "네 가지 조치, 이 순서로"
+        },
+        "p": {
+          "en": "First, seal the entries: a gland with the insert that matches the cable diameter, and a gasket that is compressed, not crushed. Second, drill a 3–4 mm drain with a stainless mesh at the lowest point — water that gets in must get out. Third, fit a breathable ePTFE vent so pressure equalises without carrying droplets. Fourth, assemble and close in dry weather, or purge with dry air; desiccant is for the voyage, not for five years.",
+          "zh": "先封入口：电缆接头要用对应线径的密封芯，密封条要压到位而不是压烂。其次在最底点钻一个 3–4 mm 的排水孔，配不锈钢网——进去的水必须能出来。第三，装 ePTFE 透气阀，让压力平衡但不带水滴。第四，干燥天气组装合箱，或用干燥空气置换；干燥剂是给运输用的，不是给五年的。",
+          "ar": "أولاً أحكم المداخل: غدة بمقاس الكابل وحشوة تُضغط لا تُسحق. ثانياً احفر مصرفاً من 3 إلى 4 مم بشبكة ستانلس في أدنى نقطة، فالماء الذي يدخل يجب أن يخرج. ثالثاً ركّب صمام تهوية ePTFE ليتوازن الضغط دون قطرات. رابعاً جمّع وأغلق في طقس جاف أو ازح الهواء بهواء جاف؛ مادة التجفيف للسفر لا لخمس سنوات.",
+          "es": "Primero selle las entradas: prensaestopas con inserto del diámetro correcto y junta comprimida, no aplastada. Segundo, taladre un drenaje de 3 a 4 mm con malla inox en el punto más bajo: el agua que entra tiene que salir. Tercero, monte un venteo ePTFE para igualar presión sin gotas. Cuarto, monte y cierre en tiempo seco o purgue con aire seco; el desecante es para el viaje, no para cinco años.",
+          "ru": "Сначала заделайте входы: ввод с вкладышем под диаметр кабеля и уплотнитель, сжатый, а не раздавленный. Затем дренаж 3–4 мм с нержавеющей сеткой в нижней точке: попавшая вода должна выйти. Третье — мембрана ePTFE, чтобы давление выравнивалось без капель. Четвёртое: собирайте в сухую погоду или продуйте сухим воздухом; силикагель — на дорогу, а не на пять лет.",
+          "de": "Zuerst die Eingänge dichten: Verschraubung mit passendem Einsatz und eine Dichtung, die gepresst, nicht zerquetscht wird. Dann am tiefsten Punkt einen 3–4-mm-Ablauf mit Edelstahlgewebe bohren — Wasser, das hineinkommt, muss heraus. Drittens eine ePTFE-Membran, damit sich der Druck ohne Tropfen ausgleicht. Viertens bei trockenem Wetter montieren oder mit trockener Luft spülen; Trockenmittel ist für die Reise, nicht für fünf Jahre.",
+          "fr": "D’abord étancher les entrées : presse-étoupe avec insert au bon diamètre et joint comprimé, pas écrasé. Ensuite percer un drain de 3 à 4 mm avec grille inox au point le plus bas : l’eau qui entre doit sortir. Troisièmement, poser un évent ePTFE pour équilibrer la pression sans gouttes. Quatrièmement, monter et fermer par temps sec ou purger à l’air sec ; le dessiccant est pour le voyage, pas pour cinq ans.",
+          "ja": "まず入口を塞ぐ。ケーブル径に合うインサート付きグランド、潰すのではなく圧縮するパッキン。次に最下点へ 3〜4 mm の排水孔とステンレスメッシュ。入った水は出さねばなりません。三つ目に ePTFE の通気膜で、水滴を伴わず圧力を逃がす。四つ目に乾いた日に組み立てるか乾燥空気で置換。乾燥剤は輸送用で、5 年用ではありません。",
+          "ko": "먼저 입구를 막습니다. 케이블 직경에 맞는 인서트가 있는 글랜드, 눌러서 밀봉하되 으깨지 않는 개스킷. 다음으로 최저점에 3~4 mm 배수 구멍과 스테인리스 메시. 들어온 물은 나가야 합니다. 세 번째, ePTFE 통기 밸브로 물방울 없이 압력을 평형시킵니다. 네 번째, 건조한 날 조립하거나 건조 공기로 치환합니다. 제습제는 운송용이지 5년용이 아닙니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Telling the two apart",
+          "zh": "分清是哪一种",
+          "ar": "كيف تفرّق بين الحالتين",
+          "es": "Distinguir los dos casos",
+          "ru": "Как отличить одно от другого",
+          "de": "Die beiden Fälle unterscheiden",
+          "fr": "Distinguer les deux cas",
+          "ja": "2 つの見分け方",
+          "ko": "두 가지 구분법"
+        },
+        "p": {
+          "en": "Uniform haze across the face, heaviest at the top, is condensation: air and temperature, fixed with a vent. Distinct droplets, runs, or water standing at the bottom edge is ingress: fix the entry. If it only appears after a cold night and clears by noon, it is condensation and nothing is leaking.",
+          "zh": "整面均匀起雾、越靠上越重，是凝露：空气与温差问题，装透气阀。一颗颗水珠、流痕、底边积水，是进水：去封入口。如果只在冷夜后出现、中午自己散掉，那是凝露，没有漏水。",
+          "ar": "ضباب منتظم على الوجه وأكثفه في الأعلى تكاثف: هواء وحرارة، والعلاج تهوية. أما القطرات المنفصلة أو آثار السيلان أو الماء الراكد في الحافة السفلى فدخول ماء: عالج المدخل. وإن ظهر بعد ليلة باردة فقط وزال قبل الظهر فهو تكاثف ولا يوجد تسريب.",
+          "es": "Vaho uniforme, más denso arriba, es condensación: aire y temperatura, se corrige con venteo. Gotas separadas, regueros o agua en el borde inferior es entrada de agua: corrija la entrada. Si solo aparece tras una noche fría y se va al mediodía, es condensación y no hay fuga.",
+          "ru": "Ровная дымка по всему лицу, гуще сверху, — конденсат: воздух и перепад температур, лечится вентиляцией. Отдельные капли, потёки или вода на нижней кромке — протечка: заделывайте вход. Если появляется только после холодной ночи и к полудню уходит — это конденсат, течи нет.",
+          "de": "Gleichmäßiger Schleier, oben am dichtesten, ist Kondensat: Luft und Temperatur, Abhilfe ist die Membran. Einzelne Tropfen, Läufer oder Wasser an der Unterkante sind Eindringen: Eingang abdichten. Erscheint es nur nach kalter Nacht und vergeht bis Mittag, ist es Kondensat und nichts leckt.",
+          "fr": "Un voile uniforme, plus dense en haut, est de la condensation : air et température, on corrige par un évent. Des gouttes distinctes, des coulures ou de l’eau au bord bas sont une entrée d’eau : on corrige l’entrée. Si cela n’apparaît qu’après une nuit froide et disparaît à midi, c’est de la condensation, rien ne fuit.",
+          "ja": "面全体が均一に曇り上が濃いのは結露。空気と温度の問題で、通気膜で直します。粒だった水滴、筋、下端の水たまりは浸水。入口を直します。冷えた夜の後だけ出て昼前に消えるなら結露で、漏れていません。",
+          "ko": "면 전체가 고르게 흐리고 위쪽이 심하면 결로입니다. 공기와 온도 문제이므로 통기 밸브로 고칩니다. 또렷한 물방울, 흘러내린 자국, 하단에 고인 물은 침수이므로 입구를 고칩니다. 추운 밤 뒤에만 생기고 낮에 사라지면 결로이고 새는 곳은 없습니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "IP67",
+        "text": {
+          "en": "module protected against dust and temporary immersion; says nothing about the box",
+          "zh": "模组防尘、短时浸水；与箱体密封无关",
+          "ar": "الوحدة محمية من الغبار والغمر المؤقت؛ ولا علاقة لها بإحكام الصندوق",
+          "es": "módulo protegido contra polvo e inmersión temporal; nada dice del cajón",
+          "ru": "модуль защищён от пыли и кратковременного погружения; о коробе — ничего",
+          "de": "Modul gegen Staub und zeitweiliges Untertauchen geschützt; über den Kasten sagt es nichts",
+          "fr": "module protégé contre la poussière et l’immersion temporaire ; rien sur le caisson",
+          "ja": "モジュールの防塵・短時間浸水。箱体の密閉性は別問題",
+          "ko": "모듈의 방진·단시간 침수 보호. 박스 밀폐와는 무관"
+        }
+      },
+      {
+        "code": "IP65",
+        "text": {
+          "en": "module protected against water jets; the enclosure is still a separate question",
+          "zh": "模组防喷水；箱体依旧是另一个问题",
+          "ar": "الوحدة محمية من نفاثات الماء؛ والصندوق سؤال آخر",
+          "es": "módulo protegido contra chorros; el cajón sigue siendo otro asunto",
+          "ru": "модуль защищён от струй; короб — по-прежнему отдельный вопрос",
+          "de": "Modul strahlwassergeschützt; der Kasten bleibt eine eigene Frage",
+          "fr": "module protégé contre les jets ; le caisson reste une autre question",
+          "ja": "モジュールの耐噴流。箱体は依然として別問題",
+          "ko": "모듈의 분사수 보호. 박스는 여전히 별개 문제"
+        }
+      },
+      {
+        "code": "Vent",
+        "text": {
+          "en": "ePTFE membrane passes vapour and air, blocks droplets; pressure equalises without water",
+          "zh": "ePTFE 透气膜过汽过气、挡水滴；压力平衡但不进水",
+          "ar": "غشاء ePTFE يمرر البخار والهواء ويحجب القطرات؛ يتوازن الضغط بلا ماء",
+          "es": "membrana ePTFE deja pasar vapor y aire, bloquea gotas; la presión se iguala sin agua",
+          "ru": "мембрана ePTFE пропускает пар и воздух, держит капли; давление выравнивается без воды",
+          "de": "ePTFE-Membran lässt Dampf und Luft durch, hält Tropfen ab; Druckausgleich ohne Wasser",
+          "fr": "membrane ePTFE laisse passer vapeur et air, bloque les gouttes ; équilibre sans eau",
+          "ja": "ePTFE 膜は蒸気と空気を通し、水滴は通しません。水なしで圧力平衡",
+          "ko": "ePTFE 멤브레인은 증기와 공기를 통과시키고 물방울은 막습니다. 물 없이 압력 평형"
+        }
+      },
+      {
+        "code": "Drain",
+        "text": {
+          "en": "3–4 mm at the lowest point with mesh; the only exit for water that got in",
+          "zh": "最底点 3–4 mm 加网；进去的水唯一的出口",
+          "ar": "من 3 إلى 4 مم في أدنى نقطة مع شبكة؛ المخرج الوحيد للماء الداخل",
+          "es": "3 a 4 mm en el punto más bajo con malla; la única salida para el agua que entró",
+          "ru": "3–4 мм в нижней точке с сеткой; единственный выход для попавшей воды",
+          "de": "3–4 mm am tiefsten Punkt mit Gewebe; der einzige Ausgang für eingedrungenes Wasser",
+          "fr": "3 à 4 mm au point le plus bas avec grille ; la seule sortie de l’eau entrée",
+          "ja": "最下点に 3〜4 mm とメッシュ。入った水の唯一の出口",
+          "ko": "최저점 3~4 mm와 메시. 들어온 물의 유일한 출구"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Will a desiccant bag fix it?",
+          "zh": "放一包干燥剂能解决吗？",
+          "ar": "هل تحل كيس مادة مجففة المشكلة؟",
+          "es": "¿Lo arregla una bolsa de desecante?",
+          "ru": "Решит ли пакетик силикагеля?",
+          "de": "Löst ein Trockenmittelbeutel das Problem?",
+          "fr": "Un sachet dessiccant suffit-il ?",
+          "ja": "乾燥剤を入れれば解決しますか？",
+          "ko": "제습제 봉투로 해결되나요?"
+        },
+        "a": {
+          "en": "For the container, yes; inside a sign, no. A bag saturates in weeks and then becomes a water source. Use it for the voyage and drop the habit for installed signs.",
+          "zh": "对集装箱有用，对装好的灯箱没用。袋子几周就饱和，之后自己变成水源。运输可以放，装到墙上就该去掉。",
+          "ar": "للحاوية نعم، وداخل لافتة مركّبة لا. الكيس يتشبع في أسابيع ثم يصبح مصدر ماء. استخدمه للسفر واتركه للافتات المركّبة.",
+          "es": "Para el contenedor sí; dentro de una enseña instalada, no. La bolsa se satura en semanas y luego es una fuente de agua. Úsela en el viaje y elimine la costumbre en obra.",
+          "ru": "Для контейнера — да, внутри установленной вывески — нет. Пакет насыщается за недели и сам становится источником воды. Оставьте его на дорогу.",
+          "de": "Für den Container ja, in einem montierten Schild nein. Der Beutel sättigt in Wochen und wird dann selbst zur Wasserquelle. Für die Reise ja, im Betrieb nein.",
+          "fr": "Pour le conteneur oui ; dans une enseigne posée, non. Le sachet sature en quelques semaines et devient une source d’eau. Gardez-le pour le transport.",
+          "ja": "コンテナには有効、設置後の看板には無効。数週間で飽和し、今度は水の供給源になります。輸送用と割り切ってください。",
+          "ko": "컨테이너에는 유효, 설치된 간판에는 무효. 몇 주면 포화되어 스스로 수분 공급원이 됩니다. 운송용으로만 쓰십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I just seal the box completely?",
+          "zh": "能不能把箱体彻底封死？",
+          "ar": "ألا يمكن إحكام الصندوق تماماً؟",
+          "es": "¿No basta con sellar el cajón del todo?",
+          "ru": "А если загерметизировать короб полностью?",
+          "de": "Kann ich den Kasten nicht einfach komplett dichten?",
+          "fr": "Ne peut-on pas sceller le caisson complètement ?",
+          "ja": "箱を完全に密閉すれば済みますか？",
+          "ko": "박스를 완전히 밀봉하면 되나요?"
+        },
+        "a": {
+          "en": "You cannot. A 20 K swing changes internal pressure enough to flex the gasket, and air moves. Either give it a controlled path with a vent, or it will find an uncontrolled one.",
+          "zh": "封不住。20 K 的温差足以改变内部压力、让密封条变形，空气就会走。要么给它一条受控的通路（透气阀），要么它自己找一条不受控的。",
+          "ar": "لا يمكنك. تغيّر 20 درجة يغيّر الضغط الداخلي بما يكفي لثني الحشوة، فيتحرك الهواء. إما أن تعطيه مساراً مضبوطاً بتهوية، أو سيجد مساراً غير مضبوط.",
+          "es": "No se puede. Un salto de 20 K cambia la presión interna lo bastante para deformar la junta, y el aire se mueve. O le da un camino controlado con venteo, o encontrará uno sin control.",
+          "ru": "Нельзя. Перепад 20 K меняет внутреннее давление настолько, что уплотнитель играет, и воздух ходит. Либо дайте ему контролируемый путь (мембрана), либо он найдёт неконтролируемый.",
+          "de": "Das geht nicht. 20 K Unterschied verändern den Innendruck so weit, dass die Dichtung arbeitet und Luft wandert. Entweder ein kontrollierter Weg über die Membran oder ein unkontrollierter.",
+          "fr": "Impossible. Un écart de 20 K modifie assez la pression interne pour faire travailler le joint, et l’air circule. Soit un chemin contrôlé par un évent, soit il en trouvera un non contrôlé.",
+          "ja": "無理です。20 K の差で内圧が変わり、パッキンが動いて空気が移動します。通気膜で制御された経路を与えるか、制御されない経路を自分で見つけるかです。",
+          "ko": "불가능합니다. 20 K 차이면 내부 압력이 변해 개스킷이 움직이고 공기가 이동합니다. 통기 밸브로 통제된 경로를 주거나, 통제되지 않은 경로를 스스로 찾게 됩니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a vent let water in?",
+          "zh": "透气阀会不会进水？",
+          "ar": "هل يدخل الماء من صمام التهوية؟",
+          "es": "¿Entra agua por el venteo?",
+          "ru": "Не пропустит ли влагу мембрана?",
+          "de": "Lässt die Membran Wasser durch?",
+          "fr": "Un évent laisse-t-il entrer l’eau ?",
+          "ja": "通気膜から水が入りませんか？",
+          "ko": "통기 밸브로 물이 들어오지 않나요?"
+        },
+        "a": {
+          "en": "An ePTFE membrane passes vapour and air but not liquid water at the pressures a sign sees. Mount it on a vertical surface, membrane sideways or down, never facing up where it can pond.",
+          "zh": "ePTFE 膜在灯箱遇到的压差下只过汽和气，不过液态水。装在垂直面上，膜朝侧或朝下，不要朝上积水。",
+          "ar": "غشاء ePTFE يمرر البخار والهواء لا الماء السائل عند الضغوط التي تراها اللافتة. ركّبه على سطح رأسي والغشاء جانبي أو للأسفل، لا للأعلى حيث يتجمع الماء.",
+          "es": "La membrana ePTFE deja pasar vapor y aire, no agua líquida a las presiones de una enseña. Móntelo en superficie vertical, membrana lateral o hacia abajo, nunca hacia arriba.",
+          "ru": "Мембрана ePTFE пропускает пар и воздух, но не жидкую воду при давлениях вывески. Ставьте на вертикальную поверхность, мембраной вбок или вниз, никогда вверх.",
+          "de": "Eine ePTFE-Membran lässt Dampf und Luft durch, kein flüssiges Wasser bei den Drücken eines Schilds. Auf einer senkrechten Fläche montieren, Membran seitlich oder nach unten, nie nach oben.",
+          "fr": "Une membrane ePTFE laisse passer vapeur et air, pas l’eau liquide aux pressions d’une enseigne. Posez-la sur une surface verticale, membrane sur le côté ou vers le bas, jamais vers le haut.",
+          "ja": "ePTFE 膜は看板程度の圧力では蒸気と空気を通し、液体の水は通しません。垂直面に、膜を横向きか下向きに。上向きは水が溜まります。",
+          "ko": "ePTFE 멤브레인은 간판 정도 압력에서 증기와 공기는 통과시키고 액체 물은 막습니다. 수직면에, 멤브레인은 옆이나 아래로. 위로 향하면 물이 고입니다."
+        }
+      }
+    ]
+  },
+  {
+    "id": "face-brightness",
+    "order": 17,
+    "date": "2026-12-12",
+    "reading": 6,
+    "series": [
+      "light-box-bars",
+      "led-modules"
+    ],
+    "title": {
+      "en": "How bright the face has to be — and what eats the light",
+      "zh": "面板到底要多亮——光又被谁吃掉了",
+      "ar": "كم يجب أن يكون سطوع الوجه — ومن يأكل الضوء",
+      "es": "Cuánto tiene que brillar la cara — y quién se come la luz",
+      "ru": "Насколько ярким должно быть лицо — и кто съедает свет",
+      "de": "Wie hell die Fläche sein muss — und wer das Licht frisst",
+      "fr": "Quelle luminosité pour la face — et qui mange la lumière",
+      "ja": "面はどれだけ明るく必要か — 光はどこで失われるか",
+      "ko": "면은 얼마나 밝아야 하나 — 빛은 어디서 사라지나"
+    },
+    "standfirst": {
+      "en": "The lumen figure is measured at the LED. By the time the light leaves the acrylic, about half of it is gone. Three losses, three targets, one test for the datasheet.",
+      "zh": "流明数是在灯珠上测的。等光穿过亚克力出来，大约一半已经没了。三道损耗、三档目标，以及怎么看数据表。",
+      "ar": "رقم اللومن يُقاس عند الصمام. وحين يخرج الضوء من الأكريليك يكون نحو نصفه قد ذهب. ثلاث خسائر وثلاثة أهداف واختبار واحد لصحيفة البيانات.",
+      "es": "El lumen se mide en el LED. Cuando la luz sale del acrílico, cerca de la mitad ya no está. Tres pérdidas, tres objetivos y una prueba para la ficha.",
+      "ru": "Люмены меряют на кристалле. К моменту выхода из акрила примерно половины уже нет. Три потери, три ориентира и один тест для техлиста.",
+      "de": "Lumen wird am LED gemessen. Wenn das Licht das Acryl verlässt, ist etwa die Hälfte weg. Drei Verluste, drei Zielwerte, ein Test fürs Datenblatt.",
+      "fr": "Le lumen se mesure à la LED. Quand la lumière sort de l’acrylique, la moitié a disparu. Trois pertes, trois cibles, un test pour la fiche.",
+      "ja": "ルーメンは LED での値です。アクリルを出るころには半分ほど失われています。3 つの損失、3 つの目標、データシートの見方。",
+      "ko": "루멘은 LED에서 잰 값입니다. 아크릴을 나올 때쯤이면 절반이 사라집니다. 세 가지 손실, 세 가지 목표, 데이터시트 확인법."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Three losses before the face",
+          "zh": "到面板之前的三道损耗",
+          "ar": "ثلاث خسائر قبل الوجه",
+          "es": "Tres pérdidas antes de la cara",
+          "ru": "Три потери до лица",
+          "de": "Drei Verluste bis zur Fläche",
+          "fr": "Trois pertes avant la face",
+          "ja": "面に届くまでの 3 つの損失",
+          "ko": "면에 닿기 전 세 가지 손실"
+        },
+        "p": {
+          "en": "A module rated 160 lm/W at 0.72 W makes about 115 lm. Opal acrylic typically passes 40–55% of it, coloured or textured less. Overlap between modules wastes a little more, and a face that has been up for two years loses a few per cent to dirt. A realistic figure at the face is 45–60 lm from that 115.",
+          "zh": "一颗标 160 lm/W、0.72 W 的模组，实际约 115 lm。乳白亚克力通常只透过 40–55%，带色或带纹更低。模组之间的重叠再浪费一点，装上去两年还会因积灰再掉几个点。115 lm 到面板上，现实值大约 45–60 lm。",
+          "ar": "وحدة بـ160 لومن/واط عند 0.72 واط تعطي نحو 115 لومن. الأكريليك اللبني يمرر عادةً من 40٪ إلى 55٪، والملون أو المحبب أقل. التراكب بين الوحدات يهدر قليلاً، والوجه بعد سنتين يفقد بضعة أجزاء للماء والأتربة. الواقعي على الوجه من 45 إلى 60 لومن.",
+          "es": "Un módulo de 160 lm/W a 0,72 W da unos 115 lm. El acrílico opal suele dejar pasar 40–55%, y menos si es coloreado o texturizado. El solape entre módulos pierde algo más, y una cara con dos años pierde un poco por suciedad. En la cara, lo realista son 45–60 lm.",
+          "ru": "Модуль 160 лм/Вт при 0,72 Вт даёт около 115 лм. Опаловый акрил обычно пропускает 40–55%, цветной и текстурированный — меньше. Перекрытие модулей теряет ещё немного, а лицо после двух лет — несколько процентов на грязи. Реально на лице 45–60 лм.",
+          "de": "Ein Modul mit 160 lm/W bei 0,72 W macht etwa 115 lm. Opalacryl lässt typisch 40–55% durch, farbiges oder strukturiertes weniger. Überlappung kostet etwas, und eine zwei Jahre alte Fläche verliert ein paar Prozent an Schmutz. Realistisch kommen 45–60 lm an.",
+          "fr": "Un module à 160 lm/W sous 0,72 W donne environ 115 lm. L’acrylique opale laisse passer 40–55%, moins s’il est teinté ou texturé. Le recouvrement perd un peu, et une face de deux ans perd quelques pour cent à la saleté. Réellement, 45–60 lm sur la face.",
+          "ja": "160 lm/W・0.72 W のモジュールは約 115 lm。乳白アクリルは通常 40〜55% しか通さず、着色・型押しはさらに低くなります。重なりでも少し失い、2 年経てば汚れで数 % 落ちます。面に出るのは現実に 45〜60 lm です。",
+          "ko": "160 lm/W·0.72 W 모듈은 약 115 lm. 유백 아크릴은 보통 40~55%만 통과시키고 착색·엠보싱은 더 낮습니다. 겹침에서 조금 더 잃고, 2년 지나면 오염으로 몇 % 더 잃습니다. 면에서 현실값은 45~60 lm입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What the eye actually needs",
+          "zh": "眼睛真正需要多少",
+          "ar": "ما تحتاجه العين فعلاً",
+          "es": "Lo que el ojo necesita de verdad",
+          "ru": "Что глазу действительно нужно",
+          "de": "Was das Auge wirklich braucht",
+          "fr": "Ce dont l’œil a vraiment besoin",
+          "ja": "目が実際に必要とする量",
+          "ko": "눈이 실제로 필요로 하는 양"
+        },
+        "p": {
+          "en": "Starting points, not law: a retail interior face reads at 1,000–2,000 cd/m², a roadside sign in daylight needs 3,000–5,000, and a face in direct sun needs more. The client’s brand standard overrides all three. Luminance is measured on the lit face, not at the module, so a datasheet without a face reading is only half a specification.",
+          "zh": "以下是起点，不是定论：店内灯箱 1,000–2,000 cd/m² 够读，路边白天要 3,000–5,000，直面阳光还要更高。客户的品牌标准高于这三个数。亮度是在亮着的面板上测，不是在模组上测；没有面板读数的数据表只能算半张规格。",
+          "ar": "نقاط بداية لا قانون: وجه داخل متجر يُقرأ عند 1,000 إلى 2,000 cd/m²، ولافتة على الطريق نهاراً تحتاج 3,000 إلى 5,000، والوجه في شمس مباشرة أكثر. معيار العميل يعلو على الثلاثة. السطوع يُقاس على الوجه المضاء لا على الوحدة، وصحيفة بلا قراءة وجه نصف مواصفة.",
+          "es": "Puntos de partida, no ley: una cara interior de retail se lee a 1.000–2.000 cd/m², un rótulo de carretera de día pide 3.000–5.000, y al sol directo más. El estándar de marca del cliente manda. La luminancia se mide en la cara encendida, no en el módulo: una ficha sin lectura de cara es media especificación.",
+          "ru": "Это ориентиры, а не закон: витрина читается при 1 000–2 000 кд/м², придорожная вывеска днём требует 3 000–5 000, на прямом солнце — больше. Стандарт бренда клиента главнее. Яркость меряют на светящемся лице, а не на модуле: техлист без замера лица — половина спецификации.",
+          "de": "Startwerte, kein Gesetz: eine Innenfläche im Handel liest sich bei 1.000–2.000 cd/m², ein Straßenschild bei Tageslicht braucht 3.000–5.000, in direkter Sonne mehr. Der Markenstandard des Kunden steht darüber. Leuchtdichte wird auf der leuchtenden Fläche gemessen, nicht am Modul — ein Datenblatt ohne Flächenmessung ist eine halbe Spezifikation.",
+          "fr": "Des points de départ, pas une loi : une face intérieure de commerce se lit à 1 000–2 000 cd/m², une enseigne de bord de route en plein jour demande 3 000–5 000, et plus au soleil direct. Le standard de la marque prime. La luminance se mesure sur la face allumée, pas au module : une fiche sans mesure de face est à moitié une spécification.",
+          "ja": "あくまで出発点です。店内の面は 1,000〜2,000 cd/m² で読め、路上の昼間は 3,000〜5,000、直射日光下ではさらに必要です。客先のブランド基準が優先します。輝度は点灯した面で測るもので、モジュールの値ではありません。面の実測がないデータシートは仕様の半分です。",
+          "ko": "출발점일 뿐입니다. 매장 내부 면은 1,000~2,000 cd/m²에서 읽히고, 도로변 주간은 3,000~5,000, 직사광 아래는 더 필요합니다. 고객 브랜드 기준이 우선입니다. 휘도는 켜진 면에서 재는 것이지 모듈 값이 아닙니다. 면 실측이 없는 데이터시트는 사양의 절반입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Why more modules is the expensive fix",
+          "zh": "为什么加模组是最贵的修法",
+          "ar": "لماذا زيادة الوحدات هي الحل الأغلى",
+          "es": "Por qué añadir módulos es el arreglo caro",
+          "ru": "Почему добавить модулей — дорогое решение",
+          "de": "Warum mehr Module die teure Lösung ist",
+          "fr": "Pourquoi ajouter des modules coûte cher",
+          "ja": "モジュールを増やすのが高くつく理由",
+          "ko": "모듈을 늘리는 것이 비싼 이유"
+        },
+        "p": {
+          "en": "Doubling the modules doubles the watts, the heat under the acrylic and the load on the cable and driver — and heat is what shortens L70. Check the face material and the depth first: a denser opal can cost a fifth of the output for a look that a lighter grade delivers anyway. Change pitch second, power third.",
+          "zh": "模组翻倍，瓦数翻倍、亚克力下的热翻倍，线和电源的负担也翻倍——而热正是缩短 L70 的东西。先查面板材质和深度：更密的乳白料可能吃掉五分之一的光，只为一种更浅的料本来就有的观感。间距第二，功率第三。",
+          "ar": "مضاعفة الوحدات تضاعف الواط والحرارة تحت الأكريليك والحمل على الكابل والمصدر، والحرارة هي ما يقصر L70. افحص مادة الوجه والعمق أولاً: أكريليك أكثف قد يأكل خمس الخرج لمظهر تقدمه درجة أخف أصلاً. ثم المسافة، ثم القدرة.",
+          "es": "Duplicar módulos duplica los vatios, el calor bajo el acrílico y la carga del cable y la fuente; y el calor es lo que acorta el L70. Revise primero material y profundidad: un opal más denso puede costar un quinto del flujo por un aspecto que un grado más claro ya da. Después el paso; la potencia, al final.",
+          "ru": "Удвоение модулей удваивает ватты, нагрев под акрилом и нагрузку на кабель и блок — а именно нагрев сокращает L70. Сначала проверьте материал лица и глубину: более плотный опал может съесть пятую часть потока ради вида, который даёт и более светлый сорт. Потом шаг, потом мощность.",
+          "de": "Doppelte Module verdoppeln Watt, Wärme unter dem Acryl und Last auf Kabel und Netzteil — und Wärme verkürzt L70. Prüfen Sie zuerst Frontmaterial und Tiefe: dichteres Opal kann ein Fünftel des Lichts kosten für eine Optik, die eine hellere Sorte ohnehin liefert. Dann Abstand, dann Leistung.",
+          "fr": "Doubler les modules double les watts, la chaleur sous l’acrylique et la charge du câble et de l’alimentation — et la chaleur raccourcit le L70. Vérifiez d’abord la matière de face et la profondeur : un opale plus dense peut coûter un cinquième du flux pour un rendu qu’un grade plus clair donne déjà. Ensuite le pas, puis la puissance.",
+          "ja": "モジュールを倍にするとワット、アクリル下の熱、ケーブルと電源の負担も倍になります。熱は L70 を縮める要因です。まず面板素材と奥行きを確認してください。濃い乳白は光の 1/5 を失って、薄いグレードでも出る見た目になります。次にピッチ、最後にパワーです。",
+          "ko": "모듈을 두 배로 늘리면 와트, 아크릴 아래 열, 케이블과 전원 부하가 모두 두 배가 됩니다. 열은 L70을 줄이는 원인입니다. 먼저 전면 재질과 깊이를 확인하십시오. 더 진한 유백은 빛의 1/5을 잃으면서 더 옅은 등급도 내는 외관을 만듭니다. 다음 피치, 마지막 출력입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The three numbers to ask for",
+          "zh": "要向供应商要的三个数",
+          "ar": "الأرقام الثلاثة التي تطلبها",
+          "es": "Los tres números que hay que pedir",
+          "ru": "Три числа, которые надо запросить",
+          "de": "Die drei Zahlen, die Sie verlangen sollten",
+          "fr": "Les trois chiffres à demander",
+          "ja": "聞くべき 3 つの数字",
+          "ko": "요구해야 할 세 가지 숫자"
+        },
+        "p": {
+          "en": "Ask for flux at the drive current actually used, not at a laboratory current; the lens angle with its tolerance; and a luminance reading taken at a stated depth, through a stated acrylic. With those three, a comparison is arithmetic. Without them, the lumen figure is decoration and the brighter sheet usually just has a narrower lens.",
+          "zh": "要三个数：在实际使用的驱动电流下的光通量，不是实验室电流下的；带公差的透镜角度；以及在写明深度、写明亚克力条件下测得的面板亮度。有这三个，比较就是算术。没有，流明数只是装饰，那张更亮的表通常只是透镜更窄。",
+          "ar": "اطلب الفيض عند تيار التشغيل المستخدم فعلاً لا عند تيار مخبري؛ وزاوية العدسة بسماحها؛ وقراءة سطوع عند عمق مذكور وعبر أكريليك مذكور. بهذه الثلاثة تصبح المقارنة حساباً. بدونها رقم اللومن زينة، والصحيفة الألمع غالباً عدستها أضيق فقط.",
+          "es": "Pida flujo con la corriente de trabajo real, no de laboratorio; el ángulo de lente con su tolerancia; y una lectura de luminancia a una profundidad declarada y a través de un acrílico declarado. Con eso la comparación es aritmética. Sin eso el lumen es decoración y la hoja más brillante suele tener solo la lente más cerrada.",
+          "ru": "Просите поток при реально используемом токе, а не лабораторном; угол линзы с допуском; и замер яркости при указанной глубине и указанном акриле. С этими тремя сравнение становится арифметикой. Без них люмены — украшение, а «более яркий» лист обычно просто с более узкой линзой.",
+          "de": "Verlangen Sie den Fluss beim tatsächlich genutzten Strom, nicht beim Laborstrom; den Lenswinkel mit Toleranz; und eine Leuchtdichtemessung bei genannter Tiefe durch ein genanntes Acryl. Mit diesen drei Werten ist der Vergleich Arithmetik. Ohne sie ist der Lumenwert Dekoration, und das hellere Blatt hat meist nur die engere Linse.",
+          "fr": "Demandez le flux au courant réellement utilisé, pas au courant de laboratoire ; l’angle de lentille avec sa tolérance ; et une mesure de luminance à profondeur et acrylique déclarés. Avec ces trois, la comparaison est arithmétique. Sans elles, le lumen est décoratif et la fiche plus brillante a souvent juste la lentille plus fermée.",
+          "ja": "実際に使う電流での光束（実験室電流ではなく）、公差込みのレンズ角度、そして深さとアクリルを明記した条件での輝度実測。この 3 つがあれば比較は算数です。なければルーメンは飾りで、明るい表はたいていレンズが狭いだけです。",
+          "ko": "실제 사용 전류에서의 광속(실험실 전류 아님), 공차를 포함한 렌즈 각도, 깊이와 아크릴을 명시한 조건의 휘도 실측. 이 세 가지가 있으면 비교는 산수입니다. 없으면 루멘은 장식이고, 더 밝은 시트는 대개 렌즈가 더 좁을 뿐입니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "lm/W",
+        "text": {
+          "en": "measured at the LED at a stated current; not what leaves the face",
+          "zh": "在标明电流下于灯珠处测得；不是面板出去的值",
+          "ar": "يُقاس عند الصمام بتيار مذكور؛ وليس ما يخرج من الوجه",
+          "es": "medido en el LED a corriente declarada; no es lo que sale de la cara",
+          "ru": "меряется на кристалле при указанном токе; это не выход с лица",
+          "de": "am LED bei genanntem Strom gemessen; nicht das, was die Fläche verlässt",
+          "fr": "mesuré à la LED à courant déclaré ; pas ce qui sort de la face",
+          "ja": "明示電流で LED 部の値。面から出る量ではありません",
+          "ko": "명시 전류에서 LED부 값. 면에서 나오는 양이 아닙니다"
+        }
+      },
+      {
+        "code": "Opal",
+        "text": {
+          "en": "40–55% of the light passes; coloured or textured less",
+          "zh": "透过 40–55% 的光；带色或带纹更低",
+          "ar": "يمر من 40٪ إلى 55٪ من الضوء؛ والملون أو المحبب أقل",
+          "es": "deja pasar el 40–55% de la luz; coloreado o texturizado, menos",
+          "ru": "пропускает 40–55% света; цветной и текстурный — меньше",
+          "de": "lässt 40–55% des Lichts durch; farbig oder strukturiert weniger",
+          "fr": "laisse passer 40–55% de la lumière ; teinté ou texturé, moins",
+          "ja": "光の 40〜55% を通す。着色・型押しはより低い",
+          "ko": "빛의 40~55%를 통과. 착색·엠보싱은 더 낮음"
+        }
+      },
+      {
+        "code": "cd/m²",
+        "text": {
+          "en": "luminance on the lit face; the only number that compares two signs",
+          "zh": "亮面亮度；唯一能比较两块灯箱的数",
+          "ar": "السطوع على الوجه المضاء؛ الرقم الوحيد الذي يقارن لافتتين",
+          "es": "luminancia en la cara encendida; el único número que compara dos rótulos",
+          "ru": "яркость на светящемся лице; единственное число для сравнения вывесок",
+          "de": "Leuchtdichte auf der leuchtenden Fläche; die einzige Zahl, die zwei Schilder vergleicht",
+          "fr": "luminance sur la face allumée ; le seul chiffre qui compare deux enseignes",
+          "ja": "点灯面の輝度。2 つの看板を比べられる唯一の数",
+          "ko": "켜진 면의 휘도. 두 간판을 비교할 수 있는 유일한 숫자"
+        }
+      },
+      {
+        "code": "Depth",
+        "text": {
+          "en": "sets the pitch and the overlap; a shallow box needs more modules for the same evenness",
+          "zh": "决定间距与重叠；薄箱要更多模组才能同样均匀",
+          "ar": "يحدد المسافة والتراكب؛ الصندوق الرقيق يحتاج وحدات أكثر لنفس التجانس",
+          "es": "fija el paso y el solape; un cajón poco profundo pide más módulos para la misma uniformidad",
+          "ru": "задаёт шаг и перекрытие; тонкому коробу нужно больше модулей для той же ровности",
+          "de": "setzt Abstand und Überlappung; ein flacher Kasten braucht mehr Module für dieselbe Gleichmäßigkeit",
+          "fr": "fixe le pas et le recouvrement ; un caisson mince demande plus de modules pour la même régularité",
+          "ja": "ピッチと重なりを決める。薄い箱は同じ均一性に多くの本数が要る",
+          "ko": "피치와 겹침을 결정. 얇은 박스는 같은 균일도에 더 많은 모듈이 필요"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Is 160 lm/W enough for a roadside sign?",
+          "zh": "160 lm/W 够路边灯箱用吗？",
+          "ar": "هل يكفي 160 لومن/واط للافتة على الطريق؟",
+          "es": "¿Bastan 160 lm/W para un rótulo de carretera?",
+          "ru": "Хватит ли 160 лм/Вт для придорожной вывески?",
+          "de": "Reichen 160 lm/W für ein Straßenschild?",
+          "fr": "160 lm/W suffisent-ils pour une enseigne de bord de route ?",
+          "ja": "160 lm/W は路上看板に足りますか？",
+          "ko": "160 lm/W면 도로변 간판에 충분한가요?"
+        },
+        "a": {
+          "en": "Depends on the acrylic, the depth and the pitch, not on the module alone. Through 45% opal at 60 mm depth, that module delivers well under 3,000 cd/m² at the far edge — the case where the datasheet number flatters the sign.",
+          "zh": "取决于亚克力、深度和间距，不只看模组。45% 透过率的乳白料、60 mm 深度，同样模组在远端明显达不到 3,000 cd/m²——这正是数据表数字最会骗人的场景。",
+          "ar": "يعتمد على الأكريليك والعمق والمسافة لا على الوحدة وحدها. عبر أكريليك 45٪ وعمق 60 مم، تعطي الوحدة أقل بكثير من 3,000 cd/m² عند الحافة البعيدة، وهنا يجمّل رقم الصحيفة اللافتة.",
+          "es": "Depende del acrílico, la profundidad y el paso, no solo del módulo. Con opal del 45% a 60 mm, ese módulo da bastante menos de 3.000 cd/m² en el borde lejano: el caso en que la ficha halaga al rótulo.",
+          "ru": "Зависит от акрила, глубины и шага, а не только от модуля. Через опал 45% при глубине 60 мм этот модуль даёт заметно меньше 3 000 кд/м² на дальнем крае — как раз случай, когда техлист льстит вывеске.",
+          "de": "Hängt von Acryl, Tiefe und Abstand ab, nicht vom Modul allein. Durch 45% Opal bei 60 mm Tiefe liefert es am fernen Rand deutlich unter 3.000 cd/m² — der Fall, in dem das Datenblatt das Schild schönrechnet.",
+          "fr": "Cela dépend de l’acrylique, de la profondeur et du pas, pas du seul module. À travers un opale à 45% sur 60 mm, ce module donne bien moins de 3 000 cd/m² au bord éloigné : le cas où la fiche flatte l’enseigne.",
+          "ja": "アクリル・奥行き・ピッチ次第で、モジュール単体では決まりません。透過 45%・奥行き 60 mm なら、遠端では 3,000 cd/m² に大きく届きません。データシートが看板を良く見せる典型です。",
+          "ko": "아크릴, 깊이, 피치에 달렸고 모듈만의 문제가 아닙니다. 투과 45%·깊이 60 mm면 먼 쪽에서 3,000 cd/m²에 크게 못 미칩니다. 데이터시트가 간판을 좋게 보이게 하는 전형입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can a 60 mm box reach 5,000 cd/m²?",
+          "zh": "60 mm 的箱子能做到 5,000 cd/m² 吗？",
+          "ar": "هل يبلغ صندوق بعمق 60 مم سطوع 5,000 cd/m²؟",
+          "es": "¿Un cajón de 60 mm llega a 5.000 cd/m²?",
+          "ru": "Достижимы ли 5 000 кд/м² в коробе 60 мм?",
+          "de": "Schafft ein 60-mm-Kasten 5.000 cd/m²?",
+          "fr": "Un caisson de 60 mm atteint-il 5 000 cd/m² ?",
+          "ja": "60 mm の箱で 5,000 cd/m² は可能ですか？",
+          "ko": "60 mm 박스로 5,000 cd/m²가 가능한가요?"
+        },
+        "a": {
+          "en": "Only with a tight pitch, high-transmission acrylic and a lot of watts — and then heat becomes the limit, not light. At that point the honest answer is a deeper box or a different face material, not a bigger driver.",
+          "zh": "只有极小间距、高透过亚克力、再加上大瓦数才可能——而那时限制条件变成热，不是光。到这一步，诚实的答案是加深箱体或换面板料，不是换更大的电源。",
+          "ar": "فقط بمسافة ضيقة وأكريليك عالي النفاذية وواط كثير، وعندها تصبح الحرارة الحد لا الضوء. الجواب الصادق حينها صندوق أعمق أو مادة وجه أخرى، لا مصدر أكبر.",
+          "es": "Solo con paso muy cerrado, acrílico de alta transmisión y muchos vatios; y entonces el límite pasa a ser el calor, no la luz. La respuesta honesta es un cajón más profundo o otra cara, no una fuente mayor.",
+          "ru": "Только с плотным шагом, акрилом высокой прозрачности и большой мощностью — и тогда пределом станет нагрев, а не свет. Честный ответ — глубже короб или другое лицо, а не блок побольше.",
+          "de": "Nur mit engem Abstand, hochtransparentem Acryl und viel Watt — dann wird Wärme die Grenze, nicht Licht. Die ehrliche Antwort ist ein tieferer Kasten oder anderes Frontmaterial, kein größeres Netzteil.",
+          "fr": "Seulement avec un pas très serré, un acrylique très transparent et beaucoup de watts ; et la chaleur devient alors la limite, pas la lumière. La réponse honnête est un caisson plus profond ou une autre face, pas une alimentation plus grosse.",
+          "ja": "狭いピッチ、高透過アクリル、大きなワット数が必要で、その時点で制約は光ではなく熱になります。正直な答えは箱を深くするか面板を変えることで、電源を大きくすることではありません。",
+          "ko": "좁은 피치, 고투과 아크릴, 많은 와트가 필요하고 그때 제한은 빛이 아니라 열이 됩니다. 정직한 답은 박스를 깊게 하거나 전면 재질을 바꾸는 것이지 전원을 키우는 것이 아닙니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a brighter module always look better?",
+          "zh": "更亮的模组一定更好看吗？",
+          "ar": "هل تبدو الوحدة الألمع أفضل دائماً؟",
+          "es": "¿Un módulo más brillante siempre se ve mejor?",
+          "ru": "Всегда ли яркий модуль выглядит лучше?",
+          "de": "Sieht ein helleres Modul immer besser aus?",
+          "fr": "Un module plus lumineux rend-il toujours mieux ?",
+          "ja": "明るいモジュールほど良く見えますか？",
+          "ko": "더 밝은 모듈이 항상 좋아 보이나요?"
+        },
+        "a": {
+          "en": "No. At night the eye judges evenness and colour long before it judges output. A hot spot in front of a lens reads worse than a face ten per cent dimmer and uniform, and it also photographs worse.",
+          "zh": "不是。夜里眼睛先看均匀度和颜色，再才看亮度。透镜前的一块亮斑，比整面暗一成但均匀更难看，拍出来也更糟。",
+          "ar": "لا. في الليل تحكم العين على التجانس واللون قبل الخرج. بقعة ساخنة أمام العدسة تبدو أسوأ من وجه أقل بعشرة بالمئة لكنه متجانس، وتُصوَّر أسوأ أيضاً.",
+          "es": "No. De noche el ojo juzga uniformidad y color mucho antes que el flujo. Un punto caliente delante de una lente se ve peor que una cara un diez por ciento menos brillante pero uniforme, y también sale peor en foto.",
+          "ru": "Нет. Ночью глаз судит ровность и цвет раньше, чем выход. Пятно перед линзой выглядит хуже, чем лицо на десять процентов темнее, но ровное, и на фото тоже.",
+          "de": "Nein. Nachts beurteilt das Auge Gleichmäßigkeit und Farbe lange vor dem Output. Ein Hotspot vor der Linse wirkt schlechter als eine zehn Prozent dunklere, gleichmäßige Fläche — auch auf Fotos.",
+          "fr": "Non. La nuit, l’œil juge l’uniformité et la couleur bien avant le flux. Un point chaud devant une lentille rend moins bien qu’une face 10% moins lumineuse mais régulière, et se photographie moins bien.",
+          "ja": "いいえ。夜は明るさより先に均一性と色を見ます。レンズ前のホットスポットは、1 割暗くても均一な面より悪く見え、写真でも不利です。",
+          "ko": "아니요. 밤에는 밝기보다 균일도와 색을 먼저 봅니다. 렌즈 앞 핫스폿은 10% 어둡더라도 균일한 면보다 나빠 보이고 사진에서도 불리합니다."
+        }
+      }
+    ]
   }
 ]
