@@ -786,5 +786,268 @@
         }
       }
     ]
+  },
+  {
+    "id": "depth-sets-pitch",
+    "order": 4,
+    "date": "2026-12-11",
+    "reading": 5,
+    "series": [
+      "led-modules",
+      "light-box-bars",
+      "lenses-accessories"
+    ],
+    "title": {
+      "en": "Depth sets the pitch — sizing a light box before choosing a module",
+      "zh": "深度决定间距——先算灯箱，再选模组",
+      "ar": "العمق يحدّد التباعد — احسب الصندوق قبل اختيار الوحدة",
+      "es": "La profundidad fija el paso: dimensionar la caja antes de elegir el módulo",
+      "ru": "Глубина задаёт шаг — сначала считаем короб, потом выбираем модуль",
+      "de": "Die Tiefe bestimmt den Rasterabstand — erst den Leuchtkasten rechnen, dann das Modul wählen",
+      "fr": "La profondeur fixe l’entraxe — dimensionner le caisson avant de choisir le module",
+      "ja": "奥行きがピッチを決める — モジュールを選ぶ前にライトボックスを計算する",
+      "ko": "깊이가 피치를 정한다 — 모듈을 고르기 전에 라이트박스를 계산하라"
+    },
+    "standfirst": {
+      "en": "Most dark-corner complaints are geometry, not wattage. The distance from the lens to the acrylic decides how far apart the modules can sit, and that number is set before any model is picked.",
+      "zh": "大多数「角落发暗」不是瓦数不够，是几何没算。透镜到面板的距离决定模组能隔多远，而这个数在选型号之前就已经定了。",
+      "ar": "معظم شكاوى الزوايا المعتمة هندسة لا قدرة. المسافة من العدسة إلى الأكريليك تحدّد كم يمكن أن تتباعد الوحدات، وهذا الرقم يُحسم قبل اختيار أي طراز.",
+      "es": "Casi todas las quejas de esquinas oscuras son geometría, no potencia. La distancia de la lente al acrílico decide a qué distancia pueden ir los módulos, y ese número se fija antes de elegir modelo.",
+      "ru": "Большинство жалоб на тёмные углы — это геометрия, а не мощность. Расстояние от линзы до акрила определяет, как далеко можно разнести модули, и это число задаётся до выбора модели.",
+      "de": "Die meisten Reklamationen über dunkle Ecken sind Geometrie, nicht Leistung. Der Abstand von der Linse zur Acrylfläche entscheidet, wie weit die Module auseinanderliegen dürfen — und diese Zahl steht fest, bevor ein Modell gewählt wird.",
+      "fr": "La plupart des réclamations d’angles sombres relèvent de la géométrie, pas de la puissance. La distance entre la lentille et l’acrylique décide de l’écart possible entre modules, et ce chiffre se fixe avant tout choix de modèle.",
+      "ja": "「角が暗い」というクレームの多くは電力ではなく幾何です。レンズからアクリルまでの距離がモジュールの間隔を決め、その数字は型番を選ぶ前に決まっています。",
+      "ko": "모서리가 어둡다는 불만은 대부분 전력이 아니라 기하 문제입니다. 렌즈에서 아크릴까지의 거리가 모듈 간격을 정하고, 그 숫자는 모델을 고르기 전에 이미 정해집니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Light leaves the lens in a cone, and the cone widens with distance",
+          "zh": "光从透镜出去是个锥体，走得越远越宽",
+          "ar": "الضوء يخرج من العدسة مخروطًا، والمخروط يتّسع مع المسافة",
+          "es": "La luz sale de la lente en cono, y el cono se abre con la distancia",
+          "ru": "Свет выходит из линзы конусом, и конус расширяется с расстоянием",
+          "de": "Das Licht verlässt die Linse als Kegel, und der Kegel wird mit der Distanz breiter",
+          "fr": "La lumière sort de la lentille en cône, et le cône s’élargit avec la distance",
+          "ja": "光はレンズから円錐状に出て、距離とともに広がる",
+          "ko": "빛은 렌즈에서 원뿔로 나가고 거리에 따라 넓어진다"
+        },
+        "p": {
+          "en": "A module with a 160° optic throws a cone whose footprint grows with every millimetre between lens and acrylic. At 60 mm the circle is small; at 120 mm it is roughly twice as wide. Uniformity comes from those circles overlapping: each point on the face should be lit by at least two neighbours, not by one module directly underneath. That is why a deeper box tolerates a wider pitch, and a shallow one does not — the shallow box never gets the overlap, no matter how many watts you push into it.",
+          "zh": "160° 配光的模组，打在面板上的光斑随透镜到面板的距离逐毫米变大。60 mm 时圆圈很小，120 mm 时大致翻一倍宽。均匀度来自这些圆圈的重叠：面板上每一点都应该被至少两颗邻居照到，而不是只被正下方那一颗照到。所以深箱能容忍更大的间距，浅箱不能——浅箱无论加多少瓦，都拿不到那层重叠。",
+          "ar": "الوحدة بعدسة 160° ترمي مخروطًا تكبر بقعته مع كل مليمتر بين العدسة والأكريليك. عند 60 مم تكون الدائرة صغيرة، وعند 120 مم تتضاعف عرضًا تقريبًا. الانتظام يأتي من تراكب هذه الدوائر: كل نقطة على الوجه يجب أن تضيئها وحدتان مجاورتان على الأقل، لا وحدة واحدة تحتها مباشرة. ولهذا يحتمل الصندوق العميق تباعدًا أوسع ولا يحتمله الضحل — فالضحل لا ينال التراكب مهما ضاعفت القدرة.",
+          "es": "Un módulo con óptica de 160° proyecta un cono cuya huella crece con cada milímetro entre lente y acrílico. A 60 mm el círculo es pequeño; a 120 mm es casi el doble de ancho. La uniformidad viene de que esos círculos se solapen: cada punto de la cara debería recibir luz de al menos dos vecinos, no de un módulo justo debajo. Por eso una caja profunda admite más paso y una poco profunda no: la caja plana nunca consigue el solape, por muchos vatios que le metas.",
+          "ru": "Модуль с оптикой 160° бросает конус, пятно которого растёт с каждым миллиметром между линзой и акрилом. На 60 мм круг небольшой, на 120 мм он примерно вдвое шире. Равномерность получается из перекрытия этих кругов: каждая точка полотна должна освещаться хотя бы двумя соседями, а не одним модулем прямо под ней. Поэтому глубокий короб допускает более широкий шаг, а мелкий — нет: в мелком перекрытия не будет, сколько ватт ни вложи.",
+          "de": "Ein Modul mit 160°-Optik wirft einen Kegel, dessen Fußabdruck mit jedem Millimeter zwischen Linse und Acryl wächst. Bei 60 mm ist der Kreis klein, bei 120 mm etwa doppelt so breit. Gleichmäßigkeit entsteht aus der Überlappung dieser Kreise: Jeder Punkt der Fläche sollte von mindestens zwei Nachbarn beleuchtet werden, nicht von einem Modul direkt darunter. Deshalb verträgt ein tiefer Kasten einen weiteren Abstand und ein flacher nicht — der flache bekommt die Überlappung nie, egal wie viel Watt man hineinschiebt.",
+          "fr": "Un module à optique 160° projette un cône dont l’empreinte grandit à chaque millimètre entre lentille et acrylique. À 60 mm le cercle est petit, à 120 mm il est environ deux fois plus large. L’uniformité vient du recouvrement de ces cercles : chaque point de la face doit être éclairé par au moins deux voisins, pas par un module juste en dessous. C’est pourquoi un caisson profond tolère un entraxe plus large et un caisson plat non : le plat n’obtient jamais le recouvrement, quel que soit le nombre de watts.",
+          "ja": "160° 光学のモジュールは、レンズとアクリルの距離が 1 mm 増えるごとに照射面が広がる円錐を投げます。60 mm では円は小さく、120 mm ではほぼ 2 倍の幅になります。均一性はこの円の重なりから生まれます。面のどの点も、真下の 1 個ではなく、少なくとも隣り合う 2 個に照らされている必要があります。だから深い箱は広いピッチに耐え、浅い箱は耐えません。浅い箱はワット数をいくら積んでも重なりを得られないからです。",
+          "ko": "160° 광학 모듈은 렌즈와 아크릴 사이 거리가 1 mm 늘 때마다 조사면이 커지는 원뿔을 던집니다. 60 mm에서는 원이 작고 120 mm에서는 거의 두 배 폭이 됩니다. 균일성은 이 원들의 겹침에서 나옵니다. 면의 모든 점은 바로 아래 한 개가 아니라 최소 두 개의 이웃이 비춰야 합니다. 그래서 깊은 박스는 넓은 피치를 견디고 얕은 박스는 견디지 못합니다. 얕은 박스는 와트를 아무리 올려도 겹침을 얻지 못합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The starting ratio we use",
+          "zh": "我们起步用的比例",
+          "ar": "النسبة التي نبدأ بها",
+          "es": "La proporción con la que empezamos",
+          "ru": "Пропорция, с которой мы начинаем",
+          "de": "Das Startverhältnis, mit dem wir arbeiten",
+          "fr": "La proportion de départ que nous utilisons",
+          "ja": "私たちが使う初期比率",
+          "ko": "우리가 쓰는 시작 비율"
+        },
+        "p": {
+          "en": "For a white interior and a 160° module, we start with a pitch in millimetres roughly equal to the depth in millimetres: 80 mm deep, about 80–100 mm pitch; 120 mm deep, about 110–140 mm pitch. Narrower optics change it — a 120° module needs a tighter grid for the same depth because its cone is smaller. Dark or mirrored interiors eat light and want a tighter pitch as well. Treat the ratio as a starting point for the drawing, then confirm on a mock-up: one metre of the actual profile, the actual acrylic and the actual module, photographed in a dark room, settles more arguments than any table.",
+          "zh": "白色内腔、160° 模组，我们起步按「间距毫米数≈深度毫米数」：80 mm 深，间距约 80–100 mm；120 mm 深，间距约 110–140 mm。配光变窄就要改——120° 模组同样深度下锥体更小，网格要更密。内腔发暗或做了镜面，也会吃光，同样要更密。把这个比例当成画图起点，然后用实样确认：一段真实型材、真实面板、真实模组，在暗房里拍一张——比任何表格都能定案。",
+          "ar": "لداخل أبيض ووحدة 160°، نبدأ بتباعد بالمليمتر يقارب العمق بالمليمتر: عمق 80 مم يعني تباعدًا من 80 إلى 100 مم، وعمق 120 مم يعني من 110 إلى 140 مم. والعدسات الأضيق تغيّر الحساب: وحدة 120° تحتاج شبكة أكثف للعمق نفسه لأن مخروطها أصغر. والداخل الغامق أو المرآوي يأكل الضوء ويطلب شبكة أكثف أيضًا. اعتبر النسبة نقطة بداية للرسم ثم أكّدها على نموذج: متر من المقطع الحقيقي والأكريليك الحقيقي والوحدة الحقيقية، مصوَّرًا في غرفة معتمة، يحسم أكثر من أي جدول.",
+          "es": "Con interior blanco y módulo de 160°, partimos de un paso en milímetros aproximadamente igual a la profundidad en milímetros: 80 mm de fondo, unos 80–100 mm de paso; 120 mm de fondo, unos 110–140 mm. Las ópticas más cerradas lo cambian: un módulo de 120° necesita una retícula más densa a la misma profundidad porque su cono es menor. Los interiores oscuros o espejados comen luz y también piden paso más cerrado. Tome la proporción como punto de partida del plano y confírmela en una maqueta: un metro del perfil real, el acrílico real y el módulo real, fotografiado a oscuras, resuelve más discusiones que cualquier tabla.",
+          "ru": "Для белой внутренней поверхности и модуля 160° мы начинаем с шага в миллиметрах, примерно равного глубине в миллиметрах: 80 мм глубины — шаг около 80–100 мм; 120 мм — около 110–140 мм. Более узкая оптика это меняет: модулю 120° на той же глубине нужна более плотная сетка, потому что конус меньше. Тёмная или зеркальная внутренняя поверхность съедает свет и тоже требует плотнее шаг. Считайте пропорцию отправной точкой для чертежа и подтверждайте на макете: метр реального профиля, реальный акрил и реальный модуль, снятые в тёмной комнате, решают больше споров, чем любая таблица.",
+          "de": "Für ein weißes Inneres und ein 160°-Modul beginnen wir mit einem Rasterabstand in Millimetern, der etwa der Tiefe in Millimetern entspricht: 80 mm tief, etwa 80–100 mm Abstand; 120 mm tief, etwa 110–140 mm. Engere Optiken ändern das — ein 120°-Modul braucht bei gleicher Tiefe ein dichteres Raster, weil sein Kegel kleiner ist. Dunkle oder verspiegelte Innenräume schlucken Licht und wollen ebenfalls dichter. Nehmen Sie das Verhältnis als Ausgangspunkt für die Zeichnung und bestätigen Sie es am Muster: ein Meter des echten Profils, das echte Acryl und das echte Modul, in einem dunklen Raum fotografiert, klärt mehr als jede Tabelle.",
+          "fr": "Pour un intérieur blanc et un module 160°, nous partons d’un entraxe en millimètres à peu près égal à la profondeur en millimètres : 80 mm de fond, environ 80–100 mm d’entraxe ; 120 mm de fond, environ 110–140 mm. Les optiques plus fermées changent la donne : un module 120° exige une trame plus dense à profondeur égale, son cône étant plus petit. Les intérieurs sombres ou miroir mangent la lumière et demandent aussi plus dense. Prenez la proportion comme point de départ du plan, puis validez sur maquette : un mètre du profil réel, l’acrylique réel et le module réel, photographiés dans le noir, tranchent plus de discussions que n’importe quel tableau.",
+          "ja": "白い内装と 160° モジュールなら、mm 単位のピッチを mm 単位の奥行きとほぼ同じにして始めます。奥行き 80 mm ならピッチ約 80–100 mm、120 mm なら約 110–140 mm。狭い光学では変わります。120° モジュールは同じ奥行きで円錐が小さいため、より密な格子が必要です。内装が暗い、または鏡面の場合も光を食うので密にします。この比率は図面の出発点とし、実物で確認してください。実断面 1 m、実際のアクリル、実際のモジュールを暗室で撮影すれば、どんな表より決着が早いです。",
+          "ko": "흰 내부와 160° 모듈이면 mm 단위 피치를 mm 단위 깊이와 비슷하게 시작합니다. 깊이 80 mm면 피치 약 80–100 mm, 120 mm면 약 110–140 mm입니다. 좁은 광학은 계산이 달라집니다. 120° 모듈은 같은 깊이에서 원뿔이 작아 더 촘촘한 격자가 필요합니다. 내부가 어둡거나 거울면이면 빛을 먹으므로 역시 촘촘해야 합니다. 이 비율은 도면의 출발점으로 삼고 실물로 확인하십시오. 실제 프로파일 1 m, 실제 아크릴, 실제 모듈을 어두운 방에서 촬영하면 어떤 표보다 확실합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Counting modules, then watts",
+          "zh": "先数模组，再算瓦数",
+          "ar": "عدّ الوحدات ثم القدرة",
+          "es": "Contar módulos y después vatios",
+          "ru": "Сначала считаем модули, потом ватты",
+          "de": "Erst Module zählen, dann Watt",
+          "fr": "Compter les modules, puis les watts",
+          "ja": "まず個数を数え、そのあとワット",
+          "ko": "먼저 개수를 세고, 그다음 와트"
+        },
+        "p": {
+          "en": "Area divided by pitch squared gives a first count: a 3 m × 1 m face at 110 mm pitch is 27 columns by 9 rows, 243 modules. Multiply by the module's wattage and you have the load — at 0.72 W that is about 175 W for the face. Then check the two things that decide whether the drawing survives: the number of modules per power feed (the datasheet states the standard and maximum string length) and the voltage drop at the farthest module. The count is geometry; the wattage is a consequence. Doing it the other way round — picking a bright module and hoping — is how a box ends up with hotspots and a dark centre line.",
+          "zh": "面积除以间距的平方，先得一个数量：3 m × 1 m 的面板、110 mm 间距，就是 27 列 × 9 行、243 颗。乘上单颗功率就是总负载——按 0.72 W 算，这个面约 175 W。然后核对两个决定图纸能不能落地的东西：每条出线带多少颗（规格书上有标准串长与最大串长），以及最远那颗的压降。数量是几何，瓦数是结果。反过来做——先挑一颗亮的、然后祈祷——箱子最后就是一片热点加一条暗中线。",
+          "ar": "المساحة مقسومة على مربع التباعد تعطي عددًا أوليًا: واجهة 3 م × 1 م بتباعد 110 مم تعني 27 عمودًا و9 صفوف، أي 243 وحدة. واضربها في قدرة الوحدة تحصل على الحمل — عند 0.72 واط يكون نحو 175 واط للواجهة. ثم تحقّق من أمرين يحسمان صلاحية الرسم: عدد الوحدات لكل خط تغذية (الصحيفة تذكر الطول القياسي والأقصى للسلسلة)، والهبوط عند أبعد وحدة. العدد هندسة، والقدرة نتيجة. والعكس — اختيار وحدة ساطعة ثم الأمل — هو ما ينتهي بصندوق فيه بقع ساخنة وخط مظلم في الوسط.",
+          "es": "El área dividida por el paso al cuadrado da un primer recuento: una cara de 3 m × 1 m con paso de 110 mm son 27 columnas por 9 filas, 243 módulos. Multiplique por la potencia del módulo y tiene la carga: a 0,72 W son unos 175 W para esa cara. Luego compruebe las dos cosas que deciden si el plano se sostiene: cuántos módulos admite cada línea de alimentación (la ficha indica la longitud estándar y máxima de serie) y la caída en el módulo más lejano. El recuento es geometría; los vatios son una consecuencia. Hacerlo al revés —elegir un módulo brillante y confiar— es como una caja acaba con puntos calientes y una línea central oscura.",
+          "ru": "Площадь, делённая на квадрат шага, даёт первое число: полотно 3 м × 1 м при шаге 110 мм — это 27 столбцов на 9 рядов, 243 модуля. Умножьте на мощность модуля и получите нагрузку: при 0,72 Вт это около 175 Вт на полотно. Затем проверьте две вещи, от которых зависит, выживет ли чертёж: сколько модулей держит одна питающая линия (в паспорте указана стандартная и максимальная длина цепочки) и падение напряжения на самом дальнем модуле. Количество — это геометрия, ватты — следствие. Обратный порядок — выбрать модуль поярче и надеяться — и есть путь к коробу с горячими точками и тёмной полосой по центру.",
+          "de": "Fläche geteilt durch Abstand im Quadrat ergibt eine erste Zahl: 3 m × 1 m bei 110 mm Abstand sind 27 Spalten und 9 Reihen, also 243 Module. Mal der Modulleistung ergibt das die Last — bei 0,72 W etwa 175 W für die Fläche. Dann prüfen Sie die zwei Dinge, die über die Zeichnung entscheiden: wie viele Module eine Zuleitung trägt (das Datenblatt nennt Standard- und Maximallänge des Strangs) und den Spannungsfall am entferntesten Modul. Die Anzahl ist Geometrie, die Watt sind die Folge. Andersherum — ein helles Modul wählen und hoffen — endet in einem Kasten mit Hotspots und einer dunklen Mittellinie.",
+          "fr": "La surface divisée par l’entraxe au carré donne un premier compte : 3 m × 1 m à 110 mm, ce sont 27 colonnes sur 9 rangées, 243 modules. Multipliez par la puissance du module et vous avez la charge — à 0,72 W, environ 175 W pour la face. Vérifiez ensuite les deux points qui décident si le plan tient : le nombre de modules par ligne d’alimentation (la fiche donne la longueur standard et maximale de série) et la chute au module le plus éloigné. Le compte est de la géométrie, les watts en découlent. L’inverse — choisir un module lumineux et espérer — finit en caisson avec points chauds et ligne médiane sombre.",
+          "ja": "面積をピッチの二乗で割ると概算個数が出ます。3 m × 1 m、ピッチ 110 mm なら 27 列 × 9 行で 243 個。モジュールのワット数を掛ければ負荷になります。0.72 W なら面あたり約 175 W。次に、図面が成立するかを決める 2 点を確認します。1 本の給電で何個まで持てるか（データシートに標準と最大の連長があります）と、最も遠いモジュールでの電圧降下です。個数は幾何、ワットは結果です。逆順 — 明るいモジュールを選んで願う — が、ホットスポットと中央の暗い線を生みます。",
+          "ko": "면적을 피치의 제곱으로 나누면 1차 개수가 나옵니다. 3 m × 1 m에 피치 110 mm면 27열 × 9행, 243개입니다. 모듈 와트를 곱하면 부하가 됩니다. 0.72 W면 면당 약 175 W입니다. 그다음 도면의 성립을 좌우하는 두 가지를 확인합니다. 한 급전이 몇 개까지 감당하는지(데이터시트에 표준·최대 연장 길이가 있음)와 가장 먼 모듈의 전압 강하입니다. 개수는 기하이고 와트는 결과입니다. 반대 순서 — 밝은 모듈을 고르고 기대는 것 — 가 핫스팟과 중앙의 어두운 선을 만듭니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What the edge does to the calculation",
+          "zh": "边缘会把计算怎么改掉",
+          "ar": "ما تفعله الحواف بالحساب",
+          "es": "Qué hace el borde con el cálculo",
+          "ru": "Что край делает с расчётом",
+          "de": "Was der Rand mit der Rechnung macht",
+          "fr": "Ce que le bord fait au calcul",
+          "ja": "端が計算に与える影響",
+          "ko": "가장자리가 계산에 미치는 영향"
+        },
+        "p": {
+          "en": "The outer row carries half the light of an inner row — there is no neighbour on the outside to overlap it — so a box that looks even in the middle goes dim along the return. We hold the first row at least half a pitch in from the return, sometimes a third of a pitch on deep boxes, and accept a slightly tighter ring of modules near the perimeter. On thin boxes the alternative is a lens with a wider spread on the edge rows. Either way the fix belongs in the drawing, not in the driver: turning up the current lifts the middle faster than the edge and makes the gradient worse.",
+          "zh": "最外一圈只拿到内圈一半的光——外侧没有邻居来重叠——所以中间看着很匀的箱子，沿折边会发暗。我们的做法是把第一圈退到离折边至少半个间距，深箱有时退到三分之一间距，并在四周接受更密一圈的模组。薄箱的替代方案是边缘几排换用更宽的配光。无论哪种，修法都在图纸上，不在电源上：把电流调高，中间抬得比边缘快，梯度只会更难看。",
+          "ar": "الصف الخارجي يحمل نصف ضوء الصف الداخلي — لا جار في الخارج ليتراكب معه — فالصندوق الذي يبدو منتظمًا في الوسط يخفت عند الحافة. نُبعد الصف الأول نصف تباعد على الأقل عن الحافة، وأحيانًا ثلث تباعد في الصناديق العميقة، ونقبل حلقة أكثف قليلًا قرب المحيط. وفي الصناديق الرقيقة البديل عدسة أوسع في صفوف الحافة. وفي الحالتين يكون العلاج في الرسم لا في المشغّل: رفع التيار يرفع الوسط أسرع من الحافة ويزيد التدرّج سوءًا.",
+          "es": "La fila exterior recibe la mitad de luz que una interior —no tiene vecino por fuera que la solape— así que una caja que se ve pareja en el centro queda apagada junto al retorno. Mantenemos la primera fila al menos medio paso hacia dentro desde el retorno, a veces un tercio de paso en cajas profundas, y aceptamos un anillo algo más denso cerca del perímetro. En cajas finas la alternativa es una lente más abierta en las filas de borde. En cualquier caso la solución está en el plano, no en el driver: subir la corriente levanta el centro más rápido que el borde y empeora el degradado.",
+          "ru": "Наружный ряд получает вдвое меньше света, чем внутренний: снаружи нет соседа, который перекрыл бы его, поэтому короб, ровный в центре, тускнеет у борта. Мы отступаем первый ряд от борта минимум на половину шага, иногда на треть шага в глубоких коробах, и допускаем чуть более плотное кольцо модулей у периметра. В тонких коробах альтернатива — более широкая линза в крайних рядах. В любом случае лечится чертёж, а не драйвер: подъём тока поднимает центр быстрее края и делает градиент заметнее.",
+          "de": "Die äußere Reihe trägt halb so viel Licht wie eine innere — außen fehlt der Nachbar, der sie überlappt — deshalb wird ein Kasten, der in der Mitte gleichmäßig aussieht, entlang der Rückwand dunkler. Wir halten die erste Reihe mindestens einen halben Abstand von der Rückwand, bei tiefen Kästen manchmal ein Drittel, und akzeptieren einen etwas dichteren Ring am Umfang. Bei dünnen Kästen ist die Alternative eine breitere Linse in den Randreihen. In beiden Fällen gehört die Korrektur in die Zeichnung, nicht in den Treiber: mehr Strom hebt die Mitte schneller als den Rand und macht den Verlauf schlechter.",
+          "fr": "La rangée extérieure reçoit la moitié de la lumière d’une rangée intérieure — aucun voisin à l’extérieur pour la recouvrir — et un caisson qui paraît régulier au centre s’assombrit le long du retour. Nous tenons la première rangée à au moins un demi-entraxe du retour, parfois un tiers sur les caissons profonds, et acceptons un anneau un peu plus dense près du périmètre. Sur les caissons fins, l’alternative est une lentille plus large sur les rangées de bord. Dans les deux cas, la correction appartient au plan, pas au driver : monter le courant relève le centre plus vite que le bord et aggrave le dégradé.",
+          "ja": "外周の列は内側の列の半分の光しか受けません。外側に重ねてくれる隣がないからです。中央は均一に見える箱も、返しに沿って暗くなります。私たちは最初の列を返しから最低でも半ピッチ、深い箱では三分の一ピッチ入れて、周辺だけ少し密なリングを許容します。薄い箱では代わりに外周列だけ広角レンズにします。どちらも直すのは図面であって電源ではありません。電流を上げると中央が先に明るくなり、勾配が悪化します。",
+          "ko": "바깥 열은 안쪽 열의 절반 광량만 받습니다. 바깥에 겹쳐 줄 이웃이 없기 때문입니다. 중앙은 고른 박스도 반환면을 따라 어두워집니다. 저희는 첫 열을 반환면에서 최소 반 피치, 깊은 박스에서는 3분의 1 피치 안으로 들이고, 둘레에 조금 촘촘한 고리를 허용합니다. 얇은 박스에서는 가장자리 열만 넓은 렌즈로 바꾸는 것이 대안입니다. 어느 쪽이든 고치는 것은 도면이지 전원이 아닙니다. 전류를 올리면 가장자리보다 중앙이 먼저 밝아져 경사가 나빠집니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "80 mm",
+        "text": {
+          "en": "depth: start at 80–100 mm pitch, white interior, 160°",
+          "zh": "深度：白色内腔、160°，间距从 80–100 mm 起",
+          "ar": "عمق: ابدأ بتباعد من 80 إلى 100 مم، داخل أبيض، 160°",
+          "es": "fondo: partir de 80–100 mm de paso, interior blanco, 160°",
+          "ru": "глубина: шаг от 80–100 мм, белая внутренняя поверхность, 160°",
+          "de": "Tiefe: ab 80–100 mm Raster, weißes Inneres, 160°",
+          "fr": "fond : partir de 80–100 mm d’entraxe, intérieur blanc, 160°",
+          "ja": "奥行き：ピッチ 80–100 mm から、白内装、160°",
+          "ko": "깊이: 피치 80–100 mm부터, 흰 내부, 160°"
+        }
+      },
+      {
+        "code": "120 mm",
+        "text": {
+          "en": "depth: start at 110–140 mm pitch",
+          "zh": "深度：间距从 110–140 mm 起",
+          "ar": "عمق: ابدأ بتباعد من 110 إلى 140 مم",
+          "es": "fondo: partir de 110–140 mm de paso",
+          "ru": "глубина: шаг от 110–140 мм",
+          "de": "Tiefe: ab 110–140 mm Raster",
+          "fr": "fond : partir de 110–140 mm d’entraxe",
+          "ja": "奥行き：ピッチ 110–140 mm から",
+          "ko": "깊이: 피치 110–140 mm부터"
+        }
+      },
+      {
+        "code": "120°",
+        "text": {
+          "en": "narrower optic: tighten the grid at the same depth",
+          "zh": "窄配光：同样深度下网格要更密",
+          "ar": "عدسة أضيق: كثّف الشبكة عند العمق نفسه",
+          "es": "óptica más cerrada: cerrar la retícula a la misma profundidad",
+          "ru": "узкая оптика: сетка плотнее при той же глубине",
+          "de": "engere Optik: bei gleicher Tiefe dichter setzen",
+          "fr": "optique plus fermée : trame plus dense à profondeur égale",
+          "ja": "狭角光学：同じ奥行きなら格子を密に",
+          "ko": "좁은 광학: 같은 깊이에서 격자를 더 촘촘히"
+        }
+      },
+      {
+        "code": "Edge",
+        "text": {
+          "en": "first row at least half a pitch in from the return",
+          "zh": "第一圈离折边至少半个间距",
+          "ar": "الصف الأول على نصف تباعد على الأقل من الحافة",
+          "es": "primera fila al menos medio paso desde el retorno",
+          "ru": "первый ряд минимум в половине шага от борта",
+          "de": "erste Reihe mindestens einen halben Abstand von der Rückwand",
+          "fr": "première rangée à un demi-entraxe minimum du retour",
+          "ja": "最初の列は返しから最低半ピッチ",
+          "ko": "첫 열은 반환면에서 최소 반 피치"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can't I just use a brighter module?",
+          "zh": "换一颗更亮的模组不行吗？",
+          "ar": "ألا أستخدم وحدة أسطع فقط؟",
+          "es": "¿No basta con un módulo más brillante?",
+          "ru": "Нельзя просто взять модуль поярче?",
+          "de": "Geht nicht einfach ein helleres Modul?",
+          "fr": "Ne peut-on pas simplement prendre un module plus lumineux ?",
+          "ja": "もっと明るいモジュールなら済みませんか。",
+          "ko": "더 밝은 모듈을 쓰면 안 되나요?"
+        },
+        "a": {
+          "en": "Brightness raises the spots as well as the gaps. A tighter pitch costs modules; a brighter module costs contrast. On a shallow box the second one turns the face into a dot pattern at the same total lumens, which is why the ratio exists.",
+          "zh": "亮度是把亮点和暗处一起抬高。加密间距是花模组的钱，换更亮是花对比度的钱。浅箱上后者只是把整面变成点阵——总光通量一样，看起来更花。比例存在的意义就在这里。",
+          "ar": "السطوع يرفع البقع والفجوات معًا. التباعد الأكثف يكلّف وحدات، والوحدة الأسطع تكلّف تباينًا. وفي الصندوق الضحل يحوّل الثاني الوجه إلى نقاط بنفس التدفق الكلي، ولهذا توجد النسبة.",
+          "es": "El brillo sube tanto los puntos como los huecos. Cerrar el paso cuesta módulos; un módulo más brillante cuesta contraste. En una caja plana lo segundo convierte la cara en un patrón de puntos con los mismos lúmenes totales; por eso existe la proporción.",
+          "ru": "Яркость поднимает и пятна, и промежутки. Плотнее шаг — платим модулями; ярче модуль — платим контрастом. В мелком коробе второе превращает полотно в точечный узор при том же суммарном потоке — ради этого пропорция и нужна.",
+          "de": "Helligkeit hebt die Punkte ebenso wie die Lücken. Ein dichteres Raster kostet Module, ein helleres Modul kostet Kontrast. Auf einem flachen Kasten wird aus dem zweiten bei gleichem Gesamtlichtstrom ein Punktmuster — deshalb gibt es das Verhältnis.",
+          "fr": "La luminosité relève autant les points que les creux. Un entraxe plus serré coûte des modules, un module plus lumineux coûte du contraste. Sur un caisson plat, le second transforme la face en trame de points à flux total égal : c’est pour cela que la proportion existe.",
+          "ja": "明るさは点も隙間も一緒に上げます。ピッチを詰めるのはモジュールのコスト、明るいモジュールはコントラストのコストです。浅い箱では後者は同じ全光束で面をドット模様に変えるだけ。比率が存在する理由です。",
+          "ko": "밝기는 점과 틈을 함께 올립니다. 피치를 좁히면 모듈 비용, 밝은 모듈은 대비 비용입니다. 얕은 박스에서 후자는 같은 총광속으로 면을 점 무늬로 바꿀 뿐입니다. 비율이 존재하는 이유입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a deeper box need fewer modules?",
+          "zh": "深一点的箱子要的模组更少吗？",
+          "ar": "هل يحتاج الصندوق الأعمق وحدات أقل؟",
+          "es": "¿Una caja más profunda necesita menos módulos?",
+          "ru": "Глубокому коробу нужно меньше модулей?",
+          "de": "Braucht ein tieferer Kasten weniger Module?",
+          "fr": "Un caisson plus profond demande-t-il moins de modules ?",
+          "ja": "深い箱はモジュールが少なくて済みますか。",
+          "ko": "더 깊은 박스는 모듈이 덜 필요한가요?"
+        },
+        "a": {
+          "en": "Usually yes, at the same face size: a wider pitch means fewer units. The saving in modules is partly spent on a deeper frame and longer returns, so compare the whole box, not the module count.",
+          "zh": "同样大小的面板，通常是的：间距放大就少几颗。但省下的模组钱有一部分花在更深的框体和更长的折边上，所以要比整个箱子，不要只比颗数。",
+          "ar": "عادة نعم بالحجم نفسه: التباعد الأوسع يعني وحدات أقل. لكن ما توفره في الوحدات يُصرف جزء منه على إطار أعمق وحواف أطول، فقارن الصندوق كله لا عدد الوحدات.",
+          "es": "Normalmente sí, con el mismo tamaño de cara: más paso significa menos unidades. El ahorro en módulos se gasta en parte en un marco más profundo y retornos más largos, así que compare la caja completa, no el recuento.",
+          "ru": "Обычно да, при том же размере полотна: шире шаг — меньше модулей. Экономия на модулях частично уходит в более глубокую рамку и длинные борта, поэтому сравнивайте короб целиком, а не количество.",
+          "de": "Meist ja, bei gleicher Fläche: ein weiterer Abstand heißt weniger Einheiten. Die Ersparnis geht teils in einen tieferen Rahmen und längere Rückwände, also vergleichen Sie den ganzen Kasten, nicht die Stückzahl.",
+          "fr": "Souvent oui, à surface égale : un entraxe plus large signifie moins d’unités. L’économie part en partie dans un cadre plus profond et des retours plus longs : comparez le caisson complet, pas le nombre.",
+          "ja": "同じ面サイズなら多くの場合イエス。ピッチが広がれば個数は減ります。ただし節約分は深い枠と長い返しに消えるので、個数ではなく箱全体で比較してください。",
+          "ko": "같은 면 크기라면 대개 그렇습니다. 피치가 넓으면 개수가 줄어듭니다. 다만 절감분은 더 깊은 프레임과 긴 반환면으로 일부 사라지므로 개수가 아니라 박스 전체로 비교하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "What about a 30° lens?",
+          "zh": "30° 的透镜呢？",
+          "ar": "وماذا عن عدسة 30°؟",
+          "es": "¿Y una lente de 30°?",
+          "ru": "А линза 30°?",
+          "de": "Und eine 30°-Linse?",
+          "fr": "Et une lentille de 30° ?",
+          "ja": "30° のレンズはどうですか。",
+          "ko": "30° 렌즈는 어떤가요?"
+        },
+        "a": {
+          "en": "That is a spotlight, not a light box optic. Narrow lenses suit deep letters where the beam has to travel a long way down a tube; on a flat face they give a hard dot whatever the pitch. Match the optic to the geometry, not to the datasheet's best number.",
+          "zh": "那是射灯配光，不是灯箱配光。窄透镜适合深腔立体字——光要沿筒壁走很长一段；放在平板面上，无论间距多密都是一颗硬点。配光要跟几何配，不要跟规格书上最漂亮的那个数配。",
+          "ar": "تلك عدسة كشّاف لا عدسة صندوق ضوئي. العدسات الضيقة تناسب الحروف العميقة حيث يسير الشعاع مسافة طويلة داخل التجويف؛ وعلى وجه مسطح تعطي نقطة صلبة مهما كان التباعد. طابق العدسة مع الهندسة لا مع أجمل رقم في الصحيفة.",
+          "es": "Eso es una óptica de foco, no de caja de luz. Las lentes cerradas van bien en letras profundas donde el haz recorre un tubo largo; sobre una cara plana dan un punto duro sea cual sea el paso. Combine la óptica con la geometría, no con el mejor número de la ficha.",
+          "ru": "Это оптика прожектора, а не светового короба. Узкие линзы годятся для глубоких объёмных букв, где луч идёт далеко по трубе; на плоском полотне они дают жёсткую точку при любом шаге. Согласуйте оптику с геометрией, а не с самым красивым числом в паспорте.",
+          "de": "Das ist eine Spot-Optik, keine Leuchtkasten-Optik. Enge Linsen passen in tiefe Buchstaben, wo der Strahl einen langen Weg im Tubus hat; auf einer flachen Fläche geben sie einen harten Punkt, egal wie dicht das Raster. Optik zur Geometrie passen, nicht zur schönsten Zahl im Datenblatt.",
+          "fr": "C’est une optique de projecteur, pas de caisson. Les lentilles fermées conviennent aux lettres profondes où le faisceau parcourt un long tube ; sur une face plane, elles donnent un point dur quel que soit l’entraxe. Accordez l’optique à la géométrie, pas au plus beau chiffre de la fiche.",
+          "ja": "それはスポット光学で、ライトボックス用ではありません。狭角は光束が筒の中を長く進む深い文字に向きます。平らな面では、ピッチに関係なく硬い点になります。光学はデータシートの一番良い数字ではなく、幾何に合わせてください。",
+          "ko": "그것은 스포트 광학이지 라이트박스 광학이 아닙니다. 좁은 렌즈는 빔이 관 안을 길게 가는 깊은 글자에 맞습니다. 평평한 면에서는 피치와 무관하게 단단한 점이 됩니다. 광학은 데이터시트의 가장 좋은 숫자가 아니라 기하에 맞추십시오."
+        }
+      }
+    ]
   }
 ]
