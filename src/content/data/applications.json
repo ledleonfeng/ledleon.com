@@ -225,7 +225,7 @@
       { "label": { "en": "White bins", "de": "Weiß-Bins", "es": "Bins de blanco" }, "value": "2800–10000 K" },
       { "label": { "en": "Colour rendering", "de": "Farbwiedergabe", "es": "Reproducción cromática" }, "value": "Ra > 80" },
       { "label": { "en": "Lowest module", "de": "Kleinstes Modul", "es": "Módulo menor" }, "value": "0.36 W" },
-      { "label": { "en": "Efficacy", "de": "Lichtausbeute", "es": "Eficacia" }, "value": "to 180 lm/W" }
+      { "label": { "en": "Efficacy", "de": "Lichtausbeute", "es": "Eficacia" }, "value": "hasta 180 lm/W" }
     ],
     "sections": [
       {

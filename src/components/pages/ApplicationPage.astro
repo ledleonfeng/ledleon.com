@@ -37,7 +37,11 @@ const cards = d.models
     const s = p.data.specs;
     const bits = [
       fmt(s.powerW) ? `${fmt(s.powerW)} W` : null,
-      s.lumensHigh ? `${fmt(s.lumensLow ?? s.lumensHigh)}–${fmt(s.lumensHigh)} lm` : null,
+      s.lumensHigh
+        ? s.lumensLow && s.lumensLow !== s.lumensHigh
+          ? `${fmt(s.lumensLow)}–${fmt(s.lumensHigh)} lm`
+          : `${fmt(s.lumensHigh)} lm`
+        : null,
       s.beamDeg,
       s.ip.join(' / ') || null,
     ].filter(Boolean) as string[];
