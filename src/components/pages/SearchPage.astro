@@ -1,6 +1,7 @@
 ---
 import { sq } from '../../i18n/search';
 import { localizePath, type Lang } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
 
 interface Props {
   lang: Lang;
@@ -45,7 +46,7 @@ const products = localizePath('/products/', lang);
     </div>
     <noscript>
       <p class="search-empty">
-        {sq(lang, 'search.nojs')} <a href={products}>{lang === 'en' ? 'Product series' : lang === 'de' ? 'Produktserien' : 'Series de producto'} →</a>
+        {sq(lang, 'search.nojs')} <a href={products}>{t(lang, 'nav.products')} →</a>
       </p>
     </noscript>
   </div>
