@@ -935,6 +935,15 @@ span[id] {
   color: var(--gold);
 }
 
+.appline-label {
+  border: 1px dashed var(--line);
+  border-radius: 3px;
+  padding: 8px 15px;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  color: #7d8fa4;
+}
+
 .s-hl-sec {
   background: rgba(255, 255, 255, 0.012);
   border-top: 1px solid var(--line);
@@ -1699,6 +1708,220 @@ span[id] {
 
   .m-two-col > * {
     min-width: 0;
+  }
+}
+
+/* ---------- application scene pages (R2-E) ---------- */
+.a-hero-grid {
+  padding-bottom: 54px;
+}
+
+.a-steps {
+  display: grid;
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.a-step {
+  background: var(--navy-800);
+  display: grid;
+  grid-template-columns: 56px minmax(0, 0.85fr) minmax(0, 1.6fr);
+  gap: 32px;
+  padding: 30px 26px;
+  align-items: start;
+}
+
+.a-step-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  color: var(--gold);
+  padding-top: 6px;
+}
+
+.a-step h3 {
+  font-size: 19px;
+  line-height: 1.32;
+  color: #e8eff7;
+  font-weight: 600;
+}
+
+.a-step p {
+  font-size: 14px;
+  line-height: 1.75;
+  color: #b3c1d1;
+  max-width: 640px;
+}
+
+.a-models-sec {
+  background: rgba(255, 255, 255, 0.012);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.a-models {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.a-card {
+  background: var(--navy-800);
+  padding: 24px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: 0.22s;
+}
+
+.a-card:hover {
+  background: #0f2135;
+}
+
+.a-card b {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  color: #e8eff7;
+  font-weight: 600;
+}
+
+.a-card-spec {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  color: #7d8fa4;
+}
+
+.a-card p {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #b3c1d1;
+  margin: 0;
+}
+
+.a-card-go {
+  margin-top: auto;
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+}
+
+.a-seriesline {
+  align-items: center;
+  margin-top: 26px;
+}
+
+.a-seriesline-label {
+  font-size: 10.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-right: 4px;
+}
+
+.a-note {
+  margin-top: 30px;
+  border-left: 2px solid var(--line-gold);
+  padding: 2px 0 2px 16px;
+  max-width: 420px;
+}
+
+.a-note h3 {
+  font-size: 13px;
+  color: #dbe5f0;
+  margin-bottom: 8px;
+}
+
+.a-note p {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #8d9dae;
+}
+
+.a-scenes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.a-scene {
+  background: var(--navy-800);
+  padding: 34px 28px 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-height: 158px;
+  transition: 0.22s;
+}
+
+.a-scene:hover {
+  background: #0f2135;
+}
+
+.a-scene-num {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+}
+
+.a-scene h2 {
+  font-size: 24px;
+  color: #e8eff7;
+  letter-spacing: -0.01em;
+}
+
+.a-scene p {
+  font-size: 13.5px;
+  line-height: 1.65;
+  color: #a9b8c9;
+  max-width: 460px;
+}
+
+.a-scene-go {
+  margin-top: auto;
+  padding-top: 12px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.06em;
+  color: #7d8fa4;
+}
+
+/* Only three "other applications" exist, so a four-column row would leave a
+   bare cell of the grid colour showing. */
+.a-others {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+@media (max-width: 1080px) {
+  .a-step,
+  .a-models,
+  .a-scenes {
+    grid-template-columns: 1fr;
+  }
+
+  .a-step {
+    gap: 14px;
+    padding: 24px 20px;
+  }
+
+  .a-step-num {
+    padding-top: 0;
+  }
+
+  .a-scene {
+    min-height: 0;
   }
 }
 

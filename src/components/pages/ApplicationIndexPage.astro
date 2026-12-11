@@ -1,0 +1,104 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { ap } from '../../i18n/application';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+  all: CollectionEntry<'applications'>[];
+  products: CollectionEntry<'products'>[];
+}
+
+const { lang, all, products } = Astro.props;
+const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en) : '');
+const pad = (n: number) => String(n).padStart(2, '0');
+
+const home = localizePath('/', lang);
+const selfPath = localizePath('/applications/', lang);
+
+const scenes = all
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((a) => {
+    const slugs = new Set(a.data.models.map((m) => m.slug));
+    return {
+      id: a.data.id,
+      order: a.data.order,
+      href: localizePath(`/applications/${a.data.id}/`, lang),
+      name: pick(a.data.name),
+      tagline: pick(a.data.tagline),
+      count: products.filter((p) => slugs.has(p.data.slug)).length,
+    };
+  });
+
+const crumbs = [
+  { name: ap(lang, 'ap.crumbHome'), url: home },
+  { name: ap(lang, 'ap.crumbApplications'), url: selfPath },
+];
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.name,
+    item: `${SITE}${c.url}`,
+  })),
+};
+
+const collectionLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: ap(lang, 'ap.indexTitle'),
+  url: `${SITE}${selfPath}`,
+  inLanguage: lang,
+  isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+  hasPart: scenes.map((s) => ({
+    '@type': 'WebPage',
+    name: s.name,
+    url: `${SITE}${s.href}`,
+  })),
+};
+---
+
+<section class="s-hero s-hero-index">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      {
+        crumbs.map((c, i) => (
+          <>
+            {i > 0 && <span class="sep">/</span>}
+            {i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.url}>{c.name}</a>}
+          </>
+        ))
+      }
+    </nav>
+    <span class="eyebrow">{ap(lang, 'ap.indexEyebrow')}</span>
+    <h1>{ap(lang, 'ap.indexTitle')}</h1>
+    <p class="s-tagline">{ap(lang, 'ap.indexLead')}</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="a-scenes">
+      {
+        scenes.map((s) => (
+          <a class="a-scene" href={s.href}>
+            <span class="a-scene-num">{pad(s.order)}</span>
+            <h2>{s.name}</h2>
+            <p>{s.tagline}</p>
+            <span class="a-scene-go">{ap(lang, 'ap.modelsEyebrow')} · {s.count} →</span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(collectionLd)} />

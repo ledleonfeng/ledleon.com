@@ -30,7 +30,7 @@ const home = localizePath('/', lang);
           {
             series.map((s) => (
               <li>
-                <a href={`${home}#products`}>
+                <a href={localizePath(`/products/${s.id}/`, lang)}>
                   <b>{s.data.name[lang] ?? s.data.name.en}</b>
                   <em>{s.data.tagline[lang] ?? s.data.tagline.en}</em>
                 </a>
@@ -39,7 +39,7 @@ const home = localizePath('/', lang);
           }
         </ul>
       </li>
-      <li><a href={`${home}#applications`}>{t(lang, 'nav.applications')}</a></li>
+      <li><a href={localizePath('/applications/', lang)}>{t(lang, 'nav.applications')}</a></li>
       <li><a href={`${home}#solutions`}>{t(lang, 'nav.solutions')}</a></li>
       <li><a href={`${home}#trust`}>{t(lang, 'nav.factory')}</a></li>
       <li><a href={`${home}#about`}>{t(lang, 'nav.about')}</a></li>

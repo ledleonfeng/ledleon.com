@@ -1,0 +1,31 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ApplicationIndexPage from '../../../components/pages/ApplicationIndexPage.astro';
+import { ap } from '../../../i18n/application';
+import type { Lang } from '../../../i18n/routes';
+
+export const getStaticPaths = (async () => {
+  const langs: Lang[] = ['de', 'es'];
+  const all = await getCollection('applications');
+  const products = await getCollection('products');
+  return langs.map((lang) => ({ params: { lang }, props: { all, products, lang } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  all: CollectionEntry<'applications'>[];
+  products: CollectionEntry<'products'>[];
+  lang: Lang;
+}
+const { all, products, lang } = Astro.props;
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${ap(lang, 'ap.indexTitle')} — LEDLEON`}
+  description={ap(lang, 'ap.indexLead')}
+  path="/applications/"
+>
+  <ApplicationIndexPage lang={lang} all={all} products={products} />
+</BaseLayout>

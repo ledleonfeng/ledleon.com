@@ -120,4 +120,22 @@ const products = defineCollection({
   }),
 });
 
-export const collections = { series, countries, certifications, products };
+const applications = defineCollection({
+  loader: file('./src/content/data/applications.json'),
+  schema: z.object({
+    id: z.string(),
+    order: z.number().default(99),
+    name: loc,
+    tagline: loc,
+    intro: loc,
+    /** Four figures a buyer can put on a specification sheet. Datasheet values only. */
+    facts: z.array(z.object({ label: loc, value: z.string() })).default([]),
+    sections: z.array(z.object({ title: loc, body: loc })).default([]),
+    /** Models that make sense here, each with a reason grounded in its datasheet. */
+    models: z.array(z.object({ slug: z.string(), reason: loc })).default([]),
+    faq: z.array(z.object({ q: loc, a: loc })).default([]),
+    series: z.array(z.string()).default([]),
+  }),
+});
+
+export const collections = { series, countries, certifications, products, applications };

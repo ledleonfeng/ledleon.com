@@ -1,0 +1,35 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ApplicationPage from '../../components/pages/ApplicationPage.astro';
+import type { Lang } from '../../i18n/routes';
+
+export const getStaticPaths = (async () => {
+  const all = (await getCollection('applications')).sort((a, b) => a.data.order - b.data.order);
+  const products = await getCollection('products');
+  const series = await getCollection('series');
+  return all.map((entry) => ({ params: { scene: entry.id }, props: { entry, all, products, series } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  entry: CollectionEntry<'applications'>;
+  all: CollectionEntry<'applications'>[];
+  products: CollectionEntry<'products'>[];
+  series: CollectionEntry<'series'>[];
+}
+const { entry, all, products, series } = Astro.props;
+const lang: Lang = 'en';
+const d = entry.data;
+const name = d.name[lang] ?? d.name.en;
+const tagline = d.tagline[lang] ?? d.tagline.en;
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${name} — ${tagline}`}
+  description={d.intro[lang] ?? d.intro.en}
+  path={`/applications/${entry.id}/`}
+>
+  <ApplicationPage lang={lang} entry={entry} all={all} products={products} series={series} />
+</BaseLayout>

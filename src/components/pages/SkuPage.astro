@@ -3,6 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 import { t } from '../../i18n/ui';
 import { sk, skt } from '../../i18n/sku';
 import { localizePath, type Lang } from '../../i18n/routes';
+import { sceneIdForTag } from '../../lib/scene';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
 
@@ -233,9 +234,13 @@ const faqLd = {
       {
         d.applications.length > 0 && (
           <div class="appline">
-            {d.applications.map((a) => (
-              <a href={`${home}#applications`}>{t(lang, `app.${a}`)}</a>
-            ))}
+            {d.applications.map((a) =>
+              sceneIdForTag(a) ? (
+                <a href={localizePath(`/applications/${sceneIdForTag(a)}/`, lang)}>{t(lang, `app.${a}`)}</a>
+              ) : (
+                <span class="appline-label">{t(lang, `app.${a}`)}</span>
+              )
+            )}
           </div>
         )
       }

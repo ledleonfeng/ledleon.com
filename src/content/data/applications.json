@@ -1,0 +1,426 @@
+[
+  {
+    "id": "light-box",
+    "order": 1,
+    "name": { "en": "Light boxes", "de": "Leuchtkästen", "es": "Cajas de luz" },
+    "tagline": {
+      "en": "Single- and double-sided boxes, from a 6 cm return to a full shopfront fascia.",
+      "de": "Ein- und zweiseitige Kästen, von 6 cm Bautiefe bis zur kompletten Ladenfront.",
+      "es": "Cajas de una y dos caras, desde 6 cm de fondo hasta un frente de tienda completo."
+    },
+    "intro": {
+      "en": "A light box is a brightness budget. The face decides how much light escapes, the module pitch decides whether you read it as dots or as an even field — and the two are decided together, before anything is ordered.",
+      "de": "Ein Leuchtkasten ist ein Helligkeitsbudget. Die Scheibe bestimmt, wie viel Licht herauskommt, der Modulabstand entscheidet, ob man Punkte oder ein gleichmäßiges Feld sieht — und beides wird gemeinsam festgelegt, bevor bestellt wird.",
+      "es": "Una caja de luz es un presupuesto de luminosidad. La cara decide cuánta luz sale y el paso entre módulos decide si se lee como puntos o como un campo uniforme; ambas cosas se definen juntas, antes de pedir nada."
+    },
+    "facts": [
+      { "label": { "en": "Box depth", "de": "Kastentiefe", "es": "Fondo de caja" }, "value": "6–16 cm" },
+      { "label": { "en": "Beam", "de": "Abstrahlung", "es": "Haz" }, "value": "160°–178°" },
+      { "label": { "en": "Sealing", "de": "Schutzart", "es": "Estanqueidad" }, "value": "IP66–IP68" },
+      { "label": { "en": "Efficacy", "de": "Lichtausbeute", "es": "Eficacia" }, "value": "90–180 lm/W" }
+    ],
+    "sections": [
+      {
+        "title": { "en": "Depth sets the pitch, not the wattage", "de": "Die Tiefe bestimmt den Abstand, nicht die Wattzahl", "es": "El fondo fija el paso, no los vatios" },
+        "body": {
+          "en": "In a shallow box the face sits close to the module, so a wide optic puts light on the acrylic before it has room to spread and the pitch has to close up. At 16 cm the same module lights a wider circle and the count per square metre drops. Sizing by depth first, wattage second, is what keeps a face even instead of banded.",
+          "de": "Im flachen Kasten sitzt die Scheibe dicht am Modul: Eine breite Optik trifft das Acryl, bevor sich das Licht verteilen kann, also muss der Abstand enger werden. Bei 16 cm leuchtet dasselbe Modul einen größeren Kreis aus, und die Stückzahl pro Quadratmeter sinkt. Zuerst nach Tiefe dimensionieren, dann nach Watt — so bleibt die Fläche gleichmäßig statt streifig.",
+          "es": "En una caja poco profunda la cara está cerca del módulo: una óptica ancha toca el acrílico antes de repartirse y el paso debe cerrarse. A 16 cm el mismo módulo ilumina un círculo mayor y baja la cantidad por metro cuadrado. Dimensionar primero por fondo y después por vatios es lo que mantiene la cara uniforme y no a franjas."
+        }
+      },
+      {
+        "title": { "en": "One supply per run — and count the string", "de": "Eine Einspeisung pro Strang — und zählen", "es": "Una alimentación por línea, y contar la línea" },
+        "body": {
+          "en": "The modules run on a constant-voltage DC12/24V feed in strings. The datasheets give 30 modules as the standard string and 90 as the maximum with a double-ended feed. Designing inside the standard figure keeps the far end of the box as bright as the near end; pushing to the maximum is where the last section visibly dims against the first.",
+          "de": "Die Module laufen an einer Konstantspannungsversorgung DC12/24V in Strängen. Die Datenblätter nennen 30 Module als Standardstrang und 90 als Maximum bei zweiseitiger Einspeisung. Innerhalb des Standardwerts bleibt das ferne Kastenende so hell wie das nahe; am Maximum dunkelt das letzte Drittel sichtbar ab.",
+          "es": "Los módulos van en línea sobre una alimentación de tensión constante DC12/24V. Las fichas dan 30 módulos como línea estándar y 90 como máximo con alimentación por ambos extremos. Diseñar dentro del valor estándar mantiene el extremo lejano tan brillante como el cercano; llevar al máximo es donde el último tramo se apaga visiblemente."
+        }
+      },
+      {
+        "title": { "en": "What we quote from, and what we calculate", "de": "Woraus wir kalkulieren", "es": "De qué cotizamos y qué calculamos" },
+        "body": {
+          "en": "Every box starts from the module datasheet: power per module, flux, beam, IP and the L70 figure in hours. What the datasheet does not state — the lux on your acrylic, the exact count for your face — depends on diffuser transmission and box geometry. We calculate that per drawing instead of printing a number that would be wrong for the next project.",
+          "de": "Jeder Kasten beginnt beim Moduldatenblatt: Leistung, Lichtstrom, Abstrahlung, IP und die L70-Angabe in Stunden. Was dort nicht steht — die Lux auf Ihrer Scheibe, die genaue Stückzahl für Ihre Fläche — hängt von Transmission und Geometrie ab. Das rechnen wir pro Zeichnung, statt eine Zahl zu drucken, die beim nächsten Projekt nicht stimmt.",
+          "es": "Cada caja parte de la ficha del módulo: potencia, flujo, haz, IP y el valor L70 en horas. Lo que la ficha no indica —los lux sobre su acrílico, la cantidad exacta para su cara— depende de la transmisión del difusor y de la geometría. Eso lo calculamos por plano, en lugar de imprimir una cifra que fallaría en el siguiente proyecto."
+        }
+      }
+    ],
+    "models": [
+      {
+        "slug": "th-a4531",
+        "reason": {
+          "en": "A narrow 60×15° optic for boxes with more depth behind the face than face distance.",
+          "de": "Eine schmale 60×15°-Optik für Kästen, deren Tiefe größer ist als der Abstand zur Scheibe.",
+          "es": "Óptica estrecha de 60×15° para cajas con más fondo que distancia a la cara."
+        }
+      },
+      {
+        "slug": "th-a4636",
+        "reason": {
+          "en": "3 W and 260 lm per bar — the highest flux in the bar range, for large fascia where the piece count has to stay low.",
+          "de": "3 W und 260 lm pro Leiste — der höchste Lichtstrom der Leistenreihe, für große Fronten mit geringer Teilezahl.",
+          "es": "3 W y 260 lm por barra: el flujo más alto de la gama de barras, para frentes grandes con pocas piezas."
+        }
+      },
+      {
+        "slug": "th-a8022",
+        "reason": {
+          "en": "220–250 lm at 3 W with a 50×20° beam — the middle of the range and the usual starting point for a shopfront box.",
+          "de": "220–250 lm bei 3 W mit 50×20° — die Mitte der Reihe und der übliche Startpunkt für eine Ladenfront.",
+          "es": "220–250 lm a 3 W con haz de 50×20°: el centro de la gama y el punto de partida habitual para un frente comercial."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": { "en": "How many modules does a 2 × 1 m face need?", "de": "Wie viele Module braucht eine Fläche von 2 × 1 m?", "es": "¿Cuántos módulos necesita una cara de 2 × 1 m?" },
+        "a": {
+          "en": "It depends on the depth and the acrylic. Send the drawing and the diffuser type; we return a layout with count, pitch and supply sizing rather than a figure that ignores your geometry.",
+          "de": "Das hängt von Tiefe und Acryl ab. Senden Sie Zeichnung und Diffusortyp; wir liefern ein Layout mit Stückzahl, Abstand und Netzteilauslegung statt einer Zahl, die Ihre Geometrie ignoriert.",
+          "es": "Depende del fondo y del acrílico. Envíe el plano y el tipo de difusor; devolvemos un montaje con cantidad, paso y dimensionado de fuente, no una cifra que ignore su geometría."
+        }
+      },
+      {
+        "q": { "en": "Can one supply feed a whole box?", "de": "Reicht ein Netzteil für den ganzen Kasten?", "es": "¿Basta una fuente para toda la caja?" },
+        "a": {
+          "en": "Up to the string limit on the datasheet — 30 modules standard, 90 maximum with a double-ended feed. Larger faces are split into parallel strings, and the supply is sized with headroom for cable loss.",
+          "de": "Bis zur Stranggrenze im Datenblatt — 30 Module Standard, 90 Maximum bei zweiseitiger Einspeisung. Größere Flächen werden in parallele Stränge geteilt, das Netzteil mit Reserve für Leitungsverluste ausgelegt.",
+          "es": "Hasta el límite de línea de la ficha: 30 módulos estándar, 90 como máximo con alimentación por ambos extremos. Las caras mayores se dividen en líneas paralelas y la fuente se dimensiona con margen para la caída en el cable."
+        }
+      },
+      {
+        "q": { "en": "Will the corners look darker than the centre?", "de": "Werden die Ecken dunkler als die Mitte?", "es": "¿Se verán las esquinas más oscuras que el centro?" },
+        "a": {
+          "en": "Edge falloff is a function of pitch and return depth. On shallow boxes we specify a wider beam so the corners are lit by the same modules as the centre, instead of adding a second row that shows as a line.",
+          "de": "Der Randabfall hängt von Abstand und Tiefe ab. Bei flachen Kästen wählen wir eine breitere Abstrahlung, damit die Ecken von denselben Modulen beleuchtet werden wie die Mitte — statt einer zweiten Reihe, die als Linie sichtbar wird.",
+          "es": "La caída en los bordes depende del paso y del fondo. En cajas poco profundas especificamos un haz más ancho para que las esquinas reciban luz de los mismos módulos que el centro, en vez de añadir una fila que se ve como una línea."
+        }
+      }
+    ],
+    "series": ["light-box-bars", "led-modules"]
+  },
+  {
+    "id": "signage",
+    "order": 2,
+    "name": { "en": "Channel letters", "de": "Leuchtbuchstaben", "es": "Letras corpóreas" },
+    "tagline": {
+      "en": "Front-lit, back-lit and halo letters, from a 3 cm return to a 16 cm cabinet.",
+      "de": "Front-, rück- und halo-beleuchtete Buchstaben, von 3 cm Rücktiefe bis zum 16-cm-Kasten.",
+      "es": "Letras iluminadas al frente, al dorso o en halo, desde 3 cm de retorno hasta 16 cm de caja."
+    },
+    "intro": {
+      "en": "A channel letter is a small box with a difficult shape. The return depth decides the optic, the sealing decides the warranty, and the wiring decides whether the installer finishes on the first visit.",
+      "de": "Ein Leuchtbuchstabe ist ein kleiner Kasten mit schwieriger Form. Die Rücktiefe bestimmt die Optik, die Dichtung die Garantie und die Verdrahtung, ob der Monteur beim ersten Termin fertig wird.",
+      "es": "Una letra corpórea es una caja pequeña con una forma difícil. El fondo del retorno decide la óptica, la estanqueidad decide la garantía y el cableado decide si el instalador termina en la primera visita."
+    },
+    "facts": [
+      { "label": { "en": "Return depth", "de": "Rücktiefe", "es": "Fondo de retorno" }, "value": "3–16 cm" },
+      { "label": { "en": "Beam", "de": "Abstrahlung", "es": "Haz" }, "value": "160°–178°" },
+      { "label": { "en": "Sealing", "de": "Schutzart", "es": "Estanqueidad" }, "value": "IP66–IP68" },
+      { "label": { "en": "Rated life", "de": "Nennlebensdauer", "es": "Vida nominal" }, "value": "L70 50.000 h" }
+    ],
+    "sections": [
+      {
+        "title": { "en": "The return depth is the first number", "de": "Die Rücktiefe ist die erste Zahl", "es": "El fondo del retorno es la primera cifra" },
+        "body": {
+          "en": "Before wattage matters, the return depth decides everything. A 3 cm return leaves no room for spread, so the module sits close to the face and needs a wide, soft output. At 16 cm the same module becomes a point source: without a narrower optic the face burns in the middle and dies towards the stroke ends.",
+          "de": "Noch vor der Wattzahl entscheidet die Rücktiefe. Bei 3 cm bleibt kein Raum zum Verteilen, also sitzt das Modul dicht an der Scheibe und braucht eine breite, weiche Abstrahlung. Bei 16 cm wird dasselbe Modul zur Punktquelle: Ohne engere Optik brennt die Mitte aus und die Schenkelenden fallen ab.",
+          "es": "Antes que los vatios, manda el fondo del retorno. Con 3 cm no hay espacio para repartir, así que el módulo va pegado a la cara y necesita un haz ancho y suave. A 16 cm el mismo módulo se vuelve una fuente puntual: sin una óptica más estrecha, el centro se quema y los extremos del trazo caen."
+        }
+      },
+      {
+        "title": { "en": "Exterior letters are a sealing problem", "de": "Außenbuchstaben sind ein Dichtungsproblem", "es": "Las letras exteriores son un problema de estanqueidad" },
+        "body": {
+          "en": "An exterior letter takes driven rain, freeze-thaw and summer heat. Our published modules are rated IP66 to IP68 with an operating range of −10 °C to +50 °C, and the injection-moulded body forms lens and housing in one shot rather than gluing a lens onto a carrier. The seal is what fails first in the field, so it is what we quote on.",
+          "de": "Ein Außenbuchstabe bekommt Schlagregen, Frost-Tau-Wechsel und Sommerhitze. Unsere veröffentlichten Module sind IP66 bis IP68 bei −10 °C bis +50 °C; der spritzgegossene Körper formt Linse und Gehäuse in einem Schuss, statt eine Linse auf einen Träger zu kleben. Die Dichtung fällt im Feld zuerst aus — also wird sie angeboten.",
+          "es": "Una letra exterior recibe lluvia batiente, hielo-deshielo y calor de verano. Nuestros módulos publicados van de IP66 a IP68 con un rango de −10 °C a +50 °C, y el cuerpo inyectado forma lente y carcasa en una sola pieza en lugar de pegar una lente sobre un soporte. La junta es lo primero que falla en obra, así que es lo que cotizamos."
+        }
+      },
+      {
+        "title": { "en": "Wiring inside a narrow return", "de": "Verdrahtung im engen Retour", "es": "Cableado dentro de un retorno estrecho" },
+        "body": {
+          "en": "Letters are wired through the return, and the cable has to bend without pulling on the connector. Run the string along the stroke, stay inside the standard 30-module string, and put the entry point where an installer can reach it after the face is fitted. Send the letter drawing and we return a count per stroke, not per sign.",
+          "de": "Buchstaben werden durch den Retour verdrahtet, und das Kabel muss sich biegen lassen, ohne am Stecker zu ziehen. Führen Sie den Strang entlang des Schenkels, bleiben Sie beim Standard von 30 Modulen und legen Sie die Einspeisung dorthin, wo der Monteur sie nach dem Aufsetzen der Scheibe erreicht. Zeichnung senden — wir liefern die Stückzahl pro Schenkel, nicht pro Schild.",
+          "es": "Las letras se cablean por el retorno, y el cable debe doblarse sin tirar del conector. Lleve la línea a lo largo del trazo, manténgase en la línea estándar de 30 módulos y sitúe la entrada donde el instalador llegue tras montar la cara. Envíe el plano y devolvemos la cantidad por trazo, no por rótulo."
+        }
+      }
+    ],
+    "models": [
+      {
+        "slug": "th-a4514",
+        "reason": {
+          "en": "1.2 W and 100–110 lm at 160° in a 49 mm body — the volume module for letters with a normal return.",
+          "de": "1,2 W und 100–110 lm bei 160° in einem 49-mm-Körper — das Volumenmodell für Buchstaben mit normalem Retour.",
+          "es": "1,2 W y 100–110 lm a 160° en un cuerpo de 49 mm: el módulo de volumen para letras con retorno normal."
+        }
+      },
+      {
+        "slug": "th-a6514",
+        "reason": {
+          "en": "The same 1.2 W class in a 69 mm body, so a long stroke needs fewer pieces to stay continuous.",
+          "de": "Dieselbe 1,2-W-Klasse im 69-mm-Körper, damit ein langer Schenkel mit weniger Teilen durchläuft.",
+          "es": "La misma clase de 1,2 W en cuerpo de 69 mm, para que un trazo largo siga continuo con menos piezas."
+        }
+      },
+      {
+        "slug": "th-a8844",
+        "reason": {
+          "en": "6 W and 510–550 lm per module for deep cabinets where a dense grid would mean more parts than the job needs.",
+          "de": "6 W und 510–550 lm pro Modul für tiefe Kästen, in denen ein dichtes Raster mehr Teile kostet als nötig.",
+          "es": "6 W y 510–550 lm por módulo para cajas profundas donde una retícula densa sumaría piezas innecesarias."
+        }
+      },
+      {
+        "slug": "th-a2809",
+        "reason": {
+          "en": "Rated IP68 in a 29 × 9 mm body — for letters that take weather on an exposed facade.",
+          "de": "IP68 in einem 29 × 9 mm Körper — für Buchstaben an einer bewitterten Fassade.",
+          "es": "IP68 en un cuerpo de 29 × 9 mm: para letras expuestas a la intemperie en fachada."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": { "en": "Front-lit, back-lit or halo?", "de": "Front, rückseitig oder Halo?", "es": "¿Al frente, al dorso o halo?" },
+        "a": {
+          "en": "Front-lit letters need the module close to the face and a wide beam; halo letters need the light thrown backwards onto the wall, which is a different optic and a different count. Decide the effect first — the module follows from it.",
+          "de": "Frontbeleuchtete Buchstaben brauchen das Modul dicht an der Scheibe und eine breite Abstrahlung; Halo-Buchstaben werfen das Licht nach hinten auf die Wand — andere Optik, andere Stückzahl. Zuerst den Effekt festlegen, das Modul folgt daraus.",
+          "es": "Las letras frontales necesitan el módulo cerca de la cara y un haz ancho; las de halo proyectan la luz hacia atrás, sobre el muro, con otra óptica y otro conteo. Primero se decide el efecto; el módulo viene después."
+        }
+      },
+      {
+        "q": { "en": "How do I avoid hotspots on a shallow letter?", "de": "Wie vermeide ich Hotspots im flachen Buchstaben?", "es": "¿Cómo evito puntos calientes en una letra poco profunda?" },
+        "a": {
+          "en": "Do not solve it with fewer modules. A wider optic and a slightly closer pitch spreads the light before it reaches the acrylic; reducing the count is what produces the visible bright spot over each module.",
+          "de": "Nicht mit weniger Modulen lösen. Eine breitere Optik und ein etwas engerer Abstand verteilen das Licht vor der Scheibe; weniger Module erzeugen genau den hellen Punkt über jedem Modul.",
+          "es": "No lo resuelva con menos módulos. Una óptica más ancha y un paso algo más cerrado reparten la luz antes del acrílico; reducir la cantidad es lo que produce el punto brillante sobre cada módulo."
+        }
+      },
+      {
+        "q": { "en": "Can these run on 12 V and 24 V?", "de": "Laufen die auch mit 12 V und 24 V?", "es": "¿Funcionan a 12 V y a 24 V?" },
+        "a": {
+          "en": "The published models list DC12/24V on the datasheet. Choose one voltage per sign and size the supply for it; mixing the two on one string is a common cause of failures that look like module faults.",
+          "de": "Die veröffentlichten Modelle nennen DC12/24V im Datenblatt. Wählen Sie eine Spannung pro Schild und legen Sie das Netzteil darauf aus; beide auf einem Strang zu mischen verursacht Ausfälle, die wie Modulfehler aussehen.",
+          "es": "Los modelos publicados indican DC12/24V en la ficha. Elija una tensión por rótulo y dimensione la fuente para ella; mezclar ambas en una línea causa fallos que parecen del módulo."
+        }
+      }
+    ],
+    "series": ["led-modules"]
+  },
+  {
+    "id": "retail",
+    "order": 3,
+    "name": { "en": "Retail signage", "de": "Ladenbeschilderung", "es": "Rotulación comercial" },
+    "tagline": {
+      "en": "Shopfront boxes, shelf headers and counter signs, where colour consistency is the visible specification.",
+      "de": "Ladenfrontkästen, Regalabschlüsse und Thekenbeschilderung, bei denen Farbgleichheit die sichtbare Spezifikation ist.",
+      "es": "Cajas de fachada, cabeceras de estantería y rótulos de mostrador, donde la consistencia de color es la especificación visible."
+    },
+    "intro": {
+      "en": "A retail sign is judged next to other retail signs. The failure a customer notices is not brightness — it is two panels of the same shop reading slightly different whites.",
+      "de": "Ladenbeschilderung wird im Vergleich zu anderer Ladenbeschilderung beurteilt. Was Kunden bemerken, ist nicht die Helligkeit, sondern zwei Flächen desselben Ladens in leicht unterschiedlichem Weiß.",
+      "es": "Un rótulo comercial se juzga al lado de otros rótulos comerciales. Lo que el cliente nota no es el brillo: son dos paneles de la misma tienda con blancos ligeramente distintos."
+    },
+    "facts": [
+      { "label": { "en": "White bins", "de": "Weiß-Bins", "es": "Bins de blanco" }, "value": "2800–10000 K" },
+      { "label": { "en": "Colour rendering", "de": "Farbwiedergabe", "es": "Reproducción cromática" }, "value": "Ra > 80" },
+      { "label": { "en": "Lowest module", "de": "Kleinstes Modul", "es": "Módulo menor" }, "value": "0.36 W" },
+      { "label": { "en": "Efficacy", "de": "Lichtausbeute", "es": "Eficacia" }, "value": "to 180 lm/W" }
+    ],
+    "sections": [
+      {
+        "title": { "en": "Colour consistency is the specification", "de": "Farbgleichheit ist die Spezifikation", "es": "La consistencia de color es la especificación" },
+        "body": {
+          "en": "Our whites are binned WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K and CW above 10000 K, with CRI above 80 on the published models. A project is quoted from one bin rather than from whatever is on the shelf, because two shades of white in one shopfront is the defect nobody photographs and everybody notices.",
+          "de": "Unsere Weißtöne sind gebinnt: WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K, CW über 10000 K, mit CRI über 80 bei den veröffentlichten Modellen. Ein Projekt wird aus einem Bin angeboten, nicht aus dem, was gerade da ist — zwei Weißnuancen in einer Front sind der Fehler, den niemand fotografiert und jeder sieht.",
+          "es": "Nuestros blancos están clasificados: WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K y CW por encima de 10000 K, con CRI superior a 80 en los modelos publicados. Un proyecto se cotiza desde un solo bin, no desde lo que haya en stock: dos tonos de blanco en una fachada es el defecto que nadie fotografía y todos notan."
+        }
+      },
+      {
+        "title": { "en": "Low power keeps the heat out of the box", "de": "Wenig Leistung hält die Wärme aus dem Kasten", "es": "Poca potencia saca el calor de la caja" },
+        "body": {
+          "en": "A 0.36 W module at 180 lm/W does the visual work of a 0.6 W part and puts less heat behind the acrylic. In a sealed shopfront box that heat is what ages the diffuser over years, so efficiency is a lifetime decision rather than only an electricity one.",
+          "de": "Ein 0,36-W-Modul mit 180 lm/W leistet visuell dasselbe wie ein 0,6-W-Teil und bringt weniger Wärme hinter das Acryl. Im geschlossenen Frontkasten altert genau diese Wärme den Diffusor über Jahre — Effizienz ist also eine Lebensdauer-, nicht nur eine Stromentscheidung.",
+          "es": "Un módulo de 0,36 W a 180 lm/W hace el trabajo visual de una pieza de 0,6 W y deja menos calor tras el acrílico. En una caja cerrada ese calor es lo que envejece el difusor con los años, así que la eficacia es una decisión de vida útil, no solo de consumo."
+        }
+      },
+      {
+        "title": { "en": "Pitch for the distance it is read from", "de": "Abstand nach der Leseentfernung", "es": "Paso según la distancia de lectura" },
+        "body": {
+          "en": "A fascia read from across a street can carry a wider pitch than a counter header read at arm's length. We size retail layouts by viewing distance and box depth together, which is why the same module appears at different counts on two jobs that look identical in a photograph.",
+          "de": "Eine Front, die von der Straßenseite gelesen wird, verträgt einen größeren Abstand als ein Thekenabschluss auf Armlänge. Wir legen Ladenlayouts nach Leseentfernung und Kastentiefe gemeinsam aus — deshalb erscheint dasselbe Modul in zwei Fotos identischer Projekte in unterschiedlicher Stückzahl.",
+          "es": "Una fachada leída desde la calle admite un paso mayor que una cabecera de mostrador a un brazo de distancia. Dimensionamos los montajes comerciales por distancia de lectura y fondo de caja a la vez; por eso el mismo módulo aparece con conteos distintos en dos obras que en foto parecen iguales."
+        }
+      }
+    ],
+    "models": [
+      {
+        "slug": "th-mz-g3-1x-plus",
+        "reason": {
+          "en": "0.36 W at 180 lm/W in a 20 mm body — the efficient starting point for a dense shopfront layout.",
+          "de": "0,36 W bei 180 lm/W in einem 20-mm-Körper — der effiziente Startpunkt für ein dichtes Frontlayout.",
+          "es": "0,36 W a 180 lm/W en un cuerpo de 20 mm: el punto de partida eficiente para un montaje denso de fachada."
+        }
+      },
+      {
+        "slug": "th-mz-g1-2x-plus",
+        "reason": {
+          "en": "0.72 W and 130 lm with a 175° spread, for shallow boxes that need light pushed to the edges.",
+          "de": "0,72 W und 130 lm mit 175° — für flache Kästen, deren Licht bis in die Ecken muss.",
+          "es": "0,72 W y 130 lm con 175°: para cajas poco profundas que necesitan luz hasta las esquinas."
+        }
+      },
+      {
+        "slug": "th-mz-g3-4x-plus",
+        "reason": {
+          "en": "1.44 W and 260 lm when the box is deeper and the pitch can open up again.",
+          "de": "1,44 W und 260 lm, wenn der Kasten tiefer ist und der Abstand wieder größer werden darf.",
+          "es": "1,44 W y 260 lm cuando la caja es más profunda y el paso puede abrirse de nuevo."
+        }
+      },
+      {
+        "slug": "th-a2514",
+        "reason": {
+          "en": "A 28 mm module at 0.6 W for narrow returns where a longer body will not sit flat.",
+          "de": "Ein 28-mm-Modul mit 0,6 W für enge Retours, in denen ein längerer Körper nicht flach aufliegt.",
+          "es": "Un módulo de 28 mm a 0,6 W para retornos estrechos donde un cuerpo más largo no apoyaría plano."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": { "en": "Can two batches be mixed in one shopfront?", "de": "Dürfen zwei Chargen in einer Front gemischt werden?", "es": "¿Se pueden mezclar dos lotes en una fachada?" },
+        "a": {
+          "en": "Only from the same bin and the same production run. Where a second delivery is unavoidable, we quote the bins together and flag the joint, so the difference — if any — falls where a mullion already breaks the face.",
+          "de": "Nur aus demselben Bin und derselben Charge. Ist eine zweite Lieferung unvermeidbar, bieten wir die Bins gemeinsam an und markieren die Stoßstelle, damit ein etwaiger Unterschied dort liegt, wo ohnehin ein Pfosten die Fläche trennt.",
+          "es": "Solo del mismo bin y de la misma tirada. Cuando una segunda entrega es inevitable, cotizamos los bins juntos y marcamos la junta, para que la diferencia —si la hay— caiga donde un parteluz ya rompe la cara."
+        }
+      },
+      {
+        "q": { "en": "What CRI do retail brands normally ask for?", "de": "Welchen CRI verlangen Handelsmarken üblicherweise?", "es": "¿Qué CRI piden normalmente las marcas?" },
+        "a": {
+          "en": "Above 80 is what the published models carry. When a brand asks for more, we say so per model instead of implying it — the datasheet figure is the only one we will put in a quotation.",
+          "de": "Über 80 ist der Wert der veröffentlichten Modelle. Fragt eine Marke nach mehr, sagen wir es modellbezogen statt es anzudeuten — der Datenblattwert ist der einzige, der ins Angebot kommt.",
+          "es": "Por encima de 80 es lo que declaran los modelos publicados. Si una marca pide más, lo decimos por modelo en lugar de insinuarlo: la cifra de la ficha es la única que ponemos en una cotización."
+        }
+      },
+      {
+        "q": { "en": "Do you supply the acrylic face?", "de": "Liefern Sie die Acrylscheibe?", "es": "¿Suministran el acrílico?" },
+        "a": {
+          "en": "No. The face is normally sourced locally to avoid freight damage, and we size the layout to the transmission figure the fabricator gives us. That is also why the module count is quoted per drawing rather than per square metre.",
+          "de": "Nein. Die Scheibe wird üblicherweise lokal beschafft, um Transportschäden zu vermeiden; wir legen das Layout auf die Transmission aus, die der Verarbeiter nennt. Deshalb wird die Stückzahl pro Zeichnung genannt und nicht pro Quadratmeter.",
+          "es": "No. La cara se compra normalmente en destino para evitar daños de transporte, y dimensionamos el montaje con la transmisión que nos da el fabricante. Por eso la cantidad se cotiza por plano y no por metro cuadrado."
+        }
+      }
+    ],
+    "series": ["led-modules", "light-box-bars"]
+  },
+  {
+    "id": "architecture",
+    "order": 4,
+    "name": { "en": "Architecture", "de": "Architektur", "es": "Arquitectura" },
+    "tagline": {
+      "en": "Exterior letters, facade signs and recessed runs where the fixing has to disappear.",
+      "de": "Außenbuchstaben, Fassadenschilder und eingelassene Linien, bei denen die Befestigung verschwinden muss.",
+      "es": "Letras exteriores, rótulos de fachada y líneas empotradas donde la fijación debe desaparecer."
+    },
+    "intro": {
+      "en": "On a facade the module is never the object; the light is. That changes the brief: the housing has to sit inside a reveal, the cable has to run without a visible clip, and the beam has to be chosen so the surface is what the eye reads.",
+      "de": "An der Fassade ist nie das Modul das Objekt, sondern das Licht. Das ändert die Aufgabe: Das Gehäuse muss in einem Rücksprung sitzen, das Kabel ohne sichtbare Klammer laufen, und die Abstrahlung so gewählt sein, dass das Auge die Fläche liest.",
+      "es": "En una fachada el módulo nunca es el objeto; lo es la luz. Eso cambia el encargo: la carcasa debe quedar dentro de un retranqueo, el cable debe correr sin grapa visible y el haz debe elegirse para que el ojo lea la superficie."
+    },
+    "facts": [
+      { "label": { "en": "Sealing", "de": "Schutzart", "es": "Estanqueidad" }, "value": "IP66–IP68" },
+      { "label": { "en": "Operating range", "de": "Betriebsbereich", "es": "Rango de trabajo" }, "value": "−10 to +50 °C" },
+      { "label": { "en": "Rated life", "de": "Nennlebensdauer", "es": "Vida nominal" }, "value": "L70 50.000 h" },
+      { "label": { "en": "Depth envelope", "de": "Tiefenbereich", "es": "Rango de fondo" }, "value": "3–16 cm" }
+    ],
+    "sections": [
+      {
+        "title": { "en": "The fixing is the design problem", "de": "Die Befestigung ist das Entwurfsproblem", "es": "La fijación es el problema de diseño" },
+        "body": {
+          "en": "An architectural sign is read at distance and in passing, so any bracket, clip or cable that catches light becomes the subject. Our part in that is the housing depth and the beam: a shallow body fits a narrow reveal, and a tighter optic keeps the light on the surface instead of washing the frame around it.",
+          "de": "Ein architektonisches Schild wird aus Distanz und im Vorbeigehen gelesen; jede Halterung, Klammer oder jedes Kabel, das Licht fängt, wird zum Motiv. Unser Beitrag sind Gehäusetiefe und Abstrahlung: ein flacher Körper passt in einen schmalen Rücksprung, eine engere Optik hält das Licht auf der Fläche statt auf dem Rahmen.",
+          "es": "Un rótulo arquitectónico se lee a distancia y de paso, así que cualquier soporte, grapa o cable que recoja luz se vuelve el tema. Nuestra parte son la profundidad de carcasa y el haz: un cuerpo bajo entra en un retranqueo estrecho y una óptica más cerrada mantiene la luz en la superficie en lugar de lavar el marco."
+        }
+      },
+      {
+        "title": { "en": "Weather is a schedule, not an incident", "de": "Wetter ist ein Plan, kein Vorfall", "es": "El clima es un calendario, no un incidente" },
+        "body": {
+          "en": "Exterior work is specified against the worst week of the year: driven rain, freeze-thaw at −10 °C, a housing that expands in summer sun. IP66 to IP68, an operating range of −10 °C to +50 °C and an L70 rating of 50,000 hours are the figures we can put on a specification sheet. Anything beyond that is a test we would have to run first, and we will say so.",
+          "de": "Außenarbeiten werden gegen die schlechteste Woche des Jahres ausgelegt: Schlagregen, Frost-Tau bei −10 °C, ein Gehäuse, das in der Sommersonne arbeitet. IP66 bis IP68, −10 °C bis +50 °C und L70 mit 50.000 Stunden sind die Werte, die auf ein Leistungsblatt dürfen. Alles darüber wäre erst zu prüfen — und das sagen wir dann auch.",
+          "es": "La obra exterior se especifica contra la peor semana del año: lluvia batiente, hielo-deshielo a −10 °C, una carcasa que dilata al sol. IP66 a IP68, un rango de −10 °C a +50 °C y un L70 de 50.000 horas son las cifras que ponemos en una ficha. Lo que exceda eso es un ensayo que habría que hacer antes, y lo diremos."
+        }
+      },
+      {
+        "title": { "en": "Long runs want a plan, not a reel", "de": "Lange Linien brauchen einen Plan, keine Rolle", "es": "Las tiradas largas piden un plan, no un rollo" },
+        "body": {
+          "en": "A facade run is a series of strings, not one cable. Put the joints where a maintenance lift can reach them, keep each string inside the datasheet limit — 30 modules standard, 90 with a double-ended feed — and the installation stops depending on one joint nobody can get to after the cladding closes.",
+          "de": "Eine Fassadenlinie ist eine Folge von Strängen, kein einzelnes Kabel. Setzen Sie die Übergänge dorthin, wo eine Wartungsbühne sie erreicht, halten Sie jeden Strang im Datenblattlimit — 30 Module Standard, 90 bei zweiseitiger Einspeisung — und die Anlage hängt nicht mehr an einer Stelle, an die nach dem Schließen der Verkleidung niemand kommt.",
+          "es": "Una línea de fachada es una serie de tramos, no un cable. Coloque las uniones donde llegue una plataforma de mantenimiento, mantenga cada tramo dentro del límite de la ficha —30 módulos estándar, 90 con alimentación por ambos extremos— y la instalación deja de depender de una unión inaccesible tras cerrar el revestimiento."
+        }
+      }
+    ],
+    "models": [
+      {
+        "slug": "th-a2809",
+        "reason": {
+          "en": "IP68 in a 29 × 9 mm body — for positions that take rain directly on the face.",
+          "de": "IP68 in einem 29 × 9 mm Körper — für Stellen, an denen Regen direkt auf die Fläche trifft.",
+          "es": "IP68 en un cuerpo de 29 × 9 mm: para posiciones que reciben la lluvia de frente."
+        }
+      },
+      {
+        "slug": "th-a8844",
+        "reason": {
+          "en": "6 W and 510–550 lm per module when the lit surface sits far from the fixing plane.",
+          "de": "6 W und 510–550 lm pro Modul, wenn die Leuchtfläche weit von der Befestigungsebene entfernt liegt.",
+          "es": "6 W y 510–550 lm por módulo cuando la superficie iluminada queda lejos del plano de fijación."
+        }
+      },
+      {
+        "slug": "th-a4531",
+        "reason": {
+          "en": "A 60×15° optic that reaches into a deep reveal instead of washing the frame.",
+          "de": "Eine 60×15°-Optik, die in einen tiefen Rücksprung reicht, statt den Rahmen zu waschen.",
+          "es": "Una óptica de 60×15° que alcanza dentro de un retranqueo profundo en lugar de lavar el marco."
+        }
+      },
+      {
+        "slug": "th-c6615",
+        "reason": {
+          "en": "IP66 with a 160° spread for sheltered reveals and interior architectural detail.",
+          "de": "IP66 mit 160° für geschützte Rücksprünge und architektonische Details im Innenraum.",
+          "es": "IP66 con 160° para retranqueos protegidos y detalle arquitectónico interior."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": { "en": "Is IP68 needed for the whole run?", "de": "Braucht die ganze Linie IP68?", "es": "¿Hace falta IP68 en toda la línea?" },
+        "a": {
+          "en": "Only where water actually lands. Specifying the whole run at the highest class costs money for no benefit in sheltered positions — we mark the exposed sections on the drawing and let the class change there.",
+          "de": "Nur wo tatsächlich Wasser auftrifft. Die ganze Linie in der höchsten Klasse zu spezifizieren kostet Geld ohne Nutzen an geschützten Stellen — wir markieren die exponierten Abschnitte in der Zeichnung und lassen die Klasse dort wechseln.",
+          "es": "Solo donde el agua llega de verdad. Especificar toda la línea en la clase más alta cuesta dinero sin beneficio en posiciones protegidas: marcamos los tramos expuestos en el plano y dejamos que la clase cambie allí."
+        }
+      },
+      {
+        "q": { "en": "What about coastal salt air?", "de": "Und salzhaltige Luft an der Küste?", "es": "¿Y el aire salino en la costa?" },
+        "a": {
+          "en": "Salt mist is a test, not a rating, and we will not imply it from an IP figure. If a project is coastal, say so at enquiry stage — the answer is a material and sealing decision, not a different datasheet value.",
+          "de": "Salznebel ist ein Test, keine Schutzart, und wir leiten ihn nicht aus einer IP-Zahl ab. Nennen Sie eine Küstenlage bei der Anfrage — die Antwort ist eine Werkstoff- und Dichtungsentscheidung, kein anderer Datenblattwert.",
+          "es": "La niebla salina es un ensayo, no una clasificación, y no la deducimos de un valor IP. Si el proyecto es costero, dígalo al consultar: la respuesta es una decisión de material y sellado, no otra cifra de ficha."
+        }
+      },
+      {
+        "q": { "en": "Do you provide photometric files?", "de": "Gibt es photometrische Dateien?", "es": "¿Facilitan archivos fotométricos?" },
+        "a": {
+          "en": "For the models where they exist, yes — ask per model code before specifying. The datasheet beam angle is always available; an IES file is a separate document and we will confirm which models have one rather than assume it.",
+          "de": "Für Modelle, bei denen sie vorliegen, ja — fragen Sie vor der Ausschreibung pro Modellcode. Der Abstrahlwinkel im Datenblatt ist immer verfügbar; eine IES-Datei ist ein eigenes Dokument, und wir bestätigen, für welche Modelle es sie gibt.",
+          "es": "Para los modelos donde existen, sí: pregunte por código antes de especificar. El ángulo de haz de la ficha siempre está disponible; un archivo IES es un documento aparte y confirmamos qué modelos lo tienen en lugar de suponerlo."
+        }
+      }
+    ],
+    "series": ["led-modules", "light-box-bars"]
+  }
+]

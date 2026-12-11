@@ -1,0 +1,259 @@
+---
+import type { CollectionEntry } from 'astro:content';
+import { ap } from '../../i18n/application';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+  entry: CollectionEntry<'applications'>;
+  all: CollectionEntry<'applications'>[];
+  products: CollectionEntry<'products'>[];
+  series: CollectionEntry<'series'>[];
+}
+
+const { lang, entry, all, products, series } = Astro.props;
+const d = entry.data;
+
+const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en) : '');
+
+const home = localizePath('/', lang);
+const index = localizePath('/applications/', lang);
+const selfPath = localizePath(`/applications/${entry.id}/`, lang);
+const pad = (n: number) => String(n).padStart(2, '0');
+
+const locale = lang === 'de' ? 'de-DE' : lang === 'es' ? 'es-ES' : 'en-US';
+const numFmt = new Intl.NumberFormat(locale, { maximumFractionDigits: 2 });
+const fmt = (v: number | null | undefined): string | null =>
+  v === null || v === undefined ? null : numFmt.format(Number(v.toFixed(2)));
+
+const bySlug = new Map(products.map((p) => [p.data.slug, p]));
+
+const cards = d.models
+  .map((m) => {
+    const p = bySlug.get(m.slug);
+    if (!p) return null;
+    const s = p.data.specs;
+    const bits = [
+      fmt(s.powerW) ? `${fmt(s.powerW)} W` : null,
+      s.lumensHigh ? `${fmt(s.lumensLow ?? s.lumensHigh)}–${fmt(s.lumensHigh)} lm` : null,
+      s.beamDeg,
+      s.ip.join(' / ') || null,
+    ].filter(Boolean) as string[];
+    return {
+      model: p.data.model,
+      href: localizePath(`/products/${p.data.series}/${p.data.slug}/`, lang),
+      bits: bits.join(' · '),
+      reason: pick(m.reason),
+    };
+  })
+  .filter((x): x is { model: string; href: string; bits: string; reason: string } => Boolean(x));
+
+const seriesLinks = d.series
+  .map((id) => series.find((s) => s.id === id))
+  .filter((s): s is CollectionEntry<'series'> => Boolean(s))
+  .map((s) => ({ href: localizePath(`/products/${s.id}/`, lang), name: s.data.name[lang] ?? s.data.name.en }));
+
+const others = all.filter((a) => a.id !== entry.id);
+
+const crumbs = [
+  { name: ap(lang, 'ap.crumbHome'), url: home },
+  { name: ap(lang, 'ap.crumbApplications'), url: index },
+  { name: pick(d.name), url: selfPath },
+];
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.name,
+    item: `${SITE}${c.url}`,
+  })),
+};
+
+const pageLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: `${pick(d.name)} — ${pick(d.tagline)}`,
+  url: `${SITE}${selfPath}`,
+  inLanguage: lang,
+  isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+  about: { '@type': 'Thing', name: pick(d.name) },
+  description: pick(d.intro),
+};
+
+const faqLd = d.faq.length
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: d.faq.map((f) => ({
+        '@type': 'Question',
+        name: pick(f.q),
+        acceptedAnswer: { '@type': 'Answer', text: pick(f.a) },
+      })),
+    }
+  : null;
+---
+
+<section class="s-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      {
+        crumbs.map((c, i) => (
+          <>
+            {i > 0 && <span class="sep">/</span>}
+            {i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.url}>{c.name}</a>}
+          </>
+        ))
+      }
+    </nav>
+
+    <div class="s-hero-grid a-hero-grid">
+      <div>
+        <span class="eyebrow">{ap(lang, 'ap.eyebrow')} {pad(d.order)}</span>
+        <h1>{pick(d.name)}</h1>
+        <p class="s-tagline">{pick(d.tagline)}</p>
+        <p class="s-intro">{pick(d.intro)}</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href={`${selfPath}#rfq`}>{ap(lang, 'ap.ctaQuote')} →</a>
+          <a class="btn btn-ghost" href={index}>{ap(lang, 'ap.allApplications')}</a>
+        </div>
+      </div>
+
+      {
+        d.facts.length > 0 && (
+          <aside class="s-spec-card">
+            <dl>
+              {d.facts.map((f) => (
+                <div class="s-spec-row">
+                  <dt>{pick(f.label)}</dt>
+                  <dd>{f.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </aside>
+        )
+      }
+    </div>
+  </div>
+</section>
+
+{
+  d.sections.length > 0 && (
+    <section class="sec a-how">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">{ap(lang, 'ap.sectionEyebrow')}</span>
+            <h2>{ap(lang, 'ap.sectionTitle')}</h2>
+          </div>
+          <p>{ap(lang, 'ap.factsTitle')}</p>
+        </div>
+
+        <div class="a-steps">
+          {d.sections.map((s, i) => (
+            <article class="a-step">
+              <span class="a-step-num">{pad(i + 1)}</span>
+              <h3>{pick(s.title)}</h3>
+              <p>{pick(s.body)}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+{
+  cards.length > 0 && (
+    <section class="sec a-models-sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">{ap(lang, 'ap.modelsEyebrow')}</span>
+            <h2>{ap(lang, 'ap.modelsTitle')}</h2>
+          </div>
+          <p>{ap(lang, 'ap.modelsNote')}</p>
+        </div>
+
+        <div class="a-models">
+          {cards.map((c) => (
+            <a class="a-card" href={c.href}>
+              <b>{c.model}</b>
+              <span class="a-card-spec">{c.bits}</span>
+              <p>{c.reason}</p>
+              <span class="a-card-go">{ap(lang, 'ap.viewModel')} →</span>
+            </a>
+          ))}
+        </div>
+
+        {
+          seriesLinks.length > 0 && (
+            <div class="appline a-seriesline">
+              <span class="a-seriesline-label">{ap(lang, 'ap.seriesEyebrow')}</span>
+              {seriesLinks.map((s) => (
+                <a href={s.href}>{s.name}</a>
+              ))}
+            </div>
+          )
+        }
+      </div>
+    </section>
+  )
+}
+
+{
+  d.faq.length > 0 && (
+    <section class="sec s-faq-sec">
+      <div class="wrap s-faq-grid">
+        <div>
+          <span class="eyebrow">{ap(lang, 'ap.faqEyebrow')}</span>
+          <h2>{ap(lang, 'ap.faqTitle')}</h2>
+          <div class="a-note">
+            <h3>{ap(lang, 'ap.notSureTitle')}</h3>
+            <p>{ap(lang, 'ap.notSureBody')}</p>
+          </div>
+        </div>
+        <div class="faq">
+          {d.faq.map((f) => (
+            <details>
+              <summary>{pick(f.q)}</summary>
+              <p>{pick(f.a)}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+<section class="sec s-next-sec">
+  <div class="wrap">
+    <div class="sec-head" style="margin-bottom:26px">
+      <div>
+        <span class="eyebrow">{ap(lang, 'ap.otherEyebrow')}</span>
+        <h2>{ap(lang, 'ap.otherTitle')}</h2>
+      </div>
+      <a class="mono" style="font-size:12px;color:var(--muted)" href={index}>{ap(lang, 'ap.allApplications')}</a>
+    </div>
+    <div class="s-next a-others">
+      {
+        others.map((o) => (
+          <a class="s-next-card" href={localizePath(`/applications/${o.id}/`, lang)}>
+            <b>{pad(o.data.order)}</b>
+            <span>{pick(o.data.name)}</span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} defaultSeries={d.series[0]} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(pageLd)} />
+{faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
