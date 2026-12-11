@@ -1520,14 +1520,6 @@ span[id] {
   font-size: 13px;
 }
 
-.m-app-sec {
-  padding-top: 0;
-}
-
-.m-appline {
-  margin-top: 0;
-}
-
 .m-rel {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

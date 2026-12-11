@@ -230,6 +230,15 @@ const faqLd = {
       {bodyScope && <p>{bodyScope}</p>}
       {bodyCascade && <p>{bodyCascade}</p>}
       <p class="m-muted">{sk(lang, 'sku.bodyNoEstimate')}</p>
+      {
+        d.applications.length > 0 && (
+          <div class="appline">
+            {d.applications.map((a) => (
+              <a href={`${home}#applications`}>{t(lang, `app.${a}`)}</a>
+            ))}
+          </div>
+        )
+      }
     </div>
   </div>
 </section>
@@ -305,20 +314,6 @@ const faqLd = {
     </div>
   </div>
 </section>
-
-{
-  d.applications.length > 0 && (
-    <section class="sec m-app-sec">
-      <div class="wrap">
-        <div class="appline m-appline">
-          {d.applications.map((a) => (
-            <a href={`${home}#applications`}>{t(lang, `app.${a}`)}</a>
-          ))}
-        </div>
-      </div>
-    </section>
-  )
-}
 
 <section class="sec m-faq-sec">
   <div class="wrap m-two-col">
