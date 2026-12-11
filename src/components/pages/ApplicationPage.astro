@@ -145,7 +145,7 @@ const faqLd = d.faq.length
               {d.facts.map((f) => (
                 <div class="s-spec-row">
                   <dt>{pick(f.label)}</dt>
-                  <dd>{f.value}</dd>
+                  <dd><bdi dir="ltr">{f.value}</bdi></dd>
                 </div>
               ))}
             </dl>
@@ -198,7 +198,7 @@ const faqLd = d.faq.length
           {cards.map((c) => (
             <a class="a-card" href={c.href}>
               <b>{c.model}</b>
-              <span class="a-card-spec">{c.bits}</span>
+              <span class="a-card-spec"><bdi dir="ltr">{c.bits}</bdi></span>
               <p>{c.reason}</p>
               <span class="a-card-go">{ap(lang, 'ap.viewModel')} →</span>
             </a>

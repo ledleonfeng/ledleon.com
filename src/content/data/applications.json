@@ -165,6 +165,30 @@
           "ja": "どのボックスもモジュールのデータシートから始まります。1 個あたりの電力、光束、配光、保護等級、時間で表す L70。データシートにない値、つまり貴社のアクリル上の照度や貴社の面に必要な正確な個数は、拡散板の透過率と箱の形状で決まります。そこは次の案件で誤りになる数字を刷るのではなく、図面ごとに計算します。",
           "ko": "모든 박스는 모듈 데이터시트에서 출발합니다. 모듈당 전력, 광속, 배광, 보호 등급, 시간 기준 L70. 데이터시트에 없는 값, 즉 귀사 아크릴 위의 조도와 귀사 면에 필요한 정확한 개수는 확산판 투과율과 박스 형상에 달려 있습니다. 이 부분은 다음 프로젝트에서 틀릴 숫자를 인쇄하는 대신 도면마다 계산합니다."
         }
+      },
+      {
+        "title": {
+          "en": "Two faces, one light source",
+          "zh": "两个面，一份光",
+          "ar": "وجهان ومصدر ضوء واحد",
+          "es": "Dos caras, una fuente",
+          "ru": "Два лица, один источник",
+          "de": "Zwei Flächen, eine Quelle",
+          "fr": "Deux faces, une source",
+          "ja": "2 面に 1 つの光源",
+          "ko": "두 면, 하나의 광원"
+        },
+        "body": {
+          "en": "A double-sided box is not a single-sided box lit twice. The same modules feed two faces, so each face receives roughly half the flux unless the count doubles, and the two faces are usually different materials — one clear acrylic, one frosted. Calculate each face on its own transmission, then decide whether one run serves both or two runs are cheaper than the extra modules. What you must not do is take a single-face layout, put a second face on it and expect the photograph from the first job.",
+          "zh": "双面箱不是单面箱点两遍。同一批模组要供两个面，若不把数量翻倍，每个面大约只拿到一半光通；而且两个面通常材质不同——一面透明亚克力、一面磨砂。按各自的透光率分别算，再决定是一路供两面，还是两路比多加模组更便宜。最不该做的，是拿单面排布直接加一块面板，然后指望出片跟上一单一样。",
+          "ar": "الصندوق ذو الوجهين ليس صندوقًا بوجه واحد أُضيء مرتين. الوحدات نفسها تغذي وجهين، فيحصل كل وجه على نحو نصف التدفق إن لم يتضاعف العدد، والوجهان عادةً بمادتين مختلفتين — أكريليك شفاف وآخر مطفي. احسب كل وجه على نفاذيته، ثم قرر: مسار واحد للوجهين أم مساران أرخص من وحدات إضافية. وما لا يجوز فعله هو أخذ تخطيط وجه واحد وإضافة وجه ثانٍ وتوقع الصورة نفسها.",
+          "es": "Una caja de dos caras no es una de una cara iluminada dos veces. Los mismos módulos alimentan dos caras, así que cada una recibe cerca de la mitad del flujo si no se duplica el número, y las caras suelen ser materiales distintos: un acrílico claro y otro mate. Calcule cada cara por su propia transmitancia y luego decida si un solo tramo sirve a ambas o si dos tramos salen más baratos que los módulos extra. Lo que no se debe hacer es tomar un layout de una cara, añadir la segunda y esperar la foto del trabajo anterior.",
+          "ru": "Двусторонний короб — не односторонний, освещённый дважды. Те же модули питают два лица, поэтому каждое получает примерно половину потока, если число не удвоить, и лица обычно из разных материалов — прозрачный акрил и матовый. Считайте каждое лицо по его пропусканию, затем решайте: одна линия на оба или две дешевле лишних модулей. Чего делать нельзя — взять раскладку для одного лица, добавить второе и ждать снимка как с прошлого объекта.",
+          "de": "Ein zweiseitiger Kasten ist kein einseitiger, zweimal beleuchtet. Dieselben Module speisen zwei Flächen, jede erhält also rund die Hälfte des Flusses, wenn die Zahl nicht verdoppelt wird, und die Flächen sind meist verschiedene Materialien — klares und mattes Acryl. Rechnen Sie jede Fläche über ihre eigene Transmission und entscheiden Sie dann, ob ein Lauf beide versorgt oder zwei Läufe billiger sind als zusätzliche Module. Was nicht geht: ein Ein-Flächen-Layout nehmen, eine zweite Fläche ansetzen und das Foto vom letzten Auftrag erwarten.",
+          "fr": "Un caisson double face n’est pas un simple face éclairé deux fois. Les mêmes modules alimentent deux faces : chacune reçoit environ la moitié du flux si le nombre ne double pas, et les faces sont souvent de matériaux différents — acrylique clair et acrylique dépoli. Calculez chaque face selon sa propre transmission, puis décidez si un seul tronçon sert les deux ou si deux tronçons coûtent moins que des modules en plus. Ce qu’il ne faut pas faire : reprendre une implantation simple face, ajouter la seconde et attendre la photo du chantier précédent.",
+          "ja": "両面ボックスは、片面ボックスを二度点灯したものではありません。同じモジュールが 2 面を支えるため、本数を倍にしなければ各面は光束のおよそ半分しか受けません。しかも 2 面は材質が違うのが普通で、片方は透明アクリル、もう片方は艶消しです。それぞれの透過率で別々に計算し、1 系統で両面を賄うか、2 系統のほうがモジュール増設より安いかを決めます。やってはいけないのは、片面の配置に 2 枚目を足して前回と同じ写真を期待することです。",
+          "ko": "양면 박스는 단면 박스를 두 번 밝히는 것이 아닙니다. 같은 모듈이 두 면을 담당하므로 개수를 두 배로 하지 않으면 각 면은 광속의 절반 정도만 받습니다. 두 면은 재질이 다른 경우가 보통이며 한쪽은 투명 아크릴, 다른 쪽은 무광입니다. 각 면의 투과율로 따로 계산한 뒤, 한 라인으로 양면을 감당할지 두 라인이 모듈 추가보다 싼지 결정하십시오. 하면 안 되는 것은 단면 배치에 두 번째 면을 붙여 이전 현장과 같은 사진을 기대하는 것입니다."
+        }
       }
     ],
     "models": [
@@ -456,6 +480,30 @@
           "ja": "ケーブルは見返しの中を通り、コネクタを引っ張らずに曲がる必要があります。画に沿って直列を這わせ、標準 30 個以内に収め、面材を付けた後に施工者が手の届く位置へ入線口を置きます。文字の図面をお送りください。看板単位ではなく画単位で個数を返します。",
           "ko": "케이블은 되돌림 안을 지나며 커넥터를 당기지 않고 구부러져야 합니다. 획을 따라 체인을 배치하고 표준 30개 이내로 유지하며, 면재를 장착한 뒤 시공자가 닿을 수 있는 곳에 인입점을 둡니다. 글자 도면을 보내주시면 간판 전체가 아니라 획당 개수를 회신합니다."
         }
+      },
+      {
+        "title": {
+          "en": "Halo letters: the standoff is the optic",
+          "zh": "背发光字：支架间距就是配光",
+          "ar": "حروف الهالة: مسافة التثبيت هي البصريات",
+          "es": "Letras halo: el separador es la óptica",
+          "ru": "Буквы с ореолом: вынос и есть оптика",
+          "de": "Halo-Buchstaben: der Abstand ist die Optik",
+          "fr": "Lettres halo : l’entretoise est l’optique",
+          "ja": "ハロー文字：スタンドオフが光学系",
+          "ko": "할로 글자: 이격이 광학계"
+        },
+        "body": {
+          "en": "In a halo letter the light never touches the face; it leaves the back, hits the wall and comes back as a glow. That makes the standoff the optic: 60 to 80 mm gives a soft ring around the letter, 120 mm spreads it into a wash that loses the letter’s edge, and under 40 mm the wall reads as a hard bright band. Quote the wall material too — dark render swallows the glow, polished stone throws it back as a stripe. A sample on the real wall settles more than a photometric file.",
+          "zh": "背发光字里，光根本不碰字面：它从背面出来打在墙上，再反回来形成光晕。所以支架间距就是配光——60 到 80 mm 会在字周围形成一圈柔光，120 mm 散成一片、把字的轮廓冲掉，40 mm 以下墙面会读成一道硬亮带。墙面材质也要一起报：深色涂料吃光，抛光石材会把它反成一条亮痕。在真墙面上做一块样比看配光文件管用。",
+          "ar": "في الحرف ذات الإضاءة الخلفية لا يلمس الضوء الوجه أبدًا؛ يخرج من الخلف ويصيب الجدار ويعود هالة. لذلك تصبح مسافة التثبيت هي البصريات: 60–80 مم تعطي حلقة ناعمة حول الحرف، و120 مم تفرشها غسيلًا يفقد الحرف حده، وتحت 40 مم يُقرأ الجدار شريطًا ساطعًا صلبًا. أرسل مادة الجدار أيضًا: اللياسة الداكنة تبتلع الهالة والحجر المصقول يردها خطًا. عيّنة على الجدار الحقيقي تحسم أكثر من ملف ضوئي.",
+          "es": "En una letra halo la luz nunca toca la cara: sale por detrás, golpea el muro y vuelve como resplandor. Eso hace del separador la óptica: 60 a 80 mm dan un anillo suave alrededor de la letra, 120 mm lo extienden en un baño que borra el borde, y por debajo de 40 mm el muro se lee como una banda dura. Envíe también el material del muro: el revoque oscuro se traga el halo y la piedra pulida lo devuelve como una franja. Una muestra en el muro real resuelve más que un archivo fotométrico.",
+          "ru": "В букве с засветкой свет не касается лица: он выходит сзади, бьёт в стену и возвращается ореолом. Поэтому вынос и есть оптика: 60–80 мм дают мягкое кольцо вокруг буквы, 120 мм размывают его в заливку и теряют край, а меньше 40 мм стена читается жёсткой полосой. Пришлите и материал стены: тёмная штукатурка глотает ореол, полированный камень возвращает его полосой. Образец на реальной стене решает больше, чем фотометрический файл.",
+          "de": "Bei einem Halo-Buchstaben berührt das Licht die Front nie: Es tritt hinten aus, trifft die Wand und kommt als Schein zurück. Damit ist der Abstandshalter die Optik: 60 bis 80 mm geben einen weichen Ring um den Buchstaben, 120 mm verteilen ihn zu einem Wash, der die Kante verliert, und unter 40 mm liest sich die Wand als harte helle Bahn. Nennen Sie auch das Wandmaterial: Dunkler Putz schluckt den Schein, polierter Stein wirft ihn als Streifen zurück. Ein Muster auf der echten Wand entscheidet mehr als eine Lichtdatendatei.",
+          "fr": "Dans une lettre halo, la lumière ne touche jamais la face : elle sort par l’arrière, frappe le mur et revient en halo. L’entretoise est donc l’optique : 60 à 80 mm donnent un anneau doux autour de la lettre, 120 mm l’étalent en un lavage qui efface le bord, et sous 40 mm le mur se lit comme une bande dure. Donnez aussi le matériau du mur : un enduit sombre avale le halo, une pierre polie le renvoie en rai. Un échantillon sur le vrai mur tranche plus qu’un fichier photométrique.",
+          "ja": "ハロー文字では光は面に触れません。背面から出て壁に当たり、光暈として戻ります。つまりスタンドオフが光学系です。60〜80 mm なら文字の周りに柔らかな輪、120 mm では輪が広がって文字の輪郭が消え、40 mm 未満では壁が硬い明るい帯として見えます。壁の材質もお知らせください。暗い塗り壁は光暈を吸い、研磨石は筋として返します。実壁でのサンプルが配光データより決め手になります。",
+          "ko": "할로 글자에서는 빛이 면에 닿지 않습니다. 뒤에서 나와 벽에 부딪혀 다시 광휘로 돌아옵니다. 따라서 이격 거리가 곧 광학계입니다. 60~80 mm면 글자 주위에 부드러운 고리가 생기고, 120 mm면 퍼져 글자 윤곽이 사라지며, 40 mm 미만이면 벽이 단단한 밝은 띠로 보입니다. 벽 재질도 알려 주십시오. 어두운 미장은 광휘를 먹고 연마 석재는 줄무늬로 되돌립니다. 실제 벽에서의 샘플이 배광 데이터보다 결정적입니다."
+        }
       }
     ],
     "models": [
@@ -685,7 +733,7 @@
           "ja": "効率",
           "ko": "효율"
         },
-        "value": "up to 180 lm/W"
+        "value": "≤ 180 lm/W"
       }
     ],
     "sections": [
@@ -759,6 +807,30 @@
           "fr": "Une devanture lue depuis l’autre côté de la rue supporte un pas plus large qu’une tête de comptoir lue à bout de bras. Nous dimensionnons les implantations retail par la distance de lecture et la profondeur ensemble : c’est pourquoi le même module apparaît en nombres différents sur deux chantiers identiques en photo.",
           "ja": "通りの向こうから読む前面は、腕の長さで読むカウンター見出しより広いピッチを使えます。小売の配置は視距離と箱の奥行きを合わせて決めます。写真で同じに見える 2 件で同じモジュールの個数が違うのはそのためです。",
           "ko": "길 건너에서 읽는 전면은 팔 길이에서 읽는 카운터 헤더보다 넓은 피치를 쓸 수 있습니다. 리테일 배치는 시거리와 박스 깊이를 함께 보고 정합니다. 사진에서 같아 보이는 두 현장에 같은 모듈의 개수가 다른 이유입니다."
+        }
+      },
+      {
+        "title": {
+          "en": "Replacing one panel three years later",
+          "zh": "三年后换一块面板",
+          "ar": "استبدال لوح واحد بعد ثلاث سنوات",
+          "es": "Reemplazar un panel tres años después",
+          "ru": "Замена одной панели через три года",
+          "de": "Ein Feld nach drei Jahren ersetzen",
+          "fr": "Remplacer un panneau trois ans après",
+          "ja": "3 年後に 1 枚を交換する",
+          "ko": "3년 뒤 한 장 교체"
+        },
+        "body": {
+          "en": "The test of a retail lighting plan is a replacement, not a first installation. Three years on, the shop needs one panel redone and the original bin is gone. Two defences: order 5 to 10% spare of the same bin with the job and label the carton with the date, and accept that a new batch is a new colour unless the supplier keeps the bin open. A “close enough” white next to an aged panel is more visible than two panels that were never neighbours.",
+          "zh": "零售照明方案真正的考试不是首次安装，而是三年后换一块。那时原批次早没了。两道防线：随单多备 5% 到 10% 同批次模组，箱上写清日期；以及承认新批次就是新颜色，除非供应商把这个 bin 一直留着。「差不多」的白挨着一块老化的面板，比两块互不相邻的面板显眼得多。",
+          "ar": "اختبار خطة إضاءة التجزئة هو الاستبدال لا التركيب الأول. بعد ثلاث سنوات يحتاج المتجر إعادة لوح واحد وقد انتهت الدفعة الأصلية. دفاعان: اطلب 5–10% احتياطيًا من الدفعة نفسها مع الطلب واكتب التاريخ على الكرتون، واعترف بأن الدفعة الجديدة لون جديد إلا إن أبقى المورّد الفئة مفتوحة. الأبيض «القريب» بجانب لوح قديم أظهر من لوحين لم يتجاورا قط.",
+          "es": "La prueba de un plan de iluminación retail es el reemplazo, no la primera instalación. A los tres años el local rehace un panel y el lote original ya no existe. Dos defensas: pedir un 5 a 10% de repuesto del mismo bin con el pedido y anotar la fecha en la caja, y aceptar que un lote nuevo es un color nuevo salvo que el proveedor mantenga el bin abierto. Un blanco «parecido» junto a un panel envejecido se nota más que dos paneles que nunca fueron vecinos.",
+          "ru": "Проверка розничного плана освещения — замена, а не первый монтаж. Через три года нужно переделать одну панель, а исходной партии нет. Две защиты: заказать 5–10% запаса того же бина вместе с заказом и написать дату на коробке, и признать, что новая партия — новый цвет, если поставщик не держит бин открытым. «Похожий» белый рядом с постаревшей панелью заметнее, чем две панели, которые никогда не соседствовали.",
+          "de": "Die Prüfung eines Retail-Lichtplans ist der Austausch, nicht die Erstmontage. Nach drei Jahren wird ein Feld erneuert und die ursprüngliche Charge ist weg. Zwei Vorkehrungen: 5 bis 10% Reserve desselben Bins mitbestellen und das Datum auf den Karton schreiben, und anerkennen, dass eine neue Charge eine neue Farbe ist, solange der Lieferant den Bin nicht offen hält. Ein „fast gleiches“ Weiß neben einem gealterten Feld fällt stärker auf als zwei Felder, die nie Nachbarn waren.",
+          "fr": "L’épreuve d’un plan lumière retail, c’est le remplacement, pas la première pose. Trois ans plus tard, un panneau est refait et le lot d’origine a disparu. Deux parades : commander 5 à 10% de réserve du même bin avec le chantier et dater le carton, et admettre qu’un nouveau lot est une nouvelle couleur sauf si le fournisseur garde le bin ouvert. Un blanc « approchant » à côté d’un panneau vieilli se voit plus que deux panneaux qui n’ont jamais été voisins.",
+          "ja": "小売照明の計画が試されるのは初回施工ではなく交換です。3 年後に 1 枚を張り替える頃、元のロットはありません。備えは 2 つ。同じビンの予備を 5〜10% 同時発注し、箱に日付を書くこと。そして、供給元がビンを維持しない限り新しいロットは新しい色だと認めること。「近い」白を経年したパネルの隣に置くと、隣り合ったことのない 2 枚より目立ちます。",
+          "ko": "리테일 조명 계획의 시험은 첫 설치가 아니라 교체입니다. 3년 뒤 한 장을 다시 해야 하는데 원래 로트는 없습니다. 두 가지 대비책이 있습니다. 같은 빈의 예비품을 5~10% 함께 주문하고 상자에 날짜를 적는 것, 그리고 공급사가 빈을 유지하지 않는 한 새 로트는 새 색임을 인정하는 것입니다. 늙은 패널 옆의 '비슷한' 흰색은 한 번도 이웃한 적 없는 두 패널보다 눈에 띕니다."
         }
       }
     ],
@@ -962,7 +1034,7 @@
           "ja": "使用温度範囲",
           "ko": "동작 온도"
         },
-        "value": "−10 to +50 °C"
+        "value": "−10…+50 °C"
       },
       {
         "label": {
@@ -1064,6 +1136,30 @@
           "fr": "Une ligne de façade, ce sont des chaînes, pas un seul câble. Placez les jonctions là où une nacelle accède, gardez chaque chaîne dans la limite de la fiche — 30 modules en standard, 90 avec alimentation aux deux extrémités — et la pose cesse de dépendre d’un joint inaccessible une fois le bardage fermé.",
           "ja": "ファサードのラインは 1 本のケーブルではなく直列の連なりです。継ぎ目は保守リフトが届く位置に置き、各チェーンをデータシートの上限内、標準 30 個、両端給電で 90 個に収めます。そうすれば外装が閉じた後に手の届かない継ぎ目に依存しません。",
           "ko": "파사드 라인은 케이블 하나가 아니라 체인의 연속입니다. 접속부는 유지보수 리프트가 닿는 곳에 두고, 각 체인을 데이터시트 한도, 표준 30개, 양단 급전 시 90개 안에 유지하십시오. 그러면 마감 후 손이 닿지 않는 접속부에 의존하지 않습니다."
+        }
+      },
+      {
+        "title": {
+          "en": "Cove and wash: aim, not output",
+          "zh": "灯槽与洗墙：靠瞄准，不靠功率",
+          "ar": "الحوض والغسيل: تصويب لا قدرة",
+          "es": "Cornisa y baño: apuntar, no potencia",
+          "ru": "Карниз и заливка: прицел, а не мощность",
+          "de": "Cove und Wash: richten, nicht Leistung",
+          "fr": "Corniche et lavage : viser, pas pousser",
+          "ja": "コーブと洗い：出力ではなく狙い",
+          "ko": "코브와 세척광: 출력이 아니라 조준"
+        },
+        "body": {
+          "en": "A cove is aimed, not lit. The lip hides the source and the wall carries the light, so what matters is where the beam lands: 150 to 250 mm below the lip for a soft gradient, further down if the wall is glossy and shows every scallop. Put the run far enough back that the eye at street level never sees the diode, and check the wall at night — a wash that looks even at noon can show every 100 mm step after dark.",
+          "zh": "灯槽是「瞄」出来的，不是「点」出来的。灯檐遮住光源、墙面承光，真正决定效果的是光落在哪里：檐下 150 到 250 mm 出柔和渐变，墙面如果是有光泽的，就要再往下压，否则每一处扇贝纹都显形。灯带要退得足够深，让街面视线看不到灯珠；并且一定在夜间看墙——中午看着均匀的洗墙，天黑后每一段 100 mm 的接缝都会出来。",
+          "ar": "الحوض الضوئي يُصوَّب لا يُضاء. الحافة تخفي المصدر والجدار يحمل الضوء، فالمهم أين يسقط الشعاع: 150–250 مم تحت الحافة لتدرج ناعم، وأبعد إن كان الجدار لامعًا يُظهر كل تمويج. أرجِع المسار للخلف بما يكفي كي لا ترى العين من الشارع الصمام، وافحص الجدار ليلًا — غسيل يبدو متساويًا ظهرًا يُظهر كل خطوة 100 مم بعد العتمة.",
+          "es": "Una cornisa se apunta, no se ilumina. El labio esconde la fuente y el muro lleva la luz, así que importa dónde cae el haz: 150 a 250 mm bajo el labio para un degradado suave, más abajo si el muro es brillante y muestra cada festón. Retire la línea lo suficiente para que el ojo a pie de calle no vea el diodo, y revise el muro de noche: un baño que parece uniforme a mediodía muestra cada escalón de 100 mm al oscurecer.",
+          "ru": "Карниз не освещают, а нацеливают. Губа скрывает источник, свет несёт стена, поэтому важно, куда падает луч: 150–250 мм ниже губы для мягкого градиента, ниже — если стена глянцевая и показывает каждую волну. Отодвиньте линию так, чтобы с улицы не было видно диод, и проверяйте стену ночью: заливка, ровная в полдень, после темноты показывает каждый шаг 100 мм.",
+          "de": "Eine Cove wird gerichtet, nicht beleuchtet. Die Lippe verdeckt die Quelle, die Wand trägt das Licht, also zählt, wo der Strahl landet: 150 bis 250 mm unter der Lippe für einen weichen Verlauf, tiefer bei glänzender Wand, die jede Welle zeigt. Setzen Sie den Lauf weit genug zurück, dass das Auge auf Straßenniveau die Diode nie sieht, und prüfen Sie die Wand nachts — ein Wash, der mittags gleichmäßig wirkt, zeigt im Dunkeln jeden 100-mm-Schritt.",
+          "fr": "Une corniche se vise, elle ne s’éclaire pas. La lèvre cache la source et le mur porte la lumière : l’essentiel est où tombe le faisceau — 150 à 250 mm sous la lèvre pour un dégradé doux, plus bas si le mur est brillant et montre chaque feston. Reculez la ligne assez pour que l’œil au niveau de la rue ne voie jamais la diode, et vérifiez le mur de nuit : un lavage régulier à midi montre chaque marche de 100 mm une fois la nuit tombée.",
+          "ja": "コーブは「狙う」もので「照らす」ものではありません。リップが光源を隠し、壁が光を運ぶので、光がどこに落ちるかが要点です。リップ下 150〜250 mm で柔らかなグラデーション、光沢のある壁ならさらに下げないと扇状のむらが出ます。通りの目線でダイオードが見えない位置まで引き、必ず夜に壁を確認してください。昼に均一に見える洗いでも、暗くなると 100 mm ごとの段が出ます。",
+          "ko": "코브는 비추는 것이 아니라 겨냥하는 것입니다. 립이 광원을 가리고 벽이 빛을 나르므로 빛이 어디에 떨어지는지가 핵심입니다. 립 아래 150~250 mm면 부드러운 그라데이션이 생기고, 광택 벽이면 더 내려야 각 무늬가 드러나지 않습니다. 거리 눈높이에서 다이오드가 보이지 않을 만큼 물러나고, 반드시 밤에 벽을 확인하십시오. 낮에 고른 세척광도 어두워지면 100 mm 단차가 드러납니다."
         }
       }
     ],
