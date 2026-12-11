@@ -4456,5 +4456,267 @@
         }
       }
     ]
+  },
+  {
+    "id": "cable-gauge",
+    "order": 18,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "power-supplies",
+      "led-modules"
+    ],
+    "title": {
+      "en": "Which cable gauge a 24 V run actually needs",
+      "zh": "24 V 走线到底该用多粗的线",
+      "ar": "أي مقطع كابل يحتاجه خط 24 فولت فعلاً",
+      "es": "Qué sección de cable necesita de verdad una línea de 24 V",
+      "ru": "Какое сечение кабеля реально нужно линии 24 В",
+      "de": "Welcher Kabelquerschnitt eine 24-V-Leitung wirklich braucht",
+      "fr": "Quelle section de câble une ligne 24 V demande vraiment",
+      "ja": "24 V の配線に本当に必要なケーブル太さ",
+      "ko": "24V 배선에 실제로 필요한 케이블 굵기"
+    },
+    "standfirst": {
+      "en": "Gauge is decided by drop, not by what fits the terminal. Five cross-sections, one table, and two numbers that settle the argument.",
+      "zh": "线径由压降决定，不是由端子能不能插进去决定。五个截面、一张表、两个数字，把争论一次了结。",
+      "ar": "يُحدَّد المقطع بالهبوط لا بحجم الطرفية. خمسة مقاطع وجدول واحد ورقمان يحسمان النقاش.",
+      "es": "La sección la decide la caída, no lo que entra en el borne. Cinco secciones, una tabla y dos cifras que zanjan la discusión.",
+      "ru": "Сечение определяется падением, а не тем, что влезает в клемму. Пять сечений, одна таблица и две цифры, которые закрывают спор.",
+      "de": "Der Querschnitt folgt dem Spannungsabfall, nicht dem, was in die Klemme passt. Fünf Querschnitte, eine Tabelle, zwei Zahlen.",
+      "fr": "La section se choisit sur la chute de tension, pas sur ce qui entre dans la borne. Cinq sections, un tableau, deux chiffres.",
+      "ja": "太さを決めるのは電圧降下で、端子に入るかどうかではありません。5 つの断面、1 枚の表、2 つの数字で決着します。",
+      "ko": "굵기를 정하는 것은 전압 강하이지 단자에 들어가는지가 아닙니다. 다섯 단면, 표 하나, 숫자 둘로 정리됩니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Drop follows length and current, not watts",
+          "zh": "压降跟长度和电流走，不跟瓦数走",
+          "ar": "الهبوط يتبع الطول والتيار لا الواط",
+          "es": "La caída sigue al largo y a la corriente, no a los vatios",
+          "ru": "Падение зависит от длины и тока, а не от ватт",
+          "de": "Der Abfall folgt Länge und Strom, nicht den Watt",
+          "fr": "La chute suit la longueur et le courant, pas les watts",
+          "ja": "電圧降下は長さと電流で決まり、ワットでは決まりません",
+          "ko": "전압 강하는 길이와 전류를 따르지 와트를 따르지 않습니다"
+        },
+        "p": {
+          "en": "The resistance of a copper loop is 2 × 0.0172 × length ÷ section: length in metres, section in mm², result in ohms. At 3 A over 10 m, 0.75 mm² loses 1.38 V, which is 5.7% of 24 V. The same run in 1.5 mm² loses 0.69 V, 2.9%. Watts never enter the formula; the current at the head of the run and the distance to the last module do.",
+          "zh": "铜回路的电阻是 2 × 0.0172 × 长度 ÷ 截面：长度按米、截面按 mm²，结果单位欧姆。3 A 走 10 m，0.75 mm² 掉 1.38 V，即 24 V 的 5.7%；同样一条换成 1.5 mm² 只掉 0.69 V，2.9%。瓦数不进公式，进公式的是线头处的电流和到最后一颗模组的距离。",
+          "ar": "مقاومة الحلقة النحاسية تساوي ضعف مقاومية النحاس مضروبة في الطول ومقسومة على المقطع، ومقاومية النحاس 0.0172 أوم للمتر المربع لكل متر. عند 3 أمبير على 10 أمتار يفقد مقطع 0.75 مليمتر مربع نحو 1.38 فولت، أي 5.7٪ من 24 فولت. ونفس الخط بمقطع 1.5 مليمتر مربع يفقد 0.69 فولت، أي 2.9٪. الواط لا يدخل الحساب؛ يدخله التيار عند رأس الخط والمسافة إلى آخر وحدة.",
+          "es": "La resistencia de un bucle de cobre es 2 × 0,0172 × largo ÷ sección: largo en metros, sección en mm², resultado en ohmios. Con 3 A en 10 m, 0,75 mm² pierde 1,38 V, el 5,7% de 24 V. La misma línea en 1,5 mm² pierde 0,69 V, el 2,9%. Los vatios no entran en la fórmula; entran la corriente en la cabecera y la distancia al último módulo.",
+          "ru": "Сопротивление медного контура: 2 × 0,0172 × длина ÷ сечение, длина в метрах, сечение в мм², результат в омах. При 3 А на 10 м сечение 0,75 мм² теряет 1,38 В — 5,7% от 24 В. Та же линия на 1,5 мм² теряет 0,69 В, 2,9%. Ватты в формулу не входят: входят ток в начале линии и расстояние до последнего модуля.",
+          "de": "Der Widerstand einer Kupferschleife ist 2 × 0,0172 × Länge ÷ Querschnitt: Länge in Metern, Querschnitt in mm², Ergebnis in Ohm. Bei 3 A über 10 m verliert 0,75 mm² 1,38 V, das sind 5,7% von 24 V. Dieselbe Leitung in 1,5 mm² verliert 0,69 V, 2,9%. Watt kommen in der Formel nicht vor; wohl aber der Strom am Leitungsanfang und die Strecke bis zum letzten Modul.",
+          "fr": "La résistance d'une boucle cuivre vaut 2 × 0,0172 × longueur ÷ section : longueur en mètres, section en mm², résultat en ohms. À 3 A sur 10 m, 0,75 mm² perd 1,38 V, soit 5,7% de 24 V. La même ligne en 1,5 mm² perd 0,69 V, 2,9%. Les watts n'entrent pas dans la formule ; le courant en tête de ligne et la distance au dernier module, oui.",
+          "ja": "銅の往復抵抗は 2 × 0.0172 × 長さ ÷ 断面。長さは m、断面は mm²、結果は Ω です。3 A・10 m では 0.75 mm² が 1.38 V 落ち、24 V の 5.7%。同じ区間を 1.5 mm² にすると 0.69 V、2.9% です。ワットは式に入りません。入るのは線の先頭の電流と、最後のモジュールまでの距離です。",
+          "ko": "구리 왕복 저항은 2 × 0.0172 × 길이 ÷ 단면입니다. 길이는 m, 단면은 mm², 결과는 Ω. 3A·10m에서 0.75mm²는 1.38V 떨어져 24V의 5.7%입니다. 같은 구간을 1.5mm²로 하면 0.69V, 2.9%. 와트는 식에 들어가지 않습니다. 들어가는 것은 선두의 전류와 마지막 모듈까지의 거리입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The table that settles the argument",
+          "zh": "一张表把争论了结",
+          "ar": "الجدول الذي يحسم النقاش",
+          "es": "La tabla que zanja la discusión",
+          "ru": "Таблица, которая закрывает спор",
+          "de": "Die Tabelle, die den Streit beendet",
+          "fr": "Le tableau qui tranche",
+          "ja": "議論を終わらせる表",
+          "ko": "논쟁을 끝내는 표"
+        },
+        "p": {
+          "en": "3 A, 10 m, 24 V: 0.5 mm² drops 2.06 V, 8.6%; 0.75 mm² 1.38 V, 5.7%; 1.0 mm² 1.03 V, 4.3%; 1.5 mm² 0.69 V, 2.9%; 2.5 mm² 0.41 V, 1.7%. Under 5% is the working limit for constant-voltage runs. Under 10% still lights, but the far end is visibly down and the driver runs hotter for the same output.",
+          "zh": "3 A、10 m、24 V：0.5 mm² 掉 2.06 V（8.6%）；0.75 mm² 掉 1.38 V（5.7%）；1.0 mm² 掉 1.03 V（4.3%）；1.5 mm² 掉 0.69 V（2.9%）；2.5 mm² 掉 0.41 V（1.7%）。恒压走线的工作限值是 5% 以内。10% 以内还亮，但末端肉眼可见偏暗，驱动为同样的输出要更吃力。",
+          "ar": "3 أمبير و10 أمتار و24 فولت: مقطع 0.5 مليمتر مربع يفقد 2.06 فولت أي 8.6٪؛ و0.75 مليمتر مربع يفقد 1.38 فولت أي 5.7٪؛ و1.0 مليمتر مربع يفقد 1.03 فولت أي 4.3٪؛ و1.5 مليمتر مربع يفقد 0.69 فولت أي 2.9٪؛ و2.5 مليمتر مربع يفقد 0.41 فولت أي 1.7٪. الحد العملي للخطوط ثابتة الجهد هو أقل من 5٪. وأقل من 10٪ يضيء أيضاً، لكن الطرف البعيد يظهر أخفت والمشغل يعمل أسخن للخرج نفسه.",
+          "es": "3 A, 10 m, 24 V: 0,5 mm² pierde 2,06 V, 8,6%; 0,75 mm² 1,38 V, 5,7%; 1,0 mm² 1,03 V, 4,3%; 1,5 mm² 0,69 V, 2,9%; 2,5 mm² 0,41 V, 1,7%. Menos del 5% es el límite de trabajo en líneas de tensión constante. Menos del 10% aún enciende, pero el extremo final se ve más bajo y el driver trabaja más caliente para la misma salida.",
+          "ru": "3 А, 10 м, 24 В: 0,5 мм² теряет 2,06 В, 8,6%; 0,75 мм² — 1,38 В, 5,7%; 1,0 мм² — 1,03 В, 4,3%; 1,5 мм² — 0,69 В, 2,9%; 2,5 мм² — 0,41 В, 1,7%. Меньше 5% — рабочий предел для линий постоянного напряжения. Меньше 10% ещё светит, но дальний конец заметно тусклее, а драйвер греется сильнее при той же отдаче.",
+          "de": "3 A, 10 m, 24 V: 0,5 mm² verliert 2,06 V, 8,6%; 0,75 mm² 1,38 V, 5,7%; 1,0 mm² 1,03 V, 4,3%; 1,5 mm² 0,69 V, 2,9%; 2,5 mm² 0,41 V, 1,7%. Unter 5% ist die Arbeitsgrenze für Konstantspannungsleitungen. Unter 10% leuchtet noch, aber das ferne Ende ist sichtbar dunkler und der Treiber läuft bei gleicher Leistung heißer.",
+          "fr": "3 A, 10 m, 24 V : 0,5 mm² perd 2,06 V, 8,6% ; 0,75 mm² 1,38 V, 5,7% ; 1,0 mm² 1,03 V, 4,3% ; 1,5 mm² 0,69 V, 2,9% ; 2,5 mm² 0,41 V, 1,7%. Moins de 5% est la limite de travail en tension constante. Moins de 10% éclaire encore, mais l'extrémité est visiblement plus faible et le driver chauffe davantage à sortie égale.",
+          "ja": "3 A・10 m・24 V では、0.5 mm² が 2.06 V（8.6%）、0.75 mm² が 1.38 V（5.7%）、1.0 mm² が 1.03 V（4.3%）、1.5 mm² が 0.69 V（2.9%）、2.5 mm² が 0.41 V（1.7%）です。定電圧回路の実用上限は 5% 未満。10% 未満でも点灯はしますが、末端は目に見えて暗く、同じ出力でドライバはより熱くなります。",
+          "ko": "3A·10m·24V에서 0.5mm²는 2.06V(8.6%), 0.75mm²는 1.38V(5.7%), 1.0mm²는 1.03V(4.3%), 1.5mm²는 0.69V(2.9%), 2.5mm²는 0.41V(1.7%)입니다. 정전압 배선의 실무 한도는 5% 미만입니다. 10% 미만도 점등은 되지만 끝단이 눈에 띄게 어둡고 같은 출력에 드라이버가 더 뜨거워집니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Halve the volts and the same cable fails",
+          "zh": "电压减半，同一根线就不够",
+          "ar": "نصّف الفولت يخفق الكابل نفسه",
+          "es": "Baja la tensión a la mitad y el mismo cable falla",
+          "ru": "Вдвое меньше вольт — тот же кабель уже не годится",
+          "de": "Halbe Spannung, und dasselbe Kabel reicht nicht",
+          "fr": "Moitié moins de volts, et le même câble ne suffit plus",
+          "ja": "電圧が半分になれば同じケーブルでは足りません",
+          "ko": "전압이 절반이면 같은 케이블로는 부족합니다"
+        },
+        "p": {
+          "en": "The same wattage at 12 V draws twice the current. Four amps over 20 m on 0.75 mm² drops 3.67 V, which is 15.3% of 24 V and 30.6% of 12 V. That run still lights, and the customer sees half the sign dimmer. On 12 V the trunk usually goes one or two sections up, or the driver moves within a few metres of the first module.",
+          "zh": "同样瓦数在 12 V 下电流翻倍。4 A 走 20 m、0.75 mm² 掉 3.67 V，相当于 24 V 的 15.3%，换成 12 V 就是 30.6%。这条线还会亮，客户看到的是半个灯箱发暗。12 V 系统里干线通常要加一到两个截面，或者把驱动搬到离第一颗模组几米之内。",
+          "ar": "الواط نفسه على 12 فولت يسحب ضعف التيار. أربعة أمبير على 20 متراً بمقطع 0.75 مليمتر مربع تفقد 3.67 فولت، أي 15.3٪ من 24 فولت و30.6٪ من 12 فولت. هذا الخط يضيء أيضاً، ويرى العميل نصف اللافتة أخفت. في 12 فولت يزيد مقطع الخط الرئيسي درجة أو درجتين، أو ينتقل المشغل إلى بضعة أمتار من أول وحدة.",
+          "es": "La misma potencia a 12 V exige el doble de corriente. Cuatro amperios en 20 m con 0,75 mm² pierden 3,67 V: el 15,3% de 24 V y el 30,6% de 12 V. Esa línea aún enciende, y el cliente ve medio cartel más apagado. En 12 V la troncal suele subir una o dos secciones, o el driver se acerca a pocos metros del primer módulo.",
+          "ru": "Та же мощность при 12 В требует вдвое большего тока. Четыре ампера на 20 м при 0,75 мм² теряют 3,67 В — это 15,3% от 24 В и 30,6% от 12 В. Линия ещё светит, но клиент видит половину вывески тусклее. На 12 В магистраль обычно поднимают на одно-два сечения или ставят драйвер в нескольких метрах от первого модуля.",
+          "de": "Gleiche Leistung bei 12 V zieht den doppelten Strom. Vier Ampere über 20 m auf 0,75 mm² verlieren 3,67 V — 15,3% von 24 V und 30,6% von 12 V. Die Leitung leuchtet noch, und der Kunde sieht die halbe Leuchtfläche dunkler. Bei 12 V geht die Hauptleitung meist ein bis zwei Querschnitte höher, oder der Treiber rückt auf wenige Meter an das erste Modul.",
+          "fr": "À puissance égale, le 12 V appelle deux fois plus de courant. Quatre ampères sur 20 m en 0,75 mm² perdent 3,67 V : 15,3% de 24 V et 30,6% de 12 V. La ligne éclaire encore, et le client voit la moitié de l'enseigne plus terne. En 12 V, la ligne principale monte d'une ou deux sections, ou le driver se rapproche à quelques mètres du premier module.",
+          "ja": "同じワット数なら 12 V は電流が 2 倍です。4 A・20 m・0.75 mm² では 3.67 V 落ち、24 V の 15.3%、12 V では 30.6% になります。それでも点灯はし、客先には半分が暗い看板に見えます。12 V では幹線を 1〜2 段太くするか、ドライバを最初のモジュールの数 m 以内に寄せます。",
+          "ko": "같은 와트수에서 12V는 전류가 두 배입니다. 4A·20m·0.75mm²는 3.67V 떨어져 24V의 15.3%, 12V에서는 30.6%입니다. 그래도 점등은 되고, 고객 눈에는 간판 절반이 어둡습니다. 12V에서는 간선을 한두 단계 올리거나 드라이버를 첫 모듈 수 m 이내로 옮깁니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What belongs on the drawing",
+          "zh": "图纸上该写什么",
+          "ar": "ما يجب أن يُكتب على الرسم",
+          "es": "Lo que debe figurar en el plano",
+          "ru": "Что должно быть на чертеже",
+          "de": "Was auf die Zeichnung gehört",
+          "fr": "Ce qui doit figurer sur le plan",
+          "ja": "図面に書くべきこと",
+          "ko": "도면에 적어야 할 것"
+        },
+        "p": {
+          "en": "Write three things: cross-section, distance from the driver to the last module, and current at the head of the run. Keep one section for the whole run instead of stepping down at joints, because a thin tail undoes a thick trunk. If the numbers land between two sections, take the larger; the difference is cents per metre, and the alternative is a rewire on site.",
+          "zh": "写三样：截面、驱动到最后一颗模组的距离、线头处的电流。整条线用一个截面，不要在接头处降级，因为细尾巴会把粗干线废掉。算下来落在两档之间就取大一档，差价是每米几分钱，另一条路是到现场返工换线。",
+          "ar": "اكتب ثلاثة أشياء: المقطع، والمسافة من المشغل إلى آخر وحدة، والتيار عند رأس الخط. استخدم مقطعاً واحداً للخط كله بدل التنزيل عند الوصلات، لأن ذيلاً رفيعاً يبطل جذعاً سميكاً. وإن وقع الحساب بين مقطعين فخذ الأكبر؛ الفرق بضعة قروش للمتر، والبديل إعادة تمديد في الموقع.",
+          "es": "Escribe tres cosas: sección, distancia del driver al último módulo y corriente en la cabecera. Usa una sola sección en toda la línea en vez de bajar en las uniones, porque una cola fina anula un tronco grueso. Si el cálculo cae entre dos secciones, toma la mayor: la diferencia son céntimos por metro y la alternativa es recablear en obra.",
+          "ru": "Пишите три вещи: сечение, расстояние от драйвера до последнего модуля и ток в начале линии. Держите одно сечение на всю линию, а не снижайте его на соединениях: тонкий хвост обнуляет толстую магистраль. Если расчёт попадает между двумя сечениями, берите большее — разница в копейках за метр, альтернатива — переделка на объекте.",
+          "de": "Drei Angaben: Querschnitt, Abstand vom Treiber zum letzten Modul und Strom am Leitungsanfang. Ein Querschnitt für die ganze Leitung statt Absenkung an Verbindern, denn ein dünner Schwanz entwertet einen dicken Stamm. Liegt die Rechnung zwischen zwei Querschnitten, den größeren nehmen: der Unterschied sind Cent pro Meter, die Alternative ist eine Neuverdrahtung vor Ort.",
+          "fr": "Trois données : section, distance du driver au dernier module, courant en tête de ligne. Une seule section sur toute la ligne plutôt qu'une réduction aux raccords, car une queue fine annule un tronc épais. Si le calcul tombe entre deux sections, prenez la plus grande : la différence se compte en centimes au mètre, l'alternative est un recâblage sur site.",
+          "ja": "書くのは 3 つ。断面、ドライバから最後のモジュールまでの距離、線の先頭の電流です。途中の接続で細くせず、全区間を同じ断面にします。細い末尾は太い幹を無駄にします。計算が 2 段の間に入ったら太い方を選びます。差は 1 m あたり数円で、もう一方の選択肢は現場での張り替えです。",
+          "ko": "세 가지를 적습니다. 단면, 드라이버에서 마지막 모듈까지의 거리, 선두의 전류입니다. 중간 접속에서 가늘게 줄이지 말고 전 구간을 같은 단면으로 갑니다. 가는 꼬리는 굵은 간선을 무효로 만듭니다. 계산이 두 단계 사이에 걸리면 큰 쪽을 택합니다. 차이는 1m당 몇 원이고, 다른 선택지는 현장 재시공입니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "0.5 mm²",
+        "text": {
+          "en": "fits the terminal, not a 10 m run: 8.6% at 3 A",
+          "zh": "端子能进，10 m 走不了：3 A 下 8.6%",
+          "ar": "يدخل الطرفية ولا يكفي 10 أمتار: 8.6٪ عند 3 أمبير",
+          "es": "entra en el borne, no cubre 10 m: 8,6% a 3 A",
+          "ru": "влезает в клемму, но не тянет 10 м: 8,6% при 3 А",
+          "de": "passt in die Klemme, nicht über 10 m: 8,6% bei 3 A",
+          "fr": "entre dans la borne, pas sur 10 m : 8,6% à 3 A",
+          "ja": "端子には入るが 10 m は無理。3 A で 8.6%",
+          "ko": "단자에는 들어가지만 10m는 무리. 3A에서 8.6%"
+        }
+      },
+      {
+        "code": "0.75 mm²",
+        "text": {
+          "en": "the common default: fine to about 10 m at 3 A, 5.7%",
+          "zh": "最常见的默认值：3 A、10 m 左右还可以，5.7%",
+          "ar": "الخيار الشائع: مقبول حتى نحو 10 أمتار عند 3 أمبير، 5.7٪",
+          "es": "el valor por defecto: aceptable hasta unos 10 m a 3 A, 5,7%",
+          "ru": "обычный выбор: терпимо примерно до 10 м при 3 А, 5,7%",
+          "de": "der übliche Standard: bis etwa 10 m bei 3 A brauchbar, 5,7%",
+          "fr": "le choix courant : acceptable jusqu'à 10 m à 3 A, 5,7%",
+          "ja": "よく使われる既定値。3 A・10 m 前後まで可、5.7%",
+          "ko": "흔한 기본값. 3A·10m 정도까지 무난, 5.7%"
+        }
+      },
+      {
+        "code": "1.5 mm²",
+        "text": {
+          "en": "the safe trunk for 24 V light boxes: 2.9% at 3 A",
+          "zh": "24 V 灯箱的安全干线：3 A 下 2.9%",
+          "ar": "الجذع الآمن لصناديق 24 فولت: 2.9٪ عند 3 أمبير",
+          "es": "la troncal segura para cajas de 24 V: 2,9% a 3 A",
+          "ru": "надёжная магистраль для лайтбоксов 24 В: 2,9% при 3 А",
+          "de": "der sichere Stamm für 24-V-Leuchtkästen: 2,9% bei 3 A",
+          "fr": "le tronc sûr pour caissons 24 V : 2,9% à 3 A",
+          "ja": "24 V 灯箱の安全な幹線。3 A で 2.9%",
+          "ko": "24V 라이트박스의 안전한 간선. 3A에서 2.9%"
+        }
+      },
+      {
+        "code": "5%",
+        "text": {
+          "en": "working drop limit for constant-voltage runs; 10% only lights",
+          "zh": "恒压走线的工作压降限值；10% 只是还能亮",
+          "ar": "حد الهبوط العملي للخطوط ثابتة الجهد؛ و10٪ يضيء فقط",
+          "es": "límite de caída en tensión constante; el 10% solo enciende",
+          "ru": "рабочий предел падения для линий постоянного напряжения; 10% — только светит",
+          "de": "Arbeitsgrenze für Konstantspannungsleitungen; 10% leuchtet nur noch",
+          "fr": "limite de chute en tension constante ; 10% éclaire seulement",
+          "ja": "定電圧回路の実用降下上限。10% は点灯するだけ",
+          "ko": "정전압 배선의 실무 강하 한도. 10%는 점등만 됨"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I go thicker than the calculation says?",
+          "zh": "能不能比算出来的再粗一档？",
+          "ar": "هل يمكن اختيار مقطع أكبر من الحساب؟",
+          "es": "¿Puedo usar una sección mayor que la calculada?",
+          "ru": "Можно взять сечение больше расчётного?",
+          "de": "Darf es dicker sein als berechnet?",
+          "fr": "Puis-je prendre plus gros que le calcul ?",
+          "ja": "計算より太い線にしてもいいですか。",
+          "ko": "계산보다 굵은 선을 써도 되나요?"
+        },
+        "a": {
+          "en": "Yes, up to what the terminal and gland accept. More copper only lowers drop and heat; it never harms the module. What harms is a thin tail at the end of a thick trunk.",
+          "zh": "可以，只要端子和格兰头能接。多出来的铜只降压降和发热，不会伤模组；真正伤人的是粗干线末尾接一段细线。",
+          "ar": "نعم، بحدود ما تقبله الطرفية والغلاف. النحاس الزائد يخفض الهبوط والحرارة فقط ولا يضر الوحدة؛ والضار فعلاً ذيل رفيع في نهاية جذع سميك.",
+          "es": "Sí, hasta lo que acepten el borne y el prensaestopas. Más cobre solo baja caída y calor; nunca daña el módulo. Lo que daña es una cola fina al final de un tronco grueso.",
+          "ru": "Да, в пределах того, что принимают клемма и сальник. Лишняя медь только снижает падение и нагрев, модулю она не вредит. Вредит тонкий хвост в конце толстой магистрали.",
+          "de": "Ja, soweit Klemme und Verschraubung es aufnehmen. Mehr Kupfer senkt nur Abfall und Wärme, dem Modul schadet es nicht. Schädlich ist ein dünner Schwanz am Ende eines dicken Stamms.",
+          "fr": "Oui, dans la limite de ce qu'acceptent la borne et le presse-étoupe. Le cuivre en plus ne fait que réduire chute et échauffement ; jamais il n'abîme le module. Ce qui abîme, c'est une queue fine au bout d'un tronc épais.",
+          "ja": "端子とグランドが受ける範囲なら問題ありません。銅が増えても降下と発熱が下がるだけで、モジュールを傷めることはありません。傷めるのは、太い幹の末端に細い線を継ぐことです。",
+          "ko": "단자와 글랜드가 받는 범위라면 됩니다. 구리가 늘면 강하와 발열이 줄 뿐 모듈을 해치지 않습니다. 해로운 것은 굵은 간선 끝에 가는 선을 잇는 경우입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Is the cable sized by current rating or by drop?",
+          "zh": "线径是按载流量选还是按压降选？",
+          "ar": "هل يُختار المقطع بسعة التيار أم بالهبوط؟",
+          "es": "¿La sección se elige por capacidad de corriente o por caída?",
+          "ru": "Сечение выбирают по току или по падению?",
+          "de": "Zählt der Strom oder der Abfall?",
+          "fr": "On dimensionne au courant ou à la chute ?",
+          "ja": "電流容量で選ぶのか、電圧降下で選ぶのか。",
+          "ko": "전류 용량으로 고르나요, 전압 강하로 고르나요?"
+        },
+        "a": {
+          "en": "Both, but they answer different questions: ampacity keeps the copper from overheating, drop decides whether the far end still looks right. On 24 V runs of 10–30 m, drop usually binds first.",
+          "zh": "两个都要，但回答的是两件事：载流量防止铜过热，压降决定末端还像不像样。24 V、10–30 m 这种走线，通常是压降先生效。",
+          "ar": "بالاثنين، لكنهما يجيبان عن سؤالين: سعة التيار تمنع سخونة النحاس، والهبوط يحدد إن كان الطرف البعيد ما زال مقبولاً. في خطوط 24 فولت من 10 إلى 30 متراً، الهبوط هو ما يحكم أولاً عادةً.",
+          "es": "Por ambas, pero responden cosas distintas: la capacidad evita que el cobre se caliente, la caída decide si el extremo final sigue viéndose bien. En líneas de 24 V de 10–30 m, la caída suele mandar primero.",
+          "ru": "По обоим, но это разные вопросы: ток не даёт меди перегреться, падение решает, нормально ли выглядит дальний конец. На линиях 24 В длиной 10–30 м первым обычно срабатывает падение.",
+          "de": "Beides, aber sie beantworten verschiedene Fragen: Strom verhindert, dass das Kupfer heiß wird; der Abfall entscheidet, ob das ferne Ende noch stimmt. Bei 24-V-Leitungen von 10–30 m greift meist zuerst der Abfall.",
+          "fr": "Aux deux, mais ils répondent à deux questions : le courant évite que le cuivre chauffe, la chute décide si l'extrémité reste correcte. Sur des lignes 24 V de 10–30 m, c'est souvent la chute qui tranche d'abord.",
+          "ja": "両方ですが、答えている問いが違います。電流容量は銅が熱くならないため、電圧降下は末端がまだ見られるかどうかです。24 V・10〜30 m では、たいてい電圧降下が先に効きます。",
+          "ko": "둘 다지만 답하는 질문이 다릅니다. 전류 용량은 구리가 뜨거워지지 않게 하고, 강하는 끝단이 아직 제대로 보이는지를 정합니다. 24V·10~30m에서는 보통 강하가 먼저 걸립니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does 12 V need a different table?",
+          "zh": "12 V 要另做一张表吗？",
+          "ar": "هل يحتاج 12 فولت جدولاً آخر؟",
+          "es": "¿El 12 V necesita otra tabla?",
+          "ru": "Для 12 В нужна другая таблица?",
+          "de": "Braucht 12 V eine andere Tabelle?",
+          "fr": "Le 12 V demande-t-il un autre tableau ?",
+          "ja": "12 V では別の表が必要ですか。",
+          "ko": "12V는 다른 표가 필요한가요?"
+        },
+        "a": {
+          "en": "Same formula, half the volts: every percentage doubles for the same watts. A run that is fine on 24 V is often not acceptable on 12 V.",
+          "zh": "公式一样，电压减半：同样瓦数下所有百分比翻倍。24 V 上没问题的走线，到 12 V 往往就不能接受。",
+          "ar": "المعادلة نفسها ونصف الفولت: كل نسبة تتضاعف عند الواط نفسه. والخط المقبول على 24 فولت غالباً غير مقبول على 12 فولت.",
+          "es": "La misma fórmula con la mitad de voltios: cada porcentaje se duplica para la misma potencia. Una línea aceptable en 24 V a menudo no lo es en 12 V.",
+          "ru": "Та же формула при вдвое меньшем напряжении: все проценты удваиваются при той же мощности. Линия, приемлемая на 24 В, на 12 В часто уже нет.",
+          "de": "Gleiche Formel, halbe Spannung: jeder Prozentwert verdoppelt sich bei gleicher Leistung. Was auf 24 V passt, ist auf 12 V oft nicht mehr akzeptabel.",
+          "fr": "Même formule, moitié moins de volts : chaque pourcentage double à puissance égale. Une ligne acceptable en 24 V ne l'est souvent plus en 12 V.",
+          "ja": "式は同じで、電圧が半分です。同じワット数なら割合はすべて 2 倍になります。24 V で問題ない区間が、12 V では許容できないことがよくあります。",
+          "ko": "식은 같고 전압이 절반입니다. 같은 와트수면 모든 비율이 두 배가 됩니다. 24V에서 괜찮던 구간이 12V에서는 받아들이기 어려운 경우가 많습니다."
+        }
+      }
+    ]
   }
 ]
