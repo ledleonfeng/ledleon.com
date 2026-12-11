@@ -1,0 +1,43 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { localizePath, type Lang } from '../i18n/routes';
+
+const lang: Lang = 'en';
+const home = localizePath('/', lang);
+const products = localizePath('/products/', lang);
+
+const series = (await getCollection('series'))
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((s) => ({
+    href: `${products}${s.id}/`,
+    label: s.data.name[lang] ?? s.data.name.en,
+  }));
+---
+
+<BaseLayout
+  lang={lang}
+  title="Page not found — LEDLEON"
+  description="That address is not on this site. Product ranges and the enquiry form are one click away."
+  path="/404/"
+  noindex
+  alternates={[]}
+>
+  <section class="s-hero nf">
+    <div class="wrap nf-wrap">
+      <span class="eyebrow">404</span>
+      <h1>This page isn’t here.</h1>
+      <p class="s-tagline">
+        The link may be an old address, or a model code we no longer list. Start from a product range, or send the model
+        code and we will confirm it.
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-gold" href={products}>Product ranges →</a>
+        <a class="btn btn-ghost" href={`${home}#rfq`}>Send an enquiry</a>
+      </div>
+      <ul class="nf-list">
+        {series.map((s) => <li><a href={s.href}>{s.label}</a></li>)}
+      </ul>
+    </div>
+  </section>
+</BaseLayout>

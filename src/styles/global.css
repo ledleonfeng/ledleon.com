@@ -1628,6 +1628,42 @@ span[id] {
   color: var(--gold);
 }
 
+.m-models-sec .sec-head p,
+.nf-wrap {
+  max-width: 640px;
+}
+
+.nf-wrap {
+  padding: 80px 0 96px;
+}
+
+.nf-wrap h1 {
+  font-size: 46px;
+  letter-spacing: -0.03em;
+  margin: 16px 0 14px;
+}
+
+.nf-list {
+  list-style: none;
+  margin: 34px 0 0;
+  padding: 22px 0 0;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 26px;
+}
+
+.nf-list a {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: #a9bacd;
+}
+
+.nf-list a:hover {
+  color: var(--gold);
+}
+
 @media (max-width: 1080px) {
   .m-hero-grid,
   .m-two-col {
