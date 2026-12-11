@@ -1,0 +1,22 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import MarketIndexPage from '../../../components/pages/MarketIndexPage.astro';
+import { LANGS, type Lang } from '../../../i18n/routes';
+import { mk } from '../../../i18n/market';
+
+/** English lives at /markets/; every other registered language is prefixed. */
+export const getStaticPaths = (() =>
+  LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }))) satisfies GetStaticPaths;
+
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${mk(lang, 'mk.indexTitle')} — LEDLEON`}
+  description={mk(lang, 'mk.indexDesc')}
+  path="/markets/"
+>
+  <MarketIndexPage lang={lang} />
+</BaseLayout>

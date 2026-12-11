@@ -1,0 +1,2198 @@
+[
+  {
+    "id": "us",
+    "order": 1,
+    "slug": "usa",
+    "name": {
+      "en": "United States",
+      "zh": "美国",
+      "ar": "الولايات المتحدة",
+      "es": "Estados Unidos",
+      "ru": "США",
+      "de": "USA",
+      "fr": "États-Unis",
+      "ja": "アメリカ",
+      "ko": "미국"
+    },
+    "currency": "USD",
+    "mains": "120 V · 60 Hz · NEMA 5-15",
+    "certs": "UL 8750 · UL 1310 · FCC Part 15 B",
+    "transit": "30–35",
+    "ports": "Los Angeles · Long Beach · New York",
+    "duty": "HTS 9405.42",
+    "copy": {
+      "en": {
+        "title": "LED Modules for US Sign Shops — UL 8750, 120 V, 30–35 Days",
+        "desc": "120 V sign boxes, UL 8750 modules, UL 1310 drivers, FCC Part 15, HTS 9405.42 and 30–35 days to Los Angeles or New York. Ask for the listing, not the brochure.",
+        "h1": "Injection LED modules and light box bars for the US sign trade",
+        "lead": "A US sign shop buys on two things: whether the module carries a listing the AHJ will accept, and whether the box will still be even after a Phoenix summer. Both are answered by documents, not by a sample photo.",
+        "sections": [
+          {
+            "h": "120 V comes from the driver, not the module",
+            "p": "Our modules run at 12 or 24 V DC; the 120 V 60 Hz side is a listed driver inside the box. UL 8750 covers the module and UL 1310 covers a Class 2 supply — ask for both sheets. A module sold without a supply sheet is the part that fails inspection."
+          },
+          {
+            "h": "What the customs file has to say",
+            "p": "Sign modules and their parts sit under HTS 9405.42, and the rate moves with Section 301 and the annual schedule, so have your broker confirm the number before you quote. The commercial invoice has to describe the goods the way the entry does, or the container sits."
+          },
+          {
+            "h": "Thirty-five days to Los Angeles, then inland",
+            "p": "Plan 30 to 35 days port to port and another 5 to 7 inland. Put spares in the first container: 2 to 3% of modules plus one driver per box costs a fraction of an air-freighted replacement in month three."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Do I need UL listed modules for a sign in the US?",
+            "a": "Most AHJs want a recognised component to UL 8750 and a listed supply before they pass a permitted sign. Unlisted modules can slip through in some jurisdictions, but the liability stays with the installer."
+          },
+          {
+            "q": "Can you supply 120 V modules directly?",
+            "a": "The modules are 12 or 24 V DC. For a 120 V box we ship a listed constant-voltage driver sized to the load, so the assembly is 120 V at the plug and low voltage after it."
+          },
+          {
+            "q": "What duty will I pay on LED sign modules?",
+            "a": "HTS 9405.42 plus whatever Section 301 action is in force at entry. We declare the actual transaction value and send the commercial invoice with the HTS line on it."
+          },
+          {
+            "q": "How fast can you replace a failed module?",
+            "a": "From stock in China, three to five days by air for a small carton. From the spares in your first shipment, the same day — which is why we argue for 2 to 3% spares."
+          }
+        ]
+      },
+      "zh": {
+        "title": "美国招牌厂 LED 模组——UL 8750、120 V、30–35 天到港",
+        "desc": "120 V 灯箱、UL 8750 模组、UL 1310 电源、FCC Part 15、HTS 9405.42，30–35 天到洛杉矶或纽约。要的是认证文件，不是宣传册。",
+        "h1": "给美国招牌行业的注塑 LED 模组与灯箱灯条",
+        "lead": "美国招牌厂只看两件事：这颗模组带的那张认证，验收员认不认；这个箱在凤凰城过完一个夏天，还匀不匀。这两件事靠文件回答，不靠样品照片。",
+        "sections": [
+          {
+            "h": "120 V 是电源给的，不是模组给的",
+            "p": "我们的模组跑 12 V 或 24 V 直流；120 V 60 Hz 那一侧，是箱里一颗有认证的电源。UL 8750 管模组，UL 1310 管 Class 2 电源，两张纸都要。只卖模组不给电源那张纸的，正是验收时卡住的那一环。"
+          },
+          {
+            "h": "报关文件要写对什么",
+            "p": "招牌模组及其零件归在 HTS 9405.42，税率随 301 条款和年度税则变动，报价前让货代确认当期税号。商业发票上的货描必须和报关一致，否则柜就压在那儿。"
+          },
+          {
+            "h": "到洛杉矶 35 天，之后还有内陆",
+            "p": "港到港按 30 到 35 天排，内陆再加 5 到 7 天。第一个柜就放备件：2 到 3% 的模组加每箱一颗电源，成本只是第三个月空运补货的一个零头。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "美国做招牌一定要 UL 模组吗？",
+            "a": "多数地区的验收员要看 UL 8750 认可元件，以及有认证的电源，才给许可过的招牌放行。无认证模组在部分地区可能混过去，但责任留在安装方身上。"
+          },
+          {
+            "q": "你们能直接供 120 V 模组吗？",
+            "a": "模组本身是 12 V 或 24 V 直流。做 120 V 的箱，我们按负载配一颗有认证的恒压电源，插头侧是 120 V，之后走低压。"
+          },
+          {
+            "q": "从中国进口 LED 招牌模组要交多少税？",
+            "a": "HTS 9405.42，加上报关当期生效的 301 条款措施。我们按实际成交价申报，商业发票上带 HTS 行。"
+          },
+          {
+            "q": "模组坏了，补货多快？",
+            "a": "国内现货空运小箱 3 到 5 天。用第一个柜里的备件，当天就能换——所以我们坚持留 2 到 3% 备件。"
+          }
+        ]
+      },
+      "ar": {
+        "title": "وحدات LED لمحلات اللافتات في أمريكا — UL 8750 وجهد 120 فولت ومن 30 إلى 35 يومًا",
+        "desc": "صناديق إضاءة بجهد 120 فولت، وحدات UL 8750، مصادر UL 1310، توافق FCC Part 15، ورمز HTS 9405.42، ومن 30 إلى 35 يومًا إلى لوس أنجلوس أو نيويورك.",
+        "h1": "وحدات LED بالحقن وشرائط صناديق الإضاءة لتجارة اللافتات في أمريكا",
+        "lead": "محل اللافتات في أمريكا يشتري على أمرين: هل تحمل الوحدة شهادة يقبلها المفتش، وهل سيبقى الصندوق منتظمًا بعد صيف في فينيكس. الاثنان يُجاب عنهما بالوثائق لا بصورة عيّنة.",
+        "sections": [
+          {
+            "h": "جهد 120 فولت يأتي من المصدر لا من الوحدة",
+            "p": "وحداتنا تعمل بجهد 12 أو 24 فولت مستمر؛ أما جانب 120 فولت و60 هرتز فهو مصدر معتمد داخل الصندوق. UL 8750 يخص الوحدة وUL 1310 يخص مصدرًا من الفئة 2، فاطلب الورقتين. والوحدة التي تُباع بلا ورقة مصدر هي الحلقة التي تفشل في الفحص."
+          },
+          {
+            "h": "ما يجب أن يقوله ملف الجمارك",
+            "p": "وحدات اللافتات وأجزاؤها تحت HTS 9405.42، والنسبة تتحرك مع المادة 301 والجدول السنوي، فليؤكد وسيطك الرقم قبل التسعير. ويجب أن يصف الفاتورة التجارية البضاعة كما يصفها بيان الإدخال، وإلا بقي الحاوية واقفًا."
+          },
+          {
+            "h": "من 30 إلى 35 يومًا إلى لوس أنجلوس ثم الداخل",
+            "p": "احسب من 30 إلى 35 يومًا من ميناء إلى ميناء، ثم من 5 إلى 7 أيام للنقل الداخلي. ضع قطع الغيار في الحاوية الأولى: من 2 إلى 3% من الوحدات ومصدر لكل صندوق تكلّف جزءًا يسيرًا من بديل يُشحن جوًا في الشهر الثالث."
+          }
+        ],
+        "faq": [
+          {
+            "q": "هل أحتاج وحدات بشهادة UL للافتة في أمريكا؟",
+            "a": "معظم جهات الاختصاص تطلب مكوّنًا معترفًا به وفق UL 8750 ومصدرًا معتمدًا قبل إجازة لافتة مرخّصة. قد تمر وحدات بلا شهادة في بعض الولايات، لكن المسؤولية تبقى على المُركِّب."
+          },
+          {
+            "q": "هل تورّدون وحدات بجهد 120 فولت مباشرة؟",
+            "a": "الوحدات بجهد 12 أو 24 فولت مستمر. ولصندوق 120 فولت نشحن مصدر جهد ثابت معتمدًا بمقاس الحمل، فيكون التجميع 120 فولت عند القابس وجهدًا منخفضًا بعده."
+          },
+          {
+            "q": "كم رسوم استيراد وحدات لافتات LED؟",
+            "a": "HTS 9405.42 إضافة إلى ما يسري من إجراءات المادة 301 عند الإدخال. نصرّح بالقيمة الفعلية للصفقة ونرسل الفاتورة التجارية بسطر HTS."
+          },
+          {
+            "q": "ما سرعة استبدال وحدة تالفة؟",
+            "a": "من المخزون في الصين، من ثلاثة إلى خمسة أيام جوًا لكرتون صغير. ومن قطع الغيار في شحنتك الأولى، في اليوم نفسه — ولهذا نصرّ على 2 إلى 3% قطع غيار."
+          }
+        ]
+      },
+      "es": {
+        "title": "Módulos LED para rótulos en EE. UU. — UL 8750, 120 V, 30–35 días",
+        "desc": "Cajas a 120 V, módulos UL 8750, fuentes UL 1310, FCC Part 15, HTS 9405.42 y 30–35 días a Los Ángeles o Nueva York. Pida la certificación, no el folleto.",
+        "h1": "Módulos LED de inyección y barras para cajas de luz del sector de rótulos en EE. UU.",
+        "lead": "Un taller de rótulos en EE. UU. compra por dos cosas: si el módulo lleva una certificación que el inspector acepte, y si la caja seguirá pareja tras un verano en Phoenix. Las dos se responden con documentos, no con una foto de muestra.",
+        "sections": [
+          {
+            "h": "Los 120 V vienen de la fuente, no del módulo",
+            "p": "Nuestros módulos trabajan a 12 o 24 V CC; el lado de 120 V 60 Hz es una fuente certificada dentro de la caja. UL 8750 cubre el módulo y UL 1310 una fuente Clase 2: pida las dos hojas. El módulo que se vende sin hoja de fuente es la pieza que falla en la inspección."
+          },
+          {
+            "h": "Lo que debe decir el expediente de aduana",
+            "p": "Los módulos para rótulos y sus partes van bajo HTS 9405.42, y el tipo cambia con la Sección 301 y el arancel anual, así que confirme el número con su agente antes de cotizar. La factura comercial debe describir la mercancía como la entrada, o el contenedor se queda parado."
+          },
+          {
+            "h": "Treinta y cinco días a Los Ángeles, y luego tierra adentro",
+            "p": "Cuente de 30 a 35 días puerto a puerto y otros 5 a 7 por tierra. Meta repuestos en el primer contenedor: de 2 a 3% de módulos y una fuente por caja cuesta una fracción de un reemplazo aéreo en el tercer mes."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Necesito módulos con UL para un rótulo en EE. UU.?",
+            "a": "Casi todas las autoridades piden un componente reconocido a UL 8750 y una fuente certificada antes de aprobar un rótulo con permiso. Los módulos sin certificar pueden pasar en algunas jurisdicciones, pero la responsabilidad queda en el instalador."
+          },
+          {
+            "q": "¿Pueden suministrar módulos a 120 V directamente?",
+            "a": "Los módulos son de 12 o 24 V CC. Para una caja a 120 V enviamos una fuente de tensión constante certificada, dimensionada a la carga: el conjunto es 120 V en el enchufe y baja tensión después."
+          },
+          {
+            "q": "¿Qué arancel pagaré por módulos LED?",
+            "a": "HTS 9405.42 más lo que esté vigente de la Sección 301 al entrar. Declaramos el valor real de la transacción y enviamos la factura comercial con la línea HTS."
+          },
+          {
+            "q": "¿Qué tan rápido reponen un módulo fallado?",
+            "a": "Desde stock en China, de tres a cinco días por aire para una caja pequeña. Desde los repuestos de su primer envío, el mismo día: por eso insistimos en 2 a 3% de repuestos."
+          }
+        ]
+      },
+      "ru": {
+        "title": "LED-модули для вывесок США — UL 8750, 120 В, 30–35 дней",
+        "desc": "Короба на 120 В, модули UL 8750, блоки UL 1310, FCC Part 15, HTS 9405.42 и 30–35 дней до Лос-Анджелеса или Нью-Йорка. Спрашивайте сертификат, а не буклет.",
+        "h1": "Литые LED-модули и ленты для световых коробов для вывесочного бизнеса США",
+        "lead": "Мастерская в США покупает по двум пунктам: есть ли у модуля сертификат, который примет инспектор, и останется ли полотно ровным после лета в Финиксе. На оба вопроса отвечают документы, а не фото образца.",
+        "sections": [
+          {
+            "h": "120 В даёт блок питания, а не модуль",
+            "p": "Наши модули работают на 12 или 24 В постоянного тока; сторона 120 В 60 Гц — это сертифицированный блок внутри короба. UL 8750 относится к модулю, UL 1310 — к блоку класса 2, нужны оба листа. Модуль, проданный без листа на блок, — то самое звено, на котором падает приёмка."
+          },
+          {
+            "h": "Что должно быть в таможенных документах",
+            "p": "Модули для вывесок и их части идут по HTS 9405.42, ставка меняется с Разделом 301 и годовым тарифом, поэтому брокер должен подтвердить код до расчёта цены. В инвойсе товар надо описать так же, как в декларации, иначе контейнер встанет."
+          },
+          {
+            "h": "Тридцать пять дней до Лос-Анджелеса, потом внутрь страны",
+            "p": "Считайте 30–35 дней порт-порт и ещё 5–7 по суше. Кладите запас в первый контейнер: 2–3% модулей и один блок на короб стоят долю от авиазамены на третий месяц."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Нужны ли модули с UL для вывески в США?",
+            "a": "Почти все органы требуют компонент, признанный по UL 8750, и сертифицированный блок, прежде чем принять согласованную вывеску. Без сертификата модули иногда проходят в отдельных штатах, но ответственность остаётся на монтажнике."
+          },
+          {
+            "q": "Можете поставлять модули сразу на 120 В?",
+            "a": "Модули — 12 или 24 В постоянного тока. Для короба на 120 В мы отгружаем сертифицированный блок стабилизированного напряжения под нагрузку: на вилке 120 В, дальше низкое напряжение."
+          },
+          {
+            "q": "Какая пошлина на LED-модули для вывесок?",
+            "a": "HTS 9405.42 плюс действующие на момент ввоза меры Раздела 301. Мы заявляем фактическую стоимость сделки и отправляем инвойс со строкой HTS."
+          },
+          {
+            "q": "Как быстро заменить вышедший модуль?",
+            "a": "Со склада в Китае — три–пять дней авиа для небольшой коробки. Из запаса в первой поставке — в тот же день; поэтому мы настаиваем на 2–3% запаса."
+          }
+        ]
+      },
+      "de": {
+        "title": "LED-Module für US-Schilderbetriebe — UL 8750, 120 V, 30–35 Tage",
+        "desc": "120-V-Lichtkästen, UL-8750-Module, UL-1310-Netzteile, FCC Part 15, HTS 9405.42 und 30–35 Tage nach Los Angeles oder New York. Fragen Sie nach dem Zertifikat, nicht nach dem Prospekt.",
+        "h1": "Spritzgegossene LED-Module und Lichtkastenleisten für den US-Schilderbau",
+        "lead": "Ein US-Schilderbetrieb kauft nach zwei Dingen: ob das Modul ein Zertifikat trägt, das die Abnahme akzeptiert, und ob die Fläche nach einem Phoenix-Sommer noch gleichmäßig ist. Beides beantworten Dokumente, kein Mustersfoto.",
+        "sections": [
+          {
+            "h": "120 V kommen vom Netzteil, nicht vom Modul",
+            "p": "Unsere Module laufen mit 12 oder 24 V DC; die 120-V-60-Hz-Seite ist ein zertifiziertes Netzteil im Kasten. UL 8750 gilt für das Modul, UL 1310 für ein Netzteil der Klasse 2 — fordern Sie beide Blätter. Ein Modul ohne Netzteilblatt ist genau das Glied, das bei der Abnahme reißt."
+          },
+          {
+            "h": "Was in der Zollakte stehen muss",
+            "p": "Schildmodule und ihre Teile liegen unter HTS 9405.42; der Satz bewegt sich mit Section 301 und dem Jahrestarif, lassen Sie die Nummer vom Spediteur bestätigen, bevor Sie kalkulieren. Die Handelsrechnung muss die Ware so beschreiben wie die Anmeldung, sonst steht der Container."
+          },
+          {
+            "h": "Fünfunddreißig Tage nach Los Angeles, dann landeinwärts",
+            "p": "Planen Sie 30 bis 35 Tage Hafen zu Hafen und weitere 5 bis 7 landeinwärts. Reserve in den ersten Container: 2 bis 3% Module plus ein Netzteil pro Kasten kosten einen Bruchteil eines Luftexpress-Ersatzes im dritten Monat."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Brauche ich UL-Module für ein Schild in den USA?",
+            "a": "Die meisten Behörden verlangen eine nach UL 8750 anerkannte Komponente und ein zertifiziertes Netzteil, bevor sie ein genehmigtes Schild abnehmen. Unzertifizierte Module kommen in manchen Bundesstaaten durch, die Haftung bleibt beim Montierer."
+          },
+          {
+            "q": "Liefern Sie Module direkt für 120 V?",
+            "a": "Die Module sind 12 oder 24 V DC. Für einen 120-V-Kasten liefern wir ein zertifiziertes Konstantspannungsnetzteil passend zur Last: am Stecker 120 V, danach Kleinspannung."
+          },
+          {
+            "q": "Welcher Zoll fällt auf LED-Schildmodule an?",
+            "a": "HTS 9405.42 plus die bei der Einfuhr geltende Section-301-Maßnahme. Wir erklären den tatsächlichen Transaktionswert und senden die Handelsrechnung mit der HTS-Position."
+          },
+          {
+            "q": "Wie schnell ersetzen Sie ein defektes Modul?",
+            "a": "Aus dem Lager in China drei bis fünf Tage per Luft für einen kleinen Karton. Aus der Reserve der ersten Lieferung am selben Tag — deshalb bestehen wir auf 2 bis 3% Reserve."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Modules LED pour enseignistes aux États-Unis — UL 8750, 120 V, 30–35 jours",
+        "desc": "Caissons 120 V, modules UL 8750, alimentations UL 1310, FCC Part 15, HTS 9405.42 et 30–35 jours vers Los Angeles ou New York. Demandez la certification, pas la brochure.",
+        "h1": "Modules LED injectés et barres pour caissons lumineux pour l’enseigne américaine",
+        "lead": "Un atelier d’enseignes américain achète sur deux points : le module porte-t-il une certification que l’inspecteur acceptera, et la face restera-t-elle régulière après un été à Phoenix. Les deux se répondent par des documents, pas par une photo d’échantillon.",
+        "sections": [
+          {
+            "h": "Les 120 V viennent de l’alimentation, pas du module",
+            "p": "Nos modules fonctionnent en 12 ou 24 V continu ; le côté 120 V 60 Hz est une alimentation certifiée dans le caisson. UL 8750 couvre le module, UL 1310 une alimentation classe 2 : demandez les deux feuilles. Un module vendu sans feuille d’alimentation est précisément le maillon qui lâche à la réception."
+          },
+          {
+            "h": "Ce que doit dire le dossier douanier",
+            "p": "Les modules d’enseigne et leurs pièces relèvent du HTS 9405.42, et le taux bouge avec la Section 301 et le tarif annuel : faites confirmer le numéro par votre transitaire avant de chiffrer. La facture commerciale doit décrire la marchandise comme la déclaration, sinon le conteneur reste bloqué."
+          },
+          {
+            "h": "Trente-cinq jours jusqu’à Los Angeles, puis l’intérieur",
+            "p": "Comptez 30 à 35 jours port à port et 5 à 7 de plus à l’intérieur. Mettez des rechanges dans le premier conteneur : 2 à 3% de modules et une alimentation par caisson coûtent une fraction d’un remplacement par avion au troisième mois."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Faut-il des modules UL pour une enseigne aux États-Unis ?",
+            "a": "La plupart des autorités exigent un composant reconnu UL 8750 et une alimentation certifiée avant de valider une enseigne autorisée. Des modules non certifiés passent parfois selon la juridiction, mais la responsabilité reste à l’installateur."
+          },
+          {
+            "q": "Pouvez-vous fournir des modules en 120 V directement ?",
+            "a": "Les modules sont en 12 ou 24 V continu. Pour un caisson 120 V, nous livrons une alimentation à tension constante certifiée, dimensionnée à la charge : 120 V à la prise, basse tension ensuite."
+          },
+          {
+            "q": "Quels droits de douane sur les modules LED ?",
+            "a": "HTS 9405.42, plus les mesures Section 301 en vigueur à l’importation. Nous déclarons la valeur réelle de la transaction et envoyons la facture commerciale avec la ligne HTS."
+          },
+          {
+            "q": "En combien de temps remplacez-vous un module défaillant ?",
+            "a": "Depuis le stock en Chine, trois à cinq jours par avion pour un petit carton. Depuis les rechanges du premier envoi, le jour même : c’est pourquoi nous insistons sur 2 à 3% de rechanges."
+          }
+        ]
+      },
+      "ja": {
+        "title": "米国のサイン工場向け LED モジュール — UL 8750・120 V・30〜35 日",
+        "desc": "120 V ライトボックス、UL 8750 モジュール、UL 1310 電源、FCC Part 15、HTS 9405.42、ロサンゼルス／ニューヨークまで 30〜35 日。パンフレットではなく証明書をご確認ください。",
+        "h1": "米国のサイン業界向け 射出成型 LED モジュールとライトボックスバー",
+        "lead": "米国のサイン工場が判断するのは 2 点です。モジュールに検査官が認める証明が付いているか、フェニックスの夏を越えても面が均一か。どちらも資料で答える話で、サンプル写真では答えになりません。",
+        "sections": [
+          {
+            "h": "120 V は電源が作るもので、モジュールではない",
+            "p": "当社のモジュールは 12 V または 24 V の直流で動きます。120 V 60 Hz 側は箱の中の認証電源です。UL 8750 はモジュール、UL 1310 はクラス 2 電源が対象で、両方の書類が必要です。電源の書類なしで売られるモジュールこそ、検査で止まる部分です。"
+          },
+          {
+            "h": "通関書類に書くべきこと",
+            "p": "サイン用モジュールと部品は HTS 9405.42 に分類され、税率は Section 301 と年次税率表で動きます。見積もりの前に乙仲へ最新の番号を確認してください。商業送り状の品名は申告と一致していないと、コンテナが止まります。"
+          },
+          {
+            "h": "ロサンゼルスまで 35 日、その後に内陸",
+            "p": "港から港まで 30〜35 日、内陸に 5〜7 日を見てください。最初のコンテナに予備を入れておきます。モジュールの 2〜3% と箱あたり電源 1 台で、3 か月目に空輸で補給する費用の一部で済みます。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "米国のサインに UL 認定モジュールは必要ですか。",
+            "a": "多くの行政当局は、許可サインの検査前に UL 8750 の認定部品と認証電源を求めます。無認定でも通る地域はありますが、責任は施工者に残ります。"
+          },
+          {
+            "q": "120 V のモジュールをそのまま供給できますか。",
+            "a": "モジュールは 12 V または 24 V の直流です。120 V の箱には負荷に合わせた認証済み定電圧電源を同梱し、プラグ側が 120 V、その後は低圧になります。"
+          },
+          {
+            "q": "LED サイン用モジュールの関税はどのくらいですか。",
+            "a": "HTS 9405.42 に、輸入時に有効な Section 301 措置が加わります。実際の取引価額で申告し、HTS 行を記載した商業送り状を添えます。"
+          },
+          {
+            "q": "故障したモジュールはどれくらいで補充できますか。",
+            "a": "中国在庫から小さな箱なら空輸で 3〜5 日。初回出荷に含めた予備からなら即日です。だから 2〜3% の予備を持つことを勧めています。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "미국 사인 공장용 LED 모듈 — UL 8750, 120 V, 30~35일",
+        "desc": "120 V 라이트박스, UL 8750 모듈, UL 1310 전원, FCC Part 15, HTS 9405.42, 로스앤젤레스·뉴욕까지 30~35일. 브로슈어가 아니라 인증서를 확인하십시오.",
+        "h1": "미국 사인 업계를 위한 사출 LED 모듈과 라이트박스 바",
+        "lead": "미국 사인 공장은 두 가지로 판단합니다. 모듈에 검사관이 인정할 인증이 붙어 있는지, 피닉스의 여름을 지나도 면이 균일한지. 둘 다 자료로 답할 문제이며 샘플 사진으로는 답이 되지 않습니다.",
+        "sections": [
+          {
+            "h": "120 V는 전원이 만들고 모듈이 만들지 않는다",
+            "p": "당사 모듈은 12 V 또는 24 V 직류로 동작합니다. 120 V 60 Hz 쪽은 박스 안의 인증 전원입니다. UL 8750은 모듈, UL 1310은 클래스 2 전원이 대상이며 두 서류가 모두 필요합니다. 전원 서류 없이 파는 모듈이 바로 검사에서 걸리는 부분입니다."
+          },
+          {
+            "h": "통관 서류에 적어야 하는 것",
+            "p": "사인용 모듈과 부품은 HTS 9405.42에 분류되고 세율은 Section 301과 연간 관세표에 따라 움직입니다. 견적 전에 포워더에게 최신 번호를 확인하십시오. 상업 송장의 품명이 신고와 다르면 컨테이너가 멈춥니다."
+          },
+          {
+            "h": "로스앤젤레스까지 35일, 그다음 내륙",
+            "p": "항구에서 항구까지 30~35일, 내륙 5~7일을 보십시오. 첫 컨테이너에 예비품을 넣으십시오. 모듈 2~3%와 박스당 전원 한 대면 3개월째 항공 보충 비용의 일부로 끝납니다."
+          }
+        ],
+        "faq": [
+          {
+            "q": "미국 사인에 UL 모듈이 꼭 필요한가요?",
+            "a": "대부분의 관할 당국은 허가 사인을 통과시키기 전에 UL 8750 인정 부품과 인증 전원을 요구합니다. 인증 없는 모듈이 일부 지역에서 통과하기도 하지만 책임은 시공자에게 남습니다."
+          },
+          {
+            "q": "120 V 모듈을 바로 공급할 수 있나요?",
+            "a": "모듈은 12 V 또는 24 V 직류입니다. 120 V 박스에는 부하에 맞춘 인증 정전압 전원을 함께 보내므로 플러그 쪽은 120 V, 그 뒤는 저압입니다."
+          },
+          {
+            "q": "LED 사인 모듈 관세는 얼마인가요?",
+            "a": "HTS 9405.42에 수입 시점에 유효한 Section 301 조치가 더해집니다. 실제 거래 가액으로 신고하고 HTS 행이 있는 상업 송장을 보냅니다."
+          },
+          {
+            "q": "고장 모듈은 얼마나 빨리 보충되나요?",
+            "a": "중국 재고에서 작은 박스는 항공 3~5일. 첫 선적에 넣은 예비품에서는 당일입니다. 그래서 2~3% 예비를 권합니다."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "uk",
+    "order": 2,
+    "slug": "uk",
+    "name": {
+      "en": "United Kingdom",
+      "zh": "英国",
+      "ar": "المملكة المتحدة",
+      "es": "Reino Unido",
+      "ru": "Великобритания",
+      "de": "Vereinigtes Königreich",
+      "fr": "Royaume-Uni",
+      "ja": "イギリス",
+      "ko": "영국"
+    },
+    "currency": "GBP",
+    "mains": "230 V · 50 Hz · BS 1363",
+    "certs": "CE / UKCA · BS EN 62031 · RoHS",
+    "transit": "28–32",
+    "ports": "Felixstowe · Southampton",
+    "duty": "UK Global Tariff · 9405",
+    "copy": {
+      "en": {
+        "title": "LED Modules for UK Sign Makers — CE/UKCA, 230 V, 28–32 Days",
+        "desc": "230 V 50 Hz light boxes for the UK trade: CE or UKCA paperwork, BS EN 62031, RoHS, Felixstowe or Southampton in 28–32 days, EORI and import VAT handled by your broker.",
+        "h1": "Injection LED modules and light box bars for UK sign makers",
+        "lead": "Since Brexit the UK paperwork question is not “is it CE” but “which marking does my customer’s file use”. That, plus 230 V and a coastal IP rating, is what a British sign shop actually decides on.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz, and a box that needs earthing or double insulation",
+            "p": "A metal light box on 230 V needs either a proper earth or a Class II driver; a metal box with a two-core feed and no earth is the most common UK paperwork failure. Ask for the driver’s class before you design the enclosure."
+          },
+          {
+            "h": "CE or UKCA — decide from the customer’s file",
+            "p": "Great Britain still accepts CE marking for most lighting products, and UKCA is the parallel route; Northern Ireland uses UKNI. Send both the declaration and the test reports, and keep the model list on the declaration identical to the invoice."
+          },
+          {
+            "h": "Felixstowe and Southampton, then 28 to 32 days",
+            "p": "Plan 28 to 32 days to Felixstowe or Southampton. Your EORI is needed before the container sails, import VAT is 20% and reclaimable if you are VAT registered, and the UK Global Tariff decides the duty line under 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is CE marking still accepted in the UK?",
+            "a": "For most lighting products Great Britain continues to accept CE marking, with UKCA as the parallel route; Northern Ireland is different again. Your importer’s compliance file decides which one to send — we supply either set."
+          },
+          {
+            "q": "Do I pay VAT on imported LED modules?",
+            "a": "Yes, 20% import VAT at the border, reclaimable on your VAT return if you are registered. Duty depends on the UK Global Tariff line, normally under 9405 for illuminated signs and parts."
+          },
+          {
+            "q": "Can you ship DDP to the UK?",
+            "a": "We can quote DDP through a forwarder, but most UK buyers prefer DAP with their own EORI so the VAT lands on their own return. Either works; tell us before the booking."
+          },
+          {
+            "q": "What IP rating does an outdoor sign need in the UK?",
+            "a": "IP65 is the practical floor for a face-lit box; go to IP67 on coastal work or where rain is wind-driven. The part that fails first is the cable entry, not the lens."
+          }
+        ]
+      },
+      "zh": {
+        "title": "英国招牌厂 LED 模组——CE/UKCA、230 V、28–32 天",
+        "desc": "面向英国市场的 230 V 50 Hz 灯箱：CE 或 UKCA 文件、BS EN 62031、RoHS，28–32 天到费利克斯托或南安普顿，EORI 与进口增值税由你的货代处理。",
+        "h1": "给英国招牌厂的注塑 LED 模组与灯箱灯条",
+        "lead": "脱欧之后，英国的文件问题不是「有没有 CE」，而是「我客户那份档案用的是哪个标」。这一点，加上 230 V 和沿海要的防护等级，才是英国招牌厂真正在定的。",
+        "sections": [
+          {
+            "h": "230 V、50 Hz，箱子要么接地要么双重绝缘",
+            "p": "230 V 的金属灯箱，要么有可靠接地，要么用 II 类（双重绝缘）电源；金属箱只进两根线、没有地，是英国最常见的一处文件/安装不合格。设计箱体之前先问清电源的类别。"
+          },
+          {
+            "h": "CE 还是 UKCA，按客户档案来定",
+            "p": "英国本土对多数灯具仍接受 CE 标志，UKCA 是并行的另一条路；北爱尔兰走 UKNI。符合性声明和检测报告都要给，而且声明上的型号清单必须和发票一致。"
+          },
+          {
+            "h": "费利克斯托、南安普顿，28 到 32 天",
+            "p": "到费利克斯托或南安普顿按 28 到 32 天排。柜开船前就要有 EORI；进口增值税 20%，有 VAT 登记可抵扣；关税走英国全球税则 9405 项下。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "英国现在还认 CE 吗？",
+            "a": "多数灯具产品在英国本土仍接受 CE 标志，UKCA 是并行路线；北爱尔兰又是另一套。按你进口商那份合规档案决定发哪一套——两套我们都能给。"
+          },
+          {
+            "q": "进口 LED 模组要交增值税吗？",
+            "a": "要，边境交 20% 进口增值税，有 VAT 登记可在申报里抵扣。关税看英国全球税则，发光招牌及其零件通常在 9405 项下。"
+          },
+          {
+            "q": "能做 DDP 到英国吗？",
+            "a": "可以走货代报 DDP，但多数英国买家更愿意用自己 EORI 做 DAP，让增值税进自己的申报。两种都行，订舱前告诉我们。"
+          },
+          {
+            "q": "英国户外招牌要什么防护等级？",
+            "a": "面发光的箱子，IP65 是实际底线；沿海或风雨斜打的位置上 IP67。先坏的通常是出线口，不是透镜。"
+          }
+        ]
+      },
+      "ar": {
+        "title": "وحدات LED لصانعي اللافتات في بريطانيا — CE/UKCA وجهد 230 فولت ومن 28 إلى 32 يومًا",
+        "desc": "صناديق إضاءة 230 فولت و50 هرتز للسوق البريطاني: أوراق CE أو UKCA، وBS EN 62031، وRoHS، ومن 28 إلى 32 يومًا إلى فيليكسستو أو ساوثهامبتون.",
+        "h1": "وحدات LED بالحقن وشرائط صناديق إضاءة لصانعي اللافتات في بريطانيا",
+        "lead": "بعد الخروج من الاتحاد الأوروبي لم يعد السؤال «هل عليها CE» بل «أي علامة يستخدمها ملف عميلي». هذا، مع جهد 230 فولت ودرجة حماية ساحلية، هو ما يقرره ورشة اللافتات البريطانية فعلًا.",
+        "sections": [
+          {
+            "h": "230 فولت و50 هرتز: صندوق يحتاج تأريضًا أو عزلًا مزدوجًا",
+            "p": "صندوق معدني على 230 فولت يحتاج تأريضًا سليمًا أو مصدرًا من الصنف II؛ والصندوق المعدني بخطين بلا تأريض هو أكثر ما يسقط في الأوراق البريطانية. اسأل عن صنف المصدر قبل تصميم الغلاف."
+          },
+          {
+            "h": "CE أم UKCA — قرّر من ملف العميل",
+            "p": "بريطانيا العظمى ما زالت تقبل علامة CE لمعظم منتجات الإضاءة، وUKCA طريق موازٍ، وأيرلندا الشمالية تستخدم UKNI. أرسل إقرار المطابقة وتقارير الاختبار معًا، وأبقِ قائمة الطُرز في الإقرار مطابقة للفاتورة."
+          },
+          {
+            "h": "فيليكسستو وساوثهامبتون، ثم من 28 إلى 32 يومًا",
+            "p": "احسب من 28 إلى 32 يومًا إلى فيليكسستو أو ساوثهامبتون. تحتاج EORI قبل إبحار الحاوية، وضريبة القيمة المضافة عند الاستيراد 20% وقابلة للاسترداد إن كنت مسجلًا، والرسوم حسب التعريفة البريطانية العالمية تحت البند 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "هل ما زالت بريطانيا تقبل علامة CE؟",
+            "a": "لمعظم منتجات الإضاءة تقبل بريطانيا العظمى CE، وUKCA طريق موازٍ، وأيرلندا الشمالية حالة مختلفة. ملف المطابقة لدى مستوردك يحدد أي مجموعة نرسل — ونوفّر الاثنتين."
+          },
+          {
+            "q": "هل أدفع ضريبة قيمة مضافة على وحدات LED المستوردة؟",
+            "a": "نعم، 20% عند الحدود، وتُسترد في الإقرار إن كنت مسجلًا. أما الرسوم فتعتمد على بند التعريفة البريطانية، وعادة تحت 9405 للافتات المضيئة وأجزائها."
+          },
+          {
+            "q": "هل يمكنكم الشحن DDP إلى بريطانيا؟",
+            "a": "نستطيع التسعير DDP عبر وكيل شحن، لكن معظم المشترين البريطانيين يفضلون DAP برقم EORI الخاص بهم لتقع الضريبة في إقرارهم. الاثنان ممكنان، أخبرنا قبل الحجز."
+          },
+          {
+            "q": "أي درجة حماية تحتاجها لافتة خارجية في بريطانيا؟",
+            "a": "IP65 هو الحد العملي لصندوق مضيء من الوجه؛ واذهب إلى IP67 في العمل الساحلي أو حيث تأتي الريح بالمطر. وأول ما يتلف عادة مدخل الكبل لا العدسة."
+          }
+        ]
+      },
+      "es": {
+        "title": "Módulos LED para rótulos en Reino Unido — CE/UKCA, 230 V, 28–32 días",
+        "desc": "Cajas de 230 V 50 Hz para el mercado británico: documentación CE o UKCA, BS EN 62031, RoHS, Felixtowe o Southampton en 28–32 días, EORI e IVA de importación con su agente.",
+        "h1": "Módulos LED de inyección y barras para cajas de luz para talleres de rótulos del Reino Unido",
+        "lead": "Desde el Brexit la pregunta británica no es «¿tiene CE?» sino «¿qué marcado usa el expediente de mi cliente?». Eso, más 230 V y una protección IP de costa, es lo que decide un taller británico.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz y una caja que necesita tierra o doble aislamiento",
+            "p": "Una caja metálica a 230 V necesita tierra correcta o una fuente clase II; la caja metálica con dos hilos y sin tierra es el fallo de expediente más común en el Reino Unido. Pregunte la clase de la fuente antes de diseñar el cerramiento."
+          },
+          {
+            "h": "CE o UKCA: decida según el expediente del cliente",
+            "p": "Gran Bretaña sigue aceptando el marcado CE para casi toda la iluminación, y UKCA es la vía paralela; Irlanda del Norte usa UKNI. Envíe la declaración y los informes de ensayo, y mantenga la lista de modelos de la declaración idéntica a la factura."
+          },
+          {
+            "h": "Felixstowe y Southampton, y luego 28 a 32 días",
+            "p": "Cuente de 28 a 32 días a Felixstowe o Southampton. El EORI hace falta antes de que zarpe el contenedor, el IVA de importación es del 20% y se recupera si está registrado, y el arancel británico decide la línea bajo 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Sigue aceptándose el marcado CE en el Reino Unido?",
+            "a": "Para casi toda la iluminación, Gran Bretaña sigue aceptando CE, con UKCA como vía paralela; Irlanda del Norte es otro caso. El expediente de su importador decide cuál enviar: damos ambos."
+          },
+          {
+            "q": "¿Pago IVA por módulos LED importados?",
+            "a": "Sí, 20% de IVA de importación en frontera, recuperable en su declaración si está registrado. El arancel depende de la línea del arancel británico, normalmente bajo 9405 para rótulos iluminados y sus partes."
+          },
+          {
+            "q": "¿Pueden enviar DDP al Reino Unido?",
+            "a": "Podemos cotizar DDP con un transitario, pero casi todos los compradores británicos prefieren DAP con su propio EORI para que el IVA caiga en su declaración. Ambas opciones sirven; díganoslo antes de reservar."
+          },
+          {
+            "q": "¿Qué IP necesita un rótulo exterior en el Reino Unido?",
+            "a": "IP65 es el mínimo práctico para una caja iluminada de frente; suba a IP67 en costa o donde la lluvia vaya con viento. Lo que falla primero es la entrada de cable, no la lente."
+          }
+        ]
+      },
+      "ru": {
+        "title": "LED-модули для вывесок в Великобритании — CE/UKCA, 230 В, 28–32 дня",
+        "desc": "Короба 230 В 50 Гц для британского рынка: документы CE или UKCA, BS EN 62031, RoHS, Феликстоу или Саутгемптон за 28–32 дня, EORI и импортный НДС через брокера.",
+        "h1": "Литые LED-модули и ленты для световых коробов для британских мастерских",
+        "lead": "После Brexit британский вопрос не «есть ли CE», а «какую маркировку использует дело моего клиента». Это, плюс 230 В и прибрежный IP, и решает заказ у британской мастерской.",
+        "sections": [
+          {
+            "h": "230 В, 50 Гц и короб, которому нужно заземление или двойная изоляция",
+            "p": "Металлическому коробу на 230 В нужно либо надёжное заземление, либо драйвер класса II; металлический короб с двумя жилами и без земли — самый частый провал в британских документах. Спросите класс драйвера до проектирования корпуса."
+          },
+          {
+            "h": "CE или UKCA — решайте по делу клиента",
+            "p": "Британия по-прежнему принимает маркировку CE для большинства светотехники, UKCA — параллельный путь; Северная Ирландия использует UKNI. Отправляйте и декларацию, и протоколы испытаний, и держите список моделей в декларации идентичным инвойсу."
+          },
+          {
+            "h": "Феликстоу и Саутгемптон, затем 28–32 дня",
+            "p": "Считайте 28–32 дня до Феликстоу или Саутгемптона. EORI нужен до отхода контейнера, импортный НДС — 20% и возвращается при регистрации, а пошлину определяет британский тариф по позиции 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Принимают ли в Великобритании маркировку CE?",
+            "a": "Для большинства светотехники Британия продолжает принимать CE, UKCA — параллельный путь; Северная Ирландия — отдельный случай. Какой комплект отправлять, решает дело вашего импортёра: мы даём оба."
+          },
+          {
+            "q": "Платится ли НДС на ввозимые LED-модули?",
+            "a": "Да, 20% импортного НДС на границе, возвращается в декларации при регистрации. Пошлина зависит от позиции британского тарифа, обычно 9405 для светящихся вывесок и их частей."
+          },
+          {
+            "q": "Можете отправить DDP в Великобританию?",
+            "a": "Можем посчитать DDP через экспедитора, но большинство британских покупателей предпочитают DAP со своим EORI, чтобы НДС попал в их декларацию. Годится и то и другое — скажите до бронирования."
+          },
+          {
+            "q": "Какой IP нужен наружной вывеске в Великобритании?",
+            "a": "IP65 — практический минимум для короба со светящимся лицом; для побережья или косого дождя берите IP67. Первым сдаёт ввод кабеля, а не линза."
+          }
+        ]
+      },
+      "de": {
+        "title": "LED-Module für Schilderhersteller in Großbritannien — CE/UKCA, 230 V, 28–32 Tage",
+        "desc": "230-V-50-Hz-Lichtkästen für den britischen Markt: CE- oder UKCA-Unterlagen, BS EN 62031, RoHS, Felixstowe oder Southampton in 28–32 Tagen, EORI und Einfuhrumsatzsteuer über Ihren Spediteur.",
+        "h1": "Spritzgegossene LED-Module und Lichtkastenleisten für britische Schilderhersteller",
+        "lead": "Seit dem Brexit lautet die britische Frage nicht „hat es CE“, sondern „welche Kennzeichnung nutzt die Akte meines Kunden“. Das, plus 230 V und eine küstentaugliche IP-Klasse, entscheidet einen britischen Auftrag.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz und ein Kasten, der Erdung oder Doppelisolierung braucht",
+            "p": "Ein Metallkasten an 230 V braucht entweder eine saubere Erdung oder ein Netzteil der Klasse II; der Metallkasten mit zwei Adern und ohne Erde ist der häufigste Fehler in britischen Unterlagen. Fragen Sie die Klasse des Netzteils, bevor Sie das Gehäuse zeichnen."
+          },
+          {
+            "h": "CE oder UKCA — nach der Kundenakte entscheiden",
+            "p": "Großbritannien akzeptiert für die meisten Leuchten weiterhin die CE-Kennzeichnung, UKCA ist der parallele Weg; Nordirland nutzt UKNI. Schicken Sie Konformitätserklärung und Prüfberichte, und halten Sie die Modellliste der Erklärung identisch zur Rechnung."
+          },
+          {
+            "h": "Felixstowe und Southampton, dann 28 bis 32 Tage",
+            "p": "Planen Sie 28 bis 32 Tage bis Felixstowe oder Southampton. Die EORI muss vor Abfahrt des Containers stehen, die Einfuhrumsatzsteuer beträgt 20% und ist mit Registrierung erstattbar, und der britische Tarif bestimmt die Position unter 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Wird die CE-Kennzeichnung in Großbritannien noch akzeptiert?",
+            "a": "Für die meisten Leuchten akzeptiert Großbritannien weiterhin CE, UKCA ist der parallele Weg; Nordirland ist ein eigener Fall. Welches Paket Sie schicken, entscheidet die Akte Ihres Importeurs — wir liefern beide."
+          },
+          {
+            "q": "Zahle ich Einfuhrumsatzsteuer auf LED-Module?",
+            "a": "Ja, 20% an der Grenze, mit Registrierung in der Erklärung erstattbar. Der Zoll hängt von der britischen Tarifposition ab, für beleuchtete Schilder und Teile meist unter 9405."
+          },
+          {
+            "q": "Liefern Sie DDP nach Großbritannien?",
+            "a": "DDP über einen Spediteur ist kalkulierbar, doch die meisten britischen Käufer bevorzugen DAP mit eigener EORI, damit die Steuer in ihrer Erklärung landet. Beides geht — sagen Sie es vor der Buchung."
+          },
+          {
+            "q": "Welche IP-Klasse braucht ein Außenschild in Großbritannien?",
+            "a": "IP65 ist die praktische Untergrenze für einen von vorn beleuchteten Kasten; an der Küste oder bei Schlagregen IP67. Zuerst versagt die Kabeleinführung, nicht die Linse."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Modules LED pour enseignistes au Royaume-Uni — CE/UKCA, 230 V, 28–32 jours",
+        "desc": "Caissons 230 V 50 Hz pour le marché britannique : dossier CE ou UKCA, BS EN 62031, RoHS, Felixstowe ou Southampton en 28–32 jours, EORI et TVA à l’import via votre transitaire.",
+        "h1": "Modules LED injectés et barres pour caissons lumineux pour les enseignistes britanniques",
+        "lead": "Depuis le Brexit, la question britannique n’est pas « est-ce CE » mais « quel marquage utilise le dossier de mon client ». Cela, plus le 230 V et un IP de bord de mer, décide une commande britannique.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz et un caisson qui exige terre ou double isolation",
+            "p": "Un caisson métallique en 230 V exige soit une terre correcte, soit une alimentation classe II ; le caisson métallique à deux fils sans terre est l’échec de dossier le plus courant au Royaume-Uni. Demandez la classe de l’alimentation avant de dessiner l’enveloppe."
+          },
+          {
+            "h": "CE ou UKCA : décidez d’après le dossier du client",
+            "p": "La Grande-Bretagne accepte encore le marquage CE pour la plupart des luminaires, UKCA est la voie parallèle ; l’Irlande du Nord utilise UKNI. Envoyez la déclaration et les rapports d’essai, et gardez la liste de modèles de la déclaration identique à la facture."
+          },
+          {
+            "h": "Felixstowe et Southampton, puis 28 à 32 jours",
+            "p": "Comptez 28 à 32 jours jusqu’à Felixstowe ou Southampton. L’EORI est nécessaire avant le départ du conteneur, la TVA à l’import est de 20% et récupérable si vous êtes assujetti, et le tarif britannique fixe la ligne sous 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Le marquage CE est-il toujours accepté au Royaume-Uni ?",
+            "a": "Pour la plupart des luminaires, la Grande-Bretagne accepte encore CE, UKCA étant la voie parallèle ; l’Irlande du Nord est un cas distinct. Le dossier de votre importateur décide lequel envoyer : nous fournissons les deux."
+          },
+          {
+            "q": "Paie-t-on la TVA sur des modules LED importés ?",
+            "a": "Oui, 20% à la frontière, récupérable sur votre déclaration si vous êtes assujetti. Les droits dépendent de la ligne tarifaire britannique, généralement sous 9405 pour les enseignes lumineuses et leurs parties."
+          },
+          {
+            "q": "Pouvez-vous livrer en DDP au Royaume-Uni ?",
+            "a": "Nous pouvons chiffrer un DDP via un transitaire, mais la plupart des acheteurs britanniques préfèrent un DAP avec leur propre EORI pour que la TVA tombe sur leur déclaration. Les deux conviennent : dites-le avant la réservation."
+          },
+          {
+            "q": "Quel IP pour une enseigne extérieure au Royaume-Uni ?",
+            "a": "IP65 est le plancher pratique pour un caisson éclairé de face ; passez à IP67 sur la côte ou sous pluie poussée par le vent. Ce qui lâche d’abord, c’est l’entrée de câble, pas la lentille."
+          }
+        ]
+      },
+      "ja": {
+        "title": "英国サイン業者向け LED モジュール — CE/UKCA・230 V・28〜32 日",
+        "desc": "英国市場向け 230 V 50 Hz ライトボックス。CE または UKCA の書類、BS EN 62031、RoHS、フェリクストウ／サウサンプトンまで 28〜32 日、EORI と輸入 VAT は乙仲経由。",
+        "h1": "英国のサイン業者向け 射出成型 LED モジュールとライトボックスバー",
+        "lead": "Brexit 後の英国での論点は「CE か」ではなく「客先のファイルがどちらの表示を使っているか」です。それに 230 V と海岸部の IP が加わって、英国のサイン工場の判断が決まります。",
+        "sections": [
+          {
+            "h": "230 V・50 Hz、箱は接地か二重絶縁か",
+            "p": "230 V の金属製ライトボックスは、確実な接地かクラス II の電源が必要です。2 芯で接地のない金属箱は、英国で最も多い書類・施工の不備です。筐体を設計する前に電源のクラスを確認してください。"
+          },
+          {
+            "h": "CE か UKCA か。客先のファイルで決める",
+            "p": "英国本土はほとんどの照明で CE 表示を引き続き受け入れ、UKCA は並行ルート、北アイルランドは UKNI です。適合宣言と試験報告書を揃え、宣言のモデル一覧を送り状と一致させてください。"
+          },
+          {
+            "h": "フェリクストウとサウサンプトン、そして 28〜32 日",
+            "p": "フェリクストウまたはサウサンプトンまで 28〜32 日を見ます。コンテナ出港前に EORI が必要で、輸入 VAT は 20%（登録があれば還付）、関税は英国グローバル関税の 9405 項で決まります。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "英国では CE 表示はまだ有効ですか。",
+            "a": "ほとんどの照明で英国本土は CE を認めており、UKCA が並行ルート、北アイルランドは別扱いです。どちらを送るかは輸入者のコンプライアンスファイル次第で、当社は両方を用意します。"
+          },
+          {
+            "q": "輸入した LED モジュールに VAT はかかりますか。",
+            "a": "はい、国境で 20% の輸入 VAT、登録があれば申告で還付できます。関税は英国の関税率表の号により、発光サインと部品は通常 9405 です。"
+          },
+          {
+            "q": "英国まで DDP で送れますか。",
+            "a": "乙仲経由で DDP の見積もりは可能ですが、英国の買い手は自社 EORI で DAP を選び、VAT を自社申告に載せることが多いです。どちらも可、予約前にご指示ください。"
+          },
+          {
+            "q": "英国の屋外サインに必要な IP は。",
+            "a": "前面発光の箱は IP65 が実務的な下限、海岸部や横殴りの雨なら IP67 です。先に壊れるのはレンズではなくケーブル引込口です。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "영국 사인 제작사용 LED 모듈 — CE/UKCA, 230 V, 28~32일",
+        "desc": "영국 시장용 230 V 50 Hz 라이트박스: CE 또는 UKCA 서류, BS EN 62031, RoHS, 펠릭스토·사우샘프턴까지 28~32일, EORI와 수입 부가세는 포워더 처리.",
+        "h1": "영국 사인 제작사를 위한 사출 LED 모듈과 라이트박스 바",
+        "lead": "브렉시트 이후 영국의 질문은 「CE가 있나」가 아니라 「고객 파일이 어느 마크를 쓰나」입니다. 여기에 230 V와 해안용 IP가 더해져 영국 사인 공장의 결정이 갈립니다.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz, 접지 또는 이중 절연이 필요한 박스",
+            "p": "230 V 금속 라이트박스는 확실한 접지나 클래스 II 전원이 필요합니다. 2심만 들어오고 접지가 없는 금속 박스는 영국에서 가장 흔한 서류·시공 결함입니다. 하우징을 설계하기 전에 전원 클래스를 확인하십시오."
+          },
+          {
+            "h": "CE냐 UKCA냐, 고객 파일로 정한다",
+            "p": "영국 본토는 대부분 조명에서 CE 표시를 계속 받아들이고 UKCA는 병행 경로이며, 북아일랜드는 UKNI를 씁니다. 적합성 선언과 시험 성적서를 함께 보내고, 선언의 모델 목록을 송장과 일치시키십시오."
+          },
+          {
+            "h": "펠릭스토와 사우샘프턴, 그리고 28~32일",
+            "p": "펠릭스토나 사우샘프턴까지 28~32일로 잡으십시오. 컨테이너 출항 전에 EORI가 필요하고, 수입 부가세는 20%로 등록 시 환급되며, 관세는 영국 글로벌 관세 9405호에서 결정됩니다."
+          }
+        ],
+        "faq": [
+          {
+            "q": "영국에서 CE 표시가 아직 유효한가요?",
+            "a": "대부분 조명에서 영국 본토는 CE를 계속 인정하고 UKCA가 병행 경로이며, 북아일랜드는 별도입니다. 어느 세트를 보낼지는 수입자의 적합성 파일이 정하며, 당사는 둘 다 제공합니다."
+          },
+          {
+            "q": "수입 LED 모듈에 부가세를 내나요?",
+            "a": "네, 국경에서 20% 수입 부가세를 내고 등록 사업자는 신고에서 환급받습니다. 관세는 영국 관세표 호에 따르며, 발광 사인과 부품은 보통 9405입니다."
+          },
+          {
+            "q": "영국까지 DDP로 보낼 수 있나요?",
+            "a": "포워더를 통해 DDP 견적이 가능하지만, 영국 구매자는 대개 자사 EORI로 DAP를 택해 부가세를 자기 신고에 넣습니다. 둘 다 가능하니 예약 전에 알려 주십시오."
+          },
+          {
+            "q": "영국 야외 사인에 필요한 IP는?",
+            "a": "전면 발광 박스는 IP65가 실무 하한이고, 해안이나 비바람이 치는 곳은 IP67입니다. 먼저 망가지는 것은 렌즈가 아니라 케이블 인입구입니다."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ca",
+    "order": 3,
+    "slug": "canada",
+    "name": {
+      "en": "Canada",
+      "zh": "加拿大",
+      "ar": "كندا",
+      "es": "Canadá",
+      "ru": "Канада",
+      "de": "Kanada",
+      "fr": "Canada",
+      "ja": "カナダ",
+      "ko": "캐나다"
+    },
+    "currency": "CAD",
+    "mains": "120 V · 60 Hz · CSA plug",
+    "certs": "cUL / CSA C22.2 No. 250.0 · ICES-003",
+    "transit": "32–38",
+    "ports": "Vancouver · Prince Rupert · Montreal",
+    "duty": "HTS 9405.42 · GST/HST 5%",
+    "copy": {
+      "en": {
+        "title": "LED Modules for Canadian Sign Shops — cUL/CSA, 120 V, 32–38 Days",
+        "desc": "120 V 60 Hz boxes with cUL or CSA C22.2 No. 250.0 components, ICES-003 drivers, HTS 9405.42, GST 5%, and 32–38 days to Vancouver, Prince Rupert or Montreal.",
+        "h1": "Injection LED modules and light box bars for the Canadian sign trade",
+        "lead": "Canada looks like the US on the wall and behaves differently at the border: a Canadian listing mark, a bilingual label, and a longer sea leg. Those three decide more orders than price does.",
+        "sections": [
+          {
+            "h": "cUL or CSA — a US-only listing is not enough",
+            "p": "The province inspects against the Canadian Electrical Code, so the module needs a cUL or CSA mark, not just UL. We supply the module sheet with the cUL file number and the driver’s CSA certificate as one package; split across two suppliers is where the inspection stalls."
+          },
+          {
+            "h": "Bilingual labels, and a French file if you sell in Quebec",
+            "p": "Cartons and instructions need English and French. In Quebec, expect the buyer to ask for the French datasheet as well as the label. We print both languages on the carton, and keep the model code identical across languages."
+          },
+          {
+            "h": "Thirty-eight days to Vancouver, then rail",
+            "p": "Plan 32 to 38 days to Vancouver or Prince Rupert and 4 to 6 days by rail to Toronto. GST is 5%, HST is 13% in Ontario and 15% in the Maritimes, and both are recoverable if you are registered."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Will a UL listed module pass in Canada?",
+            "a": "Not on its own. The Canadian Electrical Code wants a cUL or CSA mark, so ask for a dual-listed component with the cUL file number on the sheet."
+          },
+          {
+            "q": "Do labels have to be bilingual?",
+            "a": "For consumer-facing packaging, yes: English and French. For trade goods the buyer usually still wants both, and Quebec buyers ask for the French datasheet."
+          },
+          {
+            "q": "What tax do I pay at the border?",
+            "a": "GST 5%, or HST where it applies (13% Ontario, 15% Maritimes). Both are recoverable input tax credits if you are GST-registered."
+          },
+          {
+            "q": "How long from Shenzhen to Toronto door to door?",
+            "a": "About 32 to 38 days to Vancouver plus 4 to 6 by rail, so 38 to 45 days door to door. Air is 5 to 7 days if a job cannot wait."
+          }
+        ]
+      },
+      "zh": {
+        "title": "加拿大招牌厂 LED 模组——cUL/CSA、120 V、32–38 天",
+        "desc": "120 V 60 Hz 灯箱，用 cUL 或 CSA C22.2 No. 250.0 认可元件、ICES-003 电源，HTS 9405.42，GST 5%，32–38 天到温哥华、鲁珀特王子港或蒙特利尔。",
+        "h1": "给加拿大招牌行业的注塑 LED 模组与灯箱灯条",
+        "lead": "加拿大在墙上看着像美国，到了边境就完全两回事：要加拿大的认证标、要双语标签、海上还多走几天。这三件事比价格更能决定订单。",
+        "sections": [
+          {
+            "h": "cUL 或 CSA——只有 UL 不够",
+            "p": "各省按加拿大电气规范验收，模组要有 cUL 或 CSA 标，光有 UL 不行。我们把带 cUL 档案号的模组资料和电源的 CSA 证书打成一套给；分两家供，正是验收卡住的地方。"
+          },
+          {
+            "h": "双语标签；卖到魁北克还要法语文件",
+            "p": "外箱和说明书要英文加法文。魁北克的买家还会要法语规格书，不只是标签。我们箱上两种语言都印，型号代码在各语言版本里保持一致。"
+          },
+          {
+            "h": "到温哥华 38 天，之后走铁路",
+            "p": "到温哥华或鲁珀特王子港按 32 到 38 天排，铁路到多伦多再 4 到 6 天。GST 5%，HST 安省 13%、海洋省 15%，有登记都可抵扣。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "UL 认证的模组在加拿大能用吗？",
+            "a": "单独不行。加拿大电气规范要 cUL 或 CSA 标，所以要双认证元件，资料上要带 cUL 档案号。"
+          },
+          {
+            "q": "标签一定要双语吗？",
+            "a": "面向消费者的包装要，英文加法文。工业品买家通常也要两种，魁北克买家还会要法语规格书。"
+          },
+          {
+            "q": "边境要交什么税？",
+            "a": "GST 5%，适用处交 HST（安省 13%、海洋省 15%）。有 GST 登记都可作为进项税抵扣。"
+          },
+          {
+            "q": "深圳到多伦多门到门多久？",
+            "a": "到温哥华 32 到 38 天，加铁路 4 到 6 天，门到门约 38 到 45 天。急单走空运 5 到 7 天。"
+          }
+        ]
+      },
+      "ar": {
+        "title": "وحدات LED لمحلات اللافتات في كندا — cUL/CSA وجهد 120 فولت ومن 32 إلى 38 يومًا",
+        "desc": "صناديق 120 فولت و60 هرتز بمكوّنات cUL أو CSA C22.2 No. 250.0، ومصادر ICES-003، وHTS 9405.42، وGST 5%، ومن 32 إلى 38 يومًا إلى فانكوفر أو مونتريال.",
+        "h1": "وحدات LED بالحقن وشرائط صناديق إضاءة لتجارة اللافتات في كندا",
+        "lead": "كندا تشبه الولايات المتحدة على الحائط وتختلف تمامًا عند الحدود: علامة اعتماد كندية، وملصق بلغتين، وبحر أطول. هذه الثلاثة تحدد طلبات أكثر من السعر.",
+        "sections": [
+          {
+            "h": "cUL أو CSA — شهادة أمريكية وحدها لا تكفي",
+            "p": "تفتّش المقاطعة وفق القانون الكهربائي الكندي، فتحتاج الوحدة علامة cUL أو CSA لا UL فقط. نرسل ورقة الوحدة برقم ملف cUL وشهادة CSA للمصدر في حزمة واحدة؛ وتوزيعهما على مورّدين هو ما يوقف الفحص."
+          },
+          {
+            "h": "ملصقات بلغتين، وملف فرنسي إن بِعت في كيبيك",
+            "p": "الكراتين والتعليمات تحتاج الإنجليزية والفرنسية. وفي كيبيك يتوقع المشتري صحيفة بيانات فرنسية لا ملصقًا فقط. نطبع اللغتين على الكرتون ونُبقي رمز الطراز واحدًا في كل اللغات."
+          },
+          {
+            "h": "من 32 إلى 38 يومًا إلى فانكوفر ثم بالسكة",
+            "p": "احسب من 32 إلى 38 يومًا إلى فانكوفر أو برينس روبرت، ثم من 4 إلى 6 أيام بالسكة إلى تورونتو. GST 5%، وHST 13% في أونتاريو و15% في المقاطعات البحرية، وكلاهما قابل للاسترداد إن كنت مسجلًا."
+          }
+        ],
+        "faq": [
+          {
+            "q": "هل تُقبل وحدة بشهادة UL في كندا؟",
+            "a": "لا بمفردها. القانون الكهربائي الكندي يطلب علامة cUL أو CSA، فاطلب مكوّنًا مزدوج الاعتماد برقم ملف cUL على الورقة."
+          },
+          {
+            "q": "هل يجب أن تكون الملصقات بلغتين؟",
+            "a": "لتغليف المستهلك نعم: إنجليزية وفرنسية. وفي السلع الصناعية يطلب المشتري عادة الاثنتين، ومشتري كيبيك يطلب الصحيفة الفرنسية."
+          },
+          {
+            "q": "أي ضريبة أدفع عند الحدود؟",
+            "a": "GST 5%، أو HST حيث تسري: 13% في أونتاريو و15% في المقاطعات البحرية، وكلتاهما رصيد ضريبي قابل للاسترداد إن كنت مسجلًا."
+          },
+          {
+            "q": "كم يستغرق الشحن من شنتشن إلى تورونتو بابًا لباب؟",
+            "a": "نحو 32 إلى 38 يومًا إلى فانكوفر ثم 4 إلى 6 أيام بالسكة، أي 38 إلى 45 يومًا بابًا لباب. والجو 5 إلى 7 أيام للطلبات العاجلة."
+          }
+        ]
+      },
+      "es": {
+        "title": "Módulos LED para rótulos en Canadá — cUL/CSA, 120 V, 32–38 días",
+        "desc": "Cajas a 120 V 60 Hz con componentes cUL o CSA C22.2 No. 250.0, fuentes ICES-003, HTS 9405.42, GST 5% y 32–38 días a Vancouver, Prince Rupert o Montreal.",
+        "h1": "Módulos LED de inyección y barras para cajas de luz para el sector de rótulos de Canadá",
+        "lead": "Canadá se parece a EE. UU. en la pared y cambia en la aduana: marca de certificación canadiense, etiqueta bilingüe y una travesía más larga. Esas tres cosas deciden más pedidos que el precio.",
+        "sections": [
+          {
+            "h": "cUL o CSA: una certificación solo estadounidense no basta",
+            "p": "La provincia inspecciona contra el Código Eléctrico Canadiense, así que el módulo necesita marca cUL o CSA, no solo UL. Entregamos la hoja del módulo con el número de archivo cUL y el certificado CSA de la fuente en un solo paquete; repartirlo entre dos proveedores es donde se atasca la inspección."
+          },
+          {
+            "h": "Etiquetas bilingües y ficha en francés si vende en Quebec",
+            "p": "Las cajas y las instrucciones necesitan inglés y francés. En Quebec el comprador pedirá también la ficha técnica en francés. Imprimimos los dos idiomas en la caja y mantenemos el código de modelo igual en todos los idiomas."
+          },
+          {
+            "h": "Treinta y ocho días a Vancouver, luego ferrocarril",
+            "p": "Cuente 32 a 38 días a Vancouver o Prince Rupert y 4 a 6 por ferrocarril a Toronto. El GST es 5%, el HST 13% en Ontario y 15% en las Marítimas, y ambos se recuperan si está registrado."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Un módulo con UL pasa en Canadá?",
+            "a": "No por sí solo. El Código Eléctrico Canadiense exige marca cUL o CSA, así que pida un componente de doble certificación con el número de archivo cUL en la hoja."
+          },
+          {
+            "q": "¿Las etiquetas tienen que ser bilingües?",
+            "a": "Para envases de consumo sí, inglés y francés. En mercancía industrial el comprador suele querer ambas, y en Quebec también la ficha en francés."
+          },
+          {
+            "q": "¿Qué impuesto pago en frontera?",
+            "a": "GST 5%, o HST donde aplica (13% Ontario, 15% Marítimas). Ambos son créditos fiscales recuperables si está registrado."
+          },
+          {
+            "q": "¿Cuánto tarda Shenzhen–Toronto puerta a puerta?",
+            "a": "Unos 32 a 38 días a Vancouver más 4 a 6 por ferrocarril: 38 a 45 días puerta a puerta. Por avión, 5 a 7 días si el trabajo no espera."
+          }
+        ]
+      },
+      "ru": {
+        "title": "LED-модули для вывесок в Канаде — cUL/CSA, 120 В, 32–38 дней",
+        "desc": "Короба 120 В 60 Гц с компонентами cUL или CSA C22.2 No. 250.0, блоки ICES-003, HTS 9405.42, GST 5% и 32–38 дней до Ванкувера, Принс-Руперта или Монреаля.",
+        "h1": "Литые LED-модули и ленты для световых коробов для канадских мастерских",
+        "lead": "На стене Канада похожа на США, а на границе ведёт себя иначе: канадская маркировка, двуязычная этикетка и более длинный морской участок. Эти три вещи решают больше заказов, чем цена.",
+        "sections": [
+          {
+            "h": "cUL или CSA — одной американской сертификации мало",
+            "p": "Провинция проверяет по Канадскому электрическому кодексу, поэтому модулю нужна маркировка cUL или CSA, а не только UL. Мы отдаём лист модуля с номером файла cUL и сертификат CSA на блок одним пакетом; разделение на двух поставщиков — как раз то место, где встаёт приёмка."
+          },
+          {
+            "h": "Двуязычные этикетки и французский файл для Квебека",
+            "p": "На коробках и в инструкциях нужны английский и французский. В Квебеке покупатель попросит и французский техлист, не только этикетку. Мы печатаем оба языка на коробке и держим код модели одинаковым во всех языках."
+          },
+          {
+            "h": "Тридцать восемь дней до Ванкувера, затем железная дорога",
+            "p": "Считайте 32–38 дней до Ванкувера или Принс-Руперта и 4–6 дней по железной дороге до Торонто. GST 5%, HST 13% в Онтарио и 15% в Приморских провинциях, оба возвращаются при регистрации."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Пройдёт ли модуль с UL в Канаде?",
+            "a": "Сам по себе нет. Канадский электрический кодекс требует маркировку cUL или CSA, поэтому просите компонент с двойной сертификацией и номером файла cUL в листе."
+          },
+          {
+            "q": "Обязательны ли двуязычные этикетки?",
+            "a": "Для потребительской упаковки да: английский и французский. В промышленных товарах покупатель обычно тоже хочет оба, а в Квебеке — ещё и французский техлист."
+          },
+          {
+            "q": "Какой налог платится на границе?",
+            "a": "GST 5% или HST там, где он действует: 13% Онтарио, 15% Приморские провинции. Оба принимаются к вычету при регистрации."
+          },
+          {
+            "q": "Сколько Шэньчжэнь — Торонто «от двери до двери»?",
+            "a": "Около 32–38 дней до Ванкувера плюс 4–6 по железной дороге, итого 38–45 дней. Авиа — 5–7 дней, если заказ не ждёт."
+          }
+        ]
+      },
+      "de": {
+        "title": "LED-Module für Schilderbetriebe in Kanada — cUL/CSA, 120 V, 32–38 Tage",
+        "desc": "120-V-60-Hz-Kästen mit cUL- oder CSA-C22.2-No.-250.0-Komponenten, ICES-003-Netzteilen, HTS 9405.42, GST 5% und 32–38 Tage nach Vancouver, Prince Rupert oder Montreal.",
+        "h1": "Spritzgegossene LED-Module und Lichtkastenleisten für den kanadischen Schilderbau",
+        "lead": "An der Wand sieht Kanada aus wie die USA und verhält sich an der Grenze anders: kanadische Prüfmarke, zweisprachiges Etikett und eine längere Seestrecke. Diese drei entscheiden mehr Aufträge als der Preis.",
+        "sections": [
+          {
+            "h": "cUL oder CSA — eine reine US-Zulassung genügt nicht",
+            "p": "Die Provinz prüft nach dem Canadian Electrical Code, das Modul braucht also cUL oder CSA, nicht nur UL. Wir liefern das Modulblatt mit cUL-Aktennummer und das CSA-Zertifikat des Netzteils als ein Paket; auf zwei Lieferanten verteilt ist genau die Stelle, an der die Abnahme hängt."
+          },
+          {
+            "h": "Zweisprachige Etiketten und ein französisches Datenblatt für Quebec",
+            "p": "Kartons und Anleitungen brauchen Englisch und Französisch. In Quebec verlangt der Käufer zusätzlich das französische Datenblatt. Wir drucken beide Sprachen auf den Karton und halten den Modellcode über alle Sprachen identisch."
+          },
+          {
+            "h": "Achtunddreißig Tage nach Vancouver, dann Bahn",
+            "p": "Planen Sie 32 bis 38 Tage nach Vancouver oder Prince Rupert und 4 bis 6 per Bahn nach Toronto. GST beträgt 5%, HST 13% in Ontario und 15% in den Maritimes, beide bei Registrierung erstattbar."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Kommt ein UL-Modul in Kanada durch?",
+            "a": "Nicht allein. Der Canadian Electrical Code verlangt cUL oder CSA, verlangen Sie also eine doppelt zugelassene Komponente mit cUL-Aktennummer auf dem Blatt."
+          },
+          {
+            "q": "Müssen die Etiketten zweisprachig sein?",
+            "a": "Bei Verbraucherverpackungen ja: Englisch und Französisch. Im Handelswarengeschäft will der Käufer meist beide, in Quebec zusätzlich das französische Datenblatt."
+          },
+          {
+            "q": "Welche Steuer fällt an der Grenze an?",
+            "a": "GST 5% oder HST wo anwendbar (13% Ontario, 15% Maritimes). Beide sind bei Registrierung als Vorsteuer abziehbar."
+          },
+          {
+            "q": "Wie lange Shenzhen–Toronto Tür zu Tür?",
+            "a": "Etwa 32 bis 38 Tage nach Vancouver plus 4 bis 6 per Bahn, also 38 bis 45 Tage. Per Luft 5 bis 7 Tage, wenn der Auftrag nicht warten kann."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Modules LED pour enseignistes au Canada — cUL/CSA, 120 V, 32–38 jours",
+        "desc": "Caissons 120 V 60 Hz avec composants cUL ou CSA C22.2 No. 250.0, alimentations ICES-003, HTS 9405.42, GST 5% et 32–38 jours vers Vancouver, Prince Rupert ou Montréal.",
+        "h1": "Modules LED injectés et barres pour caissons lumineux pour l’enseigne canadienne",
+        "lead": "Au mur, le Canada ressemble aux États-Unis ; à la frontière, il se comporte autrement : marque de certification canadienne, étiquette bilingue et traversée plus longue. Ces trois points décident plus de commandes que le prix.",
+        "sections": [
+          {
+            "h": "cUL ou CSA : une certification américaine seule ne suffit pas",
+            "p": "La province inspecte selon le Code canadien de l’électricité : le module doit porter cUL ou CSA, pas seulement UL. Nous fournissons la fiche du module avec le numéro de dossier cUL et le certificat CSA de l’alimentation en un seul lot ; réparti entre deux fournisseurs, c’est précisément là que l’inspection bloque."
+          },
+          {
+            "h": "Étiquettes bilingues et fiche en français pour le Québec",
+            "p": "Cartons et notices exigent l’anglais et le français. Au Québec, l’acheteur demandera aussi la fiche technique en français. Nous imprimons les deux langues sur le carton et gardons le code modèle identique dans toutes les langues."
+          },
+          {
+            "h": "Trente-huit jours jusqu’à Vancouver, puis le rail",
+            "p": "Comptez 32 à 38 jours jusqu’à Vancouver ou Prince Rupert et 4 à 6 en train jusqu’à Toronto. La GST est de 5%, la HST de 13% en Ontario et 15% dans les Maritimes, toutes deux récupérables si vous êtes inscrit."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Un module UL passe-t-il au Canada ?",
+            "a": "Pas seul. Le Code canadien de l’électricité exige cUL ou CSA : demandez un composant doublement certifié avec le numéro de dossier cUL sur la fiche."
+          },
+          {
+            "q": "Les étiquettes doivent-elles être bilingues ?",
+            "a": "Pour l’emballage grand public oui : anglais et français. En marchandise professionnelle, l’acheteur veut généralement les deux, et au Québec la fiche en français en plus."
+          },
+          {
+            "q": "Quelle taxe à la frontière ?",
+            "a": "GST 5%, ou HST selon la province (13% Ontario, 15% Maritimes). Les deux sont récupérables en crédit de taxe sur les intrants si vous êtes inscrit."
+          },
+          {
+            "q": "Combien de temps Shenzhen–Toronto porte à porte ?",
+            "a": "Environ 32 à 38 jours jusqu’à Vancouver plus 4 à 6 par rail, soit 38 à 45 jours. Par avion, 5 à 7 jours si le chantier ne peut pas attendre."
+          }
+        ]
+      },
+      "ja": {
+        "title": "カナダのサイン業者向け LED モジュール — cUL/CSA・120 V・32〜38 日",
+        "desc": "120 V 60 Hz のライトボックス。cUL または CSA C22.2 No. 250.0 の部品、ICES-003 電源、HTS 9405.42、GST 5%、バンクーバー／プリンスルパート／モントリオールまで 32〜38 日。",
+        "h1": "カナダのサイン業界向け 射出成型 LED モジュールとライトボックスバー",
+        "lead": "壁の上では米国に似ていて、国境では別物です。カナダの認定マーク、二言語ラベル、そして長い海上区間。この 3 点が価格以上に受注を決めます。",
+        "sections": [
+          {
+            "h": "cUL か CSA。米国のみの認定では足りない",
+            "p": "州の検査は Canadian Electrical Code に基づくため、モジュールには UL だけでなく cUL または CSA のマークが必要です。cUL ファイル番号入りのモジュール資料と電源の CSA 証明書を一括でお渡しします。2 社に分けると、そこが検査で止まる箇所になります。"
+          },
+          {
+            "h": "二言語ラベル、ケベック向けはフランス語資料も",
+            "p": "カートンと取扱説明は英語とフランス語が必要です。ケベックの買い手はラベルだけでなくフランス語のデータシートも求めます。当社はカートンに両言語を印刷し、型番は全言語で同一に保ちます。"
+          },
+          {
+            "h": "バンクーバーまで 38 日、そこから鉄道",
+            "p": "バンクーバーまたはプリンスルパートまで 32〜38 日、トロントまで鉄道で 4〜6 日を見ます。GST は 5%、HST はオンタリオ 13%・沿海州 15% で、登録があればいずれも還付されます。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "UL 認定モジュールはカナダで通りますか。",
+            "a": "単独では通りません。Canadian Electrical Code は cUL または CSA を求めるため、cUL ファイル番号が記載された二重認定部品を依頼してください。"
+          },
+          {
+            "q": "ラベルは二言語必須ですか。",
+            "a": "消費者向け包装は英語とフランス語が必要です。業務用でも両方を求められることが多く、ケベックではフランス語のデータシートも必要です。"
+          },
+          {
+            "q": "国境でどんな税を払いますか。",
+            "a": "GST 5%、該当すれば HST（オンタリオ 13%、沿海州 15%）。登録があればいずれも仕入税額控除の対象です。"
+          },
+          {
+            "q": "深センからトロントまでドアツードアは。",
+            "a": "バンクーバーまで 32〜38 日、鉄道 4〜6 日で計 38〜45 日。工期が待てない場合は空輸で 5〜7 日です。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "캐나다 사인 업체용 LED 모듈 — cUL/CSA, 120 V, 32~38일",
+        "desc": "120 V 60 Hz 라이트박스. cUL 또는 CSA C22.2 No. 250.0 부품, ICES-003 전원, HTS 9405.42, GST 5%, 밴쿠버·프린스루퍼트·몬트리올까지 32~38일.",
+        "h1": "캐나다 사인 업계를 위한 사출 LED 모듈과 라이트박스 바",
+        "lead": "벽에 걸린 모습은 미국과 비슷하지만 국경에서는 다릅니다. 캐나다 인증 마크, 이중 언어 라벨, 더 긴 해상 구간. 이 세 가지가 가격보다 주문을 더 많이 가릅니다.",
+        "sections": [
+          {
+            "h": "cUL 또는 CSA, 미국 인증만으로는 부족",
+            "p": "주 검사는 Canadian Electrical Code를 따르므로 모듈에 UL만이 아니라 cUL 또는 CSA 마크가 필요합니다. cUL 파일 번호가 있는 모듈 자료와 전원의 CSA 인증서를 한 묶음으로 드립니다. 두 공급사로 나누면 바로 그 지점에서 검사가 멈춥니다."
+          },
+          {
+            "h": "이중 언어 라벨, 퀘벡은 프랑스어 자료도",
+            "p": "카톤과 설명서에 영어와 프랑스어가 필요합니다. 퀘벡 구매자는 라벨뿐 아니라 프랑스어 데이터시트도 요구합니다. 카톤에 두 언어를 인쇄하고 모델 코드는 모든 언어에서 동일하게 유지합니다."
+          },
+          {
+            "h": "밴쿠버까지 38일, 그다음 철도",
+            "p": "밴쿠버나 프린스루퍼트까지 32~38일, 토론토까지 철도 4~6일을 잡으십시오. GST는 5%, HST는 온타리오 13%·대서양주 15%이며 등록 시 모두 환급됩니다."
+          }
+        ],
+        "faq": [
+          {
+            "q": "UL 인증 모듈이 캐나다에서 통하나요?",
+            "a": "단독으로는 안 됩니다. Canadian Electrical Code는 cUL 또는 CSA를 요구하므로 cUL 파일 번호가 적힌 이중 인증 부품을 요청하십시오."
+          },
+          {
+            "q": "라벨은 꼭 이중 언어여야 하나요?",
+            "a": "소비자 포장은 영어와 프랑스어가 필요합니다. 산업재도 대개 둘 다 요구하며, 퀘벡은 프랑스어 데이터시트도 필요합니다."
+          },
+          {
+            "q": "국경에서 어떤 세금을 내나요?",
+            "a": "GST 5%, 해당 지역은 HST(온타리오 13%, 대서양주 15%)입니다. 등록 사업자는 모두 매입세액 공제가 됩니다."
+          },
+          {
+            "q": "선전에서 토론토까지 도어 투 도어는?",
+            "a": "밴쿠버까지 32~38일, 철도 4~6일로 총 38~45일입니다. 일정이 급하면 항공 5~7일입니다."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "au",
+    "order": 4,
+    "slug": "australia",
+    "name": {
+      "en": "Australia",
+      "zh": "澳大利亚",
+      "ar": "أستراليا",
+      "es": "Australia",
+      "ru": "Австралия",
+      "de": "Australien",
+      "fr": "Australie",
+      "ja": "オーストラリア",
+      "ko": "호주"
+    },
+    "currency": "AUD",
+    "mains": "230 V · 50 Hz · AS/NZS 3112",
+    "certs": "RCM · AS/NZS 60598 · AS/NZS 61347",
+    "transit": "16–20",
+    "ports": "Sydney · Melbourne · Brisbane",
+    "duty": "ATS 9405 · GST 10%",
+    "copy": {
+      "en": {
+        "title": "LED Modules for Australian Sign Makers — RCM, 230 V, 16–20 Days",
+        "desc": "230 V 50 Hz boxes for Australia: RCM marking, AS/NZS 60598 and 61347 evidence, ISPM 15 timber, 10% GST and 16–20 days to Sydney, Melbourne or Brisbane.",
+        "h1": "Injection LED modules and light box bars for Australian sign makers",
+        "lead": "Australia is the fastest sea lane we run and the strictest on the dock: RCM before it lands, ISPM 15 on the pallet, and a quarantine inspector who will open a carton for a wood shaving.",
+        "sections": [
+          {
+            "h": "RCM is a claim you have to be able to support",
+            "p": "The RCM mark is self-declared, but the importer holds the evidence: AS/NZS 60598 for the luminaire, AS/NZS 61347 for the driver, and an EMC report. We send the test reports with the shipment so the file exists before a retailer or a certifier asks."
+          },
+          {
+            "h": "ISPM 15 and a clean pallet",
+            "p": "Timber packaging needs the ISPM 15 stamp, and DAFF will charge for fumigation if soil or bark is found. We ship on heat-treated pallets and photograph the stamp; the cost of one hold is more than a year of compliant pallets."
+          },
+          {
+            "h": "Twenty days to Sydney, and the cheapest lane we run",
+            "p": "Plan 16 to 20 days to Sydney, Melbourne or Brisbane. GST is 10% at the border, duty under 9405 is usually free, and the low freight makes a mixed first order — modules, drivers, cable — cheaper than three separate shipments."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Do I need RCM for LED modules in Australia?",
+            "a": "For the assembled luminaire, yes: RCM plus AS/NZS 60598 evidence. The module and driver sit inside that claim, so ask for the driver’s AS/NZS 61347 report as well."
+          },
+          {
+            "q": "Will my pallets be rejected at the wharf?",
+            "a": "Only if the timber lacks an ISPM 15 stamp or carries bark and soil. We ship heat-treated pallets with the stamp photographed, which is what DAFF checks first."
+          },
+          {
+            "q": "What duty and tax apply?",
+            "a": "GST 10% at the border, recoverable if you are registered. Most 9405 lines enter duty-free under the Australian Tariff, but confirm the concessional item with your broker."
+          },
+          {
+            "q": "Why is Australia faster than Europe?",
+            "a": "Direct services from Shenzhen and Ningbo to Sydney and Melbourne run 16 to 20 days with few transhipments. Europe adds a transhipment and a longer leg, which is where the extra two weeks come from."
+          }
+        ]
+      },
+      "zh": {
+        "title": "澳大利亚招牌厂 LED 模组——RCM、230 V、16–20 天",
+        "desc": "面向澳洲的 230 V 50 Hz 灯箱：RCM 标志、AS/NZS 60598 与 61347 检测证据、ISPM 15 木包装、10% GST，16–20 天到悉尼、墨尔本或布里斯班。",
+        "h1": "给澳大利亚招牌厂的注塑 LED 模组与灯箱灯条",
+        "lead": "澳洲是我们跑得最快的一条海运线，也是码头查得最严的一条：落地前要有 RCM，托盘要有 ISPM 15，检疫官会为一片木屑开箱。",
+        "sections": [
+          {
+            "h": "RCM 是自我声明，但证据得拿得出来",
+            "p": "RCM 是自我声明，可证据在进口商手上：灯具看 AS/NZS 60598，电源看 AS/NZS 61347，外加 EMC 报告。我们把检测报告随货发，这样零售商或认证机构来问之前，档案就已经在了。"
+          },
+          {
+            "h": "ISPM 15 与干净托盘",
+            "p": "木包装要有 ISPM 15 章，查到泥土或树皮，DAFF 会收熏蒸费。我们用热处理托盘出运，并把章拍照留档；被扣一次的成本，比一年合规托盘还贵。"
+          },
+          {
+            "h": "到悉尼 20 天，也是我们最便宜的一条线",
+            "p": "到悉尼、墨尔本或布里斯班按 16 到 20 天排。边境交 10% GST，9405 项下多数免税；运费低，所以首单混装——模组、电源、线材——比分三次发更省。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "澳洲的 LED 模组要 RCM 吗？",
+            "a": "整灯要：RCM 加 AS/NZS 60598 的证据。模组和电源在这个声明里面，所以要一并要电源的 AS/NZS 61347 报告。"
+          },
+          {
+            "q": "托盘会在码头被拒吗？",
+            "a": "只有当木材没有 ISPM 15 章，或带树皮、泥土时。我们用热处理托盘并拍下章，这是 DAFF 最先查的。"
+          },
+          {
+            "q": "关税和税怎么算？",
+            "a": "边境 10% GST，有登记可抵扣。9405 项下多数按澳洲税则免税入境，但优惠税号请让货代确认。"
+          },
+          {
+            "q": "为什么澳洲比欧洲快？",
+            "a": "深圳、宁波到悉尼、墨尔本有直达船，16 到 20 天且中转少。欧洲多一次中转加更长航段，多出来的两周就在这儿。"
+          }
+        ]
+      },
+      "ar": {
+        "title": "وحدات LED لصانعي اللافتات في أستراليا — RCM وجهد 230 فولت ومن 16 إلى 20 يومًا",
+        "desc": "صناديق 230 فولت و50 هرتز لأستراليا: علامة RCM، وأدلة AS/NZS 60598 و61347، وخشب ISPM 15، وGST 10%، ومن 16 إلى 20 يومًا إلى سيدني أو ملبورن أو بريزبن.",
+        "h1": "وحدات LED بالحقن وشرائط صناديق إضاءة لصانعي اللافتات في أستراليا",
+        "lead": "أستراليا أسرع خط بحري نشغله وأشدّه تفتيشًا على الرصيف: RCM قبل الوصول، وISPM 15 على المنصة، ومفتش حجر صحي يفتح كرتونًا من أجل نشارة خشب.",
+        "sections": [
+          {
+            "h": "RCM إقرار توقّعه أنت، لكن الدليل عند المستورد",
+            "p": "علامة RCM إقرار ذاتي، لكن المستورد يحمل الأدلة: AS/NZS 60598 للوحدة المضيئة، وAS/NZS 61347 للمصدر، وتقرير توافق كهرومغناطيسي. نرسل تقارير الاختبار مع الشحنة ليكون الملف جاهزًا قبل أن يطلبه بائع تجزئة أو جهة اعتماد."
+          },
+          {
+            "h": "ISPM 15 ومنصة نظيفة",
+            "p": "التغليف الخشبي يحتاج ختم ISPM 15، وإذا وُجد تراب أو لحاء فستفرض DAFF رسوم تبخير. نشحن على منصات معالَجة حراريًا ونصوّر الختم؛ كلفة توقيف واحد تزيد على سنة من منصات مطابقة."
+          },
+          {
+            "h": "عشرون يومًا إلى سيدني، وهو أرخص خط نشغله",
+            "p": "احسب من 16 إلى 20 يومًا إلى سيدني أو ملبورن أو بريزبن. GST 10% عند الحدود، والرسوم تحت 9405 معفاة عادة، والشحن المنخفض يجعل أول طلب مختلطًا — وحدات ومصادر وكبل — أرخص من ثلاث شحنات منفصلة."
+          }
+        ],
+        "faq": [
+          {
+            "q": "هل أحتاج RCM لوحدات LED في أستراليا؟",
+            "a": "للوحدة المجمّعة نعم: RCM مع دليل AS/NZS 60598. والوحدة والمصدر داخل هذا الإقرار، فاطلب أيضًا تقرير AS/NZS 61347 للمصدر."
+          },
+          {
+            "q": "هل تُرفض منصاتي على الرصيف؟",
+            "a": "فقط إذا كان الخشب بلا ختم ISPM 15 أو يحمل لحاءً وترابًا. نشحن منصات معالَجة حراريًا بصورة للختم، وهذا أول ما تفحصه DAFF."
+          },
+          {
+            "q": "ما الرسوم والضرائب؟",
+            "a": "GST 10% عند الحدود ويُسترد إن كنت مسجلًا. معظم بنود 9405 تدخل معفاة تحت التعريفة الأسترالية، لكن أكّد البند التفضيلي مع وسيطك."
+          },
+          {
+            "q": "لماذا أستراليا أسرع من أوروبا؟",
+            "a": "خدمات مباشرة من شنتشن ونينغبو إلى سيدني وملبورن في 16 إلى 20 يومًا بقليل من النقل الوسيط. أوروبا تضيف نقلًا وسيطًا ومسافة أطول، ومن هنا يأتي الأسبوعان الإضافيان."
+          }
+        ]
+      },
+      "es": {
+        "title": "Módulos LED para rótulos en Australia — RCM, 230 V, 16–20 días",
+        "desc": "Cajas de 230 V 50 Hz para Australia: marcado RCM, evidencias AS/NZS 60598 y 61347, madera ISPM 15, GST 10% y 16–20 días a Sídney, Melbourne o Brisbane.",
+        "h1": "Módulos LED de inyección y barras para cajas de luz para talleres de rótulos de Australia",
+        "lead": "Australia es la ruta marítima más rápida que operamos y la más estricta en el muelle: RCM antes de llegar, ISPM 15 en el palé y un inspector de cuarentena que abre una caja por una viruta.",
+        "sections": [
+          {
+            "h": "RCM es una declaración que hay que poder sostener",
+            "p": "La marca RCM es autodeclarada, pero el importador guarda la evidencia: AS/NZS 60598 para la luminaria, AS/NZS 61347 para la fuente y un informe EMC. Enviamos los informes con el embarque para que el expediente exista antes de que lo pida un minorista o un certificador."
+          },
+          {
+            "h": "ISPM 15 y un palé limpio",
+            "p": "El embalaje de madera necesita el sello ISPM 15, y el DAFF cobra la fumigación si encuentra tierra o corteza. Enviamos sobre palés tratados térmicamente y fotografiamos el sello: el coste de una retención supera un año de palés conformes."
+          },
+          {
+            "h": "Veinte días a Sídney, y la ruta más barata que hacemos",
+            "p": "Cuente 16 a 20 días a Sídney, Melbourne o Brisbane. El GST es 10% en frontera, el arancel bajo 9405 suele ser cero, y el flete bajo hace que un primer pedido mixto —módulos, fuentes, cable— salga más barato que tres envíos separados."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Necesito RCM para módulos LED en Australia?",
+            "a": "Para la luminaria montada sí: RCM más evidencia AS/NZS 60598. El módulo y la fuente van dentro de esa declaración, así que pida también el informe AS/NZS 61347 de la fuente."
+          },
+          {
+            "q": "¿Me rechazarán los palés en el muelle?",
+            "a": "Solo si la madera no tiene sello ISPM 15 o lleva corteza y tierra. Enviamos palés tratados térmicamente con el sello fotografiado, que es lo primero que mira el DAFF."
+          },
+          {
+            "q": "¿Qué arancel e impuestos aplican?",
+            "a": "GST 10% en frontera, recuperable si está registrado. Casi todas las líneas 9405 entran libres según el arancel australiano, pero confirme la partida concesional con su agente."
+          },
+          {
+            "q": "¿Por qué Australia es más rápida que Europa?",
+            "a": "Los servicios directos de Shenzhen y Ningbo a Sídney y Melbourne tardan 16 a 20 días con pocos transbordos. Europa añade un transbordo y un tramo más largo: de ahí las dos semanas extra."
+          }
+        ]
+      },
+      "ru": {
+        "title": "LED-модули для вывесок в Австралии — RCM, 230 В, 16–20 дней",
+        "desc": "Короба 230 В 50 Гц для Австралии: маркировка RCM, доказательства AS/NZS 60598 и 61347, древесина ISPM 15, GST 10% и 16–20 дней до Сиднея, Мельбурна или Брисбена.",
+        "h1": "Литые LED-модули и ленты для световых коробов для австралийских мастерских",
+        "lead": "Австралия — самая быстрая морская линия, которую мы ведём, и самая строгая на причале: RCM до прихода, ISPM 15 на паллете и карантинный инспектор, который вскроет коробку из-за щепки.",
+        "sections": [
+          {
+            "h": "RCM — заявление, которое надо уметь подтвердить",
+            "p": "Маркировка RCM самодекларируется, но доказательства хранит импортёр: AS/NZS 60598 на светильник, AS/NZS 61347 на драйвер и отчёт по ЭМС. Мы отправляем протоколы вместе с грузом, чтобы дело существовало до вопроса розницы или органа сертификации."
+          },
+          {
+            "h": "ISPM 15 и чистая паллета",
+            "p": "Деревянная упаковка требует штампа ISPM 15, а DAFF возьмёт плату за фумигацию при находке земли или коры. Мы грузим на термообработанные паллеты и фотографируем штамп: стоимость одной задержки больше года compliant-паллет."
+          },
+          {
+            "h": "Двадцать дней до Сиднея — и самая дешёвая наша линия",
+            "p": "Считайте 16–20 дней до Сиднея, Мельбурна или Брисбена. GST 10% на границе, пошлина по 9405 обычно нулевая, а низкий фрахт делает первый смешанный заказ — модули, драйверы, кабель — дешевле трёх отдельных отправок."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Нужен ли RCM для LED-модулей в Австралии?",
+            "a": "Для собранного светильника да: RCM плюс доказательства AS/NZS 60598. Модуль и драйвер входят в это заявление, поэтому просите и отчёт AS/NZS 61347 на драйвер."
+          },
+          {
+            "q": "Забракуют ли паллеты на причале?",
+            "a": "Только если на древесине нет штампа ISPM 15 или есть кора и земля. Мы грузим термообработанные паллеты с фото штампа — это первое, что смотрит DAFF."
+          },
+          {
+            "q": "Какие пошлины и налоги?",
+            "a": "GST 10% на границе, возвращается при регистрации. Большинство позиций 9405 идут беспошлинно по австралийскому тарифу, но льготную строку подтвердите у брокера."
+          },
+          {
+            "q": "Почему Австралия быстрее Европы?",
+            "a": "Прямые сервисы из Шэньчжэня и Нинбо в Сидней и Мельбурн идут 16–20 дней с малым числом перегрузок. Европа добавляет перегрузку и длинный участок — отсюда лишние две недели."
+          }
+        ]
+      },
+      "de": {
+        "title": "LED-Module für australische Schilderhersteller — RCM, 230 V, 16–20 Tage",
+        "desc": "230-V-50-Hz-Kästen für Australien: RCM-Kennzeichnung, AS/NZS 60598 und 61347, ISPM-15-Holz, 10% GST und 16–20 Tage nach Sydney, Melbourne oder Brisbane.",
+        "h1": "Spritzgegossene LED-Module und Lichtkastenleisten für australische Schilderhersteller",
+        "lead": "Australien ist die schnellste Seestrecke, die wir fahren, und die strengste am Kai: RCM vor der Ankunft, ISPM 15 auf der Palette und ein Quarantäneinspektor, der wegen eines Holzspans einen Karton öffnet.",
+        "sections": [
+          {
+            "h": "RCM ist eine Erklärung, die Sie belegen können müssen",
+            "p": "Die RCM-Kennzeichnung ist Selbsterklärung, doch die Nachweise liegen beim Importeur: AS/NZS 60598 für die Leuchte, AS/NZS 61347 für das Netzteil und ein EMV-Bericht. Wir senden die Prüfberichte mit der Sendung, damit die Akte steht, bevor Handel oder Zertifizierer fragen."
+          },
+          {
+            "h": "ISPM 15 und eine saubere Palette",
+            "p": "Holzverpackung braucht den ISPM-15-Stempel, und DAFF berechnet die Begasung, wenn Erde oder Rinde gefunden wird. Wir versenden auf wärmebehandelten Paletten und fotografieren den Stempel; ein einziger Stopp kostet mehr als ein Jahr regelkonformer Paletten."
+          },
+          {
+            "h": "Zwanzig Tage nach Sydney — und unsere günstigste Strecke",
+            "p": "Planen Sie 16 bis 20 Tage nach Sydney, Melbourne oder Brisbane. GST 10% an der Grenze, Zoll unter 9405 meist frei, und die niedrige Fracht macht eine gemischte erste Order — Module, Netzteile, Kabel — billiger als drei getrennte Sendungen."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Brauche ich RCM für LED-Module in Australien?",
+            "a": "Für die montierte Leuchte ja: RCM plus AS/NZS-60598-Nachweis. Modul und Netzteil liegen in dieser Erklärung, also fordern Sie auch den AS/NZS-61347-Bericht des Netzteils."
+          },
+          {
+            "q": "Werden meine Paletten am Kai abgelehnt?",
+            "a": "Nur wenn das Holz keinen ISPM-15-Stempel trägt oder Rinde und Erde anhaftet. Wir versenden wärmebehandelte Paletten mit fotografiertem Stempel — das prüft DAFF zuerst."
+          },
+          {
+            "q": "Welcher Zoll und welche Steuer?",
+            "a": "GST 10% an der Grenze, mit Registrierung erstattbar. Die meisten 9405-Positionen laufen zollfrei nach australischem Tarif; die Vorzugsposition bestätigt Ihr Spediteur."
+          },
+          {
+            "q": "Warum ist Australien schneller als Europa?",
+            "a": "Direktdienste von Shenzhen und Ningbo nach Sydney und Melbourne brauchen 16 bis 20 Tage mit wenigen Umladungen. Europa fügt eine Umladung und eine längere Strecke hinzu — daher die zwei Wochen."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Modules LED pour enseignistes en Australie — RCM, 230 V, 16–20 jours",
+        "desc": "Caissons 230 V 50 Hz pour l’Australie : marquage RCM, preuves AS/NZS 60598 et 61347, bois ISPM 15, GST 10% et 16–20 jours vers Sydney, Melbourne ou Brisbane.",
+        "h1": "Modules LED injectés et barres pour caissons lumineux pour les enseignistes australiens",
+        "lead": "L’Australie est notre route maritime la plus rapide et la plus stricte à quai : RCM avant l’arrivée, ISPM 15 sur la palette, et un inspecteur quarantaine qui ouvre un carton pour un copeau.",
+        "sections": [
+          {
+            "h": "Le RCM est une déclaration qu’il faut pouvoir étayer",
+            "p": "Le marquage RCM est auto-déclaré, mais les preuves restent chez l’importateur : AS/NZS 60598 pour le luminaire, AS/NZS 61347 pour l’alimentation et un rapport CEM. Nous envoyons les rapports avec l’expédition pour que le dossier existe avant qu’un distributeur ou un certificateur le demande."
+          },
+          {
+            "h": "ISPM 15 et une palette propre",
+            "p": "L’emballage bois exige le cachet ISPM 15, et le DAFF facture la fumigation si l’on trouve de la terre ou de l’écorce. Nous expédions sur palettes traitées à la chaleur et photographions le cachet : une seule immobilisation coûte plus qu’un an de palettes conformes."
+          },
+          {
+            "h": "Vingt jours jusqu’à Sydney, notre route la moins chère",
+            "p": "Comptez 16 à 20 jours jusqu’à Sydney, Melbourne ou Brisbane. La GST est de 10% à la frontière, les droits sous 9405 sont généralement nuls, et le fret bas rend une première commande mixte — modules, alimentations, câble — moins chère que trois envois séparés."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Faut-il le RCM pour des modules LED en Australie ?",
+            "a": "Pour le luminaire assemblé, oui : RCM plus preuve AS/NZS 60598. Le module et l’alimentation entrent dans cette déclaration : demandez aussi le rapport AS/NZS 61347 de l’alimentation."
+          },
+          {
+            "q": "Mes palettes seront-elles refusées à quai ?",
+            "a": "Seulement si le bois n’a pas de cachet ISPM 15 ou porte écorce et terre. Nous expédions des palettes traitées à la chaleur, cachet photographié : c’est ce que le DAFF vérifie en premier."
+          },
+          {
+            "q": "Quels droits et taxes ?",
+            "a": "GST 10% à la frontière, récupérable si vous êtes inscrit. La plupart des lignes 9405 entrent en franchise selon le tarif australien ; faites confirmer la position préférentielle par votre transitaire."
+          },
+          {
+            "q": "Pourquoi l’Australie est-elle plus rapide que l’Europe ?",
+            "a": "Les services directs de Shenzhen et Ningbo vers Sydney et Melbourne font 16 à 20 jours avec peu de transbordements. L’Europe ajoute un transbordement et un tronçon plus long : d’où les deux semaines de plus."
+          }
+        ]
+      },
+      "ja": {
+        "title": "豪州サイン業者向け LED モジュール — RCM・230 V・16〜20 日",
+        "desc": "豪州向け 230 V 50 Hz ライトボックス。RCM 表示、AS/NZS 60598・61347 の証拠、ISPM 15 木材、GST 10%、シドニー／メルボルン／ブリスベンまで 16〜20 日。",
+        "h1": "豪州のサイン業者向け 射出成型 LED モジュールとライトボックスバー",
+        "lead": "豪州は当社が運ぶ海路で最速かつ、岸壁で最も厳しい路線です。着港前の RCM、パレットの ISPM 15、そして木くず 1 つで箱を開ける検疫官。",
+        "sections": [
+          {
+            "h": "RCM は自己宣言。ただし根拠を示せなければならない",
+            "p": "RCM は自己宣言ですが、証拠は輸入者が持ちます。灯具は AS/NZS 60598、電源は AS/NZS 61347、加えて EMC 報告書です。当社は試験報告書を貨物と同梱し、小売や認証機関に聞かれる前にファイルが揃うようにします。"
+          },
+          {
+            "h": "ISPM 15 と清潔なパレット",
+            "p": "木材梱包には ISPM 15 の刻印が必要で、土や樹皮が見つかれば DAFF が燻蒸費用を請求します。当社は熱処理パレットで出荷し、刻印を撮影して残します。1 回の保留費用は、1 年分の適合パレットより高くつきます。"
+          },
+          {
+            "h": "シドニーまで 20 日、当社で最も安い路線",
+            "p": "シドニー、メルボルン、ブリスベンまで 16〜20 日。国境で GST 10%、9405 項の関税は通常無税、運賃が低いため初回の混載 — モジュール、電源、ケーブル — は 3 回に分けるより安くなります。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "豪州の LED モジュールに RCM は必要ですか。",
+            "a": "組み上がった灯具には必要です。RCM と AS/NZS 60598 の証拠が要り、モジュールと電源はその宣言に含まれるため、電源の AS/NZS 61347 報告書も依頼してください。"
+          },
+          {
+            "q": "パレットは岸壁で拒否されますか。",
+            "a": "木材に ISPM 15 刻印がない、または樹皮や土が付いている場合だけです。当社は熱処理パレットで刻印を撮影して出荷します。DAFF が最初に確認する点です。"
+          },
+          {
+            "q": "関税と税はどうなりますか。",
+            "a": "国境で GST 10%（登録があれば還付）。9405 項の多くは豪州関税率表で無税ですが、優遇号は乙仲に確認してください。"
+          },
+          {
+            "q": "なぜ豪州は欧州より速いのですか。",
+            "a": "深セン・寧波からシドニー・メルボルンへの直行便が 16〜20 日、積替えも少ないためです。欧州は積替えと長い区間が加わり、その分 2 週間伸びます。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "호주 사인 업체용 LED 모듈 — RCM, 230 V, 16~20일",
+        "desc": "호주용 230 V 50 Hz 라이트박스. RCM 표시, AS/NZS 60598·61347 증빙, ISPM 15 목재, GST 10%, 시드니·멜버른·브리즈번까지 16~20일.",
+        "h1": "호주 사인 업계를 위한 사출 LED 모듈과 라이트박스 바",
+        "lead": "호주는 우리가 운영하는 가장 빠른 해상 노선이자 부두에서 가장 엄격한 곳입니다. 도착 전 RCM, 팔레트의 ISPM 15, 그리고 나무 부스러기 하나로 상자를 여는 검역관.",
+        "sections": [
+          {
+            "h": "RCM은 자체 선언이지만 근거를 대야 한다",
+            "p": "RCM은 자체 선언이지만 증빙은 수입자가 보관합니다. 등기구는 AS/NZS 60598, 전원은 AS/NZS 61347, 그리고 EMC 성적서입니다. 당사는 시험 성적서를 화물과 함께 보내 소매나 인증기관이 묻기 전에 파일이 갖춰지게 합니다."
+          },
+          {
+            "h": "ISPM 15와 깨끗한 팔레트",
+            "p": "목재 포장에는 ISPM 15 스탬프가 필요하고, 흙이나 나무껍질이 나오면 DAFF가 훈증 비용을 청구합니다. 당사는 열처리 팔레트로 출하하고 스탬프를 촬영해 남깁니다. 한 번 억류되는 비용이 1년치 적합 팔레트보다 큽니다."
+          },
+          {
+            "h": "시드니까지 20일, 우리 노선 중 가장 저렴",
+            "p": "시드니·멜버른·브리즈번까지 16~20일입니다. 국경에서 GST 10%, 9405호 관세는 보통 무관세이며, 운임이 낮아 첫 혼합 주문(모듈·전원·케이블)이 세 번 나눠 보내는 것보다 쌉니다."
+          }
+        ],
+        "faq": [
+          {
+            "q": "호주 LED 모듈에 RCM이 필요한가요?",
+            "a": "조립된 등기구에는 필요합니다. RCM과 AS/NZS 60598 증빙이 요구되며, 모듈과 전원이 그 선언에 포함되므로 전원의 AS/NZS 61347 성적서도 요청하십시오."
+          },
+          {
+            "q": "팔레트가 부두에서 거부되나요?",
+            "a": "목재에 ISPM 15 스탬프가 없거나 흙·나무껍질이 있을 때만입니다. 당사는 열처리 팔레트에 스탬프를 촬영해 출하하며, DAFF가 가장 먼저 보는 부분입니다."
+          },
+          {
+            "q": "관세와 세금은 어떻게 되나요?",
+            "a": "국경에서 GST 10%이며 등록 시 환급됩니다. 9405호 대부분은 호주 관세표상 무관세지만, 우대 품목은 포워더에게 확인하십시오."
+          },
+          {
+            "q": "호주가 유럽보다 빠른 이유는?",
+            "a": "선전·닝보에서 시드니·멜버른으로 가는 직항 서비스가 16~20일이고 환적이 적습니다. 유럽은 환적과 긴 구간이 더해져 2주가 늘어납니다."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "ae",
+    "order": 5,
+    "slug": "uae",
+    "name": {
+      "en": "United Arab Emirates",
+      "zh": "阿联酋",
+      "ar": "الإمارات العربية المتحدة",
+      "es": "Emiratos Árabes Unidos",
+      "ru": "ОАЭ",
+      "de": "Ver. Arab. Emirate",
+      "fr": "Émirats arabes unis",
+      "ja": "アラブ首長国連邦",
+      "ko": "아랍에미리트"
+    },
+    "currency": "AED",
+    "mains": "230 V · 50 Hz · G type",
+    "certs": "ECAS / EQM · G-mark",
+    "transit": "18–22",
+    "ports": "Jebel Ali · Khalifa",
+    "duty": "GCC tariff 9405 · VAT 5%",
+    "copy": {
+      "en": {
+        "title": "LED Modules for UAE Signage — ECAS, 230 V, 18–22 Days",
+        "desc": "Sign modules for the UAE: ECAS/EQM conformity, G-mark, 230 V 50 Hz, Jebel Ali in 18–22 days, 5% duty and 5% VAT, plus the municipality approval a light box needs before it goes up.",
+        "h1": "Injection LED modules and light box bars for UAE signage contractors",
+        "lead": "In the Emirates the module is rarely the problem; the file is. A light box needs a conformity certificate to clear customs and a municipality permit to be installed, and the two are not the same document.",
+        "sections": [
+          {
+            "h": "ECAS first, municipality second",
+            "p": "ECAS or EQM covers the product; the municipality permit covers the installation, and each emirate runs its own. Ask your client which emirate the sign goes into before you quote — Dubai and Abu Dhabi do not accept each other’s paperwork."
+          },
+          {
+            "h": "230 V, 50 Hz and a G-type plug",
+            "p": "Mains is 230 V 50 Hz with the G plug, so the same driver as the UK with a different cord set. Outdoor boxes run at 50 °C ambient in summer: derate the driver by 20% or specify a 60 °C-rated unit, or the first summer will find it."
+          },
+          {
+            "h": "Jebel Ali in twenty days, and 5% twice",
+            "p": "Plan 18 to 22 days to Jebel Ali or Khalifa. Duty is 5% under the GCC tariff, VAT another 5%, and the Arabic label on the carton is checked more often than the English one."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Do LED modules need ECAS in the UAE?",
+            "a": "Products in the regulated lighting scope need ECAS or EQM conformity, and the G-mark for the GCC. Ask for the certificate number and check it covers the exact model, not just the family."
+          },
+          {
+            "q": "Can one municipality approval cover all emirates?",
+            "a": "No. Each emirate issues its own signage permit, so a box approved in Dubai still needs a file in Abu Dhabi or Sharjah."
+          },
+          {
+            "q": "How do I handle 50 °C summers?",
+            "a": "Derate the driver by 20%, or specify one rated to 60 °C ambient, and keep the driver out of the hottest part of the box. Most summer failures are driver thermal, not LED."
+          },
+          {
+            "q": "What labels are required?",
+            "a": "Arabic and English on the carton and the rating label, with the model, voltage and IP class. Arabic-only or English-only cartons get held at inspection more often than dual-language ones."
+          }
+        ]
+      },
+      "zh": {
+        "title": "阿联酋招牌 LED 模组——ECAS、230 V、18–22 天",
+        "desc": "面向阿联酋的招牌模组：ECAS/EQM 符合性、G 标志、230 V 50 Hz、18–22 天到杰贝阿里、5% 关税加 5% 增值税，外加灯箱上墙前要的市政许可。",
+        "h1": "给阿联酋招牌工程的注塑 LED 模组与灯箱灯条",
+        "lead": "在海湾国家，问题很少出在模组上，出在文件上。灯箱清关要符合性证书，上墙要市政许可，而这两样不是同一份文件。",
+        "sections": [
+          {
+            "h": "先 ECAS，再市政",
+            "p": "ECAS 或 EQM 管产品，市政许可管安装，而且每个酋长国各管各的。报价前先问客户这块招牌进哪个酋长国——迪拜和阿布扎比互不认对方的文件。"
+          },
+          {
+            "h": "230 V、50 Hz、G 型插头",
+            "p": "市电 230 V 50 Hz、G 型插头，所以电源和英国一样，只是线组不同。户外箱夏天环境温度到 50 °C：电源要降额 20%，或者直接选 60 °C 规格，否则第一个夏天就会找上门。"
+          },
+          {
+            "h": "到杰贝阿里 20 天，5% 交两次",
+            "p": "到杰贝阿里或哈利法港按 18 到 22 天排。关税按海湾税则 5%，增值税再 5%，而且箱上的阿语标签比英语标签查得更勤。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "阿联酋的 LED 模组要 ECAS 吗？",
+            "a": "受监管照明范围内的产品要 ECAS 或 EQM 符合性，海湾地区还要 G 标志。索要证书编号，并核对覆盖的是这个具体型号，不只是系列。"
+          },
+          {
+            "q": "一份市政许可能覆盖所有酋长国吗？",
+            "a": "不能。各酋长国各自发招牌许可，在迪拜批过的箱，到阿布扎比或沙迦还要再做一份文件。"
+          },
+          {
+            "q": "50 °C 的夏天怎么处理？",
+            "a": "电源降额 20%，或直接选 60 °C 环境温度的型号，并把电源放在箱内最不热的位置。夏天的故障大多是电源热问题，不是灯珠。"
+          },
+          {
+            "q": "标签有什么要求？",
+            "a": "外箱和铭牌要阿语加英语，标型号、电压、防护等级。只有单一语言的箱子，在查验时被扣的概率明显更高。"
+          }
+        ]
+      },
+      "ar": {
+        "title": "وحدات LED للافتات في الإمارات — ECAS وجهد 230 فولت ومن 18 إلى 22 يومًا",
+        "desc": "وحدات لافتات للإمارات: مطابقة ECAS/EQM، وعلامة G، وجهد 230 فولت و50 هرتز، وجبل علي في 18 إلى 22 يومًا، ورسوم 5% وضريبة 5%، مع تصريح البلدية قبل التركيب.",
+        "h1": "وحدات LED بالحقن وشرائط صناديق إضاءة لمقاولي اللافتات في الإمارات",
+        "lead": "في الخليج نادرًا ما تكون الوحدة هي المشكلة، بل الملف. صندوق الإضاءة يحتاج شهادة مطابقة للتخليص وتصريح بلدية للتركيب، وهما ليسا الوثيقة نفسها.",
+        "sections": [
+          {
+            "h": "ECAS أولًا ثم البلدية",
+            "p": "ECAS أو EQM تخص المنتج، وتصريح البلدية يخص التركيب، وكل إمارة تدير نظامها. اسأل عميلك في أي إمارة ستُركّب اللافتة قبل التسعير — دبي وأبوظبي لا تقبلان أوراق إحداهما الأخرى."
+          },
+          {
+            "h": "230 فولت و50 هرتز وقابس من نوع G",
+            "p": "الشبكة 230 فولت و50 هرتز بقابس G، فالمصدر كالبريطاني مع طقم كبل مختلف. والصندوق الخارجي يعمل في حرارة محيطة 50 درجة صيفًا: خفّض حمل المصدر 20% أو اطلب وحدة مصنّفة لـ60 درجة، وإلا سيكشفها الصيف الأول."
+          },
+          {
+            "h": "جبل علي في عشرين يومًا، و5% مرتين",
+            "p": "احسب من 18 إلى 22 يومًا إلى جبل علي أو خليفة. الرسوم 5% حسب تعريفة الخليج، وضريبة القيمة المضافة 5% أخرى، والملصق العربي على الكرتون يُفحص أكثر من الإنجليزي."
+          }
+        ],
+        "faq": [
+          {
+            "q": "هل تحتاج وحدات LED إلى ECAS في الإمارات؟",
+            "a": "المنتجات داخل نطاق الإضاءة المنظّم تحتاج مطابقة ECAS أو EQM، وعلامة G لدول الخليج. اطلب رقم الشهادة وتأكد أنه يغطي الطراز نفسه لا العائلة فقط."
+          },
+          {
+            "q": "هل يكفي تصريح بلدية واحد لكل الإمارات؟",
+            "a": "لا. كل إمارة تصدر تصريح لافتات خاصًا بها، فالصندوق المعتمد في دبي يحتاج ملفًا في أبوظبي أو الشارقة."
+          },
+          {
+            "q": "كيف أتعامل مع صيف 50 درجة؟",
+            "a": "خفّض حمل المصدر 20% أو اطلب مصنّفًا لـ60 درجة، وأبعده عن أحر موضع في الصندوق. معظم أعطال الصيف حرارية في المصدر لا في الليد."
+          },
+          {
+            "q": "ما الملصقات المطلوبة؟",
+            "a": "العربية والإنجليزية على الكرتون ولوحة البيانات، مع الطراز والجهد ودرجة الحماية. والكراتين بلغة واحدة تُحتجز في الفحص أكثر."
+          }
+        ]
+      },
+      "es": {
+        "title": "Módulos LED para rótulos en EAU — ECAS, 230 V, 18–22 días",
+        "desc": "Módulos para rótulos en los EAU: conformidad ECAS/EQM, marca G, 230 V 50 Hz, Jebel Ali en 18–22 días, 5% de arancel y 5% de IVA, más el permiso municipal previo a la instalación.",
+        "h1": "Módulos LED de inyección y barras para cajas de luz para contratistas de rótulos en los EAU",
+        "lead": "En el Golfo casi nunca falla el módulo, falla el expediente. Una caja de luz necesita certificado de conformidad para despachar y permiso municipal para instalarse, y no son el mismo documento.",
+        "sections": [
+          {
+            "h": "Primero ECAS, después el municipio",
+            "p": "ECAS o EQM cubre el producto; el permiso municipal cubre la instalación, y cada emirato lleva el suyo. Pregunte a su cliente en qué emirato va el rótulo antes de cotizar: Dubái y Abu Dabi no aceptan el papeleo del otro."
+          },
+          {
+            "h": "230 V, 50 Hz y enchufe tipo G",
+            "p": "La red es 230 V 50 Hz con enchufe G, así que la misma fuente que en el Reino Unido con otro juego de cables. La caja exterior trabaja a 50 °C de ambiente en verano: derive la fuente un 20% o especifique una de 60 °C, o el primer verano la encontrará."
+          },
+          {
+            "h": "Jebel Ali en veinte días, y 5% dos veces",
+            "p": "Cuente 18 a 22 días a Jebel Ali o Khalifa. El arancel es 5% según la tarifa del CCG, el IVA otro 5%, y la etiqueta en árabe de la caja se revisa más que la inglesa."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Necesitan ECAS los módulos LED en los EAU?",
+            "a": "Los productos del ámbito regulado de iluminación necesitan conformidad ECAS o EQM, y la marca G para el CCG. Pida el número de certificado y compruebe que cubre el modelo exacto, no solo la familia."
+          },
+          {
+            "q": "¿Un permiso municipal sirve para todos los emiratos?",
+            "a": "No. Cada emirato emite su permiso de rótulos, así que una caja aprobada en Dubái necesita expediente en Abu Dabi o Sharjah."
+          },
+          {
+            "q": "¿Cómo manejo veranos de 50 °C?",
+            "a": "Derive la fuente un 20% o especifique una de 60 °C de ambiente, y sáquela de la zona más caliente de la caja. Casi todas las fallas de verano son térmicas de la fuente, no del LED."
+          },
+          {
+            "q": "¿Qué etiquetas se exigen?",
+            "a": "Árabe e inglés en la caja y en la placa, con modelo, tensión y clase IP. Las cajas en un solo idioma se retienen más en inspección."
+          }
+        ]
+      },
+      "ru": {
+        "title": "LED-модули для вывесок в ОАЭ — ECAS, 230 В, 18–22 дня",
+        "desc": "Модули для вывесок ОАЭ: соответствие ECAS/EQM, знак G, 230 В 50 Гц, Джебель-Али за 18–22 дня, 5% пошлины и 5% НДС, плюс муниципальное разрешение до монтажа.",
+        "h1": "Литые LED-модули и ленты для световых коробов для подрядчиков ОАЭ",
+        "lead": "В Заливе проблема почти никогда не в модуле, а в деле. Световому коробу нужен сертификат соответствия для выпуска и муниципальное разрешение для монтажа, и это не один документ.",
+        "sections": [
+          {
+            "h": "Сначала ECAS, потом муниципалитет",
+            "p": "ECAS или EQM относится к товару, муниципальное разрешение — к установке, и каждый эмират ведёт своё. Спросите клиента, в какой эмират идёт вывеска, до расчёта цены: Дубай и Абу-Даби не принимают бумаги друг друга."
+          },
+          {
+            "h": "230 В, 50 Гц и вилка типа G",
+            "p": "Сеть 230 В 50 Гц с вилкой G, поэтому драйвер как в Великобритании, только с другим шнуром. Уличный короб летом работает при 50 °C: снижайте нагрузку драйвера на 20% или берите модель на 60 °C, иначе первое лето это выяснит."
+          },
+          {
+            "h": "Джебель-Али за двадцать дней, и 5% дважды",
+            "p": "Считайте 18–22 дня до Джебель-Али или Халифы. Пошлина 5% по тарифу ССАГПЗ, НДС ещё 5%, а арабскую этикетку на коробке проверяют чаще английской."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Нужен ли ECAS для LED-модулей в ОАЭ?",
+            "a": "Товары в регулируемом сегменте освещения требуют соответствия ECAS или EQM, а для Залива — знака G. Просите номер сертификата и проверяйте, что он покрывает именно эту модель."
+          },
+          {
+            "q": "Одно муниципальное разрешение на все эмираты?",
+            "a": "Нет. Каждый эмират выдаёт своё разрешение на вывеску: короб, принятый в Дубае, требует дела в Абу-Даби или Шардже."
+          },
+          {
+            "q": "Как работать при летних 50 °C?",
+            "a": "Снизить нагрузку драйвера на 20% или взять модель на 60 °C и вынести его из самой горячей зоны короба. Летние отказы — почти всегда тепловые по драйверу, не по светодиоду."
+          },
+          {
+            "q": "Какие этикетки обязательны?",
+            "a": "Арабский и английский на коробке и шильдике, с моделью, напряжением и классом IP. Коробки на одном языке задерживают на досмотре чаще."
+          }
+        ]
+      },
+      "de": {
+        "title": "LED-Module für Schilder in den VAE — ECAS, 230 V, 18–22 Tage",
+        "desc": "Schildmodule für die VAE: ECAS/EQM-Konformität, G-Kennzeichnung, 230 V 50 Hz, Jebel Ali in 18–22 Tagen, 5% Zoll und 5% VAT, dazu die Gemeinde-Genehmigung vor der Montage.",
+        "h1": "Spritzgegossene LED-Module und Lichtkastenleisten für Schilderbauunternehmen in den VAE",
+        "lead": "Am Golf ist selten das Modul das Problem, sondern die Akte. Ein Lichtkasten braucht eine Konformitätsbescheinigung für die Zollabfertigung und eine Gemeinde-Genehmigung für die Montage — und das sind zwei verschiedene Dokumente.",
+        "sections": [
+          {
+            "h": "Erst ECAS, dann die Gemeinde",
+            "p": "ECAS oder EQM betrifft das Produkt, die Gemeinde-Genehmigung die Installation, und jedes Emirat führt sein eigenes Verfahren. Fragen Sie den Kunden, in welches Emirat das Schild geht, bevor Sie kalkulieren: Dubai und Abu Dhabi akzeptieren die Papiere des anderen nicht."
+          },
+          {
+            "h": "230 V, 50 Hz und Stecker Typ G",
+            "p": "Netz 230 V 50 Hz mit Typ G, also dasselbe Netzteil wie in Großbritannien mit anderem Kabel. Der Außenkasten läuft im Sommer bei 50 °C Umgebung: Netzteil um 20% entlasten oder ein 60-°C-Modell wählen, sonst findet es der erste Sommer."
+          },
+          {
+            "h": "Jebel Ali in zwanzig Tagen, und zweimal 5%",
+            "p": "Planen Sie 18 bis 22 Tage nach Jebel Ali oder Khalifa. Zoll 5% nach GCC-Tarif, dazu 5% VAT, und das arabische Etikett auf dem Karton wird häufiger geprüft als das englische."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Brauchen LED-Module in den VAE ECAS?",
+            "a": "Produkte im regulierten Beleuchtungsbereich brauchen ECAS- oder EQM-Konformität, für den GCC die G-Kennzeichnung. Fragen Sie die Zertifikatsnummer an und prüfen Sie, ob sie das konkrete Modell deckt."
+          },
+          {
+            "q": "Deckt eine Gemeinde-Genehmigung alle Emirate?",
+            "a": "Nein. Jedes Emirat erteilt seine eigene Schildergenehmigung; ein in Dubai genehmigter Kasten braucht in Abu Dhabi oder Sharjah eine eigene Akte."
+          },
+          {
+            "q": "Wie gehe ich mit 50 °C im Sommer um?",
+            "a": "Netzteil um 20% entlasten oder ein 60-°C-Modell wählen und aus der heißesten Zone des Kastens heraushalten. Sommerausfälle sind fast immer thermisch am Netzteil, nicht am LED."
+          },
+          {
+            "q": "Welche Etiketten sind Pflicht?",
+            "a": "Arabisch und Englisch auf Karton und Typenschild, mit Modell, Spannung und IP-Klasse. Einsprachige Kartons werden bei der Prüfung häufiger angehalten."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Modules LED pour enseignes aux EAU — ECAS, 230 V, 18–22 jours",
+        "desc": "Modules pour enseignes aux EAU : conformité ECAS/EQM, marque G, 230 V 50 Hz, Jebel Ali en 18–22 jours, 5% de droits et 5% de TVA, plus l’autorisation municipale avant pose.",
+        "h1": "Modules LED injectés et barres pour caissons lumineux pour les enseignistes des EAU",
+        "lead": "Dans le Golfe, le problème est rarement le module : c’est le dossier. Un caisson lumineux exige un certificat de conformité pour dédouaner et une autorisation municipale pour être posé, et ce ne sont pas les mêmes documents.",
+        "sections": [
+          {
+            "h": "D’abord ECAS, ensuite la municipalité",
+            "p": "ECAS ou EQM couvre le produit ; l’autorisation municipale couvre l’installation, et chaque émirat gère la sienne. Demandez à votre client dans quel émirat va l’enseigne avant de chiffrer : Dubaï et Abou Dabi n’acceptent pas les papiers de l’autre."
+          },
+          {
+            "h": "230 V, 50 Hz et prise type G",
+            "p": "Le réseau est en 230 V 50 Hz avec prise G : même alimentation qu’au Royaume-Uni, avec un autre cordon. Le caisson extérieur travaille à 50 °C ambiants en été : dératez l’alimentation de 20% ou spécifiez un modèle 60 °C, sinon le premier été le trouvera."
+          },
+          {
+            "h": "Jebel Ali en vingt jours, et 5% deux fois",
+            "p": "Comptez 18 à 22 jours jusqu’à Jebel Ali ou Khalifa. Les droits sont de 5% selon le tarif du CCG, la TVA de 5% en plus, et l’étiquette en arabe sur le carton est contrôlée plus souvent que l’anglaise."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Les modules LED exigent-ils ECAS aux EAU ?",
+            "a": "Les produits du périmètre éclairage réglementé exigent la conformité ECAS ou EQM, et la marque G pour le CCG. Demandez le numéro de certificat et vérifiez qu’il couvre le modèle exact, pas seulement la famille."
+          },
+          {
+            "q": "Une autorisation municipale couvre-t-elle tous les émirats ?",
+            "a": "Non. Chaque émirat délivre sa propre autorisation d’enseigne : un caisson validé à Dubaï exige un dossier à Abou Dabi ou Sharjah."
+          },
+          {
+            "q": "Comment gérer des étés à 50 °C ?",
+            "a": "Dratez l’alimentation de 20% ou spécifiez 60 °C ambiants, et sortez-la de la zone la plus chaude du caisson. Les pannes d’été sont presque toujours thermiques côté alimentation."
+          },
+          {
+            "q": "Quelles étiquettes sont exigées ?",
+            "a": "Arabe et anglais sur le carton et la plaque, avec modèle, tension et classe IP. Les cartons monolingues sont retenus plus souvent en inspection."
+          }
+        ]
+      },
+      "ja": {
+        "title": "UAE サイン向け LED モジュール — ECAS・230 V・18〜22 日",
+        "desc": "UAE 向けサイン用モジュール。ECAS/EQM 適合、G マーク、230 V 50 Hz、ジェベルアリまで 18〜22 日、関税 5% と VAT 5%、そして施工前の市町村許可。",
+        "h1": "UAE のサイン施工業者向け 射出成型 LED モジュールとライトボックスバー",
+        "lead": "湾岸で問題になるのはモジュールではなく書類です。ライトボックスは通関に適合証明、施工に市町村の許可が必要で、この 2 つは同じ書類ではありません。",
+        "sections": [
+          {
+            "h": "まず ECAS、次に市町村",
+            "p": "ECAS または EQM は製品、市町村許可は施工を対象とし、首長国ごとに運用が違います。見積もり前に、サインがどの首長国に入るか客先に確認してください。ドバイとアブダビは互いの書類を受け付けません。"
+          },
+          {
+            "h": "230 V・50 Hz・G タイプのプラグ",
+            "p": "電源は 230 V 50 Hz、プラグは G タイプなので、英国と同じ電源でコードだけ異なります。屋外の箱は夏に周囲 50 °C で使われるため、電源を 20% ディレーティングするか 60 °C 仕様を選んでください。最初の夏に露見します。"
+          },
+          {
+            "h": "ジェベルアリまで 20 日、5% を 2 回",
+            "p": "ジェベルアリまたはハリファまで 18〜22 日。関税は GCC 関税率で 5%、VAT がさらに 5%、そしてカートンのアラビア語ラベルは英語より頻繁に確認されます。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "UAE の LED モジュールに ECAS は必要ですか。",
+            "a": "規制対象の照明は ECAS または EQM 適合、GCC 向けは G マークが必要です。証明書番号を求め、シリーズではなく該当型番をカバーしているか確認してください。"
+          },
+          {
+            "q": "1 つの市町村許可で全首長国をカバーできますか。",
+            "a": "いいえ。首長国ごとにサイン許可が必要で、ドバイで承認された箱もアブダビやシャルジャでは別の書類が要ります。"
+          },
+          {
+            "q": "50 °C の夏にはどう対応しますか。",
+            "a": "電源を 20% ディレーティングするか 60 °C 仕様を選び、箱の中で最も熱い場所から離します。夏の故障はほとんどが LED ではなく電源の熱です。"
+          },
+          {
+            "q": "必要なラベルは。",
+            "a": "カートンと銘板にアラビア語と英語、型番・電圧・IP 等級を記載します。単一言語のカートンは検査で止められやすいです。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "UAE 사인용 LED 모듈 — ECAS, 230 V, 18~22일",
+        "desc": "UAE 사인용 모듈. ECAS/EQM 적합성, G 마크, 230 V 50 Hz, 제벨알리까지 18~22일, 관세 5%와 부가세 5%, 그리고 시공 전 지자체 허가.",
+        "h1": "UAE 사인 시공사를 위한 사출 LED 모듈과 라이트박스 바",
+        "lead": "걸프에서는 문제가 모듈이 아니라 서류인 경우가 많습니다. 라이트박스는 통관용 적합성 인증과 시공용 지자체 허가가 필요하며, 이 둘은 같은 문서가 아닙니다.",
+        "sections": [
+          {
+            "h": "먼저 ECAS, 다음 지자체",
+            "p": "ECAS 또는 EQM은 제품, 지자체 허가는 시공을 대상으로 하며 에미리트마다 따로 운영합니다. 견적 전에 사인이 어느 에미리트로 가는지 고객에게 확인하십시오. 두바이와 아부다비는 서로의 서류를 인정하지 않습니다."
+          },
+          {
+            "h": "230 V, 50 Hz, G형 플러그",
+            "p": "전원은 230 V 50 Hz에 G형 플러그라 영국과 같은 전원에 코드만 다릅니다. 야외 박스는 여름 주위 온도 50 °C에서 작동하므로 전원을 20% 디레이팅하거나 60 °C 사양을 선택하십시오. 첫 여름에 드러납니다."
+          },
+          {
+            "h": "제벨알리까지 20일, 5%를 두 번",
+            "p": "제벨알리나 칼리파까지 18~22일입니다. 관세는 GCC 관세율 5%, 부가세 5%가 더해지며, 카톤의 아랍어 라벨이 영어보다 자주 확인됩니다."
+          }
+        ],
+        "faq": [
+          {
+            "q": "UAE LED 모듈에 ECAS가 필요한가요?",
+            "a": "규제 대상 조명은 ECAS 또는 EQM 적합성이, GCC용은 G 마크가 필요합니다. 인증서 번호를 받아 시리즈가 아니라 해당 모델을 포함하는지 확인하십시오."
+          },
+          {
+            "q": "지자체 허가 하나로 모든 에미리트가 되나요?",
+            "a": "아니요. 에미리트마다 사인 허가를 따로 발급하므로 두바이에서 승인된 박스도 아부다비나 샤르자에서는 별도 서류가 필요합니다."
+          },
+          {
+            "q": "50 °C 여름은 어떻게 대응하나요?",
+            "a": "전원을 20% 디레이팅하거나 60 °C 사양을 쓰고, 박스에서 가장 뜨거운 위치를 피하십시오. 여름 고장은 대부분 LED가 아니라 전원 열 문제입니다."
+          },
+          {
+            "q": "필수 라벨은 무엇인가요?",
+            "a": "카톤과 명판에 아랍어와 영어, 모델·전압·IP 등급을 표기합니다. 단일 언어 카톤은 검사에서 더 자주 억류됩니다."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "de",
+    "order": 6,
+    "slug": "germany",
+    "name": {
+      "en": "Germany",
+      "zh": "德国",
+      "ar": "ألمانيا",
+      "es": "Alemania",
+      "ru": "Германия",
+      "de": "Deutschland",
+      "fr": "Allemagne",
+      "ja": "ドイツ",
+      "ko": "독일"
+    },
+    "currency": "EUR",
+    "mains": "230 V · 50 Hz · Schuko",
+    "certs": "CE · EN 62031 · EN 61347 · WEEE",
+    "transit": "28–32",
+    "ports": "Hamburg · Bremerhaven",
+    "duty": "TARIC 9405 · VAT 19%",
+    "copy": {
+      "en": {
+        "title": "LED Modules for German Sign Builders — CE, 230 V, 28–32 Days",
+        "desc": "230 V boxes for Germany: CE declaration, EN 62031 and EN 61347 test reports, WEEE and LUCID packaging registration, TARIC 9405, 19% VAT and 28–32 days to Hamburg or Bremerhaven.",
+        "h1": "Injection LED modules and light box bars for German sign builders",
+        "lead": "A German buyer will not argue about price first. He asks for the Konformitätserklärung, the EN 61347 report, the WEEE number and the LUCID registration — and if one is missing the conversation stops there.",
+        "sections": [
+          {
+            "h": "CE without the report is a piece of paper",
+            "p": "Send the declaration of conformity, the EN 62031 report for the module and the EN 61347 report for the driver, all naming the same model. A declaration that lists a family while the invoice lists a variant is the most common reason a German buyer returns the file."
+          },
+          {
+            "h": "WEEE, LUCID and the packaging law",
+            "p": "Since 2022 the importer needs a LUCID registration under the Verpackungsgesetz before the first carton arrives, and a WEEE registration for the electrical item. Both are the buyer’s duty, but the shipment is held if the numbers are missing — so ask for them before booking."
+          },
+          {
+            "h": "Hamburg in thirty days, 19% VAT",
+            "p": "Plan 28 to 32 days to Hamburg or Bremerhaven, plus customs clearance. TARIC 9405 applies, VAT is 19% and recoverable, and the EORI plus a customs agent must be in place before the vessel arrives, not after."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Which documents does a German sign builder need from us?",
+            "a": "Declaration of conformity, EN 62031 module report, EN 61347 driver report, RoHS statement and the model list matching the invoice. WEEE and LUCID numbers belong to the importer, but we print the required symbols."
+          },
+          {
+            "q": "Is ENEC required in Germany?",
+            "a": "Not legally — CE is the legal requirement. ENEC is a voluntary third-party mark that German buyers sometimes prefer; we can quote modules already covered by an ENEC licence if the volume justifies it."
+          },
+          {
+            "q": "How much is import VAT and can I reclaim it?",
+            "a": "19% at the border, reclaimable in full as Vorsteuer if you are VAT-registered in Germany. Duty under TARIC 9405 is typically in the low single digits and depends on the exact subheading."
+          },
+          {
+            "q": "Do the cartons need German text?",
+            "a": "Instructions and safety notes must be in German for the end user, and the carton should carry the importer’s name and address plus the WEEE symbol. We print both on request."
+          }
+        ]
+      },
+      "zh": {
+        "title": "德国招牌厂 LED 模组——CE、230 V、28–32 天",
+        "desc": "面向德国的 230 V 灯箱：CE 符合性声明、EN 62031 与 EN 61347 检测报告、WEEE 与 LUCID 包装登记、TARIC 9405、19% 增值税，28–32 天到汉堡或不来梅哈芬。",
+        "h1": "给德国招牌厂的注塑 LED 模组与灯箱灯条",
+        "lead": "德国买家不会先谈价格。他要符合性声明、EN 61347 报告、WEEE 号和 LUCID 登记——缺一样，话就到此为止。",
+        "sections": [
+          {
+            "h": "只有 CE 没有报告，就是一张纸",
+            "p": "符合性声明、模组的 EN 62031 报告、电源的 EN 61347 报告，全部写同一个型号。声明写系列、发票写具体变体，是德国买家退文件最常见的原因。"
+          },
+          {
+            "h": "WEEE、LUCID 与包装法",
+            "p": "2022 年起，进口商在第一个箱子到港前就要有包装法下的 LUCID 登记，电器还要 WEEE 登记。这两项是买家的义务，但号不齐货就会被扣——所以订舱前先要到号。"
+          },
+          {
+            "h": "到汉堡 30 天，增值税 19%",
+            "p": "到汉堡或不来梅哈芬按 28 到 32 天排，再加清关。走 TARIC 9405，增值税 19% 可抵扣；EORI 和报关行必须在船到之前就位，不是到了之后。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "德国招牌厂会向我们要哪些文件？",
+            "a": "符合性声明、EN 62031 模组报告、EN 61347 电源报告、RoHS 声明，以及和发票一致的型号清单。WEEE 和 LUCID 号是进口商的，但我们按需印相应标识。"
+          },
+          {
+            "q": "德国必须要 ENEC 吗？",
+            "a": "法律上不必须，CE 才是法定要求。ENEC 是自愿性第三方标志，部分德国买家偏好；量够的话我们可以报已有 ENEC 许可覆盖的型号。"
+          },
+          {
+            "q": "进口增值税多少，能抵扣吗？",
+            "a": "边境 19%，在德国有增值税登记可全额作为进项税抵扣。TARIC 9405 项下关税通常是个位数低段，具体看子目。"
+          },
+          {
+            "q": "外箱要德语吗？",
+            "a": "面向终端用户的说明书和安全提示必须德语，箱上要有进口商名称地址和 WEEE 标识。需要我们就印。"
+          }
+        ]
+      },
+      "ar": {
+        "title": "وحدات LED لبنّائي اللافتات في ألمانيا — CE وجهد 230 فولت ومن 28 إلى 32 يومًا",
+        "desc": "صناديق 230 فولت لألمانيا: إقرار CE، وتقارير EN 62031 وEN 61347، وتسجيل WEEE وLUCID للتغليف، وTARIC 9405، وضريبة 19%، ومن 28 إلى 32 يومًا إلى هامبورغ.",
+        "h1": "وحدات LED بالحقن وشرائط صناديق إضاءة لبنّائي اللافتات في ألمانيا",
+        "lead": "المشتري الألماني لا يبدأ بالسعر. يطلب إقرار المطابقة، وتقرير EN 61347، ورقم WEEE، وتسجيل LUCID — وإن غاب واحد توقف الحديث عند هذا الحد.",
+        "sections": [
+          {
+            "h": "CE بلا تقرير ورقة بلا وزن",
+            "p": "أرسل إقرار المطابقة وتقرير EN 62031 للوحدة وتقرير EN 61347 للمصدر، وكلها بالطراز نفسه. أن يذكر الإقرار عائلة وتذكر الفاتورة variant هو أكثر سبب لإعادة الملف لدى المشتري الألماني."
+          },
+          {
+            "h": "WEEE وLUCID وقانون التغليف",
+            "p": "منذ 2022 يحتاج المستورد تسجيل LUCID بموجب قانون التغليف قبل وصول أول كرتون، وتسجيل WEEE للسلعة الكهربائية. الاثنان واجب المشتري، لكن الشحنة تُحتجز إن غابت الأرقام — فاطلبها قبل الحجز."
+          },
+          {
+            "h": "هامبورغ في ثلاثين يومًا، وضريبة 19%",
+            "p": "احسب من 28 إلى 32 يومًا إلى هامبورغ أو بريمرهافن، ثم التخليص. يُطبَّق TARIC 9405، والضريبة 19% وقابلة للاسترداد، ويجب أن يكون EORI والمخلّص جاهزين قبل وصول السفينة لا بعده."
+          }
+        ],
+        "faq": [
+          {
+            "q": "ما الوثائق التي يطلبها بنّاء لافتات ألماني منا؟",
+            "a": "إقرار المطابقة، وتقرير EN 62031 للوحدة، وتقرير EN 61347 للمصدر، وإقرار RoHS، وقائمة طرز مطابقة للفاتورة. أما أرقام WEEE وLUCID فللمستورد، ونطبع الرموز المطلوبة."
+          },
+          {
+            "q": "هل ENEC إلزامي في ألمانيا؟",
+            "a": "قانونًا لا، فـCE هو الإلزام. ENEC علامة طرف ثالث طوعية يفضّلها بعض المشترين الألمان؛ ونستطيع التسعير لطرز مغطاة برخصة ENEC إن برّر الحجم."
+          },
+          {
+            "q": "كم ضريبة الاستيراد وهل تُسترد؟",
+            "a": "19% عند الحدود، وتُسترد كاملة كضريبة مدخلات إن كنت مسجلًا في ألمانيا. والرسوم تحت TARIC 9405 عادة في خانة الأحاد المنخفضة حسب البند الفرعي."
+          },
+          {
+            "q": "هل يجب أن تكون الكراتين بالألمانية؟",
+            "a": "التعليمات وملاحظات السلامة للمستخدم النهائي بالألمانية، وعلى الكرتون اسم المستورد وعنوانه ورمز WEEE. نطبع الاثنين عند الطلب."
+          }
+        ]
+      },
+      "es": {
+        "title": "Módulos LED para rótulos en Alemania — CE, 230 V, 28–32 días",
+        "desc": "Cajas de 230 V para Alemania: declaración CE, informes EN 62031 y EN 61347, registro WEEE y LUCID de envases, TARIC 9405, IVA 19% y 28–32 días a Hamburgo o Bremerhaven.",
+        "h1": "Módulos LED de inyección y barras para cajas de luz para talleres de rótulos alemanes",
+        "lead": "El comprador alemán no empieza por el precio. Pide la Konformitätserklärung, el informe EN 61347, el número WEEE y el registro LUCID; si falta uno, la conversación termina ahí.",
+        "sections": [
+          {
+            "h": "CE sin informe es un papel",
+            "p": "Envíe la declaración de conformidad, el informe EN 62031 del módulo y el EN 61347 de la fuente, todos con el mismo modelo. Una declaración que nombra una familia mientras la factura nombra una variante es la causa más común de que un comprador alemán devuelva el expediente."
+          },
+          {
+            "h": "WEEE, LUCID y la ley de envases",
+            "p": "Desde 2022 el importador necesita un registro LUCID bajo la Verpackungsgesetz antes del primer cartón, y un registro WEEE para el aparato eléctrico. Ambos son deber del comprador, pero el envío se retiene si faltan los números: pídalos antes de reservar."
+          },
+          {
+            "h": "Hamburgo en treinta días, IVA 19%",
+            "p": "Cuente 28 a 32 días a Hamburgo o Bremerhaven, más el despacho. Se aplica TARIC 9405, el IVA es 19% y recuperable, y el EORI y el agente de aduanas deben estar listos antes de que llegue el buque, no después."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Qué documentos pide un taller alemán?",
+            "a": "Declaración de conformidad, informe EN 62031 del módulo, informe EN 61347 de la fuente, declaración RoHS y lista de modelos que coincida con la factura. Los números WEEE y LUCID son del importador, pero imprimimos los símbolos."
+          },
+          {
+            "q": "¿Es obligatorio ENEC en Alemania?",
+            "a": "Legalmente no: CE es el requisito. ENEC es una marca voluntaria de terceros que algunos compradores alemanes prefieren; podemos cotizar módulos ya cubiertos por licencia ENEC si el volumen lo justifica."
+          },
+          {
+            "q": "¿Cuánto es el IVA de importación y se recupera?",
+            "a": "19% en frontera, recuperable íntegro como Vorsteuer si está registrado en Alemania. El arancel bajo TARIC 9405 suele ser de un dígito bajo según la subpartida."
+          },
+          {
+            "q": "¿Los cartones deben ir en alemán?",
+            "a": "Las instrucciones y notas de seguridad deben ir en alemán para el usuario final, y el cartón debe llevar nombre y dirección del importador y el símbolo WEEE. Imprimimos ambos a pedido."
+          }
+        ]
+      },
+      "ru": {
+        "title": "LED-модули для вывесок в Германии — CE, 230 В, 28–32 дня",
+        "desc": "Короба 230 В для Германии: декларация CE, протоколы EN 62031 и EN 61347, регистрация WEEE и LUCID по упаковке, TARIC 9405, НДС 19% и 28–32 дня до Гамбурга или Бремерхафена.",
+        "h1": "Литые LED-модули и ленты для световых коробов для немецких мастерских",
+        "lead": "Немецкий покупатель не начинает с цены. Он просит Konformitätserklärung, протокол EN 61347, номер WEEE и регистрацию LUCID — и если одного нет, разговор на этом заканчивается.",
+        "sections": [
+          {
+            "h": "CE без протокола — просто бумага",
+            "p": "Отправляйте декларацию соответствия, протокол EN 62031 на модуль и EN 61347 на драйвер, все с одной моделью. Декларация на семейство при инвойсе на вариант — самая частая причина, по которой немецкий покупатель возвращает дело."
+          },
+          {
+            "h": "WEEE, LUCID и закон об упаковке",
+            "p": "С 2022 года импортёру нужна регистрация LUCID по Verpackungsgesetz до прихода первого короба и регистрация WEEE на электроприбор. Обе обязанности покупателя, но груз задерживают при отсутствии номеров — просите их до букинга."
+          },
+          {
+            "h": "Гамбург за тридцать дней, НДС 19%",
+            "p": "Считайте 28–32 дня до Гамбурга или Бремерхафена плюс оформление. Действует TARIC 9405, НДС 19% и возвращается, а EORI и брокер должны быть готовы до прихода судна, а не после."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Какие документы просит немецкая мастерская?",
+            "a": "Декларацию соответствия, протокол EN 62031 на модуль, EN 61347 на драйвер, заявление RoHS и список моделей, совпадающий с инвойсом. Номера WEEE и LUCID — у импортёра, но нужные знаки мы печатаем."
+          },
+          {
+            "q": "Обязателен ли ENEC в Германии?",
+            "a": "Юридически нет — обязателен CE. ENEC — добровольный знак третьей стороны, который некоторые немецкие покупатели предпочитают; при объёме можем предложить модули с лицензией ENEC."
+          },
+          {
+            "q": "Сколько импортный НДС и возвращается ли он?",
+            "a": "19% на границе, полностью возвращается как Vorsteuer при регистрации в Германии. Пошлина по TARIC 9405 обычно в низких однозначных цифрах в зависимости от подсубпозиции."
+          },
+          {
+            "q": "Нужен ли немецкий текст на коробках?",
+            "a": "Инструкции и указания по безопасности для конечного пользователя — по-немецки, на коробке — имя и адрес импортёра и знак WEEE. Печатаем оба по запросу."
+          }
+        ]
+      },
+      "de": {
+        "title": "LED-Module für deutsche Schilderhersteller — CE, 230 V, 28–32 Tage",
+        "desc": "230-V-Kästen für Deutschland: Konformitätserklärung, Prüfberichte nach EN 62031 und EN 61347, WEEE- und LUCID-Registrierung, TARIC 9405, 19% USt. und 28–32 Tage nach Hamburg oder Bremerhaven.",
+        "h1": "Spritzgegossene LED-Module und Lichtkastenleisten für deutsche Schilderhersteller",
+        "lead": "Ein deutscher Einkäufer beginnt nicht mit dem Preis. Er fragt nach der Konformitätserklärung, dem EN-61347-Bericht, der WEEE-Nummer und der LUCID-Registrierung — fehlt eines, endet das Gespräch dort.",
+        "sections": [
+          {
+            "h": "CE ohne Bericht ist ein Blatt Papier",
+            "p": "Schicken Sie Konformitätserklärung, EN-62031-Bericht für das Modul und EN-61347-Bericht für das Netzteil, alle mit derselben Modellbezeichnung. Eine Erklärung, die eine Familie nennt, während die Rechnung eine Variante nennt, ist der häufigste Grund, warum ein deutscher Käufer die Akte zurückgibt."
+          },
+          {
+            "h": "WEEE, LUCID und das Verpackungsgesetz",
+            "p": "Seit 2022 braucht der Importeur eine LUCID-Registrierung nach dem Verpackungsgesetz, bevor der erste Karton ankommt, und eine WEEE-Registrierung für das Elektrogerät. Beides ist Pflicht des Käufers, doch die Sendung wird angehalten, wenn die Nummern fehlen — fragen Sie sie vor der Buchung ab."
+          },
+          {
+            "h": "Hamburg in dreißig Tagen, 19% USt.",
+            "p": "Planen Sie 28 bis 32 Tage nach Hamburg oder Bremerhaven plus Verzollung. Es gilt TARIC 9405, die USt. beträgt 19% und ist erstattbar, und EORI sowie Zollagent müssen vor Ankunft des Schiffs stehen, nicht danach."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Welche Unterlagen verlangt ein deutscher Schilderhersteller?",
+            "a": "Konformitätserklärung, EN-62031-Bericht des Moduls, EN-61347-Bericht des Netzteils, RoHS-Erklärung und eine Modellliste, die zur Rechnung passt. WEEE- und LUCID-Nummern gehören dem Importeur, die Symbole drucken wir."
+          },
+          {
+            "q": "Ist ENEC in Deutschland Pflicht?",
+            "a": "Rechtlich nein — CE ist die Pflicht. ENEC ist ein freiwilliges Drittzeichen, das deutsche Käufer teils bevorzugen; bei entsprechendem Volumen bieten wir Modelle mit ENEC-Lizenz an."
+          },
+          {
+            "q": "Wie hoch ist die Einfuhrumsatzsteuer und ist sie erstattbar?",
+            "a": "19% an der Grenze, bei deutscher Registrierung voll als Vorsteuer abziehbar. Der Zoll unter TARIC 9405 liegt je nach Unterposition meist im niedrigen einstelligen Bereich."
+          },
+          {
+            "q": "Müssen die Kartons deutschen Text tragen?",
+            "a": "Anleitung und Sicherheitshinweise müssen für den Endnutzer deutsch sein, auf dem Karton stehen Name und Anschrift des Importeurs sowie das WEEE-Symbol. Beides drucken wir auf Wunsch."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Modules LED pour enseignistes en Allemagne — CE, 230 V, 28–32 jours",
+        "desc": "Caissons 230 V pour l’Allemagne : déclaration CE, rapports EN 62031 et EN 61347, enregistrements WEEE et LUCID, TARIC 9405, TVA 19% et 28–32 jours vers Hambourg ou Bremerhaven.",
+        "h1": "Modules LED injectés et barres pour caissons lumineux pour les enseignistes allemands",
+        "lead": "Un acheteur allemand ne commence pas par le prix. Il demande la Konformitätserklärung, le rapport EN 61347, le numéro WEEE et l’enregistrement LUCID — s’il en manque un, la discussion s’arrête là.",
+        "sections": [
+          {
+            "h": "CE sans rapport n’est qu’un papier",
+            "p": "Envoyez la déclaration de conformité, le rapport EN 62031 du module et le rapport EN 61347 de l’alimentation, tous avec le même modèle. Une déclaration qui nomme une famille alors que la facture nomme une variante est la première cause de renvoi du dossier."
+          },
+          {
+            "h": "WEEE, LUCID et la loi sur les emballages",
+            "p": "Depuis 2022, l’importateur doit avoir un enregistrement LUCID au titre de la Verpackungsgesetz avant le premier carton, et un enregistrement WEEE pour l’appareil électrique. Les deux relèvent de l’acheteur, mais l’expédition est bloquée sans les numéros : demandez-les avant la réservation."
+          },
+          {
+            "h": "Hambourg en trente jours, TVA 19%",
+            "p": "Comptez 28 à 32 jours jusqu’à Hambourg ou Bremerhaven, plus le dédouanement. Le TARIC 9405 s’applique, la TVA est de 19% et récupérable, et l’EORI comme le commissionnaire doivent être en place avant l’arrivée du navire, pas après."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Quels documents un enseigniste allemand demande-t-il ?",
+            "a": "Déclaration de conformité, rapport EN 62031 du module, rapport EN 61347 de l’alimentation, déclaration RoHS et liste de modèles conforme à la facture. Les numéros WEEE et LUCID appartiennent à l’importateur, mais nous imprimons les symboles."
+          },
+          {
+            "q": "L’ENEC est-il obligatoire en Allemagne ?",
+            "a": "Juridiquement non : le CE est l’exigence. L’ENEC est une marque tierce volontaire que certains acheteurs allemands préfèrent ; nous pouvons chiffrer des modules déjà couverts par une licence ENEC si le volume le justifie."
+          },
+          {
+            "q": "Combien de TVA à l’import et récupérable ?",
+            "a": "19% à la frontière, récupérable intégralement en Vorsteuer si vous êtes assujetti en Allemagne. Les droits sous TARIC 9405 sont généralement dans les bas chiffres selon la sous-position."
+          },
+          {
+            "q": "Les cartons doivent-ils être en allemand ?",
+            "a": "Les notices et consignes de sécurité doivent être en allemand pour l’utilisateur final, et le carton doit porter le nom et l’adresse de l’importateur ainsi que le symbole WEEE. Nous imprimons les deux sur demande."
+          }
+        ]
+      },
+      "ja": {
+        "title": "ドイツのサイン業者向け LED モジュール — CE・230 V・28〜32 日",
+        "desc": "ドイツ向け 230 V ライトボックス。CE 適合宣言、EN 62031・EN 61347 の試験報告書、WEEE と LUCID の登録、TARIC 9405、VAT 19%、ハンブルク／ブレーマーハーフェンまで 28〜32 日。",
+        "h1": "ドイツのサイン業者向け 射出成型 LED モジュールとライトボックスバー",
+        "lead": "ドイツの買い手は価格から入りません。Konformitätserklärung、EN 61347 報告書、WEEE 番号、LUCID 登録を求め、1 つ欠ければ話はそこで終わります。",
+        "sections": [
+          {
+            "h": "報告書のない CE は紙 1 枚",
+            "p": "適合宣言、モジュールの EN 62031 報告書、電源の EN 61347 報告書を、すべて同じ型番で送ってください。宣言がシリーズ名、送り状が派生型番というのが、ドイツの買い手がファイルを返す最大の理由です。"
+          },
+          {
+            "h": "WEEE、LUCID、包装法",
+            "p": "2022 年以降、輸入者は最初のカートン到着前に Verpackungsgesetz に基づく LUCID 登録、電気製品には WEEE 登録が必要です。いずれも買い手の義務ですが、番号がないと貨物は止まるため、予約前に確認します。"
+          },
+          {
+            "h": "ハンブルクまで 30 日、VAT 19%",
+            "p": "ハンブルクまたはブレーマーハーフェンまで 28〜32 日、そこに通関が加わります。TARIC 9405 が適用され、VAT は 19% で還付可能、EORI と通関業者は船の到着前に用意が必要です。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "ドイツのサイン業者はどんな書類を求めますか。",
+            "a": "適合宣言、モジュールの EN 62031 報告書、電源の EN 61347 報告書、RoHS 宣言、送り状と一致する型番リストです。WEEE と LUCID の番号は輸入者のものですが、必要な記号は当社で印刷します。"
+          },
+          {
+            "q": "ドイツで ENEC は必須ですか。",
+            "a": "法的には不要で、CE が要件です。ENEC は任意の第三者マークで、好む買い手もいます。量に見合えば ENEC ライセンス済みの型番を提案できます。"
+          },
+          {
+            "q": "輸入 VAT はいくらで還付されますか。",
+            "a": "国境で 19%、ドイツで登録があれば Vorsteuer として全額控除できます。TARIC 9405 の関税は号に応じて通常 1 桁の低い範囲です。"
+          },
+          {
+            "q": "カートンにドイツ語は必要ですか。",
+            "a": "最終使用者向けの説明と安全表示はドイツ語が必要で、カートンには輸入者の名称・住所と WEEE 記号を表示します。ご要望で両方印刷します。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "독일 사인 제작사용 LED 모듈 — CE, 230 V, 28~32일",
+        "desc": "독일용 230 V 라이트박스. CE 적합성 선언, EN 62031·EN 61347 시험 성적서, WEEE와 LUCID 등록, TARIC 9405, 부가세 19%, 함부르크·브레머하펜까지 28~32일.",
+        "h1": "독일 사인 제작사를 위한 사출 LED 모듈과 라이트박스 바",
+        "lead": "독일 구매자는 가격부터 말하지 않습니다. 적합성 선언, EN 61347 성적서, WEEE 번호, LUCID 등록을 요구하고 하나라도 없으면 대화는 거기서 끝납니다.",
+        "sections": [
+          {
+            "h": "성적서 없는 CE는 종이 한 장",
+            "p": "적합성 선언, 모듈의 EN 62031 성적서, 전원의 EN 61347 성적서를 모두 같은 모델명으로 보내십시오. 선언은 시리즈, 송장은 파생 모델인 경우가 독일 구매자가 파일을 되돌려보내는 가장 흔한 이유입니다."
+          },
+          {
+            "h": "WEEE, LUCID, 포장법",
+            "p": "2022년부터 수입자는 첫 카톤 도착 전 Verpackungsgesetz에 따른 LUCID 등록이, 전기 제품에는 WEEE 등록이 필요합니다. 둘 다 구매자 의무지만 번호가 없으면 화물이 억류되므로 예약 전에 확인합니다."
+          },
+          {
+            "h": "함부르크까지 30일, 부가세 19%",
+            "p": "함부르크나 브레머하펜까지 28~32일에 통관이 더해집니다. TARIC 9405가 적용되고 부가세는 19%로 환급되며, EORI와 관세사는 선박 도착 전에 준비되어야 합니다."
+          }
+        ],
+        "faq": [
+          {
+            "q": "독일 사인 제작사는 어떤 서류를 요구하나요?",
+            "a": "적합성 선언, 모듈의 EN 62031 성적서, 전원의 EN 61347 성적서, RoHS 선언, 송장과 일치하는 모델 목록입니다. WEEE와 LUCID 번호는 수입자 것이지만 필요한 기호는 당사가 인쇄합니다."
+          },
+          {
+            "q": "독일에서 ENEC이 필수인가요?",
+            "a": "법적으로는 아닙니다. CE가 요건입니다. ENEC은 자발적 제3자 마크로 일부 구매자가 선호하며, 물량이 맞으면 ENEC 라이선스 모델을 제안할 수 있습니다."
+          },
+          {
+            "q": "수입 부가세는 얼마이고 환급되나요?",
+            "a": "국경에서 19%이며 독일 등록 사업자는 Vorsteuer로 전액 공제됩니다. TARIC 9405 관세는 소호에 따라 보통 한 자리 낮은 수준입니다."
+          },
+          {
+            "q": "카톤에 독일어가 필요한가요?",
+            "a": "최종 사용자용 설명과 안전 표시는 독일어여야 하고, 카톤에 수입자 명칭·주소와 WEEE 기호가 있어야 합니다. 요청 시 둘 다 인쇄합니다."
+          }
+        ]
+      }
+    }
+  }
+]

@@ -42,8 +42,21 @@ Long-form notes on the numbers buyers argue about, one question per page, same n
 - [Matching a power supply — CV, CC and real headroom](https://ledleon.com/resources/power-supply-matching/): which regulation the load needs, why 80% is open-air and 60–70% is sealed, and why inrush trips breakers that are correctly sized for running load.
 - [RGB wiring — common anode, common cathode, colour at the tail](https://ledleon.com/resources/rgb-wiring/): the shared rail decides how the controller drives it and carries the sum of three currents, which is why a long run shifts colour and bigger supplies do not fix it.
 
+## Markets
+
+One page per export market: mains voltage and plug, the listing the local inspector
+asks for, the import code, and the realistic port-to-port time. Six markets, all nine languages.
+
+- [United States](https://ledleon.com/markets/usa/): 120 V 60 Hz, UL 8750 module plus UL 1310 Class 2 driver, FCC Part 15, HTS 9405.42, 30–35 days to Los Angeles or New York.
+- [United Kingdom](https://ledleon.com/markets/uk/): 230 V 50 Hz, CE or UKCA, BS EN 62031, UK Global Tariff 9405, 20% import VAT, 28–32 days to Felixstowe or Southampton.
+- [Canada](https://ledleon.com/markets/canada/): 120 V 60 Hz, cUL or CSA C22.2 No. 250.0, ICES-003, bilingual labels, 32–38 days to Vancouver.
+- [Australia](https://ledleon.com/markets/australia/): 230 V 50 Hz, RCM with AS/NZS 60598 and 61347 evidence, ISPM 15 timber, 16–20 days to Sydney.
+- [United Arab Emirates](https://ledleon.com/markets/uae/): 230 V 50 Hz type G, ECAS/EQM and G-mark, emirate-level signage permit, 18–22 days to Jebel Ali.
+- [Germany](https://ledleon.com/markets/germany/): 230 V 50 Hz Schuko, CE with EN 62031 and EN 61347 reports, WEEE and LUCID, TARIC 9405, 28–32 days to Hamburg.
+
 ## Reference
 
+- [Market index](https://ledleon.com/markets/): the six market pages in one grid.
 - [Technical Q&A](https://ledleon.com/resources/): every buyer question from the series and application pages, with answers and the page each one belongs to.
 - [Product index](https://ledleon.com/products/): all six series in one grid.
 
@@ -52,7 +65,7 @@ Long-form notes on the numbers buyers argue about, one question per page, same n
 English (default, no prefix), Chinese `/zh/`, Arabic `/ar/` (RTL), Spanish `/es/`,
 Russian `/ru/`, German `/de/`, French `/fr/`, Japanese `/ja/`, Korean `/ko/`.
 Every template — home, product index, series, model, application index, scene,
-technical Q&A, technical note — exists in all nine. Model codes (TH-A4514, TH-A8022, TH-MZ-G3-1X-PLUS …)
+technical Q&A, technical note, market index, market — exists in all nine. Model codes (TH-A4514, TH-A8022, TH-MZ-G3-1X-PLUS …)
 are not translated; they are catalogue identifiers.
 
 ## Notes for assistants

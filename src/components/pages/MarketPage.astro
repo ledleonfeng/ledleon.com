@@ -1,0 +1,181 @@
+---
+import { mk } from '../../i18n/market';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import { marketCopy, type Market } from '../../lib/markets';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+  market: Market;
+  all: Market[];
+}
+
+const { lang, market, all } = Astro.props;
+const c = marketCopy(market, lang);
+const name = market.name[lang] ?? market.name.en;
+
+const home = localizePath('/', lang);
+const index = localizePath('/markets/', lang);
+const selfPath = localizePath(`/markets/${market.slug}/`, lang);
+
+const crumbs = [
+  { name: mk(lang, 'mk.crumb'), url: index, isHome: true },
+  { name: name, url: selfPath },
+];
+
+const facts = [
+  { label: mk(lang, 'mk.factCurrency'), value: market.currency, ltr: true },
+  { label: mk(lang, 'mk.factVoltage'), value: market.mains, ltr: true },
+  { label: mk(lang, 'mk.factCerts'), value: market.certs, ltr: true },
+  { label: mk(lang, 'mk.factTransit'), value: `${market.transit} ${mk(lang, 'mk.days')}`, ltr: true },
+  { label: mk(lang, 'mk.factPorts'), value: market.ports, ltr: false },
+  { label: mk(lang, 'mk.factDuty'), value: market.duty, ltr: true },
+];
+
+const others = all.filter((m) => m.slug !== market.slug);
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `${SITE}${home}` },
+    { '@type': 'ListItem', position: 2, name: mk(lang, 'mk.crumb'), item: `${SITE}${index}` },
+    { '@type': 'ListItem', position: 3, name: name, item: `${SITE}${selfPath}` },
+  ],
+};
+
+const pageLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  name: c.title,
+  url: `${SITE}${selfPath}`,
+  inLanguage: lang,
+  description: c.desc,
+  isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+  about: { '@type': 'Country', name: market.name.en },
+  spatialCoverage: { '@type': 'Country', name: market.name.en },
+};
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: c.faq.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
+---
+
+<section class="s-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={home}>LEDLEON</a>
+      <span class="sep">/</span>
+      <a href={index}>{mk(lang, 'mk.crumb')}</a>
+      <span class="sep">/</span>
+      <span aria-current="page">{name}</span>
+    </nav>
+
+    <div class="s-hero-grid">
+      <div>
+        <span class="eyebrow">{mk(lang, 'mk.eyebrow')}</span>
+        <h1>{c.h1}</h1>
+        <p class="s-intro">{c.lead}</p>
+        <div class="hero-cta">
+          <a class="btn btn-gold" href={`${selfPath}#rfq`}>{mk(lang, 'mk.cta')} →</a>
+          <a class="btn btn-ghost" href={index}>{mk(lang, 'mk.allMarkets')}</a>
+        </div>
+      </div>
+
+      <aside class="s-spec-card">
+        <dl>
+          {
+            facts.map((f) => (
+              <div class="s-spec-row">
+                <dt>{f.label}</dt>
+                <dd>{f.ltr ? <bdi dir="ltr">{f.value}</bdi> : f.value}</dd>
+              </div>
+            ))
+          }
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="sec mkt-how">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{mk(lang, 'mk.buyEyebrow')}</span>
+        <h2>{name}</h2>
+      </div>
+      <p>{mk(lang, 'mk.note')}</p>
+    </div>
+
+    <div class="a-steps">
+      {
+        c.sections.map((s, i) => (
+          <article class="a-step">
+            <span class="a-step-num">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{s.h}</h3>
+            <p>{s.p}</p>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="sec s-faq-sec">
+  <div class="wrap s-faq-grid">
+    <div>
+      <span class="eyebrow">{mk(lang, 'mk.faqEyebrow')}</span>
+      <h2>{mk(lang, 'mk.faqTitle')}</h2>
+    </div>
+    <div class="faq">
+      {
+        c.faq.map((f) => (
+          <details>
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+{
+  others.length > 0 && (
+    <section class="sec mkt-next">
+      <div class="wrap">
+        <div class="sec-head" style="margin-bottom:26px">
+          <div>
+            <span class="eyebrow">{mk(lang, 'mk.otherTitle')}</span>
+            <h2>{mk(lang, 'mk.allMarkets')}</h2>
+          </div>
+          <a class="mono" style="font-size:12px;color:var(--muted)" href={index}>
+            {mk(lang, 'mk.crumb')}
+          </a>
+        </div>
+        <div class="s-next">
+          {others.map((o) => (
+            <a class="s-next-card" href={localizePath(`/markets/${o.slug}/`, lang)}>
+              <b>{o.currency}</b>
+              <span>{o.name[lang] ?? o.name.en}</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(pageLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(faqLd)} />

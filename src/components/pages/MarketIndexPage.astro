@@ -1,0 +1,127 @@
+---
+import { mk } from '../../i18n/market';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import { marketCopy, MARKETS, type Market } from '../../lib/markets';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const home = localizePath('/', lang);
+const selfPath = localizePath('/markets/', lang);
+
+const cards = MARKETS.map((m) => ({
+  market: m,
+  name: m.name[lang] ?? m.name.en,
+  href: localizePath(`/markets/${m.slug}/`, lang),
+  lead: marketCopy(m, lang).lead,
+}));
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `${SITE}${home}` },
+    { '@type': 'ListItem', position: 2, name: mk(lang, 'mk.crumb'), item: `${SITE}${selfPath}` },
+  ],
+};
+
+const listLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: mk(lang, 'mk.indexTitle'),
+  url: `${SITE}${selfPath}`,
+  inLanguage: lang,
+  isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+  hasPart: MARKETS.map((m) => ({
+    '@type': 'WebPage',
+    name: m.name[lang] ?? m.name.en,
+    url: `${SITE}${localizePath(`/markets/${m.slug}/`, lang)}`,
+  })),
+};
+
+const rows = (m: Market) => [m.mains, m.certs, `${m.transit} ${mk(lang, 'mk.days')}`];
+const marketCards = cards;
+---
+
+<section class="s-hero s-hero-index">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={home}>LEDLEON</a>
+      <span class="sep">/</span>
+      <span aria-current="page">{mk(lang, 'mk.crumb')}</span>
+    </nav>
+
+    <h1 style="max-width:22ch">{mk(lang, 'mk.indexTitle')}</h1>
+    <p class="s-intro" style="max-width:66ch">{mk(lang, 'mk.indexLead')}</p>
+
+    <div class="mkt-grid">
+      {
+        marketCards.map((c) => (
+          <a class="mkt-card" href={c.href}>
+            <span class="mkt-card-name">{c.name}</span>
+            <span class="mkt-card-rows">
+              {rows(c.market).map((r) => (
+                <bdi dir="ltr">{r}</bdi>
+              ))}
+            </span>
+            <span class="mkt-card-go">{mk(lang, 'mk.view')} →</span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(listLd)} />
+
+<style>
+  .mkt-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1px;
+    background: var(--line);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+    margin: 40px 0 0;
+  }
+  .mkt-card {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: var(--navy-800);
+    padding: 26px 22px 22px;
+    transition: background 0.22s;
+  }
+  .mkt-card:hover {
+    background: #0f2135;
+  }
+  .mkt-card-name {
+    font-size: 20px;
+    font-weight: 600;
+    color: #e8eff7;
+  }
+  .mkt-card-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.03em;
+    color: #8d9dae;
+  }
+  .mkt-card-go {
+    margin-top: auto;
+    padding-top: 8px;
+    font-size: 12px;
+    color: var(--gold);
+  }
+</style>
+

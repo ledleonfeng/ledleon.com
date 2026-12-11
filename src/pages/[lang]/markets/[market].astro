@@ -1,0 +1,23 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import MarketPage from '../../../components/pages/MarketPage.astro';
+import { LANGS, type Lang } from '../../../i18n/routes';
+import { MARKETS, marketCopy, type Market } from '../../../lib/markets';
+
+/** English lives at /markets/<slug>/; every other registered language is prefixed. */
+export const getStaticPaths = (() =>
+  LANGS.filter((l) => l !== 'en').flatMap((lang) =>
+    MARKETS.map((market) => ({
+      params: { lang, market: market.slug },
+      props: { lang, market },
+    })),
+  )) satisfies GetStaticPaths;
+
+const { lang, market } = Astro.props as { lang: Lang; market: Market };
+const c = marketCopy(market, lang);
+---
+
+<BaseLayout lang={lang} title={c.title} description={c.desc} path={`/markets/${market.slug}/`}>
+  <MarketPage lang={lang} market={market} all={MARKETS} />
+</BaseLayout>

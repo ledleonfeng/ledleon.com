@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import MarketIndexPage from '../../components/pages/MarketIndexPage.astro';
+import type { Lang } from '../../i18n/routes';
+import { mk } from '../../i18n/market';
+
+const lang: Lang = 'en';
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${mk(lang, 'mk.indexTitle')} — LEDLEON`}
+  description={mk(lang, 'mk.indexDesc')}
+  path="/markets/"
+>
+  <MarketIndexPage lang={lang} />
+</BaseLayout>
