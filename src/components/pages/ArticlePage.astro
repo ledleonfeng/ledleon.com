@@ -26,6 +26,15 @@ const { lang, article } = Astro.props;
 const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en ?? '') : '');
 
 const seriesAll = await getCollection('series');
+const otherNotes = (await getCollection('articles'))
+  .filter((a) => a.data.id !== article.id)
+  .sort((a, b) => a.data.order - b.data.order)
+  .map((a) => ({
+    id: a.data.id,
+    title: pick(a.data.title),
+    reading: a.data.reading,
+    href: localizePath(`/resources/${a.data.id}/`, lang),
+  }));
 const related = article.series
   .map((id) => seriesAll.find((s) => s.id === id))
   .filter((s): s is NonNullable<typeof s> => Boolean(s))
@@ -38,6 +47,8 @@ const related = article.series
 
 const home = localizePath('/', lang);
 const resHref = localizePath('/resources/', lang);
+/** Breadcrumb label: the title up to its first dash, so a long headline does not wrap inside the trail. */
+const shortTitle = pick(article.title).split('—')[0].trim();
 const dateText = new Intl.DateTimeFormat(
   lang === 'ar' ? 'ar-EG-u-nu-latn' : { en: 'en-GB', zh: 'zh-CN', es: 'es-ES', ru: 'ru-RU', de: 'de-DE', fr: 'fr-FR', ja: 'ja-JP', ko: 'ko-KR' }[lang] ?? 'en-GB',
   { year: 'numeric', month: 'short', day: 'numeric' }
@@ -46,7 +57,7 @@ const dateText = new Intl.DateTimeFormat(
 const crumbs = [
   { name: t(lang, 'nav.home'), url: home },
   { name: at(lang, 'art.crumbs'), url: resHref },
-  { name: pick(article.title), url: localizePath(`/resources/${article.id}/`, lang) },
+  { name: shortTitle, url: localizePath(`/resources/${article.id}/`, lang) },
 ];
 
 const articleSchema = {
@@ -164,6 +175,26 @@ const faqSchema = {
         </a>
       </p>
     </section>
+
+    {
+      otherNotes.length > 0 && (
+        <section class="art-sec art-more">
+          <h2>{at(lang, 'art.more')}</h2>
+          <ul class="art-more-list">
+            {otherNotes.map((n) => (
+              <li>
+                <a href={n.href}>
+                  <span>{n.title}</span>
+                  <em class="mono">
+                    {n.reading} {at(lang, 'art.min')}
+                  </em>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )
+    }
   </div>
 
   <section class="sec">
@@ -198,7 +229,14 @@ const faqSchema = {
     color: var(--gold);
   }
   .art-hero h1 {
-    max-width: 24ch;
+    max-width: 30ch;
+    text-wrap: balance;
+  }
+  /* Japanese has no word spaces, so balanced wrapping splits katakana mid-word; phrase-based breaking reads better. */
+  :global(html[lang^='ja']) .art-hero h1 {
+    text-wrap: normal;
+    max-width: 20ch;
+    word-break: auto-phrase;
   }
   .art-stand {
     max-width: 64ch;
@@ -304,9 +342,34 @@ const faqSchema = {
   .art-back a:hover {
     color: var(--gold);
   }
+  .art-more-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 8px;
+  }
+  .art-more-list a {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 18px;
+    padding: 12px 0;
+    border-top: 1px solid var(--line);
+    text-decoration: none;
+  }
+  .art-more-list a:hover span {
+    color: var(--gold);
+  }
+  .art-more-list em {
+    flex: 0 0 auto;
+    font-style: normal;
+    font-size: 12px;
+    color: var(--muted);
+  }
   @media (min-width: 900px) {
     .art-rel-list {
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     }
   }
 </style>

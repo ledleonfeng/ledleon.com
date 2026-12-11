@@ -260,5 +260,531 @@
         }
       }
     ]
+  },
+  {
+    "id": "12v-vs-24v",
+    "order": 2,
+    "date": "2026-12-11",
+    "reading": 4,
+    "series": [
+      "led-modules",
+      "power-supplies",
+      "light-box-bars"
+    ],
+    "title": {
+      "en": "12 V or 24 V — where the decision is actually made",
+      "zh": "12 V 还是 24 V——真正决定的地方在哪",
+      "ar": "12 فولت أم 24 فولت — أين يُحسم القرار فعلًا",
+      "es": "12 V o 24 V: dónde se decide de verdad",
+      "ru": "12 В или 24 В — где на самом деле принимается решение",
+      "de": "12 V oder 24 V — wo die Entscheidung wirklich fällt",
+      "fr": "12 V ou 24 V — où se prend vraiment la décision",
+      "ja": "12 V か 24 V か — 決め手はどこにあるのか",
+      "ko": "12 V인가 24 V인가 — 결정은 어디서 나는가"
+    },
+    "standfirst": {
+      "en": "The two voltages light the same module to the same brightness. What changes is the current in the feed, and therefore how far a run can go before the last module goes dim.",
+      "zh": "两个电压点亮的亮度是一样的。变的是出线上的电流，也就是一条回路的末端在第几颗模组开始变暗。",
+      "ar": "الجهدان يضيئان الوحدة نفسها بالإضاءة نفسها. الذي يتغيّر هو التيار في خط التغذية، وبالتالي المسافة التي يقطعها الخط قبل أن تخفت آخر وحدة.",
+      "es": "Las dos tensiones encienden el mismo módulo con el mismo brillo. Lo que cambia es la corriente en la línea, y por tanto hasta dónde puede llegar un tramo antes de que el último módulo se atenúe.",
+      "ru": "Оба напряжения дают одну и ту же яркость на одном модуле. Меняется ток в питающей линии — а значит, как далеко может уйти ветка, прежде чем последний модуль начнёт тускнеть.",
+      "de": "Beide Spannungen treiben dasselbe Modul auf dieselbe Helligkeit. Was sich ändert, ist der Strom in der Zuleitung — und damit, wie weit ein Strang laufen kann, bevor das letzte Modul dunkler wird.",
+      "fr": "Les deux tensions allument le même module à la même luminosité. Ce qui change, c’est le courant dans la ligne, donc la distance qu’un tronçon peut parcourir avant que le dernier module faiblisse.",
+      "ja": "どちらの電圧でも同じモジュールが同じ明るさで点きます。変わるのは引き込み線の電流、つまり最後のモジュールが暗くなるまで何メートル引けるかです。",
+      "ko": "두 전압 모두 같은 모듈을 같은 밝기로 켭니다. 달라지는 것은 인입선의 전류, 즉 마지막 모듈이 어두워지기 전까지 얼마나 길게 갈 수 있느냐입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Same watts, half the current",
+          "zh": "同样的瓦数，一半的电流",
+          "ar": "القدرة نفسها ونصف التيار",
+          "es": "Los mismos vatios, la mitad de corriente",
+          "ru": "Те же ватты, вдвое меньший ток",
+          "de": "Gleiche Watt, halber Strom",
+          "fr": "Mêmes watts, moitié du courant",
+          "ja": "同じワット、半分の電流",
+          "ko": "같은 와트, 절반의 전류"
+        },
+        "p": {
+          "en": "Power is voltage times current, so doubling the voltage halves the current for the same wattage. A 100 W run draws about 8.3 A at 12 V and about 4.2 A at 24 V. Nothing about the light changes — the same module, driven at its rated power, produces the same flux on either voltage. What changes is what the cable has to carry and what the driver has to deliver.",
+          "zh": "功率等于电压乘电流，电压翻一倍，同样瓦数下的电流就减半。100 W 的回路在 12 V 下约 8.3 A，在 24 V 下约 4.2 A。光本身没有区别——同一颗模组按额定功率驱动，两种电压下的光通量一样。变的是线要扛多少电流、电源要出多少电流。",
+          "ar": "القدرة هي الجهد مضروبًا في التيار، فمضاعفة الجهد تنصّف التيار عند القدرة نفسها. خط بقدرة 100 واط يسحب نحو 8.3 أمبير عند 12 فولت ونحو 4.2 أمبير عند 24 فولت. لا شيء في الضوء يتغيّر: الوحدة نفسها، عند قدرتها المقننة، تعطي التدفق نفسه على الجهدين. الذي يتغيّر هو ما يجب أن يحمله الكبل وما يجب أن يقدّمه المشغّل.",
+          "es": "La potencia es tensión por corriente, así que duplicar la tensión reduce la corriente a la mitad para los mismos vatios. Un tramo de 100 W consume unos 8,3 A a 12 V y unos 4,2 A a 24 V. La luz no cambia: el mismo módulo, a su potencia nominal, da el mismo flujo con una u otra tensión. Lo que cambia es lo que debe llevar el cable y lo que debe entregar el driver.",
+          "ru": "Мощность — это напряжение на ток, поэтому при удвоении напряжения ток для той же мощности падает вдвое. Ветка на 100 Вт потребляет около 8,3 А при 12 В и около 4,2 А при 24 В. Свет не меняется: один и тот же модуль на номинальной мощности даёт тот же поток при любом из напряжений. Меняется то, что должен нести кабель и что должен отдать драйвер.",
+          "de": "Leistung ist Spannung mal Strom, also halbiert die doppelte Spannung den Strom bei gleicher Wattzahl. Ein 100-W-Strang zieht bei 12 V etwa 8,3 A und bei 24 V etwa 4,2 A. Am Licht ändert das nichts — dasselbe Modul, an seiner Nennleistung betrieben, liefert bei beiden Spannungen denselben Lichtstrom. Geändert wird, was das Kabel tragen und was der Treiber liefern muss.",
+          "fr": "La puissance, c’est la tension multipliée par le courant : doubler la tension divise donc le courant par deux à watts égaux. Un tronçon de 100 W tire environ 8,3 A en 12 V et environ 4,2 A en 24 V. La lumière ne change pas : le même module, à sa puissance nominale, donne le même flux dans les deux cas. Ce qui change, c’est ce que le câble doit transporter et ce que le driver doit fournir.",
+          "ja": "電力は電圧×電流なので、電圧を 2 倍にすると同じワット数での電流は半分になります。100 W の系統は 12 V で約 8.3 A、24 V で約 4.2 A。光そのものは変わりません。同じモジュールを定格電力で駆動すれば、どちらの電圧でも光束は同じです。変わるのはケーブルが運ぶ量と、電源が供給する量です。",
+          "ko": "전력은 전압×전류입니다. 전압을 두 배로 올리면 같은 와트에서 전류는 절반이 됩니다. 100 W 구간은 12 V에서 약 8.3 A, 24 V에서 약 4.2 A를 끌어옵니다. 빛 자체는 달라지지 않습니다. 같은 모듈을 정격 전력으로 구동하면 두 전압 모두 같은 광속을 냅니다. 달라지는 것은 케이블이 나르는 양과 전원이 공급해야 하는 양입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The limit is not the driver, it is the drop along the cable",
+          "zh": "限制不在电源，而在线上掉的电压",
+          "ar": "الحدّ ليس المشغّل بل الهبوط على طول الكبل",
+          "es": "El límite no es el driver, es la caída en el cable",
+          "ru": "Ограничение — не драйвер, а падение на кабеле",
+          "de": "Die Grenze ist nicht der Treiber, sondern der Spannungsfall im Kabel",
+          "fr": "La limite n’est pas le driver, c’est la chute dans le câble",
+          "ja": "制約は電源ではなく、ケーブル上の電圧降下",
+          "ko": "한계는 전원이 아니라 케이블의 전압 강하"
+        },
+        "p": {
+          "en": "Copper has resistance, and every metre of feed loses voltage in proportion to the current through it. A module designed for 24 V still lights at 21 V, just dimmer, and dimming at the far end of a run is the most common complaint on a finished sign. With the same cable and the same total wattage, the percentage drop at 24 V is roughly a quarter of the drop at 12 V — which is why a long facade run can be fed from one end at 24 V and cannot at 12 V. Calculate at the farthest module, not at the driver terminals, and use the current of the whole downstream load.",
+          "zh": "铜有电阻，每米出线都会按流过的电流损失电压。为 24 V 设计的模组在 21 V 下照样亮，只是暗一点；而一条回路末端的变暗，是完工招牌上最常见的问题。同样的线、同样的总瓦数，24 V 下的压降百分比大约是 12 V 的四分之一——所以长立面可以 24 V 单端供电，12 V 就不行。算的时候按最远那颗模组算，不是按电源端子算，且要用下游全部负载的电流。",
+          "ar": "للنحاس مقاومة، وكل متر من خط التغذية يفقد جهدًا بحسب التيار المار فيه. الوحدة المصممة لـ24 فولت تضيء عند 21 فولت أيضًا، لكن أخفت، وخفتان آخر وحدة في الخط هي أكثر شكوى على لافتة منتهية. بالكبل نفسه والقدرة الكلية نفسها، يكون هبوط النسبة عند 24 فولت نحو ربع الهبوط عند 12 فولت — ولهذا يمكن تغذية واجهة طويلة من طرف واحد عند 24 فولت ولا يمكن عند 12 فولت. احسب عند أبعد وحدة لا عند أطراف المشغّل، وباستخدام تيار الحمولة الكاملة بعد تلك النقطة.",
+          "es": "El cobre tiene resistencia y cada metro de línea pierde tensión en proporción a la corriente que lo atraviesa. Un módulo de 24 V sigue luciendo a 21 V, solo que más apagado, y el apagado en el extremo de un tramo es la queja más común en un rótulo terminado. Con el mismo cable y la misma potencia total, la caída porcentual a 24 V es aproximadamente una cuarta parte de la de 12 V: por eso una fachada larga se puede alimentar desde un extremo a 24 V y no a 12 V. Calcule en el módulo más lejano, no en los bornes del driver, y con la corriente de toda la carga aguas abajo.",
+          "ru": "У меди есть сопротивление, и каждый метр линии теряет напряжение пропорционально проходящему току. Модуль на 24 В всё равно светит при 21 В — просто тусклее, а потускнение в конце ветки — самая частая жалоба на готовой вывеске. При том же кабеле и той же суммарной мощности процент падения при 24 В примерно вчетверо меньше, чем при 12 В — поэтому длинный фасад можно питать с одного конца на 24 В и нельзя на 12 В. Считайте на самом дальнем модуле, а не на клеммах драйвера, и по току всей нагрузки ниже этой точки.",
+          "de": "Kupfer hat Widerstand, und jeder Meter Zuleitung verliert Spannung im Verhältnis zum Strom, der durch ihn fließt. Ein für 24 V ausgelegtes Modul leuchtet auch bei 21 V, nur dunkler — und das Abdunkeln am Ende eines Strangs ist die häufigste Reklamation an einer fertigen Leuchtschrift. Bei gleichem Kabel und gleicher Gesamtleistung liegt der prozentuale Fall bei 24 V etwa bei einem Viertel des Werts von 12 V; deshalb lässt sich ein langer Fassadenstrang bei 24 V von einem Ende speisen und bei 12 V nicht. Rechnen Sie am entferntesten Modul, nicht an den Treiberklemmen, und mit dem Strom der gesamten nachgelagerten Last.",
+          "fr": "Le cuivre a une résistance, et chaque mètre de ligne perd une tension proportionnelle au courant qui le traverse. Un module prévu pour 24 V éclaire encore à 21 V, simplement moins fort — et un affaiblissement en bout de ligne est la réclamation la plus fréquente sur une enseigne terminée. À câble et puissance totale identiques, la chute en pourcentage à 24 V vaut environ le quart de celle à 12 V : c’est pourquoi une longue façade peut être alimentée par une extrémité en 24 V et pas en 12 V. Calculez au module le plus éloigné, pas aux bornes du driver, et avec le courant de toute la charge en aval.",
+          "ja": "銅には抵抗があり、引き込み線は 1 m ごとに流れる電流に比例して電圧を失います。24 V 用のモジュールも 21 V で点きますが、暗くなるだけです。そして系統の末端が暗いことは、完成したサインで最も多いクレームです。同じケーブル・同じ総ワット数なら、24 V の電圧降下率は 12 V のおよそ 4 分の 1。だから長いファサードは 24 V なら片側給電で通り、12 V では通りません。計算は電源端子ではなく最も遠いモジュールの点で、そこから下流の全負荷の電流で行います。",
+          "ko": "구리에는 저항이 있어 인입선 1 m마다 흐르는 전류에 비례해 전압을 잃습니다. 24 V용 모듈도 21 V에서 켜지지만 더 어두울 뿐이고, 구간 끝이 어두워지는 것은 완성된 사인에서 가장 흔한 불만입니다. 같은 케이블, 같은 총 와트에서 24 V의 전압 강하율은 12 V의 약 4분의 1입니다. 그래서 긴 파사드는 24 V에서 한쪽 급전이 되고 12 V에서는 되지 않습니다. 계산은 전원 단자가 아니라 가장 먼 모듈 지점에서, 그 하류 전체 부하의 전류로 하십시오."
+        }
+      },
+      {
+        "h": {
+          "en": "What 24 V costs you",
+          "zh": "24 V 要付的代价",
+          "ar": "ما يكلّفهك 24 فولت",
+          "es": "Lo que cuesta el 24 V",
+          "ru": "Чем обходится 24 В",
+          "de": "Was 24 V kostet",
+          "fr": "Ce que coûte le 24 V",
+          "ja": "24 V の代償",
+          "ko": "24 V의 대가"
+        },
+        "p": {
+          "en": "Drivers are specified per voltage and a 24 V driver will not run a 12 V string, so a site that already has 12 V drivers stays at 12 V unless the driver is replaced as well. Voltages cannot be mixed on one feed either: a 24 V module in a 12 V run stays dark, and a 12 V module in a 24 V run is overdriven. Because 24 V drivers carry the same wattage at half the current, they are often the cheaper way to reach a high total load on one power supply — but the supply still has to sit somewhere dry and within its rated ambient.",
+          "zh": "电源按电压选型，24 V 电源带不动 12 V 的回路；现场已经有 12 V 电源的，除非连电源一起换，否则还是用 12 V。两种电压也不能混在一条回路上：24 V 模组接进 12 V 回路不亮，12 V 模组接进 24 V 回路会被过驱。因为 24 V 电源在同样瓦数下电流减半，想用一台电源带很大的总负载时，24 V 往往更省——但电源仍要有干燥位置，且不超出它的额定环境温度。",
+          "ar": "المشغّلات تُحدَّد بحسب الجهد، ومشغّل 24 فولت لا يشغّل خط 12 فولت، فالموقع الذي لديه مشغّلات 12 فولت يبقى على 12 فولت إلا إذا استُبدل المشغّل أيضًا. ولا يمكن خلط الجهدين على خط واحد: وحدة 24 فولت في خط 12 فولت تبقى مطفأة، ووحدة 12 فولت في خط 24 فولت تُحمَّل فوق طاقتها. ولأن مشغّلات 24 فولت تحمل القدرة نفسها بنصف التيار، فهي غالبًا الطريق الأرخص للوصول إلى حمل كلي كبير على مصدر واحد — لكن المصدر يبقى بحاجة إلى مكان جاف وإلى حرارة محيطة ضمن حدوده.",
+          "es": "Los drivers se especifican por tensión y un driver de 24 V no mueve un tramo de 12 V, así que una obra que ya tiene drivers de 12 V se queda en 12 V salvo que se sustituya también el driver. Tampoco se mezclan tensiones en una misma línea: un módulo de 24 V en un tramo de 12 V queda apagado, y un módulo de 12 V en un tramo de 24 V va sobrealimentado. Como los drivers de 24 V llevan la misma potencia con la mitad de corriente, suelen ser la vía más barata para una carga total alta con una sola fuente; pero la fuente sigue necesitando un sitio seco y una temperatura ambiente dentro de su rango.",
+          "ru": "Драйверы выбираются по напряжению, и драйвер на 24 В не потянет ветку на 12 В, поэтому объект, где уже стоят драйверы 12 В, остаётся на 12 В, если не менять и драйвер. Смешивать напряжения в одной линии нельзя: модуль 24 В в ветке 12 В не загорится, а модуль 12 В в ветке 24 В окажется перегружен. Поскольку драйвер 24 В несёт ту же мощность при вдвое меньшем токе, он часто дешевле как способ собрать большую суммарную нагрузку на одном блоке — но блок всё равно должен стоять в сухом месте и в пределах своей рабочей температуры.",
+          "de": "Treiber werden nach Spannung ausgelegt, und ein 24-V-Treiber betreibt keinen 12-V-Strang. Eine Baustelle, die bereits 12-V-Treiber hat, bleibt also bei 12 V, sofern nicht auch der Treiber getauscht wird. Spannungen lassen sich auch nicht in einer Zuleitung mischen: ein 24-V-Modul in einem 12-V-Strang bleibt dunkel, ein 12-V-Modul in einem 24-V-Strang wird übersteuert. Weil 24-V-Treiber dieselbe Leistung mit halbem Strom führen, sind sie oft der günstigere Weg zu einer hohen Gesamtlast an einem Netzteil — das Netzteil braucht trotzdem einen trockenen Platz und darf seine Umgebungstemperatur nicht überschreiten.",
+          "fr": "Les drivers sont définis par tension, et un driver 24 V n’alimente pas un tronçon 12 V : un site déjà équipé en 12 V reste en 12 V sauf à remplacer aussi le driver. Les tensions ne se mélangent pas non plus sur une même ligne : un module 24 V dans un tronçon 12 V reste éteint, un module 12 V dans un tronçon 24 V est suralimenté. Comme les drivers 24 V portent la même puissance avec moitié moins de courant, ils sont souvent la voie la moins chère pour une forte charge totale sur une seule alimentation — mais celle-ci doit rester au sec et dans sa plage d’ambiance.",
+          "ja": "電源は電圧ごとに選びます。24 V の電源で 12 V の系統は点きません。すでに 12 V 電源がある現場は、電源も交換しない限り 12 V のままです。1 本の線で電圧を混ぜることもできません。12 V 系統に 24 V モジュールを入れても点かず、24 V 系統に 12 V モジュールを入れると過駆動になります。24 V 電源は同じワット数を半分の電流で運ぶため、1 台で大きな総負荷を取る場合に安く上がることが多いのですが、電源は乾いた場所に、定格周囲温度の範囲内で置く必要があります。",
+          "ko": "전원은 전압별로 고릅니다. 24 V 전원으로 12 V 구간은 켜지지 않습니다. 이미 12 V 전원이 있는 현장은 전원까지 교체하지 않는 한 12 V로 남습니다. 한 인입선에 두 전압을 섞을 수도 없습니다. 12 V 구간에 24 V 모듈을 넣으면 켜지지 않고, 24 V 구간에 12 V 모듈을 넣으면 과구동됩니다. 24 V 전원은 같은 와트를 절반 전류로 나르므로 한 대로 큰 총부하를 잡을 때 더 저렴한 경우가 많지만, 전원은 건조한 곳에 정격 주위 온도 안에서 두어야 합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "How we decide on a job",
+          "zh": "我们在一单活上怎么定",
+          "ar": "كيف نقرّر في المشروع",
+          "es": "Cómo decidimos en una obra",
+          "ru": "Как мы решаем на объекте",
+          "de": "Wie wir auf einer Baustelle entscheiden",
+          "fr": "Comment nous tranchons sur un chantier",
+          "ja": "現場での決め方",
+          "ko": "현장에서 결정하는 방식"
+        },
+        "p": {
+          "en": "We start from the farthest module and work back: run length, total watts, allowable drop, then the cable that keeps the drop inside it. Short runs and small boxes on an existing 12 V supply stay at 12 V. Runs longer than roughly ten metres, facades fed from one end, and any job that wants one power supply for a large load go to 24 V. On either voltage we keep the driver below its rated load rather than at the limit, and we write the calculated voltage at the last module into the drawing so nobody discovers it on site.",
+          "zh": "我们从最远那颗模组往回推：回路长度、总瓦数、允许压降，再定能把这个压降压住的线径。短回路、小灯箱、现场已有 12 V 电源的，就用 12 V。超过大约十米的回路、单端供电的立面、以及想用一台电源带大负载的活，走 24 V。两种电压下我们都把电源留出不跑满的余量，并把算出来的末端电压写进图纸，免得现场才发现。",
+          "ar": "نبدأ من أبعد وحدة ونعود إلى الوراء: طول الخط، والقدرة الكلية، والهبوط المسموح، ثم الكبل الذي يُبقي الهبوط ضمنه. الخطوط القصيرة والصناديق الصغيرة على مصدر 12 فولت قائم تبقى على 12 فولت. والخطوط الأطول من نحو عشرة أمتار، والواجهات المغذّاة من طرف واحد، وكل مشروع يريد مصدرًا واحدًا لحمل كبير، تذهب إلى 24 فولت. وفي الجهدين نُبقي المشغّل دون حمولته المقننة بدل أن نضغطه إلى الحد، ونكتب الجهد المحسوب عند آخر وحدة على الرسم حتى لا يكتشفه أحد في الموقع.",
+          "es": "Partimos del módulo más lejano y vamos hacia atrás: longitud del tramo, vatios totales, caída admisible y luego el cable que mantiene la caída dentro de ese límite. Los tramos cortos y las cajas pequeñas sobre una fuente de 12 V existente se quedan en 12 V. Los tramos de más de unos diez metros, las fachadas alimentadas desde un extremo y cualquier obra que quiera una sola fuente para una carga grande pasan a 24 V. En ambas tensiones dejamos el driver por debajo de su carga nominal en lugar de al límite, y escribimos en el plano la tensión calculada en el último módulo para que nadie la descubra en obra.",
+          "ru": "Мы начинаем с самого дальнего модуля и идём назад: длина ветки, суммарные ватты, допустимое падение, затем кабель, который удерживает падение в этих пределах. Короткие ветки и небольшие короба на уже существующем блоке 12 В остаются на 12 В. Ветки длиннее примерно десяти метров, фасады с питанием с одного конца и любые объекты, где одна большая нагрузка должна идти от одного блока, переводятся на 24 В. При любом напряжении мы держим драйвер ниже номинальной нагрузки, а не на пределе, и вписываем расчётное напряжение на последнем модуле в чертёж, чтобы это не выяснялось на объекте.",
+          "de": "Wir beginnen beim entferntesten Modul und arbeiten rückwärts: Stranglänge, Gesamtwatt, zulässiger Fall, dann das Kabel, das den Fall darin hält. Kurze Stränge und kleine Kästen an einem vorhandenen 12-V-Netzteil bleiben bei 12 V. Stränge über etwa zehn Meter, einseitig gespeiste Fassaden und jede Aufgabe, die eine große Last an einem Netzteil will, gehen auf 24 V. Bei beiden Spannungen halten wir den Treiber unter seiner Nennlast statt an der Grenze und schreiben die berechnete Spannung am letzten Modul in die Zeichnung, damit sie niemand auf der Baustelle entdeckt.",
+          "fr": "Nous partons du module le plus éloigné et remontons : longueur du tronçon, watts totaux, chute admissible, puis le câble qui maintient la chute dans cette limite. Les tronçons courts et les petits caissons sur une alimentation 12 V existante restent en 12 V. Au-delà d’une dizaine de mètres, les façades alimentées par une extrémité et tout chantier qui veut une seule alimentation pour une forte charge passent en 24 V. Dans les deux cas, nous laissons le driver sous sa charge nominale plutôt qu’à la limite, et nous inscrivons au plan la tension calculée au dernier module, pour que personne ne la découvre sur le chantier.",
+          "ja": "最も遠いモジュールから逆算します。系統長、総ワット数、許容降下、そして降下をその範囲に収めるケーブルです。短い系統や小さな箱で既存の 12 V 電源がある場合は 12 V のまま。およそ 10 m を超える系統、片側給電のファサード、1 台の電源で大きな負荷を取りたい案件は 24 V にします。どちらの電圧でも電源は定格いっぱいではなく余裕を残して使い、最後のモジュールでの計算電圧を図面に書き込み、現場で初めて気づくことがないようにします。",
+          "ko": "가장 먼 모듈에서 거꾸로 계산합니다. 구간 길이, 총 와트, 허용 강하, 그리고 강하를 그 안에 묶어 두는 케이블입니다. 짧은 구간과 작은 박스에 기존 12 V 전원이 있으면 12 V로 둡니다. 약 10 m를 넘는 구간, 한쪽 급전 파사드, 한 대의 전원으로 큰 부하를 잡으려는 현장은 24 V로 갑니다. 어느 전압이든 전원은 정격 한계가 아니라 여유를 두고 쓰고, 마지막 모듈에서의 계산 전압을 도면에 적어 현장에서 처음 알게 되는 일이 없게 합니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "12 V",
+        "text": {
+          "en": "about 8.3 A per 100 W",
+          "zh": "每 100 W 约 8.3 A",
+          "ar": "نحو 8.3 أمبير لكل 100 واط",
+          "es": "unos 8,3 A por 100 W",
+          "ru": "около 8,3 А на 100 Вт",
+          "de": "etwa 8,3 A je 100 W",
+          "fr": "environ 8,3 A par 100 W",
+          "ja": "100 W あたり約 8.3 A",
+          "ko": "100 W당 약 8.3 A"
+        }
+      },
+      {
+        "code": "24 V",
+        "text": {
+          "en": "about 4.2 A per 100 W",
+          "zh": "每 100 W 约 4.2 A",
+          "ar": "نحو 4.2 أمبير لكل 100 واط",
+          "es": "unos 4,2 A por 100 W",
+          "ru": "около 4,2 А на 100 Вт",
+          "de": "etwa 4,2 A je 100 W",
+          "fr": "environ 4,2 A par 100 W",
+          "ja": "100 W あたり約 4.2 A",
+          "ko": "100 W당 약 4.2 A"
+        }
+      },
+      {
+        "code": "Drop",
+        "text": {
+          "en": "same cable and watts: 24 V loses about a quarter of the percentage that 12 V does",
+          "zh": "同线同瓦数：24 V 的压降百分比约为 12 V 的四分之一",
+          "ar": "بالكبل والقدرة نفسها: يخسر 24 فولت نحو ربع النسبة التي يخسرها 12 فولت",
+          "es": "mismo cable y vatios: 24 V pierde cerca de un cuarto del porcentaje de 12 V",
+          "ru": "тот же кабель и ватты: падение при 24 В примерно вчетверо меньше в процентах",
+          "de": "gleiches Kabel, gleiche Watt: 24 V verliert etwa ein Viertel des Prozentwerts von 12 V",
+          "fr": "même câble et mêmes watts : le 24 V perd environ le quart du pourcentage du 12 V",
+          "ja": "同じケーブル・同じワット数なら、24 V の降下率は 12 V の約 4 分の 1",
+          "ko": "같은 케이블·같은 와트에서 24 V 강하율은 12 V의 약 4분의 1"
+        }
+      },
+      {
+        "code": "Mixing",
+        "text": {
+          "en": "not allowed on one feed — a 24 V module on 12 V stays dark",
+          "zh": "一条回路不能混接——24 V 模组接 12 V 不亮",
+          "ar": "لا يجوز الخلط على خط واحد — وحدة 24 فولت على 12 فولت تبقى مطفأة",
+          "es": "no se mezclan en una línea: un módulo de 24 V a 12 V no enciende",
+          "ru": "смешивать в одной линии нельзя: модуль 24 В при 12 В не загорится",
+          "de": "in einer Zuleitung nicht zulässig — ein 24-V-Modul an 12 V bleibt dunkel",
+          "fr": "interdit sur une même ligne : un module 24 V en 12 V reste éteint",
+          "ja": "1 本の線での混在は不可 — 12 V に 24 V モジュールを入れても点かない",
+          "ko": "한 인입선에 혼용 불가 — 12 V에 24 V 모듈은 켜지지 않음"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I put 12 V and 24 V modules on the same driver?",
+          "zh": "12 V 和 24 V 的模组能接同一台电源吗？",
+          "ar": "هل أضع وحدات 12 فولت و24 فولت على المشغّل نفسه؟",
+          "es": "¿Puedo poner módulos de 12 V y 24 V en el mismo driver?",
+          "ru": "Можно ли ставить модули 12 В и 24 В на один драйвер?",
+          "de": "Kann ich 12-V- und 24-V-Module an denselben Treiber legen?",
+          "fr": "Puis-je mettre des modules 12 V et 24 V sur le même driver ?",
+          "ja": "12 V と 24 V のモジュールを同じ電源につなげますか。",
+          "ko": "12 V와 24 V 모듈을 같은 전원에 연결할 수 있나요?"
+        },
+        "a": {
+          "en": "No. One feed is one voltage. A 24 V module on a 12 V feed stays dark; a 12 V module on a 24 V feed runs at four times its rated power and will not survive. Split the job into two feeds.",
+          "zh": "不能。一条回路只有一个电压。24 V 模组接在 12 V 回路上不亮；12 V 模组接在 24 V 回路上按四倍额定功率跑，活不下来。把活拆成两条回路。",
+          "ar": "لا. الخط الواحد جهد واحد. وحدة 24 فولت على خط 12 فولت تبقى مطفأة، ووحدة 12 فولت على خط 24 فولت تعمل بأربعة أضعاف قدرتها المقننة ولن تصمد. اقسم المشروع إلى خطين.",
+          "es": "No. Una línea es una tensión. Un módulo de 24 V en una línea de 12 V no enciende; un módulo de 12 V en una línea de 24 V trabaja a cuatro veces su potencia nominal y no sobrevive. Divida la obra en dos líneas.",
+          "ru": "Нет. Одна линия — одно напряжение. Модуль 24 В на линии 12 В не загорится; модуль 12 В на линии 24 В работает на четырёхкратной мощности и не выживет. Делите объект на две ветки.",
+          "de": "Nein. Eine Zuleitung ist eine Spannung. Ein 24-V-Modul an 12 V bleibt dunkel; ein 12-V-Modul an 24 V läuft mit der vierfachen Nennleistung und überlebt nicht. Teilen Sie die Aufgabe in zwei Stränge.",
+          "fr": "Non. Une ligne, une tension. Un module 24 V sur une ligne 12 V reste éteint ; un module 12 V sur une ligne 24 V travaille à quatre fois sa puissance nominale et ne survit pas. Séparez le chantier en deux lignes.",
+          "ja": "いいえ。1 本の線は 1 つの電圧です。12 V 系統の 24 V モジュールは点かず、24 V 系統の 12 V モジュールは定格の 4 倍で駆動され持ちません。系統を 2 本に分けてください。",
+          "ko": "아니요. 한 인입선은 한 전압입니다. 12 V 구간의 24 V 모듈은 켜지지 않고, 24 V 구간의 12 V 모듈은 정격의 네 배로 구동되어 버티지 못합니다. 현장을 두 구간으로 나누십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Does 24 V last longer?",
+          "zh": "24 V 的寿命更长吗？",
+          "ar": "هل يعيش 24 فولت أطول؟",
+          "es": "¿Dura más el 24 V?",
+          "ru": "Служит ли 24 В дольше?",
+          "de": "Hält 24 V länger?",
+          "fr": "Le 24 V dure-t-il plus longtemps ?",
+          "ja": "24 V の方が長持ちしますか。",
+          "ko": "24 V가 더 오래 가나요?"
+        },
+        "a": {
+          "en": "Not by itself. Life comes from junction temperature, and that comes from the drive current the module is designed for. What 24 V buys is less drop at the end of a run — a dimmer last module is also a cooler one, but the gain is in evenness, not in a longer life for the modules near the driver.",
+          "zh": "单靠电压不会。寿命取决于结温，而结温取决于模组被设计的驱动电流。24 V 真正买到的是末端压降更小——末端那颗更暗也就更凉，但收益在亮度均匀度上，不是让靠近电源的模组活更久。",
+          "ar": "ليس بذاته. العمر يأتي من حرارة الوصلة، وهي تأتي من تيار التشغيل الذي صُممت له الوحدة. ما يشتريه 24 فولت هو هبوط أقل عند نهاية الخط — والوحدة الأخيرة الأخفت هي أيضًا الأبرد، لكن المكسب في الانتظام لا في عمر أطول للوحدات القريبة من المشغّل.",
+          "es": "No por sí solo. La vida viene de la temperatura de unión, y esa del corriente de trabajo para el que está diseñado el módulo. Lo que compra el 24 V es menos caída al final del tramo: el último módulo más apagado también es más frío, pero la ganancia está en la uniformidad, no en una vida más larga para los módulos cercanos al driver.",
+          "ru": "Сам по себе — нет. Ресурс определяется температурой перехода, а она — рабочим током, на который рассчитан модуль. 24 В даёт меньшее падение в конце ветки: последний, более тусклый модуль и греется меньше, но выигрыш в равномерности, а не в большем сроке службы модулей рядом с драйвером.",
+          "de": "Nicht von sich aus. Die Lebensdauer kommt von der Sperrschichttemperatur, und die vom Treiberstrom, für den das Modul ausgelegt ist. Was 24 V kauft, ist weniger Fall am Strangende — ein dunkleres letztes Modul ist auch ein kühleres, aber der Gewinn liegt in der Gleichmäßigkeit, nicht in einem längeren Leben der Module nahe am Treiber.",
+          "fr": "Pas en soi. La durée de vie vient de la température de jonction, elle-même liée au courant pour lequel le module est conçu. Ce que le 24 V achète, c’est moins de chute en bout de ligne : un dernier module plus faible est aussi plus froid, mais le gain est dans l’uniformité, pas dans une vie plus longue des modules proches du driver.",
+          "ja": "それ自体では変わりません。寿命は接合温度で決まり、接合温度はモジュールが想定する駆動電流で決まります。24 V が買うのは末端の降下が小さいこと。暗い最後のモジュールは温度も低いのですが、得られるのは均一性であって、電源に近いモジュールの寿命延長ではありません。",
+          "ko": "그 자체로는 아닙니다. 수명은 접합 온도에서 오고, 그 온도는 모듈이 설계된 구동 전류에서 옵니다. 24 V가 사는 것은 구간 끝의 강하가 작다는 점입니다. 더 어두운 마지막 모듈은 더 차갑기도 하지만, 얻는 것은 균일성이지 전원 근처 모듈의 수명 연장이 아닙니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can a 24 V module run at 12 V?",
+          "zh": "24 V 的模组能当 12 V 用吗？",
+          "ar": "هل تعمل وحدة 24 فولت على 12 فولت؟",
+          "es": "¿Funciona un módulo de 24 V a 12 V?",
+          "ru": "Может ли модуль 24 В работать от 12 В?",
+          "de": "Läuft ein 24-V-Modul an 12 V?",
+          "fr": "Un module 24 V fonctionne-t-il en 12 V ?",
+          "ja": "24 V のモジュールは 12 V で点きますか。",
+          "ko": "24 V 모듈이 12 V에서 동작하나요?"
+        },
+        "a": {
+          "en": "No. Below its rated voltage the module either does not strike or runs at a fraction of its flux, and the driver sees a load it was not set for. Choose the voltage first, then the module.",
+          "zh": "不能。低于额定电压，模组要么点不亮，要么只有一小部分光通量，电源看到的负载也不是它设定的那个。先定电压，再选模组。",
+          "ar": "لا. تحت جهدها المقنن إما ألا تشتعل الوحدة أو تعمل بجزء صغير من تدفقها، ويرى المشغّل حملًا لم يُضبط له. اختر الجهد أولًا ثم الوحدة.",
+          "es": "No. Por debajo de su tensión nominal el módulo no arranca o da una fracción de su flujo, y el driver ve una carga para la que no está ajustado. Elija primero la tensión y luego el módulo.",
+          "ru": "Нет. Ниже номинального напряжения модуль либо не зажигается, либо даёт малую долю потока, а драйвер видит нагрузку, на которую не настроен. Сначала выбирайте напряжение, потом модуль.",
+          "de": "Nein. Unterhalb seiner Nennspannung zündet das Modul entweder nicht oder liefert nur einen Bruchteil seines Lichtstroms, und der Treiber sieht eine Last, für die er nicht eingestellt ist. Erst die Spannung wählen, dann das Modul.",
+          "fr": "Non. Sous sa tension nominale, le module ne s’amorce pas ou ne donne qu’une fraction de son flux, et le driver voit une charge pour laquelle il n’est pas réglé. Choisissez d’abord la tension, ensuite le module.",
+          "ja": "いいえ。定格電圧を下回ると点灯しないか、光束のごく一部しか出ません。電源側も想定していない負荷を見ることになります。まず電圧を決め、そのあとモジュールを選んでください。",
+          "ko": "아니요. 정격 전압 아래에서는 켜지지 않거나 광속의 일부만 냅니다. 전원은 설정되지 않은 부하를 보게 됩니다. 전압을 먼저 정하고 모듈을 고르십시오."
+        }
+      }
+    ]
+  },
+  {
+    "id": "moulded-vs-potted",
+    "order": 3,
+    "date": "2026-12-11",
+    "reading": 4,
+    "series": [
+      "led-modules",
+      "lenses-accessories",
+      "custom-oem"
+    ],
+    "title": {
+      "en": "Moulded or potted — the lens, not the label, decides the seal",
+      "zh": "注塑还是灌封——决定密封的是透镜，不是标签",
+      "ar": "حقن أم صبّ — العدسة هي التي تحسم الإحكام لا الملصق",
+      "es": "Inyectado o encapsulado: la lente, no la etiqueta, decide la estanqueidad",
+      "ru": "Литьё или заливка — герметичность решает линза, а не этикетка",
+      "de": "Spritzguss oder Verguss — die Linse entscheidet über die Dichtheit, nicht das Etikett",
+      "fr": "Injection ou enrobage — c’est la lentille, pas l’étiquette, qui fait l’étanchéité",
+      "ja": "射出成形かポッティングか — 密封を決めるのはレンズであってラベルではない",
+      "ko": "사출이냐 포팅이냐 — 밀봉을 결정하는 것은 라벨이 아니라 렌즈"
+    },
+    "standfirst": {
+      "en": "Both routes can print IP67 on the box. They age differently, they fail differently, and only one of them lets you replace a lens without throwing the module away.",
+      "zh": "两种做法都能在包装上印 IP67。它们老化方式不同、失效方式不同，而且只有一种能让你换透镜而不扔整颗模组。",
+      "ar": "الطريقتان تطبعان IP67 على العلبة. لكنهما تشيخان بشكل مختلف، وتفشلان بشكل مختلف، وواحدة فقط تتيح تبديل العدسة دون رمي الوحدة.",
+      "es": "Las dos rutas pueden imprimir IP67 en la caja. Envejecen distinto, fallan distinto, y solo una permite cambiar la lente sin tirar el módulo.",
+      "ru": "Оба способа позволяют напечатать IP67 на коробке. Но стареют они по-разному, отказывают по-разному, и только один позволяет заменить линзу, не выбрасывая модуль.",
+      "de": "Beide Wege können IP67 auf die Schachtel drucken. Sie altern unterschiedlich, sie versagen unterschiedlich, und nur einer erlaubt es, eine Linse zu tauschen, ohne das Modul wegzuwerfen.",
+      "fr": "Les deux voies peuvent imprimer IP67 sur la boîte. Elles vieillissent différemment, échouent différemment, et une seule permet de remplacer une lentille sans jeter le module.",
+      "ja": "どちらの工法でも箱に IP67 と印刷できます。ただし劣化の仕方も壊れ方も違い、レンズだけ交換できるのは片方だけです。",
+      "ko": "두 방식 모두 박스에 IP67을 인쇄할 수 있습니다. 그러나 노화 방식과 고장 방식이 다르고, 렌즈만 교체할 수 있는 것은 한쪽뿐입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Two ways to build the same part",
+          "zh": "同一个零件，两条做法",
+          "ar": "طريقتان لبناء القطعة نفسها",
+          "es": "Dos formas de fabricar la misma pieza",
+          "ru": "Два способа сделать одну и ту же деталь",
+          "de": "Zwei Wege, dasselbe Teil zu bauen",
+          "fr": "Deux façons de fabriquer la même pièce",
+          "ja": "同じ部品の 2 つの作り方",
+          "ko": "같은 부품을 만드는 두 가지 방식"
+        },
+        "p": {
+          "en": "In a moulded module the lens and the housing are one shot of optical plastic: the LED board is fixed inside, the cable exits through the same moulded body, and the only openings are closed by the mould itself. In a potted module the electronics sit in a shell and a resin — epoxy or polyurethane — is poured over them and cured, so the board, the joints and the cable entry are all buried in one block. Both are legitimate. They differ in what happens at the interfaces: plastic-to-plastic welds in one, resin-to-shell adhesion in the other.",
+          "zh": "注塑模组里，透镜与壳体是一次成型的同一块光学塑料：灯板固定在里面，出线从同一个成型本体穿出，唯一的开口由模具本身封住。灌封模组里，电子件装进外壳，再灌入环氧或聚氨酯并固化，灯板、焊点、出线口一起埋在一个实心块里。两种都成立。差别在界面：一种是塑料与塑料的熔接，另一种是树脂与外壳的粘接。",
+          "ar": "في الوحدة المحقونة تكون العدسة والجسم قطعة واحدة من بلاستيك بصري بضربة واحدة: تُثبَّت لوحة LED في الداخل، ويخرج الكبل من الجسم المشكّل نفسه، والفتحات الوحيدة يغلقها القالب. وفي الوحدة المصبوبة توضع الإلكترونيات في غلاف ويُسكب فوقها راتنج — إيبوكسي أو بولي يوريثان — ويُعالج، فتُدفن اللوحة والوصلات ومدخل الكبل في كتلة واحدة. الطريقتان مقبولتان، والفرق فيما يحدث عند الأسطح البينية: التحام بلاستيك ببلاستيك في الأولى، والتزام راتنج بغلاف في الثانية.",
+          "es": "En un módulo inyectado la lente y la carcasa son una sola pieza de plástico óptico: la placa LED va fijada dentro, el cable sale por ese mismo cuerpo y las únicas aberturas las cierra el molde. En un módulo encapsulado la electrónica va en una envolvente y se vierte resina — epoxi o poliuretano — que cura sobre ella, de modo que placa, soldaduras y entrada de cable quedan enterradas en un bloque. Ambas son legítimas. Difieren en las interfaces: soldadura plástico-plástico en una, adherencia resina-envolvente en la otra.",
+          "ru": "В литом модуле линза и корпус — один отливок из оптического пластика: плата закреплена внутри, кабель выходит через тот же корпус, а единственные отверстия закрывает сама форма. В залитом модуле электроника стоит в оболочке, поверх заливается смола — эпоксидная или полиуретановая — и отверждается, так что плата, пайки и ввод кабеля оказываются в одном блоке. Оба способа законны. Разница в границах раздела: сварка пластик-пластик в одном случае, адгезия смолы к оболочке — в другом.",
+          "de": "Beim Spritzgussmodul sind Linse und Gehäuse ein Schuss optischer Kunststoff: Die LED-Platine sitzt innen, das Kabel tritt durch denselben Formkörper aus, und die einzigen Öffnungen schließt die Form selbst. Beim vergossenen Modul sitzt die Elektronik in einer Hülle, und ein Harz — Epoxid oder Polyurethan — wird darüber gegossen und härtet aus, sodass Platine, Lötstellen und Kabeleinführung in einem Block liegen. Beides ist zulässig. Der Unterschied liegt an den Grenzflächen: Kunststoff-auf-Kunststoff-Verschmelzung dort, Harz-auf-Hülle-Haftung hier.",
+          "fr": "Dans un module injecté, la lentille et le boîtier sont une seule pièce de plastique optique : la carte LED est fixée à l’intérieur, le câble sort par ce même corps, et les seules ouvertures sont fermées par le moule lui-même. Dans un module enrobé, l’électronique est dans une enveloppe et une résine — époxy ou polyuréthane — est coulée dessus puis durcie : carte, soudures et entrée de câble sont noyées dans un bloc. Les deux sont valables. La différence est aux interfaces : soudure plastique-plastique d’un côté, adhérence résine-enveloppe de l’autre.",
+          "ja": "射出成形モジュールでは、レンズと筐体は光学プラスチックの 1 ショットです。LED 基板は内部に固定され、ケーブルは同じ成形体から出て、唯一の開口は金型そのものが塞ぎます。ポッティングでは、電子部品をシェルに入れ、エポキシまたはポリウレタンの樹脂を流して硬化させます。基板・はんだ・ケーブル引き込みが 1 つの塊に埋まります。どちらも成立します。違いは界面にあります。前者はプラスチック同士の溶着、後者は樹脂とシェルの接着です。",
+          "ko": "사출 모듈에서 렌즈와 하우징은 광학 플라스틱 한 번의 사출입니다. LED 기판은 안쪽에 고정되고, 케이블은 같은 성형체로 나오며, 유일한 개구부는 금형 자체가 막습니다. 포팅 모듈에서는 전자부품이 쉘 안에 들어가고 에폭시나 폴리우레탄 수지가 부어져 경화됩니다. 기판, 납땜, 케이블 인입부가 하나의 덩어리에 묻힙니다. 둘 다 유효합니다. 차이는 계면에 있습니다. 한쪽은 플라스틱과 플라스틱의 융착, 다른 쪽은 수지와 쉘의 접착입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What each does as it ages",
+          "zh": "老化之后各自变成什么样",
+          "ar": "ما يفعله كل منهما مع التقادم",
+          "es": "Qué hace cada uno al envejecer",
+          "ru": "Что происходит с каждым при старении",
+          "de": "Was beim Altern passiert",
+          "fr": "Ce que chacun devient en vieillissant",
+          "ja": "劣化すると何が起きるか",
+          "ko": "노화되면 각각 어떻게 되는가"
+        },
+        "p": {
+          "en": "Optical plastics for lenses are chosen for clarity and UV stability; a moulded lens keeps its transmission and its beam shape because the optical surface is the mould surface, formed once and never touched again. A potting resin is a structural material first and an optical one second: under heat and UV many formulations drift toward amber, and the drift is gradual, so nobody notices until two adjacent modules no longer match. Resin also shrinks as it cures, and that shrinkage pulls on solder joints; a module that passed at the factory can open a joint after a few hundred thermal cycles. Neither failure is visible on a label.",
+          "zh": "透镜用的光学塑料是按透光率与抗紫外选的；注塑透镜的光学面就是模具面，成型一次不再被碰，所以透光率和配光形状能守住。灌封树脂首先是结构材料，其次才是光学材料：在热与紫外下，很多配方会逐步偏黄，而且是渐变的，等到相邻两颗模组对不上色，才发现。树脂固化还会收缩，收缩会拉着焊点；出厂合格的模组，在几百次热循环之后可能把焊点拉开。这两种失效都不会写在标签上。",
+          "ar": "تُختار البلاستيكات البصرية للعدسات من أجل الشفافية وثباتها أمام UV؛ والعدسة المحقونة تحفظ نفاذيتها وشكل شعاعها لأن السطح البصري هو سطح القالب نفسه، يُشكَّل مرة ولا يُلمس بعدها. أما راتنج الصبّ فمادة إنشائية أولًا وبصرية ثانيًا: تحت الحرارة وUV تنزع تركيبات كثيرة إلى الاصفرار، وهو تدريجي فلا يلاحظه أحد حتى تتوقف وحدتان متجاورتان عن التطابق. والراتنج ينكمش عند التصلب، والانكماش يشدّ الوصلات الملحومة؛ فوحدة نجحت في المصنع قد تفتح وصلة بعد مئات الدورات الحرارية. ولا يظهر أي من هذين العطلين على الملصق.",
+          "es": "Los plásticos ópticos de las lentes se eligen por transparencia y estabilidad UV; una lente inyectada conserva su transmitancia y la forma del haz porque la superficie óptica es la del molde, conformada una vez y nunca más tocada. La resina de encapsulado es primero material estructural y después óptico: con calor y UV muchas formulaciones viran hacia el ámbar, y el viraje es gradual, así que nadie lo nota hasta que dos módulos contiguos dejan de coincidir. La resina también contrae al curar, y esa contracción tira de las soldaduras; un módulo aprobado en fábrica puede abrir una unión tras unos cientos de ciclos térmicos. Ninguna de las dos fallas aparece en una etiqueta.",
+          "ru": "Оптические пластики для линз выбирают по прозрачности и стойкости к УФ; литая линза сохраняет пропускание и форму луча, потому что оптическая поверхность — это поверхность формы, сформированная один раз и больше не тронутая. Заливочная смола — сначала конструкционный материал, потом оптический: под теплом и УФ многие составы уходят в желтизну, причём постепенно, и это замечают лишь когда два соседних модуля перестают совпадать по цвету. Смола ещё и даёт усадку при отверждении, а усадка тянет пайки; модуль, принятый на заводе, может разомкнуть контакт через несколько сотен термоциклов. Ни один из этих отказов не написан на этикетке.",
+          "de": "Optische Kunststoffe für Linsen werden nach Klarheit und UV-Stabilität gewählt; eine gegossene Linse behält Transmission und Strahlform, weil die optische Fläche die Formfläche ist — einmal geformt und nie wieder berührt. Ein Vergussharz ist zuerst Konstruktionswerkstoff und erst danach optisch: Unter Wärme und UV wandern viele Rezepturen ins Gelbliche, und zwar allmählich, sodass es niemand merkt, bis zwei benachbarte Module nicht mehr zusammenpassen. Harz schwindet zudem beim Aushärten, und dieser Schwund zieht an den Lötstellen; ein im Werk abgenommenes Modul kann nach einigen hundert Temperaturzyklen eine Verbindung öffnen. Keiner der beiden Fehler steht auf einem Etikett.",
+          "fr": "Les plastiques optiques de lentille sont choisis pour leur clarté et leur tenue aux UV ; une lentille injectée garde sa transmission et la forme de son faisceau parce que la surface optique est celle du moule, formée une fois et jamais retouchée. Une résine d’enrobage est d’abord un matériau structurel, ensuite optique : sous chaleur et UV, beaucoup de formulations tirent vers l’ambre, et progressivement, si bien que personne ne le voit avant que deux modules voisins ne concordent plus. La résine se rétracte aussi en durcissant, et cette rétraction tire sur les soudures ; un module accepté en usine peut ouvrir une liaison après quelques centaines de cycles thermiques. Aucune de ces deux défaillances n’est écrite sur une étiquette.",
+          "ja": "レンズ用の光学プラスチックは透明性と UV 安定性で選ばれます。射出レンズは光学面が金型面そのものなので、一度成形されたら触られず、透過率も配光形状も保たれます。一方ポッティング樹脂はまず構造材、次に光学材です。熱と UV で琥珀色に寄る処方が多く、しかも徐々に進むため、隣り合う 2 個が色で合わなくなるまで気づきません。樹脂は硬化で収縮し、その収縮がはんだを引きます。工場で合格したモジュールが数百回の熱サイクル後にはんだを割ることがあります。どちらの不具合もラベルには書かれません。",
+          "ko": "렌즈용 광학 플라스틱은 투명도와 UV 안정성으로 고릅니다. 사출 렌즈는 광학면이 금형면 그 자체이므로 한 번 성형되면 다시 손대지 않고, 투과율과 배광 형상을 유지합니다. 포팅 수지는 먼저 구조 재료이고 다음이 광학 재료입니다. 열과 UV에서 갈색으로 가는 배합이 많고, 진행이 완만해 옆 모듈과 색이 맞지 않을 때까지 아무도 모릅니다. 수지는 경화하며 수축하고, 그 수축이 납땜을 당깁니다. 공장에서 합격한 모듈이 수백 회 열 사이클 후 접합을 벌릴 수 있습니다. 두 고장 모두 라벨에 적히지 않습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Where potting still wins",
+          "zh": "灌封仍然胜出的地方",
+          "ar": "أين يبقى الصبّ أفضل",
+          "es": "Dónde sigue ganando el encapsulado",
+          "ru": "Где заливка всё же выигрывает",
+          "de": "Wo der Verguss weiterhin gewinnt",
+          "fr": "Où l’enrobage gagne encore",
+          "ja": "ポッティングが勝つ場面",
+          "ko": "포팅이 여전히 이기는 곳"
+        },
+        "p": {
+          "en": "Potting needs no steel: a shell and a filling line, so it suits small batches, odd shapes and one-off lengths where a mould would never pay back. A fully filled block is also hard to beat where the module is buried — inside a wall, under a coping, in a fountain surround — and where nothing will ever be serviced. Deep immersion is usually easier to certify on a solid block than on a thin-walled moulding, because there is no internal air volume to compress and no second seal to test. If the job is 200 pieces of an unusual footprint, potting is the honest answer.",
+          "zh": "灌封不需要模具钢：一个外壳加一条灌胶线，所以适合小批量、异形、以及一次性的特殊长度——这些量摊不回模具费。真正被埋起来的位置，灌封的实心块也很难被打败：埋进墙体、压在压顶石下、嵌在喷泉基座里，而且以后不会有人去维修。深水浸没，实心块通常比薄壁注塑件更容易做认证，因为没有内部空气体积要压缩，也没有第二道密封要测。如果是一单 200 件、外形又古怪，老实说就该灌封。",
+          "ar": "الصبّ لا يحتاج فولاذًا: غلاف وخط تعبئة، لذا يناسب الدفعات الصغيرة والأشكال الغريبة والأطوال لمرة واحدة حيث لا يُستردّ ثمن القالب أبدًا. والكتلة المملوءة تمامًا يصعب تجاوزها حيث تُدفن الوحدة — داخل حائط، تحت حجر إفريز، في قاعدة نافورة — وحيث لن تُصان أبدًا. والغمر العميق عادة أسهل في الاعتماد على كتلة صلبة منه على قطعة محقونة رقيقة الجدار، لأنه لا يوجد حجم هواء داخلي يُضغط ولا حشية ثانية تُختبر. وإن كان المشروع 200 قطعة بمقاس غير معتاد، فالصبّ هو الجواب الصادق.",
+          "es": "El encapsulado no necesita acero: una envolvente y una línea de llenado, así que sirve para lotes pequeños, formas raras y longitudes únicas donde un molde nunca se amortiza. Un bloque completamente lleno también es difícil de superar donde el módulo va enterrado — dentro de un muro, bajo un remate, en el vaso de una fuente — y donde nada se va a mantener nunca. La inmersión profunda suele certificarse mejor en un bloque macizo que en una pieza inyectada de pared fina, porque no hay volumen de aire interno que comprimir ni una segunda junta que ensayar. Si la obra son 200 piezas de una huella poco común, el encapsulado es la respuesta honesta.",
+          "ru": "Заливке не нужна сталь: оболочка и линия заливки, поэтому она подходит для малых партий, странных форм и разовых длин, где форма никогда не окупится. Сплошной блок трудно превзойти и там, где модуль замурован — в стене, под отливом, в основании фонтана — и где обслуживания не будет никогда. Глубокое погружение обычно проще подтвердить на монолитном блоке, чем на тонкостенном литье: нет внутреннего объёма воздуха, который сжимается, и нет второго уплотнения, которое надо испытывать. Если заказ — 200 штук необычного габарита, честный ответ — заливка.",
+          "de": "Verguss braucht keinen Stahl: eine Hülle und eine Fülllinie, also passt er zu kleinen Serien, ungewöhnlichen Formen und Einzellängen, bei denen sich eine Form nie rechnet. Ein voll gefüllter Block ist auch dort schwer zu schlagen, wo das Modul eingebaut wird — in einer Wand, unter einer Abdeckung, im Sockel eines Brunnens — und wo nie jemand warten wird. Tiefes Untertauchen lässt sich an einem Vollblock meist leichter nachweisen als an einem dünnwandigen Spritzguss, weil kein innenliegendes Luftvolumen zu komprimieren und keine zweite Dichtung zu prüfen ist. Bei 200 Stück in ungewöhnlichem Format ist Verguss die ehrliche Antwort.",
+          "fr": "L’enrobage n’a pas besoin d’acier : une enveloppe et une ligne de coulée, donc il convient aux petites séries, aux formes inhabituelles et aux longueurs uniques où un moule ne serait jamais amorti. Un bloc plein est aussi difficile à battre là où le module est noyé — dans un mur, sous une couvertine, dans le bassin d’une fontaine — et où rien ne sera jamais entretenu. L’immersion profonde se certifie généralement plus facilement sur un bloc massif que sur une pièce injectée à paroi mince : pas de volume d’air interne à comprimer, pas de second joint à essayer. Pour 200 pièces d’un gabarit inhabituel, l’enrobage est la réponse honnête.",
+          "ja": "ポッティングは金型鋼を必要としません。シェルと注型ラインだけなので、小ロット、変則形状、1 回限りの長さで金型が回収できない案件に向きます。完全に充填された塊は、モジュールが埋め込まれる場所 — 壁の中、笠木の下、噴水の土台 — や、今後一切メンテナンスしない場所でも強いです。深い浸水は、薄肉の射出成形品より充実ブロックの方が認証しやすいのが普通です。内部に圧縮される空気体積がなく、2 つ目のシールを試験する必要もないからです。特殊な寸法で 200 個なら、ポッティングが正直な答えです。",
+          "ko": "포팅에는 금형강이 필요 없습니다. 쉘과 충전 라인이면 되므로 소량, 특이 형상, 한 번뿐인 길이처럼 금형이 회수되지 않는 건에 맞습니다. 완전히 채운 블록은 모듈이 묻히는 곳 — 벽 속, 갓돌 아래, 분수 기단 — 이나 이후 유지보수가 없는 곳에서도 강합니다. 깊은 침수는 얇은 벽 사출품보다 충실 블록에서 인증하기 쉬운 편입니다. 내부에 압축될 공기 체적이 없고 두 번째 씰을 시험할 필요도 없기 때문입니다. 특이한 치수로 200개라면 포팅이 정직한 답입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "How we choose, and what we will not claim",
+          "zh": "我们怎么选，以及不做什么承诺",
+          "ar": "كيف نختار وما لا ندّعيه",
+          "es": "Cómo elegimos y qué no afirmamos",
+          "ru": "Как мы выбираем и чего не обещаем",
+          "de": "Wie wir wählen — und was wir nicht behaupten",
+          "fr": "Comment nous choisissons — et ce que nous n’affirmons pas",
+          "ja": "選び方と、言わないこと",
+          "ko": "선택 기준과 주장하지 않는 것"
+        },
+        "p": {
+          "en": "We use moulded bodies for the catalogue: the tooling is amortised over volume, the lens is a real optic rather than a cover, and the cable entry is closed by the same shot that forms the housing. Potting we reserve for custom OEM work where the shape or the quantity rules out a mould. What we do not claim is that either route is universally more waterproof: a moulded module with a badly potted cable entry leaks, and a potted module with an air pocket behind the board can crack in a freeze. The seal is a process, not a material.",
+          "zh": "目录产品我们用注塑本体：模具费靠量摊掉，透镜是真正的光学件而不是盖板，出线口由成型壳体的同一次注射封住。灌封留给定制代工的活——形状或数量不划算开模的那些。我们不做的一个承诺是「哪种做法一定更防水」：注塑模组如果出线口灌得不好一样进水，灌封模组如果灯板背后留了气泡，冻一次就可能开裂。密封是一套工艺，不是一种材料。",
+          "ar": "نستخدم الأجسام المحقونة للكتالوج: يُستهلك ثمن القالب على الكميات، والعدسة بصرية حقيقية لا غطاء، ومدخل الكبل يغلقه الحقن نفسه الذي يشكّل الجسم. ونحفظ الصبّ لأعمال OEM المخصصة حيث يمنع الشكل أو الكمية اللجوء إلى قالب. وما لا ندّعيه أن أحد الطريقين أكثر مقاومة للماء على الإطلاق: فوحدة محقونة بمدخل كبل مصبوب بسوء تتسرّب، ووحدة مصبوبة بجيب هواء خلف اللوحة قد تتشقق في تجمّد. الإحكام عملية لا مادة.",
+          "es": "Usamos cuerpos inyectados para catálogo: el molde se amortiza con volumen, la lente es óptica de verdad y no una tapa, y la entrada de cable la cierra la misma inyección que forma la carcasa. El encapsulado lo reservamos para trabajos OEM a medida donde la forma o la cantidad descartan un molde. Lo que no afirmamos es que una ruta sea universalmente más estanca: un módulo inyectado con una entrada de cable mal encapsulada gotea, y uno encapsulado con una burbuja detrás de la placa puede fisurarse en una helada. La estanqueidad es un proceso, no un material.",
+          "ru": "Для каталога мы используем литые корпуса: оснастка окупается объёмом, линза — настоящая оптика, а не крышка, и ввод кабеля закрывается тем же отливком, что формирует корпус. Заливку оставляем для заказных OEM-работ, где форма или количество исключают оснастку. Чего мы не утверждаем — что один из способов универсально герметичнее: литой модуль с плохо залитым вводом течёт, а залитый модуль с воздушным пузырём за платой может треснуть на морозе. Герметичность — это процесс, а не материал.",
+          "de": "Für den Katalog nutzen wir Spritzgusskörper: Das Werkzeug amortisiert sich über die Stückzahl, die Linse ist echte Optik statt Abdeckung, und die Kabeleinführung schließt derselbe Schuss, der das Gehäuse formt. Verguss behalten wir für kundenspezifische OEM-Arbeiten, bei denen Form oder Menge eine Form ausschließen. Was wir nicht behaupten: dass einer der Wege grundsätzlich wasserdichter ist. Ein Spritzgussmodul mit schlecht vergossener Kabeleinführung wird nass, und ein vergossenes Modul mit Lufteinschluss hinter der Platine kann im Frost reißen. Dichtheit ist ein Prozess, kein Material.",
+          "fr": "Nous utilisons des corps injectés pour le catalogue : l’outillage s’amortit sur les volumes, la lentille est une vraie optique et non un cache, et l’entrée de câble est fermée par la même injection qui forme le boîtier. L’enrobage est réservé aux travaux OEM sur mesure où la forme ou la quantité excluent un moule. Ce que nous n’affirmons pas : qu’une voie soit universellement plus étanche. Un module injecté dont l’entrée de câble est mal enrobée prend l’eau, et un module enrobé avec une poche d’air derrière la carte peut fissurer au gel. L’étanchéité est un process, pas un matériau.",
+          "ja": "カタログ品には射出成形の本体を使います。金型は数量で回収でき、レンズはカバーではなく実際の光学部品で、ケーブル引き込みは筐体を成形する同じショットが塞ぎます。ポッティングは、形状や数量の理由で金型が使えない特注 OEM に残します。主張しないのは「どちらかが万能に防水」ということです。引き込みのポッティングが悪い射出成形品は浸水し、基板裏に空気だまりのあるポッティング品は凍結で割れることがあります。密封は工程であって材料ではありません。",
+          "ko": "카탈로그 제품에는 사출 본체를 씁니다. 금형은 수량으로 회수되고, 렌즈는 커버가 아닌 실제 광학 부품이며, 케이블 인입부는 하우징을 성형하는 같은 사출이 막습니다. 포팅은 형상이나 수량 때문에 금형을 쓸 수 없는 맞춤 OEM에 남겨 둡니다. 주장하지 않는 것은 어느 한 방식이 보편적으로 더 방수라는 말입니다. 인입부 포팅이 나쁜 사출 모듈은 물이 들고, 기판 뒤에 공기 주머니가 있는 포팅 모듈은 결빙에서 갈라질 수 있습니다. 밀봉은 공정이지 재료가 아닙니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Moulded",
+        "text": {
+          "en": "lens and housing in one shot; optical surface is the mould surface",
+          "zh": "透镜与壳体一次成型；光学面即模具面",
+          "ar": "العدسة والجسم بضربة واحدة؛ السطح البصري هو سطح القالب",
+          "es": "lente y carcasa en una pieza; la superficie óptica es la del molde",
+          "ru": "линза и корпус за один отливок; оптическая поверхность — поверхность формы",
+          "de": "Linse und Gehäuse in einem Schuss; optische Fläche = Formfläche",
+          "fr": "lentille et boîtier en une pièce ; surface optique = surface du moule",
+          "ja": "レンズと筐体を 1 ショットで成形。光学面＝金型面",
+          "ko": "렌즈와 하우징을 한 번에 사출. 광학면=금형면"
+        }
+      },
+      {
+        "code": "Potted",
+        "text": {
+          "en": "resin fills the shell; no internal air volume",
+          "zh": "树脂灌满外壳；内部没有空气体积",
+          "ar": "الراتنج يملأ الغلاف؛ لا حجم هواء داخلي",
+          "es": "la resina llena la envolvente; sin volumen de aire interno",
+          "ru": "смола заполняет оболочку; внутреннего объёма воздуха нет",
+          "de": "Harz füllt die Hülle; kein innenliegendes Luftvolumen",
+          "fr": "la résine remplit l’enveloppe ; pas de volume d’air interne",
+          "ja": "樹脂がシェルを満たす。内部に空気体積なし",
+          "ko": "수지가 쉘을 채움. 내부 공기 체적 없음"
+        }
+      },
+      {
+        "code": "Tooling",
+        "text": {
+          "en": "a mould pays back at volume; a shell does not need one",
+          "zh": "模具靠量摊回；外壳不需要模具",
+          "ar": "القالب يُستردّ بالكمية؛ والغلاف لا يحتاج قالبًا",
+          "es": "el molde se amortiza con volumen; la envolvente no lo necesita",
+          "ru": "оснастка окупается объёмом; оболочке она не нужна",
+          "de": "eine Form amortisiert sich über Stückzahl; eine Hülle braucht keine",
+          "fr": "un moule s’amortit sur les volumes ; une enveloppe n’en a pas besoin",
+          "ja": "金型は数量で回収。シェルは金型不要",
+          "ko": "금형은 수량으로 회수. 쉘은 금형 불필요"
+        }
+      },
+      {
+        "code": "Service",
+        "text": {
+          "en": "a moulded lens can be replaced; a potted block cannot",
+          "zh": "注塑透镜可更换；灌封块不可",
+          "ar": "العدسة المحقونة تُستبدل؛ الكتلة المصبوبة لا",
+          "es": "la lente inyectada se cambia; el bloque encapsulado no",
+          "ru": "литую линзу можно заменить; залитый блок — нет",
+          "de": "eine gegossene Linse ist tauschbar; ein vergossener Block nicht",
+          "fr": "une lentille injectée se remplace ; un bloc enrobé non",
+          "ja": "射出レンズは交換可能。ポッティングブロックは不可",
+          "ko": "사출 렌즈는 교체 가능. 포팅 블록은 불가"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Is a potted module more waterproof?",
+          "zh": "灌封模组更防水吗？",
+          "ar": "هل الوحدة المصبوبة أكثر مقاومة للماء؟",
+          "es": "¿Es más estanco un módulo encapsulado?",
+          "ru": "Залитый модуль герметичнее?",
+          "de": "Ist ein vergossenes Modul wasserdichter?",
+          "fr": "Un module enrobé est-il plus étanche ?",
+          "ja": "ポッティング品の方が防水ですか。",
+          "ko": "포팅 모듈이 더 방수인가요?"
+        },
+        "a": {
+          "en": "Not automatically. A solid block removes one failure path — water travelling inside the housing — but adds another, the adhesion line between resin and shell, plus shrinkage stress on the joints. Ask for the test the rating came from, not just the rating.",
+          "zh": "不一定。实心块去掉了「水在壳内爬」这条失效路径，但增加了另一条：树脂与外壳的粘接线，以及固化收缩对焊点的应力。要问清这个等级来自哪一项试验，而不是只要一个数字。",
+          "ar": "ليس تلقائيًا. الكتلة الصلبة تلغي مسار عطل واحد — الماء الذي يسافر داخل الغلاف — لكنها تضيف آخر: خط الالتصاق بين الراتنج والغلاف، وإجهاد الانكماش على الوصلات. اطلب الاختبار الذي جاء منه التصنيف، لا التصنيف وحده.",
+          "es": "No automáticamente. Un bloque macizo elimina una vía de fallo —el agua que viaja dentro de la envolvente— pero añade otra: la línea de adherencia entre resina y envolvente, más la tensión de contracción sobre las soldaduras. Pida el ensayo del que sale el grado, no solo el grado.",
+          "ru": "Не автоматически. Монолит убирает один путь отказа — воду, идущую внутри корпуса, — но добавляет другой: линию адгезии смолы к оболочке и напряжение усадки на пайках. Спрашивайте испытание, из которого получена степень, а не только степень.",
+          "de": "Nicht automatisch. Ein Vollblock nimmt einen Fehlerpfad weg — Wasser, das im Gehäuse wandert — fügt aber einen anderen hinzu: die Haftlinie zwischen Harz und Hülle, plus Schwindungsspannung auf den Lötstellen. Fragen Sie nach der Prüfung, aus der die Schutzart stammt, nicht nur nach der Schutzart.",
+          "fr": "Pas automatiquement. Un bloc plein supprime une voie de défaillance — l’eau qui circule dans le boîtier — mais en ajoute une autre : la ligne d’adhérence entre résine et enveloppe, plus la contrainte de rétraction sur les soudures. Demandez l’essai dont vient l’indice, pas seulement l’indice.",
+          "ja": "自動的ではありません。充実ブロックは筐体内部を水が伝う経路を消しますが、別の経路を加えます。樹脂とシェルの接着線、そして収縮によるはんだへの応力です。等級だけでなく、その等級の根拠になった試験を確認してください。",
+          "ko": "자동은 아닙니다. 충실 블록은 하우징 내부로 물이 타고 가는 경로를 없애지만 다른 경로를 더합니다. 수지와 쉘의 접착선, 그리고 수축이 납땜에 주는 응력입니다. 등급만 묻지 말고 그 등급이 나온 시험을 확인하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Does the lens really yellow?",
+          "zh": "透镜真的会发黄吗？",
+          "ar": "هل تصفرّ العدسة فعلًا؟",
+          "es": "¿De verdad amarillea la lente?",
+          "ru": "Линза действительно желтеет?",
+          "de": "Vergilbt die Linse wirklich?",
+          "fr": "La lentille jaunit-elle vraiment ?",
+          "ja": "レンズは本当に黄変しますか。",
+          "ko": "렌즈가 정말 누렇게 되나요?"
+        },
+        "a": {
+          "en": "Optical grades resist it far longer than general-purpose resin, but heat and UV do move both. The practical test is a 1,000-hour heat-and-light soak on two samples side by side, measured for colour shift — not a datasheet sentence.",
+          "zh": "光学级材料比通用树脂抗黄变久得多，但热与紫外对两者都有作用。实用的办法是对比试验：两个样件并排做 1000 小时热光老化，测色漂移——不是看规格书上的一句话。",
+          "ar": "الدرجات البصرية تقاومه أطول بكثير من الراتنج العام، لكن الحرارة وUV تؤثران في الاثنين. الاختبار العملي هو تعتيق 1000 ساعة حرارة وضوء على عيّنتين جنبًا إلى جنب مع قياس انزياح اللون — لا جملة في صحيفة بيانات.",
+          "es": "Los grados ópticos lo resisten mucho más que una resina de uso general, pero el calor y el UV afectan a ambos. La prueba práctica es un envejecimiento de 1.000 horas de calor y luz sobre dos muestras en paralelo, midiendo el desvío de color: no una frase de ficha técnica.",
+          "ru": "Оптические марки держатся намного дольше смолы общего назначения, но тепло и УФ действуют на обе. Практическая проверка — 1000 часов тепло-светового старения на двух образцах рядом с замером сдвига цвета, а не фраза в паспорте.",
+          "de": "Optische Typen widerstehen deutlich länger als Allzweckharz, aber Wärme und UV bewegen beides. Der praktische Test sind 1.000 Stunden Wärme- und Lichtalterung an zwei Proben nebeneinander, mit Messung der Farbverschiebung — nicht ein Satz im Datenblatt.",
+          "fr": "Les qualités optiques résistent bien plus longtemps qu’une résine standard, mais chaleur et UV agissent sur les deux. L’essai pratique : 1 000 heures de vieillissement chaleur-lumière sur deux échantillons côte à côte, avec mesure du décalage colorimétrique — pas une phrase de fiche technique.",
+          "ja": "光学グレードは汎用樹脂よりはるかに長く持ちますが、熱と UV はどちらにも作用します。実務的な試験は、2 つのサンプルを並べて 1,000 時間の熱・光劣化させ、色ずれを測ることです。データシートの一文ではありません。",
+          "ko": "광학 등급은 범용 수지보다 훨씬 오래 버티지만 열과 UV는 둘 다에 작용합니다. 실무적 시험은 두 시료를 나란히 1,000시간 열·광 노화시키고 색 이동을 측정하는 것입니다. 데이터시트 한 줄이 아닙니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Which is cheaper at 1,000 pieces?",
+          "zh": "一千件时哪种更便宜？",
+          "ar": "أيهما أرخص عند 1000 قطعة؟",
+          "es": "¿Cuál sale más barato a 1.000 piezas?",
+          "ru": "Что дешевле на 1000 штук?",
+          "de": "Was ist bei 1.000 Stück günstiger?",
+          "fr": "Quel est le moins cher à 1 000 pièces ?",
+          "ja": "1,000 個ではどちらが安いですか。",
+          "ko": "1,000개에서는 어느 쪽이 더 싼가요?"
+        },
+        "a": {
+          "en": "At that volume the moulded body is usually the lower unit cost, because the tooling is spread over the run and the assembly steps disappear. Below a few hundred pieces the mould rarely pays back and potting wins. Ask for both quotations with the tooling shown as a separate line.",
+          "zh": "这个量上，注塑本体的单件成本通常更低——模具费摊进这一批，装配工序也少了。低于几百件，模具基本摊不回来，灌封更划算。要报价时把模具费单列出来，两种都报。",
+          "ar": "عند هذا الحجم يكون الجسم المحقون عادة أقل تكلفة للوحدة، لأن ثمن القالب يُوزَّع على الدفعة وخطوات التجميع تختفي. وتحت بضع مئات من القطع لا يُستردّ القالب غالبًا ويفوز الصبّ. اطلب العرضين مع إظهار ثمن القالب بندًا منفصلًا.",
+          "es": "A ese volumen el cuerpo inyectado suele tener menor coste unitario, porque el molde se reparte en la serie y desaparecen pasos de montaje. Por debajo de unos cientos de piezas el molde rara vez se amortiza y gana el encapsulado. Pida ambas cotizaciones con el molde en línea aparte.",
+          "ru": "На таком объёме литой корпус обычно дешевле в единице: оснастка разносится на партию, а сборочные операции исчезают. Ниже нескольких сотен штук оснастка почти не окупается, и выигрывает заливка. Просите оба предложения с оснасткой отдельной строкой.",
+          "de": "Bei dieser Menge ist der Spritzgusskörper meist günstiger pro Stück, weil sich das Werkzeug über die Serie verteilt und Montageschritte entfallen. Unter einigen hundert Stück rechnet sich die Form selten, dann gewinnt der Verguss. Lassen Sie beide Angebote mit dem Werkzeug als eigener Position kommen.",
+          "fr": "À ce volume, le corps injecté est généralement moins cher à l’unité : l’outillage se répartit sur la série et des étapes de montage disparaissent. En dessous de quelques centaines de pièces, le moule s’amortit rarement et l’enrobage l’emporte. Demandez les deux devis avec l’outillage en ligne séparée.",
+          "ja": "この数量では射出成形の方が単価は安いのが普通です。金型費が数量に乗り、組立工程も減るからです。数百個を下回ると金型は回収しづらく、ポッティングが有利になります。見積は金型費を別行にして両方取ってください。",
+          "ko": "이 수량에서는 사출 본체의 단가가 보통 더 낮습니다. 금형비가 수량에 분산되고 조립 공정이 줄기 때문입니다. 수백 개 아래에서는 금형 회수가 어려워 포팅이 유리합니다. 견적은 금형비를 별도 항목으로 두고 양쪽 다 받으십시오."
+        }
+      }
+    ]
   }
 ]
