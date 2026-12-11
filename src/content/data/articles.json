@@ -5504,5 +5504,791 @@
         }
       }
     ]
+  },
+  {
+    "id": "warranty-what-covers",
+    "order": 22,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "led-modules",
+      "buying"
+    ],
+    "title": {
+      "en": "A warranty is a duration plus a list",
+      "zh": "质保是「一个年限 + 一张清单」",
+      "ar": "الضمان مدة وقائمة",
+      "es": "Una garantía es una duración más una lista",
+      "ru": "Гарантия — это срок плюс список",
+      "de": "Eine Garantie ist eine Dauer plus eine Liste",
+      "fr": "Une garantie, c’est une durée plus une liste",
+      "ja": "保証は「期間 ＋ 条件の一覧」です",
+      "ko": "보증은 기간과 조건 목록입니다"
+    },
+    "standfirst": {
+      "en": "Five years means nothing until you read what sits inside it: hours, temperature, which parts, who pays freight, and what quietly voids it.",
+      "zh": "五年这个数字，在看到它包什么之前没有意义：小时数、温度、包哪些件、运费谁出，以及什么情况会悄悄作废。",
+      "ar": "خمس سنوات لا تعني شيئاً قبل قراءة ما داخلها: الساعات والحرارة والأجزاء ومن يدفع الشحن وما يُبطلها بهدوء.",
+      "es": "Cinco años no significan nada hasta leer qué hay dentro: horas, temperatura, qué piezas, quién paga el transporte y qué la anula en silencio.",
+      "ru": "Пять лет ничего не значат, пока не прочитаешь, что внутри: часы, температура, какие детали, кто платит доставку и что тихо аннулирует.",
+      "de": "Fünf Jahre bedeuten nichts, bis man liest, was darin steht: Stunden, Temperatur, welche Teile, wer den Versand zahlt und was sie still aufhebt.",
+      "fr": "Cinq ans ne veulent rien dire avant de lire ce qu’il y a dedans : heures, température, quelles pièces, qui paie le transport, et ce qui l’annule en silence.",
+      "ja": "5 年という数字は、中身を読むまで意味がありません。時間・温度・対象部品・送料負担・そして静かに無効になる条件です。",
+      "ko": "5년이라는 숫자는 무엇이 들어 있는지 읽기 전에는 의미가 없습니다. 시간, 온도, 대상 부품, 운송비 부담, 조용히 무효가 되는 조건입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "The number is the shortest part of the sentence",
+          "zh": "这个数字是整句话里最短的部分",
+          "ar": "الرقم أقصر جزء في الجملة",
+          "es": "La cifra es la parte más corta de la frase",
+          "ru": "Цифра — самая короткая часть фразы",
+          "de": "Die Zahl ist der kürzeste Teil des Satzes",
+          "fr": "Le chiffre est la partie la plus courte de la phrase",
+          "ja": "数字は、その文の中で一番短い部分です",
+          "ko": "숫자는 그 문장에서 가장 짧은 부분입니다"
+        },
+        "p": {
+          "en": "A warranty is a duration plus conditions, and the conditions do the real work: a maximum operating temperature, a maximum hours figure, whether the driver is inside or outside, and whether the claim is replacement, credit or pro-rata. Two suppliers can both say five years while one covers fifty thousand hours at sixty degrees and the other covers twenty-five thousand at forty. Put the duration, the hours cap and the temperature into the quotation as three separate lines, because that is how they will be argued about later.",
+          "zh": "质保是「一个年限 + 一堆条件」，而条件才是干活的那部分：最高工作温度、最高小时数、驱动算不算在内、赔付是换货还是折价。两家都能写五年，一家是六十度下五万小时，另一家是四十度下两万五千小时。报价里把年限、小时上限、温度写成三行，因为将来争论的就是这三行。",
+          "ar": "الضمان مدة وشروط، والشروط هي التي تعمل فعلاً: أقصى حرارة تشغيل، وأقصى عدد ساعات، وهل المصدر داخل التغطية، وهل التعويض استبدال أم خصم. مورّدان يمكن أن يكتبا خمس سنوات، أحدهما يغطي خمسين ألف ساعة على ستين درجة والآخر خمسة وعشرين ألفاً على أربعين. اكتب المدة وحد الساعات والحرارة في العرض كثلاثة بنود، لأنها هي ما سيُختلف عليه لاحقاً.",
+          "es": "Una garantía es una duración más condiciones, y las condiciones son las que trabajan: temperatura máxima, horas máximas, si el driver entra o no, y si el resarcimiento es recambio, abono o prorrata. Dos proveedores pueden decir cinco años mientras uno cubre cincuenta mil horas a sesenta grados y el otro veinticinco mil a cuarenta. Ponga duración, tope de horas y temperatura en el presupuesto como tres líneas: es lo que se discutirá después.",
+          "ru": "Гарантия — это срок плюс условия, и работают именно условия: максимальная температура, максимальные часы, входит ли драйвер, замена это или зачёт. Два поставщика могут написать «пять лет», один покрывая пятьдесят тысяч часов при шестидесяти градусах, другой — двадцать пять тысяч при сорока. Внесите срок, лимит часов и температуру в смету тремя строками: спорить будут именно о них.",
+          "de": "Eine Garantie ist eine Dauer plus Bedingungen, und die Bedingungen arbeiten: Höchsttemperatur, Höchststundenzahl, ob der Treiber dazugehört, und ob Ersatz, Gutschrift oder Pro-rata. Zwei Anbieter schreiben fünf Jahre, der eine deckt fünfzigtausend Stunden bei sechzig Grad, der andere fünfundzwanzigtausend bei vierzig. Setzen Sie Dauer, Stundenobergrenze und Temperatur als drei Zeilen ins Angebot — darüber wird später gestritten.",
+          "fr": "Une garantie, c’est une durée plus des conditions, et ce sont les conditions qui travaillent : température maximale, heures maximales, driver inclus ou non, remplacement, avoir ou prorata. Deux fournisseurs peuvent écrire cinq ans, l’un couvrant cinquante mille heures à soixante degrés, l’autre vingt-cinq mille à quarante. Mettez durée, plafond d’heures et température en trois lignes au devis : c’est là-dessus que l’on discutera.",
+          "ja": "保証は期間＋条件で、実際に効くのは条件のほうです。最高使用温度、最大時間、ドライバが対象か、補償が交換か値引きか。2 社とも 5 年と書きながら、片方は 60 度で 5 万時間、もう片方は 40 度で 2 万 5 千時間ということが起きます。見積もりには期間・時間上限・温度を 3 行で書いてください。後で争うのはそこです。",
+          "ko": "보증은 기간과 조건이고, 실제로 작동하는 것은 조건입니다. 최고 사용 온도, 최대 시간, 드라이버 포함 여부, 교체인지 크레딧인지. 두 공급사가 모두 5년이라 써도 한쪽은 60도에서 5만 시간, 다른 쪽은 40도에서 2만 5천 시간일 수 있습니다. 견적에 기간·시간 상한·온도를 세 줄로 적으십시오. 나중에 다투는 것이 그 세 줄입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What normally sits inside",
+          "zh": "通常包在里面的是什么",
+          "ar": "ما يدخل عادةً في التغطية",
+          "es": "Lo que suele entrar",
+          "ru": "Что обычно входит",
+          "de": "Was normalerweise drin ist",
+          "fr": "Ce qui est normalement couvert",
+          "ja": "通常カバーされるもの",
+          "ko": "보통 포함되는 것"
+        },
+        "p": {
+          "en": "Typically: a dead-on-arrival window measured in days, module failure under normal use, driver failure inside the same period, and lumen maintenance if an L-number is written down. Read whether the remedy is a replacement part or a credit — they are very different when the sign is already on a wall. And read the start date: it usually begins at shipment, not at installation, so a slow project can lose months before the sign is even lit.",
+          "zh": "通常包括：按天计的到货即损期、正常使用下的模组失效、同一期限内的驱动失效，以及写了 L 数值才算的流明维持。要看清赔付是换件还是折价——灯箱已经挂上墙时，这两者差别很大。还要看起算日：一般从发货起算，不是安装起算，所以项目拖一拖，灯箱还没点亮就先少掉几个月。",
+          "ar": "عادةً: نافذة عطل عند الوصول بالأيام، وعطل الوحدة تحت الاستخدام الطبيعي، وعطل المصدر داخل المدة نفسها، والحفاظ على اللومن إن كُتب رقم L. واقرأ هل التعويض قطعة بديلة أم خصم — الفرق كبير عندما تكون اللافتة على الحائط. واقرأ تاريخ البداية: يبدأ عادةً من الشحن لا من التركيب، فمشروع بطيء يخسر أشهراً قبل أن تُضاء اللافتة.",
+          "es": "Normalmente: una ventana de DOA medida en días, fallo del módulo en uso normal, fallo del driver dentro del mismo periodo, y mantenimiento de flujo si hay un número L escrito. Lea si el remedio es pieza de recambio o abono: cambia mucho cuando la enseña ya está en la pared. Y lea la fecha de inicio: suele contar desde el envío, no desde la instalación, así que un proyecto lento pierde meses antes de encender.",
+          "ru": "Обычно: окно DOA в днях, отказ модуля при нормальной эксплуатации, отказ драйвера в тот же срок и сохранение светового потока, если записан номер L. Читайте, что именно: замена деталью или зачёт — разница огромна, когда вывеска уже на стене. И смотрите дату начала: обычно от отгрузки, а не от монтажа, поэтому медленный проект теряет месяцы ещё до включения.",
+          "de": "Üblich: ein DOA-Fenster in Tagen, Modulausfall bei normalem Gebrauch, Treiberausfall im selben Zeitraum und Lichtstromerhalt, wenn eine L-Zahl geschrieben steht. Lesen Sie, ob Ersatzteil oder Gutschrift — ein großer Unterschied, wenn das Schild schon an der Wand hängt. Und lesen Sie den Beginn: meist ab Versand, nicht ab Montage, ein langsames Projekt verliert also Monate, bevor es leuchtet.",
+          "fr": "En général : une fenêtre DOA en jours, la défaillance du module en usage normal, celle du driver sur la même période, et le maintien de flux si un chiffre L est écrit. Vérifiez si le remède est une pièce ou un avoir : la différence est grande quand l’enseigne est déjà au mur. Et la date de départ : elle court souvent de l’expédition, pas de la pose, donc un chantier lent perd des mois avant le premier allumage.",
+          "ja": "通常は、到着後数日以内の初期不良、通常使用でのモジュール故障、同期間内のドライバ故障、L 値が明記されている場合の光束維持です。補償が部品交換か値引きかは必ず確認してください。看板が壁に付いた後では意味が大きく違います。起算日も確認を。多くは出荷日起算で、設置日ではありません。",
+          "ko": "보통 도착 후 며칠 내 초기 불량, 정상 사용 중 모듈 고장, 같은 기간의 드라이버 고장, L값이 적힌 경우의 광속 유지입니다. 보상이 부품 교체인지 크레딧인지 확인하십시오. 간판이 벽에 걸린 뒤에는 차이가 큽니다. 기산일도 보십시오. 대개 설치일이 아니라 선적일부터라, 프로젝트가 늦어지면 켜 보기도 전에 몇 달이 사라집니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What normally sits outside",
+          "zh": "通常被排除在外的是什么",
+          "ar": "ما يخرج عادةً من التغطية",
+          "es": "Lo que suele quedar fuera",
+          "ru": "Что обычно не входит",
+          "de": "Was normalerweise draußen bleibt",
+          "fr": "Ce qui reste normalement dehors",
+          "ja": "通常対象外になるもの",
+          "ko": "보통 제외되는 것"
+        },
+        "p": {
+          "en": "Water that entered through an upward-facing gland, over-voltage and lightning, reversed polarity, cut or extended leads, a driver not matched to the load, mechanical damage in handling, and the labour and freight of the swap. None of those are hidden tricks — they are the normal boundary of a parts warranty. The one worth arguing about before you order is the lead: if the warranty dies the moment you cut the cable, ask for a connectorised version, because on site someone will always cut it.",
+          "zh": "从朝上的接头进去的水、过压与雷击、正负极接反、剪短或加长引线、驱动与负载不匹配、搬运中的机械损伤，以及换件的工时和运费。这些都不是暗坑，是零件质保的正常边界。下单前唯一值得争的是引线那一条：如果一剪线质保就没了，就要接插件版本——现场总有人会剪。",
+          "ar": "ماء دخل من غدة متجهة للأعلى، وفرط جهد وصواعق، وعكس القطبية، وقصّ الأسلاك أو تطويلها، ومصدر غير مطابق للحمل، وتلف ميكانيكي أثناء المناولة، وأجرة العمل والشحن للاستبدال. ليست حيلاً مخفية بل الحد الطبيعي لضمان القطع. والبند الجدير بالنقاش قبل الطلب هو السلك: إن سقط الضمان بمجرد القص فاطلب نسخة بموصل، لأن أحداً في الموقع سيقصّه.",
+          "es": "Agua que entró por un prensaestopas hacia arriba, sobretensión y rayos, polaridad invertida, cables cortados o alargados, driver no ajustado a la carga, daño mecánico en el manejo, y la mano de obra y el transporte del cambio. No son trucos ocultos: son el límite normal de una garantía de piezas. Lo que vale discutir antes de pedir es el cable: si la garantía muere al cortarlo, pida versión con conector, porque en obra alguien lo cortará.",
+          "ru": "Вода через гермоввод, смотрящий вверх, перенапряжение и молния, переполюсовка, обрезанные или наращённые провода, драйвер не под нагрузку, механические повреждения при обращении, работа и доставка замены. Это не скрытые уловки, а обычная граница гарантии на детали. Спорить до заказа стоит об одном — о проводе: если гарантия умирает при обрезке, просите версию с разъёмом, потому что на объекте кто-нибудь обязательно обрежет.",
+          "de": "Wasser durch eine nach oben zeigende Verschraubung, Überspannung und Blitz, Verpolung, gekürzte oder verlängerte Leitungen, ein nicht zur Last passender Treiber, Transportschäden sowie Arbeitszeit und Fracht des Tauschs. Das sind keine versteckten Tricks, sondern die normale Grenze einer Teilegarantie. Diskutieren Sie vor der Bestellung nur eines: die Leitung. Stirbt die Garantie beim Kürzen, nehmen Sie die Steckerversion — auf der Baustelle kürzt immer jemand.",
+          "fr": "De l’eau entrée par un presse-étoupe vers le haut, la surtension et la foudre, l’inversion de polarité, des fils coupés ou rallongés, un driver non adapté à la charge, un dommage mécanique de manutention, et la main-d’œuvre et le transport du remplacement. Ce ne sont pas des pièges cachés, mais la limite normale d’une garantie pièces. Le point à négocier avant commande, c’est le câble : si la garantie meurt au moment où on le coupe, demandez la version à connecteur.",
+          "ja": "上向きのグランドから入った水、過電圧・落雷、逆極性、リード線の切断や延長、負荷に合わないドライバ、取扱中の機械的損傷、交換の工賃と送料。隠れた罠ではなく、部品保証の正常な境界です。発注前に交渉する価値があるのはリード線です。切断で保証が切れるならコネクタ版を。現場では必ず誰かが切ります。",
+          "ko": "위를 향한 글랜드로 들어온 물, 과전압과 낙뢰, 극성 반전, 리드선 절단·연장, 부하에 맞지 않는 드라이버, 취급 중 기계적 손상, 교체의 공임과 운송비. 숨은 함정이 아니라 부품 보증의 정상 경계입니다. 주문 전에 협의할 가치는 리드선입니다. 자르면 보증이 끝난다면 커넥터 버전을 요구하십시오. 현장에서는 누군가 반드시 자릅니다."
+        }
+      },
+      {
+        "h": {
+          "en": "How to claim without a fight",
+          "zh": "怎么索赔才不吵架",
+          "ar": "كيف تطالب بلا خصام",
+          "es": "Cómo reclamar sin pelear",
+          "ru": "Как предъявить претензию без спора",
+          "de": "Wie man ohne Streit reklamiert",
+          "fr": "Comment réclamer sans se battre",
+          "ja": "争わずに請求する方法",
+          "ko": "싸우지 않고 청구하는 방법"
+        },
+        "p": {
+          "en": "Four things make a claim fast: the batch or lot code from the label, photographs of the failure and of the label on the same unit, meter readings taken at the far end (voltage and current), and a photograph of the mounting as built. Keep one failed unit and do not scrap the lot — a supplier cannot analyse what was thrown away. The same four items also protect you when the real cause is the installation, because they show it early instead of after the argument.",
+          "zh": "让索赔快起来的四样东西：标签上的批次号、同一件的失效部位与标签照片、末端实测的电压与电流、安装完成后的实拍。留一件坏件，别把整批报废——扔掉的样品没法分析。这四样同时也在保护你：如果真正原因是安装，它们会让问题早点暴露，而不是吵完才暴露。",
+          "ar": "أربعة أشياء تُسرّع المطالبة: رمز الدفعة من الملصق، وصور للعطل وللملصق على نفس القطعة، وقراءات جهاز عند الطرف البعيد (جهد وتيار)، وصورة للتركيب كما نُفّذ. احتفظ بقطعة معطلة واحدة ولا تُتلف الدفعة — لا يمكن تحليل ما رُمي. والأربعة تحميك أيضاً حين يكون السبب الحقيقي هو التركيب، لأنها تكشفه مبكراً لا بعد الخصام.",
+          "es": "Cuatro cosas aceleran una reclamación: el código de lote de la etiqueta, fotos del fallo y de la etiqueta en la misma pieza, lecturas en el extremo (tensión y corriente) y una foto del montaje tal como quedó. Guarde una unidad fallida y no deseche el lote: no se puede analizar lo que se tiró. Esos cuatro puntos también le protegen cuando la causa real es la instalación, porque la muestran antes y no después de la discusión.",
+          "ru": "Претензию ускоряют четыре вещи: номер партии с этикетки, фото отказа и этикетки на одном изделии, показания прибора на дальнем конце (напряжение и ток) и фото монтажа как сделано. Оставьте один отказавший образец и не списывайте партию — то, что выбросили, не проанализировать. Эти же четыре пункта защищают вас, когда настоящая причина — монтаж: они показывают её раньше, а не после спора.",
+          "de": "Vier Dinge beschleunigen eine Reklamation: der Chargencode vom Etikett, Fotos vom Fehler und vom Etikett am selben Stück, Messwerte am fernen Ende (Spannung und Strom) und ein Foto der Montage wie gebaut. Heben Sie ein defektes Stück auf und verschrotten Sie nicht die Charge — Weggeworfenes lässt sich nicht analysieren. Dieselben vier Punkte schützen Sie, wenn die Ursache die Montage ist: sie zeigen es früher, nicht nach dem Streit.",
+          "fr": "Quatre éléments accélèrent une réclamation : le code de lot de l’étiquette, des photos de la panne et de l’étiquette sur la même pièce, des mesures en bout de ligne (tension et courant) et une photo de la pose telle qu’exécutée. Gardez une pièce défaillante et ne mettez pas le lot au rebut : ce qui est jeté ne s’analyse pas. Ces quatre points vous protègent aussi quand la cause réelle est la pose : ils la montrent plus tôt.",
+          "ja": "請求を速くするのは 4 つ。ラベルのロット番号、同一品の不具合部とラベルの写真、末端での実測（電圧・電流）、施工どおりの取付写真です。不良品を 1 個保管し、ロットを廃棄しないこと。捨てたものは解析できません。この 4 点は、原因が施工でもあなたを守ります。議論の後ではなく前に示せるからです。",
+          "ko": "청구를 빠르게 하는 네 가지. 라벨의 로트 번호, 같은 제품의 고장 부위와 라벨 사진, 말단 실측(전압·전류), 시공 그대로의 설치 사진입니다. 불량품 하나는 보관하고 로트를 폐기하지 마십시오. 버린 것은 분석할 수 없습니다. 이 네 가지는 원인이 시공일 때도 보호합니다. 논쟁 뒤가 아니라 먼저 드러나기 때문입니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Hours",
+        "text": {
+          "en": "the cap that usually decides the claim, not the years",
+          "zh": "真正决定索赔的是小时上限，不是年数",
+          "ar": "الحد الذي يحسم المطالبة عادةً هو الساعات لا السنوات",
+          "es": "el tope que suele decidir la reclamación, no los años",
+          "ru": "лимит часов решает спор, а не годы",
+          "de": "die Stundengrenze entscheidet meist, nicht die Jahre",
+          "fr": "le plafond d’heures décide souvent, pas les années",
+          "ja": "実際に効くのは年数より時間上限",
+          "ko": "실제로 결정하는 것은 연수가 아니라 시간 상한"
+        }
+      },
+      {
+        "code": "DOA",
+        "text": {
+          "en": "a short window for dead-on-arrival, counted in days",
+          "zh": "到货即损的短窗口，按天算",
+          "ar": "نافذة قصيرة للعطل عند الوصول، بالأيام",
+          "es": "ventana corta de DOA, contada en días",
+          "ru": "короткое окно DOA, считается в днях",
+          "de": "kurzes DOA-Fenster, in Tagen gerechnet",
+          "fr": "fenêtre DOA courte, comptée en jours",
+          "ja": "初期不良の短い窓、日単位",
+          "ko": "초기 불량의 짧은 창, 일 단위"
+        }
+      },
+      {
+        "code": "Pro-rata",
+        "text": {
+          "en": "part credit instead of a replacement after the first year",
+          "zh": "一年之后按比例折价，而不是换新",
+          "ar": "خصم جزئي بدل الاستبدال بعد السنة الأولى",
+          "es": "abono proporcional en vez de recambio tras el primer año",
+          "ru": "частичный зачёт вместо замены после первого года",
+          "de": "Teilgutschrift statt Ersatz nach dem ersten Jahr",
+          "fr": "avoir partiel au lieu d’un remplacement après un an",
+          "ja": "1 年以降は交換ではなく按分値引き",
+          "ko": "1년 후에는 교체가 아니라 비례 크레딧"
+        }
+      },
+      {
+        "code": "Lead",
+        "text": {
+          "en": "cutting the lead is where most warranties actually end",
+          "zh": "剪线，是大多数质保真正结束的地方",
+          "ar": "قصّ السلك هو حيث ينتهي معظم الضمان فعلاً",
+          "es": "cortar el cable es donde acaba la mayoría de garantías",
+          "ru": "обрезка провода — где гарантия обычно и кончается",
+          "de": "das Kürzen der Leitung beendet die meisten Garantien",
+          "fr": "couper le câble, c’est là que la plupart s’arrêtent",
+          "ja": "リード線の切断が、多くの保証の実質的な終点",
+          "ko": "리드선 절단이 대부분 보증의 실제 종점"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Is five years the same as fifty thousand hours?",
+          "zh": "五年等于五万小时吗？",
+          "ar": "هل خمس سنوات تعني خمسين ألف ساعة؟",
+          "es": "¿Cinco años son cincuenta mil horas?",
+          "ru": "Пять лет — это пятьдесят тысяч часов?",
+          "de": "Sind fünf Jahre fünfzigtausend Stunden?",
+          "fr": "Cinq ans, est-ce cinquante mille heures ?",
+          "ja": "5 年は 5 万時間と同じですか。",
+          "ko": "5년이 5만 시간과 같나요?"
+        },
+        "a": {
+          "en": "Only if the sign burns twenty-four hours a day. At twelve hours a night, five years is about twenty-two thousand hours, so an hours cap of twenty-five thousand is tighter than the calendar suggests. Do the multiplication before comparing two offers.",
+          "zh": "只有当灯箱 24 小时全亮才相等。每晚亮 12 小时，五年约两万二千小时，所以两万五千小时的上限比日历看起来更紧。比两家报价之前，先做这道乘法。",
+          "ar": "فقط إن أضاءت اللافتة أربعاً وعشرين ساعة يومياً. على اثنتي عشرة ساعة ليلاً تكون خمس سنوات نحو اثنين وعشرين ألف ساعة، فحدّ خمسة وعشرين ألفاً أضيق مما يبدو. اضرب قبل مقارنة عرضين.",
+          "es": "Solo si la enseña está encendida veinticuatro horas. A doce horas por noche, cinco años son unas veintidós mil horas, así que un tope de veinticinco mil es más estrecho de lo que parece. Haga la multiplicación antes de comparar.",
+          "ru": "Только если вывеска горит круглосуточно. При двенадцати часах в сутки пять лет — около двадцати двух тысяч часов, и лимит в двадцать пять тысяч жёстче, чем кажется. Умножьте до сравнения предложений.",
+          "de": "Nur wenn das Schild rund um die Uhr leuchtet. Bei zwölf Stunden pro Nacht sind fünf Jahre etwa zweiundzwanzigtausend Stunden, ein Limit von fünfundzwanzigtausend ist also enger als es aussieht. Rechnen Sie, bevor Sie Angebote vergleichen.",
+          "fr": "Seulement si l’enseigne brûle vingt-quatre heures sur vingt-quatre. À douze heures par nuit, cinq ans font environ vingt-deux mille heures : un plafond de vingt-cinq mille est plus serré qu’il n’y paraît. Faites la multiplication avant de comparer.",
+          "ja": "24 時間点灯の場合だけです。夜 12 時間なら 5 年は約 2 万 2 千時間で、2 万 5 千時間の上限は見た目より厳しい条件です。比較の前に計算してください。",
+          "ko": "24시간 점등일 때만 같습니다. 밤 12시간이면 5년은 약 2만 2천 시간이라, 2만 5천 시간 상한은 보기보다 빡빡합니다. 비교 전에 곱해 보십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Who pays the freight on a replacement?",
+          "zh": "换件的运费谁出？",
+          "ar": "من يدفع شحن القطعة البديلة؟",
+          "es": "¿Quién paga el transporte del recambio?",
+          "ru": "Кто платит доставку замены?",
+          "de": "Wer zahlt die Fracht für den Ersatz?",
+          "fr": "Qui paie le transport du remplacement ?",
+          "ja": "交換品の送料は誰が負担しますか。",
+          "ko": "교체품 운송비는 누가 부담하나요?"
+        },
+        "a": {
+          "en": "Usually the buyer pays to return and the supplier pays to send, or nobody pays anything and the part waits at the next order. Ask which one it is in writing; on a small order the freight can cost more than the module, and that is the real warranty value.",
+          "zh": "通常是买方付回寄、卖方付发运，或者谁都不付、等下次订单一起发。要书面问清是哪一种；小批量订单里运费可能比模组还贵，那才是质保的真实价值。",
+          "ar": "عادةً المشتري يدفع الإرجاع والمورّد يدفع الإرسال، أو لا يدفع أحد وينتظر القطعة الطلب التالي. اسأل أياً منها كتابةً؛ في الطلب الصغير قد يفوق الشحن ثمن الوحدة، وهذه هي قيمة الضمان الحقيقية.",
+          "es": "Normalmente el comprador paga la devolución y el proveedor el envío, o nadie paga y la pieza espera al siguiente pedido. Pregunte por escrito cuál es; en un pedido pequeño el transporte puede costar más que el módulo, y ese es el valor real de la garantía.",
+          "ru": "Обычно покупатель платит за возврат, поставщик за отправку, либо никто не платит и деталь ждёт следующего заказа. Спросите письменно, какой вариант; на маленьком заказе доставка может стоить дороже модуля — в этом и реальная ценность гарантии.",
+          "de": "Meist zahlt der Käufer die Rücksendung und der Lieferant den Versand, oder niemand zahlt und das Teil wartet auf die nächste Bestellung. Fragen Sie schriftlich, welcher Fall gilt; bei kleinen Mengen kostet die Fracht mehr als das Modul — das ist der echte Garantiewert.",
+          "fr": "En général l’acheteur paie le retour et le fournisseur l’envoi, ou personne ne paie et la pièce attend la commande suivante. Demandez par écrit lequel ; sur une petite commande le transport peut coûter plus que le module, et c’est là la vraie valeur.",
+          "ja": "通常は返送を買い手、発送を売り手が負担、あるいは誰も払わず次回注文に同梱です。どれかを書面で確認してください。小口では送料がモジュールより高く、それが保証の実質価値です。",
+          "ko": "보통 반송은 구매자, 발송은 공급자가 부담하거나, 아무도 부담하지 않고 다음 주문에 함께 보냅니다. 어느 쪽인지 서면으로 확인하십시오. 소량에서는 운송비가 모듈보다 비쌀 수 있고, 그것이 보증의 실제 가치입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does cutting the lead void the warranty?",
+          "zh": "剪短引线会作废质保吗？",
+          "ar": "هل يُبطل قصّ السلك الضمان؟",
+          "es": "¿Cortar el cable anula la garantía?",
+          "ru": "Обрезка провода аннулирует гарантию?",
+          "de": "Hebt das Kürzen der Leitung die Garantie auf?",
+          "fr": "Couper le câble annule-t-il la garantie ?",
+          "ja": "リード線を切ると保証は無効ですか。",
+          "ko": "리드선을 자르면 보증이 무효인가요?"
+        },
+        "a": {
+          "en": "On most moulded and potted modules, yes: the sealed joint is the warranty boundary, because the cut end is where water gets in. If the project needs cut lengths, order the connectorised version or ask for a written exception before production, not after the first failure.",
+          "zh": "多数灌封和注塑模组上是作废的：密封接头就是质保边界，因为剪开的那头正是进水口。项目要按长度剪，就在生产前订接插件版本或拿到书面豁免，不要等第一次失效之后再谈。",
+          "ar": "في معظم الوحدات المصبوبة والمحشوّة نعم: الوصلة المحكمة هي حدّ الضمان، لأن الطرف المقصوص هو مدخل الماء. إن كان المشروع يحتاج أطوالاً مقصوصة فاطلب نسخة بموصل أو استثناءً كتابياً قبل الإنتاج لا بعد أول عطل.",
+          "es": "En la mayoría de módulos moldeados y encapsulados, sí: la junta sellada es el límite de la garantía, porque el extremo cortado es por donde entra el agua. Si el proyecto necesita longitudes cortadas, pida la versión con conector o una excepción escrita antes de producir.",
+          "ru": "У большинства литых и залитых модулей — да: герметичный стык и есть граница гарантии, потому что обрезанный конец — вход для воды. Если проекту нужны отрезные длины, берите версию с разъёмом или письменное исключение до производства.",
+          "de": "Bei den meisten vergossenen und umspritzten Modulen ja: die versiegelte Verbindung ist die Garantiegrenze, weil das Schnittende der Wassereintritt ist. Braucht das Projekt Längen, nehmen Sie die Steckerversion oder eine schriftliche Ausnahme vor der Produktion.",
+          "fr": "Sur la plupart des modules moulés et enrobés, oui : le joint scellé est la limite de garantie, car l’extrémité coupée est l’entrée d’eau. Si le chantier exige des longueurs, prenez la version à connecteur ou une dérogation écrite avant production.",
+          "ja": "多くの中実・ポッティング品では無効です。封止された接合部が保証の境界で、切った端が水の入口だからです。長さ調整が必要なら、生産前にコネクタ版か書面の例外を取ってください。",
+          "ko": "대부분의 몰딩·포팅 모듈에서는 무효입니다. 밀봉 접합부가 보증 경계이고, 자른 끝이 물이 들어오는 곳이기 때문입니다. 길이 조정이 필요하면 생산 전에 커넥터 버전이나 서면 예외를 받으십시오."
+        }
+      }
+    ]
+  },
+  {
+    "id": "gasket-and-gland",
+    "order": 23,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "led-modules",
+      "light-box-bars"
+    ],
+    "title": {
+      "en": "A seal works by compression, not by sealant",
+      "zh": "密封靠压紧，不靠打胶",
+      "ar": "الإحكام بالضغط لا بالمادة السادة",
+      "es": "La estanqueidad es compresión, no masilla",
+      "ru": "Герметичность — это сжатие, а не герметик",
+      "de": "Dichtigkeit ist Druck, nicht Dichtstoff",
+      "fr": "L’étanchéité, c’est la compression, pas le mastic",
+      "ja": "密封は圧縮で決まり、シーラントでは決まりません",
+      "ko": "밀봉은 압축으로 되고, 실리콘으로 되지 않습니다"
+    },
+    "standfirst": {
+      "en": "The gasket material, the groove, the screw order and the cable entry decide whether a housing stays dry for five years. Silicone around the lid decides nothing.",
+      "zh": "密封条材质、槽型、拧螺丝的顺序、进线口，这四样决定壳体五年后还干不干。沿着盖缝打一圈胶，什么也决定不了。",
+      "ar": "مادة الحشوة وشكل المجرى وترتيب الشدّ ومدخل الكابل تحدد إن بقيت العلبة جافة خمس سنوات. أما السيليكون حول الغطاء فلا يحدد شيئاً.",
+      "es": "La junta, la ranura, el orden de apriete y la entrada de cable deciden si la caja sigue seca cinco años. El silicona alrededor de la tapa no decide nada.",
+      "ru": "Материал прокладки, канавка, порядок затяжки и ввод кабеля решают, останется ли корпус сухим пять лет. Силикон по крышке не решает ничего.",
+      "de": "Dichtungsmaterial, Nut, Schraubenreihenfolge und Kabeleinführung entscheiden, ob ein Gehäuse fünf Jahre trocken bleibt. Silikon um den Deckel entscheidet nichts.",
+      "fr": "La matière du joint, la gorge, l’ordre de serrage et l’entrée de câble décident si un boîtier reste sec cinq ans. Le mastic autour du couvercle ne décide rien.",
+      "ja": "ガスケット材質・溝・ねじの締める順番・ケーブル入口。この 4 つが 5 年後も乾いているかを決めます。フタ周りにシーラントを盛っても何も決まりません。",
+      "ko": "개스킷 재질, 홈, 나사 조임 순서, 케이블 인입부가 5년 뒤에도 건조한지를 정합니다. 뚜껑 둘레에 실리콘을 발라도 아무것도 정해지지 않습니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "The joint is a spring, not a gap filler",
+          "zh": "接缝是一根弹簧，不是填缝料",
+          "ar": "الوصلة نابض وليست حشوة فراغ",
+          "es": "La junta es un muelle, no un relleno",
+          "ru": "Стык — это пружина, а не заполнитель",
+          "de": "Die Fuge ist eine Feder, kein Füllstoff",
+          "fr": "Le joint est un ressort, pas un bouche-trou",
+          "ja": "継ぎ目はバネであって、隙間埋めではありません",
+          "ko": "이음부는 스프링이지 틈 메우개가 아닙니다"
+        },
+        "p": {
+          "en": "A gasket only seals while it is being squeezed — roughly a quarter of its thickness is the usual rule — and it keeps sealing only while it can push back. That is why the groove depth, the shore hardness and the screw torque matter more than the brand. Tighten in a cross pattern in two passes, keep the gasket dry and clean during assembly, and never stretch it into the groove: a stretched gasket is thinner at the corners, and the corners are where the water goes first.",
+          "zh": "密封条只有被压着的时候才密封——大致压掉厚度的四分之一是常规做法——而且只有在它还能顶回来的时候才继续密封。所以槽深、硬度、螺丝扭矩比品牌更重要。分两遍按对角顺序拧，装配时保持密封条干燥干净，绝不能拉伸着塞进槽里：拉伸过的密封条在拐角处更薄，而水最先去的就是拐角。",
+          "ar": "الحشوة تُحكم فقط وهي مضغوطة — نحو ربع سماكتها هو العرف — وتستمر فقط ما دامت تدفع للخلف. لهذا عمق المجرى وصلابة المطاط وعزم الشدّ أهم من الماركة. اشدد على التصالب في مرحلتين، وأبقِ الحشوة جافة نظيفة أثناء التركيب، ولا تمدّها في المجرى أبداً: الممدودة أرقّ عند الزوايا، والزوايا أول ما يصلها الماء.",
+          "es": "Una junta solo sella mientras está comprimida —alrededor de un cuarto de su espesor es la regla habitual— y sigue sellando solo mientras pueda empujar de vuelta. Por eso importan más la profundidad de la ranura, la dureza y el par de apriete que la marca. Apriete en cruz en dos pasadas, mantenga la junta seca y limpia al montar, y nunca la estire dentro de la ranura: una junta estirada es más fina en las esquinas, y por las esquinas entra el agua primero.",
+          "ru": "Прокладка держит только пока сжата — обычно примерно на четверть толщины — и только пока может отжимать назад. Поэтому глубина канавки, твёрдость и момент затяжки важнее бренда. Тяните крест-накрест в два прохода, держите прокладку сухой и чистой при сборке и никогда не растягивайте её в канавку: растянутая тоньше в углах, а вода идёт сначала в углы.",
+          "de": "Eine Dichtung dichtet nur, solange sie gedrückt wird — etwa ein Viertel ihrer Dicke ist die übliche Regel —, und sie dichtet nur, solange sie zurückdrücken kann. Darum zählen Nutiefe, Härte und Anzugsmoment mehr als die Marke. Über Kreuz in zwei Durchgängen anziehen, die Dichtung beim Montieren trocken und sauber halten und nie in die Nut ziehen: eine gezogene Dichtung ist an den Ecken dünner, und dort kommt das Wasser zuerst hin.",
+          "fr": "Un joint n’étanchéifie que comprimé — environ un quart de son épaisseur, c’est la règle courante — et seulement tant qu’il peut repousser. D’où l’importance de la profondeur de gorge, de la dureté et du couple, plus que de la marque. Serrez en croix en deux passes, gardez le joint sec et propre au montage, et ne l’étirez jamais dans la gorge : un joint étiré est plus mince dans les angles, et l’eau y entre d’abord.",
+          "ja": "ガスケットは圧縮されている間だけ密封します。目安は厚みのおよそ 4 分の 1。押し返せる間だけ効きます。だから溝の深さ・硬度・締付トルクがブランドより重要です。対角に 2 回に分けて締め、組立中は乾燥・清浄を保ち、溝に入れるとき引き伸ばさないこと。伸びたガスケットは角で薄くなり、水はまず角から入ります。",
+          "ko": "개스킷은 압축된 동안만 밀봉합니다. 대략 두께의 4분의 1이 통상 기준입니다. 되밀어낼 수 있을 때만 계속 밀봉합니다. 그래서 홈 깊이, 경도, 조임 토크가 브랜드보다 중요합니다. 대각선으로 두 번에 나눠 조이고, 조립 중 건조·청결을 유지하며, 홈에 넣을 때 절대 늘리지 마십시오. 늘어난 개스킷은 모서리에서 얇아지고 물은 먼저 모서리로 갑니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Choose the rubber for the third year, not the first",
+          "zh": "按第三年选胶，不是按第一年",
+          "ar": "اختر المطاط للسنة الثالثة لا الأولى",
+          "es": "Elija la goma para el tercer año, no para el primero",
+          "ru": "Резину выбирают для третьего года, а не первого",
+          "de": "Gummi für das dritte Jahr wählen, nicht für das erste",
+          "fr": "Choisir le caoutchouc pour la troisième année, pas la première",
+          "ja": "ゴムは 1 年目ではなく 3 年目で選びます",
+          "ko": "고무는 1년 차가 아니라 3년 차 기준으로 고릅니다"
+        },
+        "p": {
+          "en": "Silicone keeps its flexibility from deep cold to hot housings and is the safe default on a sun-facing sign. EPDM resists UV, ozone and water well and costs less, but it swells with oils and some cleaning agents. Neoprene sits in between and is the choice where grease and solvents are around. Whatever the material, the number that decides the third year is compression set: how much thickness the rubber fails to recover after a summer of being squeezed. Ask for it, and prefer a gasket that is a closed loop, moulded to the corner, over four straight strips glued at the ends.",
+          "zh": "硅胶从严寒到发烫的壳体都保持弹性，是朝阳面的默认选择。三元乙丙（EPDM）抗紫外、抗臭氧、耐水都不错且更便宜，但遇油和某些清洁剂会膨胀。氯丁橡胶居中，有油脂和溶剂的地方用它。不管哪种材质，决定第三年的是压缩永久变形：被压了一个夏天之后，它有多少厚度弹不回来。要这个数；并且优先选整圈模压成型的密封条，而不是四根直条在角上粘起来。",
+          "ar": "السيليكون يحفظ مرونته من البرد القارس إلى العلب الساخنة وهو الافتراضي الآمن على وجه معرّض للشمس. وEPDM يقاوم الأشعة والأوزون والماء جيداً وأرخص، لكنه ينتفخ بالزيوت وبعض المنظفات. والنيوبرين بينهما، ويُختار حيث توجد الشحوم والمذيبات. وأياً كانت المادة، الرقم الذي يحسم السنة الثالثة هو التحمّل الدائم للضغط: كم سماكة لا تعود بعد صيف من الضغط. اطلبه، وفضّل حشوة حلقة مغلقة مصبوبة عند الزوايا على أربع شرائح مستقيمة ملصوقة من الأطراف.",
+          "es": "El silicona mantiene la elasticidad del frío intenso a carcasas calientes y es el valor seguro en una cara al sol. El EPDM resiste bien UV, ozono y agua y cuesta menos, pero se hincha con aceites y algunos limpiadores. El neopreno queda en medio y se elige donde hay grasas y disolventes. Sea cual sea el material, la cifra que decide el tercer año es el endurecimiento por compresión: cuánto espesor no recupera tras un verano comprimido. Pídala, y prefiera una junta en anillo moldeado en las esquinas a cuatro tiras rectas pegadas en los extremos.",
+          "ru": "Силикон держит эластичность от сильного холода до горячих корпусов и безопасен по умолчанию для солнечного лица. EPDM хорошо стойт к УФ, озону и воде и дешевле, но набухает от масел и некоторых моющих средств. Неопрен между ними — его берут там, где есть смазки и растворители. Независимо от материала третий год решает остаточная деформация сжатия: сколько толщины не возвращается после лета под нагрузкой. Просите этот показатель и предпочитайте формованное кольцо с углами, а не четыре полосы, склеенные по концам.",
+          "de": "Silikon bleibt von strenger Kälte bis zu heißen Gehäusen elastisch und ist der sichere Standard an einer sonnigen Fläche. EPDM ist UV-, Ozon- und Wasserbeständig und günstiger, quillt aber mit Ölen und manchen Reinigern. Neopren liegt dazwischen und wird gewählt, wo Fette und Lösemittel sind. Welches Material auch immer: Das dritte Jahr entscheidet der Druckverformungsrest — wie viel Dicke nach einem Sommer unter Druck nicht zurückkommt. Verlangen Sie ihn, und nehmen Sie lieber einen im Eck geformten geschlossenen Ring als vier gerade Streifen mit geklebten Enden.",
+          "fr": "Le silicone garde sa souplesse du grand froid aux boîtiers chauds et reste le choix sûr sur une face au soleil. L’EPDM résiste bien aux UV, à l’ozone et à l’eau et coûte moins, mais gonfle avec les huiles et certains nettoyants. Le néoprène est intermédiaire, pour les graisses et solvants. Quel que soit le matériau, c’est la déformation rémanente après compression qui décide de la troisième année : quelle épaisseur ne revient pas après un été comprimé. Demandez-la, et préférez un joint en boucle moulée dans les angles à quatre bandes collées aux extrémités.",
+          "ja": "シリコーンは厳寒から高温筐体まで弾性を保ち、日射面の安全な既定です。EPDM は UV・オゾン・水に強く安価ですが、油や一部の洗剤で膨潤します。ネオプレンは中間で、油脂や溶剤がある場所向けです。材質に関わらず 3 年目を決めるのは圧縮永久ひずみ。夏の圧縮後に戻らない厚みのことです。これを要求し、角で成形されたクローズドループのガスケットを、端を接着した 4 本の直線材より優先してください。",
+          "ko": "실리콘은 혹한부터 뜨거운 하우징까지 탄성을 유지해 햇빛 받는 면의 안전한 기본입니다. EPDM은 UV·오존·물에 강하고 저렴하지만 오일과 일부 세정제에 부풉니다. 네오프렌은 중간으로 유지·용제가 있는 곳에 씁니다. 재질과 무관하게 3년 차를 정하는 것은 압축 영구 줄음률입니다. 여름 압축 뒤 돌아오지 않는 두께입니다. 이 값을 요구하고, 끝을 붙인 직선 네 가닥보다 모서리가 성형된 폐쇄 루프를 고르십시오."
+        }
+      },
+      {
+        "h": {
+          "en": "Water enters at the cable entry, not at the lid",
+          "zh": "进水的地方是进线口，不是盖缝",
+          "ar": "الماء يدخل من مدخل الكابل لا من الغطاء",
+          "es": "El agua entra por la entrada de cable, no por la tapa",
+          "ru": "Вода входит через ввод кабеля, а не через крышку",
+          "de": "Wasser kommt durch die Kabeleinführung, nicht durch den Deckel",
+          "fr": "L’eau entre par l’entrée de câble, pas par le couvercle",
+          "ja": "水はフタからではなく、ケーブル入口から入ります",
+          "ko": "물은 뚜껑이 아니라 케이블 인입부로 들어옵니다"
+        },
+        "p": {
+          "en": "Most wet signs we are asked about have a dry lid and a wet gland. The gland's sealing insert is sized to a cable range: a cable below that range cannot be gripped, and no amount of tightening will fix it. Get the outer diameter right, tighten the nut to the maker's torque, leave a drip loop below the entry, keep the entry facing down, and blank unused entries with a certified plug — silicone in an unused hole is not a seal, it is a funnel with a delay.",
+          "zh": "被问到的进水灯箱，多数是盖子干的、接头湿的。接头的密封芯是按电缆外径范围做的：比这个范围细的电缆夹不住，拧多紧都没用。外径要对、螺母按厂家扭矩拧、进线口下方留滴水弯、口朝下、不用的孔用认证堵头堵上——往空孔里打硅胶不是密封，是一个有延迟的漏斗。",
+          "ar": "معظم اللافتات المبللة التي نسأل عنها غطاؤها جاف وغدتها مبللة. حشوة الغدة مقاسة على نطاق قطر كابل: الكابل الأنحف من النطاق لا يُقبض عليه، ولن يصلح ذلك أي شدّ. اضبط القطر الخارجي، واشدد الصامولة بعزم المصنّع، واترك انحناء تصريف تحت المدخل، وأبقِ المدخل للأسفل، وسدّ المداخل غير المستخدمة بسدادة معتمدة — السيليكون في ثقب فارغ ليس إحكاماً بل قمعاً متأخراً.",
+          "es": "Casi todas las enseñas mojadas que nos consultan tienen la tapa seca y el prensaestopas mojado. El inserto del prensaestopas está dimensionado para un rango de diámetro: un cable por debajo no se agarra, y apretar más no lo arregla. Acierte el diámetro exterior, apriete la tuerca al par del fabricante, deje un bucle de goteo bajo la entrada, mantenga la entrada hacia abajo y ciegue las entradas sin uso con un tapón certificado: el silicona en un agujero libre no es un sello, es un embudo con retardo.",
+          "ru": "У большинства мокрых вывесок, о которых нас спрашивают, крышка сухая, а гермоввод мокрый. Уплотнительная вставка рассчитана на диапазон диаметров: кабель тоньше не зажимается, и затяжка не поможет. Попадите в наружный диаметр, тяните гайку до момента изготовителя, оставьте капельную петлю под вводом, держите ввод вниз, а неиспользуемые отверстия закрывайте сертифицированной заглушкой: силикон в пустом отверстии — не уплотнение, а воронка с задержкой.",
+          "de": "Fast alle nassen Schilder, nach denen wir gefragt werden, haben einen trockenen Deckel und eine nasse Verschraubung. Der Dichteinsatz ist auf einen Kabelbereich ausgelegt: ein dünneres Kabel wird nicht gefasst, und mehr Anziehen hilft nicht. Außendurchmesser treffen, Mutter mit dem Herstellerdrehmoment anziehen, unter dem Eingang eine Tropfschleife lassen, Eingang nach unten, ungenutzte Eingänge mit zertifiziertem Stopfen verschließen — Silikon im leeren Loch ist keine Dichtung, sondern ein Trichter mit Verzögerung.",
+          "fr": "Presque toutes les enseignes mouillées qu’on nous décrit ont un couvercle sec et un presse-étoupe mouillé. L’insert est calibré pour une plage de diamètre : un câble plus fin n’est pas serré, et serrer plus fort n’y change rien. Visez le diamètre extérieur, serrez l’écrou au couple du fabricant, laissez une boucle d’égouttage sous l’entrée, gardez l’entrée vers le bas, et obstruez les entrées inutilisées avec un bouchon certifié : le mastic dans un trou libre n’est pas un joint, c’est un entonnoir avec du retard.",
+          "ja": "濡れている看板の相談の多くは、フタは乾いていてグランドが濡れています。グランドのシールインサートはケーブル径の範囲ごとに設計されており、細すぎるケーブルは掴めません。締めても直りません。外径を合わせ、ナットはメーカー指定トルクで締め、入口の下に水切りループを作り、入口は下向きに。未使用の入口は認定プラグで塞いでください。空き穴のシーラントは密封ではなく、遅れて効く漏斗です。",
+          "ko": "젖은 간판 문의의 대부분은 뚜껑은 건조하고 글랜드가 젖어 있습니다. 글랜드 인서트는 케이블 지름 범위에 맞춰져 있어, 그보다 가는 케이블은 잡히지 않고 더 조여도 해결되지 않습니다. 외경을 맞추고, 너트는 제조사 토크로 조이고, 인입부 아래에 물떼기 루프를 두고, 인입부는 아래로 향하게 하며, 쓰지 않는 구멍은 인증 플러그로 막으십시오. 빈 구멍의 실리콘은 밀봉이 아니라 지연된 깔때기입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Seal it, then let it breathe",
+          "zh": "密封好之后，还要让它呼吸",
+          "ar": "أحكمه ثم دعه يتنفّس",
+          "es": "Séllelo y luego déjelo respirar",
+          "ru": "Уплотните, а потом дайте дышать",
+          "de": "Dichten, dann atmen lassen",
+          "fr": "Rendez étanche, puis laissez respirer",
+          "ja": "密封したら、呼吸させます",
+          "ko": "밀봉한 뒤에는 숨쉬게 하십시오"
+        },
+        "p": {
+          "en": "A fully sealed box still breathes through its own materials, and every warm-up pushes air out while every cool-down pulls moist air in past the weakest point. A membrane vent equalises that pressure slowly, keeps liquid water out, and cuts condensation sharply. Fit it where splash cannot reach, in shade if possible, membrane facing down, and not next to a drain hole — a vent beside a puddle is a wick. This is the one part that turns a sealed sign into a dry one.",
+          "zh": "完全密封的箱子仍会通过自身材料呼吸，每次升温把空气推出去，每次降温又通过最薄弱的地方把湿空气吸进来。透气膜阀会慢慢平衡这个压差、把液态水挡在外面、把凝露大幅压下去。装在溅不到水的位置、尽量背阴、膜朝下，别挨着排水孔——贴着积水的透气阀就是一根灯芯。这一件东西，是把「密封灯箱」变成「干灯箱」的关键。",
+          "ar": "الصندوق المحكم تماماً يتنفّس عبر موادّه، وكل ارتفاع حرارة يدفع الهواء خارجاً وكل انخفاض يسحب هواءً رطباً من أضعف نقطة. صمام غشائي يوازن هذا الضغط ببطء ويحجز الماء السائل ويقلل التكاثف بشدة. ركّبه حيث لا يصل الرشّ، وفي الظل إن أمكن، والغشاء للأسفل، وليس بجوار ثقب تصريف — صمام بجوار بركة فتيل. هذا هو الجزء الذي يحوّل لافتة محكمة إلى لافتة جافة.",
+          "es": "Una caja totalmente sellada respira por sus propios materiales: cada calentamiento empuja aire fuera y cada enfriamiento aspira aire húmedo por el punto más débil. Una válvula de membrana iguala esa presión despacio, deja fuera el agua líquida y reduce mucho la condensación. Móntela donde no llegue el salpicado, a la sombra si se puede, con la membrana hacia abajo y lejos de un orificio de drenaje: una válvula junto a un charco es una mecha. Es la pieza que convierte un caisson estanco en uno seco.",
+          "ru": "Полностью герметичный корпус всё равно «дышит» через собственные материалы: при нагреве воздух выходит, при остывании влажный воздух втягивается через самое слабое место. Мембранный клапан медленно выравнивает давление, не пускает жидкую воду и резко снижает конденсат. Ставьте его туда, куда не достаёт брызга, по возможности в тень, мембраной вниз, и не рядом со сливным отверстием: клапан у лужи — это фитиль. Именно эта деталь превращает герметичную вывеску в сухую.",
+          "de": "Ein völlig dichtes Gehäuse atmet durch seine eigenen Werkstoffe: jede Erwärmung drückt Luft hinaus, jede Abkühlung zieht feuchte Luft über die schwächste Stelle herein. Eine Membranentlüftung gleicht diesen Druck langsam aus, hält flüssiges Wasser draußen und senkt Kondensat deutlich. Montieren Sie sie spritzgeschützt, möglichst im Schatten, Membran nach unten und nicht neben einer Ablauföffnung — eine Entlüftung an der Pfütze ist ein Docht. Dieses eine Teil macht aus einem dichten Schild ein trockenes.",
+          "fr": "Un caisson parfaitement scellé respire par ses propres matériaux : chaque réchauffement chasse de l’air, chaque refroidissement aspire de l’air humide par le point faible. Un clapet à membrane égalise lentement cette pression, tient l’eau liquide dehors et réduit fortement la condensation. Posez-le hors des éclaboussures, à l’ombre si possible, membrane vers le bas, et pas à côté d’un trou d’évacuation : un clapet près d’une flaque est une mèche. C’est la pièce qui rend une enseigne étanche réellement sèche.",
+          "ja": "完全に密閉した箱も素材を通して呼吸します。温まると空気を押し出し、冷えると最も弱い箇所から湿った空気を吸い込みます。膜ベントはその差圧をゆっくり逃がし、液体の水を止め、結露を大きく減らします。水しぶきの当たらない場所、できれば日陰、膜を下向きに、排水穴の隣は避けてください。水たまりの隣のベントは灯心です。これ 1 つが「密閉看板」を「乾いた看板」に変えます。",
+          "ko": "완전히 밀봉한 박스도 자체 재료로 숨을 쉽니다. 데워지면 공기를 밀어내고, 식으면 가장 약한 곳으로 습한 공기를 빨아들입니다. 멤브레인 밴트는 이 압력차를 천천히 풀고 액체 물을 막으며 결로를 크게 줄입니다. 물이 튀지 않는 곳, 가능하면 그늘, 멤브레인은 아래로, 배수 구멍 옆은 피하십시오. 물웅덩이 옆 밴트는 심지입니다. 이 하나가 '밀폐 간판'을 '건조한 간판'으로 바꿉니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Silicone",
+        "text": {
+          "en": "stays flexible from deep cold to hot housings, costs more",
+          "zh": "从严寒到发烫壳体都保持弹性，价格更高",
+          "ar": "يبقى مرناً من البرد القارس إلى العلب الساخنة، وأغلى",
+          "es": "flexible del frío intenso al boîtier caliente, cuesta más",
+          "ru": "эластичен от холода до горячего корпуса, дороже",
+          "de": "bleibt von Kälte bis heißem Gehäuse elastisch, teurer",
+          "fr": "souple du grand froid au boîtier chaud, plus cher",
+          "ja": "厳寒から高温筐体まで弾性を保ち、高価",
+          "ko": "혹한부터 뜨거운 하우징까지 탄성 유지, 가격 높음"
+        }
+      },
+      {
+        "code": "EPDM",
+        "text": {
+          "en": "good against UV, ozone and water; swells with oils",
+          "zh": "抗紫外、抗臭氧、耐水好；遇油会膨胀",
+          "ar": "جيد ضد الأشعة والأوزون والماء؛ ينتفخ بالزيوت",
+          "es": "bueno contra UV, ozono y agua; se hincha con aceites",
+          "ru": "хорош против УФ, озона и воды; набухает от масел",
+          "de": "gut gegen UV, Ozon und Wasser; quillt mit Ölen",
+          "fr": "bon contre UV, ozone et eau ; gonfle avec les huiles",
+          "ja": "UV・オゾン・水に強いが油で膨潤",
+          "ko": "UV·오존·물에 강하나 오일에 부풂"
+        }
+      },
+      {
+        "code": "Torque",
+        "text": {
+          "en": "cross pattern, two passes, to the maker’s figure",
+          "zh": "对角顺序、分两遍、拧到厂家数值",
+          "ar": "على التصالب، مرحلتان، بعزم المصنّع",
+          "es": "en cruz, dos pasadas, al valor del fabricante",
+          "ru": "крест-накрест, два прохода, до значения изготовителя",
+          "de": "über Kreuz, zwei Durchgänge, nach Herstellerwert",
+          "fr": "en croix, deux passes, au couple du fabricant",
+          "ja": "対角・2 回・メーカー指定値",
+          "ko": "대각선, 두 번, 제조사 값"
+        }
+      },
+      {
+        "code": "Vent",
+        "text": {
+          "en": "the part that stops condensation from the inside",
+          "zh": "从内部止住凝露的那个件",
+          "ar": "القطعة التي توقف التكاثف من الداخل",
+          "es": "la pieza que frena la condensación desde dentro",
+          "ru": "деталь, которая останавливает конденсат изнутри",
+          "de": "das Teil, das Kondensat von innen stoppt",
+          "fr": "la pièce qui arrête la condensation de l’intérieur",
+          "ja": "内側からの結露を止める部品",
+          "ko": "안쪽 결로를 막는 부품"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I just run silicone around the lid?",
+          "zh": "沿盖缝打一圈硅胶行不行？",
+          "ar": "هل يكفي وضع سيليكون حول الغطاء؟",
+          "es": "¿Basta con poner silicona alrededor de la tapa?",
+          "ru": "Можно просто промазать крышку силиконом?",
+          "de": "Reicht Silikon rund um den Deckel?",
+          "fr": "Puis-je simplement mettre du mastic autour du couvercle ?",
+          "ja": "フタ周りにシーラントを塗れば十分ですか。",
+          "ko": "뚜껑 둘레에 실리콘만 발라도 되나요?"
+        },
+        "a": {
+          "en": "It hides the problem for one season. Sealant bonds to the surfaces, not to the compression, so the joint stops moving with the housing and cracks at the corners when the box heats and cools. It also makes the next service a scraping job. A gasket and the right torque are cheaper over five years.",
+          "zh": "能糊住一个季节。密封胶粘的是两个表面、不是压紧力，所以它不随壳体一起动，箱子一冷一热就在拐角开裂。它还让下一次维修变成刮胶活。五年算下来，密封条加正确扭矩更便宜。",
+          "ar": "يخفي المشكلة موسماً واحداً. المادة السادة تلتصق بالسطحين لا بالضغط، فلا تتحرك مع العلبة وتتشقق عند الزوايا مع كل تسخين وتبريد. وتجعل الصيانة التالية عملية كشط. الحشوة والعزم الصحيح أرخص على خمس سنوات.",
+          "es": "Tapa el problema una temporada. El sellador se pega a las superficies, no a la compresión, así que no acompaña el movimiento de la caja y se agrieta en las esquinas con cada ciclo. Además convierte el próximo mantenimiento en un trabajo de raspado. Junta y par correcto salen más baratos a cinco años.",
+          "ru": "Он скрывает проблему на один сезон. Герметик держится за поверхности, а не за сжатие, поэтому не двигается с корпусом и трескается в углах при каждом цикле. И следующее обслуживание превращается в соскабливание. Прокладка и правильный момент дешевле за пять лет.",
+          "de": "Er verdeckt das Problem eine Saison. Dichtstoff haftet an Flächen, nicht an Druck, bewegt sich also nicht mit dem Gehäuse und reißt bei jedem Zyklus in den Ecken. Und die nächste Wartung wird zur Kratzarbeit. Dichtung plus richtiges Moment sind über fünf Jahre billiger.",
+          "fr": "Il cache le problème une saison. Le mastic adhère aux surfaces, pas à la compression : il ne suit pas les mouvements du boîtier et fissure dans les angles à chaque cycle. Et il transforme l’entretien suivant en grattage. Joint et couple corrects coûtent moins sur cinq ans.",
+          "ja": "1 シーズン隠すだけです。シーラントは圧縮ではなく表面に接着するので、筐体の動きに追従せず、冷熱のたびに角で割れます。次の保守は刮げ作業になります。5 年で見れば、ガスケットと正しいトルクのほうが安いです。",
+          "ko": "한 철은 가립니다. 실리콘은 압축이 아니라 표면에 붙어, 하우징 움직임을 따라가지 못하고 온도 반복마다 모서리에서 갈라집니다. 다음 정비는 긁어내는 작업이 됩니다. 5년으로 보면 개스킷과 정확한 토크가 더 쌉니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a bigger gland seal better?",
+          "zh": "接头选大一号是不是密封更好？",
+          "ar": "هل الغدة الأكبر تُحكم أفضل؟",
+          "es": "¿Un prensaestopas más grande sella mejor?",
+          "ru": "Гермоввод побольше уплотняет лучше?",
+          "de": "Dichtet eine größere Verschraubung besser?",
+          "fr": "Un presse-étoupe plus gros étanchéifie-t-il mieux ?",
+          "ja": "大きいグランドのほうがよく密封しますか。",
+          "ko": "더 큰 글랜드가 더 잘 밀봉하나요?"
+        },
+        "a": {
+          "en": "No. The gland must match the cable's outer diameter within its stated range. Oversized, the insert cannot grip and water passes along the sheath; undersized, the cable will not enter and someone will force it. Both end in the same wet box.",
+          "zh": "不会。接头必须在其标注范围内匹配电缆外径。选大了，密封芯夹不住，水沿着护套往里走；选小了，电缆进不去，现场有人会硬塞。两种结局都是湿箱子。",
+          "ar": "لا. يجب أن تطابق الغدة القطر الخارجي للكابل داخل نطاقها المعلن. الأكبر لا تُقبض حشوتها ويمرّ الماء على الغلاف، والأصغر لا يدخلها الكابل فيُدخل بالقوة. النتيجة صندوق مبلل في الحالتين.",
+          "es": "No. El prensaestopas debe coincidir con el diámetro exterior dentro de su rango. Sobredimensionado, el inserto no agarra y el agua pasa por la funda; infradimensionado, el cable no entra y alguien lo fuerza. Ambos acaban en caja mojada.",
+          "ru": "Нет. Гермоввод должен соответствовать наружному диаметру в своём диапазоне. Больше — вставка не зажимает, и вода идёт по оболочке; меньше — кабель не входит, и его заталкивают силой. Итог один: мокрый корпус.",
+          "de": "Nein. Die Verschraubung muss zum Außendurchmesser im angegebenen Bereich passen. Zu groß: der Einsatz fasst nicht, Wasser läuft am Mantel. Zu klein: das Kabel geht nicht hinein, und jemand zwingt es. Beides endet im nassen Kasten.",
+          "fr": "Non. Le presse-étoupe doit correspondre au diamètre extérieur dans sa plage. Trop gros, l’insert ne serre pas et l’eau file le long de la gaine ; trop petit, le câble n’entre pas et quelqu’un force. Les deux finissent en caisson mouillé.",
+          "ja": "いいえ。グランドは表示範囲内でケーブル外径に合わせる必要があります。大きすぎるとインサートが掴めず、シース沿いに水が入ります。小さすぎると入らず、誰かが無理に押し込みます。どちらも濡れた箱になります。",
+          "ko": "아니요. 글랜드는 표시 범위 안에서 케이블 외경과 맞아야 합니다. 크면 인서트가 잡지 못해 피복을 따라 물이 들어오고, 작으면 들어가지 않아 누군가 억지로 밀어 넣습니다. 둘 다 젖은 박스로 끝납니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Why does the lens bow outward in summer?",
+          "zh": "夏天面板为什么会往外鼓？",
+          "ar": "لماذا ينتفخ الوجه للخارج صيفاً؟",
+          "es": "¿Por qué la cara se abomba hacia fuera en verano?",
+          "ru": "Почему летом лицо выгибается наружу?",
+          "de": "Warum wölbt sich die Scheibe im Sommer nach außen?",
+          "fr": "Pourquoi la face se bombe-t-elle vers l’extérieur en été ?",
+          "ja": "夏に面板が外へ膨らむのはなぜですか。",
+          "ko": "여름에 면이 바깥으로 부푸는 이유는?"
+        },
+        "a": {
+          "en": "The air inside expands with heat and a sealed box has nowhere to put it, so the face takes the strain. A vent solves it at the source and also stops the reverse effect at night, when the cooling box pulls moist air in through the weakest joint.",
+          "zh": "里面的空气受热膨胀，密封箱没地方去，只能让面板承受。透气阀从源头解决，同时也挡住反向效应：夜里箱体降温，会通过最薄弱的那道缝把湿空气吸进来。",
+          "ar": "يتمدد الهواء الداخلي بالحرارة ولا مكان له في صندوق محكم، فيتحمل الوجه الإجهاد. الصمام يحل ذلك من المصدر ويمنع أيضاً الأثر المعاكس ليلاً حين يسحب الصندوق المبرد هواءً رطباً من أضعف وصلة.",
+          "es": "El aire interior se dilata con el calor y una caja sellada no tiene dónde, así que la cara aguanta la tensión. Un respiradero lo resuelve en origen y también frena el efecto inverso de noche, cuando la caja fría aspira aire húmedo por la junta más débil.",
+          "ru": "Воздух внутри расширяется, а герметичному корпусу некуда его девать — нагрузку берёт лицо. Клапан решает это в источнике и заодно снимает обратный эффект ночью, когда остывающий корпус втягивает влажный воздух через слабейший стык.",
+          "de": "Die Luft innen dehnt sich mit der Wärme aus, und ein dichtes Gehäuse hat keinen Platz dafür — die Spannung trägt die Scheibe. Eine Entlüftung löst das an der Quelle und stoppt auch den Umkehreffekt nachts, wenn der kühlende Kasten feuchte Luft durch die schwächste Fuge zieht.",
+          "fr": "L’air intérieur se dilate avec la chaleur et un caisson scellé n’a nulle part où le mettre : c’est la face qui encaisse. Un clapet règle cela à la source et bloque aussi l’effet inverse la nuit, quand le caisson qui refroidit aspire de l’air humide par le joint le plus faible.",
+          "ja": "内部の空気が熱で膨張し、密閉箱には逃げ場がないので面が歪みを受けます。ベントは原因側で解決し、夜の逆効果も止めます。冷えた箱が最も弱い継ぎ目から湿った空気を吸い込む現象です。",
+          "ko": "내부 공기가 열로 팽창하는데 밀폐 박스에는 갈 곳이 없어 면이 변형을 받습니다. 밴트는 원인에서 해결하고, 밤의 반대 효과도 막습니다. 식는 박스가 가장 약한 이음부로 습한 공기를 빨아들이는 현상입니다."
+        }
+      }
+    ]
+  },
+  {
+    "id": "cct-bin-reality",
+    "order": 24,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "led-modules",
+      "light-box-bars"
+    ],
+    "title": {
+      "en": "3000 K is a label, not a point",
+      "zh": "3000K 是一个标签，不是一个点",
+      "ar": "3000 كلفن ملصق وليس نقطة",
+      "es": "3000 K es una etiqueta, no un punto",
+      "ru": "3000 K — это ярлык, а не точка",
+      "de": "3000 K ist ein Etikett, kein Punkt",
+      "fr": "3000 K est une étiquette, pas un point",
+      "ja": "3000K はラベルであって、点ではありません",
+      "ko": "3000K은 라벨이지 한 점이 아닙니다"
+    },
+    "standfirst": {
+      "en": "Every reel labelled 3000 K sits somewhere inside a tolerance box. On a two-metre white face, that box is wide enough to see — unless the bin is written down.",
+      "zh": "每一盘标着 3000K 的灯珠，都落在一个容差范围里的某个位置。在两米宽的白面上，这个范围宽到能看出来——除非把分档写进订单。",
+      "ar": "كل بكرة مكتوب عليها 3000 كلفن تقع في مكان ما داخل نطاق سماحية. وعلى وجه أبيض بعرض مترين يكون النطاق واسعاً بما يُرى — إلا إن كُتبت الفئة في الطلب.",
+      "es": "Cada bobina etiquetada 3000 K cae en algún punto de una caja de tolerancia. En una cara blanca de dos metros, esa caja es lo bastante ancha para verse, salvo que el bin esté escrito.",
+      "ru": "Каждая катушка с надписью 3000 K попадает куда-то внутрь поля допуска. На белом лице шириной два метра это поле достаточно широко, чтобы его увидеть — если только бин не записан.",
+      "de": "Jede Rolle mit 3000 K liegt irgendwo in einem Toleranzfeld. Auf einer zwei Meter breiten weißen Fläche ist dieses Feld breit genug, um es zu sehen — wenn der Bin nicht geschrieben steht.",
+      "fr": "Chaque bobine étiquetée 3000 K tombe quelque part dans une boîte de tolérance. Sur une face blanche de deux mètres, cette boîte est assez large pour se voir — sauf si le bin est écrit.",
+      "ja": "3000K と書かれたリールは、許容範囲のどこかに収まっています。幅 2 m の白い面では、その範囲は目で分かるほど広い。ビンが明記されていれば別です。",
+      "ko": "3000K라고 적힌 릴은 모두 허용 범위 어딘가에 들어 있습니다. 폭 2m 흰 면에서는 그 범위가 눈에 보일 만큼 넓습니다. 빈이 적혀 있다면 다릅니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Colour temperature is a line with a width",
+          "zh": "色温是一条有宽度的线",
+          "ar": "حرارة اللون خط له عرض",
+          "es": "La temperatura de color es una línea con anchura",
+          "ru": "Цветовая температура — линия с шириной",
+          "de": "Farbtemperatur ist eine Linie mit Breite",
+          "fr": "La température de couleur est une ligne avec une largeur",
+          "ja": "色温度は幅を持った線です",
+          "ko": "색온도는 폭을 가진 선입니다"
+        },
+        "p": {
+          "en": "Colour temperature is defined on a curve, and a real LED sits near it, not on it. Manufacturing spread in the phosphor moves each reel a little, and the datasheet tolerance is what admits it. Two reels can both be correct at 3000 K and still differ enough that a customer sees the join on a large white face. The label describes the target; it does not describe the distance from the target.",
+          "zh": "色温是定义在一条曲线上的，而真实的灯珠落在这条线附近，不在线上。荧光粉的生产离散会让每盘料偏一点，数据表里的容差就是承认这件事。两盘料都可以「正确地」是 3000K，却仍然差到让客户在两米宽的白面上看出接缝。标签描述的是目标，不是离目标多远。",
+          "ar": "حرارة اللون معرّفة على منحنى، والصمام الحقيقي يقع قربه لا عليه. تشتّت التصنيع في الفوسفور يزيح كل بكرة قليلاً، وسَماحية ورقة البيانات تعترف بذلك. بكرتان يمكن أن تكونا صحيحتين على 3000 كلفن وتختلفا بما يكفي ليرى العميل الوصلة على وجه أبيض كبير. الملصق يصف الهدف لا المسافة عنه.",
+          "es": "La temperatura de color se define sobre una curva, y un LED real está cerca de ella, no sobre ella. La dispersión de fabricación del fósforo desplaza cada bobina un poco, y la tolerancia de la ficha lo admite. Dos bobinas pueden ser correctas a 3000 K y aun así diferir lo suficiente para que el cliente vea la unión en una cara blanca grande. La etiqueta describe el objetivo, no la distancia al objetivo.",
+          "ru": "Цветовая температура определена на кривой, а реальный светодиод стоит рядом с ней, а не на ней. Разброс люминофора сдвигает каждую катушку, и допуск в даташите это признаёт. Две катушки могут обе честно быть 3000 K и всё же различаться настолько, что клиент увидит стык на большом белом лице. Ярлык описывает цель, а не расстояние до неё.",
+          "de": "Farbtemperatur ist auf einer Kurve definiert, und eine echte LED liegt daneben, nicht darauf. Fertigungsstreuung im Leuchtstoff verschiebt jede Rolle etwas, und die Toleranz im Datenblatt gibt das zu. Zwei Rollen können beide korrekt 3000 K sein und sich trotzdem so unterscheiden, dass der Kunde die Fuge auf einer großen weißen Fläche sieht. Das Etikett beschreibt das Ziel, nicht den Abstand dazu.",
+          "fr": "La température de couleur est définie sur une courbe, et une LED réelle se tient à côté, pas dessus. La dispersion de fabrication du phosphore décale chaque bobine, et la tolérance de la fiche l’admet. Deux bobines peuvent être correctes à 3000 K et différer assez pour que le client voie la jonction sur une grande face blanche. L’étiquette décrit la cible, pas l’écart à la cible.",
+          "ja": "色温度は曲線上で定義され、実際の LED はその上ではなく近くにあります。蛍光体の製造ばらつきが各リールを少しずらし、データシートの許容差がそれを認めています。2 本のリールがどちらも 3000K として正しくても、大きな白い面で継ぎ目が見えるほど違うことがあります。ラベルは目標を書き、目標からの距離は書きません。",
+          "ko": "색온도는 곡선 위에 정의되고, 실제 LED는 그 위가 아니라 근처에 있습니다. 형광체 제조 편차가 릴마다 조금씩 밀어내고, 데이터시트 허용 오차가 이를 인정합니다. 두 릴이 모두 3000K로 맞아도 큰 흰 면에서 이음부가 보일 만큼 다를 수 있습니다. 라벨은 목표를 적을 뿐, 목표에서 얼마나 떨어졌는지는 적지 않습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Bins, ellipses, steps — the only words that help",
+          "zh": "分档、椭圆、步数——唯一有用的三个词",
+          "ar": "الفئات والأشكال البيضاوية والخطوات — الكلمات المفيدة الوحيدة",
+          "es": "Bins, elipses, pasos: las únicas palabras que ayudan",
+          "ru": "Бины, эллипсы, шаги — единственные полезные слова",
+          "de": "Bins, Ellipsen, Schritte — die einzigen hilfreichen Wörter",
+          "fr": "Bins, ellipses, pas — les seuls mots utiles",
+          "ja": "ビン・楕円・ステップ。役に立つのはこの 3 語だけ",
+          "ko": "빈, 타원, 스텝. 도움이 되는 유일한 세 단어"
+        },
+        "p": {
+          "en": "Around the target point the industry draws small ellipses, and a bin is a box drawn inside one of them. A three-step bin is tighter than a five-step; the number is the size of the allowed ellipse, so smaller is better and harder to buy. Two reels from the same bin, the same production batch and the same voltage bin will match on a face; two reels that only share the 3000 K label may not. Ask for the bin code printed on the reel label, not promised in an email.",
+          "zh": "行业会在目标点周围画小椭圆，而一个分档就是画在其中一个椭圆里的框。三步比五步紧；这个数字就是允许椭圆的尺寸，所以越小越好，也越难买到。同一个分档、同一生产批、同一电压档的两盘料，上墙能对上；只共享「3000K」这个标签的两盘，未必。要卷盘标签上印出来的分档码，不要邮件里的承诺。",
+          "ar": "ترسم الصناعة أشكالاً بيضاوية صغيرة حول النقطة الهدف، والفئة إطار داخل أحدها. فئة الثلاث خطوات أضيق من الخمس، والرقم هو حجم الشكل المسموح، فالأصغر أفضل وأصعب شراءً. بكرتان من الفئة نفسها والدفعة نفسها وفئة الجهد نفسها تتطابقان على الوجه؛ وبكرتان تشتركان في ملصق 3000 كلفن فقط قد لا تتطابقان. اطلب رمز الفئة مطبوعاً على ملصق البكرة لا موعوداً في بريد.",
+          "es": "Alrededor del punto objetivo la industria dibuja elipses pequeñas, y un bin es una caja dentro de una de ellas. Un bin de tres pasos es más estrecho que uno de cinco; el número es el tamaño de la elipse permitida, así que menor es mejor y más difícil de comprar. Dos bobinas del mismo bin, el mismo lote y el mismo bin de tensión coinciden en una cara; dos que solo comparten la etiqueta 3000 K puede que no. Pida el código de bin impreso en la etiqueta, no prometido en un correo.",
+          "ru": "Вокруг целевой точки отрасль рисует малые эллипсы, а бин — это рамка внутри одного из них. Трёхшаговый бин уже пятишагового; число — размер допустимого эллипса, поэтому меньше значит лучше и труднее купить. Две катушки одного бина, одной партии и одного бина по напряжению совпадут на лице; две, у которых общий только ярлык 3000 K, могут не совпасть. Просите код бина, напечатанный на этикетке катушки, а не обещанный в письме.",
+          "de": "Um den Zielpunkt zeichnet die Branche kleine Ellipsen, und ein Bin ist ein Kasten darin. Ein Drei-Schritt-Bin ist enger als ein Fünf-Schritt-Bin; die Zahl ist die Größe der erlaubten Ellipse, kleiner ist also besser und schwerer zu kaufen. Zwei Rollen aus demselben Bin, derselben Charge und demselben Spannungsbin passen auf einer Fläche zusammen; zwei, die nur das Etikett 3000 K teilen, vielleicht nicht. Verlangen Sie den Bin-Code gedruckt auf dem Rollenetikett, nicht im E-Mail versprochen.",
+          "fr": "Autour du point cible, la profession trace de petites ellipses, et un bin est une boîte à l’intérieur. Un bin à trois pas est plus serré qu’un cinq pas ; le chiffre est la taille de l’ellipse admise, donc plus petit est meilleur et plus difficile à acheter. Deux bobines du même bin, du même lot et du même bin de tension s’accordent sur une face ; deux qui ne partagent que l’étiquette 3000 K peut-être pas. Demandez le code de bin imprimé sur l’étiquette, pas promis par mail.",
+          "ja": "目標点の周囲に小さな楕円が描かれ、ビンはその中の枠です。3 ステップは 5 ステップより厳しく、数字は許容楕円の大きさなので小さいほど良く、買いにくくなります。同じビン・同じ製造ロット・同じ電圧ビンの 2 本は面で合います。3000K のラベルだけ共通の 2 本は合わないことがあります。メールの約束ではなく、リールに印刷されたビンコードを求めてください。",
+          "ko": "업계는 목표점 주위에 작은 타원을 그리고, 빈은 그 안의 상자입니다. 3스텝 빈은 5스텝보다 좁고, 숫자는 허용 타원의 크기라 작을수록 좋고 사기 어렵습니다. 같은 빈, 같은 생산 로트, 같은 전압 빈의 두 릴은 면에서 맞습니다. 3000K 라벨만 공유하는 두 릴은 아닐 수 있습니다. 메일 약속이 아니라 릴 라벨에 인쇄된 빈 코드를 요구하십시오."
+        }
+      },
+      {
+        "h": {
+          "en": "Where the mismatch shows first",
+          "zh": "色差最先在哪露出来",
+          "ar": "أين يظهر الاختلاف أولاً",
+          "es": "Dónde se ve primero la diferencia",
+          "ru": "Где расхождение видно первым",
+          "de": "Wo der Unterschied zuerst auffällt",
+          "fr": "Où l’écart se voit en premier",
+          "ja": "色ずれが最初に見える場所",
+          "ko": "색 차이가 가장 먼저 보이는 곳"
+        },
+        "p": {
+          "en": "On the biggest uninterrupted white face you have, at the seam between two reels, and in the evening when the ambient light stops helping. It also shows when two modules from different batches sit side by side and one is driven a little harder than the other, because current shifts colour as well as output. Check the face at night with the sign lit and no other light on, and check adjacent units at the same time — a single module on a bench tells you almost nothing.",
+          "zh": "在你手上最大的、没有分割的白面上，在两盘料的接缝处，在傍晚环境光不再帮忙的时候。也会在两个不同批次的模组并排、其中一个被多推一点电流时露出来——电流既改亮度也改色。夜里只开灯箱、关掉其他灯去看这张面，并且同一时刻对比相邻的两件；单拿一颗在桌上看，几乎什么也说明不了。",
+          "ar": "على أكبر وجه أبيض متصل لديك، عند وصلة بكرتين، وفي المساء حين يتوقف الضوء المحيط عن المساعدة. ويظهر أيضاً حين تقف وحدتان من دفعتين مختلفتين جنباً إلى جنب وتُدار إحداهما بتيار أعلى قليلاً، لأن التيار يغيّر اللون كما يغيّر الناتج. افحص الوجه ليلاً واللافتة مضاءة بلا ضوء آخر، وافحص الوحدات المتجاورة في اللحظة نفسها؛ وحدة واحدة على طاولة لا تقول شيئاً تقريباً.",
+          "es": "En la cara blanca continua más grande que tenga, en la unión entre dos bobinas, y al atardecer, cuando la luz ambiente deja de ayudar. También aparece cuando dos módulos de lotes distintos están juntos y uno va un poco más exigido, porque la corriente cambia el color además del flujo. Revise la cara de noche, con la enseña encendida y sin otra luz, y compare unidades contiguas al mismo tiempo: un solo módulo sobre una mesa casi no dice nada.",
+          "ru": "На самом большом непрерывном белом лице, на стыке двух катушек и вечером, когда окружающий свет больше не помогает. Ещё проявляется, когда рядом стоят модули из разных партий и один работает с чуть большим током: ток меняет и цвет, и поток. Смотрите лицо ночью, когда горит только вывеска, и сравнивайте соседние изделия одновременно; один модуль на столе почти ничего не скажет.",
+          "de": "Auf der größten zusammenhängenden weißen Fläche, an der Fuge zwischen zwei Rollen und abends, wenn das Umgebicht nicht mehr hilft. Es zeigt sich auch, wenn zwei Module aus verschiedenen Chargen nebeneinander sitzen und eines etwas härter betrieben wird, denn Strom verschiebt Farbe wie Leistung. Prüfen Sie die Fläche nachts, nur das Schild an, und vergleichen Sie benachbarte Einheiten gleichzeitig — ein Modul auf dem Tisch sagt fast nichts.",
+          "fr": "Sur la plus grande face blanche continue, à la jonction de deux bobines, et le soir quand la lumière ambiante n’aide plus. Cela se voit aussi quand deux modules de lots différents sont côte à côte et que l’un est un peu plus poussé, car le courant décale la couleur autant que le flux. Contrôlez la face de nuit, enseigne seule allumée, et comparez des unités voisines en même temps : un module sur un établi ne dit presque rien.",
+          "ja": "最大の途切れない白い面、2 本のリールの継ぎ目、環境光が助けにならなくなる夕方。異なるロットのモジュールが並び、片方だけ電流が少し高いときにも出ます。電流は光束だけでなく色も動かすからです。夜、看板だけ点けて面を確認し、隣接する個体を同時に比較してください。机上の 1 個ではほぼ分かりません。",
+          "ko": "가장 큰 연속 흰 면, 두 릴의 이음부, 주변광이 도움이 되지 않는 저녁. 다른 로트 모듈이 나란히 있고 한쪽만 전류가 조금 높을 때도 나타납니다. 전류는 광속뿐 아니라 색도 움직입니다. 밤에 간판만 켜고 면을 확인하고, 인접 제품을 동시에 비교하십시오. 책상 위 한 개로는 거의 알 수 없습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "How to lock it in an order",
+          "zh": "怎么把它写进订单锁住",
+          "ar": "كيف تُثبّتها في الطلب",
+          "es": "Cómo fijarlo en el pedido",
+          "ru": "Как закрепить это в заказе",
+          "de": "Wie man es in der Bestellung festnagelt",
+          "fr": "Comment le verrouiller dans la commande",
+          "ja": "注文で固定する方法",
+          "ko": "주문에서 고정하는 방법"
+        },
+        "p": {
+          "en": "Four lines on the purchase order: colour temperature, bin (three-step if the face is big), flux bin and voltage bin, plus one sentence that the whole face comes from a single production batch. Keep a golden sample of the approved colour and photograph it against the reel label. When the second order arrives warmer than the first, those four lines are the difference between a claim and a conversation.",
+          "zh": "采购单上四行：色温、分档（大面就写三步）、光通量档、电压档，再加一句「整面同一生产批」。留一块已确认颜色的封样，并把它和卷盘标签拍在同一张照片里。当第二批比第一批偏暖时，这四行就是「能索赔」和「只能商量」的区别。",
+          "ar": "أربعة سطور في أمر الشراء: حرارة اللون، والفئة (ثلاث خطوات إن كان الوجه كبيراً)، وفئة التدفق، وفئة الجهد، وجملة أن الوجه كله من دفعة إنتاج واحدة. احتفظ بعيّنة مرجعية للون المعتمد وصوّرها مع ملصق البكرة. وحين تصل الدفعة الثانية أدفأ من الأولى، تكون هذه السطور الفرق بين مطالبة ومحادثة.",
+          "es": "Cuatro líneas en la orden de compra: temperatura de color, bin (tres pasos si la cara es grande), bin de flujo y bin de tensión, más una frase de que toda la cara es de un solo lote. Guarde una muestra patrón del color aprobado y fotografíela junto a la etiqueta de la bobina. Cuando el segundo pedido llegue más cálido que el primero, esas cuatro líneas son la diferencia entre una reclamación y una conversación.",
+          "ru": "Четыре строки в заказе: цветовая температура, бин (три шага, если лицо большое), бин по потоку и бин по напряжению, плюс фраза, что всё лицо — из одной партии. Храните эталонный образец утверждённого цвета и сфотографируйте его рядом с этикеткой катушки. Когда вторая партия придёт теплее первой, эти четыре строки — разница между претензией и разговором.",
+          "de": "Vier Zeilen in der Bestellung: Farbtemperatur, Bin (drei Schritte bei großer Fläche), Flux-Bin und Spannungsbin, dazu ein Satz, dass die ganze Fläche aus einer Charge kommt. Halten Sie ein Freigabemuster der Farbe und fotografieren Sie es neben dem Rollenetikett. Kommt die zweite Lieferung wärmer als die erste, sind diese vier Zeilen der Unterschied zwischen Reklamation und Gespräch.",
+          "fr": "Quatre lignes au bon de commande : température de couleur, bin (trois pas si la face est grande), bin de flux et bin de tension, plus une phrase disant que toute la face vient d’un seul lot. Gardez un échantillon de référence de la couleur validée et photographiez-le à côté de l’étiquette. Si la deuxième commande arrive plus chaude, ces quatre lignes font la différence entre une réclamation et une discussion.",
+          "ja": "発注書に 4 行。色温度、ビン（大きな面なら 3 ステップ）、光束ビン、電圧ビン、そして「面全体を単一製造ロットで」という一文。承認色のゴールデンサンプルを保管し、リールのラベルと一緒に撮影してください。2 回目が 1 回目より暖かく届いたとき、この 4 行が「請求」と「相談」の差になります。",
+          "ko": "발주서에 네 줄. 색온도, 빈(큰 면이면 3스텝), 광속 빈, 전압 빈, 그리고 '면 전체를 단일 생산 로트로'라는 한 문장. 승인 색상의 기준 샘플을 보관하고 릴 라벨과 함께 촬영하십시오. 두 번째 주문이 첫 번째보다 따뜻하게 오면, 이 네 줄이 '청구'와 '협의'의 차이입니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "CCT",
+        "text": {
+          "en": "the target on the curve; says nothing about the distance",
+          "zh": "曲线上的目标值，不说明离得多远",
+          "ar": "الهدف على المنحنى؛ لا يقول شيئاً عن المسافة",
+          "es": "el objetivo en la curva; no dice nada de la distancia",
+          "ru": "цель на кривой; о расстоянии не говорит",
+          "de": "das Ziel auf der Kurve; über den Abstand sagt es nichts",
+          "fr": "la cible sur la courbe ; ne dit rien de l’écart",
+          "ja": "曲線上の目標値。距離は語らない",
+          "ko": "곡선 위 목표값. 거리는 말하지 않음"
+        }
+      },
+      {
+        "code": "Bin",
+        "text": {
+          "en": "the box drawn inside the ellipse — the only purchasable thing",
+          "zh": "画在椭圆里的那个框——唯一能买的东西",
+          "ar": "الإطار داخل الشكل البيضاوي — الشيء الوحيد القابل للشراء",
+          "es": "la caja dentro de la elipse: lo único comprable",
+          "ru": "рамка внутри эллипса — единственное, что можно купить",
+          "de": "der Kasten in der Ellipse — das einzig Kaufbare",
+          "fr": "la boîte dans l’ellipse : la seule chose achetable",
+          "ja": "楕円内の枠。唯一買えるもの",
+          "ko": "타원 안의 상자. 유일하게 살 수 있는 것"
+        }
+      },
+      {
+        "code": "Step",
+        "text": {
+          "en": "three is tighter than five; smaller is better and dearer",
+          "zh": "三步比五步紧；越小越好也更贵",
+          "ar": "ثلاث خطوات أضيق من خمس؛ الأصغر أفضل وأغلى",
+          "es": "tres es más estrecho que cinco; menor es mejor y más caro",
+          "ru": "три жёстче пяти; меньше — лучше и дороже",
+          "de": "drei ist enger als fünf; kleiner ist besser und teurer",
+          "fr": "trois est plus serré que cinq ; plus petit est meilleur et plus cher",
+          "ja": "3 は 5 より厳しい。小さいほど良く高価",
+          "ko": "3이 5보다 좁음. 작을수록 좋고 비쌈"
+        }
+      },
+      {
+        "code": "Batch",
+        "text": {
+          "en": "one production batch for the whole face, written into the order",
+          "zh": "整面同一生产批，写进订单",
+          "ar": "دفعة إنتاج واحدة للوجه كله، مكتوبة في الطلب",
+          "es": "un solo lote para toda la cara, escrito en el pedido",
+          "ru": "одна партия на всё лицо, записано в заказе",
+          "de": "eine Charge für die ganze Fläche, in der Bestellung",
+          "fr": "un seul lot pour toute la face, écrit dans la commande",
+          "ja": "面全体を単一ロットで、注文に明記",
+          "ko": "면 전체를 단일 로트로, 주문서에 명기"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I mix 3000 K and 4000 K in one sign?",
+          "zh": "同一个灯箱能混用 3000K 和 4000K 吗？",
+          "ar": "هل يمكن خلط 3000 و4000 كلفن في لافتة واحدة؟",
+          "es": "¿Puedo mezclar 3000 K y 4000 K en una enseña?",
+          "ru": "Можно смешать 3000 K и 4000 K в одной вывеске?",
+          "de": "Kann ich 3000 K und 4000 K in einem Schild mischen?",
+          "fr": "Puis-je mélanger 3000 K et 4000 K dans une enseigne ?",
+          "ja": "1 つの看板に 3000K と 4000K を混ぜられますか。",
+          "ko": "한 간판에 3000K와 4000K를 섞어도 되나요?"
+        },
+        "a": {
+          "en": "Only on purpose, as a design: a warm body with a cooler accent line reads as intentional, while a random split reads as a mistake. If it is intentional, treat it as two separate specifications and two separate batches, and mock it up before production.",
+          "zh": "只有刻意当设计做才行：暖色主体配一条偏冷的强调线，看起来是有意为之；随机分开，看起来就是搞错了。要做就当成两套规格、两个批次，并在生产前先做小样。",
+          "ar": "فقط بقصد كتصميم: جسم دافئ مع خط تمييز أبرد يبدو مقصوداً، أما التقسيم العشوائي فيبدو خطأ. إن كان مقصوداً فاعتبره مواصفتين ودفعتين، ونفّذ نموذجاً قبل الإنتاج.",
+          "es": "Solo a propósito, como diseño: un cuerpo cálido con una línea de acento más fría se lee como intencionado; un reparto aleatorio se lee como error. Si es intencionado, trátelo como dos especificaciones y dos lotes, y haga una maqueta antes de producir.",
+          "ru": "Только намеренно, как дизайн: тёплый корпус с более холодной акцентной линией читается как замысел, а случайное деление — как ошибка. Если задумано, это две спецификации и две партии, и сначала макет.",
+          "de": "Nur absichtlich als Design: ein warmer Körper mit kühlerer Akzentlinie wirkt gewollt, eine zufällige Teilung wie ein Fehler. Wenn gewollt, dann als zwei Spezifikationen und zwei Chargen behandeln und vorher ein Muster bauen.",
+          "fr": "Seulement volontairement, comme un parti pris : un corps chaud avec une ligne d’accent plus froide se lit comme intentionnel ; une répartition aléatoire comme une erreur. Si c’est voulu, traitez-le comme deux spécifications et deux lots, avec une maquette avant production.",
+          "ja": "意図的なデザインとしてのみ可能です。暖色の本体にやや冷たいアクセント線なら意図的に見え、ランダムな分割はミスに見えます。意図的なら 2 つの仕様・2 つのロットとして扱い、生産前にモックアップを作ってください。",
+          "ko": "의도한 디자인일 때만 가능합니다. 따뜻한 본체에 차가운 강조선은 의도로 보이고, 무작위 분할은 실수로 보입니다. 의도라면 두 사양, 두 로트로 다루고 생산 전에 목업을 만드십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Why did the second order look warmer?",
+          "zh": "第二批为什么看起来更暖？",
+          "ar": "لماذا بدت الدفعة الثانية أدفأ؟",
+          "es": "¿Por qué el segundo pedido se ve más cálido?",
+          "ru": "Почему вторая партия выглядит теплее?",
+          "de": "Warum wirkt die zweite Lieferung wärmer?",
+          "fr": "Pourquoi la deuxième commande paraît-elle plus chaude ?",
+          "ja": "2 回目の注文が暖かく見えるのはなぜですか。",
+          "ko": "두 번째 주문이 더 따뜻해 보이는 이유는?"
+        },
+        "a": {
+          "en": "Because nothing in the order pinned it: a different phosphor batch, a different bin, or a different voltage bin with the same 3000 K label. It is not a defect, it is an unspecified purchase. Fix it by specifying the bin and the batch, and by keeping the golden sample both sides can look at.",
+          "zh": "因为订单里没有任何东西把它钉住：换了荧光粉批、换了大一级的分档，或者同一个 3000K 标签下换了电压档。这不是缺陷，是没写清的采购。解法是把分档和批次写进订单，并留一块双方都能看的封样。",
+          "ar": "لأن لا شيء في الطلب ثبّتها: دفعة فوسفور مختلفة، أو فئة أوسع، أو فئة جهد مختلفة تحت ملصق 3000 كلفن نفسه. ليس عيباً بل شراء غير محدد. أصلحه بتحديد الفئة والدفعة، وبعيّنة مرجعية ينظر إليها الطرفان.",
+          "es": "Porque nada en el pedido la fijaba: otro lote de fósforo, otro bin, u otro bin de tensión con la misma etiqueta 3000 K. No es un defecto, es una compra sin especificar. Corríjalo especificando bin y lote, y guardando una muestra patrón que ambos puedan mirar.",
+          "ru": "Потому что в заказе это не было закреплено: другая партия люминофора, другой бин или другой бин по напряжению при том же ярлыке 3000 K. Это не дефект, а неконкретная закупка. Лечится указанием бина и партии плюс эталон, на который смотрят обе стороны.",
+          "de": "Weil nichts in der Bestellung es festhielt: andere Leuchtstoffcharge, anderer Bin oder anderer Spannungsbin unter demselben Etikett 3000 K. Kein Defekt, sondern ein unspezifizierter Einkauf. Beheben Sie es mit Bin und Charge in der Bestellung und einem Freigabemuster für beide Seiten.",
+          "fr": "Parce que rien dans la commande ne le fixait : autre lot de phosphore, autre bin, ou autre bin de tension sous la même étiquette 3000 K. Ce n’est pas un défaut, c’est un achat non spécifié. Corrigez-le en spécifiant bin et lot, et en gardant un échantillon de référence commun.",
+          "ja": "発注書が何も固定していなかったからです。蛍光体ロット違い、ビン違い、同じ 3000K ラベルのまま電圧ビン違い。不具合ではなく、仕様化されていない購買です。ビンとロットを明記し、双方が見られるゴールデンサンプルを保管してください。",
+          "ko": "발주서가 아무것도 고정하지 않았기 때문입니다. 형광체 로트 차이, 빈 차이, 같은 3000K 라벨 아래 전압 빈 차이. 결함이 아니라 규격화되지 않은 구매입니다. 빈과 로트를 명시하고 양쪽이 볼 기준 샘플을 보관하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Does the driver change the colour?",
+          "zh": "驱动会改变颜色吗？",
+          "ar": "هل يغيّر المصدر اللون؟",
+          "es": "¿El driver cambia el color?",
+          "ru": "Драйвер меняет цвет?",
+          "de": "Ändert der Treiber die Farbe?",
+          "fr": "Le driver change-t-il la couleur ?",
+          "ja": "ドライバで色は変わりますか。",
+          "ko": "드라이버가 색을 바꾸나요?"
+        },
+        "a": {
+          "en": "Yes, a little. Driving a module above its rated current shifts the colour and shortens life; deep PWM dimming can shift it slightly too. That is why adjacent modules on one face should sit on the same driver setting as well as the same bin.",
+          "zh": "会，但不多。超过额定电流驱动会改变颜色并缩短寿命；PWM 深调光也会轻微偏色。所以同一面上的相邻模组，除了同分档，还要在同一驱动设定上。",
+          "ar": "نعم قليلاً. تشغيل الوحدة فوق تيارها المقنن يزيح اللون ويقصّر العمر، والتعتيم العميق بالنبض قد يزيحه قليلاً أيضاً. لهذا يجب أن تكون الوحدات المتجاورة على الوجه على نفس إعداد المصدر لا نفس الفئة فقط.",
+          "es": "Sí, un poco. Llevar un módulo por encima de su corriente nominal desplaza el color y acorta la vida; el atenuado PWM profundo también puede desplazarlo levemente. Por eso los módulos contiguos de una cara deben compartir ajuste de driver además de bin.",
+          "ru": "Да, немного. Работа выше номинального тока сдвигает цвет и сокращает срок; глубокое ШИМ-диммирование тоже может слегка сдвинуть. Поэтому соседние модули на одном лице должны совпадать не только бином, но и настройкой драйвера.",
+          "de": "Ja, ein wenig. Über dem Nennstrom verschiebt die Farbe und verkürzt das Leben; tiefe PWM-Dimmung kann sie ebenfalls leicht verschieben. Darum sollten benachbarte Module einer Fläche neben dem Bin auch dieselbe Treibereinstellung haben.",
+          "fr": "Oui, un peu. Au-delà du courant nominal, la couleur se décale et la durée de vie baisse ; une gradation PWM profonde peut aussi la décaler légèrement. D’où l’importance que des modules voisins partagent le réglage de driver autant que le bin.",
+          "ja": "はい、少し。定格電流を超えて駆動すると色がずれ、寿命も縮みます。深い PWM 調光でもわずかにずれます。同じ面の隣接モジュールは、ビンだけでなくドライバ設定も揃えるべき理由です。",
+          "ko": "네, 조금. 정격 전류를 넘겨 구동하면 색이 밀리고 수명이 줄며, 깊은 PWM 디밍도 약간 밀 수 있습니다. 같은 면의 인접 모듈은 빈뿐 아니라 드라이버 설정도 같아야 하는 이유입니다."
+        }
+      }
+    ]
   }
 ]
