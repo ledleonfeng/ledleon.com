@@ -1575,5 +1575,531 @@
         }
       }
     ]
+  },
+  {
+    "id": "power-supply-matching",
+    "order": 7,
+    "date": "2026-12-11",
+    "reading": 4,
+    "series": [
+      "power-supplies",
+      "led-modules",
+      "led-strips"
+    ],
+    "title": {
+      "en": "Matching a power supply: constant voltage, constant current, and how much headroom is real",
+      "zh": "电源怎么配：恒压、恒流，以及余量到底要留多少",
+      "ar": "مطابقة مصدر القدرة: الجهد الثابت والتيار الثابت وكم من الهامش يكفي",
+      "es": "Elegir la fuente: tensión constante, corriente constante y cuánto margen hace falta",
+      "ru": "Подбор блока питания: стабилизация напряжения, тока и сколько запаса реально нужно",
+      "de": "Netzteil passend wählen: Konstantspannung, Konstantstrom und wie viel Reserve wirklich nötig ist",
+      "fr": "Choisir l’alimentation : tension constante, courant constant et le vrai besoin de marge",
+      "ja": "電源の選び方 — 定電圧と定電流、余裕はどこまで必要か",
+      "ko": "전원 선택: 정전압과 정전류, 여유는 얼마나 필요한가"
+    },
+    "standfirst": {
+      "en": "The most common field failure in a light box is not the module — it is a supply run at 100% in a sealed box for two summers. Two decisions set that up: which regulation the load needs, and what headroom the box actually demands.",
+      "zh": "灯箱现场最常见的坏件不是模组，是电源——被塞在密闭箱里、连续两个夏天跑满功率的那种。定下这件事的只有两个决定：负载要哪种稳压方式，以及箱子里实际该留多少余量。",
+      "ar": "أكثر عطل ميداني في صندوق الإضاءة ليس الوحدة بل المصدر — مصدر يعمل بكامل حمولته داخل صندوق محكم صيفين متتاليين. قرارَان يحددان ذلك: أي تنظيم يحتاجه الحمل، وأي هامش يفرضه الصندوق فعلًا.",
+      "es": "El fallo de campo más común en una caja de luz no es el módulo: es una fuente al 100% dentro de un caja sellada durante dos veranos. Dos decisiones lo provocan: qué regulación necesita la carga y qué margen exige realmente la caja.",
+      "ru": "Самый частый отказ на объекте в световом коробе — не модуль, а блок питания, работающий на 100% в герметичном коробе два лета подряд. Это задают два решения: какая стабилизация нужна нагрузке и какой запас реально требует короб.",
+      "de": "Der häufigste Feldausfall in einem Lichtkasten ist nicht das Modul, sondern ein Netzteil, das zwei Sommer lang mit 100% in einem geschlossenen Kasten läuft. Das stellen zwei Entscheidungen: welche Regelung die Last braucht und wie viel Reserve der Kasten wirklich verlangt.",
+      "fr": "La panne terrain la plus fréquente dans un caisson lumineux n’est pas le module, mais une alimentation à 100% dans un caisson fermé pendant deux étés. Deux décisions en sont la cause : quelle régulation exige la charge, et quelle marge le caisson réclame réellement.",
+      "ja": "ライトボックスで最も多い現場故障はモジュールではなく、密閉箱の中で 2 夏 100% で回した電源です。これを決めるのは 2 つ。負荷がどの安定化方式を必要とするか、そして箱が実際に求める余裕がどれだけかです。",
+      "ko": "라이트박스 현장에서 가장 흔한 고장은 모듈이 아니라, 밀폐 박스에서 두 여름을 100%로 돌린 전원입니다. 이를 결정하는 것은 두 가지입니다. 부하가 어떤 안정화 방식을 요구하는지, 그리고 박스가 실제로 요구하는 여유가 얼마인지."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Constant voltage or constant current — the load decides",
+          "zh": "恒压还是恒流，由负载决定",
+          "ar": "جهد ثابت أم تيار ثابت — الحمل يقرر",
+          "es": "Tensión constante o corriente constante: lo decide la carga",
+          "ru": "Напряжение или ток — решает нагрузка",
+          "de": "Konstantspannung oder Konstantstrom — die Last entscheidet",
+          "fr": "Tension constante ou courant constant : la charge décide",
+          "ja": "定電圧か定電流か。決めるのは負荷",
+          "ko": "정전압이냐 정전류냐, 부하가 정한다"
+        },
+        "p": {
+          "en": "A constant-voltage supply holds 12 V or 24 V and lets the load draw what it will. That is correct for modules and strips that already carry their own resistors or on-board driver — the current is set inside the product. A constant-current supply fixes the amps and lets the voltage float, which is what a bare LED string or a COB needs, because there the current is what sets the light and the heat. Cross the two and you get the classic failures: a CV supply on a bare string lets current climb as the LEDs warm and the string cooks; a CC supply on a resistor module pushes voltage up until something gives. Read the load's label, not the supply's reputation.",
+          "zh": "恒压源稳住 12 V 或 24 V，电流由负载自己取——这对自带电阻或板上驱动的模组、灯条是对的，电流在产品内部就定死了。恒流源定住安培数、让电压浮动，裸灯珠串或 COB 要的就是这个，因为在那里决定亮度和发热的是电流。两者接反就是那两种经典坏法：恒压源接裸串，灯珠一热电流就往上爬，串被烧熟；恒流源接电阻模组，电压被一路顶高，直到有东西顶不住。看负载的标签，不看电源的名声。",
+          "ar": "مصدر الجهد الثابت يثبّت 12 فولت أو 24 فولت ويترك الحمل يسحب ما يشاء. وهذا صحيح للوحدات والشرائط التي تحمل مقاوماتها أو مشغّلها على اللوحة، فالتيار محدَّد داخل المنتج. أما مصدر التيار الثابت فيثبّت الأمبير ويترك الجهد يطفو، وهو ما يحتاجه سلك LED العاري أو الـCOB، لأن التيار هناك هو ما يحدد الضوء والحرارة. وخلط الاثنين يعطي العطلين الكلاسيكيين: مصدر جهد ثابت على سلك عارٍ يجعل التيار يصعد مع سخونة الثنائيات فتحترق، ومصدر تيار ثابت على وحدة بمقاومات يرفع الجهد حتى ينكسر شيء. اقرأ ملصق الحمل لا سمعة المصدر.",
+          "es": "Una fuente de tensión constante mantiene 12 V o 24 V y deja que la carga tome lo que pida. Es lo correcto para módulos y tiras que ya llevan sus resistencias o su driver a bordo: la corriente está fijada dentro del producto. Una fuente de corriente constante fija los amperios y deja flotar la tensión, que es lo que necesita una cadena de LED desnudos o un COB, porque ahí la corriente fija la luz y el calor. Cruzar las dos da los fallos clásicos: una fuente CV sobre una cadena desnuda deja subir la corriente al calentarse los LED y los cuece; una fuente CC sobre un módulo con resistencias sube la tensión hasta que algo cede. Lea la etiqueta de la carga, no la fama de la fuente.",
+          "ru": "Источник стабилизированного напряжения держит 12 или 24 В, а ток берёт нагрузка. Это верно для модулей и лент со своими резисторами или драйвером на плате: ток задан внутри изделия. Источник стабилизированного тока фиксирует амперы и отпускает напряжение — это нужно голой цепочке светодиодов или COB, потому что там свет и нагрев задаёт ток. Перепутать — значит получить две классические поломки: CV на голой цепочке даёт рост тока по мере нагрева, и цепочка перегорает; CC на модуле с резисторами поднимает напряжение, пока что-то не сдастся. Читайте этикетку нагрузки, а не репутацию блока.",
+          "de": "Ein Konstantspannungsnetzteil hält 12 oder 24 V und lässt die Last nehmen, was sie nimmt. Richtig für Module und Strips, die ihre Widerstände oder ihren Treiber schon an Bord haben — der Strom ist im Produkt festgelegt. Ein Konstantstromnetzteil hält die Ampere fest und lässt die Spannung schwimmen; das braucht eine nackte LED-Kette oder ein COB, weil dort der Strom Licht und Wärme bestimmt. Vertauscht man beides, kommen die klassischen Ausfälle: Konstantspannung an einer nackten Kette lässt den Strom mit der Erwärmung steigen, bis die Kette verbrennt; Konstantstrom an einem Widerstandsmodul treibt die Spannung hoch, bis etwas nachgibt. Lesen Sie das Etikett der Last, nicht den Ruf des Netzteils.",
+          "fr": "Une alimentation à tension constante tient 12 ou 24 V et laisse la charge tirer ce qu’elle veut. C’est correct pour les modules et rubans qui portent déjà leurs résistances ou leur driver : le courant est fixé dans le produit. Une alimentation à courant constant fixe les ampères et laisse flotter la tension, ce dont a besoin une chaîne de LED nues ou un COB, car là c’est le courant qui fixe la lumière et la chaleur. Croiser les deux donne les pannes classiques : une source CV sur une chaîne nue laisse le courant monter avec l’échauffement et cuit la chaîne ; une source CC sur un module à résistances pousse la tension jusqu’à ce que quelque chose cède. Lisez l’étiquette de la charge, pas la réputation de l’alimentation.",
+          "ja": "定電圧電源は 12 V または 24 V を保ち、電流は負荷が取る分だけ流れます。抵抗や基板上ドライバを内蔵したモジュールやテープにはこれが正しく、電流は製品内部で決まっています。定電流電源はアンペアを固定し電圧を浮かせます。これは裸の LED 列や COB に必要で、そこでは電流が明るさと発熱を決めるからです。取り違えると定番の故障になります。定電圧を裸の列につなぐと、LED が温まるほど電流が上がって列が焼けます。定電流を抵抗入りモジュールにつなぐと、何かが耐えられなくなるまで電圧が押し上げられます。見るべきは負荷のラベルで、電源の評判ではありません。",
+          "ko": "정전압 전원은 12 V 또는 24 V를 유지하고 전류는 부하가 끌어가는 만큼 흐릅니다. 저항이나 기판 드라이버를 내장한 모듈과 테이프에는 이것이 맞고, 전류는 제품 안에서 정해져 있습니다. 정전류 전원은 암페어를 고정하고 전압을 띄웁니다. 이는 나전 LED 열이나 COB에 필요하며, 거기서는 전류가 밝기와 발열을 정합니다. 둘을 바꿔 쓰면 전형적인 고장이 됩니다. 정전압을 나전 열에 물리면 LED가 더워질수록 전류가 올라 열이 타고, 정전류를 저항 내장 모듈에 물리면 무언가 버티지 못할 때까지 전압이 밀립니다. 전원의 평판이 아니라 부하의 라벨을 보십시오."
+        }
+      },
+      {
+        "h": {
+          "en": "Headroom is not 20% everywhere",
+          "zh": "余量不是到处都留 20%",
+          "ar": "الهامش ليس 20% في كل مكان",
+          "es": "El margen no es 20% en todas partes",
+          "ru": "Запас — не везде 20%",
+          "de": "Reserve ist nicht überall 20%",
+          "fr": "La marge n’est pas de 20% partout",
+          "ja": "余裕はどこでも 20% ではない",
+          "ko": "여유가 어디서나 20%는 아니다"
+        },
+        "p": {
+          "en": "Datasheet wattage is quoted at an ambient no box ever sees, and electrolytic capacitors lose capacity as they age, so a supply at 100% of nameplate is already at the edge on day one and past it in year three. Open air and a mild climate: keep the load at about 80% or less. Sealed box, sun on the housing, or a hot market: budget 60–70% and treat the supply as a wear item with a replacement interval. A 200 W supply carrying 150 W in a ventilated enclosure will outlive a 200 W supply carrying 195 W in a sealed one by years, for the price of one size up.",
+          "zh": "规格书上的瓦数是在一个箱子里永远见不到的环境温度下标出来的，而电解电容会随年限掉容量；所以跑满铭牌的电源，第一天就在边缘上，第三年已经越过去了。敞开通风、气候温和：负载压到 80% 以下。密闭箱、外壳晒得到太阳、或者本身就是高温市场：按 60%–70% 留，并把电源当易损件、写进更换周期。200 W 的电源在通风壳里带 150 W，比 200 W 在密闭箱里带 195 W 多活好几年，代价只是往上跳一档。",
+          "ar": "القدرة في صحيفة البيانات معلنة عند حرارة محيط لا يراها أي صندوق، والمكثفات الإلكتروليتية تفقد سعتها مع العمر؛ فمصدر يعمل بكامل لوحته يكون على الحافة من اليوم الأول وقد تجاوزها في السنة الثالثة. هواء طلق ومناخ معتدل: أبقِ الحمل عند 80% أو أقل. صندوق محكم أو شمس على الغلاف أو سوق حار: احسب 60% إلى 70% واعتبر المصدر قطعة استهلاكية لها دورة استبدال. مصدر 200 واط يحمل 150 واط في غلاف مهوّى يعيش سنوات أطول من مصدر 200 واط يحمل 195 واط في صندوق محكم، بثمن رفع المقاس درجة واحدة.",
+          "es": "La potencia de la ficha se declara a una temperatura ambiente que ninguna caja ve, y los electrolíticos pierden capacidad con los años; una fuente al 100% de placa ya está al límite el primer día y lo pasa en el tercer año. Aire libre y clima suave: carga al 80% o menos. Caja sellada, sol sobre la carcasa o mercado cálido: cuente 60% a 70% y trate la fuente como consumible con intervalo de recambio. Una fuente de 200 W con 150 W en un recinto ventilado dura años más que una de 200 W con 195 W en uno sellado, por el precio de subir una talla.",
+          "ru": "Мощность в паспорте указана при температуре среды, которой короб не видит, а электролиты теряют ёмкость с возрастом: блок на 100% номинала уже на пределе в первый день и за ним на третий год. Открытый воздух и мягкий климат — держите нагрузку около 80% и ниже. Герметичный короб, солнце на кожухе или жаркий рынок — считайте 60–70% и относитесь к блоку как к расходнику с интервалом замены. Блок 200 Вт со 150 Вт в вентилируемом корпусе проживёт на годы дольше блока 200 Вт с 195 Вт в герметичном — за цену одного шага по типоразмеру.",
+          "de": "Die Wattangabe im Datenblatt gilt bei einer Umgebungstemperatur, die kein Kasten je sieht, und Elektrolytkondensatoren verlieren mit den Jahren Kapazität; ein Netzteil bei 100% Nennlast ist am ersten Tag am Rand und im dritten Jahr darüber. Offene Luft, mildes Klima: Last bei etwa 80% oder darunter. Geschlossener Kasten, Sonne auf dem Gehäuse oder heißer Markt: mit 60–70% rechnen und das Netzteil als Verschleißteil mit Wechselintervall behandeln. Ein 200-W-Netzteil mit 150 W in belüftetem Gehäuse überlebt eines mit 195 W im geschlossenen Kasten um Jahre — für den Preis einer Nummer größer.",
+          "fr": "La puissance de la fiche est déclarée à une température ambiante qu’aucun caisson ne voit, et les électrolytiques perdent de la capacité avec l’âge : une alimentation à 100% de plaque est déjà à la limite le premier jour et au-delà la troisième année. Air libre et climat doux : charge à 80% ou moins. Caisson fermé, soleil sur le boîtier ou marché chaud : comptez 60% à 70% et traitez l’alimentation comme une pièce d’usure avec un intervalle de remplacement. Une alimentation de 200 W portant 150 W dans une enveloppe ventilée survit des années de plus qu’une de 200 W portant 195 W dans un caisson fermé, pour le prix d’une taille au-dessus.",
+          "ja": "データシートのワット数は、どの箱も経験しない周囲温度での値であり、電解コンデンサは年々容量を失います。定格 100% で使う電源は初日から限界で、3 年目には超えています。開放空気で穏やかな気候なら 80% 以下。密閉箱、筐体に日が当たる、または高温市場なら 60〜70% で見積もり、電源を交換周期のある消耗品として扱ってください。200 W 電源で 150 W を風通しのよい筐体で使う方が、200 W で 195 W を密閉箱で使うより何年も長持ちします。代償は 1 サイズ上げるだけです。",
+          "ko": "데이터시트 와트수는 어떤 박스도 겪지 않는 주위 온도에서의 값이고, 전해 콘덴서는 해마다 용량을 잃습니다. 정격 100%로 쓰는 전원은 첫날부터 한계이고 3년째에는 넘어섭니다. 개방 공기와 온화한 기후라면 80% 이하. 밀폐 박스, 햇볕 받는 하우징, 또는 고온 시장이라면 60~70%로 잡고 전원을 교체 주기가 있는 소모품으로 다루십시오. 200 W 전원으로 150 W를 통풍 되는 하우징에서 쓰는 쪽이, 200 W로 195 W를 밀폐 박스에서 쓰는 쪽보다 몇 년 더 갑니다. 대가는 한 사이즈 올리는 것뿐입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Inrush, breakers, and several supplies on one circuit",
+          "zh": "启动冲击、断路器，一条回路上挂多个电源",
+          "ar": "تيار البدء والقواطع وعدة مصادر على دائرة واحدة",
+          "es": "Corriente de arranque, breakers y varias fuentes en un circuito",
+          "ru": "Пусковой ток, автоматы и несколько блоков на одной линии",
+          "de": "Einschaltstrom, Automaten und mehrere Netzteile an einem Kreis",
+          "fr": "Courant d’appel, disjoncteurs et plusieurs alimentations sur un circuit",
+          "ja": "突入電流、ブレーカー、1 回路に複数電源",
+          "ko": "돌입 전류, 차단기, 한 회로에 여러 전원"
+        },
+        "p": {
+          "en": "Every switching supply pulls a short spike at power-on to charge its input capacitors, several times its running current for a few milliseconds. One supply is invisible to a breaker; twenty on one circuit, energised together, can trip a C-curve MCB that is correctly sized for the running load. That is not a fault, it is arithmetic — and it is why a large sign sometimes needs a staged start or a higher trip curve. If a job trips at switch-on but runs fine afterwards, look at inrush before you look at the wiring.",
+          "zh": "每个开关电源在上电瞬间都要拉一个短脉冲给自己的输入电容充电，几毫秒内是运行电流的好几倍。一个电源断路器根本感觉不到；一条回路上二十个同时上电，就足以让按运行负载选得好好的 C 型断路器跳闸。这不是故障，是算术——所以大招牌有时需要分组延时启动，或者换更高脱扣曲线的断路器。如果现场是「一合闸就跳、跳完再合就好了」，先怀疑启动冲击，别先怀疑接线。",
+          "ar": "كل مصدر تحويلي يسحب نبضة قصيرة عند التشغيل لشحن مكثفات دخله، تعادل أضعاف تياره أثناء العمل لعدة أجزاء من الثانية. مصدر واحد لا يراه القاطع، لكن عشرين على دائرة واحدة تُشغَّل معًا قد تُسقط قاطعًا منحنى C مختارًا بشكل صحيح لحمل التشغيل. هذا ليس عطلًا بل حساب — ولهذا تحتاج لافتة كبيرة أحيانًا بدءًا متدرجًا أو منحنى فصل أعلى. إذا كان الموقع يفصل عند الإشعال ثم يعمل بعد إعادة التشغيل، فافحص تيار البدء قبل الأسلاك.",
+          "es": "Toda fuente conmutada toma un pico corto al encender para cargar sus condensadores de entrada: varias veces su corriente de trabajo durante unos milisegundos. Una fuente es invisible para el breaker; veinte en un circuito, energizadas a la vez, pueden disparar un magnetotérmico curva C bien dimensionado para la carga de trabajo. No es una avería, es aritmética, y por eso un rótulo grande a veces necesita arranque escalonado o una curva mayor. Si el sitio salta al encender y luego va bien, mire el arranque antes que el cableado.",
+          "ru": "Каждый импульсный блок при включении тянет короткий бросок на заряд входных конденсаторов — в несколько раз выше рабочего тока на несколько миллисекунд. Один блок автомат не замечает; двадцать на одной линии, включённые разом, могут выбить автомат с характеристикой C, верно выбранный по рабочему току. Это не неисправность, а арифметика — поэтому большой вывеске иногда нужен ступенчатый пуск или более высокая характеристика. Если объект выбивает при включении, а потом работает, смотрите пусковой ток раньше, чем проводку.",
+          "de": "Jedes Schaltnetzteil zieht beim Einschalten einen kurzen Stromstoß, um seine Eingangskondensatoren zu laden — für wenige Millisekunden ein Vielfaches des Betriebsstroms. Ein Netzteil sieht kein Automat; zwanzig an einem Kreis, gemeinsam eingeschaltet, können einen C-Automaten auslösen, der für den Betriebsstrom korrekt gewählt ist. Das ist kein Fehler, sondern Arithmetik — deshalb braucht eine große Anlage manchmal einen gestaffelten Start oder eine höhere Auslösekennlinie. Wenn ein Objekt beim Einschalten auslöst und danach normal läuft, prüfen Sie den Einschaltstrom, bevor Sie die Verkabelung prüfen.",
+          "fr": "Toute alimentation à découpage tire une brève pointe à la mise sous tension pour charger ses condensateurs d’entrée : plusieurs fois le courant de service pendant quelques millisecondes. Une alimentation est invisible pour un disjoncteur ; vingt sur un circuit, mises sous tension ensemble, peuvent déclencher un disjoncteur courbe C correctement dimensionné pour le courant de service. Ce n’est pas un défaut, c’est de l’arithmétique — et c’est pourquoi une grande enseigne a parfois besoin d’un démarrage échelonné ou d’une courbe plus haute. Si un site déclenche à l’allumage puis fonctionne, regardez l’appel avant le câblage.",
+          "ja": "スイッチング電源は投入時に短い電流パルスを引き、入力コンデンサを充電します。数ミリ秒だけ運転電流の数倍です。1 台ならブレーカーは気にしませんが、1 回路に 20 台を同時投入すると、運転電流で正しく選んだ C 特性のブレーカーが落ちます。これは故障ではなく算術で、大きな案件で段階投入や高い特性が必要になる理由です。投入時に落ちて、入れ直せば正常という現場なら、配線より先に突入電流を疑ってください。",
+          "ko": "모든 스위칭 전원은 투입 순간 입력 콘덴서를 충전하려 짧은 전류 펄스를 당깁니다. 몇 밀리초 동안 운전 전류의 몇 배입니다. 한 대는 차단기가 느끼지 못하지만, 한 회로에 20대를 동시에 투입하면 운전 전류로 올바르게 선정한 C 특성 차단기가 떨어집니다. 고장이 아니라 산수이며, 큰 현장에 단계 투입이나 더 높은 특성이 필요한 이유입니다. 투입 시 떨어지고 다시 넣으면 정상인 현장이라면 배선보다 돌입 전류를 먼저 보십시오."
+        }
+      },
+      {
+        "h": {
+          "en": "Dimming: the part that quietly rules out cheap supplies",
+          "zh": "调光：这条会悄悄把便宜电源排除掉",
+          "ar": "التعتيم: الجزء الذي يستبعد المصادر الرخيصة بهدوء",
+          "es": "Regulación: lo que descarta en silencio las fuentes baratas",
+          "ru": "Регулировка: то, что тихо отсекает дешёвые блоки",
+          "de": "Dimmen: der Punkt, der billige Netzteile still ausschließt",
+          "fr": "La gradation : ce qui écarte silencieusement les alimentations bon marché",
+          "ja": "調光。安い電源を静かに排除する部分",
+          "ko": "디밍: 값싼 전원을 조용히 배제하는 부분"
+        },
+        "p": {
+          "en": "If the sign will ever be dimmed, decide the protocol before buying: trailing-edge phase dimming needs a supply declared dimmable and a minimum load, 0–10 V and DALI need a control pair and a supply that accepts it, and PWM dimming at low frequency is what cameras see as banding. Most outdoor signage never dims, and that is a legitimate answer — but a supply bought as non-dimmable cannot be made dimmable later by adding a controller. For a face that must dim smoothly, specify DALI or 0–10 V from the start and skip the triac route entirely.",
+          "zh": "如果这个招牌以后要调光，协议在买电源之前就要定：后沿切相调光要求电源明确标可调、且有最小负载；0–10 V 和 DALI 要一对控制线和一个接受它的电源；低频 PWM 调光就是摄像机会拍成条纹的那种。多数户外招牌从不调光，这也是个正当答案——但买成不可调的电源，后面加个控制器也变不成可调。要平滑调光的画面，一开始就指定 DALI 或 0–10 V，别走可控硅那条路。",
+          "ar": "إن كان للافتة أن تُعتَّم يومًا، فحدّد البروتوكول قبل شراء المصدر: التعتيم القطعي الخلفي يحتاج مصدرًا معلنًا قابلًا للتعتيم وحملًا أدنى، ومن 0 إلى 10 فولت وDALI يحتاجان زوج تحكم ومصدرًا يقبله، وتعتيم PWM منخفض التردد هو ما تراه الكاميرات كخطوط. معظم لافتات الخارج لا تُعتَّم أبدًا وهذا جواب مشروع — لكن مصدرًا اشتُري غير قابل للتعتيم لا يصبح قابلًا بإضافة وحدة تحكم. أما الوجه الذي يجب أن يُعتَّم بسلاسة فحدّد له DALI أو من 0 إلى 10 فولت من البداية واترك طريق الترياك تمامًا.",
+          "es": "Si el rótulo se va a regular alguna vez, decida el protocolo antes de comprar: el recorte de fase posterior exige una fuente declarada regulable y una carga mínima; 0–10 V y DALI necesitan un par de control y una fuente que lo acepte; y el PWM de baja frecuencia es lo que las cámaras ven como bandas. Casi ningún rótulo exterior se regula, y esa es una respuesta legítima, pero una fuente comprada como no regulable no se vuelve regulable añadiendo un controlador. Para una cara que deba regularse con suavidad, especifique DALI o 0–10 V desde el principio y olvide la vía triac.",
+          "ru": "Если вывеску когда-нибудь будут регулировать, протокол надо выбрать до покупки блока: отсечка по заднему фронту требует блока с пометкой «диммируемый» и минимальной нагрузки; 0–10 В и DALI — пары управления и блока, который её принимает; низкочастотный PWM — это то, что камеры видят полосами. Большинство наружных вывесок не регулируются, и это законный ответ, но блок, купленный как недиммируемый, не станет диммируемым от добавления контроллера. Для полотна с плавной регулировкой сразу задавайте DALI или 0–10 В и не идите через симмистор.",
+          "de": "Wenn die Anlage je gedimmt wird, legen Sie das Protokoll vor dem Kauf fest: Phasenabschnitt braucht ein als dimmbar deklariertes Netzteil und eine Mindestlast; 0–10 V und DALI brauchen ein Steuerpaar und ein Netzteil, das es annimmt; niederfrequentes PWM ist das, was Kameras als Streifen sehen. Die meisten Außenanlagen werden nie gedimmt, und das ist eine legitime Antwort — aber ein als nicht dimmbar gekauftes Netzteil wird durch einen zusätzlichen Controller nicht dimmbar. Für eine Fläche, die weich dimmen muss, von Anfang an DALI oder 0–10 V spezifizieren und den Triac-Weg ganz weglassen.",
+          "fr": "Si l’enseigne doit être graduée un jour, fixez le protocole avant l’achat : le recoupement de phase arrière exige une alimentation déclarée gradable et une charge minimale ; 0–10 V et DALI exigent une paire de commande et une alimentation qui l’accepte ; le PWM basse fréquence est ce que les caméras voient comme des bandes. La plupart des enseignes extérieures ne sont jamais graduées, et c’est une réponse légitime — mais une alimentation achetée non gradable ne le devient pas en ajoutant un contrôleur. Pour une face à gradation douce, spécifiez DALI ou 0–10 V dès le départ et oubliez la voie triac.",
+          "ja": "将来調光するなら、電源を買う前に方式を決めてください。後縁位相制御は調光対応と明記された電源と最小負荷が必要です。0〜10 V と DALI は制御線 1 対とそれを受ける電源が必要です。低周波 PWM はカメラに縞として写る方式です。屋外サインの多くは調光しませんが、それも正当な答えです。ただし非調光として買った電源は、コントローラを足しても調光対応にはなりません。滑らかに暗くする面なら最初から DALI か 0〜10 V を指定し、トライアックの道は避けてください。",
+          "ko": "사인을 언젠가 디밍한다면 전원을 사기 전에 방식을 정하십시오. 후단 위상 제어는 디밍 대응으로 표기된 전원과 최소 부하가 필요합니다. 0~10 V와 DALI는 제어선 한 쌍과 이를 받는 전원이 필요합니다. 저주파 PWM은 카메라에 줄무늬로 잡히는 방식입니다. 야외 사인의 대부분은 디밍하지 않으며 그것도 정당한 답입니다. 다만 비디밍으로 산 전원은 컨트롤러를 더해도 디밍이 되지 않습니다. 부드럽게 어두워져야 하는 면이라면 처음부터 DALI나 0~10 V를 지정하고 트라이액 경로는 피하십시오."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "CV",
+        "text": {
+          "en": "fixed volts, load sets amps — for modules and strips with built-in resistors",
+          "zh": "电压固定、电流由负载定——带电阻的模组与灯条",
+          "ar": "فولت ثابت والحمل يحدد الأمبير — للوحدات والشرائط بمقاومات مدمجة",
+          "es": "voltios fijos, la carga fija los amperios: módulos y tiras con resistencias",
+          "ru": "фиксированное напряжение, ток задаёт нагрузка — модули и ленты с резисторами",
+          "de": "feste Spannung, Last setzt die Ampere — für Module und Strips mit Widerständen",
+          "fr": "tension fixe, la charge fixe les ampères : modules et rubans à résistances",
+          "ja": "電圧固定、電流は負荷次第。抵抗入りモジュールとテープ向け",
+          "ko": "전압 고정, 전류는 부하가 결정. 저항 내장 모듈과 테이프용"
+        }
+      },
+      {
+        "code": "CC",
+        "text": {
+          "en": "fixed amps, volts float — bare strings and COB",
+          "zh": "电流固定、电压浮动——裸灯珠串与 COB",
+          "ar": "أمبير ثابت وجهد يطفو — الأسلاك العارية وCOB",
+          "es": "amperios fijos, tensión flotante: cadenas desnudas y COB",
+          "ru": "фиксированный ток, плавающее напряжение — голые цепочки и COB",
+          "de": "feste Ampere, Spannung schwimmt — nackte Ketten und COB",
+          "fr": "ampères fixes, tension flottante : chaînes nues et COB",
+          "ja": "電流固定、電圧は浮動。裸の列と COB",
+          "ko": "전류 고정, 전압 부동. 나전 열과 COB"
+        }
+      },
+      {
+        "code": "CX",
+        "text": {
+          "en": "sealed box or hot climate: plan 60–70% of nameplate, not 80%",
+          "zh": "密闭箱或高温市场：按铭牌 60%–70%，不是 80%",
+          "ar": "صندوق محكم أو مناخ حار: احسب 60% إلى 70% من اللوحة لا 80%",
+          "es": "caja sellada o clima cálido: 60% a 70% de placa, no 80%",
+          "ru": "герметичный короб или жаркий климат: 60–70% номинала, а не 80%",
+          "de": "geschlossener Kasten oder heißes Klima: 60–70% statt 80%",
+          "fr": "caisson fermé ou climat chaud : 60% à 70%, pas 80%",
+          "ja": "密閉箱や高温市場なら 60〜70%。80% ではない",
+          "ko": "밀폐 박스나 고온 시장은 60~70%, 80%가 아님"
+        }
+      },
+      {
+        "code": "INR",
+        "text": {
+          "en": "inrush is milliseconds of several times running current — trips breakers, not wires",
+          "zh": "启动冲击是几毫秒的数倍电流——跳的是断路器，不是线",
+          "ar": "تيار البدء أجزاء من الثانية بأضعاف تيار العمل — يُسقط القاطع لا السلك",
+          "es": "el arranque son milisegundos a varias veces la corriente: dispara el breaker, no el cable",
+          "ru": "пусковой ток — миллисекунды в несколько раз выше рабочего: выбивает автомат, а не провод",
+          "de": "Einschaltstrom: Millisekunden mit Vielfachem des Betriebsstroms — löst Automaten aus, keine Leitungen",
+          "fr": "appel : quelques millisecondes à plusieurs fois le courant — déclenche le disjoncteur, pas le câble",
+          "ja": "突入電流は数ミリ秒の数倍電流。落ちるのはブレーカーで配線ではない",
+          "ko": "돌입 전류는 몇 밀리초의 몇 배 전류. 떨어지는 것은 차단기이지 배선이 아님"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I run a supply at 100% of nameplate?",
+          "zh": "电源能跑满铭牌吗？",
+          "ar": "هل أشغّل المصدر بكامل لوحته؟",
+          "es": "¿Puedo llevar una fuente al 100% de placa?",
+          "ru": "Можно ли грузить блок на 100% номинала?",
+          "de": "Kann ich ein Netzteil mit 100% Nennlast betreiben?",
+          "fr": "Puis-je faire tourner une alimentation à 100% de sa plaque ?",
+          "ja": "電源を定格 100% で使えますか。",
+          "ko": "전원을 정격 100%로 써도 되나요?"
+        },
+        "a": {
+          "en": "You can, and it will work — until the enclosure temperature and capacitor ageing catch up. Nameplate is a lab condition; in a sealed box the same supply is already over its real limit. Size for 80% open air, 60% to 70% sealed or in a hot market, and the failure moves out of the warranty window.",
+          "zh": "能，也会亮——直到壳温和电容老化追上来。铭牌是实验室条件；同一个电源进了密闭箱，其实早就超过真实上限了。敞着按 80% 选，密闭或高温市场按 60%–70% 选，坏件就会挪到质保期之外。",
+          "ar": "تستطيع وسيعمل — إلى أن تلحق به حرارة الغلاف وتقادم المكثفات. اللوحة شرط مخبري؛ والمصدر نفسه داخل صندوق محكم تجاوز حده الحقيقي. اختر بـ80% في الهواء الطلق وبـ60% إلى 70% في المحكم أو السوق الحار، فينتقل العطل خارج نافذة الضمان.",
+          "es": "Puede, y funcionará, hasta que la temperatura del recinto y el envejecimiento de los condensadores la alcancen. La placa es una condición de laboratorio; en una caja sellada esa misma fuente ya superó su límite real. Dimensione al 80% al aire y al 60% a 70% sellado o en mercado cálido, y el fallo se irá fuera de la garantía.",
+          "ru": "Можно, и работать будет — пока температура корпуса и старение конденсаторов не догонят. Номинал — лабораторное условие; в герметичном коробе тот же блок уже за реальным пределом. Считайте 80% на открытом воздухе и 60–70% в герметике или жарком климате, и отказ уедет за гарантийное окно.",
+          "de": "Ja, und es läuft — bis Gehäusetemperatur und Kondensatoralterung aufholen. Die Plakette ist eine Laborbedingung; im geschlossenen Kasten ist dasselbe Netzteil längst über seiner echten Grenze. Wählen Sie 80% bei offener Luft, 60% bis 70% geschlossen oder in heißem Markt, und der Ausfall wandert aus dem Garantiefenster.",
+          "fr": "Oui, et cela fonctionnera — jusqu’à ce que la température du caisson et le vieillissement des condensateurs rattrapent. La plaque est une condition de laboratoire ; dans un caisson fermé, la même alimentation a déjà dépassé sa vraie limite. Dimensionnez à 80% à l’air libre, 60% à 70% fermé ou en marché chaud, et la panne sort de la garantie.",
+          "ja": "使えますし動きます。ただし筐体内温度とコンデンサの劣化が追いつくまでです。定格は実験室条件で、密閉箱では同じ電源がすでに実限界を超えています。開放空気なら 80%、密閉や高温市場なら 60〜70% で選べば、故障は保証期間の外へ移ります。",
+          "ko": "됩니다. 다만 하우징 온도와 콘덴서 노화가 따라잡을 때까지입니다. 정격은 실험실 조건이고, 밀폐 박스에서는 같은 전원이 이미 실제 한계를 넘었습니다. 개방 공기면 80%, 밀폐나 고온 시장이면 60~70%로 고르면 고장이 보증 기간 밖으로 밀립니다."
+        }
+      },
+      {
+        "q": {
+          "en": "One 200 W supply or two 100 W ones?",
+          "zh": "一个 200 W 还是两个 100 W？",
+          "ar": "مصدر 200 واط أم مصدران 100 واط؟",
+          "es": "¿Una fuente de 200 W o dos de 100 W?",
+          "ru": "Один на 200 Вт или два по 100 Вт?",
+          "de": "Ein 200-W-Netzteil oder zwei mit 100 W?",
+          "fr": "Une alimentation de 200 W ou deux de 100 W ?",
+          "ja": "200 W 電源 1 台か、100 W 2 台か。",
+          "ko": "200 W 한 대인가, 100 W 두 대인가?"
+        },
+        "a": {
+          "en": "Two, if the face can be split into halves that still look even. Each supply runs cooler and further from its limit, a failure kills one half instead of the whole face, and the spare you carry is small. The cost is more cable and one more enclosure entry to seal properly.",
+          "zh": "两个，前提是这个面能拆成两半、看起来仍然匀。每个电源更凉、离极限更远，坏一个只黑半边不至于整面黑，备件也小。代价是多一段线、多一个要认真密封的进箱口。",
+          "ar": "مصدران، إن أمكن تقسيم الوجه إلى نصفين يبقيان منتظمين. كل مصدر أبرد وأبعد عن حده، والعطل يطفئ نصفًا لا الوجه كله، والاحتياطي صغير. الثمن كبل أطول ومدخل غلاف إضافي يجب إحكامه بعناية.",
+          "es": "Dos, si la cara se puede partir en mitades que sigan viéndose parejas. Cada fuente va más fría y más lejos de su límite, un fallo apaga media cara y no entera, y el repuesto que llevas es pequeño. El coste es más cable y una entrada de caja más que sellar bien.",
+          "ru": "Два, если полотно делится на половины, которые останутся ровными. Каждый блок холоднее и дальше от предела, отказ гасит половину, а не всё полотно, и запасной меньше. Цена — лишний кабель и ещё один ввод, который надо нормально герметизировать.",
+          "de": "Zwei, wenn sich die Fläche in Hälften teilen lässt, die noch gleichmäßig wirken. Jedes Netzteil läuft kühler und weiter von seiner Grenze, ein Ausfall löscht eine Hälfte statt der ganzen Fläche, und das Ersatzteil ist klein. Der Preis sind mehr Kabel und ein weiterer, sauber abzudichtender Gehäuseeingang.",
+          "fr": "Deux, si la face se coupe en moitiés qui restent régulières. Chaque alimentation tourne plus froide et plus loin de sa limite, une panne éteint une moitié au lieu de toute la face, et la pièce de rechange est petite. Le coût : plus de câble et une entrée de caisson de plus à bien étancher.",
+          "ja": "面を半分に分けても均一に見えるなら 2 台です。各電源はより冷たく限界から遠く、故障しても半分だけで済み、予備も小さくて済みます。代償はケーブルが増え、筐体の引込口が 1 つ増えて確実に止水する必要があることです。",
+          "ko": "면을 반으로 나눠도 균일해 보인다면 두 대입니다. 각 전원이 더 차갑고 한계에서 멀며, 고장 시 절반만 꺼지고 예비품도 작습니다. 대가는 케이블이 늘고 하우징 인입구가 하나 더 생겨 제대로 방수해야 한다는 점입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "The breaker trips at switch-on but the sign runs fine. What is it?",
+          "zh": "一合闸就跳，跳完再合就正常，是什么问题？",
+          "ar": "القاطع يفصل عند الإشعال واللافتة تعمل بعدها. ما السبب؟",
+          "es": "El breaker salta al encender y luego el rótulo va bien. ¿Qué es?",
+          "ru": "Автомат выбивает при включении, потом всё работает. В чём дело?",
+          "de": "Der Automat löst beim Einschalten aus, danach läuft die Anlage. Was ist das?",
+          "fr": "Le disjoncteur déclenche à l’allumage puis tout va bien. Qu’est-ce que c’est ?",
+          "ja": "投入時にブレーカーが落ち、入れ直すと正常です。原因は。",
+          "ko": "투입 시 차단기가 떨어지고 다시 넣으면 정상입니다. 원인은?"
+        },
+        "a": {
+          "en": "Almost always inrush: several supplies charging their input capacitors at the same instant. Check the number of supplies per circuit and the breaker curve before touching the wiring; a staged start or a C-curve rated for the inrush solves it without changing the load.",
+          "zh": "几乎总是启动冲击：几个电源在同一瞬间给输入电容充电。先数一条回路上的电源数量和断路器脱扣曲线，别急着拆线；分组延时启动，或换一个按启动电流选的 C 型断路器，就能在不改负载的前提下解决。",
+          "ar": "غالبًا تيار البدء: عدة مصادر تشحن مكثفات دخلها في اللحظة نفسها. تحقق من عدد المصادر على الدائرة ومن منحنى القاطع قبل لمس الأسلاك؛ بدء متدرج أو قاطع منحنى C مناسب لتيار البدء يحل الأمر دون تغيير الحمل.",
+          "es": "Casi siempre el arranque: varias fuentes cargando sus condensadores de entrada en el mismo instante. Cuente fuentes por circuito y revise la curva del breaker antes de tocar el cableado; un arranque escalonado o una curva C dimensionada para el arranque lo resuelve sin cambiar la carga.",
+          "ru": "Почти всегда пусковой ток: несколько блоков заряжают входные конденсаторы одновременно. Сначала посчитайте блоки на линии и характеристику автомата, а не лезьте в проводку; ступенчатый пуск или автомат с характеристикой C под пусковой ток решает вопрос без изменения нагрузки.",
+          "de": "Fast immer der Einschaltstrom: mehrere Netzteile laden gleichzeitig ihre Eingangskondensatoren. Zählen Sie erst Netzteile pro Kreis und prüfen Sie die Auslösekennlinie, bevor Sie an der Verkabelung arbeiten; gestaffelter Start oder ein C-Automat für den Einschaltstrom löst es ohne Laständerung.",
+          "fr": "Presque toujours l’appel : plusieurs alimentations chargeant leurs condensateurs d’entrée au même instant. Comptez les alimentations par circuit et vérifiez la courbe du disjoncteur avant de toucher au câblage ; un démarrage échelonné ou une courbe C dimensionnée pour l’appel le règle sans changer la charge.",
+          "ja": "ほぼ常に突入電流です。複数の電源が同時に入力コンデンサを充電しています。配線を触る前に、1 回路あたりの台数とブレーカーの特性を確認してください。段階投入か、突入電流に合わせた C 特性なら負荷を変えずに解決します。",
+          "ko": "거의 항상 돌입 전류입니다. 여러 전원이 동시에 입력 콘덴서를 충전합니다. 배선을 건드리기 전에 회로당 전원 수와 차단기 특성을 확인하십시오. 단계 투입이나 돌입 전류에 맞춘 C 특성이면 부하를 바꾸지 않고 해결됩니다."
+        }
+      }
+    ]
+  },
+  {
+    "id": "rgb-wiring",
+    "order": 8,
+    "date": "2026-12-11",
+    "reading": 4,
+    "series": [
+      "led-modules",
+      "led-strips",
+      "power-supplies"
+    ],
+    "title": {
+      "en": "RGB wiring: common anode, common cathode, and why the tail of a run turns the wrong colour",
+      "zh": "RGB 接线：共阳、共阴，以及为什么一条长跑的尾端会变色",
+      "ar": "توصيل RGB: المشترك الموجب والمشترك السالب ولماذا يتغير لون نهاية الخط",
+      "es": "Cableado RGB: ánodo común, cátodo común y por qué la cola de una línea cambia de color",
+      "ru": "Подключение RGB: общий анод, общий катод и почему хвост линии меняет цвет",
+      "de": "RGB-Verkabelung: gemeinsame Anode, gemeinsame Kathode und warum das Ende einer langen Leitung die falsche Farbe zeigt",
+      "fr": "Câblage RGB : anode commune, cathode commune et pourquoi la fin d’une ligne change de couleur",
+      "ja": "RGB 配線 — コモンアノード、コモンカソード、長い列の末端が色化ける理由",
+      "ko": "RGB 배선: 공통 양극, 공통 음극, 그리고 긴 라인 끝이 색이 틀어지는 이유"
+    },
+    "standfirst": {
+      "en": "An RGB module has three channels and one shared rail. Which rail is shared decides how the controller drives it, and the shared rail is also the one that carries the sum of all three currents — which is where most colour faults come from.",
+      "zh": "一颗 RGB 模组有三个通道、一根共用线。共用的是哪一根，决定了控制器怎么驱动它；而那一根共用线还要承受三个通道电流之和——颜色故障大多出在这里。",
+      "ar": "وحدة RGB لها ثلاث قنوات وخط مشترك واحد. أي خط يُشترك يحدد كيف يشغّلها المتحكم، والخط المشترك هو أيضًا ما يحمل مجموع التيارات الثلاثة — وهنا يقع معظم أعطال اللون.",
+      "es": "Un módulo RGB tiene tres canales y un riel compartido. Cuál se comparte decide cómo lo maneja el controlador, y ese riel además lleva la suma de las tres corrientes: de ahí vienen casi todos los fallos de color.",
+      "ru": "У RGB-модуля три канала и один общий провод. Какой провод общий — определяет, как его ведёт контроллер, и по этому же проводу идёт сумма трёх токов. Отсюда большинство цветовых дефектов.",
+      "de": "Ein RGB-Modul hat drei Kanäle und eine gemeinsame Ader. Welche Ader gemeinsam ist, bestimmt, wie der Controller es treibt, und genau diese Ader trägt die Summe aller drei Ströme — dort entstehen die meisten Farbfehler.",
+      "fr": "Un module RGB a trois canaux et un fil commun. Lequel est commun détermine la façon dont le contrôleur le pilote, et ce fil porte aussi la somme des trois courants : c’est là que naissent la plupart des défauts de couleur.",
+      "ja": "RGB モジュールには 3 チャンネルと共通線が 1 本あります。どれを共通にするかでコントローラの駆動方式が決まり、その共通線は 3 色の電流の合計を背負います。色の不具合の多くはここから来ます。",
+      "ko": "RGB 모듈에는 세 채널과 공통선 한 가닥이 있습니다. 어느 선을 공통으로 두느냐가 컨트롤러 구동 방식을 정하고, 그 공통선이 세 채널 전류의 합을 떠안습니다. 색 고장의 대부분이 여기서 나옵니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Common anode and common cathode are not interchangeable",
+          "zh": "共阳和共阴不能互换",
+          "ar": "المشترك الموجب والسالب غير قابلين للتبديل",
+          "es": "Ánodo común y cátodo común no son intercambiables",
+          "ru": "Общий анод и общий катод не взаимозаменяемы",
+          "de": "Gemeinsame Anode und gemeinsame Kathode sind nicht austauschbar",
+          "fr": "Anode commune et cathode commune ne sont pas interchangeables",
+          "ja": "コモンアノードとコモンカソードは互換ではない",
+          "ko": "공통 양극과 공통 음극은 서로 바꿀 수 없다"
+        },
+        "p": {
+          "en": "Common anode shares the positive rail: the module sits at +12 V or +24 V, and the controller pulls each channel's negative down to switch it on. Common cathode shares the negative, and the controller feeds +V into each channel. Wire a common-cathode module to a common-anode controller and every channel is permanently connected through the controller's output stage: the face lights at full white with the controller off, or shows two channels that will not switch. This is a purchasing decision, not a field fix — a module cannot be converted by swapping two wires.",
+          "zh": "共阳是正极共用：模组挂在 +12 V 或 +24 V 上，控制器把每个通道的负极拉低来点亮。共阴是负极共用，控制器往每个通道送 +V。把共阴模组接给共阳控制器，每个通道都会通过控制器输出级被常通：控制器关着，整面也亮着满白；或者两个通道怎么都关不掉。这是采购时定的，不是现场能改的——换两根线救不回来。",
+          "ar": "المشترك الموجب يشارك الخط الموجب: الوحدة على +12 أو +24 فولت، والمتحكم يسحب سالب كل قناة إلى الأسفل لتشغيلها. والمشترك السالب يشارك السالب، والمتحكم يغذّي كل قناة بـ+V. وصْل وحدة سالبة مشتركة بمتحكم موجب مشترك يجعل كل قناة موصولة دائمًا عبر مرحلة خرج المتحكم: الوجه يضيء أبيض كاملًا والمتحكم مطفأ، أو تبقى قناتان لا تنطفئان. هذا قرار شراء لا إصلاح ميداني — لا تُحوَّل الوحدة بتبديل سلكين.",
+          "es": "El ánodo común comparte el riel positivo: el módulo va a +12 V o +24 V y el controlador baja el negativo de cada canal para encenderlo. El cátodo común comparte el negativo y el controlador inyecta +V en cada canal. Conectar un módulo de cátodo común a un controlador de ánodo común deja cada canal conectado permanentemente a través de la etapa de salida: la cara se enciende en blanco pleno con el controlador apagado, o quedan dos canales que no conmutan. Es una decisión de compra, no un arreglo de campo: un módulo no se convierte cambiando dos cables.",
+          "ru": "Общий анод — общий плюс: модуль висит на +12 или +24 В, а контроллер притягивает минус каждого канала к земле, чтобы включить его. Общий катод — общий минус, и контроллер подаёт +V в каждый канал. Подключите модуль с общим катодом к контроллеру с общим анодом — и каждый канал окажется постоянно замкнут через выходной каскад: полотно светит полным белым при выключенном контроллере, либо два канала не отключаются. Это решение при закупке, а не полевое исправление: перестановкой двух проводов модуль не переделать.",
+          "de": "Gemeinsame Anode teilt den Pluspol: Das Modul liegt auf +12 V oder +24 V, und der Controller zieht den Minuspol jedes Kanals herunter, um ihn einzuschalten. Gemeinsame Kathode teilt den Minuspol, und der Controller speist +V in jeden Kanal. Ein Modul mit gemeinsamer Kathode an einem Controller mit gemeinsamer Anode anschließen heißt: jeder Kanal ist dauerhaft über die Endstufe verbunden — die Fläche leuchtet voll weiß bei ausgeschaltetem Controller, oder zwei Kanäle lassen sich nicht abschalten. Das ist eine Einkaufsentscheidung, keine Feldreparatur — zwei Drähte tauschen macht daraus kein passendes Modul.",
+          "fr": "L’anode commune partage le pôle positif : le module est à +12 V ou +24 V et le contrôleur abaisse le négatif de chaque canal pour l’allumer. La cathode commune partage le négatif et le contrôleur injecte +V dans chaque canal. Brancher un module à cathode commune sur un contrôleur à anode commune relie chaque canal en permanence via l’étage de sortie : la face s’allume en blanc plein contrôleur éteint, ou deux canaux ne commutent pas. C’est une décision d’achat, pas un dépannage : permuter deux fils ne convertit pas un module.",
+          "ja": "コモンアノードはプラス側を共通にします。モジュールは +12 V または +24 V に乗り、コントローラは各チャンネルのマイナスを落として点灯させます。コモンカソードはマイナス側を共通にし、コントローラは各チャンネルに +V を送ります。コモンカソードのモジュールをコモンアノードのコントローラにつなぐと、各チャンネルがコントローラの出力段を通して常時接続になります。コントローラを切っても面が全白で点く、または 2 チャンネルが切れない、という症状です。これは購入時の判断で、現場修理ではありません。線を 2 本入れ替えてもモジュールは変換できません。",
+          "ko": "공통 양극은 플러스 선을 공유합니다. 모듈은 +12 V 또는 +24 V에 걸리고 컨트롤러가 각 채널의 마이너스를 당겨 켭니다. 공통 음극은 마이너스를 공유하고 컨트롤러가 각 채널에 +V를 넣습니다. 공통 음극 모듈을 공통 양극 컨트롤러에 물리면 각 채널이 컨트롤러 출력단을 통해 항상 연결됩니다. 컨트롤러를 꺼도 면이 완전 백색으로 켜지거나, 두 채널이 꺼지지 않습니다. 이는 구매 시 결정이지 현장 수리가 아닙니다. 선 두 가닥을 바꿔도 모듈이 변환되지 않습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The controller's rating is a current, not a module count",
+          "zh": "控制器的额定是电流，不是模组数量",
+          "ar": "تصنيف المتحكم تيار لا عدد وحدات",
+          "es": "La capacidad del controlador es corriente, no número de módulos",
+          "ru": "Номинал контроллера — это ток, а не число модулей",
+          "de": "Die Controller-Angabe ist ein Strom, keine Modulzahl",
+          "fr": "La capacité du contrôleur est un courant, pas un nombre de modules",
+          "ja": "コントローラの定格は電流で、モジュール本数ではない",
+          "ko": "컨트롤러 정격은 전류이지 모듈 개수가 아니다"
+        },
+        "p": {
+          "en": "Every channel draws its own current, and white is all three at once, so the white current is the sum of red, green and blue. A controller rated 6 A per channel is not 6 A total: with white at 2 A per channel it is already carrying 6 A on the shared rail. Size by the sum, at the colour you will actually show — a warm white mix is not the same load as full white, and a face that spends most of its life on one colour heats that channel's driver hardest. Ask for per-channel current at the module's real drive level, not at a nominal 20 mA.",
+          "zh": "每个通道各自耗电流，白色是三个同时开，所以白色的电流是红、绿、蓝三者之和。标「每通道 6 A」的控制器不是总共 6 A：三色各 2 A 做白的时候，共用线上已经跑了 6 A。按你实际要显示的颜色、按三者之和来选——暖白混色跟满白不是一个负载，而长期停在某一个颜色的面，会把那个通道的驱动烤得最狠。要参数时要「模组实际驱动水平下的每通道电流」，不是名义上的 20 mA。",
+          "ar": "كل قناة تسحب تيارها، والأبيض هو الثلاث معًا، فتيار الأبيض مجموع الأحمر والأخضر والأزرق. متحكم مصنّف 6 أمبير لكل قناة ليس 6 أمبير إجمالًا: عند أبيض بـ2 أمبير لكل قناة يحمل الخط المشترك 6 أمبير أصلًا. اختر بالمجموع وعند اللون الذي ستعرضه فعلًا — مزيج أبيض دافئ ليس كالحمل الأبيض الكامل، والوجه الذي يقضي معظم عمره على لون واحد يسخّن مشغّل تلك القناة أشد. اطلب تيار القناة عند مستوى تشغيل الوحدة الحقيقي لا عند 20 مللي أمبير اسمية.",
+          "es": "Cada canal consume su corriente y el blanco son los tres a la vez, así que la corriente del blanco es la suma de rojo, verde y azul. Un controlador de 6 A por canal no son 6 A totales: con blanco a 2 A por canal ya lleva 6 A en el riel común. Dimensione por la suma y por el color que realmente mostrará: una mezcla de blanco cálido no es la misma carga que blanco pleno, y una cara que pasa la vida en un color calienta más el driver de ese canal. Pida corriente por canal al nivel real de excitación del módulo, no a 20 mA nominales.",
+          "ru": "Каждый канал берёт свой ток, а белый — все три сразу, поэтому белый ток есть сумма красного, зелёного и синего. Контроллер с номиналом 6 А на канал — это не 6 А всего: при белом по 2 А на канал на общем проводе уже 6 А. Считайте по сумме и по тому цвету, который реально будете показывать: тёплый белый — не та же нагрузка, что полный белый, а полотно, живущее одним цветом, сильнее всего греет драйвер этого канала. Просите ток на канал при реальном уровне возбуждения модуля, а не при номинальных 20 мА.",
+          "de": "Jeder Kanal zieht seinen eigenen Strom, und Weiß sind alle drei gleichzeitig, also ist der Weißstrom die Summe aus Rot, Grün und Blau. Ein Controller mit 6 A pro Kanal sind nicht 6 A gesamt: bei Weiß mit 2 A pro Kanal liegen auf der gemeinsamen Ader bereits 6 A. Dimensionieren Sie nach der Summe und nach der Farbe, die Sie wirklich zeigen — ein warmes Weiß ist eine andere Last als Vollweiß, und eine Fläche, die überwiegend eine Farbe zeigt, heizt den Treiber dieses Kanals am stärksten. Fragen Sie nach dem Kanalstrom bei realem Ansteuerpegel, nicht bei nominalen 20 mA.",
+          "fr": "Chaque canal tire son propre courant, et le blanc, ce sont les trois à la fois : le courant du blanc est la somme du rouge, du vert et du bleu. Un contrôleur donné pour 6 A par canal ne fait pas 6 A au total : en blanc à 2 A par canal, le fil commun porte déjà 6 A. Dimensionnez sur la somme et sur la couleur réellement affichée — un blanc chaud n’est pas la même charge qu’un blanc plein, et une face qui vit sur une seule couleur chauffe le driver de ce canal le plus fort. Demandez le courant par canal au niveau d’excitation réel du module, pas à 20 mA nominaux.",
+          "ja": "各チャンネルはそれぞれ電流を引き、白は 3 色同時なので、白の電流は赤・緑・青の合計です。「1 チャンネル 6 A」のコントローラは合計 6 A ではありません。白で各 2 A なら共通線にはすでに 6 A が流れます。実際に出す色での合計で選んでください。暖白の混色は全白と同じ負荷ではなく、ほぼ 1 色で使う面はそのチャンネルのドライバを最も熱します。パラメータは公称 20 mA ではなく、モジュールの実駆動レベルでのチャンネル電流で求めてください。",
+          "ko": "각 채널이 자기 전류를 끌어가고, 백색은 세 색이 동시이므로 백색 전류는 적·녹·청의 합입니다. 「채널당 6 A」 컨트롤러가 총 6 A가 아닙니다. 백색에서 각 2 A라면 공통선에는 이미 6 A가 흐릅니다. 실제로 낼 색에서의 합으로 고르십시오. 따뜻한 백색 혼합은 완전 백색과 같은 부하가 아니고, 한 색으로 오래 쓰는 면은 그 채널 드라이버를 가장 뜨겁게 합니다. 사양은 공칭 20 mA가 아니라 모듈의 실제 구동 레벨에서의 채널 전류로 요구하십시오."
+        }
+      },
+      {
+        "h": {
+          "en": "Voltage drop shows up as colour, not as dimming",
+          "zh": "压降表现成颜色，不是变暗",
+          "ar": "هبوط الجهد يظهر لونًا لا خفوتًا",
+          "es": "La caída de tensión se ve como color, no como apagado",
+          "ru": "Падение напряжения видно как цвет, а не как тусклость",
+          "de": "Spannungsabfall zeigt sich als Farbe, nicht als Dunkelheit",
+          "fr": "La chute de tension se voit en couleur, pas en assombrissement",
+          "ja": "電圧降下は色として現れ、暗さとしては現れない",
+          "ko": "전압 강하는 어두움이 아니라 색으로 나타난다"
+        },
+        "p": {
+          "en": "On a long run the shared rail carries the sum of three currents, so it drops more than any single-channel rail would. The far end then gets less voltage, each channel's current falls unevenly because the three colours have different forward voltages, and the mix shifts: often toward red at the tail, sometimes toward green. Re-inject power every few metres on the shared rail — and in a common-anode system, inject into the positive rail, not into the controller's output. If the tail shifts colour, adding modules or a bigger supply will not fix it; the rail is what is short of volts.",
+          "zh": "长跑时共用线扛的是三路电流之和，所以它比任何单通道线掉得更狠。远端拿到的电压更低，而三个颜色的正向电压不同，各自的电流下降幅度也不一样，混出来的颜色就偏了：常见是尾端偏红，有时偏绿。每隔几米在共用线上补一次电——共阳系统要补在正极母线上，不能补在控制器输出上。尾端偏色的时候，加模组、换更大的电源都救不回来，缺的是那根线上的电压。",
+          "ar": "في الخط الطويل يحمل الخط المشترك مجموع التيارات الثلاثة فيهبط أكثر من أي خط لقناة واحدة. الطرف البعيد يأخذ جهدًا أقل، ويهبط تيار كل قناة بدرجات مختلفة لأن للثلاثة جهودًا أمامية مختلفة، فينزاح المزيج: غالبًا نحو الأحمر في النهاية وأحيانًا نحو الأخضر. أعد حقن القدرة كل بضعة أمتار على الخط المشترك — وفي نظام موجب مشترك احقن في الخط الموجب لا في خرج المتحكم. إذا انزاح لون النهاية فلن يصلحه إضافة وحدات أو مصدر أكبر؛ الناقص هو فولتات ذلك الخط.",
+          "es": "En una tirada larga el riel común lleva la suma de tres corrientes, así que cae más que cualquier riel de un solo canal. El extremo lejano recibe menos tensión, la corriente de cada canal baja de forma desigual porque los tres colores tienen tensiones directas distintas, y la mezcla se desplaza: a menudo hacia rojo en la cola, a veces hacia verde. Reinyecte alimentación cada pocos metros en el riel común y, en un sistema de ánodo común, inyecte en el positivo, no en la salida del controlador. Si la cola cambia de color, añadir módulos o una fuente mayor no lo arregla: al riel le faltan voltios.",
+          "ru": "На длинной линии общий провод несёт сумму трёх токов и потому проседает сильнее любого одноканального. Дальний конец получает меньше напряжения, ток каждого канала падает по-разному — прямое напряжение у трёх цветов разное — и смесь уезжает: чаще в красный на хвосте, иногда в зелёный. Подпитывайте линию каждые несколько метров по общему проводу, а в системе с общим анодом — в плюсовую шину, не в выход контроллера. Если хвост меняет цвет, добавление модулей или блока помощнее не поможет: шине не хватает вольт.",
+          "de": "Auf einer langen Leitung trägt die gemeinsame Ader die Summe dreier Ströme und fällt deshalb stärker ab als jede Einzelader. Das ferne Ende bekommt weniger Spannung, der Strom jedes Kanals sinkt unterschiedlich stark, weil die drei Farben verschiedene Flussspannungen haben, und die Mischung verschiebt sich: oft ins Rote am Ende, manchmal ins Grüne. Speisen Sie alle paar Meter auf der gemeinsamen Ader nach — und bei gemeinsamer Anode in den Pluspol, nicht in den Controllerausgang. Wenn das Ende die Farbe verschiebt, helfen mehr Module oder ein größeres Netzteil nicht; der Ader fehlen Volt.",
+          "fr": "Sur une longue ligne, le fil commun porte la somme de trois courants et chute donc plus que n’importe quel fil d’un seul canal. L’extrémité reçoit moins de tension, le courant de chaque canal baisse différemment car les trois couleurs ont des tensions directes distinctes, et le mélange se décale : souvent vers le rouge en bout, parfois vers le vert. Réinjectez tous les quelques mètres sur le fil commun — et en anode commune, dans le positif, pas dans la sortie du contrôleur. Si le bout change de couleur, ajouter des modules ou une alimentation plus grosse n’y change rien : il manque des volts au fil.",
+          "ja": "長い列では共通線が 3 色の電流の合計を背負うため、単一チャンネルの線より大きく降下します。末端は電圧が低くなり、3 色は順方向電圧が違うため各チャンネルの電流低下もばらつき、混色がずれます。多くは末端が赤寄り、ときに緑寄りです。数メートルごとに共通線へ給電を追加してください。コモンアノードならプラス側へ入れ、コントローラの出力には入れないでください。末端の色ずれは、モジュール追加や大きな電源では直りません。足りないのはその線の電圧です。",
+          "ko": "긴 라인에서 공통선은 세 전류의 합을 떠안아 단일 채널 선보다 더 크게 떨어집니다. 먼 끝은 전압이 낮아지고, 세 색의 순방향 전압이 달라 각 채널 전류가 다른 폭으로 줄어 혼색이 밀립니다. 흔히 끝이 적색으로, 때로 녹색으로 갑니다. 몇 미터마다 공통선에 급전을 다시 넣으십시오. 공통 양극 시스템이라면 플러스 선에 넣고 컨트롤러 출력에는 넣지 마십시오. 끝 색이 밀리면 모듈 추가나 큰 전원으로는 고쳐지지 않습니다. 그 선에 볼트가 부족한 것입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Mixing to white, and the fringe you cannot see on a sample",
+          "zh": "混白，以及样片上永远看不出来的色边",
+          "ar": "المزج إلى الأبيض والحافة اللونية التي لا تظهر في العيّنة",
+          "es": "Mezclar a blanco y el borde de color que no se ve en una muestra",
+          "ru": "Смешивание в белый и кайма, которой не видно на образце",
+          "de": "Mischen zu Weiß und der Rand, den man am Muster nie sieht",
+          "fr": "Mélanger vers le blanc et la frange invisible sur une éprouvette",
+          "ja": "白への混色と、サンプルでは見えない色縁",
+          "ko": "백색 혼합과 샘플에서는 보이지 않는 색 테두리"
+        },
+        "p": {
+          "en": "White from RGB is set by PWM duty cycle, so the white you approve on a bench at one brightness can drift warmer or cooler at another, and the three channels age at different rates. If white is the main colour of the face, use RGBW or a dedicated white channel rather than asking RGB to fake it. Separately, the three dies sit a few millimetres apart inside one lens; with a shallow box or a wide viewing angle, each colour projects slightly offset and the edge of a lit area shows a coloured fringe. Deeper boxes and diffusers hide it; nothing in the wiring removes it.",
+          "zh": "RGB 的白是靠 PWM 占空比调出来的，所以你在台面上看着合适的那档白，换一个亮度就可能偏暖或偏冷；三个通道老化速度也不一样。如果白色是这个面的主色，用 RGBW 或者单独的白色通道，别让 RGB 去假装。另一件事：三颗芯片在同一颗透镜里隔了几毫米；箱体浅、或者视角大的时候，每个颜色投出来的位置略有偏移，亮区边缘就会挂一道彩边。箱子做深一点、加扩散，能盖住；接线怎么改都去不掉。",
+          "ar": "الأبيض من RGB يُضبط بدورة PWM، فالأبيض الذي توافق عليه على الطاولة عند سطوع ما قد يميل دافئًا أو باردًا عند سطوع آخر، والقنوات الثلاث تتقادم بسرعات مختلفة. إن كان الأبيض هو اللون الأساسي للوجه فاستخدم RGBW أو قناة بيضاء مخصصة بدل أن تطلب من RGB تقليده. وأمر آخر: الشرائح الثلاث تفصلها ملّيمترات داخل العدسة نفسها؛ ومع صندوق ضحل أو زاوية مشاهدة واسعة يُسقط كل لون في موضع مختلف قليلًا فتظهر على حافة المنطقة المضيئة حافة ملوّنة. الصندوق الأعمق والناشر يخفيانها، ولا يزيلها شيء في التوصيل.",
+          "es": "El blanco del RGB se ajusta por ciclo de trabajo PWM, así que el blanco que aprueba en banco a un brillo puede irse a cálido o frío a otro, y los tres canales envejecen a ritmos distintos. Si el blanco es el color principal de la cara, use RGBW o un canal blanco dedicado en vez de pedirle al RGB que lo finja. Aparte: los tres chips están a unos milímetros dentro de una misma lente; con caja poco profunda o ángulo amplio, cada color proyecta algo desplazado y el borde de la zona iluminada muestra una franja de color. Cajas más profundas y difusores la esconden; el cableado no la elimina.",
+          "ru": "Белый из RGB задаётся скважностью PWM, поэтому белый, одобренный на столе при одной яркости, при другой уйдёт в тепло или холод, и три канала стареют с разной скоростью. Если белый — основной цвет полотна, берите RGBW или отдельный белый канал, а не просите RGB его изображать. Отдельно: три кристалла стоят в нескольких миллиметрах друг от друга в одной линзе; при мелком коробе или широком угле каждый цвет проецируется со сдвигом, и край светящейся зоны даёт цветную кайму. Короб поглубже и рассеиватель её прячут; проводка её не убирает.",
+          "de": "Weiß aus RGB wird über das PWM-Tastverhältnis gesetzt; das Weiß, das Sie auf dem Tisch bei einer Helligkeit freigeben, kann bei einer anderen wärmer oder kälter kippen, und die drei Kanäle altern unterschiedlich schnell. Ist Weiß die Hauptfarbe der Fläche, nehmen Sie RGBW oder einen eigenen Weißkanal, statt RGB es nachahmen zu lassen. Getrennt davon: Die drei Chips sitzen wenige Millimeter auseinander in einer Linse; bei flachem Kasten oder weitem Blickwinkel projiziert jede Farbe leicht versetzt, und der Rand einer leuchtenden Fläche zeigt einen Farbsaum. Tiefere Kästen und Diffusoren verstecken ihn; die Verkabelung beseitigt ihn nicht.",
+          "fr": "Le blanc en RGB se règle par le rapport cyclique PWM : le blanc validé sur table à une luminosité peut virer au chaud ou au froid à une autre, et les trois canaux vieillissent à des rythmes différents. Si le blanc est la couleur principale de la face, prenez du RGBW ou un canal blanc dédié plutôt que de demander au RGB de l’imiter. Autre chose : les trois puces sont à quelques millimètres dans une même lentille ; avec un caisson peu profond ou un angle large, chaque couleur se projette légèrement décalée et le bord d’une zone allumée montre une frange colorée. Des caissons plus profonds et des diffuseurs la cachent ; le câblage ne l’élimine pas.",
+          "ja": "RGB の白は PWM のデューティで作るため、ある明るさで台上で承認した白が、別の明るさでは暖色寄り・寒色寄りに振れます。3 チャンネルの劣化速度も違います。白が面の主色なら、RGB に真似させるのではなく RGBW か専用の白チャンネルを使ってください。もう 1 点、3 つのチップは同じレンズ内で数ミリ離れています。箱が浅い、または視野角が広いと、各色の投影位置がわずかにずれ、点灯域の縁に色の縁取りが出ます。箱を深くし拡散板を入れると隠せます。配線では消えません。",
+          "ko": "RGB의 백색은 PWM 듀티로 만듭니다. 한 밝기에서 테이블 위에서 승인한 백색이 다른 밝기에서는 따뜻하거나 차갑게 기울 수 있고, 세 채널의 노화 속도도 다릅니다. 백색이 면의 주색이라면 RGB에게 흉내 내게 하지 말고 RGBW나 전용 백색 채널을 쓰십시오. 별개로, 세 칩은 같은 렌즈 안에서 몇 밀리미터 떨어져 있습니다. 박스가 얕거나 시야각이 넓으면 각 색의 투영 위치가 조금씩 어긋나 밝은 영역 가장자리에 색 테두리가 보입니다. 박스를 깊게 하고 확산판을 넣으면 가려집니다. 배선으로는 없앨 수 없습니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "CA",
+        "text": {
+          "en": "shared positive; the controller sinks each channel to switch it on",
+          "zh": "正极共用；控制器把各通道拉低来点亮",
+          "ar": "موجب مشترك؛ المتحكم يسحب كل قناة لتشغيلها",
+          "es": "positivo común; el controlador baja cada canal para encenderlo",
+          "ru": "общий плюс; контроллер притягивает канал к земле",
+          "de": "gemeinsamer Pluspol; der Controller zieht jeden Kanal herunter",
+          "fr": "positif commun ; le contrôleur abaisse chaque canal",
+          "ja": "プラス共通。コントローラが各チャンネルを落とす",
+          "ko": "플러스 공통. 컨트롤러가 각 채널을 당김"
+        }
+      },
+      {
+        "code": "CC",
+        "text": {
+          "en": "shared negative; the controller feeds +V into each channel",
+          "zh": "负极共用；控制器往各通道送 +V",
+          "ar": "سالب مشترك؛ المتحكم يغذّي كل قناة بـ+V",
+          "es": "negativo común; el controlador inyecta +V en cada canal",
+          "ru": "общий минус; контроллер подаёт +V в канал",
+          "de": "gemeinsamer Minuspol; der Controller speist +V in jeden Kanal",
+          "fr": "négatif commun ; le contrôleur injecte +V dans chaque canal",
+          "ja": "マイナス共通。コントローラが各チャンネルへ +V を送る",
+          "ko": "마이너스 공통. 컨트롤러가 각 채널에 +V를 넣음"
+        }
+      },
+      {
+        "code": "ΣI",
+        "text": {
+          "en": "white is R+G+B at once — size the controller on the sum",
+          "zh": "白色是 R+G+B 同时开——控制器按三者之和选",
+          "ar": "الأبيض هو R+G+B معًا — اختر المتحكم بالمجموع",
+          "es": "el blanco es R+G+B a la vez: dimensione por la suma",
+          "ru": "белый — это R+G+B сразу: считайте по сумме",
+          "de": "Weiß ist R+G+B gleichzeitig — Controller nach der Summe wählen",
+          "fr": "le blanc, c’est R+G+B à la fois : dimensionner sur la somme",
+          "ja": "白は R+G+B 同時。合計でコントローラを選ぶ",
+          "ko": "백색은 R+G+B 동시. 합으로 컨트롤러 선정"
+        }
+      },
+      {
+        "code": "PWM",
+        "text": {
+          "en": "how the mix is set; low frequency is what cameras catch as banding",
+          "zh": "混色靠它来定；低频就是摄像机拍到的条纹",
+          "ar": "به يُضبط المزيج؛ والتردد المنخفض ما تلتقطه الكاميرات كخطوط",
+          "es": "así se fija la mezcla; la baja frecuencia es lo que las cámaras ven como bandas",
+          "ru": "так задаётся смесь; низкая частота — это полосы на камере",
+          "de": "so wird die Mischung gesetzt; niedrige Frequenz sehen Kameras als Streifen",
+          "fr": "ainsi se règle le mélange ; la basse fréquence fait des bandes à la caméra",
+          "ja": "混色の決め方。低周波はカメラに縞として写る",
+          "ko": "혼색을 정하는 방식. 저주파는 카메라에 줄무늬로 잡힘"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can a common-cathode module work with a common-anode controller?",
+          "zh": "共阴模组能接共阳控制器吗？",
+          "ar": "هل تعمل وحدة سالبة مشتركة مع متحكم موجب مشترك؟",
+          "es": "¿Un módulo de cátodo común funciona con un controlador de ánodo común?",
+          "ru": "Модуль с общим катодом заработает с контроллером общего анода?",
+          "de": "Läuft ein Modul mit gemeinsamer Kathode an einem Controller mit gemeinsamer Anode?",
+          "fr": "Un module à cathode commune fonctionne-t-il avec un contrôleur à anode commune ?",
+          "ja": "コモンカソードのモジュールはコモンアノードのコントローラで動きますか。",
+          "ko": "공통 음극 모듈이 공통 양극 컨트롤러에서 동작하나요?"
+        },
+        "a": {
+          "en": "No. The channels end up permanently connected through the controller's output stage: full white with the controller off, or channels that will not switch. Fix it at purchase — match the module's common rail to the controller's type, and keep one type across the whole face and its spare modules.",
+          "zh": "不能。通道会通过控制器输出级被常通：控制器关着也是满白，或者通道关不掉。要在采购时就对齐——模组的共用极和控制器类型必须一致，整面连同备件都用同一种。",
+          "ar": "لا. تنتهي القنوات موصولة دائمًا عبر مرحلة خرج المتحكم: أبيض كامل والمتحكم مطفأ، أو قنوات لا تنطفئ. عالجه عند الشراء — طابق الخط المشترك للوحدة مع نوع المتحكم، وأبقِ نوعًا واحدًا على الوجه كله ومع وحدات الاحتياط.",
+          "es": "No. Los canales quedan conectados permanentemente a través de la etapa de salida: blanco pleno con el controlador apagado, o canales que no conmutan. Se corrige en la compra: iguale el riel común del módulo al tipo de controlador y mantenga un solo tipo en toda la cara y en los repuestos.",
+          "ru": "Нет. Каналы окажутся постоянно замкнуты через выходной каскад: полный белый при выключенном контроллере либо каналы, которые не отключаются. Решается на закупке: согласуйте общий провод модуля с типом контроллера и держите один тип на всём полотне и в запчастях.",
+          "de": "Nein. Die Kanäle sind dann dauerhaft über die Endstufe verbunden: voll weiß bei ausgeschaltetem Controller, oder Kanäle, die nicht abschalten. Klären Sie es beim Einkauf — gemeinsame Ader des Moduls und Controller-Typ müssen zusammenpassen, und bleiben Sie bei einem Typ auf der ganzen Fläche samt Ersatzmodulen.",
+          "fr": "Non. Les canaux restent connectés en permanence via l’étage de sortie : blanc plein contrôleur éteint, ou canaux qui ne commutent pas. Réglez-le à l’achat : le fil commun du module doit correspondre au type de contrôleur, et gardez un seul type sur toute la face et dans les rechanges.",
+          "ja": "動きません。各チャンネルが出力段を通して常時接続になり、コントローラを切っても全白、またはチャンネルが切れません。購入時に揃えてください。モジュールの共通側とコントローラの方式を一致させ、面全体と予備も同じ方式で統一します。",
+          "ko": "아니요. 각 채널이 출력단을 통해 항상 연결되어, 컨트롤러를 꺼도 완전 백색이거나 채널이 꺼지지 않습니다. 구매 시 맞추십시오. 모듈의 공통선과 컨트롤러 방식을 일치시키고, 면 전체와 예비품도 같은 방식으로 통일하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "How many modules can one controller drive?",
+          "zh": "一个控制器能带多少模组？",
+          "ar": "كم وحدة يشغّل متحكم واحد؟",
+          "es": "¿Cuántos módulos maneja un controlador?",
+          "ru": "Сколько модулей тянет один контроллер?",
+          "de": "Wie viele Module treibt ein Controller?",
+          "fr": "Combien de modules un contrôleur peut-il piloter ?",
+          "ja": "コントローラ 1 台で何本のモジュールを駆動できますか。",
+          "ko": "컨트롤러 하나로 모듈 몇 개를 구동하나요?"
+        },
+        "a": {
+          "en": "Divide its per-channel current rating by the module's current per channel at your drive level, and take the smallest of the three results. Then check the shared rail: at white it carries the sum, and the rail and connectors must be rated for that, not for one channel.",
+          "zh": "用它每通道的额定电流，除以模组在你驱动水平下的每通道电流，三个通道算出来取最小的那个。然后看共用线：做白的时候它跑的是三者之和，线和端子要按这个数选，不是按单通道。",
+          "ar": "اقسم تصنيف تيار القناة على تيار الوحدة لكل قناة عند مستوى تشغيلك، وخذ أصغر النتائج الثلاث. ثم افحص الخط المشترك: عند الأبيض يحمل المجموع، ويجب أن يكون الخط والموصّلات مصنّفة لذلك لا لقناة واحدة.",
+          "es": "Divida su corriente nominal por canal entre la corriente por canal del módulo a su nivel de excitación y tome el menor de los tres resultados. Luego revise el riel común: en blanco lleva la suma, y riel y conectores deben estar dimensionados para eso, no para un canal.",
+          "ru": "Разделите номинал тока на канал на ток модуля на канал при вашем уровне возбуждения и возьмите наименьший из трёх результатов. Затем проверьте общий провод: на белом он несёт сумму, и провод с разъёмами должны быть рассчитаны на неё, а не на один канал.",
+          "de": "Teilen Sie den Kanalstrom-Nennwert durch den Kanalstrom des Moduls bei Ihrem Ansteuerpegel und nehmen Sie den kleinsten der drei Werte. Prüfen Sie dann die gemeinsame Ader: Bei Weiß trägt sie die Summe, und Ader wie Klemmen müssen dafür ausgelegt sein, nicht für einen Kanal.",
+          "fr": "Divisez le courant nominal par canal par le courant par canal du module à votre niveau d’excitation et prenez le plus petit des trois résultats. Vérifiez ensuite le fil commun : en blanc il porte la somme, et fil comme bornes doivent être dimensionnés pour cela, pas pour un canal.",
+          "ja": "チャンネル定格電流を、実駆動レベルでのモジュールのチャンネル電流で割り、3 つの結果のうち最小を採ります。次に共通線を確認してください。白では合計が流れるので、線も端子も 1 チャンネル分ではなく合計で選びます。",
+          "ko": "채널 정격 전류를 실제 구동 레벨에서의 모듈 채널 전류로 나누고 세 결과 중 최솟값을 택하십시오. 다음으로 공통선을 확인하십시오. 백색에서는 합이 흐르므로 선과 단자 모두 한 채널이 아니라 합으로 선정해야 합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Why does the far end of my RGB run look redder?",
+          "zh": "为什么我的 RGB 长跑尾端偏红？",
+          "ar": "لماذا تبدو نهاية خط RGB أكثر حمرة؟",
+          "es": "¿Por qué el extremo lejano de mi línea RGB se ve más rojo?",
+          "ru": "Почему дальний конец RGB-линии краснее?",
+          "de": "Warum sieht das Ende meiner RGB-Leitung röter aus?",
+          "fr": "Pourquoi l’extrémité de ma ligne RGB paraît-elle plus rouge ?",
+          "ja": "RGB の長い列の末端が赤っぽく見えるのはなぜですか。",
+          "ko": "RGB 긴 라인 끝이 더 붉게 보이는 이유는?"
+        },
+        "a": {
+          "en": "The shared rail carries three currents, so it loses more volts than a single-channel rail; at the far end each colour's current drops by a different amount because the forward voltages differ, and red usually keeps more of its current. Re-inject on the shared rail every few metres — bigger supplies or more modules do not help.",
+          "zh": "共用线扛三路电流，比单通道线掉更多伏；远端三个颜色的正向电压不同，各自电流掉的比例也不一样，红色通常保住得最多，于是偏红。每隔几米在共用线上补电就解决了——换大电源、加模组都没用。",
+          "ar": "الخط المشترك يحمل ثلاثة تيارات فيفقد فولتات أكثر من خط قناة واحدة؛ وعند الطرف البعيد يهبط تيار كل لون بمقدار مختلف لأن الجهود الأمامية تختلف، والأحمر عادة يحتفظ بأكبر نسبة. أعد الحقن على الخط المشترك كل بضعة أمتار — المصادر الأكبر أو الوحدات الإضافية لا تفيد.",
+          "es": "El riel común lleva tres corrientes y pierde más voltios que uno de un solo canal; en el extremo lejano la corriente de cada color cae distinto porque las tensiones directas difieren, y el rojo suele conservar más. Reinyecte en el riel común cada pocos metros: fuentes mayores o más módulos no ayudan.",
+          "ru": "Общий провод несёт три тока и теряет больше вольт, чем одноканальный; на дальнем конце ток каждого цвета падает по-разному из-за разных прямых напряжений, и красный обычно сохраняет больше. Подпитывайте общий провод каждые несколько метров — блок мощнее или лишние модули не помогут.",
+          "de": "Die gemeinsame Ader trägt drei Ströme und verliert mehr Volt als eine Einzelader; am fernen Ende sinkt der Strom jeder Farbe unterschiedlich stark, weil die Flussspannungen differieren, und Rot behält meist am meisten. Speisen Sie alle paar Meter auf der gemeinsamen Ader nach — größere Netzteile oder mehr Module helfen nicht.",
+          "fr": "Le fil commun porte trois courants et perd plus de volts qu’un fil simple ; au bout, le courant de chaque couleur baisse différemment car les tensions directes diffèrent, et le rouge en garde le plus. Réinjectez sur le fil commun tous les quelques mètres : une alimentation plus grosse ou plus de modules n’aident pas.",
+          "ja": "共通線は 3 色の電流を背負い、単一の線より大きく電圧降下します。末端では順方向電圧の違いから各色の電流低下がばらつき、赤が最も残ります。数メートルごとに共通線へ給電してください。大きな電源やモジュール追加では解決しません。",
+          "ko": "공통선은 세 전류를 떠안아 단일 선보다 볼트를 더 잃습니다. 먼 끝에서는 순방향 전압 차이로 각 색 전류가 다른 폭으로 줄고, 적색이 가장 많이 남습니다. 몇 미터마다 공통선에 급전하십시오. 큰 전원이나 모듈 추가로는 해결되지 않습니다."
+        }
+      }
+    ]
   }
 ]

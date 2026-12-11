@@ -48,7 +48,7 @@ const related = article.series
 const home = localizePath('/', lang);
 const resHref = localizePath('/resources/', lang);
 /** Breadcrumb label: the title up to its first dash, so a long headline does not wrap inside the trail. */
-const shortTitle = pick(article.title).split('—')[0].trim();
+const shortTitle = pick(article.title).split(/\s*[—–:：]\s*/)[0].trim();
 const dateText = new Intl.DateTimeFormat(
   lang === 'ar' ? 'ar-EG-u-nu-latn' : { en: 'en-GB', zh: 'zh-CN', es: 'es-ES', ru: 'ru-RU', de: 'de-DE', fr: 'fr-FR', ja: 'ja-JP', ko: 'ko-KR' }[lang] ?? 'en-GB',
   { year: 'numeric', month: 'short', day: 'numeric' }

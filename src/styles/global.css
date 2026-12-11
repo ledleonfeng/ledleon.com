@@ -2346,6 +2346,17 @@ html[lang='ja'] .hero h1 {
   word-spacing: -0.26em;
 }
 
+/* Korean wraps mid-word by default (browsers treat Hangul syllables like CJK
+   characters), which turns headlines into "정전 압". keep-all breaks at spaces,
+   the way Korean is actually typeset. */
+html[lang='ko'] h1,
+html[lang='ko'] h2,
+html[lang='ko'] h3,
+html[lang='ko'] p,
+html[lang='ko'] li {
+  word-break: keep-all;
+}
+
 /* Language menu is long in 9 languages: keep it inside the viewport on phones. */
 @media (max-width: 520px) {
   .lang-list {

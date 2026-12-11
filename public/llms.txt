@@ -39,6 +39,8 @@ Long-form notes on the numbers buyers argue about, one question per page, same n
 - [Depth sets the pitch — sizing a light box](https://ledleon.com/resources/depth-sets-pitch/): the lens-to-acrylic distance decides module spacing; starting ratio pitch (mm) ≈ depth (mm) for 160° optics, with the counting and voltage-drop arithmetic worked through.
 - [Colour consistency — what binning buys](https://ledleon.com/resources/colour-consistency/): same-CCT is not same-colour; MacAdam steps, what a bin code actually fixes, and why a single-bin face and a mixed-bin face look different when one module is swapped.
 - [L70 and warranty — two different numbers](https://ledleon.com/resources/l70-and-warranty/): L70 is an LM-80/TM-21 projection of lumen depreciation, not a test length; warranty covers failures, not dimming; both depend on case temperature.
+- [Matching a power supply — CV, CC and real headroom](https://ledleon.com/resources/power-supply-matching/): which regulation the load needs, why 80% is open-air and 60–70% is sealed, and why inrush trips breakers that are correctly sized for running load.
+- [RGB wiring — common anode, common cathode, colour at the tail](https://ledleon.com/resources/rgb-wiring/): the shared rail decides how the controller drives it and carries the sum of three currents, which is why a long run shifts colour and bigger supplies do not fix it.
 
 ## Reference
 
