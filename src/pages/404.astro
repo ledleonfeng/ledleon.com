@@ -35,6 +35,11 @@ const series = (await getCollection('series'))
         <a class="btn btn-gold" href={products}>Product ranges →</a>
         <a class="btn btn-ghost" href={`${home}#rfq`}>Send an enquiry</a>
       </div>
+      <form class="search-form nf-search" action="/search/" method="get" role="search">
+        <label class="sr-only" for="nf-q">Search models, series and applications</label>
+        <input id="nf-q" name="q" type="search" placeholder="Model code, e.g. TH-A4514" autocomplete="off" />
+        <button class="btn btn-gold" type="submit">Search</button>
+      </form>
       <ul class="nf-list">
         {series.map((s) => <li><a href={s.href}>{s.label}</a></li>)}
       </ul>

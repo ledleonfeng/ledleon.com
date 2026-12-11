@@ -58,6 +58,14 @@ export function websiteSchema(lang: Lang) {
     name: 'LEDLEON',
     url: `${SITE}${localizePath('/', lang)}`,
     inLanguage: lang,
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: `${SITE}${localizePath('/search/', lang)}?q={search_term_string}`,
+      },
+      'query-input': 'required name=search_term_string',
+    },
   };
 }
 
