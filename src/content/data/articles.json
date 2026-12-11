@@ -7600,5 +7600,529 @@
         }
       }
     ]
+  },
+  {
+    "id": "seasonal-thermal",
+    "order": 30,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "power-supplies",
+      "led-modules"
+    ],
+    "title": {
+      "en": "Design for the coldest night and the hottest afternoon",
+      "zh": "按最冷的夜和最热的下午算，不是按平均温度算",
+      "ar": "صمّم لأبرد ليلة وأحرّ بعد ظهر",
+      "es": "Diseñe para la noche más fría y la tarde más calurosa",
+      "ru": "Считайте по самой холодной ночи и самому жаркому дню",
+      "de": "Rechnen Sie mit der kältesten Nacht und dem heißesten Nachmittag",
+      "fr": "Calculez pour la nuit la plus froide et l’après-midi le plus chaud",
+      "ja": "最も寒い夜と最も暑い午後で設計する",
+      "ko": "가장 추운 밤과 가장 더운 오후를 기준으로 설계하십시오"
+    },
+    "standfirst": {
+      "en": "Temperature moves two things in a sign: the resistance of the copper and the forward voltage of the modules. Both move by single-digit percentages, so neither explains a face that looks half as bright in January. What actually fails sits at the two ends — a driver that will not start at minus ten, and a sealed box that reaches sixty in the sun.",
+      "zh": "温度在灯箱里只动两样东西：铜的电阻和模组的正向电压。两者都只动个位数百分比，所以谁都不能解释「一月里暗了一半」。真正出问题的是两个端头——零下十度起不来的电源，和晒到六十度的密封箱。",
+      "ar": "الحرارة تحرّك شيئين في اللافتة: مقاومة النحاس وجهد الأمام للوحدات. وكلاهما يتحرك بنسب أحادية الخانة، فلا يفسّر أيٌّ منهما وجهاً يبدو نصف سطوعه في يناير. ما يفشل فعلاً يقع عند الطرفين — مشغّل لا يبدأ عند عشر درجات تحت الصفر، وصندوق محكم يبلغ الستين في الشمس.",
+      "es": "La temperatura mueve dos cosas en una enseña: la resistencia del cobre y la tensión directa de los módulos. Ambas se mueven en porcentajes de un dígito, así que ninguna explica una cara que en enero parece la mitad de brillante. Lo que falla de verdad está en los extremos: un driver que no arranca a diez bajo cero y una caja estanca que llega a sesenta al sol.",
+      "ru": "Температура двигает в вывеске две вещи: сопротивление меди и прямое напряжение модулей. Оба меняются на единицы процентов, поэтому ни то, ни другое не объясняет лицо, которое в январе выглядит вдвое тусклее. Отказывает на концах: драйвер, который не запускается при минус десяти, и герметичный короб, доходящий до шестидесяти на солнце.",
+      "de": "Temperatur bewegt im Schild zwei Dinge: den Widerstand des Kupfers und die Flussspannung der Module. Beide bewegen sich im einstelligen Prozentbereich, keines erklärt also eine Fläche, die im Januar halb so hell wirkt. Was wirklich ausfällt, sitzt an den Enden — ein Treiber, der bei minus zehn nicht anläuft, und ein geschlossener Kasten, der in der Sonne sechzig erreicht.",
+      "fr": "La température déplace deux choses dans une enseigne : la résistance du cuivre et la tension directe des modules. Les deux bougent de quelques pour cent, aucun ne explique une face qui paraît deux fois moins lumineuse en janvier. Ce qui tombe en panne se situe aux deux extrêmes : un driver qui ne démarre pas à moins dix, et un caisson fermé qui atteint soixante au soleil.",
+      "ja": "温度が看板で動かすのは 2 つだけです。銅の抵抗とモジュールの順方向電圧。どちらも数パーセントの範囲なので、1 月に半分の明るさに見える理由にはなりません。実際に壊れるのは両端です。氷点下 10 度で起動しないドライバと、日射で 60 度に達する密閉筐体です。",
+      "ko": "온도가 간판에서 움직이는 것은 두 가지입니다. 구리의 저항과 모듈의 순방향 전압입니다. 둘 다 한 자리 퍼센트로 움직이므로 1월에 절반 밝기로 보이는 이유가 되지 못합니다. 실제로 고장 나는 것은 양 끝입니다. 영하 10도에서 시작하지 않는 드라이버, 그리고 햇볕에 60도에 이르는 밀폐 박스입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Two numbers move, both by a little",
+          "zh": "动的只有两个数，幅度都不大",
+          "ar": "رقمان يتحركان، وبقليل",
+          "es": "Se mueven dos números, y poco",
+          "ru": "Двигаются два числа, и немного",
+          "de": "Zwei Zahlen bewegen sich, beide wenig",
+          "fr": "Deux chiffres bougent, et peu",
+          "ja": "動く数字は 2 つ、どちらも少しだけ",
+          "ko": "움직이는 숫자는 두 개, 폭도 작습니다"
+        },
+        "p": {
+          "en": "Copper resistance rises about four tenths of a percent per degree, so a run calculated at twenty degrees sits roughly ten percent low at minus ten and fifteen percent high at sixty. Module forward voltage falls as the junction warms, which pulls the other way: a cold module draws a little less current, a hot one a little more. Both effects land in the single digits and they partly cancel, which is why a five percent drop designed at room temperature does not become a disaster in winter. Measure the face at both ends of the year once, and you will stop blaming the cable for what is really a dirty diffuser or a driver that has aged.",
+          "zh": "铜的电阻率每升一度约涨万分之四，所以按二十度算好的一条线，到零下十度大约低一成，到六十度大约高一成五。模组的正向电压随结温升高而下降，方向正好相反：冷的模组电流略小，热的略大。两个效应都在个位数，还互相抵掉一部分——这就是为什么室温下按五个点设计的压降，冬天不会突然崩。一年里挑最冷和最热各测一次面亮度，你就不会再拿线径去背「面板脏了、电源老了」的锅。",
+          "ar": "مقاومة النحاس ترتفع نحو أربعة أعشار بالمئة لكل درجة، فمسار حُسب عند عشرين درجة يكون أدنى بنحو عشرة بالمئة عند عشر تحت الصفر وأعلى بنحو خمسة عشر عند الستين. وجهد الأمام للوحدات ينخفض مع سخونة الوصلة، فيسحب في الاتجاه المعاكس: وحدة باردة تسحب تياراً أقل قليلاً وساخنة أكثر قليلاً. والأثران في خانة الآحاد ويتقاصّان جزئياً، ولهذا لا يتحول هبوط خمسة بالمئة محسوب في الغرفة إلى كارثة في الشتاء. قِس الوجه مرة في أبرد وقت ومرة في أحرّ وقت، فتتوقف عن تحميل الكابل ما هو في الحقيقة ناشر متسخ أو مشغّل قديم.",
+          "es": "La resistencia del cobre sube unas cuatro décimas de punto por grado, así que un tramo calculado a veinte grados queda alrededor de un diez por ciento abajo a diez bajo cero y un quince por ciento arriba a sesenta. La tensión directa del módulo baja al calentarse la unión y tira en sentido contrario: un módulo frío toma algo menos de corriente, uno caliente algo más. Ambos efectos son de un dígito y se cancelan en parte, y por eso una caída del cinco por ciento calculada en interior no se vuelve un desastre en invierno. Mida la cara una vez en cada extremo del año y dejará de culpar al cable de lo que en realidad es un difusor sucio o un driver envejecido.",
+          "ru": "Сопротивление меди растёт примерно на четыре десятых процента на градус, поэтому трасса, посчитанная при двадцати, при минус десяти окажется примерно на десять процентов ниже, а при шестидесяти — на пятнадцать выше. Прямое напряжение модуля падает с нагревом перехода и тянет в обратную сторону: холодный модуль берёт чуть меньше тока, горячий чуть больше. Оба эффекта в единицах процентов и частично гасят друг друга, поэтому пять процентов падения, посчитанные в комнате, зимой не превращаются в катастрофу. Измерьте лицо один раз в самый холодный и самый жаркий период — и перестанете винить кабель в том, что на деле грязный рассеиватель или постаревший драйвер.",
+          "de": "Kupferwiderstand steigt um etwa vier Zehntel Prozent pro Grad, eine bei zwanzig Grad gerechnete Strecke liegt bei minus zehn also rund zehn Prozent tiefer und bei sechzig rund fünfzehn Prozent höher. Die Flussspannung des Moduls fällt mit warmem Übergang und zieht in die Gegenrichtung: ein kaltes Modul nimmt etwas weniger Strom, ein heißes etwas mehr. Beide Effekte liegen im einstelligen Bereich und heben sich teils auf — deshalb wird ein bei Raumtemperatur gerechneter Abfall von fünf Prozent im Winter nicht zum Desaster. Messen Sie die Fläche einmal im kältesten und einmal im heißesten Monat, und Sie hören auf, dem Kabel anzulasten, was ein verschmutzter Diffusor oder ein gealterter Treiber ist.",
+          "fr": "La résistance du cuivre monte d’environ quatre dixièmes de pour cent par degré : une ligne calculée à vingt degrés se retrouve dix pour cent plus basse à moins dix et quinze pour cent plus haute à soixante. La tension directe du module baisse quand la jonction chauffe et tire en sens inverse : un module froid appelle un peu moins de courant, un chaud un peu plus. Les deux effets restent dans les unités de pour cent et se compensent en partie, et c’est pourquoi une chute de cinq pour cent calculée en intérieur ne devient pas une catastrophe en hiver. Mesurez la face une fois à chaque extrémité de l’année et vous cesserez d’accuser le câble de ce qui est un diffuseur sale ou un driver vieilli.",
+          "ja": "銅の抵抗は 1 度あたり約 0.4 パーセント上がります。20 度で計算した経路は、氷点下 10 度で約 1 割低く、60 度で約 1.5 割高くなります。モジュールの順方向電圧は接合温度が上がると下がり、逆方向に効きます。冷えたモジュールは電流が少し減り、熱いモジュールは少し増えます。どちらも数パーセントで一部は打ち消し合うため、室温で 5 パーセントとして設計した電圧降下が冬に破綻することはありません。年 2 回、最も寒い時期と最も暑い時期に面を測れば、汚れた拡散板や古いドライバをケーブルのせいにしなくなります。",
+          "ko": "구리 저항은 1도당 약 0.4퍼센트 오릅니다. 20도에서 계산한 경로는 영하 10도에서 약 1할 낮고, 60도에서 약 1.5할 높습니다. 모듈의 순방향 전압은 접합 온도가 오르면 내려가 반대 방향으로 작용합니다. 차가운 모듈은 전류가 조금 줄고 더운 모듈은 조금 늘어납니다. 둘 다 한 자리 퍼센트이고 일부 상쇄되므로, 실내에서 5퍼센트로 설계한 전압 강하가 겨울에 붕괴하지는 않습니다. 연 2회, 가장 추운 때와 가장 더운 때 면을 재면 오염된 확산판이나 늙은 드라이버를 케이블 탓으로 돌리지 않게 됩니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What actually fails at minus ten",
+          "zh": "零下十度真正会坏的是什么",
+          "ar": "ما يفشل فعلاً عند عشر تحت الصفر",
+          "es": "Qué falla de verdad a diez bajo cero",
+          "ru": "Что на самом деле отказывает при минус десяти",
+          "de": "Was bei minus zehn wirklich ausfällt",
+          "fr": "Ce qui tombe vraiment en panne à moins dix",
+          "ja": "氷点下 10 度で実際に壊れるもの",
+          "ko": "영하 10도에서 실제로 고장 나는 것"
+        },
+        "p": {
+          "en": "Cold start is the first one. Electrolytic capacitors lose capacitance and gain resistance as they cool, and a driver quoted for minus twenty may flicker or refuse at minus ten after two winters. Ask for the start-up temperature, not the storage range — they are different lines on the same datasheet. Second, condensation: a sealed box breathes through its vent, and the water that leaves at noon comes back at three in the morning as a film on the inside of the diffuser and on the driver board. Third, the materials: cable jackets stiffen, the gland insert pulls off axis when the cable is bent cold, and acrylic is more brittle, so the knock during installation is what cracks it, not the wind.",
+          "zh": "第一个是冷启动。电解电容一冷，容量掉、内阻涨，标称零下二十度的电源，用两个冬天之后零下十度就可能闪或者干脆不起。要问启动温度，不要问储存温度——那是数据表上两行不同的字。第二个是凝露：密封箱靠透气阀呼吸，中午出去的水，凌晨三点会以水膜的形式回到扩散板内侧和电源板上。第三个是材料：线皮变硬，密封芯在冷态弯线时被拉偏，亚克力变脆——真正让它裂的是安装时那一下磕，不是风。",
+          "ar": "البداية الباردة أولاً. المكثفات الإلكتروليتية تفقد سعتها ويزيد مقاومتها بالبرودة، ومشغّل مكتوب عليه عشرون تحت الصفر قد يرمش أو يرفض عند عشر تحت الصفر بعد شتاءين. اسأل عن حرارة البدء لا عن نطاق التخزين — فهما سطران مختلفان في الورقة نفسها. والثاني التكاثف: الصندوق المحكم يتنفس عبر صمامه، والماء الذي يخرج ظهراً يعود الثالثة فجراً طبقةً على داخل الناشر وعلى لوح المشغّل. والثالث المواد: أغلفة الكابلات تتصلب، وحشوة الإدخال تنحرف عن المحور إن ثُني الكابل بارداً، والأكريليك يصير أهش، فالضربة أثناء التركيب هي ما يكسره لا الريح.",
+          "es": "El arranque en frío es el primero. Los condensadores electrolíticos pierden capacidad y ganan resistencia al enfriarse, y un driver anunciado para veinte bajo cero puede parpadear o no arrancar a diez bajo cero tras dos inviernos. Pida la temperatura de arranque, no el rango de almacenamiento: son dos líneas distintas en la misma hoja. Segundo, la condensación: una caja estanca respira por su válvula, y el agua que sale al mediodía vuelve a las tres de la mañana como película en el interior del difusor y en la placa del driver. Tercero, los materiales: las fundas de cable se endurecen, el inserto del prensaestopas se descentra si se dobla el cable en frío, y el acrílico se vuelve más frágil, así que lo que lo rompe es el golpe al instalar, no el viento.",
+          "ru": "Первое — холодный пуск. Электролитические конденсаторы теряют ёмкость и набирают сопротивление на холоде, и драйвер, заявленный до минус двадцати, после двух зим может мигать или не запускаться при минус десяти. Спрашивайте температуру запуска, а не диапазон хранения: это разные строки одного даташита. Второе — конденсат: герметичный короб дышит через клапан, и вода, ушедшая в полдень, возвращается в три ночи плёнкой на внутренней стороне рассеивателя и на плате драйвера. Третье — материалы: оболочки кабелей дубеют, вставка ввода уходит с оси, если гнуть кабель на холоде, а акрил становится хрупче, поэтому его ломает удар при монтаже, а не ветер.",
+          "de": "Der Kaltstart ist der erste. Elektrolytkondensatoren verlieren Kapazität und gewinnen Widerstand beim Abkühlen, und ein für minus zwanzig zugesagter Treiber kann nach zwei Wintern bei minus zehn flackern oder gar nicht starten. Fragen Sie nach der Starttemperatur, nicht nach dem Lagerbereich — das sind zwei verschiedene Zeilen im selben Datenblatt. Zweitens Kondensat: Ein geschlossener Kasten atmet über sein Ventil, und das Wasser, das mittags rausgeht, kommt um drei Uhr nachts als Film an der Innenseite des Diffusors und auf der Treiberplatine zurück. Drittens die Werkstoffe: Kabelmäntel werden steif, der Einsatz der Verschraubung kippt, wenn das Kabel kalt gebogen wird, und Acryl wird spröder — es bricht durch den Stoss beim Einbau, nicht durch den Wind.",
+          "fr": "Le démarrage à froid est le premier. Les condensateurs électrolytiques perdent de la capacité et gagnent de la résistance en refroidissant, et un driver annoncé pour moins vingt peut clignoter ou refuser à moins dix après deux hivers. Demandez la température de démarrage, pas la plage de stockage : ce sont deux lignes différentes de la même fiche. Ensuite la condensation : un caisson fermé respire par son clapet, et l’eau qui sort à midi revient à trois heures du matin en film à l’intérieur du diffuseur et sur la carte du driver. Enfin les matériaux : les gaines durcissent, l’insert du presse-étoupe se met de travers si le câble est plié à froid, et l’acrylique devient plus cassant : c’est le coup à la pose qui le fissure, pas le vent.",
+          "ja": "まず冷間始動です。電解コンデンサは冷えると容量が減り抵抗が増えるので、氷点下 20 度対応と書かれたドライバでも、2 冬を越すと氷点下 10 度でちらつくか起動しなくなります。聞くべきは保存範囲ではなく始動温度です。同じデータシートの別の行です。次に結露。密閉筐体はベントで呼吸し、昼に出た水が午前 3 時に拡散板の内側とドライバ基板に膜で戻ります。最後に材料。ケーブルの外被は固くなり、冷えた状態で曲げるとグランドのインサートが軸からずれ、アクリルは脆くなるので、割るのは風ではなく施工時の衝撃です。",
+          "ko": "먼저 저온 기동입니다. 전해 커패시터는 차가워지면 용량이 줄고 저항이 늘어, 영하 20도 대응이라고 적힌 드라이버도 두 겨울을 지나면 영하 10도에서 깜박이거나 아예 시작하지 않을 수 있습니다. 물어야 할 것은 보관 범위가 아니라 기동 온도입니다. 같은 데이터시트의 다른 줄입니다. 다음은 결로입니다. 밀폐 박스는 벤트로 숨을 쉬고, 낮에 나간 물이 새벽 3시에 확산판 안쪽과 드라이버 기판에 막으로 돌아옵니다. 마지막은 재료입니다. 케이블 피복은 단단해지고, 차가운 상태에서 구부리면 글랜드 인서트가 축에서 벗어나며, 아크릴은 더 부서지기 쉬워서 깨뜨리는 것은 바람이 아니라 시공 중의 충격입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What actually fails at plus fifty",
+          "zh": "五十度真正会坏的是什么",
+          "ar": "ما يفشل فعلاً عند الخمسين",
+          "es": "Qué falla de verdad a cincuenta",
+          "ru": "Что на самом деле отказывает при плюс пятидесяти",
+          "de": "Was bei plus fünfzig wirklich ausfällt",
+          "fr": "Ce qui tombe vraiment en panne à plus cinquante",
+          "ja": "50 度で実際に壊れるもの",
+          "ko": "50도에서 실제로 고장 나는 것"
+        },
+        "p": {
+          "en": "A sealed sign in the sun runs well above the air temperature: the modules add heat, the box holds it, and the back plate faces the wall. That is the temperature the driver actually sees, and it is the one on no drawing. A driver rated at forty ambient and installed where it reaches sixty is being asked for more than its label, and its electrolytics pay — roughly every ten degrees halves the life that the hours figure assumed. The modules pay too: hotter junctions mean lower efficacy and faster lumen depreciation, so the face that was correct at handover is dimmer in year three at exactly the hour the customer looks at it. The hottest afternoon is also when the far end of the run is weakest, because copper resistance is at its highest just as the driver is at its lowest.",
+          "zh": "太阳下的密封灯箱，温度远高于气温：模组自己发热、箱体把热留住、背板还贴着墙。这才是电源真正看到的温度，而它通常不在这张图纸上。按四十度环境标定、装在六十度位置的电源，等于被要求超出标签能力，最后由电解电容买单——大约每高十度，寿命就按小时数假设折掉一半。模组也买单：结温更高，光效下降、光衰加快，交付时刚好的面，到第三年正好在客户看它的那个小时变暗。最热的下午也正好是线路末端最弱的时候：铜阻最高，而电源能力最低，两件事撞在同一小时。",
+          "ar": "الصندوق المحكم تحت الشمس يعمل أعلى بكثير من حرارة الهواء: الوحدات تضيف حرارة والصندوق يحتفظ بها واللوح الخلفي يواجه الجدار. هذه هي الحرارة التي يراها المشغّل فعلاً، وهي غير موجودة في أي رسم. مشغّل مُصنّف لأربعين درجة ومُركّب حيث يبلغ الستين يُطلب منه أكثر من ملصقه، ويدفع الثمن المكثفات الإلكتروليتية — كل عشر درجات تقريباً تنصّف العمر الذي افترضته ساعات التشغيل. والوحدات تدفع أيضاً: وصلة أسخن تعني كفاءة أقل وتدهوراً أسرع، فالوجه الذي كان صحيحاً عند التسليم أخفت في السنة الثالثة في الساعة التي ينظر فيها العميل بالضبط. وأحرّ بعد ظهر هو أيضاً أضعف لحظة للطرف البعيد، لأن مقاومة النحاس في أعلاها بينما المشغّل في أدناه.",
+          "es": "Una caja estanca al sol trabaja muy por encima de la temperatura del aire: los módulos añaden calor, la caja lo retiene y el fondo mira a la pared. Esa es la temperatura que ve el driver, y no está en ningún plano. Un driver nominal a cuarenta de ambiente instalado donde llega a sesenta está siendo exigido por encima de su etiqueta, y lo pagan sus electrolíticos: cada diez grados aproximadamente parten en dos la vida que suponía la cifra de horas. Los módulos también pagan: uniones más calientes significan menos eficacia y más depreciación, así que la cara correcta en la entrega está más apagada en el tercer año, justo a la hora en que el cliente la mira. Y la tarde más calurosa es también el momento más débil del extremo lejano, porque la resistencia del cobre está en su máximo cuando el driver está en su mínimo.",
+          "ru": "Герметичный короб на солнце работает много выше температуры воздуха: модули добавляют тепло, короб его держит, а задняя стенка обращена к стене. Именно эту температуру видит драйвер, и именно её нет ни на одном чертеже. Драйвер, заявленный на сорок градусов среды и поставленный туда, где доходит до шестидесяти, просят сверх этикетки, и платят за это электролиты: примерно каждые десять градусов вдвое сокращают срок, который подразумевала цифра часов. Платят и модули: горячее переход — ниже отдача и быстрее падение светового потока, поэтому лицо, верное при сдаче, тусклее на третий год ровно в тот час, когда клиент смотрит. И самый жаркий день — ещё и самый слабый момент для дальнего конца: сопротивление меди на максимуме как раз тогда, когда драйвер на минимуме.",
+          "de": "Ein geschlossenes Schild in der Sonne läuft deutlich über Lufttemperatur: Die Module heizen, der Kasten hält die Wärme, und die Rückwand zeigt zur Wand. Das ist die Temperatur, die der Treiber tatsächlich sieht, und sie steht auf keinem Plan. Ein Treiber, der für vierzig Grad Umgebung ausgelegt ist und dort sitzt, wo es sechzig werden, wird über sein Etikett hinaus beansprucht — und die Elektrolyte zahlen: rund alle zehn Grad halbieren die Lebensdauer, die die Stundenangabe voraussetzte. Auch die Module zahlen: heißere Übergänge bedeuten weniger Effizienz und schnelleren Lichtstromabbau, die bei Übergabe richtige Fläche ist im dritten Jahr genau in der Stunde dunkler, in der der Kunde hinsieht. Und der heißeste Nachmittag ist zugleich der schwächste Moment für das ferne Ende: Kupferwiderstand am höchsten, während der Treiber am niedrigsten liegt.",
+          "fr": "Un caisson fermé au soleil tourne bien au-dessus de la température de l’air : les modules chauffent, le caisson retient, et le fond regarde le mur. C’est la température que voit réellement le driver, et elle ne figure sur aucun plan. Un driver donné pour quarante ambiants et posé là où l’on atteint soixante est sollicité au-delà de son étiquette, et ce sont les électrolytiques qui paient : environ tous les dix degrés divisent par deux la durée que supposait le chiffre d’heures. Les modules paient aussi : des jonctions plus chaudes, moins d’efficacité et une dépréciation plus rapide, si bien que la face correcte à la réception est plus terne en troisième année, précisément à l’heure où le client la regarde. Et l’après-midi le plus chaud est aussi le moment le plus faible pour l’extrémité : la résistance du cuivre au maximum quand le driver est au minimum.",
+          "ja": "日射を受ける密閉看板は気温よりかなり高温で動きます。モジュールが発熱し、筐体が熱を溜め、背板は壁に面しています。それがドライバが実際に見る温度で、どの図面にも載っていません。周囲 40 度定格のドライバを 60 度になる場所に置けば、ラベルの以上の要求になり、電解コンデンサが払います。おおよそ 10 度ごとに、時間表示が前提とした寿命が半分になります。モジュールも払います。接合温度が高いほど効率が下がり光束劣化が進むので、引き渡し時に正しかった面が、3 年目の客が見る時間に暗くなります。そして最も暑い午後は遠端にとって最も弱い瞬間でもあります。銅の抵抗が最大で、ドライバが最小だからです。",
+          "ko": "햇볕 아래 밀폐 간판은 기온보다 훨씬 높게 돕니다. 모듈이 열을 더하고 박스가 열을 붙잡고 배면판은 벽을 향합니다. 그것이 드라이버가 실제로 보는 온도이고 어느 도면에도 없습니다. 주위 40도 정격 드라이버를 60도가 되는 자리에 두면 라벨 이상을 요구하는 것이고 전해 커패시터가 값을 치릅니다. 대략 10도마다 시간 표기가 전제한 수명이 절반이 됩니다. 모듈도 값을 치릅니다. 접합이 뜨거우면 효율이 떨어지고 광속 감쇠가 빨라져, 인도 때 맞았던 면이 3년 차, 고객이 보는 그 시간에 어두워집니다. 그리고 가장 더운 오후는 먼 쪽 끝에 가장 약한 순간이기도 합니다. 구리 저항이 최대일 때 드라이버는 최소이기 때문입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Check the two ends, not the average",
+          "zh": "校核两个端头，不是平均值",
+          "ar": "تحقّق من الطرفين لا من المتوسط",
+          "es": "Compruebe los dos extremos, no la media",
+          "ru": "Проверяйте два конца, а не среднее",
+          "de": "Prüfen Sie die beiden Enden, nicht den Mittelwert",
+          "fr": "Vérifiez les deux extrémités, pas la moyenne",
+          "ja": "平均ではなく両端で検証する",
+          "ko": "평균이 아니라 양 끝을 검증하십시오"
+        },
+        "p": {
+          "en": "Run the numbers twice: once at the lowest start-up temperature you are willing to promise, once at the highest box temperature you can defend. On the cold side, ask for the start-up figure in writing and, for anything outdoors, insist on a vent so the water has an exit. On the hot side, take the driver derating at the real box temperature rather than the datasheet ambient, and keep the load in the lower half of what is left. For the cable, the slight extra resistance of a hot day is already covered by the ten percent margin you should be carrying; if it is not, the run was too tight at room temperature in the first place. Then measure the same face in February and in August, and write both numbers down — that pair of readings is what settles every argument about whether the sign got dimmer or the customer got used to it.",
+          "zh": "把账算两遍：一遍在你说得出、也敢承诺的最低启动温度，一遍在你守得住的最高箱内温度。冷的那头，要书面的启动温度；户外的，坚持装透气阀，让水有出口。热的那头，按真实箱温取降额，不要按数据表上的环境温度取，然后把负载压在剩下能力的一半以下。线径这边，热天多出来的那点电阻，本来就该被十个点的余量盖过去；盖不过去，说明室温下就已经压得太紧。最后在二月和八月各测一次同一面，把两个数写下来——这一对数，就是往后所有「是不是变暗了／是不是你看习惯了」的终结者。",
+          "ar": "أجرِ الحساب مرتين: مرة عند أدنى حرارة بدء تقبل أن تعِد بها، ومرة عند أعلى حرارة صندوق تستطيع الدفاع عنها. في الجهة الباردة اطلب رقم البدء كتابةً، ولأي شيء في الخارج أصرّ على صمام تنفّس ليجد الماء مخرجاً. وفي الجهة الساخنة خذ تخفيض المشغّل عند حرارة الصندوق الحقيقية لا عند المحيط في الورقة، وأبقِ الحمل في النصف الأدنى مما يتبقى. أما الكابل فالمقاومة الزائدة قليلاً في يوم حار يغطيها هامش العشرة بالمئة الذي يجب أن تحمله؛ وإن لم يغطِها فالمسار كان مشدوداً في الغرفة أصلاً. ثم قِس الوجه نفسه في فبراير وأغسطس واكتب الرقمين — هذا الزوج هو ما يحسم كل جدال حول «هل خفت الضوء أم تعوّدت عليه».",
+          "es": "Haga la cuenta dos veces: una a la temperatura de arranque más baja que esté dispuesto a prometer, otra a la temperatura de caja más alta que pueda defender. En el lado frío, pida la cifra de arranque por escrito y, para exterior, insista en una válvula para que el agua tenga salida. En el lado caliente, tome la desclasificación del driver a la temperatura real de la caja y no al ambiente del catálogo, y deje la carga en la mitad inferior de lo que quede. Para el cable, la resistencia extra de un día caluroso ya la cubre el margen del diez por ciento que debería llevar; si no la cubre, el tramo ya iba justo a temperatura ambiente. Después mida la misma cara en febrero y en agosto y anote los dos números: ese par de lecturas cierra cualquier discusión sobre si la enseña se oscureció o el cliente se acostumbró.",
+          "ru": "Посчитайте дважды: при самой низкой температуре запуска, которую готовы обещать, и при самой высокой температуре короба, которую можете защитить. На холодной стороне просите цифру запуска письменно, а для уличных вещей настаивайте на клапане, чтобы воде было куда уйти. На горячей берите дератирование драйвера при реальной температуре короба, а не при окружающей из даташита, и держите нагрузку в нижней половине остатка. По кабелю небольшая добавка сопротивления в жаркий день уже покрыта десятипроцентным запасом, который вы должны нести; если не покрыта — трасса была тесной уже при комнатной. Затем измерьте то же лицо в феврале и в августе и запишите оба числа: эта пара и закрывает любой спор о том, потускнела вывеска или клиент привык.",
+          "de": "Rechnen Sie zweimal: bei der niedrigsten Starttemperatur, die Sie zusagen wollen, und bei der höchsten Kastentemperatur, die Sie verteidigen können. Auf der kalten Seite verlangen Sie die Startangabe schriftlich, und bei allem im Freien bestehen Sie auf einem Ventil, damit das Wasser einen Ausgang hat. Auf der heißen Seite nehmen Sie die Entlastung des Treibers bei der echten Kastentemperatur, nicht bei der Umgebung aus dem Datenblatt, und halten die Last in der unteren Hälfte des Restes. Beim Kabel ist der leichte Zusatzwiderstand eines heißen Tages von den zehn Prozent Reserve gedeckt, die Sie führen sollten; ist er es nicht, war die Strecke schon bei Raumtemperatur knapp. Messen Sie dann dieselbe Fläche im Februar und im August und schreiben Sie beide Zahlen auf — dieses Paar beendet jede Diskussion darüber, ob das Schild dunkler wurde oder der Kunde sich daran gewöhnt hat.",
+          "fr": "Faites le calcul deux fois : à la température de démarrage la plus basse que vous acceptez de promettre, et à la température de caisson la plus haute que vous pouvez défendre. Côté froid, exigez le chiffre de démarrage par écrit et, pour l’extérieur, imposez un clapet pour que l’eau ait une sortie. Côté chaud, prenez le déclassement du driver à la température réelle du caisson, pas à l’ambiante du catalogue, et gardez la charge dans la moitié basse de ce qui reste. Pour le câble, la légère résistance supplémentaire d’un jour chaud est déjà couverte par la marge de dix pour cent que vous devez garder ; sinon, la ligne était déjà juste à température ambiante. Mesurez ensuite la même face en février et en août et notez les deux chiffres : cette paire clôt toute discussion sur le point de savoir si l’enseigne a faibli ou si le client s’y est habitué.",
+          "ja": "計算は 2 回します。約束できる最も低い始動温度で 1 回、守れる最も高い筐体温度で 1 回。寒い側では始動温度を書面で求め、屋外なら水の出口としてベントを必ず付けます。暑い側では、データシートの周囲温度ではなく実際の筐体温度でドライバの低減を取り、残りの下半分に負荷を収めます。ケーブルは、暑い日のわずかな抵抗増は持つべき 1 割の余裕で吸収できます。できないなら室温ですでに厳しすぎたということです。そのうえで 2 月と 8 月に同じ面を測り、両方の数字を残します。この 1 組が「暗くなったのか、慣れたのか」の議論を終わらせます。",
+          "ko": "계산을 두 번 하십시오. 약속할 수 있는 가장 낮은 기동 온도에서 한 번, 지킬 수 있는 가장 높은 박스 온도에서 한 번. 추운 쪽은 기동 온도를 서면으로 요구하고, 옥외라면 물이 빠져나갈 벤트를 반드시 두십시오. 더운 쪽은 데이터시트의 주위 온도가 아니라 실제 박스 온도에서 드라이버 정격 하향을 적용하고, 남은 용량의 아래 절반에 부하를 두십시오. 케이블은 더운 날의 약간의 저항 증가를 마땅히 가져야 할 10퍼센트 여유로 흡수합니다. 못 하면 실온에서 이미 빡빡했습니다. 그다음 2월과 8월에 같은 면을 재서 두 숫자를 남기십시오. 이 한 쌍이 '어두워졌나, 아니면 익숙해졌나' 논쟁을 끝냅니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Copper",
+        "text": {
+          "en": "about four tenths of a percent per degree — a few percent, not a failure mode",
+          "zh": "每度约万分之四，只影响几个点，不是失效原因",
+          "ar": "نحو أربعة أعشار بالمئة لكل درجة — نقاط قليلة لا سبب عطل",
+          "es": "unas cuatro décimas por grado: unos puntos, no un modo de fallo",
+          "ru": "около четырёх десятых процента на градус — единицы процентов, не отказ",
+          "de": "etwa vier Zehntel Prozent pro Grad — wenige Prozent, kein Ausfallgrund",
+          "fr": "environ quatre dixièmes de pour cent par degré : quelques points, pas une panne",
+          "ja": "1 度あたり約 0.4 パーセント。数パーセントで、故障要因ではない",
+          "ko": "1도당 약 0.4퍼센트. 몇 퍼센트일 뿐, 고장 원인은 아님"
+        }
+      },
+      {
+        "code": "Vf",
+        "text": {
+          "en": "forward voltage falls as the junction warms — it pulls the other way",
+          "zh": "结温升高正向电压下降，方向是反的",
+          "ar": "جهد الأمام ينخفض مع سخونة الوصلة — يسحب في الاتجاه المعاكس",
+          "es": "la tensión directa baja al calentar la unión: tira al revés",
+          "ru": "прямое напряжение падает с нагревом перехода — тянет в обратную сторону",
+          "de": "Flussspannung fällt mit warmem Übergang — zieht in die Gegenrichtung",
+          "fr": "la tension directe baisse quand la jonction chauffe : elle tire à l’inverse",
+          "ja": "接合温度が上がると順方向電圧は下がる。逆向きに効く",
+          "ko": "접합이 뜨거우면 순방향 전압은 내려감. 반대 방향"
+        }
+      },
+      {
+        "code": "Cold",
+        "text": {
+          "en": "start-up temperature, not storage range — and a vent so water can leave",
+          "zh": "要启动温度不要储存温度，还要透气阀让水出去",
+          "ar": "حرارة البدء لا نطاق التخزين — وصمام تنفّس ليخرج الماء",
+          "es": "temperatura de arranque, no de almacenamiento, y una válvula de salida",
+          "ru": "температура запуска, а не хранения — и клапан, чтобы воде было куда уйти",
+          "de": "Starttemperatur, nicht Lagerbereich — und ein Ventil für das Wasser",
+          "fr": "température de démarrage, pas de stockage — et un clapet pour l’eau",
+          "ja": "保存範囲ではなく始動温度。水の出口としてのベントも",
+          "ko": "보관 범위가 아니라 기동 온도. 물이 빠질 벤트도"
+        }
+      },
+      {
+        "code": "Hot",
+        "text": {
+          "en": "derate at the real box temperature, then keep the load in the lower half",
+          "zh": "按真实箱温降额，负载压到剩下的一半以下",
+          "ar": "خفّض عند حرارة الصندوق الحقيقية ثم أبقِ الحمل في النصف الأدنى",
+          "es": "desclasifique a la temperatura real de la caja y deje la carga en la mitad baja",
+          "ru": "дератируйте при реальной температуре короба и держите нагрузку в нижней половине",
+          "de": "bei echter Kastentemperatur entlasten, dann Last in der unteren Hälfte",
+          "fr": "déclasser à la température réelle du caisson, puis charge dans la moitié basse",
+          "ja": "実際の筐体温度で低減し、負荷は下半分に",
+          "ko": "실제 박스 온도로 정격 하향, 부하는 아래 절반에"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "The far end is darker in winter — is that the voltage drop?",
+          "zh": "冬天末端更暗，是压降造成的吗？",
+          "ar": "الطرف البعيد أخفت في الشتاء — هل السبب هبوط الجهد؟",
+          "es": "El extremo está más apagado en invierno, ¿es la caída de tensión?",
+          "ru": "Зимой дальний конец темнее — это падение напряжения?",
+          "de": "Das ferne Ende ist im Winter dunkler — ist das der Spannungsabfall?",
+          "fr": "L’extrémité est plus terne en hiver : est-ce la chute de tension ?",
+          "ja": "冬に末端が暗いのは電圧降下のせいですか。",
+          "ko": "겨울에 먼 쪽이 어두운데 전압 강하 때문인가요?"
+        },
+        "a": {
+          "en": "Usually not. Cold lowers copper resistance, so the drop gets slightly better, not worse. What does get worse in winter is everything else: a dirty diffuser looks darker against a low grey sky, the driver may be starting weakly, and the eye adapts differently at dusk. Measure the far end and the near end on the same afternoon with a meter before changing anything — if both ends fell by the same proportion, the cause is upstream, not in the cable.",
+          "zh": "通常不是。天冷铜阻更低，压降是变好一点，不是变差。冬天变差的是别的：灰蒙蒙的天空下，脏了的扩散板显得更暗；电源可能启动得勉强；黄昏时人眼适应的方式也不一样。动手之前，同一个下午用仪器把远端和近端都量一遍——如果两端同比例下降，问题在上游，不在线里。",
+          "ar": "عادة لا. البرودة تخفض مقاومة النحاس فيتحسّن الهبوط قليلاً لا يسوء. الذي يسوء في الشتاء هو الباقي: ناشر متسخ يبدو أغمق أمام سماء رمادية، ومشغّل قد يبدأ ضعيفاً، والعين تتكيّف بشكل مختلف عند الغسق. قِس الطرف البعيد والقريب في العصر نفسه بجهاز قبل أن تغيّر شيئاً — فإن نزل الاثنان بالنسبة نفسها فالسبب في المنبع لا في الكابل.",
+          "es": "Normalmente no. El frío baja la resistencia del cobre, así que la caída mejora un poco, no empeora. Lo que empeora en invierno es lo demás: un difusor sucio parece más oscuro contra un cielo gris, el driver puede estar arrancando débil y el ojo se adapta distinto al anochecer. Mida el extremo y el inicio la misma tarde con un equipo antes de cambiar nada: si ambos bajaron en la misma proporción, la causa está aguas arriba, no en el cable.",
+          "ru": "Обычно нет. Холод снижает сопротивление меди, и падение немного улучшается, а не ухудшается. Зимой ухудшается остальное: грязный рассеиватель на фоне серого неба кажется темнее, драйвер может запускаться слабо, а глаз в сумерках адаптируется иначе. Измерьте дальний и ближний конец в один и тот же день прибором, прежде чем что-то менять: если оба упали одинаково, причина выше по цепи, а не в кабеле.",
+          "de": "Meist nicht. Kälte senkt den Kupferwiderstand, der Abfall wird also etwas besser, nicht schlechter. Schlechter wird im Winter alles andere: ein verschmutzter Diffusor wirkt vor grauem Himmel dunkler, der Treiber startet vielleicht schwach, und das Auge adaptiert in der Dämmerung anders. Messen Sie fernes und nahes Ende am selben Nachmittag mit einem Gerät, bevor Sie etwas ändern: Sind beide gleich stark gefallen, liegt die Ursache stromaufwärts, nicht im Kabel.",
+          "fr": "En général non. Le froid baisse la résistance du cuivre : la chute s’améliore légèrement, elle n’empire pas. Ce qui empire en hiver, c’est le reste : un diffuseur sale paraît plus sombre sur un ciel gris, le driver démarre peut-être faiblement, et l’œil s’adapte autrement au crépuscule. Mesurez l’extrémité et le début le même après-midi avec un appareil avant de changer quoi que ce soit : si les deux ont baissé dans la même proportion, la cause est en amont, pas dans le câble.",
+          "ja": "通常は違います。寒いと銅の抵抗は下がるので、電圧降下は少し良くなります。冬に悪化するのは他です。汚れた拡散板は灰色の空を背景に暗く見え、ドライバの始動が弱いこともあり、夕暮れの目の順応も違います。何かを変える前に、同じ午後に遠端と近端を測定器で測ってください。両方が同じ割合で下がっていれば、原因は上流でケーブルではありません。",
+          "ko": "보통 아닙니다. 추우면 구리 저항이 낮아져 전압 강하는 조금 좋아집니다. 겨울에 나빠지는 것은 나머지입니다. 오염된 확산판은 회색 하늘 아래 더 어두워 보이고, 드라이버가 약하게 시작할 수 있고, 해질녘 눈의 적응도 다릅니다. 무엇을 바꾸기 전에 같은 오후에 먼 쪽과 가까운 쪽을 계측기로 재십시오. 둘 다 같은 비율로 떨어졌다면 원인은 상류이고 케이블이 아닙니다."
+        }
+      },
+      {
+        "q": {
+          "en": "The driver says minus twenty — is that enough?",
+          "zh": "电源标了零下二十度，够了吗？",
+          "ar": "المشغّل مكتوب عليه عشرون تحت الصفر — هل يكفي؟",
+          "es": "El driver dice veinte bajo cero, ¿basta?",
+          "ru": "На драйвере минус двадцать — этого хватит?",
+          "de": "Der Treiber sagt minus zwanzig — reicht das?",
+          "fr": "Le driver annonce moins vingt : est-ce suffisant ?",
+          "ja": "ドライバに氷点下 20 度とあります。十分ですか。",
+          "ko": "드라이버에 영하 20도라고 되어 있는데 충분한가요?"
+        },
+        "a": {
+          "en": "Only if that is the start-up figure and the driver is new. The number on most labels is the storage or operating range, not the temperature at which it will reliably strike after two winters, and electrolytics age. For anything that has to work in an unheated space, ask for start-up in writing, keep the load modest, and mount the driver where it is least cold — away from the face, off the metal that touches the outside.",
+          "zh": "前提是那个数字是启动温度，而且电源是新的。多数标签上写的是储存或工作范围，不是两个冬天之后还能可靠点亮的温度，而电解电容是会老的。凡是要在没暖气的环境里工作的，启动温度要书面，负载别压满，电源装在相对最不冷的位置——离面板远一点，别贴着通到室外的金属。",
+          "ar": "فقط إن كان ذلك رقم البدء والمشغّل جديد. الرقم على معظم الملصقات هو نطاق التخزين أو التشغيل، لا الحرارة التي سيبدأ عندها بثقة بعد شتاءين، والمكثفات تشيخ. لأي شيء يجب أن يعمل في مكان بلا تدفئة، اطلب البدء كتابةً، وأبقِ الحمل معتدلاً، وركّب المشغّل في أقل الأماكن برودة — بعيداً عن الوجه وعن المعدن الملامس للخارج.",
+          "es": "Solo si esa es la cifra de arranque y el driver es nuevo. El número de casi todas las etiquetas es el rango de almacenamiento o de funcionamiento, no la temperatura a la que arrancará con fiabilidad tras dos inviernos, y los electrolíticos envejecen. Para algo que debe funcionar sin calefacción, pida el arranque por escrito, mantenga la carga moderada y monte el driver donde haga menos frío: lejos de la cara y del metal que toca el exterior.",
+          "ru": "Только если это цифра запуска и драйвер новый. На большинстве этикеток указан диапазон хранения или работы, а не температура, при которой он уверенно запустится после двух зим, и электролиты стареют. Для всего, что должно работать в неотапливаемом помещении, просите запуск письменно, держите нагрузку умеренной и ставьте драйвер в самое тёплое из доступных мест — подальше от лица и от металла, выходящего на улицу.",
+          "de": "Nur wenn das die Starttemperatur ist und der Treiber neu. Die Zahl auf den meisten Etiketten ist der Lager- oder Betriebsbereich, nicht die Temperatur, bei der er nach zwei Wintern zuverlässig zündet, und Elektrolyte altern. Für alles, was ohne Heizung laufen muss, verlangen Sie den Start schriftlich, halten Sie die Last moderat und montieren Sie den Treiber dort, wo es am wenigsten kalt ist — weg von der Fläche und vom Metall, das nach außen geht.",
+          "fr": "Seulement si c’est la valeur de démarrage et si le driver est neuf. Le chiffre sur la plupart des étiquettes est la plage de stockage ou de service, pas la température à laquelle il démarrera de façon fiable après deux hivers, et les électrolytiques vieillissent. Pour tout ce qui doit fonctionner sans chauffage, demandez le démarrage par écrit, gardez la charge modérée et posez le driver là où il fait le moins froid : loin de la face et du métal qui touche l’extérieur.",
+          "ja": "その数字が始動温度で、ドライバが新品である場合に限ります。多くのラベルの数字は保存範囲か動作範囲で、2 冬後に確実に点灯する温度ではありません。電解コンデンサは劣化します。暖房のない場所で使うなら、始動温度を書面で求め、負荷を控えめにし、最も寒くない位置に取り付けます。面から離し、外気に接する金属に付けないことです。",
+          "ko": "그 숫자가 기동 온도이고 드라이버가 새것일 때만입니다. 대부분 라벨의 숫자는 보관 또는 동작 범위이고, 두 겨울 뒤에 확실히 점등하는 온도가 아닙니다. 전해 커패시터는 늙습니다. 난방이 없는 곳에서 써야 한다면 기동 온도를 서면으로 받고, 부하는 적당히 두고, 가장 덜 추운 자리에 설치하십시오. 면에서 떨어지고 외부와 닿는 금속에 붙이지 마십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Why is the sign dimmest on the hottest afternoon?",
+          "zh": "为什么最热的下午反而最暗？",
+          "ar": "لماذا تكون اللافتة أخفت في أحرّ بعد ظهر؟",
+          "es": "¿Por qué la enseña está más apagada en la tarde más calurosa?",
+          "ru": "Почему вывеска тусклее всего в самый жаркий день?",
+          "de": "Warum ist das Schild am heißesten Nachmittag am dunkelsten?",
+          "fr": "Pourquoi l’enseigne est-elle la plus terne l’après-midi le plus chaud ?",
+          "ja": "なぜ最も暑い午後に一番暗くなるのですか。",
+          "ko": "왜 가장 더운 오후에 가장 어두운가요?"
+        },
+        "a": {
+          "en": "Because three things peak together: the modules are hottest and so least efficient, the copper is at its highest resistance so the far end sags most, and the driver is closest to its thermal limit, which is where some types start folding back. If the sag is visible, the fix is usually electrical rather than optical — a shorter low-voltage run, a larger conductor, or a supply placed nearer the load.",
+          "zh": "因为三件事同时到顶：模组最热、光效最低；铜阻最高、末端掉得最多；电源最接近热保护点，有些型号这时已经开始回折。如果暗得有目共睹，修法通常在电上而不是光学上——缩短低压段、加粗线径、或者把电源挪到负载旁边。",
+          "ar": "لأن ثلاثة أشياء تبلغ ذروتها معاً: الوحدات أسخن فأقل كفاءة، والنحاس في أعلى مقاومته فيسقط الطرف البعيد أكثر، والمشغّل أقرب إلى حدّه الحراري حيث تبدأ بعض الأنواع بالتراجع. وإن كان الهبوط مرئياً فالعلاج كهربائي عادة لا بصري — مسار جهد منخفض أقصر، أو موصل أكبر، أو مصدر أقرب إلى الحمل.",
+          "es": "Porque tres cosas llegan al máximo a la vez: los módulos están más calientes y por tanto son menos eficaces, el cobre está en su resistencia más alta y el extremo cae más, y el driver está cerca de su límite térmico, donde algunos tipos empiezan a reducir. Si la caída se ve, la solución suele ser eléctrica y no óptica: tramo de baja tensión más corto, conductor mayor o fuente más cerca de la carga.",
+          "ru": "Потому что три вещи достигают пика одновременно: модули самые горячие и потому наименее эффективные, медь при максимальном сопротивлении, поэтому дальний конец проседает сильнее, а драйвер ближе всего к тепловому пределу, где некоторые типы начинают снижать мощность. Если просадка видна, лечится обычно электрикой, а не оптикой: короче низковольтная трасса, больше сечение или питание ближе к нагрузке.",
+          "de": "Weil drei Dinge gleichzeitig ihren Höhepunkt erreichen: Die Module sind am heißesten und damit am wenigsten effizient, das Kupfer hat den höchsten Widerstand, also sackt das ferne Ende am meisten ab, und der Treiber ist am nächsten an seiner thermischen Grenze, wo manche Typen zurückregeln. Ist der Abfall sichtbar, ist die Lösung meist elektrisch statt optisch: kürzere Niedervoltstrecke, größerer Querschnitt oder Einspeisung näher an der Last.",
+          "fr": "Parce que trois choses culminent ensemble : les modules sont les plus chauds donc les moins efficaces, le cuivre est à sa résistance maximale donc l’extrémité chute le plus, et le driver est au plus près de sa limite thermique, où certains modèles commencent à réduire. Si la chute se voit, le remède est généralement électrique et non optique : ligne basse tension plus courte, conducteur plus gros, ou alimentation plus près de la charge.",
+          "ja": "3 つが同時にピークになるからです。モジュールが最も熱く効率が最低、銅の抵抗が最大で末端が最も落ち、ドライバが熱限界に最も近く、機種によっては出力を絞り始めます。目に見える低下なら、対処は通常、光学ではなく電気です。低圧区間を短くする、導体を太くする、電源を負荷の近くに置く。",
+          "ko": "세 가지가 동시에 정점이기 때문입니다. 모듈이 가장 뜨거워 효율이 가장 낮고, 구리 저항이 최대라 먼 쪽이 가장 많이 떨어지고, 드라이버가 열 한계에 가장 가까워 일부 형번은 출력을 줄이기 시작합니다. 눈에 보이는 저하라면 해법은 보통 광학이 아니라 전기입니다. 저압 구간을 줄이거나, 도체를 키우거나, 전원을 부하 가까이 두는 것입니다."
+        }
+      }
+    ]
+  },
+  {
+    "id": "power-supply-placement",
+    "order": 31,
+    "date": "2026-12-12",
+    "reading": 4,
+    "series": [
+      "power-supplies",
+      "led-modules"
+    ],
+    "title": {
+      "en": "Where the driver sits decides how long it lasts",
+      "zh": "电源放在哪儿，决定了它能活多久",
+      "ar": "مكان المشغّل يحدّد كم يعيش",
+      "es": "Dónde va el driver decide cuánto dura",
+      "ru": "Где стоит драйвер — тем и определяется, сколько он проживёт",
+      "de": "Wo der Treiber sitzt, entscheidet über seine Lebensdauer",
+      "fr": "L’emplacement du driver décide de sa durée de vie",
+      "ja": "ドライバの置き場所が寿命を決める",
+      "ko": "드라이버를 어디 두느냐가 수명을 정합니다"
+    },
+    "standfirst": {
+      "en": "The same driver is a five-year part in one place and a two-year part in another, and nothing about the driver changes. Placement is four decisions — how hot, how far, how it is entered, how it is serviced — and the first two pull against each other, which is why the answer is rarely 'put it in the box'.",
+      "zh": "同一个电源，放这儿是五年的件，放那儿是两年的件，电源本身一点没变。位置是四个决定——多热、多远、怎么进线、怎么修——前两个互相拉扯，所以答案很少是「就放箱子里」。",
+      "ar": "المشغّل نفسه قطعة تعيش خمس سنوات في مكان وسنتين في مكان آخر، ولا شيء فيه يتغيّر. الموقع أربعة قرارات — كم الحرارة، وكم المسافة، وكيف يدخل الكابل، وكيف يُصان — وأول قرارين يتجاذبان، ولهذا نادراً ما يكون الجواب «ضعه في الصندوق».",
+      "es": "El mismo driver es una pieza de cinco años en un sitio y de dos en otro, y del driver no cambia nada. La ubicación son cuatro decisiones —cuánto calor, cuánta distancia, cómo entra y cómo se mantiene— y las dos primeras tiran en sentidos opuestos, por eso la respuesta casi nunca es «ponlo en la caja».",
+      "ru": "Один и тот же драйвер в одном месте живёт пять лет, в другом два, и в самом драйвере ничего не меняется. Место — это четыре решения: насколько жарко, насколько далеко, как вводится кабель, как обслуживать. Первые два тянут в разные стороны, поэтому ответ редко звучит «поставь в короб».",
+      "de": "Derselbe Treiber ist an einem Ort ein Fünf-Jahre-Teil und an einem anderen ein Zwei-Jahre-Teil, ohne dass sich am Treiber etwas ändert. Der Ort sind vier Entscheidungen — wie heiß, wie weit, wie eingeführt, wie gewartet — und die ersten beiden ziehen gegeneinander, deshalb lautet die Antwort selten «in den Kasten damit».",
+      "fr": "Le même driver est une pièce de cinq ans à un endroit et de deux ans à un autre, sans que le driver change. L’emplacement, ce sont quatre décisions — la chaleur, la distance, l’entrée de câble, l’entretien — et les deux premières tirent en sens opposé, d’où une réponse rarement égale à « mets-le dans le caisson ».",
+      "ja": "同じドライバが、ある場所では 5 年、別の場所では 2 年の部品になります。ドライバ自体は何も変わっていません。設置は 4 つの判断 — どれだけ暑いか、どれだけ遠いか、どう入線するか、どう整備するか — で、最初の 2 つは互いに引っ張り合います。だから答えが「筐体に入れる」になることはほとんどありません。",
+      "ko": "같은 드라이버가 어떤 자리에서는 5년 부품, 다른 자리에서는 2년 부품이 됩니다. 드라이버 자체는 변한 것이 없습니다. 위치는 네 가지 결정입니다. 얼마나 더운가, 얼마나 먼가, 어떻게 입선하는가, 어떻게 정비하는가. 앞의 둘은 서로 당기므로 답이 '박스 안에 넣어라'인 경우는 드뭅니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Four questions, in this order",
+          "zh": "四个问题，按这个顺序问",
+          "ar": "أربعة أسئلة بهذا الترتيب",
+          "es": "Cuatro preguntas, en este orden",
+          "ru": "Четыре вопроса, в этом порядке",
+          "de": "Vier Fragen, in dieser Reihenfolge",
+          "fr": "Quatre questions, dans cet ordre",
+          "ja": "4 つの問いを、この順で",
+          "ko": "네 가지 질문, 이 순서로"
+        },
+        "p": {
+          "en": "First, what is the temperature where it will sit, in the worst week of the year. Second, how long is the low-voltage run from there to the last module, because that length is what the drop is calculated on. Third, how does the cable actually enter, and is there room for a gland and a drip loop. Fourth, can a person reach it with a screwdriver without removing the face. Answer them in that order and most placement arguments disappear; answer them in the order the drawings usually arrive, which is none, and the driver ends up wherever there was a gap.",
+          "zh": "第一，它所在的位置，一年里最热那一周是多少度。第二，从这个位置到最后一颗模组，低压线有多长，因为压降就是按这个长度算的。第三，线到底怎么进去，有没有位置装密封芯、做滴水弯。第四，人能不能不拆面板就拿螺丝刀够到它。按这个顺序回答，关于位置的大部分争论会自动消失；按图纸通常到达的顺序回答——也就是没有顺序——电源就会落在某个正好有空的地方。",
+          "ar": "أولاً، ما حرارة المكان الذي سيجلس فيه في أشدّ أسبوع في السنة. ثانياً، كم يبلغ طول مسار الجهد المنخفض من هناك إلى آخر وحدة، لأن الهبوط يُحسب على هذا الطول. ثالثاً، كيف يدخل الكابل فعلاً، وهل هناك مكان لغلاف إدخال ولانحناء تصريف. رابعاً، هل يستطيع شخص الوصول إليه بمفك دون فك الوجه. أجب بهذا الترتيب تختفِ معظم الخلافات؛ وأجب بالترتيب الذي تصل به الرسومات عادةً، أي بلا ترتيب، فينتهي المشغّل في أي فراغ وجد.",
+          "es": "Primero, qué temperatura hay donde va a ir en la semana más calurosa del año. Segundo, cuánto mide el tramo de baja tensión desde ahí hasta el último módulo, porque la caída se calcula sobre esa longitud. Tercero, cómo entra el cable de verdad y si hay sitio para un prensaestopas y un goteo. Cuarto, si una persona puede llegar con un destornillador sin desmontar la cara. Conteste en ese orden y casi todas las discusiones sobre ubicación desaparecen; conteste en el orden en que suelen llegar los planos, es decir ninguno, y el driver acabará donde había un hueco.",
+          "ru": "Первое: какая там температура в самую жаркую неделю года. Второе: какова длина низковольтной трассы оттуда до последнего модуля, потому что падение считается по этой длине. Третье: как реально входит кабель и есть ли место для ввода и drip loop. Четвёртое: дотянется ли человек отвёрткой, не снимая лицо. Ответьте в этом порядке — и большинство споров о месте исчезнет; ответьте в том порядке, в каком обычно приходят чертежи, то есть никак, — и драйвер окажется там, где была щель.",
+          "de": "Erstens: Wie heiß wird es dort in der heißesten Woche des Jahres. Zweitens: Wie lang ist die Niedervoltstrecke von dort bis zum letzten Modul, denn darauf wird der Abfall gerechnet. Drittens: Wie kommt das Kabel wirklich hinein, ist Platz für eine Verschraubung und eine Tropfschleife. Viertens: Kommt jemand mit dem Schraubendreher hin, ohne die Fläche abzunehmen. Antworten Sie in dieser Reihenfolge, und die meisten Diskussionen über den Ort erledigen sich; antworten Sie in der Reihenfolge, in der Zeichnungen meist ankommen — also in keiner —, und der Treiber landet dort, wo gerade eine Lücke war.",
+          "fr": "D’abord, quelle température fera-t-il à cet endroit la semaine la plus chaude de l’année. Ensuite, quelle longueur fait la ligne basse tension de là au dernier module, car la chute se calcule sur cette longueur. Puis, comment le câble entre réellement, et s’il y a la place pour un presse-étoupe et un égouttement. Enfin, si quelqu’un peut l’atteindre avec un tournevis sans déposer la face. Répondez dans cet ordre et la plupart des débats sur l’emplacement disparaissent ; répondez dans l’ordre où arrivent les plans, c’est-à-dire aucun, et le driver finira là où il y avait un vide.",
+          "ja": "まず、一年で最も暑い週にそこが何度になるか。次に、そこから最後のモジュールまでの低圧区間の長さ。電圧降下はこの長さで計算します。次に、ケーブルが実際どう入るか、グランドと水切りを置く余地があるか。最後に、面を外さずにドライバーが届くか。この順で答えば、設置場所の議論はほぼ消えます。図面が届く順、つまり順序なしで答えると、ドライバは空いた隙間に収まります。",
+          "ko": "먼저 연중 가장 더운 주에 그 자리가 몇 도인가. 다음으로 그 자리에서 마지막 모듈까지 저압 구간의 길이. 전압 강하는 이 길이로 계산합니다. 다음으로 케이블이 실제로 어떻게 들어가는가, 글랜드와 물끊기 루프를 둘 자리가 있는가. 마지막으로 면을 떼지 않고 드라이버가 닿는가. 이 순서로 답하면 설치 위치 논쟁은 거의 사라집니다. 도면이 오는 순서, 즉 무순서로 답하면 드라이버는 빈틈에 들어갑니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Inside: short cable, hot air",
+          "zh": "放箱内：线短，但气热",
+          "ar": "في الداخل: كابل قصير وهواء ساخن",
+          "es": "Dentro: cable corto, aire caliente",
+          "ru": "Внутри: короткий кабель, горячий воздух",
+          "de": "Innen: kurzes Kabel, heiße Luft",
+          "fr": "Dedans : câble court, air chaud",
+          "ja": "筐体内：線は短いが空気が熱い",
+          "ko": "박스 안: 케이블은 짧고 공기는 뜨겁습니다"
+        },
+        "p": {
+          "en": "Inside wins on the electrical side: the low-voltage run is as short as it can be, so the drop is small and the far end matches the near end. Inside loses on heat. A sealed box has no airflow, every watt the driver wastes becomes heat inside the same box that is already holding the module heat and absorbing sun on the back plate, and the temperature the driver sees can sit well above the air temperature the datasheet quotes. Two habits keep this honest: derate at the box temperature rather than at ambient, and do not fill the box — a driver mounted flat against a warm back plate, with its terminals pointing up, is being asked to last. If the box is small enough that the driver touches the modules' heat, it belongs outside.",
+          "zh": "箱内在电上赢：低压段短到不能再短，压降小，末端和近端对得上。箱内在热上输。密封箱没有气流，电源浪费的每一瓦都变成同一个箱里的热，而这个箱里已经有模组的热、背板还在吸太阳，所以电源看到的温度可以远高于数据表上的环境温度。两个习惯能让这笔账诚实：按箱温降额，不按环境温度；不要塞满——贴着热背板平装、接线端子朝上，等于要求它早点坏。如果箱小到电源能碰到模组的热区，那它就该在外面。",
+          "ar": "الداخل يفوز كهربائياً: مسار الجهد المنخفض أقصر ما يمكن، فالهبوط صغير والطرف البعيد يطابق القريب. ويخسر حرارياً. الصندوق المحكم بلا تدفق هواء، وكل واط يهدره المشغّل يصبح حرارة في الصندوق نفسه الذي يحمل حرارة الوحدات ويمتص الشمس على لوحه الخلفي، فالحرارة التي يراها المشغّل قد تكون أعلى بكثير من المحيط في الورقة. عادتان تُبقيان الحساب صادقاً: خفّض عند حرارة الصندوق لا عند المحيط، ولا تملأ الصندوق — مشغّل مسطّح على لوح دافئ وأطرافه إلى الأعلى يُطلب منه أن يعيش. وإن كان الصندوق صغيراً حتى يلامس المشغّل حرارة الوحدات، فمكانه الخارج.",
+          "es": "Dentro gana en lo eléctrico: el tramo de baja tensión es lo más corto posible, la caída es pequeña y el extremo coincide con el inicio. Dentro pierde en calor. Una caja estanca no tiene flujo de aire, cada vatio que el driver desperdicia se convierte en calor dentro de la misma caja que ya retiene el calor de los módulos y absorbe sol en el fondo, y la temperatura que ve el driver puede quedar muy por encima de la ambiente del catálogo. Dos costumbres mantienen esto honesto: desclasificar a la temperatura de la caja y no llenarla; un driver plano contra un fondo caliente y con los bornes hacia arriba está siendo exigido. Si la caja es tan pequeña que el driver toca el calor de los módulos, su sitio es fuera.",
+          "ru": "Внутри выигрыш по электрике: низковольтная трасса максимально короткая, падение маленькое, дальний конец совпадает с ближним. Внутри проигрыш по теплу. В герметичном коробе нет потока воздуха, каждый ватт потерь драйвера становится теплом в том же коробе, который уже держит тепло модулей и ловит солнце на задней стенке, и температура, которую видит драйвер, может быть куда выше окружающей из даташита. Две привычки держат расчёт честным: дератировать по температуре короба, а не по окружающей, и не набивать короб — драйвер плашмя на тёплой стенке и клеммами вверх просят жить подольше. Если короб так мал, что драйвер касается тепла модулей, его место снаружи.",
+          "de": "Innen gewinnt elektrisch: die Niedervoltstrecke ist so kurz wie möglich, der Abfall klein, fernes und nahes Ende passen zusammen. Innen verliert thermisch. Ein geschlossener Kasten hat keine Luftströmung, jedes Watt Verlust des Treibers wird Wärme in genau dem Kasten, der schon Modulwärme hält und auf der Rückwand Sonne aufnimmt, und die Temperatur, die der Treiber sieht, kann deutlich über der Umgebung aus dem Datenblatt liegen. Zwei Gewohnheiten halten das ehrlich: bei Kastentemperatur entlasten statt bei Umgebung, und den Kasten nicht füllen — ein Treiber flach auf warmer Rückwand mit Klemmen nach oben wird über seine Verhältnisse beansprucht. Ist der Kasten so klein, dass der Treiber die Modulwärme berührt, gehört er nach draußen.",
+          "fr": "Dedans gagne sur l’électrique : la ligne basse tension est aussi courte que possible, la chute est faible et l’extrémité correspond au début. Dedans perd sur la chaleur. Un caisson fermé n’a aucun flux d’air, chaque watt perdu par le driver devient de la chaleur dans le caisson qui retient déjà celle des modules et prend le soleil sur son fond, et la température que voit le driver peut dépasser largement l’ambiante du catalogue. Deux habitudes gardent cela honnête : déclasser à la température du caisson et ne pas le remplir — un driver à plat contre un fond chaud, bornes vers le haut, est sollicité au-delà de son dû. Si le caisson est si petit que le driver touche la chaleur des modules, sa place est dehors.",
+          "ja": "筐体内は電気的に有利です。低圧区間を最短にできるので電圧降下が小さく、末端と手元が一致します。熱では不利です。密閉筐体には気流がなく、ドライバの損失ワットはすべて、すでにモジュールの熱を抱え背板で日射を受ける同じ筐体の熱になります。ドライバが見る温度は、データシートの周囲温度を大きく超え得ます。2 つの習慣で正直に保てます。周囲ではなく筐体温度で低減する。筐体を詰めない。暖かい背板に平らに付け、端子を上に向けたドライバは過剰に要求されています。筐体が小さくドライバがモジュールの熱に触れるなら、外に置くべきです。",
+          "ko": "박스 안은 전기적으로 유리합니다. 저압 구간을 최단으로 두어 강하가 작고 먼 쪽과 가까운 쪽이 일치합니다. 열에서는 불리합니다. 밀폐 박스에는 기류가 없고, 드라이버가 버리는 모든 와트는 이미 모듈 열을 머금고 배면판으로 햇볕을 받는 같은 박스의 열이 됩니다. 드라이버가 보는 온도는 데이터시트의 주위 온도를 크게 넘을 수 있습니다. 두 가지 습관이 계산을 정직하게 유지합니다. 주위가 아니라 박스 온도로 정격을 낮추고, 박스를 채우지 않습니다. 따뜻한 배면판에 납작하게 붙이고 단자를 위로 둔 드라이버는 과하게 요구받고 있습니다. 박스가 작아 드라이버가 모듈 열에 닿는다면 밖이 제자리입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Outside: cool air, longer cable",
+          "zh": "放箱外：气凉，但线变长",
+          "ar": "في الخارج: هواء بارد وكابل أطول",
+          "es": "Fuera: aire fresco, cable más largo",
+          "ru": "Снаружи: прохладный воздух, длинный кабель",
+          "de": "Außen: kühle Luft, längeres Kabel",
+          "fr": "Dehors : air frais, câble plus long",
+          "ja": "筐体外：空気は涼しいが線が長い",
+          "ko": "박스 밖: 공기는 서늘하고 케이블은 깁니다"
+        },
+        "p": {
+          "en": "Moving the driver out buys temperature and pays in copper. That extra length goes into the same sum as the original run, so a placement decision made for thermal reasons can quietly turn a four percent drop into eight. Recalculate with the new total length, not by adding a guessed margin. Then give the enclosure what the box used to give it: a rating at least matching the sign, a sun shield with air behind it rather than a lid laid flat on top, glands entering from below with a drip loop, and fixings that hold the weight of the cable as well. A driver on a wall with its cable hanging from the terminals is a warranty claim with a date on it.",
+          "zh": "把电源挪出去，换来温度，付出铜。多出来的长度要加进原来那段的总长里一起算，所以一个为了散热做的决定，可能悄悄把四个点的压降变成八个点。要用新的总长重算，而不是拍一个余量加上去。然后把它原来在箱里得到的东西补给它：防护等级至少与灯箱同级；遮阳罩要留出背后通风，别把盖子平扣在上面；进线口从下方进并做滴水弯；固定件要能承住线的重量。电源挂在墙上、线全吊在端子上，就是一张写着日期的索赔单。",
+          "ar": "نقل المشغّل إلى الخارج يشتري الحرارة ويدفع نحاساً. الطول الإضافي يدخل في المجموع نفسه مع المسار الأصلي، فقرار مكاني اتُّخذ حرارياً قد يحوّل هبوطاً بأربعة بالمئة إلى ثمانية بهدوء. أعد الحساب بالطول الكلي الجديد لا بإضافة هامش مُخمَّن. ثم أعطِ العلبة ما كان الصندوق يعطيه: تصنيفاً لا يقل عن اللافتة، ومظلة شمس خلفها هواء لا غطاءً مسطّحاً فوقها، وأغلفة إدخال من الأسفل مع انحناء تصريف، وتثبيتاً يحمل وزن الكابل أيضاً. مشغّل على حائط وكابله معلّق من أطرافه مطالبةٌ بتاريخ.",
+          "es": "Sacar el driver compra temperatura y paga en cobre. Esa longitud extra entra en la misma suma que el tramo original, así que una decisión tomada por calor puede convertir en silencio una caída del cuatro por ciento en ocho. Recalcule con la longitud total nueva, no añadiendo un margen supuesto. Luego dele al envolvente lo que antes daba la caja: un grado de protección al menos igual al de la enseña, un parasol con aire detrás en vez de una tapa plana encima, prensaestopas por abajo con goteo, y fijaciones que aguanten también el peso del cable. Un driver en una pared con el cable colgando de los bornes es una reclamación con fecha.",
+          "ru": "Вынос драйвера покупает температуру и оплачивается медью. Добавочная длина входит в ту же сумму, что и исходная трасса, поэтому решение, принятое по теплу, может тихо превратить четыре процента падения в восемь. Пересчитайте по новой полной длине, а не добавляя придуманный запас. Затем дайте боксу то, что раньше давал короб: степень защиты не ниже вывески, солнечный козырёк с воздухом за ним, а не крышку плашмя сверху, вводы снизу с drip loop и крепёж, который держит и вес кабеля. Драйвер на стене с кабелем, висящим на клеммах, — это претензия с датой.",
+          "de": "Der Auszug des Treibers kauft Temperatur und zahlt mit Kupfer. Die Zusatzlänge geht in dieselbe Summe wie die ursprüngliche Strecke, ein thermisch begründeter Entschluss kann also leise vier Prozent Abfall zu acht machen. Rechnen Sie mit der neuen Gesamtlänge, nicht mit einer geschätzten Reserve. Dann geben Sie dem Gehäuse, was der Kasten vorher gab: eine Schutzart mindestens wie das Schild, ein Sonnendach mit Luft dahinter statt eines flach aufgelegten Deckels, Verschraubungen von unten mit Tropfschleife und Befestigungen, die auch das Kabelgewicht tragen. Ein Treiber an der Wand mit am Klemmenblock hängendem Kabel ist eine Reklamation mit Datum.",
+          "fr": "Sortir le driver achète de la température et paie en cuivre. Cette longueur supplémentaire entre dans la même somme que la ligne d’origine : une décision prise pour la chaleur peut transformer sans bruit une chute de quatre pour cent en huit. Recalculez avec la longueur totale nouvelle, pas en ajoutant une marge supposée. Puis donnez au coffret ce que le caisson donnait : un indice de protection au moins égal à celui de l’enseigne, un pare-soleil avec de l’air derrière plutôt qu’un couvercle posé à plat, des presse-étoupes par le bas avec égouttement, et des fixations qui portent aussi le poids du câble. Un driver au mur avec son câble pendu aux bornes est une réclamation avec une date.",
+          "ja": "ドライバを外に出すと温度を買い、銅で払います。増えた長さは元の区間と同じ式に入るので、熱の理由で決めた配置が、4 パーセントの降下を静かに 8 パーセントへ変え得ます。推測の余裕を足すのではなく、新しい全長で計算し直してください。そして筐体が与えていたものを与えます。看板と同等以上の保護等級、上に平らな蓋ではなく背後に空気を通す日除け、下からのグランドと水切り、ケーブル重量も支える固定。壁のドライバから端子にぶら下がるケーブルは、日付の入ったクレームです。",
+          "ko": "드라이버를 밖으로 내보내면 온도를 사고 구리로 값을 치릅니다. 늘어난 길이는 원래 구간과 같은 식에 들어가므로, 열 때문에 내린 결정이 4퍼센트 강하를 조용히 8퍼센트로 바꿀 수 있습니다. 추정 여유를 더하지 말고 새 총 길이로 다시 계산하십시오. 그리고 박스가 주던 것을 함체에 주십시오. 간판과 같거나 높은 보호등급, 위에 납작한 뚜껑이 아니라 뒤로 공기가 통하는 차양, 아래에서 들어오는 글랜드와 물끊기, 케이블 무게도 버티는 고정. 벽에 붙은 드라이버에서 단자에 매달린 케이블은 날짜가 적힌 클레임입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What both the inspector and the technician want",
+          "zh": "验收的和维修的，要的是同一件东西",
+          "ar": "ما يريده المفتّش والفني معاً",
+          "es": "Lo que quieren el inspector y el técnico",
+          "ru": "Что нужно и инспектору, и технику",
+          "de": "Was Prüfer und Techniker beide wollen",
+          "fr": "Ce que veulent l’inspecteur et le technicien",
+          "ja": "検査する人と直す人が同じものを求める",
+          "ko": "검사하는 사람과 고치는 사람이 같이 원하는 것"
+        },
+        "p": {
+          "en": "A supply that can be isolated, marked and reached. Isolated: a switch or a breaker that kills the low-voltage side without killing the street, and that is not behind a locked door nobody has the key to. Marked: a label on the enclosure saying what it feeds, at what voltage, and where the circuit starts. Reached: enough slack to pull the driver out and put a meter on its terminals without holding it in the air, and a mounting that comes off with two screws. Add a wiring diagram inside the lid, and one spare driver on the shelf for anything that is more than an hour away. None of this is engineering; all of it is the difference between a repair and a removal.",
+          "zh": "一个能断电、能被标识、能被够到的电源。能断电：一个开关或断路器，只切低压侧，不切整条街，而且不在没人有钥匙的锁着的门后面。能标识：箱体上一张标签，写清它给谁供电、多少伏、回路从哪开始。能够到：留出足够的余线，能把电源抽出来、把表笔搭在端子上，而不用一只手举着它；固定方式两颗螺丝就能拆下。再加两样：箱盖内侧一张接线图；对于一小时车程以外的项目，货架上备一只电源。这些都不是技术，但全是「修一次」和「拆一次」的区别。",
+          "ar": "مصدر يمكن فصله ووسمه والوصول إليه. الفصل: مفتاح أو قاطع يقطع جهة الجهد المنخفض دون أن يقطع الشارع، وليس خلف باب مقفل لا يملك أحد مفتاحه. الوسم: ملصق على العلبة يقول ماذا يغذي وبأي جهد ومن أين يبدأ الخط. الوصول: طول كافٍ لسحب المشغّل ووضع جهاز على أطرافه دون حمله في الهواء، وتثبيت يُفك ببرغيين. أضف مخطط توصيل داخل الغطاء، ومشغّلاً احتياطياً على الرف لأي موقع يبعد أكثر من ساعة. لا شيء من هذا هندسة؛ كله الفرق بين إصلاح وإزالة.",
+          "es": "Una fuente que se pueda aislar, rotular y alcanzar. Aislar: un interruptor o un automático que corte el lado de baja tensión sin cortar la calle, y que no esté tras una puerta cerrada cuya llave no tiene nadie. Rotular: una etiqueta en el envolvente que diga qué alimenta, a qué tensión y dónde empieza el circuito. Alcanzar: holgura suficiente para sacar el driver y poner un polímetro en sus bornes sin sujetarlo en el aire, y una fijación que salga con dos tornillos. Añada un esquema dentro de la tapa y un driver de repuesto en el almacén para todo lo que esté a más de una hora. Nada de esto es ingeniería; todo esto es la diferencia entre una reparación y un desmontaje.",
+          "ru": "Питание, которое можно отключить, подписать и достать. Отключить: выключатель или автомат, снимающий низковольтную сторону, не гасящий улицу, и не за запертой дверью, ключа от которой ни у кого нет. Подписать: ярлык на боксе — что питает, при каком напряжении, где начинается цепь. Достать: запас длины, чтобы вынуть драйвер и поставить щупы на клеммы, не держа его на весу, и крепление, снимающееся двумя винтами. Добавьте схему внутри крышки и один запасной драйвер на полке для всего, что дальше часа пути. Ничего из этого не инженерия; всё это разница между ремонтом и демонтажом.",
+          "de": "Eine Einspeisung, die man trennen, kennzeichnen und erreichen kann. Trennen: ein Schalter oder Automat, der die Niedervoltseite abschaltet, ohne die Straße abzuschalten, und nicht hinter einer verschlossenen Tür ohne Schlüssel liegt. Kennzeichnen: ein Etikett am Gehäuse — was es versorgt, bei welcher Spannung, wo der Kreis beginnt. Erreichen: genug Lose, um den Treiber herauszuziehen und ein Messgerät an die Klemmen zu legen, ohne ihn in der Luft zu halten, und eine Befestigung, die mit zwei Schrauben abgeht. Dazu ein Schaltplan im Deckel und ein Ersatztreiber im Regal für alles, was mehr als eine Stunde entfernt ist. Nichts davon ist Ingenieurskunst; alles davon ist der Unterschied zwischen Reparatur und Ausbau.",
+          "fr": "Une alimentation que l’on peut couper, repérer et atteindre. Couper : un interrupteur ou un disjoncteur qui coupe le côté basse tension sans couper la rue, et qui n’est pas derrière une porte fermée dont personne n’a la clé. Repérer : une étiquette sur le coffret — ce qu’il alimente, à quelle tension, où commence le circuit. Atteindre : assez de mou pour sortir le driver et poser un multimètre sur ses bornes sans le tenir en l’air, et une fixation qui part avec deux vis. Ajoutez un schéma dans le couvercle et un driver de rechange en stock pour tout ce qui est à plus d’une heure. Rien de tout cela n’est de l’ingénierie ; tout cela fait la différence entre une réparation et un démontage.",
+          "ja": "切り離せて、表示され、手が届く電源。切り離し：街路灯を落とさず低圧側だけを切るスイッチかブレーカで、誰も鍵を持たない施錠扉の奥にないこと。表示：筐体に、何に給電し、何ボルトで、回路がどこから始まるかを書いたラベル。到達：ドライバを引き出し、空中に持たずに端子へテスタを当てられる余長、2 本のねじで外れる固定。蓋の内側に結線図、1 時間以上離れた現場には予備ドライバを 1 台。どれも工学ではありませんが、修理と撤去の差になります。",
+          "ko": "분리되고 표시되고 손이 닿는 전원. 분리: 거리 조명을 끄지 않고 저압 측만 끊는 스위치나 차단기, 아무도 열쇠가 없는 잠긴 문 뒤가 아닌 것. 표시: 함체에 무엇에 전원을 주고, 몇 볼트이며, 회로가 어디서 시작하는지 적은 라벨. 도달: 드라이버를 빼내 공중에 들지 않고 단자에 테스터를 댈 수 있는 여유, 나사 두 개로 떼는 고정. 뚜껑 안쪽 결선도, 1시간 이상 떨어진 현장에는 예비 드라이버 한 대. 어느 것도 공학은 아니지만 수리와 철거의 차이입니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Ambient",
+        "text": {
+          "en": "the box temperature in the worst week, not the datasheet ambient",
+          "zh": "按最热那一周的箱温，不按数据表的环境温度",
+          "ar": "حرارة الصندوق في أشدّ أسبوع، لا المحيط في الورقة",
+          "es": "la temperatura de la caja en la peor semana, no la ambiente del catálogo",
+          "ru": "температура короба в худшую неделю, а не окружающая из даташита",
+          "de": "die Kastentemperatur in der schlechtesten Woche, nicht die Umgebung",
+          "fr": "la température du caisson la pire semaine, pas l’ambiante du catalogue",
+          "ja": "最悪の週の筐体温度。データシートの周囲温度ではない",
+          "ko": "가장 나쁜 주의 박스 온도. 데이터시트 주위 온도가 아님"
+        }
+      },
+      {
+        "code": "Reach",
+        "text": {
+          "en": "low-voltage length is recalculated every time the driver moves",
+          "zh": "电源每挪一次，低压长度都要重算",
+          "ar": "طول الجهد المنخفض يُعاد حسابه كلما انتقل المشغّل",
+          "es": "la longitud de baja tensión se recalcula cada vez que el driver se mueve",
+          "ru": "длину низковольтной трассы пересчитывают при каждом переносе драйвера",
+          "de": "die Niedervoltlänge wird bei jedem Umzug des Treibers neu gerechnet",
+          "fr": "la longueur basse tension se recalcule à chaque déplacement du driver",
+          "ja": "ドライバを動かすたび低圧長を再計算する",
+          "ko": "드라이버를 옮길 때마다 저압 길이를 재계산"
+        }
+      },
+      {
+        "code": "Gland",
+        "text": {
+          "en": "entries from below, with a drip loop and a vent that works",
+          "zh": "从下方进线，做滴水弯，透气阀要真能用",
+          "ar": "إدخال من الأسفل مع انحناء تصريف وصمام يعمل",
+          "es": "entradas por abajo, con goteo y una válvula que funcione",
+          "ru": "вводы снизу, с drip loop и работающим клапаном",
+          "de": "Einführungen von unten, mit Tropfschleife und funktionierendem Ventil",
+          "fr": "entrées par le bas, avec égouttement et un clapet qui marche",
+          "ja": "下からの入線、水切り、機能するベント",
+          "ko": "아래쪽 입선, 물끊기, 실제로 작동하는 벤트"
+        }
+      },
+      {
+        "code": "Service",
+        "text": {
+          "en": "isolate, label, reach with a meter — or it will be cut out",
+          "zh": "能断电、能标识、能搭表，否则只会被整体拆掉",
+          "ar": "افصل ووسم وصل بجهاز — وإلا سيُقطع",
+          "es": "aislar, rotular, llegar con polímetro, o se cortará",
+          "ru": "отключить, подписать, дотянуться щупами — иначе просто вырежут",
+          "de": "trennen, kennzeichnen, mit Messgerät erreichen — sonst wird es rausgeschnitten",
+          "fr": "couper, repérer, atteindre au multimètre — sinon ce sera découpé",
+          "ja": "切り離し・表示・テスタが届く。でなければ切られます",
+          "ko": "분리·표시·테스터 도달. 아니면 잘려 나갑니다"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can the driver go inside the sign box?",
+          "zh": "电源能放进灯箱里吗？",
+          "ar": "هل يدخل المشغّل داخل صندوق اللافتة؟",
+          "es": "¿Puede ir el driver dentro de la caja?",
+          "ru": "Драйвер можно поставить внутрь короба?",
+          "de": "Darf der Treiber in den Kasten?",
+          "fr": "Le driver peut-il aller dans le caisson ?",
+          "ja": "ドライバは筐体の中に入れられますか。",
+          "ko": "드라이버를 간판 박스 안에 넣어도 되나요?"
+        },
+        "a": {
+          "en": "Yes, if you derate for the box temperature, leave the driver out of the modules' heat and mount it so air can move past it. No, if the box is sealed, small and already full — a driver that size in that space is being asked to fail early, and moving it outside costs less than the second visit. The decision is a temperature reading, not a preference.",
+          "zh": "可以，前提是按箱温降额、不让它待在模组的热区、并且装法能让空气从它旁边过。不可以，如果箱体密封、又小、又已经塞满——那个体积的电源放在那个空间里，就是被要求早坏，挪出去的成本比跑第二趟低。这件事取决于一个温度读数，不是口味。",
+          "ar": "نعم، إن خفّضت الحمل عند حرارة الصندوق، وأبعدت المشغّل عن حرارة الوحدات، وركّبته بحيث يمر الهواء بجانبه. ولا، إن كان الصندوق محكماً وصغيراً وممتلئاً — مشغّل بهذا الحجم في ذلك الحيّز مطلوب منه أن يفشل مبكراً، ونقله للخارج أرخص من زيارة ثانية. القرار قراءة حرارة لا تفضيل.",
+          "es": "Sí, si desclasifica por la temperatura de la caja, lo saca del calor de los módulos y lo monta de forma que el aire pase a su lado. No, si la caja es estanca, pequeña y ya está llena: un driver de ese tamaño en ese hueco está siendo invitado a fallar pronto, y sacarlo cuesta menos que la segunda visita. La decisión es una lectura de temperatura, no una preferencia.",
+          "ru": "Да, если дератировать по температуре короба, не оставлять драйвер в тепле модулей и ставить так, чтобы воздух проходил мимо. Нет, если короб герметичный, маленький и уже полный: драйвер такого размера в таком объёме приглашают отказать пораньше, и вынести его дешевле второго выезда. Решение — это показание температуры, а не вкус.",
+          "de": "Ja, wenn Sie bei Kastentemperatur entlasten, den Treiber aus der Modulwärme heraushalten und so montieren, dass Luft vorbeikommt. Nein, wenn der Kasten geschlossen, klein und schon voll ist — ein Treiber dieser Größe in diesem Raum wird zum frühen Ausfall eingeladen, und ihn hinauszusetzen kostet weniger als der zweite Besuch. Die Entscheidung ist ein Temperaturwert, keine Vorliebe.",
+          "fr": "Oui, si vous déclassez à la température du caisson, sortez le driver de la chaleur des modules et le montez pour que l’air passe à côté. Non, si le caisson est fermé, petit et déjà plein : un driver de cette taille dans ce volume est invité à tomber tôt, et le sortir coûte moins qu’une seconde visite. La décision est une lecture de température, pas une préférence.",
+          "ja": "条件付きで可能です。筐体温度で低減し、モジュールの熱から離し、空気が通るように取り付けること。密閉・小型・満杯なら不可です。その容積にそのサイズのドライバは早期故障を招き、外に出す方が再訪問より安く済みます。判断は温度の実測値で、好みではありません。",
+          "ko": "가능합니다. 박스 온도로 정격을 낮추고, 모듈 열에서 떼고, 공기가 지나가게 설치할 때입니다. 밀폐·소형·만재라면 불가합니다. 그 부피에 그 크기 드라이버는 조기 고장을 초대하고, 밖으로 빼는 편이 재방문보다 쌉니다. 판단은 온도 실측값이지 취향이 아닙니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can it go on the roof?",
+          "zh": "能放到屋顶上吗？",
+          "ar": "هل يمكن وضعه على السطح؟",
+          "es": "¿Se puede poner en la azotea?",
+          "ru": "Можно поставить на крышу?",
+          "de": "Kann er aufs Dach?",
+          "fr": "Peut-il aller sur le toit ?",
+          "ja": "屋上に置けますか。",
+          "ko": "옥상에 둘 수 있나요?"
+        },
+        "a": {
+          "en": "It can, and roofs are among the hottest places a driver ever gets installed: full sun, no shade, and a surface that stores heat into the evening. If there is no alternative, use a shielded enclosure with air behind and above it, keep the load low, and plan the low-voltage run and its drop on the real length — a roof position usually adds tens of metres. Also check who is allowed up there, because a driver nobody can reach is a driver nobody will maintain.",
+          "zh": "能，而屋顶恰好是电源最热的落脚点之一：全天暴晒、没有遮挡、屋面到傍晚还在放热。如果实在没别的办法，用带遮阳的箱体，背后和上方都要留空气，负载压低，低压长度和压降按真实长度算——屋顶位置通常要多出几十米。还要确认谁有权限上去，因为没人够得到的电源，等于没人维护的电源。",
+          "ar": "يمكن، والأسطح من أحرّ أماكن تركيب المشغّلات: شمس كاملة بلا ظل وسطح يخزّن الحرارة إلى المساء. وإن لم يكن هناك بديل، استخدم علبة مظللة بخلفها وفوقها هواء، وأبقِ الحمل منخفضاً، واحسب مسار الجهد المنخفض وهبوطه بالطول الحقيقي — فموقع السطح يضيف عادة عشرات الأمتار. وتحقّق أيضاً من يملك حق الصعود، لأن مشغّلاً لا يصل إليه أحد لا يصونه أحد.",
+          "es": "Puede, y las azoteas están entre los sitios más calientes donde se instala un driver: sol pleno, sin sombra y una superficie que guarda calor hasta la tarde. Si no hay alternativa, use un envolvente con parasol y aire detrás y arriba, mantenga la carga baja y calcule el tramo de baja tensión y su caída con la longitud real: una posición en azotea suele añadir decenas de metros. Compruebe también quién puede subir, porque un driver que nadie alcanza es un driver que nadie mantiene.",
+          "ru": "Можно, и крыша — одно из самых жарких мест, куда вообще ставят драйвер: полное солнце, никакой тени и поверхность, отдающая тепло до вечера. Если выбора нет, берите бокс с козырьком и воздухом за и над ним, держите нагрузку низкой и считайте низковольтную трассу и её падение по реальной длине — крыша обычно добавляет десятки метров. И проверьте, кому туда можно, потому что драйвер, до которого никто не доберётся, никто и не обслуживает.",
+          "de": "Er kann, und Dächer gehören zu den heißesten Orten, an denen ein Treiber je montiert wird: volle Sonne, kein Schatten und eine Fläche, die Wärme bis in den Abend speichert. Ohne Alternative: ein Gehäuse mit Sonnendach und Luft dahinter und darüber, Last niedrig halten, Niedervoltstrecke und Abfall mit der echten Länge rechnen — ein Dachplatz addiert meist Dutzende Meter. Prüfen Sie auch, wer hinauf darf, denn ein Treiber, den niemand erreicht, wird von niemandem gewartet.",
+          "fr": "Il peut, et les toits comptent parmi les endroits les plus chauds où l’on installe un driver : plein soleil, aucune ombre et une surface qui stocke la chaleur jusqu’au soir. Sans autre choix, prenez un coffret avec pare-soleil et de l’air derrière et au-dessus, gardez la charge basse et calculez la ligne basse tension et sa chute sur la longueur réelle : une position en toiture ajoute souvent des dizaines de mètres. Vérifiez aussi qui a le droit d’y monter, car un driver que personne n’atteint n’est entretenu par personne.",
+          "ja": "可能ですが、屋上はドライバ設置場所として最も暑い部類です。全日射、日陰なし、夕方まで熱を蓄える面。他に選択肢がなければ、背後と上方に空気を通す日除け付きの箱、低めの負荷、実長での低圧区間と降下の計算が必要です。屋上はしばしば数十メートルを追加します。誰が上がれるかも確認してください。誰も届かないドライバは誰も保守しません。",
+          "ko": "가능하지만 옥상은 드라이버 설치 장소 중 가장 더운 축입니다. 하루 종일 직사광, 그늘 없음, 저녁까지 열을 저장하는 면. 대안이 없으면 뒤와 위로 공기가 통하는 차양 함체를 쓰고, 부하를 낮추고, 저압 구간과 강하를 실제 길이로 계산하십시오. 옥상은 대개 수십 미터를 더합니다. 누가 올라갈 수 있는지도 확인하십시오. 아무도 닿지 못하는 드라이버는 아무도 정비하지 않습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I run mains out instead of a long low-voltage cable?",
+          "zh": "能不能改拉 220V，而不是拉长低压线？",
+          "ar": "هل أسحب الجهد العالي بدل كابل جهد منخفض طويل؟",
+          "es": "¿Puedo llevar 230 V en vez de un cable de baja tensión largo?",
+          "ru": "Можно протянуть 220 В вместо длинного низковольтного кабеля?",
+          "de": "Kann ich stattdessen 230 V hinausführen statt eines langen Niedervoltkabels?",
+          "fr": "Puis-je tirer du 230 V au lieu d’un long câble basse tension ?",
+          "ja": "長い低圧ケーブルの代わりに 100 V／200 V を引けますか。",
+          "ko": "긴 저압 케이블 대신 220V를 끌 수 있나요?"
+        },
+        "a": {
+          "en": "Often yes, and it is usually the cheaper answer at distance, because the drop over a long run at mains voltage is negligible in comparison. What it buys in copper it pays in responsibility: the cable, its protection, its isolation and the enclosure all have to meet the local rules for mains outdoors, and the work is no longer something a sign fitter can sign off alone. Keep the driver near the sign, keep the mains run short enough to be inspected, and never mix the two voltages in one enclosure without a barrier and a label.",
+          "zh": "通常可以，而且在远距离上常常更便宜，因为同样长度下，220V 的压降小到可以忽略。它在铜上省下的，要在责任上还回去：线、保护、隔离、箱体都要符合当地对户外市电的规定，而且这部分工作不再是灯箱安装工一个人能签字的。电源留在灯箱附近，市电段短到能被检查，并且永远不要在一个箱体里混两种电压却没有隔板和标识。",
+          "ar": "غالباً نعم، وهو عادة أرخص عند المسافات، لأن الهبوط على مسار طويل بجهد الشبكة يُهمَل بالمقارنة. لكن ما يوفره في النحاس يدفعه مسؤولية: الكابل وحمايته وفصله والعلبة كلها يجب أن تطابق قواعد الجهد العالي في الخارج، والعمل لم يعد شيئاً يوقّعه مركّب لافتات وحده. أبقِ المشغّل قرب اللافتة، وأبقِ مسار الجهد العالي قصيراً بما يكفي للفحص، ولا تخلط الجهدين في علبة واحدة دون حاجز وملصق.",
+          "es": "A menudo sí, y suele ser más barato a distancia, porque la caída en un tramo largo a tensión de red es despreciable en comparación. Lo que ahorra en cobre lo paga en responsabilidad: el cable, su protección, su aislamiento y el envolvente deben cumplir la normativa local para red en exterior, y el trabajo ya no es algo que un instalador de rótulos firme solo. Deje el driver cerca de la enseña, el tramo de red lo bastante corto para inspeccionarlo, y nunca mezcle las dos tensiones en un envolvente sin barrera y etiqueta.",
+          "ru": "Часто да, и на расстоянии это обычно дешевле, потому что падение на длинной трассе при сетевом напряжении на порядок меньше. Что экономит на меди, платит ответственностью: кабель, его защита, отключение и бокс должны соответствовать местным правилам для сети на улице, и это уже не работа, которую монтажник вывесок подпишет один. Драйвер держите у вывески, сетевую трассу — настолько короткой, чтобы её можно было осмотреть, и никогда не смешивайте два напряжения в одном боксе без перегородки и ярлыка.",
+          "de": "Oft ja, und auf Distanz ist es meist die billigere Antwort, weil der Abfall über eine lange Strecke bei Netzspannung vernachlässigbar ist. Was es am Kupfer spart, zahlt es an Verantwortung: Kabel, Schutz, Trennung und Gehäuse müssen den örtlichen Regeln für Netz im Freien entsprechen, und die Arbeit ist keine mehr, die ein Schildmonteur allein abzeichnet. Treiber nah am Schild, Netzstrecke kurz genug zum Prüfen, und niemals beide Spannungen in einem Gehäuse ohne Trennwand und Kennzeichnung.",
+          "fr": "Souvent oui, et c’est généralement moins cher à distance, car la chute sur une longue ligne en tension réseau est négligeable en comparaison. Ce qu’il économise en cuivre, il le paie en responsabilité : le câble, sa protection, son sectionnement et le coffret doivent respecter les règles locales pour le réseau en extérieur, et le travail n’est plus quelque chose qu’un poseur d’enseignes valide seul. Gardez le driver près de l’enseigne, la ligne réseau assez courte pour être inspectée, et ne mélangez jamais les deux tensions dans un coffret sans cloison ni étiquette.",
+          "ja": "多くの場合可能で、距離があると安く済みます。幹線電圧なら長い区間の電圧降下は比較にならないほど小さいからです。銅で節約した分は責任で払います。ケーブル、保護、切り離し、筐体が屋外幹線の現地規則を満たす必要があり、看板施工者が単独で承認できる仕事ではなくなります。ドライバは看板の近くに、幹線区間は検査できる長さに、そして 2 つの電圧を仕切りと表示なしに同じ箱へ入れないことです。",
+          "ko": "대개 가능하고 거리가 있으면 더 쌉니다. 상용 전압에서는 긴 구간의 강하가 비교가 안 될 만큼 작기 때문입니다. 구리에서 아낀 것은 책임으로 갚습니다. 케이블, 보호, 분리, 함체가 옥외 상용 전원의 현지 규정을 만족해야 하고, 간판 시공자가 혼자 승인할 일이 아니게 됩니다. 드라이버는 간판 가까이, 상용 구간은 점검 가능한 길이로, 그리고 두 전압을 격벽과 라벨 없이 한 함체에 섞지 마십시오."
+        }
+      }
+    ]
   }
 ]
