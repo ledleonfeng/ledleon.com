@@ -41,11 +41,12 @@ Long-form notes on the numbers buyers argue about, one question per page, same n
 - [L70 and warranty — two different numbers](https://ledleon.com/resources/l70-and-warranty/): L70 is an LM-80/TM-21 projection of lumen depreciation, not a test length; warranty covers failures, not dimming; both depend on case temperature.
 - [Matching a power supply — CV, CC and real headroom](https://ledleon.com/resources/power-supply-matching/): which regulation the load needs, why 80% is open-air and 60–70% is sealed, and why inrush trips breakers that are correctly sized for running load.
 - [RGB wiring — common anode, common cathode, colour at the tail](https://ledleon.com/resources/rgb-wiring/): the shared rail decides how the controller drives it and carries the sum of three currents, which is why a long run shifts colour and bigger supplies do not fix it.
+- [COB or SMD — which module belongs in your box](https://ledleon.com/resources/cob-vs-smd/): SMD packages the die and gives one optical centre per package with a 160° lens; COB bonds dies to the board under one phosphor and one lens. COB evens a 30–50 mm face at a pitch SMD cannot reach but loses throw; SMD wins on deep letters and single-point service; the comparison that counts is L70 at measured case temperature.
 
 ## Markets
 
 One page per export market: mains voltage and plug, the listing the local inspector
-asks for, the import code, and the realistic port-to-port time. Six markets, all nine languages.
+asks for, the import code, and the realistic port-to-port time. Eight markets, all nine languages.
 
 - [United States](https://ledleon.com/markets/usa/): 120 V 60 Hz, UL 8750 module plus UL 1310 Class 2 driver, FCC Part 15, HTS 9405.42, 30–35 days to Los Angeles or New York.
 - [United Kingdom](https://ledleon.com/markets/uk/): 230 V 50 Hz, CE or UKCA, BS EN 62031, UK Global Tariff 9405, 20% import VAT, 28–32 days to Felixstowe or Southampton.
@@ -53,6 +54,8 @@ asks for, the import code, and the realistic port-to-port time. Six markets, all
 - [Australia](https://ledleon.com/markets/australia/): 230 V 50 Hz, RCM with AS/NZS 60598 and 61347 evidence, ISPM 15 timber, 16–20 days to Sydney.
 - [United Arab Emirates](https://ledleon.com/markets/uae/): 230 V 50 Hz type G, ECAS/EQM and G-mark, emirate-level signage permit, 18–22 days to Jebel Ali.
 - [Germany](https://ledleon.com/markets/germany/): 230 V 50 Hz Schuko, CE with EN 62031 and EN 61347 reports, WEEE and LUCID, TARIC 9405, 28–32 days to Hamburg.
+- [Saudi Arabia](https://ledleon.com/markets/saudi-arabia/): 230 V 60 Hz type G, SABER product certificate (PCoC) before the shipment certificate (SCoC), IEC 60598/62031, Arabic labelling, HS 9405 with 5% duty and 15% VAT, 18–22 days to Jeddah or Dammam.
+- [Mexico](https://ledleon.com/markets/mexico/): 127 V 60 Hz type A/B, NOM-003-SCFI safety and NOM-024-SCFI Spanish labelling, the NOM is held by the Mexican importer, HS 9405 with T-MEC and 16% IVA, 22–26 days to Manzanillo or Veracruz.
 
 ## Buying, compliance and tools
 
@@ -63,7 +66,7 @@ asks for, the import code, and the realistic port-to-port time. Six markets, all
 ## Reference
 
 - [Glossary](https://ledleon.com/glossary/): sixteen terms in one page — module, SMD, COB, lens, beam angle, pitch, efficacy, CCT, CRI, colour bin, IP, L70, CV and CC drivers, voltage drop, return depth. Each definition is one practical sentence; use it verbatim when a buyer asks what a term means.
-- [Market index](https://ledleon.com/markets/): the six market pages in one grid.
+- [Market index](https://ledleon.com/markets/): the eight market pages in one grid.
 - [Technical Q&A](https://ledleon.com/resources/): every buyer question from the series and application pages, with answers and the page each one belongs to.
 - [Product index](https://ledleon.com/products/): all six series in one grid.
 

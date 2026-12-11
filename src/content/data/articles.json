@@ -2101,5 +2101,266 @@
         }
       }
     ]
+  },
+  {
+    "id": "cob-vs-smd",
+    "order": 9,
+    "date": "2026-12-11",
+    "reading": 5,
+    "series": [
+      "led-modules"
+    ],
+    "title": {
+      "en": "COB or SMD — which module belongs in your box",
+      "zh": "COB 还是 SMD——你的灯箱该用哪一种模组",
+      "ar": "COB أم SMD — أي وحدة تناسب صندوقك",
+      "es": "COB o SMD: qué módulo va en su caja",
+      "ru": "COB или SMD — какой модуль ставить в короб",
+      "de": "COB oder SMD — welches Modul gehört in Ihren Kasten",
+      "fr": "COB ou SMD : quel module pour votre caisson",
+      "ja": "COB か SMD か — どの箱にどちらを入れるか",
+      "ko": "COB인가 SMD인가 — 어느 박스에 무엇을 넣을까"
+    },
+    "standfirst": {
+      "en": "The two names describe how the die is mounted, and that single difference decides depth, evenness, repairability and what happens when one point dies.",
+      "zh": "这两个词描述的是芯片怎么装上去，而这一个差别就决定了深度、均匀度、可维修性，以及一颗坏了会发生什么。",
+      "ar": "الاسمان يصفان طريقة تثبيت الشريحة، وهذا الفرق وحده يحدد العمق والتجانس وقابلية الإصلاح وما يحدث عندما يتلف موضع واحد.",
+      "es": "Los dos nombres describen cómo se monta el diodo, y esa única diferencia decide profundidad, uniformidad, reparabilidad y qué pasa cuando falla un punto.",
+      "ru": "Оба названия описывают способ монтажа кристалла, и это единственное различие решает глубину, равномерность, ремонтопригодность и то, что будет при отказе одной точки.",
+      "de": "Die beiden Namen beschreiben, wie der Chip montiert ist, und genau dieser Unterschied entscheidet Tiefe, Gleichmäßigkeit, Reparierbarkeit und was beim Ausfall einer Stelle passiert.",
+      "fr": "Les deux noms décrivent le montage de la puce, et cette seule différence décide de la profondeur, de l’uniformité, de la réparabilité et de ce qui arrive quand un point meurt.",
+      "ja": "2 つの名称はチップの実装方法を表し、その一点が奥行き・均一性・修理性・1 点故障の挙動を決めます。",
+      "ko": "두 이름은 칩을 어떻게 실장하는지를 말하며, 그 차이 하나가 깊이, 균일도, 수리성, 한 점 고장의 결과를 결정합니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "What the two letters actually describe",
+          "zh": "这两个字母到底描述什么",
+          "ar": "ماذا يصف الحرفان فعلًا",
+          "es": "Qué describen realmente las dos siglas",
+          "ru": "Что на самом деле означают эти буквы",
+          "de": "Was die beiden Kürzel wirklich beschreiben",
+          "fr": "Ce que disent vraiment ces deux sigles",
+          "ja": "その 2 文字が実際に表すもの",
+          "ko": "두 글자가 실제로 뜻하는 것"
+        },
+        "p": {
+          "en": "SMD means the die is packaged first — a 2835 or 3030 body with its own phosphor and its own solder pads — and each package gets its own lens. COB means the dies are bonded straight onto the board, covered by one continuous phosphor layer and one lens or diffuser. Everything else follows: an SMD module has one optical centre per package, a COB bar has one optical centre in total.",
+          "zh": "SMD 是先把芯片封装好——2835 或 3030 的壳，自带荧光层和焊盘——然后每颗配一个透镜。COB 是把芯片直接固在板上，一整片荧光层、一个透镜或扩散面盖住全部。后面所有差别都由此而来：SMD 是一个封装一个光学中心，COB 是一整条只有一个。",
+          "ar": "SMD تعني أن الشريحة تُغلَّف أولًا — جسم 2835 أو 3030 بطبقة فوسفور ومسارات لحام خاصة — ثم تحصل كل عبوة على عدسة. أما COB فتلصق الشرائح مباشرة على اللوحة وتغطيها طبقة فوسفور واحدة وعدسة أو ناشر واحد. وكل ما بعده يتبع: وحدة SMD لها مركز بصري لكل عبوة، وشريط COB له مركز بصري واحد.",
+          "es": "SMD significa que el diodo se encapsula primero —cuerpo 2835 o 3030 con su fósforo y sus pads— y cada cápsula recibe su lente. COB significa que los diodos se adhieren directo a la placa, bajo una capa continua de fósforo y una sola lente o difusor. Todo lo demás se deriva: un módulo SMD tiene un centro óptico por cápsula; una barra COB tiene uno solo.",
+          "ru": "SMD — кристалл сначала упакован (корпус 2835 или 3030 со своим люминофором и контактными площадками), и каждая упаковка получает свою линзу. COB — кристаллы посажены прямо на плату, закрыты сплошным слоем люминофора и одной линзой или рассеивателем. Дальше всё производно: у SMD-модуля один оптический центр на корпус, у COB-линейки — один на всю.",
+          "de": "SMD heißt: Der Chip wird zuerst gekapselt — ein 2835er oder 3030er Gehäuse mit eigenem Leuchtstoff und eigenen Lötpads — und jede Kapsel bekommt ihre eigene Linse. COB heißt: Die Chips werden direkt auf die Platine gebondet, unter einer durchgehenden Leuchtstoffschicht und einer Linse oder einem Diffusor. Alles Weitere folgt daraus: ein SMD-Modul hat ein optisches Zentrum je Kapsel, eine COB-Leiste hat genau eines.",
+          "fr": "SMD signifie que la puce est d’abord encapsulée — un boîtier 2835 ou 3030 avec son phosphore et ses pads — et chaque boîtier reçoit sa lentille. COB signifie que les puces sont collées directement sur la carte, sous une couche continue de phosphore et une seule lentille ou diffusant. Tout le reste en découle : un module SMD a un centre optique par boîtier, une barre COB n’en a qu’un.",
+          "ja": "SMD はチップを先にパッケージ化し（2835 や 3030 の本体、独自の蛍光体と半田パッド）、1 パッケージに 1 レンズを付けます。COB はチップを基板に直接実装し、連続した蛍光体層と 1 枚のレンズ（または拡散板）で覆います。あとはすべてそこから決まります。SMD は 1 パッケージ 1 光学中心、COB のバーは全体で 1 つです。",
+          "ko": "SMD는 칩을 먼저 패키징하고(2835·3030 본체에 자체 형광체와 솔더 패드) 패키지마다 렌즈를 붙입니다. COB는 칩을 기판에 직접 실장하고 연속 형광체층과 렌즈 또는 확산판 하나로 덮습니다. 나머지는 모두 여기서 나옵니다. SMD는 패키지마다 광학 중심이 하나, COB 바는 전체에 하나입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Where COB wins: shallow box, short pitch, one shadow",
+          "zh": "COB 赢在哪：薄箱、小间距、只有一个影子",
+          "ar": "أين يتفوق COB: صندوق رقيق ومسافة قصيرة وظل واحد",
+          "es": "Dónde gana el COB: caja poco profunda, paso corto, una sola sombra",
+          "ru": "Где выигрывает COB: тонкий короб, малый шаг, одна тень",
+          "de": "Wo COB gewinnt: flacher Kasten, kurzer Abstand, ein Schatten",
+          "fr": "Où le COB gagne : caisson mince, pas court, une seule ombre",
+          "ja": "COB が勝つ場面：薄い箱、短いピッチ、影は 1 つ",
+          "ko": "COB가 이기는 경우: 얇은 박스, 짧은 피치, 그림자 하나"
+        },
+        "p": {
+          "en": "In a 30 to 50 mm box, discrete points at 100 mm pitch still show as brighter spots behind thin acrylic, and each point throws its own shadow onto a letter’s return. A COB bar at the same wattage spreads the same flux over a continuous line, so the face evens out at a pitch no SMD layout can reach, and there are fewer solder joints to crack in a vibrating sign. What you give up is throw: the same flux leaves from a wider aperture, so a deep box gets less light on the face.",
+          "zh": "在 30 到 50 mm 的薄箱里，100 mm 间距的点光源透过薄亚克力仍然是亮点，每个点还会在字壳内壁打出自己的影子。同功率的 COB 灯条把同样的光通铺在一条连续线上，均匀度能到 SMD 排布达不到的间距，焊点也更少、在振动的招牌里更不容易裂。代价是射程：同样的光通从一个更大的发光面出来，深箱到面板上的光反而更少。",
+          "ar": "في صندوق بعمق 30 إلى 50 مم، تظهر النقاط المنفصلة بمسافة 100 مم كبقع أسطع خلف أكريليك رقيق، ويلقي كل موضع ظله على جدار الحرف. أما شريط COB بالقدرة نفسها فيوزع التدفق نفسه على خط متصل، فيتساوى الوجه بمسافة لا يبلغها ترتيب SMD، وتقل نقاط اللحام التي تتشقق في لافتة مهتزة. ما تخسره هو المدى: التدفق نفسه يخرج من فتحة أوسع، فيصل أقل إلى وجه صندوق عميق.",
+          "es": "En una caja de 30 a 50 mm, los puntos discretos a 100 mm de paso siguen viéndose como manchas tras acrílico fino, y cada punto proyecta su sombra en el canto de la letra. Una barra COB con la misma potencia reparte el mismo flujo en una línea continua: la cara se iguala con un paso que ningún arreglo SMD alcanza y hay menos soldaduras que se agrieten en un rótulo que vibra. Se pierde alcance: el mismo flujo sale de una abertura mayor, así que una caja profunda recibe menos luz.",
+          "ru": "В коробе 30–50 мм отдельные точки с шагом 100 мм всё ещё видны как светлые пятна за тонким акрилом, и каждая точка бросает свою тень на борт буквы. COB-линейка той же мощности размазывает тот же поток по непрерывной линии: лицо выравнивается при шаге, недостижимом для SMD, и меньше паяных соединений, которые трескаются в вибрирующей вывеске. Теряете дальнобойность: тот же поток выходит из более широкой апертуры, и в глубокий короб на лицо попадает меньше света.",
+          "de": "In einem 30 bis 50 mm tiefen Kasten bleiben Einzelpunkte bei 100 mm Abstand hinter dünnem Acryl als hellere Flecken sichtbar, und jeder Punkt wirft seinen eigenen Schatten auf die Buchstabenwand. Eine COB-Leiste gleicher Leistung verteilt denselben Fluss auf eine durchgehende Linie: Die Fläche wird bei einem Abstand gleichmäßig, den kein SMD-Layout erreicht, und es gibt weniger Lötstellen, die in einem vibrierenden Schild reißen. Man verliert Reichweite: Derselbe Fluss tritt aus einer größeren Öffnung aus, ein tiefer Kasten bekommt also weniger Licht auf die Front.",
+          "fr": "Dans un caisson de 30 à 50 mm, des points discrets à 100 mm de pas restent visibles en taches derrière un acrylique fin, et chaque point projette sa propre ombre sur le retour d’une lettre. Une barre COB de même puissance répartit le même flux sur une ligne continue : la face s’égalise à un pas qu’aucune implantation SMD n’atteint, et il y a moins de soudures à fissurer dans une enseigne qui vibre. On perd de la portée : le même flux sort d’une ouverture plus large, un caisson profond reçoit donc moins de lumière.",
+          "ja": "30〜50 mm の箱では、100 mm ピッチの点光源は薄いアクリルの背後で明るい斑として残り、各点が文字の側面に自分の影を落とします。同じ電力の COB バーは同じ光束を連続線に広げるため、SMD 配列では届かないピッチで面が均一になり、振動する看板で割れる半田接合も減ります。失うのは到達距離です。同じ光束がより広い開口から出るため、深い箱では面に届く光が減ります。",
+          "ko": "30~50 mm 박스에서는 100 mm 피치의 점광원도 얇은 아크릴 뒤에서 밝은 반점으로 보이고, 각 점이 글자 측면에 자기 그림자를 만듭니다. 같은 전력의 COB 바는 같은 광속을 연속선에 펴므로 SMD 배열이 닿지 못하는 피치에서 면이 균일해지고, 진동하는 간판에서 갈라질 솔더 조인트도 적습니다. 잃는 것은 도달 거리입니다. 같은 광속이 더 넓은 개구에서 나오므로 깊은 박스에서는 면에 닿는 빛이 줄어듭니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Where SMD wins: deep letters, tight radius, one-point service",
+          "zh": "SMD 赢在哪：深字壳、小半径、单点维修",
+          "ar": "أين يتفوق SMD: حروف عميقة ونصف قطر ضيق وصيانة نقطة واحدة",
+          "es": "Dónde gana el SMD: letras profundas, radio cerrado, servicio punto a punto",
+          "ru": "Где выигрывает SMD: глубокие буквы, малый радиус, точечный ремонт",
+          "de": "Wo SMD gewinnt: tiefe Buchstaben, enger Radius, Reparatur an einem Punkt",
+          "fr": "Où le SMD gagne : lettres profondes, rayon serré, service point par point",
+          "ja": "SMD が勝つ場面：深い文字、小さい曲率、1 点修理",
+          "ko": "SMD가 이기는 경우: 깊은 글자, 좁은 곡률, 한 점 수리"
+        },
+        "p": {
+          "en": "A 160° lens on a discrete package puts the flux where you aim it, so a 120 mm return depth is comfortable rather than marginal. Letters with a tight radius and a few centimetres of width need small bodies anyway. And when one point fails after two winters, an SMD module is unscrewed and replaced in five minutes; a COB bar fails as a segment, and replacing a segment on a face in service means the whole run comes down. For a sign shop that services its own installs, that is the deciding line.",
+          "zh": "分立封装配 160° 透镜，光通量能送到你要的方向，120 mm 的字壳深度是宽裕而不是勉强。半径很小、宽度只有几厘米的字，本来就只能用小体积。而且熬过两个冬天之后坏一颗，SMD 模组五分钟拧下来换掉；COB 灯条是按段坏的，在役面板上换一段，等于整条线都得拆。对要自己做售后的标识店，这一条就定了。",
+          "ar": "عدسة 160 درجة على عبوة منفصلة تضع التدفق حيث تريد، فيصبح عمق 120 مم مريحًا لا حديًا. والحروف ذات نصف القطر الضيق والعرض القليل تحتاج أجسامًا صغيرة أصلًا. وحين يتلف موضع بعد شتاءين، تُفك وحدة SMD وتُستبدل في خمس دقائق؛ أما شريط COB فيتلف كمقطع، واستبدال مقطع على وجه قيد الخدمة يعني إنزال الخط كله. ولمحل لافتات يخدم تركيباته بنفسه، هذا هو الفاصل.",
+          "es": "Una lente de 160° sobre una cápsula discreta lleva el flujo donde se apunta, así que 120 mm de retorno son holgados y no justos. Las letras de radio cerrado y pocos centímetros de ancho necesitan cuerpos pequeños de todos modos. Y cuando un punto falla tras dos inviernos, el módulo SMD se desatornilla y se cambia en cinco minutos; una barra COB falla por tramos, y cambiar un tramo en una cara en servicio obliga a desmontar toda la línea. Para un taller que atiende sus propias instalaciones, esa es la línea que decide.",
+          "ru": "Линза 160° на отдельном корпусе направляет поток туда, куда нужно, поэтому 120 мм глубины — комфортно, а не на пределе. Буквам с малым радиусом и шириной в несколько сантиметров всё равно нужны небольшие корпуса. И когда одна точка откажет после двух зим, SMD-модуль откручивается и меняется за пять минут; COB-линейка отказывает сегментом, а замена сегмента на работающем лице означает снятие всей линии. Для мастерской, которая сама обслуживает свои установки, это и есть решающая строка.",
+          "de": "Eine 160°-Linse auf einem diskreten Gehäuse bringt den Fluss dorthin, wo er soll — 120 mm Rücktiefe sind damit komfortabel statt knapp. Buchstaben mit engem Radius und wenigen Zentimetern Breite brauchen ohnehin kleine Körper. Und wenn nach zwei Wintern ein Punkt ausfällt, wird ein SMD-Modul in fünf Minuten abgeschraubt und getauscht; eine COB-Leiste fällt segmentweise aus, und ein Segment an einer Fläche im Betrieb zu tauschen heißt, den ganzen Lauf abzubauen. Für einen Schilderbetrieb, der seine Anlagen selbst betreut, ist das die entscheidende Zeile.",
+          "fr": "Une lentille 160° sur un boîtier discret envoie le flux là où on le vise : 120 mm de retour deviennent confortables et non limites. Les lettres à rayon serré et quelques centimètres de large exigent de toute façon de petits corps. Et quand un point lâche après deux hivers, un module SMD se dévisse et se remplace en cinq minutes ; une barre COB lâche par segment, et remplacer un segment sur une face en service oblige à déposer toute la ligne. Pour un atelier qui entretient ses propres poses, c’est la ligne qui tranche.",
+          "ja": "個別パッケージに 160° レンズを付ければ光束を狙った方向へ送れるため、120 mm の戻り深さは余裕になります。曲率が小さく幅数 cm の文字はそもそも小さな本体が必要です。2 冬を越えて 1 点が切れたとき、SMD は 5 分で外して交換できます。COB バーは区間単位で切れ、稼働中の面で区間を交換するにはライン全体を外すことになります。自社で保守する看板店にとって、ここが決め手です。",
+          "ko": "개별 패키지에 160° 렌즈를 쓰면 광속을 원하는 방향으로 보내므로 120 mm 반사 깊이가 여유롭습니다. 곡률이 작고 폭이 몇 cm인 글자는 애초에 작은 본체가 필요합니다. 두 겨울 뒤 한 점이 고장 나면 SMD는 5분 만에 풀어 교체합니다. COB 바는 구간 단위로 고장 나고, 운용 중인 면에서 구간을 교체하려면 라인 전체를 내려야 합니다. 자사 시공을 직접 관리하는 간판점에는 이 항목이 결정적입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The number neither datasheet puts first: case temperature",
+          "zh": "两份规格书都不放在首位的数字：壳温",
+          "ar": "الرقم الذي لا تضعه أي صحيفة بيانات أولًا: حرارة الجسم",
+          "es": "El dato que ninguna ficha pone primero: temperatura de cápsula",
+          "ru": "Число, которого нет на первом плане ни в одном техлисте: температура корпуса",
+          "de": "Die Zahl, die kein Datenblatt vorne nennt: die Gehäusetemperatur",
+          "fr": "Le chiffre qu’aucune fiche ne met en avant : la température de boîtier",
+          "ja": "どのデータシートも先頭に置かない数字：ケース温度",
+          "ko": "어느 데이터시트도 앞에 두지 않는 숫자: 케이스 온도"
+        },
+        "p": {
+          "en": "COB packs the same watts into a smaller area, so the junction runs hotter for the same drive current, and the phosphor ages faster. That is why a COB bar needs a metal-core board and a real thermal path to the housing, and why the honest comparison is L70 at measured Tc, not lumens at 25 °C. Ask both suppliers for Tc and the L70 projection at that Tc; a COB that hits 60 °C on the bar is a different product from the one tested at 45 °C, and so is an SMD module at 75 °C.",
+          "zh": "COB 把同样的瓦数压进更小的面积，同样驱动电流下结温更高、荧光层老化更快。所以 COB 灯条必须上铝基板，并且要有真实的热通路到外壳；也所以唯一诚实的比较是「实测壳温下的 L70」，不是 25 °C 下的流明。两家都要壳温和该壳温下的 L70 推演：灯条上实测 60 °C 的 COB，和 45 °C 下测的那颗，不是同一个产品；75 °C 的 SMD 也一样。",
+          "ar": "يحشر COB القدرة نفسها في مساحة أصغر، فترتفع حرارة الوصلة لنفس تيار التشغيل ويتقادم الفوسفور أسرع. لذلك يحتاج شريط COB لوحة معدنية القلب ومسار حراري حقيقي إلى الجسم، ولذلك المقارنة الصادقة هي L70 عند حرارة جسم مقيسة لا لومن عند 25 °م. اطلب من المورّدين حرارة الجسم وتوقع L70 عندها: COB يبلغ 60 °م على الشريط منتج مختلف عن الذي اختُبر عند 45 °م، وكذلك وحدة SMD عند 75 °م.",
+          "es": "El COB mete los mismos vatios en menos área, así que la unión trabaja más caliente con la misma corriente y el fósforo envejece antes. Por eso una barra COB necesita placa de núcleo metálico y un camino térmico real hacia la carcasa, y por eso la comparación honesta es L70 a Tc medida, no lúmenes a 25 °C. Pida a ambos proveedores la Tc y la proyección L70 a esa Tc: un COB que llega a 60 °C en la barra no es el mismo producto que el ensayado a 45 °C, ni un módulo SMD a 75 °C.",
+          "ru": "COB упаковывает те же ватты в меньшую площадь, поэтому при том же токе переход греется сильнее, а люминофор старится быстрее. Поэтому COB-линейке нужна плата на металлическом основании и реальный тепловой путь к корпусу, и поэтому честное сравнение — L70 при измеренной Tc, а не люмены при 25 °C. Просите у обоих поставщиков Tc и прогноз L70 при этой Tc: COB с 60 °C на линейке — не тот же продукт, что испытанный при 45 °C, как и SMD при 75 °C.",
+          "de": "COB packt dieselben Watt auf kleinere Fläche, also läuft der Übergang bei gleichem Strom heißer und der Leuchtstoff altert schneller. Deshalb braucht eine COB-Leiste eine Metallkernplatine und einen echten Wärmepfad zum Gehäuse, und deshalb ist der ehrliche Vergleich L70 bei gemessener Tc, nicht Lumen bei 25 °C. Fragen Sie bei beiden Lieferanten Tc und die L70-Prognose bei dieser Tc an: Ein COB, das auf der Leiste 60 °C erreicht, ist ein anderes Produkt als das bei 45 °C geprüfte, und ein SMD-Modul bei 75 °C ebenso.",
+          "fr": "Le COB met les mêmes watts dans une surface plus petite : la jonction chauffe davantage à courant égal et le phosphore vieillit plus vite. C’est pourquoi une barre COB exige une carte à cœur métallique et un vrai chemin thermique vers le boîtier, et pourquoi la comparaison honnête est le L70 à Tc mesurée, pas les lumens à 25 °C. Demandez aux deux fournisseurs la Tc et la projection L70 à cette Tc : un COB qui atteint 60 °C sur la barre n’est pas le produit testé à 45 °C, pas plus qu’un module SMD à 75 °C.",
+          "ja": "COB は同じワットをより小さな面積に詰めるため、同じ駆動電流でジャンクション温度が高くなり、蛍光体の劣化が速くなります。だから COB バーには金属基板と筐体への実効的な熱経路が必要で、正直な比較は「実測 Tc での L70」であり、25 °C のルーメンではありません。両社に Tc とその Tc での L70 予測を求めてください。バー上 60 °C の COB は 45 °C で試験したものとは別製品であり、75 °C の SMD も同じです。",
+          "ko": "COB는 같은 와트를 더 작은 면적에 넣으므로 같은 구동 전류에서 접합 온도가 높고 형광체가 빨리 노화합니다. 그래서 COB 바에는 금속 기판과 하우징까지의 실제 열 경로가 필요하고, 정직한 비교는 25 °C 루멘이 아니라 실측 Tc에서의 L70입니다. 두 공급사에 Tc와 그 Tc에서의 L70 예측을 요청하십시오. 바에서 60 °C에 도달하는 COB는 45 °C에서 시험한 제품과 다르며, 75 °C의 SMD도 마찬가지입니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "SMD 2835",
+        "text": {
+          "en": "one optical centre per package, lens 160° typical, replaceable point",
+          "zh": "一个封装一个光学中心，常见 160° 透镜，可单点更换",
+          "ar": "مركز بصري لكل عبوة، عدسة 160° عادةً، نقطة قابلة للاستبدال",
+          "es": "un centro óptico por cápsula, lente de 160° típica, punto reemplazable",
+          "ru": "один оптический центр на корпус, линза обычно 160°, заменяемая точка",
+          "de": "ein optisches Zentrum je Kapsel, Linse typisch 160°, tauschbarer Punkt",
+          "fr": "un centre optique par boîtier, lentille 160° typique, point remplaçable",
+          "ja": "1 パッケージ 1 光学中心、レンズは通常 160°、1 点交換可",
+          "ko": "패키지당 광학 중심 하나, 렌즈 보통 160°, 점 단위 교체 가능"
+        }
+      },
+      {
+        "code": "COB bar",
+        "text": {
+          "en": "one continuous emitter, even face at 30–50 mm depth, fails by segment",
+          "zh": "连续发光面，30–50 mm 深度即可均匀，按段失效",
+          "ar": "باعث متصل، وجه متساوٍ عند عمق 30–50 مم، يتلف بالمقاطع",
+          "es": "emisor continuo, cara uniforme a 30–50 mm de profundidad, falla por tramos",
+          "ru": "непрерывный излучатель, ровное лицо при глубине 30–50 мм, отказ сегментом",
+          "de": "durchgehender Emitter, gleichmäßige Fläche bei 30–50 mm Tiefe, Ausfall segmentweise",
+          "fr": "émetteur continu, face uniforme à 30–50 mm, défaillance par segment",
+          "ja": "連続発光面、深さ 30〜50 mm で均一、区間単位で故障",
+          "ko": "연속 발광면, 깊이 30~50 mm에서 균일, 구간 단위 고장"
+        }
+      },
+      {
+        "code": "Tc",
+        "text": {
+          "en": "measured at the module body in the box, not at 25 °C ambient",
+          "zh": "在箱内模组本体上实测，不是 25 °C 环境温度",
+          "ar": "تُقاس على جسم الوحدة داخل الصندوق لا عند 25 °م محيطة",
+          "es": "medida en el cuerpo del módulo dentro de la caja, no a 25 °C ambiente",
+          "ru": "измеряется на корпусе модуля в коробe, а не при 25 °C среды",
+          "de": "am Modulkörper im Kasten gemessen, nicht bei 25 °C Umgebung",
+          "fr": "mesurée sur le corps du module dans le caisson, pas à 25 °C ambiants",
+          "ja": "箱内のモジュール本体で実測。周囲 25 °C の値ではない",
+          "ko": "박스 안 모듈 본체에서 측정, 주위 25 °C 값이 아님"
+        }
+      },
+      {
+        "code": "L70",
+        "text": {
+          "en": "50,000 h projection, valid only at the Tc it was projected for",
+          "zh": "5 万小时推演，只在该推演对应的壳温下成立",
+          "ar": "توقع 50,000 ساعة، صالح فقط عند حرارة الجسم التي بُني عليها",
+          "es": "proyección de 50.000 h, válida solo a la Tc para la que se proyectó",
+          "ru": "прогноз 50 000 ч, действителен только при той Tc, для которой сделан",
+          "de": "50.000-h-Prognose, gültig nur bei der Tc, für die sie erstellt wurde",
+          "fr": "projection 50 000 h, valable seulement à la Tc retenue",
+          "ja": "50,000 時間の予測。その Tc でのみ有効",
+          "ko": "50,000시간 예측, 산출된 Tc에서만 유효"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Is COB brighter than SMD?",
+          "zh": "COB 比 SMD 更亮吗？",
+          "ar": "هل COB أسطع من SMD؟",
+          "es": "¿El COB es más brillante que el SMD?",
+          "ru": "COB ярче SMD?",
+          "de": "Ist COB heller als SMD?",
+          "fr": "Le COB est-il plus lumineux que le SMD ?",
+          "ja": "COB は SMD より明るいですか？",
+          "ko": "COB가 SMD보다 밝나요?"
+        },
+        "a": {
+          "en": "Not per watt. Both run 90 to 180 lm/W in the same generation of dies. COB looks brighter because the flux leaves from a larger, evenly lit area; SMD looks brighter at a single point because the same flux leaves from a small lens. On a face, the eye reads evenness before it reads output.",
+          "zh": "按瓦算并不更亮。同一代芯片上，两者都在 90 到 180 lm/W。COB 看起来亮，是因为光从更大、更均匀的面出来；SMD 在单点上看起来亮，是因为同样的光通从小透镜出来。在面板上，眼睛先看均匀度，再看亮度。",
+          "ar": "لا لكل واط. كلاهما يعمل بين 90 و180 لومن/واط في الجيل نفسه من الشرائح. يبدو COB أسطع لأن التدفق يخرج من مساحة أكبر متساوية الإضاءة؛ ويبدو SMD أسطع في نقطة واحدة لأن التدفق نفسه يخرج من عدسة صغيرة. وعلى الوجه، تقرأ العين التجانس قبل الكمية.",
+          "es": "No por vatio. Ambos dan 90 a 180 lm/W con la misma generación de diodos. El COB parece más brillante porque el flujo sale de un área mayor y homogénea; el SMD parece más brillante en un punto porque el mismo flujo sale de una lente pequeña. En una cara, el ojo lee uniformidad antes que cantidad.",
+          "ru": "Не на ватт. Оба дают 90–180 лм/Вт на одном поколении кристаллов. COB кажется ярче, потому что поток выходит с большей равномерно светящейся площади; SMD кажется ярче в точке, потому что тот же поток выходит из маленькой линзы. На лице глаз сначала читает равномерность, потом количество.",
+          "de": "Nicht pro Watt. Beide liegen mit derselben Chipgeneration bei 90 bis 180 lm/W. COB wirkt heller, weil der Fluss aus einer größeren, gleichmäßig leuchtenden Fläche austritt; SMD wirkt an einem Punkt heller, weil derselbe Fluss aus einer kleinen Linse kommt. Auf einer Fläche liest das Auge zuerst Gleichmäßigkeit, dann Menge.",
+          "fr": "Pas au watt. Les deux tournent entre 90 et 180 lm/W sur la même génération de puces. Le COB paraît plus lumineux parce que le flux sort d’une surface plus large et homogène ; le SMD paraît plus lumineux en un point parce que le même flux sort d’une petite lentille. Sur une face, l’œil lit d’abord l’uniformité, ensuite la quantité.",
+          "ja": "ワット当たりでは明るくなりません。同じ世代のチップなら双方 90〜180 lm/W です。COB が明るく見えるのは広く均一な面から光が出るため、SMD が 1 点で明るく見えるのは同じ光束が小さなレンズから出るためです。面では、目は明るさより先に均一性を読みます。",
+          "ko": "와트당으로는 더 밝지 않습니다. 같은 세대 칩이면 둘 다 90~180 lm/W입니다. COB가 밝아 보이는 것은 넓고 균일한 면에서 광속이 나오기 때문이고, SMD가 한 점에서 밝아 보이는 것은 같은 광속이 작은 렌즈에서 나오기 때문입니다. 면에서는 눈이 밝기보다 균일도를 먼저 읽습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I mix COB bars and SMD modules in one box?",
+          "zh": "一个箱里能不能混用 COB 灯条和 SMD 模组？",
+          "ar": "هل أخلط أشرطة COB ووحدات SMD في صندوق واحد؟",
+          "es": "¿Puedo mezclar barras COB y módulos SMD en una caja?",
+          "ru": "Можно ли смешать COB-линейки и SMD-модули в одном коробе?",
+          "de": "Kann ich COB-Leisten und SMD-Module in einem Kasten mischen?",
+          "fr": "Peut-on mélanger barres COB et modules SMD dans un caisson ?",
+          "ja": "1 つの箱に COB バーと SMD モジュールを混在できますか？",
+          "ko": "한 박스에 COB 바와 SMD 모듈을 섞어도 되나요?"
+        },
+        "a": {
+          "en": "You can, and on a large face it is sometimes the right answer: COB for the wide flat field, SMD at the edges and inside narrow returns where reach matters. What you cannot do is mix them on the same constant-voltage run without checking colour: different binning and different phosphor geometry read as two whites in one face.",
+          "zh": "可以，大面板上这有时正是对的答案：大平场用 COB，边缘和窄字壳里用 SMD，因为那里要的是射程。不能做的是把两者接在同一条恒压线路上却不校色：分档和荧光体几何不同，在同一个面上会读成两种白。",
+          "ar": "يمكن، وعلى وجه كبير يكون ذلك أحيانًا الجواب الصحيح: COB للسطح العريض المسطح، وSMD عند الحواف وداخل الحروف الضيقة حيث يهم المدى. أما ما لا يصلح فهو خلطهما على خط جهد ثابت واحد دون فحص اللون: اختلاف التصنيف وهندسة الفوسفور يُقرأ أبيضين في وجه واحد.",
+          "es": "Se puede, y en una cara grande a veces es lo correcto: COB para el campo plano amplio, SMD en bordes e interiores de retornos estrechos donde importa el alcance. Lo que no se debe es mezclarlos en la misma línea de tensión constante sin verificar color: distinto binning y distinta geometría de fósforo se leen como dos blancos en una cara.",
+          "ru": "Можно, и на большом лице это иногда верное решение: COB на широкое плоское поле, SMD по краям и внутри узких отбортовок, где важна дальнобойность. Чего нельзя — смешивать их на одной линии постоянного напряжения без проверки цвета: разный биннинг и разная геометрия люминофора читаются как два белых на одном лице.",
+          "de": "Man kann, und auf einer großen Fläche ist das manchmal richtig: COB für das breite flache Feld, SMD an Kanten und in engen Rücksprüngen, wo Reichweite zählt. Was nicht geht: beide auf einem Konstantspannungslauf mischen, ohne die Farbe zu prüfen — unterschiedliches Binning und unterschiedliche Leuchtstoffgeometrie lesen sich als zwei Weiß auf einer Fläche.",
+          "fr": "Oui, et sur une grande face c’est parfois la bonne réponse : COB pour le champ plat large, SMD en bordure et dans les retours étroits où la portée compte. Ce qu’il ne faut pas, c’est les mélanger sur la même ligne à tension constante sans contrôler la couleur : binning et géométrie de phosphore différents se lisent comme deux blancs sur une face.",
+          "ja": "可能で、大きな面では時に正解です。広い平坦部は COB、到達距離が要る縁や狭い側面は SMD。できないのは、色を確認せず同じ定電圧ラインに混在させることです。ビンと蛍光体形状が違えば、1 面に 2 つの白として見えます。",
+          "ko": "가능하며 큰 면에서는 때로 정답입니다. 넓은 평면은 COB, 도달 거리가 중요한 가장자리와 좁은 측면은 SMD입니다. 하면 안 되는 것은 색 확인 없이 같은 정전압 라인에 섞는 것입니다. 빈과 형광체 형상이 다르면 한 면에서 두 가지 흰색으로 보입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "My box is 60 mm deep — which one?",
+          "zh": "我的箱深 60 mm，选哪个？",
+          "ar": "عمق صندوقي 60 مم — أيهما؟",
+          "es": "Mi caja tiene 60 mm de profundidad, ¿cuál?",
+          "ru": "Мой короб 60 мм глубиной — что брать?",
+          "de": "Mein Kasten ist 60 mm tief — welches?",
+          "fr": "Mon caisson fait 60 mm de profondeur : lequel ?",
+          "ja": "箱の深さが 60 mm ならどちら？",
+          "ko": "박스 깊이가 60 mm이면 어느 쪽?"
+        },
+        "a": {
+          "en": "At 60 mm both work, so the choice moves to service and face size. Small letters and a shop that services its own work: SMD at 50 to 60 mm pitch. A large flat face where evenness is the client’s complaint: COB bars, and accept that a failure takes a segment out. Send the section and we will give both counts.",
+          "zh": "60 mm 两者都能做，选择就转到售后和面板尺寸上。小字壳、且店里自己做售后：SMD，间距 50 到 60 mm。客户抱怨的是大面板不均匀：上 COB 灯条，并接受坏一段就是一段没了。把剖面发过来，两个方案的数量都给你。",
+          "ar": "عند 60 مم يصلح الاثنان، فينتقل الاختيار إلى الصيانة وحجم الوجه. حروف صغيرة ومحل يخدم أعماله بنفسه: SMD بمسافة 50 إلى 60 مم. وجه مسطح كبير والشكوى من التجانس: أشرطة COB، مع قبول أن العطل يأخذ مقطعًا كاملًا. أرسل المقطع ونعطيك العددين.",
+          "es": "A 60 mm funcionan los dos, así que la decisión pasa a servicio y tamaño de cara. Letras pequeñas y taller que atiende su propia obra: SMD con paso de 50 a 60 mm. Cara plana grande donde la queja es la uniformidad: barras COB, aceptando que una falla se lleva un tramo. Envíe la sección y le damos ambos conteos.",
+          "ru": "При 60 мм годятся оба, и выбор уходит в сервис и размер лица. Мелкие буквы и мастерская, которая сама обслуживает: SMD с шагом 50–60 мм. Большое плоское лицо, где жалуются на неравномерность: COB-линейки, с принятием того, что отказ уносит сегмент. Пришлите сечение — дадим оба расчёта.",
+          "de": "Bei 60 mm gehen beide, die Wahl verschiebt sich auf Service und Flächengröße. Kleine Buchstaben und ein Betrieb, der selbst wartet: SMD mit 50 bis 60 mm Abstand. Große flache Fläche, bei der Gleichmäßigkeit das Thema ist: COB-Leisten, mit der Akzeptanz, dass ein Ausfall ein Segment mitnimmt. Schicken Sie den Schnitt, wir rechnen beides.",
+          "fr": "À 60 mm, les deux passent : le choix se déplace vers le service et la taille de face. Petites lettres et atelier qui entretient son ouvrage : SMD à 50–60 mm de pas. Grande face plane où l’on se plaint de l’uniformité : barres COB, en acceptant qu’une panne emporte un segment. Envoyez la coupe, nous donnons les deux comptes.",
+          "ja": "60 mm ならどちらも成立するので、選択は保守性と面の大きさに移ります。小さな文字で自社保守なら SMD、ピッチ 50〜60 mm。大きな平面で均一性が課題なら COB バー、故障が区間ごと失われることを受け入れます。断面をお送りいただければ両方の本数を算出します。",
+          "ko": "60 mm에서는 둘 다 가능하므로 선택은 유지보수와 면 크기로 넘어갑니다. 작은 글자와 자체 유지보수라면 SMD, 피치 50~60 mm. 큰 평면에서 균일도가 문제라면 COB 바이며, 고장이 구간을 통째로 잃는 것을 받아들입니다. 단면을 보내주시면 두 안의 수량을 계산해 드립니다."
+        }
+      }
+    ]
   }
 ]

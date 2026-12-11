@@ -2194,5 +2194,737 @@
         ]
       }
     }
+  },
+  {
+    "id": "sa",
+    "order": 7,
+    "slug": "saudi-arabia",
+    "name": {
+      "en": "Saudi Arabia",
+      "zh": "沙特阿拉伯",
+      "ar": "المملكة العربية السعودية",
+      "es": "Arabia Saudita",
+      "ru": "Саудовская Аравия",
+      "de": "Saudi-Arabien",
+      "fr": "Arabie saoudite",
+      "ja": "サウジアラビア",
+      "ko": "사우디아라비아"
+    },
+    "currency": "SAR",
+    "mains": "230 V · 60 Hz · type G",
+    "certs": "SASO · SABER PCoC + SCoC · IEC 60598 / 62031",
+    "transit": "18–22",
+    "ports": "Jeddah · Dammam · Riyadh (dry port)",
+    "duty": "HS 9405 · 5% duty · 15% VAT",
+    "copy": {
+      "en": {
+        "title": "LED Modules for Saudi Signage — SABER, 230 V, 18–22 Days",
+        "desc": "SABER product and shipment certificates, 230 V 60 Hz, 50 °C ambient, Arabic labelling and 18–22 days to Jeddah or Dammam. What the customs file needs before the container leaves.",
+        "h1": "Injection LED modules for Saudi sign contractors",
+        "lead": "Saudi Arabia is not a hard market to enter; it is a hard market to enter late. The certificate is applied for before production, not after, and the label is Arabic before the carton is closed.",
+        "sections": [
+          {
+            "h": "SABER is two certificates, not one",
+            "p": "The product certificate (PCoC) is registered per product and per importer, and it has to exist before the shipment certificate (SCoC) can be issued. Goods without an SCoC do not clear. Since the PCoC names the importer, changing distributor means re-registering — plan that before the first order, not during it."
+          },
+          {
+            "h": "60 Hz, 50 °C, and what that does to a module",
+            "p": "Mains frequency does not reach a DC module, so a 50 Hz design works on 60 Hz. The ambient does: a Riyadh facade in July sits well above 50 °C inside the box, and lumen output and life both step down with case temperature. Ask for the derating curve, not a photopic flux figure."
+          },
+          {
+            "h": "Arabic labelling and the local permit",
+            "p": "The carton and the label carry Arabic alongside English — product name, model, voltage, wattage, importer. The signage permit itself is issued by the municipality or the authority that owns the site, and it is a separate file from SABER. Budget 18 to 22 days to Jeddah or Dammam, then inland to Riyadh."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Do I need SABER for LED modules?",
+            "a": "Sign lighting and its drivers fall under the electrical product scope SASO regulates, so yes: a PCoC for the product and an SCoC per shipment. Confirm the exact scope with your Saudi importer, because the platform assigns the technical regulation by product family."
+          },
+          {
+            "q": "Does 60 Hz change the module or the driver?",
+            "a": "The module runs on 12 or 24 V DC, so frequency is irrelevant to it. The driver is what sees the mains; a wide-input constant-voltage supply marked 50/60 Hz is what you want, and the SABER file should show that marking."
+          },
+          {
+            "q": "Can the carton stay in English?",
+            "a": "No. Bilingual Arabic and English is the working standard for consumer-facing electrical goods, and the importer's name has to appear. We print the carton to your artwork once the importer is named."
+          },
+          {
+            "q": "How long does the first order take?",
+            "a": "Certificate registration is the long pole, not production. Allow two to three weeks for the PCoC before the run, then 18 to 22 days at sea. Repeat orders skip the first step."
+          }
+        ]
+      },
+      "zh": {
+        "title": "沙特灯箱 LED 模组——SABER 认证、230 V、18–22 天",
+        "desc": "SABER 产品证与批次证、230 V 60 Hz、50 °C 环境、阿语标签，18–22 天到吉达或达曼。柜子开船之前，报关文件要先齐。",
+        "h1": "给沙特标识工程商的注塑 LED 模组",
+        "lead": "沙特不是难进的市场，是难「晚进」的市场。证书要在生产前申请，不是生产后补；标签要在封箱前就是阿语。",
+        "sections": [
+          {
+            "h": "SABER 是两张证，不是一张",
+            "p": "产品证（PCoC）按产品和进口商注册，必须先有它，批次证（SCoC）才发得出来。没有 SCoC 的货清不了关。PCoC 上写的是进口商名字，换经销商就得重新注册——这件事要在第一单之前规划，不要在订单进行中才发现。"
+          },
+          {
+            "h": "60 Hz、50 °C，对模组意味着什么",
+            "p": "市电频率到不了直流模组，所以 50 Hz 设计在 60 Hz 上照常工作。环境温度会到：利雅得七月的灯箱内部远超 50 °C，光通和寿命都随壳温往下走。要看的是降额曲线，不是一个光通量数字。"
+          },
+          {
+            "h": "阿语标签与本地许可",
+            "p": "外箱与标签要阿英双语——品名、型号、电压、功率、进口商。灯箱本身的施工许可由市政或场地所属机构发，那是另一份文件，和 SABER 无关。海运到吉达或达曼 18 到 22 天，再内陆到利雅得。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "LED 模组也要 SABER 吗？",
+            "a": "标识照明及其电源属于 SASO 管的电气产品范围，所以要：产品一张 PCoC，每批一张 SCoC。具体归到哪条技术法规，让沙特进口商在平台上确认，因为平台是按产品族指派的。"
+          },
+          {
+            "q": "60 Hz 会改变模组或电源吗？",
+            "a": "模组走 12 或 24 V 直流，频率与它无关。看到市电的是电源；要选标了 50/60 Hz 的宽压恒压电源，并且这份标识要出现在 SABER 文件里。"
+          },
+          {
+            "q": "外箱只印英文行不行？",
+            "a": "不行。面向终端电气产品通行阿英双语，且必须出现进口商名称。进口商定了之后，外箱按你的稿件印。"
+          },
+          {
+            "q": "第一单要多久？",
+            "a": "卡点在证书注册，不在生产。生产前给 PCoC 留两到三周，然后海上 18 到 22 天。返单跳过第一步。"
+          }
+        ]
+      },
+      "ar": {
+        "title": "وحدات LED للافتات السعودية — SABER و230 فولت و18–22 يومًا",
+        "desc": "شهادة منتج وشهادة شحنة عبر SABER، و230 فولت 60 هرتز، وحرارة محيطة 50 °م، وملصق عربي، و18–22 يومًا إلى جدة أو الدمام.",
+        "h1": "وحدات LED محقونة لمقاولي اللافتات في السعودية",
+        "lead": "السوق السعودي ليس صعب الدخول، بل صعب الدخول متأخرًا. الشهادة تُطلب قبل الإنتاج لا بعده، والملصق عربي قبل إغلاق الكرتون.",
+        "sections": [
+          {
+            "h": "SABER شهادتان لا واحدة",
+            "p": "شهادة المنتج (PCoC) تُسجَّل لكل منتج ولكل مستورد، ولا تصدر شهادة الشحنة (SCoC) قبلها. والبضاعة بلا SCoC لا تُخلَّص. وبما أن PCoC يذكر اسم المستورد، فتغيير الموزع يعني إعادة التسجيل — خطط لذلك قبل الطلب الأول لا خلاله."
+          },
+          {
+            "h": "60 هرتز و50 °م وماذا تفعلان بالوحدة",
+            "p": "تردد الشبكة لا يصل إلى وحدة تعمل بالتيار المستمر، فتصميم 50 هرتز يعمل على 60 هرتز. أما الحرارة فتَصل: واجهة في الرياض في يوليو تتجاوز 50 °م داخل الصندوق، والتدفق والعمر يتراجعان مع حرارة الجسم. اطلب منحنى التخفيض لا رقم تدفق واحدًا."
+          },
+          {
+            "h": "الملصق العربي والتصريح المحلي",
+            "p": "الكرتون والملصق يحملان العربية والإنجليزية — الاسم والطراز والجهد والقدرة والمستورد. أما تصريح اللافتة نفسه فتصدره البلدية أو الجهة المالكة للموقع، وهو ملف منفصل عن SABER. احسب 18 إلى 22 يومًا إلى جدة أو الدمام ثم نقلًا داخليًا إلى الرياض."
+          }
+        ],
+        "faq": [
+          {
+            "q": "هل أحتاج SABER لوحدات LED؟",
+            "a": "إضاءة اللافتات ومصادرها تدخل في نطاق المنتجات الكهربائية التي تنظمها SASO، فنعم: PCoC للمنتج وSCoC لكل شحنة. أكّد النطاق الدقيق مع مستوردك السعودي، فالمنصة تُسند اللائحة الفنية حسب عائلة المنتج."
+          },
+          {
+            "q": "هل يغيّر 60 هرتز الوحدة أو المصدر؟",
+            "a": "الوحدة تعمل على 12 أو 24 فولت مستمر، فالتردد لا يعنيها. المصدر هو ما يرى الشبكة؛ اطلب مصدر جهد ثابت واسع المدى وموسوم 50/60 هرتز، وأن يظهر هذا الوسم في ملف SABER."
+          },
+          {
+            "q": "هل يكفي الكرتون بالإنجليزية؟",
+            "a": "لا. العربية والإنجليزية معًا هي المعيار العملي للمنتجات الكهربائية الموجهة للمستخدم، ويجب أن يظهر اسم المستورد. نطبع الكرتون بتصميمك بعد تسمية المستورد."
+          },
+          {
+            "q": "كم يستغرق الطلب الأول؟",
+            "a": "العقبة هي تسجيل الشهادة لا الإنتاج. امنح PCoC من أسبوعين إلى ثلاثة قبل التشغيل، ثم 18 إلى 22 يومًا بحرًا. الطلبات المتكررة تتجاوز الخطوة الأولى."
+          }
+        ]
+      },
+      "es": {
+        "title": "Módulos LED para rótulos en Arabia Saudita — SABER, 230 V, 18–22 días",
+        "desc": "Certificado de producto y de embarque por SABER, 230 V 60 Hz, 50 °C de ambiente, etiquetado en árabe y 18–22 días a Yeda o Dammam.",
+        "h1": "Módulos LED inyectados para contratistas de rótulos en Arabia Saudita",
+        "lead": "Arabia Saudita no es un mercado difícil de entrar; es difícil de entrar tarde. El certificado se solicita antes de producir, no después, y la etiqueta es en árabe antes de cerrar la caja.",
+        "sections": [
+          {
+            "h": "SABER son dos certificados, no uno",
+            "p": "El certificado de producto (PCoC) se registra por producto y por importador, y debe existir antes de emitir el certificado de embarque (SCoC). La mercancía sin SCoC no despacha. Como el PCoC nombra al importador, cambiar de distribuidor obliga a reinscribir: planifíquelo antes del primer pedido."
+          },
+          {
+            "h": "60 Hz, 50 °C y qué le hacen al módulo",
+            "p": "La frecuencia de red no llega a un módulo de CC, así que un diseño de 50 Hz funciona a 60 Hz. La temperatura sí llega: una fachada en Riad en julio supera los 50 °C dentro de la caja, y flujo y vida bajan con la temperatura de cápsula. Pida la curva de derrateo, no un dato de flujo."
+          },
+          {
+            "h": "Etiqueta en árabe y permiso local",
+            "p": "Caja y etiqueta llevan árabe e inglés: nombre, modelo, tensión, potencia e importador. El permiso del rótulo lo emite el municipio o el organismo dueño del sitio, y es un expediente aparte de SABER. Cuente 18 a 22 días a Yeda o Dammam y luego transporte interno a Riad."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Necesito SABER para módulos LED?",
+            "a": "La iluminación de rótulos y sus fuentes entran en el ámbito eléctrico que regula SASO, así que sí: PCoC del producto y SCoC por embarque. Confirme el ámbito exacto con su importador saudí, porque la plataforma asigna el reglamento por familia de producto."
+          },
+          {
+            "q": "¿Los 60 Hz cambian el módulo o la fuente?",
+            "a": "El módulo trabaja a 12 o 24 V CC, la frecuencia le es indiferente. Quien ve la red es la fuente: pida una de tensión constante, entrada amplia y marcado 50/60 Hz, y que ese marcado aparezca en el expediente SABER."
+          },
+          {
+            "q": "¿Puede la caja ir solo en inglés?",
+            "a": "No. Bilingüe árabe-inglés es el estándar práctico para producto eléctrico de consumo, y el nombre del importador debe figurar. Imprimimos la caja con su arte una vez nombrado el importador."
+          },
+          {
+            "q": "¿Cuánto tarda el primer pedido?",
+            "a": "El cuello de botella es el registro del certificado, no la producción. Deje dos a tres semanas para el PCoC antes de fabricar y luego 18 a 22 días de mar. Los pedidos repetidos omiten el primer paso."
+          }
+        ]
+      },
+      "ru": {
+        "title": "LED-модули для вывесок в Саудовской Аравии — SABER, 230 В, 18–22 дня",
+        "desc": "Сертификат изделия и сертификат партии по SABER, 230 В 60 Гц, 50 °C среды, арабская маркировка и 18–22 дня до Джидды или Даммама.",
+        "h1": "Лит-модули для саудовских производителей вывесок",
+        "lead": "Саудовская Аравия — не трудный рынок, а рынок, куда трудно войти поздно. Сертификат запрашивают до производства, а маркировка должна быть арабской до того, как заклеен короб.",
+        "sections": [
+          {
+            "h": "SABER — это два сертификата, а не один",
+            "p": "Сертификат изделия (PCoC) регистрируется на изделие и импортёра, и без него не выдают сертификат партии (SCoC). Груз без SCoC не проходит таможню. Поскольку в PCoC указан импортёр, смена дистрибьютора означает перерегистрацию — планируйте это до первого заказа."
+          },
+          {
+            "h": "60 Гц, 50 °C и что это делает с модулем",
+            "p": "Частота сети не доходит до модуля постоянного тока, поэтому схема на 50 Гц работает и на 60 Гц. А температура доходит: фасад в Эр-Рияде в июле даёт внутри короба заметно выше 50 °C, и световой поток с ресурсом падают вместе с температурой корпуса. Просите кривую снижения, а не одну цифру потока."
+          },
+          {
+            "h": "Арабская маркировка и местное разрешение",
+            "p": "Короб и этикетка несут арабский вместе с английским: наименование, модель, напряжение, мощность, импортёр. Разрешение на саму вывеску выдаёт муниципалитет или ведомство, которому принадлежит объект, и это отдельный пакет, не SABER. Считайте 18–22 дня до Джидды или Даммама, затем внутрь страны до Эр-Рияда."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Нужен ли SABER для LED-модулей?",
+            "a": "Освещение вывесок и его блоки питания входят в электрический периметр SASO, поэтому да: PCoC на изделие и SCoC на каждую партию. Точный периметр подтвердите с саудовским импортёром — платформа назначает техрегламент по семейству изделий."
+          },
+          {
+            "q": "Меняют ли 60 Гц модуль или блок?",
+            "a": "Модуль работает от 12 или 24 В DC, частота ему безразлична. Сеть видит блок: нужен широкодиапазонный стабилизированный источник с маркировкой 50/60 Гц, и эта маркировка должна быть в файле SABER."
+          },
+          {
+            "q": "Можно ли оставить короб только на английском?",
+            "a": "Нет. Двуязычная арабо-английская маркировка — рабочий стандарт для потребительских электрических товаров, и имя импортёра обязательно. Короб печатаем по вашему макету после того, как импортёр назван."
+          },
+          {
+            "q": "Сколько идёт первый заказ?",
+            "a": "Узкое место — регистрация сертификата, а не производство. Заложите две-три недели на PCoC до запуска, затем 18–22 дня морем. Повторные заказы первый шаг пропускают."
+          }
+        ]
+      },
+      "de": {
+        "title": "LED-Module für Schilder in Saudi-Arabien — SABER, 230 V, 18–22 Tage",
+        "desc": "Produkt- und Sendungszertifikat über SABER, 230 V 60 Hz, 50 °C Umgebung, arabische Kennzeichnung und 18–22 Tage nach Dschidda oder Dammam.",
+        "h1": "Spritzguss-LED-Module für saudi-arabische Schilderbauer",
+        "lead": "Saudi-Arabien ist kein schwer zu betretender Markt, sondern ein Markt, den man nicht spät betreten sollte. Das Zertifikat wird vor der Produktion beantragt, und die Kennzeichnung ist arabisch, bevor der Karton zugeht.",
+        "sections": [
+          {
+            "h": "SABER sind zwei Zertifikate, nicht eines",
+            "p": "Das Produktzertifikat (PCoC) wird je Produkt und je Importeur registriert und muss vor dem Sendungszertifikat (SCoC) vorliegen. Ware ohne SCoC wird nicht verzollt. Da der PCoC den Importeur nennt, bedeutet ein Händlerwechsel eine Neuregistrierung — planen Sie das vor der ersten Bestellung."
+          },
+          {
+            "h": "60 Hz, 50 °C und was das mit dem Modul macht",
+            "p": "Die Netzfrequenz erreicht ein DC-Modul nicht, eine 50-Hz-Auslegung läuft also auch mit 60 Hz. Die Temperatur kommt an: Eine Fassade in Riad liegt im Juli im Kasten deutlich über 50 °C, und Lichtstrom wie Lebensdauer sinken mit der Gehäusetemperatur. Fragen Sie nach der Derating-Kurve, nicht nach einer einzelnen Lichtstromzahl."
+          },
+          {
+            "h": "Arabische Kennzeichnung und die örtliche Genehmigung",
+            "p": "Karton und Etikett tragen Arabisch neben Englisch: Bezeichnung, Modell, Spannung, Leistung, Importeur. Die Genehmigung für das Schild selbst erteilt die Gemeinde oder die Stelle, der der Standort gehört — ein eigener Vorgang, nicht SABER. Rechnen Sie 18 bis 22 Tage bis Dschidda oder Dammam, dann landeinwärts nach Riad."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Brauche ich SABER für LED-Module?",
+            "a": "Schilderbeleuchtung und ihre Netzteile fallen in den elektrischen Bereich, den SASO reguliert, also ja: PCoC für das Produkt und SCoC je Sendung. Den genauen Umfang mit dem saudischen Importeur klären, weil die Plattform die technische Regel der Produktfamilie zuordnet."
+          },
+          {
+            "q": "Ändern 60 Hz Modul oder Netzteil?",
+            "a": "Das Modul läuft mit 12 oder 24 V DC, die Frequenz ist ihm egal. Das Netz sieht die Netzspannung: gefragt ist ein weitbereichsfähiges Konstantspannungsnetzteil mit Aufdruck 50/60 Hz, und dieser Aufdruck muss in der SABER-Akte stehen."
+          },
+          {
+            "q": "Darf der Karton nur englisch sein?",
+            "a": "Nein. Zweisprachig arabisch-englisch ist der praktische Standard für verbrauchernahe Elektrik, und der Importeurname muss erscheinen. Wir drucken den Karton nach Ihrer Vorlage, sobald der Importeur benannt ist."
+          },
+          {
+            "q": "Wie lange dauert die erste Bestellung?",
+            "a": "Der Engpass ist die Zertifikatsregistrierung, nicht die Produktion. Zwei bis drei Wochen für den PCoC vor dem Lauf, dann 18 bis 22 Tage Seeweg. Folgeaufträge überspringen den ersten Schritt."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Modules LED pour enseignes en Arabie saoudite — SABER, 230 V, 18–22 jours",
+        "desc": "Certificat produit et certificat d’expédition via SABER, 230 V 60 Hz, 50 °C ambiants, étiquetage en arabe et 18–22 jours vers Djeddah ou Dammam.",
+        "h1": "Modules LED injectés pour les enseignistes saoudiens",
+        "lead": "L’Arabie saoudite n’est pas un marché difficile à aborder ; c’est un marché où il est difficile d’arriver tard. Le certificat se demande avant la production, et l’étiquette est en arabe avant la fermeture du carton.",
+        "sections": [
+          {
+            "h": "SABER, ce sont deux certificats",
+            "p": "Le certificat produit (PCoC) est enregistré par produit et par importateur, et doit exister avant le certificat d’expédition (SCoC). Sans SCoC, la marchandise ne passe pas. Comme le PCoC nomme l’importateur, changer de distributeur impose un nouvel enregistrement : à prévoir avant la première commande."
+          },
+          {
+            "h": "60 Hz, 50 °C, et l’effet sur le module",
+            "p": "La fréquence du réseau n’atteint pas un module en courant continu : une conception 50 Hz fonctionne à 60 Hz. La température, elle, arrive : une façade à Riyad en juillet dépasse largement 50 °C dans le caisson, et flux comme durée de vie baissent avec la température de boîtier. Demandez la courbe de déclassement, pas un chiffre de flux."
+          },
+          {
+            "h": "Étiquetage arabe et autorisation locale",
+            "p": "Carton et étiquette portent l’arabe avec l’anglais : désignation, modèle, tension, puissance, importateur. L’autorisation de l’enseigne elle-même est délivrée par la municipalité ou le gestionnaire du site, dossier distinct de SABER. Comptez 18 à 22 jours jusqu’à Djeddah ou Dammam, puis l’acheminement vers Riyad."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Faut-il SABER pour des modules LED ?",
+            "a": "L’éclairage d’enseigne et ses alimentations relèvent du périmètre électrique régulé par SASO : oui, un PCoC produit et un SCoC par expédition. Faites confirmer le périmètre exact par votre importateur saoudien, la plateforme affectant le règlement technique par famille de produit."
+          },
+          {
+            "q": "Les 60 Hz changent-ils le module ou l’alimentation ?",
+            "a": "Le module fonctionne en 12 ou 24 V continu, la fréquence ne le concerne pas. C’est l’alimentation qui voit le réseau : prenez une alimentation à tension constante, large plage d’entrée et marquage 50/60 Hz, ce marquage devant figurer au dossier SABER."
+          },
+          {
+            "q": "Le carton peut-il rester en anglais ?",
+            "a": "Non. Le bilingue arabe-anglais est la norme pratique pour l’électrique grand public, et le nom de l’importateur doit apparaître. Nous imprimons le carton selon votre maquette dès que l’importateur est nommé."
+          },
+          {
+            "q": "Combien de temps pour la première commande ?",
+            "a": "Le goulot est l’enregistrement du certificat, pas la production. Prévoyez deux à trois semaines pour le PCoC avant la série, puis 18 à 22 jours de mer. Les réassorts sautent la première étape."
+          }
+        ]
+      },
+      "ja": {
+        "title": "サウジアラビアの看板向け LED モジュール — SABER、230 V、18〜22 日",
+        "desc": "SABER の製品証明と船積み証明、230 V 60 Hz、周囲 50 °C、アラビア語ラベル、ジッダまたはダンマンまで 18〜22 日。",
+        "h1": "サウジアラビアの看板施工者向け射出成形 LED モジュール",
+        "lead": "サウジアラビアは入りにくい市場ではなく、遅れて入ると難しい市場です。証明は生産の前に申請し、ラベルは箱を閉じる前にアラビア語にします。",
+        "sections": [
+          {
+            "h": "SABER は 1 枚ではなく 2 枚",
+            "p": "製品証明（PCoC）は製品ごと・輸入者ごとに登録し、これがなければ船積み証明（SCoC）は発行されません。SCoC のない貨物は通関しません。PCoC には輸入者名が入るため、代理店を変えると再登録になります。初回発注の前に計画してください。"
+          },
+          {
+            "h": "60 Hz、50 °C がモジュールに与えるもの",
+            "p": "商用周波数は直流モジュールには届かないため、50 Hz 設計は 60 Hz でも動きます。温度は届きます。7 月のリヤドの看板は筐体内部が 50 °C を大きく超え、光束も寿命もケース温度とともに下がります。聞くべきはディレーティング曲線で、光束の 1 数値ではありません。"
+          },
+          {
+            "h": "アラビア語ラベルと現地許可",
+            "p": "外箱とラベルはアラビア語と英語の併記で、品名・型番・電圧・電力・輸入者を載せます。看板自体の許可は市役所または施設の管理者が出す別書類で、SABER とは別です。ジッダかダンマンまで 18〜22 日、そこからリヤドへ内陸輸送です。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "LED モジュールにも SABER が必要ですか？",
+            "a": "看板照明とその電源は SASO が規制する電気製品の範囲に入るため、必要です。製品の PCoC と船積みごとの SCoC。正確な範囲はサウジの輸入者に確認してください。プラットフォームは製品ファミリーごとに技術規則を割り当てます。"
+          },
+          {
+            "q": "60 Hz でモジュールや電源は変わりますか？",
+            "a": "モジュールは 12 または 24 V の直流で動くため周波数は無関係です。商用電源を受けるのは電源装置で、50/60 Hz 表記のある広入力定電圧タイプを選び、その表記が SABER 書類に出ていることを確認します。"
+          },
+          {
+            "q": "外箱は英語だけで構いませんか？",
+            "a": "いいえ。消費者向け電気製品ではアラビア語・英語の併記が実務標準で、輸入者名の記載も必要です。輸入者が決まり次第、ご支給の版で外箱を印刷します。"
+          },
+          {
+            "q": "初回はどれくらいかかりますか？",
+            "a": "ボトルネックは証明の登録で、生産ではありません。生産前に PCoC で 2〜3 週間、その後海上 18〜22 日。再注文は最初の手順を飛ばせます。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "사우디아라비아 간판용 LED 모듈 — SABER, 230 V, 18~22일",
+        "desc": "SABER 제품·선적 증명, 230 V 60 Hz, 주위 50 °C, 아랍어 라벨, 젯다 또는 담맘까지 18~22일.",
+        "h1": "사우디아라비아 간판 시공사를 위한 사출 LED 모듈",
+        "lead": "사우디는 진입이 어려운 시장이 아니라 늦게 진입하면 어려운 시장입니다. 증명은 생산 전에 신청하고, 라벨은 박스가 닫히기 전에 아랍어여야 합니다.",
+        "sections": [
+          {
+            "h": "SABER는 한 장이 아니라 두 장",
+            "p": "제품 증명(PCoC)은 제품과 수입자별로 등록하며, 이것이 있어야 선적 증명(SCoC)이 나옵니다. SCoC 없는 화물은 통관되지 않습니다. PCoC에 수입자 이름이 들어가므로 대리점을 바꾸면 재등록입니다. 첫 주문 전에 계획하십시오."
+          },
+          {
+            "h": "60 Hz, 50 °C가 모듈에 하는 일",
+            "p": "상용 주파수는 직류 모듈에 도달하지 않으므로 50 Hz 설계도 60 Hz에서 작동합니다. 온도는 도달합니다. 7월 리야드의 간판은 박스 내부가 50 °C를 크게 넘고, 광속과 수명은 케이스 온도와 함께 내려갑니다. 물어야 할 것은 디레이팅 곡선이며 광속 한 수치가 아닙니다."
+          },
+          {
+            "h": "아랍어 라벨과 현지 허가",
+            "p": "박스와 라벨에는 아랍어와 영어를 병기하고 품명, 모델, 전압, 전력, 수입자를 넣습니다. 간판 자체의 허가는 시청이나 시설 소유 기관이 내는 별도 서류이며 SABER와 다릅니다. 젯다나 담맘까지 18~22일, 이후 리야드로 내륙 운송입니다."
+          }
+        ],
+        "faq": [
+          {
+            "q": "LED 모듈에도 SABER가 필요한가요?",
+            "a": "간판 조명과 그 전원은 SASO가 규제하는 전기 제품 범위에 들어 필요합니다. 제품 PCoC와 선적별 SCoC입니다. 정확한 범위는 사우디 수입자에게 확인하십시오. 플랫폼이 제품군별로 기술규정을 배정합니다."
+          },
+          {
+            "q": "60 Hz가 모듈이나 전원을 바꾸나요?",
+            "a": "모듈은 12 또는 24 V 직류로 동작해 주파수와 무관합니다. 상용 전원을 받는 것은 전원장치이며, 50/60 Hz 표기가 있는 광범위 입력 정전압 제품을 고르고 그 표기가 SABER 서류에 나와야 합니다."
+          },
+          {
+            "q": "박스를 영어로만 해도 되나요?",
+            "a": "아니요. 소비자용 전기 제품은 아랍어·영어 병기가 실무 표준이고 수입자 이름도 필요합니다. 수입자가 정해지면 보내주신 시안으로 박스를 인쇄합니다."
+          },
+          {
+            "q": "첫 주문은 얼마나 걸리나요?",
+            "a": "병목은 증명 등록이며 생산이 아닙니다. 생산 전 PCoC에 2~3주, 이후 해상 18~22일입니다. 재주문은 첫 단계를 건너뜁니다."
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "mx",
+    "order": 8,
+    "slug": "mexico",
+    "name": {
+      "en": "Mexico",
+      "zh": "墨西哥",
+      "ar": "المكسيك",
+      "es": "México",
+      "ru": "Мексика",
+      "de": "Mexiko",
+      "fr": "Mexique",
+      "ja": "メキシコ",
+      "ko": "멕시코"
+    },
+    "currency": "MXN",
+    "mains": "127 V · 60 Hz · type A / B",
+    "certs": "NOM-003-SCFI · NOM-024-SCFI · Spanish label",
+    "transit": "22–26",
+    "ports": "Manzanillo · Lázaro Cárdenas · Veracruz",
+    "duty": "HS 9405 · T-MEC · 16% IVA",
+    "copy": {
+      "en": {
+        "title": "LED Modules for Mexican Signage — NOM, 127 V, 22–26 Days",
+        "desc": "NOM-003-SCFI safety with NOM-024-SCFI Spanish labelling, 127 V 60 Hz, a Mexican importer who holds the certificate, and 22–26 days to Manzanillo or Veracruz.",
+        "h1": "Injection LED modules for Mexican sign shops",
+        "lead": "Mexico is a paperwork market with a short sea leg and a very long invoice. The certificate is held by the importer, so the importer is part of the specification.",
+        "sections": [
+          {
+            "h": "The NOM belongs to the importer, not to us",
+            "p": "A NOM certificate for electrical product is issued to a legal entity domiciled in Mexico, tested by an approved laboratory. That means your importer, not the factory, holds it, and the label must carry their name and RFC. If you change importer, the certificate is reassigned — build that into the deal, not after."
+          },
+          {
+            "h": "127 V, 60 Hz, and long runs in a hot box",
+            "p": "Mexican single-phase is 127 V, so a 120 V driver runs inside its tolerance, but check the marking. More often the failure is not voltage but heat and voltage drop on a long face: at 24 V the drop over 20 m is a quarter of what it is at 12 V, which is why long boxes should be specified at 24 V."
+          },
+          {
+            "h": "Spanish label, and the sea leg is short",
+            "p": "NOM-024 commercial information has to be in Spanish: importer, RFC, model, voltage, wattage, instructions, warranty. Manzanillo or Veracruz is 22 to 26 days from Shenzhen, then inland by truck. The duty line is HS 9405 with T-MEC treatment and 16% IVA on the CIF value."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Who applies for the NOM certificate?",
+            "a": "The importer, as a Mexican legal entity, through an approved testing laboratory. We supply samples, the technical file, the schematics and the driver certificates; the importer signs and holds the NOM."
+          },
+          {
+            "q": "Do 12/24 V modules care about 127 V?",
+            "a": "The module does not; the driver does. Specify a wide-input constant-voltage supply marked for 100–240 V, and check that the marking on the label matches the NOM file."
+          },
+          {
+            "q": "What has to be on the Spanish label?",
+            "a": "Importer name and RFC, country of origin, model, electrical ratings, month and year, instructions and warranty in Spanish. A label printed only in English stalls at the border or at the retailer."
+          },
+          {
+            "q": "Is DDP possible?",
+            "a": "Only through a Mexican customs broker, and the IVA is still paid on import. Most first orders go FOB Shenzhen with the importer's broker; we quote both once the port is known."
+          }
+        ]
+      },
+      "zh": {
+        "title": "墨西哥灯箱 LED 模组——NOM 认证、127 V、22–26 天",
+        "desc": "NOM-003-SCFI 安全与 NOM-024-SCFI 西语标签、127 V 60 Hz、证书由墨西哥进口商持有，22–26 天到曼萨尼约或韦拉克鲁斯。",
+        "h1": "给墨西哥标识店的注塑 LED 模组",
+        "lead": "墨西哥是一个文件市场：海路很短，发票很长。证书由进口商持有，所以进口商本身就是规格的一部分。",
+        "sections": [
+          {
+            "h": "NOM 属于进口商，不属于我们",
+            "p": "电气产品的 NOM 证书签发给在墨西哥注册的法人，由认可的实验室检测。也就是说证书在你进口商手里，不在工厂手里，标签上必须有他们的名称和 RFC。换进口商就要重新登记证书——这件事要在谈单时定，不是出货后补。"
+          },
+          {
+            "h": "127 V、60 Hz，以及热箱里的长走线",
+            "p": "墨西哥单相是 127 V，120 V 电源在容差内可以工作，但要核标签。更常见的失效不是电压，而是长面板上的热和压降：24 V 走 20 m 的压降只有 12 V 的四分之一，所以长箱应指定 24 V。"
+          },
+          {
+            "h": "西语标签，海路很短",
+            "p": "NOM-024 要求的商业信息必须是西语：进口商、RFC、型号、电压、功率、说明书、保修。深圳到曼萨尼约或韦拉克鲁斯 22 到 26 天，再内陆卡车。税则是 HS 9405，享 T-MEC 待遇，CIF 价加 16% IVA。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "NOM 证书由谁申请？",
+            "a": "由墨西哥法人身份的进口商，通过认可实验室申请。我们提供样品、技术文件、电路图和电源证书；进口商签署并持有 NOM。"
+          },
+          {
+            "q": "12/24 V 模组要在意 127 V 吗？",
+            "a": "模组不用，电源要。选标 100–240 V 的宽压恒压电源，并核对标签标识与 NOM 文件一致。"
+          },
+          {
+            "q": "西语标签上必须有什么？",
+            "a": "进口商名称与 RFC、原产国、型号、电气参数、年月、西语说明书与保修。只有英文的标签会卡在边境或零售商那里。"
+          },
+          {
+            "q": "能做 DDP 吗？",
+            "a": "只能通过墨西哥报关行，且进口时 IVA 照付。多数首单走 FOB 深圳、用进口商的报关行；港口确定后两种价格都报。"
+          }
+        ]
+      },
+      "ar": {
+        "title": "وحدات LED للافتات المكسيكية — NOM و127 فولت و22–26 يومًا",
+        "desc": "سلامة NOM-003-SCFI مع ملصق إسباني NOM-024-SCFI، و127 فولت 60 هرتز، وشهادة يحملها المستورد المكسيكي، و22–26 يومًا إلى مانزانيلو أو فيراكروز.",
+        "h1": "وحدات LED محقونة لمحلات اللافتات في المكسيك",
+        "lead": "المكسيك سوق أوراق: الرحلة البحرية قصيرة والفاتورة طويلة. الشهادة يحملها المستورد، فالمستورد جزء من المواصفة.",
+        "sections": [
+          {
+            "h": "شهادة NOM للمستورد لا لنا",
+            "p": "تُصدر شهادة NOM للمنتجات الكهربائية لشخص اعتباري مقيم في المكسيك، ويختبره مختبر معتمد. أي أن شهادتك عند مستوردك لا عند المصنع، ويجب أن يحمل الملصق اسمه وRFC. وتغيير المستورد يعني إعادة إسناد الشهادة — ضع ذلك في الاتفاق لا بعده."
+          },
+          {
+            "h": "127 فولت و60 هرتز والخطوط الطويلة في صندوق حار",
+            "p": "الجهد الأحادي في المكسيك 127 فولت، فمصدر 120 فولت يعمل داخل تفاوته، لكن تحقق من الوسم. والأكثر شيوعًا ليس الجهد بل الحرارة وهبوط الجهد على وجه طويل: عند 24 فولت يكون الهبوط على 20 م ربع ما هو عند 12 فولت، ولذلك تُحدَّد الصناديق الطويلة على 24 فولت."
+          },
+          {
+            "h": "ملصق إسباني ورحلة بحرية قصيرة",
+            "p": "المعلومات التجارية وفق NOM-024 يجب أن تكون بالإسبانية: المستورد وRFC والطراز والجهد والقدرة والتعليمات والضمان. مانزانيلو أو فيراكروز على 22 إلى 26 يومًا من شنزن ثم نقل داخلي. والبند الجمركي 9405 بمعاملة T-MEC وضريبة 16% على قيمة CIF."
+          }
+        ],
+        "faq": [
+          {
+            "q": "من يقدم طلب شهادة NOM؟",
+            "a": "المستورد بصفته شخصًا اعتباريًا مكسيكيًا عبر مختبر معتمد. نحن نقدم العينات والملف الفني والمخططات وشهادات المصادر، والمستورد يوقّع ويحمل الشهادة."
+          },
+          {
+            "q": "هل تعني 127 فولت شيئًا لوحدات 12/24 فولت؟",
+            "a": "لا للوحدة، نعم للمصدر. حدّد مصدر جهد ثابت واسع المدى موسوم 100–240 فولت، وتحقق من تطابق الوسم مع ملف NOM."
+          },
+          {
+            "q": "ماذا يجب أن يحمل الملصق الإسباني؟",
+            "a": "اسم المستورد وRFC وبلد المنشأ والطراز والبيانات الكهربائية والشهر والسنة والتعليمات والضمان بالإسبانية. الملصق الإنجليزي فقط يتوقف عند الحدود أو عند التاجر."
+          },
+          {
+            "q": "هل DDP ممكن؟",
+            "a": "فقط عبر وسيط جمركي مكسيكي، وضريبة IVA تُدفع عند الاستيراد. معظم الطلبات الأولى FOB شنزن مع وسيط المستورد؛ ونسعّر الاثنين بعد تحديد الميناء."
+          }
+        ]
+      },
+      "es": {
+        "title": "Módulos LED para rótulos en México — NOM, 127 V, 22–26 días",
+        "desc": "Seguridad NOM-003-SCFI con etiquetado NOM-024-SCFI, 127 V 60 Hz, certificado en manos del importador mexicano y 22–26 días a Manzanillo o Veracruz.",
+        "h1": "Módulos LED inyectados para rotulistas mexicanos",
+        "lead": "México es un mercado de papeles: travesía corta, factura larga. El certificado lo tiene el importador, así que el importador forma parte de la especificación.",
+        "sections": [
+          {
+            "h": "El NOM es del importador, no nuestro",
+            "p": "El certificado NOM de producto eléctrico se emite a una persona moral domiciliada en México y lo ensaya un laboratorio aprobado. Es decir, lo tiene su importador, no la fábrica, y la etiqueta debe llevar su nombre y RFC. Si cambia de importador, el certificado se reasigna: prevea eso al negociar."
+          },
+          {
+            "h": "127 V, 60 Hz y tramos largos en caja caliente",
+            "p": "La monofásica mexicana es 127 V, así que una fuente de 120 V trabaja dentro de tolerancia, pero revise el marcado. La falla habitual no es la tensión sino el calor y la caída en una cara larga: a 24 V la caída en 20 m es un cuarto de la que hay a 12 V, por eso las cajas largas se especifican en 24 V."
+          },
+          {
+            "h": "Etiqueta en español y travesía corta",
+            "p": "La información comercial NOM-024 va en español: importador, RFC, modelo, tensión, potencia, instructivo y garantía. Manzanillo o Veracruz quedan a 22–26 días desde Shenzhen y luego camión. La fracción es HS 9405 con trato T-MEC y 16% de IVA sobre el valor CIF."
+          }
+        ],
+        "faq": [
+          {
+            "q": "¿Quién tramita el NOM?",
+            "a": "El importador, como persona moral mexicana, ante un laboratorio aprobado. Nosotros aportamos muestras, expediente técnico, diagramas y certificados de las fuentes; el importador firma y es titular del NOM."
+          },
+          {
+            "q": "¿A los módulos de 12/24 V les importa 127 V?",
+            "a": "Al módulo no; a la fuente sí. Especifique una fuente de tensión constante con entrada 100–240 V y verifique que el marcado coincida con el expediente NOM."
+          },
+          {
+            "q": "¿Qué debe llevar la etiqueta en español?",
+            "a": "Importador y RFC, país de origen, modelo, datos eléctricos, mes y año, instructivo y garantía en español. Una etiqueta solo en inglés se detiene en la aduana o en el comercio."
+          },
+          {
+            "q": "¿Es posible DDP?",
+            "a": "Solo mediante agente aduanal mexicano, y el IVA se paga igual en la importación. La mayoría de los primeros pedidos van FOB Shenzhen con el agente del importador; cotizamos ambas opciones cuando se conoce el puerto."
+          }
+        ]
+      },
+      "ru": {
+        "title": "LED-модули для вывесок в Мексике — NOM, 127 В, 22–26 дней",
+        "desc": "Безопасность NOM-003-SCFI с испанской маркировкой NOM-024-SCFI, 127 В 60 Гц, сертификат у мексиканского импортёра и 22–26 дней до Мансанильо или Веракруса.",
+        "h1": "Лит-модули для мексиканских мастерских вывесок",
+        "lead": "Мексика — бумажный рынок: короткое море и длинный инвойс. Сертификат держит импортёр, поэтому импортёр входит в спецификацию.",
+        "sections": [
+          {
+            "h": "NOM принадлежит импортёру, а не нам",
+            "p": "Сертификат NOM на электротехническую продукцию выдаётся юридическому лицу, зарегистрированному в Мексике, и испытывается одобренной лабораторией. То есть он у вашего импортёра, а не у завода, и на этикетке должны быть его имя и RFC. Смена импортёра — переоформление сертификата, закладывайте это в сделку."
+          },
+          {
+            "h": "127 В, 60 Гц и длинные линии в горячем коробе",
+            "p": "Мексиканская однофазная сеть — 127 В, поэтому блок на 120 В работает в допуске, но проверьте маркировку. Чаще отказывает не напряжение, а нагрев и падение на длинном лице: при 24 В падение на 20 м вчетверо меньше, чем при 12 В, поэтому длинные короба задают на 24 В."
+          },
+          {
+            "h": "Испанская этикетка и короткое море",
+            "p": "Коммерческая информация по NOM-024 должна быть на испанском: импортёр, RFC, модель, напряжение, мощность, инструкция, гарантия. Мансанильо или Веракрус — 22–26 дней из Шэньчжэня, далее автотранспортом. Код HS 9405, режим T-MEC, 16% IVA от стоимости CIF."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Кто оформляет NOM?",
+            "a": "Импортёр как мексиканское юридическое лицо через одобренную лабораторию. Мы даём образцы, техфайл, схемы и сертификаты блоков; импортёр подписывает и владеет сертификатом."
+          },
+          {
+            "q": "Важны ли 127 В для модулей 12/24 В?",
+            "a": "Модулю — нет, блоку — да. Берите стабилизированный блок с входом 100–240 В и сверьте маркировку с делом NOM."
+          },
+          {
+            "q": "Что должно быть на испанской этикетке?",
+            "a": "Импортёр и RFC, страна происхождения, модель, электрические параметры, месяц и год, инструкция и гарантия на испанском. Этикетка только на английском встанет на границе или у продавца."
+          },
+          {
+            "q": "Возможен ли DDP?",
+            "a": "Только через мексиканского брокера, и IVA при импорте всё равно платится. Большинство первых заказов идут FOB Шэньчжэнь с брокером импортёра; считаем оба варианта, когда известен порт."
+          }
+        ]
+      },
+      "de": {
+        "title": "LED-Module für Schilder in Mexiko — NOM, 127 V, 22–26 Tage",
+        "desc": "NOM-003-SCFI mit spanischer Kennzeichnung nach NOM-024-SCFI, 127 V 60 Hz, Zertifikat beim mexikanischen Importeur und 22–26 Tage nach Manzanillo oder Veracruz.",
+        "h1": "Spritzguss-LED-Module für mexikanische Schilderbetriebe",
+        "lead": "Mexiko ist ein Papiermarkt: kurze Seestrecke, lange Rechnung. Das Zertifikat hält der Importeur, also gehört der Importeur zur Spezifikation.",
+        "sections": [
+          {
+            "h": "Das NOM gehört dem Importeur, nicht uns",
+            "p": "Ein NOM-Zertifikat für Elektroprodukte wird einer in Mexiko ansässigen juristischen Person erteilt und von einem zugelassenen Labor geprüft. Es liegt also bei Ihrem Importeur, nicht bei der Fabrik, und das Etikett muss Namen und RFC tragen. Ein Importeurwechsel bedeutet Neuausstellung — im Geschäft einplanen, nicht danach."
+          },
+          {
+            "h": "127 V, 60 Hz und lange Läufe im heißen Kasten",
+            "p": "Mexikos Einphasennetz liegt bei 127 V, ein 120-V-Netzteil läuft also in der Toleranz — prüfen Sie trotzdem die Angabe. Häufiger scheitert es nicht an der Spannung, sondern an Wärme und Spannungsabfall auf langen Flächen: bei 24 V ist der Abfall über 20 m ein Viertel dessen bei 12 V, deshalb werden lange Kästen auf 24 V ausgelegt."
+          },
+          {
+            "h": "Spanisches Etikett, kurze Seestrecke",
+            "p": "Die Handelsinformation nach NOM-024 muss spanisch sein: Importeur, RFC, Modell, Spannung, Leistung, Anleitung, Garantie. Manzanillo oder Veracruz sind 22 bis 26 Tage ab Shenzhen, dann Lkw. Zolltarif HS 9405 mit T-MEC-Behandlung und 16% IVA auf den CIF-Wert."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Wer beantragt das NOM?",
+            "a": "Der Importeur als mexikanische juristische Person über ein zugelassenes Labor. Wir liefern Muster, technische Akte, Schaltpläne und Netzteilzertifikate; der Importeur zeichnet und hält das NOM."
+          },
+          {
+            "q": "Betrifft 127 V die Module mit 12/24 V?",
+            "a": "Das Modul nicht, das Netzteil schon. Wählen Sie ein Konstantspannungsnetzteil mit 100–240 V Eingang und prüfen Sie, dass die Angabe zur NOM-Akte passt."
+          },
+          {
+            "q": "Was muss aufs spanische Etikett?",
+            "a": "Importeurname und RFC, Ursprungsland, Modell, elektrische Daten, Monat und Jahr, Anleitung und Garantie auf Spanisch. Ein rein englisches Etikett bleibt an der Grenze oder beim Händler stehen."
+          },
+          {
+            "q": "Ist DDP möglich?",
+            "a": "Nur über einen mexikanischen Zollagenten, und die IVA fällt bei der Einfuhr trotzdem an. Erste Aufträge laufen meist FOB Shenzhen mit dem Agenten des Importeurs; wir kalkulieren beides, sobald der Hafen feststeht."
+          }
+        ]
+      },
+      "fr": {
+        "title": "Modules LED pour enseignes au Mexique — NOM, 127 V, 22–26 jours",
+        "desc": "Sécurité NOM-003-SCFI et étiquetage NOM-024-SCFI, 127 V 60 Hz, certificat détenu par l’importateur mexicain et 22–26 jours vers Manzanillo ou Veracruz.",
+        "h1": "Modules LED injectés pour les enseignistes mexicains",
+        "lead": "Le Mexique est un marché de papiers : traversée courte, facture longue. Le certificat appartient à l’importateur, l’importateur fait donc partie de la spécification.",
+        "sections": [
+          {
+            "h": "Le NOM est à l’importateur, pas à nous",
+            "p": "Le certificat NOM d’un produit électrique est délivré à une personne morale domiciliée au Mexique et testé par un laboratoire agréé. Il est donc chez votre importateur, pas à l’usine, et l’étiquette doit porter son nom et son RFC. Changer d’importateur, c’est réattribuer le certificat : à prévoir dans la négociation."
+          },
+          {
+            "h": "127 V, 60 Hz et les longues faces chaudes",
+            "p": "Le monophasé mexicain est à 127 V : une alimentation 120 V reste dans la tolérance, mais vérifiez le marquage. La panne vient plus souvent de la chaleur et de la chute sur une face longue : à 24 V, la chute sur 20 m vaut le quart de celle à 12 V, d’où la spécification en 24 V pour les caissons longs."
+          },
+          {
+            "h": "Étiquette espagnole, traversée courte",
+            "p": "L’information commerciale NOM-024 doit être en espagnol : importateur, RFC, modèle, tension, puissance, notice, garantie. Manzanillo ou Veracruz, c’est 22 à 26 jours depuis Shenzhen, puis camion. Position tarifaire HS 9405, traitement T-MEC, 16% d’IVA sur la valeur CIF."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Qui dépose le NOM ?",
+            "a": "L’importateur, personne morale mexicaine, via un laboratoire agréé. Nous fournissons échantillons, dossier technique, schémas et certificats d’alimentation ; l’importateur signe et détient le NOM."
+          },
+          {
+            "q": "Le 127 V concerne-t-il les modules 12/24 V ?",
+            "a": "Pas le module, mais l’alimentation. Prenez une alimentation à tension constante 100–240 V et vérifiez que le marquage correspond au dossier NOM."
+          },
+          {
+            "q": "Que doit porter l’étiquette espagnole ?",
+            "a": "Importateur et RFC, pays d’origine, modèle, caractéristiques électriques, mois et année, notice et garantie en espagnol. Une étiquette uniquement anglaise bloque à la douane ou chez le revendeur."
+          },
+          {
+            "q": "Le DDP est-il possible ?",
+            "a": "Seulement via un commissionnaire en douane mexicain, et l’IVA reste due à l’importation. Les premières commandes partent en FOB Shenzhen avec le commissionnaire de l’importateur ; nous chiffrons les deux dès que le port est connu."
+          }
+        ]
+      },
+      "ja": {
+        "title": "メキシコの看板向け LED モジュール — NOM、127 V、22〜26 日",
+        "desc": "NOM-003-SCFI の安全と NOM-024-SCFI のスペイン語表示、127 V 60 Hz、証明はメキシコの輸入者が保有、マンサニーリョまたはベラクルスまで 22〜26 日。",
+        "h1": "メキシコの看板店向け射出成形 LED モジュール",
+        "lead": "メキシコは書類の市場です。海上は短く、請求書は長い。証明は輸入者が持ち、輸入者が仕様の一部になります。",
+        "sections": [
+          {
+            "h": "NOM は輸入者のもので、当社のものではない",
+            "p": "電気製品の NOM 証明はメキシコに登記した法人に交付され、認可試験所で試験されます。つまり証明は工場ではなく輸入者の手元にあり、ラベルにその名称と RFC が必要です。輸入者を変えれば証明は再交付になるため、取引の設計段階で織り込みます。"
+          },
+          {
+            "h": "127 V、60 Hz、熱い箱の長い面",
+            "p": "メキシコの単相は 127 V なので 120 V 電源は許容範囲で動きますが、表記は確認します。故障は電圧より熱と長い面の電圧降下で起きます。24 V なら 20 m の降下は 12 V の 4 分の 1、長い箱を 24 V で指定する理由です。"
+          },
+          {
+            "h": "スペイン語ラベル、短い海路",
+            "p": "NOM-024 の商業情報はスペイン語が必要です。輸入者、RFC、型番、電圧、電力、説明書、保証。深センからマンサニーリョかベラクルスまで 22〜26 日、そこからトラック。関税分類は HS 9405、T-MEC 適用、CIF 価額に 16% の IVA。"
+          }
+        ],
+        "faq": [
+          {
+            "q": "NOM は誰が申請しますか？",
+            "a": "メキシコの法人である輸入者が、認可試験所を通じて申請します。当社はサンプル、技術ファイル、回路図、電源の証明を提供し、輸入者が署名して保有します。"
+          },
+          {
+            "q": "12/24 V モジュールに 127 V は関係しますか？",
+            "a": "モジュールには関係せず、電源に関係します。100〜240 V 入力の定電圧電源を指定し、表示が NOM 書類と一致するか確認してください。"
+          },
+          {
+            "q": "スペイン語ラベルには何が必要ですか？",
+            "a": "輸入者名と RFC、原産国、型番、電気定格、年月、スペイン語の説明書と保証。英語だけのラベルは税関か小売で止まります。"
+          },
+          {
+            "q": "DDP は可能ですか？",
+            "a": "メキシコの通関業者経由に限り可能で、輸入時の IVA はかかります。初回は FOB 深セン＋輸入者の通関業者が多く、港が決まれば両方を提示します。"
+          }
+        ]
+      },
+      "ko": {
+        "title": "멕시코 간판용 LED 모듈 — NOM, 127 V, 22~26일",
+        "desc": "NOM-003-SCFI 안전과 NOM-024-SCFI 스페인어 라벨, 127 V 60 Hz, 인증서는 멕시코 수입자 보유, 만사니요 또는 베라크루스까지 22~26일.",
+        "h1": "멕시코 간판 업체를 위한 사출 LED 모듈",
+        "lead": "멕시코는 서류의 시장입니다. 해상 구간은 짧고 인보이스는 깁니다. 인증서는 수입자가 보유하므로 수입자가 사양의 일부입니다.",
+        "sections": [
+          {
+            "h": "NOM은 수입자 것이지 우리 것이 아닙니다",
+            "p": "전기 제품 NOM 인증은 멕시코에 등록된 법인에게 발급되고 공인 시험소가 시험합니다. 즉 공장이 아니라 수입자가 보유하며, 라벨에 그 이름과 RFC가 있어야 합니다. 수입자를 바꾸면 인증이 재발급되므로 거래 설계 단계에서 반영해야 합니다."
+          },
+          {
+            "h": "127 V, 60 Hz, 뜨거운 박스의 긴 면",
+            "p": "멕시코 단상은 127 V여서 120 V 전원은 허용 범위에서 작동하지만 표기를 확인해야 합니다. 고장은 전압보다 열과 긴 면의 전압 강하에서 옵니다. 24 V에서는 20 m 강하가 12 V의 4분의 1이라 긴 박스는 24 V로 지정합니다."
+          },
+          {
+            "h": "스페인어 라벨, 짧은 해상 구간",
+            "p": "NOM-024 상업 정보는 스페인어여야 합니다. 수입자, RFC, 모델, 전압, 전력, 설명서, 보증. 선전에서 만사니요나 베라크루스까지 22~26일, 이후 트럭입니다. 관세 분류는 HS 9405, T-MEC 적용, CIF 가액에 16% IVA."
+          }
+        ],
+        "faq": [
+          {
+            "q": "NOM은 누가 신청하나요?",
+            "a": "멕시코 법인인 수입자가 공인 시험소를 통해 신청합니다. 저희는 샘플, 기술 파일, 회로도, 전원 인증서를 제공하고 수입자가 서명·보유합니다."
+          },
+          {
+            "q": "12/24 V 모듈에 127 V가 중요합니까?",
+            "a": "모듈에는 무관하고 전원에 중요합니다. 100~240 V 입력 정전압 전원을 지정하고 표기가 NOM 서류와 일치하는지 확인하십시오."
+          },
+          {
+            "q": "스페인어 라벨에 무엇이 들어가야 하나요?",
+            "a": "수입자명과 RFC, 원산지, 모델, 전기 정격, 연월, 스페인어 설명서와 보증. 영어만 있는 라벨은 세관이나 소매점에서 막힙니다."
+          },
+          {
+            "q": "DDP가 가능한가요?",
+            "a": "멕시코 관세사 경유로만 가능하며 수입 시 IVA는 부과됩니다. 첫 주문은 FOB 선전과 수입자 관세사 조합이 많고, 항구가 정해지면 두 방식을 모두 제시합니다."
+          }
+        ]
+      }
+    }
   }
 ]

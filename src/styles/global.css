@@ -635,7 +635,8 @@ span[id] {
 /* ---------- country grid ---------- */
 .cgrid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  /* eight markets: four per row on desktop, so the last row is never orphaned */
+  grid-template-columns: repeat(4, 1fr);
   gap: 14px;
 }
 

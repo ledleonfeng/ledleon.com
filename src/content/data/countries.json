@@ -143,5 +143,49 @@
     ],
     "transit": "32–38",
     "trustedClients": 0
+  },
+  {
+    "id": "sa",
+    "order": 7,
+    "lang": "ar",
+    "name": {
+      "en": "Saudi Arabia",
+      "de": "Saudi-Arabien",
+      "es": "Arabia Saudita",
+      "zh": "沙特阿拉伯",
+      "ar": "المملكة العربية السعودية",
+      "ru": "Саудовская Аравия",
+      "fr": "Arabie saoudite",
+      "ja": "サウジアラビア",
+      "ko": "사우디아라비아"
+    },
+    "currency": "SAR",
+    "voltage": "230 V",
+    "certs": [],
+    "transit": "18–22",
+    "duty": "HS 9405 · 5% duty · 15% VAT",
+    "trustedClients": 0
+  },
+  {
+    "id": "mx",
+    "order": 8,
+    "lang": "es",
+    "name": {
+      "en": "Mexico",
+      "de": "Mexiko",
+      "es": "México",
+      "zh": "墨西哥",
+      "ar": "المكسيك",
+      "ru": "Мексика",
+      "fr": "Mexique",
+      "ja": "メキシコ",
+      "ko": "멕시코"
+    },
+    "currency": "MXN",
+    "voltage": "127 V",
+    "certs": [],
+    "transit": "22–26",
+    "duty": "HS 9405 · T-MEC · 16% IVA",
+    "trustedClients": 0
   }
 ]
