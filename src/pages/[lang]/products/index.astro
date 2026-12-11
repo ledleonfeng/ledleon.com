@@ -2,21 +2,22 @@
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ProductIndexPage from '../../../components/pages/ProductIndexPage.astro';
-import type { Lang } from '../../../i18n/routes';
+import { LANGS, type Lang } from '../../../i18n/routes';
 import { t } from '../../../i18n/ui';
 
-export const getStaticPaths = (() => [
-  { params: { lang: 'de' } },
-  { params: { lang: 'es' } },
-]) satisfies GetStaticPaths;
+export const getStaticPaths = (() =>
+  LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }))) satisfies GetStaticPaths;
 
 const { lang } = Astro.params as { lang: Lang };
-const title =
-  lang === 'de'
-    ? 'Produktserien — LED-Module, Leuchtkastenleisten, Streifen, Netzteile | LEDLEON'
-    : 'Series de producto — módulos LED, barras, tiras y fuentes | LEDLEON';
+const title = `${t(lang, 'products.title')} | LEDLEON`;
 ---
 
-<BaseLayout lang={lang} title={title} description={t(lang, 'products.lead')} path="/products/">
+<BaseLayout
+  lang={lang}
+  title={title}
+  description={t(lang, 'products.lead')}
+  path="/products/"
+  langs={[...LANGS]}
+>
   <ProductIndexPage lang={lang} />
 </BaseLayout>

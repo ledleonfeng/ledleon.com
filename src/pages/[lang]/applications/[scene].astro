@@ -3,10 +3,10 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ApplicationPage from '../../../components/pages/ApplicationPage.astro';
-import type { Lang } from '../../../i18n/routes';
+import { LANGS, type Lang } from '../../../i18n/routes';
 
 export const getStaticPaths = (async () => {
-  const langs: Lang[] = ['de', 'es'];
+  const langs: Lang[] = LANGS.filter((l) => l !== 'en');
   const all = (await getCollection('applications')).sort((a, b) => a.data.order - b.data.order);
   const products = await getCollection('products');
   const series = await getCollection('series');
@@ -36,6 +36,7 @@ const tagline = d.tagline[lang] ?? d.tagline.en;
   title={`${name} — ${tagline}`}
   description={d.intro[lang] ?? d.intro.en}
   path={`/applications/${entry.id}/`}
+  langs={[...LANGS]}
 >
   <ApplicationPage lang={lang} entry={entry} all={all} products={products} series={series} />
 </BaseLayout>

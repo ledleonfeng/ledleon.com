@@ -3,10 +3,10 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SeriesPage from '../../../components/pages/SeriesPage.astro';
-import type { Lang } from '../../../i18n/routes';
+import { LANGS, type Lang } from '../../../i18n/routes';
 
 export const getStaticPaths = (async () => {
-  const langs: Lang[] = ['de', 'es'];
+  const langs: Lang[] = LANGS.filter((l) => l !== 'en');
   const series = await getCollection('series');
   const products = await getCollection('products');
   const all = series.sort((a, b) => a.data.order - b.data.order);
@@ -30,8 +30,14 @@ const name = d.name[lang] ?? d.name.en;
 const tagline = d.tagline[lang] ?? d.tagline.en;
 const metaTail: Record<Lang, string> = {
   en: `${models.length} models with every datasheet value — quote within one business day.`,
-  de: `${models.length} Modelle mit allen Datenblattwerten — Angebot innerhalb eines Werktags.`,
+  zh: `${models.length} 个型号的规格书数据全部公开——一个工作日内出报价。`,
+  ar: `${models.length} طرازات بكل قيم صحيفة البيانات — عرض سعر خلال يوم عمل.`,
   es: `${models.length} modelos con todos los datos de ficha — cotización en un día hábil.`,
+  ru: `${models.length} моделей со всеми данными паспорта — предложение в течение рабочего дня.`,
+  de: `${models.length} Modelle mit allen Datenblattwerten — Angebot innerhalb eines Werktags.`,
+  fr: `${models.length} modèles avec toutes les valeurs de fiche — devis sous un jour ouvré.`,
+  ja: `${models.length} 型番のデータシート値をすべて公開——1 営業日以内にお見積り。`,
+  ko: `${models.length}개 모델의 데이터시트 값을 모두 공개 — 영업일 1일 내 견적.`,
 };
 ---
 
@@ -40,6 +46,7 @@ const metaTail: Record<Lang, string> = {
   title={`${name} — LEDLEON`}
   description={`${tagline} ${metaTail[lang]}`}
   path={`/products/${entry.id}/`}
+  langs={[...LANGS]}
 >
   <SeriesPage lang={lang} entry={entry} all={all} models={models} />
 </BaseLayout>

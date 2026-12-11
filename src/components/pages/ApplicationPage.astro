@@ -23,7 +23,18 @@ const index = localizePath('/applications/', lang);
 const selfPath = localizePath(`/applications/${entry.id}/`, lang);
 const pad = (n: number) => String(n).padStart(2, '0');
 
-const locale = lang === 'de' ? 'de-DE' : lang === 'es' ? 'es-ES' : 'en-US';
+const LOCALES: Record<Lang, string> = {
+  en: 'en-US',
+  zh: 'zh-CN',
+  ar: 'ar-EG-u-nu-latn',
+  es: 'es-ES',
+  ru: 'ru-RU',
+  de: 'de-DE',
+  fr: 'fr-FR',
+  ja: 'ja-JP',
+  ko: 'ko-KR',
+};
+const locale = LOCALES[lang] ?? 'en-US';
 const numFmt = new Intl.NumberFormat(locale, { maximumFractionDigits: 2 });
 const fmt = (v: number | null | undefined): string | null =>
   v === null || v === undefined ? null : numFmt.format(Number(v.toFixed(2)));
