@@ -3408,5 +3408,529 @@
         }
       }
     ]
+  },
+  {
+    "id": "dark-stretch",
+    "order": 14,
+    "date": "2026-12-11",
+    "reading": 5,
+    "series": [
+      "led-modules",
+      "power-supplies"
+    ],
+    "title": {
+      "en": "Why the far end of a run goes dim — and what actually fixes it",
+      "zh": "为什么一段跑到底就暗了——以及真正管用的修法",
+      "ar": "لماذا يخفت طرف المسار — وما يصلحه فعلًا",
+      "es": "Por qué el extremo de un tramo se apaga y qué lo arregla de verdad",
+      "ru": "Почему дальний конец линии тускнеет — и что реально помогает",
+      "de": "Warum das Ende eines Laufs dunkler wird — und was wirklich hilft",
+      "fr": "Pourquoi le bout d’un tronçon faiblit — et ce qui le corrige vraiment",
+      "ja": "なぜ列の末端が暗くなるのか — 本当に効く直し方",
+      "ko": "왜 한 라인의 끝이 어두워지는가 — 실제로 고치는 방법"
+    },
+    "standfirst": {
+      "en": "The last letters are not tired and the driver is not weak. Copper has resistance, and the drop is arithmetic you can do before you order the wrong power supply.",
+      "zh": "最后几个字不是「累了」，电源也不弱。铜有电阻，这个压降是能在下错电源之前先算出来的算术。",
+      "ar": "الحروف الأخيرة ليست متعبة والمصدر ليس ضعيفًا. النحاس له مقاومة، والهبوط حساب يمكن إجراؤه قبل أن تطلب المصدر الخطأ.",
+      "es": "Las últimas letras no están cansadas ni la fuente es débil. El cobre tiene resistencia, y la caída es una cuenta que se hace antes de pedir la fuente equivocada.",
+      "ru": "Последние буквы не устали, а блок не слабый. У меди есть сопротивление, и падение — арифметика, которую считают до заказа неправильного блока.",
+      "de": "Die letzten Buchstaben sind nicht müde und das Netzteil ist nicht schwach. Kupfer hat Widerstand, und der Abfall ist Rechnung — vor der Bestellung des falschen Netzteils.",
+      "fr": "Les dernières lettres ne sont pas fatiguées et l’alimentation n’est pas faible. Le cuivre a une résistance, et la chute est un calcul à faire avant de commander la mauvaise alimentation.",
+      "ja": "最後の文字が疲れているわけでも、電源が弱いわけでもありません。銅には抵抗があり、電圧降下は間違った電源を発注する前に計算できる算数です。",
+      "ko": "마지막 글자가 지친 것도, 전원이 약한 것도 아닙니다. 구리에는 저항이 있고, 전압 강하는 잘못된 전원을 주문하기 전에 계산할 수 있는 산수입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "The arithmetic, in one line",
+          "zh": "一行算术",
+          "ar": "الحساب في سطر واحد",
+          "es": "La cuenta, en una línea",
+          "ru": "Арифметика в одну строку",
+          "de": "Die Rechnung in einer Zeile",
+          "fr": "Le calcul, en une ligne",
+          "ja": "計算は 1 行",
+          "ko": "계산은 한 줄"
+        },
+        "p": {
+          "en": "Copper at 20 °C: 0.5 mm² is about 0.035 Ω per metre per conductor, so a feed and return is 0.07 Ω per metre. At 2 A that is 0.14 V lost for every metre of cable. Ten metres out to the last letter costs 1.4 V — about 12% of a 12 V system and 6% of a 24 V one. Light output follows current, not voltage, but a 12% drop is enough to see as a step, and it is why the same product looks fine on a bench and uneven on a wall.",
+          "zh": "20 °C 的铜：0.5 mm² 每米每根约 0.035 Ω，一去一回就是每米 0.07 Ω。2 A 下，每米电缆掉 0.14 V。走到最后一个字十米，就是 1.4 V——12 V 系统约 12%，24 V 系统约 6%。光输出跟的是电流，不是电压，但 12% 已经能被看成一道台阶，这就是同一个产品在台面上正常、上墙却不匀的原因。",
+          "ar": "النحاس عند 20 °م: 0.5 مم² نحو 0.035 أوم للمتر للموصل، فالذهاب والعودة 0.07 أوم للمتر. عند 2 أمبير يضيع 0.14 فولت لكل متر. عشرة أمتار إلى آخر حرف تكلف 1.4 فولت — نحو 12% في نظام 12 فولت و6% في 24 فولت. الضوء يتبع التيار لا الجهد، لكن هبوط 12% يُرى كخطوة، ولهذا يبدو المنتج نفسه سليمًا على الطاولة وغير متساوٍ على الجدار.",
+          "es": "Cobre a 20 °C: 0,5 mm² son unos 0,035 Ω por metro y conductor, así que ida y vuelta son 0,07 Ω por metro. A 2 A se pierden 0,14 V por metro. Diez metros hasta la última letra cuestan 1,4 V: cerca del 12% en un sistema de 12 V y del 6% en uno de 24 V. La luz sigue a la corriente, no al voltaje, pero un 12% ya se ve como un escalón, y por eso el mismo producto está bien en el banco y desigual en el muro.",
+          "ru": "Медь при 20 °C: 0,5 мм² — около 0,035 Ом на метр на жилу, туда-обратно 0,07 Ом на метр. При 2 А теряется 0,14 В на каждый метр кабеля. Десять метров до последней буквы стоят 1,4 В — около 12% для системы 12 В и 6% для 24 В. Свет следует за током, а не за напряжением, но 12% уже видно ступенью, и поэтому один и тот же товар хорош на столе и неравномерен на стене.",
+          "de": "Kupfer bei 20 °C: 0,5 mm² sind rund 0,035 Ω je Meter und Ader, hin und zurück also 0,07 Ω je Meter. Bei 2 A gehen 0,14 V pro Kabelmeter verloren. Zehn Meter bis zum letzten Buchstaben kosten 1,4 V — rund 12% bei 12 V und 6% bei 24 V. Der Lichtstrom folgt dem Strom, nicht der Spannung, aber 12% sieht man als Stufe — deshalb ist dasselbe Produkt auf dem Tisch gut und an der Wand ungleich.",
+          "fr": "Cuivre à 20 °C : 0,5 mm² vaut environ 0,035 Ω par mètre et par conducteur, donc aller-retour 0,07 Ω par mètre. À 2 A, 0,14 V perdus par mètre de câble. Dix mètres jusqu’à la dernière lettre coûtent 1,4 V — environ 12% en 12 V et 6% en 24 V. La lumière suit le courant, pas la tension, mais 12% se voit comme une marche : voilà pourquoi le même produit est bon sur l’établi et inégal sur le mur.",
+          "ja": "20 °C の銅：0.5 mm² は 1 m・1 芯あたり約 0.035 Ω、往復で 0.07 Ω/m。2 A なら 1 m ごとに 0.14 V 失います。最後の文字まで 10 m なら 1.4 V、12 V 系で約 12%、24 V 系で約 6%。光束は電圧ではなく電流に従いますが、12% は段として見えます。だから同じ製品が作業台では正常、壁では不均一になるのです。",
+          "ko": "20 °C 구리: 0.5 mm²는 도체 1 m당 약 0.035 Ω이므로 왕복 1 m에 0.07 Ω입니다. 2 A에서 케이블 1 m마다 0.14 V가 사라집니다. 마지막 글자까지 10 m면 1.4 V — 12 V 시스템의 약 12%, 24 V의 6%입니다. 빛은 전압이 아니라 전류를 따르지만 12%면 단차로 보이며, 같은 제품이 작업대에서는 정상이고 벽에서는 고르지 않은 이유입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Measure at both ends, under load",
+          "zh": "带载，两端都量",
+          "ar": "قِس عند الطرفين وتحت الحمل",
+          "es": "Mida en ambos extremos, con carga",
+          "ru": "Мерьте на обоих концах, под нагрузкой",
+          "de": "An beiden Enden messen, unter Last",
+          "fr": "Mesurer aux deux bouts, en charge",
+          "ja": "両端を、負荷をかけて測る",
+          "ko": "양단을 부하 상태에서 측정"
+        },
+        "p": {
+          "en": "A reading at the supply with nothing connected tells you almost nothing. Put the sign on, then measure volts at the driver terminals and again at the last module — the difference is the copper. If both read the same and the end is still dark, the problem is the modules or the joint, not the cable. If the driver terminal itself sags below its rated output under load, the supply is at fault. One meter and two readings separate three different repairs.",
+          "zh": "空载在电源上量一个数，几乎什么都说明不了。把灯点亮，先在电源端子量，再到最后一颗模组量——差值就是铜的账。如果两处一样、末端仍然暗，问题在模组或接头，不在线。如果电源端子带载后就低于标称，那是电源的问题。一只表、两次读数，能把三种不同的修法分开。",
+          "ar": "قراءة عند المصدر دون حمل لا تقول شيئًا تقريبًا. أضئ اللافتة، ثم قس الفولت عند أطراف المصدر وعند آخر وحدة — الفرق هو النحاس. وإن تساوى الطرفان وبقي الطرف معتمًا فالمشكلة في الوحدات أو الوصلة لا في الكابل. وإن هبط طرف المصدر نفسه تحت الحمل فالمصدر هو السبب. مقياس واحد وقراءتان يفصلان ثلاثة إصلاحات مختلفة.",
+          "es": "Una lectura en la fuente sin nada conectado no dice casi nada. Encienda el rótulo y mida voltios en los bornes de la fuente y luego en el último módulo: la diferencia es el cobre. Si ambos leen igual y el extremo sigue oscuro, el problema son los módulos o la unión, no el cable. Si el propio borne cae por debajo de su salida nominal con carga, la fuente tiene la culpa. Un multímetro y dos lecturas separan tres reparaciones distintas.",
+          "ru": "Показание на блоке без нагрузки почти ничего не говорит. Включите вывеску, замерьте напряжение на клеммах блока и на последнем модуле — разница и есть медь. Если одинаково, а конец тёмный, дело в модулях или соединении, не в кабеле. Если проседает сам блок под нагрузкой — виноват блок. Один прибор и два замера разделяют три разных ремонта.",
+          "de": "Ein Messwert am Netzteil ohne Last sagt fast nichts. Schalten Sie das Schild ein, messen Sie an den Klemmen und am letzten Modul — die Differenz ist das Kupfer. Sind beide gleich und das Ende bleibt dunkel, liegt es an Modulen oder Übergang, nicht am Kabel. Sackt die Klemme selbst unter Last unter die Nennausgangsspannung, ist das Netzteil schuld. Ein Messgerät und zwei Werte trennen drei verschiedene Reparaturen.",
+          "fr": "Une mesure à l’alimentation à vide ne dit presque rien. Allumez l’enseigne, mesurez aux bornes puis au dernier module : l’écart, c’est le cuivre. Si les deux sont identiques et que le bout reste sombre, le problème vient des modules ou de la jonction, pas du câble. Si la borne elle-même chute sous la tension nominale en charge, c’est l’alimentation. Un multimètre et deux lectures séparent trois réparations.",
+          "ja": "何もつながない状態で電源を測っても、ほとんど何も分かりません。サインを点灯し、電源端子と最後のモジュールで電圧を測ります。その差が銅の分です。両者が同じで末端が暗いなら、原因はモジュールか接続部でケーブルではありません。無負荷では正常でも負荷時に端子電圧が公称を下回るなら電源の問題です。テスター 1 台と 2 回の測定で 3 通りの修理が切り分けられます。",
+          "ko": "아무것도 연결하지 않은 상태에서 전원을 재면 거의 아무것도 알 수 없습니다. 간판을 켜고 전원 단자에서, 다시 마지막 모듈에서 전압을 재십시오. 그 차이가 구리 몫입니다. 둘이 같고 끝이 여전히 어두우면 모듈이나 접점 문제이며 케이블이 아닙니다. 부하 시 전원 단자 자체가 정격 출력 아래로 떨어지면 전원이 원인입니다. 계기 하나와 두 번의 측정으로 세 가지 수리를 구분합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Four fixes, in order of what they cost",
+          "zh": "四种修法，按代价排序",
+          "ar": "أربعة حلول بترتيب الكلفة",
+          "es": "Cuatro arreglos, por orden de costo",
+          "ru": "Четыре исправления — по цене",
+          "de": "Vier Abhilfen, nach Kosten sortiert",
+          "fr": "Quatre correctifs, par ordre de coût",
+          "ja": "4 つの対策をコスト順に",
+          "ko": "비용 순서대로 네 가지 해법"
+        },
+        "p": {
+          "en": "First, feed both ends of the string: that halves the current in each path and cuts the drop to a quarter, at the cost of one extra cable. Second, go up a cable size — 0.75 mm² is about two-thirds the resistance of 0.5 mm². Third, move to 24 V, which quarters the drop for the same watts. Fourth, split the face into two runs with a supply near each. Buying a bigger driver fixes none of these, because the drop happens after the driver.",
+          "zh": "第一，串两端都供电：每路电流减半，压降降到四分之一，代价是多一根线。第二，线号加一档：0.75 mm² 的电阻约为 0.5 mm² 的三分之二。第三，改 24 V：同样瓦数下压降是原来的四分之一。第四，把面拆成两段，各自就近放电源。换更大的电源一个都解决不了，因为压降发生在电源之后。",
+          "ar": "أولًا غذِّ طرفي السلسلة: ينخفض التيار في كل مسار إلى النصف والهبوط إلى الربع، بكلفة كابل إضافي. ثانيًا ارفع مقطع الكابل: 0.75 مم² نحو ثلثي مقاومة 0.5 مم². ثالثًا انتقل إلى 24 فولت فيصبح الهبوط ربعًا لنفس الواط. رابعًا قسّم الوجه إلى مسارين بمصدر قريب من كل منهما. شراء مصدر أكبر لا يحل أيا منها، فالهبوط يحدث بعد المصدر.",
+          "es": "Primero, alimente ambos extremos de la cadena: la corriente en cada camino se reduce a la mitad y la caída a un cuarto, a cambio de un cable más. Segundo, suba una sección: 0,75 mm² tiene unos dos tercios de la resistencia de 0,5 mm². Tercero, pase a 24 V: la caída se vuelve un cuarto para los mismos vatios. Cuarto, parta la cara en dos tramos con una fuente cerca de cada uno. Comprar una fuente mayor no arregla nada de esto: la caída ocurre después de la fuente.",
+          "ru": "Первое — питание с двух концов цепочки: ток в каждом пути вдвое меньше, падение падает до четверти, цена — лишний кабель. Второе — сечение на шаг выше: 0,75 мм² даёт примерно две трети сопротивления 0,5 мм². Третье — перейти на 24 В: падение станет четвертью при той же мощности. Четвёртое — разбить лицо на два участка с блоком рядом с каждым. Блок побольше не решает ничего: падение происходит после блока.",
+          "de": "Erstens beide Enden des Strangs einspeisen: halber Strom je Weg, ein Viertel des Abfalls, Preis ist ein Kabel mehr. Zweitens einen Querschnitt höher: 0,75 mm² hat rund zwei Drittel des Widerstands von 0,5 mm². Drittens auf 24 V gehen: ein Viertel des Abfalls bei gleichen Watt. Viertens die Fläche in zwei Läufe teilen, je mit Netzteil in der Nähe. Ein größeres Netzteil hilft bei keinem davon — der Abfall passiert danach.",
+          "fr": "Un, alimenter les deux bouts de la chaîne : courant divisé par deux par chemin, chute divisée par quatre, au prix d’un câble. Deux, monter d’une section : 0,75 mm² fait environ deux tiers de la résistance du 0,5 mm². Trois, passer en 24 V : la chute devient le quart à watts égaux. Quatre, couper la face en deux tronçons avec une alimentation proche de chacun. Une alimentation plus grosse n’y change rien : la chute a lieu après elle.",
+          "ja": "1 つ目、列の両端から給電する。各経路の電流が半分、降下は 1/4、代償はケーブル 1 本。2 つ目、ケーブルを 1 サイズ上げる。0.75 mm² の抵抗は 0.5 mm² の約 2/3。3 つ目、24 V にする。同じワット数で降下は 1/4。4 つ目、面を 2 系統に分け、それぞれ近くに電源を置く。大きい電源を買っても解決しません。降下は電源の後で起きています。",
+          "ko": "첫째, 스트링 양단에 급전하십시오. 각 경로 전류가 절반이 되고 강하는 1/4로 줄며, 비용은 케이블 한 가닥입니다. 둘째, 케이블을 한 단계 올리십시오. 0.75 mm²는 0.5 mm² 저항의 약 2/3입니다. 셋째, 24 V로 가십시오. 같은 와트에서 강하가 1/4이 됩니다. 넷째, 면을 두 구간으로 나누고 각각 가까이에 전원을 두십시오. 더 큰 전원을 사는 것은 어느 것도 해결하지 못합니다. 강하는 전원 뒤에서 일어납니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Which symptom points to which cause",
+          "zh": "什么症状指向什么原因",
+          "ar": "أي عرض يدل على أي سبب",
+          "es": "Qué síntoma apunta a qué causa",
+          "ru": "Какой симптом на какую причину",
+          "de": "Welches Symptom auf welche Ursache",
+          "fr": "Quel symptôme pour quelle cause",
+          "ja": "どの症状がどの原因か",
+          "ko": "어떤 증상이 어떤 원인인가"
+        },
+        "p": {
+          "en": "Whole sign uniformly dim, every letter the same: supply setting or a driver already at its limit — not copper. A gradient, brightest at the feed and dimmest at the far end: voltage drop, as above. One module dark inside a lit letter: that module, its connector or polarity. One colour missing across the sign: the controller channel or the common rail. Flicker on one circuit only: a joint, not the supply. Sorting the symptom before touching anything saves a second visit.",
+          "zh": "整块均匀偏暗、每个字一样：电源设定或电源已经到顶，不是铜。从供电端最亮、越远越暗的渐变：压降，按上面处理。字亮着但中间一颗不亮：那颗模组、它的接头或极性。整块少一个颜色：控制器那一路或公共线。只有一路闪：接头，不是电源。动手前先对症状分型，能省掉第二次上门。",
+          "ar": "اللافتة كلها أخفت بالتساوي وكل حرف مثل الآخر: إعداد المصدر أو مصدر على حده — لا النحاس. تدرج أسطع عند التغذية وأخفت عند الطرف: هبوط جهد كما سبق. وحدة مطفأة داخل حرف مضاء: الوحدة أو وصلتها أو القطبية. لون غائب في اللافتة: قناة المتحكم أو الخط المشترك. وميض في دائرة واحدة فقط: وصلة لا مصدر. تصنيف العرض قبل اللمس يوفر زيارة ثانية.",
+          "es": "Rótulo entero uniformemente tenue, todas las letras iguales: ajuste de la fuente o fuente ya en su límite, no el cobre. Degradado, más brillante en la alimentación y más oscuro al final: caída de tensión. Un módulo apagado dentro de una letra encendida: ese módulo, su conector o la polaridad. Falta un color en todo el rótulo: el canal del controlador o el común. Parpadeo en un solo circuito: una unión, no la fuente. Clasificar el síntoma antes de tocar ahorra una segunda visita.",
+          "ru": "Вся вывеска равномерно тусклая, буквы одинаковые: настройка блока или блок на пределе — не медь. Градиент, ярче у питания и темнее к концу: падение напряжения. Один модуль тёмный внутри светящейся буквы: модуль, разъём или полярность. Нет одного цвета по всей вывеске: канал контроллера или общий провод. Мерцание только в одной цепи: соединение, не блок. Классифицируйте симптом до касания — сэкономите второй выезд.",
+          "de": "Ganzes Schild gleichmäßig dunkel, jeder Buchstabe gleich: Einstellung oder Netzteil am Limit — nicht das Kupfer. Verlauf, hell an der Einspeisung, dunkel am Ende: Spannungsabfall. Ein Modul dunkel in einem leuchtenden Buchstaben: das Modul, sein Stecker oder die Polarität. Eine Farbe fehlt überall: der Kanal des Controllers oder die gemeinsame Leitung. Flackern nur in einem Kreis: ein Übergang, nicht das Netzteil. Erst einordnen, dann anfassen — spart einen zweiten Termin.",
+          "fr": "Enseigne uniformément faible, toutes lettres identiques : réglage ou alimentation à la limite, pas le cuivre. Dégradé, plus clair à l’alimentation et plus sombre au bout : chute de tension. Un module éteint dans une lettre allumée : ce module, son connecteur ou la polarité. Une couleur absente partout : le canal du contrôleur ou le commun. Scintillement sur un seul circuit : une jonction, pas l’alimentation. Classer le symptôme avant de toucher évite un second déplacement.",
+          "ja": "サイン全体が均一に暗く、どの文字も同じ：電源の設定か電源が上限。銅ではありません。給電側が明るく末端が暗いグラデーション：電圧降下。点灯している文字の中で 1 個だけ消灯：そのモジュール、コネクタ、極性。全体で 1 色だけ出ない：コントローラのチャンネルか共通線。1 回路だけちらつく：接続部で電源ではありません。触る前に症状を分類すると再訪を省けます。",
+          "ko": "간판 전체가 고르게 어둡고 모든 글자가 같다면 전원 설정이나 전원이 한계입니다. 구리가 아닙니다. 급전 쪽이 밝고 끝이 어두운 그라데이션이면 전압 강하입니다. 켜진 글자 안에서 한 모듈만 꺼지면 그 모듈, 커넥터, 극성입니다. 전체에서 한 색만 빠지면 컨트롤러 채널이나 공통선입니다. 한 회로만 깜빡이면 접점이며 전원이 아닙니다. 만지기 전에 증상을 분류하면 재방문을 줄입니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "0.5 mm²",
+        "text": {
+          "en": "about 0.07 Ω per metre round trip; 0.14 V lost per metre at 2 A",
+          "zh": "一去一回每米约 0.07 Ω；2 A 下每米掉 0.14 V",
+          "ar": "نحو 0.07 أوم للمتر ذهابًا وعودة؛ 0.14 فولت للمتر عند 2 أمبير",
+          "es": "unos 0,07 Ω por metro ida y vuelta; 0,14 V por metro a 2 A",
+          "ru": "около 0,07 Ом на метр туда-обратно; 0,14 В на метр при 2 А",
+          "de": "rund 0,07 Ω je Meter hin und zurück; 0,14 V je Meter bei 2 A",
+          "fr": "environ 0,07 Ω par mètre aller-retour ; 0,14 V par mètre à 2 A",
+          "ja": "往復 1 m あたり約 0.07 Ω、2 A で 0.14 V/m",
+          "ko": "왕복 1 m당 약 0.07 Ω, 2 A에서 0.14 V/m"
+        }
+      },
+      {
+        "code": "10 m",
+        "text": {
+          "en": "1.4 V lost at 2 A — 12% of 12 V, 6% of 24 V",
+          "zh": "2 A 下掉 1.4 V——12 V 的 12%，24 V 的 6%",
+          "ar": "1.4 فولت عند 2 أمبير — 12% من 12 فولت و6% من 24",
+          "es": "1,4 V a 2 A: 12% de 12 V, 6% de 24 V",
+          "ru": "1,4 В при 2 А — 12% от 12 В, 6% от 24 В",
+          "de": "1,4 V bei 2 A — 12% von 12 V, 6% von 24 V",
+          "fr": "1,4 V à 2 A — 12% en 12 V, 6% en 24 V",
+          "ja": "2 A で 1.4 V、12 V の 12%、24 V の 6%",
+          "ko": "2 A에서 1.4 V, 12 V의 12%, 24 V의 6%"
+        }
+      },
+      {
+        "code": "Both ends",
+        "text": {
+          "en": "halves the current per path, cuts the drop to a quarter",
+          "zh": "每路电流减半，压降降到四分之一",
+          "ar": "ينصّف التيار لكل مسار ويرد الهبوط إلى الربع",
+          "es": "reduce a la mitad la corriente por camino y la caída a un cuarto",
+          "ru": "вдвое меньший ток в пути, падение до четверти",
+          "de": "halber Strom je Weg, ein Viertel des Abfalls",
+          "fr": "courant divisé par deux par chemin, chute divisée par quatre",
+          "ja": "経路ごとの電流が半分、降下は 1/4",
+          "ko": "경로별 전류 절반, 강하는 1/4"
+        }
+      },
+      {
+        "code": "24 V",
+        "text": {
+          "en": "same watts, quarter of the current, quarter of the drop",
+          "zh": "同样瓦数，电流四分之一，压降四分之一",
+          "ar": "نفس الواط، ربع التيار وربع الهبوط",
+          "es": "mismos vatios, un cuarto de corriente y de caída",
+          "ru": "те же ватты, четверть тока и четверть падения",
+          "de": "gleiche Watt, ein Viertel Strom und Abfall",
+          "fr": "mêmes watts, quart de courant et de chute",
+          "ja": "同じワット数で電流 1/4、降下 1/4",
+          "ko": "같은 와트, 전류 1/4, 강하 1/4"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Would a bigger power supply fix a dark end?",
+          "zh": "换个更大的电源能解决末端发暗吗？",
+          "ar": "هل يحل مصدر أكبر مشكلة الطرف المعتم؟",
+          "es": "¿Una fuente más grande arregla el extremo oscuro?",
+          "ru": "Больший блок исправит тёмный конец?",
+          "de": "Behebt ein größeres Netzteil das dunkle Ende?",
+          "fr": "Une alimentation plus grosse corrige-t-elle le bout sombre ?",
+          "ja": "大きい電源に替えれば末端の暗さは直りますか？",
+          "ko": "더 큰 전원으로 바꾸면 끝이 어두운 문제가 해결되나요?"
+        },
+        "a": {
+          "en": "No. The supply sets the voltage at its terminals; the cable decides what arrives at the far module. A bigger unit only helps if the old one was already dropping under load — which the two-reading test shows in a minute.",
+          "zh": "不能。电源决定它端子上的电压，线决定最后一个模组拿到多少。只有在旧电源本来就带载掉压时才需要换大——两次读数一分钟就能看出来。",
+          "ar": "لا. المصدر يحدد الجهد عند أطرافه، والكابل يحدد ما يصل إلى الوحدة الأخيرة. المصدر الأكبر يفيد فقط إن كان القديم يهبط أصلًا تحت الحمل، وهذا يظهر في دقيقة بقراءتين.",
+          "es": "No. La fuente fija la tensión en sus bornes; el cable decide qué llega al último módulo. Una unidad mayor solo ayuda si la vieja ya caía con carga, y eso se ve en un minuto con dos lecturas.",
+          "ru": "Нет. Блок задаёт напряжение на своих клеммах; кабель решает, что дойдёт до последнего модуля. Больший помогает, только если старый уже проседал под нагрузкой — это видно за минуту по двум замерам.",
+          "de": "Nein. Das Netzteil legt die Spannung an seinen Klemmen fest; das Kabel entscheidet, was am letzten Modul ankommt. Ein größeres hilft nur, wenn das alte schon unter Last einbrach — in einer Minute mit zwei Messwerten zu sehen.",
+          "fr": "Non. L’alimentation fixe la tension à ses bornes ; le câble décide de ce qui arrive au dernier module. Une unité plus grosse n’aide que si l’ancienne chutait déjà en charge — deux lectures le montrent en une minute.",
+          "ja": "いいえ。電源は端子の電圧を決め、ケーブルが最後のモジュールに届く量を決めます。大きい電源が効くのは、旧電源が負荷時にすでに下がっていた場合だけ。2 回の測定で 1 分で分かります。",
+          "ko": "아니요. 전원은 단자 전압을 정하고, 케이블이 마지막 모듈에 도달하는 양을 정합니다. 더 큰 전원은 기존 전원이 부하에서 이미 떨어지고 있었을 때만 도움이 되며, 두 번의 측정으로 1분이면 확인됩니다."
+        }
+      },
+      {
+        "q": {
+          "en": "How long can a 24 V run be?",
+          "zh": "24 V 能跑多长？",
+          "ar": "كم يبلغ طول مسار 24 فولت؟",
+          "es": "¿Cuánto puede medir un tramo de 24 V?",
+          "ru": "Какой длины может быть линия 24 В?",
+          "de": "Wie lang darf ein 24-V-Lauf sein?",
+          "fr": "Quelle longueur maximale en 24 V ?",
+          "ja": "24 V はどれくらいの長さまで可能？",
+          "ko": "24 V는 얼마나 길게 가능한가요?"
+        },
+        "a": {
+          "en": "Set a limit in volts, not metres: keep the drop under about 5%, which for 24 V is 1.2 V. With 0.5 mm² and 2 A that is a little over eight metres one way; go to 0.75 mm² or feed both ends and it roughly triples. Compute with your actual current, not the nameplate maximum.",
+          "zh": "用伏特设限，不要用米数：把压降控制在 5% 左右，24 V 就是 1.2 V。0.5 mm²、2 A 下单程八米多一点；换 0.75 mm² 或两端供电，大约能到三倍。要按实际电流算，不要按铭牌最大值。",
+          "ar": "ضع حدًا بالفولت لا بالأمتار: أبقِ الهبوط دون 5% تقريبًا، أي 1.2 فولت على 24. مع 0.5 مم² و2 أمبير هذا يزيد قليلًا على ثمانية أمتار في اتجاه واحد؛ ومع 0.75 مم² أو تغذية الطرفين يتضاعف نحو ثلاث مرات. احسب بالتيار الفعلي لا بأقصى اللوحة.",
+          "es": "Ponga el límite en voltios, no en metros: mantenga la caída bajo un 5%, que en 24 V son 1,2 V. Con 0,5 mm² y 2 A son algo más de ocho metros por lado; con 0,75 mm² o alimentación por ambos extremos casi se triplica. Calcule con su corriente real, no con el máximo de placa.",
+          "ru": "Ставьте предел в вольтах, а не в метрах: держите падение ниже примерно 5%, для 24 В это 1,2 В. При 0,5 мм² и 2 А это чуть больше восьми метров в одну сторону; с 0,75 мм² или питанием с двух концов — примерно втрое. Считайте по реальному току, а не по максимуму шильдика.",
+          "de": "Setzen Sie das Limit in Volt, nicht in Metern: unter etwa 5%, bei 24 V also 1,2 V. Mit 0,5 mm² und 2 A sind das gut acht Meter einfach; mit 0,75 mm² oder beidseitiger Einspeisung etwa das Dreifache. Rechnen Sie mit dem tatsächlichen Strom, nicht mit dem Typenschild-Maximum.",
+          "fr": "Fixez la limite en volts, pas en mètres : gardez la chute sous 5%, soit 1,2 V en 24 V. Avec 0,5 mm² et 2 A, cela fait un peu plus de huit mètres aller ; en 0,75 mm² ou en alimentant les deux bouts, presque le triple. Calculez avec votre courant réel, pas le maximum de plaque.",
+          "ja": "制限はメートルではなくボルトで決めます。降下を約 5% 以下、24 V なら 1.2 V。0.5 mm²・2 A なら片道 8 m 強。0.75 mm² か両端給電なら概ね 3 倍。銘板の最大値ではなく実電流で計算してください。",
+          "ko": "한계는 미터가 아니라 볼트로 정합니다. 강하를 약 5% 이하, 24 V면 1.2 V로 유지하십시오. 0.5 mm², 2 A면 편도 8 m 조금 넘습니다. 0.75 mm²나 양단 급전이면 대략 3배입니다. 명판 최대가 아니라 실제 전류로 계산하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Can I just raise the supply voltage a little?",
+          "zh": "把电源电压调高一点行不行？",
+          "ar": "هل أرفع جهد المصدر قليلًا؟",
+          "es": "¿Puedo subir un poco la tensión de la fuente?",
+          "ru": "Можно чуть поднять напряжение блока?",
+          "de": "Kann ich die Ausgangsspannung etwas anheben?",
+          "fr": "Puis-je juste monter un peu la tension ?",
+          "ja": "電源電圧を少し上げるのは？",
+          "ko": "전원 전압을 조금 올려도 되나요?"
+        },
+        "a": {
+          "en": "Only within the trim range and only if the near end is not already at the module’s maximum. Raising 12 V to 13 V brightens the far end but overdrives the first metre, which is where the electrolytic in the module and the phosphor age fastest. Feeding both ends or a thicker cable does the same job without pushing anything past its rating.",
+          "zh": "只能在微调范围内，而且近端不能已经贴着模组的最高电压。12 V 抬到 13 V，末端亮了，第一米却超驱——模组里的电解和荧光层就是在那儿老得最快。两端供电或加粗线同样能解决，且不把任何东西推过额定。",
+          "ar": "داخل نطاق الضبط فقط، وبشرط ألا يكون الطرف القريب على أقصى جهد للوحدة. رفع 12 إلى 13 فولت ينير الطرف لكنه يفرط في تشغيل المتر الأول، حيث يشيخ المكثف والفوسفور أسرع. تغذية الطرفين أو كابل أسمك تؤدي الغرض دون تجاوز الحدود.",
+          "es": "Solo dentro del rango de ajuste y si el extremo cercano no está ya en el máximo del módulo. Subir de 12 a 13 V ilumina el final pero sobrecarga el primer metro, donde el electrolítico y el fósforo envejecen más rápido. Alimentar ambos extremos o un cable mayor hace lo mismo sin pasar nada de su rango.",
+          "ru": "Только в пределах подстройки и если ближний конец не уже на максимуме модуля. Подъём с 12 до 13 В осветлит дальний, но перегрузит первый метр, где электролит и люминофор стареют быстрее всего. Питание с двух концов или кабель толще дают то же, не выводя ничего за предел.",
+          "de": "Nur im Trimmbereich und nur, wenn das nahe Ende nicht schon am Modulmaximum liegt. 12 auf 13 V hellt das Ende auf, überfährt aber den ersten Meter — dort altern Elektrolyt und Leuchtstoff am schnellsten. Beidseitige Einspeisung oder ein dickerer Querschnitt leisten dasselbe, ohne etwas über die Nennwerte zu treiben.",
+          "fr": "Seulement dans la plage d’ajustement, et si le bout proche n’est pas déjà au maximum du module. Passer de 12 à 13 V éclaircit le bout mais suralimente le premier mètre, où l’électrolytique et le phosphore vieillissent le plus vite. Alimenter les deux bouts ou un câble plus gros fait la même chose sans dépasser les limites.",
+          "ja": "調整範囲内で、しかも手前側がすでにモジュールの上限でない場合だけ。12 V を 13 V にすると末端は明るくなりますが、最初の 1 m が過駆動になり、そこで電解コンデンサと蛍光体が最も早く劣化します。両端給電や太いケーブルなら、定格を超えずに同じ効果が得られます。",
+          "ko": "조정 범위 안에서, 그리고 가까운 쪽이 이미 모듈 최대치가 아닐 때만 가능합니다. 12 V를 13 V로 올리면 끝은 밝아지지만 첫 1 m가 과구동되어 전해 콘덴서와 형광체가 가장 빨리 늙습니다. 양단 급전이나 더 굵은 케이블이 정격을 넘기지 않고 같은 일을 합니다."
+        }
+      }
+    ]
+  },
+  {
+    "id": "flicker-diagnosis",
+    "order": 15,
+    "date": "2026-12-11",
+    "reading": 4,
+    "series": [
+      "power-supplies",
+      "led-strips"
+    ],
+    "title": {
+      "en": "Flicker: driver, dimmer or a loose joint",
+      "zh": "闪烁：电源、调光器，还是一个松掉的接头",
+      "ar": "الوميض: مصدر أم خافت أم وصلة مرتخية",
+      "es": "Parpadeo: fuente, regulador o una unión floja",
+      "ru": "Мерцание: блок, диммер или плохой контакт",
+      "de": "Flackern: Netzteil, Dimmer oder ein loser Kontakt",
+      "fr": "Scintillement : alimentation, variateur ou connexion desserrée",
+      "ja": "ちらつき：電源か、調光器か、緩い接続か",
+      "ko": "깜빡임: 전원, 디머, 느슨한 접점"
+    },
+    "standfirst": {
+      "en": "Three different faults look the same to the eye and completely different to a phone camera at 240 frames. Identify the frequency first; the repair follows from it.",
+      "zh": "三种不同的故障，肉眼看着一样，手机 240 帧慢动作里完全不一样。先认频率，修法自然跟着出来。",
+      "ar": "ثلاثة أعطال مختلفة تبدو للعين واحدة وتختلف تمامًا أمام كاميرا الهاتف على 240 إطارًا. حدّد التردد أولًا يتبع الإصلاح.",
+      "es": "Tres fallos distintos se ven igual a ojo y totalmente distintos en un móvil a 240 fotogramas. Primero la frecuencia; la reparación viene sola.",
+      "ru": "Три разные неисправности глазом выглядят одинаково, а на телефоне при 240 кадрах — совершенно по-разному. Сначала частота, ремонт следует из неё.",
+      "de": "Drei verschiedene Fehler sehen für das Auge gleich aus und im Handy bei 240 Bildern völlig anders. Erst die Frequenz bestimmen, die Reparatur folgt daraus.",
+      "fr": "Trois pannes différentes se ressemblent à l’œil et diffèrent totalement sur un téléphone à 240 images. D’abord la fréquence, la réparation en découle.",
+      "ja": "3 つの異なる不具合は目には同じに見え、スマートフォンの 240 コマでは全く違って見えます。まず周波数を特定すれば、直し方は決まります。",
+      "ko": "세 가지 다른 고장이 눈에는 같아 보이고, 휴대폰 240프레임에서는 전혀 다르게 보입니다. 먼저 주파수를 확인하면 수리는 따라옵니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Three frequencies, three faults",
+          "zh": "三个频率，三种故障",
+          "ar": "ثلاثة ترددات وثلاثة أعطال",
+          "es": "Tres frecuencias, tres fallos",
+          "ru": "Три частоты, три неисправности",
+          "de": "Drei Frequenzen, drei Fehler",
+          "fr": "Trois fréquences, trois pannes",
+          "ja": "3 つの周波数、3 つの不具合",
+          "ko": "세 주파수, 세 고장"
+        },
+        "p": {
+          "en": "A 100 or 120 Hz ripple — twice mains — comes from the supply smoothing and is usually invisible until something moves fast on camera. A few hundred hertz to a few kilohertz is a dimmer’s PWM, seen as banding in video and as strobing on a spinning object. Slower, irregular blinking at a second or two is not frequency at all: it is a thermal or a contact problem — a driver folding back on over-temperature, or a connector that expands when warm.",
+          "zh": "100 或 120 Hz 的纹波——两倍工频——来自电源滤波，平时看不见，直到镜头前有东西快速移动。几百赫兹到几千赫兹是调光器的 PWM，在视频里表现为横纹、在旋转物上表现为频闪。慢的、不规则的一两秒一跳，根本不是频率问题：是热或接触——电源过温折返，或者接头受热后松了。",
+          "ar": "تمويج 100 أو 120 هرتز — ضعف تردد الشبكة — يأتي من تنعيم المصدر ولا يُرى عادةً حتى يتحرك شيء سريعًا أمام الكاميرا. من مئات هرتزات إلى بضعة كيلوهرتز هو PWM الخافت، يظهر خطوطًا في الفيديو ووميضًا على جسم دوار. أما الرمش البطيء غير المنتظم كل ثانية أو ثانيتين فليس ترددًا: إنه حرارة أو تلامس — مصدر يتراجع حرارياً أو وصلة تتمدد بالحرارة.",
+          "es": "Un rizado de 100 o 120 Hz —el doble de la red— viene del filtrado de la fuente y suele ser invisible hasta que algo se mueve rápido ante la cámara. De unos cientos de hertzios a unos kilohercios es el PWM de un regulador, visible como bandas en vídeo y como estrobo en un objeto girando. El parpadeo lento e irregular cada uno o dos segundos no es frecuencia: es térmico o de contacto —una fuente que se repliega por temperatura o un conector que se dilata en caliente.",
+          "ru": "Пульсации 100 или 120 Гц — двойная частота сети — от сглаживания блока и обычно не видны, пока в кадре что-то быстро не движется. От сотен герц до нескольких килогерц — ШИМ диммера: полосы на видео и строб на вращающемся предмете. Медленное нерегулярное мигание раз в секунду-две — вовсе не частота: это тепло или контакт — блок уходит в защиту по температуре или разъём расширяется при нагреве.",
+          "de": "100 oder 120 Hz — doppelte Netzfrequenz — kommen von der Siebung des Netzteils und bleiben unsichtbar, bis sich etwas schnell vor der Kamera bewegt. Einige hundert Hertz bis wenige Kilohertz sind der PWM eines Dimmers: Streifen im Video, Stroboskop an einem drehenden Objekt. Langsames, unregelmäßiges Blinken alle ein bis zwei Sekunden ist keine Frequenz, sondern Wärme oder Kontakt — ein Netzteil in der Temperaturregelung oder ein Stecker, der warm wird und nachgibt.",
+          "fr": "Une ondulation à 100 ou 120 Hz — le double du réseau — vient du filtrage de l’alimentation et reste invisible jusqu’à ce que quelque chose bouge vite devant la caméra. De quelques centaines de hertz à quelques kilohertz, c’est le PWM d’un variateur : bandes en vidéo, stroboscope sur un objet qui tourne. Un clignotement lent et irrégulier toutes les une ou deux secondes n’est pas une fréquence : c’est thermique ou de contact — une alimentation qui se replie en température ou un connecteur qui se dilate à chaud.",
+          "ja": "100 または 120 Hz のリップル（電源周波数の 2 倍）は電源の平滑に由来し、カメラの前で速く動くものが出るまで見えません。数百 Hz から数 kHz は調光器の PWM で、動画の縞や回転体のストロボとして見えます。1〜2 秒ごとの遅く不規則な点滅は周波数ではなく、熱か接触です。電源の温度保護による復帰、または温まると緩むコネクタです。",
+          "ko": "100 또는 120 Hz 리플 — 전원 주파수의 두 배 — 은 전원 평활에서 오며, 카메라 앞에서 빠르게 움직이는 것이 나타나기 전까지 보이지 않습니다. 수백 Hz에서 수 kHz는 디머의 PWM으로, 영상의 띠와 회전체의 스트로보로 보입니다. 1~2초마다 느리고 불규칙한 점멸은 주파수가 아니라 열이나 접점 문제입니다. 전원의 온도 보호 복귀 또는 따뜻해지면 느슨해지는 커넥터입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The phone test costs nothing",
+          "zh": "手机这一测不花钱",
+          "ar": "اختبار الهاتف بلا كلفة",
+          "es": "La prueba del móvil no cuesta nada",
+          "ru": "Тест телефоном бесплатен",
+          "de": "Der Handy-Test kostet nichts",
+          "fr": "Le test du téléphone ne coûte rien",
+          "ja": "スマホのテストは無料",
+          "ko": "휴대폰 테스트는 무료"
+        },
+        "p": {
+          "en": "Film the lit face in slow motion — 240 frames per second if the phone offers it — and step through. Visible dark bands travelling down the frame mean PWM. A fine, even shimmer at twice mains means ripple. A single dropout every second or two means a thermal fold-back or a bad joint. This tells you which of the three you own before you open anything, and it also tells you whether the customer’s complaint is about the light or about the video they shot of it.",
+          "zh": "用慢动作拍亮着的面——手机有 240 帧就开 240 帧——然后逐帧看。有暗带从上往下走：PWM。细密均匀的抖动、频率是工频两倍：纹波。每一两秒掉一次：热折返或接触不良。动手拆之前，这一步就能告诉你是三种里的哪一种；也能告诉你客户抱怨的到底是灯，还是他拍的那条视频。",
+          "ar": "صوّر الوجه المضاء بحركة بطيئة — 240 إطارًا إن أمكن — ثم استعرض إطارًا إطارًا. أشرطة داكنة تعبر الكادر تعني PWM. رفرفة دقيقة متساوية بضعف تردد الشبكة تعني تمويجًا. انقطاع واحد كل ثانية أو ثانيتين يعني تراجعًا حراريًا أو وصلة سيئة. هذا يخبرك أي الثلاثة لديك قبل أن تفتح شيئًا، ويخبرك أيضًا هل شكوى العميل عن الضوء أم عن الفيديو الذي صوّره.",
+          "es": "Grabe la cara encendida en cámara lenta —240 fotogramas si el móvil lo permite— y avance fotograma a fotograma. Bandas oscuras que recorren el encuadre: PWM. Un temblor fino y regular al doble de la red: rizado. Un corte cada uno o dos segundos: repliegue térmico o unión mala. Esto le dice cuál de los tres tiene antes de abrir nada, y también si la queja del cliente es sobre la luz o sobre el vídeo que grabó.",
+          "ru": "Снимите светящееся лицо в замедленной съёмке — 240 кадров, если телефон умеет — и пролистайте покадрово. Тёмные полосы, идущие по кадру: ШИМ. Мелкое ровное дрожание на двойной частоте сети: пульсации. Одиночный провал раз в секунду-две: тепловая защита или плохой контакт. Это скажет, какой из трёх случаев ваш, до того как что-то открывать, и заодно — жалоба про свет или про снятое видео.",
+          "de": "Filmen Sie die leuchtende Fläche in Zeitlupe — 240 Bilder, wenn das Handy es kann — und gehen Sie Bild für Bild durch. Dunkle Bänder, die durchs Bild wandern: PWM. Feines, gleichmäßiges Flimmern bei doppelter Netzfrequenz: Rippel. Ein einzelner Aussetzer alle ein bis zwei Sekunden: Temperaturregelung oder schlechter Kontakt. Das sagt Ihnen vor dem Öffnen, welcher der drei Fälle vorliegt — und ob die Beschwerde dem Licht oder dem Video gilt.",
+          "fr": "Filmez la face allumée en ralenti — 240 images si le téléphone le permet — et avancez image par image. Des bandes sombres qui traversent le cadre : PWM. Un scintillement fin et régulier au double du réseau : ondulation. Une coupure toutes les une ou deux secondes : repli thermique ou mauvaise jonction. Cela dit lequel des trois vous avez avant d’ouvrir quoi que ce soit, et si la plainte porte sur la lumière ou sur la vidéo prise.",
+          "ja": "点灯面をスローモーションで撮ります。スマホが 240 コマ対応ならそれで。暗い帯が流れるなら PWM。電源周波数の 2 倍で細かく均一に揺れるならリップル。1〜2 秒ごとに一瞬消えるなら温度保護か接触不良。開ける前に 3 つのどれかが分かり、苦情が光のことか撮った動画のことかも分かります。",
+          "ko": "켜진 면을 슬로모션으로 찍고 — 휴대폰이 240프레임을 지원하면 그걸로 — 한 프레임씩 보십시오. 어두운 띠가 흐르면 PWM입니다. 전원 주파수의 두 배로 가늘고 고르게 떨리면 리플입니다. 1~2초마다 한 번 끊기면 온도 보호나 접점 불량입니다. 열기 전에 세 가지 중 무엇인지 알 수 있고, 고객 불만이 빛인지 찍은 영상인지도 알 수 있습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The four causes worth checking first",
+          "zh": "先查这四种原因",
+          "ar": "أربعة أسباب تستحق الفحص أولًا",
+          "es": "Las cuatro causas que conviene mirar primero",
+          "ru": "Четыре причины, которые проверяют первыми",
+          "de": "Die vier Ursachen, die zuerst zu prüfen sind",
+          "fr": "Les quatre causes à vérifier d’abord",
+          "ja": "まず疑う 4 つの原因",
+          "ko": "먼저 볼 네 가지 원인"
+        },
+        "p": {
+          "en": "One: a dimmer not rated for constant voltage — most wall dimmers are leading or trailing edge for mains lamps and will chatter on a 12 V supply. Two: a supply run far below its rated load, where some units pulse instead of regulating. Three: a shared neutral or a common positive carrying three colours, so one channel’s current modulates another’s brightness. Four: a connector that is mechanically tight but electrically loose, usually the one at the end of the run where the cable was pulled hardest.",
+          "zh": "一：调光器不是恒压型——多数墙面调光器是给市电灯具做前切/后切的，接在 12 V 电源上会打嗝。二：电源负载远低于额定，有些机型会进入打嗝式工作而不是稳压。三：共零或共阳带三个颜色，一路电流会调制另一路的亮度。四：接头机械上拧紧了、电气上是松的，通常是走线被拉得最狠的末端那一只。",
+          "ar": "أولًا: خافت غير مخصص للجهد الثابت — معظم خافضات الجدار للمصابيح الشبكية وستُصدر طقطقة على مصدر 12 فولت. ثانيًا: مصدر يعمل تحت حمله المقنن بكثير، فبعض الوحدات تنبض بدل أن تنظم. ثالثًا: خط محايد مشترك أو موجب مشترك يحمل ثلاثة ألوان، فيعدّل تيار قناة سطوع أخرى. رابعًا: وصلة محكمة ميكانيكيًا ومرتخية كهربائيًا، وغالبًا في نهاية المسار حيث شُد الكابل أكثر.",
+          "es": "Uno: un regulador no apto para tensión constante; la mayoría de los de pared son de corte para lámparas de red y castañetearán con una fuente de 12 V. Dos: una fuente muy por debajo de su carga nominal, donde algunas unidades pulsan en vez de regular. Tres: un neutro compartido o un positivo común que lleva tres colores, de modo que la corriente de un canal modula el brillo de otro. Cuatro: un conector mecánicamente apretado y eléctricamente flojo, casi siempre el del final, donde más se tiró del cable.",
+          "ru": "Первое: диммер не для постоянного напряжения — большинство настенных рассчитаны на сетевые лампы и будут «дребезжать» на блоке 12 В. Второе: блок сильно ниже номинальной нагрузки, где некоторые модели пульсируют вместо регулирования. Третье: общий ноль или общий плюс на три цвета — ток одного канала модулирует яркость другого. Четвёртое: разъём механически затянут, а электрически болтается — обычно на конце, где кабель тянули сильнее всего.",
+          "de": "Erstens: ein Dimmer, der nicht für Konstantspannung geeignet ist — die meisten Wanddimmer sind Phasenanschnitt/-abschnitt für Netzspannungslampen und stottern an einem 12-V-Netzteil. Zweitens: ein Netzteil weit unter seiner Nennlast, wo manche Modelle pulsen statt zu regeln. Drittens: gemeinsamer Neutralleiter oder gemeinsames Plus für drei Farben, sodass der Strom eines Kanals die Helligkeit eines anderen moduliert. Viertens: ein Stecker, mechanisch fest und elektrisch lose — meist am Ende, wo am stärksten gezogen wurde.",
+          "fr": "Un : un variateur non prévu pour la tension constante — la plupart des variateurs muraux sont à gradation de phase pour lampes secteur et vont saccader sur une alimentation 12 V. Deux : une alimentation bien en dessous de sa charge nominale, où certains modèles pulsent au lieu de réguler. Trois : un neutre commun ou un plus commun portant trois couleurs, le courant d’un canal modulant la luminosité d’un autre. Quatre : un connecteur serré mécaniquement et lâche électriquement, souvent celui du bout, là où le câble a été le plus tiré.",
+          "ja": "1 つ目、定電圧用でない調光器。壁の調光器の多くは電源電圧用の位相制御で、12 V 電源では動作が乱れます。2 つ目、定格負荷を大きく下回る電源。機種によっては安定化せずパルス動作になります。3 つ目、3 色を共有する共通マイナスまたは共通プラス。1 チャンネルの電流が他の明るさを変調します。4 つ目、機械的には締まっているが電気的に緩いコネクタ。多くは最も強く引っ張られた末端です。",
+          "ko": "첫째, 정전압용이 아닌 디머. 벽면 디머 대부분은 상용 전압 램프용 위상 제어라 12 V 전원에서 덜컥거립니다. 둘째, 정격 부하보다 훨씬 낮은 전원. 일부 모델은 조정 대신 펄스 동작을 합니다. 셋째, 세 색을 담는 공통 중성선 또는 공통 플러스. 한 채널 전류가 다른 채널 밝기를 변조합니다. 넷째, 기계적으로 조였지만 전기적으로 느슨한 커넥터. 대개 케이블을 가장 세게 당긴 끝단입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What to change, in order",
+          "zh": "按顺序改什么",
+          "ar": "ما الذي يُغيَّر وبأي ترتيب",
+          "es": "Qué cambiar, y en qué orden",
+          "ru": "Что менять и в каком порядке",
+          "de": "Was in welcher Reihenfolge zu ändern ist",
+          "fr": "Quoi changer, dans quel ordre",
+          "ja": "何をどの順に変えるか",
+          "ko": "무엇을 어떤 순서로 바꾸나"
+        },
+        "p": {
+          "en": "Replace the dimmer with one specified for constant voltage and the load range, or drop dimming and switch the primary. Run the supply between 60 and 80% of its rating, never at 5%. Give each colour its own return to the supply rather than a shared rail. Re-terminate the end connector and add a strain relief so the cable is not the thing holding the joint. If the flicker survives all four, put a meter on the supply and watch the DC rail while it blinks — that reading will name the culprit.",
+          "zh": "把调光器换成明确标注恒压、且覆盖这段负载的型号，或者干脆不做调光、改切一次侧。电源负载放在额定的 60% 到 80%，绝不放在 5%。每个颜色单独回电源，不要共用一根回线。末端接头重新压接，并加一道应力释放，别让电缆本身去「拉」这个接点。四步做完还闪，就把表挂在电源上，一边闪一边看直流母线——那个读数会指出是谁。",
+          "ar": "استبدل الخافت بواحد مخصص للجهد الثابت ومدى الحمل، أو ألغِ التخفيض وبدّل الأولي. شغّل المصدر بين 60 و80% من مقننه ولا عند 5%. أعطِ كل لون عودة خاصة إلى المصدر بدل خط مشترك. أعد تأمين وصلة الطرف وأضف تخفيف شد كي لا يكون الكابل هو ما يمسك الوصلة. وإن بقي الوميض بعد الأربعة، ضع مقياسًا على المصدر وراقب خط التيار المستمر أثناء الرمش — القراءة ستسمّي الفاعل.",
+          "es": "Sustituya el regulador por uno especificado para tensión constante y el rango de carga, o elimine la regulación y conmute el primario. Trabaje la fuente entre el 60 y el 80% de su nominal, nunca al 5%. Dé a cada color su propio retorno a la fuente en vez de un riel compartido. Rehaga el conector del extremo y añada alivio de tracción para que el cable no sostenga la unión. Si el parpadeo sobrevive a los cuatro, ponga el multímetro en la fuente y observe el riel de continua mientras parpadea: esa lectura nombrará al culpable.",
+          "ru": "Замените диммер на рассчитанный на постоянное напряжение и диапазон нагрузки либо откажитесь от регулирования и коммутируйте первичную сторону. Держите блок на 60–80% номинала, никогда на 5%. Дайте каждому цвету свой обратный провод к блоку вместо общей шины. Переделайте концевой разъём и добавьте разгрузку натяжения, чтобы кабель не держал соединение. Если мерцание осталось, поставьте прибор на блок и смотрите на DC-шину во время мигания — показание назовёт виновника.",
+          "de": "Ersetzen Sie den Dimmer durch einen für Konstantspannung und den Lastbereich spezifizierten, oder verzichten Sie auf Dimmen und schalten Sie primär. Betreiben Sie das Netzteil zwischen 60 und 80% der Nennlast, nie bei 5%. Geben Sie jeder Farbe eine eigene Rückleitung statt einer gemeinsamen Schiene. Erneuern Sie den Endstecker und setzen Sie eine Zugentlastung, damit nicht das Kabel die Verbindung hält. Überlebt das Flackern alles, messen Sie am Netzteil die DC-Schiene im Rhythmus des Blinkens — dieser Wert benennt den Verursacher.",
+          "fr": "Remplacez le variateur par un modèle spécifié pour tension constante et la plage de charge, ou supprimez la gradation et commutez le primaire. Faites travailler l’alimentation entre 60 et 80% de sa valeur nominale, jamais à 5%. Donnez à chaque couleur son propre retour vers l’alimentation plutôt qu’un rail commun. Refaites le connecteur de bout et ajoutez un anti-traction pour que le câble ne tienne pas la jonction. Si le scintillement survit aux quatre, mettez un multimètre sur l’alimentation et observez le rail continu pendant le clignotement : cette lecture nommera le coupable.",
+          "ja": "調光器を定電圧・その負荷範囲に対応したものに替えるか、調光をやめて一次側を開閉します。電源は定格の 60〜80% で使い、5% では使いません。各色に専用の戻り線を与え、共通レールにしません。末端コネクタを圧着し直し、ケーブルが接続を支えないようストレインリリーフを付けます。4 つやってもちらつくなら、テスターを電源に当て、点滅に合わせて直流ラインを見ます。その値が原因を名指しします。",
+          "ko": "디머를 정전압과 해당 부하 범위에 맞는 제품으로 교체하거나, 조광을 없애고 1차 측을 개폐하십시오. 전원은 정격의 60~80%에서 쓰고 5%에서는 쓰지 마십시오. 각 색에 전원으로 돌아가는 전용 귀로를 주고 공통 레일을 쓰지 마십시오. 끝단 커넥터를 다시 압착하고 케이블이 접점을 잡아당기지 않도록 스트레인 릴리프를 추가하십시오. 네 가지를 해도 깜빡이면 전원에 계기를 걸고 점멸에 맞춰 DC 레일을 보십시오. 그 값이 원인을 지목합니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "100/120 Hz",
+        "text": {
+          "en": "twice mains, from supply smoothing; fine even shimmer, usually invisible",
+          "zh": "两倍工频，来自电源滤波；细密均匀抖动，通常看不见",
+          "ar": "ضعف الشبكة من تنعيم المصدر؛ رفرفة دقيقة متساوية لا تُرى عادةً",
+          "es": "doble de la red, del filtrado; temblor fino, casi invisible",
+          "ru": "двойная сеть, от сглаживания; мелкое дрожание, обычно не видно",
+          "de": "doppelte Netzfrequenz aus der Siebung; feines Flimmern, meist unsichtbar",
+          "fr": "double du réseau, du filtrage ; scintillement fin, presque invisible",
+          "ja": "電源周波数の 2 倍、平滑由来。細かく均一で通常は見えない",
+          "ko": "전원 주파수 2배, 평활 유래. 가늘고 고르며 보통 안 보임"
+        }
+      },
+      {
+        "code": "PWM",
+        "text": {
+          "en": "hundreds of Hz to a few kHz, from the dimmer; bands in video, strobe on rotating parts",
+          "zh": "几百 Hz 到几 kHz，来自调光器；视频横纹、旋转物频闪",
+          "ar": "من مئات هرتزات إلى كيلوهرتزات من الخافت؛ خطوط في الفيديو ووميض على الدوار",
+          "es": "de cientos de Hz a pocos kHz, del regulador; bandas en vídeo, estrobo en giros",
+          "ru": "от сотен Гц до единиц кГц, от диммера; полосы в видео, строб на вращении",
+          "de": "hunderte Hz bis wenige kHz, vom Dimmer; Streifen im Video, Stroboskop an Drehteilen",
+          "fr": "de quelques centaines de Hz à quelques kHz, du variateur ; bandes en vidéo, stroboscope",
+          "ja": "数百 Hz〜数 kHz、調光器由来。動画の縞、回転体のストロボ",
+          "ko": "수백 Hz~수 kHz, 디머 유래. 영상 띠, 회전체 스트로보"
+        }
+      },
+      {
+        "code": "Load",
+        "text": {
+          "en": "keep 60–80% of rating; some supplies pulse far below it",
+          "zh": "保持在额定的 60–80%；负载过低时有些电源会打嗝",
+          "ar": "أبقِ من 60 إلى 80% من المقنن؛ بعض المصادر تنبض تحته بكثير",
+          "es": "mantenga 60–80% de la nominal; algunas fuentes pulsan muy por debajo",
+          "ru": "держите 60–80% номинала; некоторые блоки пульсируют сильно ниже",
+          "de": "60–80% der Nennlast halten; manche Netzteile pulsen weit darunter",
+          "fr": "garder 60–80% du nominal ; certaines alimentations pulsent bien en dessous",
+          "ja": "定格の 60〜80% で使う。大きく下回るとパルス動作する機種がある",
+          "ko": "정격의 60~80% 유지. 훨씬 낮으면 펄스 동작하는 제품이 있음"
+        }
+      },
+      {
+        "code": "Rails",
+        "text": {
+          "en": "one return per colour; a shared rail lets one channel modulate another",
+          "zh": "每个颜色一根回线；共用回线会让一路调制另一路",
+          "ar": "عودة لكل لون؛ الخط المشترك يجعل قناة تعدّل أخرى",
+          "es": "un retorno por color; un riel común hace que un canal module otro",
+          "ru": "свой обратный провод на цвет; общая шина даёт модуляцию каналов",
+          "de": "eine Rückleitung je Farbe; eine gemeinsame Schiene moduliert Kanäle",
+          "fr": "un retour par couleur ; un rail commun fait moduler un canal par l’autre",
+          "ja": "色ごとに戻り線。共通レールは相互変調を招く",
+          "ko": "색마다 귀로 1개. 공통 레일은 채널 간 변조를 만든다"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "The flicker only appears on camera. Is the sign faulty?",
+          "zh": "只有镜头里闪，灯本身算有问题吗？",
+          "ar": "الوميض يظهر في الكاميرا فقط. هل اللافتة معيبة؟",
+          "es": "El parpadeo solo sale en cámara. ¿El rótulo está mal?",
+          "ru": "Мерцание видно только на камере. Это дефект?",
+          "de": "Das Flackern zeigt sich nur auf Kamera. Ist das Schild defekt?",
+          "fr": "Le scintillement n’apparaît qu’à la caméra. L’enseigne est-elle défectueuse ?",
+          "ja": "カメラでだけちらつく。サインは不良ですか？",
+          "ko": "카메라에서만 깜빡입니다. 간판이 불량인가요?"
+        },
+        "a": {
+          "en": "Not necessarily. Ripple that the eye averages out becomes visible at a 1/1000 s shutter, and that is normal for a simple capacitive supply. It becomes a defect when the customer films the sign for social media, or when the flicker is deep enough to be seen directly. In that case specify a supply with lower ripple, not a different module.",
+          "zh": "不一定。眼睛会自动平均掉的纹波，在 1/1000 秒快门下就现形，这对简单电容滤波电源是正常的。它变成缺陷，是在客户要拍视频发社交媒体、或者抖动深到肉眼直接能看见的时候。那时该换的是低纹波电源，不是模组。",
+          "ar": "ليس بالضرورة. التمويج الذي يعدّله العين يظهر عند سرعة غالق 1/1000 ثانية، وهذا طبيعي لمصدر سعوي بسيط. يصبح عيبًا حين يصوّر العميل اللافتة للنشر، أو حين يكون الوميض عميقًا يُرى مباشرة. حينها اطلب مصدرًا أقل تمويجًا لا وحدة أخرى.",
+          "es": "No necesariamente. El rizado que el ojo promedia se ve a 1/1000 s, y eso es normal en una fuente capacitiva simple. Pasa a defecto cuando el cliente graba el rótulo para redes, o cuando el parpadeo es tan profundo que se ve a simple vista. En ese caso pida una fuente con menos rizado, no otro módulo.",
+          "ru": "Не обязательно. Пульсации, которые глаз усредняет, видны на выдержке 1/1000 с — это нормально для простого ёмкостного блока. Дефектом это становится, когда заказчик снимает вывеску для соцсетей или когда мерцание видно напрямую. Тогда нужен блок с меньшими пульсациями, а не другой модуль.",
+          "de": "Nicht unbedingt. Rippel, den das Auge mittelt, wird bei 1/1000 s sichtbar — bei einem einfachen kapazitiven Netzteil normal. Zum Fehler wird es, wenn der Kunde das Schild für Social Media filmt oder das Flackern direkt sichtbar ist. Dann ist ein Netzteil mit geringerem Rippel zu spezifizieren, kein anderes Modul.",
+          "fr": "Pas forcément. Une ondulation que l’œil moyenne devient visible à 1/1000 s, ce qui est normal pour une alimentation capacitive simple. Elle devient un défaut quand le client filme l’enseigne pour les réseaux, ou quand le scintillement se voit à l’œil nu. Dans ce cas, spécifiez une alimentation à ondulation plus faible, pas un autre module.",
+          "ja": "一概に不良とは言えません。目が平均化するリップルは 1/1000 秒のシャッターで見えます。簡易な容量電源では正常です。不具合になるのは、顧客が SNS 用に撮る場合、または直接見えるほど深い場合。そのときは低リップルの電源を指定します。モジュールを替える話ではありません。",
+          "ko": "반드시 불량은 아닙니다. 눈이 평균하는 리플은 1/1000초 셔터에서 보이며, 단순 용량형 전원에서는 정상입니다. 고객이 SNS용으로 촬영하거나 육안으로 보일 만큼 깊을 때 불량이 됩니다. 그때는 모듈이 아니라 리플이 낮은 전원을 지정해야 합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can two supplies on one sign beat each other?",
+          "zh": "一个灯箱上两个电源会互相打架吗？",
+          "ar": "هل يتنازع مصدران في لافتة واحدة؟",
+          "es": "¿Dos fuentes en un rótulo pueden pelearse?",
+          "ru": "Могут ли два блока на одной вывеске конфликтовать?",
+          "de": "Können zwei Netzteile an einem Schild gegeneinander arbeiten?",
+          "fr": "Deux alimentations sur une enseigne peuvent-elles se battre ?",
+          "ja": "1 つのサインに 2 台の電源は干渉しますか？",
+          "ko": "한 간판에 전원 두 개가 서로 간섭하나요?"
+        },
+        "a": {
+          "en": "Only if their outputs are paralleled without sharing. Keep the DC sides separate, each feeding its own strings, and tie only the protective earth. If a common controller drives both, its signal ground becomes the shared point — that is fine, but the supply outputs must not be bridged to make one bigger supply.",
+          "zh": "只有在把输出直接并联、又不做均流时才会。直流侧分开，各自带自己的串；只把保护地连在一起。如果一台控制器同时驱动两边，共享点是它的信号地——这没问题，但绝不能把两路电源输出并在一起去凑一个大电源。",
+          "ar": "فقط إن وُصلت مخارجهما على التوازي دون مشاركة. أبقِ جانب التيار المستمر منفصلًا، كل مصدر يغذي سلاسله، واربط الأرضي الوقائي فقط. وإن كان متحكم واحد يقود الاثنين فالنقطة المشتركة هي أرضي إشارته، وهذا مقبول، لكن لا يجوز جسر مخارج المصادر لصنع مصدر أكبر.",
+          "es": "Solo si sus salidas se ponen en paralelo sin reparto. Mantenga los lados de continua separados, cada uno con sus cadenas, y una solo la tierra de protección. Si un controlador común gobierna ambos, su masa de señal es el punto compartido, y eso está bien, pero las salidas no deben puentearse para hacer una fuente mayor.",
+          "ru": "Только если их выходы соединены параллельно без распределения. Держите стороны DC раздельно, каждый на свои цепочки, объединяйте только защитное заземление. Если общий контроллер управляет обоими, общей точкой становится его сигнальная земля — это нормально, но выходы блоков нельзя перемыкать, чтобы получить «блок побольше».",
+          "de": "Nur wenn ihre Ausgänge ohne Lastverteilung parallelgeschaltet werden. Halten Sie die DC-Seiten getrennt, jede mit eigenen Strängen, und verbinden Sie nur den Schutzleiter. Steuert ein gemeinsamer Controller beide, ist dessen Signalmasse der gemeinsame Punkt — das ist in Ordnung, aber die Ausgänge dürfen nicht gebrückt werden, um ein größeres Netzteil zu bauen.",
+          "fr": "Seulement si leurs sorties sont mises en parallèle sans partage. Gardez les côtés continu séparés, chacun avec ses chaînes, et ne reliez que la terre de protection. Si un contrôleur commun pilote les deux, sa masse de signal devient le point commun — c’est acceptable, mais les sorties ne doivent pas être pontées pour faire une alimentation plus grosse.",
+          "ja": "出力を均等にせず並列にした場合だけです。直流側は分けたまま、それぞれ自分の列を担当させ、保護接地だけを共有します。共通のコントローラが両方を駆動するなら、その信号グラウンドが共有点になります。それは問題ありませんが、出力を橋絡して 1 台の大きな電源にはできません。",
+          "ko": "출력을 균등 분담 없이 병렬로 묶었을 때만 그렇습니다. DC 측은 분리하고 각자 자기 스트링을 맡기며 보호 접지만 공통으로 묶으십시오. 공통 컨트롤러가 둘을 구동하면 그 신호 접지가 공통점이며 그것은 괜찮습니다. 다만 출력을 브리지해 하나의 큰 전원으로 만들면 안 됩니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a longer cable make flicker worse?",
+          "zh": "线越长会越闪吗？",
+          "ar": "هل يزيد الكابل الأطول الوميض؟",
+          "es": "¿Un cable más largo empeora el parpadeo?",
+          "ru": "Длинный кабель ухудшает мерцание?",
+          "de": "Verschlimmert ein längeres Kabel das Flackern?",
+          "fr": "Un câble plus long aggrave-t-il le scintillement ?",
+          "ja": "ケーブルが長いとちらつきは悪化しますか？",
+          "ko": "케이블이 길면 깜빡임이 심해지나요?"
+        },
+        "a": {
+          "en": "For ripple, no: the drop is mostly resistive and smooth. It matters for two other things — inrush, where a long thin run looks like a low impedance at switch-on, and coupling, where a signal or mains cable run alongside injects noise. Keep the supply close to the load and the dimmer signal away from mains where the cable is long.",
+          "zh": "对纹波不会：压降基本是电阻性的，平滑。它影响另外两件事——涌流，长而细的线在合闸瞬间阻抗显得很低；耦合，与信号线或市电线并走时会把噪声耦合进来。线长的时候，把电源放得离负载近些，让调光信号线离市电线远些。",
+          "ar": "للتمويج لا: الهبوط مقاومي وأملس غالبًا. لكنه يهم في أمرين آخرين — تيار الإقلاع، حيث يبدو المسار الطويل الرقيق معاوقة منخفضة عند التشغيل، والاقتران، حيث يحقن كابل إشارة أو شبكة يعمل بجواره ضجيجًا. أبقِ المصدر قريبًا من الحمل وأبعد إشارة الخافت عن الشبكة حيث يطول الكابل.",
+          "es": "Para el rizado no: la caída es sobre todo resistiva y suave. Importa en otras dos cosas: la corriente de irrupción, donde un tramo largo y fino parece baja impedancia al conectar, y el acoplamiento, donde un cable de señal o de red paralelo inyecta ruido. Con cables largos, acerque la fuente a la carga y aleje la señal del regulador de la red.",
+          "ru": "На пульсации — нет: падение в основном резистивное и гладкое. Важно для другого: пусковой ток, где длинный тонкий участок на включении выглядит низким импедансом, и наводки, где параллельный сигнальный или сетевой кабель вносит шум. При длинных линиях держите блок ближе к нагрузке, а сигнал диммера — дальше от сети.",
+          "de": "Für Rippel nein: der Abfall ist überwiegend resistiv und glatt. Es zählt für zwei andere Dinge — Einschaltstrom, wo ein langer dünner Lauf beim Einschalten wie niedrige Impedanz wirkt, und Einkopplung, wo ein parallel geführtes Signal- oder Netzkabel Störungen einstreut. Bei langen Kabeln das Netzteil nah an die Last, das Dimmersignal weg von der Netzleitung.",
+          "fr": "Pour l’ondulation, non : la chute est surtout résistive et lisse. Cela compte pour deux autres choses — l’appel de courant, où un long tronçon fin paraît de faible impédance à la fermeture, et le couplage, où un câble de signal ou secteur voisin injecte du bruit. Avec des câbles longs, rapprochez l’alimentation de la charge et éloignez le signal du variateur du secteur.",
+          "ja": "リップルには効きません。降下はほぼ抵抗性で滑らかです。効くのは別の 2 点。突入電流では長く細い経路が投入時に低インピーダンスに見え、結合では並走する信号線や電源線がノイズを乗せます。長い場合は電源を負荷の近くに、調光信号を電源線から離してください。",
+          "ko": "리플에는 영향이 없습니다. 강하는 대부분 저항성이고 매끄럽습니다. 다른 두 가지에 영향을 줍니다. 돌입 전류에서는 길고 가는 경로가 투입 순간 낮은 임피던스로 보이고, 결합에서는 나란히 간 신호선이나 전원선이 노이즈를 주입합니다. 길 때는 전원을 부하 가까이, 디머 신호를 전원선에서 멀리 두십시오."
+        }
+      }
+    ]
   }
 ]
