@@ -1,0 +1,450 @@
+[
+  {
+    "id": "led-module",
+    "order": 1,
+    "group": 1,
+    "href": "/products/led-modules/",
+    "term": {
+      "en": "LED module",
+      "zh": "LED 模组",
+      "ar": "وحدة LED",
+      "es": "Módulo LED",
+      "ru": "LED-модуль",
+      "de": "LED-Modul",
+      "fr": "Module LED",
+      "ja": "LED モジュール",
+      "ko": "LED 모듈"
+    },
+    "def": {
+      "en": "A sealed unit carrying the LEDs, their lens and the terminals, made to be screwed into a light box or a channel letter. Its job is to keep the light even and the water out, not to be replaced often.",
+      "zh": "一个封好的单元，里面是灯珠、透镜和接线端子，用螺丝固定进灯箱或字壳。它的职责是让光匀、把水挡在外面，而不是经常被更换。",
+      "ar": "وحدة محكمة تحمل الليدات وعدستها وأطراف التوصيل، تُثبَّت بالبراغي في صندوق إضاءة أو حرف بارز. مهمتها أن تُبقي الضوء منتظمًا والماء خارجًا، لا أن تُستبدل كثيرًا.",
+      "es": "Una unidad sellada que lleva los LED, su lente y los terminales, pensada para atornillarse en una caja de luz o una letra de canal. Su trabajo es mantener la luz pareja y el agua fuera, no cambiarse a menudo.",
+      "ru": "Герметичный узел со светодиодами, линзой и клеммами, который прикручивают в световой короб или объёмную букву. Его задача — держать свет ровным и не пускать воду, а не меняться часто.",
+      "de": "Eine dichte Einheit aus LEDs, Linse und Klemmen, die in einen Lichtkasten oder ein Volumenbuchstaben-Profil geschraubt wird. Ihre Aufgabe ist gleichmäßiges Licht und kein Wasser — nicht der häufige Austausch.",
+      "fr": "Une unité étanche qui porte les LED, sa lentille et les bornes, vissée dans un caisson lumineux ou une lettre boîte. Son rôle est d’égaliser la lumière et de tenir l’eau dehors, pas d’être remplacée souvent.",
+      "ja": "LED、レンズ、端子をまとめた密閉ユニットで、ライトボックスやチャンネルレターにねじ留めします。役割は光を均一にし水を入れないことで、頻繁な交換ではありません。",
+      "ko": "LED와 렌즈, 단자를 담은 밀폐 유닛으로 라이트박스나 채널레터에 나사로 고정합니다. 역할은 빛을 고르게 하고 물을 막는 것이지 자주 교체되는 것이 아닙니다."
+    }
+  },
+  {
+    "id": "smd",
+    "order": 2,
+    "group": 1,
+    "href": "/products/led-modules/",
+    "term": {
+      "en": "SMD LED",
+      "zh": "SMD 灯珠",
+      "ar": "ليد SMD",
+      "es": "LED SMD",
+      "ru": "SMD-светодиод",
+      "de": "SMD-LED",
+      "fr": "LED CMS",
+      "ja": "SMD LED",
+      "ko": "SMD LED"
+    },
+    "def": {
+      "en": "Surface-mount device: the chip is soldered onto the board face instead of being wired through it. SMD parts spread light wide and even, which is why most signage modules use them.",
+      "zh": "表面贴装器件：芯片直接焊在板面上，而不是穿过板子接线。SMD 的出光宽而匀，所以多数招牌模组用它。",
+      "ar": "مكوّن يُلحم على وجه اللوحة بدل أن يُوصَّل عبر ثقوبها. أجزاء SMD تنشر الضوء عريضًا ومنتظمًا، ولهذا تستخدمها معظم وحدات اللافتات.",
+      "es": "Dispositivo de montaje superficial: el chip se suelda sobre la cara de la placa en vez de pasarla. Los SMD reparten la luz ancha y pareja, por eso los usan casi todos los módulos de rótulos.",
+      "ru": "Компонент поверхностного монтажа: кристалл припаян на лицевую сторону платы, а не продет сквозь неё. SMD даёт широкий ровный свет — поэтому их и ставят в вывесочные модули.",
+      "de": "Surface-Mount-Bauteil: der Chip wird auf die Plattenoberseite gelötet statt durchgesteckt. SMD verteilt das Licht breit und gleichmäßig, deshalb nutzen die meisten Schildmodule sie.",
+      "fr": "Composant monté en surface : la puce est soudée sur la face du circuit au lieu d’être traversante. Le SMD répartit une lumière large et régulière, d’où son usage dans la plupart des modules d’enseigne.",
+      "ja": "表面実装部品。チップを基板の面に直接はんだ付けし、スルーホール配線をしません。広く均一に配光するため、多くのサイン用モジュールが採用しています。",
+      "ko": "표면실장 부품으로, 칩을 기판 면에 직접 납땜하고 관통 배선을 쓰지 않습니다. 빛을 넓고 고르게 퍼뜨려 대부분의 사인 모듈이 SMD를 씁니다."
+    }
+  },
+  {
+    "id": "cob",
+    "order": 3,
+    "group": 1,
+    "href": "/products/led-modules/",
+    "term": {
+      "en": "COB",
+      "zh": "COB 集成光源",
+      "ar": "COB",
+      "es": "COB",
+      "ru": "COB",
+      "de": "COB",
+      "fr": "COB",
+      "ja": "COB",
+      "ko": "COB"
+    },
+    "def": {
+      "en": "Chip-on-board: many small dies bonded directly to the board under one phosphor layer, so the light leaves from a single soft disc. It removes the dot pattern but concentrates heat in a small area.",
+      "zh": "板上芯片：多颗小晶粒直接贴在板上，共覆一层荧光层，光从一整片柔和的面发出。它消掉了点状光斑，但把热量集中在一小块面积上。",
+      "ar": "شرائح على اللوحة: رقائق صغيرة كثيرة تُثبَّت مباشرة على اللوحة تحت طبقة فوسفورية واحدة، فيخرج الضوء من قرص ناعم واحد. يُزيل نمط النقاط لكنه يجمع الحرارة في مساحة صغيرة.",
+      "es": "Chip on board: muchos dados pequeños pegados directamente a la placa bajo una capa de fósforo, así la luz sale de un solo disco suave. Elimina el punteado pero concentra el calor en un área pequeña.",
+      "ru": "Chip-on-board: множество мелких кристаллов посажено прямо на плату под одним слоем люминофора, и свет выходит единым мягким диском. Точки исчезают, но тепло собирается на малой площади.",
+      "de": "Chip-on-Board: viele kleine Dies direkt auf der Platine unter einer Leuchtstoffschicht, das Licht kommt aus einer weichen Scheibe. Der Punktmuster verschwindet, die Wärme sammelt sich auf kleiner Fläche.",
+      "fr": "Chip-on-board : de nombreuses puces collées directement sur le circuit sous une seule couche de phosphore, la lumière sort d’un disque doux. Le pointillé disparaît, la chaleur se concentre sur une petite surface.",
+      "ja": "チップオンボード。多数の小型ダイを基板に直接実装し、蛍光体層を 1 層かぶせて柔らかい円盤状の光にします。点状のムラは消えますが、熱が狭い範囲に集中します。",
+      "ko": "칩온보드로, 여러 소형 다이를 기판에 직접 실장하고 형광체층을 한 겹 덮어 부드러운 원판 형태의 빛을 냅니다. 점 무늬는 사라지지만 열이 좁은 면적에 집중됩니다."
+    }
+  },
+  {
+    "id": "lens",
+    "order": 4,
+    "group": 1,
+    "href": "/products/lenses-accessories/",
+    "term": {
+      "en": "Lens",
+      "zh": "透镜",
+      "ar": "عدسة",
+      "es": "Lente",
+      "ru": "Линза",
+      "de": "Linse",
+      "fr": "Lentille",
+      "ja": "レンズ",
+      "ko": "렌즈"
+    },
+    "def": {
+      "en": "The moulded optical part over the LED that shapes the beam and closes the module. A lens is a design decision, not a cover — its angle sets the pitch you can use.",
+      "zh": "压在灯珠上、负责配光并把模组封住的那片注塑光学件。透镜是设计决策，不是盖子——它的角度决定了你能用多大间距。",
+      "ar": "الجزء البصري المصبوب فوق الليد الذي يشكّل الشعاع ويغلق الوحدة. العدسة قرار تصميمي لا غطاء — زاويتها تحدد المسافة التي يمكنك استخدامها.",
+      "es": "La pieza óptica moldeada sobre el LED que conforma el haz y cierra el módulo. La lente es una decisión de diseño, no una tapa: su ángulo fija el paso que puede usar.",
+      "ru": "Литая оптическая деталь над светодиодом, которая формирует луч и закрывает модуль. Линза — проектное решение, а не крышка: её угол задаёт допустимый шаг.",
+      "de": "Das gespritzte Optikteil über der LED, das den Strahl formt und das Modul schließt. Die Linse ist eine Designentscheidung, keine Abdeckung — ihr Winkel bestimmt den möglichen Abstand.",
+      "fr": "La pièce optique moulée sur la LED qui forme le faisceau et ferme le module. La lentille est un choix de conception, pas un capot : son angle fixe le pas utilisable.",
+      "ja": "LED の上に載り、配光を決めてモジュールを閉じる成形光学部品です。レンズは設計判断でありカバーではなく、その角度が使えるピッチを決めます。",
+      "ko": "LED 위에 올라가 빔을 만들고 모듈을 닫는 사출 광학 부품입니다. 렌즈는 설계 판단이지 덮개가 아니며, 각도가 사용할 수 있는 피치를 정합니다."
+    }
+  },
+  {
+    "id": "beam-angle",
+    "order": 5,
+    "group": 1,
+    "href": "/resources/depth-sets-pitch/",
+    "term": {
+      "en": "Beam angle",
+      "zh": "光束角",
+      "ar": "زاوية الشعاع",
+      "es": "Ángulo de haz",
+      "ru": "Угол луча",
+      "de": "Abstrahlwinkel",
+      "fr": "Angle de faisceau",
+      "ja": "配光角",
+      "ko": "빔 각도"
+    },
+    "def": {
+      "en": "The angle at which intensity falls to half its peak. A 160° module suits a shallow box, a 60° module throws further and needs fewer, more widely spaced modules.",
+      "zh": "光强掉到峰值一半时所张开的角度。160° 的模组适合浅箱，60° 的模组打得更远，可以用更少的模组、更大的间距。",
+      "ar": "الزاوية التي تهبط عندها الشدة إلى نصف قيمتها العليا. وحدة 160 درجة تناسب صندوقًا ضحلًا، ووحدة 60 درجة ترمي أبعد وتحتاج وحدات أقل ومسافات أوسع.",
+      "es": "El ángulo en el que la intensidad cae a la mitad de su pico. Un módulo de 160° va bien en caja poco profunda; uno de 60° llega más lejos y admite menos módulos, más separados.",
+      "ru": "Угол, при котором сила света падает до половины максимума. Модуль 160° подходит для неглубокого короба, 60° бьёт дальше и позволяет меньше модулей с большим шагом.",
+      "de": "Der Winkel, bei dem die Intensität auf die Hälfte des Spitzenwerts fällt. Ein 160°-Modul passt in flache Kästen, ein 60°-Modul reicht weiter und erlaubt weniger, weiter gesetzte Module.",
+      "fr": "L’angle où l’intensité tombe à la moitié de sa valeur maximale. Un module 160° convient à un caisson peu profond ; un 60° porte plus loin et demande moins de modules, plus espacés.",
+      "ja": "光度がピークの半分になる角度です。160° は浅い箱に合い、60° は遠くまで届くためモジュール本数を減らし間隔を広げられます。",
+      "ko": "광도가 최대치의 절반으로 떨어지는 각도입니다. 160°는 얕은 박스에 맞고, 60°는 더 멀리 도달해 모듈 수를 줄이고 간격을 넓힐 수 있습니다."
+    }
+  },
+  {
+    "id": "module-pitch",
+    "order": 6,
+    "group": 1,
+    "href": "/resources/depth-sets-pitch/",
+    "term": {
+      "en": "Module pitch",
+      "zh": "模组间距",
+      "ar": "المسافة بين الوحدات",
+      "es": "Paso entre módulos",
+      "ru": "Шаг модулей",
+      "de": "Modulabstand",
+      "fr": "Pas des modules",
+      "ja": "モジュールピッチ",
+      "ko": "모듈 피치"
+    },
+    "def": {
+      "en": "The centre-to-centre distance between modules on a run. Depth and beam angle set it; as a starting point, pitch in millimetres equals box depth in millimetres for 160° optics.",
+      "zh": "一排模组中心到中心的距离。由深度和光束角决定；起点可以按「间距毫米数 ≈ 箱体深度毫米数」来取（160° 透镜）。",
+      "ar": "المسافة من مركز وحدة إلى مركز التي تليها في الصف. يحددها العمق وزاوية الشعاع؛ وكنقطة بداية تساوي المسافة بالمليمترات عمق الصندوق بالمليمترات بعدسة 160 درجة.",
+      "es": "La distancia de centro a centro entre módulos de una línea. La fijan la profundidad y el ángulo; como punto de partida, el paso en milímetros iguala la profundidad en milímetros con óptica de 160°.",
+      "ru": "Расстояние между центрами модулей в линии. Его задают глубина и угол луча; для старта шаг в миллиметрах равен глубине короба в миллиметрах при оптике 160°.",
+      "de": "Der Abstand von Mitte zu Mitte zwischen Modulen einer Reihe. Tiefe und Abstrahlwinkel bestimmen ihn; als Startwert gilt bei 160°-Optik: Abstand in mm gleich Kastentiefe in mm.",
+      "fr": "La distance centre à centre entre modules d’une ligne. La profondeur et l’angle la fixent ; pour démarrer, le pas en millimètres égale la profondeur en millimètres avec une optique 160°.",
+      "ja": "列上のモジュールの中心間距離です。深さと配光角で決まり、160° 光学系では「間隔 mm ≒ 箱の深さ mm」を出発点にできます。",
+      "ko": "한 줄에서 모듈 중심 간 거리입니다. 깊이와 빔 각도가 정하며, 160° 광학계에서는 '간격 mm ≒ 박스 깊이 mm'를 출발점으로 삼습니다."
+    }
+  },
+  {
+    "id": "efficacy",
+    "order": 7,
+    "group": 2,
+    "href": "/resources/l70-and-warranty/",
+    "term": {
+      "en": "Luminous efficacy",
+      "zh": "光效",
+      "ar": "الفعالية الضوئية",
+      "es": "Eficacia luminosa",
+      "ru": "Светоотдача",
+      "de": "Lichtausbeute",
+      "fr": "Efficacité lumineuse",
+      "ja": "発光効率",
+      "ko": "광효율"
+    },
+    "def": {
+      "en": "Lumens of output per watt drawn, in lm/W. The modules published here run 90 to 180 lm/W; what matters at the box is lumens after the lens and the diffuser.",
+      "zh": "每瓦输入换来的流明数，单位 lm/W。这里公布的模组在 90 到 180 lm/W；真正决定箱体亮度的是过了透镜和扩散板之后的流明。",
+      "ar": "لومنات الخرج لكل واط مسحوب، بوحدة lm/W. وحداتنا المنشورة بين 90 و180 lm/W؛ والمهم عند الصندوق هو اللومنات بعد العدسة والناشر.",
+      "es": "Lúmenes de salida por vatio consumido, en lm/W. Los módulos publicados aquí van de 90 a 180 lm/W; lo que cuenta en la caja son los lúmenes tras la lente y el difusor.",
+      "ru": "Люмены на ватт потребления, lm/W. Опубликованные здесь модули дают 90–180 lm/W; в коробе важно то, что остаётся после линзы и рассеивателя.",
+      "de": "Lumen Ausgang pro Watt Aufnahme, in lm/W. Die hier publizierten Module liegen bei 90 bis 180 lm/W; im Kasten zählen die Lumen nach Linse und Diffusor.",
+      "fr": "Lumens produits par watt consommé, en lm/W. Les modules publiés ici vont de 90 à 180 lm/W ; ce qui compte dans le caisson, ce sont les lumens après la lentille et le diffuseur.",
+      "ja": "消費 1 W あたりの光束（lm/W）。掲載モデルは 90〜180 lm/W で、箱の中で効くのはレンズと拡散板を通過した後の光束です。",
+      "ko": "소비 1 W당 광속(lm/W)입니다. 게시된 모델은 90~180 lm/W이며, 박스에서 중요한 것은 렌즈와 확산판을 지난 뒤의 광속입니다."
+    }
+  },
+  {
+    "id": "cct",
+    "order": 8,
+    "group": 2,
+    "href": "/resources/colour-consistency/",
+    "term": {
+      "en": "Colour temperature (CCT)",
+      "zh": "色温（CCT）",
+      "ar": "درجة حرارة اللون",
+      "es": "Temperatura de color (CCT)",
+      "ru": "Цветовая температура (CCT)",
+      "de": "Farbtemperatur (CCT)",
+      "fr": "Température de couleur (CCT)",
+      "ja": "色温度（CCT）",
+      "ko": "색온도(CCT)"
+    },
+    "def": {
+      "en": "The warm-to-cool axis of white light, in kelvin. Whites here are binned WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K and CW above 10000 K.",
+      "zh": "白光从暖到冷的那条轴，用开尔文表示。这里的白光分档：暖白 2800–3200 K、中性白 4000–4500 K、正白 6000–6500 K、冷白 10000 K 以上。",
+      "ar": "محور الضوء الأبيض من الدافئ إلى البارد بالكلفن. الأبيض هنا مقسّم إلى دافئ 2800–3200 كلفن، ومتوسط 4000–4500، وأبيض نقي 6000–6500، وبارد فوق 10000.",
+      "es": "El eje del blanco, de cálido a frío, en kelvin. Aquí los blancos van: cálido 2800–3200 K, neutro 4000–4500 K, puro 6000–6500 K y frío por encima de 10000 K.",
+      "ru": "Ось белого от тёплого к холодному, в кельвинах. Здесь белые разбиты так: тёплый 2800–3200 K, нейтральный 4000–4500 K, чистый 6000–6500 K, холодный выше 10000 K.",
+      "de": "Die Achse des Weißlichts von warm nach kalt, in Kelvin. Hier: Warmweiß 2800–3200 K, Neutralweiß 4000–4500 K, Reinweiß 6000–6500 K, Kaltweiß über 10000 K.",
+      "fr": "L’axe du blanc, du chaud au froid, en kelvin. Ici : blanc chaud 2800–3200 K, neutre 4000–4500 K, pur 6000–6500 K, froid au-delà de 10000 K.",
+      "ja": "白色光の暖色から寒色への軸をケルビンで表します。本サイトは暖白 2800〜3200 K、中性白 4000〜4500 K、純白 6000〜6500 K、寒色 10000 K 超です。",
+      "ko": "백색광의 난색에서 한색까지의 축을 켈빈으로 나타냅니다. 본 사이트는 온백 2800~3200 K, 중성백 4000~4500 K, 순백 6000~6500 K, 냉백 10000 K 이상입니다."
+    }
+  },
+  {
+    "id": "cri",
+    "order": 9,
+    "group": 2,
+    "href": "/resources/colour-consistency/",
+    "term": {
+      "en": "Colour rendering (CRI)",
+      "zh": "显色指数",
+      "ar": "تجسيد اللون",
+      "es": "Reproducción cromática (CRI)",
+      "ru": "Цветопередача (CRI)",
+      "de": "Farbwiedergabe (CRI)",
+      "fr": "Rendu des couleurs (CRI)",
+      "ja": "演色性（CRI）",
+      "ko": "연색성(CRI)"
+    },
+    "def": {
+      "en": "A number for how faithfully a white light shows colours against a reference. Above 80 is the practical floor for retail signage, where the brand colour is the product.",
+      "zh": "衡量白光还原颜色忠实程度的数值。零售招牌以品牌色为卖点，80 以上是实际底线。",
+      "ar": "رقم يقيس أمانة الضوء الأبيض في إظهار الألوان مقابل مرجع. وفوق 80 هو الحد العملي للافتات التجزئة حيث لون العلامة هو المنتج.",
+      "es": "Un número que mide la fidelidad con que un blanco muestra los colores frente a una referencia. Por encima de 80 es el mínimo práctico en rótulos de retail, donde el color de marca es el producto.",
+      "ru": "Число, показывающее, насколько верно белый свет передаёт цвета относительно эталона. Выше 80 — практический минимум для ритейл-вывесок, где цвет бренда и есть продукт.",
+      "de": "Eine Zahl dafür, wie getreu ein Weiß Farben gegenüber einer Referenz wiedergibt. Über 80 ist die praktische Untergrenze für Handelsbeschilderung, wo die Markenfarbe das Produkt ist.",
+      "fr": "Un indice de fidélité d’un blanc dans le rendu des couleurs face à une référence. Au-delà de 80, c’est le plancher pratique en enseigne de détail, où la couleur de marque est le produit.",
+      "ja": "白色光が基準に対して色をどれだけ忠実に再現するかを示す数値です。ブランドカラーが商品になる小売サインでは 80 超が実務上の下限です。",
+      "ko": "백색광이 기준 대비 색을 얼마나 충실히 보여주는지 나타내는 수치입니다. 브랜드 컬러가 곧 상품인 유통 사인에서는 80 초과가 실무 하한입니다."
+    }
+  },
+  {
+    "id": "colour-bin",
+    "order": 10,
+    "group": 2,
+    "href": "/resources/colour-consistency/",
+    "term": {
+      "en": "Colour bin",
+      "zh": "色区（bin）",
+      "ar": "شريحة اللون",
+      "es": "Bin de color",
+      "ru": "Бин цвета",
+      "de": "Farbbin",
+      "fr": "Bin de couleur",
+      "ja": "色ビン",
+      "ko": "색상 빈"
+    },
+    "def": {
+      "en": "A narrow box in colour space that a production batch is sorted into, often drawn as a MacAdam ellipse. Same CCT is not same colour: a face built from one bin and repaired from another shows the repair.",
+      "zh": "生产批次被分进去的一小块颜色空间，常画成麦克亚当椭圆。同色温不等于同颜色：整面用一个色区、修补时换了另一个色区，修补痕迹一眼就看出来。",
+      "ar": "مربع ضيق في فضاء اللون تُفرز إليه دفعة الإنتاج، ويُرسم غالبًا كقطع ناقص ماكآدم. نفس حرارة اللون ليست نفس اللون: وجه بُني من شريحة وأُصلح من أخرى يُظهر الإصلاح.",
+      "es": "Una caja estrecha del espacio de color en la que se clasifica un lote, a menudo dibujada como elipse de MacAdam. Misma CCT no es mismo color: una cara hecha con un bin y reparada con otro delata la reparación.",
+      "ru": "Узкая область цветового пространства, в которую сортируют партию, обычно в виде эллипса МакАдама. Одинаковая CCT — не одинаковый цвет: полотно из одного бина, отремонтированное другим, выдаёт ремонт.",
+      "de": "Ein enges Feld im Farbraum, in das eine Charge sortiert wird, oft als MacAdam-Ellipse gezeichnet. Gleiche CCT ist nicht gleiche Farbe: eine Fläche aus einem Bin, mit einem anderen repariert, zeigt die Reparatur.",
+      "fr": "Une case étroite de l’espace colorimétrique où l’on trie un lot, souvent tracée en ellipse de MacAdam. Même CCT n’est pas même couleur : une face construite sur un bin et réparée avec un autre trahit la réparation.",
+      "ja": "生産ロットを振り分ける色空間の狭い区画で、マクアダム楕円で描かれることが多いです。同じ CCT でも同じ色ではなく、別ビンで補修すると補修跡が見えます。",
+      "ko": "생산 로트를 분류하는 색공간의 좁은 구역으로, 보통 맥아담 타원으로 그립니다. 같은 CCT가 같은 색은 아니며, 다른 빈으로 보수하면 흔적이 보입니다."
+    }
+  },
+  {
+    "id": "ip-rating",
+    "order": 11,
+    "group": 3,
+    "href": "/resources/ip65-vs-ip67/",
+    "term": {
+      "en": "IP rating",
+      "zh": "防护等级（IP）",
+      "ar": "درجة الحماية IP",
+      "es": "Grado IP",
+      "ru": "Степень защиты IP",
+      "de": "Schutzart IP",
+      "fr": "Indice IP",
+      "ja": "IP 保護等級",
+      "ko": "IP 등급"
+    },
+    "def": {
+      "en": "Two digits: solids first, water second. IP65 is dust-tight plus jet-resistant, IP67 adds short immersion, and passing the jet test does not imply passing immersion.",
+      "zh": "两位数：前一位防固体，后一位防水。IP65 是防尘加防喷水，IP67 多了短时浸水；过了喷水测试不等于过了浸水测试。",
+      "ar": "رقمان: الأول للأجسام الصلبة والثاني للماء. IP65 غبار محكم ومقاوم للرش، وIP67 يضيف غمرًا قصيرًا، واجتياز اختبار الرش لا يعني اجتياز الغمر.",
+      "es": "Dos dígitos: primero sólidos, después agua. IP65 es estanco al polvo y resistente a chorro; IP67 añade inmersión breve, y pasar el chorro no implica pasar la inmersión.",
+      "ru": "Две цифры: сначала твёрдые частицы, потом вода. IP65 — пыленепроницаемость и защита от струи, IP67 добавляет кратковременное погружение; струя не означает погружение.",
+      "de": "Zwei Ziffern: erst Feststoffe, dann Wasser. IP65 ist staubdicht plus strahlwassergeschützt, IP67 ergänzt kurzes Untertauchen — den Strahl zu bestehen heißt nicht, das Tauchen zu bestehen.",
+      "fr": "Deux chiffres : solides puis eau. IP65 est étanche à la poussière et au jet, IP67 ajoute l’immersion brève ; réussir le jet n’implique pas l’immersion.",
+      "ja": "2 桁で、前が固体、後が水です。IP65 は防塵＋噴流、IP67 は短時間の水没が加わります。噴流試験を通っても水没試験を通る意味ではありません。",
+      "ko": "두 자리로 앞은 고체, 뒤는 물입니다. IP65는 방진에 분사 방수, IP67은 단시간 침수가 더해지며, 분사 시험 통과가 침수 통과를 뜻하지 않습니다."
+    }
+  },
+  {
+    "id": "l70",
+    "order": 12,
+    "group": 3,
+    "href": "/resources/l70-and-warranty/",
+    "term": {
+      "en": "L70",
+      "zh": "L70 光衰寿命",
+      "ar": "L70",
+      "es": "L70",
+      "ru": "L70",
+      "de": "L70",
+      "fr": "L70",
+      "ja": "L70",
+      "ko": "L70"
+    },
+    "def": {
+      "en": "The hours until output falls to 70% of its initial value, projected from LM-80 data rather than measured live. Rated 50,000 h here, and it depends on case temperature.",
+      "zh": "光通量掉到初始值 70% 所需的小时数，由 LM-80 数据推算，不是实测出来的。这里标称 5 万小时，且取决于外壳温度。",
+      "ar": "عدد الساعات حتى يهبط الخرج إلى 70% من قيمته الأولى، ويُستنتج من بيانات LM-80 لا من قياس حي. المصنّف هنا 50000 ساعة، ويعتمد على حرارة الغلاف.",
+      "es": "Las horas hasta que la salida cae al 70% del valor inicial, proyectadas desde datos LM-80 y no medidas en vivo. Aquí se declaran 50.000 h, y depende de la temperatura de la carcasa.",
+      "ru": "Часы до падения потока до 70% от начального, рассчитанные по данным LM-80, а не измеренные. Здесь заявлено 50 000 ч, и это зависит от температуры корпуса.",
+      "de": "Die Stunden, bis der Lichtstrom auf 70% des Anfangswerts fällt, projiziert aus LM-80-Daten statt live gemessen. Hier 50.000 h — abhängig von der Gehäusetemperatur.",
+      "fr": "Les heures avant que le flux ne tombe à 70% de sa valeur initiale, projetées à partir des données LM-80, non mesurées en direct. Ici 50 000 h, selon la température du boîtier.",
+      "ja": "光束が初期値の 70% まで下がる時間で、LM-80 データからの予測値であり実測ではありません。本サイトは 50,000 時間表記で、ケース温度に依存します。",
+      "ko": "광속이 초기값의 70%로 떨어질 때까지의 시간이며, LM-80 데이터에서 예측한 값으로 실측이 아닙니다. 본 사이트는 50,000시간으로 표기하며 케이스 온도에 따라 달라집니다."
+    }
+  },
+  {
+    "id": "cv-driver",
+    "order": 13,
+    "group": 4,
+    "href": "/resources/power-supply-matching/",
+    "term": {
+      "en": "Constant-voltage driver",
+      "zh": "恒压电源",
+      "ar": "مصدر جهد ثابت",
+      "es": "Fuente de tensión constante",
+      "ru": "Блок стабилизированного напряжения",
+      "de": "Konstantspannungsnetzteil",
+      "fr": "Alimentation à tension constante",
+      "ja": "定電圧電源",
+      "ko": "정전압 전원"
+    },
+    "def": {
+      "en": "A supply holding a fixed output voltage, usually 12 or 24 V, with the load deciding the current. Most signage modules are constant-voltage loads and need the supply sized to total wattage plus headroom.",
+      "zh": "输出固定电压的电源，通常是 12 V 或 24 V，电流由负载决定。多数招牌模组是恒压负载，选电源按总瓦数再加余量。",
+      "ar": "مصدر يثبّت جهد الخرج، عادة 12 أو 24 فولت، والحمل يحدد التيار. معظم وحدات اللافتات أحمال جهد ثابت، ويُقاس المصدر على مجموع الواطات مع هامش.",
+      "es": "Una fuente que fija la tensión de salida, normalmente 12 o 24 V, y la carga decide la corriente. Casi todos los módulos de rótulo son cargas de tensión constante: dimensione la fuente por vatios totales más margen.",
+      "ru": "Блок с фиксированным выходным напряжением, обычно 12 или 24 В, ток определяет нагрузка. Большинство вывесочных модулей — нагрузки стабилизированного напряжения, блок берут на суммарные ватты плюс запас.",
+      "de": "Ein Netzteil mit fester Ausgangsspannung, meist 12 oder 24 V, der Strom ergibt sich aus der Last. Die meisten Schildmodule sind Konstantspannungslasten: Netzteil auf Gesamtwatt plus Reserve auslegen.",
+      "fr": "Une alimentation à tension de sortie fixe, généralement 12 ou 24 V, le courant dépendant de la charge. La plupart des modules d’enseigne sont des charges à tension constante : dimensionnez sur les watts totaux plus une marge.",
+      "ja": "出力電圧を固定する電源で、通常 12 V または 24 V、電流は負荷が決めます。サイン用モジュールの多くは定電圧負荷で、総ワット数に余裕を足して選定します。",
+      "ko": "출력 전압을 고정하는 전원으로 보통 12 V 또는 24 V이며 전류는 부하가 정합니다. 사인 모듈 대부분은 정전압 부하이므로 총 와트에 여유를 더해 선정합니다."
+    }
+  },
+  {
+    "id": "cc-driver",
+    "order": 14,
+    "group": 4,
+    "href": "/resources/power-supply-matching/",
+    "term": {
+      "en": "Constant-current driver",
+      "zh": "恒流电源",
+      "ar": "مصدر تيار ثابت",
+      "es": "Fuente de corriente constante",
+      "ru": "Драйвер постоянного тока",
+      "de": "Konstantstromnetzteil",
+      "fr": "Alimentation à courant constant",
+      "ja": "定電流電源",
+      "ko": "정전류 전원"
+    },
+    "def": {
+      "en": "A supply holding a fixed current and letting the voltage float within a range. It suits bare strings without per-module resistors, and a CC and a CV part cannot share one rail.",
+      "zh": "固定电流、让电压在一段范围内浮动的电源。适合没有逐颗电阻的灯串；恒流件和恒压件不能接在同一条回路上。",
+      "ar": "مصدر يثبّت التيار ويترك الجهد يتحرك داخل نطاق. يناسب السلاسل العارية بلا مقاومات لكل وحدة، ولا يمكن جمع مصدر تيار ثابت وجهد ثابت على خط واحد.",
+      "es": "Una fuente que fija la corriente y deja flotar la tensión en un rango. Va bien en tiras sin resistencia por módulo, y una pieza CC y otra CV no pueden compartir una línea.",
+      "ru": "Блок с фиксированным током и плавающим напряжением в диапазоне. Подходит для голых лент без резисторов на модуль; CC и CV нельзя ставить на одну линию.",
+      "de": "Ein Netzteil mit festem Strom und freier Spannung im Bereich. Es passt zu nackten Strängen ohne Widerstand pro Modul; CC und CV dürfen nicht auf einer Leitung liegen.",
+      "fr": "Une alimentation à courant fixe laissant la tension flotter dans une plage. Adaptée aux rubans sans résistance par module ; un élément CC et un CV ne partagent pas la même ligne.",
+      "ja": "電流を固定し、電圧を範囲内で変動させる電源です。モジュールごとの抵抗がない裸の列に向き、CC と CV は同じ回線に混在できません。",
+      "ko": "전류를 고정하고 전압을 범위 내에서 변동시키는 전원입니다. 모듈별 저항이 없는 맨 스트링에 맞고, CC와 CV는 같은 회선에 섞을 수 없습니다."
+    }
+  },
+  {
+    "id": "voltage-drop",
+    "order": 15,
+    "group": 4,
+    "href": "/resources/12v-vs-24v/",
+    "term": {
+      "en": "Voltage drop",
+      "zh": "压降",
+      "ar": "هبوط الجهد",
+      "es": "Caída de tensión",
+      "ru": "Падение напряжения",
+      "de": "Spannungsfall",
+      "fr": "Chute de tension",
+      "ja": "電圧降下",
+      "ko": "전압 강하"
+    },
+    "def": {
+      "en": "The loss along a cable, proportional to current and length. At the same watts, doubling the voltage quarters the percentage drop — which is why 24 V runs reach further than 12 V.",
+      "zh": "沿导线损失的电压，与电流和长度成正比。同样瓦数下，电压翻倍，压降的百分比降到四分之一——这就是 24 V 能跑得比 12 V 远的原因。",
+      "ar": "الفقد على طول الكبل، يتناسب مع التيار والطول. وعند نفس الواطات، مضاعفة الجهد تجعل نسبة الهبوط ربعًا — ولهذا تصل خطوط 24 فولت أبعد من 12.",
+      "es": "La pérdida a lo largo de un cable, proporcional a corriente y longitud. A iguales vatios, doblar la tensión reduce la caída porcentual a un cuarto: por eso 24 V llega más lejos que 12 V.",
+      "ru": "Потеря по длине кабеля, пропорциональная току и длине. При тех же ваттах удвоение напряжения снижает процент падения вчетверо — поэтому линии 24 В тянутся дальше 12 В.",
+      "de": "Der Verlust über die Kabellänge, proportional zu Strom und Länge. Bei gleichen Watt viertelt die doppelte Spannung den prozentualen Fall — darum reichen 24-V-Linien weiter als 12 V.",
+      "fr": "La perte le long d’un câble, proportionnelle au courant et à la longueur. À watts égaux, doubler la tension divise par quatre la chute en pourcentage : d’où des lignes 24 V plus longues que 12 V.",
+      "ja": "ケーブル上の損失で、電流と長さに比例します。同じワット数なら電圧を 2 倍にすると低下率は 1/4 になり、24 V の方が 12 V より長く引けます。",
+      "ko": "케이블 길이에 따른 손실로 전류와 길이에 비례합니다. 같은 와트에서 전압을 두 배로 하면 강하율이 1/4이 되어 24 V가 12 V보다 멀리 갑니다."
+    }
+  },
+  {
+    "id": "return-depth",
+    "order": 16,
+    "group": 4,
+    "href": "/applications/signage/",
+    "term": {
+      "en": "Return depth",
+      "zh": "字边深度",
+      "ar": "عمق الحرف",
+      "es": "Profundidad del lateral",
+      "ru": "Глубина борта",
+      "de": "Rücktiefe",
+      "fr": "Profondeur de retour",
+      "ja": "戻り（リターン）深さ",
+      "ko": "리턴 깊이"
+    },
+    "def": {
+      "en": "The depth of a channel letter’s side wall, measuring face to back. It decides how far the modules sit from the acrylic, and therefore which pitch and beam angle read as even.",
+      "zh": "字壳侧壁的深度，从字面到背板。它决定模组离亚克力有多远，也就决定了用多大间距、什么角度看起来才是匀的。",
+      "ar": "عمق الجدار الجانبي للحرف، من الوجه إلى الخلف. يحدد بُعد الوحدات عن الأكريليك، وبالتالي أي مسافة وزاوية تبدو منتظمة.",
+      "es": "La profundidad del lateral de una letra de canal, de la cara al fondo. Fija a qué distancia quedan los módulos del acrílico y, por tanto, qué paso y ángulo se ven parejos.",
+      "ru": "Глубина боковой стенки объёмной буквы, от лица до задней стенки. Она задаёт расстояние модулей до акрила и то, какой шаг и угол выглядят ровно.",
+      "de": "Die Tiefe der Seitenwand eines Volumenbuchstabens von der Front zur Rückwand. Sie bestimmt den Abstand der Module zum Acryl und damit, welcher Abstand und Winkel gleichmäßig wirken.",
+      "fr": "La profondeur du retour d’une lettre boîte, de la face au fond. Elle fixe la distance des modules à l’acrylique, donc le pas et l’angle qui paraîtront réguliers.",
+      "ja": "チャンネルレター側壁の深さで、前面から背面までです。モジュールとアクリルの距離が決まり、どのピッチと角度が均一に見えるかが変わります。",
+      "ko": "채널레터 측벽의 깊이로 앞면에서 뒷면까지입니다. 모듈과 아크릴의 거리를 정하고, 어떤 피치와 각도가 고르게 보이는지를 좌우합니다."
+    }
+  }
+]

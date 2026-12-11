@@ -1,0 +1,12 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import GlossaryPage from '../../components/pages/GlossaryPage.astro';
+import type { Lang } from '../../i18n/routes';
+import { gl } from '../../i18n/glossary';
+
+const lang: Lang = 'en';
+---
+
+<BaseLayout lang={lang} title={`${gl(lang, 'gl.title')} — LEDLEON`} description={gl(lang, 'gl.indexDesc')} path="/glossary/">
+  <GlossaryPage lang={lang} />
+</BaseLayout>
