@@ -11,9 +11,10 @@ export type Lang = (typeof LANGS)[number];
 export const RTL_LANGS: readonly Lang[] = ['ar'];
 
 /**
- * Languages whose full page set is translated. Everything outside this list currently
- * only ships the home page; inner pages fall back to English there, so their hreflang
- * cluster must not advertise the extra locales.
+ * Languages that ship the complete page set. As of the 2026-12-11 batch every template
+ * (home, product index, series, model, application index, scene, search) exists in all
+ * nine languages, so this list no longer gates routing — it is kept for the places that
+ * still distinguish "core" from "extended" (sitemap priority hints, editorial checks).
  */
 export const CORE_LANGS: Lang[] = ['en', 'de', 'es'];
 
@@ -84,11 +85,14 @@ export function localizePath(path: string, lang: Lang): string {
 
 /**
  * Path that is guaranteed to exist for a language.
- * Inner pages (products / applications / search) still ship in CORE_LANGS only, so a
- * link from a /zh/ or /ar/ home page must fall back to the English page instead of 404.
+ *
+ * Until the 2026-12-11 batch this had to shunt the six extended languages back to the
+ * English tree, because their inner pages were not built yet. All templates now exist in
+ * all nine languages, so the function is an alias of localizePath — kept as a named entry
+ * point so call sites read as "this link must resolve in the reader's language".
  */
 export function innerPath(path: string, lang: Lang): string {
-  return localizePath(path, CORE_LANGS.includes(lang) ? lang : 'en');
+  return localizePath(path, lang);
 }
 
 /** hreflang value used in <link rel="alternate">. */

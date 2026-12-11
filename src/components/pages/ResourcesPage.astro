@@ -1,0 +1,210 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { rz } from '../../i18n/resources';
+import { t } from '../../i18n/ui';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en ?? '') : '');
+
+const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const apps = (await getCollection('applications')).sort((a, b) => a.data.order - b.data.order);
+
+const home = localizePath('/', lang);
+const pad = (n: number) => String(n).padStart(2, '0');
+
+const groups = [
+  {
+    key: 'series',
+    items: series.map((s) => ({
+      id: s.id,
+      order: s.data.order,
+      name: pick(s.data.name),
+      tagline: pick(s.data.tagline),
+      href: localizePath(`/products/${s.id}/`, lang),
+      faq: s.data.faq.map((f) => ({ q: pick(f.q), a: pick(f.a) })),
+    })),
+  },
+  {
+    key: 'app',
+    items: apps.map((a) => ({
+      id: a.id,
+      order: a.data.order,
+      name: pick(a.data.name),
+      tagline: pick(a.data.tagline),
+      href: localizePath(`/applications/${a.id}/`, lang),
+      faq: a.data.faq.map((f) => ({ q: pick(f.q), a: pick(f.a) })),
+    })),
+  },
+] as const;
+
+const total = groups.reduce((n, g) => n + g.items.reduce((m, i) => m + i.faq.length, 0), 0);
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: lang,
+  mainEntity: [
+    ...groups[0].items.flatMap((i) =>
+      i.faq.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      }))
+    ),
+    ...groups[1].items.flatMap((i) =>
+      i.faq.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      }))
+    ),
+  ],
+};
+
+const crumbs = [
+  { name: t(lang, 'nav.home'), url: home },
+  { name: rz(lang, 'crumbs.resources'), url: localizePath('/resources/', lang) },
+];
+---
+
+<section class="s-hero s-hero-index rq-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      {
+        crumbs.map((c, i) => (
+          <>
+            {i > 0 && <span class="sep">/</span>}
+            {i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.url}>{c.name}</a>}
+          </>
+        ))
+      }
+    </nav>
+    <span class="eyebrow">{rz(lang, 'res.eyebrow')}</span>
+    <h1>{rz(lang, 'res.title')}</h1>
+    <p class="s-tagline">{rz(lang, 'res.lead')}</p>
+    <p class="rq-meta mono">{total} {rz(lang, 'res.count')}</p>
+  </div>
+</section>
+
+{
+  groups.map((g, gi) => (
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec-head">
+          <div>
+            <span class="eyebrow">{rz(lang, gi === 0 ? 'res.seriesEyebrow' : 'res.appEyebrow')}</span>
+            <h2>{rz(lang, gi === 0 ? 'res.seriesTitle' : 'res.appTitle')}</h2>
+          </div>
+          <p>{rz(lang, gi === 0 ? 'res.seriesLead' : 'res.appLead')}</p>
+        </div>
+        <div class="rq-groups">
+          {g.items.map((item) => (
+            <article class="rq-block" id={`${g.key}-${item.id}`}>
+              <header class="rq-head">
+                <span class="rq-no mono">{pad(item.order)}</span>
+                <div>
+                  <h3>
+                    <a href={item.href}>{item.name}</a>
+                  </h3>
+                  <p>{item.tagline}</p>
+                </div>
+              </header>
+              <div class="faq">
+                {item.faq.map((f) => (
+                  <details>
+                    <summary>{f.q}</summary>
+                    <p>{f.a}</p>
+                  </details>
+                ))}
+              </div>
+              <a class="rq-src mono" href={item.href}>
+                {rz(lang, 'res.view')} <span aria-hidden="true">→</span>
+              </a>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  ))
+}
+
+<section class="sec">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>{rz(lang, 'res.ctaTitle')}</h2>
+        <p>{rz(lang, 'res.ctaLead')}</p>
+      </div>
+      <a class="btn btn-gold" href={`${home}#rfq`}>{rz(lang, 'res.ctaBtn')} <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+
+<style>
+  .rq-hero .crumbs {
+    margin-bottom: 22px;
+  }
+  .rq-meta {
+    margin-top: 14px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .rq-groups {
+    display: grid;
+    gap: 34px;
+  }
+  .rq-block {
+    padding-top: 26px;
+    border-top: 1px solid var(--line);
+  }
+  .rq-head {
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+    margin-bottom: 18px;
+  }
+  .rq-no {
+    font-size: 12px;
+    color: var(--gold);
+    padding-top: 4px;
+  }
+  .rq-head h3 {
+    margin: 0 0 4px;
+    font-size: 19px;
+  }
+  .rq-head h3 a {
+    text-decoration: none;
+  }
+  .rq-head p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--muted);
+    max-width: 62ch;
+  }
+  .rq-src {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .rq-src:hover {
+    color: var(--gold);
+  }
+  .rq-block .faq {
+    max-width: 78ch;
+  }
+  @media (min-width: 900px) {
+    .rq-groups {
+      grid-template-columns: 1fr 1fr;
+      gap: 30px 46px;
+    }
+  }
+</style>

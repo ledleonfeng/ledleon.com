@@ -16,6 +16,8 @@ interface Props {
   ogImage?: string;
   /** Languages this page actually exists in — drives the hreflang cluster. */
   langs?: Lang[];
+  /** Extra JSON-LD blocks appended after the site-wide Organization/WebSite pair. */
+  schemaExtra?: Record<string, unknown>[];
 }
 
 const {
@@ -27,11 +29,12 @@ const {
   noindex = false,
   ogImage = 'https://ledleon.com/og-default.jpg',
   langs,
+  schemaExtra = [] as Record<string, unknown>[],
 } = Astro.props;
 
 const canonicalUrl = canonical(path, lang);
 const alternateList = alternates ?? buildAlternates(path, langs);
-const schema = [organizationSchema(), websiteSchema(lang)];
+const schema = [organizationSchema(), websiteSchema(lang), ...schemaExtra];
 ---
 
 <!doctype html>

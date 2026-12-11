@@ -1,4 +1,4 @@
-import { CORE_LANGS, LANGS, LANG_META, localizePath, hreflangOf, type Lang } from '../i18n/routes';
+import { LANGS, LANG_META, localizePath, hreflangOf, type Lang } from '../i18n/routes';
 
 export const SITE = 'https://ledleon.com';
 
@@ -6,11 +6,12 @@ export type Alternate = { hreflang: string; href: string };
 
 /**
  * Builds a complete hreflang cluster for a logical page.
- * Only languages that actually exist for this page should be passed in `available`,
- * otherwise the cluster would point search engines at 404s. Defaults to the fully
- * translated set, not every registered language.
+ *
+ * Every template now exists in all nine languages, so the default is the full set. A page
+ * that genuinely ships in fewer languages (a one-off landing page, for instance) must pass
+ * its own `available` list — pointing the cluster at a 404 is worse than a short cluster.
  */
-export function buildAlternates(path: string, available: Lang[] = [...CORE_LANGS]): Alternate[] {
+export function buildAlternates(path: string, available: Lang[] = [...LANGS]): Alternate[] {
   const list: Alternate[] = available.map((lang) => ({
     hreflang: hreflangOf(lang),
     href: `${SITE}${localizePath(path, lang)}`,

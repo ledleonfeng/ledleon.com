@@ -36,7 +36,7 @@ const year = new Date().getFullYear();
           {
             series.slice(0, 5).map((s) => (
               <li>
-                <a href={`${home}#products`}>{s.data.name[lang] ?? s.data.name.en}</a>
+                <a href={localizePath(`/products/${s.id}/`, lang)}>{s.data.name[lang] ?? s.data.name.en}</a>
               </li>
             ))
           }
@@ -46,6 +46,7 @@ const year = new Date().getFullYear();
       <div class="fcol">
         <h2>{t(lang, 'footer.resources')}</h2>
         <ul>
+          <li><a href={localizePath('/resources/', lang)}>{t(lang, 'nav.resources')}</a></li>
           <li><a href={`${home}#trust`}>{t(lang, 'nav.factory')}</a></li>
           <li><a href={`${home}#countries`}>{t(lang, 'countries.eyebrow')}</a></li>
           <li><a href={`${home}#rfq`}>{t(lang, 'nav.quote')}</a></li>

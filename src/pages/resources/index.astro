@@ -1,0 +1,22 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ResourcesPage from '../../components/pages/ResourcesPage.astro';
+import { LANGS } from '../../i18n/routes';
+
+const title = 'Technical Q&A — LED modules, light box bars and power supplies | LEDLEON';
+const description =
+  'Every buyer question from the LEDLEON series and application pages in one place: power, depth, beam, sealing, wiring and colour consistency, each linked to the page it belongs to.';
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ledleon.com/' },
+    { '@type': 'ListItem', position: 2, name: 'Technical Q&A', item: 'https://ledleon.com/resources/' },
+  ],
+};
+---
+
+<BaseLayout lang="en" title={title} description={description} path="/resources/" langs={[...LANGS]} schemaExtra={[faqSchema]}>
+  <ResourcesPage lang="en" />
+</BaseLayout>
