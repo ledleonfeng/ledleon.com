@@ -4,6 +4,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import ApplicationIndexPage from '../../components/pages/ApplicationIndexPage.astro';
 import { ap } from '../../i18n/application';
 import type { Lang } from '../../i18n/routes';
+import { HUB_SEO } from '../../i18n/seoTitles';
 
 const lang: Lang = 'en';
 const all = await getCollection('applications');
@@ -12,8 +13,8 @@ const products = await getCollection('products');
 
 <BaseLayout
   lang={lang}
-  title={`${ap(lang, 'ap.indexTitle')} — LEDLEON`}
-  description={ap(lang, 'ap.indexLead')}
+  title={`${HUB_SEO.applications[lang].title} — LEDLEON`}
+  description={HUB_SEO.applications[lang].desc}
   path="/applications/"
 >
   <ApplicationIndexPage lang={lang} all={all} products={products} />

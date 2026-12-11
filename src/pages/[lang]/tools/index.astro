@@ -4,6 +4,7 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ToolsIndexPage from '../../../components/pages/ToolsIndexPage.astro';
 import { LANGS, type Lang } from '../../../i18n/routes';
 import { vd } from '../../../i18n/vdrop';
+import { HUB_SEO } from '../../../i18n/seoTitles';
 
 export const getStaticPaths = (() =>
   LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }))) satisfies GetStaticPaths;
@@ -13,8 +14,8 @@ const { lang } = Astro.params as { lang: Lang };
 
 <BaseLayout
   lang={lang}
-  title={`${vd(lang, 'tools.h1')} — LEDLEON`}
-  description={vd(lang, 'tools.lead')}
+  title={`${HUB_SEO.tools[lang].title} — LEDLEON`}
+  description={HUB_SEO.tools[lang].desc}
   path="/tools/"
 >
   <ToolsIndexPage lang={lang} />

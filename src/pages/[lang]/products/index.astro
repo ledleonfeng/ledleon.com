@@ -4,18 +4,19 @@ import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ProductIndexPage from '../../../components/pages/ProductIndexPage.astro';
 import { LANGS, type Lang } from '../../../i18n/routes';
 import { t } from '../../../i18n/ui';
+import { HUB_SEO } from '../../../i18n/seoTitles';
 
 export const getStaticPaths = (() =>
   LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }))) satisfies GetStaticPaths;
 
 const { lang } = Astro.params as { lang: Lang };
-const title = `${t(lang, 'products.title')} | LEDLEON`;
+const title = `${HUB_SEO.products[lang].title} | LEDLEON`;
 ---
 
 <BaseLayout
   lang={lang}
   title={title}
-  description={t(lang, 'products.lead')}
+  description={HUB_SEO.products[lang].desc}
   path="/products/"
   langs={[...LANGS]}
 >

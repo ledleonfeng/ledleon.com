@@ -1,0 +1,192 @@
+import type { Lang } from './routes';
+
+/* Long-tail qualifiers for the six series pages. The series name is already a product
+   noun, so the qualifier after the colon carries the searchable specifics — voltage,
+   beam, IP class, form factor — instead of repeating the noun. Keep it under ~35
+   characters so the full title stays inside the 60–65 character display window. */
+
+export const SERIES_TAIL: Record<string, Record<Lang, string>> = {
+  'led-modules': {
+    en: '12/24 V, 160° beam, 0.36–4 W',
+    zh: '12/24 V，160° 配光，0.36–4 W',
+    ar: '12/24 فولت، شعاع 160°، 0.36–4 واط',
+    es: '12/24 V, haz 160°, 0,36–4 W',
+    ru: '12/24 В, угол 160°, 0,36–4 Вт',
+    de: '12/24 V, 160° Abstrahlung, 0,36–4 W',
+    fr: '12/24 V, faisceau 160°, 0,36–4 W',
+    ja: '12/24V・160° 配光・0.36〜4W',
+    ko: '12/24V, 160° 배광, 0.36~4W',
+  },
+  'light-box-bars': {
+    en: 'DC24V, 170° diffused optics',
+    zh: 'DC24V，170° 扩散配光',
+    ar: '24 فولت ثابت، بصريات منتشرة 170°',
+    es: '24 V CC, óptica difusa 170°',
+    ru: '24 В DC, оптика 170°',
+    de: '24 V DC, 170° Streuoptik',
+    fr: '24 V CC, optique 170°',
+    ja: '24V 定電圧・170° 拡散配光',
+    ko: '24V 정전압, 170° 확산 배광',
+  },
+  'led-strips': {
+    en: 'COB, RGB and neon, IP20–IP67',
+    zh: 'COB、RGB 与霓虹，IP20–IP67',
+    ar: 'COB وRGB ونيون، IP20–IP67',
+    es: 'COB, RGB y neón, IP20–IP67',
+    ru: 'COB, RGB и неон, IP20–IP67',
+    de: 'COB, RGB und Neon, IP20–IP67',
+    fr: 'COB, RGB et néon, IP20–IP67',
+    ja: 'COB・RGB・ネオン・IP20〜IP67',
+    ko: 'COB·RGB·네온, IP20~IP67',
+  },
+  'power-supplies': {
+    en: 'sealed and box-type, 12/24 V',
+    zh: '灌封与箱式，12/24 V',
+    ar: 'مغلفة وصندوقية، 12/24 فولت',
+    es: 'encapsuladas y de caja, 12/24 V',
+    ru: 'герметичные и в корпусе, 12/24 В',
+    de: 'vergossen und im Gehäuse, 12/24 V',
+    fr: 'moulées et en boîtier, 12/24 V',
+    ja: 'モールドとボックス型・12/24V',
+    ko: '몰드형·박스형, 12/24V',
+  },
+  'lenses-accessories': {
+    en: 'beam angles, clips and gaskets',
+    zh: '配光角度、卡扣与密封圈',
+    ar: 'زوايا الشعاع والمشابك والحشوات',
+    es: 'ángulos de haz, clips y juntas',
+    ru: 'углы линз, клипсы, прокладки',
+    de: 'Abstrahlwinkel, Clips, Dichtungen',
+    fr: 'angles, clips et joints',
+    ja: '配光角・クリップ・ガスケット',
+    ko: '배광각·클립·개스킷',
+  },
+  'custom-oem': {
+    en: 'your CCT, housing and label',
+    zh: '你的色温、外壳与标签',
+    ar: 'CCT وهيكل وملصق خاص بك',
+    es: 'tu CCT, carcasa y etiqueta',
+    ru: 'свои CCT, корпус и этикетка',
+    de: 'eigene CCT, Gehäuse und Label',
+    fr: 'votre CCT, boîtier et étiquette',
+    ja: '色温度・筐体・ラベルのカスタム',
+    ko: '맞춤 CCT·하우징·라벨',
+  },
+};
+
+export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> = {
+  products: {
+    en: {
+      title: 'LED Signage Products: Modules, Bars, Strips and Drivers',
+      desc: 'Six series made in one factory: 12/24 V injection LED modules, light box bars, strips and neon, waterproof drivers, lenses and custom OEM runs.',
+    },
+    zh: {
+      title: 'LED 标识产品：注塑模组、灯箱灯条、灯带与电源',
+      desc: '六大系列同一工厂生产：12/24 V 注塑 LED 模组、灯箱灯条、灯带与霓虹、防水电源、透镜与定制 OEM。',
+    },
+    ar: {
+      title: 'منتجات لافتات LED: وحدات بالحقن وشرائط ومحولات',
+      desc: 'ست سلاسل من مصنع واحد: وحدات LED بالحقن 12/24 فولت، شرائط صناديق الإضاءة، شرائط ونيون، محولات مقاومة للماء، عدسات وتصنيع بعلامة خاصة.',
+    },
+    es: {
+      title: 'Productos LED para rótulos: módulos, barras, tiras y fuentes',
+      desc: 'Seis series de una sola fábrica: módulos LED inyectados 12/24 V, barras para cajas de luz, tiras y neón, fuentes estancas, lentes y OEM.',
+    },
+    ru: {
+      title: 'LED-продукция для вывесок: модули, бары, ленты, драйверы',
+      desc: 'Шесть серий с одного завода: литьевые LED-модули 12/24 В, бары для лайтбоксов, ленты и неон, герметичные драйверы, линзы и OEM.',
+    },
+    de: {
+      title: 'LED-Beschilderung: Module, Leisten, Streifen, Netzteile',
+      desc: 'Sechs Serien aus einer Fertigung: Spritzguss-LED-Module 12/24 V, Leisten für Lichtkästen, Streifen und Neon, wasserdichte Netzteile, Linsen und OEM.',
+    },
+    fr: {
+      title: 'Produits LED pour enseignes : modules, barres et rubans',
+      desc: 'Six séries d’une seule usine : modules LED injectés 12/24 V, barres pour caissons lumineux, rubans et néon, alimentations étanches, lentilles et OEM.',
+    },
+    ja: {
+      title: 'LED 看板製品：射出モジュール・灯箱バー・テープ・電源',
+      desc: '6 シリーズを一貫生産：12/24V 射出 LED モジュール、灯箱バー、テープとネオン、防水電源、レンズ、カスタム OEM。',
+    },
+    ko: {
+      title: 'LED 사인 제품: 사출 모듈·라이트박스 바·스트립·전원',
+      desc: '한 공장에서 만드는 6개 시리즈: 12/24V 사출 LED 모듈, 라이트박스 바, 스트립과 네온, 방수 전원, 렌즈, 맞춤 OEM.',
+    },
+  },
+  applications: {
+    en: {
+      title: 'LED Modules for Light Boxes, Channel Letters and Shop Signs',
+      desc: 'Four application guides: which module, pitch and depth for light boxes, channel letters, retail signage and architectural lighting, with the numbers behind each choice.',
+    },
+    zh: {
+      title: '灯箱、发光字与店招用 LED 模组选型',
+      desc: '四篇应用指南：灯箱、发光字、零售店招与建筑照明分别用哪款模组、间距与深度怎么定，每个选择的依据数字都写明。',
+    },
+    ar: {
+      title: 'وحدات LED لصناديق الإضاءة والأحرف البارزة ولافتات المحلات',
+      desc: 'أربعة أدلة تطبيقية: أي وحدة ومسافة وعمق لصندوق الإضاءة والأحرف البارزة ولافتة المحل والإضاءة المعمارية، مع الأرقام التي تسند كل اختيار.',
+    },
+    es: {
+      title: 'Módulos LED para cajas de luz, letras de canal y rótulos',
+      desc: 'Cuatro guías de aplicación: qué módulo, separación y profundidad para cajas de luz, letras de canal, rótulos comerciales e iluminación arquitectónica.',
+    },
+    ru: {
+      title: 'LED-модули для лайтбоксов, объёмных букв и вывесок',
+      desc: 'Четыре прикладных руководства: какой модуль, шаг и глубина для лайтбокса, объёмных букв, вывески магазина и архитектурной подсветки.',
+    },
+    de: {
+      title: 'LED-Module für Lichtkasten, Buchstaben und Laden',
+      desc: 'Vier Anwendungsleitfäden: welches Modul, welcher Abstand und welche Tiefe für Lichtkasten, Buchstaben, Ladenbeschilderung und Architekturlicht.',
+    },
+    fr: {
+      title: 'Modules LED pour caissons, lettres et enseignes',
+      desc: 'Quatre guides d’application : quel module, quel pas et quelle profondeur pour caisson lumineux, lettres boîtiers, enseigne de magasin et éclairage architectural.',
+    },
+    ja: {
+      title: '灯箱・アクリル文字・店舗サイン向け LED モジュール',
+      desc: '用途別ガイド 4 本：灯箱、アクリル文字、店舗サイン、建築照明それぞれのモジュール選定、ピッチ、奥行きと、その根拠の数値。',
+    },
+    ko: {
+      title: '라이트박스·채널 레터·매장 사인용 LED 모듈',
+      desc: '용도별 가이드 4편: 라이트박스, 채널 레터, 매장 사인, 건축 조명에 맞는 모듈과 피치, 깊이, 그리고 그 근거 수치.',
+    },
+  },
+  tools: {
+    en: {
+      title: 'LED Calculators: Module Count, Voltage Drop, Driver, Cable',
+      desc: 'Four calculators, no sign-up and no email gate: how many modules a sign needs, the voltage drop over a run, driver sizing with derating, and the smallest cable that holds 5%.',
+    },
+    zh: {
+      title: 'LED 计算器：模组数量、压降、电源、线径',
+      desc: '四个免注册计算器：一块标识要多少模组、线末压降多少、电源按降额怎么配、5% 压降下最小线径。',
+    },
+    ar: {
+      title: 'حاسبات LED: عدد الوحدات وهبوط الجهد والمحول والكابل',
+      desc: 'أربع حاسبات بلا تسجيل: عدد الوحدات في اللافتة، هبوط الجهد على الخط، حجم المحول مع التخفيض، وأصغر مقطع كابل يحقق 5%.',
+    },
+    es: {
+      title: 'Calculadoras LED: módulos, caída de tensión, fuente y cable',
+      desc: 'Cuatro calculadoras sin registro: módulos por rótulo, caída de tensión en la línea, fuente con desclasificación y sección mínima para 5%.',
+    },
+    ru: {
+      title: 'Калькуляторы LED: модули, напряжение, драйвер, кабель',
+      desc: 'Четыре калькулятора без регистрации: модули на вывеску, падение напряжения на линии, драйвер с дераттингом и минимальное сечение при 5%.',
+    },
+    de: {
+      title: 'LED-Rechner: Modulzahl, Spannungsabfall, Netzteil, Kabel',
+      desc: 'Vier Rechner ohne Anmeldung: Module pro Schild, Spannungsabfall auf der Leitung, Netzteil mit Derating und kleinster Querschnitt bei 5 %.',
+    },
+    fr: {
+      title: 'Calculateurs LED : modules, tension, alimentation, câble',
+      desc: 'Quatre calculateurs sans inscription : modules par enseigne, chute de tension sur la ligne, alimentation avec déclassement, section minimale à 5 %.',
+    },
+    ja: {
+      title: 'LED 計算ツール：モジュール数・電圧降下・電源・ケーブル',
+      desc: '登録不要の計算ツール 4 種：看板あたりのモジュール数、配線の電圧降下、ディレーティング込みの電源容量、5% に収まる最小線径。',
+    },
+    ko: {
+      title: 'LED 계산기: 모듈 수량·전압 강하·전원·케이블',
+      desc: '가입 없는 계산기 4종: 사인당 모듈 수, 배선 전압 강하, 디레이팅 반영 전원 용량, 5% 이내 최소 전선 굵기.',
+    },
+  },
+};

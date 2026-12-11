@@ -49,6 +49,20 @@ const hrefFor = (l: Lang) => localizePath(safeInner, l);
   </ul>
 </details>
 
+<script>
+  /* Fragments never reach the server, so a static page cannot bake them into the links.
+     Section ids are identical in all nine languages (#rfq, #products, #solutions), so
+     forwarding location.hash keeps the reader on the section they were reading instead
+     of dropping them at the top of the translated page. */
+  document.addEventListener('click', (event) => {
+    const anchor = (event.target as HTMLElement | null)?.closest?.('.lang-list a') as HTMLAnchorElement | null;
+    if (!anchor || !location.hash) return;
+    event.preventDefault();
+    const base = anchor.getAttribute('href') || '/';
+    window.location.href = base.split('#')[0] + location.hash;
+  });
+</script>
+
 <style>
   .lang-switch {
     position: relative;

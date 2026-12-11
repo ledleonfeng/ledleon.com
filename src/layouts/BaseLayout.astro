@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { canonical, buildAlternates, organizationSchema, websiteSchema, type Alternate } from '../lib/seo';
-import { dirOf, LANG_META, type Lang } from '../i18n/routes';
+import { dirOf, LANGS, LANG_META, type Lang } from '../i18n/routes';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
 
@@ -35,6 +35,10 @@ const {
 const canonicalUrl = canonical(path, lang);
 const alternateList = alternates ?? buildAlternates(path, langs);
 const schema = [organizationSchema(), websiteSchema(lang), ...schemaExtra];
+/* og:locale:alternate takes OG locale ids (de_DE), not hreflang codes (de).
+   Only the languages this page actually ships in are advertised. */
+const shipped = langs ?? [...LANGS];
+const alternateLocales = shipped.filter((l) => l !== lang).map((l) => LANG_META[l].ogLocale);
 ---
 
 <!doctype html>
@@ -55,8 +59,14 @@ const schema = [organizationSchema(), websiteSchema(lang), ...schemaExtra];
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
     <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="LEDLEON — injection LED modules and signage lighting" />
+    <meta name="theme-color" content="#08121f" />
     <meta property="og:locale" content={LANG_META[lang].ogLocale} />
+    {alternateLocales.map((lc) => <meta property="og:locale:alternate" content={lc} />)}
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImage} />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
 

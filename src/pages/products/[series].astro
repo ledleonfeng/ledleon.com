@@ -4,6 +4,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SeriesPage from '../../components/pages/SeriesPage.astro';
 import { SITE } from '../../lib/seo';
+import { SERIES_TAIL } from '../../i18n/seoTitles';
 import type { Lang } from '../../i18n/routes';
 
 export const getStaticPaths = (async () => {
@@ -24,7 +25,7 @@ interface Props {
 const { entry, all, models } = Astro.props;
 const lang: Lang = 'en';
 const d = entry.data;
-const title = `${d.name.en} — LEDLEON`;
+const title = `${d.name.en}: ${SERIES_TAIL[entry.id].en} — LEDLEON`;
 const description = `${d.tagline.en} ${models.length} models, every datasheet value on the model pages — quote within one business day.`;
 ---
 

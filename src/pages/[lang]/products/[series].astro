@@ -4,6 +4,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SeriesPage from '../../../components/pages/SeriesPage.astro';
 import { LANGS, type Lang } from '../../../i18n/routes';
+import { SERIES_TAIL } from '../../../i18n/seoTitles';
 
 export const getStaticPaths = (async () => {
   const langs: Lang[] = LANGS.filter((l) => l !== 'en');
@@ -43,7 +44,7 @@ const metaTail: Record<Lang, string> = {
 
 <BaseLayout
   lang={lang}
-  title={`${name} — LEDLEON`}
+  title={`${name}: ${SERIES_TAIL[entry.id][lang]} — LEDLEON`}
   description={`${tagline} ${metaTail[lang]}`}
   path={`/products/${entry.id}/`}
   langs={[...LANGS]}

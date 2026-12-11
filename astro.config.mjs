@@ -34,5 +34,9 @@ export default defineConfig({
       },
     }),
   ],
-  build: { inlineStylesheets: 'always' },
+  /* The design system is one shared sheet of about 30 kB and the same on all 747 pages.
+     Inlining it made the first byte of HTML heavy and re-sent it on every page a reader
+     opened; as a hashed, immutable file it is fetched once and reused for the whole visit
+     and for returning visitors. Small component sheets still inline automatically. */
+  build: { inlineStylesheets: 'auto' },
 });
