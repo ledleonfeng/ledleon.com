@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ToolsIndexPage from '../../components/pages/ToolsIndexPage.astro';
+import type { Lang } from '../../i18n/routes';
+import { vd } from '../../i18n/vdrop';
+
+const lang: Lang = 'en';
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${vd(lang, 'tools.h1')} — LEDLEON`}
+  description={vd(lang, 'tools.lead')}
+  path="/tools/"
+>
+  <ToolsIndexPage lang={lang} />
+</BaseLayout>

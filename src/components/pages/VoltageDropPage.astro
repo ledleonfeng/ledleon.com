@@ -1,0 +1,315 @@
+---
+import { VD_FAQ, vd } from '../../i18n/vdrop';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const home = localizePath('/', lang);
+const toolsHome = localizePath('/tools/', lang);
+const selfPath = localizePath('/tools/voltage-drop/', lang);
+
+const faqLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: VD_FAQ.map((f) => ({
+    '@type': 'Question',
+    name: f.q[lang],
+    acceptedAnswer: { '@type': 'Answer', text: f.a[lang] },
+  })),
+};
+
+const appLd = {
+  '@context': 'https://schema.org',
+  '@type': 'WebApplication',
+  name: vd(lang, 'vd.h1'),
+  url: `${SITE}${selfPath}`,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Any',
+  inLanguage: lang,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  description: vd(lang, 'vd.desc'),
+};
+
+const breadcrumbLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `${SITE}${home}` },
+    { '@type': 'ListItem', position: 2, name: vd(lang, 'tools.crumb'), item: `${SITE}${toolsHome}` },
+    { '@type': 'ListItem', position: 3, name: vd(lang, 'vd.h1'), item: `${SITE}${selfPath}` },
+  ],
+};
+---
+
+<section class="s-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={home}>LEDLEON</a>
+      <span class="sep">/</span>
+      <a href={toolsHome}>{vd(lang, 'tools.crumb')}</a>
+      <span class="sep">/</span>
+      <span aria-current="page">{vd(lang, 'vd.h1')}</span>
+    </nav>
+
+    <h1 style="max-width:24ch">{vd(lang, 'vd.h1')}</h1>
+    <p class="s-intro" style="max-width:70ch">{vd(lang, 'vd.lead')}</p>
+  </div>
+</section>
+
+<section class="sec calc-sec">
+  <div class="wrap calc-grid">
+    <form class="calc-form" id="vd-form">
+      <label>
+        <span>{vd(lang, 'vd.voltage')}</span>
+        <select id="vv">
+          <option value="12">12</option>
+          <option value="24" selected>24</option>
+        </select>
+      </label>
+      <label>
+        <span>{vd(lang, 'vd.section')}</span>
+        <select id="va">
+          <option value="0.5">0.5</option>
+          <option value="0.75" selected>0.75</option>
+          <option value="1">1.0</option>
+          <option value="1.5">1.5</option>
+          <option value="2.5">2.5</option>
+        </select>
+      </label>
+      <label>
+        <span>{vd(lang, 'vd.length')}</span>
+        <input id="vl" type="number" inputmode="decimal" min="0.5" max="200" step="0.5" value="10" />
+      </label>
+      <label>
+        <span>{vd(lang, 'vd.current')}</span>
+        <input id="vi" type="number" inputmode="decimal" min="0.1" max="40" step="0.1" value="3" />
+      </label>
+    </form>
+
+    <div class="calc-out">
+      <span class="eyebrow">{vd(lang, 'vd.results')}</span>
+      <dl class="s-spec-card">
+        <div class="s-spec-row">
+          <dt>{vd(lang, 'vd.rLoop')}</dt>
+          <dd><bdi dir="ltr"><b id="o-r">—</b> Ω</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{vd(lang, 'vd.rDrop')}</dt>
+          <dd><bdi dir="ltr"><b id="o-d">—</b> V</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{vd(lang, 'vd.rPct')}</dt>
+          <dd><bdi dir="ltr"><b id="o-p">—</b> %</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{vd(lang, 'vd.rEnd')}</dt>
+          <dd><bdi dir="ltr"><b id="o-e">—</b> V</bdi></dd>
+        </div>
+        <div class="s-spec-row">
+          <dt>{vd(lang, 'vd.rVerdict')}</dt>
+          <dd><b id="o-v" class="vd-badge">—</b></dd>
+        </div>
+      </dl>
+      <p class="vd-verdict" id="o-vd" aria-live="polite"></p>
+      <p class="calc-note">{vd(lang, 'vd.note')}</p>
+      <p class="calc-rel">
+        <a href={localizePath('/resources/dark-stretch/', lang)}>{vd(lang, 'vd.related')}</a>
+      </p>
+      <a class="btn btn-gold" href="#rfq">{vd(lang, 'vd.cta')} →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec vd-read">
+  <div class="wrap vd-read-grid">
+    <div>
+      <span class="eyebrow">{vd(lang, 'tools.crumb')}</span>
+      <h2>{vd(lang, 'vd.s1h')}</h2>
+      <p>{vd(lang, 'vd.s1p')}</p>
+    </div>
+    <div>
+      <h2>{vd(lang, 'vd.s2h')}</h2>
+      <p>{vd(lang, 'vd.s2p')}</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec s-faq-sec">
+  <div class="wrap s-faq-grid">
+    <div>
+      <span class="eyebrow">{vd(lang, 'tools.crumb')}</span>
+      <h2>{vd(lang, 'vd.faqTitle')}</h2>
+    </div>
+    <div class="faq">
+      {
+        VD_FAQ.map((f) => (
+          <details>
+            <summary>{f.q[lang]}</summary>
+            <p>{f.a[lang]}</p>
+          </details>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(appLd)} />
+<script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
+
+<script is:inline define:vars={{ loc: lang, bOk: vd(lang, 'vd.badgeOk'), bWarn: vd(lang, 'vd.badgeWarn'), bBad: vd(lang, 'vd.badgeBad'), msgOk: vd(lang, 'vd.ok'), msgWarn: vd(lang, 'vd.warn'), msgBad: vd(lang, 'vd.bad') }}>
+  (() => {
+    const $ = (id) => document.getElementById(id);
+    const RHO = 0.0172; // Ω·mm²/m, pure copper at 20 °C
+    const nf = new Intl.NumberFormat(loc, { maximumFractionDigits: 2 });
+
+    const calc = () => {
+      const v = parseFloat($('vv').value) || 24;
+      const a = parseFloat($('va').value) || 0.75;
+      const l = Math.max(0.5, parseFloat($('vl').value) || 10);
+      const i = Math.max(0.1, parseFloat($('vi').value) || 3);
+
+      const loop = (2 * RHO * l) / a;
+      const drop = loop * i;
+      const pct = (drop / v) * 100;
+      const end = v - drop;
+
+      $('o-r').textContent = nf.format(loop);
+      $('o-d').textContent = nf.format(drop);
+      $('o-p').textContent = nf.format(pct);
+      $('o-e').textContent = nf.format(end);
+
+      const badge = $('o-v');
+      const state = pct < 5 ? 'ok' : pct <= 10 ? 'warn' : 'bad';
+      badge.textContent = state === 'ok' ? bOk : state === 'warn' ? bWarn : bBad;
+      badge.dataset.state = state;
+      $('o-vd').textContent = state === 'ok' ? msgOk : state === 'warn' ? msgWarn : msgBad;
+    };
+
+    ['vv', 'va', 'vl', 'vi'].forEach((id) => $(id).addEventListener('input', calc));
+    calc();
+  })();
+</script>
+
+<style>
+  .calc-grid {
+    display: grid;
+    grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1.1fr);
+    gap: 56px;
+    align-items: start;
+  }
+  .calc-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  .calc-form label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .calc-form label span {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    display: block;
+  }
+  .calc-form input {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    color: #eef4fa;
+    font-family: var(--font-mono);
+    font-size: 15px;
+    width: 100%;
+  }
+  .calc-form input:focus {
+    outline: none;
+    border-color: var(--gold-line);
+  }
+  .calc-out .s-spec-card {
+    margin-top: 16px;
+  }
+  .calc-out .s-spec-row dd b {
+    font-size: 19px;
+  }
+  .vd-badge {
+    font-family: var(--font-mono);
+    font-size: 12px !important;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+  }
+  .vd-badge[data-state='ok'] {
+    color: #7fd1a6;
+    border-color: rgba(127, 209, 166, 0.45);
+  }
+  .vd-badge[data-state='warn'] {
+    color: var(--gold);
+    border-color: var(--gold-line);
+  }
+  .vd-badge[data-state='bad'] {
+    color: #e08a72;
+    border-color: rgba(224, 138, 114, 0.45);
+  }
+  .vd-verdict {
+    margin: 14px 0 0;
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: #c7d3de;
+    max-width: 56ch;
+  }
+  .calc-form select {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 12px 14px;
+    color: #eef4fa;
+    font-family: var(--font-mono);
+    font-size: 15px;
+    width: 100%;
+  }
+  .calc-form select:focus {
+    outline: none;
+    border-color: var(--gold-line);
+  }
+  .vd-read-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 56px;
+    border-top: 1px solid var(--line);
+    padding-top: 40px;
+  }
+  .vd-read-grid h2 {
+    font-size: 21px;
+    margin: 0 0 14px;
+  }
+  .vd-read-grid p {
+    color: #a9b8c6;
+    font-size: 14.5px;
+    line-height: 1.75;
+    max-width: 56ch;
+  }
+  @media (max-width: 860px) {
+    .calc-grid {
+      grid-template-columns: 1fr;
+      gap: 34px;
+    }
+    .vd-read-grid {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+  }
+</style>

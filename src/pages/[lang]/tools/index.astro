@@ -1,0 +1,21 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ToolsIndexPage from '../../../components/pages/ToolsIndexPage.astro';
+import { LANGS, type Lang } from '../../../i18n/routes';
+import { vd } from '../../../i18n/vdrop';
+
+export const getStaticPaths = (() =>
+  LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }))) satisfies GetStaticPaths;
+
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${vd(lang, 'tools.h1')} — LEDLEON`}
+  description={vd(lang, 'tools.lead')}
+  path="/tools/"
+>
+  <ToolsIndexPage lang={lang} />
+</BaseLayout>

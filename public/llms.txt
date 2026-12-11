@@ -67,7 +67,9 @@ asks for, the import code, and the realistic port-to-port time. Eight markets, a
 
 - [How to buy](https://ledleon.com/how-to-buy/): four steps from enquiry to shipment, the three items to prepare before a production slot is booked (model codes or geometry, market and certification, delivery address and Incoterm), and the three documents that travel with the goods (commercial invoice and packing list, test report or declaration for the standard asked, bill of lading). Commercial terms — MOQ, payment, lead time — are quoted per model and market, not printed on the page.
 - [Certifications](https://ledleon.com/certifications/): five schemes in one table — CE (EN 62031, EN 62471), RoHS (EU 2011/65/EU), UL 8750, FCC Part 15 Subpart B, ISO 9001:2015 — each with the market it covers and which document an inspector or a distributor will ask for. Certificate numbers and the covered model list travel with the quotation; no badge is published without a file behind it.
+- [Tools](https://ledleon.com/tools/): two browser-only calculators, no sign-up and no email gate.
 - [Module count calculator](https://ledleon.com/tools/module-count/): width, height, depth in, and out come the pitch (mm ≈ depth for 160° optics, editable), the module count, the 30-module string count, the load in watts and the driver size at 20% headroom. Arithmetic only — lux on the acrylic still needs the diffuser and the face material.
+- [Voltage drop calculator](https://ledleon.com/tools/voltage-drop/): supply voltage, cable section (0.5 to 2.5 mm²), one-way length and load current in, and out come the loop resistance (2 × 0.0172 × L / A), the volts lost, the share of supply and the voltage at the last module, with a verdict at the 5% and 10% thresholds. Pure copper at 20 °C, so the result is a floor.
 
 ## Reference
 
