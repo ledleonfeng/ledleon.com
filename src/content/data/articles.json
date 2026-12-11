@@ -4718,5 +4718,267 @@
         }
       }
     ]
+  },
+  {
+    "id": "driver-derating",
+    "order": 19,
+    "date": "2026-12-12",
+    "reading": 5,
+    "series": [
+      "power-supplies",
+      "led-modules"
+    ],
+    "title": {
+      "en": "Why a 300 W driver is not 300 W inside a sign",
+      "zh": "300 W 的电源，装进灯箱就不是 300 W",
+      "ar": "لماذا لا يبقى مشغل 300 واط 300 واط داخل اللافتة",
+      "es": "Por qué un driver de 300 W no son 300 W dentro del cartel",
+      "ru": "Почему драйвер на 300 Вт внутри вывески — не 300 Вт",
+      "de": "Warum ein 300-W-Treiber in der Leuchte keine 300 W liefert",
+      "fr": "Pourquoi un driver de 300 W n'en fait pas 300 dans l'enseigne",
+      "ja": "300 W のドライバが看板の中では 300 W でない理由",
+      "ko": "300W 드라이버가 간판 안에서 300W가 아닌 이유"
+    },
+    "standfirst": {
+      "en": "The rating has a temperature and a mounting condition attached. Take both away and the usable number is about two thirds of the label.",
+      "zh": "标称值背后挂着两个条件：温度和安装方式。两个条件一改，可用功率大概只剩标签的三分之二。",
+      "ar": "التصنيف مشروط بحرارة وطريقة تركيب. وإذا تغيّر الشرطان فالمتاح فعلياً نحو ثلثي الرقم المكتوب.",
+      "es": "La cifra lleva dos condiciones: temperatura y montaje. Si cambian las dos, lo disponible es unos dos tercios de la etiqueta.",
+      "ru": "У номинала два условия: температура и способ монтажа. Уберите оба — и останется примерно две трети надписи.",
+      "de": "Die Angabe hängt an Temperatur und Einbau. Ändern sich beide, bleibt rund zwei Drittel des Etiketts.",
+      "fr": "La valeur tient à deux conditions : température et montage. Changez les deux, il reste environ deux tiers de l'étiquette.",
+      "ja": "定格値には温度と取り付け条件が付いています。どちらも変われば、使えるのは表示のおよそ 3 分の 2 です。",
+      "ko": "정격에는 온도와 설치 조건이 붙어 있습니다. 둘 다 바뀌면 쓸 수 있는 값은 표기의 약 3분의 2입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "The label assumes an ambient, and it is not the one in the box",
+          "zh": "标签假定了一个环境温度，而箱内不是那个温度",
+          "ar": "التصنيف يفترض حرارة محيطة، وهي ليست حرارة الصندوق",
+          "es": "La etiqueta supone una ambiente, y no es la del cajón",
+          "ru": "Номинал предполагает температуру среды, и это не температура в корпусе",
+          "de": "Das Etikett setzt eine Umgebungstemperatur voraus, nicht die im Kasten",
+          "fr": "L'étiquette suppose une ambiance, et ce n'est pas celle du caisson",
+          "ja": "表示は周囲温度を前提にしていますが、箱の中の温度ではありません",
+          "ko": "표기는 주위 온도를 전제하는데, 박스 안 온도가 아닙니다"
+        },
+        "p": {
+          "en": "Most constant-voltage supplies are rated at 40 °C ambient and derate to 60 °C, where the output is often half. That ambient is the air around the supply, not the weather outside. Inside a closed sign the air sits roughly 15–20 °C above the outside on a summer afternoon, so a 40 °C day means 55–60 °C at the driver — already at the bottom of its curve.",
+          "zh": "多数恒压电源标称在 40 °C 环境下满功率，到 60 °C 往往只剩一半。这个环境温度指的是电源周围那口空气，不是外面的天气。封闭灯箱里，夏天下午箱内空气通常比外面高 15–20 °C，于是 40 °C 的天气在驱动位置就是 55–60 °C，已经踩到曲线底端。",
+          "ar": "أغلب مصادر الجهد الثابت مصنّفة على 40 درجة مئوية محيطة وتنخفض حتى 60 درجة حيث يبقى نصف الخرج غالباً. والمقصود هو الهواء حول المصدر لا الطقس خارجاً. وداخل لافتة مغلقة يكون الهواء أعلى من الخارج بنحو 15 إلى 20 درجة بعد ظهر صيفي، فيصبح يوم 40 درجة نحو 55 إلى 60 عند المشغل، أي أسفل المنحنى.",
+          "es": "La mayoría de fuentes de tensión constante dan plena potencia a 40 °C y bajan hasta 60 °C, donde suele quedar la mitad. Esa ambiente es el aire alrededor de la fuente, no el tiempo de fuera. Dentro de un cartel cerrado el aire está unos 15–20 °C por encima del exterior en una tarde de verano: un día de 40 °C son 55–60 °C en el driver, ya en el fondo de la curva.",
+          "ru": "Большинство источников постоянного напряжения дают полную мощность при 40 °C и снижаются к 60 °C, где часто остаётся половина. Это температура воздуха вокруг источника, а не погода на улице. В закрытой вывеске летом воздух на 15–20 °C выше уличного: день с 40 °C даёт 55–60 °C у драйвера — уже низ кривой.",
+          "de": "Die meisten Konstantspannungsnetzteile liefern bei 40 °C Umgebung volle Leistung und regeln bis 60 °C ab, wo oft die Hälfte bleibt. Gemeint ist die Luft um das Netzteil, nicht das Wetter draußen. In einer geschlossenen Leuchte liegt die Luft an einem Sommernachmittag etwa 15–20 °C über außen: 40 °C Tag heißt 55–60 °C am Treiber — schon am unteren Ende der Kurve.",
+          "fr": "La plupart des alimentations à tension constante donnent la pleine puissance à 40 °C et dégradent jusqu'à 60 °C, où il reste souvent la moitié. Cette ambiance est l'air autour de l'alimentation, pas la météo dehors. Dans une enseigne fermée, l'air est 15–20 °C au-dessus de l'extérieur l'après-midi d'été : 40 °C dehors font 55–60 °C au driver, déjà au bas de la courbe.",
+          "ja": "多くの定電圧電源は 40 °C 周囲で全出力、60 °C では半分程度まで下がります。この周囲温度は電源のまわりの空気で、外の天気ではありません。密閉した看板の中は夏の午後に外気より 15〜20 °C 高くなり、外が 40 °C ならドライバ位置は 55〜60 °C、すでに曲線の下端です。",
+          "ko": "대부분의 정전압 전원은 40°C 주위에서 전출력, 60°C에서는 절반 정도로 줄어듭니다. 이 주위 온도는 전원 주변의 공기이지 바깥 날씨가 아닙니다. 밀폐 간판 안은 여름 오후 외기보다 15~20°C 높아, 외기가 40°C면 드라이버 위치는 55~60°C로 이미 곡선 아래쪽입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "A sealed box takes about a third before the load is counted",
+          "zh": "密封箱先拿走三分之一，还没算负载",
+          "ar": "الصندوق المغلق يأخذ نحو الثلث قبل حساب الحمل",
+          "es": "La caja cerrada se lleva un tercio antes de contar la carga",
+          "ru": "Закрытый корпус забирает около трети ещё до нагрузки",
+          "de": "Der geschlossene Kasten nimmt etwa ein Drittel, bevor die Last zählt",
+          "fr": "Le caisson fermé prend un tiers avant même la charge",
+          "ja": "密閉箱は負荷を数える前に 3 分の 1 を持っていきます",
+          "ko": "밀폐 박스는 부하를 세기 전에 3분의 1을 가져갑니다"
+        },
+        "p": {
+          "en": "Two working factors keep the arithmetic honest: about 0.8 of the label for a supply in open air, about 0.65 in a sealed enclosure. A 300 W unit therefore gives roughly 240 W open and 195 W sealed. At 0.72 W per module that is 333 modules open and 270 sealed — before any margin for ageing and for the cold-start surge.",
+          "zh": "两个工作系数让算术站得住：敞开安装取标签的 0.8，密封箱体取 0.65。300 W 的电源因此大约给 240 W（敞开）和 195 W（密封）。按每颗 0.72 W 算，分别是 333 颗和 270 颗，而且还没留老化与冷启动余量。",
+          "ar": "معاملان عمليان يحفظان الحساب: نحو 0.8 من التصنيف لمصدر في الهواء الطلق، ونحو 0.65 داخل صندوق مغلق. فوحدة 300 واط تعطي نحو 240 واط مفتوحة و195 واط مغلقة. وبـ0.72 واط للوحدة يعني ذلك 333 وحدة مفتوحة و270 مغلقة، قبل أي هامش للتقادم ولتيار البدء البارد.",
+          "es": "Dos factores prácticos sostienen la cuenta: unos 0,8 de la etiqueta al aire libre y unos 0,65 en caja cerrada. Una unidad de 300 W da así 240 W abierta y 195 W cerrada. A 0,72 W por módulo son 333 módulos abierta y 270 cerrada, antes de cualquier margen por envejecimiento y arranque en frío.",
+          "ru": "Два рабочих коэффициента держат арифметику: около 0,8 от номинала на открытом воздухе и около 0,65 в закрытом корпусе. Блок 300 Вт даёт примерно 240 Вт открытым и 195 Вт закрытым. При 0,72 Вт на модуль это 333 модуля открытым и 270 закрытым — ещё без запаса на старение и пусковой ток.",
+          "de": "Zwei Arbeitsfaktoren halten die Rechnung ehrlich: etwa 0,8 des Etiketts bei offener Luft, etwa 0,65 im geschlossenen Gehäuse. Ein 300-W-Gerät liefert damit rund 240 W offen und 195 W geschlossen. Bei 0,72 W je Modul sind das 333 Module offen und 270 geschlossen — vor jedem Zuschlag für Alterung und Kaltstart.",
+          "fr": "Deux coefficients tiennent le calcul : environ 0,8 de l'étiquette à l'air libre, 0,65 en caisson fermé. Une unité de 300 W donne donc 240 W ouverte et 195 W fermée. À 0,72 W par module : 333 modules ouverte, 270 fermée, avant toute marge de vieillissement et d'appel au démarrage à froid.",
+          "ja": "実務では 2 つの係数で計算します。開放で表示の約 0.8、密閉筐体で約 0.65。300 W なら開放 240 W、密閉 195 W。1 モジュール 0.72 W なら 333 個と 270 個で、経年劣化とコールドスタートの余裕はまだ入っていません。",
+          "ko": "실무 계수 두 개로 계산합니다. 개방 시 표기의 약 0.8, 밀폐 함체에서 약 0.65. 300W면 개방 240W, 밀폐 195W. 모듈당 0.72W면 333개와 270개이고, 노화와 저온 기동 여유는 아직 없습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "Heat ages the driver slowly, then all at once",
+          "zh": "热先让驱动慢慢老，然后一次坏掉",
+          "ar": "الحرارة تُنهك المشغل ببطء ثم مرة واحدة",
+          "es": "El calor envejece el driver despacio y luego de golpe",
+          "ru": "Жара старит драйвер медленно, а потом сразу",
+          "de": "Hitze altert den Treiber langsam, dann plötzlich",
+          "fr": "La chaleur vieillit le driver lentement, puis d'un coup",
+          "ja": "熱はドライバをゆっくり劣化させ、最後に一度で壊します",
+          "ko": "열은 드라이버를 천천히 늙게 하다가 한 번에 무너뜨립니다"
+        },
+        "p": {
+          "en": "The parts that fail first are the electrolytic capacitors, and their ageing roughly doubles for every 10 °C. A supply quoted at 30,000–50,000 hours means hours at a stated case temperature — without that case temperature the number says nothing. Run it at the bottom of its derating curve and the same unit can lose half its expected life before the first module fails.",
+          "zh": "最先坏的是电解电容，温度每升 10 °C，老化速度大约翻倍。标 30,000–50,000 小时，指的是在某个标注壳温下的小时数；不写壳温，这个数字没有意义。长期跑在降额曲线底部，同一台电源可能在第一颗模组坏掉之前就先折掉一半寿命。",
+          "ar": "أول ما يتلف هي المكثفات الكهرلية، وتقادمها يتضاعف تقريباً كل 10 درجات. ورقم مثل 30,000 إلى 50,000 ساعة يعني ساعات عند حرارة جسم مذكورة؛ وبدونها لا يعني الرقم شيئاً. والتشغيل عند أسفل منحنى التخفيض قد يقصّر عمر الوحدة إلى النصف قبل أن تتلف أول وحدة إضاءة.",
+          "es": "Lo que falla primero son los condensadores electrolíticos, y su envejecimiento se duplica aproximadamente cada 10 °C. Un dato de 30.000–50.000 horas significa horas a una temperatura de carcasa declarada; sin esa temperatura la cifra no dice nada. Trabajar en el fondo de la curva de derrateo puede quitarle la mitad de la vida antes de que falle el primer módulo.",
+          "ru": "Первыми выходят электролитические конденсаторы, и их старение примерно удваивается на каждые 10 °C. Запись «30 000–50 000 часов» означает часы при указанной температуре корпуса; без неё цифра ничего не значит. Работа внизу кривой дерйтинга может отнять половину ресурса ещё до отказа первого модуля.",
+          "de": "Zuerst sterben die Elektrolytkondensatoren, und ihre Alterung verdoppelt sich grob je 10 °C. Eine Angabe von 30.000–50.000 Stunden gilt bei einer genannten Gehäusetemperatur; ohne sie sagt die Zahl nichts. Betrieb am unteren Ende der Derating-Kurve kann die halbe Lebensdauer kosten, bevor das erste Modul ausfällt.",
+          "fr": "Ce qui lâche d'abord, ce sont les condensateurs électrolytiques, dont le vieillissement double à peu près tous les 10 °C. Une valeur de 30 000–50 000 heures vaut à une température de boîtier déclarée ; sans elle, le chiffre ne dit rien. Travailler au bas de la courbe de dérating peut coûter la moitié de la durée de vie avant la première panne de module.",
+          "ja": "先に壊れるのは電解コンデンサで、10 °C 上がるごとに劣化はおよそ 2 倍になります。30,000〜50,000 時間という表示は、指定されたケース温度での時間です。その温度がなければ数字は意味を持ちません。ディレーティング曲線の下端で使い続けると、最初のモジュールが切れる前に寿命の半分を失うことがあります。",
+          "ko": "먼저 망가지는 것은 전해 커패시터이고, 10°C 오를 때마다 노화가 대략 두 배가 됩니다. 30,000~50,000시간이라는 표기는 명시된 케이스 온도에서의 시간입니다. 그 온도가 없으면 숫자는 의미가 없습니다. 더레이팅 곡선 아래쪽에서 계속 쓰면 첫 모듈이 나가기 전에 수명의 절반을 잃을 수 있습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The margin that keeps a quote out of trouble",
+          "zh": "留出余量，报价才不会出事",
+          "ar": "الهامش الذي يُبعد العرض عن المشاكل",
+          "es": "El margen que evita problemas en la cotización",
+          "ru": "Запас, который спасает смету",
+          "de": "Der Puffer, der ein Angebot aus dem Ärger hält",
+          "fr": "La marge qui évite les ennuis après devis",
+          "ja": "見積もりを守る余裕の取り方",
+          "ko": "견적을 지키는 여유"
+        },
+        "p": {
+          "en": "Keep the load at 50–70% of the derated capacity, not of the label. Mount the supply vertically with 50 mm of clear air above and below, keep it out of the hottest corner of the box if the drawing allows, and never put two supplies face to face. If the load lands above 70% of derated capacity, go up a size: the price difference is smaller than one service trip.",
+          "zh": "把负载压在降额后容量的 50–70%，不是标签的 50–70%。电源竖装，上下各留 50 mm 净空，图纸允许就不要放在箱内最热的角落，两台电源不要面对面贴装。算下来超过降额容量的 70%，就升一档：差价小于一次上门。",
+          "ar": "اجعل الحمل بين 50 و70٪ من السعة بعد التخفيض لا من التصنيف. وركّب المصدر رأسياً مع 50 مليمتراً من الهواء النقي أعلاه وأدناه، وأبعده عن أحرّ زاوية إن سمح الرسم، ولا تضع مصدرين متقابلين. وإن تجاوز الحمل 70٪ من السعة المخفّضة فارفع المقاس: فرق السعر أقل من زيارة صيانة واحدة.",
+          "es": "Mantén la carga entre el 50 y el 70% de la capacidad ya derivada, no de la etiqueta. Monta la fuente en vertical con 50 mm de aire libre arriba y abajo, sácala de la esquina más caliente si el plano lo permite y no pongas dos fuentes cara a cara. Si la carga pasa del 70% de la capacidad derivada, sube una talla: la diferencia cuesta menos que una visita.",
+          "ru": "Держите нагрузку в 50–70% от уже снижённой мощности, а не от этикетки. Ставьте блок вертикально, с 50 мм свободного воздуха сверху и снизу, не в самый горячий угол, если позволяет чертёж, и не ставьте два блока лицом к лицу. Если нагрузка выше 70% снижённой мощности — берите размер больше: разница дешевле одного выезда.",
+          "de": "Last bei 50–70% der bereits reduzierte Leistung halten, nicht des Etiketts. Netzteil senkrecht montieren, 50 mm freie Luft oben und unten, nicht in die heißeste Ecke, wenn die Zeichnung es zulässt, und nie zwei Netzteile Stirn an Stirn. Liegt die Last über 70% der reduzierten Leistung, eine Nummer größer nehmen: billiger als ein Serviceeinsatz.",
+          "fr": "Gardez la charge à 50–70% de la capacité déjà dégradée, pas de l'étiquette. Montez l'alimentation à la verticale avec 50 mm d'air libre au-dessus et au-dessous, hors du coin le plus chaud si le plan le permet, et jamais deux alimentations face à face. Au-delà de 70% de la capacité dégradée, montez d'une taille : moins cher qu'un déplacement.",
+          "ja": "負荷は表示ではなく、ディレーティング後の容量の 50〜70% に収めます。電源は縦置きで上下に 50 mm の空気を確保し、図面が許せば最も熱い隅を避け、2 台を向かい合わせにしません。降額後の 70% を超えるなら 1 サイズ上げます。差額は 1 回の出張より安く済みます。",
+          "ko": "부하는 표기가 아니라 더레이팅 후 용량의 50~70%로 잡습니다. 전원은 세로로 세우고 위아래 50mm 공기 여유를 두며, 도면이 허락하면 가장 뜨거운 모서리를 피하고 두 대를 마주 보게 두지 않습니다. 더레이팅 용량의 70%를 넘으면 한 단계 올립니다. 차액이 한 번 방문보다 쌉니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "0.8",
+        "text": {
+          "en": "usable share of the label with the supply in open air",
+          "zh": "敞开安装时，标签功率可用的比例",
+          "ar": "نسبة المتاح من التصنيف عند التركيب في الهواء الطلق",
+          "es": "parte utilizable de la etiqueta con la fuente al aire",
+          "ru": "доля номинала, доступная на открытом воздухе",
+          "de": "nutzbarer Anteil des Etiketts bei offener Montage",
+          "fr": "part utilisable de l'étiquette à l'air libre",
+          "ja": "開放設置で表示のうち使える割合",
+          "ko": "개방 설치 시 표기에서 쓸 수 있는 비율"
+        }
+      },
+      {
+        "code": "0.65",
+        "text": {
+          "en": "same supply inside a sealed enclosure",
+          "zh": "同一台电源装进密封箱体",
+          "ar": "المصدر نفسه داخل صندوق مغلق",
+          "es": "la misma fuente dentro de una caja cerrada",
+          "ru": "тот же блок в закрытом корпусе",
+          "de": "dasselbe Netzteil im geschlossenen Gehäuse",
+          "fr": "la même alimentation en caisson fermé",
+          "ja": "同じ電源を密閉筐体に入れた場合",
+          "ko": "같은 전원을 밀폐 함체에 넣은 경우"
+        }
+      },
+      {
+        "code": "ΔT",
+        "text": {
+          "en": "every 10 °C cooler roughly halves capacitor ageing",
+          "zh": "每低 10 °C，电容老化速度大约减半",
+          "ar": "كل انخفاض 10 درجات يخفض تقادم المكثف إلى النصف تقريباً",
+          "es": "cada 10 °C menos reduce a la mitad el envejecimiento del condensador",
+          "ru": "каждые 10 °C ниже примерно вдвое замедляют старение конденсатора",
+          "de": "je 10 °C kühler halbiert das die Kondensatoralterung etwa",
+          "fr": "chaque 10 °C de moins divise environ par deux le vieillissement",
+          "ja": "10 °C 低いごとにコンデンサ劣化はおよそ半分",
+          "ko": "10°C 낮을 때마다 커패시터 노화가 대략 절반"
+        }
+      },
+      {
+        "code": "Margin",
+        "text": {
+          "en": "load band against derated capacity, not the label",
+          "zh": "负载占降额后容量的区间，不是占标签",
+          "ar": "نطاق الحمل من السعة بعد التخفيض لا من التصنيف",
+          "es": "banda de carga sobre capacidad derivada, no sobre etiqueta",
+          "ru": "полоса нагрузки от снижённой мощности, не от номинала",
+          "de": "Lastband bezogen auf reduzierte Leistung, nicht aufs Etikett",
+          "fr": "plage de charge sur la capacité dégradée, pas l'étiquette",
+          "ja": "降額後の容量に対する負荷帯。表示に対してではありません",
+          "ko": "더레이팅 용량 대비 부하 범위. 표기 기준이 아닙니다"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I run a 100 W supply at 100 W?",
+          "zh": "100 W 的电源能带满 100 W 吗？",
+          "ar": "هل يمكن تشغيل مصدر 100 واط على 100 واط؟",
+          "es": "¿Puedo llevar una fuente de 100 W a 100 W?",
+          "ru": "Можно нагрузить блок 100 Вт на все 100 Вт?",
+          "de": "Darf ein 100-W-Netzteil 100 W liefern?",
+          "fr": "Peut-on charger une alimentation de 100 W à 100 W ?",
+          "ja": "100 W の電源を 100 W で使えますか。",
+          "ko": "100W 전원을 100W로 쓸 수 있나요?"
+        },
+        "a": {
+          "en": "Only in the conditions the datasheet names: stated ambient, open mounting, and usually not continuously. In a sealed sign the honest ceiling is about 65 W. The label is a limit, not a working point.",
+          "zh": "只有在数据表写明的条件下才行：标注环境温度、敞开安装，而且通常不能长期满载。密封灯箱里，老实的天花板大约是 65 W。标签是上限，不是工作点。",
+          "ar": "فقط في الظروف التي يذكرها جدول البيانات: حرارة محيطة محددة وتركيب مفتوح، وعادةً ليس بشكل مستمر. وفي لافتة مغلقة يكون السقف الواقعي نحو 65 واط. التصنيف حدّ أقصى لا نقطة تشغيل.",
+          "es": "Solo en las condiciones que indica la hoja de datos: ambiente declarada, montaje abierto y normalmente no de forma continua. En un cartel cerrado el techo honesto son unos 65 W. La etiqueta es un límite, no un punto de trabajo.",
+          "ru": "Только в условиях из даташита: указанная температура среды, открытый монтаж и обычно не непрерывно. В закрытой вывеске честный потолок — около 65 Вт. Номинал это предел, а не рабочая точка.",
+          "de": "Nur unter den Bedingungen des Datenblatts: genannte Umgebung, offene Montage und meist nicht dauerhaft. In einer geschlossenen Leuchte liegt die ehrliche Obergrenze bei etwa 65 W. Das Etikett ist eine Grenze, kein Arbeitspunkt.",
+          "fr": "Seulement dans les conditions du datasheet : ambiance déclarée, montage ouvert, et en général pas en continu. Dans une enseigne fermée, le plafond honnête est d'environ 65 W. L'étiquette est une limite, pas un point de fonctionnement.",
+          "ja": "データシートに書かれた条件、つまり指定周囲温度・開放設置で、しかも通常は連続ではありません。密閉看板では現実的な上限は約 65 W です。表示は限界であって動作点ではありません。",
+          "ko": "데이터시트에 명시된 조건, 즉 지정 주위 온도와 개방 설치에서만, 그것도 보통 연속은 아닙니다. 밀폐 간판에서는 현실적 상한이 약 65W입니다. 표기는 한계이지 동작점이 아닙니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a fan solve it?",
+          "zh": "加个风扇能解决吗？",
+          "ar": "هل يحلّ المروحة المشكلة؟",
+          "es": "¿Lo arregla un ventilador?",
+          "ru": "Вентилятор решит проблему?",
+          "de": "Löst ein Lüfter das Problem?",
+          "fr": "Un ventilateur règle-t-il le problème ?",
+          "ja": "ファンで解決しますか。",
+          "ko": "팬을 달면 해결되나요?"
+        },
+        "a": {
+          "en": "It buys back most of the derating, and adds a part that fails in dusty air and a hole in a box that was sealed. In outdoor signage the fan usually loses: its bearing goes before the capacitors would have. Better to size up and keep the enclosure closed.",
+          "zh": "能换回大部分降额，但多了一个在粉尘里会坏的零件，也多了一个原本密封的洞。户外标识里风扇通常不划算：轴承往往比电容先坏。更稳的做法是升一档功率，把箱子保持关闭。",
+          "ar": "يستعيد معظم التخفيض، لكنه يضيف جزءاً يتلف في الغبار وفتحة في صندوق كان محكماً. وفي اللافتات الخارجية يخسر المرورحة عادةً: يتلف محورها قبل أن تتلف المكثفات. الأفضل رفع المقاس وإبقاء الصندوق مغلقاً.",
+          "es": "Recupera buena parte del derrateo, pero añade una pieza que falla con el polvo y un agujero en una caja que estaba cerrada. En señalización exterior el ventilador suele perder: su rodamiento se va antes que los condensadores. Mejor subir de talla y dejar la caja cerrada.",
+          "ru": "Он возвращает большую часть мощности, но добавляет деталь, которая гибнет в пыли, и дыру в закрытом корпусе. В уличных вывесках вентилятор обычно проигрывает: подшипник выходит раньше, чем конденсаторы. Лучше взять блок мощнее и оставить корпус закрытым.",
+          "de": "Er holt einen großen Teil des Deratings zurück, bringt aber ein Teil, das in Staub stirbt, und ein Loch in einen zuvor geschlossenen Kasten. Bei Außenwerbung verliert der Lüfter meist: Sein Lager geht vor den Kondensatoren. Besser eine Nummer größer und das Gehäuse zu lassen.",
+          "fr": "Il récupère l'essentiel du dérating, mais ajoute une pièce qui meurt dans la poussière et un trou dans un caisson fermé. En enseigne extérieure, le ventilateur perd souvent : son roulement lâche avant les condensateurs. Mieux vaut monter d'une taille et garder le caisson fermé.",
+          "ja": "降額の大半は取り戻せますが、粉塵で壊れる部品と、密閉していた箱の穴が増えます。屋外看板ではファンはたいてい負けます。軸受がコンデンサより先に逝くからです。1 サイズ上げて筐体は閉じたままが正解です。",
+          "ko": "더레이팅 상당 부분을 되찾지만, 분진에서 망가지는 부품과 밀폐했던 박스의 구멍이 생깁니다. 옥외 간판에서는 팬이 대개 집니다. 베어링이 커패시터보다 먼저 나갑니다. 한 단계 올리고 함체는 닫아 두는 편이 낫습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does 24 V derate less than 12 V?",
+          "zh": "24 V 比 12 V 更不容易降额吗？",
+          "ar": "هل يتأثر 24 فولت أقل من 12 فولت؟",
+          "es": "¿El 24 V se derrata menos que el 12 V?",
+          "ru": "24 В деградирует меньше, чем 12 В?",
+          "de": "Regelt 24 V weniger ab als 12 V?",
+          "fr": "Le 24 V se dégrade-t-il moins que le 12 V ?",
+          "ja": "24 V は 12 V より降額が少ないですか。",
+          "ko": "24V가 12V보다 덜 떨어지나요?"
+        },
+        "a": {
+          "en": "The thermal derating is the same. What changes is the current: half the amps for the same watts, so thinner cable, less drop and less heat in the wiring. That is why 24 V runs further on the same copper.",
+          "zh": "热降额是一样的。变的是电流：同样瓦数电流减半，于是线更细、压降更小、线里发的热更少。这也是同样铜量下 24 V 能跑更远的原因。",
+          "ar": "التخفيض الحراري نفسه. الذي يتغير هو التيار: نصف الأمبير لنفس الواط، فكابل أرفع وهبوط أقل وحرارة أقل في التمديد. ولهذا يقطع 24 فولت مسافة أطول بنفس النحاس.",
+          "es": "El derrateo térmico es el mismo. Cambia la corriente: la mitad de amperios para los mismos vatios, así que cable más fino, menos caída y menos calor en el tendido. Por eso el 24 V llega más lejos con el mismo cobre.",
+          "ru": "Тепловой дерйтинг тот же. Меняется ток: вдвое меньше ампер при той же мощности — тоньше кабель, меньше падение и нагрев проводки. Поэтому 24 В уходит дальше на той же меди.",
+          "de": "Das thermische Derating ist gleich. Anders ist der Strom: halbe Ampere bei gleicher Leistung, also dünneres Kabel, weniger Abfall und weniger Wärme in der Leitung. Darum kommt 24 V mit demselben Kupfer weiter.",
+          "fr": "Le dérating thermique est identique. Ce qui change, c'est le courant : moitié moins d'ampères à puissance égale, donc câble plus fin, moins de chute et moins de chaleur dans les lignes. C'est pourquoi le 24 V va plus loin à cuivre égal.",
+          "ja": "熱の降額は同じです。変わるのは電流で、同じワット数ならアンペアは半分。ケーブルは細く、降下も発熱も小さくなります。同じ銅量で 24 V が遠くまで届くのはそのためです。",
+          "ko": "열 더레이팅은 같습니다. 달라지는 것은 전류로, 같은 와트수면 암페어가 절반입니다. 케이블은 가늘고 강하와 배선 발열이 줄어듭니다. 같은 구리로 24V가 더 멀리 가는 이유입니다."
+        }
+      }
+    ]
   }
 ]

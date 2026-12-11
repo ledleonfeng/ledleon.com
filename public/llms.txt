@@ -52,6 +52,7 @@ Long-form notes on the numbers buyers argue about, one question per page, same n
 - [How bright the face has to be](https://ledleon.com/resources/face-brightness/): a 160 lm/W module at 0.72 W makes about 115 lm, and opal acrylic passes 40–55% of it, so 45–60 lm reach the face. Starting points are 1,000–2,000 cd/m² for retail interiors, 3,000–5,000 for roadside daylight. Ask for flux at the real drive current, the lens angle with tolerance, and a luminance reading at a stated depth through a stated acrylic.
 
 - [Which cable gauge a 24 V run needs](https://ledleon.com/resources/cable-gauge/): drop is 2 × 0.0172 × length ÷ section, so at 3 A over 10 m, 0.75 mm² loses 1.38 V (5.7% of 24 V) and 0.5 mm² loses 2.06 V (8.6%). The working limit is under 5%; under 10% only lights. At 12 V the same run drops twice the percentage, so the trunk goes up one or two sections or the driver moves closer.
+- [Why a 300 W driver is not 300 W inside a sign](https://ledleon.com/resources/driver-derating/): ratings are quoted at a stated ambient, often 40 °C with derating to 60 °C, and the air inside a closed sign runs 15–20 °C above outside. Take about 0.8 of the label in open air and 0.65 in a sealed enclosure, so 300 W gives roughly 240 W or 195 W. Electrolytic ageing roughly doubles per 10 °C, and a quoted 30,000–50,000 hours means nothing without its case temperature. Keep the load at 50–70% of the derated figure.
 ## Markets
 
 One page per export market: mains voltage and plug, the listing the local inspector
