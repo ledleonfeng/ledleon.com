@@ -51,13 +51,15 @@ const description = sktDescription();
 function sktDescription(): string {
   const bits = [
     power ? `${power} W` : null,
-    s.lumensHigh ? `${s.lumensLow ?? s.lumensHigh}–${s.lumensHigh} lm` : null,
-    s.efficacyLmW ? `${s.efficacyLmW} lm/W` : null,
+    s.lumensHigh
+      ? s.lumensLow && s.lumensLow !== s.lumensHigh
+        ? `${s.lumensLow}–${s.lumensHigh} lm`
+        : `${s.lumensHigh} lm`
+      : null,
     s.beamDeg,
     s.ip.join('/'),
-    s.dimensionsMm,
   ].filter(Boolean);
-  return `${d.model}: ${bits.join(' · ')} — ${sk(lang, 'sku.datasheet')}`;
+  return `${d.model}${bits.length ? ': ' + bits.join(', ') : ''} — ${seriesEntry.data.name[lang] ?? seriesEntry.data.name.en}. ${sk(lang, 'sku.metaTail')}`;
 }
 ---
 

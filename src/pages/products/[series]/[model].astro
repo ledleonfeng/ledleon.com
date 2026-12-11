@@ -39,15 +39,18 @@ const s = d.specs;
 const power = s.powerW === null || s.powerW === undefined ? null : String(Number(s.powerW.toFixed(1)));
 const title = `${d.model} — ${power ? `${power} W ` : ''}${s.ip.join('/')} LED module | LEDLEON`;
 const description = [
-  power ? `${power} W` : null,
-  s.lumensHigh ? `${s.lumensLow ?? s.lumensHigh}–${s.lumensHigh} lm` : null,
-  s.efficacyLmW ? `${s.efficacyLmW} lm/W` : null,
-  s.beamDeg,
+  `${d.model}${power ? ` ${power} W` : ''} LED module`,
+  s.lumensHigh
+    ? s.lumensLow && s.lumensLow !== s.lumensHigh
+      ? `${s.lumensLow}–${s.lumensHigh} lm`
+      : `${s.lumensHigh} lm`
+    : null,
+  s.beamDeg ? `${s.beamDeg} beam` : null,
   s.ip.join('/'),
-  s.dimensionsMm,
 ]
   .filter(Boolean)
-  .join(' · ');
+  .join(', ')
+  .concat(` — ${seriesEntry.data.name.en}. Datasheet, drawing and a quote within one business day.`);
 ---
 
 <BaseLayout

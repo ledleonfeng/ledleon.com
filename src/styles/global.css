@@ -1,3 +1,5 @@
+@import './fonts.css';
+
 /* ==========================================================================
    LEDLEON design tokens — single source of colour & type.
    Components may only reference these variables. Never hard-code hex values.
@@ -185,6 +187,15 @@ span[id] {
   background: rgba(7, 15, 24, 0.88);
   backdrop-filter: blur(18px) saturate(160%);
   border-bottom: 1px solid var(--line);
+}
+
+/* Blur behind a sticky bar is one of the most expensive effects on a phone GPU.
+   Below 900px the header sits over a solid section edge anyway, so it goes solid. */
+@media (max-width: 900px) {
+  .site-header {
+    backdrop-filter: none;
+    background: rgba(7, 15, 24, 0.97);
+  }
 }
 
 .nav {
@@ -585,6 +596,7 @@ span[id] {
   letter-spacing: 0.16em;
 }
 
+.pcard h2,
 .pcard h3 {
   font-size: 19px;
   margin: 14px 0 8px;
@@ -725,6 +737,7 @@ span[id] {
   letter-spacing: 0.16em;
 }
 
+.step h3,
 .step h4 {
   font-size: 15px;
   margin: 10px 0 6px;
@@ -748,6 +761,7 @@ span[id] {
   gap: 40px;
 }
 
+.fcol h4,
 .fcol h5 {
   font-size: 11px;
   letter-spacing: 0.18em;
@@ -1035,8 +1049,9 @@ span[id] {
   list-style: none;
   display: flex;
   justify-content: space-between;
-  align-items: flex-start;
+  align-items: center;
   gap: 24px;
+  min-height: 44px;
   font-size: 15.5px;
   font-weight: 600;
   line-height: 1.4;
@@ -1514,7 +1529,7 @@ span[id] {
 
 .m-spec-table tr.is-na td,
 .m-spec-table tr.is-na th {
-  color: #6b7c90;
+  color: #7a8b9e;
 }
 
 .m-spec-table td {
@@ -2016,5 +2031,68 @@ span[id] {
 
   .hero-glow {
     display: none;
+  }
+}
+
+/* ---------- responsive hardening: narrow grids + touch targets ---------- */
+
+@media (max-width: 700px) {
+  .s-next,
+  .s-next.a-others {
+    grid-template-columns: 1fr;
+  }
+
+  .a-scenes {
+    grid-template-columns: 1fr;
+  }
+
+  .a-scene {
+    min-height: 0;
+    padding: 26px 22px 24px;
+  }
+}
+
+@media (max-width: 640px) {
+  .fcol li {
+    margin-bottom: 0;
+  }
+
+  .fcol li a,
+  .fbot a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+  }
+
+  .crumbs {
+    gap: 4px 9px;
+  }
+
+  .crumbs a,
+  .crumbs [aria-current] {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+  }
+
+  a.mono {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+  }
+}
+
+@media (max-width: 640px) {
+  .nf-list a,
+  .rfq-alt a,
+  .s-hero a.mono,
+  .s-hero-index a.mono {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+  }
+
+  .nf-list li {
+    margin-bottom: 2px;
   }
 }

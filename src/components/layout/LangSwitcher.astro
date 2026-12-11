@@ -61,4 +61,17 @@ const labels: Record<Lang, string> = { en: 'EN', de: 'DE', es: 'ES' };
     background: rgba(255, 183, 3, 0.1);
     color: var(--gold);
   }
+  @media (max-width: 900px) {
+    .lang-switch summary {
+      min-height: 42px;
+      display: inline-flex;
+      align-items: center;
+    }
+    .lang-list a {
+      padding: 11px 14px;
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+    }
+  }
 </style>

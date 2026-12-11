@@ -28,12 +28,17 @@ const { entry, all, models, lang } = Astro.props;
 const d = entry.data;
 const name = d.name[lang] ?? d.name.en;
 const tagline = d.tagline[lang] ?? d.tagline.en;
+const metaTail: Record<Lang, string> = {
+  en: `${models.length} models with every datasheet value — quote within one business day.`,
+  de: `${models.length} Modelle mit allen Datenblattwerten — Angebot innerhalb eines Werktags.`,
+  es: `${models.length} modelos con todos los datos de ficha — cotización en un día hábil.`,
+};
 ---
 
 <BaseLayout
   lang={lang}
   title={`${name} — LEDLEON`}
-  description={tagline}
+  description={`${tagline} ${metaTail[lang]}`}
   path={`/products/${entry.id}/`}
 >
   <SeriesPage lang={lang} entry={entry} all={all} models={models} />

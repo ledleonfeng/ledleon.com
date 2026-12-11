@@ -16,6 +16,7 @@ export const skuUi: Record<Lang, Dict> = {
     'sku.eyebrow': 'Model',
     'sku.summary': '{power} W module · {ip} · {beam} beam · {size}',
     'sku.datasheet': 'Datasheet figures',
+  'sku.metaTail': 'Datasheet, drawing and a quote within one business day.',
 
     'sku.overviewEyebrow': 'Overview',
     'sku.overviewTitle': 'What this module is',
@@ -116,6 +117,7 @@ export const skuUi: Record<Lang, Dict> = {
     'sku.eyebrow': 'Modell',
     'sku.summary': '{power} W Modul · {ip} · {beam} Abstrahlung · {size}',
     'sku.datasheet': 'Datenblattwerte',
+  'sku.metaTail': 'Datenblatt, Zeichnung und Angebot innerhalb eines Werktags.',
 
     'sku.overviewEyebrow': 'Überblick',
     'sku.overviewTitle': 'Was dieses Modul ist',
@@ -216,6 +218,7 @@ export const skuUi: Record<Lang, Dict> = {
     'sku.eyebrow': 'Modelo',
     'sku.summary': 'Módulo de {power} W · {ip} · haz de {beam} · {size}',
     'sku.datasheet': 'Datos de ficha técnica',
+  'sku.metaTail': 'Ficha técnica, plano y cotización en un día hábil.',
 
     'sku.overviewEyebrow': 'Resumen',
     'sku.overviewTitle': 'Qué es este módulo',
