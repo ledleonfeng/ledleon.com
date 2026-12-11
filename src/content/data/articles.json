@@ -2886,5 +2886,527 @@
         }
       }
     ]
+  },
+  {
+    "id": "mcpcb-vs-fr4",
+    "order": 12,
+    "date": "2026-12-11",
+    "reading": 5,
+    "series": [
+      "led-modules"
+    ],
+    "title": {
+      "en": "Aluminium or FR4 — the board decides the case temperature",
+      "zh": "铝基板还是玻纤板——板子决定壳温",
+      "ar": "ألمنيوم أم FR4 — اللوحة تحدد حرارة الغلاف",
+      "es": "Aluminio o FR4: la placa decide la temperatura de cápsula",
+      "ru": "Алюминий или FR4 — плата решает температуру корпуса",
+      "de": "Aluminium oder FR4 — die Platine entscheidet die Gehäusetemperatur",
+      "fr": "Aluminium ou FR4 : la carte décide la température de boîtier",
+      "ja": "アルミか FR4 か — 基板がケース温度を決める",
+      "ko": "알루미늄인가 FR4인가 — 기판이 케이스 온도를 정한다"
+    },
+    "standfirst": {
+      "en": "The die does not care what the board is called; it cares how many degrees sit between it and the air. That number is set by the stack-up, not by the word “aluminium” on the quote.",
+      "zh": "灯珠不关心板子叫什么，它只关心自己到空气之间压着多少度。这个数字由叠层决定，不由报价单上「铝基板」三个字决定。",
+      "ar": "الشريحة لا تهمها تسمية اللوحة، بل كم درجة تفصلها عن الهواء. وهذا الرقم يحدده ترتيب الطبقات لا كلمة «ألمنيوم» في العرض.",
+      "es": "Al diodo no le importa cómo se llame la placa, sino cuántos grados hay entre él y el aire. Ese número lo fija el apilado, no la palabra «aluminio» en la cotización.",
+      "ru": "Кристаллу всё равно, как называется плата; ему важно, сколько градусов между ним и воздухом. Это число задаёт стек слоёв, а не слово «алюминий» в смете.",
+      "de": "Den Chip interessiert nicht, wie die Platine heißt, sondern wie viele Grad zwischen ihm und der Luft liegen. Diese Zahl bestimmt der Schichtaufbau, nicht das Wort „Aluminium“ im Angebot.",
+      "fr": "La diode se moque du nom de la carte ; ce qui compte, c’est le nombre de degrés entre elle et l’air. Ce chiffre vient de l’empilement, pas du mot « aluminium » sur le devis.",
+      "ja": "ダイオードは基板の呼び名ではなく、自分と空気の間に何 °C あるかを気にします。その数字を決めるのは積層構成で、見積の「アルミ」という言葉ではありません。",
+      "ko": "다이오드는 기판 이름이 아니라 자신과 공기 사이에 몇 도가 있는지를 봅니다. 그 숫자는 적층 구조가 정하며, 견적서의 '알루미늄'이라는 단어가 아닙니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "One watt, two boards, one measurable difference",
+          "zh": "一瓦，两块板，一个量得出来的差别",
+          "ar": "واط واحد ولوحتان وفرق يُقاس",
+          "es": "Un vatio, dos placas, una diferencia medible",
+          "ru": "Один ватт, две платы, измеримая разница",
+          "de": "Ein Watt, zwei Platinen, ein messbarer Unterschied",
+          "fr": "Un watt, deux cartes, une différence mesurable",
+          "ja": "1 W、2 枚の基板、測れる差",
+          "ko": "1 W, 두 기판, 측정되는 차이"
+        },
+        "p": {
+          "en": "Heat leaves a module through solder, copper, dielectric and base, in that order. FR4’s resin-glass dielectric conducts around 0.1 to 0.3 W/mK; an aluminium-backed board’s dielectric is typically 1 to 3 W/mK, with the metal underneath spreading sideways. At a third of a watt per module the gap is small. At one watt and above it shows up as a case temperature ten degrees or more higher on the FR4 part, which is the number that shortens L70.",
+          "zh": "热从灯珠出来，依次穿过焊点、铜箔、绝缘层、基材。FR4 的树脂玻纤绝缘层导热约 0.1–0.3 W/mK；铝基板的绝缘层通常 1–3 W/mK，下面还有金属横向铺开。每颗三分之一瓦时，这个差距很小；到一瓦以上，FR4 那颗的壳温会高出十度甚至更多，而正是这个数字在缩短 L70。",
+          "ar": "الحرارة تخرج من الوحدة عبر اللحام والنحاس والعازل والقاعدة بهذا الترتيب. عازل FR4 الزجاجي الراتنجي يوصل نحو 0.1 إلى 0.3 واط/م·كلفن، وعازل اللوحة الألمنيوم عادةً من 1 إلى 3 واط/م·كلفن مع معدن ينشر الحرارة جانبيًا. عند ثلث واط للوحدة الفرق صغير، وعند واط وأكثر يظهر كحرارة غلاف أعلى بعشر درجات أو أكثر في قطعة FR4، وهذا الرقم هو الذي يقصّر L70.",
+          "es": "El calor sale del módulo por soldadura, cobre, dieléctrico y base, en ese orden. El dieléctrico resina-vidrio del FR4 conduce unos 0,1 a 0,3 W/mK; el de una placa de aluminio suele ser 1 a 3 W/mK, con el metal debajo repartiendo lateralmente. A un tercio de vatio por módulo la diferencia es pequeña; a un vatio o más aparece como una temperatura de cápsula diez grados mayor o más en el FR4, y ese es el número que acorta el L70.",
+          "ru": "Тепло уходит из модуля через припой, медь, диэлектрик и основание — в этом порядке. Диэлектрик FR4 на стеклотекстолите проводит около 0,1–0,3 Вт/м·К; у платы на алюминии диэлектрик обычно 1–3 Вт/м·К, а металл под ним раздаёт тепло в стороны. При трети ватта на модуль разрыв мал; при ватте и выше он виден как температура корпуса на десять и более градусов выше у FR4 — и именно это число сокращает L70.",
+          "de": "Wärme verlässt das Modul über Lot, Kupfer, Dielektrikum und Träger, in dieser Reihenfolge. Das Glasgewebe-Harz-Dielektrikum von FR4 leitet etwa 0,1 bis 0,3 W/mK; bei einer Aluminiumplatine liegt es typisch bei 1 bis 3 W/mK, das Metall darunter verteilt seitlich. Bei einem Drittel Watt je Modul ist der Abstand klein; ab einem Watt zeigt er sich als um zehn Grad oder mehr höhere Gehäusetemperatur beim FR4-Teil — und diese Zahl verkürzt L70.",
+          "fr": "La chaleur sort du module par la brasure, le cuivre, le diélectrique et le support, dans cet ordre. Le diélectrique verre-résine du FR4 conduit environ 0,1 à 0,3 W/mK ; celui d’une carte aluminium se situe plutôt entre 1 et 3 W/mK, le métal dessous répartissant latéralement. À un tiers de watt par module l’écart est faible ; à un watt et plus, il se voit comme une température de boîtier supérieure de dix degrés ou plus sur le FR4 — et c’est ce chiffre qui raccourcit le L70.",
+          "ja": "熱はモジュールから、はんだ、銅、絶縁層、基材の順に抜けます。FR4 のガラス樹脂絶縁層は 0.1〜0.3 W/mK、アルミ基板の絶縁層は通常 1〜3 W/mK で、下の金属が横へ広げます。1 個あたり 0.3 W では差は小さく、1 W 以上になると FR4 側のケース温度が 10 °C 以上高く出ます。L70 を縮めるのはこの数字です。",
+          "ko": "열은 모듈에서 솔더, 구리, 절연층, 기재 순으로 빠져나갑니다. FR4의 유리섬유 수지 절연층은 약 0.1~0.3 W/mK, 알루미늄 기판의 절연층은 보통 1~3 W/mK이며 아래 금속이 옆으로 퍼뜨립니다. 모듈당 0.3 W에서는 차이가 작고, 1 W 이상이면 FR4 쪽 케이스 온도가 10도 이상 높게 나옵니다. L70을 줄이는 숫자가 바로 이것입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "When FR4 is the right answer",
+          "zh": "什么时候玻纤板才是对的",
+          "ar": "متى يكون FR4 هو الجواب الصحيح",
+          "es": "Cuándo el FR4 es la respuesta correcta",
+          "ru": "Когда FR4 — правильный ответ",
+          "de": "Wann FR4 die richtige Antwort ist",
+          "fr": "Quand le FR4 est le bon choix",
+          "ja": "FR4 が正解になる場合",
+          "ko": "FR4가 정답인 경우"
+        },
+        "p": {
+          "en": "Below roughly half a watt per module, with generous copper and open air behind the face, FR4 does the job and costs less. It is also the practical choice for shapes an aluminium board cannot be routed into cheaply, and for low-duty signage that runs six hours a night. The mistake is taking an FR4 design made for 12 V strips at 0.2 W and scaling the current up because the LED can take it — the die will survive while the board quietly cooks the phosphor.",
+          "zh": "每颗大约半瓦以下、铜够厚、面板背后有空气流动，FR4 就够用，而且便宜。异形切割铝基板不划算的场合、每晚只亮六小时的低负荷标识，也是玻纤板更实际。错的是拿一条 0.2 W 的 12 V 灯带 FR4 设计，因为灯珠能扛就把电流往上抬——灯珠活着，板子在悄悄烤荧光层。",
+          "ar": "تحت نحو نصف واط للوحدة، مع نحاس سخي وهواء خلف الوجه، يؤدي FR4 الغرض ويكلف أقل. وهو أيضًا الخيار العملي لأشكال يصعب تفريز الألمنيوم فيها بتكلفة معقولة، وللافتات منخفضة التشغيل التي تعمل ست ساعات ليلًا. والخطأ هو أخذ تصميم FR4 لشرائح 12 فولت عند 0.2 واط ورفع التيار لأن الشريحة تتحمل — الشريحة تنجو واللوحة تشوي الفوسفور بهدوء.",
+          "es": "Por debajo de medio vatio por módulo, con cobre generoso y aire detrás de la cara, el FR4 cumple y cuesta menos. También es la opción práctica para formas que no se fresan barato en aluminio, y para rótulos de bajo uso que trabajan seis horas por noche. El error es tomar un diseño FR4 de tiras de 12 V a 0,2 W y subir la corriente porque el diodo la aguanta: el diodo sobrevive mientras la placa cuece el fósforo en silencio.",
+          "ru": "Ниже примерно половины ватта на модуль, с щедрой медью и воздухом за лицом, FR4 справляется и стоит дешевле. Он же практичен для форм, которые невыгодно фрезеровать в алюминии, и для малозагруженных вывесок на шесть часов в сутки. Ошибка — взять FR4-конструкцию для лент 12 В на 0,2 Вт и поднять ток, потому что диод терпит: диод выживет, а плата тихо перегревает люминофор.",
+          "de": "Unter etwa einem halben Watt je Modul, mit großzügigem Kupfer und Luft hinter der Fläche, reicht FR4 und kostet weniger. Es ist auch die praktische Wahl für Formen, die sich in Aluminium nicht günstig fräsen lassen, und für schwache Beschilderung mit sechs Stunden pro Nacht. Der Fehler ist, ein FR4-Design für 12-V-Bänder bei 0,2 W zu nehmen und den Strom zu erhöhen, weil die Diode es aushält — die Diode überlebt, die Platine gart den Leuchtstoff.",
+          "fr": "Sous environ un demi-watt par module, avec du cuivre généreux et de l’air derrière la face, le FR4 fait l’affaire et coûte moins. C’est aussi le choix pratique pour des formes difficiles à fraiser dans l’aluminium à coût raisonnable, et pour une signalétique peu sollicitée, six heures par nuit. L’erreur : reprendre un design FR4 de bandeaux 12 V à 0,2 W et monter le courant parce que la diode le supporte — la diode survit, la carte fait cuire le phosphore.",
+          "ja": "1 個あたり概ね 0.5 W 未満、銅が十分で面の裏に空気があるなら、FR4 で足り、安く済みます。アルミを切削すると割高になる形状や、夜 6 時間だけ点く低負荷のサインにも実用的です。誤りは、0.2 W の 12 V テープ向け FR4 設計を、ダイオードが耐えるからと電流を上げて使うこと。ダイオードは生き延び、基板が静かに蛍光体を焼きます。",
+          "ko": "모듈당 약 0.5 W 미만이고 구리가 충분하며 면 뒤에 공기가 있으면 FR4로 충분하고 더 쌉니다. 알루미늄으로 가공하면 비싼 형상이나 하룻밤 6시간만 켜는 저부하 사인에도 실용적입니다. 실수는 0.2 W 12 V 테이프용 FR4 설계를 다이오드가 버틴다는 이유로 전류를 올려 쓰는 것입니다. 다이오드는 살아남고 기판이 조용히 형광체를 굽습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The word “aluminium” hides the variables",
+          "zh": "「铝基板」这三个字藏了变量",
+          "ar": "كلمة «ألمنيوم» تخفي المتغيرات",
+          "es": "La palabra «aluminio» esconde las variables",
+          "ru": "Слово «алюминий» скрывает переменные",
+          "de": "Das Wort „Aluminium“ verdeckt die Variablen",
+          "fr": "Le mot « aluminium » cache les variables",
+          "ja": "「アルミ」という言葉が変数を隠す",
+          "ko": "'알루미늄'이라는 말이 변수를 감춘다"
+        },
+        "p": {
+          "en": "Two boards both sold as aluminium can differ by more than an FR4 and an aluminium board do. What matters: dielectric thickness (75 µm versus 150 µm changes the path), copper weight (1 oz versus 2 oz spreads heat before it dives through the dielectric), and whether the thermal pad under each die is actually connected. A thin-dielectric, one-ounce board is often fine — but ask for the stack-up drawing, because the quote will not show it.",
+          "zh": "两块都叫铝基板的板子，差距可能比「一块铝基板对一块 FR4」还大。真正影响的是：绝缘层厚度（75 µm 与 150 µm 是两条不同的路）、铜厚（1 oz 与 2 oz，先横向铺开再往下穿）、每颗灯珠下面的散热焊盘是否真的连上。薄绝缘配 1 oz 常常也够用——但要索要叠层图，报价单上永远不会写。",
+          "ar": "لوحان يُباعان كألمنيوم قد يختلفان أكثر من لوح FR4 مقابل لوح ألمنيوم. المهم: سماكة العازل (75 ميكرومتر مقابل 150 ميكرومتر تغيّر المسار)، ووزن النحاس (1 أونصة مقابل 2 تنشر الحرارة قبل أن تغوص)، وهل وسادة التبريد تحت كل شريحة موصولة فعلًا. عازل رقيق ونحاس أونصة واحد كثيرًا ما يكفي — لكن اطلب مخطط الطبقات، فالعرض لن يظهره.",
+          "es": "Dos placas vendidas como aluminio pueden diferir más que un FR4 y una de aluminio. Lo que importa: espesor del dieléctrico (75 µm frente a 150 µm cambia el camino), peso de cobre (1 oz frente a 2 oz reparte antes de atravesar) y si el pad térmico bajo cada diodo está realmente conectado. Dieléctrico fino y una onza suele bastar, pero pida el dibujo del apilado: la cotización no lo muestra.",
+          "ru": "Две платы, обе «алюминиевые», могут различаться сильнее, чем FR4 и алюминий. Важны толщина диэлектрика (75 мкм против 150 мкм — другой путь), вес меди (1 унция против 2: сначала растекание, потом пробой) и действительно ли соединена тепловая площадка под каждым кристаллом. Тонкий диэлектрик и унция часто достаточны — но просите чертёж стека: в смете его не будет.",
+          "de": "Zwei als Aluminium verkaufte Platinen können sich stärker unterscheiden als FR4 und Aluminium. Entscheidend: Dielektrikumsdicke (75 µm gegen 150 µm ist ein anderer Weg), Kupfergewicht (1 oz gegen 2 oz verteilt, bevor es durchsticht) und ob das Wärmepad unter jedem Chip wirklich angebunden ist. Dünnes Dielektrikum mit einer Unze reicht oft — aber fordern Sie die Schichtzeichnung an; im Angebot steht sie nie.",
+          "fr": "Deux cartes vendues comme aluminium peuvent différer plus qu’un FR4 et une carte aluminium. Ce qui compte : l’épaisseur du diélectrique (75 µm contre 150 µm, autre trajet), le poids de cuivre (1 oz contre 2 oz répartit avant de traverser) et si le pad thermique sous chaque diode est réellement relié. Diélectrique mince et une once suffisent souvent — mais demandez le plan d’empilement : le devis ne le montre jamais.",
+          "ja": "どちらも「アルミ」として売られる 2 枚は、FR4 とアルミ以上に違い得ます。効くのは絶縁層の厚み（75 µm と 150 µm では経路が違う）、銅厚（1 oz と 2 oz では抜ける前に横へ広がる）、各ダイオード下のサーマルパッドが本当に接続されているか。薄い絶縁と 1 oz で足りることは多いですが、積層図を求めてください。見積には出ません。",
+          "ko": "알루미늄으로 팔리는 두 기판은 FR4와 알루미늄의 차이보다 클 수 있습니다. 중요한 것은 절연층 두께(75 µm와 150 µm는 다른 경로), 구리 두께(1 oz와 2 oz는 뚫기 전에 퍼뜨림), 각 다이오드 아래 방열 패드가 실제로 연결됐는지입니다. 얇은 절연에 1 oz로도 충분한 경우가 많지만 적층 도면을 요구하십시오. 견적서에는 절대 없습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "How to settle it without a thermal lab",
+          "zh": "没有热实验室怎么定这件事",
+          "ar": "كيف تحسمها بلا مختبر حراري",
+          "es": "Cómo resolverlo sin laboratorio térmico",
+          "ru": "Как решить без тепловой лаборатории",
+          "de": "Wie man das ohne Thermologen klärt",
+          "fr": "Trancher sans laboratoire thermique",
+          "ja": "熱ラボなしで決める方法",
+          "ko": "열 시험실 없이 판가름하는 법"
+        },
+        "p": {
+          "en": "Run both samples for thirty minutes at the rated current in the ambient the sign will see, then read the case with a contact probe at the marked Tc point. Compare that number with the L70 basis on the datasheet — if the datasheet was measured at 25 °C ambient and your box sits at 45 °C, the hours are an extrapolation, not a promise. A ten-degree rise roughly halves the projected life, which is why this reading is worth more than the board’s name.",
+          "zh": "两个样品都在额定电流、标识实际会遇到的环境温度下跑三十分钟，用接触式探头在读标出的 Tc 点取数。把这个数字和规格书里 L70 的基准比——如果规格书是 25 °C 环境测的，而你的箱体常年 45 °C，那些小时数是外推，不是承诺。壳温每升十度，投影寿命大约减半，所以这一次读数比板子叫什么更值钱。",
+          "ar": "شغّل العينتين ثلاثين دقيقة على التيار المقنن في الحرارة المحيطة التي ستراها اللافتة، ثم اقرأ الغلاف بمجس تلامس عند نقطة Tc المعلّمة. قارن الرقم بأساس L70 في الورقة — فإن كانت الورقة عند 25 °م وصندوقك عند 45 °م فالساعات استقراء لا وعد. وكل عشر درجات ترفع الحرارة تخفض العمر المتوقع نحو النصف، ولهذا هذه القراءة أغلى من اسم اللوحة.",
+          "es": "Corra ambas muestras treinta minutos a corriente nominal en el ambiente que verá el rótulo y lea la cápsula con sonda de contacto en el punto Tc marcado. Compare ese número con la base del L70 en la hoja: si se midió a 25 °C y su caja vive a 45 °C, las horas son extrapolación, no promesa. Diez grados más reducen a la mitad la vida proyectada, y por eso esta lectura vale más que el nombre de la placa.",
+          "ru": "Прогоните оба образца тридцать минут на номинальном токе в той ambient, которую увидит вывеска, и снимите корпус контактным щупом в отмеченной точке Tc. Сравните с базой L70 в паспорте: если он снят при 25 °C, а короб живёт при 45 °C, часы — экстраполяция, а не обещание. Плюс десять градусов примерно вдвое сокращают прогноз срока, поэтому это измерение дороже названия платы.",
+          "de": "Lassen Sie beide Muster dreißig Minuten bei Nennstrom in der Umgebung laufen, die das Schild sieht, und lesen Sie das Gehäuse mit einer Kontaktssonde am markierten Tc-Punkt. Vergleichen Sie mit der L70-Basis im Datenblatt: Wurde bei 25 °C gemessen und Ihr Kasten steht bei 45 °C, sind die Stunden eine Extrapolation, kein Versprechen. Zehn Grad mehr halbieren die Prognose etwa — deshalb ist dieser Messwert mehr wert als der Name der Platine.",
+          "fr": "Faites tourner les deux échantillons trente minutes au courant nominal dans l’ambiance que verra l’enseigne, puis lisez le boîtier à la sonde de contact au point Tc marqué. Comparez à la base L70 de la fiche : si elle est prise à 25 °C et que votre caisson vit à 45 °C, les heures sont une extrapolation, pas une promesse. Dix degrés de plus divisent la durée projetée par deux environ : cette mesure vaut plus que le nom de la carte.",
+          "ja": "両方のサンプルを定格電流、そのサインが置かれる環境温度で 30 分動かし、表示された Tc 点に接触プローブを当ててケース温度を読みます。データシートの L70 の基準と比べてください。25 °C で測った値なら、箱が 45 °C なら時間数は外挿であって約束ではありません。10 °C 上がると推定寿命は概ね半減します。この 1 回の測定は基板の名前より価値があります。",
+          "ko": "두 샘플을 정격 전류, 간판이 놓일 주변 온도에서 30분 돌린 뒤 표시된 Tc 지점에 접촉 프로브를 대어 케이스 값을 읽습니다. 그 값을 데이터시트의 L70 기준과 비교하십시오. 25 °C에서 측정한 값인데 박스가 45 °C라면 그 시간은 외삽이지 약속이 아닙니다. 10도 상승은 예상 수명을 대략 절반으로 줄이므로, 이 한 번의 측정이 기판 이름보다 값집니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Dielectric",
+        "text": {
+          "en": "FR4 resin-glass 0.1–0.3 W/mK; aluminium-backed 1–3 W/mK",
+          "zh": "FR4 树脂玻纤 0.1–0.3 W/mK；铝基板 1–3 W/mK",
+          "ar": "FR4 زجاجي راتنجي من 0.1 إلى 0.3 واط/م·ك؛ ألمنيوم من 1 إلى 3",
+          "es": "FR4 resina-vidrio 0,1–0,3 W/mK; aluminio 1–3 W/mK",
+          "ru": "FR4 0,1–0,3 Вт/м·К; алюминий 1–3 Вт/м·К",
+          "de": "FR4 0,1–0,3 W/mK; Aluminium 1–3 W/mK",
+          "fr": "FR4 0,1–0,3 W/mK ; aluminium 1–3 W/mK",
+          "ja": "FR4 0.1〜0.3 W/mK、アルミ 1〜3 W/mK",
+          "ko": "FR4 0.1~0.3 W/mK, 알루미늄 1~3 W/mK"
+        }
+      },
+      {
+        "code": "Copper",
+        "text": {
+          "en": "1 oz versus 2 oz changes spreading before the heat dives through",
+          "zh": "1 oz 与 2 oz 的差别在「先横向铺开还是直接往下穿」",
+          "ar": "أونصة مقابل أونصتين يغيّر الانتشار قبل الغوص",
+          "es": "1 oz frente a 2 oz cambia la repartición antes de atravesar",
+          "ru": "1 унция против 2: растекание до того, как тепло пойдёт вниз",
+          "de": "1 oz gegen 2 oz ändert die Verteilung vor dem Durchtritt",
+          "fr": "1 oz contre 2 oz change la répartition avant la traversée",
+          "ja": "1 oz と 2 oz は抜ける前の横広がりが変わる",
+          "ko": "1 oz와 2 oz는 관통 전 확산이 달라진다"
+        }
+      },
+      {
+        "code": "Tc",
+        "text": {
+          "en": "read at the marked point, at rated current, after 30 minutes",
+          "zh": "在标点、额定电流下、跑满 30 分钟后读",
+          "ar": "تُقرأ عند النقطة المعلّمة والتيار المقنن بعد 30 دقيقة",
+          "es": "se lee en el punto marcado, a corriente nominal, tras 30 minutos",
+          "ru": "снимают в отмеченной точке, на номинальном токе, через 30 минут",
+          "de": "am markierten Punkt, bei Nennstrom, nach 30 Minuten ablesen",
+          "fr": "à lire au point marqué, au courant nominal, après 30 minutes",
+          "ja": "表示点・定格電流で 30 分後に読む",
+          "ko": "표시점, 정격 전류, 30분 후에 읽는다"
+        }
+      },
+      {
+        "code": "L70",
+        "text": {
+          "en": "a projection from Tc; ten degrees warmer roughly halves it",
+          "zh": "由 Tc 外推；壳温高十度，寿命约减半",
+          "ar": "استقراء من Tc؛ وكل عشر درجات ترفعه تنقص العمر نحو النصف",
+          "es": "proyección desde Tc; diez grados más la reducen a la mitad",
+          "ru": "прогноз от Tc; десять градусов теплее — примерно вдвое меньше",
+          "de": "Prognose aus Tc; zehn Grad wärmer halbiert sie etwa",
+          "fr": "projection depuis Tc ; dix degrés de plus la divisent par deux",
+          "ja": "Tc からの外挿。10 °C 高いと概ね半減",
+          "ko": "Tc에서 외삽, 10도 높으면 대략 절반"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can a 12 V strip run on FR4?",
+          "zh": "12 V 灯带能用玻纤板吗？",
+          "ar": "هل تعمل شريحة 12 فولت على FR4؟",
+          "es": "¿Una tira de 12 V puede ir en FR4?",
+          "ru": "Может ли лента 12 В быть на FR4?",
+          "de": "Kann ein 12-V-Band auf FR4 laufen?",
+          "fr": "Un bandeau 12 V peut-il être en FR4 ?",
+          "ja": "12 V テープは FR4 で使えますか？",
+          "ko": "12 V 테이프를 FR4에 쓸 수 있나요?"
+        },
+        "a": {
+          "en": "Yes, and most low-power strips are. Per-metre density is what matters: 60 diodes a metre at low current is a different thermal case from 120 diodes at full drive. If the strip runs sealed inside an aluminium profile with a diffuser, the profile is doing the spreading anyway.",
+          "zh": "能，多数低功率灯带本来就是。关键在每米密度：每米 60 颗低电流，和每米 120 颗满驱，是两种热工况。如果灯带封在带扩散罩的铝型材里，横向铺开本来就是型材在做。",
+          "ar": "نعم، ومعظم الشرائط منخفضة القدرة كذلك. الكثافة للمتر هي المهمة: 60 صمامًا للمتر بتيار منخفض حالة حرارية مختلفة عن 120 صمامًا بكامل التشغيل. وإن كان الشريط داخل مقطع ألمنيوم بناشر فالمقطع هو من ينشر أصلًا.",
+          "es": "Sí, y la mayoría de las tiras de baja potencia lo son. Importa la densidad por metro: 60 diodos a corriente baja no es el mismo caso térmico que 120 a plena excitación. Si la tira va sellada en un perfil de aluminio con difusor, el perfil hace la repartición.",
+          "ru": "Да, и большинство маломощных лент такие. Важна плотность на метр: 60 диодов при малом токе — не тот же тепловой случай, что 120 на полном приводе. Если лента герметично в алюминиевом профиле с рассеивателем, растекание делает профиль.",
+          "de": "Ja, und die meisten Schwachlast-Bänder sind es. Entscheidend ist die Dichte pro Meter: 60 Dioden bei niedrigem Strom ist ein anderer thermischer Fall als 120 bei Vollast. Läuft das Band dicht in einem Aluprofil mit Diffusor, verteilt ohnehin das Profil.",
+          "fr": "Oui, et la plupart des bandeaux de faible puissance le sont. C’est la densité au mètre qui compte : 60 diodes à faible courant n’est pas le même cas thermique que 120 à pleine charge. Si le bandeau est fermé dans un profil aluminium avec diffuseur, c’est le profil qui répartit.",
+          "ja": "はい。低電力のテープは大半が FR4 です。効くのは 1 m あたりの密度で、60 個低電流と 120 個フル駆動では熱条件が違います。拡散カバー付きアルミプロファイルに収めるなら、横広がりはプロファイルが担います。",
+          "ko": "가능하며 저전력 테이프는 대부분 그렇습니다. 중요한 것은 m당 밀도입니다. 60개 저전류와 120개 풀구동은 열 조건이 다릅니다. 확산 커버가 있는 알루미늄 프로파일에 넣는다면 확산은 프로파일이 담당합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a thicker aluminium base help?",
+          "zh": "铝基材厚一点有用吗？",
+          "ar": "هل تساعد قاعدة ألمنيوم أسمك؟",
+          "es": "¿Ayuda una base de aluminio más gruesa?",
+          "ru": "Помогает ли более толстое алюминиевое основание?",
+          "de": "Hilft ein dickeres Aluminiumträgerblech?",
+          "fr": "Une base aluminium plus épaisse aide-t-elle ?",
+          "ja": "アルミの板厚を上げると効きますか？",
+          "ko": "알루미늄 두께를 올리면 도움이 되나요?"
+        },
+        "a": {
+          "en": "Less than the dielectric and the copper do. Thickness spreads heat sideways over a longer distance, which matters on a long narrow module and hardly at all on a 30 mm square. Going from 1.0 to 1.6 mm is normal for stiffness; going to 3 mm buys spreading and weight, not a cooler die on its own.",
+          "zh": "不如绝缘层和铜厚管用。厚度是把热横向铺得更远，长条窄板上有点用，30 mm 见方几乎没用。1.0 到 1.6 mm 主要是为了刚性；上到 3 mm 买到的是铺开和重量，单靠它并不会让灯珠更凉。",
+          "ar": "أقل من أثر العازل والنحاس. السماكة تنشر الحرارة جانبيًا لمسافة أطول، وهذا يهم في وحدة طويلة ضيقة ولا يكاد يهم في مربع 30 مم. الانتقال من 1.0 إلى 1.6 مم للصلابة عادةً؛ والوصول إلى 3 مم يشتري انتشارًا ووزنًا لا شريحة أبرد بذاته.",
+          "es": "Menos que el dieléctrico y el cobre. El espesor reparte calor lateralmente a más distancia, lo que importa en un módulo largo y estrecho y casi nada en un cuadrado de 30 mm. Pasar de 1,0 a 1,6 mm es normal por rigidez; llegar a 3 mm compra reparto y peso, no un diodo más frío por sí solo.",
+          "ru": "Меньше, чем диэлектрик и медь. Толщина раздаёт тепло в стороны на большее расстояние — это важно на длинном узком модуле и почти не важно на квадрате 30 мм. Переход с 1,0 на 1,6 мм — это жёсткость; 3 мм покупают растекание и вес, а не более холодный кристалл сам по себе.",
+          "de": "Weniger als Dielektrikum und Kupfer. Dicke verteilt Wärme seitlich über eine längere Strecke — wichtig bei einem langen schmalen Modul, kaum bei 30 mm im Quadrat. 1,0 auf 1,6 mm ist Steifigkeit; 3 mm kaufen Verteilung und Gewicht, keinen kühleren Chip für sich.",
+          "fr": "Moins que le diélectrique et le cuivre. L’épaisseur répartit latéralement sur une plus grande distance : utile sur un module long et étroit, presque rien sur un carré de 30 mm. Passer de 1,0 à 1,6 mm, c’est de la rigidité ; 3 mm achètent répartition et poids, pas une diode plus froide en soi.",
+          "ja": "絶縁層と銅ほどではありません。板厚は横方向に遠くまで熱を広げるので、長く細いモジュールでは効き、30 mm 角ではほとんど効きません。1.0 から 1.6 mm は剛性のためで、3 mm は広がりと重量を買うのであって、それだけでダイオードが冷えるわけではありません。",
+          "ko": "절연층과 구리보다는 효과가 작습니다. 두께는 열을 옆으로 더 멀리 퍼뜨리므로 길고 좁은 모듈에는 유효하고 30 mm 정사각에는 거의 무의미합니다. 1.0에서 1.6 mm는 강성 때문이고, 3 mm는 확산과 무게를 사는 것이지 그것만으로 다이오드가 시원해지지 않습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Can FR4 and aluminium modules be mixed in one box?",
+          "zh": "一个箱体里能混用玻纤板和铝基板吗？",
+          "ar": "هل يُخلط FR4 والألمنيوم في صندوق واحد؟",
+          "es": "¿Se pueden mezclar módulos FR4 y de aluminio en una caja?",
+          "ru": "Можно ли смешать FR4 и алюминий в одном коробе?",
+          "de": "Können FR4- und Aluminiummodule in einem Kasten gemischt werden?",
+          "fr": "Peut-on mélanger FR4 et aluminium dans un même caisson ?",
+          "ja": "同じ箱の中で FR4 とアルミを混在できますか？",
+          "ko": "한 박스에 FR4와 알루미늄을 섞어도 되나요?"
+        },
+        "a": {
+          "en": "Physically yes, and the two will run at different case temperatures for the same current — which means different dimming rates over years. If they sit on the same face, the mixed board is the reason one end of the box drifts first. Mix series and wattage freely; mix board types only on faces nobody will compare side by side.",
+          "zh": "物理上可以，但同一电流下两种板会跑出不同的壳温，也就是说几年后的光衰速度不同。如果它们在同一张脸上，混板就是箱体一端先偏色的原因。系列和瓦数可以随便混，板型只在「不会被并排比较」的面上混。",
+          "ar": "ماديًا نعم، وسيعملان بحرارة غلاف مختلفة للتيار نفسه — أي بمعدلات خفوت مختلفة عبر السنين. وإن كانا على الوجه نفسه فاختلاف اللوح هو سبب انحراف طرف الصندوق أولًا. امزج السلسلة والقدرة بحرية، وامزج نوع اللوح فقط على أوجه لن تُقارن جنبًا إلى جنب.",
+          "es": "Físicamente sí, y trabajarán a temperaturas de cápsula distintas con la misma corriente, es decir, con velocidades de decaimiento distintas con los años. Si comparten cara, la placa mezclada es la razón de que un extremo derive primero. Mezcle serie y potencia con libertad; mezcle tipo de placa solo en caras que nadie comparará lado a lado.",
+          "ru": "Физически да, и при одном токе они будут при разной температуре корпуса — то есть с разной скоростью деградации за годы. Если они на одном лице, именно смешанная плата станет причиной, почему один край уходит первым. Смешивайте серию и мощность свободно; тип платы — только на лицах, которые никто не сравнит рядом.",
+          "de": "Physisch ja, und sie laufen bei gleichem Strom auf unterschiedlichen Gehäusetemperaturen — also mit unterschiedlicher Degradation über Jahre. Sitzen sie auf derselben Fläche, ist die gemischte Platine der Grund, warum eine Seite zuerst abdriftet. Serie und Wattage frei mischen; Plattentyp nur auf Flächen, die niemand nebeneinander vergleicht.",
+          "fr": "Physiquement oui, et ils tourneront à des températures de boîtier différentes pour le même courant — donc avec des vitesses de dérive différentes sur des années. S’ils partagent la même face, la carte mixte est la raison pour laquelle un bout dérive en premier. Mélangez série et puissance librement ; le type de carte seulement sur des faces que personne ne comparera côte à côte.",
+          "ja": "物理的には可能ですが、同じ電流でもケース温度が変わり、数年後の減衰速度が変わります。同じ面に載せるなら、混在基板が「片端だけ先に色がずれる」原因になります。シリーズとワット数は自由に混ぜてよく、基板種の混在は並べて比べられない面だけにしてください。",
+          "ko": "물리적으로는 가능하지만 같은 전류에서 케이스 온도가 달라져 수년 뒤 감쇠 속도가 달라집니다. 같은 면에 있다면 혼용 기판이 한쪽 끝이 먼저 틀어지는 원인입니다. 시리즈와 와트는 자유롭게 섞어도 되고, 기판 종류는 나란히 비교되지 않을 면에서만 섞으십시오."
+        }
+      }
+    ]
+  },
+  {
+    "id": "custom-cct",
+    "order": 13,
+    "date": "2026-12-11",
+    "reading": 4,
+    "series": [
+      "led-modules"
+    ],
+    "title": {
+      "en": "Custom CCT — what “exactly 3800 K” actually costs",
+      "zh": "定制色温——「就要 3800 K」到底贵在哪",
+      "ar": "حرارة اللون المخصصة — ماذا يكلف «3800 كلفن بالضبط»",
+      "es": "CCT a medida: lo que cuesta «exactamente 3800 K»",
+      "ru": "Заказная CCT — сколько стоит «ровно 3800 K»",
+      "de": "Kundenspezifische CCT — was „genau 3800 K“ wirklich kostet",
+      "fr": "CCT sur mesure : ce que coûte « exactement 3800 K »",
+      "ja": "色温度の特注 — 「ちょうど 3800 K」の代償",
+      "ko": "맞춤 CCT — '정확히 3800 K'의 실제 비용"
+    },
+    "standfirst": {
+      "en": "A standard bin is picked from a shelf; a custom CCT is a production run of phosphor. Between those two words sit a sample, a lead time, a minimum and a colour that only holds if you keep buying it.",
+      "zh": "标准色温是从货架上挑一档；定制色温是为一支荧光胶开一次产。这两个词之间隔着打样、交期、起订量，以及一个「只有你持续下单才守得住」的颜色。",
+      "ar": "الفئة القياسية تُنتقى من الرف، وأما حرارة اللون المخصصة فهي دفعة إنتاج من الفوسفور. بين الكلمتين عيّنة ومهلة وحد أدنى ولون لا يثبت إلا إن واصلت الشراء.",
+      "es": "Un bin estándar se elige del estante; una CCT a medida es una corrida de fósforo. Entre esas dos palabras hay una muestra, un plazo, un mínimo y un color que solo se sostiene si sigues comprando.",
+      "ru": "Стандартный бин берут с полки; заказная CCT — это производственный прогон люминофора. Между этими словами лежат образец, срок, минимум и цвет, который держится, только если вы покупаете его дальше.",
+      "de": "Ein Standard-Bin wird aus dem Regal gewählt; eine kundenspezifische CCT ist ein Fertigungslauf des Leuchtstoffs. Zwischen beiden Wörtern liegen ein Muster, eine Lieferzeit, ein Minimum und eine Farbe, die nur hält, wenn Sie weiter kaufen.",
+      "fr": "Un bin standard se prend en rayon ; une CCT sur mesure est une série de phosphore. Entre les deux mots : un échantillon, un délai, un minimum et une couleur qui ne tient que si vous continuez d’acheter.",
+      "ja": "標準ビンは棚から選ぶもの、特注色温度は蛍光体の生産ロットです。その 2 語の間には、サンプル、納期、最小ロット、そして買い続けて初めて保たれる色があります。",
+      "ko": "표준 빈은 진열대에서 고르는 것이고, 맞춤 CCT는 형광체 생산 로트입니다. 그 두 단어 사이에는 샘플, 납기, 최소 수량, 그리고 계속 사야만 유지되는 색이 있습니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Picking a bin and blending a phosphor are not the same request",
+          "zh": "「挑一档」和「调一支胶」不是同一件事",
+          "ar": "اختيار فئة وخلط فوسفور ليسا الطلب نفسه",
+          "es": "Elegir un bin y mezclar un fósforo no son la misma petición",
+          "ru": "Выбрать бин и смешать люминофор — разные заказы",
+          "de": "Ein Bin wählen und einen Leuchtstoff mischen sind zwei Anfragen",
+          "fr": "Choisir un bin et formuler un phosphore, deux demandes",
+          "ja": "ビンを選ぶことと蛍光体を調合することは別の依頼",
+          "ko": "빈을 고르는 것과 형광체를 배합하는 것은 다른 요청"
+        },
+        "p": {
+          "en": "Most projects that ask for 3800 K are served by a 4000 K bin and a diffuser, or by a 3500 K bin and a brighter layout. The bins that exist are 2800–3200, 4000–4500, 6000–6500 and above 10000 K. Ask for a CCT between those and the answer is either a blend — two phosphor loads mixed to land between bins, with a wider MacAdam spread — or a new phosphor run. The first is a selection; the second is a project.",
+          "zh": "多数提「3800 K」的项目，其实用 4000 K 的档配一块合适的扩散板，或者 3500 K 的档把排布做亮一点，就落地了。现成的档是 2800–3200、4000–4500、6000–6500 和 10000 K 以上。要一个夹在中间的色温，答案只有两种：混档——两份荧光胶配着落到两档之间，MacAdam 跨度更宽；或者为一支新胶开产。前者是选型，后者是项目。",
+          "ar": "أكثر المشاريع التي تطلب 3800 كلفن تُخدم بفئة 4000 كلفن وناشر، أو بفئة 3500 كلفن وتخطيط أسطع. الفئات الموجودة هي من 2800 إلى 3200 ومن 4000 إلى 4500 ومن 6000 إلى 6500 وفوق 10000 كلفن. وطلب قيمة بينها جوابه إما خلط — حِملان من الفوسفور ليقعا بين الفئتين بانتشار MacAdam أوسع — أو دفعة فوسفور جديدة. الأول اختيار والثاني مشروع.",
+          "es": "La mayoría de los proyectos que piden 3800 K se resuelven con un bin de 4000 K y un difusor, o con 3500 K y un layout más brillante. Los bins que existen son 2800–3200, 4000–4500, 6000–6500 y por encima de 10000 K. Pedir una CCT intermedia deja dos respuestas: una mezcla —dos cargas de fósforo para caer entre bins, con dispersión MacAdam más amplia— o una corrida nueva. Lo primero es selección; lo segundo, un proyecto.",
+          "ru": "Большинство проектов с запросом 3800 K закрываются бином 4000 K и рассеивателем или бином 3500 K с более яркой раскладкой. Существующие бины: 2800–3200, 4000–4500, 6000–6500 и выше 10000 K. Запрос между ними даёт два ответа: смесь — две навески люминофора, попадающие между бинами, с более широким MacAdam, — либо новый прогон люминофора. Первое — подбор, второе — проект.",
+          "de": "Die meisten Projekte mit 3800 K werden mit einem 4000-K-Bin und einem Diffusor bedient, oder mit 3500 K und einem helleren Layout. Es gibt die Bins 2800–3200, 4000–4500, 6000–6500 und über 10000 K. Wer dazwischen fragt, bekommt entweder eine Mischung — zwei Leuchtstoffchargen, die zwischen den Bins landen, mit weiterem MacAdam — oder einen neuen Leuchtstofflauf. Das erste ist Auswahl, das zweite ein Projekt.",
+          "fr": "La plupart des projets qui demandent 3800 K se règlent avec un bin 4000 K et un diffuseur, ou 3500 K et une implantation plus lumineuse. Les bins existants sont 2800–3200, 4000–4500, 6000–6500 et au-delà de 10000 K. Demander une CCT intermédiaire laisse deux réponses : un mélange — deux doses de phosphore pour tomber entre les bins, avec un MacAdam plus large — ou une nouvelle série. La première est un choix, la seconde un projet.",
+          "ja": "3800 K を求める案件の多くは、4000 K のビンと拡散板、または 3500 K と明るめの配置で収まります。存在するビンは 2800〜3200、4000〜4500、6000〜6500、10000 K 超です。その間を求めると答えは 2 つ。混合——2 つの蛍光体量を合わせてビン間に落とす、MacAdam は広がる——か、新規の蛍光体ロットか。前者は選定、後者はプロジェクトです。",
+          "ko": "3800 K를 요구하는 프로젝트 대부분은 4000 K 빈과 확산판, 또는 3500 K와 더 밝은 배치로 해결됩니다. 존재하는 빈은 2800~3200, 4000~4500, 6000~6500, 10000 K 초과입니다. 그 사이를 요구하면 답은 둘입니다. 혼합 — 두 형광체량을 맞춰 빈 사이에 떨어뜨리되 MacAdam은 넓어짐 — 또는 새 형광체 로트. 전자는 선택, 후자는 프로젝트입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "What a run adds: sample, minimum, and an extra step",
+          "zh": "开一次产要加什么：打样、起订、多一道工序",
+          "ar": "ماذا تضيف الدفعة: عيّنة وحد أدنى وخطوة إضافية",
+          "es": "Lo que añade una corrida: muestra, mínimo y un paso extra",
+          "ru": "Что добавляет прогон: образец, минимум и лишний шаг",
+          "de": "Was ein Lauf hinzufügt: Muster, Minimum, ein Extraschritt",
+          "fr": "Ce qu’ajoute une série : échantillon, minimum, étape en plus",
+          "ja": "ロットが加えるもの：サンプル、最小数、追加工程",
+          "ko": "로트가 더하는 것: 샘플, 최소 수량, 추가 공정"
+        },
+        "p": {
+          "en": "A custom run starts with a phosphor sample you approve on a real acrylic face, not on a white card. Then the run itself: the minimum follows the batch size of that model, so it is quoted per model rather than as a number you can plan around, and the lead time grows by the sampling and the re-test. What does not change is the physics — the same die at the same current gives the same flux, whatever the CCT label says.",
+          "zh": "定制从一支荧光胶的样开始，而且要在真亚克力面板上确认，不是在白卡纸上。然后是那一批：起订量跟着这个型号的批量走，所以只能按型号报，不是一个你能拿去排计划的数字；交期会因为打样和复测往后延。不变的只有物理——同一颗灯珠、同一电流，光通就那么多，色温标签写什么都不改变它。",
+          "ar": "تبدأ الدفعة المخصصة بعيّنة فوسفور تعتمدها على وجه أكريليك حقيقي لا على بطاقة بيضاء. ثم الدفعة: الحد الأدنى يتبع حجم دفعة ذلك الطراز، فيُسعَّر لكل طراز لا كرقم تخطط عليه، والمهلة تطول بمقدار العيّنة وإعادة الاختبار. وما لا يتغير هو الفيزياء — الشريحة نفسها بالتيار نفسه تعطي التدفق نفسه أيا كان وسم الحرارة.",
+          "es": "Una corrida a medida empieza con una muestra de fósforo que se aprueba sobre una cara de acrílico real, no sobre una tarjeta blanca. Luego la corrida: el mínimo sigue el tamaño de lote de ese modelo, así que se cotiza por modelo y no como un número para planificar, y el plazo crece por el muestreo y el reensayo. Lo que no cambia es la física: el mismo diodo a la misma corriente da el mismo flujo, diga lo que diga la etiqueta de CCT.",
+          "ru": "Заказной прогон начинается с образца люминофора, который вы утверждаете на реальном акриловом лице, а не на белой карточке. Дальше сам прогон: минимум следует размеру партии этой модели, поэтому он считается по модели, а не как число для планирования, а срок растёт на отбор образца и повторный тест. Не меняется физика: тот же кристалл при том же токе даёт тот же поток, что бы ни было на этикетке CCT.",
+          "de": "Ein kundenspezifischer Lauf beginnt mit einem Leuchtstoffmuster, das Sie auf einer echten Acrylfläche freigeben, nicht auf einer weißen Karte. Dann der Lauf: Das Minimum folgt der Chargengröße des Modells, wird also je Modell angeboten und nicht als planbare Zahl, und die Lieferzeit wächst um Musterung und Nachprüfung. Unverändert bleibt die Physik: derselbe Chip bei demselben Strom liefert denselben Fluss, egal was auf dem CCT-Etikett steht.",
+          "fr": "Une série sur mesure commence par un échantillon de phosphore validé sur une vraie face acrylique, pas sur une carte blanche. Puis la série : le minimum suit la taille de lot de ce modèle, donc il se chiffre par modèle et non comme un nombre pour planifier, et le délai s’allonge de l’échantillonnage et du re-test. Ce qui ne change pas, c’est la physique : même diode au même courant, même flux, quel que soit le libellé CCT.",
+          "ja": "特注は蛍光体のサンプルから始まり、白いカードではなく実アクリル面で承認します。次にロット。最小数はその型番のロットサイズに従うため型番ごとの見積になり、計画に使える数字ではありません。納期はサンプルと再試験の分だけ延びます。変わらないのは物理で、同じダイオード・同じ電流なら光束は同じ、CCT 表示が何であれ変わりません。",
+          "ko": "맞춤은 형광체 샘플에서 시작하며 흰 카드가 아니라 실제 아크릴 면에서 승인합니다. 다음은 로트입니다. 최소 수량은 해당 모델의 로트 크기를 따르므로 모델별 견적이며 계획에 쓸 숫자가 아니고, 납기는 샘플과 재시험만큼 늘어납니다. 변하지 않는 것은 물리입니다. 같은 다이오드, 같은 전류면 광속은 같고 CCT 표기가 무엇이든 바뀌지 않습니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The colour is only stable if the bin stays open",
+          "zh": "这个颜色只有「档一直开着」才稳",
+          "ar": "اللون يثبت فقط إن بقيت الفئة مفتوحة",
+          "es": "El color solo es estable si el bin sigue abierto",
+          "ru": "Цвет стабилен, только если бин держат открытым",
+          "de": "Die Farbe bleibt nur stabil, wenn der Bin offen bleibt",
+          "fr": "La couleur ne tient que si le bin reste ouvert",
+          "ja": "色が安定するのはビンが開いている間だけ",
+          "ko": "색은 빈이 열려 있는 동안만 안정적이다"
+        },
+        "p": {
+          "en": "Between two blends of the same nominal CCT there is usually a visible step, and between two years of production there is another one. A custom CCT is therefore a relationship, not a purchase order: someone has to keep that phosphor load, that bin, that test record. If you plan to buy once and reorder in three years, take a standard bin and keep spares instead — you will have a colour you can match rather than one you have to recreate.",
+          "zh": "同一标称色温的两次混档之间，通常有一眼能看出的台阶；隔两年的两批之间，还有一级。所以定制色温其实是一段关系，不是一张订单：得有人一直留着那支配方、那个档、那份测试记录。如果你打算只买一次、三年后再补，那就选标准档、多备库存——你要的是一个配得上的颜色，而不是一个得重新做出来的颜色。",
+          "ar": "بين خلطتين لنفس الحرارة الاسمية عادةً خطوة مرئية، وبين سنتين من الإنتاج خطوة أخرى. لذا حرارة اللون المخصصة علاقة لا أمر شراء: على أحد أن يحتفظ بتلك الخلطة وتلك الفئة وسجل الاختبار. وإن كنت تنوي الشراء مرة وإعادة الطلب بعد ثلاث سنوات، فخذ فئة قياسية واحتفظ باحتياطي — سيكون لديك لون يُطابَق لا لون يُعاد صنعه.",
+          "es": "Entre dos mezclas de la misma CCT nominal suele haber un escalón visible, y entre dos años de producción, otro. Una CCT a medida es por tanto una relación, no una orden de compra: alguien tiene que conservar esa carga, ese bin y ese registro. Si piensa comprar una vez y reponer en tres años, tome un bin estándar y guarde repuesto: tendrá un color al que igualarse, no uno que recrear.",
+          "ru": "Между двумя смесями одной номинальной CCT обычно видна ступень, а между двумя годами выпуска — ещё одна. Поэтому заказная CCT — это отношения, а не заказ: кто-то должен держать ту навеску, тот бин и тот протокол. Если вы планируете купить раз и повторить через три года, берите стандартный бин и запас — у вас будет цвет, к которому можно подобраться, а не который надо воссоздавать.",
+          "de": "Zwischen zwei Mischungen derselben Nenn-CCT liegt meist eine sichtbare Stufe, zwischen zwei Produktionsjahren eine weitere. Eine kundenspezifische CCT ist deshalb eine Beziehung, keine Bestellung: Jemand muss diese Charge, diesen Bin und diesen Prüfbericht halten. Wer einmal kauft und in drei Jahren nachbestellt, nimmt besser einen Standard-Bin plus Reserve — dann hat er eine Farbe, an die man anschließen kann, statt eine, die neu erfunden werden muss.",
+          "fr": "Entre deux mélanges de même CCT nominale, il y a en général une marche visible, et entre deux années de production, une autre. Une CCT sur mesure est donc une relation, pas une commande : quelqu’un doit garder cette dose, ce bin, ce rapport. Si vous comptez acheter une fois et recommander dans trois ans, prenez un bin standard et du stock : vous aurez une couleur à laquelle se raccorder, pas une couleur à recréer.",
+          "ja": "同じ公称 CCT の 2 つの混合の間には通常はっきりした段差があり、2 年離れたロットの間にもう一段あります。だから特注色温度は発注ではなく関係です。誰かがその蛍光体量、そのビン、その試験記録を保持し続ける必要があります。一度だけ買って 3 年後に追加するなら、標準ビンと予備在庫を選ぶべきです。合わせられる色が手に入り、作り直す色を追わずに済みます。",
+          "ko": "같은 공칭 CCT의 두 혼합 사이에는 보통 눈에 보이는 단차가 있고, 2년 떨어진 로트 사이에는 또 하나가 있습니다. 그래서 맞춤 CCT는 발주가 아니라 관계입니다. 누군가 그 형광체량, 그 빈, 그 시험 기록을 계속 유지해야 합니다. 한 번 사고 3년 뒤 추가할 계획이라면 표준 빈과 예비 재고를 택하십시오. 맞출 수 있는 색을 갖게 되고, 다시 만들어야 하는 색을 쫓지 않게 됩니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The face moves the colour more than the label does",
+          "zh": "面板对颜色的影响比标签更大",
+          "ar": "الوجه يغيّر اللون أكثر من الوسم",
+          "es": "La cara mueve el color más que la etiqueta",
+          "ru": "Лицо двигает цвет сильнее этикетки",
+          "de": "Die Fläche verschiebt die Farbe stärker als das Etikett",
+          "fr": "La face décale la couleur plus que l’étiquette",
+          "ja": "色を動かすのは表示より面板",
+          "ko": "색을 움직이는 것은 라벨보다 면이다"
+        },
+        "p": {
+          "en": "A 3 mm opal acrylic with a UV stabiliser can shift the delivered CCT by a few hundred kelvin and pull CRI down a point or two; a tinted face shifts it much further. So the argument about 3700 or 3900 K is often settled by the face, not the bin. Approve the sample through the actual acrylic, at the actual depth, and measure the lit face — that is the colour your customer will see, and the only one worth specifying.",
+          "zh": "3 mm 乳白亚克力带抗 UV 层，能把到手的色温挪几百开尔文、把 CRI 拉低一两点；带色面板挪得更多。所以争 3700 还是 3900 K，往往是被面板决定的，不是被档位决定的。样品要透过真亚克力、在真实深度下去确认，并且量「亮着的那个面」——那才是客户看到的颜色，也是唯一值得写进规格的颜色。",
+          "ar": "أكريليك حليبي 3 مم بمثبت UV قد يزيح الحرارة المسلَّمة بمئات الكلفن وينزل CRI نقطة أو نقطتين؛ والوجه الملوّن يزيح أكثر. لذا الجدل بين 3700 و3900 كلفن يحسمه الوجه غالبًا لا الفئة. اعتمد العيّنة عبر الأكريليك الفعلي وبالعمق الفعلي، وقس الوجه المضاء — فهو اللون الذي يراه عميلك، والوحيد الجدير بالتحديد.",
+          "es": "Un acrílico opal de 3 mm con estabilizador UV puede desplazar la CCT entregada varios cientos de kelvin y bajar el CRI uno o dos puntos; una cara tintada lo mueve mucho más. Así que la discusión entre 3700 y 3900 K suele resolverla la cara, no el bin. Apruebe la muestra a través del acrílico real, a la profundidad real, y mida la cara encendida: ese es el color que verá su cliente y el único que vale especificar.",
+          "ru": "Опаловый акрил 3 мм со UV-стабилизатором сдвигает выдаваемую CCT на несколько сотен кельвинов и роняет CRI на пункт-два; тонированное лицо двигает сильнее. Поэтому спор 3700 или 3900 K часто решает лицо, а не бин. Утверждайте образец через реальный акрил, на реальной глубине, и мерьте светящееся лицо — это цвет, который увидит заказчик, и единственный, который стоит прописывать.",
+          "de": "3 mm Opalacryl mit UV-Stabilisator verschiebt die gelieferte CCT um einige hundert Kelvin und drückt den CRI um ein bis zwei Punkte; eine getönte Fläche verschiebt deutlich mehr. Der Streit um 3700 oder 3900 K wird also oft von der Fläche entschieden, nicht vom Bin. Geben Sie das Muster durch das echte Acryl, in der echten Tiefe frei, und messen Sie die leuchtende Fläche — das ist die Farbe, die Ihr Kunde sieht, und die einzige, die man spezifiziert.",
+          "fr": "Un acrylique opalin de 3 mm avec stabilisant UV peut décaler la CCT livrée de quelques centaines de kelvins et faire perdre un ou deux points de CRI ; une face teintée décale bien plus. Le débat entre 3700 et 3900 K se tranche donc souvent par la face, pas par le bin. Validez l’échantillon à travers l’acrylique réel, à la profondeur réelle, et mesurez la face allumée : c’est la couleur que verra votre client, la seule qui vaille d’être spécifiée.",
+          "ja": "UV 安定剤入り 3 mm 乳白アクリルは、届く CCT を数百 K ずらし、CRI を 1〜2 落とします。着色面板ならさらに動きます。3700 K か 3900 K かの議論は、ビンではなく面板で決まることが多いのです。実アクリル、実深度でサンプルを承認し、点灯した面を測ってください。それが顧客の見る色で、仕様に書く価値のある唯一の色です。",
+          "ko": "UV 안정제가 든 3 mm 유백 아크릴은 전달 CCT를 수백 K 옮기고 CRI를 1~2 떨어뜨립니다. 착색 면은 더 많이 움직입니다. 3700 K냐 3900 K냐는 논쟁은 빈이 아니라 면이 결정하는 경우가 많습니다. 실제 아크릴, 실제 깊이로 샘플을 승인하고 켜진 면을 측정하십시오. 그것이 고객이 보는 색이며 사양에 쓸 유일한 값입니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "Standard",
+        "text": {
+          "en": "2800–3200 / 4000–4500 / 6000–6500 / above 10000 K, off the shelf",
+          "zh": "2800–3200 / 4000–4500 / 6000–6500 / 10000 K 以上，现货档",
+          "ar": "من 2800 إلى 3200 / من 4000 إلى 4500 / من 6000 إلى 6500 / فوق 10000 كلفن، جاهزة",
+          "es": "2800–3200 / 4000–4500 / 6000–6500 / más de 10000 K, de estante",
+          "ru": "2800–3200 / 4000–4500 / 6000–6500 / выше 10000 K, со склада",
+          "de": "2800–3200 / 4000–4500 / 6000–6500 / über 10000 K, ab Lager",
+          "fr": "2800–3200 / 4000–4500 / 6000–6500 / plus de 10000 K, en stock",
+          "ja": "2800〜3200 / 4000〜4500 / 6000〜6500 / 10000 K 超、在庫品",
+          "ko": "2800~3200 / 4000~4500 / 6000~6500 / 10000 K 초과, 재고품"
+        }
+      },
+      {
+        "code": "Blend",
+        "text": {
+          "en": "two phosphor loads between bins; wider MacAdam, usually visible next to a pure bin",
+          "zh": "两份荧光胶落在两档之间；MacAdam 更宽，和纯档并排通常看得出",
+          "ar": "حِملان بين الفئتين؛ MacAdam أوسع ويظهر عادةً بجانب فئة نقية",
+          "es": "dos cargas entre bins; MacAdam más amplio, visible junto a un bin puro",
+          "ru": "две навески между бинами; шире MacAdam, рядом с чистым бином обычно видно",
+          "de": "zwei Chargen zwischen Bins; weiteres MacAdam, neben reinem Bin meist sichtbar",
+          "fr": "deux doses entre bins ; MacAdam plus large, visible à côté d’un bin pur",
+          "ja": "2 つの蛍光体量でビン間。MacAdam は広く、純ビンの隣で分かることが多い",
+          "ko": "두 형광체량으로 빈 사이. MacAdam이 넓어 순수 빈 옆에서 보통 보인다"
+        }
+      },
+      {
+        "code": "Run",
+        "text": {
+          "en": "a real production batch: sample approval, minimum per model, longer lead time",
+          "zh": "真开一批：要过样、起订按型号、交期更长",
+          "ar": "دفعة إنتاج حقيقية: اعتماد عيّنة وحد أدنى لكل طراز ومهلة أطول",
+          "es": "un lote real: aprobación de muestra, mínimo por modelo, plazo mayor",
+          "ru": "настоящая партия: утверждение образца, минимум по модели, дольше срок",
+          "de": "eine echte Charge: Musterfreigabe, Minimum je Modell, längere Lieferzeit",
+          "fr": "une vraie série : validation d’échantillon, minimum par modèle, délai plus long",
+          "ja": "実際の生産ロット。サンプル承認、型番ごとの最小数、納期延長",
+          "ko": "실제 생산 로트. 샘플 승인, 모델별 최소 수량, 긴 납기"
+        }
+      },
+      {
+        "code": "Face",
+        "text": {
+          "en": "opal acrylic moves the delivered CCT by hundreds of kelvin; measure lit, not bare",
+          "zh": "乳白亚克力能挪几百 K；要量亮着的面，不量裸板",
+          "ar": "الأكريليك الحليبي يزيح الحرارة بمئات الكلفن؛ قِس مضاءً لا مجردًا",
+          "es": "el acrílico opal mueve cientos de kelvin; mida encendido, no desnudo",
+          "ru": "опаловый акрил сдвигает CCT на сотни кельвинов; мерьте в сборе, не голым",
+          "de": "Opalacryl verschiebt die CCT um hunderte Kelvin; leuchtend messen, nicht nackt",
+          "fr": "l’acrylique opalin décale de centaines de kelvins ; mesurer allumé, pas nu",
+          "ja": "乳白アクリルで数百 K 動く。裸ではなく点灯状態で測る",
+          "ko": "유백 아크릴이 수백 K 옮긴다. 맨 상태가 아니라 켜진 상태로 측정"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can you make exactly 3000 K?",
+          "zh": "能做成正好 3000 K 吗？",
+          "ar": "هل تصنعون 3000 كلفن بالضبط؟",
+          "es": "¿Se puede hacer exactamente 3000 K?",
+          "ru": "Можно сделать ровно 3000 K?",
+          "de": "Geht genau 3000 K?",
+          "fr": "Peut-on faire exactement 3000 K ?",
+          "ja": "ちょうど 3000 K は作れますか？",
+          "ko": "정확히 3000 K로 만들 수 있나요?"
+        },
+        "a": {
+          "en": "3000 K sits inside the 2800–3200 K bin, so it is a selection rather than a custom run — with the caveat that any single module in that bin may read 2950 or 3100. If you need a tighter number, that is a narrower bin, and it is quoted as one, not as a colour name.",
+          "zh": "3000 K 落在 2800–3200 这一档里，所以是选型，不用开产——前提是你要接受这一档里任一颗可能读 2950 或 3100。如果需要更窄的数，那是「窄档」，要按窄档报价，不是一个色温名字。",
+          "ar": "3000 كلفن داخل فئة من 2800 إلى 3200، فهي اختيار لا دفعة مخصصة — بشرط أن أي وحدة في الفئة قد تقرأ 2950 أو 3100. وإن أردت رقمًا أضيق فتلك فئة أضيق، وتُسعَّر كذلك لا كاسم لون.",
+          "es": "3000 K cae dentro del bin 2800–3200, así que es selección y no corrida: con la salvedad de que cualquier módulo de ese bin puede leer 2950 o 3100. Si necesita un número más estrecho, es un bin más estrecho, y se cotiza como tal, no como un nombre de color.",
+          "ru": "3000 K лежит внутри бина 2800–3200, значит это подбор, а не прогон — с оговоркой, что любой модуль из этого бина может показать 2950 или 3100. Нужно уже — это более узкий бин, и считается он как бин, а не как название цвета.",
+          "de": "3000 K liegt im Bin 2800–3200, also Auswahl statt Lauf — mit der Einschränkung, dass jedes Modul daraus 2950 oder 3100 zeigen kann. Brauchen Sie enger, ist das ein engerer Bin, und der wird als Bin angeboten, nicht als Farbname.",
+          "fr": "3000 K tombe dans le bin 2800–3200 : c’est une sélection, pas une série — étant entendu qu’un module de ce bin peut lire 2950 ou 3100. S’il faut plus serré, c’est un bin plus étroit, et cela se chiffre comme tel, pas comme un nom de couleur.",
+          "ja": "3000 K は 2800〜3200 のビン内なので選定であり特注ロットではありません。ただしそのビンの個体は 2950 や 3100 を示すことがあります。もっと狭い数値が必要なら狭ビンで、色名ではなくビンとして見積します。",
+          "ko": "3000 K는 2800~3200 빈 안에 있어 선정이지 맞춤 로트가 아닙니다. 다만 그 빈의 개체는 2950이나 3100으로 읽힐 수 있습니다. 더 좁은 값이 필요하면 좁은 빈이며 색 이름이 아니라 빈으로 견적합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Does the diffuser change the colour?",
+          "zh": "扩散板会改变颜色吗？",
+          "ar": "هل يغيّر الناشر اللون؟",
+          "es": "¿El difusor cambia el color?",
+          "ru": "Рассеиватель меняет цвет?",
+          "de": "Verändert der Diffusor die Farbe?",
+          "fr": "Le diffuseur change-t-il la couleur ?",
+          "ja": "拡散板で色は変わりますか？",
+          "ko": "확산판이 색을 바꾸나요?"
+        },
+        "a": {
+          "en": "Yes, and usually more than a bin step does. Opal acrylic with UV stabiliser absorbs a little more blue, so the face reads warmer than the bare module; a tinted or printed face moves further. This is why the sample is approved lit, through the face, at the real depth — and why two suppliers quoting the same CCT can still deliver different walls.",
+          "zh": "会，而且通常比一个档位的跨度还大。带抗 UV 的乳白亚克力多吸收一点蓝，所以亮着的面比裸模组偏暖；带色或印刷的面挪得更多。这就是样品必须「透过面板、在真实深度下、点亮确认」的原因，也是两家供应商报同一个色温、上墙却不一样的原因。",
+          "ar": "نعم، وعادةً أكثر من خطوة فئة. الأكريليك الحليبي بمثبت UV يمتص أزرق أكثر قليلًا فيقرأ الوجه أدفأ من الوحدة المجردة؛ والوجه الملوّن أو المطبوع يزيح أكثر. لهذا تُعتمد العيّنة مضاءة وعبر الوجه وبالعمق الحقيقي، ولهذا قد يسلّم مورّدان بنفس الحرارة جدارين مختلفين.",
+          "es": "Sí, y normalmente más que un escalón de bin. El acrílico opal con estabilizador UV absorbe algo más de azul, así que la cara se lee más cálida que el módulo desnudo; una cara tintada o impresa se mueve más. Por eso la muestra se aprueba encendida, a través de la cara y a la profundidad real, y por eso dos proveedores con la misma CCT entregan muros distintos.",
+          "ru": "Да, и обычно сильнее, чем шаг бина. Опаловый акрил с UV-стабилизатором чуть больше поглощает синий, поэтому лицо читается теплее голого модуля; тонированное или печатное лицо двигает дальше. Поэтому образец утверждают включённым, через лицо и на реальной глубине, и поэтому два поставщика с одной CCT дают разные стены.",
+          "de": "Ja, meist stärker als eine Bin-Stufe. Opalacryl mit UV-Stabilisator schluckt etwas mehr Blau, die Fläche liest sich wärmer als das nackte Modul; getönt oder bedruckt verschiebt weiter. Deshalb wird das Muster leuchtend, durch die Fläche und in echter Tiefe freigegeben — und deshalb liefern zwei Lieferanten mit derselben CCT verschiedene Wände.",
+          "fr": "Oui, et souvent plus qu’une marche de bin. L’acrylique opalin avec stabilisant UV absorbe un peu plus de bleu : la face paraît plus chaude que le module nu ; une face teintée ou imprimée décale davantage. C’est pourquoi l’échantillon se valide allumé, à travers la face et à la profondeur réelle, et pourquoi deux fournisseurs à CCT identique livrent des murs différents.",
+          "ja": "はい。多くの場合ビンの 1 段より大きく動きます。UV 安定剤入り乳白アクリルは青を少し多く吸うので、面は裸のモジュールより暖かく見えます。着色や印刷のある面はさらに動きます。だからサンプルは点灯・面板越し・実深度で承認するのですし、同じ CCT を名乗る 2 社が違う壁になるのです。",
+          "ko": "네, 보통 빈 한 단보다 더 큽니다. UV 안정제가 든 유백 아크릴은 파랑을 조금 더 흡수해 면이 맨 모듈보다 따뜻하게 보입니다. 착색이나 인쇄 면은 더 움직입니다. 그래서 샘플을 켜진 상태로, 면을 통해, 실제 깊이에서 승인하며, 같은 CCT를 말하는 두 공급사가 다른 벽을 만드는 것입니다."
+        }
+      },
+      {
+        "q": {
+          "en": "How many spares should a custom job keep?",
+          "zh": "定制单要备多少库存？",
+          "ar": "كم احتياطيًا تحتفظ به الدفعة المخصصة؟",
+          "es": "¿Cuánto repuesto debe guardar un trabajo a medida?",
+          "ru": "Сколько запаса держать по заказной партии?",
+          "de": "Wie viel Reserve für einen Sonderlauf?",
+          "fr": "Combien de réserve pour une commande sur mesure ?",
+          "ja": "特注案件の予備はどれくらい？",
+          "ko": "맞춤 건은 예비를 얼마나 두나요?"
+        },
+        "a": {
+          "en": "Enough to replace the worst single face plus a few, kept in the same carton with the date and the bin written on it. On a shopfront that is often 5 to 10%; on a facade with many small runs, count the strings, not the percentage. The spare is what turns a custom colour from a one-off into something you can maintain.",
+          "zh": "够换掉最坏的一张面、再多几颗，装在同一只箱子里，箱上写清日期和档号。店招通常 5% 到 10%；一面有很多小段的外墙，按串数算，不按比例算。正是这点备货，把「一次性的定制色」变成「能维护的颜色」。",
+          "ar": "ما يكفي لاستبدال أسوأ وجه واحد وزيادة، في الكرتون نفسه مع التاريخ والفئة. على واجهة متجر غالبًا من 5 إلى 10%؛ وعلى واجهة بأجزاء صغيرة كثيرة عُدّ السلاسل لا النسبة. هذا الاحتياطي هو ما يحوّل اللون المخصص من مرة واحدة إلى شيء يمكن صيانته.",
+          "es": "Lo suficiente para reponer la peor cara más unas pocas, en la misma caja con fecha y bin escritos. En un frente comercial suele ser 5 a 10%; en una fachada con muchos tramos pequeños, cuente cadenas, no porcentaje. Ese repuesto convierte un color a medida en algo mantenible.",
+          "ru": "Достаточно, чтобы заменить худшее лицо и ещё немного, в той же коробке с датой и бином. Для витрины это обычно 5–10%; для фасада из многих мелких участков считайте цепочки, а не процент. Именно запас превращает заказной цвет из разового в обслуживаемый.",
+          "de": "Genug, um die schlechteste Fläche plus ein paar zu ersetzen, im selben Karton mit Datum und Bin. An einer Ladenfront sind das oft 5 bis 10%; an einer Fassade mit vielen kleinen Läufen zählen Sie Stränge, nicht Prozent. Diese Reserve macht aus einer Sonderfarbe etwas Wartbares.",
+          "fr": "De quoi remplacer la pire face plus quelques-uns, dans le même carton avec la date et le bin. Sur une devanture, souvent 5 à 10% ; sur une façade à nombreux petits tronçons, comptez les chaînes, pas le pourcentage. C’est cette réserve qui rend une couleur sur mesure maintenable.",
+          "ja": "最悪の 1 面を交換でき、少し余る量を、日付とビンを書いた同じ箱で保管します。店頭なら 5〜10% が目安。小さな区間が多いファサードなら割合ではなく列数で数えます。この予備が、特注色を「一度きり」から「維持できる色」に変えます。",
+          "ko": "최악의 한 면을 교체하고 조금 남을 만큼을 같은 상자에 날짜와 빈을 적어 보관합니다. 점포 전면이면 보통 5~10%, 작은 구간이 많은 파사드면 비율이 아니라 스트링 수로 셉니다. 이 예비가 맞춤 색을 일회성에서 유지 가능한 것으로 바꿉니다."
+        }
+      }
+    ]
   }
 ]
