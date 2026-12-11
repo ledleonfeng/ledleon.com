@@ -15,6 +15,6 @@ $body = @{
 } | ConvertTo-Json -Depth 4 -Compress
 $client = [System.Net.Http.HttpClient]::new()
 $client.DefaultRequestHeaders.Add('User-Agent', $ua)
-$content = [System.Net.Http.StringContent]::new($body, [System.Text.Encoding]::UTF8, 'application/json; charset=utf-8')
+$content = [System.Net.Http.StringContent]::new($body, [System.Text.Encoding]::UTF8, 'application/json')
 $resp = $client.PostAsync('https://api.indexnow.org/indexnow', $content).Result
 Write-Host "indexnow status: $([int]$resp.StatusCode) $($resp.ReasonPhrase)"
