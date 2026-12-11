@@ -1,0 +1,312 @@
+---
+import { getCollection } from 'astro:content';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { at } from '../../i18n/article';
+import { rz } from '../../i18n/resources';
+import { t } from '../../i18n/ui';
+import { SITE } from '../../lib/seo';
+
+interface Props {
+  lang: Lang;
+  article: {
+    id: string;
+    order: number;
+    date: string;
+    reading: number;
+    series: string[];
+    title: Record<string, string>;
+    standfirst: Record<string, string>;
+    sections: { h: Record<string, string>; p: Record<string, string> }[];
+    ratings: { code: string; text: Record<string, string> }[];
+    faq: { q: Record<string, string>; a: Record<string, string> }[];
+  };
+}
+const { lang, article } = Astro.props;
+
+const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en ?? '') : '');
+
+const seriesAll = await getCollection('series');
+const related = article.series
+  .map((id) => seriesAll.find((s) => s.id === id))
+  .filter((s): s is NonNullable<typeof s> => Boolean(s))
+  .map((s) => ({
+    id: s.id,
+    name: pick(s.data.name),
+    tagline: pick(s.data.tagline),
+    href: localizePath(`/products/${s.id}/`, lang),
+  }));
+
+const home = localizePath('/', lang);
+const resHref = localizePath('/resources/', lang);
+const dateText = new Intl.DateTimeFormat(
+  lang === 'ar' ? 'ar-EG-u-nu-latn' : { en: 'en-GB', zh: 'zh-CN', es: 'es-ES', ru: 'ru-RU', de: 'de-DE', fr: 'fr-FR', ja: 'ja-JP', ko: 'ko-KR' }[lang] ?? 'en-GB',
+  { year: 'numeric', month: 'short', day: 'numeric' }
+).format(new Date(article.date));
+
+const crumbs = [
+  { name: t(lang, 'nav.home'), url: home },
+  { name: at(lang, 'art.crumbs'), url: resHref },
+  { name: pick(article.title), url: localizePath(`/resources/${article.id}/`, lang) },
+];
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'TechArticle',
+  inLanguage: lang,
+  headline: pick(article.title),
+  description: pick(article.standfirst),
+  datePublished: article.date,
+  dateModified: article.date,
+  mainEntityOfPage: `${SITE}${localizePath(`/resources/${article.id}/`, lang)}`,
+  author: { '@type': 'Organization', name: 'LEDLEON', url: SITE },
+  publisher: { '@type': 'Organization', name: 'LEDLEON', url: SITE },
+  about: related.map((r) => ({ '@type': 'Product', name: r.name })),
+};
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: lang,
+  mainEntity: article.faq.map((f) => ({
+    '@type': 'Question',
+    name: pick(f.q),
+    acceptedAnswer: { '@type': 'Answer', text: pick(f.a) },
+  })),
+};
+---
+
+<article class="art">
+  <header class="s-hero art-hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        {
+          crumbs.map((c, i) => (
+            <>
+              {i > 0 && <span class="sep">/</span>}
+              {i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.url}>{c.name}</a>}
+            </>
+          ))
+        }
+      </nav>
+      <p class="art-meta mono">
+        <span>{dateText}</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>{article.reading} {at(lang, 'art.min')}</span>
+      </p>
+      <h1>{pick(article.title)}</h1>
+      <p class="art-stand">{pick(article.standfirst)}</p>
+    </div>
+  </header>
+
+  <div class="wrap art-body">
+    {
+      article.sections.map((s, i) => (
+        <section class="art-sec">
+          <h2>
+            <span class="art-no mono">{String(i + 1).padStart(2, '0')}</span>
+            {pick(s.h)}
+          </h2>
+          <p>{pick(s.p)}</p>
+        </section>
+      ))
+    }
+
+    <section class="art-sec art-short">
+      <h2>{at(lang, 'art.inShort')}</h2>
+      <table class="art-table">
+        <tbody>
+          {
+            article.ratings.map((r) => (
+              <tr>
+                <th scope="row">
+                  <bdi dir="ltr">{r.code}</bdi>
+                </th>
+                <td>{pick(r.text)}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </section>
+
+    <section class="art-sec">
+      <h2>{at(lang, 'art.faq')}</h2>
+      <div class="faq art-faq">
+        {
+          article.faq.map((f) => (
+            <details>
+              <summary>{pick(f.q)}</summary>
+              <p>{pick(f.a)}</p>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="art-sec art-rel">
+      <h2>{at(lang, 'art.related')}</h2>
+      <p class="art-rel-lead">{at(lang, 'art.relatedLead')}</p>
+      <ul class="art-rel-list">
+        {
+          related.map((r) => (
+            <li>
+              <a href={r.href}>
+                <strong>{r.name}</strong>
+                <span>{r.tagline}</span>
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="art-back">
+        <a class="mono" href={resHref}>
+          <span aria-hidden="true">←</span> {at(lang, 'art.back')}
+        </a>
+      </p>
+    </section>
+  </div>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>{rz(lang, 'res.ctaTitle')}</h2>
+          <p>{rz(lang, 'res.ctaLead')}</p>
+        </div>
+        <a class="btn btn-gold" href={`${home}#rfq`}>{rz(lang, 'res.ctaBtn')} <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+</article>
+
+<script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
+<script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+
+<style>
+  .art-hero .crumbs {
+    margin-bottom: 22px;
+  }
+  .art-meta {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin: 0 0 16px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .art-meta .dot {
+    color: var(--gold);
+  }
+  .art-hero h1 {
+    max-width: 24ch;
+  }
+  .art-stand {
+    max-width: 64ch;
+    margin-top: 18px;
+    font-size: 16px;
+    line-height: 1.75;
+    color: var(--muted);
+  }
+  .art-body {
+    padding-top: 10px;
+  }
+  .art-sec {
+    max-width: 74ch;
+    padding: 30px 0;
+    border-top: 1px solid var(--line);
+  }
+  .art-sec:first-child {
+    border-top: 0;
+  }
+  .art-sec h2 {
+    display: flex;
+    gap: 14px;
+    align-items: baseline;
+    margin: 0 0 14px;
+    font-size: 21px;
+    line-height: 1.35;
+  }
+  .art-no {
+    font-size: 12px;
+    color: var(--gold);
+    flex: 0 0 auto;
+  }
+  .art-sec p {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.85;
+  }
+  .art-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .art-table th,
+  .art-table td {
+    padding: 11px 14px;
+    border-bottom: 1px solid var(--line);
+    text-align: start;
+    vertical-align: top;
+  }
+  .art-table th {
+    width: 34%;
+    font-weight: 600;
+    color: var(--gold);
+    white-space: nowrap;
+  }
+  .art-table td {
+    color: var(--muted);
+    line-height: 1.6;
+  }
+  .art-faq details {
+    border-top: 1px solid var(--line);
+  }
+  .art-faq details:first-child {
+    border-top: 0;
+  }
+  .art-rel-list {
+    display: grid;
+    gap: 10px;
+    margin: 16px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .art-rel-list a {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    padding: 14px 16px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    text-decoration: none;
+  }
+  .art-rel-list a:hover {
+    border-color: var(--gold);
+  }
+  .art-rel-list strong {
+    display: block;
+    font-size: 15px;
+    margin-bottom: 3px;
+  }
+  .art-rel-list span {
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .art-back {
+    margin-top: 20px;
+    font-size: 12.5px;
+  }
+  .art-back a {
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .art-back a:hover {
+    color: var(--gold);
+  }
+  @media (min-width: 900px) {
+    .art-rel-list {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+</style>

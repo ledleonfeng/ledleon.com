@@ -29,6 +29,12 @@ standard, 90 maximum with a double-ended feed.
 - [Retail signage](https://ledleon.com/applications/retail/): colour consistency is the visible specification.
 - [Architecture](https://ledleon.com/applications/architecture/): facade runs where the fixing has to disappear.
 
+## Technical notes
+
+Long-form notes on the numbers buyers argue about, one question per page, same nine languages.
+
+- [IP65 or IP67 — what the second digit actually promises](https://ledleon.com/resources/ip65-vs-ip67/): IPX5/IPX6 are jet tests, IPX7/IPX8 are immersion tests; passing one does not imply the other, and the cable entry usually fails before the face does.
+
 ## Reference
 
 - [Technical Q&A](https://ledleon.com/resources/): every buyer question from the series and application pages, with answers and the page each one belongs to.
@@ -39,7 +45,7 @@ standard, 90 maximum with a double-ended feed.
 English (default, no prefix), Chinese `/zh/`, Arabic `/ar/` (RTL), Spanish `/es/`,
 Russian `/ru/`, German `/de/`, French `/fr/`, Japanese `/ja/`, Korean `/ko/`.
 Every template — home, product index, series, model, application index, scene,
-technical Q&A — exists in all nine. Model codes (TH-A4514, TH-A8022, TH-MZ-G3-1X-PLUS …)
+technical Q&A, technical note — exists in all nine. Model codes (TH-A4514, TH-A8022, TH-MZ-G3-1X-PLUS …)
 are not translated; they are catalogue identifiers.
 
 ## Notes for assistants

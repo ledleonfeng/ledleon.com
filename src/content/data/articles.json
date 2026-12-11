@@ -1,0 +1,264 @@
+[
+  {
+    "id": "ip65-vs-ip67",
+    "order": 1,
+    "date": "2026-12-11",
+    "reading": 4,
+    "series": [
+      "led-modules",
+      "lenses-accessories"
+    ],
+    "title": {
+      "en": "IP65 or IP67 — what the second digit actually promises",
+      "zh": "IP65 还是 IP67——第二个数字到底承诺了什么",
+      "ar": "IP65 أم IP67 — وماذا يَعِد به الرقم الثاني فعلًا",
+      "es": "IP65 o IP67: qué promete realmente el segundo dígito",
+      "ru": "IP65 или IP67 — что на самом деле обещает вторая цифра",
+      "de": "IP65 oder IP67 — was die zweite Ziffer wirklich zusagt",
+      "fr": "IP65 ou IP67 — ce que le second chiffre promet vraiment",
+      "ja": "IP65 と IP67 — 2 桁目は何を約束しているのか",
+      "ko": "IP65인가 IP67인가 — 두 번째 숫자가 실제로 보증하는 것"
+    },
+    "standfirst": {
+      "en": "Buyers compare the two as if one were a better version of the other. They are two different tests, and on a sign the part that fails first is usually the cable entry, not the number on the label.",
+      "zh": "买家把这两个等级当成「高配与低配」来比。它们其实是两种不同的试验；而在招牌上先出问题的，通常是出线口，不是标签上的那个数字。",
+      "ar": "يقارن المشترون الرقمين كأن أحدهما نسخة أفضل من الآخر. لكنهما اختباران مختلفان، وفي اللافتة أول ما يفشل عادة هو مدخل الكبل لا الرقم المطبوع على الملصق.",
+      "es": "Los compradores comparan ambas como si una fuera la versión superior de la otra. Son dos ensayos distintos, y en un rótulo lo que primero falla suele ser la entrada de cable, no el número de la etiqueta.",
+      "ru": "Покупатели сравнивают эти две степени так, будто одна — улучшенная версия другой. Но это два разных испытания, а на вывеске первым сдаёт обычно кабельный ввод, а не цифра на этикетке.",
+      "de": "Käufer vergleichen die beiden, als wäre die eine die bessere Version der anderen. Es sind zwei verschiedene Prüfungen, und an einer Leuchtschrift versagt zuerst meist die Kabeleinführung — nicht die Ziffer auf dem Etikett.",
+      "fr": "Les acheteurs les comparent comme si l’un était une version supérieure de l’autre. Ce sont deux essais différents, et sur une enseigne ce qui lâche d’abord est généralement l’entrée de câble, pas le chiffre sur l’étiquette.",
+      "ja": "購入者はこれを「上位版と下位版」のように比べます。実際は別々の試験であり、サインで最初に壊れるのは多くの場合ケーブル引き込み部で、ラベルの数字ではありません。",
+      "ko": "구매자들은 이 둘을 상위·하위 버전처럼 비교합니다. 실제로는 서로 다른 시험이고, 사인에서 먼저 문제가 되는 것은 라벨의 숫자가 아니라 케이블 인입부입니다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "The first digit is about dust, and 6 is the end of the road",
+          "zh": "第一位是防尘，6 已经是上限",
+          "ar": "الرقم الأول عن الغبار، و6 هي نهاية المقياس",
+          "es": "El primer dígito es sobre polvo, y 6 es el final de la escala",
+          "ru": "Первая цифра — про пыль, и 6 — это предел",
+          "de": "Die erste Ziffer betrifft Staub, und 6 ist das Ende der Skala",
+          "fr": "Le premier chiffre concerne la poussière, et 6 est le bout de l’échelle",
+          "ja": "1 桁目は粉塵の話で、6 が上限",
+          "ko": "첫 번째 숫자는 먼지, 6이 한계"
+        },
+        "p": {
+          "en": "In IP65 and IP67 the first digit is identical: 6, dust-tight. There is no 7 or 8 in that position — a 6 means no dust ingress at all under the test, and that is as far as the scale goes. Everything that differs between the two ratings therefore sits in the second digit, and that digit is only about water.",
+          "zh": "IP65 和 IP67 的第一位完全一样：6，尘密。这一位没有 7 也没有 8——6 就是在试验条件下完全不进尘，已经是量程尽头。所以两个等级的差别全部落在第二位，而第二位只讲水。",
+          "ar": "في IP65 وIP67 الرقم الأول واحد: 6، أي محكم ضد الغبار. لا يوجد 7 أو 8 في هذا الموضع — الرقم 6 يعني عدم دخول أي غبار في الاختبار، وهو أقصى ما يبلغه المقياس. لذلك كل فرق بين الدرجتين يقع في الرقم الثاني، وهذا الرقم عن الماء فقط.",
+          "es": "En IP65 y en IP67 el primer dígito es el mismo: 6, estanco al polvo. En esa posición no existe 7 ni 8: un 6 significa que no entra polvo alguno en el ensayo, y ahí termina la escala. Toda la diferencia entre ambos grados está, por tanto, en el segundo dígito, y ese dígito solo habla de agua.",
+          "ru": "У IP65 и IP67 первая цифра одинаковая: 6, пыленепроницаемость. Седьмой и восьмой в этой позиции не существует — 6 означает полное отсутствие пыли по условиям испытания, и это предел шкалы. Значит, вся разница между степенями лежит во второй цифре, а она только про воду.",
+          "de": "Bei IP65 und IP67 ist die erste Ziffer gleich: 6, staubdicht. Eine 7 oder 8 gibt es an dieser Stelle nicht — eine 6 bedeutet, dass im Test überhaupt kein Staub eindringt, und weiter geht die Skala nicht. Der ganze Unterschied zwischen den beiden Schutzarten liegt damit in der zweiten Ziffer, und die betrifft nur Wasser.",
+          "fr": "En IP65 comme en IP67, le premier chiffre est identique : 6, étanche à la poussière. Il n’existe ni 7 ni 8 à cette position — un 6 signifie aucune pénétration de poussière lors de l’essai, soit le maximum de l’échelle. Toute la différence entre les deux indices tient donc dans le second chiffre, et ce chiffre ne parle que d’eau.",
+          "ja": "IP65 も IP67 も 1 桁目は同じ 6、粉塵の侵入がない「耐塵形」です。この位置に 7 も 8 もありません。6 は試験条件下で粉塵が全く入らないという意味で、尺度の上限です。つまり二つの等級の差はすべて 2 桁目にあり、その桁は水だけを扱います。",
+          "ko": "IP65와 IP67의 첫 번째 숫자는 같습니다. 6, 즉 방진입니다. 이 자리에 7이나 8은 없습니다. 6은 시험 조건에서 먼지가 전혀 들어가지 않는다는 뜻이며 척도의 끝입니다. 따라서 두 등급의 차이는 전부 두 번째 숫자에 있고, 그 숫자는 물만 다룹니다."
+        }
+      },
+      {
+        "h": {
+          "en": "The second digit is a different test, not a higher score",
+          "zh": "第二位是另一场试验，不是更高的分数",
+          "ar": "الرقم الثاني اختبار آخر لا درجة أعلى",
+          "es": "El segundo dígito es otro ensayo, no una nota más alta",
+          "ru": "Вторая цифра — другое испытание, а не более высокая оценка",
+          "de": "Die zweite Ziffer ist eine andere Prüfung, keine bessere Note",
+          "fr": "Le second chiffre est un autre essai, pas une meilleure note",
+          "ja": "2 桁目は「より高い点数」ではなく別の試験",
+          "ko": "두 번째 숫자는 더 높은 점수가 아니라 다른 시험"
+        },
+        "p": {
+          "en": "IPX5 is a 6.3 mm nozzle at 12.5 litres per minute from 3 metres, for at least 3 minutes. IPX6 widens the nozzle to 12.5 mm and raises the flow to 100 litres per minute at 100 kPa. IPX7 stops being a jet test altogether: the enclosure goes 1 metre under water for 30 minutes. IPX8 is continuous immersion, and the depth and duration are agreed with the manufacturer rather than fixed by the standard. A seal that holds at 100 litres per minute is not automatically the seal that survives half an hour at one metre — the direction of the pressure and the duration are different.",
+          "zh": "IPX5 是 6.3 mm 喷嘴、12.5 L/min、距离 3 m、持续至少 3 分钟。IPX6 把喷嘴加宽到 12.5 mm，流量提到 100 L/min、压力 100 kPa。IPX7 干脆不是喷水试验了：外壳浸在 1 m 深水下 30 分钟。IPX8 是持续浸没，深度与时长由厂家与买方约定，标准本身不给固定值。能在 100 L/min 下扛住的密封，不等于能在 1 m 水下扛半小时——压力方向与持续时间都不同。",
+          "ar": "IPX5 فوهة 6.3 مم بمعدل 12.5 لترًا في الدقيقة من مسافة 3 أمتار ولمدة 3 دقائق على الأقل. وIPX6 توسّع الفوهة إلى 12.5 مم وترفع التدفق إلى 100 لتر في الدقيقة عند 100 كيلوباسكال. أما IPX7 فلم يعد اختبار نفاثات أصلًا: يُغمر الجسم مترًا واحدًا تحت الماء لمدة 30 دقيقة. وIPX8 غمر مستمر، وعمقه ومدته يُتفق عليهما مع المصنّع لا يحددهما المعيار. والحشية التي تصمد أمام 100 لتر في الدقيقة ليست بالضرورة التي تصمد نصف ساعة على متر واحد — اتجاه الضغط والمدة مختلفان.",
+          "es": "IPX5 es una boquilla de 6,3 mm a 12,5 litros por minuto desde 3 metros, durante al menos 3 minutos. IPX6 amplía la boquilla a 12,5 mm y sube el caudal a 100 litros por minuto a 100 kPa. IPX7 ya no es un ensayo de chorro: la envolvente se sumerge 1 metro durante 30 minutos. IPX8 es inmersión continua, y la profundidad y el tiempo se acuerdan con el fabricante, no los fija la norma. Una junta que aguanta 100 litros por minuto no es necesariamente la que sobrevive media hora a un metro: la dirección de la presión y la duración son distintas.",
+          "ru": "IPX5 — сопло 6,3 мм, 12,5 л/мин с расстояния 3 м не менее 3 минут. IPX6 расширяет сопло до 12,5 мм и поднимает расход до 100 л/мин при 100 кПа. IPX7 уже не струйное испытание: корпус погружают на 1 м на 30 минут. IPX8 — непрерывное погружение, глубина и время согласуются с изготовителем, стандарт их не фиксирует. Уплотнение, держащее 100 л/мин, не обязательно выдержит полчаса на метре: направление давления и длительность другие.",
+          "de": "IPX5 ist eine 6,3-mm-Düse mit 12,5 Litern pro Minute aus 3 Metern, mindestens 3 Minuten lang. IPX6 weitet die Düse auf 12,5 mm und erhöht den Durchfluss auf 100 Liter pro Minute bei 100 kPa. IPX7 ist überhaupt keine Strahlprüfung mehr: Das Gehäuse wird 30 Minuten lang 1 Meter tief eingetaucht. IPX8 ist dauerhaftes Untertauchen, wobei Tiefe und Dauer mit dem Hersteller vereinbart werden und nicht in der Norm festgeschrieben sind. Eine Dichtung, die 100 Liter pro Minute abhält, ist nicht automatisch die Dichtung, die eine halbe Stunde in einem Meter Tiefe übersteht — Druckrichtung und Dauer sind andere.",
+          "fr": "IPX5, c’est une buse de 6,3 mm à 12,5 litres par minute depuis 3 mètres, pendant au moins 3 minutes. IPX6 élargit la buse à 12,5 mm et porte le débit à 100 litres par minute sous 100 kPa. IPX7 n’est plus un essai de jet : l’enveloppe est immergée à 1 mètre pendant 30 minutes. IPX8, c’est l’immersion continue, et la profondeur comme la durée sont convenues avec le fabricant — la norme ne les fixe pas. Un joint qui tient à 100 litres par minute n’est pas forcément celui qui survit une demi-heure à un mètre : le sens de la pression et la durée changent.",
+          "ja": "IPX5 は 6.3 mm ノズル、毎分 12.5 L、3 m の距離から 3 分以上。IPX6 はノズルを 12.5 mm に広げ、流量を毎分 100 L、圧力 100 kPa に上げます。IPX7 はもはや噴流試験ではなく、筐体を 1 m の水中に 30 分沈めます。IPX8 は連続浸水で、深さと時間は規格が決めるのではなく製造者との取り決めです。毎分 100 L に耐えるシールが、1 m で 30 分耐えるシールとは限りません。圧力の向きと時間が違うからです。",
+          "ko": "IPX5는 6.3 mm 노즐, 분당 12.5 L, 3 m 거리에서 최소 3분입니다. IPX6는 노즐을 12.5 mm로 넓히고 유량을 분당 100 L, 압력 100 kPa로 올립니다. IPX7은 더 이상 분사 시험이 아니라 1 m 수심에 30분 담그는 시험입니다. IPX8은 연속 침수이며 깊이와 시간은 규격이 정하지 않고 제조사와 합의합니다. 분당 100 L를 견디는 씰이 1 m에서 30분을 견디는 씰과 같지는 않습니다. 압력 방향과 시간이 다르기 때문입니다."
+        }
+      },
+      {
+        "h": {
+          "en": "On a sign, the failure rarely starts on the face",
+          "zh": "招牌失效，多半不是从面板开始",
+          "ar": "في اللافتة، العطل نادرًا ما يبدأ من الوجه",
+          "es": "En un rótulo, la avería rara vez empieza en la cara",
+          "ru": "На вывеске отказ редко начинается с лицевой панели",
+          "de": "An einer Leuchtschrift beginnt der Ausfall selten an der Front",
+          "fr": "Sur une enseigne, la panne commence rarement par la face",
+          "ja": "サインの故障は面から始まらない",
+          "ko": "사인의 고장은 면에서 시작되지 않는다"
+        },
+        "p": {
+          "en": "A module that passes IP67 in a laboratory still fails in the field if the cable entry is a plain gland and water runs down the cable. That is why we specify the entry, not only the rating: the injection-moulded body forms lens and housing in one shot, the cable leaves through that same moulded part, and the entry is potted rather than gasketed. On a channel letter we would rather have IP66 with a potted entry than IP67 with a rubber grommet.",
+          "zh": "实验室里过了 IP67 的模组，如果出线口只是一个普通锁头、水顺着线往下流，现场照样进水。所以我们把出线口写进规格，而不只写等级：注塑本体一次成型出透镜与壳体，出线走同一个成型件，出线口是灌封而不是靠胶圈压。做立体字，我们宁要「IP66 + 灌封出线」，也不要「IP67 + 橡胶护套」。",
+          "ar": "الوحدة التي تجتاز IP67 في المختبر تدخل الماء في الموقع إذا كان مدخل الكبل مجرد جلبة عادية والماء يسيل على الكبل. ولهذا نحدد المدخل لا الدرجة وحدها: الجسم المحقون يشكّل العدسة والجسم في ضربة واحدة، ويخرج الكبل من القطعة المشكّلة نفسها، والمدخل مغلّف بالراتنج لا محكم بحلقة مطاطية. في الحرف البارز نفضّل IP66 بمدخل مغلّف على IP67 بحلقة مطاطية.",
+          "es": "Un módulo que pasa IP67 en laboratorio sigue entrando agua en obra si la entrada de cable es un simple prensaestopas y el agua corre por el cable. Por eso especificamos la entrada, no solo el grado: el cuerpo inyectado conforma lente y carcasa en una sola pieza, el cable sale por esa misma pieza y la entrada va encapsulada en resina en lugar de apretada con una goma. En una letra de canal preferimos IP66 con entrada encapsulada antes que IP67 con pasacables de goma.",
+          "ru": "Модуль, прошедший IP67 в лаборатории, всё равно затекает на объекте, если ввод — обычный сальник, а вода бежит по кабелю. Поэтому мы задаём ввод, а не только степень: литой корпус формует линзу и корпус за один цикл, кабель выходит через ту же деталь, а ввод залит компаундом, а не поджат резинкой. Для объёмной буквы мы предпочтём IP66 с залитым вводом, чем IP67 с резиновой втулкой.",
+          "de": "Ein Modul, das im Labor IP67 besteht, zieht auf der Baustelle trotzdem Wasser, wenn die Einführung nur eine einfache Verschraubung ist und das Wasser am Kabel herunterläuft. Deshalb schreiben wir die Einführung vor, nicht nur die Schutzart: Der Spritzgusskörper formt Linse und Gehäuse in einem Schuss, das Kabel tritt durch dasselbe Formteil aus, und die Einführung ist vergossen statt mit einem Gummi abgedichtet. An einem Profilbuchstaben nehmen wir lieber IP66 mit vergossener Einführung als IP67 mit Gummitülle.",
+          "fr": "Un module qui passe IP67 en laboratoire prend encore l’eau sur site si l’entrée de câble n’est qu’un presse-étoupe et que l’eau ruisselle le long du câble. C’est pourquoi nous spécifions l’entrée, pas seulement l’indice : le corps injecté forme lentille et boîtier en une seule pièce, le câble sort par cette même pièce, et l’entrée est noyée dans la résine plutôt que comprimée par un joint. Pour une lettre boîtier, nous préférons IP66 avec entrée noyée à IP67 avec passe-câble caoutchouc.",
+          "ja": "実験室で IP67 を通ったモジュールでも、引き込み部が普通のグランドでケーブルを水が伝えば、現場では浸水します。だからこそ等級だけでなく引き込み部を仕様に書きます。射出成形の本体はレンズと筐体を 1 ショットで成形し、ケーブルは同じ成形部品から出て、引き込み部はゴムパッキンではなくポッティングで封じます。チャンネルレターなら、IP67＋ゴムグロメットより IP66＋ポッティングを選びます。",
+          "ko": "실험실에서 IP67을 통과한 모듈도 인입부가 일반 그랜드이고 물이 케이블을 타고 흐르면 현장에서 물이 들어옵니다. 그래서 등급만이 아니라 인입부를 사양에 씁니다. 사출 본체는 렌즈와 하우징을 한 번에 성형하고, 케이블은 같은 성형 부품으로 나오며, 인입부는 고무 패킹이 아니라 포팅으로 막습니다. 채널 레터라면 IP67에 고무 그로밋을 쓰기보다 IP66에 포팅 인입부를 택합니다."
+        }
+      },
+      {
+        "h": {
+          "en": "How we pick, by where the water actually lands",
+          "zh": "按水真正落在哪里来选",
+          "ar": "كيف نختار حسب مكان سقوط الماء",
+          "es": "Cómo elegimos, según dónde llega el agua de verdad",
+          "ru": "Как мы выбираем по тому, куда реально попадает вода",
+          "de": "Wie wir auswählen — nach dem Ort, an dem das Wasser wirklich ankommt",
+          "fr": "Comment nous choisissons, selon où l’eau arrive vraiment",
+          "ja": "水が実際に当たる場所で選ぶ",
+          "ko": "물이 실제로 닿는 곳으로 고른다"
+        },
+        "p": {
+          "en": "Sheltered reveals and interior detail: IP65 is enough and it is cheaper. General exterior letters under a fascia: IP66. Positions where water pools or runs across the face — low letters, sills, coastal facades: IP67 or IP68 as the datasheet states. The rule we follow is to mark the exposed sections on the drawing and let the class change there, instead of buying the highest number for the whole run.",
+          "zh": "有遮挡的凹槽与室内细部：IP65 够用，也更便宜。屋檐下的普通户外字：IP66。会积水或水从面板上淌过位置——低处的字、台沿、海边立面：按规格书上的 IP67 或 IP68。我们的做法是在图纸上标出暴露段，等级就在那一段变，而不是整条线一律买最高等级。",
+          "ar": "تجاويف محمية وتفاصيل داخلية: IP65 يكفي وأرخص. حروف خارجية عادية تحت إفريز: IP66. مواضع يتجمّع فيها الماء أو يمرّ على الوجه — حروف منخفضة، وحواف أسطح، وواجهات ساحلية: IP67 أو IP68 كما تذكر الصحيفة. والقاعدة التي نتبعها أن نعلّم المقاطع المكشوفة على الرسم ونتيح تغيير الدرجة هناك، بدل شراء أعلى رقم للخط كله.",
+          "es": "Retranqueos abrigados y detalle interior: IP65 basta y cuesta menos. Letras exteriores normales bajo un friso: IP66. Posiciones donde el agua se acumula o corre por la cara — letras bajas, alféizares, fachadas costeras: IP67 o IP68 según la ficha. Nuestra regla es marcar en el plano los tramos expuestos y cambiar allí la clase, en lugar de comprar el número más alto para toda la línea.",
+          "ru": "Защищённые ниши и внутренние детали: достаточно IP65, и это дешевле. Обычные уличные буквы под фризом: IP66. Места, где вода скапливается или течёт по панели — низкие буквы, отливы, приморские фасады: IP67 или IP68 по паспорту. Наше правило — отметить открытые участки на чертеже и менять класс там, а не покупать высшую цифру на всю линию.",
+          "de": "Abgeschirmte Rücksprünge und Innenraumsdetails: IP65 genügt und ist günstiger. Normale Außenbuchstaben unter einem Band: IP66. Stellen, an denen Wasser steht oder über die Front läuft — niedrige Buchstaben, Fensterbänke, Küstenfassaden: IP67 oder IP68, wie im Datenblatt angegeben. Unsere Regel ist, die exponierten Abschnitte in der Zeichnung zu markieren und die Klasse dort zu wechseln, statt für den ganzen Lauf die höchste Ziffer zu kaufen.",
+          "fr": "Feuillures abritées et détail intérieur : IP65 suffit et coûte moins. Lettres extérieures ordinaires sous un bandeau : IP66. Positions où l’eau stagne ou ruisselle sur la face — lettres basses, seuils, façades littorales : IP67 ou IP68 selon la fiche. Notre règle est de marquer les tronçons exposés sur le plan et de faire changer la classe là, plutôt que d’acheter le chiffre le plus élevé pour toute la ligne.",
+          "ja": "庇のある見切りや屋内のディテール: IP65 で足り、価格も下がります。軒下の一般的な屋外文字: IP66。水が溜まる、または面を伝う位置、低い文字、窓台、海沿いのファサード: データシートどおり IP67 か IP68。私たちのやり方は、露出区間を図面に示し、その区間で等級を変えることです。ライン全体に最高等級を買うことではありません。",
+          "ko": "가려진 홈과 실내 디테일: IP65로 충분하고 더 저렴합니다. 처마 아래 일반 옥외 글자: IP66. 물이 고이거나 면을 타고 흐르는 위치, 낮은 글자, 창턱, 해안 파사드: 데이터시트대로 IP67 또는 IP68. 저희 원칙은 도면에 노출 구간을 표시하고 그 구간에서 등급을 바꾸는 것이지, 라인 전체에 최고 등급을 사는 것이 아닙니다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "IPX5",
+        "text": {
+          "en": "6.3 mm nozzle, 12.5 L/min, 3 m, 3 min",
+          "zh": "6.3 mm 喷嘴，12.5 L/min，3 m，3 分钟",
+          "ar": "فوهة 6.3 مم، 12.5 لتر/دقيقة، 3 م، 3 دقائق",
+          "es": "boquilla 6,3 mm, 12,5 L/min, 3 m, 3 min",
+          "ru": "сопло 6,3 мм, 12,5 л/мин, 3 м, 3 мин",
+          "de": "6,3-mm-Düse, 12,5 L/min, 3 m, 3 min",
+          "fr": "buse 6,3 mm, 12,5 L/min, 3 m, 3 min",
+          "ja": "6.3 mm ノズル、12.5 L/min、3 m、3 分",
+          "ko": "6.3 mm 노즐, 12.5 L/min, 3 m, 3분"
+        }
+      },
+      {
+        "code": "IPX6",
+        "text": {
+          "en": "12.5 mm nozzle, 100 L/min, 100 kPa",
+          "zh": "12.5 mm 喷嘴，100 L/min，100 kPa",
+          "ar": "فوهة 12.5 مم، 100 لتر/دقيقة، 100 كيلوباسكال",
+          "es": "boquilla 12,5 mm, 100 L/min, 100 kPa",
+          "ru": "сопло 12,5 мм, 100 л/мин, 100 кПа",
+          "de": "12,5-mm-Düse, 100 L/min, 100 kPa",
+          "fr": "buse 12,5 mm, 100 L/min, 100 kPa",
+          "ja": "12.5 mm ノズル、100 L/min、100 kPa",
+          "ko": "12.5 mm 노즐, 100 L/min, 100 kPa"
+        }
+      },
+      {
+        "code": "IPX7",
+        "text": {
+          "en": "1 m immersion, 30 min",
+          "zh": "1 m 浸没，30 分钟",
+          "ar": "غمر 1 م، 30 دقيقة",
+          "es": "inmersión 1 m, 30 min",
+          "ru": "погружение 1 м, 30 мин",
+          "de": "1 m Eintauchtiefe, 30 min",
+          "fr": "immersion 1 m, 30 min",
+          "ja": "1 m 浸水、30 分",
+          "ko": "1 m 침수, 30분"
+        }
+      },
+      {
+        "code": "IPX8",
+        "text": {
+          "en": "continuous immersion, depth and time by agreement",
+          "zh": "持续浸没，深度与时长由约定",
+          "ar": "غمر مستمر، العمق والمدة بالاتفاق",
+          "es": "inmersión continua, profundidad y tiempo acordados",
+          "ru": "непрерывное погружение, глубина и время по согласованию",
+          "de": "dauerhaftes Untertauchen, Tiefe und Dauer vereinbart",
+          "fr": "immersion continue, profondeur et durée convenues",
+          "ja": "連続浸水、深さと時間は取り決め",
+          "ko": "연속 침수, 깊이와 시간은 합의"
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can IP65 be used outdoors?",
+          "zh": "IP65 能用在户外吗？",
+          "ar": "هل يمكن استخدام IP65 في الخارج؟",
+          "es": "¿Se puede usar IP65 en exterior?",
+          "ru": "Можно ли ставить IP65 на улицу?",
+          "de": "Kann IP65 draußen verwendet werden?",
+          "fr": "Un IP65 peut-il aller dehors ?",
+          "ja": "IP65 は屋外で使えますか。",
+          "ko": "IP65를 옥외에 쓸 수 있나요?"
+        },
+        "a": {
+          "en": "Yes, where it is sheltered: under a canopy, inside a reveal, behind a fascia. It is rated against jets, not against driven rain arriving at an angle with pressure behind it. If the letter takes weather on the face, specify 66 or higher.",
+          "zh": "可以，前提是有遮挡：雨棚下、凹槽里、门楣之后。它防的是喷水，不是带着压力斜打过来的风雨。如果字面直接挨天气，就往上写到 66。",
+          "ar": "نعم حيث يوجد حاجز: تحت مظلة، داخل تجويف، خلف إفريز. فهو مصنّف ضد النفاثات لا ضد مطر مدفوع يأتي بزاوية وبضغط خلفه. إن كان وجه الحرف يتلقى الطقس فاكتب 66 أو أعلى.",
+          "es": "Sí, donde esté abrigado: bajo un toldo, dentro de un retranqueo, detrás de un friso. Está cualificado frente a chorros, no frente a lluvia batiente que llega en ángulo y con presión. Si la cara de la letra recibe el tiempo, especifique 66 o más.",
+          "ru": "Да, там, где есть укрытие: под навесом, в нише, за фризом. Он рассчитан на струи, а не на косой дождь с давлением. Если погоду принимает лицевая часть буквы — задавайте 66 и выше.",
+          "de": "Ja, dort, wo es abgeschirmt ist: unter einem Vordach, in einem Rücksprung, hinter einem Band. Es ist gegen Strahlwasser qualifiziert, nicht gegen Schlagregen, der schräg und mit Druck auftrifft. Nimmt die Front des Buchstabens das Wetter auf, dann 66 oder höher angeben.",
+          "fr": "Oui, là où c’est abrité : sous un auvent, dans une feuillure, derrière un bandeau. Il est qualifié contre les jets, pas contre une pluie battante arrivant en biais avec de la pression. Si la face de la lettre prend le temps, spécifiez 66 ou plus.",
+          "ja": "庇の下、見切りの中、幕板の裏など、遮られた場所なら可能です。想定は噴流であり、角度をつけて圧力で打ちつける雨ではありません。文字の面が直接天候にさらされるなら 66 以上を指定してください。",
+          "ko": "캐노피 아래, 홈 안, 파시아 뒤처럼 가려진 곳이면 가능합니다. 이 등급은 분사에 대한 것이지 비스듬히 압력을 가지고 몰아치는 비에 대한 것이 아닙니다. 글자 면이 날씨를 직접 맞으면 66 이상을 지정하십시오."
+        }
+      },
+      {
+        "q": {
+          "en": "Is IP67 a straight upgrade from IP66?",
+          "zh": "IP67 是 IP66 的升级版吗？",
+          "ar": "هل IP67 ترقية مباشرة من IP66؟",
+          "es": "¿Es IP67 una mejora directa de IP66?",
+          "ru": "IP67 — это прямая замена IP66?",
+          "de": "Ist IP67 ein direktes Upgrade von IP66?",
+          "fr": "IP67 est-il une simple évolution d’IP66 ?",
+          "ja": "IP67 は IP66 の上位版ですか。",
+          "ko": "IP67이 IP66의 상위 버전인가요?"
+        },
+        "a": {
+          "en": "No. IP66 is a powerful-jet test and IP67 is a temporary-immersion test; passing one does not imply the other. A product can carry both, and the datasheet should list both when it does.",
+          "zh": "不是。IP66 是强喷水试验，IP67 是短时浸没试验，过了一个不等于过了另一个。产品可以两个都标，规格书上也应该两个都列出来。",
+          "ar": "لا. IP66 اختبار نفاثات قوية، وIP67 اختبار غمر مؤقت؛ واجتياز أحدهما لا يعني الآخر. يمكن أن يحمل المنتج الاثنين، وعلى الصحيفة أن تذكر الاثنين إن كان كذلك.",
+          "es": "No. IP66 es un ensayo de chorro potente e IP67 un ensayo de inmersión temporal; superar uno no implica superar el otro. Un producto puede llevar ambos, y en ese caso la ficha debe indicar los dos.",
+          "ru": "Нет. IP66 — испытание сильной струёй, IP67 — кратковременное погружение; пройти одно не значит пройти другое. Изделие может иметь обе степени, и тогда паспорт должен указывать обе.",
+          "de": "Nein. IP66 ist eine Strahlwasserprüfung, IP67 eine Prüfung mit zeitweiligem Untertauchen; das eine zu bestehen heißt nicht, das andere zu bestehen. Ein Produkt kann beide tragen, und dann sollte das Datenblatt beide nennen.",
+          "fr": "Non. IP66 est un essai de jets puissants, IP67 un essai d’immersion temporaire ; réussir l’un n’implique pas l’autre. Un produit peut porter les deux, et la fiche doit alors les mentionner tous les deux.",
+          "ja": "いいえ。IP66 は強力噴流試験、IP67 は一時浸水試験で、片方を通っても他方を通るとは限りません。両方を持つ製品はあり得ますが、その場合はデータシートに両方を記載すべきです。",
+          "ko": "아니요. IP66은 강력 분사 시험이고 IP67은 단시간 침수 시험으로, 하나를 통과했다고 다른 하나를 통과하는 것은 아닙니다. 두 등급을 모두 가질 수 있으며, 그 경우 데이터시트에 둘 다 표기해야 합니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Is IP68 the deepest?",
+          "zh": "IP68 就是最深的吗？",
+          "ar": "هل IP68 هو الأعمق؟",
+          "es": "¿IP68 es la mayor profundidad?",
+          "ru": "IP68 — это самая большая глубина?",
+          "de": "Ist IP68 die größte Tiefe?",
+          "fr": "IP68 est-il le plus profond ?",
+          "ja": "IP68 が最も深いのですか。",
+          "ko": "IP68이 가장 깊은가요?"
+        },
+        "a": {
+          "en": "IPX8 is whatever depth and duration the manufacturer declares and tests to — the standard does not fix a number. Ask for the figure in metres and minutes before writing IP68 into a specification.",
+          "zh": "IPX8 的深度与时长是厂家自己声明并测试的，标准并不给固定数字。把 IP68 写进规格书之前，先问清是多少米、多少分钟。",
+          "ar": "IPX8 هو العمق والمدة التي يعلنها المصنّع ويختبرها — المعيار لا يحدد رقمًا. اطلب الرقم بالمتر والدقيقة قبل كتابة IP68 في المواصفات.",
+          "es": "IPX8 es la profundidad y el tiempo que el fabricante declara y ensaya; la norma no fija una cifra. Pida el dato en metros y minutos antes de escribir IP68 en una especificación.",
+          "ru": "IPX8 — это та глубина и длительность, которые изготовитель заявляет и по которым испытывает; стандарт числа не задаёт. Запросите метры и минуты, прежде чем вписывать IP68 в спецификацию.",
+          "de": "IPX8 ist die Tiefe und Dauer, die der Hersteller erklärt und prüft — die Norm legt keine Zahl fest. Fragen Sie die Werte in Metern und Minuten ab, bevor IP68 in einer Spezifikation steht.",
+          "fr": "IPX8 correspond à la profondeur et à la durée que le fabricant déclare et teste — la norme ne fixe pas de chiffre. Demandez la valeur en mètres et en minutes avant d’écrire IP68 dans une spécification.",
+          "ja": "IPX8 の深さと時間は製造者が宣言し試験する値で、規格が数値を定めているわけではありません。仕様書に IP68 と書く前に、何メートル・何分かを確認してください。",
+          "ko": "IPX8의 깊이와 시간은 제조사가 선언하고 시험하는 값이며 규격이 숫자를 정하지 않습니다. 사양서에 IP68을 쓰기 전에 몇 m, 몇 분인지 확인하십시오."
+        }
+      }
+    ]
+  }
+]

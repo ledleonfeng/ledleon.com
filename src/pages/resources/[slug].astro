@@ -1,0 +1,46 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ArticlePage from '../../components/pages/ArticlePage.astro';
+import { LANGS, localizePath } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
+
+export const getStaticPaths = (async () => {
+  const list = await getCollection('articles');
+  return list.map((a) => ({
+    params: { slug: a.data.id },
+    props: { article: a.data },
+  }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  article: CollectionEntry<'articles'>['data'];
+}
+const { article } = Astro.props;
+---
+<BaseLayout
+  lang="en"
+  title={`${article.title.en} — LEDLEON`}
+  description={article.standfirst.en}
+  path={`/resources/${article.id}/`}
+  langs={[...LANGS]}
+  schemaExtra={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE}${localizePath('/', 'en')}` },
+        { '@type': 'ListItem', position: 2, name: 'Technical notes', item: `${SITE}${localizePath('/resources/', 'en')}` },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: article.title.en,
+          item: `${SITE}${localizePath(`/resources/${article.id}/`, 'en')}`,
+        },
+      ],
+    },
+  ]}
+>
+  <ArticlePage lang="en" article={article} />
+</BaseLayout>

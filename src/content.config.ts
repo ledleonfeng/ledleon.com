@@ -138,4 +138,27 @@ const applications = defineCollection({
   }),
 });
 
-export const collections = { series, countries, certifications, products, applications };
+/**
+ * Long-form technical notes. One row per article, nine languages side by side,
+ * same shape as series.json so the article template can reuse the page styles.
+ */
+const articles = defineCollection({
+  loader: file('./src/content/data/articles.json'),
+  schema: z.object({
+    id: z.string(),
+    order: z.number().default(99),
+    date: z.string(),
+    /** Reading time in minutes, as stated on the byline */
+    reading: z.number().default(4),
+    /** Series ids this note belongs to; rendered as "Goes with" links */
+    series: z.array(z.string()).default([]),
+    title: loc,
+    standfirst: loc,
+    sections: z.array(z.object({ h: loc, p: loc })).default([]),
+    /** The four spec rows that decide the question, straight from the standard */
+    ratings: z.array(z.object({ code: z.string(), text: loc })).default([]),
+    faq: z.array(z.object({ q: loc, a: loc })).default([]),
+  }),
+});
+
+export const collections = { series, countries, certifications, products, applications, articles };

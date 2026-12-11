@@ -2,6 +2,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { rz } from '../../i18n/resources';
+import { at } from '../../i18n/article';
 import { t } from '../../i18n/ui';
 
 interface Props {
@@ -13,6 +14,7 @@ const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? r
 
 const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
 const apps = (await getCollection('applications')).sort((a, b) => a.data.order - b.data.order);
+const notes = (await getCollection('articles')).sort((a, b) => a.data.order - b.data.order);
 
 const home = localizePath('/', lang);
 const pad = (n: number) => String(n).padStart(2, '0');
@@ -132,6 +134,38 @@ const crumbs = [
     </section>
   ))
 }
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{at(lang, 'art.more')}</span>
+        <h2>{at(lang, 'art.more')}</h2>
+      </div>
+      <p>{at(lang, 'art.moreLead')}</p>
+    </div>
+    <div class="rq-groups">
+      {
+        notes.map((n) => (
+          <article class="rq-block">
+            <header class="rq-head">
+              <span class="rq-no mono">{String(n.data.order).padStart(2, '0')}</span>
+              <div>
+                <h3>
+                  <a href={localizePath(`/resources/${n.data.id}/`, lang)}>{pick(n.data.title)}</a>
+                </h3>
+                <p>{pick(n.data.standfirst)}</p>
+              </div>
+            </header>
+            <a class="rq-src mono" href={localizePath(`/resources/${n.data.id}/`, lang)}>
+              {n.data.reading} {at(lang, 'art.min')} <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>
 
 <section class="sec">
   <div class="wrap">

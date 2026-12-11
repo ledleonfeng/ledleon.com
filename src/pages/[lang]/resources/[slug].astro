@@ -1,0 +1,55 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import ArticlePage from '../../../components/pages/ArticlePage.astro';
+import { LANGS, localizePath, type Lang } from '../../../i18n/routes';
+import { at } from '../../../i18n/article';
+import { t } from '../../../i18n/ui';
+import { SITE } from '../../../lib/seo';
+
+export const getStaticPaths = (async () => {
+  const list = await getCollection('articles');
+  return LANGS.filter((l) => l !== 'en').flatMap((lang) =>
+    list.map((a) => ({
+      params: { lang, slug: a.data.id },
+      props: { lang, article: a.data },
+    }))
+  );
+}) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+  article: CollectionEntry<'articles'>['data'];
+}
+const { lang, article } = Astro.props;
+
+const title = article.title[lang] ?? article.title.en;
+const description = article.standfirst[lang] ?? article.standfirst.en;
+
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: t(lang, 'nav.home'), item: `${SITE}${localizePath('/', lang)}` },
+    { '@type': 'ListItem', position: 2, name: at(lang, 'art.crumbs'), item: `${SITE}${localizePath('/resources/', lang)}` },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: title,
+      item: `${SITE}${localizePath(`/resources/${article.id}/`, lang)}`,
+    },
+  ],
+};
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${title} — LEDLEON`}
+  description={description}
+  path={`/resources/${article.id}/`}
+  langs={[...LANGS]}
+  schemaExtra={[breadcrumb]}
+>
+  <ArticlePage lang={lang} article={article} />
+</BaseLayout>
