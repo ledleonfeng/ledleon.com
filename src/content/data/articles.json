@@ -8124,5 +8124,267 @@
         }
       }
     ]
+  },
+  {
+    "id": "lens-choice",
+    "order": 32,
+    "date": "2026-12-12",
+    "reading": 7,
+    "series": [
+      "led-modules",
+      "lenses-accessories"
+    ],
+    "title": {
+      "en": "Lens Angle, Depth and Pitch: Choosing Optics for a Light Box",
+      "zh": "配光角度、箱体深度与模组间距：灯箱光学怎么选",
+      "ar": "زاوية العدسة وعمق الصندوق والمسافة بين الوحدات: كيف تختار البصريات",
+      "es": "Ángulo de lente, profundidad y separación: cómo elegir la óptica",
+      "ru": "Угол линзы, глубина короба и шаг модулей: как выбрать оптику",
+      "de": "Abstrahlwinkel, Kastentiefe und Modulabstand: die richtige Optik",
+      "fr": "Angle de lentille, profondeur et pas : choisir l’optique d’un caisson",
+      "ja": "配光角・奥行き・ピッチ：灯箱の光学系の選び方",
+      "ko": "배광각·깊이·피치: 라이트박스 광학을 고르는 법"
+    },
+    "standfirst": {
+      "en": "A 15° lens in a 40 mm box makes bright dots; a 160° lens in a 200 mm box makes a dull panel. The angle is only half the decision — depth and pitch decide the rest.",
+      "zh": "40 mm 深的箱体里装 15° 透镜，出来是一颗颗亮点；200 mm 深的箱体里装 160° 透镜，出来是一片发灰的面。角度只是一半，深度和间距决定另一半。",
+      "ar": "عدسة 15° في صندوق بعمق 40 مم تعطي نقاطاً ساطعة، وعدسة 160° في صندوق بعمق 200 مم تعطي وجهاً باهتاً. الزاوية نصف القرار فقط، والعمق والمسافة يقرران النصف الآخر.",
+      "es": "Una lente de 15° en una caja de 40 mm produce puntos brillantes; una de 160° en 200 mm produce un panel apagado. El ángulo es la mitad de la decisión: la profundidad y la separación deciden el resto.",
+      "ru": "Линза 15° в коробе глубиной 40 мм даёт яркие точки, линза 160° в коробе 200 мм — тусклое полотно. Угол — половина решения; глубину и шаг решает вторая.",
+      "de": "Eine 15°-Linse in einem 40-mm-Kasten ergibt helle Punkte, eine 160°-Linse in 200 mm eine flaue Fläche. Der Winkel ist die halbe Entscheidung — Tiefe und Abstand die andere.",
+      "fr": "Une lentille 15° dans un caisson de 40 mm donne des points brillants ; une 160° dans 200 mm donne une face terne. L’angle n’est que la moitié du choix : la profondeur et le pas décident du reste.",
+      "ja": "奥行き 40 mm の箱に 15° レンズを入れると点が並び、200 mm の箱に 160° を入れると面がぼやける。角度は判断の半分で、残りは奥行きとピッチで決まる。",
+      "ko": "깊이 40 mm 박스에 15° 렌즈를 넣으면 점이 보이고, 200 mm 박스에 160° 를 넣으면 면이 흐려진다. 각도는 결정의 절반이고 나머지는 깊이와 피치가 정한다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "The angle on the sheet is a half-power number",
+          "zh": "规格书上的角度是半功率角",
+          "ar": "الزاوية في ورقة البيانات هي زاوية نصف الشدة",
+          "es": "El ángulo de la ficha es de semipotencia",
+          "ru": "Угол в даташите — это угол половинной яркости",
+          "de": "Der Winkel im Datenblatt ist ein Halbwertsmaß",
+          "fr": "L’angle de la fiche est un angle à mi-puissance",
+          "ja": "仕様書の角度は半値角",
+          "ko": "데이터시트의 각도는 반값 각도다"
+        },
+        "p": {
+          "en": "Beam angle means full width at half maximum: the angle between the two directions where intensity has fallen to 50% of peak. It says nothing about the light outside that cone, and nothing about how evenly the inside is filled. Two lenses both marked 120° can look different on the same module, because one has a flat top and the other a sharp peak with long tails. That is why an angle alone cannot be compared across suppliers — ask for the distribution curve, or put samples on the same diffuser and photograph both.",
+          "zh": "配光角指半功率角：光强降到峰值 50% 的两个方向之间的夹角。它不说明锥角之外还有多少光，也不说明锥内分布是否均匀。同样标 120° 的两款透镜，装在同一模组上可能完全不一样——一款顶部平坦，一款中心尖、拖尾长。所以只看角度无法跨供应商比较：要么索取配光曲线，要么在同一块扩散板上把两个样品都拍下来。",
+          "ar": "زاوية الشعاع تعني العرض الكامل عند نصف القيمة العظمى: الزاوية بين الاتجاهين اللذين تهبط عندهما الشدة إلى 50% من الذروة. لا تقول شيئاً عن الضوء خارج هذا المخروط، ولا عن انتظام التوزيع داخله. عدستان مكتوب عليهما 120° قد تبدوان مختلفتين على الوحدة نفسها، لأن إحداهما ذات قمة مسطحة والأخرى ذات قمة حادة وذيول طويلة. لذلك لا تُقارن الزاوية وحدها بين المورّدين: اطلب منحنى التوزيع، أو ضع العيّنتين على الناشر نفسه وصوّرهما.",
+          "es": "Ángulo de haz significa anchura total a media altura: el ángulo entre las dos direcciones donde la intensidad cae al 50% del pico. No dice nada de la luz fuera de ese cono ni de la uniformidad dentro. Dos lentes marcadas 120° pueden verse distintas en el mismo módulo, porque una tiene la cima plana y la otra un pico agudo con colas largas. Por eso el ángulo solo no sirve para comparar proveedores: pida la curva de distribución o ponga las dos muestras sobre el mismo difusor y fotografíelas.",
+          "ru": "Угол луча означает полную ширину на половине максимума: угол между двумя направлениями, где сила света падает до 50% от пика. Он ничего не говорит о свете вне этого конуса и о равномерности внутри. Две линзы с маркировкой 120° на одном модуле могут выглядеть по-разному: у одной плоская вершина, у другой острый пик с длинными хвостами. Поэтому угол сам по себе не позволяет сравнивать поставщиков — запросите кривую распределения или поставьте оба образца на один рассеиватель и снимите их.",
+          "de": "Abstrahlwinkel heißt volle Breite bei halber Intensität: der Winkel zwischen den beiden Richtungen, in denen die Intensität auf 50 % des Spitzenwerts gefallen ist. Über das Licht außerhalb dieses Kegels sagt er nichts, über die Gleichmäßigkeit darin ebenso wenig. Zwei Linsen mit 120° können am selben Modul verschieden aussehen, weil die eine eine flache Kuppe hat und die andere eine scharfe Spitze mit langen Ausläufern. Deshalb lässt sich der Winkel allein nicht zwischen Lieferanten vergleichen: Verteilungskurve anfordern oder beide Muster auf denselben Diffusor legen und fotografieren.",
+          "fr": "Angle de faisceau signifie largeur totale à mi-hauteur : l’angle entre les deux directions où l’intensité est tombée à 50 % du pic. Il ne dit rien de la lumière hors de ce cône, ni de la régularité à l’intérieur. Deux lentilles marquées 120° peuvent différer sur le même module, l’une à sommet plat, l’autre à pic aigu avec de longues traînées. L’angle seul ne permet donc pas de comparer des fournisseurs : demandez la courbe de distribution, ou posez les deux échantillons sur le même diffuseur et photographiez-les.",
+          "ja": "配光角は半値全幅、つまり光度がピークの 50% まで落ちる 2 方向の間の角を指す。その円錐の外にどれだけ光があるか、内側がどれだけ均一かは示さない。同じ 120° 表記のレンズでも、同じモジュールで見え方が違うことがある。片方は頂部が平らで、もう片方は鋭いピークと長い裾を持つためだ。だから角度だけでは他社と比較できない。配光曲線を求めるか、同じ拡散板に二つの試料を置いて撮り比べる。",
+          "ko": "배광각은 반값 전폭, 즉 광도가 최대값의 50%로 떨어지는 두 방향 사이의 각도다. 그 원뿔 밖에 빛이 얼마나 있는지, 안쪽이 얼마나 고른지는 말해주지 않는다. 같은 120° 표기 렌즈도 같은 모듈에서 다르게 보일 수 있다. 한쪽은 정상이 평평하고 다른 쪽은 뾰족한 피크와 긴 꼬리를 갖기 때문이다. 그래서 각도만으로는 공급사를 비교할 수 없다. 배광 곡선을 요청하거나 같은 확산판 위에 두 샘플을 올려 촬영한다."
+        }
+      },
+      {
+        "h": {
+          "en": "Depth sets the narrowest angle you can use",
+          "zh": "深度决定你能用多窄的角度",
+          "ar": "العمق يحدد أضيق زاوية يمكنك استخدامها",
+          "es": "La profundidad fija el ángulo más estrecho posible",
+          "ru": "Глубина задаёт минимально возможный угол",
+          "de": "Die Tiefe bestimmt den engsten möglichen Winkel",
+          "fr": "La profondeur fixe l’angle le plus étroit possible",
+          "ja": "奥行きが使える最も狭い角度を決める",
+          "ko": "깊이가 쓸 수 있는 가장 좁은 각도를 정한다"
+        },
+        "p": {
+          "en": "A module sits at the back of the box and the diffuser is the front face. The light has to travel the depth and still overlap its neighbour before it reaches the acrylic, or the panel shows discrete bright dots. For a starting point, set module pitch roughly equal to box depth, then check a sample. Deep boxes — 120 mm and up for large letters — tolerate 15–30° lenses, which is what gets light into the returns of a channel letter without spilling. Shallow boxes, 40–60 mm, need 120–160° so the cone has widened enough by the time it hits the diffuser.",
+          "zh": "模组装在箱体背面，扩散板是正面。光要先走完这段深度，还要在到达亚克力之前与相邻模组的光斑重叠，否则面板上就是一颗颗亮点。起步做法：模组间距先按约等于箱体深度来定，再用样品验证。深箱（大字 120 mm 以上）能吃 15–30° 透镜——这正是把光送进字边又不外溢的做法；浅箱（40–60 mm）必须用 120–160°，让光锥在到达扩散板时已经摊开。",
+          "ar": "الوحدة في مؤخرة الصندوق والناشر هو الوجه الأمامي. يجب أن يقطع الضوء هذا العمق وأن يتداخل مع جاره قبل أن يصل إلى الأكريليك، وإلا ظهرت نقاط ساطعة منفصلة. كنقطة بداية: اجعل المسافة بين الوحدات قريبة من عمق الصندوق ثم تحقق بعيّنة. الصناديق العميقة (من 120 مم وأكثر للأحرف الكبيرة) تتحمل عدسات من 15° إلى 30°، وهي التي تنقل الضوء إلى جوانب الحرف دون تسرب. الصناديق الضيقة (من 40 إلى 60 مم) تحتاج من 120° إلى 160° ليتسع المخروط قبل وصوله إلى الناشر.",
+          "es": "El módulo va en el fondo y el difusor es la cara frontal. La luz debe recorrer esa profundidad y solaparse con la del módulo vecino antes de llegar al acrílico; si no, el panel muestra puntos. Como punto de partida, fije la separación entre módulos aproximadamente igual a la profundidad y luego verifique con una muestra. Las cajas profundas —120 mm o más en letras grandes— admiten lentes de 15–30°, que es lo que lleva la luz a los laterales de la letra sin derramarla. Las cajas poco profundas, de 40–60 mm, necesitan 120–160° para que el cono se haya abierto al llegar al difusor.",
+          "ru": "Модуль стоит у задней стенки, рассеиватель — передняя грань. Свет должен пройти эту глубину и перекрыться с соседним до того, как дойдёт до акрила, иначе на полотне видны отдельные точки. Для начала задайте шаг модулей примерно равным глубине короба и проверьте образцом. Глубокие короба — от 120 мм для крупных букв — держат линзы 15–30°: именно они заводят свет в боковины буквы без пересвета наружу. Мелкие короба 40–60 мм требуют 120–160°, чтобы конус успел раскрыться к рассеивателю.",
+          "de": "Das Modul sitzt hinten im Kasten, der Diffusor ist die Frontfläche. Das Licht muss diese Tiefe zurücklegen und sich mit dem Nachbarn überlagern, bevor es das Acryl erreicht — sonst zeigt die Fläche einzelne Punkte. Als Startpunkt den Modulabstand etwa gleich der Kastentiefe setzen und dann am Muster prüfen. Tiefe Kästen — ab 120 mm bei großen Buchstaben — vertragen 15–30°, denn damit kommt Licht in die Seitenwangen eines Buchstabens, ohne nach außen zu streuen. Flache Kästen von 40–60 mm brauchen 120–160°, damit der Kegel am Diffusor bereits aufgegangen ist.",
+          "fr": "Le module est au fond, le diffuseur est la face avant. La lumière doit parcourir cette profondeur et se recouvrir avec celle du voisin avant d’atteindre l’acrylique, sinon la face montre des points. Pour démarrer, réglez le pas des modules à peu près égal à la profondeur, puis vérifiez sur échantillon. Les caissons profonds — 120 mm et plus pour les grandes lettres — acceptent des lentilles de 15–30°, celles qui amènent la lumière dans les retours d’une lettre sans déborder. Les caissons plats de 40–60 mm exigent 120–160° pour que le cône se soit ouvert avant le diffuseur.",
+          "ja": "モジュールは箱の奥、拡散板は前面にある。光はこの奥行きを進み、アクリルに届く前に隣の光と重ならなければならない。重ならなければ面に点が出る。まずモジュールのピッチを箱の奥行きとほぼ同じに置き、試料で確認する。奥行き 120 mm 以上の深い箱（大きな文字）は 15–30° を使える。文字の側面へ光を届け、外へ漏らさない角度だ。奥行き 40–60 mm の浅い箱は 120–160° が必要で、拡散板に届く時点で円錐が広がっているようにする。",
+          "ko": "모듈은 박스 뒤쪽에 있고 확산판은 앞면이다. 빛은 이 깊이를 지나 아크릴에 닿기 전에 옆 모듈의 빛과 겹쳐야 한다. 겹치지 않으면 면에 점이 보인다. 우선 모듈 피치를 박스 깊이와 비슷하게 두고 샘플로 확인한다. 깊이 120 mm 이상의 깊은 박스(큰 글자)는 15–30° 를 견딘다. 글자 측면까지 빛을 보내고 밖으로 새지 않게 하는 각도다. 깊이 40–60 mm 의 얕은 박스는 120–160° 가 필요하다. 확산판에 닿을 때 원뿔이 이미 넓게 퍼져 있어야 한다."
+        }
+      },
+      {
+        "h": {
+          "en": "Pitch and angle move together, one variable at a time",
+          "zh": "间距和角度是一起动的，一次只改一个",
+          "ar": "المسافة والزاوية تتحركان معاً، غيّر واحداً فقط",
+          "es": "Separación y ángulo se mueven juntos; cambie uno",
+          "ru": "Шаг и угол меняются вместе — по одному",
+          "de": "Abstand und Winkel bewegen sich gemeinsam — eines nach dem anderen",
+          "fr": "Pas et angle bougent ensemble : un seul à la fois",
+          "ja": "ピッチと角度は連動する。一度に一つだけ動かす",
+          "ko": "피치와 각도는 함께 움직인다, 한 번에 하나씩"
+        },
+        "p": {
+          "en": "Widening the lens does not add light. The same lumens spread over a wider area give a lower reading on a meter and a flatter panel — useful in a shallow box, useless if the box is deep and the walls are close. Narrowing the lens raises the centre reading and the risk of a hot spot. When a panel looks wrong, change one of the three — angle, pitch, depth — and re-shoot the same white card at the diffuser plane. Two changes at once and you will not know which one helped.",
+          "zh": "把透镜换宽不会让光变多。同样的流明摊到更大面积，测出来数值更低、面板更平——浅箱有用，深箱且侧壁很近时没用。把透镜换窄，中心读数升高，热点风险也升高。面板不对时，角度、间距、深度三者只改一个，并在扩散板位置用同一张白卡重拍。一次改两样，你无法判断是哪一样起了作用。",
+          "ar": "توسيع العدسة لا يزيد الضوء. التجويف نفسه موزعاً على مساحة أكبر يعطي قراءة أقل على الجهاز ووجهاً أكثر انتظاماً — مفيد في صندوق ضيق، وغير مفيد في صندوق عميق بجدران قريبة. تضييق العدسة يرفع قراءة المركز ويرفع خطر النقطة الساطعة. عندما يبدو الوجه خاطئاً، غيّر واحداً من الثلاثة — الزاوية أو المسافة أو العمق — وأعد التصوير على الكرت الأبيض نفسه في مستوى الناشر. تغييران في وقت واحد لن يخبراك أيهما أفاد.",
+          "es": "Ensanchar la lente no añade luz. Los mismos lúmenes repartidos en más área dan una lectura más baja y un panel más plano: útil en caja poco profunda, inútil si la caja es profunda y las paredes están cerca. Estrechar la lente sube la lectura central y el riesgo de punto caliente. Cuando el panel no está bien, cambie uno de los tres —ángulo, separación, profundidad— y vuelva a fotografiar la misma cartulina blanca en el plano del difusor. Con dos cambios a la vez no sabrá cuál ayudó.",
+          "ru": "Более широкая линза не добавляет света. Те же люмены на большей площади дают меньшее показание прибора и более ровное полотно: полезно в мелком коробе, бесполезно в глубоком с близкими стенками. Более узкая линза поднимает центр и риск пересвета. Если полотно выглядит неверно, меняйте одно из трёх — угол, шаг, глубину — и переснимайте ту же белую карту в плоскости рассеивателя. Два изменения сразу не покажут, что помогло.",
+          "de": "Eine breitere Linse bringt kein Licht hinzu. Dieselben Lumen auf größerer Fläche ergeben einen niedrigeren Messwert und eine flachere Fläche: nützlich im flachen Kasten, nutzlos im tiefen mit nahen Wänden. Eine engere Linse hebt den Messwert in der Mitte und das Risiko eines Hotspots. Wenn die Fläche falsch wirkt, ändern Sie eines von drei Dingen — Winkel, Abstand, Tiefe — und fotografieren dieselbe weiße Karte in der Diffusorebene erneut. Zwei Änderungen gleichzeitig zeigen nicht, welche geholfen hat.",
+          "fr": "Élargir la lentille n’ajoute pas de lumière. Les mêmes lumens répartis sur une plus grande surface donnent une lecture plus basse et une face plus plate : utile en caisson plat, inutile si le caisson est profond et les parois proches. Rétrécir la lentille remonte la mesure au centre et le risque de point chaud. Si la face est mauvaise, changez un seul des trois — angle, pas, profondeur — et refaites la photo de la même carte blanche au plan du diffuseur. Deux changements à la fois ne diront pas lequel a aidé.",
+          "ja": "レンズを広げても光量は増えない。同じルーメンを広い面積に配るので、測定値は下がり面は平らになる。浅い箱では有効、奥行きがあり側壁が近い箱では無意味だ。狭くすると中心の測定値が上がり、ホットスポットの危険も上がる。面がおかしいときは、角度・ピッチ・奥行きのうち一つだけ変え、拡散板の位置で同じ白カードを撮り直す。二つ同時に変えると、どちらが効いたのか分からなくなる。",
+          "ko": "렌즈를 넓혀도 광량은 늘지 않는다. 같은 루멘을 넓은 면적에 나누므로 측정값은 낮아지고 면은 평평해진다. 얕은 박스에서는 유효하고, 깊고 측벽이 가까운 박스에서는 무의미하다. 좁히면 중심 측정값이 올라가고 핫스폿 위험도 올라간다. 면이 이상하면 각도·피치·깊이 중 하나만 바꾸고 확산판 위치에서 같은 흰 카드로 다시 촬영한다. 두 개를 동시에 바꾸면 어느 것이 효과였는지 알 수 없다."
+        }
+      },
+      {
+        "h": {
+          "en": "What to put on the order",
+          "zh": "下单要写清的四件事",
+          "ar": "ما يجب كتابته في الطلب",
+          "es": "Qué poner en el pedido",
+          "ru": "Что писать в заказе",
+          "de": "Was in die Bestellung gehört",
+          "fr": "Ce qu’il faut écrire sur la commande",
+          "ja": "発注書に書くこと",
+          "ko": "발주서에 적을 것"
+        },
+        "p": {
+          "en": "Write the lens angle in degrees, the module pitch in millimetres, the internal depth, the diffuser grade and the target: either a centre-to-edge ratio you have accepted before, or the illuminance at the face. Keep the lens part number with the module part number — a lens is matched to a specific holder, and swapping holders between series usually loses the seal. Do not mix two angles inside one box: the panel will show two zones, and under a camera the seam is obvious even when the eye forgives it.",
+          "zh": "写清透镜角度（度）、模组间距（毫米）、箱体净深、扩散板等级，以及验收口径：沿用过的中心/边缘比，或者板面照度。透镜料号要跟着模组料号一起写——透镜对应特定支架，跨系列换支架通常会丢密封。一个箱体里不要混两种角度：面板会出现两个分区，拍照时接缝比肉眼更明显。",
+          "ar": "اكتب زاوية العدسة بالدرجات، والمسافة بين الوحدات بالمليمتر، والعمق الداخلي، ودرجة الناشر، وهدف القبول: نسبة المركز إلى الحافة التي قبلتها سابقاً أو شدة الإضاءة على الوجه. أبقِ رقم العدسة مع رقم الوحدة — العدسة مقترنة بحامل محدد، وتغيير الحامل بين السلاسل يفقد الإحكام عادة. لا تخلط زاويتين داخل صندوق واحد: سيظهر الوجه بمنطقتين، والخط الفاصل يظهر في الصورة أوضح مما تراه العين.",
+          "es": "Escriba el ángulo en grados, la separación en milímetros, la profundidad interior, la calidad del difusor y el criterio de aceptación: la relación centro-borde que ya aceptó antes, o la iluminancia en la cara. Mantenga la referencia de la lente junto a la del módulo: cada lente va con un porta concreto y cambiar de porta entre series suele costar el sellado. No mezcle dos ángulos en una caja: el panel mostrará dos zonas y la costura se ve en foto aunque el ojo la perdone.",
+          "ru": "Укажите угол линзы в градусах, шаг модулей в миллиметрах, внутреннюю глубину, класс рассеивателя и критерий приёмки: отношение центр/край, которое вы уже принимали, либо освещённость на плоскости. Держите артикул линзы рядом с артикулом модуля: линза сопряжена с конкретным держателем, а смена держателя между сериями обычно теряет герметичность. Не смешивайте два угла в одном коробе: полотно распадётся на две зоны, и на фото шов виден резче, чем глазом.",
+          "de": "Winkel in Grad, Modulabstand in Millimetern, Innentiefe, Diffusorklasse und das Abnahmekriterium: das Verhältnis Mitte zu Rand, das Sie schon akzeptiert haben, oder die Beleuchtungsstärke auf der Fläche. Die Linsennummer gehört zur Modulnummer — jede Linse ist auf einen bestimmten Halter abgestimmt, und ein Halterwechsel zwischen Serien kostet meist die Dichtung. Nicht zwei Winkel in einem Kasten mischen: die Fläche zerfällt in zwei Zonen, und auf dem Foto ist die Naht deutlicher als mit dem Auge.",
+          "fr": "Indiquez l’angle en degrés, le pas en millimètres, la profondeur intérieure, la qualité du diffuseur et le critère d’acceptation : le rapport centre/bord déjà accepté, ou l’éclairement sur la face. Gardez la référence de lentille avec celle du module : chaque lentille va avec un support précis, et changer de support entre séries coûte généralement l’étanchéité. Ne mélangez pas deux angles dans un caisson : la face se coupe en deux zones et la couture se voit en photo plus qu’à l’œil.",
+          "ja": "レンズ角度（度）、モジュールピッチ（mm）、内寸の奥行き、拡散板のグレード、そして合格の基準を書く。過去に採用した中心対周辺の比か、面の照度だ。レンズの品番はモジュールの品番と一緒に残す。レンズは特定のホルダーと対になっており、シリーズ間でホルダーを替えると通常はシールが失われる。一つの箱に二つの角度を混ぜない。面が二つの帯に分かれ、写真では継ぎ目が目よりはっきり写る。",
+          "ko": "렌즈 각도(도), 모듈 피치(mm), 내부 깊이, 확산판 등급, 그리고 합격 기준을 적는다. 이전에 받아들인 중심 대 가장자리 비율이나 면의 조도다. 렌즈 품번은 모듈 품번과 함께 남긴다. 렌즈는 특정 홀더와 짝을 이루고, 시리즈 간 홀더 교체는 보통 실링을 잃는다. 한 박스에 두 각도를 섞지 않는다. 면이 두 구역으로 갈라지고 사진에서는 이음매가 눈보다 또렷하게 보인다."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "ANGLE",
+        "text": {
+          "en": "Full width at half maximum — the 50% points, not the visible edge.",
+          "zh": "半功率角，量的是 50% 的两个点，不是可见边缘。",
+          "ar": "العرض عند نصف الشدة، أي نقطتا 50% وليس الحد المرئي.",
+          "es": "Anchura a media altura: los puntos del 50%, no el borde visible.",
+          "ru": "Ширина на половине максимума: точки 50%, а не видимый край.",
+          "de": "Volle Breite bei halber Intensität: die 50-%-Punkte, nicht die sichtbare Kante.",
+          "fr": "Largeur à mi-hauteur : les points à 50 %, pas le bord visible.",
+          "ja": "半値全幅。50% の 2 点であり、見える端ではない。",
+          "ko": "반값 전폭, 50% 지점이며 보이는 끝단이 아니다."
+        }
+      },
+      {
+        "code": "DEPTH",
+        "text": {
+          "en": "Pitch starts at roughly the depth, then a sample decides.",
+          "zh": "间距先按约等于深度起步，再由样品定。",
+          "ar": "ابدأ بالمسافة قريبة من العمق ثم قرر بالعيّنة.",
+          "es": "La separación arranca cerca de la profundidad y la muestra decide.",
+          "ru": "Шаг начинается от глубины, решает образец.",
+          "de": "Der Abstand startet bei der Tiefe, das Muster entscheidet.",
+          "fr": "Le pas part de la profondeur, l’échantillon tranche.",
+          "ja": "ピッチは奥行きから始め、試料で決める。",
+          "ko": "피치는 깊이에서 시작해 샘플로 결정한다."
+        }
+      },
+      {
+        "code": "ONE CHANGE",
+        "text": {
+          "en": "Angle, pitch or depth — one at a time, same white card.",
+          "zh": "角度、间距、深度，一次一个，同一张白卡。",
+          "ar": "الزاوية أو المسافة أو العمق، واحد في كل مرة، على الكرت نفسه.",
+          "es": "Ángulo, separación o profundidad: uno por vez, misma cartulina.",
+          "ru": "Угол, шаг или глубина — по одному, та же белая карта.",
+          "de": "Winkel, Abstand oder Tiefe — einzeln, gleiche weiße Karte.",
+          "fr": "Angle, pas ou profondeur : un à la fois, même carte blanche.",
+          "ja": "角度・ピッチ・奥行きを一度に一つ、同じ白カードで。",
+          "ko": "각도·피치·깊이 중 하나씩, 같은 흰 카드로."
+        }
+      },
+      {
+        "code": "PART NUMBER",
+        "text": {
+          "en": "Lens and holder travel with the module code.",
+          "zh": "透镜与支架随模组料号一起走。",
+          "ar": "العدسة والحامل يسافران مع رقم الوحدة.",
+          "es": "Lente y porta viajan con el código del módulo.",
+          "ru": "Линза и держатель идут вместе с кодом модуля.",
+          "de": "Linse und Halter reisen mit dem Modulcode.",
+          "fr": "Lentille et support voyagent avec le code du module.",
+          "ja": "レンズとホルダーはモジュールの品番と一緒に管理する。",
+          "ko": "렌즈와 홀더는 모듈 코드와 함께 관리한다."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "Can I use a 15° lens in a 40 mm light box?",
+          "zh": "40 mm 的灯箱能用 15° 透镜吗？",
+          "ar": "هل يمكن استخدام عدسة 15° في صندوق بعمق 40 مم؟",
+          "es": "¿Puedo usar una lente de 15° en una caja de 40 mm?",
+          "ru": "Можно ли поставить линзу 15° в короб глубиной 40 мм?",
+          "de": "Kann eine 15°-Linse in einem 40-mm-Lichtkasten arbeiten?",
+          "fr": "Peut-on monter une lentille 15° dans un caisson de 40 mm ?",
+          "ja": "奥行き 40 mm の灯箱に 15° レンズは使えますか？",
+          "ko": "깊이 40 mm 라이트박스에 15° 렌즈를 써도 되나요?"
+        },
+        "a": {
+          "en": "No. At 40 mm the cone has not widened enough to overlap its neighbour, so the panel shows bright dots behind the acrylic. Use 120–160° at that depth, or increase the depth.",
+          "zh": "不能。40 mm 时光锥还没摊开到与相邻光斑重叠，亚克力后面会看到一颗颗亮点。这个深度用 120–160°，或者把深度加上去。",
+          "ar": "لا. عند 40 مم لم يتسع المخروط بما يكفي ليتداخل مع جاره، فستظهر نقاط ساطعة خلف الأكريليك. استخدم من 120° إلى 160° عند هذا العمق، أو زد العمق.",
+          "es": "No. A 40 mm el cono no se ha abierto lo suficiente para solaparse con el vecino y aparecerán puntos brillantes tras el acrílico. Use 120–160° a esa profundidad o aumente la profundidad.",
+          "ru": "Нет. На 40 мм конус не успевает перекрыться с соседним, и за акрилом будут яркие точки. Для такой глубины берите 120–160° либо увеличьте глубину.",
+          "de": "Nein. Bei 40 mm hat sich der Kegel noch nicht weit genug geöffnet, um den Nachbarn zu überlagern; hinter dem Acryl erscheinen helle Punkte. Bei dieser Tiefe 120–160° verwenden oder die Tiefe erhöhen.",
+          "fr": "Non. À 40 mm, le cône ne s’est pas assez ouvert pour recouvrir le voisin ; des points brillants apparaissent derrière l’acrylique. À cette profondeur, prenez 120–160° ou augmentez la profondeur.",
+          "ja": "使えません。40 mm では円錐が隣と重なるまで広がらず、アクリルの後ろに明るい点が出ます。この奥行きなら 120–160° にするか、奥行きを増やしてください。",
+          "ko": "안 됩니다. 40 mm 에서는 원뿔이 옆 모듈과 겹칠 만큼 퍼지지 않아 아크릴 뒤에 밝은 점이 보입니다. 이 깊이에서는 120–160° 를 쓰거나 깊이를 늘리세요."
+        }
+      },
+      {
+        "q": {
+          "en": "Does a wider lens make the sign brighter?",
+          "zh": "透镜换宽会让标识更亮吗？",
+          "ar": "هل تجعل العدسة الأوسع اللافتة أكثر سطوعاً؟",
+          "es": "¿Una lente más ancha hace la enseña más brillante?",
+          "ru": "Широкая линза сделает вывеску ярче?",
+          "de": "Macht eine breitere Linse das Schild heller?",
+          "fr": "Une lentille plus large rend-elle l’enseigne plus lumineuse ?",
+          "ja": "レンズを広げると看板は明るくなりますか？",
+          "ko": "렌즈를 넓히면 사인이 더 밝아지나요?"
+        },
+        "a": {
+          "en": "No. It spreads the same lumens over a larger area: the meter reads lower and the panel looks more even. Brightness comes from module count and drive current, not from the lens.",
+          "zh": "不会。同样的流明摊到更大面积，仪表读数更低、面板更均匀。亮度来自模组数量和驱动电流，不来自透镜。",
+          "ar": "لا. هي توزع التجويف نفسه على مساحة أكبر: القراءة على الجهاز أقل والوجه أكثر انتظاماً. السطوع يأتي من عدد الوحدات وتيار التشغيل، لا من العدسة.",
+          "es": "No. Reparte los mismos lúmenes en más área: el medidor lee menos y el panel se ve más uniforme. El brillo viene del número de módulos y de la corriente, no de la lente.",
+          "ru": "Нет. Она разложит те же люмены на большую площадь: прибор покажет меньше, полотно станет ровнее. Яркость дают число модулей и ток, а не линза.",
+          "de": "Nein. Sie verteilt dieselben Lumen auf mehr Fläche: das Messgerät zeigt weniger, die Fläche wirkt gleichmäßiger. Helligkeit kommt aus Modulzahl und Strom, nicht aus der Linse.",
+          "fr": "Non. Elle répartit les mêmes lumens sur une surface plus grande : la mesure baisse et la face paraît plus régulière. La luminosité vient du nombre de modules et du courant, pas de la lentille.",
+          "ja": "なりません。同じルーメンを広い面積に配るので、測定値は下がり面は均一に見えます。明るさはモジュールの数と駆動電流で決まり、レンズでは決まりません。",
+          "ko": "아닙니다. 같은 루멘을 넓은 면적에 나누므로 측정값은 낮아지고 면은 더 고르게 보입니다. 밝기는 모듈 수와 구동 전류에서 나오며 렌즈에서 나오지 않습니다."
+        }
+      },
+      {
+        "q": {
+          "en": "Are lenses interchangeable between your series?",
+          "zh": "你们的透镜能跨系列互用吗？",
+          "ar": "هل العدسات قابلة للتبادل بين سلاسلكم؟",
+          "es": "¿Las lentes son intercambiables entre sus series?",
+          "ru": "Линзы взаимозаменяемы между вашими сериями?",
+          "de": "Sind die Linsen zwischen Ihren Serien austauschbar?",
+          "fr": "Les lentilles sont-elles interchangeables entre vos séries ?",
+          "ja": "レンズはシリーズ間で互換できますか？",
+          "ko": "렌즈를 시리즈 간에 호환할 수 있나요?"
+        },
+        "a": {
+          "en": "Only where the module was designed for that lens. Each lens is matched to a holder and a seal; the part number on the module tells you which. Ask before substituting.",
+          "zh": "只在模组本身为该透镜设计时可以。每款透镜对应特定支架与密封，模组料号会写明配哪一款，替换前先确认。",
+          "ar": "فقط حيث صُممت الوحدة لتلك العدسة. كل عدسة مقترنة بحامل وحشوة، ورقم الوحدة يحدد أيها. اسأل قبل الاستبدال.",
+          "es": "Solo donde el módulo se diseñó para esa lente. Cada lente va con un porta y un sellado; el código del módulo indica cuál. Consulte antes de sustituir.",
+          "ru": "Только там, где модуль спроектирован под эту линзу. Каждая линза идёт со своим держателем и уплотнением, а код модуля указывает, какая подходит. Уточняйте до замены.",
+          "de": "Nur wo das Modul für diese Linse ausgelegt ist. Jede Linse gehört zu einem Halter und einer Dichtung; die Modulnummer sagt, welche passt. Vor dem Tausch fragen.",
+          "fr": "Seulement là où le module est prévu pour cette lentille. Chaque lentille va avec un support et un joint ; le code du module indique lequel. Demandez avant de remplacer.",
+          "ja": "そのレンズ向けに設計されたモジュールに限ります。レンズはホルダーとシールと対になっており、どのレンズかはモジュールの品番に書かれています。交換前に確認してください。",
+          "ko": "그 렌즈에 맞게 설계된 모듈에서만 가능합니다. 렌즈는 홀더와 실링과 짝을 이루며, 어느 렌즈인지는 모듈 품번에 적혀 있습니다. 교체 전에 확인하세요."
+        }
+      }
+    ]
   }
 ]
