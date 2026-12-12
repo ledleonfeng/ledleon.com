@@ -969,6 +969,107 @@ export const skuUi: Record<Lang, Dict> = {
     'models.count': '{n} modelli',
     'models.view': 'Vedi modello',
   },
+  vi: {
+    'crumbs.home': 'Trang chủ',
+    'crumbs.products': 'Sản phẩm',
+    'sku.eyebrow': 'Mã hàng',
+    'sku.summary': '{power} W mỗi mô-đun · {ip} · góc chiếu {beam} · {size}',
+    'sku.datasheet': 'Số liệu bảng thông số',
+    'sku.metaTail': 'Bảng thông số, bản vẽ và báo giá trong một ngày làm việc.',
+
+    'sku.overviewEyebrow': 'Tổng quan',
+    'sku.overviewTitle': 'Mô-đun này là gì',
+    'sku.bodyEncapsulation':
+      'Mô-đun đúc phun: thấu kính và vỏ được tạo trong một lần đúc, nên chip LED, mạch và điểm tiếp xúc nằm gọn trong một thân kín đạt {ip}. Thấu kính bậc hai đúc liền chia ánh sáng ra {beam} — chính là phần quyết định độ đều của mặt chữ.',
+    'sku.bodyScope':
+      'Bảng thông số định mức mẫu này cho hộp đèn một mặt và chữ nổi có độ sâu từ {min} đến {max} cm. Độ sâu quan trọng hơn chiều cao chữ: chữ nông cần góc rộng đặt sát mặt, chữ sâu cần tầm chiếu xa hơn.',
+    'sku.bodyCascade':
+      'Các mô-đun đấu nối tiếp trên nguồn điện áp không đổi. Bảng thông số cho phép {std} mô-đun mỗi chuỗi theo mức chuẩn và tối đa {max} khi cấp nguồn hai đầu — hãy bố trí trong giới hạn đó và giữ đoạn dây ở đầu xa thật ngắn.',
+    'sku.bodyNoEstimate':
+      'Trang này chỉ lặp lại đúng những gì bảng thông số ghi. Chỗ nào thiếu số liệu thì ô đó để trống có chủ ý thay vì điền ước lượng — hỏi lại, chúng tôi sẽ đối chiếu với biên bản kiểm tra của lô.',
+
+    'sku.specEyebrow': 'Thông số',
+    'sku.specTitle': 'Toàn bộ giá trị trong bảng thông số',
+    'sku.specNote': 'Chép từ bảng thông số của mẫu. Dấu gạch ngang nghĩa là bảng không ghi giá trị đó.',
+
+    'sku.colourEyebrow': 'Màu',
+    'sku.colourTitle': 'Tuỳ chọn màu và quang thông từng tuỳ chọn',
+    'sku.colourNote':
+      'Quang thông mỗi mô-đun cho từng tuỳ chọn màu, theo bảng thông số. Bộ nhiều màu được làm theo dự án, không lấy từ tồn kho.',
+
+    'sku.qualityEyebrow': 'Tuổi thọ',
+    'sku.qualityTitle': 'Tuổi thọ định mức và điều kiện',
+    'sku.bodyQuality':
+      'Tuổi thọ L70 định mức là {l70} giờ, bảo hành {warranty} năm. Dải nhiệt độ hoạt động {optemp}; bảo quản {stemp}. Các con số tính ở 25 °C môi trường, và bảng thông số cho phép dung sai ±15 % trên cường độ sáng.',
+
+    'sku.docEyebrow': 'Tài liệu',
+    'sku.docTitle': 'Những gì gửi kèm báo giá',
+    'sku.bodyDocs':
+      'Bảng thông số của mẫu, bản vẽ kích thước và các tài liệu CE/RoHS chúng tôi đang có sẽ đi kèm mọi báo giá. Biên bản kiểm tra lô có theo yêu cầu. Chứng nhận cho một thị trường cụ thể được xác nhận theo từng đơn hàng chứ không mặc định.',
+
+    'sku.relatedEyebrow': 'Cùng dòng',
+    'sku.relatedTitle': 'Các mã khác trong dòng này',
+
+    'sku.faqEyebrow': 'Trước khi chốt thông số',
+    'sku.faqTitle': 'Ba câu hỏi thực tế',
+    'sku.faq1q': 'Một nguồn cấp chạy được bao nhiêu mô-đun?',
+    'sku.faq1a':
+      'Tối đa {max} mô-đun, mức chuẩn là {std} mỗi chuỗi. Giữ trong giới hạn đó và chọn nguồn dư công suất cho phần tổn hao trên dây.',
+    'sku.faq2q': 'Có hợp với chữ nổi nông không?',
+    'sku.faq2a':
+      'Bảng thông số định mức cho độ sâu {min}–{max} cm. Dưới mức đó, hãy hỏi mẫu góc rộng thay vì ép mẫu này quá tải.',
+    'sku.faq3q': 'Tôi xem được biên bản kiểm tra trước khi đặt hàng không?',
+    'sku.faq3a':
+      'Được. Gửi mã hàng và thị trường đích, chúng tôi gửi lại bảng thông số, bản vẽ và các chứng nhận đang có cho thị trường đó.',
+
+    'sku.lbl.model': 'Mã hàng',
+    'sku.lbl.power': 'Công suất mỗi mô-đun',
+    'sku.lbl.flux': 'Quang thông',
+    'sku.lbl.efficacy': 'Hiệu suất',
+    'sku.lbl.voltage': 'Điện áp vào',
+    'sku.lbl.current': 'Dòng thuận',
+    'sku.lbl.cri': 'Độ hoàn màu',
+    'sku.lbl.beam': 'Góc chiếu',
+    'sku.lbl.ip': 'Cấp bảo vệ',
+    'sku.lbl.size': 'Kích thước',
+    'sku.lbl.weight': 'Khối lượng',
+    'sku.lbl.l70': 'Tuổi thọ L70 định mức',
+    'sku.lbl.warranty': 'Bảo hành',
+    'sku.lbl.optemp': 'Nhiệt độ hoạt động',
+    'sku.lbl.stemp': 'Nhiệt độ bảo quản',
+    'sku.lbl.colors': 'Màu',
+    'sku.lbl.scope': 'Độ sâu chữ / hộp',
+    'sku.lbl.cascade': 'Mô-đun mỗi nguồn cấp',
+    'sku.lbl.code': 'Mã',
+    'sku.lbl.cct': 'Nhiệt độ màu',
+    'sku.lbl.fluxopt': 'Quang thông mỗi mô-đun',
+    'sku.na': '—',
+    'sku.unit.w': 'W',
+    'sku.unit.lm': 'lm',
+    'sku.unit.lmw': 'lm/W',
+    'sku.unit.h': 'giờ',
+    'sku.unit.g': 'g',
+    'sku.unit.y': 'năm',
+    'sku.unit.cm': 'cm',
+    'sku.unit.pcs': 'chiếc',
+
+    'hl.eff180': 'Mô-đun đạt 180 lm/W — hiệu suất cao nhất trong danh mục, dành cho công trình mà ngân sách công suất là ràng buộc.',
+    'hl.maxPower': 'Công suất mỗi mô-đun cao nhất trong danh mục, làm cho hộp sâu, nơi vài mô-đun mạnh thắng một lưới dày.',
+    'hl.slim': 'Chỉ dày {mm} mm — cho chữ mà phần hồi không còn chỗ phía sau mặt.',
+    'hl.maxFlux': 'Quang thông mỗi mô-đun cao nhất trong dòng, nên bố trí cần ít điểm hơn để đạt độ rọi mục tiêu.',
+    'hl.ip68': 'Đạt IP68, cấp kín cao nhất ở đây, cho chữ ngoài trời chịu mưa tạt.',
+    'hl.plain': 'Mẫu phổ thông: kích thước chuẩn, góc chiếu chuẩn, màu có sẵn trong bốn bin trắng.',
+
+    'sku.allModels': 'Tất cả mã trong dòng này',
+    'sku.backSeries': '← Về trang dòng sản phẩm',
+
+    'models.eyebrow': 'Mã hàng',
+    'models.title': 'Mọi mã chúng tôi công bố số liệu',
+    'models.note':
+      'Mỗi mã một thẻ, chỉ ghi những giá trị mà bảng thông số có. Mở một mã để xem bảng đầy đủ, tuỳ chọn màu và giới hạn chuỗi.',
+    'models.count': '{n} mã',
+    'models.view': 'Xem mã',
+  },
 };
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */

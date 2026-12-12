@@ -308,6 +308,33 @@ const IT_DICT: Record<string, string> = {
 };
 for (const key of Object.keys(IT_DICT)) DICT[key].it = IT_DICT[key];
 
+/* Vietnamese market chrome. The eight country pages themselves are in markets.json. */
+const VI_DICT: Record<string, string> = {
+  'mk.crumb': 'Thị trường',
+  'mk.eyebrow': 'Thị trường',
+  'mk.cta': 'Yêu cầu báo giá',
+  'mk.factsEyebrow': 'Điều kiện tại chỗ',
+  'mk.buyEyebrow': 'Cách mua ở thị trường này',
+  'mk.faqEyebrow': 'Câu hỏi của người mua',
+  'mk.faqTitle': 'Người mua ở thị trường này thực sự hỏi gì',
+  'mk.otherTitle': 'Thị trường khác',
+  'mk.allMarkets': 'Tất cả thị trường',
+  'mk.indexTitle': 'Những thị trường chúng tôi giao hàng',
+  'mk.indexLead': 'Tám thị trường, tám bộ quy định. Mỗi trang chỉ đưa những gì thực sự quyết định một đơn biển hiệu ở đó: điện áp lưới và phích cắm, chứng nhận mà bên kiểm tra sẽ hỏi, mã nhập khẩu và thời gian giao thực tế từ cửa đến cửa.',
+  'mk.indexDesc': 'Cung ứng mô-đun LED theo thị trường: điện áp và phích cắm, chứng nhận khi kiểm tra, mã nhập khẩu, thuế và thời gian vận chuyển thực tế cho Mỹ, Anh, Canada, Úc, UAE, Đức, Ả Rập Xê Út và Mexico.',
+  'mk.indexSeo': 'Thị trường xuất khẩu: điện áp, chứng nhận, thuế và thời gian vận chuyển',
+  'mk.view': 'Mở trang thị trường',
+  'mk.days': 'ngày đến cảng',
+  'mk.factCurrency': 'Đồng tiền',
+  'mk.factVoltage': 'Điện lưới / phích cắm',
+  'mk.factCerts': 'Chứng nhận được yêu cầu',
+  'mk.factTransit': 'Vận chuyển đường biển',
+  'mk.factPorts': 'Cảng chính',
+  'mk.factDuty': 'Mã nhập khẩu',
+  'mk.note': 'Điện áp, thuế và thời gian vận chuyển chỉ là tham khảo và thay đổi theo biểu thuế cùng lịch tàu — hãy xác nhận với đại lý hải quan trước khi báo giá cho khách.',
+};
+for (const key of Object.keys(VI_DICT)) DICT[key].vi = VI_DICT[key];
+
 export function mk(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
