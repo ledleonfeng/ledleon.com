@@ -4531,7 +4531,8 @@
       "ja": "ちらつき：電源か、調光器か、緩い接続か",
       "ko": "깜빡임: 전원, 디머, 느슨한 접점",
       "it": "Sfarfallio: alimentatore, dimmer o un giunto lento",
-      "pt": "Cintilação: fonte, dimmer ou emenda solta"
+      "pt": "Cintilação: fonte, dimmer ou emenda solta",
+      "vi": "Nháy: nguồn, bộ dim hay một mối nối lỏng"
     },
     "standfirst": {
       "en": "Three different faults look the same to the eye and completely different to a phone camera at 240 frames. Identify the frequency first; the repair follows from it.",
@@ -4544,7 +4545,8 @@
       "ja": "3 つの異なる不具合は目には同じに見え、スマートフォンの 240 コマでは全く違って見えます。まず周波数を特定すれば、直し方は決まります。",
       "ko": "세 가지 다른 고장이 눈에는 같아 보이고, 휴대폰 240프레임에서는 전혀 다르게 보입니다. 먼저 주파수를 확인하면 수리는 따라옵니다.",
       "it": "Tre guasti diversi sembrano uguali a occhio e completamente diversi alla fotocamera di un telefono a 240 fotogrammi. Prima identificate la frequenza: la riparazione discende da lì.",
-      "pt": "Três defeitos diferentes parecem iguais a olho nu e completamente diferentes para a câmera do celular a 240 quadros. Identifique a frequência primeiro; o conserto vem dela."
+      "pt": "Três defeitos diferentes parecem iguais a olho nu e completamente diferentes para a câmera do celular a 240 quadros. Identifique a frequência primeiro; o conserto vem dela.",
+      "vi": "Ba lỗi khác nhau trông giống nhau với mắt và hoàn toàn khác nhau với camera điện thoại ở 240 khung hình. Hãy xác định tần số trước; cách sửa đi theo tần số đó."
     },
     "sections": [
       {
@@ -4559,7 +4561,8 @@
           "ja": "3 つの周波数、3 つの不具合",
           "ko": "세 주파수, 세 고장",
           "it": "Tre frequenze, tre guasti",
-          "pt": "Três frequências, três defeitos"
+          "pt": "Três frequências, três defeitos",
+          "vi": "Ba tần số, ba lỗi"
         },
         "p": {
           "en": "A 100 or 120 Hz ripple — twice mains — comes from the supply smoothing and is usually invisible until something moves fast on camera. A few hundred hertz to a few kilohertz is a dimmer’s PWM, seen as banding in video and as strobing on a spinning object. Slower, irregular blinking at a second or two is not frequency at all: it is a thermal or a contact problem — a driver folding back on over-temperature, or a connector that expands when warm.",
@@ -4572,7 +4575,8 @@
           "ja": "100 または 120 Hz のリップル（電源周波数の 2 倍）は電源の平滑に由来し、カメラの前で速く動くものが出るまで見えません。数百 Hz から数 kHz は調光器の PWM で、動画の縞や回転体のストロボとして見えます。1〜2 秒ごとの遅く不規則な点滅は周波数ではなく、熱か接触です。電源の温度保護による復帰、または温まると緩むコネクタです。",
           "ko": "100 또는 120 Hz 리플 — 전원 주파수의 두 배 — 은 전원 평활에서 오며, 카메라 앞에서 빠르게 움직이는 것이 나타나기 전까지 보이지 않습니다. 수백 Hz에서 수 kHz는 디머의 PWM으로, 영상의 띠와 회전체의 스트로보로 보입니다. 1~2초마다 느리고 불규칙한 점멸은 주파수가 아니라 열이나 접점 문제입니다. 전원의 온도 보호 복귀 또는 따뜻해지면 느슨해지는 커넥터입니다.",
           "it": "Un’ondulazione a 100 o 120 Hz — il doppio della rete — viene dal filtraggio dell’alimentatore ed è di solito invisibile finché qualcosa si muove veloce davanti alla fotocamera. Da qualche centinaio di hertz a qualche chilohertz è il PWM di un dimmer: si vede come bande nel video e come stroboscopia su un oggetto che gira. Un lampeggio più lento e irregolare, ogni uno o due secondi, non è frequenza: è un problema termico o di contatto — un alimentatore che rientra per sovratemperatura, o un connettore che si dilata quando scalda.",
-          "pt": "Uma ondulação de 100 ou 120 Hz — o dobro da rede — vem da filtragem da fonte e costuma ser invisível até algo se mover rápido na câmera. De algumas centenas de hertz a alguns quilohertz é o PWM de um dimmer, visto como faixas no vídeo e como estroboscopia num objeto girando. Piscadas lentas e irregulares, de um ou dois segundos, não são frequência nenhuma: são problema térmico ou de contato — uma fonte reduzindo por sobretemperatura, ou um conector que dilata quando aquece."
+          "pt": "Uma ondulação de 100 ou 120 Hz — o dobro da rede — vem da filtragem da fonte e costuma ser invisível até algo se mover rápido na câmera. De algumas centenas de hertz a alguns quilohertz é o PWM de um dimmer, visto como faixas no vídeo e como estroboscopia num objeto girando. Piscadas lentas e irregulares, de um ou dois segundos, não são frequência nenhuma: são problema térmico ou de contato — uma fonte reduzindo por sobretemperatura, ou um conector que dilata quando aquece.",
+          "vi": "Gợn 100 hoặc 120 Hz — gấp đôi tần số lưới — đến từ khâu làm phẳng của nguồn và thường không thấy bằng mắt cho đến khi có thứ gì chuyển động nhanh trên camera. Vài trăm hertz đến vài kilohertz là PWM của bộ dim, thấy thành vệt trong video và thành hiện tượng nhấp nháy trên vật đang quay. Nháy chậm, không đều, khoảng một hai giây một lần thì không phải tần số: đó là vấn đề nhiệt hoặc tiếp xúc — nguồn tự hạ công suất vì quá nhiệt, hoặc một đầu nối giãn ra khi nóng."
         }
       },
       {
@@ -4587,7 +4591,8 @@
           "ja": "スマホのテストは無料",
           "ko": "휴대폰 테스트는 무료",
           "it": "La prova col telefono non costa nulla",
-          "pt": "O teste do celular não custa nada"
+          "pt": "O teste do celular não custa nada",
+          "vi": "Phép thử bằng điện thoại không tốn gì"
         },
         "p": {
           "en": "Film the lit face in slow motion — 240 frames per second if the phone offers it — and step through. Visible dark bands travelling down the frame mean PWM. A fine, even shimmer at twice mains means ripple. A single dropout every second or two means a thermal fold-back or a bad joint. This tells you which of the three you own before you open anything, and it also tells you whether the customer’s complaint is about the light or about the video they shot of it.",
@@ -4600,7 +4605,8 @@
           "ja": "点灯面をスローモーションで撮ります。スマホが 240 コマ対応ならそれで。暗い帯が流れるなら PWM。電源周波数の 2 倍で細かく均一に揺れるならリップル。1〜2 秒ごとに一瞬消えるなら温度保護か接触不良。開ける前に 3 つのどれかが分かり、苦情が光のことか撮った動画のことかも分かります。",
           "ko": "켜진 면을 슬로모션으로 찍고 — 휴대폰이 240프레임을 지원하면 그걸로 — 한 프레임씩 보십시오. 어두운 띠가 흐르면 PWM입니다. 전원 주파수의 두 배로 가늘고 고르게 떨리면 리플입니다. 1~2초마다 한 번 끊기면 온도 보호나 접점 불량입니다. 열기 전에 세 가지 중 무엇인지 알 수 있고, 고객 불만이 빛인지 찍은 영상인지도 알 수 있습니다.",
           "it": "Filmate la faccia accesa in slow motion — 240 fotogrammi al secondo se il telefono lo permette — e scorrete fotogramma per fotogramma. Bande scure che attraversano l’inquadratura indicano PWM. Un tremolio fine e uniforme al doppio della rete indica ondulazione. Un singolo vuoto ogni uno o due secondi indica un rientro termico o un giunto difettoso. Questo vi dice quale dei tre avete prima di aprire qualsiasi cosa, e anche se il reclamo del cliente riguarda la luce o il video che ne ha fatto.",
-          "pt": "Filme a face acesa em câmera lenta — 240 quadros por segundo se o aparelho oferecer — e avance quadro a quadro. Faixas escuras visíveis descendo pela imagem significam PWM. Um tremeluzir fino e uniforme no dobro da rede significa ondulação. Uma queda única a cada um ou dois segundos significa redução térmica ou emenda ruim. Isso diz qual dos três você tem antes de abrir qualquer coisa, e também diz se a reclamação do cliente é sobre a luz ou sobre o vídeo que ele gravou dela."
+          "pt": "Filme a face acesa em câmera lenta — 240 quadros por segundo se o aparelho oferecer — e avance quadro a quadro. Faixas escuras visíveis descendo pela imagem significam PWM. Um tremeluzir fino e uniforme no dobro da rede significa ondulação. Uma queda única a cada um ou dois segundos significa redução térmica ou emenda ruim. Isso diz qual dos três você tem antes de abrir qualquer coisa, e também diz se a reclamação do cliente é sobre a luz ou sobre o vídeo que ele gravou dela.",
+          "vi": "Quay mặt hộp đang sáng ở chế độ quay chậm — 240 khung hình mỗi giây nếu máy hỗ trợ — rồi xem từng khung. Thấy dải tối chạy dọc khung hình là PWM. Thấy rung mịn, đều, gấp đôi tần số lưới là gợn. Thấy một lần mất sáng mỗi một hai giây là tự hạ vì nhiệt hoặc mối hàn kém. Cách này cho biết bạn đang gặp loại nào trong ba loại trước khi mở bất cứ thứ gì, và cũng cho biết phàn nàn của khách là về ánh sáng hay về đoạn video họ quay."
         }
       },
       {
@@ -4615,7 +4621,8 @@
           "ja": "まず疑う 4 つの原因",
           "ko": "먼저 볼 네 가지 원인",
           "it": "Le quattro cause da controllare per prime",
-          "pt": "As quatro causas que valem checar primeiro"
+          "pt": "As quatro causas que valem checar primeiro",
+          "vi": "Bốn nguyên nhân nên kiểm trước"
         },
         "p": {
           "en": "One: a dimmer not rated for constant voltage — most wall dimmers are leading or trailing edge for mains lamps and will chatter on a 12 V supply. Two: a supply run far below its rated load, where some units pulse instead of regulating. Three: a shared neutral or a common positive carrying three colours, so one channel’s current modulates another’s brightness. Four: a connector that is mechanically tight but electrically loose, usually the one at the end of the run where the cable was pulled hardest.",
@@ -4628,7 +4635,8 @@
           "ja": "1 つ目、定電圧用でない調光器。壁の調光器の多くは電源電圧用の位相制御で、12 V 電源では動作が乱れます。2 つ目、定格負荷を大きく下回る電源。機種によっては安定化せずパルス動作になります。3 つ目、3 色を共有する共通マイナスまたは共通プラス。1 チャンネルの電流が他の明るさを変調します。4 つ目、機械的には締まっているが電気的に緩いコネクタ。多くは最も強く引っ張られた末端です。",
           "ko": "첫째, 정전압용이 아닌 디머. 벽면 디머 대부분은 상용 전압 램프용 위상 제어라 12 V 전원에서 덜컥거립니다. 둘째, 정격 부하보다 훨씬 낮은 전원. 일부 모델은 조정 대신 펄스 동작을 합니다. 셋째, 세 색을 담는 공통 중성선 또는 공통 플러스. 한 채널 전류가 다른 채널 밝기를 변조합니다. 넷째, 기계적으로 조였지만 전기적으로 느슨한 커넥터. 대개 케이블을 가장 세게 당긴 끝단입니다.",
           "it": "Uno: un dimmer non previsto per la tensione costante — la maggior parte dei dimmer da parete è a taglio di fase per lampade di rete e sul 12 V si comporta in modo imprevedibile. Due: un alimentatore molto sotto il carico nominale, dove alcuni modelli pulsano invece di regolare. Tre: un neutro condiviso o un positivo comune che porta tre colori, così la corrente di un canale modula la luminosità di un altro. Quattro: un connettore meccanicamente stretto ma elettricamente lento, di solito quello in fondo alla linea dove il cavo è stato tirato di più.",
-          "pt": "Um: dimmer não especificado para tensão constante — a maioria dos dimmers de parede é de fase, para lâmpadas de rede, e vai chiar numa fonte de 12 V. Dois: fonte rodando muito abaixo da carga nominal, onde algumas unidades pulsam em vez de regular. Três: neutro compartilhado ou positivo comum carregando três cores, de modo que a corrente de um canal modula o brilho de outro. Quatro: conector mecanicamente apertado mas eletricamente solto, em geral o do fim da linha, onde o cabo foi puxado com mais força."
+          "pt": "Um: dimmer não especificado para tensão constante — a maioria dos dimmers de parede é de fase, para lâmpadas de rede, e vai chiar numa fonte de 12 V. Dois: fonte rodando muito abaixo da carga nominal, onde algumas unidades pulsam em vez de regular. Três: neutro compartilhado ou positivo comum carregando três cores, de modo que a corrente de um canal modula o brilho de outro. Quatro: conector mecanicamente apertado mas eletricamente solto, em geral o do fim da linha, onde o cabo foi puxado com mais força.",
+          "vi": "Một: bộ dim không được định mức cho điện áp không đổi — phần lớn dim gắn tường là cắt pha đầu hoặc cuối cho đèn điện lưới và sẽ rung khi cấp 12 V. Hai: nguồn chạy quá thấp so với tải định mức, khi đó một số loại phát xung thay vì ổn định. Ba: dây trung tính dùng chung hoặc cực dương chung mang ba màu, khiến dòng một kênh điều biến độ sáng kênh khác. Bốn: đầu nối chặt về cơ khí nhưng lỏng về điện, thường là chiếc ở cuối nhánh nơi dây bị kéo mạnh nhất."
         }
       },
       {
@@ -4643,7 +4651,8 @@
           "ja": "何をどの順に変えるか",
           "ko": "무엇을 어떤 순서로 바꾸나",
           "it": "Che cosa cambiare, in ordine",
-          "pt": "O que trocar, em ordem"
+          "pt": "O que trocar, em ordem",
+          "vi": "Thay gì, theo thứ tự"
         },
         "p": {
           "en": "Replace the dimmer with one specified for constant voltage and the load range, or drop dimming and switch the primary. Run the supply between 60 and 80% of its rating, never at 5%. Give each colour its own return to the supply rather than a shared rail. Re-terminate the end connector and add a strain relief so the cable is not the thing holding the joint. If the flicker survives all four, put a meter on the supply and watch the DC rail while it blinks — that reading will name the culprit.",
@@ -4656,7 +4665,8 @@
           "ja": "調光器を定電圧・その負荷範囲に対応したものに替えるか、調光をやめて一次側を開閉します。電源は定格の 60〜80% で使い、5% では使いません。各色に専用の戻り線を与え、共通レールにしません。末端コネクタを圧着し直し、ケーブルが接続を支えないようストレインリリーフを付けます。4 つやってもちらつくなら、テスターを電源に当て、点滅に合わせて直流ラインを見ます。その値が原因を名指しします。",
           "ko": "디머를 정전압과 해당 부하 범위에 맞는 제품으로 교체하거나, 조광을 없애고 1차 측을 개폐하십시오. 전원은 정격의 60~80%에서 쓰고 5%에서는 쓰지 마십시오. 각 색에 전원으로 돌아가는 전용 귀로를 주고 공통 레일을 쓰지 마십시오. 끝단 커넥터를 다시 압착하고 케이블이 접점을 잡아당기지 않도록 스트레인 릴리프를 추가하십시오. 네 가지를 해도 깜빡이면 전원에 계기를 걸고 점멸에 맞춰 DC 레일을 보십시오. 그 값이 원인을 지목합니다.",
           "it": "Sostituite il dimmer con uno specificato per tensione costante e per il campo di carico, oppure rinunciate alla regolazione e commutate il primario. Fate lavorare l’alimentatore fra il 60 e l’80 % del nominale, mai al 5 %. Date a ogni colore il proprio ritorno all’alimentatore invece di una linea comune. Rifate il connettore di testa e aggiungete uno scarico di trazione, così non è il cavo a tenere il giunto. Se lo sfarfallio sopravvive a tutti e quattro, mettete un tester sull’alimentatore e osservate la continua mentre lampeggia: quella lettura nomina il colpevole.",
-          "pt": "Substitua o dimmer por um especificado para tensão constante e para a faixa de carga, ou dispense a dimerização e comute o primário. Rode a fonte entre 60 e 80% do nominal, nunca a 5%. Dê a cada cor o próprio retorno até a fonte em vez de um barramento comum. Refaça o terminal da ponta e acrescente alívio de tração, para o cabo não ser o que segura a emenda. Se a cintilação sobrevive às quatro, ponha o multímetro na fonte e observe o barramento DC enquanto ela pisca — essa leitura nomeia o culpado."
+          "pt": "Substitua o dimmer por um especificado para tensão constante e para a faixa de carga, ou dispense a dimerização e comute o primário. Rode a fonte entre 60 e 80% do nominal, nunca a 5%. Dê a cada cor o próprio retorno até a fonte em vez de um barramento comum. Refaça o terminal da ponta e acrescente alívio de tração, para o cabo não ser o que segura a emenda. Se a cintilação sobrevive às quatro, ponha o multímetro na fonte e observe o barramento DC enquanto ela pisca — essa leitura nomeia o culpado.",
+          "vi": "Thay bộ dim bằng loại được chỉ định cho điện áp không đổi và đúng dải tải, hoặc bỏ dim và đóng cắt phía sơ cấp. Cho nguồn chạy trong khoảng 60 đến 80% định mức, đừng bao giờ ở 5%. Cho mỗi màu một đường về nguồn riêng thay vì dùng chung một ray. Đấu lại đầu nối cuối và thêm kẹp giữ để dây không phải là thứ giữ mối nối. Nếu vẫn nháy sau cả bốn bước, hãy kẹp đồng hồ vào nguồn và theo dõi đường DC trong lúc nó nháy — số đọc đó sẽ chỉ ra thủ phạm."
         }
       }
     ],
@@ -4674,7 +4684,8 @@
           "ja": "電源周波数の 2 倍、平滑由来。細かく均一で通常は見えない",
           "ko": "전원 주파수 2배, 평활 유래. 가늘고 고르며 보통 안 보임",
           "it": "doppio della rete, dal filtraggio dell’alimentatore; tremolio fine, di solito invisibile",
-          "pt": "ondulação da fonte, dobro da rede"
+          "pt": "ondulação da fonte, dobro da rede",
+          "vi": "gấp đôi tần số lưới, từ khâu làm phẳng của nguồn; rung mịn đều, thường không thấy bằng mắt"
         }
       },
       {
@@ -4690,7 +4701,8 @@
           "ja": "数百 Hz〜数 kHz、調光器由来。動画の縞、回転体のストロボ",
           "ko": "수백 Hz~수 kHz, 디머 유래. 영상 띠, 회전체 스트로보",
           "it": "da centinaia di Hz a qualche kHz, dal dimmer; bande nel video, stroboscopia sulle parti in rotazione",
-          "pt": "dimmer; faixas na câmera"
+          "pt": "dimmer; faixas na câmera",
+          "vi": "vài trăm Hz đến vài kHz, từ bộ dim; thành dải trong video, thành nhấp nháy trên chi tiết quay"
         }
       },
       {
@@ -4706,7 +4718,8 @@
           "ja": "定格の 60〜80% で使う。大きく下回るとパルス動作する機種がある",
           "ko": "정격의 60~80% 유지. 훨씬 낮으면 펄스 동작하는 제품이 있음",
           "it": "tenete il 60–80 % del nominale; alcuni alimentatori pulsano molto sotto",
-          "pt": "fonte muito abaixo do nominal pulsa"
+          "pt": "fonte muito abaixo do nominal pulsa",
+          "vi": "giữ 60–80% định mức; một số nguồn phát xung khi tải quá thấp"
         }
       },
       {
@@ -4722,7 +4735,8 @@
           "ja": "色ごとに戻り線。共通レールは相互変調を招く",
           "ko": "색마다 귀로 1개. 공통 레일은 채널 간 변조를 만든다",
           "it": "un ritorno per colore; una linea comune fa modulare un canale sull’altro",
-          "pt": "retorno compartilhado acopla os canais"
+          "pt": "retorno compartilhado acopla os canais",
+          "vi": "mỗi màu một đường về; dùng chung ray thì kênh này điều biến kênh kia"
         }
       }
     ],
@@ -4739,7 +4753,8 @@
           "ja": "カメラでだけちらつく。サインは不良ですか？",
           "ko": "카메라에서만 깜빡입니다. 간판이 불량인가요?",
           "it": "Lo sfarfallio si vede solo in video. L’insegna è difettosa?",
-          "pt": "A cintilação só aparece na câmera. O letreiro está com defeito?"
+          "pt": "A cintilação só aparece na câmera. O letreiro está com defeito?",
+          "vi": "Nháy chỉ hiện trên camera. Biển có lỗi không?"
         },
         "a": {
           "en": "Not necessarily. Ripple that the eye averages out becomes visible at a 1/1000 s shutter, and that is normal for a simple capacitive supply. It becomes a defect when the customer films the sign for social media, or when the flicker is deep enough to be seen directly. In that case specify a supply with lower ripple, not a different module.",
@@ -4752,7 +4767,8 @@
           "ja": "一概に不良とは言えません。目が平均化するリップルは 1/1000 秒のシャッターで見えます。簡易な容量電源では正常です。不具合になるのは、顧客が SNS 用に撮る場合、または直接見えるほど深い場合。そのときは低リップルの電源を指定します。モジュールを替える話ではありません。",
           "ko": "반드시 불량은 아닙니다. 눈이 평균하는 리플은 1/1000초 셔터에서 보이며, 단순 용량형 전원에서는 정상입니다. 고객이 SNS용으로 촬영하거나 육안으로 보일 만큼 깊을 때 불량이 됩니다. 그때는 모듈이 아니라 리플이 낮은 전원을 지정해야 합니다.",
           "it": "Non per forza. Un’ondulazione che l’occhio media diventa visibile con un otturatore da 1/1000 s, ed è normale per un alimentatore capacitivo semplice. Diventa un difetto quando il cliente filma l’insegna per i social, o quando lo sfarfallio è profondo al punto da vedersi a occhio. In quel caso specificate un alimentatore con ondulazione più bassa, non un modulo diverso.",
-          "pt": "Não necessariamente. Ondulação que o olho integra aparece com obturador de 1/1000 s, e isso é normal numa fonte capacitiva simples. Vira defeito quando o cliente filma o letreiro para redes sociais, ou quando a cintilação é profunda o bastante para ser vista a olho nu. Nesse caso, especifique fonte com menos ondulação, não outro módulo."
+          "pt": "Não necessariamente. Ondulação que o olho integra aparece com obturador de 1/1000 s, e isso é normal numa fonte capacitiva simples. Vira defeito quando o cliente filma o letreiro para redes sociais, ou quando a cintilação é profunda o bastante para ser vista a olho nu. Nesse caso, especifique fonte com menos ondulação, não outro módulo.",
+          "vi": "Không hẳn. Gợn mà mắt tự làm phẳng sẽ hiện ra ở tốc độ màn trập 1/1000 giây, và điều đó bình thường với nguồn dùng tụ đơn giản. Nó thành lỗi khi khách quay biển để đăng mạng, hoặc khi độ nháy đủ sâu để nhìn trực tiếp. Khi đó hãy chỉ định nguồn có gợn thấp hơn, không phải đổi mô-đun."
         }
       },
       {
@@ -4767,7 +4783,8 @@
           "ja": "1 つのサインに 2 台の電源は干渉しますか？",
           "ko": "한 간판에 전원 두 개가 서로 간섭하나요?",
           "it": "Due alimentatori sulla stessa insegna possono darsi fastidio?",
-          "pt": "Duas fontes no mesmo letreiro podem brigar?"
+          "pt": "Duas fontes no mesmo letreiro podem brigar?",
+          "vi": "Hai nguồn trên một biển có thể đánh nhau không?"
         },
         "a": {
           "en": "Only if their outputs are paralleled without sharing. Keep the DC sides separate, each feeding its own strings, and tie only the protective earth. If a common controller drives both, its signal ground becomes the shared point — that is fine, but the supply outputs must not be bridged to make one bigger supply.",
@@ -4780,7 +4797,8 @@
           "ja": "出力を均等にせず並列にした場合だけです。直流側は分けたまま、それぞれ自分の列を担当させ、保護接地だけを共有します。共通のコントローラが両方を駆動するなら、その信号グラウンドが共有点になります。それは問題ありませんが、出力を橋絡して 1 台の大きな電源にはできません。",
           "ko": "출력을 균등 분담 없이 병렬로 묶었을 때만 그렇습니다. DC 측은 분리하고 각자 자기 스트링을 맡기며 보호 접지만 공통으로 묶으십시오. 공통 컨트롤러가 둘을 구동하면 그 신호 접지가 공통점이며 그것은 괜찮습니다. 다만 출력을 브리지해 하나의 큰 전원으로 만들면 안 됩니다.",
           "it": "Solo se le uscite sono messe in parallelo senza condivisione. Tenete separati i lati in continua, ciascuno con le proprie linee, e collegate solo la terra di protezione. Se un controller comune pilota entrambi, la sua massa di segnale diventa il punto condiviso: va bene, ma le uscite degli alimentatori non vanno ponticellate per farne una più grande.",
-          "pt": "Só se as saídas forem paraleladas sem compartilhamento. Mantenha os lados DC separados, cada um alimentando as próprias linhas, e ligue só o terra de proteção. Se um controlador comum aciona as duas, o terra de sinal dele vira o ponto comum — isso é aceitável, mas as saídas das fontes não podem ser interligadas para virar uma fonte maior."
+          "pt": "Só se as saídas forem paraleladas sem compartilhamento. Mantenha os lados DC separados, cada um alimentando as próprias linhas, e ligue só o terra de proteção. Se um controlador comum aciona as duas, o terra de sinal dele vira o ponto comum — isso é aceitável, mas as saídas das fontes não podem ser interligadas para virar uma fonte maior.",
+          "vi": "Chỉ khi đầu ra của chúng đấu song song mà không chia sẻ. Hãy giữ phía DC tách riêng, mỗi nguồn cấp dãy của nó, và chỉ nối chung dây bảo vệ. Nếu một bộ điều khiển chung lái cả hai thì điểm mass tín hiệu của nó thành điểm chung — điều đó ổn, nhưng không được câu đầu ra hai nguồn lại để làm thành một nguồn lớn hơn."
         }
       },
       {
@@ -4795,7 +4813,8 @@
           "ja": "ケーブルが長いとちらつきは悪化しますか？",
           "ko": "케이블이 길면 깜빡임이 심해지나요?",
           "it": "Un cavo più lungo peggiora lo sfarfallio?",
-          "pt": "Cabo mais longo piora a cintilação?"
+          "pt": "Cabo mais longo piora a cintilação?",
+          "vi": "Dây dài có làm nháy nặng hơn?"
         },
         "a": {
           "en": "For ripple, no: the drop is mostly resistive and smooth. It matters for two other things — inrush, where a long thin run looks like a low impedance at switch-on, and coupling, where a signal or mains cable run alongside injects noise. Keep the supply close to the load and the dimmer signal away from mains where the cable is long.",
@@ -4808,7 +4827,8 @@
           "ja": "リップルには効きません。降下はほぼ抵抗性で滑らかです。効くのは別の 2 点。突入電流では長く細い経路が投入時に低インピーダンスに見え、結合では並走する信号線や電源線がノイズを乗せます。長い場合は電源を負荷の近くに、調光信号を電源線から離してください。",
           "ko": "리플에는 영향이 없습니다. 강하는 대부분 저항성이고 매끄럽습니다. 다른 두 가지에 영향을 줍니다. 돌입 전류에서는 길고 가는 경로가 투입 순간 낮은 임피던스로 보이고, 결합에서는 나란히 간 신호선이나 전원선이 노이즈를 주입합니다. 길 때는 전원을 부하 가까이, 디머 신호를 전원선에서 멀리 두십시오.",
           "it": "Per l’ondulazione no: la caduta è in prevalenza resistiva e regolare. Conta per altre due cose — lo spunto, dove una tratta lunga e sottile si comporta come bassa impedenza all’accensione, e l’accoppiamento, dove un cavo di segnale o di rete che corre affiancato inietta disturbo. Tenete l’alimentatore vicino al carico e il segnale del dimmer lontano dalla rete dove il cavo è lungo.",
-          "pt": "Para ondulação, não: a queda é sobretudo resistiva e suave. Importa em duas outras coisas — inrush, onde um trecho longo e fino parece baixa impedância na partida, e acoplamento, onde um cabo de sinal ou de rede correndo ao lado injeta ruído. Mantenha a fonte perto da carga e o sinal do dimmer longe da rede nos trechos longos."
+          "pt": "Para ondulação, não: a queda é sobretudo resistiva e suave. Importa em duas outras coisas — inrush, onde um trecho longo e fino parece baixa impedância na partida, e acoplamento, onde um cabo de sinal ou de rede correndo ao lado injeta ruído. Mantenha a fonte perto da carga e o sinal do dimmer longe da rede nos trechos longos.",
+          "vi": "Với gợn thì không: độ sụt chủ yếu là điện trở và khá phẳng. Nó quan trọng ở hai điểm khác — dòng khởi động, khi một nhánh dài mảnh trông như trở kháng thấp lúc bật, và nhiễu ghép, khi dây tín hiệu hoặc dây lưới đi song song. Hãy đặt nguồn gần tải và giữ dây tín hiệu dim xa dây lưới ở những đoạn dài."
         }
       }
     ]
@@ -4833,7 +4853,8 @@
       "ja": "密閉した看板の内側が曇る理由",
       "ko": "밀폐 간판 내부가 흐려지는 이유",
       "it": "Perché un’insegna sigillata si appanna comunque dentro",
-      "pt": "Por que um letreiro vedado ainda embaça por dentro"
+      "pt": "Por que um letreiro vedado ainda embaça por dentro",
+      "vi": "Vì sao biển kín vẫn mờ nước bên trong"
     },
     "standfirst": {
       "en": "IP67 on the module says nothing about the box. What condenses, where the air gets in, and four fixes in the order that works.",
@@ -4846,7 +4867,8 @@
       "ja": "モジュールの IP67 は箱体の密閉性ではありません。何が結露し、どこから空気が入り、どの順で直すか。",
       "ko": "모듈의 IP67은 박스 밀폐를 뜻하지 않습니다. 무엇이 맺히고, 공기가 어디로 들어오며, 어떤 순서로 고칠지.",
       "it": "L’IP67 sul modulo non dice niente sulla scatola. Che cosa condensa, da dove entra l’aria e quattro rimedi nell’ordine che funziona.",
-      "pt": "IP67 no módulo não diz nada sobre a caixa. O que condensa, por onde o ar entra e quatro correções na ordem que funciona."
+      "pt": "IP67 no módulo não diz nada sobre a caixa. O que condensa, por onde o ar entra e quatro correções na ordem que funciona.",
+      "vi": "IP67 trên mô-đun không nói gì về cái hộp. Cái gì đọng lại, không khí vào từ đâu, và bốn cách sửa theo đúng thứ tự hiệu quả."
     },
     "sections": [
       {
@@ -4861,7 +4883,8 @@
           "ja": "水はどこから来るのか",
           "ko": "물은 어디서 오는가",
           "it": "Da dove arriva l’acqua",
-          "pt": "De onde vem a água"
+          "pt": "De onde vem a água",
+          "vi": "Nước từ đâu tới"
         },
         "p": {
           "en": "Warm air carries water; cold air cannot. At 30 °C and 80% relative humidity a cubic metre holds about 24 g of vapour; cooled to 15 °C it holds about 13 g. The difference lands on the coldest surface inside — usually the aluminium back plate and the acrylic, not the module. A box closed on a humid afternoon starts with that water already inside.",
@@ -4874,7 +4897,8 @@
           "ja": "暖かい空気は水を抱え、冷たい空気は抱えきれません。30 °C・相対湿度 80% では 1 m³ に約 24 g の水蒸気、15 °C では約 13 g。差が箱内で最も冷たい面、多くの場合アルミ背板とアクリルに付きます。湿った午後に閉じた箱は、その水を最初から抱えています。",
           "ko": "따뜻한 공기는 물을 머금고 차가운 공기는 머금지 못합니다. 30 °C·상대습도 80%에서 1 m³에 약 24 g의 수증기, 15 °C에서는 약 13 g. 차이는 박스 안 가장 차가운 면, 대개 알루미늄 배면과 아크릴에 맺힙니다. 습한 오후에 닫은 박스는 그 물을 처음부터 안고 시작합니다.",
           "it": "L’aria calda porta acqua; l’aria fredda non può. A 30 °C e 80 % di umidità relativa un metro cubo contiene circa 24 g di vapore; raffreddato a 15 °C ne contiene circa 13 g. La differenza si deposita sulla superficie più fredda all’interno — di solito la lamiera posteriore in alluminio e l’acrilico, non il modulo. Una scatola chiusa in un pomeriggio umido parte con quell’acqua già dentro.",
-          "pt": "Ar quente carrega água; ar frio não consegue. A 30 °C e 80% de umidade relativa, um metro cúbico guarda cerca de 24 g de vapor; resfriado a 15 °C, guarda cerca de 13 g. A diferença se deposita na superfície mais fria lá dentro — em geral a chapa de alumínio do fundo e o acrílico, não o módulo. Uma caixa fechada numa tarde úmida já começa com essa água dentro."
+          "pt": "Ar quente carrega água; ar frio não consegue. A 30 °C e 80% de umidade relativa, um metro cúbico guarda cerca de 24 g de vapor; resfriado a 15 °C, guarda cerca de 13 g. A diferença se deposita na superfície mais fria lá dentro — em geral a chapa de alumínio do fundo e o acrílico, não o módulo. Uma caixa fechada numa tarde úmida já começa com essa água dentro.",
+          "vi": "Không khí ấm mang theo nước; không khí lạnh thì không. Ở 30 °C và độ ẩm tương đối 80%, một mét khối chứa khoảng 24 g hơi nước; làm lạnh xuống 15 °C thì chỉ giữ được khoảng 13 g. Phần chênh lệch đọng lại trên bề mặt lạnh nhất bên trong — thường là tấm nhôm sau và tấm mica, không phải mô-đun. Một hộp đóng lại vào buổi chiều ẩm đã mang sẵn lượng nước đó ở trong."
         }
       },
       {
@@ -4889,7 +4913,8 @@
           "ja": "IP67 では防げない理由",
           "ko": "IP67로 막을 수 없는 이유",
           "it": "Perché l’IP67 non vi salva",
-          "pt": "Por que o IP67 não salva"
+          "pt": "Por que o IP67 não salva",
+          "vi": "Vì sao IP67 không cứu được"
         },
         "p": {
           "en": "IP67 rates the module against dust and temporary immersion. It does not rate the enclosure, and says nothing about the pressure cycle that pushes air in and out twice a day. Air enters through cable glands, gaskets that took a set, unsealed screw holes, and along the strands of a cable that ends in a wet junction box.",
@@ -4902,7 +4927,8 @@
           "ja": "IP67 はモジュールの防塵・短時間浸水の格付けで、箱体の評価ではなく、1 日 2 回空気を出し入れする圧力サイクルにも触れていません。空気はケーブルグランド、へたったパッキン、塞いでいないビス穴、そして湿った端子箱で終わるケーブルの素線伝いに侵入します。",
           "ko": "IP67은 모듈의 방진·단시간 침수 등급이며 박스 평가가 아니고, 하루 두 번 공기를 밀어내고 빨아들이는 압력 사이클과도 무관합니다. 공기는 케이블 글랜드, 눌려 굳은 개스킷, 막지 않은 나사 구멍, 그리고 습한 정션박스에서 끝나는 케이블 심을 타고 들어옵니다.",
           "it": "L’IP67 classifica il modulo contro polvere e immersione temporanea. Non classifica il contenitore e non dice nulla sul ciclo di pressione che spinge aria dentro e fuori due volte al giorno. L’aria entra dai pressacavi, dalle guarnizioni che hanno preso la forma, dai fori delle viti non sigillati e lungo i fili di un cavo che termina in una scatola di derivazione bagnata.",
-          "pt": "O IP67 classifica o módulo contra poeira e imersão temporária. Não classifica o invólucro e não diz nada sobre o ciclo de pressão que empurra ar para dentro e para fora duas vezes por dia. O ar entra por prensa-cabos, por guarnições que tomaram forma, por furos de parafuso sem vedação e pelas veias de um cabo que termina em caixa de junção molhada."
+          "pt": "O IP67 classifica o módulo contra poeira e imersão temporária. Não classifica o invólucro e não diz nada sobre o ciclo de pressão que empurra ar para dentro e para fora duas vezes por dia. O ar entra por prensa-cabos, por guarnições que tomaram forma, por furos de parafuso sem vedação e pelas veias de um cabo que termina em caixa de junção molhada.",
+          "vi": "IP67 đánh giá mô-đun về bụi và nhúng tạm thời. Nó không đánh giá vỏ hộp, và không nói gì về chu trình áp suất đẩy không khí vào ra hai lần mỗi ngày. Không khí vào qua đầu xuyên cáp, zoăng đã bị nén giữ hình, lỗ vít không bịt, và men theo các sợi của dây dẫn kết thúc trong một hộp nối ẩm."
         }
       },
       {
@@ -4917,7 +4943,8 @@
           "ja": "4 つの手当て、この順で",
           "ko": "네 가지 조치, 이 순서로",
           "it": "Quattro rimedi, in questo ordine",
-          "pt": "Quatro correções, nesta ordem"
+          "pt": "Quatro correções, nesta ordem",
+          "vi": "Bốn cách sửa, theo thứ tự này"
         },
         "p": {
           "en": "First, seal the entries: a gland with the insert that matches the cable diameter, and a gasket that is compressed, not crushed. Second, drill a 3–4 mm drain with a stainless mesh at the lowest point — water that gets in must get out. Third, fit a breathable ePTFE vent so pressure equalises without carrying droplets. Fourth, assemble and close in dry weather, or purge with dry air; desiccant is for the voyage, not for five years.",
@@ -4930,7 +4957,8 @@
           "ja": "まず入口を塞ぐ。ケーブル径に合うインサート付きグランド、潰すのではなく圧縮するパッキン。次に最下点へ 3〜4 mm の排水孔とステンレスメッシュ。入った水は出さねばなりません。三つ目に ePTFE の通気膜で、水滴を伴わず圧力を逃がす。四つ目に乾いた日に組み立てるか乾燥空気で置換。乾燥剤は輸送用で、5 年用ではありません。",
           "ko": "먼저 입구를 막습니다. 케이블 직경에 맞는 인서트가 있는 글랜드, 눌러서 밀봉하되 으깨지 않는 개스킷. 다음으로 최저점에 3~4 mm 배수 구멍과 스테인리스 메시. 들어온 물은 나가야 합니다. 세 번째, ePTFE 통기 밸브로 물방울 없이 압력을 평형시킵니다. 네 번째, 건조한 날 조립하거나 건조 공기로 치환합니다. 제습제는 운송용이지 5년용이 아닙니다.",
           "it": "Primo, sigillate i passaggi: un pressacavo con l’inserto che corrisponde al diametro del cavo, e una guarnizione compressa, non schiacciata. Secondo, praticate uno scarico da 3–4 mm con rete in acciaio inox nel punto più basso: l’acqua che entra deve poter uscire. Terzo, montate uno sfiato in ePTFE traspirante, così la pressione si equalizza senza trasportare gocce. Quarto, assemblate e chiudete con tempo asciutto, o lavate con aria secca; il disseccante serve per il viaggio, non per cinque anni.",
-          "pt": "Primeiro, vede as entradas: prensa-cabo com o inserto que casa com o diâmetro do cabo, e guarnição comprimida, não esmagada. Segundo, faça um dreno de 3–4 mm com tela inox no ponto mais baixo — a água que entra precisa sair. Terceiro, instale um respiro de ePTFE para a pressão equalizar sem carregar gotas. Quarto, monte e feche com tempo seco, ou purgue com ar seco; sílica gel é para o transporte, não para cinco anos."
+          "pt": "Primeiro, vede as entradas: prensa-cabo com o inserto que casa com o diâmetro do cabo, e guarnição comprimida, não esmagada. Segundo, faça um dreno de 3–4 mm com tela inox no ponto mais baixo — a água que entra precisa sair. Terceiro, instale um respiro de ePTFE para a pressão equalizar sem carregar gotas. Quarto, monte e feche com tempo seco, ou purgue com ar seco; sílica gel é para o transporte, não para cinco anos.",
+          "vi": "Một: làm kín các chỗ luồn — dùng đầu xuyên có ruột cao su đúng đường kính dây, và zoăng được nén vừa phải chứ không bị ép bẹp. Hai: khoan một lỗ thoát 3–4 mm có lưới inox ở điểm thấp nhất — nước vào được thì phải ra được. Ba: lắp một van thở ePTFE để cân bằng áp suất mà không mang theo giọt nước. Bốn: lắp và đóng hộp vào ngày khô, hoặc thổi khí khô; gói hút ẩm dành cho vận chuyển, không dành cho năm năm."
         }
       },
       {
@@ -4945,7 +4973,8 @@
           "ja": "2 つの見分け方",
           "ko": "두 가지 구분법",
           "it": "Distinguere i due casi",
-          "pt": "Distinguir uma coisa da outra"
+          "pt": "Distinguir uma coisa da outra",
+          "vi": "Phân biệt hai hiện tượng"
         },
         "p": {
           "en": "Uniform haze across the face, heaviest at the top, is condensation: air and temperature, fixed with a vent. Distinct droplets, runs, or water standing at the bottom edge is ingress: fix the entry. If it only appears after a cold night and clears by noon, it is condensation and nothing is leaking.",
@@ -4958,7 +4987,8 @@
           "ja": "面全体が均一に曇り上が濃いのは結露。空気と温度の問題で、通気膜で直します。粒だった水滴、筋、下端の水たまりは浸水。入口を直します。冷えた夜の後だけ出て昼前に消えるなら結露で、漏れていません。",
           "ko": "면 전체가 고르게 흐리고 위쪽이 심하면 결로입니다. 공기와 온도 문제이므로 통기 밸브로 고칩니다. 또렷한 물방울, 흘러내린 자국, 하단에 고인 물은 침수이므로 입구를 고칩니다. 추운 밤 뒤에만 생기고 낮에 사라지면 결로이고 새는 곳은 없습니다.",
           "it": "Velo uniforme su tutta la faccia, più denso in alto, è condensa: aria e temperatura, si risolve con uno sfiato. Gocce distinte, colature o acqua ferma sul bordo inferiore sono infiltrazione: va sistemato il passaggio. Se compare solo dopo una notte fredda e sparisce verso mezzogiorno, è condensa e non c’è nessuna perdita.",
-          "pt": "Névoa uniforme na face, mais densa no topo, é condensação: ar e temperatura, resolve com respiro. Gotas nítidas, escorridos ou água parada na borda inferior é infiltração: corrija a entrada. Se aparece só depois de uma noite fria e some até o meio-dia, é condensação e não há vazamento."
+          "pt": "Névoa uniforme na face, mais densa no topo, é condensação: ar e temperatura, resolve com respiro. Gotas nítidas, escorridos ou água parada na borda inferior é infiltração: corrija a entrada. Se aparece só depois de uma noite fria e some até o meio-dia, é condensação e não há vazamento.",
+          "vi": "Mờ đều khắp mặt, nặng nhất ở phía trên, là ngưng tụ: do không khí và nhiệt độ, sửa bằng van thở. Giọt rõ ràng, vệt chảy, hoặc nước đọng ở mép dưới là nước xâm nhập: sửa chỗ luồn. Nếu chỉ hiện sau một đêm lạnh và tan hết trước trưa, đó là ngưng tụ và không có chỗ nào rò."
         }
       }
     ],
@@ -4976,7 +5006,8 @@
           "ja": "モジュールの防塵・短時間浸水。箱体の密閉性は別問題",
           "ko": "모듈의 방진·단시간 침수 보호. 박스 밀폐와는 무관",
           "it": "modulo protetto da polvere e immersione temporanea; nulla sulla scatola",
-          "pt": "o módulo, não o invólucro"
+          "pt": "o módulo, não o invólucro",
+          "vi": "mô-đun được bảo vệ khỏi bụi và nhúng tạm thời; không nói gì về hộp"
         }
       },
       {
@@ -4992,7 +5023,8 @@
           "ja": "モジュールの耐噴流。箱体は依然として別問題",
           "ko": "모듈의 분사수 보호. 박스는 여전히 별개 문제",
           "it": "modulo protetto contro getti d’acqua; il contenitore resta una questione separata",
-          "pt": "abrigo, não imersão"
+          "pt": "abrigo, não imersão",
+          "vi": "mô-đun được bảo vệ khỏi tia nước; vỏ hộp vẫn là câu hỏi riêng"
         }
       },
       {
@@ -5008,7 +5040,8 @@
           "ja": "ePTFE 膜は蒸気と空気を通し、水滴は通しません。水なしで圧力平衡",
           "ko": "ePTFE 멤브레인은 증기와 공기를 통과시키고 물방울은 막습니다. 물 없이 압력 평형",
           "it": "la membrana ePTFE lascia passare vapore e aria, blocca le gocce; la pressione si equalizza senza acqua",
-          "pt": "equaliza pressão sem gotas"
+          "pt": "equaliza pressão sem gotas",
+          "vi": "màng ePTFE cho hơi và khí qua, chặn giọt nước; cân bằng áp mà không mang nước vào"
         }
       },
       {
@@ -5024,7 +5057,8 @@
           "ja": "最下点に 3〜4 mm とメッシュ。入った水の唯一の出口",
           "ko": "최저점 3~4 mm와 메시. 들어온 물의 유일한 출구",
           "it": "3–4 mm nel punto più basso con rete; l’unica uscita per l’acqua entrata",
-          "pt": "3–4 mm no ponto mais baixo"
+          "pt": "3–4 mm no ponto mais baixo",
+          "vi": "3–4 mm ở điểm thấp nhất có lưới; đường ra duy nhất cho nước đã vào"
         }
       }
     ],
@@ -5041,7 +5075,8 @@
           "ja": "乾燥剤を入れれば解決しますか？",
           "ko": "제습제 봉투로 해결되나요?",
           "it": "Una busta di disseccante risolve?",
-          "pt": "Um saquinho de sílica resolve?"
+          "pt": "Um saquinho de sílica resolve?",
+          "vi": "Gói hút ẩm có sửa được không?"
         },
         "a": {
           "en": "For the container, yes; inside a sign, no. A bag saturates in weeks and then becomes a water source. Use it for the voyage and drop the habit for installed signs.",
@@ -5054,7 +5089,8 @@
           "ja": "コンテナには有効、設置後の看板には無効。数週間で飽和し、今度は水の供給源になります。輸送用と割り切ってください。",
           "ko": "컨테이너에는 유효, 설치된 간판에는 무효. 몇 주면 포화되어 스스로 수분 공급원이 됩니다. 운송용으로만 쓰십시오.",
           "it": "Per il container sì; dentro un’insegna no. Una busta si satura in poche settimane e poi diventa una fonte d’acqua. Usatela per il viaggio e toglietela dall’abitudine per le insegne installate.",
-          "pt": "Para o contêiner, sim; dentro de um letreiro, não. O saquinho satura em semanas e depois vira fonte de água. Use no transporte e abandone o hábito em letreiro instalado."
+          "pt": "Para o contêiner, sim; dentro de um letreiro, não. O saquinho satura em semanas e depois vira fonte de água. Use no transporte e abandone o hábito em letreiro instalado.",
+          "vi": "Với thùng hàng thì có; bên trong biển thì không. Một gói bão hoà trong vài tuần rồi trở thành nguồn nước. Hãy dùng cho vận chuyển và bỏ thói quen đó với biển đã lắp."
         }
       },
       {
@@ -5069,7 +5105,8 @@
           "ja": "箱を完全に密閉すれば済みますか？",
           "ko": "박스를 완전히 밀봉하면 되나요?",
           "it": "Posso sigillare la scatola completamente?",
-          "pt": "Posso simplesmente vedar a caixa por completo?"
+          "pt": "Posso simplesmente vedar a caixa por completo?",
+          "vi": "Tôi bịt kín hộp hoàn toàn được không?"
         },
         "a": {
           "en": "You cannot. A 20 K swing changes internal pressure enough to flex the gasket, and air moves. Either give it a controlled path with a vent, or it will find an uncontrolled one.",
@@ -5082,7 +5119,8 @@
           "ja": "無理です。20 K の差で内圧が変わり、パッキンが動いて空気が移動します。通気膜で制御された経路を与えるか、制御されない経路を自分で見つけるかです。",
           "ko": "불가능합니다. 20 K 차이면 내부 압력이 변해 개스킷이 움직이고 공기가 이동합니다. 통기 밸브로 통제된 경로를 주거나, 통제되지 않은 경로를 스스로 찾게 됩니다.",
           "it": "Non potete. Un salto di 20 K cambia la pressione interna quanto basta a flettere la guarnizione, e l’aria si muove. O le date un percorso controllato con uno sfiato, o se ne troverà uno non controllato.",
-          "pt": "Não consegue. Uma variação de 20 K muda a pressão interna o suficiente para deformar a guarnição, e o ar se move. Ou você dá um caminho controlado com respiro, ou ele encontra um não controlado."
+          "pt": "Não consegue. Uma variação de 20 K muda a pressão interna o suficiente para deformar a guarnição, e o ar se move. Ou você dá um caminho controlado com respiro, ou ele encontra um não controlado.",
+          "vi": "Không. Chênh 20 K làm áp suất bên trong thay đổi đủ để zoăng biến dạng và không khí vẫn dịch chuyển. Hoặc bạn cho nó một đường có kiểm soát bằng van thở, hoặc nó sẽ tự tìm một đường không kiểm soát."
         }
       },
       {
@@ -5097,7 +5135,8 @@
           "ja": "通気膜から水が入りませんか？",
           "ko": "통기 밸브로 물이 들어오지 않나요?",
           "it": "Lo sfiato fa entrare acqua?",
-          "pt": "O respiro deixa entrar água?"
+          "pt": "O respiro deixa entrar água?",
+          "vi": "Van thở có cho nước vào không?"
         },
         "a": {
           "en": "An ePTFE membrane passes vapour and air but not liquid water at the pressures a sign sees. Mount it on a vertical surface, membrane sideways or down, never facing up where it can pond.",
@@ -5110,7 +5149,8 @@
           "ja": "ePTFE 膜は看板程度の圧力では蒸気と空気を通し、液体の水は通しません。垂直面に、膜を横向きか下向きに。上向きは水が溜まります。",
           "ko": "ePTFE 멤브레인은 간판 정도 압력에서 증기와 공기는 통과시키고 액체 물은 막습니다. 수직면에, 멤브레인은 옆이나 아래로. 위로 향하면 물이 고입니다.",
           "it": "Una membrana in ePTFE lascia passare vapore e aria ma non acqua liquida alle pressioni che vede un’insegna. Montatela su una superficie verticale, con la membrana di lato o verso il basso, mai rivolta in alto dove può raccogliere acqua.",
-          "pt": "Uma membrana de ePTFE passa vapor e ar, mas não água líquida nas pressões que um letreiro vê. Monte em superfície vertical, membrana de lado ou para baixo, nunca para cima, onde possa acumular."
+          "pt": "Uma membrana de ePTFE passa vapor e ar, mas não água líquida nas pressões que um letreiro vê. Monte em superfície vertical, membrana de lado ou para baixo, nunca para cima, onde possa acumular.",
+          "vi": "Màng ePTFE cho hơi và khí qua nhưng không cho nước lỏng qua ở mức áp suất biển hiệu gặp. Hãy lắp trên bề mặt thẳng đứng, màng nằm ngang hoặc hướng xuống, tuyệt đối không hướng lên nơi nước đọng được."
         }
       }
     ]

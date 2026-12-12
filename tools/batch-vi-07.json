@@ -1,0 +1,86 @@
+{
+  "flicker-diagnosis": {
+    "title": "Nháy: nguồn, bộ dim hay một mối nối lỏng",
+    "standfirst": "Ba lỗi khác nhau trông giống nhau với mắt và hoàn toàn khác nhau với camera điện thoại ở 240 khung hình. Hãy xác định tần số trước; cách sửa đi theo tần số đó.",
+    "sections": [
+      {
+        "h": "Ba tần số, ba lỗi",
+        "p": "Gợn 100 hoặc 120 Hz — gấp đôi tần số lưới — đến từ khâu làm phẳng của nguồn và thường không thấy bằng mắt cho đến khi có thứ gì chuyển động nhanh trên camera. Vài trăm hertz đến vài kilohertz là PWM của bộ dim, thấy thành vệt trong video và thành hiện tượng nhấp nháy trên vật đang quay. Nháy chậm, không đều, khoảng một hai giây một lần thì không phải tần số: đó là vấn đề nhiệt hoặc tiếp xúc — nguồn tự hạ công suất vì quá nhiệt, hoặc một đầu nối giãn ra khi nóng."
+      },
+      {
+        "h": "Phép thử bằng điện thoại không tốn gì",
+        "p": "Quay mặt hộp đang sáng ở chế độ quay chậm — 240 khung hình mỗi giây nếu máy hỗ trợ — rồi xem từng khung. Thấy dải tối chạy dọc khung hình là PWM. Thấy rung mịn, đều, gấp đôi tần số lưới là gợn. Thấy một lần mất sáng mỗi một hai giây là tự hạ vì nhiệt hoặc mối hàn kém. Cách này cho biết bạn đang gặp loại nào trong ba loại trước khi mở bất cứ thứ gì, và cũng cho biết phàn nàn của khách là về ánh sáng hay về đoạn video họ quay."
+      },
+      {
+        "h": "Bốn nguyên nhân nên kiểm trước",
+        "p": "Một: bộ dim không được định mức cho điện áp không đổi — phần lớn dim gắn tường là cắt pha đầu hoặc cuối cho đèn điện lưới và sẽ rung khi cấp 12 V. Hai: nguồn chạy quá thấp so với tải định mức, khi đó một số loại phát xung thay vì ổn định. Ba: dây trung tính dùng chung hoặc cực dương chung mang ba màu, khiến dòng một kênh điều biến độ sáng kênh khác. Bốn: đầu nối chặt về cơ khí nhưng lỏng về điện, thường là chiếc ở cuối nhánh nơi dây bị kéo mạnh nhất."
+      },
+      {
+        "h": "Thay gì, theo thứ tự",
+        "p": "Thay bộ dim bằng loại được chỉ định cho điện áp không đổi và đúng dải tải, hoặc bỏ dim và đóng cắt phía sơ cấp. Cho nguồn chạy trong khoảng 60 đến 80% định mức, đừng bao giờ ở 5%. Cho mỗi màu một đường về nguồn riêng thay vì dùng chung một ray. Đấu lại đầu nối cuối và thêm kẹp giữ để dây không phải là thứ giữ mối nối. Nếu vẫn nháy sau cả bốn bước, hãy kẹp đồng hồ vào nguồn và theo dõi đường DC trong lúc nó nháy — số đọc đó sẽ chỉ ra thủ phạm."
+      }
+    ],
+    "ratings": [
+      { "text": "gấp đôi tần số lưới, từ khâu làm phẳng của nguồn; rung mịn đều, thường không thấy bằng mắt" },
+      { "text": "vài trăm Hz đến vài kHz, từ bộ dim; thành dải trong video, thành nhấp nháy trên chi tiết quay" },
+      { "text": "giữ 60–80% định mức; một số nguồn phát xung khi tải quá thấp" },
+      { "text": "mỗi màu một đường về; dùng chung ray thì kênh này điều biến kênh kia" }
+    ],
+    "faq": [
+      {
+        "q": "Nháy chỉ hiện trên camera. Biển có lỗi không?",
+        "a": "Không hẳn. Gợn mà mắt tự làm phẳng sẽ hiện ra ở tốc độ màn trập 1/1000 giây, và điều đó bình thường với nguồn dùng tụ đơn giản. Nó thành lỗi khi khách quay biển để đăng mạng, hoặc khi độ nháy đủ sâu để nhìn trực tiếp. Khi đó hãy chỉ định nguồn có gợn thấp hơn, không phải đổi mô-đun."
+      },
+      {
+        "q": "Hai nguồn trên một biển có thể đánh nhau không?",
+        "a": "Chỉ khi đầu ra của chúng đấu song song mà không chia sẻ. Hãy giữ phía DC tách riêng, mỗi nguồn cấp dãy của nó, và chỉ nối chung dây bảo vệ. Nếu một bộ điều khiển chung lái cả hai thì điểm mass tín hiệu của nó thành điểm chung — điều đó ổn, nhưng không được câu đầu ra hai nguồn lại để làm thành một nguồn lớn hơn."
+      },
+      {
+        "q": "Dây dài có làm nháy nặng hơn?",
+        "a": "Với gợn thì không: độ sụt chủ yếu là điện trở và khá phẳng. Nó quan trọng ở hai điểm khác — dòng khởi động, khi một nhánh dài mảnh trông như trở kháng thấp lúc bật, và nhiễu ghép, khi dây tín hiệu hoặc dây lưới đi song song. Hãy đặt nguồn gần tải và giữ dây tín hiệu dim xa dây lưới ở những đoạn dài."
+      }
+    ]
+  },
+  "moisture-in-sign": {
+    "title": "Vì sao biển kín vẫn mờ nước bên trong",
+    "standfirst": "IP67 trên mô-đun không nói gì về cái hộp. Cái gì đọng lại, không khí vào từ đâu, và bốn cách sửa theo đúng thứ tự hiệu quả.",
+    "sections": [
+      {
+        "h": "Nước từ đâu tới",
+        "p": "Không khí ấm mang theo nước; không khí lạnh thì không. Ở 30 °C và độ ẩm tương đối 80%, một mét khối chứa khoảng 24 g hơi nước; làm lạnh xuống 15 °C thì chỉ giữ được khoảng 13 g. Phần chênh lệch đọng lại trên bề mặt lạnh nhất bên trong — thường là tấm nhôm sau và tấm mica, không phải mô-đun. Một hộp đóng lại vào buổi chiều ẩm đã mang sẵn lượng nước đó ở trong."
+      },
+      {
+        "h": "Vì sao IP67 không cứu được",
+        "p": "IP67 đánh giá mô-đun về bụi và nhúng tạm thời. Nó không đánh giá vỏ hộp, và không nói gì về chu trình áp suất đẩy không khí vào ra hai lần mỗi ngày. Không khí vào qua đầu xuyên cáp, zoăng đã bị nén giữ hình, lỗ vít không bịt, và men theo các sợi của dây dẫn kết thúc trong một hộp nối ẩm."
+      },
+      {
+        "h": "Bốn cách sửa, theo thứ tự này",
+        "p": "Một: làm kín các chỗ luồn — dùng đầu xuyên có ruột cao su đúng đường kính dây, và zoăng được nén vừa phải chứ không bị ép bẹp. Hai: khoan một lỗ thoát 3–4 mm có lưới inox ở điểm thấp nhất — nước vào được thì phải ra được. Ba: lắp một van thở ePTFE để cân bằng áp suất mà không mang theo giọt nước. Bốn: lắp và đóng hộp vào ngày khô, hoặc thổi khí khô; gói hút ẩm dành cho vận chuyển, không dành cho năm năm."
+      },
+      {
+        "h": "Phân biệt hai hiện tượng",
+        "p": "Mờ đều khắp mặt, nặng nhất ở phía trên, là ngưng tụ: do không khí và nhiệt độ, sửa bằng van thở. Giọt rõ ràng, vệt chảy, hoặc nước đọng ở mép dưới là nước xâm nhập: sửa chỗ luồn. Nếu chỉ hiện sau một đêm lạnh và tan hết trước trưa, đó là ngưng tụ và không có chỗ nào rò."
+      }
+    ],
+    "ratings": [
+      { "text": "mô-đun được bảo vệ khỏi bụi và nhúng tạm thời; không nói gì về hộp" },
+      { "text": "mô-đun được bảo vệ khỏi tia nước; vỏ hộp vẫn là câu hỏi riêng" },
+      { "text": "màng ePTFE cho hơi và khí qua, chặn giọt nước; cân bằng áp mà không mang nước vào" },
+      { "text": "3–4 mm ở điểm thấp nhất có lưới; đường ra duy nhất cho nước đã vào" }
+    ],
+    "faq": [
+      {
+        "q": "Gói hút ẩm có sửa được không?",
+        "a": "Với thùng hàng thì có; bên trong biển thì không. Một gói bão hoà trong vài tuần rồi trở thành nguồn nước. Hãy dùng cho vận chuyển và bỏ thói quen đó với biển đã lắp."
+      },
+      {
+        "q": "Tôi bịt kín hộp hoàn toàn được không?",
+        "a": "Không. Chênh 20 K làm áp suất bên trong thay đổi đủ để zoăng biến dạng và không khí vẫn dịch chuyển. Hoặc bạn cho nó một đường có kiểm soát bằng van thở, hoặc nó sẽ tự tìm một đường không kiểm soát."
+      },
+      {
+        "q": "Van thở có cho nước vào không?",
+        "a": "Màng ePTFE cho hơi và khí qua nhưng không cho nước lỏng qua ở mức áp suất biển hiệu gặp. Hãy lắp trên bề mặt thẳng đứng, màng nằm ngang hoặc hướng xuống, tuyệt đối không hướng lên nơi nước đọng được."
+      }
+    ]
+  }
+}
