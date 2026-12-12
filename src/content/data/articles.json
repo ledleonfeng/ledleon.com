@@ -5175,7 +5175,8 @@
       "ja": "面はどれだけ明るく必要か — 光はどこで失われるか",
       "ko": "면은 얼마나 밝아야 하나 — 빛은 어디서 사라지나",
       "it": "Quanto deve essere luminosa la faccia — e che cosa si mangia la luce",
-      "pt": "Quanta luz a face precisa ter — e o que come essa luz"
+      "pt": "Quanta luz a face precisa ter — e o que come essa luz",
+      "vi": "Mặt hộp phải sáng bao nhiêu — và cái gì ăn mất ánh sáng"
     },
     "standfirst": {
       "en": "The lumen figure is measured at the LED. By the time the light leaves the acrylic, about half of it is gone. Three losses, three targets, one test for the datasheet.",
@@ -5188,7 +5189,8 @@
       "ja": "ルーメンは LED での値です。アクリルを出るころには半分ほど失われています。3 つの損失、3 つの目標、データシートの見方。",
       "ko": "루멘은 LED에서 잰 값입니다. 아크릴을 나올 때쯤이면 절반이 사라집니다. 세 가지 손실, 세 가지 목표, 데이터시트 확인법.",
       "it": "Il dato in lumen si misura sul LED. Quando la luce esce dall’acrilico ne è già sparita circa la metà. Tre perdite, tre obiettivi, una prova da chiedere nel datasheet.",
-      "pt": "O número de lúmen é medido no LED. Quando a luz sai do acrílico, cerca da metade já se foi. Três perdas, três metas, um ensaio para a ficha técnica."
+      "pt": "O número de lúmen é medido no LED. Quando a luz sai do acrílico, cerca da metade já se foi. Três perdas, três metas, um ensaio para a ficha técnica.",
+      "vi": "Con số lumen được đo tại LED. Khi ánh sáng ra khỏi tấm mica thì đã mất khoảng một nửa. Ba tổn thất, ba mức mục tiêu, một phép thử cho bản thông số."
     },
     "sections": [
       {
@@ -5203,7 +5205,8 @@
           "ja": "面に届くまでの 3 つの損失",
           "ko": "면에 닿기 전 세 가지 손실",
           "it": "Tre perdite prima della faccia",
-          "pt": "Três perdas antes da face"
+          "pt": "Três perdas antes da face",
+          "vi": "Ba tổn thất trước khi tới mặt hộp"
         },
         "p": {
           "en": "A module rated 160 lm/W at 0.72 W makes about 115 lm. Opal acrylic typically passes 40–55% of it, coloured or textured less. Overlap between modules wastes a little more, and a face that has been up for two years loses a few per cent to dirt. A realistic figure at the face is 45–60 lm from that 115.",
@@ -5216,7 +5219,8 @@
           "ja": "160 lm/W・0.72 W のモジュールは約 115 lm。乳白アクリルは通常 40〜55% しか通さず、着色・型押しはさらに低くなります。重なりでも少し失い、2 年経てば汚れで数 % 落ちます。面に出るのは現実に 45〜60 lm です。",
           "ko": "160 lm/W·0.72 W 모듈은 약 115 lm. 유백 아크릴은 보통 40~55%만 통과시키고 착색·엠보싱은 더 낮습니다. 겹침에서 조금 더 잃고, 2년 지나면 오염으로 몇 % 더 잃습니다. 면에서 현실값은 45~60 lm입니다.",
           "it": "Un modulo da 160 lm/W a 0,72 W produce circa 115 lm. L’acrilico opale ne lascia passare di norma il 40–55 %, meno se colorato o texturizzato. La sovrapposizione fra moduli ne spreca un po’, e una faccia in opera da due anni perde qualche punto per lo sporco. Un valore realistico sulla faccia è 45–60 lm da quei 115.",
-          "pt": "Um módulo de 160 lm/W a 0,72 W faz cerca de 115 lm. Acrílico opalino normalmente transmite 40–55% disso, e menos se for tingido ou texturizado. A sobreposição entre módulos perde um pouco mais, e uma face no ar há dois anos perde alguns por cento para a sujeira. Um número realista na face é 45–60 lm daqueles 115."
+          "pt": "Um módulo de 160 lm/W a 0,72 W faz cerca de 115 lm. Acrílico opalino normalmente transmite 40–55% disso, e menos se for tingido ou texturizado. A sobreposição entre módulos perde um pouco mais, e uma face no ar há dois anos perde alguns por cento para a sujeira. Um número realista na face é 45–60 lm daqueles 115.",
+          "vi": "Mô-đun ghi 160 lm/W ở 0,72 W cho ra khoảng 115 lm. Mica mờ thường cho qua 40–55% lượng đó, loại có pha màu hoặc có vân còn ít hơn. Độ chồng giữa các mô-đun làm mất thêm một ít, và một mặt hộp đã lắp hai năm mất vài phần trăm vì bụi. Con số thực tế tại mặt hộp là 45–60 lm từ 115 lm đó."
         }
       },
       {
@@ -5231,7 +5235,8 @@
           "ja": "目が実際に必要とする量",
           "ko": "눈이 실제로 필요로 하는 양",
           "it": "Di che cosa ha bisogno l’occhio",
-          "pt": "O que o olho precisa de fato"
+          "pt": "O que o olho precisa de fato",
+          "vi": "Mắt thực sự cần bao nhiêu"
         },
         "p": {
           "en": "Starting points, not law: a retail interior face reads at 1,000–2,000 cd/m², a roadside sign in daylight needs 3,000–5,000, and a face in direct sun needs more. The client’s brand standard overrides all three. Luminance is measured on the lit face, not at the module, so a datasheet without a face reading is only half a specification.",
@@ -5244,7 +5249,8 @@
           "ja": "あくまで出発点です。店内の面は 1,000〜2,000 cd/m² で読め、路上の昼間は 3,000〜5,000、直射日光下ではさらに必要です。客先のブランド基準が優先します。輝度は点灯した面で測るもので、モジュールの値ではありません。面の実測がないデータシートは仕様の半分です。",
           "ko": "출발점일 뿐입니다. 매장 내부 면은 1,000~2,000 cd/m²에서 읽히고, 도로변 주간은 3,000~5,000, 직사광 아래는 더 필요합니다. 고객 브랜드 기준이 우선입니다. 휘도는 켜진 면에서 재는 것이지 모듈 값이 아닙니다. 면 실측이 없는 데이터시트는 사양의 절반입니다.",
           "it": "Valori di partenza, non legge: una faccia interna per il retail legge 1.000–2.000 cd/m², un’insegna stradale di giorno ne chiede 3.000–5.000, e una faccia al sole diretto ancora di più. Lo standard di marca del cliente prevale su tutti e tre. La luminanza si misura sulla faccia accesa, non sul modulo: un datasheet senza lettura di faccia è solo metà specifica.",
-          "pt": "Pontos de partida, não lei: a face de um interior de loja lê entre 1.000 e 2.000 cd/m², um letreiro de beira de estrada à luz do dia precisa de 3.000 a 5.000, e uma face sob sol direto precisa de mais. O padrão de marca do cliente manda sobre os três. A luminância é medida na face acesa, não no módulo, então uma ficha sem leitura de face é meia especificação."
+          "pt": "Pontos de partida, não lei: a face de um interior de loja lê entre 1.000 e 2.000 cd/m², um letreiro de beira de estrada à luz do dia precisa de 3.000 a 5.000, e uma face sob sol direto precisa de mais. O padrão de marca do cliente manda sobre os três. A luminância é medida na face acesa, não no módulo, então uma ficha sem leitura de face é meia especificação.",
+          "vi": "Đây là điểm khởi đầu, không phải luật: mặt hộp trong cửa hàng bán lẻ đọc ở 1.000–2.000 cd/m², biển ven đường ban ngày cần 3.000–5.000, mặt hộp dưới nắng trực tiếp cần hơn. Tiêu chuẩn thương hiệu của khách đứng trên cả ba con số đó. Độ chói được đo trên mặt đã sáng, không phải tại mô-đun, nên một bản thông số không có số đo trên mặt chỉ là nửa bản đặc tả."
         }
       },
       {
@@ -5259,7 +5265,8 @@
           "ja": "モジュールを増やすのが高くつく理由",
           "ko": "모듈을 늘리는 것이 비싼 이유",
           "it": "Perché aggiungere moduli è il rimedio caro",
-          "pt": "Por que mais módulos é a correção cara"
+          "pt": "Por que mais módulos é a correção cara",
+          "vi": "Vì sao thêm mô-đun là cách sửa đắt"
         },
         "p": {
           "en": "Doubling the modules doubles the watts, the heat under the acrylic and the load on the cable and driver — and heat is what shortens L70. Check the face material and the depth first: a denser opal can cost a fifth of the output for a look that a lighter grade delivers anyway. Change pitch second, power third.",
@@ -5272,7 +5279,8 @@
           "ja": "モジュールを倍にするとワット、アクリル下の熱、ケーブルと電源の負担も倍になります。熱は L70 を縮める要因です。まず面板素材と奥行きを確認してください。濃い乳白は光の 1/5 を失って、薄いグレードでも出る見た目になります。次にピッチ、最後にパワーです。",
           "ko": "모듈을 두 배로 늘리면 와트, 아크릴 아래 열, 케이블과 전원 부하가 모두 두 배가 됩니다. 열은 L70을 줄이는 원인입니다. 먼저 전면 재질과 깊이를 확인하십시오. 더 진한 유백은 빛의 1/5을 잃으면서 더 옅은 등급도 내는 외관을 만듭니다. 다음 피치, 마지막 출력입니다.",
           "it": "Raddoppiare i moduli raddoppia i watt, il calore sotto l’acrilico e il carico su cavo e alimentatore — e il calore è ciò che accorcia l’L70. Controllate prima il materiale della faccia e la profondità: un opale più denso può costare un quinto dell’emissione per un aspetto che una gradazione più chiara dà comunque. Cambiate il passo per secondo, la potenza per terza.",
-          "pt": "Dobrar os módulos dobra os watts, o calor sob o acrílico e a carga no cabo e na fonte — e calor é o que encurta o L70. Confira primeiro o material da face e a profundidade: um opalino mais denso pode custar um quinto do rendimento por um visual que uma chapa mais clara entrega de todo jeito. Mude o passo depois, a potência por último."
+          "pt": "Dobrar os módulos dobra os watts, o calor sob o acrílico e a carga no cabo e na fonte — e calor é o que encurta o L70. Confira primeiro o material da face e a profundidade: um opalino mais denso pode custar um quinto do rendimento por um visual que uma chapa mais clara entrega de todo jeito. Mude o passo depois, a potência por último.",
+          "vi": "Gấp đôi số mô-đun là gấp đôi watt, gấp đôi nhiệt dưới tấm mica, gấp đôi tải trên dây và nguồn — mà nhiệt chính là thứ rút ngắn L70. Hãy kiểm vật liệu mặt và độ sâu trước: một tấm mica mờ đậm hơn có thể mất một phần năm quang thông để có vẻ ngoài mà loại nhạt hơn vẫn cho được. Đổi bước là bước hai, đổi công suất là bước ba."
         }
       },
       {
@@ -5287,7 +5295,8 @@
           "ja": "聞くべき 3 つの数字",
           "ko": "요구해야 할 세 가지 숫자",
           "it": "I tre numeri da chiedere",
-          "pt": "Os três números a pedir"
+          "pt": "Os três números a pedir",
+          "vi": "Ba con số cần hỏi"
         },
         "p": {
           "en": "Ask for flux at the drive current actually used, not at a laboratory current; the lens angle with its tolerance; and a luminance reading taken at a stated depth, through a stated acrylic. With those three, a comparison is arithmetic. Without them, the lumen figure is decoration and the brighter sheet usually just has a narrower lens.",
@@ -5300,7 +5309,8 @@
           "ja": "実際に使う電流での光束（実験室電流ではなく）、公差込みのレンズ角度、そして深さとアクリルを明記した条件での輝度実測。この 3 つがあれば比較は算数です。なければルーメンは飾りで、明るい表はたいていレンズが狭いだけです。",
           "ko": "실제 사용 전류에서의 광속(실험실 전류 아님), 공차를 포함한 렌즈 각도, 깊이와 아크릴을 명시한 조건의 휘도 실측. 이 세 가지가 있으면 비교는 산수입니다. 없으면 루멘은 장식이고, 더 밝은 시트는 대개 렌즈가 더 좁을 뿐입니다.",
           "it": "Chiedete il flusso alla corrente di esercizio reale, non a una corrente di laboratorio; l’angolo del fascio con la sua tolleranza; e una lettura di luminanza presa a una profondità dichiarata, attraverso un acrilico dichiarato. Con questi tre un confronto è aritmetica. Senza, il dato in lumen è decorazione e il foglio più luminoso di solito ha solo una lente più stretta.",
-          "pt": "Peça fluxo na corrente realmente usada, não numa corrente de laboratório; o ângulo da lente com a tolerância; e uma leitura de luminância medida numa profundidade declarada, através de um acrílico declarado. Com esses três, a comparação é aritmética. Sem eles, o número de lúmen é decoração, e a ficha mais clara em geral só tem lente mais fechada."
+          "pt": "Peça fluxo na corrente realmente usada, não numa corrente de laboratório; o ângulo da lente com a tolerância; e uma leitura de luminância medida numa profundidade declarada, através de um acrílico declarado. Com esses três, a comparação é aritmética. Sem eles, o número de lúmen é decoração, e a ficha mais clara em geral só tem lente mais fechada.",
+          "vi": "Hỏi quang thông ở đúng dòng sẽ dùng, không phải ở dòng phòng thí nghiệm; hỏi góc thấu kính kèm dung sai; và hỏi một số đo độ chói tại độ sâu xác định, qua đúng loại mica. Có ba con số đó thì so sánh chỉ là phép tính. Không có chúng thì con số lumen chỉ để trang trí, và tờ thông số “sáng hơn” thường chỉ có thấu kính hẹp hơn."
         }
       }
     ],
@@ -5318,7 +5328,8 @@
           "ja": "明示電流で LED 部の値。面から出る量ではありません",
           "ko": "명시 전류에서 LED부 값. 면에서 나오는 양이 아닙니다",
           "it": "misurato sul LED a una corrente dichiarata; non è quello che esce dalla faccia",
-          "pt": "medido no LED, não na face"
+          "pt": "medido no LED, não na face",
+          "vi": "đo tại LED ở dòng xác định; không phải cái ra khỏi mặt hộp"
         }
       },
       {
@@ -5334,7 +5345,8 @@
           "ja": "光の 40〜55% を通す。着色・型押しはより低い",
           "ko": "빛의 40~55%를 통과. 착색·엠보싱은 더 낮음",
           "it": "il 40–55 % della luce passa; meno se colorato o texturizzato",
-          "pt": "40–55% de transmissão típica"
+          "pt": "40–55% de transmissão típica",
+          "vi": "40–55% ánh sáng đi qua; loại pha màu hoặc có vân thì ít hơn"
         }
       },
       {
@@ -5350,7 +5362,8 @@
           "ja": "点灯面の輝度。2 つの看板を比べられる唯一の数",
           "ko": "켜진 면의 휘도. 두 간판을 비교할 수 있는 유일한 숫자",
           "it": "luminanza sulla faccia accesa; l’unico numero che confronta due insegne",
-          "pt": "medido na face acesa"
+          "pt": "medido na face acesa",
+          "vi": "độ chói trên mặt đã sáng; con số duy nhất so được hai biển với nhau"
         }
       },
       {
@@ -5366,7 +5379,8 @@
           "ja": "ピッチと重なりを決める。薄い箱は同じ均一性に多くの本数が要る",
           "ko": "피치와 겹침을 결정. 얇은 박스는 같은 균일도에 더 많은 모듈이 필요",
           "it": "fissa passo e sovrapposizione; un cassone basso chiede più moduli per la stessa uniformità",
-          "pt": "sem profundidade o número não vale"
+          "pt": "sem profundidade o número não vale",
+          "vi": "quyết định bước và độ chồng; hộp nông cần nhiều mô-đun hơn để cùng độ đều"
         }
       }
     ],
@@ -5383,7 +5397,8 @@
           "ja": "160 lm/W は路上看板に足りますか？",
           "ko": "160 lm/W면 도로변 간판에 충분한가요?",
           "it": "160 lm/W bastano per un’insegna stradale?",
-          "pt": "160 lm/W é suficiente para um letreiro de estrada?"
+          "pt": "160 lm/W é suficiente para um letreiro de estrada?",
+          "vi": "160 lm/W có đủ cho biển ven đường?"
         },
         "a": {
           "en": "Depends on the acrylic, the depth and the pitch, not on the module alone. Through 45% opal at 60 mm depth, that module delivers well under 3,000 cd/m² at the far edge — the case where the datasheet number flatters the sign.",
@@ -5396,7 +5411,8 @@
           "ja": "アクリル・奥行き・ピッチ次第で、モジュール単体では決まりません。透過 45%・奥行き 60 mm なら、遠端では 3,000 cd/m² に大きく届きません。データシートが看板を良く見せる典型です。",
           "ko": "아크릴, 깊이, 피치에 달렸고 모듈만의 문제가 아닙니다. 투과 45%·깊이 60 mm면 먼 쪽에서 3,000 cd/m²에 크게 못 미칩니다. 데이터시트가 간판을 좋게 보이게 하는 전형입니다.",
           "it": "Dipende dall’acrilico, dalla profondità e dal passo, non dal solo modulo. Attraverso un opale al 45 % a 60 mm di profondità quel modulo dà ben sotto i 3.000 cd/m² sul bordo lontano: è il caso in cui il dato del datasheet lusinga l’insegna.",
-          "pt": "Depende do acrílico, da profundidade e do passo, não só do módulo. Através de opalino de 45% a 60 mm de profundidade, esse módulo entrega bem abaixo de 3.000 cd/m² na borda distante — o caso em que o número da ficha lisonjeia o letreiro."
+          "pt": "Depende do acrílico, da profundidade e do passo, não só do módulo. Através de opalino de 45% a 60 mm de profundidade, esse módulo entrega bem abaixo de 3.000 cd/m² na borda distante — o caso em que o número da ficha lisonjeia o letreiro.",
+          "vi": "Còn tuỳ tấm mica, độ sâu và bước, không chỉ mô-đun. Qua mica mờ 45% ở độ sâu 60 mm, mô-đun đó cho dưới 3.000 cd/m² ở mép xa — đúng trường hợp con số trên bản thông số tô hồng cho cái biển."
         }
       },
       {
@@ -5411,7 +5427,8 @@
           "ja": "60 mm の箱で 5,000 cd/m² は可能ですか？",
           "ko": "60 mm 박스로 5,000 cd/m²가 가능한가요?",
           "it": "Un cassone da 60 mm può arrivare a 5.000 cd/m²?",
-          "pt": "Uma caixa de 60 mm chega a 5.000 cd/m²?"
+          "pt": "Uma caixa de 60 mm chega a 5.000 cd/m²?",
+          "vi": "Hộp 60 mm có đạt 5.000 cd/m²?"
         },
         "a": {
           "en": "Only with a tight pitch, high-transmission acrylic and a lot of watts — and then heat becomes the limit, not light. At that point the honest answer is a deeper box or a different face material, not a bigger driver.",
@@ -5424,7 +5441,8 @@
           "ja": "狭いピッチ、高透過アクリル、大きなワット数が必要で、その時点で制約は光ではなく熱になります。正直な答えは箱を深くするか面板を変えることで、電源を大きくすることではありません。",
           "ko": "좁은 피치, 고투과 아크릴, 많은 와트가 필요하고 그때 제한은 빛이 아니라 열이 됩니다. 정직한 답은 박스를 깊게 하거나 전면 재질을 바꾸는 것이지 전원을 키우는 것이 아닙니다.",
           "it": "Solo con passo stretto, acrilico ad alta trasmissione e molti watt — e allora il limite diventa il calore, non la luce. A quel punto la risposta onesta è un cassone più profondo o un materiale di faccia diverso, non un alimentatore più grande.",
-          "pt": "Só com passo apertado, acrílico de alta transmissão e muito watt — e aí o calor vira o limite, não a luz. Nesse ponto a resposta honesta é caixa mais funda ou outro material de face, não fonte maior."
+          "pt": "Só com passo apertado, acrílico de alta transmissão e muito watt — e aí o calor vira o limite, não a luz. Nesse ponto a resposta honesta é caixa mais funda ou outro material de face, não fonte maior.",
+          "vi": "Chỉ với bước dày, mica truyền sáng cao và rất nhiều watt — và khi đó giới hạn là nhiệt, không phải ánh sáng. Lúc đó câu trả lời trung thực là hộp sâu hơn hoặc vật liệu mặt khác, không phải nguồn lớn hơn."
         }
       },
       {
@@ -5439,7 +5457,8 @@
           "ja": "明るいモジュールほど良く見えますか？",
           "ko": "더 밝은 모듈이 항상 좋아 보이나요?",
           "it": "Un modulo più luminoso è sempre meglio?",
-          "pt": "Módulo mais claro sempre fica melhor?"
+          "pt": "Módulo mais claro sempre fica melhor?",
+          "vi": "Mô-đun sáng hơn có luôn trông đẹp hơn?"
         },
         "a": {
           "en": "No. At night the eye judges evenness and colour long before it judges output. A hot spot in front of a lens reads worse than a face ten per cent dimmer and uniform, and it also photographs worse.",
@@ -5452,7 +5471,8 @@
           "ja": "いいえ。夜は明るさより先に均一性と色を見ます。レンズ前のホットスポットは、1 割暗くても均一な面より悪く見え、写真でも不利です。",
           "ko": "아니요. 밤에는 밝기보다 균일도와 색을 먼저 봅니다. 렌즈 앞 핫스폿은 10% 어둡더라도 균일한 면보다 나빠 보이고 사진에서도 불리합니다.",
           "it": "No. Di notte l’occhio giudica uniformità e colore molto prima dell’emissione. Un punto caldo davanti a una lente legge peggio di una faccia più scura del dieci per cento e uniforme, e viene peggio anche in fotografia.",
-          "pt": "Não. À noite o olho julga uniformidade e cor muito antes de julgar rendimento. Um ponto quente na frente da lente lê pior que uma face dez por cento mais fraca e uniforme, e também fotografa pior."
+          "pt": "Não. À noite o olho julga uniformidade e cor muito antes de julgar rendimento. Um ponto quente na frente da lente lê pior que uma face dez por cento mais fraca e uniforme, e também fotografa pior.",
+          "vi": "Không. Ban đêm mắt đánh giá độ đều và màu trước khi đánh giá công suất ra. Một điểm chói trước thấu kính trông tệ hơn một mặt hộp tối hơn mười phần trăm nhưng đều, và chụp ảnh cũng tệ hơn."
         }
       }
     ]
@@ -5477,7 +5497,8 @@
       "ja": "24 V の配線に本当に必要なケーブル太さ",
       "ko": "24V 배선에 실제로 필요한 케이블 굵기",
       "it": "Che sezione serve davvero a una linea a 24 V",
-      "pt": "Qual bitola uma linha de 24 V realmente precisa"
+      "pt": "Qual bitola uma linha de 24 V realmente precisa",
+      "vi": "Nhánh 24 V thực sự cần dây tiết diện bao nhiêu"
     },
     "standfirst": {
       "en": "Gauge is decided by drop, not by what fits the terminal. Five cross-sections, one table, and two numbers that settle the argument.",
@@ -5490,7 +5511,8 @@
       "ja": "太さを決めるのは電圧降下で、端子に入るかどうかではありません。5 つの断面、1 枚の表、2 つの数字で決着します。",
       "ko": "굵기를 정하는 것은 전압 강하이지 단자에 들어가는지가 아닙니다. 다섯 단면, 표 하나, 숫자 둘로 정리됩니다.",
       "it": "La sezione la decide la caduta, non quello che entra nel morsetto. Cinque sezioni, una tabella e due numeri che chiudono la discussione.",
-      "pt": "A bitola é decidida pela queda, não pelo que cabe no borne. Cinco seções, uma tabela e dois números que encerram a discussão."
+      "pt": "A bitola é decidida pela queda, não pelo que cabe no borne. Cinco seções, uma tabela e dois números que encerram a discussão.",
+      "vi": "Tiết diện do độ sụt quyết định, không do cái gì vừa đầu cực. Năm tiết diện, một bảng, và hai con số chấm dứt tranh cãi."
     },
     "sections": [
       {
@@ -5505,7 +5527,8 @@
           "ja": "電圧降下は長さと電流で決まり、ワットでは決まりません",
           "ko": "전압 강하는 길이와 전류를 따르지 와트를 따르지 않습니다",
           "it": "La caduta segue lunghezza e corrente, non i watt",
-          "pt": "A queda segue comprimento e corrente, não watts"
+          "pt": "A queda segue comprimento e corrente, não watts",
+          "vi": "Độ sụt theo chiều dài và dòng, không theo watt"
         },
         "p": {
           "en": "The resistance of a copper loop is 2 × 0.0172 × length ÷ section: length in metres, section in mm², result in ohms. At 3 A over 10 m, 0.75 mm² loses 1.38 V, which is 5.7% of 24 V. The same run in 1.5 mm² loses 0.69 V, 2.9%. Watts never enter the formula; the current at the head of the run and the distance to the last module do.",
@@ -5518,7 +5541,8 @@
           "ja": "銅の往復抵抗は 2 × 0.0172 × 長さ ÷ 断面。長さは m、断面は mm²、結果は Ω です。3 A・10 m では 0.75 mm² が 1.38 V 落ち、24 V の 5.7%。同じ区間を 1.5 mm² にすると 0.69 V、2.9% です。ワットは式に入りません。入るのは線の先頭の電流と、最後のモジュールまでの距離です。",
           "ko": "구리 왕복 저항은 2 × 0.0172 × 길이 ÷ 단면입니다. 길이는 m, 단면은 mm², 결과는 Ω. 3A·10m에서 0.75mm²는 1.38V 떨어져 24V의 5.7%입니다. 같은 구간을 1.5mm²로 하면 0.69V, 2.9%. 와트는 식에 들어가지 않습니다. 들어가는 것은 선두의 전류와 마지막 모듈까지의 거리입니다.",
           "it": "La resistenza di un anello di rame è 2 × 0,0172 × lunghezza ÷ sezione: lunghezza in metri, sezione in mm², risultato in ohm. A 3 A su 10 m, 0,75 mm² perde 1,38 V, cioè il 5,7 % di 24 V. La stessa tratta in 1,5 mm² perde 0,69 V, il 2,9 %. I watt non entrano mai nella formula; ci entrano la corrente in testa alla linea e la distanza dall’ultimo modulo.",
-          "pt": "A resistência de um laço de cobre é 2 × 0,0172 × comprimento ÷ seção: comprimento em metros, seção em mm², resultado em ohms. A 3 A em 10 m, 0,75 mm² perde 1,38 V, que são 5,7% de 24 V. O mesmo trecho em 1,5 mm² perde 0,69 V, 2,9%. Watts não entram na fórmula; entram a corrente no início do trecho e a distância até o último módulo."
+          "pt": "A resistência de um laço de cobre é 2 × 0,0172 × comprimento ÷ seção: comprimento em metros, seção em mm², resultado em ohms. A 3 A em 10 m, 0,75 mm² perde 1,38 V, que são 5,7% de 24 V. O mesmo trecho em 1,5 mm² perde 0,69 V, 2,9%. Watts não entram na fórmula; entram a corrente no início do trecho e a distância até o último módulo.",
+          "vi": "Điện trở vòng dây đồng là 2 × 0,0172 × chiều dài ÷ tiết diện: chiều dài tính bằng mét, tiết diện bằng mm², kết quả bằng ohm. Ở 3 A trên 10 m, dây 0,75 mm² mất 1,38 V, tức 5,7% của 24 V. Cùng nhánh đó với 1,5 mm² mất 0,69 V, 2,9%. Watt không bao giờ đi vào công thức; dòng ở đầu nhánh và khoảng cách tới mô-đun cuối mới đi vào."
         }
       },
       {
@@ -5533,7 +5557,8 @@
           "ja": "議論を終わらせる表",
           "ko": "논쟁을 끝내는 표",
           "it": "La tabella che chiude la discussione",
-          "pt": "A tabela que encerra a discussão"
+          "pt": "A tabela que encerra a discussão",
+          "vi": "Bảng chấm dứt tranh cãi"
         },
         "p": {
           "en": "3 A, 10 m, 24 V: 0.5 mm² drops 2.06 V, 8.6%; 0.75 mm² 1.38 V, 5.7%; 1.0 mm² 1.03 V, 4.3%; 1.5 mm² 0.69 V, 2.9%; 2.5 mm² 0.41 V, 1.7%. Under 5% is the working limit for constant-voltage runs. Under 10% still lights, but the far end is visibly down and the driver runs hotter for the same output.",
@@ -5546,7 +5571,8 @@
           "ja": "3 A・10 m・24 V では、0.5 mm² が 2.06 V（8.6%）、0.75 mm² が 1.38 V（5.7%）、1.0 mm² が 1.03 V（4.3%）、1.5 mm² が 0.69 V（2.9%）、2.5 mm² が 0.41 V（1.7%）です。定電圧回路の実用上限は 5% 未満。10% 未満でも点灯はしますが、末端は目に見えて暗く、同じ出力でドライバはより熱くなります。",
           "ko": "3A·10m·24V에서 0.5mm²는 2.06V(8.6%), 0.75mm²는 1.38V(5.7%), 1.0mm²는 1.03V(4.3%), 1.5mm²는 0.69V(2.9%), 2.5mm²는 0.41V(1.7%)입니다. 정전압 배선의 실무 한도는 5% 미만입니다. 10% 미만도 점등은 되지만 끝단이 눈에 띄게 어둡고 같은 출력에 드라이버가 더 뜨거워집니다.",
           "it": "3 A, 10 m, 24 V: 0,5 mm² perde 2,06 V, 8,6 %; 0,75 mm² 1,38 V, 5,7 %; 1,0 mm² 1,03 V, 4,3 %; 1,5 mm² 0,69 V, 2,9 %; 2,5 mm² 0,41 V, 1,7 %. Sotto il 5 % è il limite di lavoro per le linee in tensione costante. Sotto il 10 % l’insegna si accende ancora, ma la testa è visibilmente più scura e l’alimentatore scalda di più a pari uscita.",
-          "pt": "3 A, 10 m, 24 V: 0,5 mm² cai 2,06 V, 8,6%; 0,75 mm² 1,38 V, 5,7%; 1,0 mm² 1,03 V, 4,3%; 1,5 mm² 0,69 V, 2,9%; 2,5 mm² 0,41 V, 1,7%. Abaixo de 5% é o limite de trabalho para linhas de tensão constante. Abaixo de 10% ainda acende, mas a ponta fica visivelmente fraca e a fonte roda mais quente para o mesmo rendimento."
+          "pt": "3 A, 10 m, 24 V: 0,5 mm² cai 2,06 V, 8,6%; 0,75 mm² 1,38 V, 5,7%; 1,0 mm² 1,03 V, 4,3%; 1,5 mm² 0,69 V, 2,9%; 2,5 mm² 0,41 V, 1,7%. Abaixo de 5% é o limite de trabalho para linhas de tensão constante. Abaixo de 10% ainda acende, mas a ponta fica visivelmente fraca e a fonte roda mais quente para o mesmo rendimento.",
+          "vi": "3 A, 10 m, 24 V: 0,5 mm² sụt 2,06 V, 8,6%; 0,75 mm² 1,38 V, 5,7%; 1,0 mm² 1,03 V, 4,3%; 1,5 mm² 0,69 V, 2,9%; 2,5 mm² 0,41 V, 1,7%. Dưới 5% là giới hạn làm việc cho nhánh ổn áp. Dưới 10% vẫn sáng, nhưng đầu xa tối thấy rõ và nguồn nóng hơn với cùng công suất ra."
         }
       },
       {
@@ -5561,7 +5587,8 @@
           "ja": "電圧が半分になれば同じケーブルでは足りません",
           "ko": "전압이 절반이면 같은 케이블로는 부족합니다",
           "it": "Dimezzate i volt e lo stesso cavo non basta più",
-          "pt": "Corte a tensão pela metade e o mesmo cabo reprova"
+          "pt": "Corte a tensão pela metade e o mesmo cabo reprova",
+          "vi": "Giảm một nửa điện áp là cùng sợi dây thất bại"
         },
         "p": {
           "en": "The same wattage at 12 V draws twice the current. Four amps over 20 m on 0.75 mm² drops 3.67 V, which is 15.3% of 24 V and 30.6% of 12 V. That run still lights, and the customer sees half the sign dimmer. On 12 V the trunk usually goes one or two sections up, or the driver moves within a few metres of the first module.",
@@ -5574,7 +5601,8 @@
           "ja": "同じワット数なら 12 V は電流が 2 倍です。4 A・20 m・0.75 mm² では 3.67 V 落ち、24 V の 15.3%、12 V では 30.6% になります。それでも点灯はし、客先には半分が暗い看板に見えます。12 V では幹線を 1〜2 段太くするか、ドライバを最初のモジュールの数 m 以内に寄せます。",
           "ko": "같은 와트수에서 12V는 전류가 두 배입니다. 4A·20m·0.75mm²는 3.67V 떨어져 24V의 15.3%, 12V에서는 30.6%입니다. 그래도 점등은 되고, 고객 눈에는 간판 절반이 어둡습니다. 12V에서는 간선을 한두 단계 올리거나 드라이버를 첫 모듈 수 m 이내로 옮깁니다.",
           "it": "A 12 V la stessa potenza assorbe il doppio della corrente. Quattro ampere su 20 m con 0,75 mm² fanno 3,67 V di caduta, cioè il 15,3 % di 24 V e il 30,6 % di 12 V. Quella tratta si accende lo stesso, e il cliente vede metà insegna più scura. Sul 12 V la dorsale sale di solito di una o due sezioni, oppure l’alimentatore si avvicina a pochi metri dal primo modulo.",
-          "pt": "A mesma potência em 12 V puxa o dobro da corrente. Quatro ampères em 20 m com 0,75 mm² caem 3,67 V, o que é 15,3% de 24 V e 30,6% de 12 V. Esse trecho ainda acende, e o cliente vê metade do letreiro mais fraco. Em 12 V o tronco costuma subir uma ou duas seções, ou a fonte se aproxima de alguns metros do primeiro módulo."
+          "pt": "A mesma potência em 12 V puxa o dobro da corrente. Quatro ampères em 20 m com 0,75 mm² caem 3,67 V, o que é 15,3% de 24 V e 30,6% de 12 V. Esse trecho ainda acende, e o cliente vê metade do letreiro mais fraco. Em 12 V o tronco costuma subir uma ou duas seções, ou a fonte se aproxima de alguns metros do primeiro módulo.",
+          "vi": "Cùng công suất ở 12 V lấy gấp đôi dòng. Bốn ampe trên 20 m với dây 0,75 mm² sụt 3,67 V, tức 15,3% của 24 V và 30,6% của 12 V. Nhánh đó vẫn sáng, và khách thấy một nửa biển tối hơn. Với 12 V, đường trục thường phải lên một hai cấp tiết diện, hoặc dời nguồn vào trong vài mét tính từ mô-đun đầu."
         }
       },
       {
@@ -5589,7 +5617,8 @@
           "ja": "図面に書くべきこと",
           "ko": "도면에 적어야 할 것",
           "it": "Che cosa va scritto nel disegno",
-          "pt": "O que deve estar no desenho"
+          "pt": "O que deve estar no desenho",
+          "vi": "Những gì phải ghi lên bản vẽ"
         },
         "p": {
           "en": "Write three things: cross-section, distance from the driver to the last module, and current at the head of the run. Keep one section for the whole run instead of stepping down at joints, because a thin tail undoes a thick trunk. If the numbers land between two sections, take the larger; the difference is cents per metre, and the alternative is a rewire on site.",
@@ -5602,7 +5631,8 @@
           "ja": "書くのは 3 つ。断面、ドライバから最後のモジュールまでの距離、線の先頭の電流です。途中の接続で細くせず、全区間を同じ断面にします。細い末尾は太い幹を無駄にします。計算が 2 段の間に入ったら太い方を選びます。差は 1 m あたり数円で、もう一方の選択肢は現場での張り替えです。",
           "ko": "세 가지를 적습니다. 단면, 드라이버에서 마지막 모듈까지의 거리, 선두의 전류입니다. 중간 접속에서 가늘게 줄이지 말고 전 구간을 같은 단면으로 갑니다. 가는 꼬리는 굵은 간선을 무효로 만듭니다. 계산이 두 단계 사이에 걸리면 큰 쪽을 택합니다. 차이는 1m당 몇 원이고, 다른 선택지는 현장 재시공입니다.",
           "it": "Scrivete tre cose: sezione, distanza dall’alimentatore all’ultimo modulo e corrente in testa alla linea. Tenete una sola sezione per tutta la tratta invece di scalare ai giunti, perché una coda sottile annulla una dorsale grossa. Se il calcolo cade fra due sezioni, prendete la maggiore: la differenza è di centesimi al metro, e l’alternativa è rifare il cablaggio in cantiere.",
-          "pt": "Escreva três coisas: seção, distância da fonte até o último módulo e corrente no início do trecho. Mantenha uma seção para o trecho inteiro em vez de reduzir nas emendas, porque uma cauda fina desfaz um tronco grosso. Se os números caem entre duas seções, pegue a maior; a diferença é de centavos por metro, e a alternativa é refazer a fiação na obra."
+          "pt": "Escreva três coisas: seção, distância da fonte até o último módulo e corrente no início do trecho. Mantenha uma seção para o trecho inteiro em vez de reduzir nas emendas, porque uma cauda fina desfaz um tronco grosso. Se os números caem entre duas seções, pegue a maior; a diferença é de centavos por metro, e a alternativa é refazer a fiação na obra.",
+          "vi": "Ghi ba thứ: tiết diện, khoảng cách từ nguồn tới mô-đun cuối, và dòng ở đầu nhánh. Giữ một tiết diện cho cả nhánh thay vì giảm dần ở mối nối, vì một đoạn đuôi mảnh sẽ vô hiệu hoá cả đường trục dày. Nếu con số rơi giữa hai cấp, chọn cấp lớn hơn; chênh lệch chỉ vài xu mỗi mét, còn phương án kia là phải đi lại dây tại công trình."
         }
       }
     ],
@@ -5620,7 +5650,8 @@
           "ja": "端子には入るが 10 m は無理。3 A で 8.6%",
           "ko": "단자에는 들어가지만 10m는 무리. 3A에서 8.6%",
           "it": "entra nel morsetto, non in una tratta da 10 m: 8,6 % a 3 A",
-          "pt": "2,06 V a 3 A em 10 m"
+          "pt": "2,06 V a 3 A em 10 m",
+          "vi": "vừa đầu cực nhưng không đủ cho nhánh 10 m: 8,6% ở 3 A"
         }
       },
       {
@@ -5636,7 +5667,8 @@
           "ja": "よく使われる既定値。3 A・10 m 前後まで可、5.7%",
           "ko": "흔한 기본값. 3A·10m 정도까지 무난, 5.7%",
           "it": "il default diffuso: va bene fino a circa 10 m a 3 A, 5,7 %",
-          "pt": "1,38 V, 5,7% de queda"
+          "pt": "1,38 V, 5,7% de queda",
+          "vi": "mức mặc định phổ biến: ổn tới khoảng 10 m ở 3 A, 5,7%"
         }
       },
       {
@@ -5652,7 +5684,8 @@
           "ja": "24 V 灯箱の安全な幹線。3 A で 2.9%",
           "ko": "24V 라이트박스의 안전한 간선. 3A에서 2.9%",
           "it": "la dorsale sicura per i cassoni a 24 V: 2,9 % a 3 A",
-          "pt": "0,69 V, 2,9% de queda"
+          "pt": "0,69 V, 2,9% de queda",
+          "vi": "đường trục an toàn cho hộp đèn 24 V: 2,9% ở 3 A"
         }
       },
       {
@@ -5668,7 +5701,8 @@
           "ja": "定電圧回路の実用降下上限。10% は点灯するだけ",
           "ko": "정전압 배선의 실무 강하 한도. 10%는 점등만 됨",
           "it": "limite di lavoro per le linee in tensione costante; al 10 % si accende e basta",
-          "pt": "limite de trabalho da linha"
+          "pt": "limite de trabalho da linha",
+          "vi": "giới hạn sụt làm việc cho nhánh ổn áp; 10% thì chỉ còn sáng"
         }
       }
     ],
@@ -5685,7 +5719,8 @@
           "ja": "計算より太い線にしてもいいですか。",
           "ko": "계산보다 굵은 선을 써도 되나요?",
           "it": "Posso esagerare con la sezione?",
-          "pt": "Posso usar cabo mais grosso que o cálculo?"
+          "pt": "Posso usar cabo mais grosso que o cálculo?",
+          "vi": "Tôi có thể dùng dây dày hơn tính toán?"
         },
         "a": {
           "en": "Yes, up to what the terminal and gland accept. More copper only lowers drop and heat; it never harms the module. What harms is a thin tail at the end of a thick trunk.",
@@ -5698,7 +5733,8 @@
           "ja": "端子とグランドが受ける範囲なら問題ありません。銅が増えても降下と発熱が下がるだけで、モジュールを傷めることはありません。傷めるのは、太い幹の末端に細い線を継ぐことです。",
           "ko": "단자와 글랜드가 받는 범위라면 됩니다. 구리가 늘면 강하와 발열이 줄 뿐 모듈을 해치지 않습니다. 해로운 것은 굵은 간선 끝에 가는 선을 잇는 경우입니다.",
           "it": "Sì, fino a quello che accettano morsetto e pressacavo. Più rame abbassa solo caduta e calore; al modulo non fa mai male. Fa male una coda sottile in fondo a una dorsale grossa.",
-          "pt": "Pode, até o que o borne e o prensa-cabo aceitam. Mais cobre só reduz queda e calor; nunca prejudica o módulo. O que prejudica é cauda fina no fim de um tronco grosso."
+          "pt": "Pode, até o que o borne e o prensa-cabo aceitam. Mais cobre só reduz queda e calor; nunca prejudica o módulo. O que prejudica é cauda fina no fim de um tronco grosso.",
+          "vi": "Được, tới mức đầu cực và zoăng xuyên cho phép. Nhiều đồng hơn chỉ làm giảm sụt và giảm nhiệt; không bao giờ hại mô-đun. Thứ gây hại là một đoạn đuôi mảnh ở cuối đường trục dày."
         }
       },
       {
@@ -5713,7 +5749,8 @@
           "ja": "電流容量で選ぶのか、電圧降下で選ぶのか。",
           "ko": "전류 용량으로 고르나요, 전압 강하로 고르나요?",
           "it": "Il cavo si dimensiona sulla portata o sulla caduta?",
-          "pt": "O cabo é dimensionado por ampacidade ou por queda?"
+          "pt": "O cabo é dimensionado por ampacidade ou por queda?",
+          "vi": "Dây chọn theo dòng định mức hay theo độ sụt?"
         },
         "a": {
           "en": "Both, but they answer different questions: ampacity keeps the copper from overheating, drop decides whether the far end still looks right. On 24 V runs of 10–30 m, drop usually binds first.",
@@ -5726,7 +5763,8 @@
           "ja": "両方ですが、答えている問いが違います。電流容量は銅が熱くならないため、電圧降下は末端がまだ見られるかどうかです。24 V・10〜30 m では、たいてい電圧降下が先に効きます。",
           "ko": "둘 다지만 답하는 질문이 다릅니다. 전류 용량은 구리가 뜨거워지지 않게 하고, 강하는 끝단이 아직 제대로 보이는지를 정합니다. 24V·10~30m에서는 보통 강하가 먼저 걸립니다.",
           "it": "Su entrambe, ma rispondono a domande diverse: la portata evita che il rame scaldi, la caduta decide se la testa lontana è ancora presentabile. Su tratte a 24 V da 10–30 m di solito comanda la caduta.",
-          "pt": "Pelos dois, mas respondem perguntas diferentes: a ampacidade evita que o cobre esquente, a queda decide se a ponta ainda fica certa. Em linhas de 24 V de 10 a 30 m, a queda costuma ser o limite primeiro."
+          "pt": "Pelos dois, mas respondem perguntas diferentes: a ampacidade evita que o cobre esquente, a queda decide se a ponta ainda fica certa. Em linhas de 24 V de 10 a 30 m, a queda costuma ser o limite primeiro.",
+          "vi": "Cả hai, nhưng chúng trả lời hai câu hỏi khác nhau: khả năng tải giữ cho đồng không quá nóng, độ sụt quyết định đầu xa còn trông đúng hay không. Với nhánh 24 V dài 10–30 m, độ sụt thường là ràng buộc trước."
         }
       },
       {
@@ -5741,7 +5779,8 @@
           "ja": "12 V では別の表が必要ですか。",
           "ko": "12V는 다른 표가 필요한가요?",
           "it": "Il 12 V ha bisogno di un’altra tabella?",
-          "pt": "12 V precisa de outra tabela?"
+          "pt": "12 V precisa de outra tabela?",
+          "vi": "12 V có cần bảng khác không?"
         },
         "a": {
           "en": "Same formula, half the volts: every percentage doubles for the same watts. A run that is fine on 24 V is often not acceptable on 12 V.",
@@ -5754,7 +5793,8 @@
           "ja": "式は同じで、電圧が半分です。同じワット数なら割合はすべて 2 倍になります。24 V で問題ない区間が、12 V では許容できないことがよくあります。",
           "ko": "식은 같고 전압이 절반입니다. 같은 와트수면 모든 비율이 두 배가 됩니다. 24V에서 괜찮던 구간이 12V에서는 받아들이기 어려운 경우가 많습니다.",
           "it": "Stessa formula, metà dei volt: ogni percentuale raddoppia a parità di watt. Una tratta che va bene a 24 V spesso non è accettabile a 12 V.",
-          "pt": "Mesma fórmula, metade dos volts: cada porcentagem dobra para a mesma potência. Um trecho que está bom em 24 V muitas vezes não é aceitável em 12 V."
+          "pt": "Mesma fórmula, metade dos volts: cada porcentagem dobra para a mesma potência. Um trecho que está bom em 24 V muitas vezes não é aceitável em 12 V.",
+          "vi": "Cùng công thức, nửa điện áp: mọi phần trăm tăng gấp đôi với cùng công suất. Một nhánh ổn ở 24 V thường không chấp nhận được ở 12 V."
         }
       }
     ]
@@ -5779,7 +5819,8 @@
       "ja": "300 W のドライバが看板の中では 300 W でない理由",
       "ko": "300W 드라이버가 간판 안에서 300W가 아닌 이유",
       "it": "Perché un alimentatore da 300 W non è da 300 W dentro un’insegna",
-      "pt": "Por que uma fonte de 300 W não são 300 W dentro de um letreiro"
+      "pt": "Por que uma fonte de 300 W não são 300 W dentro de um letreiro",
+      "vi": "Vì sao nguồn 300 W không phải 300 W trong một cái biển"
     },
     "standfirst": {
       "en": "The rating has a temperature and a mounting condition attached. Take both away and the usable number is about two thirds of the label.",
@@ -5792,7 +5833,8 @@
       "ja": "定格値には温度と取り付け条件が付いています。どちらも変われば、使えるのは表示のおよそ 3 分の 2 です。",
       "ko": "정격에는 온도와 설치 조건이 붙어 있습니다. 둘 다 바뀌면 쓸 수 있는 값은 표기의 약 3분의 2입니다.",
       "it": "Il dato di targa ha attaccati una temperatura e un tipo di montaggio. Togliete entrambi e il numero utilizzabile è circa due terzi dell’etichetta.",
-      "pt": "A especificação traz uma temperatura e uma condição de montagem. Tire as duas e o número utilizável fica em cerca de dois terços do rótulo."
+      "pt": "A especificação traz uma temperatura e uma condição de montagem. Tire as duas e o número utilizável fica em cerca de dois terços do rótulo.",
+      "vi": "Con số định mức đi kèm một nhiệt độ và một điều kiện lắp. Bỏ cả hai đi thì con số dùng được chỉ còn khoảng hai phần ba nhãn."
     },
     "sections": [
       {
@@ -5807,7 +5849,8 @@
           "ja": "表示は周囲温度を前提にしていますが、箱の中の温度ではありません",
           "ko": "표기는 주위 온도를 전제하는데, 박스 안 온도가 아닙니다",
           "it": "L’etichetta presuppone una temperatura ambiente, e non è quella dentro la scatola",
-          "pt": "O rótulo supõe um ambiente, e não é o da caixa"
+          "pt": "O rótulo supõe um ambiente, e não é o da caixa",
+          "vi": "Nhãn giả định một nhiệt độ môi trường, và đó không phải nhiệt độ trong hộp"
         },
         "p": {
           "en": "Most constant-voltage supplies are rated at 40 °C ambient and derate to 60 °C, where the output is often half. That ambient is the air around the supply, not the weather outside. Inside a closed sign the air sits roughly 15–20 °C above the outside on a summer afternoon, so a 40 °C day means 55–60 °C at the driver — already at the bottom of its curve.",
@@ -5820,7 +5863,8 @@
           "ja": "多くの定電圧電源は 40 °C 周囲で全出力、60 °C では半分程度まで下がります。この周囲温度は電源のまわりの空気で、外の天気ではありません。密閉した看板の中は夏の午後に外気より 15〜20 °C 高くなり、外が 40 °C ならドライバ位置は 55〜60 °C、すでに曲線の下端です。",
           "ko": "대부분의 정전압 전원은 40°C 주위에서 전출력, 60°C에서는 절반 정도로 줄어듭니다. 이 주위 온도는 전원 주변의 공기이지 바깥 날씨가 아닙니다. 밀폐 간판 안은 여름 오후 외기보다 15~20°C 높아, 외기가 40°C면 드라이버 위치는 55~60°C로 이미 곡선 아래쪽입니다.",
           "it": "La maggior parte degli alimentatori in tensione costante è data a 40 °C di ambiente e deroga fino a 60 °C, dove l’uscita spesso si dimezza. Quell’ambiente è l’aria intorno all’alimentatore, non il tempo fuori. Dentro un’insegna chiusa, in un pomeriggio d’estate, l’aria sta circa 15–20 °C sopra l’esterno: una giornata a 40 °C significa 55–60 °C sull’alimentatore, già in fondo alla sua curva.",
-          "pt": "A maioria das fontes de tensão constante é declarada a 40 °C de ambiente e derate até 60 °C, onde a saída costuma ser metade. Esse ambiente é o ar em volta da fonte, não o tempo lá fora. Dentro de um letreiro fechado o ar fica uns 15–20 °C acima do exterior numa tarde de verão, então um dia de 40 °C significa 55–60 °C na fonte — já no fundo da curva."
+          "pt": "A maioria das fontes de tensão constante é declarada a 40 °C de ambiente e derate até 60 °C, onde a saída costuma ser metade. Esse ambiente é o ar em volta da fonte, não o tempo lá fora. Dentro de um letreiro fechado o ar fica uns 15–20 °C acima do exterior numa tarde de verão, então um dia de 40 °C significa 55–60 °C na fonte — já no fundo da curva.",
+          "vi": "Phần lớn nguồn ổn áp được định mức ở môi trường 40 °C và giảm dần đến 60 °C, nơi công suất ra thường còn một nửa. Nhiệt độ đó là không khí quanh nguồn, không phải thời tiết bên ngoài. Trong một biển kín, không khí cao hơn bên ngoài khoảng 15–20 °C vào buổi chiều mùa hè, nên ngày 40 °C nghĩa là 55–60 °C tại nguồn — đã ở đáy đường cong giảm công suất."
         }
       },
       {
@@ -5835,7 +5879,8 @@
           "ja": "密閉箱は負荷を数える前に 3 分の 1 を持っていきます",
           "ko": "밀폐 박스는 부하를 세기 전에 3분의 1을 가져갑니다",
           "it": "Una scatola chiusa si prende circa un terzo prima ancora del carico",
-          "pt": "Uma caixa fechada tira cerca de um terço antes de contar a carga"
+          "pt": "Uma caixa fechada tira cerca de um terço antes de contar a carga",
+          "vi": "Hộp kín lấy đi khoảng một phần ba trước khi tính tải"
         },
         "p": {
           "en": "Two working factors keep the arithmetic honest: about 0.8 of the label for a supply in open air, about 0.65 in a sealed enclosure. A 300 W unit therefore gives roughly 240 W open and 195 W sealed. At 0.72 W per module that is 333 modules open and 270 sealed — before any margin for ageing and for the cold-start surge.",
@@ -5848,7 +5893,8 @@
           "ja": "実務では 2 つの係数で計算します。開放で表示の約 0.8、密閉筐体で約 0.65。300 W なら開放 240 W、密閉 195 W。1 モジュール 0.72 W なら 333 個と 270 個で、経年劣化とコールドスタートの余裕はまだ入っていません。",
           "ko": "실무 계수 두 개로 계산합니다. 개방 시 표기의 약 0.8, 밀폐 함체에서 약 0.65. 300W면 개방 240W, 밀폐 195W. 모듈당 0.72W면 333개와 270개이고, 노화와 저온 기동 여유는 아직 없습니다.",
           "it": "Due fattori di lavoro tengono onesta l’aritmetica: circa 0,8 dell’etichetta per un alimentatore in aria aperta, circa 0,65 in un contenitore chiuso. Un modello da 300 W dà quindi circa 240 W all’aperto e 195 W chiuso. A 0,72 W per modulo sono 333 moduli all’aperto e 270 chiuso — prima di qualsiasi margine per l’invecchiamento e per lo spunto a freddo.",
-          "pt": "Dois fatores de trabalho mantêm a conta honesta: cerca de 0,8 do rótulo para fonte ao ar livre, cerca de 0,65 em invólucro fechado. Uma unidade de 300 W dá então uns 240 W aberta e 195 W fechada. A 0,72 W por módulo são 333 módulos aberta e 270 fechada — antes de qualquer margem para envelhecimento e para o pico de partida a frio."
+          "pt": "Dois fatores de trabalho mantêm a conta honesta: cerca de 0,8 do rótulo para fonte ao ar livre, cerca de 0,65 em invólucro fechado. Uma unidade de 300 W dá então uns 240 W aberta e 195 W fechada. A 0,72 W por módulo são 333 módulos aberta e 270 fechada — antes de qualquer margem para envelhecimento e para o pico de partida a frio.",
+          "vi": "Hai hệ số làm việc giữ phép tính trung thực: khoảng 0,8 nhãn với nguồn đặt ngoài trời thoáng, khoảng 0,65 trong vỏ kín. Vậy một chiếc 300 W cho khoảng 240 W khi thoáng và 195 W khi kín. Ở 0,72 W mỗi mô-đun là 333 mô-đun khi thoáng và 270 khi kín — trước khi trừ dự phòng cho lão hoá và cho xung khởi động lúc trời lạnh."
         }
       },
       {
@@ -5863,7 +5909,8 @@
           "ja": "熱はドライバをゆっくり劣化させ、最後に一度で壊します",
           "ko": "열은 드라이버를 천천히 늙게 하다가 한 번에 무너뜨립니다",
           "it": "Il calore invecchia l’alimentatore piano, poi tutto insieme",
-          "pt": "O calor envelhece a fonte devagar, depois de uma vez"
+          "pt": "O calor envelhece a fonte devagar, depois de uma vez",
+          "vi": "Nhiệt làm nguồn già đi từ từ, rồi hỏng một lúc"
         },
         "p": {
           "en": "The parts that fail first are the electrolytic capacitors, and their ageing roughly doubles for every 10 °C. A supply quoted at 30,000–50,000 hours means hours at a stated case temperature — without that case temperature the number says nothing. Run it at the bottom of its derating curve and the same unit can lose half its expected life before the first module fails.",
@@ -5876,7 +5923,8 @@
           "ja": "先に壊れるのは電解コンデンサで、10 °C 上がるごとに劣化はおよそ 2 倍になります。30,000〜50,000 時間という表示は、指定されたケース温度での時間です。その温度がなければ数字は意味を持ちません。ディレーティング曲線の下端で使い続けると、最初のモジュールが切れる前に寿命の半分を失うことがあります。",
           "ko": "먼저 망가지는 것은 전해 커패시터이고, 10°C 오를 때마다 노화가 대략 두 배가 됩니다. 30,000~50,000시간이라는 표기는 명시된 케이스 온도에서의 시간입니다. 그 온도가 없으면 숫자는 의미가 없습니다. 더레이팅 곡선 아래쪽에서 계속 쓰면 첫 모듈이 나가기 전에 수명의 절반을 잃을 수 있습니다.",
           "it": "I pezzi che cedono per primi sono i condensatori elettrolitici, e il loro invecchiamento raddoppia all’incirca ogni 10 °C. Un alimentatore dichiarato 30.000–50.000 ore significa ore a una temperatura di carcassa dichiarata: senza quella temperatura il numero non dice nulla. Fatelo lavorare in fondo alla curva di deroga e lo stesso modello può perdere metà della vita attesa prima che si guasti il primo modulo.",
-          "pt": "As peças que falham primeiro são os capacitores eletrolíticos, e o envelhecimento deles aproximadamente dobra a cada 10 °C. Uma fonte declarada em 30.000–50.000 horas significa horas numa temperatura de carcaça declarada — sem essa temperatura o número não diz nada. Rode no fundo da curva de derating e a mesma unidade pode perder metade da vida esperada antes de o primeiro módulo falhar."
+          "pt": "As peças que falham primeiro são os capacitores eletrolíticos, e o envelhecimento deles aproximadamente dobra a cada 10 °C. Uma fonte declarada em 30.000–50.000 horas significa horas numa temperatura de carcaça declarada — sem essa temperatura o número não diz nada. Rode no fundo da curva de derating e a mesma unidade pode perder metade da vida esperada antes de o primeiro módulo falhar.",
+          "vi": "Linh kiện hỏng trước là tụ điện phân, và tuổi thọ của chúng gần như tăng gấp đôi mỗi khi mát hơn 10 °C. Một nguồn công bố 30.000–50.000 giờ nghĩa là số giờ ở một nhiệt độ vỏ xác định — thiếu nhiệt độ vỏ đó thì con số không nói gì. Chạy nó ở đáy đường cong giảm công suất, cùng chiếc nguồn đó có thể mất một nửa tuổi thọ dự kiến trước khi mô-đun đầu tiên hỏng."
         }
       },
       {
@@ -5891,7 +5939,8 @@
           "ja": "見積もりを守る余裕の取り方",
           "ko": "견적을 지키는 여유",
           "it": "Il margine che tiene un preventivo fuori dai guai",
-          "pt": "A margem que mantém o orçamento fora de encrenca"
+          "pt": "A margem que mantém o orçamento fora de encrenca",
+          "vi": "Mức dự phòng giữ cho báo giá không gặp rắc rối"
         },
         "p": {
           "en": "Keep the load at 50–70% of the derated capacity, not of the label. Mount the supply vertically with 50 mm of clear air above and below, keep it out of the hottest corner of the box if the drawing allows, and never put two supplies face to face. If the load lands above 70% of derated capacity, go up a size: the price difference is smaller than one service trip.",
@@ -5904,7 +5953,8 @@
           "ja": "負荷は表示ではなく、ディレーティング後の容量の 50〜70% に収めます。電源は縦置きで上下に 50 mm の空気を確保し、図面が許せば最も熱い隅を避け、2 台を向かい合わせにしません。降額後の 70% を超えるなら 1 サイズ上げます。差額は 1 回の出張より安く済みます。",
           "ko": "부하는 표기가 아니라 더레이팅 후 용량의 50~70%로 잡습니다. 전원은 세로로 세우고 위아래 50mm 공기 여유를 두며, 도면이 허락하면 가장 뜨거운 모서리를 피하고 두 대를 마주 보게 두지 않습니다. 더레이팅 용량의 70%를 넘으면 한 단계 올립니다. 차액이 한 번 방문보다 쌉니다.",
           "it": "Tenete il carico al 50–70 % della capacità dopo la deroga, non dell’etichetta. Montate l’alimentatore in verticale con 50 mm d’aria libera sopra e sotto, tenetelo fuori dall’angolo più caldo della scatola se il disegno lo consente, e non mettete mai due alimentatori faccia a faccia. Se il carico supera il 70 % della capacità dopo deroga, salite di taglia: la differenza di prezzo è minore di un intervento in cantiere.",
-          "pt": "Mantenha a carga entre 50 e 70% da capacidade já derated, não do rótulo. Monte a fonte na vertical com 50 mm de ar livre acima e abaixo, mantenha-a fora do canto mais quente da caixa se o desenho permitir, e nunca ponha duas fontes frente a frente. Se a carga cai acima de 70% da capacidade derated, suba um tamanho: a diferença de preço é menor que uma visita de manutenção."
+          "pt": "Mantenha a carga entre 50 e 70% da capacidade já derated, não do rótulo. Monte a fonte na vertical com 50 mm de ar livre acima e abaixo, mantenha-a fora do canto mais quente da caixa se o desenho permitir, e nunca ponha duas fontes frente a frente. Se a carga cai acima de 70% da capacidade derated, suba um tamanho: a diferença de preço é menor que uma visita de manutenção.",
+          "vi": "Giữ tải ở 50–70% công suất đã giảm, không phải của nhãn. Lắp nguồn thẳng đứng với 50 mm không khí thông ở trên và dưới, tránh góc nóng nhất của hộp nếu bản vẽ cho phép, và tuyệt đối không đặt hai nguồn úp mặt vào nhau. Nếu tải rơi trên 70% công suất đã giảm, hãy lên một cấp: chênh lệch giá nhỏ hơn một chuyến bảo trì."
         }
       }
     ],
@@ -5922,7 +5972,8 @@
           "ja": "開放設置で表示のうち使える割合",
           "ko": "개방 설치 시 표기에서 쓸 수 있는 비율",
           "it": "quota utilizzabile dell’etichetta con l’alimentatore in aria aperta",
-          "pt": "fator ao ar livre"
+          "pt": "fator ao ar livre",
+          "vi": "phần nhãn dùng được khi nguồn đặt ngoài trời thoáng"
         }
       },
       {
@@ -5938,7 +5989,8 @@
           "ja": "同じ電源を密閉筐体に入れた場合",
           "ko": "같은 전원을 밀폐 함체에 넣은 경우",
           "it": "lo stesso alimentatore dentro un contenitore chiuso",
-          "pt": "fator em caixa fechada"
+          "pt": "fator em caixa fechada",
+          "vi": "cùng nguồn đó trong vỏ kín"
         }
       },
       {
@@ -5954,7 +6006,8 @@
           "ja": "10 °C 低いごとにコンデンサ劣化はおよそ半分",
           "ko": "10°C 낮을 때마다 커패시터 노화가 대략 절반",
           "it": "ogni 10 °C in meno dimezza circa l’invecchiamento dei condensatori",
-          "pt": "10 °C a mais, vida pela metade"
+          "pt": "10 °C a mais, vida pela metade",
+          "vi": "mát hơn mỗi 10 °C thì tuổi thọ tụ gần như tăng gấp đôi"
         }
       },
       {
@@ -5970,7 +6023,8 @@
           "ja": "降額後の容量に対する負荷帯。表示に対してではありません",
           "ko": "더레이팅 용량 대비 부하 범위. 표기 기준이 아닙니다",
           "it": "fascia di carico riferita alla capacità dopo deroga, non all’etichetta",
-          "pt": "50–70% do derated, não do rótulo"
+          "pt": "50–70% do derated, não do rótulo",
+          "vi": "dải tải tính trên công suất đã giảm, không phải trên nhãn"
         }
       }
     ],
@@ -5987,7 +6041,8 @@
           "ja": "100 W の電源を 100 W で使えますか。",
           "ko": "100W 전원을 100W로 쓸 수 있나요?",
           "it": "Posso usare un alimentatore da 100 W a 100 W?",
-          "pt": "Posso rodar uma fonte de 100 W a 100 W?"
+          "pt": "Posso rodar uma fonte de 100 W a 100 W?",
+          "vi": "Tôi chạy nguồn 100 W ở đúng 100 W được không?"
         },
         "a": {
           "en": "Only in the conditions the datasheet names: stated ambient, open mounting, and usually not continuously. In a sealed sign the honest ceiling is about 65 W. The label is a limit, not a working point.",
@@ -6000,7 +6055,8 @@
           "ja": "データシートに書かれた条件、つまり指定周囲温度・開放設置で、しかも通常は連続ではありません。密閉看板では現実的な上限は約 65 W です。表示は限界であって動作点ではありません。",
           "ko": "데이터시트에 명시된 조건, 즉 지정 주위 온도와 개방 설치에서만, 그것도 보통 연속은 아닙니다. 밀폐 간판에서는 현실적 상한이 약 65W입니다. 표기는 한계이지 동작점이 아닙니다.",
           "it": "Solo nelle condizioni che il datasheet nomina: ambiente dichiarato, montaggio aperto e di solito non in continuo. In un’insegna chiusa il tetto onesto è circa 65 W. L’etichetta è un limite, non un punto di lavoro.",
-          "pt": "Só nas condições que a ficha nomeia: ambiente declarado, montagem aberta e em geral não continuamente. Num letreiro fechado, o teto honesto é cerca de 65 W. O rótulo é um limite, não um ponto de trabalho."
+          "pt": "Só nas condições que a ficha nomeia: ambiente declarado, montagem aberta e em geral não continuamente. Num letreiro fechado, o teto honesto é cerca de 65 W. O rótulo é um limite, não um ponto de trabalho.",
+          "vi": "Chỉ trong điều kiện bản thông số nêu: môi trường xác định, lắp thoáng, và thường không liên tục. Trong biển kín, mức trần trung thực là khoảng 65 W. Nhãn là giới hạn, không phải điểm làm việc."
         }
       },
       {
@@ -6015,7 +6071,8 @@
           "ja": "ファンで解決しますか。",
           "ko": "팬을 달면 해결되나요?",
           "it": "Una ventola risolve?",
-          "pt": "Um ventilador resolve?"
+          "pt": "Um ventilador resolve?",
+          "vi": "Lắp quạt có giải quyết được không?"
         },
         "a": {
           "en": "It buys back most of the derating, and adds a part that fails in dusty air and a hole in a box that was sealed. In outdoor signage the fan usually loses: its bearing goes before the capacitors would have. Better to size up and keep the enclosure closed.",
@@ -6028,7 +6085,8 @@
           "ja": "降額の大半は取り戻せますが、粉塵で壊れる部品と、密閉していた箱の穴が増えます。屋外看板ではファンはたいてい負けます。軸受がコンデンサより先に逝くからです。1 サイズ上げて筐体は閉じたままが正解です。",
           "ko": "더레이팅 상당 부분을 되찾지만, 분진에서 망가지는 부품과 밀폐했던 박스의 구멍이 생깁니다. 옥외 간판에서는 팬이 대개 집니다. 베어링이 커패시터보다 먼저 나갑니다. 한 단계 올리고 함체는 닫아 두는 편이 낫습니다.",
           "it": "Recupera gran parte della deroga e aggiunge un pezzo che si guasta nell’aria polverosa e un foro in una scatola che era sigillata. Nell’insegna esterna la ventola di solito perde: il suo cuscinetto cede prima dei condensatori. Meglio salire di taglia e tenere il contenitore chiuso.",
-          "pt": "Devolve a maior parte do derating, e acrescenta uma peça que falha em ar empoeirado e um furo numa caixa que estava vedada. Em letreiro externo o ventilador costuma perder: o rolamento vai antes do que os capacitores iriam. Melhor subir um tamanho e manter o invólucro fechado."
+          "pt": "Devolve a maior parte do derating, e acrescenta uma peça que falha em ar empoeirado e um furo numa caixa que estava vedada. Em letreiro externo o ventilador costuma perder: o rolamento vai antes do que os capacitores iriam. Melhor subir um tamanho e manter o invólucro fechado.",
+          "vi": "Nó lấy lại phần lớn công suất bị giảm, nhưng thêm một chi tiết sẽ hỏng trong không khí bụi và một lỗ trên cái hộp vốn đã kín. Với biển ngoài trời, quạt thường thua: vòng bi của nó hỏng trước khi tụ đến hạn. Chọn nguồn lớn hơn và giữ hộp kín là hơn."
         }
       },
       {
@@ -6043,7 +6101,8 @@
           "ja": "24 V は 12 V より降額が少ないですか。",
           "ko": "24V가 12V보다 덜 떨어지나요?",
           "it": "Il 24 V deroga meno del 12 V?",
-          "pt": "24 V derate menos que 12 V?"
+          "pt": "24 V derate menos que 12 V?",
+          "vi": "24 V có giảm công suất ít hơn 12 V?"
         },
         "a": {
           "en": "The thermal derating is the same. What changes is the current: half the amps for the same watts, so thinner cable, less drop and less heat in the wiring. That is why 24 V runs further on the same copper.",
@@ -6056,7 +6115,8 @@
           "ja": "熱の降額は同じです。変わるのは電流で、同じワット数ならアンペアは半分。ケーブルは細く、降下も発熱も小さくなります。同じ銅量で 24 V が遠くまで届くのはそのためです。",
           "ko": "열 더레이팅은 같습니다. 달라지는 것은 전류로, 같은 와트수면 암페어가 절반입니다. 케이블은 가늘고 강하와 배선 발열이 줄어듭니다. 같은 구리로 24V가 더 멀리 가는 이유입니다.",
           "it": "La deroga termica è la stessa. Cambia la corrente: metà degli ampere a parità di watt, quindi cavo più sottile, meno caduta e meno calore nel cablaggio. È per questo che il 24 V arriva più lontano con lo stesso rame.",
-          "pt": "O derating térmico é o mesmo. O que muda é a corrente: metade dos ampères para os mesmos watts, então cabo mais fino, menos queda e menos calor na fiação. É por isso que 24 V vai mais longe no mesmo cobre."
+          "pt": "O derating térmico é o mesmo. O que muda é a corrente: metade dos ampères para os mesmos watts, então cabo mais fino, menos queda e menos calor na fiação. É por isso que 24 V vai mais longe no mesmo cobre.",
+          "vi": "Giảm theo nhiệt thì như nhau. Thứ thay đổi là dòng: cùng watt thì ampe bằng một nửa, nên dây mảnh hơn, sụt ít hơn và dây nóng ít hơn. Đó là lý do 24 V đi xa hơn trên cùng lượng đồng."
         }
       }
     ]
@@ -6081,7 +6141,8 @@
       "ja": "拡散板は板ではなく、もう 1 つの製品です",
       "ko": "확산판은 판재가 아니라 두 번째 제품입니다",
       "it": "Il diffondente è un secondo prodotto, non un foglio",
-      "pt": "O difusor é um segundo produto, não uma chapa"
+      "pt": "O difusor é um segundo produto, não uma chapa",
+      "vi": "Tấm khuếch tán là một sản phẩm riêng, không phải một tấm nhựa"
     },
     "standfirst": {
       "en": "Acrylic or polystyrene, cast or extruded, 3 mm or 5 mm — three choices that decide transmission, haze and how long the face stays white.",
@@ -6094,7 +6155,8 @@
       "ja": "アクリルかポリスチレンか、注型か押し出しか、3 mm か 5 mm か。透過率・ヘイズ・白さの持続を決める 3 つの選択です。",
       "ko": "아크릴이냐 폴리스티렌이냐, 캐스트냐 압출이냐, 3mm냐 5mm냐. 투과율, 헤이즈, 흰색 유지 기간을 정하는 세 가지 선택입니다.",
       "it": "Acrilico o polistirene, colato o estruso, 3 o 5 mm: tre scelte che decidono trasmissione, velo e quanto a lungo la faccia resta bianca.",
-      "pt": "Acrílico ou poliestireno, fundido ou extrudado, 3 mm ou 5 mm — três escolhas que decidem transmissão, névoa e por quanto tempo a face continua branca."
+      "pt": "Acrílico ou poliestireno, fundido ou extrudado, 3 mm ou 5 mm — três escolhas que decidem transmissão, névoa e por quanto tempo a face continua branca.",
+      "vi": "Acrylic hay polystyrene, đúc hay ép đùn, 3 mm hay 5 mm — ba lựa chọn quyết định độ truyền sáng, độ mờ và việc mặt hộp giữ được trắng bao lâu."
     },
     "sections": [
       {
@@ -6109,7 +6171,8 @@
           "ja": "光を決めるのはモジュールより先にこれです",
           "ko": "빛은 모듈보다 이 판이 먼저 정합니다",
           "it": "Fissa la luce prima del modulo",
-          "pt": "Ele define a luz antes do módulo"
+          "pt": "Ele define a luz antes do módulo",
+          "vi": "Nó đặt ánh sáng trước cả mô-đun"
         },
         "p": {
           "en": "The face is where the customer looks, and every property they judge it by — evenness, whiteness, how well the modules hide, how wide the viewing cone feels — is set by the sheet, not by the LED. A good module behind a cheap diffuser reads as a cheap sign. Put the diffuser into the quotation as a specified part with a grade and a thickness, not as 'white acrylic'.",
@@ -6122,7 +6185,8 @@
           "ja": "客が見るのは面であり、均一性・白さ・モジュールの隠れ方・視野角の広さという判断材料はすべて板が決めます。LED ではありません。良いモジュールの後ろに安い拡散板を置くと、安い看板に見えます。見積もりでは「白いアクリル」ではなく、グレードと厚みを指定した部品として書きます。",
           "ko": "고객이 보는 것은 면이고, 균일도·흰색·모듈이 얼마나 숨는지·시야각은 모두 판이 정합니다. LED가 아닙니다. 좋은 모듈 뒤에 싼 확산판을 두면 싼 간판으로 보입니다. 견적에는 '흰 아크릴'이 아니라 등급과 두께를 지정한 부품으로 적습니다.",
           "it": "La faccia è dove guarda il cliente, e ogni proprietà con cui la giudica — uniformità, bianco, quanto si nascondono i moduli, quanto è ampio il cono di visione — la decide il foglio, non il LED. Un buon modulo dietro un diffondente economico legge come un’insegna economica. Mettete il diffondente nel preventivo come parte specificata, con gradazione e spessore, non come «acrilico bianco».",
-          "pt": "A face é onde o cliente olha, e cada propriedade por que ele a julga — uniformidade, brancura, quanto os módulos se escondem, quão largo o cone de visão parece — é definida pela chapa, não pelo LED. Um módulo bom atrás de um difusor barato lê como letreiro barato. Coloque o difusor no orçamento como peça especificada, com grau e espessura, não como “acrílico branco”."
+          "pt": "A face é onde o cliente olha, e cada propriedade por que ele a julga — uniformidade, brancura, quanto os módulos se escondem, quão largo o cone de visão parece — é definida pela chapa, não pelo LED. Um módulo bom atrás de um difusor barato lê como letreiro barato. Coloque o difusor no orçamento como peça especificada, com grau e espessura, não como “acrílico branco”.",
+          "vi": "Mặt hộp là nơi khách nhìn, và mọi tính chất họ dùng để đánh giá — độ đều, độ trắng, mức che mô-đun, cảm giác góc nhìn rộng hay hẹp — đều do tấm nhựa quyết định, không do LED. Một mô-đun tốt sau tấm khuếch tán rẻ đọc lên thành một cái biển rẻ. Hãy đưa tấm khuếch tán vào báo giá như một chi tiết được chỉ định, có mác và độ dày, không phải “mica trắng”."
         }
       },
       {
@@ -6137,7 +6201,8 @@
           "ja": "アクリルかポリスチレンか、注型か押し出しか",
           "ko": "아크릴이냐 폴리스티렌이냐, 캐스트냐 압출이냐",
           "it": "Acrilico o polistirene, e colato o estruso",
-          "pt": "Acrílico ou poliestireno, e fundido ou extrudado"
+          "pt": "Acrílico ou poliestireno, e fundido ou extrudado",
+          "vi": "Acrylic hay polystyrene, và đúc hay ép đùn"
         },
         "p": {
           "en": "Polystyrene is cheaper and, in an outdoor face, yellows sooner under UV and heat; it also goes brittle in cold. Acrylic (PMMA) costs more and keeps its colour far longer, which is why it is the default for anything the sun reaches. Within acrylic, cast sheet is optically more even and resists solvents and cleaning agents; extruded sheet is cheaper and usually good enough indoors. Ask which one is in the quote — the price difference is real, and so is the difference in five years.",
@@ -6150,7 +6215,8 @@
           "ja": "ポリスチレンは安価ですが、屋外の面では紫外線と熱で早く黄ばみ、寒さで脆くなります。アクリル（PMMA）は高価ですが色持ちがはるかに長く、日が当たる面ではこれが標準です。アクリルの中でも注型板は光学的に均一で溶剤や洗剤に強く、押し出し板は安価で屋内なら十分なことが多いです。見積もりがどちらかを必ず確認してください。価格差は現実で、5 年後の差も現実です。",
           "ko": "폴리스티렌은 싸지만 옥외 면에서 자외선과 열에 더 빨리 누렇게 되고 추위에 약해집니다. 아크릴(PMMA)은 비싸지만 색을 훨씬 오래 유지해, 햇빛이 닿는 면의 기본입니다. 아크릴 안에서도 캐스트판은 광학적으로 더 균일하고 용제·세정제에 강하며, 압출판은 싸고 실내에서는 대개 충분합니다. 견적서에 어느 쪽인지 확인하십시오. 가격 차이는 실제이고 5년 뒤 차이도 실제입니다.",
           "it": "Il polistirene costa meno e, su una faccia esterna, ingiallisce prima sotto UV e calore; inoltre diventa fragile al freddo. L’acrilico (PMMA) costa di più e tiene il colore molto più a lungo, ed è per questo il default per tutto ciò che vede il sole. Dentro l’acrilico, il foglio colato è otticamente più uniforme e resiste a solventi e detergenti; il foglio estruso costa meno e di solito basta per l’interno. Chiedete quale dei due c’è nel preventivo: la differenza di prezzo è reale, e lo è anche quella a cinque anni.",
-          "pt": "O poliestireno é mais barato e, numa face externa, amarela mais cedo sob UV e calor; também fica quebradiço no frio. O acrílico (PMMA) custa mais e mantém a cor por muito mais tempo, e é por isso que é o padrão para tudo que o sol alcança. Dentro do acrílico, a chapa fundida é opticamente mais uniforme e resiste a solventes e produtos de limpeza; a extrudada é mais barata e em geral basta em interior. Pergunte qual está no orçamento — a diferença de preço é real, e a de cinco anos também."
+          "pt": "O poliestireno é mais barato e, numa face externa, amarela mais cedo sob UV e calor; também fica quebradiço no frio. O acrílico (PMMA) custa mais e mantém a cor por muito mais tempo, e é por isso que é o padrão para tudo que o sol alcança. Dentro do acrílico, a chapa fundida é opticamente mais uniforme e resiste a solventes e produtos de limpeza; a extrudada é mais barata e em geral basta em interior. Pergunte qual está no orçamento — a diferença de preço é real, e a de cinco anos também.",
+          "vi": "Polystyrene rẻ hơn và, với mặt hộp ngoài trời, ngả vàng sớm hơn dưới UV và nhiệt; nó cũng giòn khi lạnh. Acrylic (PMMA) đắt hơn và giữ màu lâu hơn nhiều, nên là mặc định cho mọi thứ có nắng chiếu tới. Trong nhóm acrylic, tấm đúc đều quang học hơn và chịu dung môi, chịu hoá chất tẩy rửa; tấm ép đùn rẻ hơn và thường đủ tốt trong nhà. Hãy hỏi báo giá đang dùng loại nào — chênh lệch giá là thật, và chênh lệch sau năm năm cũng thật."
         }
       },
       {
@@ -6165,7 +6231,8 @@
           "ja": "厚みが買うもの、厚みが奪うもの",
           "ko": "두께가 사는 것과 치르는 것",
           "it": "Che cosa compra lo spessore e quanto costa",
-          "pt": "O que a espessura compra e o que custa"
+          "pt": "O que a espessura compra e o que custa",
+          "vi": "Độ dày mua được gì và tốn gì"
         },
         "p": {
           "en": "Thicker sheet hides the modules better, spreads each hot spot wider, and holds a large face flatter. It also eats light: every extra millimetre and every point of pigment load takes a few percent off transmission, and the module has to make it back. Three millimetres is the common light-box face; five is for wide spans, deep boxes and faces that must stay flat in the sun. Going thicker to fix a pitch problem is the expensive way round — fix the pitch first.",
@@ -6178,7 +6245,8 @@
           "ja": "厚い板はモジュールをよく隠し、ホットスポットを広く拡散し、大きな面を平坦に保ちます。一方で光を奪います。1 mm 増えるごと、顔料が増えるごとに透過率が数 % 落ち、モジュールがそれを補う必要があります。3 mm が灯箱の面の標準、5 mm は大スパン・深い箱・日射でも平坦を保つ面向けです。ピッチの問題を厚みで解決するのは高くつく道で、まずピッチを直すべきです。",
           "ko": "두꺼운 판은 모듈을 더 잘 숨기고 핫스폿을 넓게 퍼뜨리며 큰 면을 평평하게 유지합니다. 대신 빛을 먹습니다. 1mm 늘 때마다, 안료가 늘 때마다 투과율이 몇 % 떨어지고 모듈이 이를 메워야 합니다. 3mm가 라이트박스 면의 표준이고, 5mm는 넓은 경간, 깊은 박스, 햇빛에서도 평평해야 하는 면에 씁니다. 피치 문제를 두께로 풀려는 것은 비싼 길입니다. 피치를 먼저 고치십시오.",
           "it": "Un foglio più spesso nasconde meglio i moduli, allarga ogni punto caldo e tiene piatta una faccia grande. Ma si mangia luce: ogni millimetro in più e ogni punto di carica di pigmento tolgono qualche percento di trasmissione, e il modulo deve recuperarlo. Tre millimetri sono lo spessore tipico della faccia di un cassone; cinque per campate larghe, cassoni profondi e facce che devono restare piane al sole. Ispessire per correggere un problema di passo è la strada cara: prima si corregge il passo.",
-          "pt": "Chapa mais grossa esconde melhor os módulos, espalha cada ponto quente por uma área maior e mantém uma face grande mais plana. Também come luz: cada milímetro a mais e cada ponto de carga de pigmento tira alguns por cento de transmissão, e o módulo tem de repor. Três milímetros é a face comum de caixa de luz; cinco é para vãos largos, caixas fundas e faces que precisam ficar planas no sol. Engrossar para resolver problema de passo é o caminho caro — corrija o passo primeiro."
+          "pt": "Chapa mais grossa esconde melhor os módulos, espalha cada ponto quente por uma área maior e mantém uma face grande mais plana. Também come luz: cada milímetro a mais e cada ponto de carga de pigmento tira alguns por cento de transmissão, e o módulo tem de repor. Três milímetros é a face comum de caixa de luz; cinco é para vãos largos, caixas fundas e faces que precisam ficar planas no sol. Engrossar para resolver problema de passo é o caminho caro — corrija o passo primeiro.",
+          "vi": "Tấm dày che mô-đun tốt hơn, tản mỗi điểm nóng rộng hơn và giữ mặt lớn phẳng hơn. Nó cũng ăn sáng: mỗi milimét thêm và mỗi điểm pha bột màu lấy đi vài phần trăm độ truyền sáng, và mô-đun phải bù lại phần đó. Ba milimét là độ dày phổ biến cho mặt hộp đèn; năm milimét dành cho nhịp lớn, hộp sâu và mặt phải phẳng dưới nắng. Tăng độ dày để sửa lỗi bước là cách làm đắt — hãy sửa bước trước."
         }
       },
       {
@@ -6193,7 +6261,8 @@
           "ja": "問い合わせに書くべき 3 つ",
           "ko": "문의에 반드시 적을 세 가지",
           "it": "Le tre cose da mettere nella richiesta",
-          "pt": "As três coisas a colocar na consulta"
+          "pt": "As três coisas a colocar na consulta",
+          "vi": "Ba thứ cần ghi trong yêu cầu báo giá"
         },
         "p": {
           "en": "Grade (PMMA or PS, cast or extruded), thickness, and measured transmission and haze on that thickness. Add whether it is UV-stabilised if the face sees sun, and whether it ships with masking film on both sides. A supplier who can answer all four is selling a diffuser; one who answers 'white, 3 mm' is selling a sheet, and the difference shows up on the wall at night.",
@@ -6206,7 +6275,8 @@
           "ja": "グレード（PMMA か PS、注型か押し出し）、厚み、その厚みで実測した透過率とヘイズ。日が当たる面なら UV 安定化の有無、両面マスキングフィルム付きかどうかも加えます。4 つに答えられる相手は拡散板を売っており、「白、3 mm」とだけ答える相手は板材を売っています。違いは夜の壁に出ます。",
           "ko": "등급(PMMA인지 PS인지, 캐스트인지 압출인지), 두께, 그 두께에서 측정한 투과율과 헤이즈. 햇빛이 닿는 면이면 UV 안정화 여부, 양면 마스킹 필름 동봉 여부도 적습니다. 네 가지에 답하는 공급사는 확산판을 팔고, '흰색 3mm'만 답하는 곳은 판재를 팝니다. 차이는 밤의 벽에서 드러납니다.",
           "it": "Gradazione (PMMA o PS, colato o estruso), spessore, e trasmissione e velo misurati su quello spessore. Aggiungete se è stabilizzato UV quando la faccia vede il sole, e se arriva con pellicola protettiva su entrambi i lati. Un fornitore che risponde a tutti e quattro vende un diffondente; uno che risponde «bianco, 3 mm» vende un foglio, e la differenza si vede sul muro di notte.",
-          "pt": "Grau (PMMA ou PS, fundido ou extrudado), espessura e transmissão e névoa medidas nessa espessura. Acrescente se tem estabilizador UV no caso de face exposta ao sol e se vem com filme de proteção nos dois lados. Um fornecedor que responde às quatro está vendendo um difusor; um que responde “branco, 3 mm” está vendendo uma chapa, e a diferença aparece na parede à noite."
+          "pt": "Grau (PMMA ou PS, fundido ou extrudado), espessura e transmissão e névoa medidas nessa espessura. Acrescente se tem estabilizador UV no caso de face exposta ao sol e se vem com filme de proteção nos dois lados. Um fornecedor que responde às quatro está vendendo um difusor; um que responde “branco, 3 mm” está vendendo uma chapa, e a diferença aparece na parede à noite.",
+          "vi": "Mác (PMMA hay PS, đúc hay ép đùn), độ dày, và độ truyền sáng cùng độ mờ đo trên đúng độ dày đó. Thêm việc có ổn định UV hay không nếu mặt hộp hứng nắng, và có dán màng bảo vệ hai mặt khi giao hay không. Nhà cung cấp trả lời được cả bốn là người bán tấm khuếch tán; người chỉ trả lời “trắng, 3 mm” là người bán một tấm nhựa, và khác biệt sẽ hiện ra trên tường lúc ban đêm."
         }
       }
     ],
@@ -6224,7 +6294,8 @@
           "ja": "アクリル。屋外で色持ちし、PS より高い",
           "ko": "아크릴. 옥외에서 색을 유지하고 PS보다 비쌉니다",
           "it": "acrilico: tiene il colore all’aperto, costa più del PS",
-          "pt": "mantém a cor; padrão em face externa"
+          "pt": "mantém a cor; padrão em face externa",
+          "vi": "acrylic: giữ màu ngoài trời, đắt hơn PS"
         }
       },
       {
@@ -6240,7 +6311,8 @@
           "ja": "ポリスチレン。安価だが紫外線と熱で早く黄ばむ",
           "ko": "폴리스티렌. 싸지만 자외선과 열에 더 빨리 누렇게 됨",
           "it": "polistirene: costa meno, ingiallisce prima con UV e calore",
-          "pt": "mais barato, amarela mais cedo"
+          "pt": "mais barato, amarela mais cedo",
+          "vi": "polystyrene: rẻ hơn, ngả vàng sớm hơn dưới UV và nhiệt"
         }
       },
       {
@@ -6256,7 +6328,8 @@
           "ja": "注型板。光学的に均一で溶剤・洗剤に強い",
           "ko": "캐스트판. 광학적으로 균일하고 용제·세정제에 강함",
           "it": "foglio colato: più uniforme otticamente, resiste a solventi e detergenti",
-          "pt": "mais uniforme, resiste a solvente"
+          "pt": "mais uniforme, resiste a solvente",
+          "vi": "tấm đúc: đều quang học hơn, chịu dung môi và hoá chất tẩy"
         }
       },
       {
@@ -6272,7 +6345,8 @@
           "ja": "モジュールが透けるかどうかを決める数値",
           "ko": "모듈이 비치는지를 정하는 숫자",
           "it": "il numero che decide se i moduli si vedono attraverso",
-          "pt": "medida na espessura real"
+          "pt": "medida na espessura real",
+          "vi": "con số quyết định mô-đun có lộ qua mặt hay không"
         }
       }
     ],
@@ -6289,7 +6363,8 @@
           "ja": "アクリルが厚いと看板は暗くなりますか。",
           "ko": "아크릴이 두꺼우면 간판이 어두워지나요?",
           "it": "Un acrilico più spesso rende l’insegna più scura?",
-          "pt": "Acrílico mais grosso deixa o letreiro mais fraco?"
+          "pt": "Acrílico mais grosso deixa o letreiro mais fraco?",
+          "vi": "Tấm acrylic dày hơn có làm biển tối đi?"
         },
         "a": {
           "en": "Yes, by a few percent per millimetre, and the pigment load matters as much as the thickness. It is rarely the reason a face looks dim — a wrong pitch or an under-sized module usually is. Measure both before blaming the sheet.",
@@ -6302,7 +6377,8 @@
           "ja": "はい、1 mm あたり数 % 落ち、顔料の量も厚みと同じくらい効きます。ただし面が暗い原因になることは稀で、多くはピッチの誤りか能力不足のモジュールです。板を疑う前に両方を測ってください。",
           "ko": "네, 1mm당 몇 % 떨어지고 안료량도 두께만큼 중요합니다. 다만 면이 어두운 원인인 경우는 드물고, 대개 피치 오류나 출력 부족입니다. 판을 탓하기 전에 둘 다 재 보십시오.",
           "it": "Sì, di qualche percento per millimetro, e la carica di pigmento conta quanto lo spessore. Raramente è il motivo per cui una faccia sembra scura: di solito lo è un passo sbagliato o un modulo sottodimensionato. Misurate entrambi prima di dare la colpa al foglio.",
-          "pt": "Deixa, alguns por cento por milímetro, e a carga de pigmento pesa tanto quanto a espessura. Raramente é o motivo de uma face parecer fraca — passo errado ou módulo subdimensionado costuma ser. Meça os dois antes de culpar a chapa."
+          "pt": "Deixa, alguns por cento por milímetro, e a carga de pigmento pesa tanto quanto a espessura. Raramente é o motivo de uma face parecer fraca — passo errado ou módulo subdimensionado costuma ser. Meça os dois antes de culpar a chapa.",
+          "vi": "Có, vài phần trăm mỗi milimét, và lượng bột màu quan trọng ngang độ dày. Nhưng hiếm khi đó là lý do mặt hộp trông tối — thường là bước sai hoặc mô-đun thiếu công suất. Hãy đo cả hai trước khi đổ lỗi cho tấm nhựa."
         }
       },
       {
@@ -6317,7 +6393,8 @@
           "ja": "ポリカーボネートでもいいですか。",
           "ko": "폴리카보네이트를 써도 되나요?",
           "it": "Posso usare il policarbonato?",
-          "pt": "Posso usar policarbonato?"
+          "pt": "Posso usar policarbonato?",
+          "vi": "Dùng polycarbonate thay được không?"
         },
         "a": {
           "en": "For vandal resistance, yes — it takes an impact acrylic does not. But it yellows faster, costs more, and its optical grade is harder to specify. Use it where the face will be hit; do not use it where the colour has to stay white for years.",
@@ -6330,7 +6407,8 @@
           "ja": "耐衝撃なら可能です。アクリルが耐えない衝撃に耐えます。ただし黄ばみが早く、高価で、光学グレードの指定が難しい。叩かれる面には使い、白さを何年も保つ面には使わないでください。",
           "ko": "내충격이면 가능합니다. 아크릴이 못 견디는 충격을 견딥니다. 다만 더 빨리 누렇게 되고 비싸며 광학 등급 지정이 어렵습니다. 맞는 면에는 쓰고, 흰색을 수년 유지해야 하는 면에는 쓰지 마십시오.",
           "it": "Per la resistenza al vandalismo sì: assorbe un urto che l’acrilico non assorbe. Ma ingiallisce prima, costa di più e la sua gradazione ottica è più difficile da specificare. Usatelo dove la faccia verrà colpita; non usatelo dove il colore deve restare bianco per anni.",
-          "pt": "Para resistência a vandalismo, sim — aguenta impacto que o acrílico não aguenta. Mas amarela mais rápido, custa mais e seu grau óptico é mais difícil de especificar. Use onde a face vai levar pancada; não use onde a cor precisa ficar branca por anos."
+          "pt": "Para resistência a vandalismo, sim — aguenta impacto que o acrílico não aguenta. Mas amarela mais rápido, custa mais e seu grau óptico é mais difícil de especificar. Use onde a face vai levar pancada; não use onde a cor precisa ficar branca por anos.",
+          "vi": "Để chống phá hoại thì được — nó chịu va đập mà acrylic không chịu được. Nhưng nó ngả vàng nhanh hơn, đắt hơn, và mác quang học khó chỉ định hơn. Dùng ở nơi mặt hộp sẽ bị tác động; đừng dùng ở nơi màu phải giữ trắng nhiều năm."
         }
       },
       {
@@ -6345,7 +6423,8 @@
           "ja": "実験室なしでサンプルをどう判断しますか。",
           "ko": "실험실 없이 샘플을 어떻게 판단하나요?",
           "it": "Come giudico un campione senza laboratorio?",
-          "pt": "Como julgar uma amostra sem laboratório?"
+          "pt": "Como julgar uma amostra sem laboratório?",
+          "vi": "Không có phòng thử thì đánh giá mẫu thế nào?"
         },
         "a": {
           "en": "Put one module of the real type behind it at the real depth, in a dark room, and photograph both grades side by side with the same exposure. Then leave both in the sun for two weeks and compare again. Two samples and one camera settle more than a datasheet.",
@@ -6358,7 +6437,8 @@
           "ja": "実際のモジュールを実際の奥行きで後ろに置き、暗い部屋で同じ露出で 2 つのグレードを並べて撮影します。そのまま 2 週間日光に当てて再度比較します。サンプル 2 枚とカメラ 1 台は、データシート 1 枚より多くを決めます。",
           "ko": "실제 모듈을 실제 깊이로 뒤에 두고 어두운 방에서 같은 노출로 두 등급을 나란히 촬영합니다. 그대로 2주 햇빛에 두고 다시 비교합니다. 샘플 두 장과 카메라 한 대가 데이터시트 한 장보다 많이 결정합니다.",
           "it": "Mettete dietro un modulo del tipo reale, alla profondità reale, in una stanza buia, e fotografate le due gradazioni affiancate con la stessa esposizione. Poi lasciatele entrambe al sole per due settimane e confrontate di nuovo. Due campioni e una fotocamera risolvono più di un datasheet.",
-          "pt": "Ponha um módulo do tipo real atrás dela na profundidade real, em sala escura, e fotografe os dois graus lado a lado com a mesma exposição. Depois deixe os dois no sol por duas semanas e compare de novo. Duas amostras e uma câmera resolvem mais que uma ficha."
+          "pt": "Ponha um módulo do tipo real atrás dela na profundidade real, em sala escura, e fotografe os dois graus lado a lado com a mesma exposição. Depois deixe os dois no sol por duas semanas e compare de novo. Duas amostras e uma câmera resolvem mais que uma ficha.",
+          "vi": "Đặt một mô-đun đúng loại phía sau, ở đúng độ sâu, trong phòng tối, và chụp cả hai mác cạnh nhau với cùng phơi sáng. Sau đó để cả hai ngoài nắng hai tuần rồi so lại. Hai mẫu và một máy ảnh giải quyết được nhiều hơn một bản thông số."
         }
       }
     ]
@@ -6383,7 +6463,8 @@
       "ja": "IP67 は実験室の結果で、現場の約束ではありません",
       "ko": "IP67은 실험실 결과이지 현장의 약속이 아닙니다",
       "it": "L’IP67 è un risultato di laboratorio, non una promessa in campo",
-      "pt": "IP67 é resultado de laboratório, não promessa de campo"
+      "pt": "IP67 é resultado de laboratório, não promessa de campo",
+      "vi": "IP67 là kết quả phòng thí nghiệm, không phải lời hứa hiện trường"
     },
     "standfirst": {
       "en": "The two digits describe one dust test and one water test on a new sample. Everything that kills a sign outdoors — sun, salt, heat cycling, a pressure washer — happens after the test ends.",
@@ -6396,7 +6477,8 @@
       "ja": "2 桁が示すのは、新品サンプル 1 個に対する粉塵試験 1 回と水試験 1 回です。屋外で看板を壊すもの — 日射・塩分・温度サイクル・高圧洗浄 — はすべて試験の後に起きます。",
       "ko": "두 자리는 새 샘플 하나에 대한 방진 시험 한 번, 방수 시험 한 번을 뜻합니다. 옥외에서 간판을 망가뜨리는 것 — 햇빛, 염분, 온도 반복, 고압 세척 — 은 모두 시험이 끝난 뒤에 일어납니다.",
       "it": "Le due cifre descrivono una prova polvere e una prova acqua su un campione nuovo. Tutto ciò che uccide un’insegna all’aperto — sole, sale, cicli termici, idropulitrice — succede dopo la fine della prova.",
-      "pt": "Os dois dígitos descrevem um ensaio de poeira e um de água num corpo novo. Tudo o que mata um letreiro lá fora — sol, sal, ciclos térmicos, lavadora de alta pressão — acontece depois que o ensaio termina."
+      "pt": "Os dois dígitos descrevem um ensaio de poeira e um de água num corpo novo. Tudo o que mata um letreiro lá fora — sol, sal, ciclos térmicos, lavadora de alta pressão — acontece depois que o ensaio termina.",
+      "vi": "Hai chữ số mô tả một phép thử bụi và một phép thử nước trên mẫu mới. Mọi thứ giết một cái biển ngoài trời — nắng, muối, chu kỳ nhiệt, máy rửa áp lực — đều xảy ra sau khi phép thử kết thúc."
     },
     "sections": [
       {
@@ -6411,7 +6493,8 @@
           "ja": "この 2 桁が実際に何をしているか",
           "ko": "이 두 자리가 실제로 하는 시험",
           "it": "Che cosa fanno davvero passare le cifre al campione",
-          "pt": "O que os dígitos realmente fazem com o corpo de prova"
+          "pt": "O que os dígitos realmente fazem com o corpo de prova",
+          "vi": "Hai chữ số thực sự đưa mẫu qua những gì"
         },
         "p": {
           "en": "The first digit is dust: a six means the housing sat in a dust chamber with a vacuum pulling air through it, and no dust got in. The second is water, and each level is a different test, not a stronger version of the last. A six is a powerful jet from a twelve and a half millimetre nozzle at three metres for three minutes. A seven is immersion in fresh water at one metre for thirty minutes. Both are done on a clean, new, unaged sample, in a laboratory, once.",
@@ -6424,7 +6507,8 @@
           "ja": "1 桁目は粉塵です。6 は、内部を減圧した粉塵槽に筐体を置き、粉塵が入らなかったという意味です。2 桁目は水で、各等級は別の試験であり、前の等級の強化版ではありません。6 は直径 12.5 mm のノズルから 3 m 離して 3 分間の強力な噴流。7 は真水に 1 m、30 分間の浸漬です。どちらも実験室で、清浄な新品・未劣化のサンプルに、1 回だけ行われます。",
           "ko": "첫 자리는 방진입니다. 6은 내부를 감압한 분진 챔버에 넣어 분진이 들어오지 않았다는 뜻입니다. 둘째 자리는 방수이고, 각 등급은 서로 다른 시험이지 이전 등급의 강화판이 아닙니다. 6은 지름 12.5mm 노즐로 3m 거리에서 3분간 강한 분사. 7은 담수 1m에 30분 담금입니다. 둘 다 실험실에서, 깨끗하고 새것이며 노화되지 않은 샘플로 한 번만 합니다.",
           "it": "La prima cifra è la polvere: un sei significa che il contenitore è stato in una camera di polvere con un vuoto che aspirava aria attraverso, e non è entrata polvere. La seconda è l’acqua, e ogni livello è una prova diversa, non una versione più forte della precedente. Un sei è un getto potente da un ugello da dodici millimetri e mezzo a tre metri per tre minuti. Un sette è l’immersione in acqua dolce a un metro per trenta minuti. Entrambe si fanno su un campione pulito, nuovo e non invecchiato, in laboratorio, una volta.",
-          "pt": "O primeiro dígito é poeira: um seis significa que o invólucro ficou numa câmara de pó com vácuo puxando ar através dele, e nenhum pó entrou. O segundo é água, e cada nível é um ensaio diferente, não uma versão mais forte do anterior. Um seis é jato potente de bico de doze e meio milímetros a três metros por três minutos. Um sete é imersão em água doce a um metro por trinta minutos. Os dois são feitos num corpo limpo, novo, sem envelhecimento, em laboratório, uma vez."
+          "pt": "O primeiro dígito é poeira: um seis significa que o invólucro ficou numa câmara de pó com vácuo puxando ar através dele, e nenhum pó entrou. O segundo é água, e cada nível é um ensaio diferente, não uma versão mais forte do anterior. Um seis é jato potente de bico de doze e meio milímetros a três metros por três minutos. Um sete é imersão em água doce a um metro por trinta minutos. Os dois são feitos num corpo limpo, novo, sem envelhecimento, em laboratório, uma vez.",
+          "vi": "Chữ số đầu là bụi: số 6 nghĩa là vỏ được đặt trong buồng bụi có hút chân không luồn không khí qua, và không có bụi lọt vào. Chữ số thứ hai là nước, và mỗi mức là một phép thử khác, không phải bản mạnh hơn của mức trước. Số 6 là tia phun mạnh từ vòi 12,5 mm ở khoảng cách 3 m trong 3 phút. Số 7 là nhúng trong nước ngọt ở độ sâu 1 m trong 30 phút. Cả hai đều làm trên mẫu sạch, mới, chưa lão hoá, trong phòng thí nghiệm, một lần."
         }
       },
       {
@@ -6439,7 +6523,8 @@
           "ja": "7 は「より深く」ではなく「短時間」",
           "ko": "7은 더 깊이가 아니라 짧은 시간",
           "it": "Sette non vuol dire più profondo, vuol dire per poco",
-          "pt": "Sete não quer dizer mais fundo, quer dizer por pouco tempo"
+          "pt": "Sete não quer dizer mais fundo, quer dizer por pouco tempo",
+          "vi": "Số 7 không có nghĩa là sâu hơn, mà là ngắn"
         },
         "p": {
           "en": "Immersion at one metre for thirty minutes is the whole claim of a seven. A sign in a pit, a planter base that holds rain, a footing below the water table — all of those sit in water deeper and longer than the test. An eight is continuous immersion, but at the depth and duration the maker states, so the two digits alone tell you almost nothing: the number after them matters more. When a supplier writes IP68 with no conditions, there is no claim to check.",
@@ -6452,7 +6537,8 @@
           "ja": "1 m で 30 分の浸漬が、7 の主張のすべてです。ピット内の看板、雨水が溜まる台座、地下水位下の基礎は、試験より深く長く水に浸かります。8 は連続浸漬ですが、深さと時間はメーカーの申告値なので、2 桁だけではほぼ何も分かりません。後ろに続く条件のほうが重要です。条件なしの IP68 は、検証できる主張になっていません。",
           "ko": "1m에서 30분 담금이 7의 주장 전부입니다. 구덩이 안 간판, 빗물이 고이는 받침, 지하수면 아래 기초는 시험보다 더 깊고 오래 물에 잠깁니다. 8은 연속 담금이지만 깊이와 시간은 제조사가 선언한 값이라, 두 자리만으로는 거의 아무것도 알 수 없습니다. 뒤에 붙는 조건이 더 중요합니다. 조건 없이 IP68만 쓰는 공급사는 검증할 주장을 하지 않는 것입니다.",
           "it": "L’immersione a un metro per trenta minuti è tutta la promessa di un sette. Un’insegna in una buca, una base di fioriera che raccoglie pioggia, una fondazione sotto il livello di falda: tutte stanno in acqua più profonda e più a lungo della prova. Un otto è immersione continua, ma alla profondità e per la durata che dichiara il costruttore, quindi le due cifre da sole non dicono quasi nulla: conta di più il numero che le segue. Quando un fornitore scrive IP68 senza condizioni, non c’è nessuna promessa da verificare.",
-          "pt": "Imersão a um metro por trinta minutos é toda a pretensão de um sete. Um letreiro num poço, um vaso que acumula chuva, um embasamento abaixo do lençol — todos ficam em água mais funda e por mais tempo que o ensaio. Um oito é imersão contínua, mas na profundidade e pelo tempo que o fabricante declara, então os dois dígitos sozinhos quase não dizem nada: o número depois deles importa mais. Quando um fornecedor escreve IP68 sem condições, não há pretensão a verificar."
+          "pt": "Imersão a um metro por trinta minutos é toda a pretensão de um sete. Um letreiro num poço, um vaso que acumula chuva, um embasamento abaixo do lençol — todos ficam em água mais funda e por mais tempo que o ensaio. Um oito é imersão contínua, mas na profundidade e pelo tempo que o fabricante declara, então os dois dígitos sozinhos quase não dizem nada: o número depois deles importa mais. Quando um fornecedor escreve IP68 sem condições, não há pretensão a verificar.",
+          "vi": "Nhúng ở độ sâu 1 m trong 30 phút là toàn bộ tuyên bố của số 7. Một biển trong hố, bồn cây giữ nước mưa, chân móng dưới mực nước ngầm — tất cả đều nằm trong nước sâu hơn và lâu hơn phép thử. Số 8 là nhúng liên tục, nhưng ở độ sâu và thời gian do nhà sản xuất công bố, nên chỉ hai chữ số thì gần như không nói gì: con số đi sau chúng quan trọng hơn. Khi nhà cung cấp ghi IP68 mà không kèm điều kiện, thì không có tuyên bố nào để kiểm."
         }
       },
       {
@@ -6467,7 +6553,8 @@
           "ja": "試験は難しい部分の手前で終わります",
           "ko": "시험은 어려운 부분이 시작되기 전에 끝납니다",
           "it": "La prova finisce prima che cominci la parte difficile",
-          "pt": "O ensaio para antes de começar a parte difícil"
+          "pt": "O ensaio para antes de começar a parte difícil",
+          "vi": "Phép thử dừng trước khi phần khó bắt đầu"
         },
         "p": {
           "en": "No IP test applies ultraviolet, salt spray, or a hundred thermal cycles. It does not age the gasket, it does not hang the module by its cable, and it does not fire a pressure washer at it — which is a jet far beyond a six and the most common way a sealed sign fills up on a cleaning day. And the failure people actually see is condensation: warm moist air gets in during the day, cools at night, water forms inside, and the sign is 'leaking' without any leak at all. That is why a breather vent and a proper gland torque do more for a five-year face than another digit on the label.",
@@ -6480,7 +6567,8 @@
           "ja": "IP 試験は紫外線も塩水噴霧も 100 回の温度サイクルも与えません。ガスケットを劣化させず、モジュールをケーブルで吊るしもせず、高圧洗浄も当てません。その噴流は 6 をはるかに超え、密閉看板が清掃の日に浸水する最大の原因です。そして実際に見える故障は結露です。昼に暖かく湿った空気が入り、夜に冷えて内側に水が生まれ、漏れがないのに「漏れて」見えます。だから 5 年後の面を守るのは、ラベルの数字 1 桁より、ブリーザーベントとケーブルグランドの正しい締付トルクです。",
           "ko": "IP 시험은 자외선, 염수 분무, 100회 온도 반복을 가하지 않습니다. 개스킷을 노화시키지 않고, 모듈을 케이블로 매달지도 않으며, 고압 세척을 쏘지도 않습니다. 그 분사는 6을 훨씬 넘고, 밀폐 간판이 청소하는 날 물이 차는 가장 흔한 원인입니다. 그리고 실제로 보이는 고장은 결로입니다. 낮에 따뜻하고 습한 공기가 들어오고 밤에 식으면서 안쪽에 물이 생겨, 새는 곳이 없는데도 '새는' 것처럼 보입니다. 그래서 5년 뒤 면을 지키는 것은 라벨의 숫자 하나보다 브리더 밴트와 케이블 글랜드의 정확한 조임 토크입니다.",
           "it": "Nessuna prova IP applica ultravioletto, nebbia salina o cento cicli termici. Non invecchia la guarnizione, non appende il modulo per il cavo e non gli spara un’idropulitrice addosso — che è un getto ben oltre il sei e il modo più comune in cui un’insegna sigillata si riempie il giorno delle pulizie. E il guasto che si vede davvero è la condensa: aria calda e umida entra di giorno, di notte si raffredda, l’acqua si forma dentro, e l’insegna «perde» senza nessuna perdita. È per questo che uno sfiato e la coppia giusta sul pressacavo fanno più per una faccia che deve durare cinque anni di un’altra cifra sull’etichetta.",
-          "pt": "Nenhum ensaio IP aplica ultravioleta, névoa salina ou cem ciclos térmicos. Não envelhece a guarnição, não pendura o módulo pelo cabo e não dispara uma lavadora de alta pressão nele — jato muito além de um seis e o jeito mais comum de um letreiro vedado encher num dia de limpeza. E a falha que as pessoas realmente veem é condensação: ar quente e úmido entra de dia, esfria à noite, forma água por dentro, e o letreiro “vaza” sem vazamento nenhum. É por isso que um respiro e o torque correto do prensa-cabo fazem mais por uma face de cinco anos do que outro dígito no rótulo."
+          "pt": "Nenhum ensaio IP aplica ultravioleta, névoa salina ou cem ciclos térmicos. Não envelhece a guarnição, não pendura o módulo pelo cabo e não dispara uma lavadora de alta pressão nele — jato muito além de um seis e o jeito mais comum de um letreiro vedado encher num dia de limpeza. E a falha que as pessoas realmente veem é condensação: ar quente e úmido entra de dia, esfria à noite, forma água por dentro, e o letreiro “vaza” sem vazamento nenhum. É por isso que um respiro e o torque correto do prensa-cabo fazem mais por uma face de cinco anos do que outro dígito no rótulo.",
+          "vi": "Không phép thử IP nào áp tia UV, sương muối hay một trăm chu kỳ nhiệt. Nó không làm zoăng già đi, không treo mô-đun bằng dây của nó, và không bắn máy rửa áp lực vào — một tia mạnh hơn hẳn mức 6 và là cách phổ biến nhất khiến biển kín đầy nước trong một ngày vệ sinh. Và lỗi người ta thực sự thấy là ngưng tụ: không khí ẩm ấm vào ban ngày, lạnh đi ban đêm, nước hình thành bên trong, và cái biển “rò” mà không có chỗ rò nào. Vì thế một van thở và lực siết đầu xuyên đúng chuẩn làm cho mặt hộp sống được năm năm nhiều hơn một chữ số nữa trên nhãn."
         }
       },
       {
@@ -6495,7 +6583,8 @@
           "ja": "ラベルの代わりに求めるもの",
           "ko": "라벨 대신 요구할 것",
           "it": "Che cosa chiedere al posto dell’etichetta",
-          "pt": "O que pedir em vez do rótulo"
+          "pt": "O que pedir em vez do rótulo",
+          "vi": "Nên hỏi gì thay vì hỏi nhãn"
         },
         "p": {
           "en": "Four things: the test report, with depth, duration, laboratory and date, on a sample of the same construction; the gasket material, because silicone outlasts EPDM in sun and heat; the gland specification and the torque it was tightened to; and whether the housing has a breather vent. Then the mounting: gland down, a drip loop in the cable, nothing trapped where water stands. Those five items decide whether the number survives two winters, and none of them appear in the two digits.",
@@ -6508,7 +6597,8 @@
           "ja": "4 つです。同じ構造のサンプルでの試験報告書（深さ・時間・試験所・日付）。ガスケット材質（シリコーンは太陽と熱で EPDM より長持ち）。ケーブルグランドの仕様と締付トルク。筐体にブリーザーベントがあるか。さらに取付：グランドは下向き、ケーブルに水切りループ、水が溜まる場所を作らない。この 5 点が数字が 2 冬を越えるかを決め、2 桁には 1 つも入っていません。",
           "ko": "네 가지입니다. 같은 구조 샘플의 시험 성적서(깊이·시간·시험소·날짜). 개스킷 재질(실리콘은 햇빛과 열에서 EPDM보다 오래감). 케이블 글랜드 사양과 조임 토크. 하우징에 브리더 밴트가 있는지. 그리고 설치: 글랜드는 아래로, 케이블에 물떼기 루프, 물이 고일 곳을 만들지 않기. 이 다섯 가지가 그 숫자가 두 겨울을 버티는지를 정하고, 두 자리 안에는 하나도 없습니다.",
           "it": "Quattro cose: il rapporto di prova, con profondità, durata, laboratorio e data, su un campione della stessa costruzione; il materiale della guarnizione, perché il silicone dura più di EPDM al sole e al calore; la specifica del pressacavo e la coppia con cui è stato serrato; e se il contenitore ha uno sfiato. Poi il montaggio: pressacavo verso il basso, un’ansa di gocciolamento nel cavo, niente intrappolato dove l’acqua ristagna. Quei cinque punti decidono se il numero sopravvive a due inverni, e nessuno di loro compare nelle due cifre.",
-          "pt": "Quatro coisas: o relatório de ensaio, com profundidade, duração, laboratório e data, num corpo da mesma construção; o material da guarnição, porque silicone dura mais que EPDM no sol e no calor; a especificação do prensa-cabo e o torque com que foi apertado; e se o invólucro tem respiro. Depois vem a montagem: prensa-cabo para baixo, alça de gotejamento no cabo, nada preso onde a água para. Esses cinco itens decidem se o número sobrevive a dois invernos, e nenhum deles aparece nos dois dígitos."
+          "pt": "Quatro coisas: o relatório de ensaio, com profundidade, duração, laboratório e data, num corpo da mesma construção; o material da guarnição, porque silicone dura mais que EPDM no sol e no calor; a especificação do prensa-cabo e o torque com que foi apertado; e se o invólucro tem respiro. Depois vem a montagem: prensa-cabo para baixo, alça de gotejamento no cabo, nada preso onde a água para. Esses cinco itens decidem se o número sobrevive a dois invernos, e nenhum deles aparece nos dois dígitos.",
+          "vi": "Bốn thứ: báo cáo thử, có độ sâu, thời gian, phòng thử và ngày, trên mẫu cùng kết cấu; vật liệu zoăng, vì silicone bền hơn EPDM dưới nắng và nhiệt; quy cách đầu xuyên và lực siết đã dùng; và việc vỏ có van thở hay không. Sau đó là cách lắp: đầu xuyên hướng xuống, dây có vòng chảy ngược, không để chỗ nào giữ nước. Năm mục đó quyết định con số có sống qua hai mùa đông hay không, và không mục nào nằm trong hai chữ số."
         }
       }
     ],
@@ -6526,7 +6616,8 @@
           "ja": "噴流。3 m から 3 分間の強い噴射",
           "ko": "분사. 3m에서 3분간 강한 분사",
           "it": "getti: spruzzo forte da tre metri, tre minuti",
-          "pt": "jato de 12,5 mm a 3 m, 3 min"
+          "pt": "jato de 12,5 mm a 3 m, 3 min",
+          "vi": "tia phun: phun mạnh từ 3 m, 3 phút"
         }
       },
       {
@@ -6542,7 +6633,8 @@
           "ja": "浸漬。真水 1 m・30 分・新品",
           "ko": "담금. 담수 1m·30분·새 샘플",
           "it": "immersione: acqua dolce, un metro, trenta minuti, campione nuovo",
-          "pt": "imersão a 1 m, 30 min, uma vez"
+          "pt": "imersão a 1 m, 30 min, uma vez",
+          "vi": "nhúng: nước ngọt, 1 m, 30 phút, mẫu mới"
         }
       },
       {
@@ -6558,7 +6650,8 @@
           "ja": "連続浸漬。ただしメーカー申告の深さと時間のみ",
           "ko": "연속 담금. 단 제조사 선언 깊이·시간에 한함",
           "it": "immersione continua, ma solo alla profondità e per il tempo dichiarati dal costruttore",
-          "pt": "profundidade e tempo declarados pelo fabricante"
+          "pt": "profundidade e tempo declarados pelo fabricante",
+          "vi": "nhúng liên tục, nhưng chỉ ở độ sâu và thời gian nhà sản xuất công bố"
         }
       },
       {
@@ -6574,7 +6667,8 @@
           "ja": "ベントが差圧を逃がし、内部結露が減る",
           "ko": "밴트가 압력차를 풀어 내부 결로가 줄어듦",
           "it": "uno sfiato equalizza la pressione, così dentro si forma meno condensa",
-          "pt": "resolve o que o ensaio não vê"
+          "pt": "resolve o que o ensaio não vê",
+          "vi": "van thở cân bằng áp, nên ít ngưng tụ hơn bên trong"
         }
       }
     ],
@@ -6591,7 +6685,8 @@
           "ja": "IP67 の看板は溜まった水に浸けて大丈夫ですか。",
           "ko": "IP67 간판이 고인 물에 잠겨도 되나요?",
           "it": "Un’insegna IP67 può stare in acqua ferma?",
-          "pt": "Um letreiro IP67 pode ficar em água parada?"
+          "pt": "Um letreiro IP67 pode ficar em água parada?",
+          "vi": "Biển IP67 có nằm trong nước đọng được không?"
         },
         "a": {
           "en": "No. The claim is thirty minutes at one metre, in fresh water, once. Standing water is deeper, longer, and often not fresh. If the mounting can hold water, fix the mounting before buying a higher digit.",
@@ -6604,7 +6699,8 @@
           "ja": "いいえ。主張は真水 1 m で 30 分、1 回だけです。溜まった水はより深く長く、多くの場合真水でもありません。取付が水を溜めるなら、等級を上げる前に取付を直してください。",
           "ko": "아니요. 주장은 담수 1m에서 30분, 한 번입니다. 고인 물은 더 깊고 오래이며 대개 담수가 아닙니다. 설치가 물을 담으면 등급을 올리기 전에 설치를 고치십시오.",
           "it": "No. La promessa è trenta minuti a un metro, in acqua dolce, una volta. L’acqua ferma è più profonda, più lunga e spesso non dolce. Se il montaggio può trattenere acqua, sistemate il montaggio prima di comprare una cifra più alta.",
-          "pt": "Não. A pretensão é trinta minutos a um metro, em água doce, uma vez. Água parada é mais funda, por mais tempo, e muitas vezes não é doce. Se a montagem pode reter água, corrija a montagem antes de comprar um dígito mais alto."
+          "pt": "Não. A pretensão é trinta minutos a um metro, em água doce, uma vez. Água parada é mais funda, por mais tempo, e muitas vezes não é doce. Se a montagem pode reter água, corrija a montagem antes de comprar um dígito mais alto.",
+          "vi": "Không. Tuyên bố là 30 phút ở 1 m, trong nước ngọt, một lần. Nước đọng sâu hơn, lâu hơn, và thường không phải nước ngọt. Nếu chỗ lắp giữ được nước, hãy sửa chỗ lắp trước khi mua chữ số cao hơn."
         }
       },
       {
@@ -6619,7 +6715,8 @@
           "ja": "密閉看板を高圧洗浄してもいいですか。",
           "ko": "밀폐 간판을 고압 세척해도 되나요?",
           "it": "Posso lavare un’insegna sigillata con l’idropulitrice?",
-          "pt": "Posso lavar com alta pressão um letreiro vedado?"
+          "pt": "Posso lavar com alta pressão um letreiro vedado?",
+          "vi": "Tôi rửa biển kín bằng máy áp lực được không?"
         },
         "a": {
           "en": "Assume it will get in. A pressure washer is far beyond a six, and the gland and gasket are the weak points. Wash by hand at low pressure, keep the nozzle off the joints, and check the gasket afterwards.",
@@ -6632,7 +6729,8 @@
           "ja": "入ると考えてください。高圧洗浄は 6 をはるかに超え、弱点はグランドとガスケットです。低圧で手洗いし、継ぎ目に当てず、後でガスケットを点検します。",
           "ko": "들어온다고 보십시오. 고압 세척은 6을 훨씬 넘고 약점은 글랜드와 개스킷입니다. 저압으로 손세척하고 이음부에 쏘지 말며, 끝나고 개스킷을 확인하십시오.",
           "it": "Date per scontato che entri. Un’idropulitrice è ben oltre il sei, e pressacavo e guarnizione sono i punti deboli. Lavate a mano a bassa pressione, tenete l’ugello lontano dai giunti e controllate la guarnizione dopo.",
-          "pt": "Suponha que vai entrar. A lavadora é muito além de um seis, e o prensa-cabo e a guarnição são os pontos fracos. Lave à mão com pressão baixa, mantenha o bico longe das juntas e confira a guarnição depois."
+          "pt": "Suponha que vai entrar. A lavadora é muito além de um seis, e o prensa-cabo e a guarnição são os pontos fracos. Lave à mão com pressão baixa, mantenha o bico longe das juntas e confira a guarnição depois.",
+          "vi": "Cứ cho là nước sẽ vào. Máy rửa áp lực mạnh hơn hẳn mức 6, và đầu xuyên cùng zoăng là điểm yếu. Hãy rửa tay ở áp thấp, giữ vòi xa các mối nối, và kiểm zoăng sau đó."
         }
       },
       {
@@ -6647,7 +6745,8 @@
           "ja": "密閉看板が 2 冬で曇ったのはなぜですか。",
           "ko": "밀폐 간판이 두 겨울 뒤 왜 흐려졌나요?",
           "it": "Perché un’insegna sigillata si è appannata dopo due inverni?",
-          "pt": "Por que um letreiro vedado embaçou depois de dois invernos?"
+          "pt": "Por que um letreiro vedado embaçou depois de dois invernos?",
+          "vi": "Vì sao biển kín bị mờ sau hai mùa đông?"
         },
         "a": {
           "en": "Almost always condensation, not a leak: moist air entered, cooled, and gave the water back on the inside of the face. The fix is a vent plus a breathable path, not more sealant. The full diagnosis is in the note on why a sealed sign still fogs.",
@@ -6660,7 +6759,8 @@
           "ja": "ほとんどの場合、漏れではなく結露です。湿った空気が入り、冷えて、面の内側に水を戻したのです。解決はベントと空気の通り道で、シーラント増しではありません。詳しい診断は「密閉灯箱が曇る理由」の記事にあります。",
           "ko": "거의 항상 결로이고 누수가 아닙니다. 습한 공기가 들어와 식으면서 물을 면 안쪽에 돌려놓은 것입니다. 해법은 밴트와 공기 통로이지 실리콘 추가가 아닙니다. 전체 진단은 '밀폐 라이트박스가 흐려지는 이유' 글에 있습니다.",
           "it": "Quasi sempre condensa, non perdita: l’aria umida è entrata, si è raffreddata e ha restituito l’acqua sul lato interno della faccia. Il rimedio è uno sfiato più un percorso traspirante, non altro sigillante. La diagnosi completa è nella nota sul perché un’insegna sigillata si appanna comunque.",
-          "pt": "Quase sempre condensação, não vazamento: ar úmido entrou, esfriou e devolveu a água na parte interna da face. A correção é respiro mais caminho respirável, não mais vedante. O diagnóstico completo está na nota sobre por que um letreiro vedado ainda embaça."
+          "pt": "Quase sempre condensação, não vazamento: ar úmido entrou, esfriou e devolveu a água na parte interna da face. A correção é respiro mais caminho respirável, não mais vedante. O diagnóstico completo está na nota sobre por que um letreiro vedado ainda embaça.",
+          "vi": "Gần như luôn là ngưng tụ, không phải rò: không khí ẩm vào, lạnh đi, và trả nước lại trên mặt trong của tấm mica. Cách sửa là van thở cộng một đường thở, không phải thêm keo. Chẩn đoán đầy đủ nằm ở bài vì sao biển kín vẫn mờ nước."
         }
       }
     ]
@@ -6685,7 +6785,8 @@
       "ja": "保証は「期間 ＋ 条件の一覧」です",
       "ko": "보증은 기간과 조건 목록입니다",
       "it": "La garanzia è una durata più un elenco",
-      "pt": "Garantia é um prazo mais uma lista"
+      "pt": "Garantia é um prazo mais uma lista",
+      "vi": "Bảo hành là một thời hạn cộng một danh sách"
     },
     "standfirst": {
       "en": "Five years means nothing until you read what sits inside it: hours, temperature, which parts, who pays freight, and what quietly voids it.",
@@ -6698,7 +6799,8 @@
       "ja": "5 年という数字は、中身を読むまで意味がありません。時間・温度・対象部品・送料負担・そして静かに無効になる条件です。",
       "ko": "5년이라는 숫자는 무엇이 들어 있는지 읽기 전에는 의미가 없습니다. 시간, 온도, 대상 부품, 운송비 부담, 조용히 무효가 되는 조건입니다.",
       "it": "Cinque anni non vogliono dire niente finché non leggete che cosa ci sta dentro: ore, temperatura, quali pezzi, chi paga il trasporto e che cosa la annulla in silenzio.",
-      "pt": "Cinco anos não significa nada até você ler o que está dentro: horas, temperatura, quais peças, quem paga o frete e o que anula tudo em silêncio."
+      "pt": "Cinco anos não significa nada até você ler o que está dentro: horas, temperatura, quais peças, quem paga o frete e o que anula tudo em silêncio.",
+      "vi": "Năm năm không có nghĩa gì cho đến khi bạn đọc bên trong nó: số giờ, nhiệt độ, những chi tiết nào, ai trả cước, và điều gì âm thầm làm mất hiệu lực."
     },
     "sections": [
       {
@@ -6713,7 +6815,8 @@
           "ja": "数字は、その文の中で一番短い部分です",
           "ko": "숫자는 그 문장에서 가장 짧은 부분입니다",
           "it": "Il numero è la parte più corta della frase",
-          "pt": "O número é a parte mais curta da frase"
+          "pt": "O número é a parte mais curta da frase",
+          "vi": "Con số là phần ngắn nhất của câu"
         },
         "p": {
           "en": "A warranty is a duration plus conditions, and the conditions do the real work: a maximum operating temperature, a maximum hours figure, whether the driver is inside or outside, and whether the claim is replacement, credit or pro-rata. Two suppliers can both say five years while one covers fifty thousand hours at sixty degrees and the other covers twenty-five thousand at forty. Put the duration, the hours cap and the temperature into the quotation as three separate lines, because that is how they will be argued about later.",
@@ -6726,7 +6829,8 @@
           "ja": "保証は期間＋条件で、実際に効くのは条件のほうです。最高使用温度、最大時間、ドライバが対象か、補償が交換か値引きか。2 社とも 5 年と書きながら、片方は 60 度で 5 万時間、もう片方は 40 度で 2 万 5 千時間ということが起きます。見積もりには期間・時間上限・温度を 3 行で書いてください。後で争うのはそこです。",
           "ko": "보증은 기간과 조건이고, 실제로 작동하는 것은 조건입니다. 최고 사용 온도, 최대 시간, 드라이버 포함 여부, 교체인지 크레딧인지. 두 공급사가 모두 5년이라 써도 한쪽은 60도에서 5만 시간, 다른 쪽은 40도에서 2만 5천 시간일 수 있습니다. 견적에 기간·시간 상한·온도를 세 줄로 적으십시오. 나중에 다투는 것이 그 세 줄입니다.",
           "it": "Una garanzia è una durata più condizioni, e sono le condizioni a fare il lavoro vero: una temperatura massima di esercizio, un tetto di ore, se l’alimentatore è dentro o fuori, e se il rimedio è sostituzione, nota di credito o pro-rata. Due fornitori possono dire entrambi cinque anni mentre uno copre cinquantamila ore a sessanta gradi e l’altro venticinquemila a quaranta. Mettete durata, tetto di ore e temperatura nel preventivo su tre righe separate, perché è così che se ne discuterà dopo.",
-          "pt": "Uma garantia é um prazo mais condições, e as condições fazem o trabalho de verdade: temperatura máxima de operação, limite de horas, se a fonte está dentro ou fora, e se a solução é peça, crédito ou pro-rata. Dois fornecedores podem dizer cinco anos enquanto um cobre cinquenta mil horas a sessenta graus e o outro vinte e cinco mil a quarenta. Coloque prazo, limite de horas e temperatura no orçamento como três linhas separadas, porque é assim que vão ser discutidos depois."
+          "pt": "Uma garantia é um prazo mais condições, e as condições fazem o trabalho de verdade: temperatura máxima de operação, limite de horas, se a fonte está dentro ou fora, e se a solução é peça, crédito ou pro-rata. Dois fornecedores podem dizer cinco anos enquanto um cobre cinquenta mil horas a sessenta graus e o outro vinte e cinco mil a quarenta. Coloque prazo, limite de horas e temperatura no orçamento como três linhas separadas, porque é assim que vão ser discutidos depois.",
+          "vi": "Bảo hành là thời hạn cộng điều kiện, và điều kiện mới là phần làm việc thật: nhiệt độ vận hành tối đa, số giờ tối đa, nguồn nằm trong hay ngoài hộp, và việc xử lý là thay hàng, ghi có hay chia theo tỷ lệ. Hai nhà cung cấp đều nói năm năm trong khi một bên bao 50.000 giờ ở 60 °C và bên kia bao 25.000 giờ ở 40 °C. Hãy ghi thời hạn, giới hạn giờ và nhiệt độ vào báo giá thành ba dòng riêng, vì sau này chúng sẽ được tranh luận đúng theo ba dòng đó."
         }
       },
       {
@@ -6741,7 +6845,8 @@
           "ja": "通常カバーされるもの",
           "ko": "보통 포함되는 것",
           "it": "Che cosa c’è di solito dentro",
-          "pt": "O que normalmente está dentro"
+          "pt": "O que normalmente está dentro",
+          "vi": "Phần thường nằm trong"
         },
         "p": {
           "en": "Typically: a dead-on-arrival window measured in days, module failure under normal use, driver failure inside the same period, and lumen maintenance if an L-number is written down. Read whether the remedy is a replacement part or a credit — they are very different when the sign is already on a wall. And read the start date: it usually begins at shipment, not at installation, so a slow project can lose months before the sign is even lit.",
@@ -6754,7 +6859,8 @@
           "ja": "通常は、到着後数日以内の初期不良、通常使用でのモジュール故障、同期間内のドライバ故障、L 値が明記されている場合の光束維持です。補償が部品交換か値引きかは必ず確認してください。看板が壁に付いた後では意味が大きく違います。起算日も確認を。多くは出荷日起算で、設置日ではありません。",
           "ko": "보통 도착 후 며칠 내 초기 불량, 정상 사용 중 모듈 고장, 같은 기간의 드라이버 고장, L값이 적힌 경우의 광속 유지입니다. 보상이 부품 교체인지 크레딧인지 확인하십시오. 간판이 벽에 걸린 뒤에는 차이가 큽니다. 기산일도 보십시오. 대개 설치일이 아니라 선적일부터라, 프로젝트가 늦어지면 켜 보기도 전에 몇 달이 사라집니다.",
           "it": "Di norma: una finestra per il guasto all’arrivo misurata in giorni, il guasto del modulo in uso normale, il guasto dell’alimentatore nello stesso periodo, e il mantenimento del flusso se c’è un numero L scritto. Leggete se il rimedio è un pezzo di ricambio o una nota di credito: sono cose molto diverse quando l’insegna è già sul muro. E leggete la data di decorrenza: di solito parte dalla spedizione, non dall’installazione, quindi un progetto lento può perdere mesi prima ancora che l’insegna sia accesa.",
-          "pt": "Tipicamente: uma janela de peça morta na chegada medida em dias, falha do módulo em uso normal, falha da fonte no mesmo período e manutenção de fluxo se um número L estiver escrito. Leia se a solução é peça de reposição ou crédito — são coisas muito diferentes quando o letreiro já está na parede. E leia a data de início: costuma começar no embarque, não na instalação, então um projeto lento pode perder meses antes de o letreiro acender."
+          "pt": "Tipicamente: uma janela de peça morta na chegada medida em dias, falha do módulo em uso normal, falha da fonte no mesmo período e manutenção de fluxo se um número L estiver escrito. Leia se a solução é peça de reposição ou crédito — são coisas muito diferentes quando o letreiro já está na parede. E leia a data de início: costuma começar no embarque, não na instalação, então um projeto lento pode perder meses antes de o letreiro acender.",
+          "vi": "Thường là: một khoảng thời gian cho hàng hỏng khi nhận, tính bằng ngày; mô-đun hỏng trong điều kiện sử dụng bình thường; nguồn hỏng trong cùng thời hạn; và độ duy trì quang thông nếu có ghi một con số L. Hãy đọc xem cách xử lý là thay chi tiết hay ghi có — hai thứ rất khác nhau khi cái biển đã lên tường. Và đọc ngày bắt đầu: thường tính từ ngày giao hàng, không phải ngày lắp, nên một công trình kéo dài có thể mất vài tháng trước khi biển được bật sáng."
         }
       },
       {
@@ -6769,7 +6875,8 @@
           "ja": "通常対象外になるもの",
           "ko": "보통 제외되는 것",
           "it": "Che cosa c’è di solito fuori",
-          "pt": "O que normalmente está fora"
+          "pt": "O que normalmente está fora",
+          "vi": "Phần thường nằm ngoài"
         },
         "p": {
           "en": "Water that entered through an upward-facing gland, over-voltage and lightning, reversed polarity, cut or extended leads, a driver not matched to the load, mechanical damage in handling, and the labour and freight of the swap. None of those are hidden tricks — they are the normal boundary of a parts warranty. The one worth arguing about before you order is the lead: if the warranty dies the moment you cut the cable, ask for a connectorised version, because on site someone will always cut it.",
@@ -6782,7 +6889,8 @@
           "ja": "上向きのグランドから入った水、過電圧・落雷、逆極性、リード線の切断や延長、負荷に合わないドライバ、取扱中の機械的損傷、交換の工賃と送料。隠れた罠ではなく、部品保証の正常な境界です。発注前に交渉する価値があるのはリード線です。切断で保証が切れるならコネクタ版を。現場では必ず誰かが切ります。",
           "ko": "위를 향한 글랜드로 들어온 물, 과전압과 낙뢰, 극성 반전, 리드선 절단·연장, 부하에 맞지 않는 드라이버, 취급 중 기계적 손상, 교체의 공임과 운송비. 숨은 함정이 아니라 부품 보증의 정상 경계입니다. 주문 전에 협의할 가치는 리드선입니다. 자르면 보증이 끝난다면 커넥터 버전을 요구하십시오. 현장에서는 누군가 반드시 자릅니다.",
           "it": "Acqua entrata da un pressacavo rivolto in alto, sovratensione e fulmini, polarità invertita, cavi tagliati o prolungati, un alimentatore non dimensionato sul carico, danni meccanici nella movimentazione, e manodopera e trasporto della sostituzione. Non sono trucchi nascosti: sono il confine normale di una garanzia sui pezzi. Quello su cui vale la pena discutere prima di ordinare è il cavo: se la garanzia muore nel momento in cui tagliate il cavo, chiedete una versione connettorizzata, perché in cantiere qualcuno lo taglierà sempre.",
-          "pt": "Água que entrou por prensa-cabo voltado para cima, sobretensão e raio, polaridade invertida, cabos cortados ou emendados, fonte não casada com a carga, dano mecânico no manuseio, e a mão de obra e o frete da troca. Nada disso é pegadinha escondida — é a fronteira normal de uma garantia de peças. A única que vale discutir antes de comprar é o cabo: se a garantia morre no momento em que você corta o cabo, peça a versão conectorizada, porque na obra alguém sempre corta."
+          "pt": "Água que entrou por prensa-cabo voltado para cima, sobretensão e raio, polaridade invertida, cabos cortados ou emendados, fonte não casada com a carga, dano mecânico no manuseio, e a mão de obra e o frete da troca. Nada disso é pegadinha escondida — é a fronteira normal de uma garantia de peças. A única que vale discutir antes de comprar é o cabo: se a garantia morre no momento em que você corta o cabo, peça a versão conectorizada, porque na obra alguém sempre corta.",
+          "vi": "Nước vào qua đầu xuyên hướng lên, quá áp và sét, đảo cực, cắt hoặc nối dài dây, nguồn không khớp tải, hư hỏng cơ học khi bốc xếp, cùng công lắp và cước đổi hàng. Không mục nào là bẫy giấu kín — đó là ranh giới bình thường của bảo hành linh kiện. Điều đáng tranh luận trước khi đặt hàng là phần dây: nếu bảo hành mất hiệu lực ngay khi bạn cắt dây, hãy yêu cầu bản có đầu nối, vì ngoài công trường luôn có người cắt."
         }
       },
       {
@@ -6797,7 +6905,8 @@
           "ja": "争わずに請求する方法",
           "ko": "싸우지 않고 청구하는 방법",
           "it": "Come reclamare senza litigare",
-          "pt": "Como reclamar sem briga"
+          "pt": "Como reclamar sem briga",
+          "vi": "Cách khiếu nại mà không phải tranh cãi"
         },
         "p": {
           "en": "Four things make a claim fast: the batch or lot code from the label, photographs of the failure and of the label on the same unit, meter readings taken at the far end (voltage and current), and a photograph of the mounting as built. Keep one failed unit and do not scrap the lot — a supplier cannot analyse what was thrown away. The same four items also protect you when the real cause is the installation, because they show it early instead of after the argument.",
@@ -6810,7 +6919,8 @@
           "ja": "請求を速くするのは 4 つ。ラベルのロット番号、同一品の不具合部とラベルの写真、末端での実測（電圧・電流）、施工どおりの取付写真です。不良品を 1 個保管し、ロットを廃棄しないこと。捨てたものは解析できません。この 4 点は、原因が施工でもあなたを守ります。議論の後ではなく前に示せるからです。",
           "ko": "청구를 빠르게 하는 네 가지. 라벨의 로트 번호, 같은 제품의 고장 부위와 라벨 사진, 말단 실측(전압·전류), 시공 그대로의 설치 사진입니다. 불량품 하나는 보관하고 로트를 폐기하지 마십시오. 버린 것은 분석할 수 없습니다. 이 네 가지는 원인이 시공일 때도 보호합니다. 논쟁 뒤가 아니라 먼저 드러나기 때문입니다.",
           "it": "Quattro cose rendono rapido un reclamo: il codice di lotto dall’etichetta, fotografie del guasto e dell’etichetta sulla stessa unità, letture di tester prese in testa (tensione e corrente) e una fotografia del montaggio così com’è stato fatto. Tenete un’unità guasta e non rottamate il lotto: un fornitore non può analizzare ciò che è stato buttato. Le stesse quattro cose vi proteggono anche quando la causa vera è l’installazione, perché la mostrano subito invece che dopo la discussione.",
-          "pt": "Quatro coisas tornam a reclamação rápida: o código de lote da etiqueta, fotos da falha e da etiqueta na mesma peça, leituras de multímetro na ponta (tensão e corrente) e uma foto da montagem como foi feita. Guarde uma unidade com falha e não descarte o lote — o fornecedor não analisa o que foi jogado fora. Os mesmos quatro itens também protegem você quando a causa real é a instalação, porque mostram isso cedo em vez de depois da discussão."
+          "pt": "Quatro coisas tornam a reclamação rápida: o código de lote da etiqueta, fotos da falha e da etiqueta na mesma peça, leituras de multímetro na ponta (tensão e corrente) e uma foto da montagem como foi feita. Guarde uma unidade com falha e não descarte o lote — o fornecedor não analisa o que foi jogado fora. Os mesmos quatro itens também protegem você quando a causa real é a instalação, porque mostram isso cedo em vez de depois da discussão.",
+          "vi": "Bốn thứ làm một khiếu nại nhanh: mã lô trên nhãn, ảnh chụp chỗ hỏng và ảnh nhãn trên cùng một chiếc, số đo đồng hồ ở đầu xa (điện áp và dòng), và ảnh chụp cách lắp thực tế. Giữ lại một chiếc hỏng và đừng vứt cả lô — nhà cung cấp không phân tích được thứ đã bị bỏ đi. Cùng bốn thứ đó cũng bảo vệ bạn khi nguyên nhân thật là khâu lắp, vì chúng cho thấy điều đó sớm thay vì sau cuộc tranh luận."
         }
       }
     ],
@@ -6828,7 +6938,8 @@
           "ja": "実際に効くのは年数より時間上限",
           "ko": "실제로 결정하는 것은 연수가 아니라 시간 상한",
           "it": "il tetto che di solito decide il reclamo, non gli anni",
-          "pt": "o limite que o calendário esconde"
+          "pt": "o limite que o calendário esconde",
+          "vi": "giới hạn thường quyết định khiếu nại, không phải số năm"
         }
       },
       {
@@ -6844,7 +6955,8 @@
           "ja": "初期不良の短い窓、日単位",
           "ko": "초기 불량의 짧은 창, 일 단위",
           "it": "una finestra breve per il guasto all’arrivo, contata in giorni",
-          "pt": "peça morta na chegada, em dias"
+          "pt": "peça morta na chegada, em dias",
+          "vi": "khoảng ngắn cho hàng hỏng khi nhận, tính bằng ngày"
         }
       },
       {
@@ -6860,7 +6972,8 @@
           "ja": "1 年以降は交換ではなく按分値引き",
           "ko": "1년 후에는 교체가 아니라 비례 크레딧",
           "it": "nota di credito sui pezzi invece della sostituzione dopo il primo anno",
-          "pt": "crédito proporcional, não peça"
+          "pt": "crédito proporcional, não peça",
+          "vi": "ghi có một phần thay vì thay hàng sau năm đầu"
         }
       },
       {
@@ -6876,7 +6989,8 @@
           "ja": "リード線の切断が、多くの保証の実質的な終点",
           "ko": "리드선 절단이 대부분 보증의 실제 종점",
           "it": "il taglio del cavo è dove finisce davvero la maggior parte delle garanzie",
-          "pt": "cortar o cabo pode encerrar a garantia"
+          "pt": "cortar o cabo pode encerrar a garantia",
+          "vi": "cắt dây là chỗ phần lớn bảo hành thực sự kết thúc"
         }
       }
     ],
@@ -6893,7 +7007,8 @@
           "ja": "5 年は 5 万時間と同じですか。",
           "ko": "5년이 5만 시간과 같나요?",
           "it": "Cinque anni sono la stessa cosa di cinquantamila ore?",
-          "pt": "Cinco anos é o mesmo que cinquenta mil horas?"
+          "pt": "Cinco anos é o mesmo que cinquenta mil horas?",
+          "vi": "Năm năm có giống 50.000 giờ?"
         },
         "a": {
           "en": "Only if the sign burns twenty-four hours a day. At twelve hours a night, five years is about twenty-two thousand hours, so an hours cap of twenty-five thousand is tighter than the calendar suggests. Do the multiplication before comparing two offers.",
@@ -6906,7 +7021,8 @@
           "ja": "24 時間点灯の場合だけです。夜 12 時間なら 5 年は約 2 万 2 千時間で、2 万 5 千時間の上限は見た目より厳しい条件です。比較の前に計算してください。",
           "ko": "24시간 점등일 때만 같습니다. 밤 12시간이면 5년은 약 2만 2천 시간이라, 2만 5천 시간 상한은 보기보다 빡빡합니다. 비교 전에 곱해 보십시오.",
           "it": "Solo se l’insegna sta accesa ventiquattro ore al giorno. A dodici ore per notte, cinque anni sono circa ventiduemila ore, quindi un tetto di venticinquemila è più stretto di quanto suggerisca il calendario. Fate la moltiplicazione prima di confrontare due offerte.",
-          "pt": "Só se o letreiro queima vinte e quatro horas por dia. A doze horas por noite, cinco anos são cerca de vinte e duas mil horas, então um limite de vinte e cinco mil é mais apertado do que o calendário sugere. Faça a multiplicação antes de comparar duas propostas."
+          "pt": "Só se o letreiro queima vinte e quatro horas por dia. A doze horas por noite, cinco anos são cerca de vinte e duas mil horas, então um limite de vinte e cinco mil é mais apertado do que o calendário sugere. Faça a multiplicação antes de comparar duas propostas.",
+          "vi": "Chỉ khi biển sáng 24 giờ mỗi ngày. Với 12 giờ mỗi đêm, năm năm là khoảng 22.000 giờ, nên giới hạn 25.000 giờ chặt hơn vẻ ngoài của lịch. Hãy nhân chia trước khi so hai báo giá."
         }
       },
       {
@@ -6921,7 +7037,8 @@
           "ja": "交換品の送料は誰が負担しますか。",
           "ko": "교체품 운송비는 누가 부담하나요?",
           "it": "Chi paga il trasporto di un ricambio?",
-          "pt": "Quem paga o frete de uma reposição?"
+          "pt": "Quem paga o frete de uma reposição?",
+          "vi": "Ai trả cước khi thay hàng?"
         },
         "a": {
           "en": "Usually the buyer pays to return and the supplier pays to send, or nobody pays anything and the part waits at the next order. Ask which one it is in writing; on a small order the freight can cost more than the module, and that is the real warranty value.",
@@ -6934,7 +7051,8 @@
           "ja": "通常は返送を買い手、発送を売り手が負担、あるいは誰も払わず次回注文に同梱です。どれかを書面で確認してください。小口では送料がモジュールより高く、それが保証の実質価値です。",
           "ko": "보통 반송은 구매자, 발송은 공급자가 부담하거나, 아무도 부담하지 않고 다음 주문에 함께 보냅니다. 어느 쪽인지 서면으로 확인하십시오. 소량에서는 운송비가 모듈보다 비쌀 수 있고, 그것이 보증의 실제 가치입니다.",
           "it": "Di solito l’acquirente paga il reso e il fornitore paga l’invio, oppure non paga nessuno e il pezzo aspetta l’ordine successivo. Chiedete per iscritto quale dei tre casi vale: su un ordine piccolo il trasporto può costare più del modulo, e quello è il valore reale della garanzia.",
-          "pt": "Normalmente o comprador paga a devolução e o fornecedor paga o envio, ou ninguém paga nada e a peça espera o próximo pedido. Pergunte qual é, por escrito; num pedido pequeno o frete pode custar mais que o módulo, e esse é o valor real da garantia."
+          "pt": "Normalmente o comprador paga a devolução e o fornecedor paga o envio, ou ninguém paga nada e a peça espera o próximo pedido. Pergunte qual é, por escrito; num pedido pequeno o frete pode custar mais que o módulo, e esse é o valor real da garantia.",
+          "vi": "Thường bên mua trả cước gửi trả và nhà cung cấp trả cước gửi đi, hoặc không ai trả gì và chi tiết đó chờ đến đơn sau. Hãy hỏi rõ bằng văn bản; với đơn nhỏ, cước có thể đắt hơn mô-đun, và đó mới là giá trị thật của bảo hành."
         }
       },
       {
@@ -6949,7 +7067,8 @@
           "ja": "リード線を切ると保証は無効ですか。",
           "ko": "리드선을 자르면 보증이 무효인가요?",
           "it": "Tagliare il cavo annulla la garanzia?",
-          "pt": "Cortar o cabo anula a garantia?"
+          "pt": "Cortar o cabo anula a garantia?",
+          "vi": "Cắt dây có làm mất bảo hành?"
         },
         "a": {
           "en": "On most moulded and potted modules, yes: the sealed joint is the warranty boundary, because the cut end is where water gets in. If the project needs cut lengths, order the connectorised version or ask for a written exception before production, not after the first failure.",
@@ -6962,7 +7081,8 @@
           "ja": "多くの中実・ポッティング品では無効です。封止された接合部が保証の境界で、切った端が水の入口だからです。長さ調整が必要なら、生産前にコネクタ版か書面の例外を取ってください。",
           "ko": "대부분의 몰딩·포팅 모듈에서는 무효입니다. 밀봉 접합부가 보증 경계이고, 자른 끝이 물이 들어오는 곳이기 때문입니다. 길이 조정이 필요하면 생산 전에 커넥터 버전이나 서면 예외를 받으십시오.",
           "it": "Sulla maggior parte dei moduli iniettati e incapsulati sì: il giunto sigillato è il confine della garanzia, perché è dal taglio che entra l’acqua. Se il progetto richiede lunghezze tagliate, ordinate la versione connettorizzata o chiedete un’eccezione scritta prima della produzione, non dopo il primo guasto.",
-          "pt": "Na maioria dos módulos moldados e encapsulados, sim: a junta vedada é a fronteira da garantia, porque a ponta cortada é por onde a água entra. Se o projeto precisa de comprimentos cortados, peça a versão conectorizada ou uma exceção por escrito antes da produção, não depois da primeira falha."
+          "pt": "Na maioria dos módulos moldados e encapsulados, sim: a junta vedada é a fronteira da garantia, porque a ponta cortada é por onde a água entra. Se o projeto precisa de comprimentos cortados, peça a versão conectorizada ou uma exceção por escrito antes da produção, não depois da primeira falha.",
+          "vi": "Với phần lớn mô-đun đúc và rót keo, có: mối kín chính là ranh giới bảo hành, vì đầu cắt là nơi nước vào. Nếu công trình cần đoạn cắt ngắn, hãy đặt bản có đầu nối hoặc xin ngoại lệ bằng văn bản trước khi sản xuất, không phải sau lần hỏng đầu tiên."
         }
       }
     ]

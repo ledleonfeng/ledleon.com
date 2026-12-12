@@ -1,0 +1,86 @@
+{
+  "ip-test-reality": {
+    "title": "IP67 là kết quả phòng thí nghiệm, không phải lời hứa hiện trường",
+    "standfirst": "Hai chữ số mô tả một phép thử bụi và một phép thử nước trên mẫu mới. Mọi thứ giết một cái biển ngoài trời — nắng, muối, chu kỳ nhiệt, máy rửa áp lực — đều xảy ra sau khi phép thử kết thúc.",
+    "sections": [
+      {
+        "h": "Hai chữ số thực sự đưa mẫu qua những gì",
+        "p": "Chữ số đầu là bụi: số 6 nghĩa là vỏ được đặt trong buồng bụi có hút chân không luồn không khí qua, và không có bụi lọt vào. Chữ số thứ hai là nước, và mỗi mức là một phép thử khác, không phải bản mạnh hơn của mức trước. Số 6 là tia phun mạnh từ vòi 12,5 mm ở khoảng cách 3 m trong 3 phút. Số 7 là nhúng trong nước ngọt ở độ sâu 1 m trong 30 phút. Cả hai đều làm trên mẫu sạch, mới, chưa lão hoá, trong phòng thí nghiệm, một lần."
+      },
+      {
+        "h": "Số 7 không có nghĩa là sâu hơn, mà là ngắn",
+        "p": "Nhúng ở độ sâu 1 m trong 30 phút là toàn bộ tuyên bố của số 7. Một biển trong hố, bồn cây giữ nước mưa, chân móng dưới mực nước ngầm — tất cả đều nằm trong nước sâu hơn và lâu hơn phép thử. Số 8 là nhúng liên tục, nhưng ở độ sâu và thời gian do nhà sản xuất công bố, nên chỉ hai chữ số thì gần như không nói gì: con số đi sau chúng quan trọng hơn. Khi nhà cung cấp ghi IP68 mà không kèm điều kiện, thì không có tuyên bố nào để kiểm."
+      },
+      {
+        "h": "Phép thử dừng trước khi phần khó bắt đầu",
+        "p": "Không phép thử IP nào áp tia UV, sương muối hay một trăm chu kỳ nhiệt. Nó không làm zoăng già đi, không treo mô-đun bằng dây của nó, và không bắn máy rửa áp lực vào — một tia mạnh hơn hẳn mức 6 và là cách phổ biến nhất khiến biển kín đầy nước trong một ngày vệ sinh. Và lỗi người ta thực sự thấy là ngưng tụ: không khí ẩm ấm vào ban ngày, lạnh đi ban đêm, nước hình thành bên trong, và cái biển “rò” mà không có chỗ rò nào. Vì thế một van thở và lực siết đầu xuyên đúng chuẩn làm cho mặt hộp sống được năm năm nhiều hơn một chữ số nữa trên nhãn."
+      },
+      {
+        "h": "Nên hỏi gì thay vì hỏi nhãn",
+        "p": "Bốn thứ: báo cáo thử, có độ sâu, thời gian, phòng thử và ngày, trên mẫu cùng kết cấu; vật liệu zoăng, vì silicone bền hơn EPDM dưới nắng và nhiệt; quy cách đầu xuyên và lực siết đã dùng; và việc vỏ có van thở hay không. Sau đó là cách lắp: đầu xuyên hướng xuống, dây có vòng chảy ngược, không để chỗ nào giữ nước. Năm mục đó quyết định con số có sống qua hai mùa đông hay không, và không mục nào nằm trong hai chữ số."
+      }
+    ],
+    "ratings": [
+      { "text": "tia phun: phun mạnh từ 3 m, 3 phút" },
+      { "text": "nhúng: nước ngọt, 1 m, 30 phút, mẫu mới" },
+      { "text": "nhúng liên tục, nhưng chỉ ở độ sâu và thời gian nhà sản xuất công bố" },
+      { "text": "van thở cân bằng áp, nên ít ngưng tụ hơn bên trong" }
+    ],
+    "faq": [
+      {
+        "q": "Biển IP67 có nằm trong nước đọng được không?",
+        "a": "Không. Tuyên bố là 30 phút ở 1 m, trong nước ngọt, một lần. Nước đọng sâu hơn, lâu hơn, và thường không phải nước ngọt. Nếu chỗ lắp giữ được nước, hãy sửa chỗ lắp trước khi mua chữ số cao hơn."
+      },
+      {
+        "q": "Tôi rửa biển kín bằng máy áp lực được không?",
+        "a": "Cứ cho là nước sẽ vào. Máy rửa áp lực mạnh hơn hẳn mức 6, và đầu xuyên cùng zoăng là điểm yếu. Hãy rửa tay ở áp thấp, giữ vòi xa các mối nối, và kiểm zoăng sau đó."
+      },
+      {
+        "q": "Vì sao biển kín bị mờ sau hai mùa đông?",
+        "a": "Gần như luôn là ngưng tụ, không phải rò: không khí ẩm vào, lạnh đi, và trả nước lại trên mặt trong của tấm mica. Cách sửa là van thở cộng một đường thở, không phải thêm keo. Chẩn đoán đầy đủ nằm ở bài vì sao biển kín vẫn mờ nước."
+      }
+    ]
+  },
+  "warranty-what-covers": {
+    "title": "Bảo hành là một thời hạn cộng một danh sách",
+    "standfirst": "Năm năm không có nghĩa gì cho đến khi bạn đọc bên trong nó: số giờ, nhiệt độ, những chi tiết nào, ai trả cước, và điều gì âm thầm làm mất hiệu lực.",
+    "sections": [
+      {
+        "h": "Con số là phần ngắn nhất của câu",
+        "p": "Bảo hành là thời hạn cộng điều kiện, và điều kiện mới là phần làm việc thật: nhiệt độ vận hành tối đa, số giờ tối đa, nguồn nằm trong hay ngoài hộp, và việc xử lý là thay hàng, ghi có hay chia theo tỷ lệ. Hai nhà cung cấp đều nói năm năm trong khi một bên bao 50.000 giờ ở 60 °C và bên kia bao 25.000 giờ ở 40 °C. Hãy ghi thời hạn, giới hạn giờ và nhiệt độ vào báo giá thành ba dòng riêng, vì sau này chúng sẽ được tranh luận đúng theo ba dòng đó."
+      },
+      {
+        "h": "Phần thường nằm trong",
+        "p": "Thường là: một khoảng thời gian cho hàng hỏng khi nhận, tính bằng ngày; mô-đun hỏng trong điều kiện sử dụng bình thường; nguồn hỏng trong cùng thời hạn; và độ duy trì quang thông nếu có ghi một con số L. Hãy đọc xem cách xử lý là thay chi tiết hay ghi có — hai thứ rất khác nhau khi cái biển đã lên tường. Và đọc ngày bắt đầu: thường tính từ ngày giao hàng, không phải ngày lắp, nên một công trình kéo dài có thể mất vài tháng trước khi biển được bật sáng."
+      },
+      {
+        "h": "Phần thường nằm ngoài",
+        "p": "Nước vào qua đầu xuyên hướng lên, quá áp và sét, đảo cực, cắt hoặc nối dài dây, nguồn không khớp tải, hư hỏng cơ học khi bốc xếp, cùng công lắp và cước đổi hàng. Không mục nào là bẫy giấu kín — đó là ranh giới bình thường của bảo hành linh kiện. Điều đáng tranh luận trước khi đặt hàng là phần dây: nếu bảo hành mất hiệu lực ngay khi bạn cắt dây, hãy yêu cầu bản có đầu nối, vì ngoài công trường luôn có người cắt."
+      },
+      {
+        "h": "Cách khiếu nại mà không phải tranh cãi",
+        "p": "Bốn thứ làm một khiếu nại nhanh: mã lô trên nhãn, ảnh chụp chỗ hỏng và ảnh nhãn trên cùng một chiếc, số đo đồng hồ ở đầu xa (điện áp và dòng), và ảnh chụp cách lắp thực tế. Giữ lại một chiếc hỏng và đừng vứt cả lô — nhà cung cấp không phân tích được thứ đã bị bỏ đi. Cùng bốn thứ đó cũng bảo vệ bạn khi nguyên nhân thật là khâu lắp, vì chúng cho thấy điều đó sớm thay vì sau cuộc tranh luận."
+      }
+    ],
+    "ratings": [
+      { "text": "giới hạn thường quyết định khiếu nại, không phải số năm" },
+      { "text": "khoảng ngắn cho hàng hỏng khi nhận, tính bằng ngày" },
+      { "text": "ghi có một phần thay vì thay hàng sau năm đầu" },
+      { "text": "cắt dây là chỗ phần lớn bảo hành thực sự kết thúc" }
+    ],
+    "faq": [
+      {
+        "q": "Năm năm có giống 50.000 giờ?",
+        "a": "Chỉ khi biển sáng 24 giờ mỗi ngày. Với 12 giờ mỗi đêm, năm năm là khoảng 22.000 giờ, nên giới hạn 25.000 giờ chặt hơn vẻ ngoài của lịch. Hãy nhân chia trước khi so hai báo giá."
+      },
+      {
+        "q": "Ai trả cước khi thay hàng?",
+        "a": "Thường bên mua trả cước gửi trả và nhà cung cấp trả cước gửi đi, hoặc không ai trả gì và chi tiết đó chờ đến đơn sau. Hãy hỏi rõ bằng văn bản; với đơn nhỏ, cước có thể đắt hơn mô-đun, và đó mới là giá trị thật của bảo hành."
+      },
+      {
+        "q": "Cắt dây có làm mất bảo hành?",
+        "a": "Với phần lớn mô-đun đúc và rót keo, có: mối kín chính là ranh giới bảo hành, vì đầu cắt là nơi nước vào. Nếu công trình cần đoạn cắt ngắn, hãy đặt bản có đầu nối hoặc xin ngoại lệ bằng văn bản trước khi sản xuất, không phải sau lần hỏng đầu tiên."
+      }
+    ]
+  }
+}

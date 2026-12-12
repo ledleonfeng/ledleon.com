@@ -1,0 +1,86 @@
+{
+  "face-brightness": {
+    "title": "Mặt hộp phải sáng bao nhiêu — và cái gì ăn mất ánh sáng",
+    "standfirst": "Con số lumen được đo tại LED. Khi ánh sáng ra khỏi tấm mica thì đã mất khoảng một nửa. Ba tổn thất, ba mức mục tiêu, một phép thử cho bản thông số.",
+    "sections": [
+      {
+        "h": "Ba tổn thất trước khi tới mặt hộp",
+        "p": "Mô-đun ghi 160 lm/W ở 0,72 W cho ra khoảng 115 lm. Mica mờ thường cho qua 40–55% lượng đó, loại có pha màu hoặc có vân còn ít hơn. Độ chồng giữa các mô-đun làm mất thêm một ít, và một mặt hộp đã lắp hai năm mất vài phần trăm vì bụi. Con số thực tế tại mặt hộp là 45–60 lm từ 115 lm đó."
+      },
+      {
+        "h": "Mắt thực sự cần bao nhiêu",
+        "p": "Đây là điểm khởi đầu, không phải luật: mặt hộp trong cửa hàng bán lẻ đọc ở 1.000–2.000 cd/m², biển ven đường ban ngày cần 3.000–5.000, mặt hộp dưới nắng trực tiếp cần hơn. Tiêu chuẩn thương hiệu của khách đứng trên cả ba con số đó. Độ chói được đo trên mặt đã sáng, không phải tại mô-đun, nên một bản thông số không có số đo trên mặt chỉ là nửa bản đặc tả."
+      },
+      {
+        "h": "Vì sao thêm mô-đun là cách sửa đắt",
+        "p": "Gấp đôi số mô-đun là gấp đôi watt, gấp đôi nhiệt dưới tấm mica, gấp đôi tải trên dây và nguồn — mà nhiệt chính là thứ rút ngắn L70. Hãy kiểm vật liệu mặt và độ sâu trước: một tấm mica mờ đậm hơn có thể mất một phần năm quang thông để có vẻ ngoài mà loại nhạt hơn vẫn cho được. Đổi bước là bước hai, đổi công suất là bước ba."
+      },
+      {
+        "h": "Ba con số cần hỏi",
+        "p": "Hỏi quang thông ở đúng dòng sẽ dùng, không phải ở dòng phòng thí nghiệm; hỏi góc thấu kính kèm dung sai; và hỏi một số đo độ chói tại độ sâu xác định, qua đúng loại mica. Có ba con số đó thì so sánh chỉ là phép tính. Không có chúng thì con số lumen chỉ để trang trí, và tờ thông số “sáng hơn” thường chỉ có thấu kính hẹp hơn."
+      }
+    ],
+    "ratings": [
+      { "text": "đo tại LED ở dòng xác định; không phải cái ra khỏi mặt hộp" },
+      { "text": "40–55% ánh sáng đi qua; loại pha màu hoặc có vân thì ít hơn" },
+      { "text": "độ chói trên mặt đã sáng; con số duy nhất so được hai biển với nhau" },
+      { "text": "quyết định bước và độ chồng; hộp nông cần nhiều mô-đun hơn để cùng độ đều" }
+    ],
+    "faq": [
+      {
+        "q": "160 lm/W có đủ cho biển ven đường?",
+        "a": "Còn tuỳ tấm mica, độ sâu và bước, không chỉ mô-đun. Qua mica mờ 45% ở độ sâu 60 mm, mô-đun đó cho dưới 3.000 cd/m² ở mép xa — đúng trường hợp con số trên bản thông số tô hồng cho cái biển."
+      },
+      {
+        "q": "Hộp 60 mm có đạt 5.000 cd/m²?",
+        "a": "Chỉ với bước dày, mica truyền sáng cao và rất nhiều watt — và khi đó giới hạn là nhiệt, không phải ánh sáng. Lúc đó câu trả lời trung thực là hộp sâu hơn hoặc vật liệu mặt khác, không phải nguồn lớn hơn."
+      },
+      {
+        "q": "Mô-đun sáng hơn có luôn trông đẹp hơn?",
+        "a": "Không. Ban đêm mắt đánh giá độ đều và màu trước khi đánh giá công suất ra. Một điểm chói trước thấu kính trông tệ hơn một mặt hộp tối hơn mười phần trăm nhưng đều, và chụp ảnh cũng tệ hơn."
+      }
+    ]
+  },
+  "cable-gauge": {
+    "title": "Nhánh 24 V thực sự cần dây tiết diện bao nhiêu",
+    "standfirst": "Tiết diện do độ sụt quyết định, không do cái gì vừa đầu cực. Năm tiết diện, một bảng, và hai con số chấm dứt tranh cãi.",
+    "sections": [
+      {
+        "h": "Độ sụt theo chiều dài và dòng, không theo watt",
+        "p": "Điện trở vòng dây đồng là 2 × 0,0172 × chiều dài ÷ tiết diện: chiều dài tính bằng mét, tiết diện bằng mm², kết quả bằng ohm. Ở 3 A trên 10 m, dây 0,75 mm² mất 1,38 V, tức 5,7% của 24 V. Cùng nhánh đó với 1,5 mm² mất 0,69 V, 2,9%. Watt không bao giờ đi vào công thức; dòng ở đầu nhánh và khoảng cách tới mô-đun cuối mới đi vào."
+      },
+      {
+        "h": "Bảng chấm dứt tranh cãi",
+        "p": "3 A, 10 m, 24 V: 0,5 mm² sụt 2,06 V, 8,6%; 0,75 mm² 1,38 V, 5,7%; 1,0 mm² 1,03 V, 4,3%; 1,5 mm² 0,69 V, 2,9%; 2,5 mm² 0,41 V, 1,7%. Dưới 5% là giới hạn làm việc cho nhánh ổn áp. Dưới 10% vẫn sáng, nhưng đầu xa tối thấy rõ và nguồn nóng hơn với cùng công suất ra."
+      },
+      {
+        "h": "Giảm một nửa điện áp là cùng sợi dây thất bại",
+        "p": "Cùng công suất ở 12 V lấy gấp đôi dòng. Bốn ampe trên 20 m với dây 0,75 mm² sụt 3,67 V, tức 15,3% của 24 V và 30,6% của 12 V. Nhánh đó vẫn sáng, và khách thấy một nửa biển tối hơn. Với 12 V, đường trục thường phải lên một hai cấp tiết diện, hoặc dời nguồn vào trong vài mét tính từ mô-đun đầu."
+      },
+      {
+        "h": "Những gì phải ghi lên bản vẽ",
+        "p": "Ghi ba thứ: tiết diện, khoảng cách từ nguồn tới mô-đun cuối, và dòng ở đầu nhánh. Giữ một tiết diện cho cả nhánh thay vì giảm dần ở mối nối, vì một đoạn đuôi mảnh sẽ vô hiệu hoá cả đường trục dày. Nếu con số rơi giữa hai cấp, chọn cấp lớn hơn; chênh lệch chỉ vài xu mỗi mét, còn phương án kia là phải đi lại dây tại công trình."
+      }
+    ],
+    "ratings": [
+      { "text": "vừa đầu cực nhưng không đủ cho nhánh 10 m: 8,6% ở 3 A" },
+      { "text": "mức mặc định phổ biến: ổn tới khoảng 10 m ở 3 A, 5,7%" },
+      { "text": "đường trục an toàn cho hộp đèn 24 V: 2,9% ở 3 A" },
+      { "text": "giới hạn sụt làm việc cho nhánh ổn áp; 10% thì chỉ còn sáng" }
+    ],
+    "faq": [
+      {
+        "q": "Tôi có thể dùng dây dày hơn tính toán?",
+        "a": "Được, tới mức đầu cực và zoăng xuyên cho phép. Nhiều đồng hơn chỉ làm giảm sụt và giảm nhiệt; không bao giờ hại mô-đun. Thứ gây hại là một đoạn đuôi mảnh ở cuối đường trục dày."
+      },
+      {
+        "q": "Dây chọn theo dòng định mức hay theo độ sụt?",
+        "a": "Cả hai, nhưng chúng trả lời hai câu hỏi khác nhau: khả năng tải giữ cho đồng không quá nóng, độ sụt quyết định đầu xa còn trông đúng hay không. Với nhánh 24 V dài 10–30 m, độ sụt thường là ràng buộc trước."
+      },
+      {
+        "q": "12 V có cần bảng khác không?",
+        "a": "Cùng công thức, nửa điện áp: mọi phần trăm tăng gấp đôi với cùng công suất. Một nhánh ổn ở 24 V thường không chấp nhận được ở 12 V."
+      }
+    ]
+  }
+}

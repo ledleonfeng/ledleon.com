@@ -1,0 +1,86 @@
+{
+  "driver-derating": {
+    "title": "Vì sao nguồn 300 W không phải 300 W trong một cái biển",
+    "standfirst": "Con số định mức đi kèm một nhiệt độ và một điều kiện lắp. Bỏ cả hai đi thì con số dùng được chỉ còn khoảng hai phần ba nhãn.",
+    "sections": [
+      {
+        "h": "Nhãn giả định một nhiệt độ môi trường, và đó không phải nhiệt độ trong hộp",
+        "p": "Phần lớn nguồn ổn áp được định mức ở môi trường 40 °C và giảm dần đến 60 °C, nơi công suất ra thường còn một nửa. Nhiệt độ đó là không khí quanh nguồn, không phải thời tiết bên ngoài. Trong một biển kín, không khí cao hơn bên ngoài khoảng 15–20 °C vào buổi chiều mùa hè, nên ngày 40 °C nghĩa là 55–60 °C tại nguồn — đã ở đáy đường cong giảm công suất."
+      },
+      {
+        "h": "Hộp kín lấy đi khoảng một phần ba trước khi tính tải",
+        "p": "Hai hệ số làm việc giữ phép tính trung thực: khoảng 0,8 nhãn với nguồn đặt ngoài trời thoáng, khoảng 0,65 trong vỏ kín. Vậy một chiếc 300 W cho khoảng 240 W khi thoáng và 195 W khi kín. Ở 0,72 W mỗi mô-đun là 333 mô-đun khi thoáng và 270 khi kín — trước khi trừ dự phòng cho lão hoá và cho xung khởi động lúc trời lạnh."
+      },
+      {
+        "h": "Nhiệt làm nguồn già đi từ từ, rồi hỏng một lúc",
+        "p": "Linh kiện hỏng trước là tụ điện phân, và tuổi thọ của chúng gần như tăng gấp đôi mỗi khi mát hơn 10 °C. Một nguồn công bố 30.000–50.000 giờ nghĩa là số giờ ở một nhiệt độ vỏ xác định — thiếu nhiệt độ vỏ đó thì con số không nói gì. Chạy nó ở đáy đường cong giảm công suất, cùng chiếc nguồn đó có thể mất một nửa tuổi thọ dự kiến trước khi mô-đun đầu tiên hỏng."
+      },
+      {
+        "h": "Mức dự phòng giữ cho báo giá không gặp rắc rối",
+        "p": "Giữ tải ở 50–70% công suất đã giảm, không phải của nhãn. Lắp nguồn thẳng đứng với 50 mm không khí thông ở trên và dưới, tránh góc nóng nhất của hộp nếu bản vẽ cho phép, và tuyệt đối không đặt hai nguồn úp mặt vào nhau. Nếu tải rơi trên 70% công suất đã giảm, hãy lên một cấp: chênh lệch giá nhỏ hơn một chuyến bảo trì."
+      }
+    ],
+    "ratings": [
+      { "text": "phần nhãn dùng được khi nguồn đặt ngoài trời thoáng" },
+      { "text": "cùng nguồn đó trong vỏ kín" },
+      { "text": "mát hơn mỗi 10 °C thì tuổi thọ tụ gần như tăng gấp đôi" },
+      { "text": "dải tải tính trên công suất đã giảm, không phải trên nhãn" }
+    ],
+    "faq": [
+      {
+        "q": "Tôi chạy nguồn 100 W ở đúng 100 W được không?",
+        "a": "Chỉ trong điều kiện bản thông số nêu: môi trường xác định, lắp thoáng, và thường không liên tục. Trong biển kín, mức trần trung thực là khoảng 65 W. Nhãn là giới hạn, không phải điểm làm việc."
+      },
+      {
+        "q": "Lắp quạt có giải quyết được không?",
+        "a": "Nó lấy lại phần lớn công suất bị giảm, nhưng thêm một chi tiết sẽ hỏng trong không khí bụi và một lỗ trên cái hộp vốn đã kín. Với biển ngoài trời, quạt thường thua: vòng bi của nó hỏng trước khi tụ đến hạn. Chọn nguồn lớn hơn và giữ hộp kín là hơn."
+      },
+      {
+        "q": "24 V có giảm công suất ít hơn 12 V?",
+        "a": "Giảm theo nhiệt thì như nhau. Thứ thay đổi là dòng: cùng watt thì ampe bằng một nửa, nên dây mảnh hơn, sụt ít hơn và dây nóng ít hơn. Đó là lý do 24 V đi xa hơn trên cùng lượng đồng."
+      }
+    ]
+  },
+  "acrylic-grade": {
+    "title": "Tấm khuếch tán là một sản phẩm riêng, không phải một tấm nhựa",
+    "standfirst": "Acrylic hay polystyrene, đúc hay ép đùn, 3 mm hay 5 mm — ba lựa chọn quyết định độ truyền sáng, độ mờ và việc mặt hộp giữ được trắng bao lâu.",
+    "sections": [
+      {
+        "h": "Nó đặt ánh sáng trước cả mô-đun",
+        "p": "Mặt hộp là nơi khách nhìn, và mọi tính chất họ dùng để đánh giá — độ đều, độ trắng, mức che mô-đun, cảm giác góc nhìn rộng hay hẹp — đều do tấm nhựa quyết định, không do LED. Một mô-đun tốt sau tấm khuếch tán rẻ đọc lên thành một cái biển rẻ. Hãy đưa tấm khuếch tán vào báo giá như một chi tiết được chỉ định, có mác và độ dày, không phải “mica trắng”."
+      },
+      {
+        "h": "Acrylic hay polystyrene, và đúc hay ép đùn",
+        "p": "Polystyrene rẻ hơn và, với mặt hộp ngoài trời, ngả vàng sớm hơn dưới UV và nhiệt; nó cũng giòn khi lạnh. Acrylic (PMMA) đắt hơn và giữ màu lâu hơn nhiều, nên là mặc định cho mọi thứ có nắng chiếu tới. Trong nhóm acrylic, tấm đúc đều quang học hơn và chịu dung môi, chịu hoá chất tẩy rửa; tấm ép đùn rẻ hơn và thường đủ tốt trong nhà. Hãy hỏi báo giá đang dùng loại nào — chênh lệch giá là thật, và chênh lệch sau năm năm cũng thật."
+      },
+      {
+        "h": "Độ dày mua được gì và tốn gì",
+        "p": "Tấm dày che mô-đun tốt hơn, tản mỗi điểm nóng rộng hơn và giữ mặt lớn phẳng hơn. Nó cũng ăn sáng: mỗi milimét thêm và mỗi điểm pha bột màu lấy đi vài phần trăm độ truyền sáng, và mô-đun phải bù lại phần đó. Ba milimét là độ dày phổ biến cho mặt hộp đèn; năm milimét dành cho nhịp lớn, hộp sâu và mặt phải phẳng dưới nắng. Tăng độ dày để sửa lỗi bước là cách làm đắt — hãy sửa bước trước."
+      },
+      {
+        "h": "Ba thứ cần ghi trong yêu cầu báo giá",
+        "p": "Mác (PMMA hay PS, đúc hay ép đùn), độ dày, và độ truyền sáng cùng độ mờ đo trên đúng độ dày đó. Thêm việc có ổn định UV hay không nếu mặt hộp hứng nắng, và có dán màng bảo vệ hai mặt khi giao hay không. Nhà cung cấp trả lời được cả bốn là người bán tấm khuếch tán; người chỉ trả lời “trắng, 3 mm” là người bán một tấm nhựa, và khác biệt sẽ hiện ra trên tường lúc ban đêm."
+      }
+    ],
+    "ratings": [
+      { "text": "acrylic: giữ màu ngoài trời, đắt hơn PS" },
+      { "text": "polystyrene: rẻ hơn, ngả vàng sớm hơn dưới UV và nhiệt" },
+      { "text": "tấm đúc: đều quang học hơn, chịu dung môi và hoá chất tẩy" },
+      { "text": "con số quyết định mô-đun có lộ qua mặt hay không" }
+    ],
+    "faq": [
+      {
+        "q": "Tấm acrylic dày hơn có làm biển tối đi?",
+        "a": "Có, vài phần trăm mỗi milimét, và lượng bột màu quan trọng ngang độ dày. Nhưng hiếm khi đó là lý do mặt hộp trông tối — thường là bước sai hoặc mô-đun thiếu công suất. Hãy đo cả hai trước khi đổ lỗi cho tấm nhựa."
+      },
+      {
+        "q": "Dùng polycarbonate thay được không?",
+        "a": "Để chống phá hoại thì được — nó chịu va đập mà acrylic không chịu được. Nhưng nó ngả vàng nhanh hơn, đắt hơn, và mác quang học khó chỉ định hơn. Dùng ở nơi mặt hộp sẽ bị tác động; đừng dùng ở nơi màu phải giữ trắng nhiều năm."
+      },
+      {
+        "q": "Không có phòng thử thì đánh giá mẫu thế nào?",
+        "a": "Đặt một mô-đun đúng loại phía sau, ở đúng độ sâu, trong phòng tối, và chụp cả hai mác cạnh nhau với cùng phơi sáng. Sau đó để cả hai ngoài nắng hai tuần rồi so lại. Hai mẫu và một máy ảnh giải quyết được nhiều hơn một bản thông số."
+      }
+    ]
+  }
+}
