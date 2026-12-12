@@ -176,6 +176,17 @@ export const articleUi: Record<Lang, Dict> = {
     'art.moreLead': 'एक नोट, एक सवाल — जवाब मानक और ड्रॉइंग से, कैटलॉग से नहीं।',
   },
 };
+articleUi.tr = {
+  'art.crumbs': 'Teknik notlar',
+  'art.inShort': 'Kısaca',
+  'art.faq': 'Bu notun yanıtladığı sorular',
+  'art.related': 'Birlikte okunur',
+  'art.relatedLead': 'Bu rakamların şartnameye girdiği sayfalar.',
+  'art.min': 'dk okuma',
+  'art.back': 'Tüm teknik sorular',
+  'art.more': 'Diğer teknik notlar',
+  'art.moreLead': 'Her notta tek soru; cevap katalogdan değil, standarttan ve çizimden.',
+};
 withTW(articleUi);
 
 export function at(lang: Lang, key: string): string {

@@ -1,0 +1,102 @@
+{
+ "moulded-vs-potted": {
+  "title": "Döküm mü dolgu mu — contayı etiket değil lens belirler",
+  "standfirst": "İki yol da kolinin üzerine IP67 yazabilir. Farklı yaşlanırlar, farklı arızalanırlar ve yalnızca biri modülü çöpe atmadan lensi değiştirmenize izin verir.",
+  "sections": [
+   {
+    "h": "Aynı parçayı kurmanın iki yolu",
+    "p": "Döküm modülde lens ile gövde tek seferde optik plastikten çıkar: LED kartı içine sabitlenir, kablo aynı döküm gövdeden çıkar ve kalan tüm açıklıklar kalıbın kendisi tarafından kapatılır. Dolgu modülde elektronik bir kabuğa oturur ve üzerine epoksi ya da poliüretan reçine dökülüp kürlenir; kart, lehimler ve kablo girişi tek blok içinde gömülür. İkisi de meşrudur. Fark, arayüzlerde ne olduğundadır: birinde plastik-plastik kaynama, diğerinde reçine-kabuk yapışması."
+   },
+   {
+    "h": "Yaşlandıkça her biri ne yapar",
+    "p": "Lens için optik plastikler berraklık ve UV dayanımı için seçilir; döküm lens geçirgenliğini ve hüzme şeklini korur, çünkü optik yüzey kalıp yüzeyidir — bir kez biçimlenir ve bir daha dokunulmaz. Dolgu reçinesi önce yapısal, sonra optik malzemedir: ısı ve UV altında birçok formülasyon sarıya kayar ve kayma yavaştır, bu yüzden iki komşu modül artık eşleşmeyene kadar kimse fark etmez. Reçine kürlenirken büzülür ve bu büzülme lehimleri çeker; fabrikada geçen bir modül birkaç yüz termal çevrimden sonra bir lehimi açabilir. Hiçbir arıza etikette görünmez."
+   },
+   {
+    "h": "Dolgunun hâlâ kazandığı yer",
+    "p": "Dolgu çelik istemez: bir kabuk ve bir dolum hattı yeter, yani küçük partilere, tuhaf şekillere ve kalıbın asla kendini ödemeyeceği tek seferlik boylara uyar. Tamamen dolu blok, modülün gömüldüğü yerlerde de zor geçilir — duvarın içinde, denizlik altında, fıskiyeli havuz çevresinde — ve hiçbir zaman servis edilmeyecek konumlarda. Derin daldırma, ince cidarlı bir dökümden çok katı bir blokta belgelendirilir, çünkü sıkışacak iç hava hacmi ve test edilecek ikinci conta yoktur. İş, alışılmadık ayak izinde 200 parçaysa dolgu dürüst cevaptır."
+   },
+   {
+    "h": "Nasıl seçiyoruz ve neyi iddia etmiyoruz",
+    "p": "Katalogda döküm gövde kullanıyoruz: kalıp bedeli hacimle amorti edilir, lens kapak değil gerçek bir optiktir ve kablo girişi gövdeyi biçimlendiren aynı atışla kapatılır. Dolguyu, şeklin ya da miktarın kalıbı dışladığı özel OEM işlerine saklıyoruz. İddia etmediğimiz şey, iki yoldan birinin evrensel olarak daha su geçirmez olduğudur: kablo girişi kötü dökülmüş bir döküm modül sızdırır, kartın arkasında hava boşluğu kalan bir dolgu modül donmada çatlayabilir. Conta bir malzeme değil, bir süreçtir."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "lens ve gövde tek atışta; optik yüzey kalıp yüzeyidir"
+   },
+   {
+    "text": "reçine kabuğu doldurur; iç hava hacmi yok"
+   },
+   {
+    "text": "kalıp hacimde kendini öder; kabuk kalıp istemez"
+   },
+   {
+    "text": "döküm lens değiştirilebilir; dolgu blok değiştirilemez"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Dolgu modül daha mı su geçirmez?",
+    "a": "Otomatik olarak değil. Katı blok bir arıza yolunu kaldırır — gövde içinde ilerleyen su — ama bir yenisini ekler: reçine ile kabuk arasındaki yapışma hattı, artı lehimlerde büzülme gerilmesi. Sınıfın hangi testten geldiğini sorun, sadece sınıfı değil."
+   },
+   {
+    "q": "Lens gerçekten sararır mı?",
+    "a": "Optik sınıflar buna genel amaçlı reçineden çok daha uzun dayanır, ama ısı ve UV ikisini de etkiler. Pratik test, iki numuneyi yan yana 1.000 saat ısı ve ışık altında bekletip renk kaymasını ölçmektir — veri sayfasındaki bir cümle değil."
+   },
+   {
+    "q": "1.000 parçada hangisi daha ucuz?",
+    "a": "O hacimde genelde döküm gövdenin birim maliyeti daha düşüktür, çünkü kalıp bedeli seriye yayılır ve montaj adımları ortadan kalkar. Birkaç yüz parçanın altında kalıp nadiren kendini öder ve dolgu kazanır. İki teklifi de kalıp bedeli ayrı satırda olacak şekilde isteyin."
+   }
+  ]
+ },
+ "depth-sets-pitch": {
+  "title": "Aralığı derinlik belirler — modül seçmeden önce ışıklı kutuyu boyutlandırmak",
+  "standfirst": "Koyu köşe şikâyetlerinin çoğu vat değil geometridir. Lensten akriliğe olan mesafe, modüllerin birbirinden ne kadar uzakta durabileceğini belirler ve bu sayı herhangi bir model seçilmeden önce bellidir.",
+  "sections": [
+   {
+    "h": "Işık lensten bir koni hâlinde çıkar ve koni mesafeyle genişler",
+    "p": "160° optikli bir modül, ayak izi lens ile akrilik arasındaki her milimetrede büyüyen bir koni atar. 60 mm'de daire küçüktür; 120 mm'de kabaca iki katı geniştir. Düzgünlük bu dairelerin üst üste binmesinden gelir: yüzeydeki her nokta, altında tek bir modül tarafından değil, en az iki komşu tarafından aydınlatılmalıdır. Daha derin bir kutunun daha geniş aralığı kaldırmasının, sığ olanın kaldırmamasının nedeni budur — sığ kutu, içine ne kadar vat basarsanız basın, o örtüşmeyi hiç elde etmez."
+   },
+   {
+    "h": "Kullandığımız başlangıç oranı",
+    "p": "Beyaz iç yüzey ve 160° modül için, milimetre cinsinden aralığı yaklaşık olarak milimetre cinsinden derinliğe eşit başlatıyoruz: 80 mm derinlik, yaklaşık 80–100 mm aralık; 120 mm derinlik, yaklaşık 110–140 mm aralık. Daha dar optikler bunu değiştirir — 120° modül, konisi küçük olduğu için aynı derinlikte daha sık ızgara ister. Koyu ya da aynalı iç yüzeyler ışığı yer ve daha sık aralık ister. Oranı çizim için başlangıç noktası sayın, sonra maket üzerinde teyit edin: gerçek profilden bir metre, gerçek akrilik ve gerçek modül, karanlık bir odada fotoğraflanmış hâlde, herhangi bir tablodan çok daha fazla tartışmayı bitirir."
+   },
+   {
+    "h": "Önce modül sayısı, sonra vat",
+    "p": "Alan bölü aralığın karesi ilk adedi verir: 110 mm aralıkta 3 m × 1 m bir yüz, 27 sütun ve 9 satır, yani 243 modüldür. Modülün vatıyla çarpınca yükü bulursunuz — 0,72 W ile bu yüz için yaklaşık 175 W eder. Sonra çizimin ayakta kalıp kalmayacağını belirleyen iki şeyi kontrol edin: besleme başına modül sayısı (veri sayfası standart ve azami string uzunluğunu yazar) ve en uzak modüldeki gerilim düşümü. Adet geometridir; vat onun sonucudur. Tersini yapmak — parlak bir modül seçip ummak — bir kutunun sıcak noktalar ve ortada koyu bir bantla bitmesinin yoludur."
+   },
+   {
+    "h": "Kenarın hesaba etkisi",
+    "p": "Dış sıra, iç sıranın yarısı kadar ışık taşır — dışarıda onu örtecek komşu yoktur — bu yüzden ortada düzgün görünen bir kutu dönüş boyunca koyulaşır. İlk sırayı dönüşten en az yarım aralık içeride tutuyoruz, derin kutularda bazen üçte bir aralık, ve çevrede biraz daha sık bir modül halkasını kabul ediyoruz. İnce kutularda alternatif, kenar sıralarında daha geniş yayılımlı bir lenstir. Her iki durumda da çözüm sürücüde değil çizimde olmalıdır: akımı açmak ortayı kenardan hızlı yükseltir ve gradyanı kötüleştirir."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "derinlik: 80–100 mm aralıkla başlayın, beyaz iç yüzey, 160°"
+   },
+   {
+    "text": "derinlik: 110–140 mm aralıkla başlayın"
+   },
+   {
+    "text": "daha dar optik: aynı derinlikte ızgarayı sıkın"
+   },
+   {
+    "text": "ilk sıra dönüşten en az yarım aralık içeride"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Sadece daha parlak bir modül kullansam olmaz mı?",
+    "a": "Parlaklık boşlukları olduğu kadar noktaları da yükseltir. Daha sık aralık modüle, daha parlak modül kontrasta mal olur. Sığ bir kutuda ikincisi, aynı toplam lümende yüzü nokta desenine çevirir; oranın var olma nedeni budur."
+   },
+   {
+    "q": "Daha derin kutu daha az modül ister mi?",
+    "a": "Genelde evet, aynı yüz ölçüsünde: daha geniş aralık daha az parça demektir. Modülden edilen tasarruf kısmen daha derin bir çerçeveye ve daha uzun dönüşlere gider, o yüzden modül adedini değil kutunun tamamını karşılaştırın."
+   },
+   {
+    "q": "30° lens ne olacak?",
+    "a": "O bir spot, ışıklı kutu optiği değil. Dar lensler, hüzmenin bir boru boyunca uzun yol gitmesi gereken derin harflere uyar; düz bir yüzde aralık ne olursa olsun sert bir nokta verir. Optiği veri sayfasının en iyi rakamına değil geometriye uydurun."
+   }
+  ]
+ }
+}

@@ -168,6 +168,29 @@ for (const seriesId of Object.keys(TH_SPECS)) {
   }
 }
 
+const TR_SPECS: Record<string, Record<string, string>> = {
+  'light-box-bars': {
+    efficacy: 'difüz ikincil optik',
+  },
+  'led-strips': {
+    efficacy: 'tek renk / RGB / COB',
+    beam: 'esnek neon: 360° veya yandan bükülür',
+  },
+  'power-supplies': {
+    ip: 'tam dökümlü / yağmura dayanıklı / kutu tipi',
+  },
+  'custom-oem': {
+    power: 'çizime göre',
+    cct: 'talep üzerine özel Kelvin',
+    ip: 'gövdeye göre',
+  },
+};
+for (const seriesId of Object.keys(TR_SPECS)) {
+  for (const key of Object.keys(TR_SPECS[seriesId])) {
+    if (SPECS[seriesId]?.[key]) SPECS[seriesId][key].tr = TR_SPECS[seriesId][key];
+  }
+}
+
 export function seriesSpec(lang: Lang, seriesId: string, key: string, fallback: string): string {
   const row = SPECS[seriesId]?.[key];
   if (!row) return fallback;

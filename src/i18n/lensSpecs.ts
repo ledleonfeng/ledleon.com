@@ -88,6 +88,15 @@ for (const key of Object.keys(HI_LENS)) {
   if (SPECS[key]) SPECS[key].hi = HI_LENS[key];
 }
 
+const TR_LENS: Record<string, string> = {
+  beam: '160° – 178° ve özel profiller',
+  efficacy: 'PC optik, UV stabil',
+  ip: 'modül gövdesine göre eşleşir',
+};
+for (const key of Object.keys(TR_LENS)) {
+  if (SPECS[key]) SPECS[key].tr = TR_LENS[key];
+}
+
 export function lensSpec(lang: Lang, key: string, fallback: string): string {
   const row = SPECS[key];
   if (!row) return fallback;

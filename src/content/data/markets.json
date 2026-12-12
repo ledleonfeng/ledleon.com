@@ -18,7 +18,8 @@
       "vi": "Hoa Kỳ",
       "id": "Amerika Serikat",
       "zh-TW": "美國",
-      "hi": "संयुक्त राज्य अमेरिका"
+      "hi": "संयुक्त राज्य अमेरिका",
+      "tr": "Amerika Birleşik Devletleri"
     },
     "currency": "USD",
     "mains": "120 V · 60 Hz · NEMA 5-15",
@@ -634,6 +635,44 @@
             "a": "चीन में स्टॉक से छोटे कार्टन के लिए हवाई मार्ग से तीन से पाँच दिन। आपकी पहली खेप के स्पेयर से उसी दिन — इसीलिए हम 2 से 3% स्पेयर रखने की सलाह देते हैं।"
           }
         ]
+      },
+      "tr": {
+        "title": "ABD Tabela Atölyeleri için LED Modüller — UL 8750, 120 V, 30–35 Gün",
+        "desc": "120 V tabela kutuları, UL 8750 modüller, UL 1310 sürücüler, FCC Part 15, HTS 9405.42 ve Los Angeles ya da New York'a 30–35 gün. Broşürü değil, sertifikayı isteyin.",
+        "h1": "ABD tabela sektörü için enjeksiyon LED modüller ve ışıklı kutu barları",
+        "lead": "Bir ABD tabela atölyesi iki şeye göre satın alır: modülün, denetçinin (AHJ) kabul edeceği bir sertifikası olup olmadığı ve kutunun bir Phoenix yazından sonra hâlâ düzgün kalıp kalmayacağı. İkisinin cevabı da numune fotoğrafı değil, belgedir.",
+        "sections": [
+          {
+            "h": "120 V modülden değil, sürücüden gelir",
+            "p": "Modüllerimiz 12 veya 24 V DC çalışır; 120 V 60 Hz tarafı kutunun içindeki sertifikalı sürücüdür. UL 8750 modülü, UL 1310 ise Class 2 beslemeyi kapsar — iki sayfayı da isteyin. Besleme sayfası olmadan satılan modül, denetimde takılan parçadır."
+          },
+          {
+            "h": "Gümrük dosyası ne söylemek zorunda",
+            "p": "Tabela modülleri ve parçaları HTS 9405.42 altında yer alır ve oran Section 301 ile yıllık takvime göre değişir; teklif vermeden önce müşavirınıza numarayı teyit ettirin. Ticari fatura, malları beyannamedeki gibi tanımlamalıdır; yoksa konteyner bekler."
+          },
+          {
+            "h": "Los Angeles'a otuz beş gün, sonra iç hat",
+            "p": "Liman-liman 30–35 gün, üstüne iç taşıma 5–7 gün planlayın. Yedekleri ilk konteynere koyun: modüllerin %2–3'ü ve kutu başına bir sürücü, üçüncü ayda hava kargoyla yapılacak bir değişimin yanında çok küçük bir maliyettir."
+          }
+        ],
+        "faq": [
+          {
+            "q": "ABD'de bir tabela için UL sertifikalı modül şart mı?",
+            "a": "Çoğu AHJ, ruhsatlı bir tabelayı onaylamadan önce UL 8750'ye göre tanınmış bir bileşen ve sertifikalı bir besleme ister. Bazı bölgelerde sertifikasız modüller geçebilir, ama sorumluluk montajcıda kalır."
+          },
+          {
+            "q": "Doğrudan 120 V modül verebilir misiniz?",
+            "a": "Modüller 12 veya 24 V DC'dir. 120 V kutu için yüke göre boyutlandırılmış sertifikalı bir sabit gerilim sürücüsü gönderiyoruz; böylece düzenek fişte 120 V, sonrasında alçak gerilimdir."
+          },
+          {
+            "q": "LED tabela modüllerine ne kadar gümrük vergisi öderim?",
+            "a": "HTS 9405.42 artı giriş anında yürürlükte olan Section 301 işlemi. Gerçek işlem değerini beyan ediyoruz ve ticari faturayı HTS satırıyla birlikte gönderiyoruz."
+          },
+          {
+            "q": "Arızalı bir modülü ne kadar hızlı değiştirirsiniz?",
+            "a": "Çin'deki stoktan küçük bir koli için havayla üç–beş gün. İlk sevkiyattaki yedeklerden aynı gün — %2–3 yedek istememizin nedeni de bu."
+          }
+        ]
       }
     }
   },
@@ -656,7 +695,8 @@
       "vi": "Vương quốc Anh",
       "id": "Inggris Raya",
       "zh-TW": "英國",
-      "hi": "ब्रिटेन"
+      "hi": "ब्रिटेन",
+      "tr": "Birleşik Krallık"
     },
     "currency": "GBP",
     "mains": "230 V · 50 Hz · BS 1363",
@@ -1272,6 +1312,44 @@
             "a": "फेस-लिट बॉक्स के लिए IP65 व्यवहारिक न्यूनतम है; तटीय काम या हवा के साथ आती बारिश वाली जगह IP67 पर जाएं। सबसे पहले केबल एंट्री फेल होती है, लेंस नहीं।"
           }
         ]
+      },
+      "tr": {
+        "title": "Birleşik Krallık Tabela Üreticileri için LED Modüller — CE/UKCA, 230 V, 28–32 Gün",
+        "desc": "BK sektörü için 230 V 50 Hz ışıklı kutular: CE veya UKCA evrakı, BS EN 62031, RoHS, Felixstowe ya da Southampton'a 28–32 gün, EORI ve ithalat KDV'si müşavirinizde.",
+        "h1": "BK tabela üreticileri için enjeksiyon LED modüller ve ışıklı kutu barları",
+        "lead": "Brexit'ten sonra BK'de evrak sorusu “CE var mı” değil, “müşterimin dosyası hangi işareti kullanıyor” sorusudur. Bir İngiliz tabela atölyesinin gerçekte karar verdiği şey bu, artı 230 V ve kıyıya uygun IP sınıfıdır.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz ve topraklama ya da çift yalıtım isteyen bir kutu",
+            "p": "230 V'ta metal bir ışıklı kutu ya düzgün bir topraklama ya da Class II sürücü ister; iki damarlı beslemesi olup topraklanmayan metal kutu, BK'de en sık görülen evrak hatasıdır. Gövdeyi tasarlamadan önce sürücünün sınıfını sorun."
+          },
+          {
+            "h": "CE mi UKCA mı — müşterinin dosyasına göre karar verin",
+            "p": "Büyük Britanya çoğu aydınlatma ürünü için CE işaretini hâlâ kabul ediyor, UKCA paralel yol; Kuzey İrlanda UKNI kullanır. Beyanı da test raporlarını da gönderin ve beyandaki model listesini faturayla birebir aynı tutun."
+          },
+          {
+            "h": "Felixstowe ve Southampton, sonra 28–32 gün",
+            "p": "Felixstowe veya Southampton'a 28–32 gün planlayın. EORI numaranız konteyner yola çıkmadan önce gerekir, ithalat KDV'si %20'dir ve KDV mükellefiyseniz geri alınabilir; gümrük satırını 9405 altında UK Global Tariff belirler."
+          }
+        ],
+        "faq": [
+          {
+            "q": "CE işareti BK'de hâlâ geçerli mi?",
+            "a": "Çoğu aydınlatma ürünü için Büyük Britanya CE işaretini kabul etmeye devam ediyor, UKCA paralel yol; Kuzey İrlanda ayrı bir durumdadır. Hangi seti göndereceğimize ithalatçınızın uygunluk dosyası karar verir — ikisini de sağlıyoruz."
+          },
+          {
+            "q": "İthal edilen LED modüller için KDV öder miyim?",
+            "a": "Evet, sınırda %20 ithalat KDV'si; KDV mükellefiyseniz beyannamenizde geri alınabilir. Vergi, UK Global Tariff satırına bağlıdır ve ışıklı tabela ile parçalarında genelde 9405 altındadır."
+          },
+          {
+            "q": "BK'ye DDP gönderebilir misiniz?",
+            "a": "Forwarder üzerinden DDP teklif edebiliyoruz, ama BK'li alıcıların çoğu KDV kendi beyannamesine düşsün diye kendi EORI'siyle DAP tercih ediyor. İkisi de olur; rezervasyondan önce söyleyin."
+          },
+          {
+            "q": "BK'de dış mekân bir tabela hangi IP sınıfını ister?",
+            "a": "Yüzü aydınlatılan kutu için pratik taban IP65'tir; kıyı işlerinde veya yağmur rüzgârla geliyorsa IP67'ye çıkın. İlk bozulan parça lens değil, kablo girişidir."
+          }
+        ]
       }
     }
   },
@@ -1294,7 +1372,8 @@
       "vi": "Canada",
       "id": "Kanada",
       "zh-TW": "加拿大",
-      "hi": "कनाडा"
+      "hi": "कनाडा",
+      "tr": "Kanada"
     },
     "currency": "CAD",
     "mains": "120 V · 60 Hz · CSA plug",
@@ -1910,6 +1989,44 @@
             "a": "वैंकूवर तक करीब 32 से 38 दिन और रेल से 4 से 6, यानी दरवाज़े से दरवाज़े 38 से 45 दिन। काम रुक न सके तो हवाई मार्ग 5 से 7 दिन।"
           }
         ]
+      },
+      "tr": {
+        "title": "Kanada Tabela Atölyeleri için LED Modüller — cUL/CSA, 120 V, 32–38 Gün",
+        "desc": "cUL veya CSA C22.2 No. 250.0 bileşenli, ICES-003 sürücülü 120 V 60 Hz kutular, HTS 9405.42, %5 GST ve Vancouver, Prince Rupert ya da Montreal'e 32–38 gün.",
+        "h1": "Kanada tabela sektörü için enjeksiyon LED modüller ve ışıklı kutu barları",
+        "lead": "Kanada duvarda ABD'ye benzer, sınırda farklı davranır: Kanada sertifika işareti, iki dilli etiket ve daha uzun bir deniz ayağı. Siparişleri fiyattan çok bu üçü belirler.",
+        "sections": [
+          {
+            "h": "cUL veya CSA — yalnızca ABD sertifikası yetmez",
+            "p": "Eyalet, Kanada Elektrik Koduna göre denetler; yani modülde sadece UL değil cUL veya CSA işareti gerekir. Modül sayfasını cUL dosya numarasıyla, sürücünün CSA sertifikasını da aynı pakette veriyoruz; iki ayrı tedarikçiye bölünmüş evrak, denetimin takıldığı yerdir."
+          },
+          {
+            "h": "İki dilli etiket, Quebec'e satıyorsanız Fransızca dosya",
+            "p": "Koliler ve kullanım talimatları İngilizce ve Fransızca olmalı. Quebec'te alıcı, etiketin yanında Fransızca veri sayfası da ister. İki dili kolinin üzerine basıyoruz ve model kodunu diller arasında aynı tutuyoruz."
+          },
+          {
+            "h": "Vancouver'a otuz sekiz gün, sonra demiryolu",
+            "p": "Vancouver veya Prince Rupert'a 32–38 gün, Toronto'ya demiryoluyla 4–6 gün planlayın. GST %5, HST Ontario'da %13, Denizcilik eyaletlerinde %15'tir ve mükellefseniz ikisi de geri alınabilir."
+          }
+        ],
+        "faq": [
+          {
+            "q": "UL sertifikalı bir modül Kanada'da geçer mi?",
+            "a": "Tek başına geçmez. Kanada Elektrik Kodu cUL veya CSA işareti ister; sayfasında cUL dosya numarası olan çift sertifikalı bir bileşen isteyin."
+          },
+          {
+            "q": "Etiketler iki dilli olmak zorunda mı?",
+            "a": "Tüketiciye giden ambalajda evet: İngilizce ve Fransızca. Ticari mallarda alıcı genelde ikisini de ister, Quebec'li alıcılar ayrıca Fransızca veri sayfası talep eder."
+          },
+          {
+            "q": "Sınırda hangi vergiyi öderim?",
+            "a": "GST %5 veya geçerli olduğu yerde HST (Ontario %13, Denizcilik %15). GST mükellefiyseniz ikisi de indirilebilir girdi vergisidir."
+          },
+          {
+            "q": "Shenzhen'den Toronto'ya kapıdan kapıya ne kadar sürer?",
+            "a": "Vancouver'a yaklaşık 32–38 gün, üstüne demiryoluyla 4–6 gün; yani kapıdan kapıya 38–45 gün. İş bekleyemiyorsa havayla 5–7 gün."
+          }
+        ]
       }
     }
   },
@@ -1932,7 +2049,8 @@
       "vi": "Úc",
       "id": "Australia",
       "zh-TW": "澳大利亞",
-      "hi": "ऑस्ट्रेलिया"
+      "hi": "ऑस्ट्रेलिया",
+      "tr": "Avustralya"
     },
     "currency": "AUD",
     "mains": "230 V · 50 Hz · AS/NZS 3112",
@@ -2548,6 +2666,44 @@
             "a": "शेनझेन और निंगबो से सिडनी-मेलबर्न की सीधी सर्विस 16 से 20 दिन में पहुँचती है, ट्रांसशिपमेंट कम। यूरोप में एक ट्रांसशिपमेंट और लंबा हिस्सा जुड़ता है, वही दो हफ़्ते बनता है।"
           }
         ]
+      },
+      "tr": {
+        "title": "Avustralyalı Tabela Üreticileri için LED Modüller — RCM, 230 V, 16–20 Gün",
+        "desc": "Avustralya için 230 V 50 Hz kutular: RCM işareti, AS/NZS 60598 ve 61347 kanıtı, ISPM 15 ahşap, %10 GST ve Sydney, Melbourne ya da Brisbane'e 16–20 gün.",
+        "h1": "Avustralyalı tabela üreticileri için enjeksiyon LED modüller ve ışıklı kutu barları",
+        "lead": "Avustralya, çalıştığımız en hızlı deniz hattı ve rıhtımda en titiz olanı: karaya çıkmadan RCM, palet üzerinde ISPM 15 ve bir ahşap kıymığı için koliyi açacak bir karantina denetçisi.",
+        "sections": [
+          {
+            "h": "RCM, arkasında durmanız gereken bir beyandır",
+            "p": "RCM işareti kendi beyanınızdır, ama kanıtı ithalatçı tutar: armatür için AS/NZS 60598, sürücü için AS/NZS 61347 ve bir EMC raporu. Test raporlarını sevkiyatla birlikte gönderiyoruz; böylece bir perakendeci ya da belgelendirici sorduğunda dosya hazır olur."
+          },
+          {
+            "h": "ISPM 15 ve temiz palet",
+            "p": "Ahşap ambalaj ISPM 15 damgası taşımalıdır; toprak veya kabuk bulunursa DAFF fumigasyon bedeli çıkarır. Isıl işlem görmüş paletlerle gönderiyoruz ve damganın fotoğrafını çekiyoruz; bir gecikmenin maliyeti, bir yıllık uyumlu paletten fazladır."
+          },
+          {
+            "h": "Sydney'e yirmi gün ve en ucuz hattımız",
+            "p": "Sydney, Melbourne veya Brisbane'e 16–20 gün planlayın. Sınırda GST %10'dur, 9405 altındaki vergi genelde sıfırdır ve düşük navlun, karışık bir ilk siparişi — modüller, sürücüler, kablo — üç ayrı sevkiyattan daha ucuza getirir."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Avustralya'da LED modüller için RCM gerekir mi?",
+            "a": "Monte edilmiş armatür için evet: RCM artı AS/NZS 60598 kanıtı. Modül ve sürücü bu beyanın içindedir, bu yüzden sürücünün AS/NZS 61347 raporunu da isteyin."
+          },
+          {
+            "q": "Paletlerim rıhtımda reddedilir mi?",
+            "a": "Yalnızca ahşapta ISPM 15 damgası yoksa veya kabuk-toprak taşıyorsa. Isıl işlem görmüş paletleri damgası fotoğraflanmış olarak gönderiyoruz; DAFF'in ilk baktığı şey budur."
+          },
+          {
+            "q": "Hangi vergi ve gümrük uygulanır?",
+            "a": "Sınırda %10 GST, mükellefseniz geri alınabilir. 9405 satırlarının çoğu Avustralya Tarifesi altında vergisiz girer, ama indirimli kalemi müşavirinizle teyit edin."
+          },
+          {
+            "q": "Avustralya neden Avrupa'dan hızlı?",
+            "a": "Shenzhen ve Ningbo'dan Sydney ile Melbourne'a doğrudan seferler 16–20 gün sürer ve aktarma sayısı azdır. Avrupa'ya bir aktarma ve daha uzun bir ayak eklenir; fazladan iki hafta buradan gelir."
+          }
+        ]
       }
     }
   },
@@ -2570,7 +2726,8 @@
       "vi": "Các Tiểu vương quốc Ả Rập Thống nhất",
       "id": "Uni Emirat Arab",
       "zh-TW": "阿聯酋",
-      "hi": "संयुक्त अरब अमीरात"
+      "hi": "संयुक्त अरब अमीरात",
+      "tr": "Birleşik Arap Emirlikleri"
     },
     "currency": "AED",
     "mains": "230 V · 50 Hz · G type",
@@ -3186,6 +3343,44 @@
             "a": "कार्टन और रेटिंग लेबल पर अरबी और अंग्रेज़ी, साथ में मॉडल, वोल्टेज और IP क्लास। सिर्फ़ अरबी या सिर्फ़ अंग्रेज़ी वाले कार्टन दो-भाषी वालों से ज़्यादा बार इंस्पेक्शन में रुकते हैं।"
           }
         ]
+      },
+      "tr": {
+        "title": "BAE Tabela İşleri için LED Modüller — ECAS, 230 V, 18–22 Gün",
+        "desc": "BAE için tabela modülleri: ECAS/EQM uygunluğu, G-mark, 230 V 50 Hz, Cebel Ali'ye 18–22 gün, %5 gümrük ve %5 KDV, artı ışıklı kutunun dikilmeden önce ihtiyaç duyduğu belediye onayı.",
+        "h1": "BAE tabela müteahhitleri için enjeksiyon LED modüller ve ışıklı kutu barları",
+        "lead": "Emirliklerde sorun genelde modül değil, dosyadır. Bir ışıklı kutu gümrükten geçmek için uygunluk belgesi, monte edilmek için belediye izni ister ve ikisi aynı belge değildir.",
+        "sections": [
+          {
+            "h": "Önce ECAS, sonra belediye",
+            "p": "ECAS veya EQM ürünü kapsar; belediye izni montajı kapsar ve her emirlik kendi sürecini yürütür. Teklif vermeden önce müşterinize tabelanın hangi emirliğe gireceğini sorun — Dubai ile Abu Dabi birbirinin evrakını kabul etmez."
+          },
+          {
+            "h": "230 V, 50 Hz ve G tipi fiş",
+            "p": "Şebeke 230 V 50 Hz ve G tipi fişlidir; yani BK ile aynı sürücü, farklı kablo seti. Dış mekân kutuları yazın 50 °C ortamda çalışır: sürücüyü %20 derate edin ya da 60 °C anma değerli bir ürün tanımlayın; yoksa ilk yaz onu bulur."
+          },
+          {
+            "h": "Cebel Ali'ye yirmi gün ve iki kez %5",
+            "p": "Cebel Ali veya Halife'ye 18–22 gün planlayın. Körfez tarifesi altında gümrük %5, KDV bir %5 daha; kolideki Arapça etiket, İngilizce olandan daha sık kontrol edilir."
+          }
+        ],
+        "faq": [
+          {
+            "q": "BAE'de LED modüller için ECAS gerekir mi?",
+            "a": "Düzenlenmiş aydınlatma kapsamındaki ürünler ECAS veya EQM uygunluğu, Körfez için G-mark ister. Sertifika numarasını isteyin ve yalnızca aileyi değil tam modeli kapsadığını kontrol edin."
+          },
+          {
+            "q": "Tek belediye onayı bütün emirlikleri kapsar mı?",
+            "a": "Hayır. Her emirlik kendi tabela iznini verir; Dubai'de onaylanan bir kutu Abu Dabi veya Sharjah'ta yine dosya ister."
+          },
+          {
+            "q": "50 °C yazlarla nasıl baş ederim?",
+            "a": "Sürücüyü %20 derate edin veya 60 °C ortama anma değerli olanı tanımlayın ve sürücüyü kutunun en sıcak yerinden uzak tutun. Yaz arızalarının çoğu LED değil, sürücü termiktir."
+          },
+          {
+            "q": "Hangi etiketler zorunlu?",
+            "a": "Koli ve anma etiketinde Arapça ve İngilizce; model, gerilim ve IP sınıfıyla birlikte. Yalnızca Arapça veya yalnızca İngilizce koliler, iki dilli olanlardan daha sık denetimde bekletilir."
+          }
+        ]
       }
     }
   },
@@ -3208,7 +3403,8 @@
       "vi": "Đức",
       "id": "Jerman",
       "zh-TW": "德國",
-      "hi": "जर्मनी"
+      "hi": "जर्मनी",
+      "tr": "Almanya"
     },
     "currency": "EUR",
     "mains": "230 V · 50 Hz · Schuko",
@@ -3824,6 +4020,44 @@
             "a": "अंतिम उपयोगकर्ता के लिए निर्देश और सुरक्षा नोट्स जर्मन में होने चाहिए, और कार्टन पर इम्पोर्टर का नाम-पता तथा WEEE प्रतीक होना चाहिए। अनुरोध पर हम दोनों छापते हैं।"
           }
         ]
+      },
+      "tr": {
+        "title": "Alman Tabela Üreticileri için LED Modüller — CE, 230 V, 28–32 Gün",
+        "desc": "Almanya için 230 V kutular: CE beyanı, EN 62031 ve EN 61347 test raporları, WEEE ve LUCID ambalaj kaydı, TARIC 9405, %19 KDV ve Hamburg ya da Bremerhaven'a 28–32 gün.",
+        "h1": "Alman tabela üreticileri için enjeksiyon LED modüller ve ışıklı kutu barları",
+        "lead": "Alman alıcı önce fiyatı tartışmaz. Konformitätserklärung'ı, EN 61347 raporunu, WEEE numarasını ve LUCID kaydını ister — biri eksikse görüşme orada biter.",
+        "sections": [
+          {
+            "h": "Raporsuz CE bir kâğıt parçasıdır",
+            "p": "Uygunluk beyanını, modül için EN 62031 raporunu ve sürücü için EN 61347 raporunu, hepsi aynı modeli adlandırarak gönderin. Beyanın bir aileyi sayıp faturanın bir varyantı yazması, Alman alıcının dosyayı iade etmesinin en yaygın nedenidir."
+          },
+          {
+            "h": "WEEE, LUCID ve ambalaj yasası",
+            "p": "2022'den beri ithalatçı, ilk koli gelmeden önce Verpackungsgesetz kapsamında LUCID kaydına ve elektrikli ürün için WEEE kaydına ihtiyaç duyar. İkisi de alıcının yükümlülüğüdür, ama numaralar yoksa sevkiyat bekletilir — rezervasyondan önce isteyin."
+          },
+          {
+            "h": "Hamburg'a otuz gün, %19 KDV",
+            "p": "Hamburg veya Bremerhaven'a 28–32 gün, üstüne gümrük çekimi planlayın. TARIC 9405 uygulanır, KDV %19'dur ve geri alınabilir; EORI ile gümrük müşaviri gemi varmadan hazır olmalı, sonrasında değil."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Alman tabela üreticisi bizden hangi belgeleri ister?",
+            "a": "Uygunluk beyanı, EN 62031 modül raporu, EN 61347 sürücü raporu, RoHS beyanı ve faturayla eşleşen model listesi. WEEE ve LUCID numaraları ithalatçıya aittir, ama gerekli sembolleri biz basıyoruz."
+          },
+          {
+            "q": "Almanya'da ENEC zorunlu mu?",
+            "a": "Yasal olarak hayır — yasal şart CE'dir. ENEC, Alman alıcıların bazen tercih ettiği gönüllü bir üçüncü taraf işaretidir; hacim gerektiriyorsa ENEC lisansı kapsamındaki modüller için teklif verebiliriz."
+          },
+          {
+            "q": "İthalat KDV'si ne kadar ve geri alabilir miyim?",
+            "a": "Sınırda %19; Almanya'da KDV mükellefiyseniz ön vergi olarak tamamı geri alınır. TARIC 9405 altındaki gümrük genelde tek haneli düşük oranlardadır ve tam alt başlığa bağlıdır."
+          },
+          {
+            "q": "Kolilerde Almanca metin gerekir mi?",
+            "a": "Kullanım talimatları ve güvenlik notları son kullanıcı için Almanca olmalı; kolide ithalatçının adı, adresi ve WEEE sembolü bulunmalı. İkisini de talep üzerine basıyoruz."
+          }
+        ]
       }
     }
   },
@@ -3846,7 +4080,8 @@
       "vi": "Ả Rập Xê Út",
       "id": "Arab Saudi",
       "zh-TW": "沙烏地阿拉伯",
-      "hi": "सऊदी अरब"
+      "hi": "सऊदी अरब",
+      "tr": "Suudi Arabistan"
     },
     "currency": "SAR",
     "mains": "230 V · 60 Hz · type G",
@@ -4462,6 +4697,44 @@
             "a": "लंबी डंडी सर्टिफ़िकेट रजिस्ट्रेशन है, प्रोडक्शन नहीं। रन से पहले PCoC के लिए दो से तीन हफ़्ते रखें, फिर समुद्र में 18 से 22 दिन। दोहराए ऑर्डर में पहला कदम छूट जाता है।"
           }
         ]
+      },
+      "tr": {
+        "title": "Suudi Tabela İşleri için LED Modüller — SABER, 230 V, 18–22 Gün",
+        "desc": "SABER ürün ve sevkiyat sertifikaları, 230 V 60 Hz, 50 °C ortam, Arapça etiketleme ve Cidde ya da Dammam'a 18–22 gün. Konteyner çıkmadan önce gümrük dosyasının neye ihtiyacı var.",
+        "h1": "Suudi tabela müteahhitleri için enjeksiyon LED modüller",
+        "lead": "Suudi Arabistan zor bir pazar değil; geç kalınan zor bir pazar. Sertifikaya üretimden sonra değil önce başvurulur ve etiket, koli kapanmadan önce Arapça olur.",
+        "sections": [
+          {
+            "h": "SABER iki sertifikadır, bir değil",
+            "p": "Ürün sertifikası (PCoC) ürün ve ithalatçı başına kaydedilir ve sevkiyat sertifikası (SCoC) düzenlenebilmesi için önce var olmalıdır. SCoC'si olmayan mal gümrükten geçmez. PCoC ithalatçıyı adlandırdığı için distribütör değişikliği yeniden kayıt demektir — bunu ilk sipariş sırasında değil, öncesinde planlayın."
+          },
+          {
+            "h": "60 Hz, 50 °C ve bunun modüle etkisi",
+            "p": "Şebeke frekansı DC modüle ulaşmaz; yani 50 Hz için tasarlanmış bir ürün 60 Hz'de çalışır. Ortam sıcaklığı ulaşır: temmuzda Riyad cephesi kutunun içinde 50 °C'nin belirgin üzerindedir ve ışık akısı ile ömür, gövde sıcaklığıyla birlikte düşer. Fotopik akı yerine derating eğrisini isteyin."
+          },
+          {
+            "h": "Arapça etiketleme ve yerel izin",
+            "p": "Koli ve etiket, İngilizcenin yanında Arapça taşır — ürün adı, model, gerilim, vat, ithalatçı. Tabela iznini belediye ya da sahanın sahibi kurum verir ve SABER'den ayrı bir dosyadır. Cidde veya Dammam'a 18–22 gün, sonra Riyad'a iç taşıma bütçeleyin."
+          }
+        ],
+        "faq": [
+          {
+            "q": "LED modüller için SABER gerekir mi?",
+            "a": "Tabela aydınlatması ve sürücüleri SASO'nun düzenlediği elektrikli ürün kapsamına girer; yani evet: ürün için PCoC, sevkiyat başına SCoC. Tam kapsamı Suudi ithalatçınızla teyit edin, çünkü platform teknik düzenlemeyi ürün ailesine göre atar."
+          },
+          {
+            "q": "60 Hz modülü ya da sürücüyü değiştirir mi?",
+            "a": "Modül 12 veya 24 V DC çalışır, frekans onun için önemsizdir. Şebekeyi gören sürücüdür; 50/60 Hz işaretli geniş girişli sabit gerilim beslemesi istediğiniz şeydir ve SABER dosyası bu işareti göstermelidir."
+          },
+          {
+            "q": "Koli İngilizce kalabilir mi?",
+            "a": "Hayır. Tüketiciye giden elektrikli ürünlerde Arapça-İngilizce iki dillilik çalışma standardıdır ve ithalatçının adı yer almalıdır. İthalatçı belli olduktan sonra koliyi sizin artwork'ünüze basıyoruz."
+          },
+          {
+            "q": "İlk sipariş ne kadar sürer?",
+            "a": "Uzun olan üretim değil, sertifika kaydıdır. Üretimden önce PCoC için iki–üç hafta, sonra denizde 18–22 gün ayırın. Tekrar siparişlerde ilk adım atlanır."
+          }
+        ]
       }
     }
   },
@@ -4484,7 +4757,8 @@
       "vi": "Mexico",
       "id": "Meksiko",
       "zh-TW": "墨西哥",
-      "hi": "मैक्सिको"
+      "hi": "मैक्सिको",
+      "tr": "Meksika"
     },
     "currency": "MXN",
     "mains": "127 V · 60 Hz · type A / B",
@@ -5098,6 +5372,44 @@
           {
             "q": "DDP संभव है?",
             "a": "सिर्फ़ मैक्सिकन कस्टम ब्रोकर के ज़रिए, और आयात पर IVA फिर भी लगता है। ज़्यादातर पहले ऑर्डर FOB शेनझेन पर इम्पोर्टर के ब्रोकर के साथ जाते हैं; बंदरगाह तय होने पर हम दोनों कोट करते हैं।"
+          }
+        ]
+      },
+      "tr": {
+        "title": "Meksika Tabela İşleri için LED Modüller — NOM, 127 V, 22–26 Gün",
+        "desc": "NOM-003-SCFI güvenliği, NOM-024-SCFI İspanyolca etiketleme, 127 V 60 Hz, sertifikayı elinde tutan bir Meksikalı ithalatçı ve Manzanillo ya da Veracruz'a 22–26 gün.",
+        "h1": "Meksikalı tabela atölyeleri için enjeksiyon LED modüller",
+        "lead": "Meksika kısa deniz ayağı ve çok uzun faturası olan bir evrak pazarıdır. Sertifika ithalatçının elindedir; yani ithalatçı şartnamenin bir parçasıdır.",
+        "sections": [
+          {
+            "h": "NOM bize değil, ithalatçıya aittir",
+            "p": "Elektrikli ürün için NOM sertifikası, Meksika'da yerleşik bir tüzel kişiye, onaylı bir laboratuvarın testiyle düzenlenir. Yani fabrika değil, ithalatçınız elinde tutar ve etiket onların adını ve RFC'sini taşımalıdır. İthalatçı değişirse sertifika yeniden devredilir — bunu anlaşmaya, sonradan değil, baştan koyun."
+          },
+          {
+            "h": "127 V, 60 Hz ve sıcak kutuda uzun hatlar",
+            "p": "Meksika tek fazı 127 V'tur; 120 V sürücü tolerans içinde çalışır, ama etiketi kontrol edin. Arıza daha çok gerilim değil, uzun bir yüzde ısı ve gerilim düşümüdür: 24 V'ta 20 m'lik düşüm, 12 V'takının dörtte biridir; uzun kutuların 24 V ile tanımlanmasının nedeni budur."
+          },
+          {
+            "h": "İspanyolca etiket ve kısa deniz ayağı",
+            "p": "NOM-024 ticari bilgisi İspanyolca olmalı: ithalatçı, RFC, model, gerilim, vat, talimatlar, garanti. Manzanillo veya Veracruz, Shenzhen'den 22–26 gün, sonra kamyonla iç taşıma. Gümrük satırı HS 9405, T-MEC muamelesi ve CIF değer üzerinden %16 IVA."
+          }
+        ],
+        "faq": [
+          {
+            "q": "NOM sertifikasına kim başvurur?",
+            "a": "Meksikalı tüzel kişi olarak ithalatçı, onaylı bir test laboratuvarı üzerinden. Biz numuneleri, teknik dosyayı, şemaları ve sürücü sertifikalarını veririz; NOM'u ithalatçı imzalar ve elinde tutar."
+          },
+          {
+            "q": "12/24 V modüller 127 V'u önemser mi?",
+            "a": "Modül önemsemez, sürücü önemser. 100–240 V işaretli geniş girişli sabit gerilim beslemesi tanımlayın ve etiketteki işaretin NOM dosyasıyla eşleştiğini kontrol edin."
+          },
+          {
+            "q": "İspanyolca etikette ne olmalı?",
+            "a": "İthalatçı adı ve RFC, menşe ülke, model, elektriksel anma değerleri, ay ve yıl, İspanyolca talimatlar ve garanti. Yalnızca İngilizce basılmış etiket sınırda ya da perakendeci rafında takılır."
+          },
+          {
+            "q": "DDP mümkün mü?",
+            "a": "Yalnızca Meksikalı bir gümrük müşaviri üzerinden ve IVA ithalatta yine ödenir. İlk siparişlerin çoğu ithalatçının müşaviriyle FOB Shenzhen gider; liman belli olduğunda ikisini de teklif ediyoruz."
           }
         ]
       }

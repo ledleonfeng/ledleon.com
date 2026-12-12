@@ -1,0 +1,102 @@
+{
+ "colour-consistency": {
+  "title": "Tek yüz, tek bölme — renk tutarlılığı gerçekte nasıl tutulur",
+  "standfirst": "İki modül de \"3000 K\" olabilir ve aynı akrilik üzerinde iki ayrı beyaz gibi okunabilir. Etiketteki sayı nominal bir merkezdir; yüzü belirleyen bölmedir ve bölme bir nokta değil, bir alandır.",
+  "sections": [
+   {
+    "h": "Bölme, renk haritasında bir kutudur ve kutuların köşeleri vardır",
+    "p": "Beyaz LED'ler kromatisite koordinatlarına göre bölmelere ayrılır: CIE haritasında birkaç adım genişliğinde, genişliğinden biraz daha yüksek bir dörtgen. Aynı bölmedeki iki modül o kutunun karşı köşelerinde oturabilir ve yine 3000 K olarak adlandırılır — biri biraz daha yeşil, biri biraz daha pembe. Akı ve ileri gerilim de aynı şekilde bölmelenir; bu yüzden bir makara renk olarak eşleşip yine de parlaklık yayılımı gösterebilir. Etiket bölme ailesini yazar; köşeyi yalnızca bölme kodu yazar."
+   },
+   {
+    "h": "Renk tonu kayması, renk sıcaklığından daha görünürdür",
+    "p": "İki paneli karşılaştırması istenen bir alıcı 200 K farkı affeder ve hemen yeşil bir lekeyi gösterir. Göz, siyah cisim eğrisinden uzaklığa — yeşil-pembe eksenine — eğri boyunca konumdan çok daha duyarlıdır. Bu yüzden iki makara da 4000 K ölçebilir ve yine yan yana kaldığında başarısız olur. Büyük beyaz bir yüzde, özellikle renk kaymasının en büyük olduğu düşük kısma seviyelerinde, farklı duv bölgelerinden komşu modüller ışık gibi değil leke gibi okunur. Sadece CCT'yi değil duv toleransını da isteyin."
+   },
+   {
+    "h": "Yüzü düzgün tutmak için ne yapıyoruz",
+    "p": "Bir yüz tek bölme alır, sipariş izin verdiğinde tek lot alır ve koli listesine \"3000 K\" yerine bölme kodunu yazarız. İş tek lot için fazla büyükse ölçüp ayırırız: modüller panele gitmeden önce ölçülen kromatisiteye göre gruplanır ve gruplar tek bir harfin içinde karıştırılmak yerine ayrı harflere ya da ayrı yüzlere ayrılır. Akrilik de rengin parçasıdır: hafif tonlu bir difüzör bütün yüzü kaydırır, bu yüzden maket beyaz bir numune değil gerçek levhayı kullanır."
+   },
+   {
+    "h": "Satın alma siparişine ne yazmalı",
+    "p": "Bölme kodunu, duv toleransını, CCT'yi ve CRI'yi yazın ve tek cümle ekleyin: bir yüzün bütün modülleri tek lottan. Kromatisite aralığını yazılı isteyin, \"sıcak beyaz\" değil. İş, birlikte görülecek birkaç yüzlü bir cepheyse bunu teklif aşamasında söyleyin — malzemenin nasıl çekileceğini değiştirir ve yeniden çekim yapmaktan çok daha ucuzdur. Aynı lottan birkaç yedek modül de saklayın: gelecek yılın üretiminden bir yedek, kimin modülü olursa olsun eşleşmez."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "sınırlı bir renk bölgesi, tek bir nokta değil; köşeyi kod tanımlar"
+   },
+   {
+    "text": "siyah cisim eğrisi boyunca konum — etiket değeri"
+   },
+   {
+    "text": "eğriden uzaklık, gözün önce yakaladığı yeşil-pembe ekseni"
+   },
+   {
+    "text": "tek yüz, tek lot; yedekler aynı lottan gelmeli"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bir yüzde iki parti karıştırabilir miyim?",
+    "a": "Yüz tek bir yüzey olarak görülecekse hayır. Farklı lotlar, ikisi de 3000 K etiketli olsa bile pratikte farklı bölmelerdir. Onları harfe ya da yüze göre ayırın veya monte etmeden önce ölçüp sınıflandırın."
+   },
+   {
+    "q": "Yüksek CRI bunu düzeltir mi?",
+    "a": "Hayır. CRI bir ışığın diğer renkleri nasıl gösterdiğini anlatır, kendi beyazının nerede durduğunu değil. 90 CRI bir modül eğriden çok uzakta olabilir ve yine 90 CRI'dır. İki sayı farklı soruları yanıtlar ve ikisi de şartnamede yer almalıdır."
+   },
+   {
+    "q": "3000 K her tedarikçide aynı mıdır?",
+    "a": "Hayır. 3000 K nominal bir noktadır; çevresindeki bölme ve o bölme içinde izin verilen duv toleransı ticari tercihlerdir. İki tedarikçi de doğru olabilir ve yine birbiriyle eşleşmeyebilir. Numuneleri yan yana, gerçek akrilik üzerinde karşılaştırın."
+   }
+  ]
+ },
+ "l70-and-warranty": {
+  "title": "L70 bir projeksiyondur, garanti bir sözdür — ve aynı sayı değildirler",
+  "standfirst": "Veri sayfasındaki \"L70 50.000 sa\" altı yıl süren bir test değildir ve beş yıllık garanti, beşinci yılda yüzün hâlâ parlak olacağını vaat etmez. İki sayıyı ayrı okuyun ve birincisinin hangi gövde sıcaklığında iddia edildiğini sorun.",
+  "sections": [
+   {
+    "h": "L70 neyi ölçer, neyi ölçmez",
+    "p": "L70, bir modülün başlangıç ışık çıkışının %70'ine düştüğünün öngörüldüğü noktadır. Bozulmayı anlatır, arızayı değil: L70'teki bir modül hâlâ çalışır, sadece çizimin varsaydığından daha sönüktür. Bu bir tabelada önemlidir, çünkü bütün yüz birlikte yaşlanır ve düzgün kalır — kayıp parlaklıktadır, düzgünlükte değil. Ömür iddiaları ayrıca bir gövde sıcaklığı varsayar; aynı modül daha sıcak çalıştırılırsa aynı değere ulaşmaz. L70, bir yüzün ne zaman yorgun görüneceğini söyler; bir şeyin ne zaman bozulacağını değil."
+   },
+   {
+    "h": "50.000 saat nereden geliyor",
+    "p": "Kimse veri sayfası basmadan önce altı yıllık bir test çalıştırmaz. Olağan yol LM-80'dir: bir numune lotu belirli saat boyunca birkaç gövde sıcaklığında yaşlandırılır ve akı aralıklarla ölçülür. Sonra TM-21 ölçülen eğriyi uydurup ekstrapole eder — ve yöntem, ne kadar uzağa ekstrapole edilebileceğini sınırlar; 6.000 saatlik bir veri setinin yüz bin değil, on binler mertebesinde bir iddiayı desteklemesinin nedeni budur. Yani sayı bir model çıktısıdır. Ancak numuneler, sıcaklıklar ve üretim modülünün test edilene uyması kadar iyidir."
+   },
+   {
+    "h": "Garanti arızayı kapsar, sönmeyi değil",
+    "p": "Garanti koşulları, parmakla gösterebileceğiniz arızalar üzerine yazılır: çalışmayı durduran bir modül, lensin içine giren su, ölen bir sürücü, eşleşmeyen bir parti. Parlaklığın kademeli kaybı normalde kapsam dışıdır, çünkü bu bir kusur değil tasarım özelliğidir — aksi hâlde her olgun kurulum bir talep olurdu. İki garantiyi karşılaştırmadan önce istisnaları okuyun: işçilik ve navlunun kapsanıp kapsanmadığı, yıl sayısından daha önemlidir. Modülde beş yıl, sürücüde iki yıl garantili dürüst bir ayrımdır; yalnızca parçayı, sizin navlununuzla değiştiren beş yıllık bir garanti kulağa geldiğinden daha az değerlidir."
+   },
+   {
+    "h": "Ömrü gerçekten kısaltan iki şey",
+    "p": "Isı ve akım. Lümen korunumu jonksiyon sıcaklığıyla, jonksiyon sıcaklığı da modülü sürdüğünüz akım artı içinde durduğu havayla belirlenir; sektördeki pratik kural, kabaca her 10 °C soğuğun belirli bir bozulmaya kadar olan süreyi ikiye katladığıdır — bir yaklaşıklık, bir şartname değil. İçinde sürücü olan kapalı bir kutu, aynı parçaların açık havadakinden daha sıcak çalışır; güneş alan bir cephede havalandırmasız bir kutu daha da sıcak. O yüzden pratik hamle gösterişsizdir: sürücüyü anma yükünün altında tutun, kutuya nefes alacak bir yol verin ve iş mutlaka kapalı olacaksa sürücüyü kutunun dışına alın."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "başlangıç akısının %70'i — bir bozulma eşiği, arıza noktası değil"
+   },
+   {
+    "text": "ölçülen kısım: tanımlı gövde sıcaklıklarında saat"
+   },
+   {
+    "text": "ekstrapolasyon yöntemi, ne kadar uzağa gidebileceğinin sınırıyla"
+   },
+   {
+    "text": "iddianın yapıldığı gövde sıcaklığı — her zaman isteyin"
+   }
+  ],
+  "faq": [
+   {
+    "q": "50.000 sa, 50.000 saatte ölür demek mi?",
+    "a": "Hayır. Modülün ilk günkü çıkışının %70'inde olacağının öngörüldüğü anlamına gelir. 50.000 saatte tabelayı hâlâ aydınlatıyordur, çizimin varsaydığı parlaklığın yaklaşık üçte ikisinde. Kurulumu daha sönük bir yüzün kabul edilebilir olacağı şekilde planlayın ya da bir değişim planlayın."
+   },
+   {
+    "q": "Beş yıllık garanti L70 ile aynı şey mi?",
+    "a": "Hayır ve farklı ölçülürler. Garanti süre içindeki arızayı kapsar; L70 on binlerce saatlik öngörülen bozulmayı anlatır. Bir modül garantisi içindeyken ilk parlaklığının çok altında olabilir; garantisi bitmiş bir modül hâlâ %80'de çalışıyor olabilir."
+   },
+   {
+    "q": "Sıcak bir kutu bana neye mal olur?",
+    "a": "Projeksiyonda çok şeye: her 10 °C ek gövde sıcaklığı, aynı bozulmaya kadar olan süreyi kabaca yarıya indirir. Pratikte en ucuz çözüm sürücüyü kapalı hacmin dışında tutmak ve bir havalandırma yolu bırakmaktır; bu genelde yüz başına bir fazla modülden daha ucuza gelir."
+   }
+  ]
+ }
+}

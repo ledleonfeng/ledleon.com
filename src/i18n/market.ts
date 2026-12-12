@@ -422,6 +422,32 @@ for (const key of Object.keys(HI_DICT)) DICT[key].hi = HI_DICT[key];
 withTW(TH_DICT);
 for (const key of Object.keys(TH_DICT)) DICT[key].th = TH_DICT[key];
 
+const TR_DICT: Record<string, string> = {
+  'mk.crumb': 'Pazarlar',
+  'mk.eyebrow': 'Pazar',
+  'mk.cta': 'Teklif isteyin',
+  'mk.factsEyebrow': 'Yerel koşullar',
+  'mk.buyEyebrow': 'Burada satın alma nasıl işler',
+  'mk.faqEyebrow': 'Alıcı soruları',
+  'mk.faqTitle': 'Bu pazardaki alıcılar gerçekte ne sorar',
+  'mk.otherTitle': 'Diğer pazarlar',
+  'mk.allMarkets': 'Tüm pazarlar',
+  'mk.indexTitle': 'Sevkiyat yaptığımız pazarlar',
+  'mk.indexLead': 'Sekiz pazar, sekiz kural seti. Her sayfa orada bir tabela siparişini gerçekten belirleyeni taşır: şebeke gerilimi ve fiş tipi, denetçinin isteyeceği sertifika, ithalat kodu ve gerçekçi kapıdan kapıya süre.',
+  'mk.indexDesc': 'Pazara göre LED modül tedariki: şebeke gerilimi ve fiş, denetçinin istediği sertifika, ithalat kodu, gümrük ve gerçekçi transit — ABD, BK, Kanada, Avustralya, BAE, Almanya, Suudi Arabistan ve Meksika.',
+  'mk.indexSeo': 'İhracat pazarları: şebeke, sertifika, gümrük ve transit',
+  'mk.view': 'Pazar sayfasını aç',
+  'mk.days': 'limana gün',
+  'mk.factCurrency': 'Para birimi',
+  'mk.factVoltage': 'Şebeke / fiş',
+  'mk.factCerts': 'İstenen sertifika',
+  'mk.factTransit': 'Deniz transit süresi',
+  'mk.factPorts': 'Ana limanlar',
+  'mk.factDuty': 'İthalat kodu',
+  'mk.note': 'Gerilim, gümrük ve transit göstergeseldir; tarife takvimine ve sefere göre değişir — müşteriye teklif vermeden önce müşavirinizle teyit edin.',
+};
+for (const key of Object.keys(TR_DICT)) DICT[key].tr = TR_DICT[key];
+
 export function mk(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

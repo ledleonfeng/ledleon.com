@@ -456,3 +456,36 @@ const HI_SERIES: Record<string, string> = {
     'उपयोग, बाज़ार और मात्रा बताएं। एक कार्यदिवस में दो-तीन मॉडल, MOQ और लैंडेड कॉस्ट का अनुमान भेज देंगे।',
 };
 seriesUi.hi = { ...(seriesUi.hi ?? {}), ...HI_SERIES };
+
+/* Turkish wave — flat overlay, same convention. */
+const TR_SERIES: Record<string, string> = {
+  'crumbs.home': 'Ana sayfa',
+  'crumbs.products': 'Ürünler',
+  'series.eyebrow': 'Ürün serisi',
+  'series.introCta': 'Teklif isteyin',
+  'series.overviewEyebrow': 'Genel bakış',
+  'series.overviewTitle': 'Bu aralık ne için',
+  'series.hlEyebrow': 'Mühendislik',
+  'series.hlTitle': 'Sonucu ne belirler',
+  'series.specEyebrow': 'Teknik aralık',
+  'series.specTitle': 'Seri genelinde değerler',
+  'series.specNote':
+    'Değerler seriyi bir bütün olarak anlatır. Her modelin kendi veri sayfası vardır — tanımladığınız modelin sayfasını isteyin.',
+  'series.appEyebrow': 'Uygulamalar',
+  'series.appTitle': 'Nerede tanımlanır',
+  'series.faqEyebrow': 'Alıcı soruları',
+  'series.faqTitle': 'Siparişi belirleyen üç soru',
+  'series.nextEyebrow': 'Katalogda ayrıca',
+  'series.nextTitle': 'Diğer seriler',
+  'series.allProducts': '← Tüm ürün serileri',
+  'spec.power': 'Güç',
+  'spec.voltage': 'Gerilim',
+  'spec.efficacy': 'Verim / tip',
+  'spec.beam': 'Hüzme',
+  'spec.ip': 'Koruma sınıfı',
+  'spec.cct': 'Renk sıcaklığı',
+  'series.ctaTitle': 'Çizimi gönderin, model listesi alın',
+  'series.ctaLead':
+    'Uygulamayı, pazarı ve miktarı söyleyin. Bir iş günü içinde iki üç model, MOQ ve teslim maliyeti tahminiyle dönüyoruz.',
+};
+seriesUi.tr = { ...(seriesUi.tr ?? {}), ...TR_SERIES };

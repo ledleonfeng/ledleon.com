@@ -559,6 +559,65 @@ RAW_CERT_FAQ[0].a.hi = 'हाँ। जिस मॉडल कोड पर व
 RAW_CERT_FAQ[1].q.hi = 'क्या CE घोषणा UL को कवर करती है?';
 RAW_CERT_FAQ[1].a.hi = 'नहीं। हर बाज़ार की अपनी व्यवस्था है: CE घोषणा UL 8750 के बारे में कुछ नहीं कहती, और UL फ़ाइल EN 62031 के बारे में कुछ नहीं। जो इसका जवाब «हाँ» दे, वह बता रहा है कि उसके पास कौन-सा दस्तावेज़ नहीं है।';
 
+/* Turkish wave — same convention as the other overlays. */
+const TR_DICT: Record<string, string> = {
+  'buy.crumb': 'Nasıl satın alınır',
+  'buy.title': 'LED modül nasıl alınır: önce geometri, bir günde teklif',
+  'buy.desc': 'Kesit çiziminden paketlenmiş koliye dört adım: geometri, model ve adet, numune, sonra foto raporlu üretim. Sertifika ve transit pazara göre.',
+  'buy.h1': 'Kesit çizimini gönderin, model ve adet alın',
+  'buy.lead': 'İlk e-postaların çoğu derinlik vermeden fiyat sorar ve cevap tahmin olmak zorunda kalır. Aşağıdaki dört adım, kendi müşterinize verebileceğiniz bir sayıya en kısa yoldur.',
+  'buy.cta': 'Geometriyi gönderin',
+  'cert.crumb': 'Sertifikalar',
+  'cert.title': 'Sertifikalar — elimizde olan ve mallarla birlikte gönderdiğimiz',
+  'cert.desc': 'CE, RoHS, UL 8750, FCC Part 15 ve ISO 9001 — kapsam, düzenleyen kurum ve dosyanın gerçekte neyi kapsadığı. Arkasında belge olmayan hiçbir rozet yayımlanmaz.',
+  'cert.h1': 'Neyin sertifikalı olduğu, kimin verdiği ve hangi modelleri kapsadığı',
+  'cert.lead': 'Sertifika, sizin modelinizi adlandırmıyorsa hiçbir şey ifade etmez. Satın aldığınız tam model kodu için dosyayı isteyin ve rapordaki kodu faturadaki kodla karşılaştırın.',
+  'cert.note': 'Sertifika numaraları ve kapsanan model listesi teklifle birlikte verilir; çünkü numara ancak bir model kodunun yanında anlam taşır. Bu sitede hiçbir şey, arkasında belge olmadan rozet olarak sunulmaz.',
+};
+for (const key of Object.keys(TR_DICT)) DICT[key].tr = TR_DICT[key];
+
+const TR_DICT2: Record<string, string> = {
+  'buy.stepsEyebrow': 'Sipariş akışı',
+  'buy.stepsTitle': 'Çizimden paketlenmiş koliye',
+  'buy.prepEyebrow': 'Bunları hazır edin',
+  'buy.docsEyebrow': 'Mallarla birlikte giden belgeler',
+  'buy.faqEyebrow': 'Yazmadan önce',
+  'buy.faqTitle': 'Her ilk e-postanın içerdiği üç soru',
+  'cert.colStd': 'Standart',
+  'cert.colScope': 'Pazar',
+  'cert.colIssuer': 'Veren kurum',
+  'cert.colUse': 'Nerede istenir',
+  'cert.faqEyebrow': 'Alıcı soruları',
+  'cert.faqTitle': 'Dosyayı belirleyen iki soru',
+};
+for (const key of Object.keys(TR_DICT2)) DICT[key].tr = TR_DICT2[key];
+const TR_STEPS: { t: string; d: string }[] = [
+  { t: 'Geometriyi gönderin', d: 'Kutu mu harf mi, genişlik, yükseklik ve derinlik, bir de yüzey malzemesi. Kesidin fotoğrafı, bir paragraf tariften çok daha fazlasını yanıtlar.' },
+  { t: 'Model, aralık ve adet alın', d: 'Bir iş günü içinde seri, derinliğinizden çıkan aralık, modül adedi, sürücü boyu ve pazarınız için teslim maliyeti tahmini.' },
+  { t: 'Seriden önce bir yüzü yakın', d: 'Maliyet artı navlunla bir koli; böylece aralık ve renk, renk kartelasında değil gerçek akrilik üzerinde değerlendirilir.' },
+  { t: 'Foto raporlu üretim', d: 'Başlangıçta, %70’te ve paketlenmiş hâlde fotoğraf; sonra pazar sayfanızda anlatılan hatta rezervasyon. Deniz transit süresi tek bir global sayı değil, liman başına verilir.' },
+];
+TR_STEPS.forEach((x, i) => { if (RAW_BUY_STEPS[i]) { RAW_BUY_STEPS[i].t.tr = x.t; RAW_BUY_STEPS[i].d.tr = x.d; } });
+RAW_BUY_PREP.tr = ['Uygulama — ışıklı kutu, kanal harf ya da şerit hattı — ve yüzey malzemesi.', 'Pazar; çünkü sertifika ve fiş modeli belirler.', 'Model başına miktar ve tabelanın ayakta olması gereken tarih.'];
+RAW_BUY_DOCS.tr = ['Tam model kodu için güç, akı, hüzme, IP ve L70 içeren veri sayfası.', 'Pazarınızın istediği standartlar için test raporları — CE, UL, RCM, ECAS.', 'Koli başına modül ve string uzunluğunu gösteren çeki listesi.'];
+const TR_SCOPE: Record<string, string> = {'eea': 'Avrupa Ekonomik Alanı', 'usca': 'Amerika Birleşik Devletleri / Kanada', 'us': 'Amerika Birleşik Devletleri', 'qms': 'Her pazar — kalite sistemi'};
+for (const k of Object.keys(TR_SCOPE)) RAW_CERT_SCOPE[k].tr = TR_SCOPE[k];
+const TR_ISSUER: Record<string, string> = {'nb': 'Onaylanmış kuruluş', 'lab': 'Test laboratuvarı', 'ul': 'UL Solutions', 'cb': 'Belgelendirme kuruluşu'};
+for (const k of Object.keys(TR_ISSUER)) RAW_CERT_ISSUER[k].tr = TR_ISSUER[k];
+const TR_USE: Record<string, string> = {'ce': 'Almanya ve her AB alıcısının uygunluk dosyası', 'rohs': 'Her AB ithalat beyanı', 'ul': 'ABD ve Kanada izinleri; Kanada’da cUL gerekir', 'fcc': 'ABD sürücüleri ve kontrol üniteleri', 'iso9001': 'Tedarikçi denetimleri ve ihaleler'};
+for (const k of Object.keys(TR_USE)) RAW_CERT_USE[k].tr = TR_USE[k];
+const TR_BUY_FAQ: { q: string; a: string }[] = [
+  { q: 'Minimum sipariş nedir?', a: 'Numune için bir koli. Üretim miktarları model ve pazar başına fiyatlanır ve sayı, model kodunun yanında teklifte yer alır — bu sayfada değil; çünkü burada okurların yarısı için yanlış olurdu.' },
+  { q: 'Siparişten sevkiyata ne kadar sürer?', a: 'Stok modeller yedi–on günde çıkar; özel CCT, özel marka ya da özel koli üretime on beş–yirmi gün ekler. Deniz transit süresi ülkenizin pazar sayfasındadır.' },
+  { q: 'Kendi forwarder’ımı kullanabilir miyim?', a: 'Evet — varsayılan teklif FOB Shenzhen’dir; tek bir sayı tercih ediyorsanız forwarder üzerinden DDP de mümkün. Rezervasyondan sonra değil, önce söyleyin.' },
+];
+TR_BUY_FAQ.forEach((x, i) => { if (RAW_BUY_FAQ[i]) { RAW_BUY_FAQ[i].q.tr = x.q; RAW_BUY_FAQ[i].a.tr = x.a; } });
+const TR_CERT_FAQ: { q: string; a: string }[] = [
+  { q: 'Sertifikayı sipariş öncesi görebilir miyim?', a: 'Evet. Düşündüğünüz model kodunun dosyasını isteyin ve rapordaki kodun faturadaki kodla eşleştiğini kontrol edin — sormanın bütün amacı bu kontroldür.' },
+  { q: 'CE beyanı UL’yi kapsar mı?', a: 'Hayır. Her pazar kendi düzenini yürütür: CE beyanı UL 8750 hakkında bir şey söylemez, UL dosyası da EN 62031 hakkında. Bu soruya “evet” diyen tedarikçi, hangi belgelere sahip olmadığını söylüyordur.' },
+];
+TR_CERT_FAQ.forEach((x, i) => { if (RAW_CERT_FAQ[i]) { RAW_CERT_FAQ[i].q.tr = x.q; RAW_CERT_FAQ[i].a.tr = x.a; } });
+
 export const BUY_STEPS = cleanDictList(RAW_BUY_STEPS) as { t: Record<Lang, string>; d: Record<Lang, string> }[];
 export const BUY_PREP = cleanDict(RAW_BUY_PREP) as Record<Lang, string[]>;
 export const BUY_DOCS = cleanDict(RAW_BUY_DOCS) as Record<Lang, string[]>;

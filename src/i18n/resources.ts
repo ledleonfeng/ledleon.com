@@ -304,6 +304,24 @@ export const resourcesUi: Record<Lang, Dict> = {
   },
 
 };
+resourcesUi.tr = {
+  'crumbs.home': 'Ana sayfa',
+  'crumbs.resources': 'Teknik sorular',
+  'res.eyebrow': 'Teknik sorular',
+  'res.title': 'Sitedeki bütün alıcı soruları tek yerde',
+  'res.lead': 'Ürün serisi ve uygulama sayfalarından toplanan sorular — fiyat konuşulmadan önce şartnameyi belirleyenler. Her cevap ait olduğu sayfaya geri bağlanır; çizim, veri sayfası ve teklif formu yanındadır.',
+  'res.seriesEyebrow': 'Seriye göre',
+  'res.seriesTitle': 'Ürünle ilgili sorular',
+  'res.seriesLead': 'Güç, derinlik, hüzme ve sızdırmazlık — bir tabela işinin döndüğü dört sayı.',
+  'res.appEyebrow': 'Uygulamaya göre',
+  'res.appTitle': 'Montajla ilgili sorular',
+  'res.appLead': 'Aynı modül ışıklı kutuya, kanal harfe, vitrine ya da cepheye girdiğinde ne değişir.',
+  'res.view': 'Sayfayı aç',
+  'res.ctaTitle': 'Sorunuz burada yok mu?',
+  'res.ctaLead': 'Çizimi, pazarı ve miktarı gönderin. Bir iş günü içinde iki üç model ve teslim maliyeti tahminiyle dönüyoruz.',
+  'res.ctaBtn': 'Soru gönderin',
+  'res.count': 'soru',
+};
 withTW(resourcesUi);
 
 export function rz(lang: Lang, key: string): string {

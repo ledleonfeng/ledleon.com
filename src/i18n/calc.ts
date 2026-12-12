@@ -123,6 +123,30 @@ const ID_CALC: Record<string, string> = {
 withTW(ID_CALC);
 for (const k of Object.keys(ID_CALC)) if (DICT[k]) DICT[k].id = ID_CALC[k];
 
+const TR_DICT: Record<string, string> = {
+  'calc.crumb': 'Araçlar',
+  'calc.title': 'Kaç LED modül gerekir? — aralık ve adet hesaplayıcı',
+  'calc.desc': 'Kutu genişliği, yüksekliği ve derinliğini girin: aralığı, modül adedini, string sayısını, vat cinsinden yükü ve sürücü boyunu alın. 160° optikler için başlangıç noktası, aralık düzenlenebilir.',
+  'calc.h1': 'Aralık, adet ve yük — üç sayıdan',
+  'calc.lead': 'Aşağıdaki aralık kuralı 160° lensler için geçerlidir: milimetre cinsinden aralık, milimetre cinsinden kutu derinliğine eşit başlar. Daha dar optikler daha geniş aralığa izin verir — aralığı değiştirin, adet onu izler.',
+  'calc.w': 'Kutu genişliği (mm)',
+  'calc.h': 'Kutu yüksekliği (mm)',
+  'calc.depth': 'Derinlik (mm)',
+  'calc.watt': 'Modül başına vat',
+  'calc.pitch': 'Aralık (mm)',
+  'calc.results': 'Sonuç',
+  'calc.rPitch': 'Kullanılan aralık',
+  'calc.rModules': 'Modül',
+  'calc.rStrings': '30’luk string',
+  'calc.rWatts': 'Yük',
+  'calc.rPsu': '%80 pay ile sürücü',
+  'calc.note': 'Bir adet hesabı, aydınlatma tasarımı değil. Akrilik üzerindeki lüks difüzöre ve yüzey malzemesine bağlıdır; yüzey müşterinin verdiği lüks değerine ulaşmak zorundaysa geometriyi gönderin, veri sayfasına karşı kontrol edelim.',
+  'calc.cta': 'Bizimle kontrol edin',
+  'calc.faqTitle': 'Hesaplayıcının bilemeyeceği iki şey',
+  'calc.related': 'Kuralın arkasındaki aritmetik: derinlik aralığı belirler',
+};
+for (const key of Object.keys(TR_DICT)) DICT[key].tr = TR_DICT[key];
+
 export function cl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

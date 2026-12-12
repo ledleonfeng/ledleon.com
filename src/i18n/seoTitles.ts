@@ -368,6 +368,28 @@ for (const cat of Object.keys(TH_HUB) as ('applications' | 'tools' | 'products')
   RAW_HUB_SEO[cat].th = TH_HUB[cat];
 }
 
+const TR_SERIES_TAIL: Record<string, string> = {
+  'led-modules': '12/24 V, 160° hüzme, 0,36–4 W',
+  'light-box-bars': 'DC24V, 170° difüz optik',
+  'led-strips': 'COB, RGB ve neon, IP20–IP67',
+  'power-supplies': 'dökümlü ve kutu tipi, 12/24 V',
+  'lenses-accessories': 'hüzme açıları, klips ve conta',
+  'custom-oem': 'kendi CCT, gövde ve etiketiniz',
+};
+for (const k of Object.keys(TR_SERIES_TAIL)) {
+  // @ts-expect-error partial language map
+  RAW_SERIES_TAIL[k].tr = TR_SERIES_TAIL[k];
+}
+
+const TR_HUB = {
+  products: { title: 'LED Tabela Ürünleri: Modüller, Barlar, Şeritler ve Sürücüler', desc: 'Tek fabrikada üretilen altı seri: 12/24 V enjeksiyon LED modüller, ışıklı kutu barları, şerit ve neon, su geçirmez sürücüler, lensler ve özel OEM üretimi.' },
+  applications: { title: 'Işıklı Kutu, Kanal Harf ve Vitrin için LED Modüller', desc: 'Dört uygulama rehberi: ışıklı kutu, kanal harf, perakende tabela ve mimari aydınlatmada hangi modül, hangi aralık ve derinlik — her seçimin arkasındaki rakamlarla.' },
+  tools: { title: 'LED Hesaplayıcılar: Modül Adedi, Gerilim Düşümü, Sürücü, Kablo', desc: 'Dört hesaplayıcı, kayıt yok ve e-posta kapısı yok: bir tabela kaç modül ister, hat boyunca gerilim düşümü, derating ile sürücü boyutlandırma ve %5 sınırını tutan en küçük kablo.' },
+};
+for (const cat of Object.keys(TR_HUB) as ('applications' | 'tools' | 'products')[]) {
+  RAW_HUB_SEO[cat].tr = TR_HUB[cat];
+}
+
 export const SERIES_TAIL: Record<string, Record<Lang, string>> = cleanDictMap(RAW_SERIES_TAIL);
 export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> =
   cleanDictMap(RAW_HUB_SEO) as Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>>;

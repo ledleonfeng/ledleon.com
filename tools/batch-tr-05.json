@@ -1,0 +1,102 @@
+{
+ "cob-vs-smd": {
+  "title": "COB mu SMD mi — kutunuza hangi modül ait",
+  "standfirst": "İki ad, die'ın nasıl monte edildiğini anlatır ve bu tek fark derinliği, düzgünlüğü, onarılabilirliği ve bir nokta öldüğünde ne olacağını belirler.",
+  "sections": [
+   {
+    "h": "İki harf gerçekte neyi anlatır",
+    "p": "SMD, die'ın önce paketlendiği anlamına gelir — kendi fosforu ve kendi lehim pedleri olan bir 2835 ya da 3030 gövde — ve her paket kendi lensini alır. COB, die'ların doğrudan karta bağlandığı, tek sürekli fosfor katmanı ve tek lens ya da difüzörle kaplandığı anlamına gelir. Geri kalan her şey bundan çıkar: SMD modülde paket başına bir optik merkez, COB barda toplamda tek optik merkez vardır."
+   },
+   {
+    "h": "COB'un kazandığı yer: sığ kutu, sık aralık, tek gölge",
+    "p": "30–50 mm'lik bir kutuda 100 mm aralıklı ayrık noktalar ince akriliğin arkasında hâlâ parlak leke olarak görünür ve her nokta harfin dönüşüne kendi gölgesini atar. Aynı vattaki bir COB bar aynı akıyı sürekli bir hat üzerine yayar; yüz, hiçbir SMD yerleşiminin ulaşamayacağı bir aralıkta düzgünleşir ve titreşen bir tabelada çatlayacak daha az lehim kalır. Vazgeçtiğiniz şey erimdir: aynı akı daha geniş bir açıklıktan çıkar, yani derin bir kutu yüzeyde daha az ışık alır."
+   },
+   {
+    "h": "SMD'nin kazandığı yer: derin harfler, dar yarıçap, tek nokta servisi",
+    "p": "Ayrık paket üzerindeki 160° lens akıyı nişan aldığınız yere koyar; 120 mm dönüş derinliği marjinal değil rahat olur. Dar yarıçaplı ve birkaç santim genişliğindeki harfler zaten küçük gövde ister. İki kış sonra bir nokta arızalandığında SMD modül sökülür ve beş dakikada değiştirilir; COB bar bir segment olarak arızalanır ve servisteki bir yüzde segment değiştirmek bütün hattın inmesi demektir. Kendi kurulumlarına servis veren bir tabela atölyesi için kararı veren satır budur."
+   },
+   {
+    "h": "İki veri sayfasının da başa koymadığı sayı: gövde sıcaklığı",
+    "p": "COB aynı vatı daha küçük bir alana sığdırır; aynı sürme akımında jonksiyon daha sıcak çalışır ve fosfor daha hızlı yaşlanır. COB barın metal çekirdekli karta ve gövdeye gerçek bir termal yola ihtiyaç duymasının, dürüst karşılaştırmanın da 25 °C'deki lümen değil ölçülmüş Tc'deki L70 olmasının nedeni budur. İki tedarikçiden de Tc'yi ve o Tc'deki L70 projeksiyonunu isteyin; barı 60 °C'ye ulaşan bir COB, 45 °C'de test edilmiş olandan farklı bir üründür — 75 °C'deki bir SMD modül de öyle."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "paket başına bir optik merkez, tipik 160° lens, değiştirilebilir nokta"
+   },
+   {
+    "text": "tek sürekli yayıcı, 30–50 mm derinlikte düzgün yüz, segment olarak arızalanır"
+   },
+   {
+    "text": "25 °C ortamda değil, kutudaki modül gövdesinde ölçülür"
+   },
+   {
+    "text": "50.000 sa projeksiyonu, yalnızca projelendirildiği Tc'de geçerli"
+   }
+  ],
+  "faq": [
+   {
+    "q": "COB SMD'den daha mı parlak?",
+    "a": "Vat başına değil. Aynı die neslinde ikisi de 90–180 lm/W aralığındadır. COB daha parlak görünür çünkü akı daha büyük ve düzgün aydınlanmış bir alandan çıkar; SMD tek noktada daha parlak görünür çünkü aynı akı küçük bir lensten çıkar. Bir yüzde göz, çıkıştan önce düzgünlüğü okur."
+   },
+   {
+    "q": "Bir kutuda COB bar ile SMD modül karıştırabilir miyim?",
+    "a": "Karıştırabilirsiniz ve büyük bir yüzde bazen doğru cevap budur: geniş düz alan için COB, kenarlarda ve erimin önemli olduğu dar dönüşlerin içinde SMD. Yapamayacağınız şey, rengi kontrol etmeden ikisini aynı sabit gerilim hattında karıştırmaktır: farklı bölmeleme ve farklı fosfor geometrisi tek yüzde iki beyaz olarak okunur."
+   },
+   {
+    "q": "Kutum 60 mm derin — hangisi?",
+    "a": "60 mm'de ikisi de çalışır, yani seçim servise ve yüz ölçüsüne kayar. Küçük harfler ve kendi işine servis veren bir atölye: 50–60 mm aralıkta SMD. Düzgünlüğün müşteri şikâyeti olduğu büyük düz yüz: COB barlar ve bir arızanın bir segmenti götüreceğini kabul ederek. Kesidi gönderin, iki adedi de verelim."
+   }
+  ]
+ },
+ "module-vs-bar": {
+  "title": "Modül mü bar mı — aynı yüzü aydınlatmanın iki yolu",
+  "standfirst": "İkisi de aynı diyotları aynı akriliğin arkasına koyar. Aralarındaki fark optik merkez sayısıdır ve bu, derinliği, köşeleri, kablolamayı ve bir onarımın nasıl geçeceğini belirler.",
+  "sections": [
+   {
+    "h": "Modül bir nokta, bar bir çizgidir",
+    "p": "Modül küçük döküm gövdesinde kendi lensiyle üç ile altı diyot taşır ve aralığın istediği kadar yerleştirilir. Bar, sert bir kart üzerinde yaklaşık bir metre boyunca fabrikanın belirlediği aralıkla yirmi ile kırk yayıcı taşır. Işıkta hiçbir şey farklı değildir; değişen, elinizde kalan kontrol miktarıdır. Modülde her konumu siz seçersiniz; barda hattı ve yüze olan mesafeyi seçersiniz."
+   },
+   {
+    "h": "Fiyattan önce derinlik ve yüzey malzemesi karar verir",
+    "p": "Barın difüz akriliğin arkasında çizgi olarak okunmayı bırakması için 60–80 mm gerekir; altında desen hafifçe tekrarlar. 100–130 mm aralıklı modüller, akrilik en az 80 mm uzakta olana kadar ayrı noktalar olarak okunur. 100 mm dönüşlü ve 3 cm kollu kanal harfler modül alır, çünkü sert bir bar köşe dönemez ya da dar bir gövdeye sığmaz. Düz 2 × 4 m'lik bir yüz bar alır, çünkü kırk modülü bağlamak ve altmış eki su geçirmez tutmak başka bir iştir."
+   },
+   {
+    "h": "Kablolama: otuzluk string'ler, iki uçtan besleme",
+    "p": "Modüller otuzlu string'ler hâlinde zincirlenir, çift uçtan beslemede doksan; çünkü 0,5 mm² bir kablo demetindeki bakır sürücüden önce pes eder. Bar tek sürekli iletkendir: 24 V'ta 1,2 m'lik bir bar boyunca yaklaşık %3 kaybeder, bu yüzden iki bardan uzun hatlar tek uçtan değil iki uçtan beslenir. Modülleri saymadan önce beslemeleri sayın — dört ayrı string'li bir kutu, beslemeye dört hat dönüşü ister ve montajcıların fiyatlamayı unuttuğu kısım budur."
+   },
+   {
+    "h": "Servis: bir nokta ya da bir metre",
+    "p": "Arızalı modül sökülür, klipsi açılır ve stoktan dakikalar içinde değiştirilir. Arızalı bar bütün metresini götürür ve iki yıllık bir barı yeni bir partiyle eşleştirmek stok değil renk problemidir. Alışveriş caddesinde merdivenden servis edilecek bir yüzde modüller yalnızca bu yüzden kazanır. Kimsenin hiç açmayacağı fabrika aydınlatmalı bir tavanda barın daha az eki kazanır. Fiyat/lümenle değil, kimin tırmanmak zorunda olduğuyla seçin."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "3–6 diyot, kendi lensi, tipik 100–130 mm aralık, nokta servisi"
+   },
+   {
+    "text": "metrede 20–40 yayıcı, sabit aralık, yüze 60–80 mm gerekir"
+   },
+   {
+    "text": "zincir başına 30, 0,5 mm²'de çift uçtan beslemede 90"
+   },
+   {
+    "text": "24 V 1,2 m'de yaklaşık %3 kaybeder; iki bardan uzun hatları iki uçtan besleyin"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Metrekare başına hangisi daha ucuz?",
+    "a": "Büyük düz bir yüzde barlar: daha az parça, daha az ek, daha az işçilik. Düzensiz şekillerde ve dar harflerde modüller, çünkü bar ya sığmaz ya kesilir ve kesilen bar uç contasını kaybeder. Malzeme farkı işçilik farkının yanında küçüktür; geometrinin karar vermesinin nedeni budur."
+   },
+   {
+    "q": "Bar kanal harfin içine girebilir mi?",
+    "a": "Yalnızca büyük harflerin uzun düz kollarında ve o zaman bile stok boy değil, ucu sızdırmaz kısa kesilmiş parça olarak. 3 cm'lik bir kol ya da herhangi bir köşe için modüller. Emin değilseniz harf konturunu ve dönüş derinliğini gönderin; tek çizimle netleşir."
+   },
+   {
+    "q": "Barların üzerine difüzör gerekir mi?",
+    "a": "Ayrı bir tane değil — akrilik yüz difüzördür ve 60–80 mm boşluğun önemi tam olarak budur. Kendi opal kapağı olan barlar, kaplamanın görünen yüzey olduğu açık montaj için vardır; metre başına daha pahalıdır ve akının yaklaşık %8'ini kaybeder."
+   }
+  ]
+ }
+}

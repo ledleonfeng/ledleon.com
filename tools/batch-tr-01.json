@@ -1,0 +1,102 @@
+{
+ "ip65-vs-ip67": {
+  "title": "IP65 mi IP67 mi — ikinci rakam gerçekte neyi vaat ediyor",
+  "standfirst": "Alıcılar ikisini, biri diğerinin daha iyi sürümüymüş gibi karşılaştırır. Oysa bunlar iki ayrı testtir ve bir tabelada ilk bozulan parça genelde etiketteki rakam değil, kablo girişidir.",
+  "sections": [
+   {
+    "h": "İlk rakam tozla ilgilidir ve 6 işin sonudur",
+    "p": "IP65 ve IP67'de ilk rakam aynıdır: 6, toz geçirmez. O basamakta 7 ya da 8 yoktur — 6, test sırasında hiç toz girişi olmadığı anlamına gelir ve ölçek burada biter. Yani iki sınıf arasındaki bütün fark ikinci rakamdadır ve o rakam yalnızca suyla ilgilidir."
+   },
+   {
+    "h": "İkinci rakam daha yüksek bir puan değil, başka bir testtir",
+    "p": "IPX5, 3 metreden dakikada 12,5 litre debiyle 6,3 mm nozul demektir; en az 3 dakika. IPX6 nozulu 12,5 mm'ye çıkarır ve debiyi 100 kPa'da dakikada 100 litreye yükseltir. IPX7 artık bir jet testi değildir: gövde 1 metre su altında 30 dakika kalır. IPX8 sürekli daldırmadır ve derinlik ile süre standart tarafından sabitlenmek yerine üreticiyle kararlaştırılır. Dakikada 100 litrede tutan bir conta, otomatik olarak bir metrede yarım saat dayanan conta değildir — basıncın yönü ve süresi farklıdır."
+   },
+   {
+    "h": "Bir tabelada arıza nadiren yüzden başlar",
+    "p": "Laboratuvarda IP67'yi geçen bir modül, kablo girişi düz bir rakor ise ve su kablodan aşağı akıyorsa sahada yine arızalanır. Bu yüzden yalnızca sınıfı değil girişi de tanımlıyoruz: enjeksiyonla dökülen gövde lens ile housing'i tek seferde biçimlendirir, kablo aynı döküm parçadan çıkar ve giriş conta yerine dökümle kapatılır. Bir kanal harfte kauçuk bir grometli IP67 yerine dökümlü girişli IP66'yı tercih ederiz."
+   },
+   {
+    "h": "Seçimi suyun gerçekte nereye düştüğüne göre yapıyoruz",
+    "p": "Korumalı gizli kanallar ve iç mekân detayı: IP65 yeterlidir ve daha ucuzdur. Saçak altındaki genel dış mekân harfler: IP66. Suyun biriktiği ya da yüzey boyunca aktığı konumlar — alçak harfler, denizlikler, kıyı cepheleri: veri sayfasının belirttiği gibi IP67 veya IP68. İzlediğimiz kural, bütün hat için en yüksek rakamı satın almak yerine açık bölümleri çizimde işaretlemek ve sınıfın orada değişmesidir."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "6,3 mm nozul, 12,5 L/dk, 3 m, 3 dk"
+   },
+   {
+    "text": "12,5 mm nozul, 100 L/dk, 100 kPa"
+   },
+   {
+    "text": "1 m daldırma, 30 dk"
+   },
+   {
+    "text": "sürekli daldırma, derinlik ve süre anlaşmayla"
+   }
+  ],
+  "faq": [
+   {
+    "q": "IP65 dış mekânda kullanılabilir mi?",
+    "a": "Evet, korunaklı olduğu yerde: bir kanopi altında, gizli bir kanalın içinde, bir cephenin arkasında. Jetlere karşı sınıflandırılmıştır; arkadan basınçla açılı gelen savrulan yağmura karşı değil. Harf yüzünden hava alıyorsa 66 ya da üzerini tanımlayın."
+   },
+   {
+    "q": "IP67, IP66'nın doğrudan üst sürümü müdür?",
+    "a": "Hayır. IP66 güçlü jet testi, IP67 geçici daldırma testidir; birini geçmek diğerini geçmek anlamına gelmez. Bir ürün ikisini birlikte taşıyabilir ve taşıdığında veri sayfası ikisini de yazmalıdır."
+   },
+   {
+    "q": "En derin olan IP68 mi?",
+    "a": "IPX8, üreticinin beyan ettiği ve test ettiği derinlik ile süredir — standart bir sayı sabitlemez. Şartnameye IP68 yazmadan önce metre ve dakika cinsinden değeri isteyin."
+   }
+  ]
+ },
+ "12v-vs-24v": {
+  "title": "12 V mı 24 V mu — karar aslında nerede verilir",
+  "standfirst": "İki gerilim aynı modülü aynı parlaklıkta yakar. Değişen, beslemedeki akımdır ve dolayısıyla bir hattın son modül sönmeden ne kadar gidebileceğidir.",
+  "sections": [
+   {
+    "h": "Aynı vat, yarı akım",
+    "p": "Güç, gerilim çarpı akımdır; yani gerilimi iki katına çıkarmak aynı vat için akımı yarıya indirir. 100 W'lık bir hat 12 V'ta yaklaşık 8,3 A, 24 V'ta yaklaşık 4,2 A çeker. Işıkta hiçbir şey değişmez — aynı modül, anma gücünde sürüldüğünde her iki gerilimde de aynı akıyı üretir. Değişen, kablonun taşımak ve sürücünün vermek zorunda olduğudur."
+   },
+   {
+    "h": "Sınır sürücü değil, kablo boyunca düşümdür",
+    "p": "Bakırın direnci vardır ve beslemenin her metresi, üzerinden geçen akımla orantılı gerilim kaybeder. 24 V için tasarlanmış bir modül 21 V'ta da yanar, sadece daha sönük yanar; bitmiş bir tabelada en sık şikâyet, hattın uzak ucunun sönük kalmasıdır. Aynı kablo ve aynı toplam vatta 24 V'taki yüzde düşüm, 12 V'takinin kabaca dörtte biridir — uzun bir cephe hattının 24 V'ta tek uçtan beslenebilmesinin, 12 V'ta beslenememesinin nedeni budur. Sürücü klemensinde değil, en uzak modülde hesaplayın ve akım olarak hattın tamamının aşağı yöndeki yükünü kullanın."
+   },
+   {
+    "h": "24 V size neye mal olur",
+    "p": "Sürücüler gerilim başına tanımlanır ve 24 V'luk bir sürücü 12 V'luk string'i çalıştırmaz; yani hâlihazırda 12 V sürücüleri olan bir saha, sürücü de değişmedikçe 12 V'ta kalır. Gerilimler tek beslemede karıştırılamaz da: 12 V hatta bir 24 V modül karanlık kalır, 24 V hatta bir 12 V modül aşırı sürülür. 24 V sürücüler aynı vatı yarı akımla taşıdığı için, tek beslemede yüksek toplam yüke ulaşmanın genelde daha ucuz yoludur — ama besleme yine kuru bir yerde ve anma ortam sıcaklığının içinde durmak zorundadır."
+   },
+   {
+    "h": "Bir işte nasıl karar veriyoruz",
+    "p": "En uzak modülden başlayıp geriye yürüyoruz: hat uzunluğu, toplam vat, izin verilen düşüm, sonra düşümü o sınırın içinde tutan kablo. Kısa hatlar ve mevcut 12 V beslemedeki küçük kutular 12 V'ta kalır. Kabaca on metreden uzun hatlar, tek uçtan beslenen cepheler ve büyük yükü tek beslemeyle toplamak isteyen her iş 24 V'a gider. Hangi gerilimde olursa olsun sürücüyü sınırda değil anma yükünün altında tutuyoruz ve son modüldeki hesaplanmış gerilimi çizime yazıyoruz; böylece kimse onu sahada keşfetmiyor."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "100 W başına yaklaşık 8,3 A"
+   },
+   {
+    "text": "100 W başına yaklaşık 4,2 A"
+   },
+   {
+    "text": "aynı kablo ve vat: 24 V, 12 V'un yüzde düşümünün yaklaşık dörtte birini kaybeder"
+   },
+   {
+    "text": "tek beslemede izin verilmez — 12 V hatta 24 V modül karanlık kalır"
+   }
+  ],
+  "faq": [
+   {
+    "q": "12 V ve 24 V modülleri aynı sürücüye bağlayabilir miyim?",
+    "a": "Hayır. Bir besleme bir gerilimdir. 12 V beslemede 24 V modül karanlık kalır; 24 V beslemede 12 V modül anma gücünün dört katında çalışır ve dayanmaz. İşi iki beslemeye bölün."
+   },
+   {
+    "q": "24 V daha uzun ömürlü müdür?",
+    "a": "Tek başına değil. Ömür jonksiyon sıcaklığından gelir, o da modülün tasarlandığı sürme akımından. 24 V'un kazandırdığı şey hattın ucunda daha az düşümdür — sönük son modül aynı zamanda daha serin olandır, ama kazanç düzgünlüktedir, sürücüye yakın modüllerin daha uzun ömründe değil."
+   },
+   {
+    "q": "24 V modül 12 V'ta çalışır mı?",
+    "a": "Hayır. Anma geriliminin altında modül ya ateşlemez ya da akısının çok küçük bir bölümünde çalışır ve sürücü, ayarlanmadığı bir yükle karşılaşır. Önce gerilimi seçin, sonra modülü."
+   }
+  ]
+ }
+}

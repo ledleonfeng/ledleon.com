@@ -1,0 +1,102 @@
+{
+ "ce-vs-ul": {
+  "title": "CE ve UL — iki dosya, iki soru, birbirinin yerine geçmez",
+  "standfirst": "CE \"bu AB'de satılabilir mi\" sorusunu yanıtlar. UL \"Amerikalı denetçi bunu kabul eder mi\" sorusunu. Farklı standartlar, farklı kanıtlar, imzalayan farklı kişiler.",
+  "sections": [
+   {
+    "h": "Beyan mı sertifika mı — fark, kimin kontrol ettiğinde",
+    "p": "CE bir öz beyandır: üretici uygunluk beyanını yazar, teknik dosyayı tutar ve işareti uygular. Onaylanmış kuruluş yalnızca belirli direktifler için devreye girer — LVD ve EMC kapsamındaki düz bir LED modül için genelde kendi dosyanızın dışından kimse girmez. UL üçüncü taraf belgelendirmedir: ulusal kabul görmüş bir test laboratuvarı modül için UL 8750, besleme için UL 1310'a göre test eder, ürünü listeye alır ve fabrikayı denetleyen bir takip hizmetine bağlar."
+   },
+   {
+    "h": "Her dosyada gerçekte ne var",
+    "p": "CE dosyası antetli kâğıda yazılmış, ürünü, direktifleri ve uyumlaştırılmış standartları adlandıran bir beyandır — bir modül için genelde EN 62031 ve EN 62471 — yetkili biri tarafından imzalanır; yanında test raporları, risk değerlendirmesi, etiket artwork'ü ve talimatlar vardır. UL dosyası bir numaradır: test edilen yapıyı gösteren rapor, listeleme kaydı ve takip prosedürü. Bir alıcı UL numarasını UL'nin kamuya açık dizininde on saniyede doğrulayabilir; CE beyanı için eşdeğer bir kamu sicili yoktur, bilinmeyen bir kurumdan gelen CE \"sertifikası\"nın kâğıt kadar değerli olmasının nedeni budur."
+   },
+   {
+    "h": "Biri neden diğerini hiç kapsamaz",
+    "p": "Standartlar yalnızca numaralarında değil varsayımlarında da farklıdır. EN 62031, 230 V'luk bir tesisat ve LVD'nin kaçak yol ile açıklık tabloları içinde çalışır; UL 8750 sınırlı enerjili bir Class 2 besleme varsayar ve mesafe ile mahfaza hakkında başka sorular sorar. İkisinin daha katısına göre tasarlanan bir ürün genelde ikisini de geçer, ama raporlar ayrıdır ve hiçbiri diğerine dönüştürülemez. Bir tedarikçi \"CE ile UL aynı şey\" diyorsa, hangi dosyaya sahip olmadığını söylüyordur."
+   },
+   {
+    "h": "İkisini birlikte yürütmek: maliyeti ve sırası",
+    "p": "Daha katı termal ve mesafe değerlerine bir kez tasarlayın, sonra iki kez test edin. Pratikte bu metal çekirdekli kart, tanımlı bir Tc noktası, 24 V dağıtım ve gerçek Class 2 etiketli bir sürücü demektir — AB dosyasına da yarayan kararlar. İki etiket artwork'ünü ayrı tutun: yalnızca UL'li bir ürünün kolisinde CE işareti ya da yalnızca CE'li stokta UL işareti, bir distribütörle ilişkiyi bitiren hatadır. UL takibini tek seferlik değil yıllık maliyet olarak bütçeleyin."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "öz beyan, tipik EN 62031 + EN 62471, kamu sicili yok"
+   },
+   {
+    "text": "modül standardı, bir NRTL tarafından test, dosya numaralı listeleme kaydı"
+   },
+   {
+    "text": "Class 2 besleme; denetçinin baktığı eşleşme budur"
+   },
+   {
+    "text": "fabrika denetimleri, tek seferlik ücret değil yıllık maliyet"
+   }
+  ],
+  "faq": [
+   {
+    "q": "CE sertifikası ile CE beyanı aynı şey mi?",
+    "a": "Hayır. Yasal olarak gereken belge, üreticinin düzenlediği uygunluk beyanıdır. \"Sertifika\", bir test kuruluşunun size destekleyici kanıt olarak sattığı şeydir ve ancak arkasındaki laboratuvar kadar iyidir. LVD ve EMC kapsamındaki çoğu LED modül için onaylanmış kuruluş hiç gerekmez."
+   },
+   {
+    "q": "UL, CE test raporlarımızı kabul eder mi?",
+    "a": "Arka plan verisi olarak bazen, laboratuvar akrediteyse ve rapor aynı yapıyı kapsıyorsa. Uygunluk kanıtı olarak hayır: UL kendi programını ve kendi takibini yürütür. Yeni bir test serisi bütçeleyin ve her örtüşmeyi sertifikadan değil mühendislik süresinden düşülen bir indirim sayın."
+   },
+   {
+    "q": "Bir sürücü iki pazarda da satılabilir mi?",
+    "a": "Class 2 sınırlarına göre üretilmişse ve iki işareti de taşıyorsa evet — ve UL raporu tam modeli adlandırıyorsa. Geniş girişli 100–240 V üniteler normaldir; normal olmayan, CE işaretli 230 V'a özel bir ünitenin 120 V'luk bir işe satılması ya da etiketi AB standartlarından hiç söz etmeyen ABD listeli bir ünitedir."
+   }
+  ]
+ },
+ "mcpcb-vs-fr4": {
+  "title": "Alüminyum mu FR4 mü — gövde sıcaklığına kart karar verir",
+  "standfirst": "Die'ın umurunda olan kartın adı değil, onunla hava arasında kaç derece olduğudur. O sayıyı teklifteki \"alüminyum\" kelimesi değil katman yapısı belirler.",
+  "sections": [
+   {
+    "h": "Bir vat, iki kart, ölçülebilir tek fark",
+    "p": "Isı bir modülden lehim, bakır, dielektrik ve taban sırasıyla çıkar. FR4'ün reçine-cam dielektriği yaklaşık 0,1–0,3 W/mK iletir; alüminyum tabanlı bir kartın dielektriği tipik olarak 1–3 W/mK'tir ve altındaki metal ısıyı yana yayar. Modül başına üçte bir vatta fark küçüktür. Bir vat ve üzerinde, FR4 parçada on derece ya da daha fazla yüksek gövde sıcaklığı olarak görünür; L70'i kısaltan sayı budur."
+   },
+   {
+    "h": "FR4'ün doğru cevap olduğu yer",
+    "p": "Modül başına kabaca yarım vatın altında, bol bakır ve yüzün arkasında açık havayla FR4 işi görür ve daha ucuza gelir. Alüminyum kartın ucuza işlenemeyeceği şekiller ve gecede altı saat çalışan düşük görevli tabelalar için de pratik seçimdir. Hata, 0,2 W'taki 12 V şeritler için yapılmış bir FR4 tasarımını, LED dayanabildiği için akımı yükselterek ölçeklemektir — die hayatta kalır, kart sessizce fosforu pişirir."
+   },
+   {
+    "h": "\"Alüminyum\" kelimesi değişkenleri saklar",
+    "p": "İkisi de alüminyum diye satılan iki kart, bir FR4 ile bir alüminyum kartın farkından fazla farklı olabilir. Önemli olan: dielektrik kalınlığı (75 µm ile 150 µm yolu değiştirir), bakır ağırlığı (1 oz ile 2 oz, ısı dielektrikten dalmadan önce yayılmasını sağlar) ve her die'ın altındaki termal pedin gerçekten bağlı olup olmadığı. İnce dielektrikli, bir ons kart çoğu zaman yeterlidir — ama katman çizimini isteyin, çünkü teklif onu göstermez."
+   },
+   {
+    "h": "Termal laboratuvar olmadan nasıl netleştirilir",
+    "p": "İki numuneyi de tabelanın göreceği ortamda anma akımında otuz dakika çalıştırın, sonra işaretli Tc noktasına kontak probuyla gövdeyi okuyun. O sayıyı veri sayfasındaki L70 dayanağıyla karşılaştırın — veri sayfası 25 °C ortamda ölçüldüyse ve kutunuz 45 °C'de duruyorsa, saatler bir vaat değil ekstrapolasyondur. On derecelik artış öngörülen ömrü kabaca yarıya indirir; bu okumanın kartın adından daha değerli olmasının nedeni budur."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "FR4 reçine-cam 0,1–0,3 W/mK; alüminyum tabanlı 1–3 W/mK"
+   },
+   {
+    "text": "1 oz ile 2 oz, ısı dielektrikten dalmadan önceki yayılmayı değiştirir"
+   },
+   {
+    "text": "işaretli noktada, anma akımında, 30 dakika sonra okunur"
+   },
+   {
+    "text": "Tc'den bir projeksiyon; on derece sıcak kabaca yarıya indirir"
+   }
+  ],
+  "faq": [
+   {
+    "q": "12 V şerit FR4 üzerinde çalışır mı?",
+    "a": "Evet ve düşük güçlü şeritlerin çoğu öyledir. Önemli olan metre başına yoğunluktur: düşük akımda metrede 60 diyot, tam sürmede 120 diyottan farklı bir termal durumdur. Şerit difüzörlü alüminyum profilin içinde kapalı çalışıyorsa, yaymayı zaten profil yapıyordur."
+   },
+   {
+    "q": "Daha kalın alüminyum taban yardımcı olur mu?",
+    "a": "Dielektrik ve bakırın yaptığından daha az. Kalınlık ısıyı daha uzun mesafede yana yayar; uzun dar bir modülde önemlidir, 30 mm'lik bir karede neredeyse hiç değil. 1,0'dan 1,6 mm'ye çıkmak sertlik için normaldir; 3 mm'ye çıkmak yayılma ve ağırlık satın alır, tek başına daha serin bir die değil."
+   },
+   {
+    "q": "FR4 ve alüminyum modüller tek kutuda karışabilir mi?",
+    "a": "Fiziksel olarak evet ve ikisi aynı akımda farklı gövde sıcaklıklarında çalışır — yani yıllar içinde farklı sönme hızlarında. Aynı yüzde duruyorlarsa, kutunun bir ucunun önce kaymasının nedeni karışık karttır. Seri ve vatı serbestçe karıştırın; kart tipini yalnızca kimsenin yan yana karşılaştırmayacağı yüzlerde karıştırın."
+   }
+  ]
+ }
+}

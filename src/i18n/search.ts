@@ -201,6 +201,20 @@ export const searchUi: Record<Lang, Record<string, string>> = {
   },
 
 };
+searchUi.tr = {
+  'search.eyebrow': 'Arama',
+  'search.title': 'Bir model, bir seri ya da bir uygulama bulun',
+  'search.lead': 'Dizin bütün model, seri ve uygulama sayfalarını kapsar; IP sınıfı, güç ve hüzme açısı gibi veri sayfası değerleri dahil.',
+  'search.aria': 'Sitede ara',
+  'search.placeholder': 'TH-A4514, ışıklı kutu barları, IP68, kanal harf…',
+  'search.submit': 'Ara',
+  'search.loading': 'Aranıyor…',
+  'search.count': '“{q}” için {n} sonuç',
+  'search.one': '“{q}” için 1 sonuç',
+  'search.empty': '“{q}” ile eşleşen bir şey yok. Bir model numarası (TH-A4514), seri adı ya da “kanal harf” gibi bir uygulama deneyin.',
+  'search.hint': 'Parça numarasıyla, seriyle ya da kurduğunuz tabela tipiyle başlayın. Sonuçlar doğrudan rakamların olduğu sayfaya gider.',
+  'search.nojs': 'Arama JavaScript ister. Bütün serilere Ürünler menüsünden de ulaşabilirsiniz.',
+};
 withTW(searchUi);
 
 export const sq = (lang: Lang, key: string): string => searchUi[lang]?.[key] ?? searchUi.en[key] ?? key;

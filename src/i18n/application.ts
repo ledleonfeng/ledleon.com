@@ -398,6 +398,30 @@ appUi.hi = {
   'ap.notSureBody': 'ड्रॉइंग, बाज़ार और मात्रा भेज दें। हम दो-तीन मॉडल, उस ज्यामिति के लिए मॉड्यूल की संख्या और लैंडेड कॉस्ट का अनुमान एक कार्यदिवस में भेजते हैं।',
   'ap.ctaQuote': 'पूछताछ भेजें',
 };
+appUi.tr = {
+  'ap.eyebrow': 'Uygulama',
+  'ap.indexEyebrow': 'Uygulamalar',
+  'ap.indexTitle': 'Bu modüller nerede tanımlanır',
+  'ap.indexLead': 'İşin çoğunu dört durum kapsar: düzgün ışıkla doldurulacak bir kutu, havaya dayanması gereken bir harf, rengiyle yargılanan bir vitrin ve sabitlemenin görünmez olması gereken bir cephe. Her sayfa sonucu neyin belirlediğini ve hangi modellerden başlayacağımızı söyler.',
+  'ap.factsTitle': 'Aralık genelinde geçerli değerler',
+  'ap.sectionEyebrow': 'Nasıl tanımlanır',
+  'ap.sectionTitle': 'Sonucu ne belirler',
+  'ap.modelsEyebrow': 'Başlangıç noktaları',
+  'ap.modelsTitle': 'Önce teklif edeceğimiz modeller',
+  'ap.modelsNote': 'Her kart, modeli başlangıç yapmaya değer kılan veri sayfası değerini adlandırır. Bu bir başlangıç noktasıdır, tek seçenek değil — kararı çizim verir.',
+  'ap.viewModel': 'Modeli aç',
+  'ap.faqEyebrow': 'Pratik sorular',
+  'ap.faqTitle': 'Alıcılar şartname yazmadan önce ne sorar',
+  'ap.otherEyebrow': 'Diğer uygulamalar',
+  'ap.otherTitle': 'Üç durum daha',
+  'ap.allApplications': '← Tüm uygulamalar',
+  'ap.seriesEyebrow': 'Burada kullanılan ürün aralıkları',
+  'ap.crumbHome': 'Ana sayfa',
+  'ap.crumbApplications': 'Uygulamalar',
+  'ap.notSureTitle': 'Hangisinin geçerli olduğundan emin değil misiniz?',
+  'ap.notSureBody': 'Çizimi, pazarı ve miktarı gönderin. Bir iş günü içinde iki üç model, o geometri için modül adedi ve teslim maliyeti tahminiyle dönüş yapıyoruz.',
+  'ap.ctaQuote': 'Soru gönderin',
+};
 withTW(appUi);
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */

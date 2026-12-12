@@ -1,0 +1,102 @@
+{
+ "custom-cct": {
+  "title": "Özel CCT — \"tam 3800 K\" gerçekte neye mal olur",
+  "standfirst": "Standart bölme raftan seçilir; özel CCT bir fosfor üretim koşusudur. Bu iki kelimenin arasında bir numune, bir termin, bir minimum ve ancak almaya devam ederseniz tutan bir renk vardır.",
+  "sections": [
+   {
+    "h": "Bölme seçmek ile fosfor karıştırmak aynı talep değildir",
+    "p": "3800 K isteyen projelerin çoğu 4000 K bölme ve bir difüzörle ya da 3500 K bölme ve daha parlak bir yerleşimle karşılanır. Var olan bölmeler 2800–3200, 4000–4500, 6000–6500 ve 10000 K üzeridir. Bunların arasında bir CCT isterseniz cevap ya bir karışımdır — bölmeler arasına oturmak için karıştırılmış iki fosfor yükü, daha geniş MacAdam yayılımıyla — ya da yeni bir fosfor koşusudur. Birincisi bir seçimdir; ikincisi bir projedir."
+   },
+   {
+    "h": "Bir koşu neyi ekler: numune, minimum ve bir adım daha",
+    "p": "Özel bir koşu, beyaz kart üzerinde değil gerçek akrilik yüz üzerinde onayladığınız bir fosfor numunesiyle başlar. Sonra koşunun kendisi: minimum, o modelin parti büyüklüğüne bağlıdır; yani planlayabileceğiniz bir sayı olarak değil model başına teklif edilir ve termin, numune alma ile yeniden test yüzünden uzar. Değişmeyen şey fiziktir — aynı die aynı akımda aynı akıyı verir, CCT etiketi ne yazarsa yazsın."
+   },
+   {
+    "h": "Renk ancak bölme açık kalırsa sabit kalır",
+    "p": "Aynı nominal CCT'nin iki karışımı arasında genelde görünür bir basamak, iki yıllık üretim arasında bir basamak daha vardır. Yani özel CCT bir satın alma siparişi değil bir ilişkidir: birinin o fosfor yükünü, o bölmeyi ve o test kaydını tutması gerekir. Bir kez alıp üç yıl sonra tekrar sipariş etmeyi planlıyorsanız standart bir bölme alın ve yedek saklayın — yeniden yaratmanız gereken bir renk yerine eşleştirebileceğiniz bir renginiz olur."
+   },
+   {
+    "h": "Rengi etiketten çok yüz kaydırır",
+    "p": "UV stabilizatörlü 3 mm opal akrilik, teslim edilen CCT'yi birkaç yüz kelvin kaydırabilir ve CRI'yi bir iki puan aşağı çekebilir; tonlu bir yüz çok daha fazla kaydırır. Bu yüzden 3700 ya da 3900 K tartışması çoğu zaman bölme değil yüz tarafından bitirilir. Numuneyi gerçek akrilikten, gerçek derinlikte onaylayın ve yanan yüzü ölçün — müşterinizin göreceği renk odur ve şartnameye yazmaya değer tek renk odur."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "2800–3200 / 4000–4500 / 6000–6500 / 10000 K üzeri, raftan"
+   },
+   {
+    "text": "bölmeler arası iki fosfor yükü; daha geniş MacAdam, genelde saf bölmenin yanında görünür"
+   },
+   {
+    "text": "gerçek bir üretim partisi: numune onayı, model başına minimum, uzun termin"
+   },
+   {
+    "text": "opal akrilik teslim CCT'sini yüzlerce kelvin kaydırır; çıplak değil yanan yüzü ölçün"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Tam 3000 K yapabilir misiniz?",
+    "a": "3000 K, 2800–3200 K bölmesinin içindedir; yani özel koşu değil bir seçimdir — şu kayıtla: o bölmedeki her modül 2950 ya da 3100 okuyabilir. Daha dar bir sayı gerekiyorsa bu daha dar bir bölmedir ve renk adı olarak değil bölme olarak teklif edilir."
+   },
+   {
+    "q": "Difüzör rengi değiştirir mi?",
+    "a": "Evet ve genelde bir bölme basamağından fazla. UV stabilizatörlü opal akrilik biraz daha fazla mavi emer, bu yüzden yüz çıplak modülden daha sıcak okunur; tonlu ya da baskılı bir yüz daha fazla kaydırır. Numunenin yanan hâlde, yüzün arkasından, gerçek derinlikte onaylanmasının ve aynı CCT'yi teklif eden iki tedarikçinin yine farklı duvarlar teslim edebilmesinin nedeni budur."
+   },
+   {
+    "q": "Özel bir işte kaç yedek saklanmalı?",
+    "a": "En kötü tek yüzü değiştirmeye yetecek kadar, artı birkaç tane; aynı kolide, üzerine tarih ve bölme yazılmış hâlde. Vitrinde bu genelde %5–10'dur; çok sayıda küçük hattı olan bir cephede yüzdeyi değil string'leri sayın. Özel rengi tek seferlik olmaktan çıkarıp bakımını yapabildiğiniz bir şeye çeviren şey yedektir."
+   }
+  ]
+ },
+ "dark-stretch": {
+  "title": "Bir hattın ucu neden sönük kalır — ve bunu gerçekte ne düzeltir",
+  "standfirst": "Son harfler yorgun değil, sürücü zayıf değil. Bakırın direnci vardır ve düşüm, yanlış beslemeyi sipariş etmeden önce yapabileceğiniz bir aritmetiktir.",
+  "sections": [
+   {
+    "h": "Aritmetik, tek satırda",
+    "p": "20 °C'de bakır: 0,5 mm² iletken başına metrede yaklaşık 0,035 Ω'dur; yani gidiş-dönüş metrede 0,07 Ω eder. 2 A'da bu, kablonun her metresi için 0,14 V kayıp demektir. Son harfe on metre, 1,4 V'a mal olur — 12 V sistemin yaklaşık %12'si, 24 V sistemin %6'sı. Işık çıkışı gerilimi değil akımı izler, ama %12'lik bir düşüm basamak olarak görülecek kadardır; aynı ürünün tezgahta iyi, duvarda düzensiz görünmesinin nedeni budur."
+   },
+   {
+    "h": "İki uçta, yük altında ölçün",
+    "p": "Beslemede hiçbir şey bağlı değilken alınan okuma neredeyse hiçbir şey söylemez. Tabelayı açın, sonra gerilimi sürücü klemensinde ve tekrar son modülde ölçün — fark bakırdır. İkisi de aynı okuyorsa ve uç hâlâ karanlıksa sorun kabloda değil modüllerde ya da ekte. Sürücü klemensi yük altında anma çıkışının altına düşüyorsa besleme arızalıdır. Bir ölçü aleti ve iki okuma, üç ayrı onarımı birbirinden ayırır."
+   },
+   {
+    "h": "Dört çözüm, maliyet sırasına göre",
+    "p": "Birincisi, string'in iki ucunu da besleyin: her yoldaki akımı yarıya indirir ve düşümü dörtte bire çeker, bedeli bir fazla kablodur. İkincisi, bir kablo kesiti büyütün — 0,75 mm², 0,5 mm²'nin yaklaşık üçte iki direncidir. Üçüncüsü, 24 V'a geçin; aynı vatta düşümü dörtte bire indirir. Dördüncüsü, yüzü her birine yakın bir beslemeyle iki hatta bölün. Daha büyük sürücü almak bunların hiçbirini düzeltmez, çünkü düşüm sürücüden sonra olur."
+   },
+   {
+    "h": "Hangi belirti hangi nedene işaret eder",
+    "p": "Bütün tabela eşit şekilde sönük, her harf aynı: besleme ayarı ya da sınırına gelmiş bir sürücü — bakır değil. Beslemede en parlak, uzak uçta en sönük bir gradyan: yukarıdaki gibi gerilim düşümü. Yanan bir harfin içinde tek karanlık modül: o modül, konnektörü ya da polarite. Tabela genelinde eksik tek renk: kontrolör kanalı ya da ortak ray. Yalnızca bir devrede titreşim: ek, besleme değil. Bir şeye dokunmadan önce belirtiyi ayırmak ikinci bir ziyareti önler."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "gidiş-dönüş metrede yaklaşık 0,07 Ω; 2 A'da metrede 0,14 V kayıp"
+   },
+   {
+    "text": "2 A'da 1,4 V kayıp — 12 V'un %12'si, 24 V'un %6'sı"
+   },
+   {
+    "text": "yol başına akımı yarıya indirir, düşümü dörtte bire çeker"
+   },
+   {
+    "text": "aynı vat, akımın dörtte biri, düşümün dörtte biri"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Daha büyük besleme karanlık ucu düzeltir mi?",
+    "a": "Hayır. Besleme gerilimi kendi klemensinde belirler; uzak modüle neyin ulaşacağına kablo karar verir. Daha büyük ünite yalnızca eskisi yük altında zaten düşüyorsa yardımcı olur — iki okuma testi bunu bir dakikada gösterir."
+   },
+   {
+    "q": "24 V bir hat ne kadar uzun olabilir?",
+    "a": "Sınırı metreyle değil voltla koyun: düşümü yaklaşık %5'in altında tutun, 24 V için bu 1,2 V'tur. 0,5 mm² ve 2 A ile bu tek yönde sekiz metrenin biraz üzeridir; 0,75 mm²'ye çıkın ya da iki ucu besleyin, kabaca üç katına çıkar. Etiket azamisiyle değil gerçek akımınızla hesaplayın."
+   },
+   {
+    "q": "Besleme gerilimini biraz yükseltemez miyim?",
+    "a": "Yalnızca trim aralığı içinde ve yakın uç zaten modülün azamisinde değilse. 12 V'u 13 V'a çıkarmak uzak ucu parlatır ama ilk metreyi aşırı sürer; modüldeki elektrolitik ve fosfor en hızlı orada yaşlanır. İki ucu beslemek ya da daha kalın kablo aynı işi hiçbir şeyi anma değerinin ötesine itmeden yapar."
+   }
+  ]
+ }
+}

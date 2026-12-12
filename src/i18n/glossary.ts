@@ -201,6 +201,20 @@ const TH_DICT: Record<string, string> = {
 withTW(TH_DICT);
 for (const key of Object.keys(TH_DICT)) DICT[key].th = TH_DICT[key];
 
+const TR_DICT: Record<string, string> = {
+  'gl.crumb': 'Sözlük',
+  'gl.title': 'LED tabela sözlüğü — alıcıların ve denetçilerin kullandığı kelimeler',
+  'gl.desc': 'Bir tabela aydınlatma siparişini belirleyen on altı terim: modül, SMD, COB, lens, hüzme açısı, aralık, verim, CCT, CRI, bölme, IP, L70, CV ve CC sürücüler, gerilim düşümü, dönüş derinliği.',
+  'gl.lead': 'Her madde, teklife ya da bir denetçiye yazacağınız e-postaya doğrudan koyabileceğiniz tek cümledir. Sayı sizin geometrinize bağlıysa madde bunu söyler, evrensel bir değer vermez.',
+  'gl.more': 'Notu okuyun',
+  'gl.g1': 'Modül ve optik',
+  'gl.g2': 'Işık ve renk',
+  'gl.g3': 'Sızdırmazlık ve ömür',
+  'gl.g4': 'Elektrik ve montaj',
+  'gl.indexDesc': 'On altı tabela aydınlatma terimi tek sayfada: modül, hüzme açısı, aralık, verim, CCT, CRI, bölme, IP, L70, CV/CC sürücüler, gerilim düşümü ve dönüş derinliği — her biri tek pratik cümleyle.',
+};
+for (const key of Object.keys(TR_DICT)) DICT[key].tr = TR_DICT[key];
+
 export function gl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

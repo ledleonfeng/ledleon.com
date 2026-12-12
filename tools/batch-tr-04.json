@@ -1,0 +1,102 @@
+{
+ "power-supply-matching": {
+  "title": "Sürücü eşleştirme: sabit gerilim, sabit akım ve gerçek pay ne kadar",
+  "standfirst": "Bir ışıklı kutuda en sık görülen saha arızası modül değil, kapalı kutuda iki yaz boyunca %100'de çalıştırılmış bir beslemedir. Bunu iki karar hazırlar: yükün hangi regülasyonu istediği ve kutunun gerçekte ne kadar pay istediği.",
+  "sections": [
+   {
+    "h": "Sabit gerilim mi sabit akım mı — yük karar verir",
+    "p": "Sabit gerilimli besleme 12 V ya da 24 V tutar ve yükün ne çekeceğine izin verir. Bu, kendi dirençlerini ya da kart üstü sürücüsünü taşıyan modüller ve şeritler için doğrudur — akım ürünün içinde ayarlanmıştır. Sabit akımlı besleme amperi sabitler ve gerilimin yüzmesine izin verir; çıplak LED string'inin ya da COB'un istediği budur, çünkü orada ışığı ve ısıyı belirleyen akımdır. İkisini karıştırınca klasik arızalar çıkar: çıplak string'e CV besleme, LED'ler ısındıkça akımın tırmanmasına izin verir ve string pişer; dirençli modüle CC besleme, bir şey pes edene kadar gerilimi yükseltir. Beslemenin itibarını değil, yükün etiketini okuyun."
+   },
+   {
+    "h": "Pay her yerde %20 değildir",
+    "p": "Veri sayfasındaki vat, hiçbir kutunun görmediği bir ortam sıcaklığında verilir ve elektrolitik kondansatörler yaşlandıkça kapasite kaybeder; yani etiketinin %100'ünde çalışan bir besleme ilk gün sınırda, üçüncü yıl sınırın ötesindedir. Açık hava ve ılıman iklim: yükü yaklaşık %80 ya da altında tutun. Kapalı kutu, gövde üzerinde güneş ya da sıcak pazar: %60–70 bütçeleyin ve beslemeyi değişim aralığı olan sarf parçası sayın. Havalandırmalı bir kabinde 150 W taşıyan 200 W besleme, kapalı bir kabinde 195 W taşıyan 200 W beslemeden yıllarca fazla yaşar; bedeli bir boy büyük almaktır."
+   },
+   {
+    "h": "Ani akım, sigortalar ve tek devrede birkaç besleme",
+    "p": "Her anahtarlamalı besleme, giriş kondansatörlerini doldurmak için açılışta kısa bir tepe çeker: çalışma akımının birkaç katı, birkaç milisaniye. Tek besleme bir sigorta için görünmezdir; tek devrede birlikte enerjilenen yirmi besleme, çalışma yükü için doğru boyutlanmış C eğrisi bir MCB'yi attırabilir. Bu bir arıza değil aritmetiktir — büyük bir tabelanın bazen kademeli yol verme ya da daha yüksek açma eğrisi istemesinin nedeni budur. Bir iş açılışta atıyor ama sonra sorunsuz çalışıyorsa kablolamaya bakmadan önce ani akıma bakın."
+   },
+   {
+    "h": "Kısma: ucuz beslemeleri sessizce eleyen kısım",
+    "p": "Tabela bir gün kısılacaksa protokole satın almadan önce karar verin: faz kırpmalı kısma, kısılabilir olduğu beyan edilmiş bir besleme ve minimum yük ister; 0–10 V ve DALI bir kontrol çifti ve bunu kabul eden bir besleme ister; düşük frekanslı PWM ise kameraların bant olarak gördüğü şeydir. Dış mekân tabelaların çoğu hiç kısılmaz ve bu meşru bir cevaptır — ama kısılamaz olarak alınmış bir besleme, sonradan kontrolör eklenerek kısılabilir yapılamaz. Düzgün kısılması gereken bir yüz için baştan DALI ya da 0–10 V tanımlayın ve triyak yolunu tamamen atlayın."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "gerilim sabit, amperi yük belirler — direnci içinde olan modül ve şeritler için"
+   },
+   {
+    "text": "amper sabit, gerilim yüzer — çıplak string ve COB"
+   },
+   {
+    "text": "kapalı kutu ya da sıcak iklim: etiketin %60–70'i, %80'i değil"
+   },
+   {
+    "text": "ani akım, çalışma akımının birkaç katı milisaniyelerdir — sigortayı attırır, kabloyu değil"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bir beslemeyi etiketinin %100'ünde çalıştırabilir miyim?",
+    "a": "Çalıştırabilirsiniz ve çalışır — kabin sıcaklığı ve kondansatör yaşlanması yetişene kadar. Etiket bir laboratuvar koşuludur; kapalı kutuda aynı besleme zaten gerçek sınırının üzerindedir. Açık havada %80, kapalı kutuda ya da sıcak pazarda %60–70 boyutlandırın; arıza garanti penceresinin dışına taşınır."
+   },
+   {
+    "q": "Bir 200 W besleme mi, iki 100 W mı?",
+    "a": "Yüz hâlâ düzgün görünecek şekilde ikiye bölünebiliyorsa iki tane. Her besleme daha serin ve sınırından daha uzak çalışır, bir arıza bütün yüz yerine yarısını öldürür ve taşıdığınız yedek küçüktür. Bedeli daha fazla kablo ve düzgün sızdırmak için bir kabin girişi daha."
+   },
+   {
+    "q": "Sigorta açılışta atıyor ama tabela sonra sorunsuz çalışıyor. Sorun ne?",
+    "a": "Neredeyse her zaman ani akım: birkaç besleme giriş kondansatörlerini aynı anda dolduruyor. Kabloya dokunmadan önce devre başına besleme sayısını ve sigorta eğrisini kontrol edin; kademeli yol verme ya da ani akıma göre anma değerli bir C eğrisi, yükü değiştirmeden çözer."
+   }
+  ]
+ },
+ "rgb-wiring": {
+  "title": "RGB kablolama: ortak anot, ortak katot ve hattın ucu neden yanlış renge dönüyor",
+  "standfirst": "RGB modülün üç kanalı ve tek ortak rayı vardır. Hangi rayın ortak olduğu kontrolörün onu nasıl süreceğini belirler; ortak ray aynı zamanda üç akımın toplamını taşıyan raydır — renk arızalarının çoğu buradan gelir.",
+  "sections": [
+   {
+    "h": "Ortak anot ve ortak katot birbirinin yerine geçmez",
+    "p": "Ortak anot pozitif rayı paylaşır: modül +12 V ya da +24 V'ta durur ve kontrolör her kanalın eksi kutbunu aşağı çekerek onu açar. Ortak katot eksi kutbu paylaşır ve kontrolör her kanala +V verir. Ortak katotlu bir modülü ortak anotlu bir kontrolöre bağlarsanız her kanal kontrolörün çıkış katı üzerinden kalıcı olarak bağlı kalır: kontrolör kapalıyken yüz tam beyaz yanar ya da açılmayan iki kanal gösterir. Bu bir satın alma kararıdır, saha çözümü değil — modül iki kablo yer değiştirilerek dönüştürülemez."
+   },
+   {
+    "h": "Kontrolörün anma değeri modül sayısı değil akımdır",
+    "p": "Her kanal kendi akımını çeker ve beyaz üçünün aynı anda yanmasıdır; yani beyaz akımı kırmızı, yeşil ve mavinin toplamıdır. Kanal başına 6 A anma değerli bir kontrolör toplam 6 A değildir: beyazda kanal başına 2 A ile ortak rayda zaten 6 A taşıyordur. Boyutlandırmayı gerçekten göstereceğiniz renkte, toplam üzerinden yapın — sıcak beyaz karışım tam beyazla aynı yük değildir ve ömrünün çoğunu tek renkte geçiren bir yüz o kanalın sürücüsünü en çok ısıtır. Kanal başına akımı nominal 20 mA'de değil, modülün gerçek sürme seviyesinde isteyin."
+   },
+   {
+    "h": "Gerilim düşümü sönme olarak değil renk olarak görünür",
+    "p": "Uzun bir hatta ortak ray üç akımın toplamını taşır, yani tek kanallı bir rayın kaybedeceğinden fazlasını kaybeder. Uzak uç daha az gerilim alır, üç rengin ileri gerilimleri farklı olduğu için her kanalın akımı eşit olmayan biçimde düşer ve karışım kayar: çoğu zaman uçta kırmızıya, bazen yeşile. Ortak raya birkaç metrede bir yeniden besleme yapın — ortak anotlu sistemde pozitif raya, kontrolörün çıkışına değil. Uç renk değiştiriyorsa modül eklemek ya da daha büyük besleme almak düzeltmez; voltajı eksik olan raydır."
+   },
+   {
+    "h": "Beyaza karıştırmak ve numunede göremediğiniz saçak",
+    "p": "RGB'den beyaz PWM doluluk oranıyla ayarlanır; yani bir parlaklıkta tezgahta onayladığınız beyaz, başka bir parlaklıkta daha sıcak ya da daha soğuk kayabilir ve üç kanal farklı hızlarda yaşlanır. Beyaz yüzün ana rengiyse RGB'ye taklit yaptırmak yerine RGBW ya da ayrı bir beyaz kanal kullanın. Ayrıca üç die tek lensin içinde birkaç milimetre arayla durur; sığ bir kutuda ya da geniş bakış açısında her renk biraz kaymış iz düşer ve aydınlatılan alanın kenarında renkli bir saçak görünür. Daha derin kutular ve difüzörler bunu saklar; kablolamada hiçbir şey ortadan kaldırmaz."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "ortak pozitif; kontrolör açmak için her kanalı eksiye çeker"
+   },
+   {
+    "text": "ortak negatif; kontrolör her kanala +V verir"
+   },
+   {
+    "text": "beyaz R+G+B aynı anda — kontrolörü toplam üzerinden boyutlandırın"
+   },
+   {
+    "text": "karışımın nasıl ayarlandığı; kameraların bant olarak yakaladığı düşük frekans"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Ortak katotlu bir modül ortak anotlu kontrolörle çalışır mı?",
+    "a": "Hayır. Kanallar kontrolörün çıkış katı üzerinden kalıcı olarak bağlanır: kontrolör kapalıyken tam beyaz, ya da açılmayan kanallar. Çözümü satın almada verin — modülün ortak rayını kontrolörün tipiyle eşleştirin ve bütün yüz ile yedek modüllerinde tek tip kullanın."
+   },
+   {
+    "q": "Bir kontrolör kaç modül sürebilir?",
+    "a": "Kanal başına anma akımını, sürme seviyenizdeki modül kanal akımına bölün ve üç sonucun en küçüğünü alın. Sonra ortak rayı kontrol edin: beyazda toplamı taşır ve ray ile konnektörler tek kanala göre değil, o toplama göre anma değerli olmalıdır."
+   },
+   {
+    "q": "RGB hattımın uzak ucu neden daha kırmızı görünüyor?",
+    "a": "Ortak ray üç akım taşır, yani tek kanallı raydan daha çok gerilim kaybeder; uzak uçta ileri gerilimler farklı olduğu için her rengin akımı farklı miktarda düşer ve kırmızı genelde akımının daha fazlasını korur. Ortak raya birkaç metrede bir yeniden besleme yapın — daha büyük besleme ya da fazla modül yardımcı olmaz."
+   }
+  ]
+ }
+}
