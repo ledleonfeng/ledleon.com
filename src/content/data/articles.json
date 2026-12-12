@@ -7107,7 +7107,8 @@
       "ja": "密封は圧縮で決まり、シーラントでは決まりません",
       "ko": "밀봉은 압축으로 되고, 실리콘으로 되지 않습니다",
       "it": "Una tenuta funziona per compressione, non per sigillante",
-      "pt": "Vedação funciona por compressão, não por vedante"
+      "pt": "Vedação funciona por compressão, não por vedante",
+      "vi": "Mối kín nhờ lực nén, không nhờ keo"
     },
     "standfirst": {
       "en": "The gasket material, the groove, the screw order and the cable entry decide whether a housing stays dry for five years. Silicone around the lid decides nothing.",
@@ -7120,7 +7121,8 @@
       "ja": "ガスケット材質・溝・ねじの締める順番・ケーブル入口。この 4 つが 5 年後も乾いているかを決めます。フタ周りにシーラントを盛っても何も決まりません。",
       "ko": "개스킷 재질, 홈, 나사 조임 순서, 케이블 인입부가 5년 뒤에도 건조한지를 정합니다. 뚜껑 둘레에 실리콘을 발라도 아무것도 정해지지 않습니다.",
       "it": "Materiale della guarnizione, sede, ordine delle viti e passaggio del cavo decidono se un contenitore resta asciutto cinque anni. Il silicone intorno al coperchio non decide niente.",
-      "pt": "O material da guarnição, o canal, a ordem dos parafusos e a entrada do cabo decidem se um invólucro fica seco por cinco anos. Silicone em volta da tampa não decide nada."
+      "pt": "O material da guarnição, o canal, a ordem dos parafusos e a entrada do cabo decidem se um invólucro fica seco por cinco anos. Silicone em volta da tampa não decide nada.",
+      "vi": "Vật liệu zoăng, rãnh, thứ tự siết vít và chỗ luồn cáp quyết định vỏ có khô năm năm hay không. Keo silicone quanh nắp không quyết định gì."
     },
     "sections": [
       {
@@ -7135,7 +7137,8 @@
           "ja": "継ぎ目はバネであって、隙間埋めではありません",
           "ko": "이음부는 스프링이지 틈 메우개가 아닙니다",
           "it": "Il giunto è una molla, non un riempitivo",
-          "pt": "A junta é uma mola, não um preenchimento de vão"
+          "pt": "A junta é uma mola, não um preenchimento de vão",
+          "vi": "Mối nối là một lò xo, không phải chất trám khe"
         },
         "p": {
           "en": "A gasket only seals while it is being squeezed — roughly a quarter of its thickness is the usual rule — and it keeps sealing only while it can push back. That is why the groove depth, the shore hardness and the screw torque matter more than the brand. Tighten in a cross pattern in two passes, keep the gasket dry and clean during assembly, and never stretch it into the groove: a stretched gasket is thinner at the corners, and the corners are where the water goes first.",
@@ -7148,7 +7151,8 @@
           "ja": "ガスケットは圧縮されている間だけ密封します。目安は厚みのおよそ 4 分の 1。押し返せる間だけ効きます。だから溝の深さ・硬度・締付トルクがブランドより重要です。対角に 2 回に分けて締め、組立中は乾燥・清浄を保ち、溝に入れるとき引き伸ばさないこと。伸びたガスケットは角で薄くなり、水はまず角から入ります。",
           "ko": "개스킷은 압축된 동안만 밀봉합니다. 대략 두께의 4분의 1이 통상 기준입니다. 되밀어낼 수 있을 때만 계속 밀봉합니다. 그래서 홈 깊이, 경도, 조임 토크가 브랜드보다 중요합니다. 대각선으로 두 번에 나눠 조이고, 조립 중 건조·청결을 유지하며, 홈에 넣을 때 절대 늘리지 마십시오. 늘어난 개스킷은 모서리에서 얇아지고 물은 먼저 모서리로 갑니다.",
           "it": "Una guarnizione tiene solo mentre è compressa — circa un quarto del suo spessore è la regola usuale — e continua a tenere solo finché riesce a spingere indietro. È per questo che profondità della sede, durezza Shore e coppia delle viti contano più della marca. Serrate a croce in due passate, tenete la guarnizione asciutta e pulita durante il montaggio, e non tiratela mai dentro la sede: una guarnizione stirata è più sottile agli angoli, e gli angoli sono il primo posto dove arriva l’acqua.",
-          "pt": "Uma guarnição só veda enquanto está sendo comprimida — cerca de um quarto da espessura é a regra usual — e só continua vedando enquanto consegue empurrar de volta. É por isso que profundidade do canal, dureza Shore e torque dos parafusos importam mais que a marca. Aperte em cruz, em duas passadas, mantenha a guarnição seca e limpa durante a montagem e nunca a estique dentro do canal: guarnição esticada fica mais fina nos cantos, e é pelos cantos que a água entra primeiro."
+          "pt": "Uma guarnição só veda enquanto está sendo comprimida — cerca de um quarto da espessura é a regra usual — e só continua vedando enquanto consegue empurrar de volta. É por isso que profundidade do canal, dureza Shore e torque dos parafusos importam mais que a marca. Aperte em cruz, em duas passadas, mantenha a guarnição seca e limpa durante a montagem e nunca a estique dentro do canal: guarnição esticada fica mais fina nos cantos, e é pelos cantos que a água entra primeiro.",
+          "vi": "Zoăng chỉ kín khi đang bị nén — thường khoảng một phần tư độ dày là mức quy ước — và chỉ kín tiếp khi còn đẩy ngược lại được. Vì thế độ sâu rãnh, độ cứng shore và lực siết vít quan trọng hơn thương hiệu. Siết theo hình chéo, chia hai lượt, giữ zoăng khô và sạch khi lắp, và tuyệt đối không kéo giãn zoăng khi đưa vào rãnh: zoăng bị kéo giãn sẽ mỏng hơn ở các góc, và nước vào chính các góc trước."
         }
       },
       {
@@ -7163,7 +7167,8 @@
           "ja": "ゴムは 1 年目ではなく 3 年目で選びます",
           "ko": "고무는 1년 차가 아니라 3년 차 기준으로 고릅니다",
           "it": "Scegliete la gomma per il terzo anno, non per il primo",
-          "pt": "Escolha a borracha para o terceiro ano, não para o primeiro"
+          "pt": "Escolha a borracha para o terceiro ano, não para o primeiro",
+          "vi": "Chọn cao su cho năm thứ ba, không phải năm đầu"
         },
         "p": {
           "en": "Silicone keeps its flexibility from deep cold to hot housings and is the safe default on a sun-facing sign. EPDM resists UV, ozone and water well and costs less, but it swells with oils and some cleaning agents. Neoprene sits in between and is the choice where grease and solvents are around. Whatever the material, the number that decides the third year is compression set: how much thickness the rubber fails to recover after a summer of being squeezed. Ask for it, and prefer a gasket that is a closed loop, moulded to the corner, over four straight strips glued at the ends.",
@@ -7176,7 +7181,8 @@
           "ja": "シリコーンは厳寒から高温筐体まで弾性を保ち、日射面の安全な既定です。EPDM は UV・オゾン・水に強く安価ですが、油や一部の洗剤で膨潤します。ネオプレンは中間で、油脂や溶剤がある場所向けです。材質に関わらず 3 年目を決めるのは圧縮永久ひずみ。夏の圧縮後に戻らない厚みのことです。これを要求し、角で成形されたクローズドループのガスケットを、端を接着した 4 本の直線材より優先してください。",
           "ko": "실리콘은 혹한부터 뜨거운 하우징까지 탄성을 유지해 햇빛 받는 면의 안전한 기본입니다. EPDM은 UV·오존·물에 강하고 저렴하지만 오일과 일부 세정제에 부풉니다. 네오프렌은 중간으로 유지·용제가 있는 곳에 씁니다. 재질과 무관하게 3년 차를 정하는 것은 압축 영구 줄음률입니다. 여름 압축 뒤 돌아오지 않는 두께입니다. 이 값을 요구하고, 끝을 붙인 직선 네 가닥보다 모서리가 성형된 폐쇄 루프를 고르십시오.",
           "it": "Il silicone tiene l’elasticità dal freddo intenso ai contenitori caldi ed è il default sicuro su un’insegna esposta al sole. L’EPDM resiste bene a UV, ozono e acqua e costa meno, ma si gonfia con oli e alcuni detergenti. Il neoprene sta in mezzo ed è la scelta dove ci sono grassi e solventi. Qualunque sia il materiale, il numero che decide il terzo anno è la deformazione permanente: quanta parte dello spessore la gomma non recupera dopo un’estate compressa. Chiedetelo, e preferite una guarnizione in anello chiuso, stampata sull’angolo, a quattro strisce dritte incollate alle estremità.",
-          "pt": "O silicone mantém a flexibilidade do frio profundo ao invólucro quente e é o padrão seguro em letreiro exposto ao sol. O EPDM resiste bem a UV, ozônio e água e custa menos, mas incha com óleos e alguns produtos de limpeza. O neoprene fica no meio e é a escolha onde há graxa e solvente. Seja qual for o material, o número que decide o terceiro ano é a deformação permanente por compressão: quanta espessura a borracha não recupera depois de um verão comprimida. Peça esse número e prefira guarnição em laço fechado, moldada no canto, a quatro tiras retas coladas nas pontas."
+          "pt": "O silicone mantém a flexibilidade do frio profundo ao invólucro quente e é o padrão seguro em letreiro exposto ao sol. O EPDM resiste bem a UV, ozônio e água e custa menos, mas incha com óleos e alguns produtos de limpeza. O neoprene fica no meio e é a escolha onde há graxa e solvente. Seja qual for o material, o número que decide o terceiro ano é a deformação permanente por compressão: quanta espessura a borracha não recupera depois de um verão comprimida. Peça esse número e prefira guarnição em laço fechado, moldada no canto, a quatro tiras retas coladas nas pontas.",
+          "vi": "Silicone giữ được độ dẻo từ lạnh sâu tới vỏ nóng và là mặc định an toàn cho biển hứng nắng. EPDM chịu UV, ôzôn và nước tốt với giá thấp hơn, nhưng trương lên với dầu và một số chất tẩy rửa. Neoprene ở giữa và là lựa chọn ở nơi có mỡ và dung môi. Bất kể vật liệu, con số quyết định năm thứ ba là độ biến dạng dư: cao su mất bao nhiêu độ dày mà không hồi lại được sau một mùa hè bị nén. Hãy hỏi con số đó, và ưu tiên zoăng liền vòng, đúc liền góc, hơn bốn thanh thẳng dán ở đầu."
         }
       },
       {
@@ -7191,7 +7197,8 @@
           "ja": "水はフタからではなく、ケーブル入口から入ります",
           "ko": "물은 뚜껑이 아니라 케이블 인입부로 들어옵니다",
           "it": "L’acqua entra dal passaggio del cavo, non dal coperchio",
-          "pt": "A água entra pela entrada do cabo, não pela tampa"
+          "pt": "A água entra pela entrada do cabo, não pela tampa",
+          "vi": "Nước vào ở chỗ luồn cáp, không phải ở nắp"
         },
         "p": {
           "en": "Most wet signs we are asked about have a dry lid and a wet gland. The gland's sealing insert is sized to a cable range: a cable below that range cannot be gripped, and no amount of tightening will fix it. Get the outer diameter right, tighten the nut to the maker's torque, leave a drip loop below the entry, keep the entry facing down, and blank unused entries with a certified plug — silicone in an unused hole is not a seal, it is a funnel with a delay.",
@@ -7204,7 +7211,8 @@
           "ja": "濡れている看板の相談の多くは、フタは乾いていてグランドが濡れています。グランドのシールインサートはケーブル径の範囲ごとに設計されており、細すぎるケーブルは掴めません。締めても直りません。外径を合わせ、ナットはメーカー指定トルクで締め、入口の下に水切りループを作り、入口は下向きに。未使用の入口は認定プラグで塞いでください。空き穴のシーラントは密封ではなく、遅れて効く漏斗です。",
           "ko": "젖은 간판 문의의 대부분은 뚜껑은 건조하고 글랜드가 젖어 있습니다. 글랜드 인서트는 케이블 지름 범위에 맞춰져 있어, 그보다 가는 케이블은 잡히지 않고 더 조여도 해결되지 않습니다. 외경을 맞추고, 너트는 제조사 토크로 조이고, 인입부 아래에 물떼기 루프를 두고, 인입부는 아래로 향하게 하며, 쓰지 않는 구멍은 인증 플러그로 막으십시오. 빈 구멍의 실리콘은 밀봉이 아니라 지연된 깔때기입니다.",
           "it": "La maggior parte delle insegne bagnate di cui ci chiedono conto ha il coperchio asciutto e il pressacavo bagnato. L’inserto di tenuta del pressacavo è dimensionato su un intervallo di diametri: un cavo sotto quell’intervallo non si lascia afferrare, e nessuna stretta lo sistema. Prendete il diametro esterno giusto, serrate il dado alla coppia del costruttore, lasciate un’ansa di gocciolamento sotto il passaggio, tenete il passaggio rivolto verso il basso e chiudete i fori non usati con un tappo certificato: il silicone in un foro libero non è una tenuta, è un imbuto con un ritardo.",
-          "pt": "A maioria dos letreiros molhados que nos chegam tem tampa seca e prensa-cabo molhado. O inserto de vedação do prensa-cabo é dimensionado para uma faixa de cabo: cabo abaixo dessa faixa não é agarrado, e nenhum aperto resolve. Acerte o diâmetro externo, aperte a porca no torque do fabricante, deixe uma alça de gotejamento abaixo da entrada, mantenha a entrada voltada para baixo e tampe as entradas não usadas com plugue certificado — silicone num furo vazio não é vedação, é funil com atraso."
+          "pt": "A maioria dos letreiros molhados que nos chegam tem tampa seca e prensa-cabo molhado. O inserto de vedação do prensa-cabo é dimensionado para uma faixa de cabo: cabo abaixo dessa faixa não é agarrado, e nenhum aperto resolve. Acerte o diâmetro externo, aperte a porca no torque do fabricante, deixe uma alça de gotejamento abaixo da entrada, mantenha a entrada voltada para baixo e tampe as entradas não usadas com plugue certificado — silicone num furo vazio não é vedação, é funil com atraso.",
+          "vi": "Phần lớn biển bị ướt mà chúng tôi được hỏi đều có nắp khô và đầu xuyên ướt. Ruột kín của đầu xuyên được chọn theo một dải đường kính dây: dây nhỏ hơn dải đó thì không kẹp được, và siết thêm bao nhiêu cũng không cứu. Hãy chọn đúng đường kính ngoài, siết đai theo lực nhà sản xuất, để một vòng dây chảy ngược bên dưới chỗ luồn, giữ chỗ luồn hướng xuống, và bịt các lỗ không dùng bằng nút bịt có chứng nhận — silicone trong một lỗ trống không phải mối kín, mà là cái phễu có độ trễ."
         }
       },
       {
@@ -7219,7 +7227,8 @@
           "ja": "密封したら、呼吸させます",
           "ko": "밀봉한 뒤에는 숨쉬게 하십시오",
           "it": "Sigillate, poi lasciate respirare",
-          "pt": "Vede, depois deixe respirar"
+          "pt": "Vede, depois deixe respirar",
+          "vi": "Làm kín, rồi cho nó thở"
         },
         "p": {
           "en": "A fully sealed box still breathes through its own materials, and every warm-up pushes air out while every cool-down pulls moist air in past the weakest point. A membrane vent equalises that pressure slowly, keeps liquid water out, and cuts condensation sharply. Fit it where splash cannot reach, in shade if possible, membrane facing down, and not next to a drain hole — a vent beside a puddle is a wick. This is the one part that turns a sealed sign into a dry one.",
@@ -7232,7 +7241,8 @@
           "ja": "完全に密閉した箱も素材を通して呼吸します。温まると空気を押し出し、冷えると最も弱い箇所から湿った空気を吸い込みます。膜ベントはその差圧をゆっくり逃がし、液体の水を止め、結露を大きく減らします。水しぶきの当たらない場所、できれば日陰、膜を下向きに、排水穴の隣は避けてください。水たまりの隣のベントは灯心です。これ 1 つが「密閉看板」を「乾いた看板」に変えます。",
           "ko": "완전히 밀봉한 박스도 자체 재료로 숨을 쉽니다. 데워지면 공기를 밀어내고, 식으면 가장 약한 곳으로 습한 공기를 빨아들입니다. 멤브레인 밴트는 이 압력차를 천천히 풀고 액체 물을 막으며 결로를 크게 줄입니다. 물이 튀지 않는 곳, 가능하면 그늘, 멤브레인은 아래로, 배수 구멍 옆은 피하십시오. 물웅덩이 옆 밴트는 심지입니다. 이 하나가 '밀폐 간판'을 '건조한 간판'으로 바꿉니다.",
           "it": "Una scatola completamente chiusa respira comunque attraverso i propri materiali, e ogni riscaldamento spinge aria fuori mentre ogni raffreddamento tira dentro aria umida dal punto più debole. Uno sfiato a membrana equalizza quella pressione lentamente, tiene fuori l’acqua liquida e riduce molto la condensa. Montatelo dove gli schizzi non arrivano, all’ombra se possibile, con la membrana verso il basso, e non accanto a uno scarico: uno sfiato vicino a una pozza è uno stoppino. È il pezzo che trasforma un’insegna sigillata in un’insegna asciutta.",
-          "pt": "Uma caixa totalmente vedada ainda respira pelos próprios materiais, e cada aquecimento empurra ar para fora enquanto cada resfriamento puxa ar úmido para dentro pelo ponto mais fraco. Um respiro de membrana equaliza essa pressão devagar, mantém água líquida fora e corta bastante a condensação. Instale onde o respingo não alcança, à sombra se possível, membrana para baixo, e não ao lado de um dreno — respiro ao lado de poça é pavio. É essa a peça que transforma um letreiro vedado num letreiro seco."
+          "pt": "Uma caixa totalmente vedada ainda respira pelos próprios materiais, e cada aquecimento empurra ar para fora enquanto cada resfriamento puxa ar úmido para dentro pelo ponto mais fraco. Um respiro de membrana equaliza essa pressão devagar, mantém água líquida fora e corta bastante a condensação. Instale onde o respingo não alcança, à sombra se possível, membrana para baixo, e não ao lado de um dreno — respiro ao lado de poça é pavio. É essa a peça que transforma um letreiro vedado num letreiro seco.",
+          "vi": "Một cái hộp kín hoàn toàn vẫn thở qua chính vật liệu của nó, và mỗi lần nóng lên thì đẩy không khí ra, mỗi lần lạnh đi thì hút không khí ẩm vào qua điểm yếu nhất. Một van màng cân bằng áp suất đó từ từ, chặn nước lỏng và giảm mạnh ngưng tụ. Hãy lắp ở nơi nước bắn không tới, trong bóng râm nếu được, màng hướng xuống, và không đặt cạnh lỗ thoát nước — van cạnh vũng nước là một sợi bấc. Đây là chi tiết biến một biển kín thành một biển khô."
         }
       }
     ],
@@ -7250,7 +7260,8 @@
           "ja": "厳寒から高温筐体まで弾性を保ち、高価",
           "ko": "혹한부터 뜨거운 하우징까지 탄성 유지, 가격 높음",
           "it": "resta elastico dal freddo intenso ai contenitori caldi, costa di più",
-          "pt": "flexível do frio ao calor"
+          "pt": "flexível do frio ao calor",
+          "vi": "giữ dẻo từ lạnh sâu tới vỏ nóng, đắt hơn"
         }
       },
       {
@@ -7266,7 +7277,8 @@
           "ja": "UV・オゾン・水に強いが油で膨潤",
           "ko": "UV·오존·물에 강하나 오일에 부풂",
           "it": "buono contro UV, ozono e acqua; si gonfia con gli oli",
-          "pt": "barato, incha com óleo"
+          "pt": "barato, incha com óleo",
+          "vi": "tốt với UV, ôzôn và nước; trương với dầu"
         }
       },
       {
@@ -7282,7 +7294,8 @@
           "ja": "対角・2 回・メーカー指定値",
           "ko": "대각선, 두 번, 제조사 값",
           "it": "a croce, due passate, alla coppia del costruttore",
-          "pt": "em cruz, duas passadas"
+          "pt": "em cruz, duas passadas",
+          "vi": "siết chéo, hai lượt, đúng lực nhà sản xuất"
         }
       },
       {
@@ -7298,7 +7311,8 @@
           "ja": "内側からの結露を止める部品",
           "ko": "안쪽 결로를 막는 부품",
           "it": "il pezzo che ferma la condensa dall’interno",
-          "pt": "equaliza sem deixar entrar água"
+          "pt": "equaliza sem deixar entrar água",
+          "vi": "chi tiết chặn ngưng tụ từ bên trong"
         }
       }
     ],
@@ -7315,7 +7329,8 @@
           "ja": "フタ周りにシーラントを塗れば十分ですか。",
           "ko": "뚜껑 둘레에 실리콘만 발라도 되나요?",
           "it": "Posso semplicemente mettere silicone intorno al coperchio?",
-          "pt": "Posso só passar silicone em volta da tampa?"
+          "pt": "Posso só passar silicone em volta da tampa?",
+          "vi": "Tôi chỉ bôi silicone quanh nắp được không?"
         },
         "a": {
           "en": "It hides the problem for one season. Sealant bonds to the surfaces, not to the compression, so the joint stops moving with the housing and cracks at the corners when the box heats and cools. It also makes the next service a scraping job. A gasket and the right torque are cheaper over five years.",
@@ -7328,7 +7343,8 @@
           "ja": "1 シーズン隠すだけです。シーラントは圧縮ではなく表面に接着するので、筐体の動きに追従せず、冷熱のたびに角で割れます。次の保守は刮げ作業になります。5 年で見れば、ガスケットと正しいトルクのほうが安いです。",
           "ko": "한 철은 가립니다. 실리콘은 압축이 아니라 표면에 붙어, 하우징 움직임을 따라가지 못하고 온도 반복마다 모서리에서 갈라집니다. 다음 정비는 긁어내는 작업이 됩니다. 5년으로 보면 개스킷과 정확한 토크가 더 쌉니다.",
           "it": "Nasconde il problema per una stagione. Il sigillante si lega alle superfici, non alla compressione, quindi il giunto smette di muoversi con il contenitore e si crepa agli angoli quando la scatola scalda e raffredda. Inoltre rende la manutenzione successiva un lavoro di raschietto. Una guarnizione e la coppia giusta costano meno in cinque anni.",
-          "pt": "Esconde o problema por uma estação. O vedante adere às superfícies, não à compressão, então a junta deixa de acompanhar o invólucro e trinca nos cantos quando a caixa aquece e esfria. Também transforma a próxima manutenção em raspagem. Guarnição e torque correto custam menos em cinco anos."
+          "pt": "Esconde o problema por uma estação. O vedante adere às superfícies, não à compressão, então a junta deixa de acompanhar o invólucro e trinca nos cantos quando a caixa aquece e esfria. Também transforma a próxima manutenção em raspagem. Guarnição e torque correto custam menos em cinco anos.",
+          "vi": "Nó che vấn đề được một mùa. Keo bám vào bề mặt chứ không bám vào lực nén, nên mối nối ngừng dịch chuyển cùng vỏ và nứt ở góc khi hộp nóng lạnh. Nó còn khiến lần bảo trì sau thành việc cạo keo. Zoăng cộng lực siết đúng rẻ hơn trong năm năm."
         }
       },
       {
@@ -7343,7 +7359,8 @@
           "ja": "大きいグランドのほうがよく密封しますか。",
           "ko": "더 큰 글랜드가 더 잘 밀봉하나요?",
           "it": "Un pressacavo più grande tiene meglio?",
-          "pt": "Prensa-cabo maior veda melhor?"
+          "pt": "Prensa-cabo maior veda melhor?",
+          "vi": "Đầu xuyên lớn hơn có kín hơn?"
         },
         "a": {
           "en": "No. The gland must match the cable's outer diameter within its stated range. Oversized, the insert cannot grip and water passes along the sheath; undersized, the cable will not enter and someone will force it. Both end in the same wet box.",
@@ -7356,7 +7373,8 @@
           "ja": "いいえ。グランドは表示範囲内でケーブル外径に合わせる必要があります。大きすぎるとインサートが掴めず、シース沿いに水が入ります。小さすぎると入らず、誰かが無理に押し込みます。どちらも濡れた箱になります。",
           "ko": "아니요. 글랜드는 표시 범위 안에서 케이블 외경과 맞아야 합니다. 크면 인서트가 잡지 못해 피복을 따라 물이 들어오고, 작으면 들어가지 않아 누군가 억지로 밀어 넣습니다. 둘 다 젖은 박스로 끝납니다.",
           "it": "No. Il pressacavo deve corrispondere al diametro esterno del cavo dentro il suo intervallo dichiarato. Troppo grande, l’inserto non afferra e l’acqua passa lungo la guaina; troppo piccolo, il cavo non entra e qualcuno lo forzerà. Entrambi finiscono nella stessa scatola bagnata.",
-          "pt": "Não. O prensa-cabo precisa casar com o diâmetro externo do cabo dentro da faixa declarada. Maior, o inserto não agarra e a água passa pela capa; menor, o cabo não entra e alguém força. Os dois terminam na mesma caixa molhada."
+          "pt": "Não. O prensa-cabo precisa casar com o diâmetro externo do cabo dentro da faixa declarada. Maior, o inserto não agarra e a água passa pela capa; menor, o cabo não entra e alguém força. Os dois terminam na mesma caixa molhada.",
+          "vi": "Không. Đầu xuyên phải khớp đường kính ngoài của dây trong dải mà nó công bố. Lớn quá thì ruột không kẹp được và nước đi men theo vỏ dây; nhỏ quá thì dây không vào và sẽ có người nhồi. Cả hai đều kết thúc bằng một cái hộp ướt."
         }
       },
       {
@@ -7371,7 +7389,8 @@
           "ja": "夏に面板が外へ膨らむのはなぜですか。",
           "ko": "여름에 면이 바깥으로 부푸는 이유는?",
           "it": "Perché d’estate la lente si inarca verso l’esterno?",
-          "pt": "Por que a lente arqueia para fora no verão?"
+          "pt": "Por que a lente arqueia para fora no verão?",
+          "vi": "Vì sao thấu kính phồng ra ngoài vào mùa hè?"
         },
         "a": {
           "en": "The air inside expands with heat and a sealed box has nowhere to put it, so the face takes the strain. A vent solves it at the source and also stops the reverse effect at night, when the cooling box pulls moist air in through the weakest joint.",
@@ -7384,7 +7403,8 @@
           "ja": "内部の空気が熱で膨張し、密閉箱には逃げ場がないので面が歪みを受けます。ベントは原因側で解決し、夜の逆効果も止めます。冷えた箱が最も弱い継ぎ目から湿った空気を吸い込む現象です。",
           "ko": "내부 공기가 열로 팽창하는데 밀폐 박스에는 갈 곳이 없어 면이 변형을 받습니다. 밴트는 원인에서 해결하고, 밤의 반대 효과도 막습니다. 식는 박스가 가장 약한 이음부로 습한 공기를 빨아들이는 현상입니다.",
           "it": "L’aria dentro si dilata con il calore e una scatola chiusa non ha dove metterla, così è la faccia a prendersi la sollecitazione. Uno sfiato risolve all’origine e ferma anche l’effetto inverso di notte, quando la scatola che si raffredda tira aria umida dal giunto più debole.",
-          "pt": "O ar interno expande com o calor e uma caixa vedada não tem para onde mandar, então a face sofre a tensão. Um respiro resolve na origem e também evita o efeito inverso à noite, quando a caixa esfriando puxa ar úmido pela junta mais fraca."
+          "pt": "O ar interno expande com o calor e uma caixa vedada não tem para onde mandar, então a face sofre a tensão. Um respiro resolve na origem e também evita o efeito inverso à noite, quando a caixa esfriando puxa ar úmido pela junta mais fraca.",
+          "vi": "Không khí bên trong giãn ra vì nhiệt và hộp kín không có chỗ xả, nên mặt hộp phải chịu lực. Van thở giải quyết tại gốc và cũng chặn hiệu ứng ngược vào ban đêm, khi hộp nguội đi và hút không khí ẩm qua mối nối yếu nhất."
         }
       }
     ]
@@ -7409,7 +7429,8 @@
       "ja": "3000K はラベルであって、点ではありません",
       "ko": "3000K은 라벨이지 한 점이 아닙니다",
       "it": "3000 K è un’etichetta, non un punto",
-      "pt": "3000 K é um rótulo, não um ponto"
+      "pt": "3000 K é um rótulo, não um ponto",
+      "vi": "3000 K là một nhãn, không phải một điểm"
     },
     "standfirst": {
       "en": "Every reel labelled 3000 K sits somewhere inside a tolerance box. On a two-metre white face, that box is wide enough to see — unless the bin is written down.",
@@ -7422,7 +7443,8 @@
       "ja": "3000K と書かれたリールは、許容範囲のどこかに収まっています。幅 2 m の白い面では、その範囲は目で分かるほど広い。ビンが明記されていれば別です。",
       "ko": "3000K라고 적힌 릴은 모두 허용 범위 어딘가에 들어 있습니다. 폭 2m 흰 면에서는 그 범위가 눈에 보일 만큼 넓습니다. 빈이 적혀 있다면 다릅니다.",
       "it": "Ogni bobina etichettata 3000 K sta da qualche parte dentro una scatola di tolleranza. Su una faccia bianca da due metri quella scatola si vede — a meno che il bin non sia scritto.",
-      "pt": "Todo rolo rotulado 3000 K fica em algum lugar dentro de uma caixa de tolerância. Numa face branca de dois metros, essa caixa é larga o bastante para se ver — a menos que o bin esteja escrito."
+      "pt": "Todo rolo rotulado 3000 K fica em algum lugar dentro de uma caixa de tolerância. Numa face branca de dois metros, essa caixa é larga o bastante para se ver — a menos que o bin esteja escrito.",
+      "vi": "Mỗi cuộn dây ghi 3000 K nằm đâu đó trong một ô dung sai. Trên mặt trắng rộng hai mét, ô đó đủ rộng để nhìn thấy — trừ khi mã bin được ghi ra."
     },
     "sections": [
       {
@@ -7437,7 +7459,8 @@
           "ja": "色温度は幅を持った線です",
           "ko": "색온도는 폭을 가진 선입니다",
           "it": "La temperatura di colore è una linea con una larghezza",
-          "pt": "Temperatura de cor é uma linha com largura"
+          "pt": "Temperatura de cor é uma linha com largura",
+          "vi": "Nhiệt độ màu là một đường có bề rộng"
         },
         "p": {
           "en": "Colour temperature is defined on a curve, and a real LED sits near it, not on it. Manufacturing spread in the phosphor moves each reel a little, and the datasheet tolerance is what admits it. Two reels can both be correct at 3000 K and still differ enough that a customer sees the join on a large white face. The label describes the target; it does not describe the distance from the target.",
@@ -7450,7 +7473,8 @@
           "ja": "色温度は曲線上で定義され、実際の LED はその上ではなく近くにあります。蛍光体の製造ばらつきが各リールを少しずらし、データシートの許容差がそれを認めています。2 本のリールがどちらも 3000K として正しくても、大きな白い面で継ぎ目が見えるほど違うことがあります。ラベルは目標を書き、目標からの距離は書きません。",
           "ko": "색온도는 곡선 위에 정의되고, 실제 LED는 그 위가 아니라 근처에 있습니다. 형광체 제조 편차가 릴마다 조금씩 밀어내고, 데이터시트 허용 오차가 이를 인정합니다. 두 릴이 모두 3000K로 맞아도 큰 흰 면에서 이음부가 보일 만큼 다를 수 있습니다. 라벨은 목표를 적을 뿐, 목표에서 얼마나 떨어졌는지는 적지 않습니다.",
           "it": "La temperatura di colore è definita su una curva, e un LED reale le sta vicino, non sopra. La dispersione di produzione del fosforo sposta ogni bobina un po’, e la tolleranza del datasheet è ciò che lo ammette. Due bobine possono essere entrambe corrette a 3000 K e differire abbastanza che il cliente vede la giunta su una faccia bianca grande. L’etichetta descrive l’obiettivo; non descrive la distanza dall’obiettivo.",
-          "pt": "A temperatura de cor é definida sobre uma curva, e um LED real fica perto dela, não sobre ela. A dispersão de fabricação no fósforo desloca cada rolo um pouco, e a tolerância da ficha é o que admite isso. Dois rolos podem estar ambos corretos em 3000 K e ainda diferir o suficiente para o cliente ver a emenda numa face branca grande. O rótulo descreve o alvo; não descreve a distância até o alvo."
+          "pt": "A temperatura de cor é definida sobre uma curva, e um LED real fica perto dela, não sobre ela. A dispersão de fabricação no fósforo desloca cada rolo um pouco, e a tolerância da ficha é o que admite isso. Dois rolos podem estar ambos corretos em 3000 K e ainda diferir o suficiente para o cliente ver a emenda numa face branca grande. O rótulo descreve o alvo; não descreve a distância até o alvo.",
+          "vi": "Nhiệt độ màu được định nghĩa trên một đường cong, và LED thực nằm gần đường đó chứ không nằm trên. Sai lệch sản xuất của lớp huỳnh quang làm mỗi cuộn lệch một chút, và dung sai trên bản thông số chính là chỗ thừa nhận điều đó. Hai cuộn đều có thể đúng 3000 K mà vẫn khác đủ để khách nhìn ra mối nối trên một mặt trắng lớn. Nhãn mô tả mục tiêu; nó không mô tả khoảng cách tới mục tiêu."
         }
       },
       {
@@ -7465,7 +7489,8 @@
           "ja": "ビン・楕円・ステップ。役に立つのはこの 3 語だけ",
           "ko": "빈, 타원, 스텝. 도움이 되는 유일한 세 단어",
           "it": "Bin, ellissi, passi — le uniche parole che aiutano",
-          "pt": "Bins, elipses, passos — as únicas palavras que ajudam"
+          "pt": "Bins, elipses, passos — as únicas palavras que ajudam",
+          "vi": "Bin, elip, bậc — những từ duy nhất có ích"
         },
         "p": {
           "en": "Around the target point the industry draws small ellipses, and a bin is a box drawn inside one of them. A three-step bin is tighter than a five-step; the number is the size of the allowed ellipse, so smaller is better and harder to buy. Two reels from the same bin, the same production batch and the same voltage bin will match on a face; two reels that only share the 3000 K label may not. Ask for the bin code printed on the reel label, not promised in an email.",
@@ -7478,7 +7503,8 @@
           "ja": "目標点の周囲に小さな楕円が描かれ、ビンはその中の枠です。3 ステップは 5 ステップより厳しく、数字は許容楕円の大きさなので小さいほど良く、買いにくくなります。同じビン・同じ製造ロット・同じ電圧ビンの 2 本は面で合います。3000K のラベルだけ共通の 2 本は合わないことがあります。メールの約束ではなく、リールに印刷されたビンコードを求めてください。",
           "ko": "업계는 목표점 주위에 작은 타원을 그리고, 빈은 그 안의 상자입니다. 3스텝 빈은 5스텝보다 좁고, 숫자는 허용 타원의 크기라 작을수록 좋고 사기 어렵습니다. 같은 빈, 같은 생산 로트, 같은 전압 빈의 두 릴은 면에서 맞습니다. 3000K 라벨만 공유하는 두 릴은 아닐 수 있습니다. 메일 약속이 아니라 릴 라벨에 인쇄된 빈 코드를 요구하십시오.",
           "it": "Intorno al punto obiettivo l’industria disegna piccole ellissi, e un bin è una scatola disegnata dentro una di esse. Un bin a tre passi è più stretto di uno a cinque; il numero è la dimensione dell’ellisse ammessa, quindi più piccolo è meglio ed è più difficile da comprare. Due bobine dello stesso bin, dello stesso lotto di produzione e dello stesso bin di tensione si accordano su una faccia; due bobine che condividono solo l’etichetta 3000 K può darsi di no. Chiedete il codice di bin stampato sull’etichetta della bobina, non promesso in una mail.",
-          "pt": "Em volta do ponto alvo a indústria desenha elipses pequenas, e um bin é uma caixa desenhada dentro de uma delas. Um bin de três passos é mais apertado que um de cinco; o número é o tamanho da elipse permitida, então menor é melhor e mais difícil de comprar. Dois rolos do mesmo bin, do mesmo lote de produção e do mesmo bin de tensão casam numa face; dois rolos que só compartilham o rótulo 3000 K podem não casar. Peça o código do bin impresso na etiqueta do rolo, não prometido por e-mail."
+          "pt": "Em volta do ponto alvo a indústria desenha elipses pequenas, e um bin é uma caixa desenhada dentro de uma delas. Um bin de três passos é mais apertado que um de cinco; o número é o tamanho da elipse permitida, então menor é melhor e mais difícil de comprar. Dois rolos do mesmo bin, do mesmo lote de produção e do mesmo bin de tensão casam numa face; dois rolos que só compartilham o rótulo 3000 K podem não casar. Peça o código do bin impresso na etiqueta do rolo, não prometido por e-mail.",
+          "vi": "Quanh điểm mục tiêu, ngành vẽ những elip nhỏ, và một bin là ô được vẽ trong một elip như vậy. Bin ba bậc chặt hơn bin năm bậc; con số là kích thước elip cho phép, nên nhỏ hơn là tốt hơn và khó mua hơn. Hai cuộn cùng bin, cùng lô sản xuất và cùng bin điện áp sẽ khớp nhau trên mặt hộp; hai cuộn chỉ chia nhau cái nhãn 3000 K thì có thể không. Hãy yêu cầu mã bin in trên nhãn cuộn, không phải hứa trong email."
         }
       },
       {
@@ -7493,7 +7519,8 @@
           "ja": "色ずれが最初に見える場所",
           "ko": "색 차이가 가장 먼저 보이는 곳",
           "it": "Dove si vede prima la differenza",
-          "pt": "Onde a diferença aparece primeiro"
+          "pt": "Onde a diferença aparece primeiro",
+          "vi": "Chỗ lệch hiện ra trước tiên"
         },
         "p": {
           "en": "On the biggest uninterrupted white face you have, at the seam between two reels, and in the evening when the ambient light stops helping. It also shows when two modules from different batches sit side by side and one is driven a little harder than the other, because current shifts colour as well as output. Check the face at night with the sign lit and no other light on, and check adjacent units at the same time — a single module on a bench tells you almost nothing.",
@@ -7506,7 +7533,8 @@
           "ja": "最大の途切れない白い面、2 本のリールの継ぎ目、環境光が助けにならなくなる夕方。異なるロットのモジュールが並び、片方だけ電流が少し高いときにも出ます。電流は光束だけでなく色も動かすからです。夜、看板だけ点けて面を確認し、隣接する個体を同時に比較してください。机上の 1 個ではほぼ分かりません。",
           "ko": "가장 큰 연속 흰 면, 두 릴의 이음부, 주변광이 도움이 되지 않는 저녁. 다른 로트 모듈이 나란히 있고 한쪽만 전류가 조금 높을 때도 나타납니다. 전류는 광속뿐 아니라 색도 움직입니다. 밤에 간판만 켜고 면을 확인하고, 인접 제품을 동시에 비교하십시오. 책상 위 한 개로는 거의 알 수 없습니다.",
           "it": "Sulla faccia bianca continua più grande che avete, alla giunta fra due bobine, e la sera quando la luce ambiente smette di aiutare. Si vede anche quando due moduli di lotti diversi stanno affiancati e uno è pilotato un po’ più forte dell’altro, perché la corrente sposta il colore oltre all’emissione. Controllate la faccia di notte con l’insegna accesa e nessun’altra luce, e controllate unità adiacenti nello stesso momento: un singolo modulo sul banco non dice quasi nulla.",
-          "pt": "Na maior face branca contínua que você tem, na emenda entre dois rolos, e à noite, quando a luz ambiente deixa de ajudar. Também aparece quando dois módulos de lotes diferentes ficam lado a lado e um é acionado um pouco mais forte que o outro, porque a corrente desloca a cor além do fluxo. Confira a face à noite, com o letreiro aceso e nenhuma outra luz, e confira unidades vizinhas ao mesmo tempo — um módulo isolado na bancada quase não diz nada."
+          "pt": "Na maior face branca contínua que você tem, na emenda entre dois rolos, e à noite, quando a luz ambiente deixa de ajudar. Também aparece quando dois módulos de lotes diferentes ficam lado a lado e um é acionado um pouco mais forte que o outro, porque a corrente desloca a cor além do fluxo. Confira a face à noite, com o letreiro aceso e nenhuma outra luz, e confira unidades vizinhas ao mesmo tempo — um módulo isolado na bancada quase não diz nada.",
+          "vi": "Trên mặt trắng liền mạch lớn nhất bạn có, tại đường ghép giữa hai cuộn, và vào buổi tối khi ánh sáng môi trường không còn giúp nữa. Nó cũng hiện khi hai mô-đun khác lô nằm cạnh nhau và một chiếc bị chạy hơi mạnh hơn, vì dòng làm dịch cả màu lẫn công suất. Hãy kiểm mặt hộp ban đêm khi biển đang sáng và không bật đèn khác, và kiểm các chiếc cạnh nhau cùng lúc — một mô-đun trên bàn thử gần như không nói gì."
         }
       },
       {
@@ -7521,7 +7549,8 @@
           "ja": "注文で固定する方法",
           "ko": "주문에서 고정하는 방법",
           "it": "Come fissarlo in un ordine",
-          "pt": "Como travar isso num pedido"
+          "pt": "Como travar isso num pedido",
+          "vi": "Cách chốt nó vào đơn hàng"
         },
         "p": {
           "en": "Four lines on the purchase order: colour temperature, bin (three-step if the face is big), flux bin and voltage bin, plus one sentence that the whole face comes from a single production batch. Keep a golden sample of the approved colour and photograph it against the reel label. When the second order arrives warmer than the first, those four lines are the difference between a claim and a conversation.",
@@ -7534,7 +7563,8 @@
           "ja": "発注書に 4 行。色温度、ビン（大きな面なら 3 ステップ）、光束ビン、電圧ビン、そして「面全体を単一製造ロットで」という一文。承認色のゴールデンサンプルを保管し、リールのラベルと一緒に撮影してください。2 回目が 1 回目より暖かく届いたとき、この 4 行が「請求」と「相談」の差になります。",
           "ko": "발주서에 네 줄. 색온도, 빈(큰 면이면 3스텝), 광속 빈, 전압 빈, 그리고 '면 전체를 단일 생산 로트로'라는 한 문장. 승인 색상의 기준 샘플을 보관하고 릴 라벨과 함께 촬영하십시오. 두 번째 주문이 첫 번째보다 따뜻하게 오면, 이 네 줄이 '청구'와 '협의'의 차이입니다.",
           "it": "Quattro righe sull’ordine: temperatura di colore, bin (tre passi se la faccia è grande), bin di flusso e bin di tensione, più una frase che tutta la faccia viene da un solo lotto di produzione. Tenete un campione di riferimento del colore approvato e fotografatelo accanto all’etichetta della bobina. Quando il secondo ordine arriva più caldo del primo, quelle quattro righe sono la differenza fra un reclamo e una conversazione.",
-          "pt": "Quatro linhas no pedido: temperatura de cor, bin (três passos se a face for grande), bin de fluxo e bin de tensão, mais uma frase dizendo que a face inteira vem de um único lote de produção. Guarde uma amostra de referência da cor aprovada e fotografe ao lado da etiqueta do rolo. Quando o segundo pedido chega mais quente que o primeiro, essas quatro linhas são a diferença entre uma reclamação e uma conversa."
+          "pt": "Quatro linhas no pedido: temperatura de cor, bin (três passos se a face for grande), bin de fluxo e bin de tensão, mais uma frase dizendo que a face inteira vem de um único lote de produção. Guarde uma amostra de referência da cor aprovada e fotografe ao lado da etiqueta do rolo. Quando o segundo pedido chega mais quente que o primeiro, essas quatro linhas são a diferença entre uma reclamação e uma conversa.",
+          "vi": "Bốn dòng trên đơn đặt hàng: nhiệt độ màu, bin (ba bậc nếu mặt hộp lớn), bin quang thông và bin điện áp, thêm một câu rằng toàn bộ mặt hộp lấy từ một lô sản xuất. Giữ một mẫu chuẩn của màu đã duyệt và chụp nó cạnh nhãn cuộn. Khi đơn thứ hai tới ấm hơn đơn đầu, bốn dòng đó là khác biệt giữa một khiếu nại và một cuộc trao đổi."
         }
       }
     ],
@@ -7552,7 +7582,8 @@
           "ja": "曲線上の目標値。距離は語らない",
           "ko": "곡선 위 목표값. 거리는 말하지 않음",
           "it": "l’obiettivo sulla curva; non dice nulla sulla distanza",
-          "pt": "o alvo, não a distância até ele"
+          "pt": "o alvo, não a distância até ele",
+          "vi": "mục tiêu trên đường cong; không nói gì về khoảng cách"
         }
       },
       {
@@ -7568,7 +7599,8 @@
           "ja": "楕円内の枠。唯一買えるもの",
           "ko": "타원 안의 상자. 유일하게 살 수 있는 것",
           "it": "la scatola disegnata dentro l’ellisse: l’unica cosa acquistabile",
-          "pt": "a caixa dentro da elipse"
+          "pt": "a caixa dentro da elipse",
+          "vi": "ô được vẽ trong elip — thứ duy nhất mua được"
         }
       },
       {
@@ -7584,7 +7616,8 @@
           "ja": "3 は 5 より厳しい。小さいほど良く高価",
           "ko": "3이 5보다 좁음. 작을수록 좋고 비쌈",
           "it": "tre è più stretto di cinque; più piccolo è meglio e più caro",
-          "pt": "menor é mais apertado"
+          "pt": "menor é mais apertado",
+          "vi": "ba chặt hơn năm; nhỏ hơn tốt hơn và đắt hơn"
         }
       },
       {
@@ -7600,7 +7633,8 @@
           "ja": "面全体を単一ロットで、注文に明記",
           "ko": "면 전체를 단일 로트로, 주문서에 명기",
           "it": "un solo lotto di produzione per tutta la faccia, scritto nell’ordine",
-          "pt": "um lote por face, escrito"
+          "pt": "um lote por face, escrito",
+          "vi": "một lô sản xuất cho cả mặt hộp, ghi vào đơn"
         }
       }
     ],
@@ -7617,7 +7651,8 @@
           "ja": "1 つの看板に 3000K と 4000K を混ぜられますか。",
           "ko": "한 간판에 3000K와 4000K를 섞어도 되나요?",
           "it": "Posso mescolare 3000 K e 4000 K nella stessa insegna?",
-          "pt": "Posso misturar 3000 K e 4000 K num letreiro?"
+          "pt": "Posso misturar 3000 K e 4000 K num letreiro?",
+          "vi": "Tôi trộn 3000 K và 4000 K trong một biển được không?"
         },
         "a": {
           "en": "Only on purpose, as a design: a warm body with a cooler accent line reads as intentional, while a random split reads as a mistake. If it is intentional, treat it as two separate specifications and two separate batches, and mock it up before production.",
@@ -7630,7 +7665,8 @@
           "ja": "意図的なデザインとしてのみ可能です。暖色の本体にやや冷たいアクセント線なら意図的に見え、ランダムな分割はミスに見えます。意図的なら 2 つの仕様・2 つのロットとして扱い、生産前にモックアップを作ってください。",
           "ko": "의도한 디자인일 때만 가능합니다. 따뜻한 본체에 차가운 강조선은 의도로 보이고, 무작위 분할은 실수로 보입니다. 의도라면 두 사양, 두 로트로 다루고 생산 전에 목업을 만드십시오.",
           "it": "Solo di proposito, come progetto: un corpo caldo con una linea d’accento più fredda legge come intenzionale, mentre una divisione casuale legge come errore. Se è intenzionale, trattatela come due specifiche separate e due lotti separati, e fate un mock-up prima della produzione.",
-          "pt": "Só de propósito, como desenho: um corpo quente com uma linha de destaque mais fria lê como intencional, enquanto uma divisão aleatória lê como erro. Se for intencional, trate como duas especificações e dois lotes separados, e faça o mock-up antes de produzir."
+          "pt": "Só de propósito, como desenho: um corpo quente com uma linha de destaque mais fria lê como intencional, enquanto uma divisão aleatória lê como erro. Se for intencional, trate como duas especificações e dois lotes separados, e faça o mock-up antes de produzir.",
+          "vi": "Chỉ khi có chủ ý, như một thiết kế: thân ấm với một đường nhấn lạnh đọc lên là có chủ đích, còn chia ngẫu nhiên đọc lên là lỗi. Nếu có chủ ý, hãy coi đó là hai bản đặc tả và hai lô riêng, và làm mô hình thử trước khi sản xuất."
         }
       },
       {
@@ -7645,7 +7681,8 @@
           "ja": "2 回目の注文が暖かく見えるのはなぜですか。",
           "ko": "두 번째 주문이 더 따뜻해 보이는 이유는?",
           "it": "Perché il secondo ordine sembrava più caldo?",
-          "pt": "Por que o segundo pedido ficou mais quente?"
+          "pt": "Por que o segundo pedido ficou mais quente?",
+          "vi": "Vì sao đơn thứ hai trông ấm hơn?"
         },
         "a": {
           "en": "Because nothing in the order pinned it: a different phosphor batch, a different bin, or a different voltage bin with the same 3000 K label. It is not a defect, it is an unspecified purchase. Fix it by specifying the bin and the batch, and by keeping the golden sample both sides can look at.",
@@ -7658,7 +7695,8 @@
           "ja": "発注書が何も固定していなかったからです。蛍光体ロット違い、ビン違い、同じ 3000K ラベルのまま電圧ビン違い。不具合ではなく、仕様化されていない購買です。ビンとロットを明記し、双方が見られるゴールデンサンプルを保管してください。",
           "ko": "발주서가 아무것도 고정하지 않았기 때문입니다. 형광체 로트 차이, 빈 차이, 같은 3000K 라벨 아래 전압 빈 차이. 결함이 아니라 규격화되지 않은 구매입니다. 빈과 로트를 명시하고 양쪽이 볼 기준 샘플을 보관하십시오.",
           "it": "Perché niente nell’ordine lo vincolava: un lotto di fosforo diverso, un bin diverso, o un bin di tensione diverso con la stessa etichetta 3000 K. Non è un difetto, è un acquisto non specificato. Si corregge specificando bin e lotto, e tenendo il campione di riferimento che entrambe le parti possono guardare.",
-          "pt": "Porque nada no pedido fixava isso: lote de fósforo diferente, bin diferente ou bin de tensão diferente com o mesmo rótulo 3000 K. Não é defeito, é compra sem especificação. Corrija especificando bin e lote, e mantendo a amostra de referência que os dois lados podem olhar."
+          "pt": "Porque nada no pedido fixava isso: lote de fósforo diferente, bin diferente ou bin de tensão diferente com o mesmo rótulo 3000 K. Não é defeito, é compra sem especificação. Corrija especificando bin e lote, e mantendo a amostra de referência que os dois lados podem olhar.",
+          "vi": "Vì không có gì trong đơn chốt được nó: khác lô huỳnh quang, khác bin, hoặc khác bin điện áp mà vẫn ghi 3000 K. Đó không phải lỗi, đó là một lần mua chưa được chỉ định. Hãy sửa bằng cách ghi rõ bin và lô, và giữ mẫu chuẩn để cả hai bên cùng nhìn."
         }
       },
       {
@@ -7673,7 +7711,8 @@
           "ja": "ドライバで色は変わりますか。",
           "ko": "드라이버가 색을 바꾸나요?",
           "it": "L’alimentatore cambia il colore?",
-          "pt": "A fonte muda a cor?"
+          "pt": "A fonte muda a cor?",
+          "vi": "Nguồn có làm đổi màu không?"
         },
         "a": {
           "en": "Yes, a little. Driving a module above its rated current shifts the colour and shortens life; deep PWM dimming can shift it slightly too. That is why adjacent modules on one face should sit on the same driver setting as well as the same bin.",
@@ -7686,7 +7725,8 @@
           "ja": "はい、少し。定格電流を超えて駆動すると色がずれ、寿命も縮みます。深い PWM 調光でもわずかにずれます。同じ面の隣接モジュールは、ビンだけでなくドライバ設定も揃えるべき理由です。",
           "ko": "네, 조금. 정격 전류를 넘겨 구동하면 색이 밀리고 수명이 줄며, 깊은 PWM 디밍도 약간 밀 수 있습니다. 같은 면의 인접 모듈은 빈뿐 아니라 드라이버 설정도 같아야 하는 이유입니다.",
           "it": "Sì, un po’. Pilotare un modulo sopra la corrente nominale sposta il colore e accorcia la vita; anche una regolazione PWM profonda può spostarlo leggermente. È per questo che moduli adiacenti sulla stessa faccia devono stare sulla stessa regolazione dell’alimentatore oltre che sullo stesso bin.",
-          "pt": "Muda um pouco. Acionar um módulo acima da corrente nominal desloca a cor e encurta a vida; dimerização PWM profunda também pode deslocar levemente. É por isso que módulos vizinhos numa face devem estar no mesmo ajuste de fonte, além do mesmo bin."
+          "pt": "Muda um pouco. Acionar um módulo acima da corrente nominal desloca a cor e encurta a vida; dimerização PWM profunda também pode deslocar levemente. É por isso que módulos vizinhos numa face devem estar no mesmo ajuste de fonte, além do mesmo bin.",
+          "vi": "Có, một chút. Chạy mô-đun trên dòng định mức làm dịch màu và rút ngắn tuổi thọ; dim PWM sâu cũng có thể dịch nhẹ. Vì thế các mô-đun cạnh nhau trên một mặt phải cùng cài đặt nguồn, không chỉ cùng bin."
         }
       }
     ]
@@ -7711,7 +7751,8 @@
       "ja": "「白」は 3 つの数値で決まります",
       "ko": "흰색은 숫자 하나가 아니라 세 개입니다",
       "it": "Il bianco sono tre numeri, non uno",
-      "pt": "Branco são três números, não um"
+      "pt": "Branco são três números, não um",
+      "vi": "Màu trắng là ba con số, không phải một"
     },
     "standfirst": {
       "en": "Colour temperature says warm or cool, CRI says how honest colours look underneath, and tint decides whether the white reads clean or slightly ill. Order all three or you are ordering a surprise.",
@@ -7724,7 +7765,8 @@
       "ja": "色温度は暖かいか冷たいか、演色評価数はその下で色がどれだけ正直に見えるか、色かぶりは白が清潔に見えるかを決めます。3 つとも指定しないと、驚きを注文することになります。",
       "ko": "색온도는 따뜻함·차가움, 연색성은 그 아래에서 색이 얼마나 정직한지, 색조는 흰색이 깨끗해 보이는지를 정합니다. 세 가지를 모두 적지 않으면 놀라움을 주문하는 것입니다.",
       "it": "La temperatura di colore dice caldo o freddo, il CRI dice quanto onesti sembrano i colori sotto, e la tinta decide se il bianco legge pulito o leggermente malato. Ordinate tutti e tre, o state ordinando una sorpresa.",
-      "pt": "A temperatura de cor diz quente ou frio, o CRI diz quão honestas as cores parecem embaixo dela, e o tint decide se o branco lê limpo ou meio doente. Peça os três ou está pedindo uma surpresa."
+      "pt": "A temperatura de cor diz quente ou frio, o CRI diz quão honestas as cores parecem embaixo dela, e o tint decide se o branco lê limpo ou meio doente. Peça os três ou está pedindo uma surpresa.",
+      "vi": "Nhiệt độ màu nói ấm hay lạnh, CRI nói màu trông trung thực đến đâu ở bên dưới, và sắc phụ quyết định màu trắng đọc lên sạch hay hơi bệnh. Hãy đặt cả ba, hoặc bạn đang đặt một điều bất ngờ."
     },
     "sections": [
       {
@@ -7739,7 +7781,8 @@
           "ja": "3 つの数値、3 つの役割",
           "ko": "세 숫자, 세 가지 역할",
           "it": "Tre numeri, tre lavori diversi",
-          "pt": "Três números, três trabalhos diferentes"
+          "pt": "Três números, três trabalhos diferentes",
+          "vi": "Ba con số, ba nhiệm vụ khác nhau"
         },
         "p": {
           "en": "Colour temperature puts the light on the warm-to-cool axis and says nothing about quality. CRI describes how colours look under that light compared with a reference. Tint — the small green or magenta offset from the pure curve, written as a Duv value — is what makes a white face look clean, slightly green, or slightly pink. A sign can hit 3000 K exactly, have a decent CRI, and still look wrong because nobody specified the tint.",
@@ -7752,7 +7795,8 @@
           "ja": "色温度は暖色-寒色の軸に光を置くだけで、品質は語りません。演色評価数は基準と比べて色がどう見えるかを示します。色かぶり — 純粋な曲線からのわずかな緑・マゼンタのずれで、Duv として書きます — が、白い面を清潔に見せるか、少し緑っぽく、少し赤っぽく見せるかを決めます。3000K に正確に合い、演色もまずまずでも、色かぶりを指定していないために不自然に見えることがあります。",
           "ko": "색온도는 빛을 따뜻함-차가움 축에 놓을 뿐 품질은 말하지 않습니다. 연색성은 기준 대비 그 빛 아래에서 색이 어떻게 보이는지를 설명합니다. 색조 — 순수 곡선에서 벗어난 작은 녹색·자홍 편차로 Duv로 적습니다 — 가 흰 면을 깨끗하게, 약간 녹색으로, 약간 분홍으로 보이게 합니다. 3000K에 정확히 맞고 연색도 괜찮은데 색조를 지정하지 않아 이상해 보이는 간판이 있습니다.",
           "it": "La temperatura di colore mette la luce sull’asse caldo-freddo e non dice nulla sulla qualità. Il CRI descrive come appaiono i colori sotto quella luce rispetto a un riferimento. La tinta — il piccolo scostamento verso il verde o il magenta rispetto alla curva pura, scritto come valore Duv — è ciò che fa sembrare una faccia bianca pulita, leggermente verde o leggermente rosa. Un’insegna può centrare esattamente 3000 K, avere un CRI decente e sembrare comunque sbagliata perché nessuno ha specificato la tinta.",
-          "pt": "A temperatura de cor coloca a luz no eixo quente-frio e não diz nada sobre qualidade. O CRI descreve como as cores aparecem sob essa luz em comparação com uma referência. O tint — o pequeno desvio verde ou magenta em relação à curva pura, escrito como valor de Duv — é o que faz uma face branca parecer limpa, levemente esverdeada ou levemente rosada. Um letreiro pode acertar 3000 K exatamente, ter CRI decente e ainda parecer errado porque ninguém especificou o tint."
+          "pt": "A temperatura de cor coloca a luz no eixo quente-frio e não diz nada sobre qualidade. O CRI descreve como as cores aparecem sob essa luz em comparação com uma referência. O tint — o pequeno desvio verde ou magenta em relação à curva pura, escrito como valor de Duv — é o que faz uma face branca parecer limpa, levemente esverdeada ou levemente rosada. Um letreiro pode acertar 3000 K exatamente, ter CRI decente e ainda parecer errado porque ninguém especificou o tint.",
+          "vi": "Nhiệt độ màu đặt ánh sáng trên trục ấm–lạnh và không nói gì về chất lượng. CRI mô tả màu trông thế nào dưới ánh sáng đó so với nguồn chuẩn. Sắc phụ — độ lệch nhỏ về phía lục hoặc hồng so với đường cong thuần, ghi bằng giá trị Duv — chính là thứ làm mặt trắng trông sạch, hơi xanh lá, hoặc hơi hồng. Một cái biển có thể đúng 3000 K, CRI khá, mà vẫn trông sai vì không ai chỉ định sắc phụ."
         }
       },
       {
@@ -7767,7 +7811,8 @@
           "ja": "Ra が測るもの、測らないもの",
           "ko": "Ra가 재는 것과 빠뜨리는 것",
           "it": "Che cosa misura l’Ra e che cosa salta",
-          "pt": "O que o Ra mede, e o que ele pula"
+          "pt": "O que o Ra mede, e o que ele pula",
+          "vi": "Ra đo cái gì, và bỏ qua cái gì"
         },
         "p": {
           "en": "Ra averages eight pastel test colours against a reference lamp, so it is a good general number and a poor judge of reds. Saturated red — R9 — is reported separately and is often low even when Ra reads 80. That is why food, skin and warm brand colours can look dull under a lamp with a respectable Ra. A Ra of 90 costs more and is worth it where the content is coloured; on a plain white face it is mostly invisible. The newer TM-30 method uses many more samples and reports fidelity and gamut separately, which is more informative but harder to compare across suppliers.",
@@ -7780,7 +7825,8 @@
           "ja": "Ra は 8 色の淡いテスト色を基準ランプと比べた平均で、一般的な数字としては良いものの、赤の判定には不向きです。彩度の高い赤 — R9 — は別に報告され、Ra が 80 でも低いことが多い。だから食べ物・肌・暖色のブランド色が、Ra のまずまずなランプ下で沈んで見えます。Ra 90 は高価で、内容に色がある場面では価値がありますが、無地の白い面ではほぼ見えません。新しい TM-30 はるかに多くのサンプルを使い、忠実性と色域を分けて報告します。情報量は多いが、供給者間の比較は難しくなります。",
           "ko": "Ra는 8가지 파스텔 테스트 색을 기준 램프와 비교한 평균이라, 일반 수치로는 좋지만 빨강의 심판으로는 나쁩니다. 채도 높은 빨강 — R9 — 은 따로 보고되고 Ra가 80이어도 낮은 경우가 많습니다. 그래서 음식, 피부, 따뜻한 브랜드 색이 Ra가 괜찮은 램프 아래에서 칙칙해 보입니다. Ra 90은 비싸고 내용에 색이 있을 때 값어치가 있으며, 무지 흰 면에서는 거의 보이지 않습니다. 최신 TM-30은 훨씬 많은 샘플로 충실도와 색역을 분리 보고해 정보는 많지만 공급사 간 비교는 어렵습니다.",
           "it": "L’Ra fa la media di otto colori pastello di prova rispetto a una lampada di riferimento, quindi è un buon numero generale e un cattivo giudice dei rossi. Il rosso saturo — R9 — si riporta a parte ed è spesso basso anche quando l’Ra legge 80. È per questo che cibo, pelle e colori caldi di marca possono sembrare spenti sotto una lampada con un Ra rispettabile. Un Ra di 90 costa di più e vale la pena dove il contenuto è colorato; su una faccia bianca semplice è quasi invisibile. Il metodo più recente TM-30 usa molti più campioni e riporta fedeltà e gamma separatamente: più informativo, ma più difficile da confrontare fra fornitori.",
-          "pt": "O Ra faz a média de oito cores pastel de teste contra uma lâmpada de referência, então é um bom número geral e um mau juiz de vermelhos. O vermelho saturado — R9 — é informado à parte e costuma ser baixo mesmo quando o Ra lê 80. É por isso que comida, pele e cores de marca quentes podem parecer opacas sob uma lâmpada de Ra respeitável. Um Ra de 90 custa mais e vale onde o conteúdo é colorido; numa face branca lisa ele é praticamente invisível. O método mais novo, TM-30, usa muito mais amostras e informa fidelidade e gama separadamente, o que é mais informativo e mais difícil de comparar entre fornecedores."
+          "pt": "O Ra faz a média de oito cores pastel de teste contra uma lâmpada de referência, então é um bom número geral e um mau juiz de vermelhos. O vermelho saturado — R9 — é informado à parte e costuma ser baixo mesmo quando o Ra lê 80. É por isso que comida, pele e cores de marca quentes podem parecer opacas sob uma lâmpada de Ra respeitável. Um Ra de 90 custa mais e vale onde o conteúdo é colorido; numa face branca lisa ele é praticamente invisível. O método mais novo, TM-30, usa muito mais amostras e informa fidelidade e gama separadamente, o que é mais informativo e mais difícil de comparar entre fornecedores.",
+          "vi": "Ra lấy trung bình tám màu thử nhạt so với đèn chuẩn, nên nó là một con số tổng quát tốt và là một quan toà kém về màu đỏ. Đỏ bão hoà — R9 — được báo riêng và thường thấp dù Ra đọc 80. Đó là lý do đồ ăn, da người và màu thương hiệu ấm có thể trông xỉn dưới một bóng đèn có Ra đáng nể. Ra 90 đắt hơn và đáng trả ở nơi nội dung có màu; trên một mặt trắng trơn thì gần như vô hình. Phương pháp TM-30 mới dùng nhiều mẫu hơn và báo độ trung thực cùng dải màu riêng, thông tin nhiều hơn nhưng khó so giữa các nhà cung cấp hơn."
         }
       },
       {
@@ -7795,7 +7841,8 @@
           "ja": "どの場面でこの数値が効くか",
           "ko": "어떤 현장에서 이 숫자가 결정하는가",
           "it": "Dove il numero decide il lavoro",
-          "pt": "Onde o número decide o trabalho"
+          "pt": "Onde o número decide o trabalho",
+          "vi": "Con số quyết định công việc ở đâu"
         },
         "p": {
           "en": "A plain white light box with no printed content: consistency between modules and the right CCT matter, and a CRI above 80 is rarely visible through the diffuser. A backlit graphic with faces, food or a brand red: Ra 90 and a stated R9 minimum are worth paying for. A jewellery or cosmetics counter: tint matters more than CRI, because a green-shifted white makes metal and skin look wrong before anyone notices colour fidelity. Decide which of the three cases you are in before the quotation, not after the install.",
@@ -7808,7 +7855,8 @@
           "ja": "印刷のない無地の白い灯箱：モジュール間の均一性と正しい色温度が重要で、Ra 80 以上は拡散板を通すとほぼ見えません。人物・食べ物・ブランドの赤を含む背面照明のグラフィック：Ra 90 と明記された R9 下限は支払う価値があります。宝飾・化粧品のカウンター：演色より色かぶりが重要で、緑に寄った白は色の忠実性に気づく前に金属と肌を不自然に見せます。見積もりの前に、どのケースかを決めてください。",
           "ko": "인쇄 없는 무지 흰 라이트박스: 모듈 간 일관성과 정확한 색온도가 중요하고 Ra 80 이상은 확산판을 통해 거의 보이지 않습니다. 인물·음식·브랜드 빨강이 있는 배면 그래픽: Ra 90과 명시된 R9 하한은 값을 합니다. 주얼리·화장품 카운터: 연색보다 색조가 중요합니다. 녹색으로 치우친 흰색은 색 충실도를 알아차리기 전에 금속과 피부를 이상하게 만듭니다. 견적 전에 세 경우 중 어디인지 정하십시오.",
           "it": "Un cassone bianco senza contenuto stampato: contano l’uniformità fra moduli e la CCT giusta, e un CRI sopra 80 si vede raramente attraverso il diffondente. Una grafica retroilluminata con volti, cibo o un rosso di marca: Ra 90 e un minimo di R9 dichiarato valgono il prezzo. Un banco di gioielleria o di cosmetici: la tinta conta più del CRI, perché un bianco spostato sul verde fa sembrare sbagliati metallo e pelle prima che qualcuno noti la fedeltà dei colori. Decidete in quale dei tre casi siete prima del preventivo, non dopo l’installazione.",
-          "pt": "Caixa de luz branca lisa, sem conteúdo impresso: consistência entre módulos e a CCT certa importam, e CRI acima de 80 raramente se vê através do difusor. Gráfico backlight com rostos, comida ou um vermelho de marca: Ra 90 e um mínimo de R9 declarado valem o custo. Balcão de joalheria ou cosmético: o tint importa mais que o CRI, porque um branco deslocado para o verde faz metal e pele parecerem errados antes de alguém notar fidelidade de cor. Decida em qual dos três casos você está antes do orçamento, não depois da instalação."
+          "pt": "Caixa de luz branca lisa, sem conteúdo impresso: consistência entre módulos e a CCT certa importam, e CRI acima de 80 raramente se vê através do difusor. Gráfico backlight com rostos, comida ou um vermelho de marca: Ra 90 e um mínimo de R9 declarado valem o custo. Balcão de joalheria ou cosmético: o tint importa mais que o CRI, porque um branco deslocado para o verde faz metal e pele parecerem errados antes de alguém notar fidelidade de cor. Decida em qual dos três casos você está antes do orçamento, não depois da instalação.",
+          "vi": "Hộp đèn trắng trơn không có nội dung in: độ đồng giữa các mô-đun và đúng CCT mới quan trọng, CRI trên 80 hiếm khi nhìn thấy qua tấm khuếch tán. Hình nền chiếu sáng có mặt người, đồ ăn hoặc đỏ thương hiệu: Ra 90 và một mức R9 tối thiểu ghi rõ là đáng trả tiền. Quầy trang sức hoặc mỹ phẩm: sắc phụ quan trọng hơn CRI, vì màu trắng ngả lục làm kim loại và da trông sai trước khi có ai để ý tới độ trung thực màu. Hãy xác định bạn ở trường hợp nào trước khi báo giá, không phải sau khi lắp."
         }
       },
       {
@@ -7823,7 +7871,8 @@
           "ja": "注文書への書き方",
           "ko": "주문서에 적는 방법",
           "it": "Come scriverlo sull’ordine",
-          "pt": "Como escrever isso no pedido"
+          "pt": "Como escrever isso no pedido",
+          "vi": "Cách ghi vào đơn"
         },
         "p": {
           "en": "Temperature with its bin, Ra with a floor, R9 with a floor if colour matters, and a tint preference stated as neutral or a Duv limit. Then verify on the real face: measure at the actual current and temperature, photograph against a grey card, and keep that photo with the batch record. The last step is the one that settles arguments, because a spectrometer reading taken on the finished sign beats any number printed on a datasheet.",
@@ -7836,7 +7885,8 @@
           "ja": "色温度とビン、Ra の下限、色が重要な場合は R9 の下限、色かぶりは「中立」または Duv の上限として明記します。そして実面で検証を。実際の電流・温度で測り、グレーカードと一緒に撮影し、その写真をロット記録と一緒に保管します。最後の一手が議論を終わらせます。完成した看板での分光測定は、データシートの数字に勝ります。",
           "ko": "색온도와 빈, Ra 하한, 색이 중요하면 R9 하한, 색조는 '중성' 또는 Duv 한계로 적습니다. 그리고 실제 면에서 검증하십시오. 실제 전류와 온도에서 측정하고, 그레이 카드와 함께 촬영해 로트 기록과 함께 보관합니다. 마지막 단계가 논쟁을 끝냅니다. 완성 간판에서의 분광 측정값은 데이터시트 숫자를 이깁니다.",
           "it": "Temperatura con il suo bin, Ra con un minimo, R9 con un minimo se il colore conta, e una preferenza di tinta dichiarata come neutra o con un limite di Duv. Poi verificate sulla faccia reale: misurate alla corrente e alla temperatura effettive, fotografate accanto a una carta grigia e tenete quella foto con il record di lotto. L’ultimo passaggio è quello che chiude le discussioni, perché una lettura allo spettrometro fatta sull’insegna finita batte qualsiasi numero stampato su un datasheet.",
-          "pt": "Temperatura com seu bin, Ra com piso, R9 com piso se a cor importa, e uma preferência de tint declarada como neutro ou como limite de Duv. Depois verifique na face real: meça na corrente e na temperatura reais, fotografe ao lado de um cartão cinza e guarde essa foto com o registro do lote. O último passo é o que encerra discussão, porque uma leitura de espectrômetro feita no letreiro pronto vale mais que qualquer número impresso numa ficha."
+          "pt": "Temperatura com seu bin, Ra com piso, R9 com piso se a cor importa, e uma preferência de tint declarada como neutro ou como limite de Duv. Depois verifique na face real: meça na corrente e na temperatura reais, fotografe ao lado de um cartão cinza e guarde essa foto com o registro do lote. O último passo é o que encerra discussão, porque uma leitura de espectrômetro feita no letreiro pronto vale mais que qualquer número impresso numa ficha.",
+          "vi": "Nhiệt độ màu kèm bin, Ra kèm mức sàn, R9 kèm mức sàn nếu màu quan trọng, và một yêu cầu về sắc phụ ghi là trung tính hoặc kèm giới hạn Duv. Rồi kiểm trên đúng mặt hộp: đo ở dòng và nhiệt độ thực, chụp cạnh thẻ xám, và giữ ảnh đó cùng hồ sơ lô. Bước cuối là bước chấm dứt tranh cãi, vì một số đo quang phổ trên cái biển đã hoàn thiện mạnh hơn mọi con số in trên bản thông số."
         }
       }
     ],
@@ -7854,7 +7904,8 @@
           "ja": "暖かいか冷たいか。色の正直さは語らない",
           "ko": "따뜻함·차가움. 색의 정직함은 말하지 않음",
           "it": "caldo o freddo; non dice nulla sull’onestà dei colori",
-          "pt": "quente ou frio, nada sobre qualidade"
+          "pt": "quente ou frio, nada sobre qualidade",
+          "vi": "ấm hay lạnh; không nói gì về độ trung thực màu"
         }
       },
       {
@@ -7870,7 +7921,8 @@
           "ja": "8 色の淡色サンプル平均。一般的な点数",
           "ko": "파스텔 8색 평균. 일반 점수",
           "it": "la media di otto campioni pastello: un punteggio generale",
-          "pt": "média de oito pastéis, não vê vermelho"
+          "pt": "média de oito pastéis, não vê vermelho",
+          "vi": "trung bình của tám mẫu nhạt; một điểm tổng quát"
         }
       },
       {
@@ -7886,7 +7938,8 @@
           "ja": "彩度の高い赤。別報告で低いことが多い",
           "ko": "채도 높은 빨강. 따로 보고되며 대개 낮음",
           "it": "il rosso saturo, riportato a parte e spesso basso",
-          "pt": "vermelho saturado, informado à parte"
+          "pt": "vermelho saturado, informado à parte",
+          "vi": "đỏ bão hoà, báo riêng và thường thấp"
         }
       },
       {
@@ -7902,7 +7955,8 @@
           "ja": "色かぶりの量。白が清潔か緑かに効く",
           "ko": "색조 편차. 흰색이 깨끗한지 녹색인지를 결정",
           "it": "lo scostamento di tinta: ciò che fa sembrare il bianco pulito o verde",
-          "pt": "o desvio verde-magenta"
+          "pt": "o desvio verde-magenta",
+          "vi": "độ lệch sắc phụ; thứ làm trắng trông sạch hay ngả lục"
         }
       }
     ],
@@ -7919,7 +7973,8 @@
           "ja": "演色評価数は高ければ高いほど良いですか。",
           "ko": "연색성이 높을수록 항상 좋은가요?",
           "it": "Un CRI più alto è sempre meglio?",
-          "pt": "CRI mais alto é sempre melhor?"
+          "pt": "CRI mais alto é sempre melhor?",
+          "vi": "CRI cao hơn có luôn tốt hơn?"
         },
         "a": {
           "en": "Not on a plain white face: you pay for something the diffuser hides. On coloured content it is worth it, and even then R9 matters as much as the average. Buy the CRI the content needs, not the one the brochure leads with.",
@@ -7932,7 +7987,8 @@
           "ja": "無地の白い面では違います。拡散板が隠すものに払うことになります。色のある内容なら価値があり、その場合も R9 は平均と同じくらい重要です。内容が必要とする演色を買ってください。",
           "ko": "무지 흰 면에서는 아닙니다. 확산판이 가리는 것에 돈을 내는 셈입니다. 색이 있는 내용에서는 값을 하며, 그때도 R9는 평균만큼 중요합니다. 브로슈어 첫 숫자가 아니라 내용이 요구하는 연색을 사십시오.",
           "it": "Non su una faccia bianca semplice: pagate qualcosa che il diffondente nasconde. Su contenuti colorati vale la pena, e anche lì l’R9 conta quanto la media. Comprate il CRI che serve al contenuto, non quello che mette in testa il catalogo.",
-          "pt": "Não numa face branca lisa: você paga por algo que o difusor esconde. Em conteúdo colorido vale, e mesmo aí o R9 pesa tanto quanto a média. Compre o CRI que o conteúdo precisa, não o que o folheto destaca."
+          "pt": "Não numa face branca lisa: você paga por algo que o difusor esconde. Em conteúdo colorido vale, e mesmo aí o R9 pesa tanto quanto a média. Compre o CRI que o conteúdo precisa, não o que o folheto destaca.",
+          "vi": "Không, trên mặt trắng trơn: bạn trả tiền cho thứ tấm khuếch tán che mất. Với nội dung có màu thì đáng, và ngay cả khi đó R9 quan trọng ngang con số trung bình. Hãy mua CRI mà nội dung cần, không phải cái brochure đặt lên đầu."
         }
       },
       {
@@ -7947,7 +8003,8 @@
           "ja": "拡散板で色は変わりますか。",
           "ko": "확산판이 색을 바꾸나요?",
           "it": "Il diffondente cambia il colore?",
-          "pt": "O difusor muda a cor?"
+          "pt": "O difusor muda a cor?",
+          "vi": "Tấm khuếch tán có làm đổi màu không?"
         },
         "a": {
           "en": "Somewhat. Every white diffuser absorbs unevenly across the spectrum, and thicker or more pigmented sheet shifts the tint more than the colour temperature. That is why the final check belongs on the finished face, not on a bare module on a bench.",
@@ -7960,7 +8017,8 @@
           "ja": "多少変わります。白い拡散板はスペクトル上むらなく吸収せず、厚い・顔料の多い板は色温度より色かぶりを動かします。だから最終確認は完成した面で行い、机上の裸のモジュールでは行いません。",
           "ko": "조금 바뀝니다. 모든 흰 확산판은 스펙트럼에서 불균일하게 흡수하고, 두껍거나 안료가 많은 판은 색온도보다 색조를 더 밀어냅니다. 그래서 최종 확인은 완성된 면에서 합니다. 책상 위 맨 모듈이 아닙니다.",
           "it": "Un po’. Ogni diffondente bianco assorbe in modo non uniforme sullo spettro, e un foglio più spesso o più pigmentato sposta la tinta più della temperatura di colore. È per questo che il controllo finale va fatto sulla faccia finita, non su un modulo nudo sul banco.",
-          "pt": "Um pouco. Todo difusor branco absorve de forma desigual no espectro, e chapa mais grossa ou mais pigmentada desloca o tint mais que a temperatura de cor. É por isso que a verificação final pertence à face pronta, não a um módulo nu na bancada."
+          "pt": "Um pouco. Todo difusor branco absorve de forma desigual no espectro, e chapa mais grossa ou mais pigmentada desloca o tint mais que a temperatura de cor. É por isso que a verificação final pertence à face pronta, não a um módulo nu na bancada.",
+          "vi": "Có một chút. Mọi tấm khuếch tán trắng hấp thụ không đều trên phổ, và tấm dày hơn hoặc nhiều bột màu hơn dịch sắc phụ nhiều hơn dịch nhiệt độ màu. Vì thế lần kiểm cuối phải làm trên mặt hộp hoàn thiện, không phải trên mô-đun trần trên bàn."
         }
       },
       {
@@ -7975,7 +8033,8 @@
           "ja": "白が少し緑っぽく見えるのはなぜですか。",
           "ko": "흰색이 약간 녹색으로 보이는 이유는?",
           "it": "Perché il bianco sembra leggermente verde?",
-          "pt": "Por que o branco parece levemente verde?"
+          "pt": "Por que o branco parece levemente verde?",
+          "vi": "Vì sao màu trắng trông hơi xanh lá?"
         },
         "a": {
           "en": "A positive Duv — the light sits above the pure curve, on the green side — and it is a phosphor and bin question, not a defect. Say neutral or a Duv limit in the order, and compare two reels under the same conditions before rejecting a whole batch.",
@@ -7988,7 +8047,8 @@
           "ja": "Duv が正 — 光が純粋な曲線より上、緑側にある — という蛍光体とビンの問題で、不具合ではありません。「中立」または Duv 上限を書き、ロット全体を拒否する前に同じ条件で 2 本を比較してください。",
           "ko": "양의 Duv — 빛이 순수 곡선 위, 녹색 쪽에 있음 — 는 형광체와 빈의 문제이지 결함이 아닙니다. '중성' 또는 Duv 한계를 적고, 로트 전체를 거절하기 전에 같은 조건에서 두 릴을 비교하십시오.",
           "it": "Un Duv positivo — la luce sta sopra la curva pura, dal lato verde — ed è una questione di fosforo e di bin, non un difetto. Dite neutro o mettete un limite di Duv nell’ordine, e confrontate due bobine nelle stesse condizioni prima di rifiutare un lotto intero.",
-          "pt": "Um Duv positivo — a luz fica acima da curva pura, do lado do verde — e é questão de fósforo e de bin, não defeito. Diga neutro ou um limite de Duv no pedido, e compare dois rolos nas mesmas condições antes de rejeitar um lote inteiro."
+          "pt": "Um Duv positivo — a luz fica acima da curva pura, do lado do verde — e é questão de fósforo e de bin, não defeito. Diga neutro ou um limite de Duv no pedido, e compare dois rolos nas mesmas condições antes de rejeitar um lote inteiro.",
+          "vi": "Duv dương — ánh sáng nằm phía trên đường cong thuần, về phía lục — và đó là câu hỏi về huỳnh quang và bin, không phải lỗi. Hãy ghi trung tính hoặc giới hạn Duv trong đơn, và so hai cuộn trong cùng điều kiện trước khi loại cả lô."
         }
       }
     ]
@@ -8013,7 +8073,8 @@
       "ja": "IP68 は条件が書かれるまで空欄です",
       "ko": "IP68은 조건이 적히기 전까지 빈칸입니다",
       "it": "L’IP68 è una riga vuota finché non ci sono le condizioni",
-      "pt": "IP68 é uma linha em branco até as condições serem escritas"
+      "pt": "IP68 é uma linha em branco até as condições serem escritas",
+      "vi": "IP68 là một dòng trống cho đến khi điều kiện được ghi ra"
     },
     "standfirst": {
       "en": "The eight has no fixed depth and no fixed time — the maker supplies both. Unless those two numbers are in your contract, you have bought a word.",
@@ -8026,7 +8087,8 @@
       "ja": "8 には決まった深さも時間もなく、どちらもメーカーが示します。その 2 つの数値が契約になければ、買ったのは言葉だけです。",
       "ko": "8에는 정해진 깊이도 시간도 없고 제조사가 둘 다 제시합니다. 그 두 숫자가 계약에 없으면 단어를 산 것입니다.",
       "it": "L’otto non ha una profondità fissa né un tempo fisso: li fornisce il costruttore. Se quei due numeri non sono nel contratto, avete comprato una parola.",
-      "pt": "O oito não tem profundidade fixa nem tempo fixo — o fabricante fornece os dois. Se esses dois números não estão no seu contrato, você comprou uma palavra."
+      "pt": "O oito não tem profundidade fixa nem tempo fixo — o fabricante fornece os dois. Se esses dois números não estão no seu contrato, você comprou uma palavra.",
+      "vi": "Số 8 không có độ sâu cố định và không có thời gian cố định — nhà sản xuất cung cấp cả hai. Nếu hai con số đó không nằm trong hợp đồng, bạn đã mua một chữ."
     },
     "sections": [
       {
@@ -8041,7 +8103,8 @@
           "ja": "8 は、こちらに質問を返してくる等級です",
           "ko": "8은 되묻는 등급입니다",
           "it": "Otto è il livello che vi restituisce una domanda",
-          "pt": "Oito é o nível que devolve uma pergunta"
+          "pt": "Oito é o nível que devolve uma pergunta",
+          "vi": "Số 8 là mức hỏi ngược lại bạn"
         },
         "p": {
           "en": "Levels five, six and seven are fixed: a defined jet, or one metre for thirty minutes. Level eight is continuous immersion, and the standard deliberately leaves the depth and duration to the manufacturer, because continuous service covers everything from a fountain fitting to a harbour light. So a bare IP68 on a datasheet is not a specification, it is an invitation to ask. A usable one reads like a sentence: two metres, twenty-four hours, fresh water, new sample, tested to the immersion clause of the ingress standard.",
@@ -8054,7 +8117,8 @@
           "ja": "等級 5・6・7 は固定です。規定の噴流、または 1 m で 30 分。8 は連続浸漬で、規格は深さと時間を意図的にメーカーに委ねます。連続使用は噴水器具から港湾灯まで幅広いからです。データシートの裸の IP68 は仕様ではなく、質問の招待状です。使える書き方は一文になります。2 m、24 時間、真水、新品サンプル、保護等級規格の浸漬条項で試験。",
           "ko": "5·6·7등급은 고정입니다. 규정된 분사, 또는 1m에서 30분. 8은 연속 담금이고, 규격은 깊이와 시간을 의도적으로 제조사에 맡깁니다. 연속 사용이 분수 조명부터 항만 등까지 모두 포함하기 때문입니다. 데이터시트의 맨 IP68은 규격이 아니라 질문 초대장입니다. 쓸 수 있는 문장은 이렇습니다. 2m, 24시간, 담수, 새 샘플, 방진·방수 규격의 담금 조항으로 시험.",
           "it": "I livelli cinque, sei e sette sono fissi: un getto definito, oppure un metro per trenta minuti. Il livello otto è immersione continua, e la norma lascia di proposito profondità e durata al costruttore, perché il servizio continuo copre tutto, dal raccordo di una fontana a una luce da banchina. Quindi un IP68 nudo su un datasheet non è una specifica: è un invito a chiedere. Uno utilizzabile si legge come una frase: due metri, ventiquattro ore, acqua dolce, campione nuovo, provato secondo il comma dell’immersione della norma sulla protezione contro la penetrazione.",
-          "pt": "Os níveis cinco, seis e sete são fixos: um jato definido, ou um metro por trinta minutos. O nível oito é imersão contínua, e a norma deixa de propósito a profundidade e a duração para o fabricante, porque serviço contínuo cobre desde uma peça de fonte até um farol de porto. Então um IP68 solto numa ficha não é especificação, é convite a perguntar. Um utilizável lê como frase: dois metros, vinte e quatro horas, água doce, corpo novo, ensaiado pela cláusula de imersão da norma de proteção contra ingresso."
+          "pt": "Os níveis cinco, seis e sete são fixos: um jato definido, ou um metro por trinta minutos. O nível oito é imersão contínua, e a norma deixa de propósito a profundidade e a duração para o fabricante, porque serviço contínuo cobre desde uma peça de fonte até um farol de porto. Então um IP68 solto numa ficha não é especificação, é convite a perguntar. Um utilizável lê como frase: dois metros, vinte e quatro horas, água doce, corpo novo, ensaiado pela cláusula de imersão da norma de proteção contra ingresso.",
+          "vi": "Mức năm, sáu, bảy đều cố định: một tia phun xác định, hoặc một mét trong ba mươi phút. Mức tám là nhúng liên tục, và tiêu chuẩn cố ý để độ sâu cùng thời gian cho nhà sản xuất, vì làm việc liên tục bao từ một chi tiết trong đài phun nước đến đèn cảng. Nên một IP68 trần trên bản thông số không phải bản đặc tả, mà là một lời mời hỏi. Một dòng dùng được đọc như một câu: hai mét, hai mươi bốn giờ, nước ngọt, mẫu mới, thử theo điều khoản nhúng của tiêu chuẩn cấp bảo vệ."
         }
       },
       {
@@ -8069,7 +8133,8 @@
           "ja": "使える IP68 の一行の中身",
           "ko": "쓸 수 있는 IP68 한 줄의 내용",
           "it": "Che cosa contiene una riga IP68 utilizzabile",
-          "pt": "O que uma linha de IP68 utilizável contém"
+          "pt": "O que uma linha de IP68 utilizável contém",
+          "vi": "Một dòng IP68 dùng được chứa gì"
         },
         "p": {
           "en": "Depth, duration, water type, sample condition, and the test clause. Add temperature if the sign sits in sun or in a cold room, because pressure and expansion change with it. Add the acceptance rule: no harmful ingress, and the function still within tolerance after the soak, not just a dry interior. If a supplier cannot produce these five items in writing, the number they are quoting is marketing, and the price should be compared on that basis.",
@@ -8082,7 +8147,8 @@
           "ja": "深さ、時間、水の種類、サンプル状態、試験条項。日射や冷凍室にあるなら温度も加えます。圧力と膨張が温度で変わるからです。合格判定も加えます。内部が乾いているだけでなく、浸漬後に有害な浸入がなく、機能が許容内であること。この 5 点を書面で出せないなら、その数字は販促で、価格もそう比較すべきです。",
           "ko": "깊이, 시간, 물 종류, 샘플 상태, 시험 조항. 햇빛이나 냉동실에 있으면 온도도 더하십시오. 압력과 팽창이 온도에 따라 변합니다. 합격 기준도 더하십시오. 내부가 건조한 것만이 아니라, 담금 후 유해한 침입이 없고 기능이 허용 범위 안이어야 합니다. 이 다섯 가지를 서면으로 못 내면 그 숫자는 마케팅이고, 가격도 그 기준으로 비교해야 합니다.",
           "it": "Profondità, durata, tipo d’acqua, condizione del campione e comma di prova. Aggiungete la temperatura se l’insegna sta al sole o in una cella frigorifera, perché pressione e dilatazione cambiano con essa. Aggiungete la regola di accettazione: nessuna penetrazione dannosa, e la funzione ancora dentro tolleranza dopo la permanenza in acqua, non solo l’interno asciutto. Se un fornitore non sa mettere questi cinque punti per iscritto, il numero che sta citando è marketing, e il prezzo va confrontato su quella base.",
-          "pt": "Profundidade, duração, tipo de água, condição do corpo de prova e a cláusula de ensaio. Acrescente temperatura se o letreiro fica no sol ou em câmara fria, porque pressão e dilatação mudam com ela. Acrescente a regra de aceitação: nenhum ingresso prejudicial e funcionamento ainda dentro da tolerância depois do banho, não só interior seco. Se um fornecedor não produz esses cinco itens por escrito, o número que ele cita é marketing, e o preço deve ser comparado nessa base."
+          "pt": "Profundidade, duração, tipo de água, condição do corpo de prova e a cláusula de ensaio. Acrescente temperatura se o letreiro fica no sol ou em câmara fria, porque pressão e dilatação mudam com ela. Acrescente a regra de aceitação: nenhum ingresso prejudicial e funcionamento ainda dentro da tolerância depois do banho, não só interior seco. Se um fornecedor não produz esses cinco itens por escrito, o número que ele cita é marketing, e o preço deve ser comparado nessa base.",
+          "vi": "Độ sâu, thời gian, loại nước, tình trạng mẫu, và điều khoản thử. Thêm nhiệt độ nếu biển nằm dưới nắng hoặc trong phòng lạnh, vì áp suất và độ giãn nở thay đổi theo nhiệt độ. Thêm quy tắc chấp nhận: không có nước xâm nhập có hại, và chức năng vẫn trong dung sai sau khi ngâm, không chỉ là bên trong khô. Nếu nhà cung cấp không đưa được năm mục này bằng văn bản, con số họ nêu là tiếp thị, và giá nên được so trên cơ sở đó."
         }
       },
       {
@@ -8097,7 +8163,8 @@
           "ja": "IP68 の看板がそれでも壊れる場所",
           "ko": "IP68 간판이 그래도 실패하는 곳",
           "it": "Dove un’insegna IP68 fallisce comunque",
-          "pt": "Onde um letreiro IP68 ainda falha"
+          "pt": "Onde um letreiro IP68 ainda falha",
+          "vi": "Nơi một biển IP68 vẫn hỏng"
         },
         "p": {
           "en": "At the cable entry, at the gasket after a few summers of compression set, and at the joint where salt has crystallised and prised the seal open. The immersion test is done at one temperature and does not cycle it, so a housing that passes at room temperature can still pump water when it heats in the sun and cools at night. And an IP68 housing is usually sealed with no vent, which means the condensation that ruins an IP67 sign has even fewer ways out of an IP68 one.",
@@ -8110,7 +8177,8 @@
           "ja": "ケーブル入口、数回の夏を経た圧縮永久ひずみ後のガスケット、塩が結晶化してシールを押し上げた継ぎ目。浸漬試験は 1 つの温度で行われ、サイクルしません。室温で合格した筐体でも、日中に温まり夜に冷えると水を汲み上げることがあります。そして IP68 の筐体はベントなしで密閉されることが多く、IP67 を駄目にする結露は IP68 ではさらに逃げ場がありません。",
           "ko": "케이블 인입부, 여러 여름의 압축 영구 줄음 뒤 개스킷, 소금이 결정화되어 밀봉을 들어올린 이음부. 담금 시험은 한 온도에서 하고 반복하지 않아, 상온에서 통과한 하우징도 낮에 데워지고 밤에 식으면서 물을 퍼올릴 수 있습니다. 그리고 IP68 하우징은 대개 밴트 없이 밀봉되어, IP67을 망치는 결로가 IP68에서는 나갈 곳이 더 적습니다.",
           "it": "Al passaggio del cavo, sulla guarnizione dopo qualche estate di deformazione permanente, e sul giunto dove il sale ha cristallizzato e ha fatto leva sulla tenuta. La prova di immersione si fa a una temperatura e non la cicla, quindi un contenitore che passa a temperatura ambiente può ancora pompare acqua quando scalda al sole e si raffredda di notte. E un contenitore IP68 è di solito chiuso senza sfiato: la condensa che rovina un’insegna IP67 ha ancora meno vie d’uscita in una IP68.",
-          "pt": "Na entrada do cabo, na guarnição depois de alguns verões de deformação permanente, e na junta onde o sal cristalizou e abriu a vedação. O ensaio de imersão é feito numa temperatura e não a cicla, então um invólucro que passa à temperatura ambiente ainda pode bombear água quando aquece no sol e esfria à noite. E um invólucro IP68 costuma ser fechado sem respiro, o que significa que a condensação que arruína um letreiro IP67 tem ainda menos saídas num IP68."
+          "pt": "Na entrada do cabo, na guarnição depois de alguns verões de deformação permanente, e na junta onde o sal cristalizou e abriu a vedação. O ensaio de imersão é feito numa temperatura e não a cicla, então um invólucro que passa à temperatura ambiente ainda pode bombear água quando aquece no sol e esfria à noite. E um invólucro IP68 costuma ser fechado sem respiro, o que significa que a condensação que arruína um letreiro IP67 tem ainda menos saídas num IP68.",
+          "vi": "Ở chỗ luồn cáp, ở zoăng sau vài mùa hè bị nén giữ hình, và ở mối nối nơi muối đã kết tinh và bẩy mối kín ra. Phép thử nhúng được làm ở một nhiệt độ và không lặp chu kỳ, nên một vỏ đạt ở nhiệt độ phòng vẫn có thể bơm nước khi nóng lên dưới nắng rồi nguội đi ban đêm. Và vỏ IP68 thường kín không có van thở, nghĩa là hơi nước phá một biển IP67 còn có ít đường ra hơn nữa trong một biển IP68."
         }
       },
       {
@@ -8125,7 +8193,8 @@
           "ja": "契約に入れる方法",
           "ko": "계약에 넣는 방법",
           "it": "Come metterlo nel contratto",
-          "pt": "Como colocar isso no contrato"
+          "pt": "Como colocar isso no contrato",
+          "vi": "Cách đưa nó vào hợp đồng"
         },
         "p": {
           "en": "Write the line with depth and time, name the test clause, and add a first-article soak test for the project plus a per-batch sample soak for repeat orders. Require spares: one gasket and one gland per ten units is cheap insurance. Attach a mounting drawing with the entry facing down and a drip loop, and state what voids the rating — cut leads, an added hole, a gland of the wrong size. Then the number has a meaning you can enforce, instead of a word you can only repeat.",
@@ -8138,7 +8207,8 @@
           "ja": "深さと時間を書いた行にし、試験条項を明記し、案件ごとの初品浸漬と、リピート時はロットごとの抜取浸漬を加えます。予備品も要求してください。10 台につきガスケット 1 本とグランド 1 個は安い保険です。取付図を添付し、入口は下向き・水切りループ、等級を無効にする行為を明記します。リード線の切断、穴の追加、サイズ違いのグランド。これで数字に実行できる意味が生まれ、復唱する言葉でなくなります。",
           "ko": "깊이와 시간이 있는 줄로 쓰고, 시험 조항을 명시하고, 프로젝트 초도품 담금과 반복 주문 시 로트별 샘플 담금을 더하십시오. 예비품도 요구하십시오. 10대당 개스킷 1개와 글랜드 1개는 싼 보험입니다. 설치 도면을 첨부해 인입부는 아래로, 물떼기 루프, 등급을 무효로 하는 행위를 명시하십시오. 리드선 절단, 구멍 추가, 규격이 다른 글랜드. 그래야 숫자에 집행 가능한 의미가 생기고, 되풀이하는 단어가 되지 않습니다.",
           "it": "Scrivete la riga con profondità e tempo, nominate il comma di prova, e aggiungete una prova di immersione sul primo pezzo più una prova su un campione per lotto per gli ordini ripetuti. Pretendete i ricambi: una guarnizione e un pressacavo ogni dieci pezzi sono un’assicurazione a buon mercato. Allegare un disegno di montaggio con il passaggio verso il basso e un’ansa di gocciolamento, e dichiarate che cosa annulla la classificazione: cavi tagliati, un foro aggiunto, un pressacavo di misura sbagliata. Allora il numero ha un significato che potete far rispettare, invece di una parola che potete solo ripetere.",
-          "pt": "Escreva a linha com profundidade e tempo, nomeie a cláusula de ensaio e acrescente um ensaio de imersão de primeira peça para o projeto mais um corpo de prova por lote nos pedidos repetidos. Exija sobressalentes: uma guarnição e um prensa-cabo por dez unidades é seguro barato. Anexe um desenho de montagem com entrada para baixo e alça de gotejamento, e declare o que anula a classificação — cabos cortados, furo acrescentado, prensa-cabo de tamanho errado. Então o número tem um significado que você pode exigir, em vez de uma palavra que você só pode repetir."
+          "pt": "Escreva a linha com profundidade e tempo, nomeie a cláusula de ensaio e acrescente um ensaio de imersão de primeira peça para o projeto mais um corpo de prova por lote nos pedidos repetidos. Exija sobressalentes: uma guarnição e um prensa-cabo por dez unidades é seguro barato. Anexe um desenho de montagem com entrada para baixo e alça de gotejamento, e declare o que anula a classificação — cabos cortados, furo acrescentado, prensa-cabo de tamanho errado. Então o número tem um significado que você pode exigir, em vez de uma palavra que você só pode repetir.",
+          "vi": "Ghi dòng có độ sâu và thời gian, nêu điều khoản thử, và thêm một lần ngâm mẫu đầu tiên cho công trình cộng một mẫu ngâm mỗi lô cho các đơn lặp lại. Yêu cầu hàng dự phòng: một zoăng và một đầu xuyên cho mỗi mười chiếc là bảo hiểm rẻ. Đính kèm bản vẽ lắp với chỗ luồn hướng xuống và một vòng dây chảy ngược, và ghi rõ điều gì làm mất cấp bảo vệ — cắt dây, khoan thêm lỗ, đầu xuyên sai cỡ. Khi đó con số có một ý nghĩa bạn thi hành được, thay vì một chữ bạn chỉ lặp lại được."
         }
       }
     ],
@@ -8156,7 +8226,8 @@
           "ja": "深さと時間は規格ではなくメーカーが示す",
           "ko": "깊이와 시간은 규격이 아니라 제조사가 제시",
           "it": "profondità e durata le fornisce il costruttore, non la norma",
-          "pt": "profundidade e tempo, escritos"
+          "pt": "profundidade e tempo, escritos",
+          "vi": "độ sâu và thời gian do nhà sản xuất cung cấp, không do tiêu chuẩn"
         }
       },
       {
@@ -8172,7 +8243,8 @@
           "ja": "浸漬条項を明記しないと報告書を照合できない",
           "ko": "담금 조항을 명시하지 않으면 성적서를 검증할 수 없음",
           "it": "nominate il comma della prova di immersione, o il rapporto non è verificabile",
-          "pt": "a cláusula de ensaio, nomeada"
+          "pt": "a cláusula de ensaio, nomeada",
+          "vi": "nêu đúng điều khoản thử nhúng, nếu không thì không kiểm được báo cáo"
         }
       },
       {
@@ -8188,7 +8260,8 @@
           "ja": "初品＋ロットごとに 1 個。一度きりの試験ではない",
           "ko": "초도품 + 로트별 1개. 한 번뿐인 시험이 아님",
           "it": "primo pezzo più un campione per lotto, non una prova una volta sola",
-          "pt": "primeira peça e amostra por lote"
+          "pt": "primeira peça e amostra por lote",
+          "vi": "mẫu đầu tiên cộng một mẫu mỗi lô, không phải một lần thử duy nhất"
         }
       },
       {
@@ -8204,7 +8277,8 @@
           "ja": "リード線切断・穴の追加・誤ったグランドで等級は無効",
           "ko": "리드선 절단, 구멍 추가, 잘못된 글랜드면 등급 무효",
           "it": "cavi tagliati, un foro in più o un pressacavo sbagliato chiudono la classificazione",
-          "pt": "corte, furo novo, prensa-cabo errado"
+          "pt": "corte, furo novo, prensa-cabo errado",
+          "vi": "cắt dây, thêm lỗ hoặc sai đầu xuyên là hết cấp bảo vệ"
         }
       }
     ],
@@ -8221,7 +8295,8 @@
           "ja": "10 m の IP68 を指定できますか。",
           "ko": "10m IP68을 지정할 수 있나요?",
           "it": "Posso specificare IP68 a dieci metri?",
-          "pt": "Posso especificar IP68 a dez metros?"
+          "pt": "Posso especificar IP68 a dez metros?",
+          "vi": "Tôi chỉ định IP68 ở độ sâu mười mét được không?"
         },
         "a": {
           "en": "Yes, but the design changes: thicker walls, fully potted electronics, no vent, heavier glands, and a real test at that depth. Expect the price and the lead time to move, and expect serviceability to drop. If the depth is only occasional, a properly built IP67 with good drainage is usually the better buy.",
@@ -8234,7 +8309,8 @@
           "ja": "可能ですが設計が変わります。肉厚、電子部品の完全ポッティング、ベントなし、頑丈なグランド、その深さでの実試験。価格と納期は動き、保守性は下がります。深さが一時的なら、しっかりした IP67 と良好な排水のほうが通常は有利です。",
           "ko": "가능하지만 설계가 바뀝니다. 두꺼운 벽, 전자부 완전 포팅, 밴트 없음, 더 견고한 글랜드, 그 깊이에서의 실제 시험. 가격과 납기가 움직이고 정비성이 떨어집니다. 깊이가 일시적이면 잘 만든 IP67과 좋은 배수가 보통 더 낫습니다.",
           "it": "Sì, ma il progetto cambia: pareti più spesse, elettronica completamente incapsulata, niente sfiato, pressacavi più robusti e una prova vera a quella profondità. Aspettatevi che prezzo e tempi si muovano, e che la manutenibilità scenda. Se la profondità è solo occasionale, un IP67 ben fatto con un buono scarico è di solito l’acquisto migliore.",
-          "pt": "Pode, mas o projeto muda: paredes mais grossas, eletrônica totalmente encapsulada, sem respiro, prensa-cabos reforçados e ensaio real nessa profundidade. Espere preço e prazo se moverem, e espere manutenção pior. Se a profundidade é ocasional, um IP67 bem construído com boa drenagem costuma ser a compra melhor."
+          "pt": "Pode, mas o projeto muda: paredes mais grossas, eletrônica totalmente encapsulada, sem respiro, prensa-cabos reforçados e ensaio real nessa profundidade. Espere preço e prazo se moverem, e espere manutenção pior. Se a profundidade é ocasional, um IP67 bem construído com boa drenagem costuma ser a compra melhor.",
+          "vi": "Được, nhưng thiết kế thay đổi: thành dày hơn, linh kiện rót kín hoàn toàn, không van thở, đầu xuyên nặng hơn, và một phép thử thật ở độ sâu đó. Hãy chờ giá và thời gian giao thay đổi, và chờ khả năng bảo trì giảm. Nếu độ sâu chỉ thỉnh thoảng, một chiếc IP67 làm đúng cộng thoát nước tốt thường là lựa chọn tốt hơn."
         }
       },
       {
@@ -8249,7 +8325,8 @@
           "ja": "IP68 なら埋設できますか。",
           "ko": "IP68이면 땅에 묻어도 되나요?",
           "it": "IP68 significa che posso interrarlo?",
-          "pt": "IP68 significa que posso enterrar?"
+          "pt": "IP68 significa que posso enterrar?",
+          "vi": "IP68 có nghĩa là tôi chôn được không?"
         },
         "a": {
           "en": "No. Immersion in clean water says nothing about soil pressure, drainage, roots or ground chemistry. Burial is a different design problem and needs its own specification, usually a higher protection class plus mechanical protection.",
@@ -8262,7 +8339,8 @@
           "ja": "いいえ。清水中の浸漬は、土圧・排水・根・土壌の化学を何も語りません。埋設は別の設計課題で、独自の仕様が必要です。通常はより高い保護等級と機械的保護です。",
           "ko": "아니요. 깨끗한 물 담금은 토압, 배수, 뿌리, 토양 화학을 말하지 않습니다. 매설은 다른 설계 문제이고 자체 규격이 필요합니다. 보통 더 높은 등급과 기계적 보호입니다.",
           "it": "No. L’immersione in acqua pulita non dice nulla su pressione del terreno, drenaggio, radici o chimica del suolo. L’interro è un problema di progetto diverso e vuole una specifica propria, di solito una classe di protezione più alta più una protezione meccanica.",
-          "pt": "Não. Imersão em água limpa não diz nada sobre pressão de solo, drenagem, raízes ou química do terreno. Enterrar é outro problema de projeto e precisa da própria especificação, em geral classe de proteção mais alta além de proteção mecânica."
+          "pt": "Não. Imersão em água limpa não diz nada sobre pressão de solo, drenagem, raízes ou química do terreno. Enterrar é outro problema de projeto e precisa da própria especificação, em geral classe de proteção mais alta além de proteção mecânica.",
+          "vi": "Không. Nhúng trong nước sạch không nói gì về áp lực đất, thoát nước, rễ cây hay hoá học của nền. Chôn là một bài toán thiết kế khác và cần bản đặc tả riêng, thường là cấp bảo vệ cao hơn cộng bảo vệ cơ học."
         }
       },
       {
@@ -8277,7 +8355,8 @@
           "ja": "IP68 はなぜそんなに高いのですか。",
           "ko": "IP68은 왜 이렇게 비싼가요?",
           "it": "Perché l’IP68 costa così tanto di più?",
-          "pt": "Por que IP68 é tão mais caro?"
+          "pt": "Por que IP68 é tão mais caro?",
+          "vi": "Vì sao IP68 đắt hơn nhiều?"
         },
         "a": {
           "en": "Because the housing, the potting, the glands and the testing all change, and each batch usually gets a soak sample instead of a one-off certificate. Part of the price is the design, part is the evidence. Ask which one you are paying for — the second part is what makes the claim usable.",
@@ -8290,7 +8369,8 @@
           "ja": "筐体・ポッティング・グランド・試験がすべて変わり、各ロットは通常、一度きりの証明書ではなく浸漬サンプルを取るからです。価格の一部は設計、一部は証拠です。どちらに払うのか確認を。使える主張になるのは後者です。",
           "ko": "하우징, 포팅, 글랜드, 시험이 모두 바뀌고, 각 로트는 보통 일회성 인증서 대신 담금 샘플을 취하기 때문입니다. 가격의 일부는 설계, 일부는 증거입니다. 어느 쪽에 돈을 내는지 확인하십시오. 주장을 쓸 수 있게 만드는 것은 두 번째입니다.",
           "it": "Perché cambiano contenitore, incapsulamento, pressacavi e prove, e ogni lotto di solito ha un campione immerso invece di un certificato una tantum. Una parte del prezzo è il progetto, una parte è la prova. Chiedete quale delle due state pagando: la seconda è quella che rende utilizzabile la promessa.",
-          "pt": "Porque invólucro, encapsulamento, prensa-cabos e ensaio mudam todos, e cada lote normalmente leva um corpo de prova ao banho em vez de um certificado único. Parte do preço é projeto, parte é evidência. Pergunte por qual você está pagando — a segunda é o que torna a pretensão utilizável."
+          "pt": "Porque invólucro, encapsulamento, prensa-cabos e ensaio mudam todos, e cada lote normalmente leva um corpo de prova ao banho em vez de um certificado único. Parte do preço é projeto, parte é evidência. Pergunte por qual você está pagando — a segunda é o que torna a pretensão utilizável.",
+          "vi": "Vì vỏ, phần rót kín, đầu xuyên và việc thử đều thay đổi, và mỗi lô thường phải có một mẫu ngâm thay vì một giấy chứng nhận làm một lần. Một phần giá là thiết kế, một phần là bằng chứng. Hãy hỏi bạn đang trả cho phần nào — phần thứ hai là thứ làm tuyên bố dùng được."
         }
       }
     ]
@@ -8315,7 +8395,8 @@
       "ja": "ラベルは、あなたに残された唯一の取っ手です",
       "ko": "라벨은 당신에게 남은 유일한 손잡이입니다",
       "it": "L’etichetta è l’unica presa che avete",
-      "pt": "A etiqueta é a única alça que você tem"
+      "pt": "A etiqueta é a única alça que você tem",
+      "vi": "Nhãn là cái tay nắm duy nhất bạn có"
     },
     "standfirst": {
       "en": "Lot code, bin, date, quantity. If they are not printed, a failure in year three cannot be traced to a batch, a reel or a machine — and it becomes an argument instead of an analysis.",
@@ -8328,7 +8409,8 @@
       "ja": "ロット番号、ビン、日付、数量。印字がなければ 3 年目の故障をロット・リール・機械に紐づけられず、分析ではなく言い争いになります。",
       "ko": "로트 번호, 빈, 날짜, 수량. 인쇄되어 있지 않으면 3년 차 고장을 로트·릴·설비에 연결할 수 없고, 분석이 아니라 말다툼이 됩니다.",
       "it": "Codice di lotto, bin, data, quantità. Se non sono stampati, un guasto al terzo anno non si riconduce a un lotto, a una bobina o a una macchina — e diventa una discussione invece di un’analisi.",
-      "pt": "Código de lote, bin, data, quantidade. Se não estão impressos, uma falha no terceiro ano não pode ser rastreada até um lote, um rolo ou uma máquina — e vira discussão em vez de análise."
+      "pt": "Código de lote, bin, data, quantidade. Se não estão impressos, uma falha no terceiro ano não pode ser rastreada até um lote, um rolo ou uma máquina — e vira discussão em vez de análise.",
+      "vi": "Mã lô, bin, ngày, số lượng. Nếu không được in ra, một lỗi ở năm thứ ba không truy được về lô, về cuộn hay về máy — và nó thành một cuộc tranh luận thay vì một phân tích."
     },
     "sections": [
       {
@@ -8343,7 +8425,8 @@
           "ja": "リールに必要な表示",
           "ko": "릴에 반드시 있어야 하는 것",
           "it": "Che cosa deve esserci sulla bobina",
-          "pt": "O que precisa estar no rolo"
+          "pt": "O que precisa estar no rolo",
+          "vi": "Trên cuộn dây phải có gì"
         },
         "p": {
           "en": "A lot or batch code, a production date, the bin code, the quantity and the model. That is the minimum that lets one failed module be connected to the reels used on that face, the day they were made, and the machine that ran them. Without it, a complaint can only be phrased as 'some of them failed', which is a sentence no engineer can act on. Ask for the code scheme in Latin letters and digits even when the label is otherwise in Chinese — a code nobody can retype is not a code.",
@@ -8356,7 +8439,8 @@
           "ja": "ロット番号、製造日、ビンコード、数量、型番。これが最低限で、不良モジュールをその面に使ったリール、製造日、稼働した機械に結びつけます。なければクレームは「いくつか壊れた」としか書けず、技術者は動けません。ラベルの他が中国語でも、コード体系はラテン文字と数字で求めてください。誰も打ち直せないコードはコードではありません。",
           "ko": "로트 번호, 생산일, 빈 코드, 수량, 모델. 이것이 불량 모듈을 그 면에 쓴 릴, 제조일, 가동 설비에 연결하는 최소 요건입니다. 없으면 클레임은 '몇 개가 고장났다'로만 쓸 수 있고, 기술자는 움직일 수 없습니다. 라벨 나머지가 중국어여도 코드 체계는 라틴 문자와 숫자로 요구하십시오. 아무도 다시 칠 수 없는 코드는 코드가 아닙니다.",
           "it": "Un codice di lotto, una data di produzione, il codice di bin, la quantità e il modello. È il minimo che permette di collegare un modulo guasto alle bobine usate su quella faccia, al giorno in cui sono state fatte e alla macchina che le ha lavorate. Senza, un reclamo si può solo formulare come «alcuni si sono guastati», che è una frase su cui nessun tecnico può agire. Chiedete lo schema dei codici in lettere latine e cifre anche quando l’etichetta è per il resto in cinese: un codice che nessuno può ridigitare non è un codice.",
-          "pt": "Um código de lote, a data de produção, o código de bin, a quantidade e o modelo. É o mínimo que permite ligar um módulo com falha aos rolos usados naquela face, ao dia em que foram feitos e à máquina que os rodou. Sem isso, uma reclamação só pode ser escrita como “alguns falharam”, que é frase com a qual nenhum engenheiro pode agir. Peça o esquema de código em letras latinas e dígitos mesmo quando a etiqueta estiver no resto em chinês — código que ninguém consegue redigitar não é código."
+          "pt": "Um código de lote, a data de produção, o código de bin, a quantidade e o modelo. É o mínimo que permite ligar um módulo com falha aos rolos usados naquela face, ao dia em que foram feitos e à máquina que os rodou. Sem isso, uma reclamação só pode ser escrita como “alguns falharam”, que é frase com a qual nenhum engenheiro pode agir. Peça o esquema de código em letras latinas e dígitos mesmo quando a etiqueta estiver no resto em chinês — código que ninguém consegue redigitar não é código.",
+          "vi": "Một mã lô, một ngày sản xuất, mã bin, số lượng và model. Đó là mức tối thiểu để nối một mô-đun hỏng với những cuộn đã dùng trên mặt hộp đó, ngày chúng được làm, và chiếc máy đã chạy chúng. Không có thì một khiếu nại chỉ có thể diễn đạt là “mấy cái đó hỏng”, một câu mà không kỹ sư nào làm việc được. Hãy yêu cầu hệ mã bằng chữ Latinh và số, kể cả khi phần còn lại của nhãn là tiếng Trung — một mã không ai gõ lại được thì không phải mã."
         }
       },
       {
@@ -8371,7 +8455,8 @@
           "ja": "何を、いつまで保管するか",
           "ko": "무엇을, 언제까지 보관하는가",
           "it": "Che cosa conservare, e fino a quando",
-          "pt": "O que guardar, e até quando"
+          "pt": "O que guardar, e até quando",
+          "vi": "Giữ gì, và giữ đến khi nào"
         },
         "p": {
           "en": "One golden module taped to its own label, one square of the actual face material, a photograph of the reel label, a commissioning record with voltage, current and colour measured at the far end, and the signed specification. Keep them until the warranty ends plus one year, in a dry drawer, not on a shelf in the workshop where the sun reaches. The whole set costs less than one replacement module and it is the only thing that answers 'what did we actually install' two years later.",
@@ -8384,7 +8469,8 @@
           "ja": "基準モジュール 1 個を自分のラベルごと、実際の面板材の小片、リールラベルの写真、末端での電圧・電流・色を記した試運転記録、署名済み仕様書。保証終了後 1 年まで、日の当たらない乾燥した引き出しに保管します。一式は交換モジュール 1 個より安く、2 年後に「実際に何を付けたか」に答える唯一のものです。",
           "ko": "기준 모듈 1개를 라벨째, 실제 면재 조각, 릴 라벨 사진, 말단 전압·전류·색을 적은 시운전 기록, 서명된 규격서. 보증 종료 후 1년까지, 햇빛이 들지 않는 건조한 서랍에 보관하십시오. 한 세트가 교체 모듈 하나보다 싸고, 2년 뒤 '우리가 실제로 무엇을 설치했나'에 답하는 유일한 것입니다.",
           "it": "Un modulo di riferimento attaccato alla propria etichetta, un quadrato del materiale reale della faccia, una fotografia dell’etichetta della bobina, un verbale di messa in servizio con tensione, corrente e colore misurati in testa, e la specifica firmata. Teneteli fino alla fine della garanzia più un anno, in un cassetto asciutto, non su uno scaffale in officina dove arriva il sole. L’intero set costa meno di un modulo di ricambio ed è l’unica cosa che risponde a «che cosa abbiamo installato davvero» due anni dopo.",
-          "pt": "Um módulo de referência colado na própria etiqueta, um quadrado do material real da face, uma foto da etiqueta do rolo, um registro de comissionamento com tensão, corrente e cor medidas na ponta, e a especificação assinada. Guarde até o fim da garantia mais um ano, numa gaveta seca, não numa prateleira da oficina onde o sol alcança. O conjunto custa menos que um módulo de reposição e é a única coisa que responde “o que instalamos de fato” dois anos depois."
+          "pt": "Um módulo de referência colado na própria etiqueta, um quadrado do material real da face, uma foto da etiqueta do rolo, um registro de comissionamento com tensão, corrente e cor medidas na ponta, e a especificação assinada. Guarde até o fim da garantia mais um ano, numa gaveta seca, não numa prateleira da oficina onde o sol alcança. O conjunto custa menos que um módulo de reposição e é a única coisa que responde “o que instalamos de fato” dois anos depois.",
+          "vi": "Một mô-đun chuẩn dán kèm nhãn của chính nó, một mẩu vật liệu mặt hộp thực tế, một ảnh nhãn cuộn, một biên bản nghiệm thu có điện áp, dòng và màu đo ở đầu xa, và bản đặc tả đã ký. Giữ đến khi hết bảo hành cộng một năm, trong ngăn kéo khô, không phải trên kệ xưởng nơi nắng chiếu tới. Cả bộ tốn ít hơn một mô-đun thay thế và là thứ duy nhất trả lời được câu “hai năm trước chúng ta đã lắp cái gì”."
         }
       },
       {
@@ -8399,7 +8485,8 @@
           "ja": "コードがクレームを短くする理由",
           "ko": "코드가 클레임을 줄이는 방식",
           "it": "Come un codice accorcia un reclamo",
-          "pt": "Como um código encurta uma reclamação"
+          "pt": "Como um código encurta uma reclamação",
+          "vi": "Một mã rút ngắn khiếu nại thế nào"
         },
         "p": {
           "en": "With a lot code the supplier can check what else went out from that batch, whether the complaint repeats, and whether the failure is in the module or upstream of it. Without one, the only safe answer is to replace everything, which either wastes good stock or leaves the real cause in place. A code also protects you from the opposite: condemning a whole order because of one bad cable joint that happened to be in the first box opened.",
@@ -8412,7 +8499,8 @@
           "ja": "ロット番号があれば、同じロットから他に出たもの、クレームの再発、故障がモジュール内か上流かが分かります。なければ安全な答えは全数交換だけで、良品を捨てるか真因を残すかのどちらかです。逆の保護にもなります。最初に開けた箱のケーブル接続が悪いだけで、注文全体を不良と決めることを防ぎます。",
           "ko": "로트 번호가 있으면 같은 로트에서 나간 다른 것, 클레임 재발 여부, 고장이 모듈 안인지 상류인지를 알 수 있습니다. 없으면 안전한 답은 전량 교체뿐이고, 좋은 재고를 버리거나 진짜 원인을 남깁니다. 반대쪽도 보호합니다. 처음 연 상자에 있던 케이블 접속 불량 하나로 주문 전체를 불량으로 몰지 않게 합니다.",
           "it": "Con un codice di lotto il fornitore può controllare che altro è uscito da quel lotto, se il reclamo si ripete e se il guasto è nel modulo o a monte. Senza, l’unica risposta sicura è sostituire tutto, il che o spreca stock buono o lascia la causa vera al suo posto. Un codice vi protegge anche dall’opposto: condannare un ordine intero per un giunto difettoso che si trovava nella prima scatola aperta.",
-          "pt": "Com o código de lote o fornecedor pode ver o que mais saiu daquele lote, se a reclamação se repete e se a falha está no módulo ou antes dele. Sem o código, a única resposta segura é substituir tudo, o que ou desperdiça estoque bom ou deixa a causa real no lugar. O código também protege do contrário: condenar um pedido inteiro por causa de uma emenda de cabo ruim que por acaso estava na primeira caixa aberta."
+          "pt": "Com o código de lote o fornecedor pode ver o que mais saiu daquele lote, se a reclamação se repete e se a falha está no módulo ou antes dele. Sem o código, a única resposta segura é substituir tudo, o que ou desperdiça estoque bom ou deixa a causa real no lugar. O código também protege do contrário: condenar um pedido inteiro por causa de uma emenda de cabo ruim que por acaso estava na primeira caixa aberta.",
+          "vi": "Có mã lô, nhà cung cấp kiểm được còn gì đã ra từ lô đó, khiếu nại có lặp lại không, và lỗi nằm ở mô-đun hay ở phía trước nó. Không có mã, câu trả lời an toàn duy nhất là thay tất cả, việc này hoặc lãng phí hàng tốt hoặc để nguyên nhân thật tại chỗ. Mã cũng bảo vệ bạn khỏi điều ngược lại: kết tội cả đơn hàng vì một mối nối cáp hỏng tình cờ nằm trong thùng mở đầu tiên."
         }
       },
       {
@@ -8427,7 +8515,8 @@
           "ja": "現場での習慣にする",
           "ko": "현장의 습관으로 만들기",
           "it": "Fatene un’abitudine in cantiere",
-          "pt": "Transforme em hábito na obra"
+          "pt": "Transforme em hábito na obra",
+          "vi": "Biến nó thành thói quen ngoài công trường"
         },
         "p": {
           "en": "Four habits cover almost everything: photograph the reel label before the first module goes up, mark module positions on the drawing by lot, keep the empty reel label in the project folder, and write the measured numbers down on the day of commissioning. None of them takes more than a minute, and together they turn a future argument into a lookup. If your supplier cannot print a usable code, that is itself information about how a claim will go.",
@@ -8440,7 +8529,8 @@
           "ja": "4 つの習慣でほぼ足ります。最初のモジュールを付ける前にリールラベルを撮る、図面にロット別に位置を記す、空のリールラベルを案件フォルダに入れる、試運転当日に実測値を書く。どれも 1 分以内で、合わせると将来の言い争いが照会になります。使えるコードを印字できない供給者なら、それはクレームの行方を示す情報です。",
           "ko": "네 가지 습관이면 거의 다 됩니다. 첫 모듈을 올리기 전 릴 라벨 촬영, 도면에 로트별 위치 표시, 빈 릴 라벨을 프로젝트 폴더에 보관, 시운전 당일 실측값 기록. 하나도 1분을 넘지 않고, 합치면 미래의 말다툼이 조회가 됩니다. 공급사가 쓸 수 있는 코드를 인쇄하지 못한다면, 그것 자체가 클레임의 향방을 알려주는 정보입니다.",
           "it": "Quattro abitudini coprono quasi tutto: fotografate l’etichetta della bobina prima che salga il primo modulo, segnate sul disegno le posizioni dei moduli per lotto, tenete l’etichetta della bobina vuota nella cartella del progetto e scrivete i numeri misurati il giorno della messa in servizio. Nessuna richiede più di un minuto, e insieme trasformano una futura discussione in una ricerca.",
-          "pt": "Quatro hábitos cobrem quase tudo: fotografar a etiqueta do rolo antes de o primeiro módulo subir, marcar no desenho as posições dos módulos por lote, guardar a etiqueta vazia do rolo na pasta do projeto e anotar os números medidos no dia do comissionamento. Nenhum leva mais de um minuto, e juntos transformam uma discussão futura em consulta. Se seu fornecedor não imprime um código utilizável, isso já é informação sobre como vai correr uma reivindicação."
+          "pt": "Quatro hábitos cobrem quase tudo: fotografar a etiqueta do rolo antes de o primeiro módulo subir, marcar no desenho as posições dos módulos por lote, guardar a etiqueta vazia do rolo na pasta do projeto e anotar os números medidos no dia do comissionamento. Nenhum leva mais de um minuto, e juntos transformam uma discussão futura em consulta. Se seu fornecedor não imprime um código utilizável, isso já é informação sobre como vai correr uma reivindicação.",
+          "vi": "Bốn thói quen gần như bao hết: chụp nhãn cuộn trước khi treo mô-đun đầu tiên, đánh dấu vị trí mô-đun trên bản vẽ theo lô, giữ nhãn cuộn rỗng trong hồ sơ công trình, và ghi các số đo ngay ngày nghiệm thu. Không việc nào quá một phút, và gộp lại chúng biến một cuộc tranh luận tương lai thành một lần tra cứu. Nếu nhà cung cấp không in được một mã dùng được, đó tự nó là thông tin về việc một khiếu nại sẽ đi thế nào."
         }
       }
     ],
@@ -8458,7 +8548,8 @@
           "ja": "不良品をリールと日付に結ぶコード",
           "ko": "불량품을 릴과 날짜에 연결하는 코드",
           "it": "il codice che collega un modulo guasto alle sue bobine e alla data",
-          "pt": "o que amarra o módulo ao rolo"
+          "pt": "o que amarra o módulo ao rolo",
+          "vi": "mã nối một mô-đun hỏng với cuộn và ngày sản xuất"
         }
       },
       {
@@ -8474,7 +8565,8 @@
           "ja": "承認済み 1 個を、そのラベルごと",
           "ko": "승인된 1개를 라벨째",
           "it": "un modulo approvato, attaccato alla propria etichetta",
-          "pt": "um módulo colado à própria etiqueta"
+          "pt": "um módulo colado à própria etiqueta",
+          "vi": "một mô-đun đã duyệt, dán kèm nhãn của chính nó"
         }
       },
       {
@@ -8490,7 +8582,8 @@
           "ja": "完成した面で測った電圧・電流・色",
           "ko": "완성된 면에서 측정한 전압·전류·색",
           "it": "tensione, corrente e colore misurati sulla faccia finita",
-          "pt": "tensão e corrente da ponta, no dia"
+          "pt": "tensão e corrente da ponta, no dia",
+          "vi": "điện áp, dòng và màu đo trên mặt hộp hoàn thiện"
         }
       },
       {
@@ -8506,7 +8599,8 @@
           "ja": "最初の 1 個の前にラベル撮影。1 分",
           "ko": "첫 모듈 전 라벨 촬영. 1분",
           "it": "foto dell’etichetta prima del primo modulo: un minuto",
-          "pt": "a etiqueta do rolo, não transcrita"
+          "pt": "a etiqueta do rolo, não transcrita",
+          "vi": "ảnh nhãn trước khi treo mô-đun đầu — một phút"
         }
       }
     ],
@@ -8523,7 +8617,8 @@
           "ja": "サンプルを何年も保管する必要がありますか。",
           "ko": "샘플을 몇 년씩 보관해야 하나요?",
           "it": "Devo davvero tenere un campione per anni?",
-          "pt": "Preciso mesmo guardar amostra por anos?"
+          "pt": "Preciso mesmo guardar amostra por anos?",
+          "vi": "Tôi có thật cần giữ mẫu nhiều năm?"
         },
         "a": {
           "en": "One module and one square of face material, in a drawer, costs almost nothing and settles 'this is not what we approved' instantly. Without it, both sides argue from memory, and memory always favours the person who is speaking.",
@@ -8536,7 +8631,8 @@
           "ja": "モジュール 1 個と面板材の小片を引き出しに。ほぼ費用はかからず、「承認したものと違う」を即座に決着できます。なければ双方が記憶で争い、記憶は話している側に有利です。",
           "ko": "모듈 1개와 면재 조각을 서랍에 두면 거의 비용이 없고 '승인한 것과 다르다'를 즉시 정리합니다. 없으면 양쪽이 기억으로 다투고, 기억은 말하는 쪽에 유리합니다.",
           "it": "Un modulo e un quadrato di materiale di faccia, in un cassetto, costano quasi nulla e chiudono subito il «questo non è quello che abbiamo approvato». Senza, entrambe le parti discutono a memoria, e la memoria favorisce sempre chi sta parlando.",
-          "pt": "Um módulo e um quadrado de material da face, numa gaveta, custam quase nada e resolvem “não foi isso que aprovamos” na hora. Sem isso, os dois lados discutem de memória, e memória sempre favorece quem está falando."
+          "pt": "Um módulo e um quadrado de material da face, numa gaveta, custam quase nada e resolvem “não foi isso que aprovamos” na hora. Sem isso, os dois lados discutem de memória, e memória sempre favorece quem está falando.",
+          "vi": "Một mô-đun và một mẩu vật liệu mặt, trong ngăn kéo, gần như không tốn gì và giải quyết ngay câu “đây không phải thứ chúng tôi duyệt”. Không có nó, hai bên tranh luận bằng trí nhớ, và trí nhớ luôn nghiêng về người đang nói."
         }
       },
       {
@@ -8551,7 +8647,8 @@
           "ja": "ラベルが中国語だけだと問題ですか。",
           "ko": "라벨이 중국어뿐이면 문제인가요?",
           "it": "L’etichetta è solo in cinese: è un problema?",
-          "pt": "A etiqueta só tem chinês — isso é problema?"
+          "pt": "A etiqueta só tem chinês — isso é problema?",
+          "vi": "Nhãn chỉ có tiếng Trung — có vấn đề không?"
         },
         "a": {
           "en": "Not if the code itself is Latin letters and digits, and you have a photo of it. What breaks traceability is a code that cannot be retyped into an email or a spreadsheet. Ask for the code scheme once, write it into the spec, and photograph every reel label instead of transcribing it.",
@@ -8564,7 +8661,8 @@
           "ja": "コード自体がラテン文字と数字で、写真があれば問題ありません。追跡を壊すのは、メールや表に打ち直せないコードです。体系を一度確認して仕様書に書き、ラベルは転記せず撮影してください。",
           "ko": "코드 자체가 라틴 문자와 숫자이고 사진이 있으면 문제 없습니다. 추적을 깨는 것은 메일이나 표에 다시 칠 수 없는 코드입니다. 체계를 한 번 확인해 규격서에 적고, 라벨은 옮겨 적지 말고 촬영하십시오.",
           "it": "Non se il codice è in lettere latine e cifre e ne avete una foto. Quello che rompe la tracciabilità è un codice che non si può ridigitare in una mail o in un foglio. Chiedete lo schema una volta, scrivetelo nella specifica e fotografate ogni etichetta invece di trascriverla.",
-          "pt": "Não, se o código em si for letras latinas e dígitos e você tiver uma foto dele. O que quebra a rastreabilidade é código que não se redigita num e-mail ou numa planilha. Peça o esquema uma vez, escreva na especificação e fotografe toda etiqueta de rolo em vez de transcrever."
+          "pt": "Não, se o código em si for letras latinas e dígitos e você tiver uma foto dele. O que quebra a rastreabilidade é código que não se redigita num e-mail ou numa planilha. Peça o esquema uma vez, escreva na especificação e fotografe toda etiqueta de rolo em vez de transcrever.",
+          "vi": "Không, nếu bản thân mã là chữ Latinh và số, và bạn có ảnh của nó. Thứ phá vỡ khả năng truy xuất là một mã không gõ lại được vào email hay bảng tính. Hãy xin hệ mã một lần, ghi vào đặc tả, và chụp ảnh mọi nhãn cuộn thay vì chép lại."
         }
       },
       {
@@ -8579,7 +8677,8 @@
           "ja": "看板を転売する場合に役立ちますか。",
           "ko": "간판을 다시 팔 때 도움이 되나요?",
           "it": "Serve anche quando l’insegna viene rivenduta?",
-          "pt": "Isso ajuda quando o letreiro é revendido?"
+          "pt": "Isso ajuda quando o letreiro é revendido?",
+          "vi": "Điều này có ích khi biển được bán lại?"
         },
         "a": {
           "en": "Yes. A folder with the spec, the batch codes and the commissioning numbers is what lets a warranty transfer or a second owner make a claim at all. Most warranties die in a move, not in a failure.",
@@ -8592,7 +8691,8 @@
           "ja": "はい。仕様書・ロット番号・試運転値のフォルダが、保証の譲渡や第二所有者の請求を可能にします。多くの保証は故障ではなく移設で死にます。",
           "ko": "네. 규격서, 로트 번호, 시운전 값이 든 폴더가 보증 양도나 두 번째 소유자의 청구를 가능하게 합니다. 대부분의 보증은 고장이 아니라 이전 과정에서 죽습니다.",
           "it": "Sì. Una cartella con la specifica, i codici di lotto e i numeri di messa in servizio è ciò che permette a un trasferimento di garanzia o a un secondo proprietario di reclamare. La maggior parte delle garanzie muore in un trasloco, non in un guasto.",
-          "pt": "Ajuda. Uma pasta com a especificação, os códigos de lote e os números de comissionamento é o que permite uma garantia ser transferida ou um segundo dono reclamar. A maioria das garantias morre numa mudança, não numa falha."
+          "pt": "Ajuda. Uma pasta com a especificação, os códigos de lote e os números de comissionamento é o que permite uma garantia ser transferida ou um segundo dono reclamar. A maioria das garantias morre numa mudança, não numa falha.",
+          "vi": "Có. Một hồ sơ gồm đặc tả, mã lô và số nghiệm thu là thứ giúp bảo hành chuyển nhượng được hoặc chủ thứ hai khiếu nại được. Phần lớn bảo hành chết trong một lần chuyển nhà, không phải trong một lần hỏng."
         }
       }
     ]
@@ -8617,7 +8717,8 @@
       "ja": "改修はカタログではなくメジャーから始まる",
       "ko": "개조는 카탈로그가 아니라 줄자에서 시작됩니다",
       "it": "Un retrofit comincia con un metro a nastro, non con un catalogo",
-      "pt": "Um retrofit começa com trena, não com catálogo"
+      "pt": "Um retrofit começa com trena, não com catálogo",
+      "vi": "Cải tạo bắt đầu bằng thước dây, không bằng catalogue"
     },
     "standfirst": {
       "en": "Before quoting new modules for an old box, four measurements decide everything: usable depth, the state of the face, where the driver can sit, and how the old light was actually spread. Skip them and the new light is either dimmer than the old one or visibly dotted.",
@@ -8630,7 +8731,8 @@
       "ja": "古い筐体に新しいモジュールを提案する前に、4 つの実測がすべてを決めます。使える奥行き、面材の状態、ドライバを置ける場所、そして以前の光が実際にどう配られていたか。これを飛ばすと、以前より暗いか、点が見える面になります。",
       "ko": "오래된 박스에 새 모듈을 견적하기 전에 네 가지 실측이 모든 것을 정합니다. 쓸 수 있는 깊이, 면재 상태, 드라이버를 놓을 자리, 그리고 예전 빛이 실제로 어떻게 퍼졌는지입니다. 이걸 건너뛰면 예전보다 어둡거나 점이 보이는 면이 됩니다.",
       "it": "Prima di quotare moduli nuovi per un cassone vecchio, quattro misure decidono tutto: profondità utile, stato della faccia, dove può stare l’alimentatore e come era davvero distribuita la luce vecchia. Saldatele e la luce nuova è più scura della vecchia o visibilmente a puntini.",
-      "pt": "Antes de orçar módulos novos para uma caixa velha, quatro medidas decidem tudo: profundidade útil, estado da face, onde a fonte pode ficar e como a luz antiga estava realmente distribuída. Pule e a luz nova fica mais fraca que a antiga ou visivelmente pontuada."
+      "pt": "Antes de orçar módulos novos para uma caixa velha, quatro medidas decidem tudo: profundidade útil, estado da face, onde a fonte pode ficar e como a luz antiga estava realmente distribuída. Pule e a luz nova fica mais fraca que a antiga ou visivelmente pontuada.",
+      "vi": "Trước khi báo giá mô-đun mới cho một hộp cũ, bốn số đo quyết định tất cả: độ sâu dùng được, tình trạng mặt hộp, chỗ đặt nguồn, và ánh sáng cũ thực sự được trải ra sao. Bỏ qua chúng thì ánh sáng mới hoặc tối hơn cái cũ, hoặc hiện thành lưới điểm."
     },
     "sections": [
       {
@@ -8645,7 +8747,8 @@
           "ja": "カタログより先に 4 つの数字",
           "ko": "카탈로그보다 먼저 네 개의 숫자",
           "it": "Quattro numeri prima del catalogo",
-          "pt": "Quatro números antes do catálogo"
+          "pt": "Quatro números antes do catálogo",
+          "vi": "Bốn con số trước catalogue"
         },
         "p": {
           "en": "Usable depth from the back plate to the face; the material and age of the face; the route and cross-section of the existing cable; and the position of the old supply point. Depth sets how far the modules can sit from the diffuser and therefore the pitch. Face age matters because yellowed or hazed acrylic eats the extra light you are paying for. The cable decides whether 24 V still arrives at the far end. The supply point decides whether the driver fits inside the box at all, or needs an adjacent enclosure with a gland.",
@@ -8658,7 +8761,8 @@
           "ja": "背板から面材までの使える奥行き。面材の種類と年数。既存ケーブルの経路と断面積。そして以前の電源位置。奥行きはモジュールを拡散板からどれだけ離せるかを決め、それがピッチを決めます。面材の年数が効くのは、黄ばんだ・曇ったアクリルが、あなたが払う余分な光を吸うからです。ケーブルは 24 V が末端まで届くかを決めます。電源位置は、ドライバが筐体に入るのか、隣にグランド付きの箱が要るのかを決めます。",
           "ko": "배면판에서 면재까지의 쓸 수 있는 깊이, 면재의 재질과 연식, 기존 케이블의 경로와 단면적, 예전 전원 지점의 위치입니다. 깊이는 모듈을 확산판에서 얼마나 띄울 수 있는지를 정하고 그것이 피치를 정합니다. 면재 연식이 중요한 이유는 누렇게 변하거나 뿌옇게 된 아크릴이 당신이 돈을 낸 여분의 빛을 먹기 때문입니다. 케이블은 24 V가 끝까지 도달하는지를 정합니다. 전원 지점은 드라이버가 박스 안에 들어가는지, 옆에 글랜드가 있는 함체가 필요한지를 정합니다.",
           "it": "Profondità utile dalla piastra posteriore alla faccia; materiale ed età della faccia; percorso e sezione del cavo esistente; posizione del vecchio punto di alimentazione. La profondità fissa quanto i moduli possono stare lontani dal diffondente e quindi il passo. L’età della faccia conta perché un acrilico ingiallito o velato si mangia la luce in più che state pagando. Il cavo decide se il 24 V arriva ancora in testa. Il punto di alimentazione decide se l’alimentatore entra nella scatola o se serve un contenitore adiacente con un pressacavo.",
-          "pt": "Profundidade útil da chapa de fundo até a face; material e idade da face; rota e seção do cabo existente; e posição do ponto de alimentação antigo. A profundidade define a que distância os módulos podem ficar do difusor e, portanto, o passo. A idade da face importa porque acrílico amarelado ou com névoa come a luz extra que você está pagando. O cabo decide se 24 V ainda chega à ponta. O ponto de alimentação decide se a fonte cabe dentro da caixa, ou precisa de um invólucro adjacente com prensa-cabo."
+          "pt": "Profundidade útil da chapa de fundo até a face; material e idade da face; rota e seção do cabo existente; e posição do ponto de alimentação antigo. A profundidade define a que distância os módulos podem ficar do difusor e, portanto, o passo. A idade da face importa porque acrílico amarelado ou com névoa come a luz extra que você está pagando. O cabo decide se 24 V ainda chega à ponta. O ponto de alimentação decide se a fonte cabe dentro da caixa, ou precisa de um invólucro adjacente com prensa-cabo.",
+          "vi": "Độ sâu dùng được từ tấm sau tới mặt hộp; vật liệu và tuổi của mặt hộp; đường đi và tiết diện của cáp hiện có; và vị trí điểm cấp điện cũ. Độ sâu đặt mô-đun cách tấm khuếch tán bao xa, và do đó đặt bước. Tuổi mặt hộp quan trọng vì mica đã ngả vàng hoặc mờ ăn mất phần sáng thêm mà bạn đang trả tiền. Cáp quyết định 24 V còn tới được đầu xa hay không. Điểm cấp quyết định nguồn có nằm trong hộp được không, hay cần một tủ bên cạnh có đầu xuyên."
         }
       },
       {
@@ -8673,7 +8777,8 @@
           "ja": "古いワット数は目標ではない",
           "ko": "예전 와트는 목표가 아닙니다",
           "it": "I watt vecchi non sono l’obiettivo",
-          "pt": "A potência antiga não é a meta"
+          "pt": "A potência antiga não é a meta",
+          "vi": "Công suất cũ không phải mục tiêu"
         },
         "p": {
           "en": "A box built around fluorescent tubes was sized by watts per square metre, not by light on the face. Those watts do not translate: the same face at the same brightness often needs less than half the electrical power in LED, which is why 'keep the same wattage' produces a box that is far too bright and a driver that runs hot. Measure the old face if it still works, or take the customer's 'about this bright' and write the multiplier into the quote. Then set the target in lumens per square metre and let the pitch follow it, not the other way round.",
@@ -8686,7 +8791,8 @@
           "ja": "蛍光灯前提の筐体は、面の明るさではなく 1 平方メートルあたりのワットで決められていました。そのワットは換算できません。同じ面を同じ明るさにするのに、LED では電気的には半分以下で足りることが多く、同じワットで揃えると明るすぎる筐体と熱いドライバになります。まだ点くなら照度計で測り、点かないならお客様の「これくらいの明るさ」を聞いて倍率を見積に書き込みます。そのうえで目標を 1 平方メートルあたりのルーメンで決め、ピッチをそれに従わせます。逆にしないことです。",
           "ko": "형광등 기준으로 만든 박스는 면의 밝기가 아니라 제곱미터당 와트로 정해졌습니다. 그 와트는 환산되지 않습니다. 같은 면을 같은 밝기로 하려면 LED에서는 전기적으로 절반 이하로 충분한 경우가 많고, 그래서 같은 와트로 맞추면 너무 밝은 박스와 뜨거운 드라이버가 됩니다. 아직 켜진다면 조도계로 재고, 아니라면 고객의 '이 정도 밝기'를 받아 배수를 견적서에 적으십시오. 그다음 목표를 제곱미터당 루멘으로 정하고 피치를 거기에 따르게 하십시오. 반대로 하지 마십시오.",
           "it": "Un cassone costruito intorno a tubi fluorescenti era dimensionato in watt per metro quadro, non in luce sulla faccia. Quei watt non si traducono: la stessa faccia alla stessa luminosità chiede spesso meno della metà della potenza elettrica in LED, ed è per questo che «teniamo gli stessi watt» produce un cassone troppo luminoso e un alimentatore che scalda. Misurate la faccia vecchia se funziona ancora, oppure prendete il «più o meno così luminosa» del cliente e scrivete il moltiplicatore nel preventivo. Poi fissate l’obiettivo in lumen per metro quadro e lasciate che il passo lo segua, non il contrario.",
-          "pt": "Uma caixa construída em torno de tubos fluorescentes foi dimensionada em watts por metro quadrado, não em luz na face. Esses watts não se traduzem: a mesma face no mesmo brilho costuma precisar de menos da metade da potência elétrica em LED, e é por isso que “manter a mesma potência” gera uma caixa clara demais e uma fonte rodando quente. Meça a face antiga se ainda funciona, ou pegue o “mais ou menos deste brilho” do cliente e escreva o multiplicador no orçamento. Depois fixe a meta em lúmens por metro quadrado e deixe o passo seguir dela, não o contrário."
+          "pt": "Uma caixa construída em torno de tubos fluorescentes foi dimensionada em watts por metro quadrado, não em luz na face. Esses watts não se traduzem: a mesma face no mesmo brilho costuma precisar de menos da metade da potência elétrica em LED, e é por isso que “manter a mesma potência” gera uma caixa clara demais e uma fonte rodando quente. Meça a face antiga se ainda funciona, ou pegue o “mais ou menos deste brilho” do cliente e escreva o multiplicador no orçamento. Depois fixe a meta em lúmens por metro quadrado e deixe o passo seguir dela, não o contrário.",
+          "vi": "Một hộp làm quanh bóng huỳnh quang được tính theo watt mỗi mét vuông, không theo ánh sáng trên mặt. Số watt đó không chuyển đổi được: cùng mặt hộp, cùng độ sáng thường cần ít hơn một nửa công suất điện bằng LED, nên “giữ nguyên công suất” tạo ra một cái hộp quá sáng và một nguồn chạy nóng. Hãy đo mặt hộp cũ nếu nó còn sáng, hoặc lấy câu “cỡ này” của khách và ghi hệ số vào báo giá. Rồi đặt mục tiêu bằng lumen mỗi mét vuông và để bước đi theo nó, không phải ngược lại."
         }
       },
       {
@@ -8701,7 +8807,8 @@
           "ja": "奥行きがピッチを、距離が点を決める",
           "ko": "깊이는 피치를, 거리는 점을 정합니다",
           "it": "La profondità fissa il passo, la distanza fissa i puntini",
-          "pt": "Profundidade define o passo, distância define os pontos"
+          "pt": "Profundidade define o passo, distância define os pontos",
+          "vi": "Độ sâu đặt bước, khoảng cách đặt điểm"
         },
         "p": {
           "en": "Modules closer to the diffuser need a tighter pitch to look even; modules further away can be spread out, but only if the diffuser has enough separation to blend them. In a shallow box the honest options are a side-lit layout, a denser pitch, or accepting a slightly textured face. In a deep box the risk moves to the other side: too much spread, hot spots directly above each module and dark corners. Draw one cross-section at scale before ordering; most retrofit mistakes are visible in that drawing.",
@@ -8714,7 +8821,8 @@
           "ja": "拡散板に近いモジュールは、むらなく見せるためにより詰めたピッチが要ります。遠いものは間引けますが、混ぜるだけの距離が拡散板側に必要です。浅い筐体での正直な選択肢は、側面発光の配置、より密なピッチ、少し質感のある面を受け入れることのいずれかです。深い筐体では危険が反対側に移ります。広げすぎ、各モジュール直上のホットスポット、暗い隅。発注前に断面を 1 枚、縮尺どおりに描いてください。改修の失敗はほぼすべてその図に出ます。",
           "ko": "확산판에 가까운 모듈은 고르게 보이려면 더 촘촘한 피치가 필요합니다. 먼 모듈은 띄울 수 있지만 섞을 만큼 확산판 쪽 여유가 있어야 합니다. 얕은 박스에서 정직한 선택은 측면 발광 배치, 더 촘촘한 피치, 약간 결이 있는 면을 받아들이는 것입니다. 깊은 박스에서는 위험이 반대쪽으로 갑니다. 과도한 확산, 각 모듈 바로 위의 핫스폿, 어두운 모서리입니다. 발주 전에 단면을 한 장 축척대로 그리십시오. 개조 실패는 거의 모두 그 그림에서 보입니다.",
           "it": "Moduli più vicini al diffondente chiedono un passo più stretto per sembrare uniformi; moduli più lontani si possono distanziare, ma solo se il diffondente ha abbastanza separazione per fonderli. In un cassone basso le opzioni oneste sono un layout a luce laterale, un passo più fitto, o accettare una faccia leggermente texturizzata. In un cassone profondo il rischio si sposta dall’altra parte: troppa distanza, punti caldi sopra ogni modulo e angoli scuri. Disegnate una sezione in scala prima di ordinare: la maggior parte degli errori di retrofit si vede in quel disegno.",
-          "pt": "Módulos mais perto do difusor precisam de passo mais apertado para parecer uniformes; mais longe podem ser espaçados, mas só se o difusor tiver separação bastante para misturá-los. Numa caixa rasa as opções honestas são layout lateral, passo mais denso ou aceitar uma face levemente texturizada. Numa caixa funda o risco muda de lado: espalhamento demais, pontos quentes logo acima de cada módulo e cantos escuros. Desenhe um corte em escala antes de pedir; a maioria dos erros de retrofit aparece nesse desenho."
+          "pt": "Módulos mais perto do difusor precisam de passo mais apertado para parecer uniformes; mais longe podem ser espaçados, mas só se o difusor tiver separação bastante para misturá-los. Numa caixa rasa as opções honestas são layout lateral, passo mais denso ou aceitar uma face levemente texturizada. Numa caixa funda o risco muda de lado: espalhamento demais, pontos quentes logo acima de cada módulo e cantos escuros. Desenhe um corte em escala antes de pedir; a maioria dos erros de retrofit aparece nesse desenho.",
+          "vi": "Mô-đun gần tấm khuếch tán cần bước dày hơn để trông đều; mô-đun xa hơn có thể thưa hơn, nhưng chỉ khi tấm khuếch tán đủ khoảng cách để hoà chúng lại. Trong hộp nông, các lựa chọn trung thực là bố cục chiếu ngang, bước dày hơn, hoặc chấp nhận mặt hơi có vân. Trong hộp sâu, rủi ro chuyển sang phía kia: trải quá rộng, điểm sáng ngay trên mỗi mô-đun và góc tối. Hãy vẽ một mặt cắt đúng tỷ lệ trước khi đặt hàng; phần lớn sai sót cải tạo nhìn thấy được ngay trên bản vẽ đó."
         }
       },
       {
@@ -8729,7 +8837,8 @@
           "ja": "誰もが忘れる 4 つの部品",
           "ko": "모두가 잊는 네 가지 부품",
           "it": "I quattro pezzi che tutti dimenticano",
-          "pt": "As quatro peças que todo mundo esquece"
+          "pt": "As quatro peças que todo mundo esquece",
+          "vi": "Bốn thứ ai cũng quên"
         },
         "p": {
           "en": "Where the driver sits and how it is cooled — a sealed box has no airflow, so a driver rated for open air has to be derated or moved outside. How the new cable enters — the old hole has no gland and no seal, and the first rain finds it. Whether the back plate is flat and rust-free enough to stick or screw to; a warped plate turns into a face with waves. And how the next person services it: leave a hatch or a removable panel, otherwise the first failure means removing the whole face.",
@@ -8742,7 +8851,8 @@
           "ja": "ドライバをどこに置き、どう冷やすか。密閉筐体には気流がないので、開放空気向けのドライバは定格を落とすか外に出します。新しいケーブルをどう入れるか。古い穴にはグランドもシールもなく、最初の雨が見つけます。背板が接着やねじ止めに足る平坦さで錆びていないか。反った背板は波打つ面になります。そして次に触る人がどう整備するか。点検口か取り外せるパネルを残してください。なければ最初の故障で面を全部外すことになります。",
           "ko": "드라이버를 어디에 두고 어떻게 식히는가. 밀폐 박스에는 기류가 없으므로 개방 공기용 드라이버는 정격을 낮추거나 밖으로 빼야 합니다. 새 케이블이 어떻게 들어가는가. 옛 구멍에는 글랜드도 실도 없고 첫비가 그것을 찾습니다. 배면판이 붙이거나 조일 만큼 평평하고 녹이 없인가. 휜 판은 물결치는 면이 됩니다. 그리고 다음 사람이 어떻게 정비하는가. 점검구나 분리 가능한 패널을 남기십시오. 없으면 첫 고장에 면 전체를 떼야 합니다.",
           "it": "Dove sta l’alimentatore e come si raffredda — una scatola chiusa non ha ricambio d’aria, quindi un alimentatore dato per aria aperta va derograto o spostato fuori. Come entra il cavo nuovo — il foro vecchio non ha pressacavo né tenuta, e la prima pioggia lo trova. Se la piastra posteriore è abbastanza piana e senza ruggine per incollare o avvitare; una piastra imbarcata diventa una faccia con le onde. E come la manuterrà il prossimo: lasciate uno sportello o un pannello smontabile, altrimenti il primo guasto significa smontare tutta la faccia.",
-          "pt": "Onde a fonte fica e como é resfriada — caixa vedada não tem fluxo de ar, então fonte declarada para ar livre precisa ser derated ou mudar para fora. Como o cabo novo entra — o furo antigo não tem prensa-cabo nem vedação, e a primeira chuva acha. Se a chapa de fundo está plana e sem ferrugem o bastante para colar ou parafusar; chapa empenada vira face ondulada. E como a próxima pessoa faz a manutenção: deixe uma escotilha ou painel removível, senão a primeira falha significa tirar a face inteira."
+          "pt": "Onde a fonte fica e como é resfriada — caixa vedada não tem fluxo de ar, então fonte declarada para ar livre precisa ser derated ou mudar para fora. Como o cabo novo entra — o furo antigo não tem prensa-cabo nem vedação, e a primeira chuva acha. Se a chapa de fundo está plana e sem ferrugem o bastante para colar ou parafusar; chapa empenada vira face ondulada. E como a próxima pessoa faz a manutenção: deixe uma escotilha ou painel removível, senão a primeira falha significa tirar a face inteira.",
+          "vi": "Nguồn đặt ở đâu và làm mát thế nào — hộp kín không có luồng khí, nên nguồn định mức cho nơi thoáng phải giảm tải hoặc dời ra ngoài. Cáp mới vào bằng cách nào — lỗ cũ không có đầu xuyên và không có mối kín, và cơn mưa đầu tiên sẽ tìm ra. Tấm sau có đủ phẳng và không gỉ để dán hay bắt vít không; một tấm vênh sẽ thành một mặt hộp gợn sóng. Và người sau bảo trì thế nào: để một cửa thăm hoặc tấm tháo được, nếu không lần hỏng đầu tiên nghĩa là phải tháo cả mặt hộp."
         }
       }
     ],
@@ -8760,7 +8870,8 @@
           "ja": "背板から面までの使える奥行き。推測ではなく実測",
           "ko": "배면판에서 면까지의 쓸 수 있는 깊이. 추정이 아니라 실측",
           "it": "profondità utile, dalla piastra alla faccia: misurata, non stimata",
-          "pt": "medida, não estimada"
+          "pt": "medida, não estimada",
+          "vi": "độ sâu dùng được, từ tấm sau tới mặt hộp — đo, không đoán"
         }
       },
       {
@@ -8776,7 +8887,8 @@
           "ja": "1 平方メートルあたりのルーメン。ピッチより先に書面で合意",
           "ko": "제곱미터당 루멘. 피치보다 먼저 서면 합의",
           "it": "lumen per metro quadro, concordati per iscritto prima del passo",
-          "pt": "em lúmens por m², não em watts"
+          "pt": "em lúmens por m², não em watts",
+          "vi": "lumen mỗi mét vuông, chốt bằng văn bản trước khi chọn bước"
         }
       },
       {
@@ -8792,7 +8904,8 @@
           "ja": "奥行きと拡散板までの距離から決まる。古いワット数ではない",
           "ko": "깊이와 확산판까지의 거리에서 나옴. 예전 와트가 아님",
           "it": "segue profondità e distanza dal diffondente, mai i watt vecchi",
-          "pt": "segue a profundidade"
+          "pt": "segue a profundidade",
+          "vi": "theo độ sâu và khoảng cách tới tấm khuếch tán, không theo công suất cũ"
         }
       },
       {
@@ -8808,7 +8921,8 @@
           "ja": "位置・通気・定格低減を発注前に決める",
           "ko": "위치·통기·정격 하향을 발주 전에 결정",
           "it": "posizione, ricambio d’aria e deroga decisi prima dell’ordine",
-          "pt": "fora do volume vedado ou derated"
+          "pt": "fora do volume vedado ou derated",
+          "vi": "vị trí, luồng khí và mức giảm tải quyết định trước khi đặt hàng"
         }
       }
     ],
@@ -8825,7 +8939,8 @@
           "ja": "古い電源はそのまま使えますか。",
           "ko": "예전 전원을 그대로 써도 되나요?",
           "it": "Posso tenere l’alimentatore vecchio?",
-          "pt": "Posso manter a fonte antiga?"
+          "pt": "Posso manter a fonte antiga?",
+          "vi": "Tôi giữ được nguồn cũ không?"
         },
         "a": {
           "en": "Only if it is a constant-voltage driver with the right output and enough headroom for the new load, and only if it is not the age of the box. Old fluorescent ballasts cannot be reused at all; old LED drivers usually cannot either, because the new load and the old rating rarely match. Price a new driver in from the start — it is the cheapest part of the job and the most common cause of a callback.",
@@ -8838,7 +8953,8 @@
           "ja": "新しい負荷に対して出力が合い、余裕のある定電圧ドライバで、しかも筐体と同じ年数でなければ使えます。蛍光灯用の安定器は再利用できません。古い LED ドライバも通常は不可です。新しい負荷と古い定格が合うことはまれだからです。最初から新しいドライバを計上してください。仕事で最も安い部品であり、再訪問の最も多い原因です。",
           "ko": "새 부하에 맞는 출력과 여유가 있는 정전압 드라이버이고, 박스와 같은 연식이 아니라면 가능합니다. 형광등용 안정기는 재사용할 수 없습니다. 예전 LED 드라이버도 보통 안 됩니다. 새 부하와 예전 정격이 맞는 경우가 드물기 때문입니다. 처음부터 새 드라이버를 계상하십시오. 작업에서 가장 싼 부품이고 재방문의 가장 흔한 원인입니다.",
           "it": "Solo se è un alimentatore in tensione costante con l’uscita giusta e margine sufficiente per il carico nuovo, e solo se non ha l’età del cassone. I vecchi reattori per fluorescenti non si possono riusare per niente; i vecchi alimentatori LED di solito nemmeno, perché carico nuovo e targa vecchia raramente coincidono. Mettete da subito un alimentatore nuovo nel prezzo: è il pezzo più economico del lavoro e la causa più comune di un secondo intervento.",
-          "pt": "Só se for fonte de tensão constante com a saída certa e folga suficiente para a carga nova, e só se não tiver a idade da caixa. Reatores fluorescentes antigos não se reaproveitam de jeito nenhum; fontes de LED antigas em geral também não, porque a carga nova e o nominal antigo raramente casam. Inclua uma fonte nova no preço desde o início — é a peça mais barata do serviço e a causa mais comum de retorno."
+          "pt": "Só se for fonte de tensão constante com a saída certa e folga suficiente para a carga nova, e só se não tiver a idade da caixa. Reatores fluorescentes antigos não se reaproveitam de jeito nenhum; fontes de LED antigas em geral também não, porque a carga nova e o nominal antigo raramente casam. Inclua uma fonte nova no preço desde o início — é a peça mais barata do serviço e a causa mais comum de retorno.",
+          "vi": "Chỉ khi nó là nguồn ổn áp đúng điện áp ra và đủ dư tải cho tải mới, và chỉ khi nó không cùng tuổi với cái hộp. Ballast huỳnh quang cũ không dùng lại được; nguồn LED cũ thường cũng không, vì tải mới và định mức cũ hiếm khi khớp. Hãy tính nguồn mới ngay từ đầu — đó là chi tiết rẻ nhất của công việc và là nguyên nhân gọi lại phổ biến nhất."
         }
       },
       {
@@ -8853,7 +8969,8 @@
           "ja": "面材が黄ばんでいます。交換は必須ですか。",
           "ko": "면재가 누렇게 변했습니다. 교체해야 하나요?",
           "it": "La faccia è ingiallita: va sostituita?",
-          "pt": "A face amarelou — tem de ser trocada?"
+          "pt": "A face amarelou — tem de ser trocada?",
+          "vi": "Mặt hộp đã ngả vàng — có phải thay?"
         },
         "a": {
           "en": "Measure it against a new sheet of the same thickness, or compare a cleaned corner with the middle. If the difference is visible in daylight, the new modules will be working through a filter, and the customer will judge the retrofit by the face, not by the module. Replacing the face is often what makes the job look new; leaving it makes even a correct installation look tired.",
@@ -8866,7 +8983,8 @@
           "ja": "同じ厚みの新品と比べるか、掃除した隅と中央を比べてください。日中に見えて違うなら、新しいモジュールはフィルタ越しに働き、お客様はモジュールではなく面で改修を判断します。面を替えることが「新しくなった」を作ります。残すと、正しい施工でも古びて見えます。",
           "ko": "같은 두께의 새 판과 비교하거나, 닦은 모서리와 중앙을 비교하십시오. 낮에 봐도 차이가 나면 새 모듈은 필터를 통해 일하고, 고객은 모듈이 아니라 면으로 개조를 판단합니다. 면을 바꾸는 것이 '새로워졌다'를 만듭니다. 남기면 올바른 시공도 낡아 보입니다.",
           "it": "Misuratela contro un foglio nuovo dello stesso spessore, o confrontate un angolo pulito con il centro. Se la differenza si vede in pieno giorno, i moduli nuovi lavoreranno attraverso un filtro, e il cliente giudicherà il retrofit dalla faccia, non dal modulo. Sostituire la faccia è spesso ciò che fa sembrare nuovo il lavoro; lasciarla fa sembrare stanco anche un impianto corretto.",
-          "pt": "Meça contra uma chapa nova da mesma espessura, ou compare um canto limpo com o meio. Se a diferença é visível à luz do dia, os módulos novos trabalham através de um filtro, e o cliente vai julgar o retrofit pela face, não pelo módulo. Trocar a face costuma ser o que faz o serviço parecer novo; mantê-la faz até uma instalação correta parecer cansada."
+          "pt": "Meça contra uma chapa nova da mesma espessura, ou compare um canto limpo com o meio. Se a diferença é visível à luz do dia, os módulos novos trabalham através de um filtro, e o cliente vai julgar o retrofit pela face, não pelo módulo. Trocar a face costuma ser o que faz o serviço parecer novo; mantê-la faz até uma instalação correta parecer cansada.",
+          "vi": "Hãy đo so với một tấm mới cùng độ dày, hoặc so một góc đã lau với phần giữa. Nếu khác biệt nhìn thấy được dưới ánh sáng ban ngày, mô-đun mới sẽ làm việc qua một tấm lọc, và khách sẽ đánh giá công trình qua mặt hộp chứ không qua mô-đun. Thay mặt hộp thường là thứ làm công trình trông mới; để nguyên thì một lần lắp đúng vẫn trông cũ."
         }
       },
       {
@@ -8881,7 +8999,8 @@
           "ja": "お客様が「前と同じ」と言います。見積にはどう書きますか。",
           "ko": "고객이 '예전과 같게'라고 합니다. 견적에 어떻게 쓰나요?",
           "it": "Il cliente dice «come prima»: come entra in un preventivo?",
-          "pt": "O cliente diz “igual a antes” — como isso entra no orçamento?"
+          "pt": "O cliente diz “igual a antes” — como isso entra no orçamento?",
+          "vi": "Khách nói “như cũ” — ghi vào báo giá thế nào?"
         },
         "a": {
           "en": "As a number, or as a phrase with a stated multiplier. 'Same as existing, measured at a recorded lux value on the face on the day of survey' or 'one and a half times the existing brightness' are both workable. 'Same as before' on its own is not: it cannot be checked at handover and it will be renegotiated at handover.",
@@ -8894,7 +9013,8 @@
           "ja": "数字にするか、倍率を明記した表現にします。「現状同等、調査日に面で実測したルクス値」または「現状の 1.5 倍の明るさ」はどちらも機能します。「前と同じ」だけでは不可です。引き渡し時に検証できず、引き渡し時に再交渉になります。",
           "ko": "숫자로 쓰거나 배수를 명시한 문장으로 씁니다. '기존 동일, 조사일 면에서 실측한 룩스 값' 또는 '기존 밝기의 1.5배'는 둘 다 작동합니다. '예전과 같게'만으로는 안 됩니다. 인도 시점에 검증할 수 없고, 인도할 때 재협상됩니다.",
           "it": "Come numero, o come frase con un moltiplicatore dichiarato. «Come l’esistente, misurato a un valore di lux registrato sulla faccia il giorno del sopralluogo» oppure «una volta e mezzo la luminosità esistente» vanno bene entrambi. «Come prima» da solo no: non è verificabile alla consegna e verrà rinegoziato alla consegna.",
-          "pt": "Como número, ou como frase com multiplicador declarado. “Igual ao existente, medido em valor de lux registrado na face no dia do levantamento” ou “uma vez e meia o brilho existente” são os dois utilizáveis. “Igual a antes” sozinho não é: não se verifica na entrega e vai ser renegociado na entrega."
+          "pt": "Como número, ou como frase com multiplicador declarado. “Igual ao existente, medido em valor de lux registrado na face no dia do levantamento” ou “uma vez e meia o brilho existente” são os dois utilizáveis. “Igual a antes” sozinho não é: não se verifica na entrega e vai ser renegociado na entrega.",
+          "vi": "Thành một con số, hoặc một câu kèm hệ số rõ ràng. “Như hiện trạng, đo được X lux trên mặt hộp vào ngày khảo sát” hoặc “gấp rưỡi độ sáng hiện tại” đều dùng được. “Như cũ” một mình thì không: không kiểm được khi bàn giao và sẽ bị thương lượng lại đúng lúc bàn giao."
         }
       }
     ]

@@ -1,0 +1,86 @@
+{
+  "batch-traceability": {
+    "title": "Nhãn là cái tay nắm duy nhất bạn có",
+    "standfirst": "Mã lô, bin, ngày, số lượng. Nếu không được in ra, một lỗi ở năm thứ ba không truy được về lô, về cuộn hay về máy — và nó thành một cuộc tranh luận thay vì một phân tích.",
+    "sections": [
+      {
+        "h": "Trên cuộn dây phải có gì",
+        "p": "Một mã lô, một ngày sản xuất, mã bin, số lượng và model. Đó là mức tối thiểu để nối một mô-đun hỏng với những cuộn đã dùng trên mặt hộp đó, ngày chúng được làm, và chiếc máy đã chạy chúng. Không có thì một khiếu nại chỉ có thể diễn đạt là “mấy cái đó hỏng”, một câu mà không kỹ sư nào làm việc được. Hãy yêu cầu hệ mã bằng chữ Latinh và số, kể cả khi phần còn lại của nhãn là tiếng Trung — một mã không ai gõ lại được thì không phải mã."
+      },
+      {
+        "h": "Giữ gì, và giữ đến khi nào",
+        "p": "Một mô-đun chuẩn dán kèm nhãn của chính nó, một mẩu vật liệu mặt hộp thực tế, một ảnh nhãn cuộn, một biên bản nghiệm thu có điện áp, dòng và màu đo ở đầu xa, và bản đặc tả đã ký. Giữ đến khi hết bảo hành cộng một năm, trong ngăn kéo khô, không phải trên kệ xưởng nơi nắng chiếu tới. Cả bộ tốn ít hơn một mô-đun thay thế và là thứ duy nhất trả lời được câu “hai năm trước chúng ta đã lắp cái gì”."
+      },
+      {
+        "h": "Một mã rút ngắn khiếu nại thế nào",
+        "p": "Có mã lô, nhà cung cấp kiểm được còn gì đã ra từ lô đó, khiếu nại có lặp lại không, và lỗi nằm ở mô-đun hay ở phía trước nó. Không có mã, câu trả lời an toàn duy nhất là thay tất cả, việc này hoặc lãng phí hàng tốt hoặc để nguyên nhân thật tại chỗ. Mã cũng bảo vệ bạn khỏi điều ngược lại: kết tội cả đơn hàng vì một mối nối cáp hỏng tình cờ nằm trong thùng mở đầu tiên."
+      },
+      {
+        "h": "Biến nó thành thói quen ngoài công trường",
+        "p": "Bốn thói quen gần như bao hết: chụp nhãn cuộn trước khi treo mô-đun đầu tiên, đánh dấu vị trí mô-đun trên bản vẽ theo lô, giữ nhãn cuộn rỗng trong hồ sơ công trình, và ghi các số đo ngay ngày nghiệm thu. Không việc nào quá một phút, và gộp lại chúng biến một cuộc tranh luận tương lai thành một lần tra cứu. Nếu nhà cung cấp không in được một mã dùng được, đó tự nó là thông tin về việc một khiếu nại sẽ đi thế nào."
+      }
+    ],
+    "ratings": [
+      { "text": "mã nối một mô-đun hỏng với cuộn và ngày sản xuất" },
+      { "text": "một mô-đun đã duyệt, dán kèm nhãn của chính nó" },
+      { "text": "điện áp, dòng và màu đo trên mặt hộp hoàn thiện" },
+      { "text": "ảnh nhãn trước khi treo mô-đun đầu — một phút" }
+    ],
+    "faq": [
+      {
+        "q": "Tôi có thật cần giữ mẫu nhiều năm?",
+        "a": "Một mô-đun và một mẩu vật liệu mặt, trong ngăn kéo, gần như không tốn gì và giải quyết ngay câu “đây không phải thứ chúng tôi duyệt”. Không có nó, hai bên tranh luận bằng trí nhớ, và trí nhớ luôn nghiêng về người đang nói."
+      },
+      {
+        "q": "Nhãn chỉ có tiếng Trung — có vấn đề không?",
+        "a": "Không, nếu bản thân mã là chữ Latinh và số, và bạn có ảnh của nó. Thứ phá vỡ khả năng truy xuất là một mã không gõ lại được vào email hay bảng tính. Hãy xin hệ mã một lần, ghi vào đặc tả, và chụp ảnh mọi nhãn cuộn thay vì chép lại."
+      },
+      {
+        "q": "Điều này có ích khi biển được bán lại?",
+        "a": "Có. Một hồ sơ gồm đặc tả, mã lô và số nghiệm thu là thứ giúp bảo hành chuyển nhượng được hoặc chủ thứ hai khiếu nại được. Phần lớn bảo hành chết trong một lần chuyển nhà, không phải trong một lần hỏng."
+      }
+    ]
+  },
+  "sign-retrofit": {
+    "title": "Cải tạo bắt đầu bằng thước dây, không bằng catalogue",
+    "standfirst": "Trước khi báo giá mô-đun mới cho một hộp cũ, bốn số đo quyết định tất cả: độ sâu dùng được, tình trạng mặt hộp, chỗ đặt nguồn, và ánh sáng cũ thực sự được trải ra sao. Bỏ qua chúng thì ánh sáng mới hoặc tối hơn cái cũ, hoặc hiện thành lưới điểm.",
+    "sections": [
+      {
+        "h": "Bốn con số trước catalogue",
+        "p": "Độ sâu dùng được từ tấm sau tới mặt hộp; vật liệu và tuổi của mặt hộp; đường đi và tiết diện của cáp hiện có; và vị trí điểm cấp điện cũ. Độ sâu đặt mô-đun cách tấm khuếch tán bao xa, và do đó đặt bước. Tuổi mặt hộp quan trọng vì mica đã ngả vàng hoặc mờ ăn mất phần sáng thêm mà bạn đang trả tiền. Cáp quyết định 24 V còn tới được đầu xa hay không. Điểm cấp quyết định nguồn có nằm trong hộp được không, hay cần một tủ bên cạnh có đầu xuyên."
+      },
+      {
+        "h": "Công suất cũ không phải mục tiêu",
+        "p": "Một hộp làm quanh bóng huỳnh quang được tính theo watt mỗi mét vuông, không theo ánh sáng trên mặt. Số watt đó không chuyển đổi được: cùng mặt hộp, cùng độ sáng thường cần ít hơn một nửa công suất điện bằng LED, nên “giữ nguyên công suất” tạo ra một cái hộp quá sáng và một nguồn chạy nóng. Hãy đo mặt hộp cũ nếu nó còn sáng, hoặc lấy câu “cỡ này” của khách và ghi hệ số vào báo giá. Rồi đặt mục tiêu bằng lumen mỗi mét vuông và để bước đi theo nó, không phải ngược lại."
+      },
+      {
+        "h": "Độ sâu đặt bước, khoảng cách đặt điểm",
+        "p": "Mô-đun gần tấm khuếch tán cần bước dày hơn để trông đều; mô-đun xa hơn có thể thưa hơn, nhưng chỉ khi tấm khuếch tán đủ khoảng cách để hoà chúng lại. Trong hộp nông, các lựa chọn trung thực là bố cục chiếu ngang, bước dày hơn, hoặc chấp nhận mặt hơi có vân. Trong hộp sâu, rủi ro chuyển sang phía kia: trải quá rộng, điểm sáng ngay trên mỗi mô-đun và góc tối. Hãy vẽ một mặt cắt đúng tỷ lệ trước khi đặt hàng; phần lớn sai sót cải tạo nhìn thấy được ngay trên bản vẽ đó."
+      },
+      {
+        "h": "Bốn thứ ai cũng quên",
+        "p": "Nguồn đặt ở đâu và làm mát thế nào — hộp kín không có luồng khí, nên nguồn định mức cho nơi thoáng phải giảm tải hoặc dời ra ngoài. Cáp mới vào bằng cách nào — lỗ cũ không có đầu xuyên và không có mối kín, và cơn mưa đầu tiên sẽ tìm ra. Tấm sau có đủ phẳng và không gỉ để dán hay bắt vít không; một tấm vênh sẽ thành một mặt hộp gợn sóng. Và người sau bảo trì thế nào: để một cửa thăm hoặc tấm tháo được, nếu không lần hỏng đầu tiên nghĩa là phải tháo cả mặt hộp."
+      }
+    ],
+    "ratings": [
+      { "text": "độ sâu dùng được, từ tấm sau tới mặt hộp — đo, không đoán" },
+      { "text": "lumen mỗi mét vuông, chốt bằng văn bản trước khi chọn bước" },
+      { "text": "theo độ sâu và khoảng cách tới tấm khuếch tán, không theo công suất cũ" },
+      { "text": "vị trí, luồng khí và mức giảm tải quyết định trước khi đặt hàng" }
+    ],
+    "faq": [
+      {
+        "q": "Tôi giữ được nguồn cũ không?",
+        "a": "Chỉ khi nó là nguồn ổn áp đúng điện áp ra và đủ dư tải cho tải mới, và chỉ khi nó không cùng tuổi với cái hộp. Ballast huỳnh quang cũ không dùng lại được; nguồn LED cũ thường cũng không, vì tải mới và định mức cũ hiếm khi khớp. Hãy tính nguồn mới ngay từ đầu — đó là chi tiết rẻ nhất của công việc và là nguyên nhân gọi lại phổ biến nhất."
+      },
+      {
+        "q": "Mặt hộp đã ngả vàng — có phải thay?",
+        "a": "Hãy đo so với một tấm mới cùng độ dày, hoặc so một góc đã lau với phần giữa. Nếu khác biệt nhìn thấy được dưới ánh sáng ban ngày, mô-đun mới sẽ làm việc qua một tấm lọc, và khách sẽ đánh giá công trình qua mặt hộp chứ không qua mô-đun. Thay mặt hộp thường là thứ làm công trình trông mới; để nguyên thì một lần lắp đúng vẫn trông cũ."
+      },
+      {
+        "q": "Khách nói “như cũ” — ghi vào báo giá thế nào?",
+        "a": "Thành một con số, hoặc một câu kèm hệ số rõ ràng. “Như hiện trạng, đo được X lux trên mặt hộp vào ngày khảo sát” hoặc “gấp rưỡi độ sáng hiện tại” đều dùng được. “Như cũ” một mình thì không: không kiểm được khi bàn giao và sẽ bị thương lượng lại đúng lúc bàn giao."
+      }
+    ]
+  }
+}

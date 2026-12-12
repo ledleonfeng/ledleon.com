@@ -1,0 +1,86 @@
+{
+  "cri-and-white": {
+    "title": "Màu trắng là ba con số, không phải một",
+    "standfirst": "Nhiệt độ màu nói ấm hay lạnh, CRI nói màu trông trung thực đến đâu ở bên dưới, và sắc phụ quyết định màu trắng đọc lên sạch hay hơi bệnh. Hãy đặt cả ba, hoặc bạn đang đặt một điều bất ngờ.",
+    "sections": [
+      {
+        "h": "Ba con số, ba nhiệm vụ khác nhau",
+        "p": "Nhiệt độ màu đặt ánh sáng trên trục ấm–lạnh và không nói gì về chất lượng. CRI mô tả màu trông thế nào dưới ánh sáng đó so với nguồn chuẩn. Sắc phụ — độ lệch nhỏ về phía lục hoặc hồng so với đường cong thuần, ghi bằng giá trị Duv — chính là thứ làm mặt trắng trông sạch, hơi xanh lá, hoặc hơi hồng. Một cái biển có thể đúng 3000 K, CRI khá, mà vẫn trông sai vì không ai chỉ định sắc phụ."
+      },
+      {
+        "h": "Ra đo cái gì, và bỏ qua cái gì",
+        "p": "Ra lấy trung bình tám màu thử nhạt so với đèn chuẩn, nên nó là một con số tổng quát tốt và là một quan toà kém về màu đỏ. Đỏ bão hoà — R9 — được báo riêng và thường thấp dù Ra đọc 80. Đó là lý do đồ ăn, da người và màu thương hiệu ấm có thể trông xỉn dưới một bóng đèn có Ra đáng nể. Ra 90 đắt hơn và đáng trả ở nơi nội dung có màu; trên một mặt trắng trơn thì gần như vô hình. Phương pháp TM-30 mới dùng nhiều mẫu hơn và báo độ trung thực cùng dải màu riêng, thông tin nhiều hơn nhưng khó so giữa các nhà cung cấp hơn."
+      },
+      {
+        "h": "Con số quyết định công việc ở đâu",
+        "p": "Hộp đèn trắng trơn không có nội dung in: độ đồng giữa các mô-đun và đúng CCT mới quan trọng, CRI trên 80 hiếm khi nhìn thấy qua tấm khuếch tán. Hình nền chiếu sáng có mặt người, đồ ăn hoặc đỏ thương hiệu: Ra 90 và một mức R9 tối thiểu ghi rõ là đáng trả tiền. Quầy trang sức hoặc mỹ phẩm: sắc phụ quan trọng hơn CRI, vì màu trắng ngả lục làm kim loại và da trông sai trước khi có ai để ý tới độ trung thực màu. Hãy xác định bạn ở trường hợp nào trước khi báo giá, không phải sau khi lắp."
+      },
+      {
+        "h": "Cách ghi vào đơn",
+        "p": "Nhiệt độ màu kèm bin, Ra kèm mức sàn, R9 kèm mức sàn nếu màu quan trọng, và một yêu cầu về sắc phụ ghi là trung tính hoặc kèm giới hạn Duv. Rồi kiểm trên đúng mặt hộp: đo ở dòng và nhiệt độ thực, chụp cạnh thẻ xám, và giữ ảnh đó cùng hồ sơ lô. Bước cuối là bước chấm dứt tranh cãi, vì một số đo quang phổ trên cái biển đã hoàn thiện mạnh hơn mọi con số in trên bản thông số."
+      }
+    ],
+    "ratings": [
+      { "text": "ấm hay lạnh; không nói gì về độ trung thực màu" },
+      { "text": "trung bình của tám mẫu nhạt; một điểm tổng quát" },
+      { "text": "đỏ bão hoà, báo riêng và thường thấp" },
+      { "text": "độ lệch sắc phụ; thứ làm trắng trông sạch hay ngả lục" }
+    ],
+    "faq": [
+      {
+        "q": "CRI cao hơn có luôn tốt hơn?",
+        "a": "Không, trên mặt trắng trơn: bạn trả tiền cho thứ tấm khuếch tán che mất. Với nội dung có màu thì đáng, và ngay cả khi đó R9 quan trọng ngang con số trung bình. Hãy mua CRI mà nội dung cần, không phải cái brochure đặt lên đầu."
+      },
+      {
+        "q": "Tấm khuếch tán có làm đổi màu không?",
+        "a": "Có một chút. Mọi tấm khuếch tán trắng hấp thụ không đều trên phổ, và tấm dày hơn hoặc nhiều bột màu hơn dịch sắc phụ nhiều hơn dịch nhiệt độ màu. Vì thế lần kiểm cuối phải làm trên mặt hộp hoàn thiện, không phải trên mô-đun trần trên bàn."
+      },
+      {
+        "q": "Vì sao màu trắng trông hơi xanh lá?",
+        "a": "Duv dương — ánh sáng nằm phía trên đường cong thuần, về phía lục — và đó là câu hỏi về huỳnh quang và bin, không phải lỗi. Hãy ghi trung tính hoặc giới hạn Duv trong đơn, và so hai cuộn trong cùng điều kiện trước khi loại cả lô."
+      }
+    ]
+  },
+  "ip68-conditions": {
+    "title": "IP68 là một dòng trống cho đến khi điều kiện được ghi ra",
+    "standfirst": "Số 8 không có độ sâu cố định và không có thời gian cố định — nhà sản xuất cung cấp cả hai. Nếu hai con số đó không nằm trong hợp đồng, bạn đã mua một chữ.",
+    "sections": [
+      {
+        "h": "Số 8 là mức hỏi ngược lại bạn",
+        "p": "Mức năm, sáu, bảy đều cố định: một tia phun xác định, hoặc một mét trong ba mươi phút. Mức tám là nhúng liên tục, và tiêu chuẩn cố ý để độ sâu cùng thời gian cho nhà sản xuất, vì làm việc liên tục bao từ một chi tiết trong đài phun nước đến đèn cảng. Nên một IP68 trần trên bản thông số không phải bản đặc tả, mà là một lời mời hỏi. Một dòng dùng được đọc như một câu: hai mét, hai mươi bốn giờ, nước ngọt, mẫu mới, thử theo điều khoản nhúng của tiêu chuẩn cấp bảo vệ."
+      },
+      {
+        "h": "Một dòng IP68 dùng được chứa gì",
+        "p": "Độ sâu, thời gian, loại nước, tình trạng mẫu, và điều khoản thử. Thêm nhiệt độ nếu biển nằm dưới nắng hoặc trong phòng lạnh, vì áp suất và độ giãn nở thay đổi theo nhiệt độ. Thêm quy tắc chấp nhận: không có nước xâm nhập có hại, và chức năng vẫn trong dung sai sau khi ngâm, không chỉ là bên trong khô. Nếu nhà cung cấp không đưa được năm mục này bằng văn bản, con số họ nêu là tiếp thị, và giá nên được so trên cơ sở đó."
+      },
+      {
+        "h": "Nơi một biển IP68 vẫn hỏng",
+        "p": "Ở chỗ luồn cáp, ở zoăng sau vài mùa hè bị nén giữ hình, và ở mối nối nơi muối đã kết tinh và bẩy mối kín ra. Phép thử nhúng được làm ở một nhiệt độ và không lặp chu kỳ, nên một vỏ đạt ở nhiệt độ phòng vẫn có thể bơm nước khi nóng lên dưới nắng rồi nguội đi ban đêm. Và vỏ IP68 thường kín không có van thở, nghĩa là hơi nước phá một biển IP67 còn có ít đường ra hơn nữa trong một biển IP68."
+      },
+      {
+        "h": "Cách đưa nó vào hợp đồng",
+        "p": "Ghi dòng có độ sâu và thời gian, nêu điều khoản thử, và thêm một lần ngâm mẫu đầu tiên cho công trình cộng một mẫu ngâm mỗi lô cho các đơn lặp lại. Yêu cầu hàng dự phòng: một zoăng và một đầu xuyên cho mỗi mười chiếc là bảo hiểm rẻ. Đính kèm bản vẽ lắp với chỗ luồn hướng xuống và một vòng dây chảy ngược, và ghi rõ điều gì làm mất cấp bảo vệ — cắt dây, khoan thêm lỗ, đầu xuyên sai cỡ. Khi đó con số có một ý nghĩa bạn thi hành được, thay vì một chữ bạn chỉ lặp lại được."
+      }
+    ],
+    "ratings": [
+      { "text": "độ sâu và thời gian do nhà sản xuất cung cấp, không do tiêu chuẩn" },
+      { "text": "nêu đúng điều khoản thử nhúng, nếu không thì không kiểm được báo cáo" },
+      { "text": "mẫu đầu tiên cộng một mẫu mỗi lô, không phải một lần thử duy nhất" },
+      { "text": "cắt dây, thêm lỗ hoặc sai đầu xuyên là hết cấp bảo vệ" }
+    ],
+    "faq": [
+      {
+        "q": "Tôi chỉ định IP68 ở độ sâu mười mét được không?",
+        "a": "Được, nhưng thiết kế thay đổi: thành dày hơn, linh kiện rót kín hoàn toàn, không van thở, đầu xuyên nặng hơn, và một phép thử thật ở độ sâu đó. Hãy chờ giá và thời gian giao thay đổi, và chờ khả năng bảo trì giảm. Nếu độ sâu chỉ thỉnh thoảng, một chiếc IP67 làm đúng cộng thoát nước tốt thường là lựa chọn tốt hơn."
+      },
+      {
+        "q": "IP68 có nghĩa là tôi chôn được không?",
+        "a": "Không. Nhúng trong nước sạch không nói gì về áp lực đất, thoát nước, rễ cây hay hoá học của nền. Chôn là một bài toán thiết kế khác và cần bản đặc tả riêng, thường là cấp bảo vệ cao hơn cộng bảo vệ cơ học."
+      },
+      {
+        "q": "Vì sao IP68 đắt hơn nhiều?",
+        "a": "Vì vỏ, phần rót kín, đầu xuyên và việc thử đều thay đổi, và mỗi lô thường phải có một mẫu ngâm thay vì một giấy chứng nhận làm một lần. Một phần giá là thiết kế, một phần là bằng chứng. Hãy hỏi bạn đang trả cho phần nào — phần thứ hai là thứ làm tuyên bố dùng được."
+      }
+    ]
+  }
+}
