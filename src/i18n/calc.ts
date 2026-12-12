@@ -37,6 +37,15 @@ const RAW_CALC_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, 
   },
 ];
 
+/* Italian tool copy. */
+const IT_CALC: Record<string, string> = {
+  'calc.crumb': 'Strumenti',
+  'calc.title': 'Quanti moduli LED mi servono? — calcolatore di passo e quantità',
+  'calc.desc': 'Inserite larghezza, altezza e profondità della cassa: ottenete il passo, il numero di moduli, il numero di serie, il carico in watt e la taglia dell’alimentatore. Punto di partenza per ottiche a 160°, passo modificabile.',
+  'calc.h1': 'Passo, quantità e carico — da tre numeri',
+};
+for (const k of Object.keys(IT_CALC)) if (DICT[k]) DICT[k].it = IT_CALC[k];
+
 export function cl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

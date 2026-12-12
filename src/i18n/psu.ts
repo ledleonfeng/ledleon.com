@@ -53,6 +53,15 @@ const RAW_PS_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, st
   },
 ];
 
+/* Italian tool copy. */
+const IT_PSU: Record<string, string> = {
+  'tools.crumb': 'Strumenti',
+  'ps.title': 'Calcolatore di dimensionamento dell’alimentatore per moduli LED',
+  'ps.desc': 'Inserite watt per modulo, numero di moduli, taglia dell’alimentatore e tipo di installazione: ottenete il carico totale, la capacità utile per alimentatore, quante unità servono e quanto lavora ciascuna.',
+  'ps.h1': 'Quanti alimentatori, e quanto lavorano',
+};
+for (const k of Object.keys(IT_PSU)) if (DICT[k]) DICT[k].it = IT_PSU[k];
+
 export function ps(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

@@ -65,6 +65,22 @@ const RAW_VD_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, st
   },
 ];
 
+/* Italian tool copy. */
+const IT_VDROP: Record<string, string> = {
+  'tools.crumb': 'Strumenti',
+  'tools.h1': 'Quattro calcolatrici, senza registrazione e senza email',
+  'tools.lead': 'Le quattro somme che decidono quasi ogni progetto di insegna prima di ordinare un solo modulo: quanti moduli chiede una faccia, cosa fa il cavo alla tensione in fondo, quante alimentatori chiede davvero il carico e quanto deve essere grosso il cavo per tenere il vostro limite di caduta.',
+  'tools.t1name': 'Numero e passo dei moduli',
+  'tools.t1desc': 'Larghezza, altezza e profondità della cassa in ingresso; passo, numero di moduli, carico e taglia dell’alimentatore in uscita.',
+  'tools.t2name': 'Caduta di tensione sul tratto',
+  'tools.t2desc': 'Tensione, sezione del cavo, lunghezza e corrente in ingresso; volt persi e volt rimasti sull’ultimo modulo in uscita.',
+  'tools.t3name': 'Dimensionamento dell’alimentatore',
+  'tools.t3desc': 'Carico e tipo di installazione in ingresso; capacità utile per alimentatore, numero di unità e regime di lavoro di ciascuna.',
+  'tools.t4name': 'Sezione del cavo da una caduta ammessa',
+  'tools.open': 'Apri',
+};
+for (const k of Object.keys(IT_VDROP)) if (DICT[k]) DICT[k].it = IT_VDROP[k];
+
 export function vd(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

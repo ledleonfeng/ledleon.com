@@ -52,6 +52,14 @@ const RAW_CS_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, st
   },
 ];
 
+/* Italian tool copy. */
+const IT_CSIZE: Record<string, string> = {
+  'tools.t4name': 'Sezione del cavo da una caduta ammessa',
+  'tools.t4desc': 'Tensione, lunghezza, corrente e caduta ammessa in ingresso; la sezione standard più piccola che la tiene.',
+  'cs.title': 'Calcolatore di sezione del cavo — la più piccola per un tratto a 12 V o 24 V',
+};
+for (const k of Object.keys(IT_CSIZE)) if (DICT[k]) DICT[k].it = IT_CSIZE[k];
+
 export function cs(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
