@@ -13,7 +13,8 @@
       "fr": "États-Unis",
       "ja": "アメリカ",
       "ko": "미국",
-      "pt": "Estados Unidos"
+      "pt": "Estados Unidos",
+      "it": "Stati Uniti"
     },
     "currency": "USD",
     "voltage": "120 V",
@@ -39,7 +40,8 @@
       "fr": "Allemagne",
       "ja": "ドイツ",
       "ko": "독일",
-      "pt": "Alemanha"
+      "pt": "Alemanha",
+      "it": "Germania"
     },
     "currency": "EUR",
     "voltage": "230 V",
@@ -65,7 +67,8 @@
       "fr": "Royaume-Uni",
       "ja": "イギリス",
       "ko": "영국",
-      "pt": "Reino Unido"
+      "pt": "Reino Unido",
+      "it": "Regno Unito"
     },
     "currency": "GBP",
     "voltage": "230 V",
@@ -90,7 +93,8 @@
       "fr": "Émirats arabes unis",
       "ja": "UAE",
       "ko": "아랍에미리트",
-      "pt": "Emirados Árabes Unidos"
+      "pt": "Emirados Árabes Unidos",
+      "it": "Emirati Arabi Uniti"
     },
     "currency": "AED",
     "voltage": "230 V",
@@ -114,7 +118,8 @@
       "fr": "Australie",
       "ja": "オーストラリア",
       "ko": "호주",
-      "pt": "Austrália"
+      "pt": "Austrália",
+      "it": "Australia"
     },
     "currency": "AUD",
     "voltage": "230 V",
@@ -139,7 +144,8 @@
       "fr": "Canada",
       "ja": "カナダ",
       "ko": "캐나다",
-      "pt": "Canadá"
+      "pt": "Canadá",
+      "it": "Canada"
     },
     "currency": "CAD",
     "voltage": "120 V",
@@ -164,7 +170,8 @@
       "fr": "Arabie saoudite",
       "ja": "サウジアラビア",
       "ko": "사우디아라비아",
-      "pt": "Arábia Saudita"
+      "pt": "Arábia Saudita",
+      "it": "Arabia Saudita"
     },
     "currency": "SAR",
     "voltage": "230 V",
@@ -187,7 +194,8 @@
       "fr": "Mexique",
       "ja": "メキシコ",
       "ko": "멕시코",
-      "pt": "México"
+      "pt": "México",
+      "it": "Messico"
     },
     "currency": "MXN",
     "voltage": "127 V",

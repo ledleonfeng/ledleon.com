@@ -228,6 +228,69 @@ RAW_CERT_FAQ[0].a.pt = 'Sim. Peça o documento do código que está avaliando e 
 RAW_CERT_FAQ[1].q.pt = 'Uma declaração CE cobre UL?';
 RAW_CERT_FAQ[1].a.pt = 'Não. Cada mercado tem o seu regime: uma declaração CE não diz nada sobre UL 8750, e um arquivo UL não diz nada sobre EN 62031. Quem responde “sim” está dizendo qual documento não tem.';
 
+/* Italian. Same shape as the pt block above: the key table first, then the
+   structured blocks (steps, lists, certificate rows, FAQ). */
+const IT_COMMERCE: Record<string, string> = {
+  'buy.crumb': 'Come acquistare',
+  'buy.title': 'Come acquistare moduli LED — prima la geometria, offerta in un giorno',
+  'buy.desc': 'Quattro passi dal disegno di sezione al cartone imballato: geometria, modello e quantità, campione, poi produzione con report fotografico. Certificazione e transito per mercato.',
+  'buy.h1': 'Inviate un disegno di sezione, ricevete modello e quantità',
+  'buy.lead': 'Quasi ogni prima email chiede un prezzo senza profondità, e la risposta non può che essere una stima. I quattro passi qui sotto sono la via più breve a un numero che potete girare al vostro cliente.',
+  'buy.stepsEyebrow': 'Percorso d’ordine',
+  'buy.stepsTitle': 'Dal disegno al cartone imballato',
+  'buy.prepEyebrow': 'Tenete pronti questi dati',
+  'buy.docsEyebrow': 'Cosa viaggia con la merce',
+  'buy.faqEyebrow': 'Prima di scrivere',
+  'buy.faqTitle': 'Le tre domande di ogni prima email',
+  'buy.cta': 'Inviate la geometria',
+  'cert.crumb': 'Certificazioni',
+  'cert.title': 'Certificazioni — cosa abbiamo e cosa parte con la merce',
+  'cert.desc': 'CE, RoHS, UL 8750, FCC Part 15 e ISO 9001: ambito, ente emittente e cosa copre davvero il documento. Nessun bollino è pubblicato senza un documento dietro.',
+  'cert.h1': 'Cosa è certificato, da chi e su quali modelli',
+  'cert.lead': 'Un certificato non vale nulla se non cita il vostro modello. Chiedete il documento del codice esatto che state comprando e confrontate il codice sul rapporto con quello in fattura.',
+  'cert.note': 'Numeri di certificato e lista dei modelli coperti arrivano con l’offerta, perché il numero ha senso solo accanto a un codice modello. Nulla su questo sito è presentato come bollino senza un documento dietro.',
+  'cert.colStd': 'Norma',
+  'cert.colScope': 'Mercato',
+  'cert.colIssuer': 'Emesso da',
+  'cert.colUse': 'Dove viene richiesto',
+  'cert.faqEyebrow': 'Domande dei compratori',
+  'cert.faqTitle': 'Due domande che decidono il fascicolo',
+};
+for (const key of Object.keys(IT_COMMERCE)) DICT[key].it = IT_COMMERCE[key];
+RAW_BUY_STEPS[0].t.it = 'Inviate la geometria';
+RAW_BUY_STEPS[0].d.it = 'Cassone o lettera, larghezza, altezza e profondità, più il materiale della faccia. Una foto della sezione risponde più di un paragrafo di descrizione.';
+RAW_BUY_STEPS[1].t.it = 'Ricevete modello, passo e quantità';
+RAW_BUY_STEPS[1].d.it = 'Entro un giorno lavorativo: la serie, il passo calcolato dalla vostra profondità, il numero di moduli, la taglia dell’alimentatore e una stima del costo franco destino per il vostro mercato.';
+RAW_BUY_STEPS[2].t.it = 'Accendete una faccia prima della serie';
+RAW_BUY_STEPS[2].d.it = 'Una scheda al costo più spedizione, per giudicare passo e colore su acrilico vero, non su un ventaglio colori.';
+RAW_BUY_STEPS[3].t.it = 'Produzione con report fotografico';
+RAW_BUY_STEPS[3].d.it = 'Foto all’avvio, al 70% e all’imballo; poi la prenotazione sulla rotta che descrive la pagina del vostro mercato. Il transito marittimo si quota per porto, non con un numero unico.';
+RAW_BUY_PREP.it = ['L’applicazione — cassone luminoso, lettera scatolata o striscia — e il materiale della faccia.', 'Il mercato, perché certificazione e spina decidono il modello.', 'La quantità per modello e la data in cui l’insegna deve essere su.'];
+RAW_BUY_DOCS.it = ['Scheda tecnica con potenza, flusso, fascio, IP e L70 del codice esatto.', 'Rapporti di prova per le norme che chiede il vostro mercato — CE, UL, RCM, ECAS.', 'Packing list con moduli per cartone e lunghezza del tratto.'];
+RAW_CERT_SCOPE['eea'].it = 'Spazio Economico Europeo';
+RAW_CERT_SCOPE['usca'].it = 'Stati Uniti / Canada';
+RAW_CERT_SCOPE['us'].it = 'Stati Uniti';
+RAW_CERT_SCOPE['qms'].it = 'Tutti i mercati — sistema qualità';
+RAW_CERT_ISSUER['nb'].it = 'Organismo notificato';
+RAW_CERT_ISSUER['lab'].it = 'Laboratorio di prova';
+RAW_CERT_ISSUER['ul'].it = 'UL Solutions';
+RAW_CERT_ISSUER['cb'].it = 'Organismo di certificazione';
+RAW_CERT_USE['ce'].it = 'Germania e fascicolo di conformità di ogni compratore UE';
+RAW_CERT_USE['rohs'].it = 'Qualsiasi dichiarazione di importazione nell’UE';
+RAW_CERT_USE['ul'].it = 'Licenze negli Stati Uniti e in Canada; il Canada richiede cUL';
+RAW_CERT_USE['fcc'].it = 'Alimentatori e controller negli Stati Uniti';
+RAW_CERT_USE['iso9001'].it = 'Audit fornitori e gare';
+RAW_BUY_FAQ[0].q.it = 'Qual è l’ordine minimo?';
+RAW_BUY_FAQ[0].a.it = 'Una scheda per il campione. Le quantità di produzione si quotano per modello e per mercato, e il numero sta nell’offerta accanto al codice — non in questa pagina, dove sarebbe sbagliato per metà di chi legge.';
+RAW_BUY_FAQ[1].q.it = 'Quanto tempo dall’ordine alla spedizione?';
+RAW_BUY_FAQ[1].a.it = 'I modelli a magazzino partono in sette-dieci giorni; CCT personalizzata, private label o cartone dedicato aggiungono quindici-venti giorni di produzione. Il transito marittimo è nella pagina del vostro mercato.';
+RAW_BUY_FAQ[2].q.it = 'Posso usare il mio spedizioniere?';
+RAW_BUY_FAQ[2].a.it = 'Sì — FOB Shenzhen è la quotazione standard, e il DDP è possibile tramite agente se preferite un numero unico. Ditelo prima della prenotazione, non dopo.';
+RAW_CERT_FAQ[0].q.it = 'Posso vedere il certificato prima di comprare?';
+RAW_CERT_FAQ[0].a.it = 'Sì. Chiedete il documento del codice che state valutando e verificate che il codice sul rapporto sia lo stesso della fattura — quel controllo è il motivo per cui lo chiedete.';
+RAW_CERT_FAQ[1].q.it = 'Una dichiarazione CE copre la UL?';
+RAW_CERT_FAQ[1].a.it = 'No. Ogni mercato ha il suo regime: una dichiarazione CE non dice nulla sulla UL 8750, e un file UL non dice nulla sulla EN 62031. Chi risponde «sì» vi sta dicendo quale documento non ha.';
+
 /* Preview languages read the English copy until their wave lands. */
 export const BUY_STEPS = cleanDictList(RAW_BUY_STEPS) as { t: Record<Lang, string>; d: Record<Lang, string> }[];
 export const BUY_PREP = cleanDict(RAW_BUY_PREP) as Record<Lang, string[]>;

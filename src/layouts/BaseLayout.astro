@@ -99,6 +99,34 @@ const headDescription = metaDescription(description);
       <slot />
     </main>
     <Footer lang={lang} />
+  <script is:inline>
+    /* A static page keeps rewriting its layout while fonts and images decode, and
+       scroll-behavior is smooth, so the browser's first jump to #rfq can land a screen
+       away from the form. Re-apply the jump once the page has settled, instantly, and
+       only when the target is still out of view. */
+    (function () {
+      function settle() {
+        if (!location.hash) return;
+        var el;
+        try {
+          el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        } catch (e) {
+          return;
+        }
+        if (!el) return;
+        var r = el.getBoundingClientRect();
+        if (r.top < 0 || r.top > window.innerHeight * 0.55) {
+          try {
+            el.scrollIntoView({ block: 'start', behavior: 'instant' });
+          } catch (e) {
+            el.scrollIntoView(true);
+          }
+        }
+      }
+      if (document.readyState === 'complete') setTimeout(settle, 80);
+      else window.addEventListener('load', function () { setTimeout(settle, 80); }, { once: true });
+    })();
+  </script>
   </body>
 </html>
 

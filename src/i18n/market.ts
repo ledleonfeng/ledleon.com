@@ -281,6 +281,33 @@ const PT_DICT: Record<string, string> = {
 };
 for (const key of Object.keys(PT_DICT)) DICT[key].pt = PT_DICT[key];
 
+/* Italian market chrome. The eight country pages themselves are in markets.json. */
+const IT_DICT: Record<string, string> = {
+  'mk.crumb': 'Mercati',
+  'mk.eyebrow': 'Mercato',
+  'mk.allMarkets': 'Tutti i mercati',
+  'mk.indexTitle': 'I mercati a cui spediamo',
+  'mk.indexSeo': 'Mercati di export: rete elettrica, certificazione, dazi e transito',
+  'mk.indexLead': 'Otto mercati, otto sistemi di regole. Ogni pagina porta ciò che decide davvero un ordine di insegne lì: tensione di rete e spina, la certificazione che chiederà l’ispettore, il codice di importazione e il tempo reale porta a porta.',
+  'mk.indexDesc': 'Fornitura di moduli LED per mercato: tensione e spina, certificazione richiesta all’ispezione, codice di importazione, dazi e transito reale per Stati Uniti, Regno Unito, Canada, Australia, Emirati, Germania, Arabia Saudita e Messico.',
+  'mk.view': 'Apri la pagina del mercato',
+  'mk.days': 'giorni al porto',
+  'mk.factCurrency': 'Valuta',
+  'mk.factVoltage': 'Rete / spina',
+  'mk.factCerts': 'Certificazione richiesta',
+  'mk.factTransit': 'Transito marittimo',
+  'mk.factPorts': 'Porti principali',
+  'mk.factDuty': 'Codice di importazione',
+  'mk.note': 'Tensione, dazi e transito sono indicativi e cambiano con la tariffa e con la partenza — confermateli con il vostro spedizioniere prima di quotare un cliente.',
+  'mk.cta': 'Richiedi un preventivo',
+  'mk.factsEyebrow': 'Condizioni locali',
+  'mk.buyEyebrow': 'Come si compra qui',
+  'mk.faqEyebrow': 'Domande dei compratori',
+  'mk.faqTitle': 'Quello che i compratori di questo mercato chiedono davvero',
+  'mk.otherTitle': 'Altri mercati',
+};
+for (const key of Object.keys(IT_DICT)) DICT[key].it = IT_DICT[key];
+
 export function mk(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

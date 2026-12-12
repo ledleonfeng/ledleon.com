@@ -134,6 +134,21 @@ const PT_DICT: Record<string, string> = {
 };
 for (const key of Object.keys(PT_DICT)) DICT[key].pt = PT_DICT[key];
 
+/* Italian. */
+const IT_DICT: Record<string, string> = {
+  'gl.crumb': 'Glossario',
+  'gl.title': 'Glossario dell’illuminazione per insegne — le parole che usano compratori e ispettori',
+  'gl.desc': 'Sedici termini che decidono un ordine di illuminazione per insegne: modulo, SMD, COB, lente, angolo di fascio, passo, efficienza, temperatura di colore, CRI, bin, IP, L70, alimentatori CV e CC, caduta di tensione e profondità della fascia.',
+  'gl.lead': 'Ogni voce è una frase che potete mettere in un’offerta o in una mail a un ispettore. Dove un numero dipende dalla vostra geometria, la voce lo dice invece di citare un valore universale.',
+  'gl.more': 'Leggi la nota',
+  'gl.g1': 'Modulo e ottica',
+  'gl.g2': 'Luce e colore',
+  'gl.g3': 'Tenuta e durata',
+  'gl.g4': 'Elettrico e installazione',
+  'gl.indexDesc': 'Sedici termini di illuminazione per insegne in una pagina, ognuno in una frase pratica.',
+};
+for (const key of Object.keys(IT_DICT)) DICT[key].it = IT_DICT[key];
+
 export function gl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

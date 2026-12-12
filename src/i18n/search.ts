@@ -143,6 +143,20 @@ export const searchUi: Record<Lang, Record<string, string>> = {
     'search.nojs': 'A busca precisa de JavaScript. Cada série também está no menu Produtos.',
   },
 
+  it: {
+    'search.eyebrow': 'Ricerca',
+    'search.title': 'Trovate un modello, una serie o un’applicazione',
+    'search.lead': 'L’indice copre ogni pagina modello, serie e applicazione, compresi i valori di scheda tecnica come grado IP, potenza e angolo di fascio.',
+    'search.aria': 'Cerca nel sito',
+    'search.placeholder': 'TH-A4514, barre per cassoni, IP68, lettere scatolate…',
+    'search.submit': 'Cerca',
+    'search.loading': 'Ricerca in corso…',
+    'search.count': '{n} risultati per «{q}»',
+    'search.one': '1 risultato per «{q}»',
+    'search.empty': 'Nessun risultato per «{q}». Provate un codice modello (TH-A4514), il nome di una serie o un’applicazione come «lettere scatolate».',
+    'search.hint': 'Partite da un codice, da una serie o dal tipo di insegna che state costruendo. I risultati portano dritti alla pagina con i numeri.',
+    'search.nojs': 'La ricerca richiede JavaScript. Ogni serie resta raggiungibile dal menu Prodotti.',
+  },
 };
 
 export const sq = (lang: Lang, key: string): string => searchUi[lang]?.[key] ?? searchUi.en[key] ?? key;
