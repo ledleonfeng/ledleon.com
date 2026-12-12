@@ -489,3 +489,37 @@ const TR_SERIES: Record<string, string> = {
     'Uygulamayı, pazarı ve miktarı söyleyin. Bir iş günü içinde iki üç model, MOQ ve teslim maliyeti tahminiyle dönüyoruz.',
 };
 seriesUi.tr = { ...(seriesUi.tr ?? {}), ...TR_SERIES };
+
+/* Malay (Bahasa Melayu) — series page chrome. Written for a Malaysian sign-shop
+   reader: "huruf timbul", "kotak cahaya", "sebut harga" rather than literal calques. */
+const MS_SERIES: Dict = {
+  'crumbs.home': 'Laman utama',
+  'crumbs.products': 'Produk',
+  'series.eyebrow': 'Siri produk',
+  'series.introCta': 'Minta sebut harga',
+  'series.overviewEyebrow': 'Gambaran keseluruhan',
+  'series.overviewTitle': 'Untuk apa julat ini',
+  'series.hlEyebrow': 'Kejuruteraan',
+  'series.hlTitle': 'Apa yang menentukan hasilnya',
+  'series.specEyebrow': 'Julat teknikal',
+  'series.specTitle': 'Nilai merentas siri',
+  'series.specNote':
+    'Angka ini menggambarkan siri secara keseluruhan. Setiap model ada helaian datanya sendiri — minta helaian model yang anda tetapkan.',
+  'series.appEyebrow': 'Aplikasi',
+  'series.appTitle': 'Di mana ia digunakan',
+  'series.faqEyebrow': 'Soalan pembeli',
+  'series.faqTitle': 'Tiga soalan yang menentukan pesanan',
+  'series.nextEyebrow': 'Ada juga dalam katalog',
+  'series.nextTitle': 'Siri lain',
+  'series.allProducts': '← Semua siri produk',
+  'spec.power': 'Kuasa',
+  'spec.voltage': 'Voltan',
+  'spec.efficacy': 'Kecekapan / jenis',
+  'spec.beam': 'Pancaran',
+  'spec.ip': 'Tahap perlindungan',
+  'spec.cct': 'Suhu warna',
+  'series.ctaTitle': 'Hantar lukisan, terima senarai model',
+  'series.ctaLead':
+    'Beritahu aplikasi, pasaran dan kuantiti. Kami balas dengan dua atau tiga model, MOQ dan anggaran kos sampai dalam satu hari bekerja.',
+};
+seriesUi.ms = { ...(seriesUi.ms ?? {}), ...MS_SERIES };

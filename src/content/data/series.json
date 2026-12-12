@@ -19,7 +19,8 @@
       "th": "โมดูล LED แบบฉีด",
       "zh-TW": "LED 射出模組",
       "hi": "LED इंजेक्शन मॉड्यूल",
-      "tr": "Enjeksiyon LED Modülleri"
+      "tr": "Enjeksiyon LED Modülleri",
+      "ms": "Modul LED Suntikan"
     },
     "tagline": {
       "en": "Seven series from 0.36 W to 4 W. Full encapsulation, 160°+ beam, IP65–IP68.",
@@ -38,7 +39,8 @@
       "th": "เจ็ดซีรีส์ขึ้นรูปแบบฉีด ตั้งแต่ 0.36 W ถึง 4 W ในช่วงที่ใช้งานจริงสำหรับตัวอักษรนูนและกล่องไฟ",
       "zh-TW": "七個系列，功率 0.36 W 至 4 W。全灌封，160°+ 出光，IP65–IP68。",
       "hi": "0.36–4 W · 160°+ बीम · IP65–IP68",
-      "tr": "0,36 W ile 4 W arası yedi seri. Tam döküm gövde, 160°+ hüzme, IP65–IP68."
+      "tr": "0,36 W ile 4 W arası yedi seri. Tam döküm gövde, 160°+ hüzme, IP65–IP68.",
+      "ms": "Tujuh siri dari 0.36 W hingga 4 W. Enkapsulasi penuh, pancaran 160°+, IP65–IP68."
     },
     "featured": "TH-A4514",
     "applications": [
@@ -62,7 +64,8 @@
       "th": "เจ็ดซีรีส์ขึ้นรูปแบบฉีด ตั้งแต่ 0.36 W ถึง 4 W ซึ่งเป็นช่วงที่สร้างตัวอักษรนูนและกล่องไฟจริง ๆ ทุกโมดูลออกจากแม่พิมพ์มาแบบห่อหุ้มสนิท: เลนส์ แผ่นวงจร และทางออกสาย เป็นชิ้นเดียวกันที่ปิดผนึก ไม่ใช่สามชิ้นที่ติดกาวเข้าหากัน",
       "zh-TW": "七個射出成型系列，功率 0.36 W 至 4 W——真正用來做發光字和燈箱的那一檔。每隻模組出模即全封裝：透鏡、線路板與出線口是一個密封件，而不是三個粘在一起。",
       "hi": "0.36 W से 4 W तक सात इंजेक्शन-मोल्डेड सीरीज़ — यही रेंज असल में चैनल लेटर और लाइट बॉक्स बनाती है। हर मॉड्यूल मोल्ड से पूरी तरह सीलबंद निकलता है: लेंस, PCB और केबल एग्ज़िट एक ही सीलबंद हिस्सा हैं, तीन अलग-अलग चिपकाए हुए नहीं।",
-      "tr": "0,36 W ile 4 W arası yedi enjeksiyon serisi — kanal harf ve ışıklı kutu işini gerçekten kuran aralık. Her modül kalıptan tam dökümlü çıkar: lens, PCB ve kablo çıkışı üç ayrı yapıştırılmış parça değil, tek sızdırmaz parçadır."
+      "tr": "0,36 W ile 4 W arası yedi enjeksiyon serisi — kanal harf ve ışıklı kutu işini gerçekten kuran aralık. Her modül kalıptan tam dökümlü çıkar: lens, PCB ve kablo çıkışı üç ayrı yapıştırılmış parça değil, tek sızdırmaz parçadır.",
+      "ms": "Tujuh siri acuan suntikan dari 0.36 W hingga 4 W — julat yang benar-benar membina huruf timbul dan kotak cahaya. Setiap modul keluar dari acuan dalam keadaan tertutup sepenuhnya: kanta, PCB dan keluar kabel menjadi satu bahagian termeterai, bukan tiga keping yang dilekatkan."
     },
     "overview": {
       "en": "The matrix is built on SMD 2835 chips at 12 V or 24 V constant voltage, with beam angles from 160° upward and 3000 K, 4000 K and 6500 K as standard colours at CRI 80. Because we mould the lens and pot the housing in the same building, a colour shift between batches is caught at the mould rather than on your assembly line. IP65 to IP68 covers everything from an indoor light box to a pylon sign standing in monsoon rain.",
@@ -81,7 +84,8 @@
       "th": "เมทริกซ์นี้สร้างบนชิป SMD 2835 ที่แรงดันคงที่ 12 V หรือ 24 V มุมแสงตั้งแต่ 160° ขึ้นไป และสีมาตรฐาน 3000 K, 4000 K และ 6500 K ที่ CRI 80 เพราะเราขึ้นรูปเลนส์และหล่อเรือนในโรงเดียวกัน สีเพี้ยนระหว่างล็อตจึงถูกจับได้ที่แม่พิมพ์ ไม่ใช่ที่สายประกอบของคุณ ระดับ IP65 ถึง IP68 ครอบคลุมตั้งแต่กล่องไฟในร่มจนถึงป้ายสูงที่ยืนอยู่กลางฝนมรสุม",
       "zh-TW": "基板用 SMD 2835 燈珠，12 V 或 24 V 恆壓，配光從 160° 起，3000 K、4000 K、6500 K 為 CRI 80 的標準色。透鏡成型與殼體灌封都在同一個廠裡，批次間的色差在模具上就被攔住，而不是在你的裝配線上。IP65 到 IP68，從室內燈箱到暴雨裡的立式招牌都覆蓋得到。",
       "hi": "यह मैट्रिक्स SMD 2835 चिप पर 12 V या 24 V कॉन्स्टेंट वोल्टेज के साथ बना है, बीम एंगल 160° से ऊपर और मानक रंग 3000 K, 4000 K और 6500 K, CRI 80 पर। लेंस हम खुद मोल्ड करते हैं और हाउसिंग उसी इमारत में पॉट होती है, इसलिए बैचों के बीच रंग का फ़र्क आपकी असेंबली लाइन पर नहीं, मोल्ड पर ही पकड़ा जाता है। IP65 से IP68 तक इनडोर लाइट बॉक्स से लेकर मानसून की बारिश में खड़े पाइलन साइन तक सब कवर है।",
-      "tr": "Matris, 12 V veya 24 V sabit gerilimde SMD 2835 çipler üzerine kuruludur; hüzme açıları 160°'den başlar, standart renkler 3000 K, 4000 K ve 6500 K, CRI 80'dir. Lensi kalıplayıp gövdeyi aynı binada dökümlediğimiz için partiler arası renk kayması sizin montaj hattınızda değil, kalıpta yakalanır. IP65–IP68, iç mekân ışıklı kutudan muson yağmurunda duran pilon tabelaya kadar her işi kapsar."
+      "tr": "Matris, 12 V veya 24 V sabit gerilimde SMD 2835 çipler üzerine kuruludur; hüzme açıları 160°'den başlar, standart renkler 3000 K, 4000 K ve 6500 K, CRI 80'dir. Lensi kalıplayıp gövdeyi aynı binada dökümlediğimiz için partiler arası renk kayması sizin montaj hattınızda değil, kalıpta yakalanır. IP65–IP68, iç mekân ışıklı kutudan muson yağmurunda duran pilon tabelaya kadar her işi kapsar.",
+      "ms": "Matriks ini dibina atas cip SMD 2835 pada 12 V atau 24 V voltan tetap, dengan sudut pancaran dari 160° ke atas dan 3000 K, 4000 K serta 6500 K sebagai warna piawai pada CRI 80. Kerana kanta diawalkan dan selongsong disaluti dalam bangunan yang sama, anjakan warna antara kelompok ditangkap di acuan, bukan di barisan pemasangan anda. IP65 hingga IP68 meliputi segalanya, dari kotak cahaya dalam bangunan hingga papan pilon yang berdiri dalam hujan monsun."
     },
     "highlights": [
       {
@@ -102,7 +106,8 @@
           "th": "ห่อหุ้มสนิททั้งชิ้น",
           "zh-TW": "全封裝",
           "hi": "पूरी एनकैप्सुलेशन",
-          "tr": "Tam döküm"
+          "tr": "Tam döküm",
+          "ms": "Enkapsulasi penuh"
         },
         "text": {
           "en": "Lens, PCB and cable exit potted as one part. No capillary path for water, no adhesive line to fail after two summers.",
@@ -121,7 +126,8 @@
           "th": "เลนส์ แผ่นวงจร และทางออกสาย หล่อเป็นชิ้นเดียว ไม่มีทางให้น้ำซึมตามเส้นเลือดฝอย ไม่มีแนวกาวที่พังหลังผ่านสองฤดูร้อน",
           "zh-TW": "透鏡、線路板與出線口灌成一個整體。沒有毛細水路，也沒有兩年後就開膠的膠線。",
           "hi": "लेंस, PCB और केबल एग्ज़िट एक ही हिस्से के रूप में पॉट होते हैं। पानी के लिए कोई केशिका रास्ता नहीं, दो गर्मियों बाद टूटने वाली कोई गोंद की लाइन नहीं।",
-          "tr": "Lens, PCB ve kablo çıkışı tek parça olarak dökülür. Suyun kılcal yol bulacağı boşluk, iki yaz sonra kopacak yapıştırma hattı yoktur."
+          "tr": "Lens, PCB ve kablo çıkışı tek parça olarak dökülür. Suyun kılcal yol bulacağı boşluk, iki yaz sonra kopacak yapıştırma hattı yoktur.",
+          "ms": "Kanta, PCB dan keluar kabel disaluti sebagai satu bahagian. Tiada laluan kapilari untuk air, tiada garis pelekat yang gagal selepas dua musim panas."
         }
       },
       {
@@ -142,7 +148,8 @@
           "th": "ลำแสง 160°+ ไม่มีจุดสว่าง",
           "zh-TW": "160°+ 配光，不出光斑",
           "hi": "160°+ बीम, कोई हॉट स्पॉट नहीं",
-          "tr": "160°+ hüzme, sıcak nokta yok"
+          "tr": "160°+ hüzme, sıcak nokta yok",
+          "ms": "Pancaran 160°+, tanpa titik panas"
         },
         "text": {
           "en": "The moulded lens spreads light across the letter face instead of projecting a bright circle onto it.",
@@ -161,7 +168,8 @@
           "th": "เลนส์ขึ้นรูปกระจายแสงทั่วหน้าตัวอักษร แทนการฉายวงสว่างกลมลงไป",
           "zh-TW": "模壓透鏡把光鋪在字面上，而不是在字面上投一個亮圓。",
           "hi": "मोल्डेड लेंस रोशनी को अक्षर के चेहरे पर फैलाता है, उस पर चमकीला गोला नहीं डालता।",
-          "tr": "Kalıplanmış lens ışığı harf yüzeyine yayar; yüzeye parlak bir daire basmaz."
+          "tr": "Kalıplanmış lens ışığı harf yüzeyine yayar; yüzeye parlak bir daire basmaz.",
+          "ms": "Kanta acuan menyebarkan cahaya ke seluruh muka huruf, bukan memancarkan bulatan terang ke atasnya."
         }
       },
       {
@@ -182,7 +190,8 @@
           "th": "คุมสีได้ทุกล็อต",
           "zh-TW": "批次間顏色穩定",
           "hi": "बैच-दर-बैच रंग एक जैसा",
-          "tr": "Partiden partiye sabit renk"
+          "tr": "Partiden partiye sabit renk",
+          "ms": "Warna kekal antara kelompok"
         },
         "text": {
           "en": "Bins are selected against a fixed reference, so a re-order in March matches the sign you shipped in November.",
@@ -201,7 +210,8 @@
           "th": "bin ถูกคัดเทียบกับค่าอ้างอิงคงที่ สั่งซ้ำในเดือนมีนาคมก็ยังตรงกับป้ายที่ส่งไปเดือนพฤศจิกายน",
           "zh-TW": "分光按固定基準取 bin，三月補單和去年十一月出廠的招牌仍然對得上。",
           "hi": "बिन एक तय रेफ़रेंस पर चुने जाते हैं, इसलिए मार्च में दिया गया री-ऑर्डर नवंबर में भेजे गए साइन से मेल खाता है।",
-          "tr": "Binler sabit bir referansa göre seçilir; martta verdiğiniz tekrar sipariş kasımda gönderdiğiniz tabelayla eşleşir."
+          "tr": "Binler sabit bir referansa göre seçilir; martta verdiğiniz tekrar sipariş kasımda gönderdiğiniz tabelayla eşleşir.",
+          "ms": "Bin dipilih terhadap rujukan tetap, jadi pesanan semula pada Mac sepadan dengan papan tanda yang anda hantar pada November."
         }
       },
       {
@@ -222,7 +232,8 @@
           "th": "L70 > 50,000 ชม.",
           "zh-TW": "L70 > 50,000 小時",
           "hi": "L70 > 50,000 घंटे",
-          "tr": "L70 > 50.000 saat"
+          "tr": "L70 > 50.000 saat",
+          "ms": "L70 > 50,000 jam"
         },
         "text": {
           "en": "Rated to 50,000 hours at 70 % lumen maintenance, with a three-year warranty behind it.",
@@ -241,7 +252,8 @@
           "th": "กำหนดที่ 50,000 ชั่วโมงเมื่อฟลักซ์เหลือ 70 % พร้อมการรับประกันสามปี",
           "zh-TW": "額定 50,000 小時、70 % 光通維持，背後是三年質保。",
           "hi": "70 % ल्यूमेन मेंटेनेंस पर 50,000 घंटे रेटेड, और उसके पीछे तीन साल की वारंटी।",
-          "tr": "%70 ışık akısı korunumuyla 50.000 saate göre derecelendirilmiştir; arkasında üç yıl garanti vardır."
+          "tr": "%70 ışık akısı korunumuyla 50.000 saate göre derecelendirilmiştir; arkasında üç yıl garanti vardır.",
+          "ms": "Dinilai pada 50,000 jam dengan 70 % penyelenggaraan lumen, disokong waranti tiga tahun."
         }
       }
     ],
@@ -272,7 +284,8 @@
           "th": "ซีรีส์ไหนเหมาะกับตัวอักษรนูนลึก 60 มม.",
           "zh-TW": "60 mm 深的發光字該配哪個系列？",
           "hi": "60 मिमी गहरे चैनल लेटर में कौन-सी सीरीज़ फिट होगी?",
-          "tr": "60 mm derinliğindeki kanal harfe hangi seri uyar?"
+          "tr": "60 mm derinliğindeki kanal harfe hangi seri uyar?",
+          "ms": "Siri mana yang sesuai untuk huruf timbul sedalam 60 mm?"
         },
         "a": {
           "en": "Depth is set by the beam, not the wattage. Tell us the letter depth and face material and we will return two or three models to test in that cavity.",
@@ -291,7 +304,8 @@
           "th": "ความลึกเป็นตัวกำหนดลำแสง ไม่ใช่วัตต์ บอกความลึกตัวอักษรและวัสดุหน้า เราจะส่งสองสามรุ่นกลับไปให้ทดลองในช่องนั้น",
           "zh-TW": "深度由配光決定，不是功率。告訴我們字深和麵板材質，我們回兩三個適合在該腔體裡試打的型號。",
           "hi": "गहराई बीम तय करता है, वाट नहीं। अक्षर की गहराई और चेहरे की सामग्री बताएं — हम दो-तीन मॉडल देंगे जिन्हें उसी कैविटी में टेस्ट किया जा सके।",
-          "tr": "Derinliği vat değil hüzme belirler. Harf derinliğini ve yüzey malzemesini söyleyin; o boşlukta denemeniz için iki üç model gönderelim."
+          "tr": "Derinliği vat değil hüzme belirler. Harf derinliğini ve yüzey malzemesini söyleyin; o boşlukta denemeniz için iki üç model gönderelim.",
+          "ms": "Kedalaman ditentukan oleh pancaran, bukan watt. Beritahu kedalaman huruf dan bahan muka, kami pulangkan dua atau tiga model untuk diuji dalam rongga itu."
         }
       },
       {
@@ -312,7 +326,8 @@
           "th": "ใช้ 12 V กับ 24 V ผสมในป้ายเดียวได้ไหม",
           "zh-TW": "同一個招牌能混用 12 V 和 24 V 嗎？",
           "hi": "एक ही साइन पर 12 V और 24 V मिला सकते हैं?",
-          "tr": "Bir tabelada 12 V ile 24 V'u karıştırabilir miyim?"
+          "tr": "Bir tabelada 12 V ile 24 V'u karıştırabilir miyim?",
+          "ms": "Bolehkah saya campur 12 V dan 24 V pada satu papan tanda?"
         },
         "a": {
           "en": "Not on the same driver circuit. 24 V halves the current for the same wattage, which is why long runs and large letters are usually specified at 24 V.",
@@ -331,7 +346,8 @@
           "th": "ไม่ได้บนวงจรดราฟเวอร์เดียวกัน 24 V ลดกระแสลงครึ่งหนึ่งที่กำลังเท่ากัน จึงมักกำหนด 24 V สำหรับแนวยาวและตัวอักษรใหญ่",
           "zh-TW": "同一條驅動迴路不行。同樣功率下 24 V 電流減半，所以長距離和大字一般按 24 V 設計。",
           "hi": "एक ही ड्राइवर सर्किट पर नहीं। 24 V उसी वाट पर करंट आधा कर देता है, इसलिए लंबी लाइनें और बड़े अक्षर आमतौर पर 24 V पर तय किए जाते हैं।",
-          "tr": "Aynı sürücü devresinde olmaz. 24 V, aynı vat için akımı yarıya indirir; uzun hatlar ve büyük harfler bu yüzden genelde 24 V ile tanımlanır."
+          "tr": "Aynı sürücü devresinde olmaz. 24 V, aynı vat için akımı yarıya indirir; uzun hatlar ve büyük harfler bu yüzden genelde 24 V ile tanımlanır.",
+          "ms": "Tidak pada litar pemacu yang sama. 24 V memotong separuh arus untuk watt yang sama, sebab itu larian panjang dan huruf besar biasanya ditetapkan pada 24 V."
         }
       },
       {
@@ -352,7 +368,8 @@
           "th": "ยอดสั่งซื้อขั้นต่ำเท่าไร",
           "zh-TW": "起訂量是多少？",
           "hi": "न्यूनतम ऑर्डर कितना है?",
-          "tr": "Minimum sipariş nedir?"
+          "tr": "Minimum sipariş nedir?",
+          "ms": "Apakah kuantiti minimum pesanan?"
         },
         "a": {
           "en": "Standard modules start at 1,000 pcs per model. Mixed-model orders are counted together, and small quantities can be quoted from stock.",
@@ -371,7 +388,8 @@
           "th": "โมดูลมาตรฐานเริ่มที่ 1,000 ชิ้นต่อรุ่น สั่งหลายรุ่นนับรวมกันได้ และจำนวนน้อยอาจเสนอราคาจากสต็อกได้",
           "zh-TW": "標準型號每款 1,000 只起。混款訂單合併計數，小批次也可以按現貨報。",
           "hi": "मानक मॉड्यूल 1,000 पीस प्रति मॉडल से शुरू होते हैं। मिक्स-मॉडल ऑर्डर एक साथ गिने जाते हैं, और छोटी मात्रा स्टॉक से कोट हो सकती है।",
-          "tr": "Standart modüller model başına 1.000 adetten başlar. Karma model siparişler birlikte sayılır, küçük miktarlar stoktan teklif edilebilir."
+          "tr": "Standart modüller model başına 1.000 adetten başlar. Karma model siparişler birlikte sayılır, küçük miktarlar stoktan teklif edilebilir.",
+          "ms": "Modul piawai bermula pada 1,000 keping setiap model. Pesanan campur model dikira bersama, dan kuantiti kecil boleh disebut harga dari stok."
         }
       }
     ]
@@ -396,7 +414,8 @@
       "th": "บาร์ไฟกล่องไฟ",
       "zh-TW": "燈箱燈條",
       "hi": "लाइट बॉक्स बार",
-      "tr": "Işıklı Kutu Barları"
+      "tr": "Işıklı Kutu Barları",
+      "ms": "Bar Kotak Cahaya"
     },
     "tagline": {
       "en": "Diffused secondary optics, 178° output, DC24V constant voltage.",
@@ -415,7 +434,8 @@
       "th": "บาร์สำหรับกล่องไฟที่หน้าป้ายอยู่ชิดแหล่งแสงและโมดูลแบบจุดจะทิ้งเงาของตัวเองลงบนอะคริลิก",
       "zh-TW": "二次配光擴散，178° 出光，DC24V 恆壓。",
       "hi": "DC24V · 178° डिफ्यूज़ आउटपुट",
-      "tr": "Difüz ikincil optik, 178° çıkış, DC24V sabit gerilim."
+      "tr": "Difüz ikincil optik, 178° çıkış, DC24V sabit gerilim.",
+      "ms": "Optik sekunder tersebar, keluaran 178°, DC24V voltan tetap."
     },
     "applications": [
       "light-boxes"
@@ -437,7 +457,8 @@
       "th": "บาร์สำหรับกล่องไฟที่หน้าป้ายอยู่ชิดแหล่งแสง และโมดูลแบบจุดจะพิมพ์เงาของตัวเองลงบนอะคริลิก เลนส์ทุติยภูมิแบบกระจายแสงร่วมกับมุมออก 178° กระจายแสงแทนการเล็งเป็นจุด",
       "zh-TW": "燈箱用的燈條：面板貼著光源，點光源會在亞克力上印出自己的影子。二次擴散光學加 178° 出光，把光鋪開而不是打出去。",
       "hi": "उन लाइट बॉक्स के लिए बार जहाँ चेहरा रोशनी के स्रोत के बहुत करीब होता है और पॉइंट मॉड्यूल अपनी परछाईं ऐक्रिलिक पर छाप देता है। डिफ्यूज़ सेकंडरी ऑप्टिक्स और 178° आउटपुट रोशनी को निशाना बनाने के बजाय फैलाते हैं।",
-      "tr": "Yüzeyin ışık kaynağına çok yakın durduğu ve nokta modülün akrilik üzerine kendi gölgesini basacağı ışıklı kutular için barlar. Difüz ikincil optik ve 178° çıkış, ışığı hedeflemek yerine yayar."
+      "tr": "Yüzeyin ışık kaynağına çok yakın durduğu ve nokta modülün akrilik üzerine kendi gölgesini basacağı ışıklı kutular için barlar. Difüz ikincil optik ve 178° çıkış, ışığı hedeflemek yerine yayar.",
+      "ms": "Bar untuk kotak cahaya di mana muka berada dekat dengan sumber cahaya dan modul titik akan mencetak bayangnya sendiri pada akrilik. Optik sekunder tersebar dan keluaran 178° menyebarkan cahaya, bukan menghalakannya."
     },
     "overview": {
       "en": "Two families: TH-BG-T1 for single-sided boxes, TH-BG-T4 for double-sided boxes that must read the same on both faces. DC24V constant voltage means a long run can share one supply instead of carrying a driver per bar. The diffuser and the housing come from our own moulds, which is why the fall-off at the frame edge stays soft rather than banded.",
@@ -456,7 +477,8 @@
       "th": "สองตระกูล: TH-BG-T1 สำหรับกล่องหน้าเดียว และ TH-BG-T4 สำหรับกล่องสองหน้าที่ต้องอ่านเหมือนกันทั้งสองหน้า แบบแรงดันคงที่ DC24V ทำให้แนวยาวใช้แหล่งจ่ายร่วมกันได้ แทนที่จะพาดราฟเวอร์ไปทุกบาร์ แผ่นกระจายแสงและตัวเรือนมาจากแม่พิมพ์ของเราเอง แสงที่ตกตรงขอบกรอบจึงยังนุ่ม ไม่เป็นแถบ",
       "zh-TW": "兩個系列：TH-BG-T1 用於單面燈箱，TH-BG-T4 用於雙面必須一致的雙面燈箱。DC24V 恆壓讓一條長燈帶共用一臺電源，而不是每根燈條配一個驅動器。擴散板與殼體都出自我們自己的模具，所以邊框處的衰減是柔的，不會出現條帶。",
       "hi": "दो फ़ैमिली: सिंगल-साइडेड बॉक्स के लिए TH-BG-T1, और डबल-साइडेड बॉक्स के लिए TH-BG-T4 जिनके दोनों चेहरों पर एक जैसा पढ़ा जाना चाहिए। DC24V कॉन्स्टेंट वोल्टेज का मतलब है कि लंबी लाइन एक ही सप्लाई साझा कर सकती है, हर बार के लिए अलग ड्राइवर ढोने की ज़रूरत नहीं। डिफ्यूज़र और हाउसिंग हमारे अपने मोल्ड से आते हैं, इसीलिए फ्रेम के किनारे पर फ़ॉल-ऑफ नरम रहता है, पट्टीदार नहीं।",
-      "tr": "İki aile: tek yüzlü kutular için TH-BG-T1, iki yüzü de aynı okunması gereken çift yüzlü kutular için TH-BG-T4. DC24V sabit gerilim, uzun bir hattın bar başına sürücü taşımak yerine tek beslemeyi paylaşmasını sağlar. Difüzör ve gövde kendi kalıplarımızdan çıkar; çerçeve kenarındaki düşüş bu yüzden bantlanmaz, yumuşak kalır."
+      "tr": "İki aile: tek yüzlü kutular için TH-BG-T1, iki yüzü de aynı okunması gereken çift yüzlü kutular için TH-BG-T4. DC24V sabit gerilim, uzun bir hattın bar başına sürücü taşımak yerine tek beslemeyi paylaşmasını sağlar. Difüzör ve gövde kendi kalıplarımızdan çıkar; çerçeve kenarındaki düşüş bu yüzden bantlanmaz, yumuşak kalır.",
+      "ms": "Dua keluarga: TH-BG-T1 untuk kotak satu muka, TH-BG-T4 untuk kotak dua muka yang perlu dibaca sama pada kedua-dua belah. DC24V voltan tetap bermakna satu larian panjang boleh berkongsi satu bekalan, bukan membawa pemacu pada setiap bar. Penyebar dan selongsong datang dari acuan kami sendiri, sebab itu susutan di tepi bingkai kekal lembut dan tidak berjalur."
     },
     "highlights": [
       {
@@ -477,7 +499,8 @@
           "th": "มุมออก 178°",
           "zh-TW": "178° 出光",
           "hi": "178° आउटपुट",
-          "tr": "178° çıkış"
+          "tr": "178° çıkış",
+          "ms": "Keluaran 178°"
         },
         "text": {
           "en": "Light reaches the frame edge without a bright band across the middle of the face.",
@@ -496,7 +519,8 @@
           "th": "แสงไปถึงขอบกรอบโดยไม่เกิดแถบสว่างพาดกลางหน้าป้าย",
           "zh-TW": "光能到邊框，面板中間不會出現一條亮帶。",
           "hi": "रोशनी फ्रेम के किनारे तक पहुंचती है, चेहरे के बीच में चमकीली पट्टी बने बिना।",
-          "tr": "Işık, yüzeyin ortasında parlak bir bant oluşturmadan çerçeve kenarına ulaşır."
+          "tr": "Işık, yüzeyin ortasında parlak bir bant oluşturmadan çerçeve kenarına ulaşır.",
+          "ms": "Cahaya sampai ke tepi bingkai tanpa jalur terang melintang di tengah muka."
         }
       },
       {
@@ -517,7 +541,8 @@
           "th": "สม่ำเสมอบนกล่องตื้น",
           "zh-TW": "淺箱體也均勻",
           "hi": "उथले बॉक्स पर भी एकरस",
-          "tr": "Sığ kutularda da homojen"
+          "tr": "Sığ kutularda da homojen",
+          "ms": "Sekata pada kotak cetek"
         },
         "text": {
           "en": "Diffused secondary optics keep the face uniform at depths where bare modules would show.",
@@ -536,7 +561,8 @@
           "th": "เลนส์ทุติยภูมิแบบกระจายแสงรักษาหน้าป้ายให้สม่ำเสมอในความลึกที่โมดูลเปลือยจะเห็นจุด",
           "zh-TW": "在裸模組會顯出光斑的深度上，擴散二次光學仍讓面板保持均勻。",
           "hi": "डिफ्यूज़ सेकंडरी ऑप्टिक्स उन गहराइयों पर भी चेहरा एक जैसा रखते हैं जहाँ खुले मॉड्यूल दिखने लगते हैं।",
-          "tr": "Difüz ikincil optik, çıplak modülün iz bırakacağı derinliklerde yüzeyi düzgün tutar."
+          "tr": "Difüz ikincil optik, çıplak modülün iz bırakacağı derinliklerde yüzeyi düzgün tutar.",
+          "ms": "Optik sekunder tersebar memastikan muka sekata pada kedalaman yang akan menampakkan modul kosong."
         }
       },
       {
@@ -557,7 +583,8 @@
           "th": "หนึ่งแหล่งจ่ายต่อหนึ่งแนว",
           "zh-TW": "一條線一臺電源",
           "hi": "एक लाइन, एक सप्लाई",
-          "tr": "Hat başına tek besleme"
+          "tr": "Hat başına tek besleme",
+          "ms": "Satu bekalan setiap larian"
         },
         "text": {
           "en": "DC24V constant voltage lets a long bar run share a single supply, cutting driver count and junction boxes.",
@@ -576,7 +603,8 @@
           "th": "แรงดันคงที่ DC24V ทำให้แนวบาร์ยาวใช้แหล่งจ่ายตัวเดียว ลดจำนวนดราฟเวอร์และกล่องต่อสาย",
           "zh-TW": "DC24V 恆壓讓長燈條共用一臺電源，減少驅動器數量和接線盒。",
           "hi": "DC24V कॉन्स्टेंट वोल्टेज से लंबी बार लाइन एक ही सप्लाई साझा करती है, ड्राइवर और जंक्शन बॉक्स की संख्या घटती है।",
-          "tr": "DC24V sabit gerilim, uzun bar hattının tek beslemeyi paylaşmasını sağlar; sürücü ve buat sayısı düşer."
+          "tr": "DC24V sabit gerilim, uzun bar hattının tek beslemeyi paylaşmasını sağlar; sürücü ve buat sayısı düşer.",
+          "ms": "DC24V voltan tetap membolehkan larian bar panjang berkongsi satu bekalan, mengurangkan bilangan pemacu dan kotak simpang."
         }
       },
       {
@@ -597,7 +625,8 @@
           "th": "ขึ้นรูปเองในโรงงาน",
           "zh-TW": "自廠模具",
           "hi": "अपने मोल्ड में ढला",
-          "tr": "Kendi kalıbımızda üretim"
+          "tr": "Kendi kalıbımızda üretim",
+          "ms": "Diawalkan sendiri"
         },
         "text": {
           "en": "Diffuser and housing come from our own moulds, so optical performance does not drift between production lots.",
@@ -616,7 +645,8 @@
           "th": "แผ่นกระจายแสงและตัวเรือนมาจากแม่พิมพ์ของเรา สมรรถนะทางแสงจึงไม่เพี้ยนระหว่างล็อตผลิต",
           "zh-TW": "擴散板與殼體來自我們自己的模具，光學表現不會在批次之間漂移。",
           "hi": "डिफ्यूज़र और हाउसिंग हमारे मोल्ड से बनते हैं, इसलिए प्रोडक्शन लॉट के बीच ऑप्टिकल परफ़ॉर्मेंस नहीं बहकती।",
-          "tr": "Difüzör ve gövde kendi kalıplarımızdan çıkar, optik performans partiler arasında kaymaz."
+          "tr": "Difüzör ve gövde kendi kalıplarımızdan çıkar, optik performans partiler arasında kaymaz.",
+          "ms": "Penyebar dan selongsong datang dari acuan kami, jadi prestasi optik tidak terpesong antara lot pengeluaran."
         }
       }
     ],
@@ -644,7 +674,8 @@
           "th": "ใช้แทนโมดูลในกล่องเดิมได้ไหม",
           "zh-TW": "能在既有燈箱裡替換模組嗎？",
           "hi": "क्या ये मौजूदा बॉक्स में मॉड्यूल की जगह ले सकते हैं?",
-          "tr": "Mevcut bir kutuda modüllerin yerine geçer mi?"
+          "tr": "Mevcut bir kutuda modüllerin yerine geçer mi?",
+          "ms": "Bolehkah bar ini menggantikan modul dalam kotak sedia ada?"
         },
         "a": {
           "en": "Usually yes, if the box runs on 24 V. Send the internal depth and the face material — bar spacing changes with both.",
@@ -663,7 +694,8 @@
           "th": "โดยทั่วไปได้ ถ้ากล่องใช้ 24 V ส่งความลึกภายในและวัสดุหน้ามา ระยะห่างบาร์เปลี่ยนตามทั้งสองอย่าง",
           "zh-TW": "多數可以，前提是燈箱走 24 V。把內深和麵板材質發我們——燈條間距兩者都會影響。",
           "hi": "आमतौर पर हाँ, अगर बॉक्स 24 V पर चलता है। अंदर की गहराई और चेहरे की सामग्री भेजें — बार की दूरी दोनों पर बदलती है।",
-          "tr": "Genelde geçer, kutu 24 V ile çalışıyorsa. İç derinliği ve yüzey malzemesini gönderin — bar aralığı ikisine göre değişir."
+          "tr": "Genelde geçer, kutu 24 V ile çalışıyorsa. İç derinliği ve yüzey malzemesini gönderin — bar aralığı ikisine göre değişir.",
+          "ms": "Biasanya boleh, jika kotak berjalan pada 24 V. Hantar kedalaman dalam dan bahan muka — jarak bar berubah mengikut kedua-duanya."
         }
       },
       {
@@ -684,7 +716,8 @@
           "th": "หน้าเดียวหรือสองหน้า",
           "zh-TW": "單面還是雙面？",
           "hi": "सिंगल-साइडेड या डबल-साइडेड?",
-          "tr": "Tek yüzlü mü, çift yüzlü mü?"
+          "tr": "Tek yüzlü mü, çift yüzlü mü?",
+          "ms": "Satu muka atau dua muka?"
         },
         "a": {
           "en": "T1 for single-face boxes, T4 where both faces must match. Mixing them in one box leaves one face visibly brighter.",
@@ -703,7 +736,8 @@
           "th": "T1 สำหรับกล่องหน้าเดียว T4 สำหรับที่ทั้งสองหน้าต้องตรงกัน การผสมสองแบบในกล่องเดียวจะทำให้หน้าหนึ่งสว่างกว่าอย่างเห็นได้ชัด",
           "zh-TW": "單面箱用 T1，兩面都要一致用 T4。混在一個箱裡，會有一面明顯更亮。",
           "hi": "एक चेहरे वाले बॉक्स के लिए T1, दोनों चेहरे मिलाने हों तो T4। एक ही बॉक्स में दोनों मिलाने से एक चेहरा साफ़ दिखाई देने लगता है।",
-          "tr": "Tek yüzlü kutular için T1, iki yüzü de eşleşmesi gerekenler için T4. Aynı kutuda karıştırmak bir yüzü gözle görülür şekilde parlak bırakır."
+          "tr": "Tek yüzlü kutular için T1, iki yüzü de eşleşmesi gerekenler için T4. Aynı kutuda karıştırmak bir yüzü gözle görülür şekilde parlak bırakır.",
+          "ms": "T1 untuk kotak satu muka, T4 apabila kedua-dua muka perlu sepadan. Mencampur keduanya dalam satu kotak membuatkan satu muka jelas lebih terang."
         }
       },
       {
@@ -724,7 +758,8 @@
           "th": "ขายดราฟเวอร์ด้วยไหม",
           "zh-TW": "電源也由你們供嗎？",
           "hi": "ड्राइवर भी आप देते हैं?",
-          "tr": "Sürücüyü siz mi veriyorsunuz?"
+          "tr": "Sürücüyü siz mi veriyorsunuz?",
+          "ms": "Adakah anda membekalkan pemacu?"
         },
         "a": {
           "en": "Yes. 24 V rainproof and waterproof supplies are in the same catalogue, so the bar run and the driver are sized together before shipping.",
@@ -743,7 +778,8 @@
           "th": "ขายครับ แหล่งจ่าย 24 V ชนิดกันฝนและกันน้ำอยู่ในแคตตาล็อกเดียวกัน แนวบาร์และดราฟเวอร์จึงถูกกำหนดขนาดพร้อมกันก่อนส่งของ",
           "zh-TW": "是。24 V 防雨與防水電源在同一份目錄裡，出貨前燈條與驅動器一起核算。",
           "hi": "हाँ। 24 V रेनप्रूफ और वॉटरप्रूफ सप्लाई उसी कैटलॉग में हैं, इसलिए बार लाइन और ड्राइवर साथ में तय होकर शिप होते हैं।",
-          "tr": "Evet. 24 V yağmura ve suya dayanıklı beslemeler aynı katalogda; bar hattı ve sürücü sevkiyattan önce birlikte boyutlandırılır."
+          "tr": "Evet. 24 V yağmura ve suya dayanıklı beslemeler aynı katalogda; bar hattı ve sürücü sevkiyattan önce birlikte boyutlandırılır.",
+          "ms": "Ya. Bekalan kalis hujan dan kalis air 24 V ada dalam katalog yang sama, jadi larian bar dan pemacu disaizkan bersama sebelum dihantar."
         }
       }
     ]
@@ -768,7 +804,8 @@
       "th": "แถบ LED และนีออน",
       "zh-TW": "LED 燈帶與霓虹",
       "hi": "LED स्ट्रिप और नियॉन",
-      "tr": "LED Şerit ve Neon"
+      "tr": "LED Şerit ve Neon",
+      "ms": "Jalur & Neon LED"
     },
     "tagline": {
       "en": "Single colour, RGB, COB dot-free and flexible neon. IP20 to IP67.",
@@ -787,7 +824,8 @@
       "th": "สีเดี่ยว RGB COB ไม่มีจุด และนีออนยืดหยุ่น ระดับ IP20 ถึง IP67",
       "zh-TW": "單色、RGB、COB 無光斑與柔性霓虹。IP20 至 IP67。",
       "hi": "COB · RGB · नियॉन · IP20–IP67",
-      "tr": "Tek renk, RGB, noktasız COB ve esnek neon. IP20–IP67."
+      "tr": "Tek renk, RGB, noktasız COB ve esnek neon. IP20–IP67.",
+      "ms": "Satu warna, RGB, COB tanpa titik dan neon fleksibel. IP20 hingga IP67."
     },
     "applications": [
       "facade-lighting",
@@ -810,7 +848,8 @@
       "th": "สีเดี่ยว RGB COB แบบไม่มีจุด และนีออนยืดหยุ่น ระดับ IP20 ถึง IP67 ใช้เมื่อแสงเองคือองค์ประกอบที่มองเห็น: ร่องเพดาน ขอบ โครงเส้น และตัวอักษรที่สร้างจากท่อเปลือย",
       "zh-TW": "單色、RGB、COB 無光點與柔性霓虹，IP20 到 IP67。用於燈本身就是可見元素的地方：燈槽、邊線、輪廓，以及用外露燈管做的字。",
       "hi": "सिंगल कलर, RGB, COB डॉट-फ़्री और फ्लेक्सिबल नियॉन, IP20 से IP67 तक। जब रोशनी ही दिखने वाला तत्व हो — कोव, किनारे, आउटलाइन और खुली ट्यूब से बने अक्षर — तब यही चुना जाता है।",
-      "tr": "Tek renk, RGB, noktasız COB ve esnek neon; IP20'den IP67'ye. Işığın kendisi görünen eleman olduğunda tanımlanır: kornişler, kenarlar, konturlar ve açık tüple kurulan harfler."
+      "tr": "Tek renk, RGB, noktasız COB ve esnek neon; IP20'den IP67'ye. Işığın kendisi görünen eleman olduğunda tanımlanır: kornişler, kenarlar, konturlar ve açık tüple kurulan harfler.",
+      "ms": "Satu warna, RGB, COB tanpa titik dan neon fleksibel, IP20 hingga IP67. Dipilih apabila cahaya itu sendiri menjadi elemen yang dilihat: lurah siling, tepi, garis luar dan huruf yang dibina dengan tiub terdedah."
     },
     "overview": {
       "en": "The range splits by what the eye sees. Standard strips go inside a box where they are never looked at directly. COB is for continuous lines that must show no dots at close range. Flexible neon is where the light is the sign, outdoors, and has to survive cleaning and weather. Cut marks, adhesive backing and connectors share the same pitch as the strip, so a run can be extended on site without soldering.",
@@ -829,7 +868,8 @@
       "th": "กลุ่มนี้แบ่งตามสิ่งที่ตาเห็น แถบมาตรฐานอยู่ในกล่องที่ไม่มีใครมองตรง ๆ COB สำหรับเส้นต่อเนื่องที่ไม่ควรเห็นจุดในระยะใกล้ ส่วนนีออนยืดหยุ่นคือที่ที่แสงเป็นตัวป้ายเอง อยู่กลางแจ้ง และต้องทนการทำความสะอาดกับอากาศ จุดตัด แผ่นกาวหลัง และขั้วต่อใช้ระยะเดียวกันกับแถบ แนวจึงต่อเพิ่มหน้างานได้โดยไม่ต้องบัดกรี",
       "zh-TW": "按眼睛看到什麼來分。標準燈帶裝在看不見的箱體裡。COB 用於近距離不能出現光點的連續線條。柔性霓虹是燈即招牌、在戶外、還要經得起清洗與天氣。剪下標記、背膠與聯結器同一節距，現場可以直接延長，不用焊接。",
       "hi": "यह रेंज इस बात से बंटती है कि आँख क्या देखती है। मानक स्ट्रिप बॉक्स के अंदर जाती हैं जहाँ उन्हें सीधे नहीं देखा जाता। COB उन लगातार लाइनों के लिए है जिनमें पास से देखने पर कोई डॉट नहीं दिखना चाहिए। फ्लेक्सिबल नियॉन वहाँ है जहाँ रोशनी ही साइन है, बाहर, और सफ़ाई व मौसम दोनों झेलनी है। कट मार्क, चिपकाने वाली बैकिंग और कनेक्टर स्ट्रिप की उसी पिच पर हैं, इसलिए साइट पर बिना सोल्डरिंग लाइन बढ़ाई जा सकती है।",
-      "tr": "Aralık, gözün ne gördüğüne göre ayrılır. Standart şeritler doğrudan bakılmayan kutu içlerine gider. COB, yakın mesafede nokta göstermemesi gereken kesintisiz hatlar içindir. Esnek neon, ışığın tabelanın kendisi olduğu dış mekân işleri içindir ve temizliği de havayı da görmesi gerekir. Kesim işaretleri, yapışkan sırt ve konnektörler şeritle aynı aralıktadır; hat sahada lehim yapılmadan uzatılabilir."
+      "tr": "Aralık, gözün ne gördüğüne göre ayrılır. Standart şeritler doğrudan bakılmayan kutu içlerine gider. COB, yakın mesafede nokta göstermemesi gereken kesintisiz hatlar içindir. Esnek neon, ışığın tabelanın kendisi olduğu dış mekân işleri içindir ve temizliği de havayı da görmesi gerekir. Kesim işaretleri, yapışkan sırt ve konnektörler şeritle aynı aralıktadır; hat sahada lehim yapılmadan uzatılabilir.",
+      "ms": "Julat ini terbahagi mengikut apa yang dilihat mata. Jalur piawai masuk ke dalam kotak dan tidak pernah dilihat terus. COB untuk garisan berterusan yang tidak boleh menampakkan titik pada jarak dekat. Neon fleksibel pula apabila cahaya itu adalah papan tandanya, di luar bangunan, dan perlu tahan dicuci serta cuaca. Tanda potong, lapisan pelekat dan penyambung berkongsi pic yang sama dengan jalur, jadi larian boleh dipanjangkan di tapak tanpa pematerian."
     },
     "highlights": [
       {
@@ -850,7 +890,8 @@
           "th": "COB ไม่มีจุด",
           "zh-TW": "COB 無光點",
           "hi": "डॉट-फ़्री COB",
-          "tr": "Noktasız COB"
+          "tr": "Noktasız COB",
+          "ms": "COB tanpa titik"
         },
         "text": {
           "en": "A continuous phosphor layer instead of discrete chips — no dots at close viewing distance.",
@@ -869,7 +910,8 @@
           "th": "ชั้นฟอสเฟอร์ต่อเนื่องแทนชิปแยกเม็ด จึงไม่เห็นจุดในระยะมองใกล้",
           "zh-TW": "連續熒光層替代分立燈珠——近距離看不到點。",
           "hi": "अलग-अलग चिप के बजाय लगातार फ़ॉस्फ़र परत — पास से देखने पर कोई डॉट नहीं।",
-          "tr": "Ayrı çipler yerine kesintisiz fosfor katmanı — yakından bakıldığında nokta yok."
+          "tr": "Ayrı çipler yerine kesintisiz fosfor katmanı — yakından bakıldığında nokta yok.",
+          "ms": "Lapisan fosfor berterusan menggantikan cip berasingan — tiada titik walaupun dilihat dekat."
         }
       },
       {
@@ -890,7 +932,8 @@
           "th": "IP20 ถึง IP67",
           "zh-TW": "IP20 到 IP67",
           "hi": "IP20 से IP67",
-          "tr": "IP20–IP67"
+          "tr": "IP20–IP67",
+          "ms": "IP20 hingga IP67"
         },
         "text": {
           "en": "Indoor coves and outdoor neon from one supplier, so colour matches across a project instead of across three vendors.",
@@ -909,7 +952,8 @@
           "th": "ร่องในร่มและนีออนภายนอกจากผู้ผลิตรายเดียว สีจึงตรงกันทั้งโครงการ ไม่ใช่ตรงกันข้ามสามเจ้า",
           "zh-TW": "室內燈槽到戶外霓虹同一家供，整個專案的顏色對得上，而不是三家供應商各對一次。",
           "hi": "इनडोर कोव और आउटडोर नियॉन एक ही सप्लायर से, इसलिए रंग पूरे प्रोजेक्ट में मिलता है, तीन विक्रेताओं के बीच नहीं।",
-          "tr": "İç mekân kornişleri ve dış mekân neonu tek tedarikçiden; renk, üç ayrı satıcı arasında değil proje içinde eşleşir."
+          "tr": "İç mekân kornişleri ve dış mekân neonu tek tedarikçiden; renk, üç ayrı satıcı arasında değil proje içinde eşleşir.",
+          "ms": "Lurah dalam bangunan dan neon luar dari satu pembekal, jadi warna sepadan merentas projek, bukan merentas tiga vendor."
         }
       },
       {
@@ -930,7 +974,8 @@
           "th": "ตัดและต่อหน้างาน",
           "zh-TW": "現場剪接",
           "hi": "साइट पर काटें और जोड़ें",
-          "tr": "Sahada kes ve bağla"
+          "tr": "Sahada kes ve bağla",
+          "ms": "Potong dan sambung di tapak"
         },
         "text": {
           "en": "Cut marks and connectors share one pitch, so installers extend runs without a soldering iron.",
@@ -949,7 +994,8 @@
           "th": "จุดตัดและขั้วต่อใช้ระยะเดียวกัน ช่างจึงต่อแนวเพิ่มได้โดยไม่ต้องใช้หัวบัดกรี",
           "zh-TW": "剪下標記與聯結器同一節距，安裝工不用烙鐵也能延長。",
           "hi": "कट मार्क और कनेक्टर एक ही पिच पर, इसलिए इंस्टॉलर बिना सोल्डिंग आयरन लाइन बढ़ा देते हैं।",
-          "tr": "Kesim işaretleri ve konnektörler aynı aralıkta; montajcı hattı havyasız uzatır."
+          "tr": "Kesim işaretleri ve konnektörler aynı aralıkta; montajcı hattı havyasız uzatır.",
+          "ms": "Tanda potong dan penyambung berkongsi satu pic, jadi pemasang boleh memanjangkan larian tanpa besi pemateri."
         }
       },
       {
@@ -970,7 +1016,8 @@
           "th": "RGB และสีเดี่ยว",
           "zh-TW": "RGB 與單色",
           "hi": "RGB और सिंगल कलर",
-          "tr": "RGB ve tek renk"
+          "tr": "RGB ve tek renk",
+          "ms": "RGB dan satu warna"
         },
         "text": {
           "en": "Both built on the same PCB width, so a mixed scheme uses one profile and one clip set.",
@@ -989,7 +1036,8 @@
           "th": "ทั้งสองสร้างบนความกว้างแผ่นวงจรเดียวกัน แบบผสมจึงใช้โปรไฟล์เดียวและชุดคลิปเดียว",
           "zh-TW": "兩者同一板寬，混排方案只需一種型材、一套卡扣。",
           "hi": "दोनों एक ही PCB चौड़ाई पर, इसलिए मिक्स स्कीम में एक ही प्रोफ़ाइल और एक ही क्लिप सेट चलता है।",
-          "tr": "İkisi de aynı PCB genişliğinde; karma bir düzen tek profil ve tek klips setiyle kurulur."
+          "tr": "İkisi de aynı PCB genişliğinde; karma bir düzen tek profil ve tek klips setiyle kurulur.",
+          "ms": "Kedua-duanya dibina atas lebar PCB yang sama, jadi skema campuran menggunakan satu profil dan satu set klip."
         }
       }
     ],
@@ -1017,7 +1065,8 @@
           "th": "ร่องเพดานใช้ COB หรือแถบมาตรฐาน",
           "zh-TW": "燈槽用 COB 還是標準燈帶？",
           "hi": "कोव के लिए COB या मानक स्ट्रिप?",
-          "tr": "Korniş için COB mu, standart şerit mi?"
+          "tr": "Korniş için COB mu, standart şerit mi?",
+          "ms": "COB atau jalur piawai untuk lurah siling?"
         },
         "a": {
           "en": "If the cove is deep enough that you only see reflected light, standard strip is the cheaper choice. If the strip face is visible, use COB — dots are the first thing a client notices.",
@@ -1036,7 +1085,8 @@
           "th": "ถ้าร่องลึกพอที่เห็นแต่แสงสะท้อน แถบมาตรฐานถูกกว่า ถ้าเห็นหน้าแถบ ให้ใช้ COB เพราะจุดคือสิ่งแรกที่ลูกค้าสังเกต",
           "zh-TW": "只看得到反射光、槽夠深時，標準燈帶更省。燈帶面本身可見就用 COB——客戶第一眼看到的就是光點。",
           "hi": "अगर कोव इतना गहरा है कि सिर्फ़ परावर्तित रोशनी दिखती है, तो मानक स्ट्रिप सस्ता विकल्प है। अगर स्ट्रिप का चेहरा दिखता है तो COB लें — डॉट सबसे पहले क्लाइंट की नज़र में आते हैं।",
-          "tr": "Korniş yalnızca yansıyan ışığı görecek kadar derinse standart şerit daha ucuzdur. Şerit yüzü görünüyorsa COB kullanın — müşterinin ilk fark ettiği şey noktalardır."
+          "tr": "Korniş yalnızca yansıyan ışığı görecek kadar derinse standart şerit daha ucuzdur. Şerit yüzü görünüyorsa COB kullanın — müşterinin ilk fark ettiği şey noktalardır.",
+          "ms": "Jika lurah cukup dalam sehingga anda hanya nampak cahaya pantulan, jalur piawai lebih murah. Jika muka jalur kelihatan, guna COB — titik ialah perkara pertama yang pelanggan perasan."
         }
       },
       {
@@ -1057,7 +1107,8 @@
           "th": "นีออนยืดหยุ่นดัดหน้างานได้ไหม",
           "zh-TW": "柔性霓虹能現場折彎嗎？",
           "hi": "फ्लेक्सिबल नियॉन साइट पर मोड़ा जा सकता है?",
-          "tr": "Esnek neon sahada bükülebilir mi?"
+          "tr": "Esnek neon sahada bükülebilir mi?",
+          "ms": "Bolehkah neon fleksibel dibengkokkan di tapak?"
         },
         "a": {
           "en": "It bends in one plane down to the radius on the datasheet. Tight corners are better made with a moulded corner piece than forced.",
@@ -1076,7 +1127,8 @@
           "th": "ดัดได้ในระนาบเดียวจนถึงรัศมีที่ระบุในเอกสารข้อมูล มุมแคบควรใช้ชิ้นมุมขึ้นรูปดีกว่าฝืนดัด",
           "zh-TW": "在單一平面內可彎到規格書標註的半徑。急角建議用成型轉角件，不要硬折。",
           "hi": "यह एक ही तल में डेटाशीट के रेडियस तक मुड़ता है। तीखे कोने फ़ोर्स करने के बजाय मोल्डेड कॉर्नर पीस से बनाना बेहतर है।",
-          "tr": "Veri sayfasındaki yarıçapa kadar tek düzlemde bükülür. Sıkı köşeleri zorlamak yerine kalıplanmış köşe parçasıyla yapmak daha iyidir."
+          "tr": "Veri sayfasındaki yarıçapa kadar tek düzlemde bükülür. Sıkı köşeleri zorlamak yerine kalıplanmış köşe parçasıyla yapmak daha iyidir.",
+          "ms": "Ia boleh dibengkokkan dalam satu satah hingga jejari pada helaian data. Sudut tajam lebih baik dibuat dengan kepingan sudut acuan daripada dipaksa."
         }
       },
       {
@@ -1097,7 +1149,8 @@
           "th": "IP67 จุ่มน้ำได้ไหม",
           "zh-TW": "IP67 能泡水嗎？",
           "hi": "IP67 पानी में डूब सकता है?",
-          "tr": "IP67 suya batırılabilir mi?"
+          "tr": "IP67 suya batırılabilir mi?",
+          "ms": "Adakah IP67 boleh ditenggelami?"
         },
         "a": {
           "en": "IP67 survives temporary immersion. For permanent underwater use, specify IP68 and tell us the depth so the seal is chosen for it.",
@@ -1116,7 +1169,8 @@
           "th": "IP67 ทนการจุ่มชั่วคราว ถ้าใช้ใต้น้ำถาวร ให้กำหนด IP68 และบอกความลึก เพื่อเลือกซีลให้เหมาะ",
           "zh-TW": "IP67 可承受臨時浸水。要長期水下，請指定 IP68 並告知水深，密封按水深選。",
           "hi": "IP67 अस्थायी डुबकी झेल लेता है। पक्के पानी के नीचे इस्तेमाल के लिए IP68 लिखें और गहराई बताएं ताकि सील उसी हिसाब से चुनी जाए।",
-          "tr": "IP67 geçici daldırmaya dayanır. Kalıcı su altı kullanımı için IP68 tanımlayın ve derinliği söyleyin; conta ona göre seçilir."
+          "tr": "IP67 geçici daldırmaya dayanır. Kalıcı su altı kullanımı için IP68 tanımlayın ve derinliği söyleyin; conta ona göre seçilir.",
+          "ms": "IP67 tahan rendaman sementara. Untuk kegunaan kekal di bawah air, tetapkan IP68 dan beritahu kedalaman supaya kedap dipilih untuknya."
         }
       }
     ]
@@ -1141,7 +1195,8 @@
       "th": "แหล่งจ่ายไฟ",
       "zh-TW": "電源",
       "hi": "पावर सप्लाई",
-      "tr": "LED Sürücüler"
+      "tr": "LED Sürücüler",
+      "ms": "Bekalan Kuasa"
     },
     "tagline": {
       "en": "Waterproof, rainproof and box-type drivers. 12V/24V, 300–400 W.",
@@ -1160,7 +1215,8 @@
       "th": "ดราฟเวอร์กันน้ำ กันฝน และแบบกล่อง ที่ 12 V และ 24 V กำลัง 300 W ถึง 400 W",
       "zh-TW": "防水、防雨與箱式驅動電源。12V/24V，300–400 W。",
       "hi": "12/24 V · 300–400 W · तीन हाउसिंग",
-      "tr": "Su geçirmez, yağmura dayanıklı ve kutu tipi sürücüler. 12V/24V, 300–400 W."
+      "tr": "Su geçirmez, yağmura dayanıklı ve kutu tipi sürücüler. 12V/24V, 300–400 W.",
+      "ms": "Pemacu kalis air, kalis hujan dan jenis kotak. 12V/24V, 300–400 W."
     },
     "applications": [
       "channel-letters",
@@ -1183,7 +1239,8 @@
       "th": "ดราฟเวอร์กันน้ำ กันฝน และแบบกล่อง ที่ 12 V และ 24 V กำลัง 300 W ถึง 400 W ส่งมาเป็นส่วนหนึ่งของระบบเดียวกับโมดูล โหลดจึงถูกคำนวณก่อนของออก ไม่ใช่หลังเกิดอาการเสีย",
       "zh-TW": "防水、防雨與箱式驅動器，12 V 與 24 V，300 W 至 400 W。與模組作為同一套系統供貨，負載在出貨前就算清楚，而不是等出故障之後。",
       "hi": "12 V और 24 V पर वॉटरप्रूफ, रेनप्रूफ और बॉक्स-टाइप ड्राइवर, 300 W से 400 W। मॉड्यूल के साथ उसी सिस्टम के हिस्से के रूप में दिए जाते हैं, इसलिए लोड ऑर्डर शिप होने से पहले गिना जाता है, किसी फेलियर के बाद नहीं।",
-      "tr": "12 V ve 24 V'ta su geçirmez, yağmura dayanıklı ve kutu tipi sürücüler; 300 W ile 400 W arası. Modüllerle aynı sistemin parçası olarak verilir; yük, arıza sonrasında değil sipariş çıkmadan hesaplanır."
+      "tr": "12 V ve 24 V'ta su geçirmez, yağmura dayanıklı ve kutu tipi sürücüler; 300 W ile 400 W arası. Modüllerle aynı sistemin parçası olarak verilir; yük, arıza sonrasında değil sipariş çıkmadan hesaplanır.",
+      "ms": "Pemacu kalis air, kalis hujan dan jenis kotak pada 12 V dan 24 V, 300 W hingga 400 W. Dibekalkan sebagai sebahagian daripada sistem yang sama dengan modul, jadi beban dikira sebelum pesanan dihantar, bukan selepas berlaku kegagalan."
     },
     "overview": {
       "en": "Three housings for three installation realities: fully potted for exterior signs where rain hits the housing directly, rainproof for sheltered canopies, and ventilated box type for plant rooms where heat has somewhere to go. Output is constant voltage. Because the driver and the module come from one supplier, a warranty claim cannot be passed between two companies.",
@@ -1202,7 +1259,8 @@
       "th": "สามตัวเรือนสำหรับสามสภาพติดตั้งจริง: หล่อเต็มสำหรับป้ายภายนอกที่ฝนกระแทกตัวเรือนตรง ๆ แบบกันฝนสำหรับหลังคาที่กำบัง และแบบกล่องมีช่องระบายสำหรับห้องเครื่องที่ความร้อนมีที่ไป ขาออกเป็นแรงดันคงที่ เพราะดราฟเวอร์และโมดูลมาจากผู้ผลิตรายเดียว การเคลมประกันจึงไม่ถูกโยนไปมาระหว่างสองบริษัท",
       "zh-TW": "三種殼體對應三種安裝現實：全灌封用於雨水直接打在殼體上的戶外招牌，防雨型用於有雨棚的位置，帶通風的箱式用於配電間這種熱量有處可去的地方。輸出為恆壓。驅動器與模組出自同一家，質保不會在兩家公司之間來回推。",
       "hi": "तीन हाउसिंग, तीन इंस्टॉलेशन हकीकतों के लिए: बाहरी साइन के लिए पूरी तरह पॉटेड जहाँ बारिश सीधे हाउसिंग पर पड़ती है, छज्जों के नीचे के लिए रेनप्रूफ, और प्लांट रूम के लिए हवादार बॉक्स टाइप जहाँ गर्मी को जाने की जगह मिलती है। आउटपुट कॉन्स्टेंट वोल्टेज है। चूंकि ड्राइवर और मॉड्यूल एक ही सप्लायर से आते हैं, वारंटी क्लेम दो कंपनियों के बीच नहीं घूमता।",
-      "tr": "Üç gövde, üç montaj gerçeği: yağmurun doğrudan gövdeye vurduğu dış tabelalar için tam döküm, saçak altı için yağmura dayanıklı, ısının gidecek yeri olan teknik odalar için havalandırmalı kutu tipi. Çıkış sabit gerilimdir. Sürücü ile modül tek tedarikçiden geldiği için garanti talebi iki şirket arasında dolaşmaz."
+      "tr": "Üç gövde, üç montaj gerçeği: yağmurun doğrudan gövdeye vurduğu dış tabelalar için tam döküm, saçak altı için yağmura dayanıklı, ısının gidecek yeri olan teknik odalar için havalandırmalı kutu tipi. Çıkış sabit gerilimdir. Sürücü ile modül tek tedarikçiden geldiği için garanti talebi iki şirket arasında dolaşmaz.",
+      "ms": "Tiga selongsong untuk tiga realiti pemasangan: disaluti sepenuhnya untuk papan tanda luar yang terkena hujan terus, kalis hujan untuk kanopi berlindung, dan jenis kotak berventilasi untuk bilik utiliti yang ada tempat haba keluar. Output ialah voltan tetap. Kerana pemacu dan modul datang dari satu pembekal, tuntutan waranti tidak boleh dilempar antara dua syarikat."
     },
     "highlights": [
       {
@@ -1223,7 +1281,8 @@
           "th": "300–400 W",
           "zh-TW": "300–400 W",
           "hi": "300–400 W",
-          "tr": "300–400 W"
+          "tr": "300–400 W",
+          "ms": "300–400 W"
         },
         "text": {
           "en": "One supply carries a full sign face, reducing driver count and the junction boxes that go with them.",
@@ -1242,7 +1301,8 @@
           "th": "แหล่งจ่ายตัวเดียวรับหน้าป้ายเต็มผืน ลดจำนวนดราฟเวอร์และกล่องต่อสายที่ตามมา",
           "zh-TW": "一臺電源帶滿一個招牌面，減少驅動器數量與隨之而來的接線盒。",
           "hi": "एक सप्लाई पूरा साइन चेहरा संभालती है, ड्राइवर और उनके जंक्शन बॉक्स की संख्या घटती है।",
-          "tr": "Tek besleme tam bir tabela yüzünü taşır; sürücü ve beraberindeki buat sayısı azalır."
+          "tr": "Tek besleme tam bir tabela yüzünü taşır; sürücü ve beraberindeki buat sayısı azalır.",
+          "ms": "Satu bekalan menampung satu muka papan tanda penuh, mengurangkan bilangan pemacu dan kotak simpangnya."
         }
       },
       {
@@ -1263,7 +1323,8 @@
           "th": "12 V และ 24 V",
           "zh-TW": "12 V 與 24 V",
           "hi": "12 V और 24 V",
-          "tr": "12 V ve 24 V"
+          "tr": "12 V ve 24 V",
+          "ms": "12 V dan 24 V"
         },
         "text": {
           "en": "Match the module voltage exactly. 24 V halves the current for the same wattage on long runs.",
@@ -1282,7 +1343,8 @@
           "th": "จับคู่แรงดันกับโมดูลให้ตรง ที่กำลังเท่ากันบนแนวยาว 24 V ลดกระแสลงครึ่งหนึ่ง",
           "zh-TW": "與模組電壓嚴格對應。長距離同一功率下，24 V 電流減半。",
           "hi": "मॉड्यूल के वोल्टेज से ठीक मिलाएं। लंबी लाइन पर उसी वाट के लिए 24 V करंट आधा कर देता है।",
-          "tr": "Modül gerilimiyle tam eşleşin. 24 V, uzun hatlarda aynı vat için akımı yarıya indirir."
+          "tr": "Modül gerilimiyle tam eşleşin. 24 V, uzun hatlarda aynı vat için akımı yarıya indirir.",
+          "ms": "Padankan voltan modul dengan tepat. 24 V memotong separuh arus untuk watt yang sama pada larian panjang."
         }
       },
       {
@@ -1303,7 +1365,8 @@
           "th": "สามตัวเรือน",
           "zh-TW": "三種殼體",
           "hi": "तीन हाउसिंग",
-          "tr": "Üç gövde"
+          "tr": "Üç gövde",
+          "ms": "Tiga selongsong"
         },
         "text": {
           "en": "Potted, rainproof and box type for exterior, canopy and plant-room installation.",
@@ -1322,7 +1385,8 @@
           "th": "แบบหล่อเต็ม แบบกันฝน และแบบกล่อง สำหรับติดตั้งภายนอก ใต้หลังคา และห้องเครื่อง",
           "zh-TW": "灌封、防雨、箱式，分別對應戶外、雨棚下與配電間安裝。",
           "hi": "बाहरी, छज्जे और प्लांट रूम इंस्टॉलेशन के लिए पॉटेड, रेनप्रूफ और बॉक्स टाइप।",
-          "tr": "Dış mekân, saçak altı ve teknik oda montajı için döküm, yağmura dayanıklı ve kutu tipi."
+          "tr": "Dış mekân, saçak altı ve teknik oda montajı için döküm, yağmura dayanıklı ve kutu tipi.",
+          "ms": "Disaluti, kalis hujan dan jenis kotak untuk pemasangan luar, kanopi dan bilik utiliti."
         }
       },
       {
@@ -1343,7 +1407,8 @@
           "th": "กำหนดขนาดตามโหลด",
           "zh-TW": "按負載選型",
           "hi": "लोड के हिसाब से साइज़",
-          "tr": "Yüke göre boyutlandırma"
+          "tr": "Yüke göre boyutlandırma",
+          "ms": "Saiz mengikut beban"
         },
         "text": {
           "en": "We size the driver against the actual module count and leave headroom for inrush at switch-on.",
@@ -1362,7 +1427,8 @@
           "th": "เรากำหนดดราฟเวอร์จากจำนวนโมดูลจริง และเผื่อกระแสพุ่งตอนเปิด",
           "zh-TW": "按實際模組數量算驅動器，並留出開機浪湧的餘量。",
           "hi": "हम ड्राइवर को असली मॉड्यूल संख्या पर तय करते हैं और स्विच-ऑन के इनरश के लिए जगह छोड़ते हैं।",
-          "tr": "Sürücüyü gerçek modül sayısına göre boyutlandırır, açılıştaki ani akıma pay bırakırız."
+          "tr": "Sürücüyü gerçek modül sayısına göre boyutlandırır, açılıştaki ani akıma pay bırakırız.",
+          "ms": "Kami saizkan pemacu mengikut bilangan modul sebenar dan tinggalkan ruang untuk arus masuk semasa dihidupkan."
         }
       }
     ],
@@ -1390,7 +1456,8 @@
           "th": "ควรเผื่อกำลังไว้เท่าไร",
           "zh-TW": "要留多少餘量？",
           "hi": "कितनी हेडरूम छोड़नी चाहिए?",
-          "tr": "Ne kadar pay bırakmalıyım?"
+          "tr": "Ne kadar pay bırakmalıyım?",
+          "ms": "Berapa banyak ruang lebih yang perlu saya tinggalkan?"
         },
         "a": {
           "en": "Plan for about 20 % above the connected load. Drivers dislike running at 100 % in a closed box, and inrush on switch-on is higher than the steady figure.",
@@ -1409,7 +1476,8 @@
           "th": "เผื่อประมาณ 20 % เหนือโหลดที่ต่ออยู่ ดราฟเวอร์ไม่ชอบทำงานที่ 100 % ในกล่องปิด และกระแสพุ่งตอนเปิดสูงกว่าค่ากระแสคงที่",
           "zh-TW": "按接入負載的 20 % 左右規劃。驅動器不喜歡在密閉箱裡滿負荷執行，開機浪湧也高於穩態值。",
           "hi": "जुड़े लोड से लगभग 20 % ऊपर की योजना बनाएं। बंद बॉक्स में ड्राइवर 100 % पर चलना पसंद नहीं करते, और स्विच-ऑन का इनरश स्थिर आंकड़े से ऊंचा होता है।",
-          "tr": "Bağlı yükün yaklaşık %20 üzerini planlayın. Sürücüler kapalı kutuda %100'de çalışmayı sevmez ve açılıştaki ani akım sürekli değerden yüksektir."
+          "tr": "Bağlı yükün yaklaşık %20 üzerini planlayın. Sürücüler kapalı kutuda %100'de çalışmayı sevmez ve açılıştaki ani akım sürekli değerden yüksektir.",
+          "ms": "Rancang kira-kira 20 % melebihi beban bersambung. Pemacu tidak suka berjalan pada 100 % dalam kotak tertutup, dan arus masuk semasa dihidupkan lebih tinggi daripada angka mantap."
         }
       },
       {
@@ -1430,7 +1498,8 @@
           "th": "กันน้ำหรือกันฝน",
           "zh-TW": "防水還是防雨？",
           "hi": "वॉटरप्रूफ या रेनप्रूफ?",
-          "tr": "Su geçirmez mi, yağmura dayanıklı mı?"
+          "tr": "Su geçirmez mi, yağmura dayanıklı mı?",
+          "ms": "Kalis air atau kalis hujan?"
         },
         "a": {
           "en": "Waterproof where rain can hit the housing directly. Rainproof only under a canopy — the difference is the gasket and the potted output.",
@@ -1449,7 +1518,8 @@
           "th": "กันน้ำเมื่อฝนกระแทกตัวเรือนได้ตรง ๆ กันฝนใช้ใต้หลังคาเท่านั้น ต่างกันที่ปะเก็นและการหล่อขาออก",
           "zh-TW": "雨水會直接打到殼體上用防水；只在雨棚下用防雨。差別在密封圈與灌封出線。",
           "hi": "जहाँ बारिश सीधे हाउसिंग पर पड़े वहाँ वॉटरप्रूफ। छज्जे के नीचे रेनप्रूफ — फ़र्क गैसकेट और पॉटेड आउटपुट का है।",
-          "tr": "Yağmur doğrudan gövdeye vurabiliyorsa su geçirmez. Yağmura dayanıklı yalnızca saçak altında — fark contada ve dökümlü çıkıştadır."
+          "tr": "Yağmur doğrudan gövdeye vurabiliyorsa su geçirmez. Yağmura dayanıklı yalnızca saçak altında — fark contada ve dökümlü çıkıştadır.",
+          "ms": "Kalis air apabila hujan boleh terkena selongsong terus. Kalis hujan hanya di bawah kanopi — bezanya pada gasket dan output yang disaluti."
         }
       },
       {
@@ -1470,7 +1540,8 @@
           "th": "ใช้เครื่อง 220 V ในตลาด 110 V ได้ไหม",
           "zh-TW": "220 V 的機器能用在 110 V 市場嗎？",
           "hi": "110 V बाज़ार में 220 V यूनिट चला सकते हैं?",
-          "tr": "220 V üniteyi 110 V'luk pazarda kullanabilir miyim?"
+          "tr": "220 V üniteyi 110 V'luk pazarda kullanabilir miyim?",
+          "ms": "Bolehkah saya guna unit 220 V di pasaran 110 V?"
         },
         "a": {
           "en": "No. Input voltage is fixed at order time and cannot be converted in the field, so state the destination market when you request the quotation.",
@@ -1489,7 +1560,8 @@
           "th": "ไม่ได้ แรงดันขาเข้าถูกกำหนดตอนสั่งและแปลงหน้างานไม่ได้ จึงต้องบอกตลาดปลายทางตอนขอใบเสนอราคา",
           "zh-TW": "不行。輸入電壓在下單時固定，現場無法轉換，詢價時請說明目的市場。",
           "hi": "नहीं। इनपुट वोल्टेज ऑर्डर के समय तय होता है और फ़ील्ड में बदला नहीं जा सकता, इसलिए कोटेशन मांगते समय गंतव्य बाज़ार बताएं।",
-          "tr": "Hayır. Giriş gerilimi sipariş anında sabitlenir ve sahada dönüştürülemez; teklif isterken hedef pazarı yazın."
+          "tr": "Hayır. Giriş gerilimi sipariş anında sabitlenir ve sahada dönüştürülemez; teklif isterken hedef pazarı yazın.",
+          "ms": "Tidak. Voltan masukan ditetapkan semasa pesanan dan tidak boleh ditukar di tapak, jadi nyatakan pasaran destinasi semasa meminta sebut harga."
         }
       }
     ]
@@ -1514,7 +1586,8 @@
       "th": "เลนส์และอุปกรณ์",
       "zh-TW": "透鏡與配件",
       "hi": "लेंस और एक्सेसरीज़",
-      "tr": "Lens ve Aksesuarlar"
+      "tr": "Lens ve Aksesuarlar",
+      "ms": "Kanta & Aksesori"
     },
     "tagline": {
       "en": "Optical lenses moulded in-house, plus harnesses, adhesive backing and mounting kits.",
@@ -1533,7 +1606,8 @@
       "th": "เลนส์ทัศนศาสตร์ขึ้นรูปเอง พร้อมสาย harness แผ่นกาวหลัง และชุดยึดติดตั้ง",
       "zh-TW": "自產光學透鏡，以及線束、背膠與安裝配件。",
       "hi": "अपने मोल्ड के लेंस · हार्नेस · क्लिप",
-      "tr": "Kendi üretimimiz optik lensler; ayrıca kablo demetleri, yapışkan sırt ve montaj setleri."
+      "tr": "Kendi üretimimiz optik lensler; ayrıca kablo demetleri, yapışkan sırt ve montaj setleri.",
+      "ms": "Kanta optik diawalkan sendiri, serta berkas wayar, lapisan pelekat dan kit pemasangan."
     },
     "applications": [
       "channel-letters"
@@ -1555,7 +1629,8 @@
       "th": "เลนส์ทัศนศาสตร์ขึ้นรูปในโรงงานของเราเอง พร้อมสาย harness แผ่นกาวหลัง และชุดติดตั้ง เหล่านี้คือชิ้นส่วนที่ตัดสินว่าโมดูลจะอ่านเป็นชิ้นส่วนหรือเป็นโคมที่เสร็จแล้ว",
       "zh-TW": "自廠成型的光學透鏡，加上線束、背膠與安裝件。模組看起來是零件還是成品燈具，取決於這些件。",
       "hi": "अंदर ही मोल्ड किए गए ऑप्टिकल लेंस, साथ में हार्नेस, चिपकाने वाली बैकिंग और माउंटिंग किट। यही वे हिस्से हैं जो तय करते हैं कि मॉड्यूल एक कंपोनेंट दिखे या तैयार लाइट।",
-      "tr": "Kendi üretimimiz optik lensler; ayrıca kablo demetleri, yapışkan sırt ve montaj setleri. Bir modülün parça mı yoksa bitmiş ışık mı olduğunu bu parçalar belirler."
+      "tr": "Kendi üretimimiz optik lensler; ayrıca kablo demetleri, yapışkan sırt ve montaj setleri. Bir modülün parça mı yoksa bitmiş ışık mı olduğunu bu parçalar belirler.",
+      "ms": "Kanta optik diawalkan sendiri, serta berkas wayar, lapisan pelekat dan kit pemasangan. Inilah bahagian yang menentukan sama ada modul kelihatan sebagai komponen atau sebagai lampu siap."
     },
     "overview": {
       "en": "A lens is designed around the chip, not around a catalogue number: beam angle, uniformity and the cut-off at the edge of a letter face are all set by the profile. Because the mould is ours, a custom angle is a tooling decision rather than a sourcing project. Harnesses, connectors, double-sided backing and clip sets come from the same building, so a kit arrives complete and nobody stops the line for a missing bracket.",
@@ -1574,7 +1649,8 @@
       "th": "เลนส์ถูกออกแบบรอบชิป ไม่ใช่รอบรหัสในแคตตาล็อก: มุมลำแสง ความสม่ำเสมอ และการตัดแสงที่ขอบหน้าตัวอักษร ล้วนกำหนดโดยโปรไฟล์ เพราะแม่พิมพ์เป็นของเรา มุมพิเศษจึงเป็นการตัดสินใจเรื่องเครื่องมือ ไม่ใช่โครงการจัดหา สาย harness ขั้วต่อ แผ่นกาวสองหน้า และชุดคลิปมาจากโรงเดียวกัน ชุดจึงมาครบและไม่มีใครต้องหยุดไลน์เพราะขาดขายึด",
       "zh-TW": "透鏡圍繞燈珠設計，而不是圍繞目錄號：配光角、均勻度、字面邊緣的截止都由型面決定。模具是自己的，改角度是開模決定，不是採購專案。線束、聯結器、雙面背膠與卡扣出自同一棟廠房，所以一套件到貨是齊的，不會因為少一個支架停線。",
       "hi": "लेंस चिप के इर्द-गिर्द डिज़ाइन होता है, कैटलॉग नंबर के इर्द-गिर्द नहीं: बीम एंगल, एकरसता और अक्षर के चेहरे के किनारे पर कट-ऑफ सब प्रोफ़ाइल तय करती है। मोल्ड हमारा है, इसलिए कस्टम एंगल सोर्सिंग प्रोजेक्ट नहीं, टूलिंग का फ़ैसला है। हार्नेस, कनेक्टर, डबल-साइडेड बैकिंग और क्लिप सेट उसी इमारत से आते हैं, इसलिए किट पूरी पहुंचती है और किसी ब्रैकेट की कमी से लाइन नहीं रुकती।",
-      "tr": "Lens, katalog numarasına değil çipe göre tasarlanır: hüzme açısı, homojenlik ve harf yüzeyinin kenarındaki kesilme profille belirlenir. Kalıp bizim olduğu için özel açı bir tedarik projesi değil, kalıp kararıdır. Kablo demetleri, konnektörler, çift taraflı sırt ve klips setleri aynı binadan çıkar; set eksiksiz gelir ve kimse eksik braket yüzünden hattı durdurmaz."
+      "tr": "Lens, katalog numarasına değil çipe göre tasarlanır: hüzme açısı, homojenlik ve harf yüzeyinin kenarındaki kesilme profille belirlenir. Kalıp bizim olduğu için özel açı bir tedarik projesi değil, kalıp kararıdır. Kablo demetleri, konnektörler, çift taraflı sırt ve klips setleri aynı binadan çıkar; set eksiksiz gelir ve kimse eksik braket yüzünden hattı durdurmaz.",
+      "ms": "Kanta direka mengelilingi cip, bukan nombor katalog: sudut pancaran, kesekataan dan potongan di tepi muka huruf semuanya ditentukan oleh profil. Kerana acuan itu milik kami, sudut tersuai ialah keputusan perkakasan, bukan projek mendapatkan pembekal. Berkas wayar, penyambung, lapisan dua belah dan set klip datang dari bangunan yang sama, jadi kit tiba lengkap dan tiada siapa menghentikan barisan kerana pendakap hilang."
     },
     "highlights": [
       {
@@ -1595,7 +1671,8 @@
           "th": "แม่พิมพ์ของเราเอง",
           "zh-TW": "自有模具",
           "hi": "अपने मोल्ड",
-          "tr": "Kendi kalıplarımız"
+          "tr": "Kendi kalıplarımız",
+          "ms": "Acuan sendiri"
         },
         "text": {
           "en": "A beam angle change is a mould change here, not a supplier negotiation.",
@@ -1614,7 +1691,8 @@
           "th": "การเปลี่ยนมุมแสงคือการเปลี่ยนแม่พิมพ์ที่นี่ ไม่ใช่การเจรจากับซัพพลายเออร์",
           "zh-TW": "改配光角在這裡是改模具，不是跟供應商談條件。",
           "hi": "यहाँ बीम एंगल बदलना मोल्ड बदलना है, सप्लायर से मोल-भाव नहीं।",
-          "tr": "Burada hüzme açısını değiştirmek kalıbı değiştirmektir, tedarikçiyle pazarlık değil."
+          "tr": "Burada hüzme açısını değiştirmek kalıbı değiştirmektir, tedarikçiyle pazarlık değil.",
+          "ms": "Perubahan sudut pancaran di sini ialah perubahan acuan, bukan rundingan dengan pembekal."
         }
       },
       {
@@ -1635,7 +1713,8 @@
           "th": "ชุดครบ",
           "zh-TW": "成套交付",
           "hi": "पूरी किट",
-          "tr": "Eksiksiz set"
+          "tr": "Eksiksiz set",
+          "ms": "Kit lengkap"
         },
         "text": {
           "en": "Lens, harness, backing and clips ship together — no missing part on the assembly line.",
@@ -1654,7 +1733,8 @@
           "th": "เลนส์ สาย harness แผ่นกาวหลัง และคลิป ส่งมาพร้อมกัน ไม่มีชิ้นส่วนขาดบนสายประกอบ",
           "zh-TW": "透鏡、線束、背膠與卡扣一起走——裝配線上不缺件。",
           "hi": "लेंस, हार्नेस, बैकिंग और क्लिप साथ जाते हैं — असेंबली लाइन पर कोई हिस्सा गायब नहीं।",
-          "tr": "Lens, kablo demeti, sırt ve klipsler birlikte gider — montaj hattında eksik parça kalmaz."
+          "tr": "Lens, kablo demeti, sırt ve klipsler birlikte gider — montaj hattında eksik parça kalmaz.",
+          "ms": "Kanta, berkas wayar, lapisan pelekat dan klip dihantar bersama — tiada bahagian hilang di barisan pemasangan."
         }
       },
       {
@@ -1675,7 +1755,8 @@
           "th": "สม่ำเสมอที่ขอบ",
           "zh-TW": "邊緣均勻度",
           "hi": "किनारे पर एकरसता",
-          "tr": "Kenarda homojenlik"
+          "tr": "Kenarda homojenlik",
+          "ms": "Sekata di tepi"
         },
         "text": {
           "en": "Profiles tuned for letter faces, where the fall-off at the return is what the eye catches first.",
@@ -1694,7 +1775,8 @@
           "th": "โปรไฟล์ปรับมาสำหรับหน้าตัวอักษร ที่แสงตกตรงความลึกด้านข้างคือสิ่งที่ตาจับก่อน",
           "zh-TW": "型面針對字面調過——回深處的衰減才是眼睛先看到的。",
           "hi": "प्रोफ़ाइल अक्षर के चेहरे के लिए ट्यून किए गए हैं, जहाँ रिटर्न पर फ़ॉल-ऑफ सबसे पहले आँख में आता है।",
-          "tr": "Harf yüzeyleri için ayarlanmış profiller; gözün ilk yakaladığı şey dönüşteki düşüştür."
+          "tr": "Harf yüzeyleri için ayarlanmış profiller; gözün ilk yakaladığı şey dönüşteki düşüştür.",
+          "ms": "Profil ditala untuk muka huruf, di mana susutan pada dinding tepi ialah perkara pertama yang ditangkap mata."
         }
       },
       {
@@ -1715,7 +1797,8 @@
           "th": "มุมพิเศษ",
           "zh-TW": "客製角度",
           "hi": "कस्टम एंगल",
-          "tr": "Özel açı"
+          "tr": "Özel açı",
+          "ms": "Sudut tersuai"
         },
         "text": {
           "en": "From a drawing to a sample without leaving the factory.",
@@ -1734,7 +1817,8 @@
           "th": "จากแบบถึงตัวอย่างโดยไม่ต้องออกนอกโรงงาน",
           "zh-TW": "從圖紙到樣品，不出廠門。",
           "hi": "ड्रॉइंग से सैंपल तक, फैक्टरी छोड़ने की ज़रूरत नहीं।",
-          "tr": "Çizimden numuneye, fabrikadan çıkmadan."
+          "tr": "Çizimden numuneye, fabrikadan çıkmadan.",
+          "ms": "Dari lukisan hingga sampel tanpa keluar dari kilang."
         }
       }
     ],
@@ -1762,7 +1846,8 @@
           "th": "จับคู่เลนส์กับโมดูลเดิมของเราได้ไหม",
           "zh-TW": "能配我們現有的模組嗎？",
           "hi": "क्या आप हमारे मौजूदा मॉड्यूल के लिए लेंस मिला सकते हैं?",
-          "tr": "Lensi mevcut modülümüze uydurabilir misiniz?"
+          "tr": "Lensi mevcut modülümüze uydurabilir misiniz?",
+          "ms": "Bolehkah anda padankan kanta dengan modul sedia ada kami?"
         },
         "a": {
           "en": "Send the module footprint and the chip position. If an existing mould is close we adjust the profile; if not, we quote a new tool.",
@@ -1781,7 +1866,8 @@
           "th": "ส่งขนาด footprint ของโมดูลและตำแหน่งชิปมา ถ้าแม่พิมพ์ที่มีอยู่ใกล้เคียงเราปรับโปรไฟล์ให้ ถ้าไม่ เราจะเสนอราคาแม่พิมพ์ใหม่",
           "zh-TW": "把模組外形與燈珠位置發來。有接近的模具就調型面，沒有就報新開模。",
           "hi": "मॉड्यूल का फ़ुटप्रिंट और चिप की स्थिति भेजें। कोई मौजूदा मोल्ड करीब हो तो प्रोफ़ाइल समायोजित कर देते हैं, वरना नए टूल का कोट देते हैं।",
-          "tr": "Modülün yerleşim ölçüsünü ve çip konumunu gönderin. Yakın bir kalıp varsa profili ayarlarız; yoksa yeni kalıp teklif ederiz."
+          "tr": "Modülün yerleşim ölçüsünü ve çip konumunu gönderin. Yakın bir kalıp varsa profili ayarlarız; yoksa yeni kalıp teklif ederiz.",
+          "ms": "Hantar tapak modul dan kedudukan cip. Jika acuan sedia ada hampir, kami laraskan profil; jika tidak, kami sebut harga acuan baharu."
         }
       },
       {
@@ -1802,7 +1888,8 @@
           "th": "ขายเลนส์แยกชิ้นไหม",
           "zh-TW": "透鏡能單獨買嗎？",
           "hi": "लेंस अलग से बेचते हैं?",
-          "tr": "Lensleri tek başına satıyor musunuz?"
+          "tr": "Lensleri tek başına satıyor musunuz?",
+          "ms": "Adakah anda menjual kanta sahaja?"
         },
         "a": {
           "en": "Yes, as spares or to customers who assemble elsewhere. A minimum quantity applies because they are moulded in runs.",
@@ -1821,7 +1908,8 @@
           "th": "ขาย เป็นอะไหล่หรือให้ลูกค้าที่ประกอบเอง มีจำนวนขั้นต่ำเพราะขึ้นรูปเป็นรอบ",
           "zh-TW": "可以，作為備件，或給自行組裝的客戶。因為是按批成型，有起訂量。",
           "hi": "हाँ, स्पेयर के रूप में या उन ग्राहकों को जो कहीं और असेंबल करते हैं। न्यूनतम मात्रा लागू होती है क्योंकि ये रन में मोल्ड होते हैं।",
-          "tr": "Evet, yedek olarak ya da montajı kendi yapan müşterilere. Partiler hâlinde kalıplandığı için minimum miktar uygulanır."
+          "tr": "Evet, yedek olarak ya da montajı kendi yapan müşterilere. Partiler hâlinde kalıplandığı için minimum miktar uygulanır.",
+          "ms": "Ya, sebagai alat ganti atau kepada pelanggan yang memasang di tempat lain. Kuantiti minimum dikenakan kerana ia diawalkan dalam kelompok."
         }
       },
       {
@@ -1842,7 +1930,8 @@
           "th": "เลนส์ใหม่ใช้เวลานานแค่ไหน",
           "zh-TW": "新透鏡要多久？",
           "hi": "नए लेंस में कितना समय लगता है?",
-          "tr": "Yeni lens ne kadar sürer?"
+          "tr": "Yeni lens ne kadar sürer?",
+          "ms": "Berapa lama kanta baharu diambil?"
         },
         "a": {
           "en": "A new mould is quoted with its own sample schedule — it runs longer than a production order and is priced as tooling, separately from the parts.",
@@ -1861,7 +1950,8 @@
           "th": "แม่พิมพ์ใหม่มีตารางตัวอย่างของตัวเอง ยาวกว่าคำสั่งผลิตปกติ และคิดเป็นค่าเครื่องมือแยกจากค่าชิ้นส่วน",
           "zh-TW": "新模具單獨報週期——比量產訂單長，按開模計價，與零件價格分開。",
           "hi": "नया मोल्ड अपने सैंपल शेड्यूल के साथ कोट होता है — यह प्रोडक्शन ऑर्डर से लंबा चलता है और टूलिंग के रूप में, पार्ट्स से अलग कीमत पर।",
-          "tr": "Yeni kalıp kendi numune takvimiyle teklif edilir — üretim siparişinden uzun sürer ve parçalardan ayrı olarak kalıp bedeliyle fiyatlanır."
+          "tr": "Yeni kalıp kendi numune takvimiyle teklif edilir — üretim siparişinden uzun sürer ve parçalardan ayrı olarak kalıp bedeliyle fiyatlanır.",
+          "ms": "Acuan baharu disebut harga dengan jadual sampelnya sendiri — ia lebih lama daripada pesanan pengeluaran dan dikira sebagai perkakasan, berasingan daripada bahagian."
         }
       }
     ]
@@ -1886,7 +1976,8 @@
       "th": "OEM / ODM ตามสั่ง",
       "zh-TW": "客製 OEM / ODM",
       "hi": "कस्टम OEM / ODM",
-      "tr": "Özel OEM / ODM"
+      "tr": "Özel OEM / ODM",
+      "ms": "OEM / ODM Tersuai"
     },
     "tagline": {
       "en": "Private label silkscreen, custom CCT and wattage, bespoke packaging.",
@@ -1905,7 +1996,8 @@
       "th": "สกรีนแบรนด์คุณ CCT และวัตต์ตามสั่ง บรรจุภัณฑ์เฉพาะ",
       "zh-TW": "絲印貼牌、客製色溫與功率、專屬包裝。",
       "hi": "आपका लेबल · आपका CCT · आपकी पैकेजिंग",
-      "tr": "Markanıza özel serigrafi, özel CCT ve vat, size özel ambalaj."
+      "tr": "Markanıza özel serigrafi, özel CCT ve vat, size özel ambalaj.",
+      "ms": "Cetakan label sendiri, CCT dan watt tersuai, pembungkusan mengikut permintaan."
     },
     "applications": [
       "channel-letters",
@@ -1928,7 +2020,8 @@
       "th": "สกรีนแบรนด์ตัวเอง CCT และวัตต์ตามสั่ง บรรจุภัณฑ์เฉพาะ สำหรับตัวแทนจำหน่ายและบริษัทป้ายที่ต้องการให้สินค้าแบรนด์ตัวเอง ไม่ใช่ของเรา",
       "zh-TW": "私標絲印、客製色溫與功率、專屬包裝。給需要產品掛自己名字、而不是我們名字的經銷商與招牌公司。",
       "hi": "प्राइवेट-लेबल सिल्कस्क्रीन, कस्टम CCT और वाट, अपनी पैकेजिंग। उन डिस्ट्रीब्यूटर और साइन कंपनियों के लिए जिन्हें प्रोडक्ट पर अपना नाम चाहिए, हमारा नहीं।",
-      "tr": "Markanıza özel serigrafi, özel CCT ve vat, size özel ambalaj. Ürünün bizim değil kendi adını taşıması gereken distribütörler ve tabela firmaları için."
+      "tr": "Markanıza özel serigrafi, özel CCT ve vat, size özel ambalaj. Ürünün bizim değil kendi adını taşıması gereken distribütörler ve tabela firmaları için.",
+      "ms": "Cetakan label sendiri, CCT dan watt tersuai, pembungkusan mengikut permintaan. Untuk pengedar dan syarikat papan tanda yang mahu produk membawa nama mereka, bukan nama kami."
     },
     "overview": {
       "en": "OEM work starts with the drawing, not the catalogue: a housing, a chip, an angle and a label. Tooling is quoted separately from production, so the cost of a custom part is visible instead of buried in the unit price. Packaging, manuals and barcodes are produced to your artwork, and a pre-production sample is approved before the run starts. Your brand appears on the part; ours does not.",
@@ -1947,7 +2040,8 @@
       "th": "งาน OEM เริ่มจากแบบ ไม่ใช่แคตตาล็อก: ตัวเรือน ชิป มุมแสง และฉลาก ค่าเครื่องมือคิดแยกจากค่าผลิต ต้นทุนชิ้นส่วนพิเศษจึงมองเห็นได้ ไม่ถูกฝังในราคาต่อหน่วย บรรจุภัณฑ์ คู่มือ และบาร์โค้ดผลิตตาม artwork ของคุณ และตัวอย่างก่อนผลิตต้องได้รับการอนุมัติก่อนเริ่มเดินไลน์ แบรนด์ของคุณอยู่บนชิ้นงาน ของเราไม่อยู่",
       "zh-TW": "OEM 從圖紙開始，不從目錄開始：殼體、燈珠、角度、標籤。模具費與量產分開報，客製件的成本是看得見的，而不是埋進單價。包裝、說明書與條碼按你的檔案做，量產前先確認產前樣。產品上出現你的品牌，不出現我們的。",
       "hi": "OEM काम कैटलॉग से नहीं, ड्रॉइंग से शुरू होता है: हाउसिंग, चिप, एंगल और लेबल। टूलिंग प्रोडक्शन से अलग कोट होती है, इसलिए कस्टम पार्ट की लागत यूनिट प्राइस में छिपने के बजाय दिखती है। पैकेजिंग, मैनुअल और बारकोड आपकी आर्टवर्क पर बनते हैं, और रन शुरू होने से पहले प्री-प्रोडक्शन सैंपल अप्रूव होता है। पार्ट पर आपका ब्रांड आता है, हमारा नहीं।",
-      "tr": "OEM işi katalogla değil çizimle başlar: bir gövde, bir çip, bir açı ve bir etiket. Kalıp bedeli üretimden ayrı teklif edilir; özel parçanın maliyeti birim fiyatın içine gömülmek yerine görünür olur. Ambalaj, kılavuz ve barkodlar sizin artwork'ünüze göre üretilir; seri başlamadan önce üretim öncesi numune yazılı olarak onaylanır. Parçada sizin markanız görünür, bizimki görünmez."
+      "tr": "OEM işi katalogla değil çizimle başlar: bir gövde, bir çip, bir açı ve bir etiket. Kalıp bedeli üretimden ayrı teklif edilir; özel parçanın maliyeti birim fiyatın içine gömülmek yerine görünür olur. Ambalaj, kılavuz ve barkodlar sizin artwork'ünüze göre üretilir; seri başlamadan önce üretim öncesi numune yazılı olarak onaylanır. Parçada sizin markanız görünür, bizimki görünmez.",
+      "ms": "Kerja OEM bermula dengan lukisan, bukan katalog: selongsong, cip, sudut dan label. Perkakasan disebut harga berasingan daripada pengeluaran, jadi kos bahagian tersuai kelihatan dan tidak tertimbus dalam harga seunit. Pembungkusan, manual dan kod bar dihasilkan mengikut seni anda, dan sampel pra-pengeluaran diluluskan sebelum kelompok bermula. Jenama anda muncul pada bahagian itu; jenama kami tidak."
     },
     "highlights": [
       {
@@ -1968,7 +2062,8 @@
           "th": "ชื่อคุณบนชิ้นงาน",
           "zh-TW": "你的名字在件上",
           "hi": "पार्ट पर आपका नाम",
-          "tr": "Parçada sizin adınız"
+          "tr": "Parçada sizin adınız",
+          "ms": "Nama anda pada bahagian itu"
         },
         "text": {
           "en": "Silkscreen, label and packaging carry your brand. Ours does not appear anywhere on the product.",
@@ -1987,7 +2082,8 @@
           "th": "สกรีน ฉลาก และบรรจุภัณฑ์เป็นแบรนด์คุณ ของเราไม่ปรากฏที่ใดบนสินค้า",
           "zh-TW": "絲印、標籤與包裝都帶你的品牌。產品上任何位置都不出現我們的。",
           "hi": "सिल्कस्क्रीन, लेबल और पैकेजिंग आपका ब्रांड उठाते हैं। हमारा नाम प्रोडक्ट पर कहीं नहीं आता।",
-          "tr": "Serigrafi, etiket ve ambalaj sizin markanızı taşır. Bizimki ürünün hiçbir yerinde görünmez."
+          "tr": "Serigrafi, etiket ve ambalaj sizin markanızı taşır. Bizimki ürünün hiçbir yerinde görünmez.",
+          "ms": "Cetakan, label dan pembungkusan membawa jenama anda. Jenama kami tidak muncul di mana-mana pada produk."
         }
       },
       {
@@ -2008,7 +2104,8 @@
           "th": "CCT และวัตต์ตามสั่ง",
           "zh-TW": "客製色溫與功率",
           "hi": "कस्टम CCT और वाट",
-          "tr": "Özel CCT ve vat"
+          "tr": "Özel CCT ve vat",
+          "ms": "CCT dan watt tersuai"
         },
         "text": {
           "en": "A specific Kelvin or a specific wattage, built to the drawing rather than to the nearest catalogue item.",
@@ -2027,7 +2124,8 @@
           "th": "เคลวินที่ระบุหรือวัตต์ที่ระบุ สร้างตามแบบ ไม่ใช่เลือกจากรายการที่ใกล้ที่สุด",
           "zh-TW": "指定的開爾文或指定的功率，按圖紙做，而不是湊到最近的一個目錄型號。",
           "hi": "कोई खास केल्विन या खास वाट — ड्रॉइंग के हिसाब से, कैटलॉग के सबसे नज़दीकी आइटम के हिसाब से नहीं।",
-          "tr": "Belirli bir Kelvin ya da belirli bir vat; katalogdaki en yakın kaleme değil çizime göre üretilir."
+          "tr": "Belirli bir Kelvin ya da belirli bir vat; katalogdaki en yakın kaleme değil çizime göre üretilir.",
+          "ms": "Kelvin tertentu atau watt tertentu, dibina mengikut lukisan dan bukan mengikut item katalog yang paling hampir."
         }
       },
       {
@@ -2048,7 +2146,8 @@
           "th": "ค่าเครื่องมือชัดเจน",
           "zh-TW": "模具費透明",
           "hi": "टूलिंग की खुली कीमत",
-          "tr": "Açık kalıp bedeli"
+          "tr": "Açık kalıp bedeli",
+          "ms": "Perkakasan disebut secara terbuka"
         },
         "text": {
           "en": "Mould cost is its own line, so the unit price stays comparable with the standard part.",
@@ -2067,7 +2166,8 @@
           "th": "ค่าแม่พิมพ์เป็นรายการของตัวเอง ราคาต่อหน่วยจึงเทียบกับชิ้นมาตรฐานได้",
           "zh-TW": "模具是獨立一行，單價與標準件仍然可比。",
           "hi": "मोल्ड की लागत अपनी अलग लाइन में, इसलिए यूनिट प्राइस मानक पार्ट से तुलनीय रहता है।",
-          "tr": "Kalıp maliyeti ayrı bir satırdır; birim fiyat standart parçayla karşılaştırılabilir kalır."
+          "tr": "Kalıp maliyeti ayrı bir satırdır; birim fiyat standart parçayla karşılaştırılabilir kalır.",
+          "ms": "Kos acuan ialah baris tersendiri, jadi harga seunit kekal setanding dengan bahagian piawai."
         }
       },
       {
@@ -2088,7 +2188,8 @@
           "th": "ตัวอย่างก่อนผลิต",
           "zh-TW": "量產前先試樣",
           "hi": "रन से पहले सैंपल",
-          "tr": "Seriden önce numune"
+          "tr": "Seriden önce numune",
+          "ms": "Sampel sebelum kelompok"
         },
         "text": {
           "en": "A pre-production sample is approved in writing before mass production starts.",
@@ -2107,7 +2208,8 @@
           "th": "ตัวอย่างก่อนผลิตได้รับการอนุมัติเป็นลายลักษณ์อักษรก่อนเริ่มผลิตจำนวนมาก",
           "zh-TW": "產前樣書面確認後才開量產。",
           "hi": "मास प्रोडक्शन शुरू होने से पहले प्री-प्रोडक्शन सैंपल लिखित में अप्रूव होता है।",
-          "tr": "Seri üretim başlamadan önce üretim öncesi numune yazılı olarak onaylanır."
+          "tr": "Seri üretim başlamadan önce üretim öncesi numune yazılı olarak onaylanır.",
+          "ms": "Sampel pra-pengeluaran diluluskan secara bertulis sebelum pengeluaran besar-besaran bermula."
         }
       }
     ],
@@ -2136,7 +2238,8 @@
           "th": "สั่งแบรนด์ตัวเองขั้นต่ำเท่าไร",
           "zh-TW": "私標的最小量是多少？",
           "hi": "प्राइवेट लेबल की न्यूनतम मात्रा?",
-          "tr": "Özel marka için minimum nedir?"
+          "tr": "Özel marka için minimum nedir?",
+          "ms": "Apakah minimum untuk label sendiri?"
         },
         "a": {
           "en": "Silkscreen on a standard module starts at the standard MOQ. A new housing or a new lens is a tooling project with its own minimum.",
@@ -2155,7 +2258,8 @@
           "th": "สกรีนบนโมดูลมาตรฐานเริ่มที่ MOQ ปกติ ส่วนตัวเรือนใหม่หรือเลนส์ใหม่เป็นงานเครื่องมือที่มีขั้นต่ำของตัวเอง",
           "zh-TW": "標準模組上的絲印按標準起訂量走。新殼體或新透鏡屬於開模專案，有自己的起訂量。",
           "hi": "मानक मॉड्यूल पर सिल्कस्क्रीन मानक MOQ से शुरू होती है। नई हाउसिंग या नया लेंस टूलिंग प्रोजेक्ट है, उसका अपना न्यूनतम है।",
-          "tr": "Standart modülde serigrafi standart MOQ'dan başlar. Yeni gövde veya yeni lens, kendi minimumu olan bir kalıp projesidir."
+          "tr": "Standart modülde serigrafi standart MOQ'dan başlar. Yeni gövde veya yeni lens, kendi minimumu olan bir kalıp projesidir.",
+          "ms": "Cetakan pada modul piawai bermula pada MOQ piawai. Selongsong atau kanta baharu ialah projek perkakasan dengan minimum tersendiri."
         }
       },
       {
@@ -2176,7 +2280,8 @@
           "th": "เซ็น NDA ไหม",
           "zh-TW": "會籤保密協議嗎？",
           "hi": "क्या आप NDA साइन करते हैं?",
-          "tr": "NDA imzalıyor musunuz?"
+          "tr": "NDA imzalıyor musunuz?",
+          "ms": "Adakah anda menandatangani NDA?"
         },
         "a": {
           "en": "Yes, before any drawings are exchanged. Your artwork and drawings are not shown to other customers.",
@@ -2195,7 +2300,8 @@
           "th": "เซ็นก่อนแลกแบบกัน artwork และแบบของคุณจะไม่ถูกแสดงให้ลูกค้ารายอื่น",
           "zh-TW": "會，在任何圖紙交換之前。你的檔案與圖紙不會給其他客戶看。",
           "hi": "हाँ, कोई भी ड्रॉइंग साझा होने से पहले। आपकी आर्टवर्क और ड्रॉइंग दूसरे ग्राहकों को नहीं दिखाई जातीं।",
-          "tr": "Evet, herhangi bir çizim paylaşılmadan önce. Artwork'ünüz ve çizimleriniz başka müşterilere gösterilmez."
+          "tr": "Evet, herhangi bir çizim paylaşılmadan önce. Artwork'ünüz ve çizimleriniz başka müşterilere gösterilmez.",
+          "ms": "Ya, sebelum apa-apa lukisan ditukar. Seni dan lukisan anda tidak ditunjukkan kepada pelanggan lain."
         }
       },
       {
@@ -2216,7 +2322,8 @@
           "th": "แม่พิมพ์เป็นของใคร",
           "zh-TW": "模具歸誰？",
           "hi": "मोल्ड का मालिक कौन होता है?",
-          "tr": "Kalıbın sahibi kim?"
+          "tr": "Kalıbın sahibi kim?",
+          "ms": "Siapa pemilik acuan?"
         },
         "a": {
           "en": "Agreed at quotation. Tooling can be customer-owned, in which case it is never used for another buyer.",
@@ -2235,7 +2342,8 @@
           "th": "ตกลงกันตอนเสนอราคา ค่าเครื่องมือเป็นของลูกค้าได้ และในกรณีนั้นจะไม่ถูกใช้กับผู้ซื้อรายอื่น",
           "zh-TW": "報價時約定。可以歸客戶所有，那樣我們不會用它給別的買家生產。",
           "hi": "कोटेशन के समय तय होता है। टूलिंग ग्राहक की हो सकती है, उस सूरत में इसे किसी दूसरे खरीदार के लिए इस्तेमाल नहीं किया जाता।",
-          "tr": "Teklifte kararlaştırılır. Kalıp müşteriye ait olabilir; bu durumda başka bir alıcı için asla kullanılmaz."
+          "tr": "Teklifte kararlaştırılır. Kalıp müşteriye ait olabilir; bu durumda başka bir alıcı için asla kullanılmaz.",
+          "ms": "Dipersetujui semasa sebut harga. Perkakasan boleh dimiliki pelanggan, dan dalam kes itu ia tidak pernah digunakan untuk pembeli lain."
         }
       }
     ]

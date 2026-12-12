@@ -640,3 +640,46 @@ const HI_RFQ: Record<string, string> = {
   'err.generic': 'नेटवर्क गड़बड़ी। ईमेल या WhatsApp इस्तेमाल करें।',
 };
 rfqUi.hi = { ...(rfqUi.hi ?? {}), ...HI_RFQ };
+
+/* Malay RFQ form. "Pertanyaan" is how a Malaysian buyer writes an inquiry; the
+   errors are phrased as instructions, not as system states. */
+const MS_RFQ: Dict = {
+  'rfq.title': 'Beritahu kami apa yang anda bina',
+  'rfq.name': 'Nama',
+  'rfq.company': 'Syarikat',
+  'rfq.email': 'E-mel',
+  'rfq.whatsapp': 'WhatsApp',
+  'rfq.country': 'Pasaran / negara',
+  'rfq.product': 'Barisan produk',
+  'rfq.quantity': 'Kuantiti (keping)',
+  'rfq.message': 'Aplikasi, saiz, tarikh akhir',
+  'rfq.ph.name': 'Nama anda',
+  'rfq.ph.company': 'Syarikat papan tanda, pengedar…',
+  'rfq.ph.email': 'anda@syarikat.com',
+  'rfq.ph.whatsapp': '+60 …',
+  'rfq.ph.country': 'Malaysia',
+  'rfq.ph.quantity': '2000',
+  'rfq.ph.message': 'Huruf timbul 800 mm, dalam 60 mm, 24 V, perlu 3000 K…',
+  'rfq.select.none': 'Belum pasti — cadangkan',
+  'rfq.submit': 'Hantar pertanyaan',
+  'rfq.sending': 'Menghantar…',
+  'rfq.note': 'Satu balasan dalam satu hari bekerja. Tiada surat berita, maklumat anda tidak dijual.',
+  'rfq.or': 'Lebih suka tulis terus?',
+  'rfq.required': 'wajib',
+  'rfq.ok.title': 'Pertanyaan diterima',
+  'rfq.ok.body': 'Leon membalas dalam satu hari bekerja, biasanya dengan dua atau tiga model dan anggaran kos sampai.',
+  'rfq.ok.again': 'Hantar pertanyaan lain',
+  'rfq.err.title': 'Tidak dapat dihantar',
+  'rfq.err.body': 'Tiada yang hilang — guna e-mel atau WhatsApp di bawah dan kami sambung serta-merta.',
+  'err.name_required': 'Sila masukkan nama anda.',
+  'err.name_too_long': 'Nama itu terlalu panjang.',
+  'err.email_invalid': 'E-mel itu nampak tidak lengkap.',
+  'err.contact_required': 'Masukkan e-mel atau nombor WhatsApp.',
+  'err.phone_invalid': 'Hanya angka, ruang, + ( ) - dibenarkan.',
+  'err.quantity_invalid': 'Angka sahaja, contohnya 2000.',
+  'err.company_too_long': 'Nama syarikat itu terlalu panjang.',
+  'err.rate_limited': 'Terlalu banyak percubaan. Sila guna e-mel atau WhatsApp.',
+  'err.captcha_failed': 'Pengesahan gagal. Sila guna e-mel atau WhatsApp.',
+  'err.generic': 'Ralat rangkaian. Sila guna e-mel atau WhatsApp.',
+};
+rfqUi.ms = { ...(rfqUi.ms ?? {}), ...MS_RFQ };

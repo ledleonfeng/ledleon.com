@@ -84,3 +84,11 @@ export const homeMeta: Record<Lang, { title: string; description: string }> = {
   },
 };
 withTW(homeMeta);
+
+/* Malay home metadata. Kept under the 158-character description limit so the
+   sentence is not cut mid-clause by metaDescription(). */
+homeMeta.ms = {
+  title: 'LEDLEON — Modul LED Suntikan & Pengilang Lampu Papan Tanda',
+  description:
+    'Modul LED suntikan untuk huruf timbul dan kotak cahaya. IP65–IP68, 180 lm/W, L70 > 50,000 jam. Sembilan bangunan kilang, 100+ barisan, UL / CE / RoHS.',
+};

@@ -7,6 +7,7 @@
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
     "qa": "python tools/qa.py",
+    "i18n": "python tools/i18n-status.py",
     "check": "npm run build && npm run qa",
     "preview": "astro preview"
   },
