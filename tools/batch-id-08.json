@@ -1,0 +1,128 @@
+{
+  "warranty-what-covers": {
+    "title": "Garansi adalah durasi plus daftar",
+    "standfirst": "Lima tahun tidak berarti apa pun sampai Anda membaca apa yang ada di dalamnya: jam, suhu, part mana, siapa yang membayar ongkos kirim, dan apa yang diam-diam membatalkannya.",
+    "sections": [
+      {
+        "h": "Angka itu bagian terpendek dari kalimatnya",
+        "p": "Garansi adalah durasi plus syarat, dan syaratnya yang melakukan pekerjaan sebenarnya: suhu operasi maksimum, batas jam maksimum, apakah drivernya di dalam atau di luar, dan apakah klaimnya berupa penggantian, kredit, atau pro-rata. Dua pemasok bisa sama-sama mengatakan lima tahun sementara yang satu mencakup lima puluh ribu jam pada enam puluh derajat dan yang lain mencakup dua puluh lima ribu pada empat puluh. Masukkan durasi, batas jam, dan suhunya ke penawaran sebagai tiga baris terpisah, karena begitulah nanti ia diperdebatkan."
+      },
+      {
+        "h": "Apa yang biasanya ada di dalam",
+        "p": "Umumnya: jendela mati-saat-datang yang dihitung dalam hari, kegagalan modul pada pemakaian normal, kegagalan driver dalam periode yang sama, dan pemeliharaan lumen bila angka L dicantumkan. Baca apakah gantinya berupa part pengganti atau kredit — keduanya sangat berbeda ketika papannya sudah terpasang di dinding. Dan baca tanggal mulainya: biasanya mulai saat pengiriman, bukan saat pemasangan, jadi proyek yang lambat bisa kehilangan berbulan-bulan sebelum papannya bahkan menyala."
+      },
+      {
+        "h": "Apa yang biasanya ada di luar",
+        "p": "Air yang masuk melalui gland menghadap ke atas, tegangan lebih dan petir, polaritas terbalik, kabel yang dipotong atau disambung, driver yang tidak cocok dengan bebannya, kerusakan mekanis saat penanganan, serta tenaga kerja dan ongkos kirim penggantiannya. Tidak satu pun dari itu tipu muslihat tersembunyi — itu batas normal garansi part. Yang layak diperdebatkan sebelum Anda memesan adalah kabelnya: bila garansi mati begitu Anda memotong kabel, mintalah versi berkonketor, karena di lokasi selalu ada yang akan memotongnya."
+      },
+      {
+        "h": "Cara mengklaim tanpa berkelahi",
+        "p": "Empat hal membuat klaim cepat: kode batch atau lot dari label, foto kegagalan dan foto label pada unit yang sama, pembacaan meter di ujung jauh (tegangan dan arus), dan foto pemasangan sebagaimana terpasang. Simpan satu unit yang gagal dan jangan membuang lot-nya — pemasok tidak bisa menganalisis yang sudah dibuang. Empat hal yang sama juga melindungi Anda ketika penyebab sebenarnya adalah pemasangannya, karena itu menunjukkan lebih awal alih-alih setelah perdebatan."
+      }
+    ],
+    "ratings": [
+      { "text": "batas yang biasanya menentukan klaim, bukan tahunnya" },
+      { "text": "jendela pendek untuk mati-saat-datang, dihitung dalam hari" },
+      { "text": "kredit part alih-alih penggantian setelah tahun pertama" },
+      { "text": "memotong kabel adalah tempat sebagian besar garansi sebenarnya berakhir" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah lima tahun sama dengan lima puluh ribu jam?",
+        "a": "Hanya bila papannya menyala dua puluh empat jam sehari. Pada dua belas jam semalam, lima tahun sekitar dua puluh dua ribu jam, jadi batas dua puluh lima ribu jam lebih ketat daripada yang disarankan kalender. Lakukan perkaliannya sebelum membandingkan dua penawaran."
+      },
+      {
+        "q": "Siapa yang membayar ongkos kirim penggantian?",
+        "a": "Biasanya pembeli membayar untuk mengembalikan dan pemasok membayar untuk mengirim, atau tidak ada yang membayar dan partnya menunggu pesanan berikutnya. Tanyakan yang mana secara tertulis; pada pesanan kecil ongkos kirim bisa lebih mahal daripada modulnya, dan itulah nilai garansi yang sebenarnya."
+      },
+      {
+        "q": "Apakah memotong kabel membatalkan garansi?",
+        "a": "Pada sebagian besar modul cetakan dan potting, ya: sambungan tersegel adalah batas garansinya, karena ujung yang dipotong adalah tempat air masuk. Bila proyeknya butuh panjang potongan, pesan versi berkonketor atau minta pengecualian tertulis sebelum produksi, bukan setelah kegagalan pertama."
+      }
+    ]
+  },
+  "gasket-and-gland": {
+    "title": "Seal bekerja dengan kompresi, bukan dengan sealant",
+    "standfirst": "Bahan gasket, alur, urutan sekrup, dan masuknya kabel menentukan apakah rumah tetap kering lima tahun. Silikon di sekeliling tutup tidak menentukan apa pun.",
+    "sections": [
+      {
+        "h": "Sambungan adalah pegas, bukan penambal celah",
+        "p": "Gasket hanya menyegel selama ia termampatkan — kira-kira seperempat ketebalannya adalah aturan umum — dan ia terus menyegel hanya selama bisa mendorong balik. Itu sebabnya kedalaman alur, kekerasan shore, dan torsi sekrup lebih penting daripada mereknya. Kencangkan dengan pola silang dalam dua tahap, jaga gasket kering dan bersih saat perakitan, dan jangan pernah menariknya masuk alur: gasket yang tertarik lebih tipis di sudut, dan sudut adalah tempat air masuk lebih dulu."
+      },
+      {
+        "h": "Pilih karetnya untuk tahun ketiga, bukan tahun pertama",
+        "p": "Silikon mempertahankan kelenturannya dari dingin ekstrem sampai rumah panas dan merupakan default aman pada papan yang menghadap matahari. EPDM tahan UV, ozon, dan air dengan baik serta lebih murah, tetapi ia mengembang dengan oli dan sebagian bahan pembersih. Neoprena berada di antaranya dan menjadi pilihan di tempat ada gemuk dan pelarut. Apa pun bahannya, angka yang menentukan tahun ketiga adalah compression set: berapa ketebalan yang gagal dipulihkan karet setelah satu musim panas termampatkan. Mintalah angka itu, dan utamakan gasket berbentuk loop tertutup, dicetak sampai sudutnya, daripada empat strip lurus yang dilem di ujungnya."
+      },
+      {
+        "h": "Air masuk di masuknya kabel, bukan di tutupnya",
+        "p": "Sebagian besar papan basah yang ditanyakan kepada kami punya tutup kering dan gland basah. Insert penyegel gland dirating untuk rentang diameter kabel: kabel di bawah rentang itu tidak bisa dicekam, dan berapa pun dikencangkan tidak akan memperbaikinya. Pastikan diameter luarnya benar, kencangkan mur ke torsi pembuatnya, sisakan drip loop di bawah lubang masuk, hadapkan lubang masuk ke bawah, dan tutup lubang yang tak terpakai dengan plug bersertifikat — silikon di lubang kosong bukan seal, itu corong dengan penundaan."
+      },
+      {
+        "h": "Segel, lalu biarkan bernapas",
+        "p": "Kotak yang tersegel penuh tetap bernapas melalui materialnya sendiri, dan setiap pemanasan mendorong udara keluar sementara setiap pendinginan menarik udara lembap masuk melewati titik terlemahnya. Vent membran menyamakan tekanan itu perlahan, menahan air cair di luar, dan memotong kondensasi tajam. Pasang di tempat siraman tidak bisa mencapainya, di tempat teduh bila mungkin, membran menghadap ke bawah, dan jangan di sebelah lubang saluran — vent di samping genangan adalah sumbu. Ini satu-satunya part yang mengubah papan tersegel menjadi papan kering."
+      }
+    ],
+    "ratings": [
+      { "text": "tetap lentur dari dingin ekstrem sampai rumah panas, lebih mahal" },
+      { "text": "baik terhadap UV, ozon, dan air; mengembang dengan oli" },
+      { "text": "pola silang, dua tahap, sesuai angka pembuatnya" },
+      { "text": "part yang menghentikan kondensasi dari dalam" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya cukup mengoles silikon di sekeliling tutup?",
+        "a": "Itu menyembunyikan masalahnya satu musim. Sealant merekat ke permukaan, bukan ke kompresi, jadi sambungannya berhenti bergerak bersama rumahnya dan retak di sudut saat kotak memanas dan mendingin. Ia juga membuat servis berikutnya menjadi pekerjaan mengerik. Gasket dan torsi yang benar lebih murah selama lima tahun."
+      },
+      {
+        "q": "Apakah gland lebih besar menyegel lebih baik?",
+        "a": "Tidak. Gland harus cocok dengan diameter luar kabel dalam rentang yang dinyatakannya. Kebesaran, insert tidak bisa mencekam dan air lewat menyusuri selubung; kekecilan, kabel tidak akan masuk dan seseorang akan memaksanya. Keduanya berakhir di kotak basah yang sama."
+      },
+      {
+        "q": "Mengapa lensanya melengkung keluar saat musim panas?",
+        "a": "Udara di dalam memuai karena panas dan kotak tersegel tidak punya tempat membuangnya, jadi mukanya yang menanggung. Vent menyelesaikannya di sumbernya dan juga menghentikan efek sebaliknya pada malam hari, ketika kotak yang mendingin menarik udara lembap masuk melalui sambungan terlemah."
+      }
+    ]
+  },
+  "cct-bin-reality": {
+    "title": "3000 K adalah label, bukan titik",
+    "standfirst": "Setiap rol berlabel 3000 K berada di suatu tempat di dalam kotak toleransi. Pada muka putih dua meter, kotak itu cukup lebar untuk terlihat — kecuali bin-nya ditulis.",
+    "sections": [
+      {
+        "h": "Suhu warna adalah garis yang punya lebar",
+        "p": "Suhu warna didefinisikan pada sebuah kurva, dan LED nyata berada di dekatnya, bukan tepat di atasnya. Sebaran manufaktur pada fosfor menggeser setiap rol sedikit, dan toleransi lembar data itulah yang mengakuinya. Dua rol bisa sama-sama benar pada 3000 K dan tetap berbeda cukup jauh sehingga pelanggan melihat sambungannya pada muka putih besar. Label menggambarkan targetnya; ia tidak menggambarkan jaraknya dari target."
+      },
+      {
+        "h": "Bin, elips, langkah — satu-satunya kata yang membantu",
+        "p": "Di sekitar titik target industri menggambar elips kecil, dan bin adalah kotak yang digambar di dalam salah satunya. Bin tiga langkah lebih ketat daripada lima langkah; angkanya adalah ukuran elips yang diizinkan, jadi lebih kecil lebih baik dan lebih sulit dibeli. Dua rol dari bin yang sama, batch produksi yang sama, dan bin tegangan yang sama akan cocok pada satu muka; dua rol yang hanya berbagi label 3000 K mungkin tidak. Mintalah kode bin tercetak di label rol, bukan dijanjikan dalam surel."
+      },
+      {
+        "h": "Di mana ketidakcocokan muncul lebih dulu",
+        "p": "Pada muka putih menerus terbesar yang Anda punya, di sambungan antara dua rol, dan pada sore hari saat cahaya sekitar berhenti membantu. Ia juga muncul saat dua modul dari batch berbeda duduk berdampingan dan yang satu digerakkan sedikit lebih keras dari yang lain, karena arus menggeser warna sekaligus keluaran. Periksa muka pada malam hari dengan papan menyala dan tanpa cahaya lain, dan periksa unit yang berdampingan pada saat yang sama — satu modul di meja hampir tidak memberi tahu apa pun."
+      },
+      {
+        "h": "Cara mengunci dalam pesanan",
+        "p": "Empat baris di pesanan pembelian: suhu warna, bin (tiga langkah bila mukanya besar), bin fluks, dan bin tegangan, plus satu kalimat bahwa seluruh muka berasal dari satu batch produksi. Simpan sampel emas dari warna yang disetujui dan fotolah berdampingan dengan label rol. Ketika pesanan kedua datang lebih hangat daripada yang pertama, keempat baris itu adalah beda antara klaim dan obrolan."
+      }
+    ],
+    "ratings": [
+      { "text": "target pada kurva; tidak mengatakan apa pun soal jaraknya" },
+      { "text": "kotak yang digambar di dalam elips — satu-satunya yang bisa dibeli" },
+      { "text": "tiga lebih ketat daripada lima; lebih kecil lebih baik dan lebih mahal" },
+      { "text": "satu batch produksi untuk seluruh muka, ditulis ke dalam pesanan" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya mencampur 3000 K dan 4000 K dalam satu papan?",
+        "a": "Hanya dengan sengaja, sebagai desain: bodi hangat dengan garis aksen lebih dingin terbaca sebagai niat, sementara pembagian acak terbaca sebagai kesalahan. Bila memang disengaja, perlakukan sebagai dua spesifikasi terpisah dan dua batch terpisah, dan buat mock-up sebelum produksi."
+      },
+      {
+        "q": "Mengapa pesanan kedua tampak lebih hangat?",
+        "a": "Karena tidak ada yang memaku di pesanannya: batch fosfor berbeda, bin berbeda, atau bin tegangan berbeda dengan label 3000 K yang sama. Itu bukan cacat, itu pembelian yang tidak ditentukan. Perbaiki dengan menentukan bin dan batch, dan dengan menyimpan sampel emas yang bisa dilihat kedua pihak."
+      },
+      {
+        "q": "Apakah driver mengubah warnanya?",
+        "a": "Ya, sedikit. Menggerakkan modul di atas arus ratingnya menggeser warna dan memperpendek umur; peredupan PWM dalam juga bisa menggesernya sedikit. Itulah sebabnya modul berdampingan pada satu muka sebaiknya berada pada setelan driver yang sama sekaligus bin yang sama."
+      }
+    ]
+  }
+}

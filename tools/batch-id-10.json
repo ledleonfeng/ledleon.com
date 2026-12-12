@@ -1,0 +1,128 @@
+{
+  "sign-retrofit": {
+    "title": "Retrofit dimulai dengan meteran, bukan katalog",
+    "standfirst": "Sebelum mengutip modul baru untuk kotak lama, empat pengukuran menentukan segalanya: kedalaman yang bisa dipakai, keadaan muka, di mana driver bisa duduk, dan bagaimana cahaya lama sebenarnya disebar. Lewati itu dan cahaya barunya entah lebih redup dari yang lama atau terlihat bertitik.",
+    "sections": [
+      {
+        "h": "Empat angka sebelum katalog",
+        "p": "Kedalaman yang bisa dipakai dari pelat belakang ke muka; bahan dan umur muka; jalur dan penampang kabel yang ada; dan posisi titik suplai lama. Kedalaman menetapkan seberapa jauh modul bisa duduk dari diffuser dan karena itu pitch-nya. Umur muka penting karena akrilik yang menguning atau berembun menghabiskan cahaya ekstra yang Anda bayar. Kabel menentukan apakah 24 V masih tiba di ujung jauh. Titik suplai menentukan apakah driver muat di dalam kotak sama sekali, atau butuh selubung bersebelahan dengan gland."
+      },
+      {
+        "h": "Watt lama bukan targetnya",
+        "p": "Kotak yang dibangun di sekitar tabung fluoresen diukur dengan watt per meter persegi, bukan dengan cahaya di muka. Watt itu tidak bisa diterjemahkan: muka yang sama pada kecerahan yang sama sering butuh kurang dari separuh daya listrik dalam LED, itulah sebabnya “pertahankan watt yang sama” menghasilkan kotak yang jauh terlalu terang dan driver yang berjalan panas. Ukur muka lama bila masih bekerja, atau ambil “kira-kira seterang ini” dari pelanggan dan tulis pengalinya ke penawaran. Lalu tetapkan targetnya dalam lumen per meter persegi dan biarkan pitch mengikuti, bukan sebaliknya."
+      },
+      {
+        "h": "Kedalaman menetapkan pitch, jarak menetapkan titik",
+        "p": "Modul lebih dekat ke diffuser butuh pitch lebih rapat agar tampak rata; modul lebih jauh bisa direnggangkan, tetapi hanya bila diffuser punya pemisahan cukup untuk membaurkannya. Di kotak dangkal pilihan jujurnya adalah tata letak side-lit, pitch lebih rapat, atau menerima muka yang sedikit bertekstur. Di kotak dalam risikonya berpindah ke sisi lain: sebaran terlalu lebar, titik panas tepat di atas setiap modul, dan sudut gelap. Gambar satu potongan melintang berskala sebelum memesan; sebagian besar kesalahan retrofit terlihat di gambar itu."
+      },
+      {
+        "h": "Empat bagian yang semua orang lupakan",
+        "p": "Di mana driver duduk dan bagaimana ia didinginkan — kotak tersegel tidak punya aliran udara, jadi driver yang dirating untuk udara terbuka harus terderating atau dipindah ke luar. Bagaimana kabel baru masuk — lubang lama tidak punya gland dan tidak punya seal, dan hujan pertama menemukannya. Apakah pelat belakang cukup rata dan bebas karat untuk ditempeli atau disekrup; pelat yang melengkung berubah menjadi muka bergelombang. Dan bagaimana orang berikutnya menyervisnya: sisakan hatch atau panel yang bisa dilepas, kalau tidak kegagalan pertama berarti melepas seluruh muka."
+      }
+    ],
+    "ratings": [
+      { "text": "kedalaman yang bisa dipakai, pelat belakang ke muka — diukur, bukan ditaksir" },
+      { "text": "lumen per meter persegi, disepakati tertulis sebelum pitch" },
+      { "text": "mengikuti kedalaman dan jarak ke diffuser, tidak pernah watt lama" },
+      { "text": "posisi, aliran udara, dan derating diputuskan sebelum pesanan" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya memakai catu daya lama?",
+        "a": "Hanya bila itu driver tegangan konstan dengan keluaran benar dan margin cukup untuk beban baru, dan hanya bila umurnya bukan umur kotaknya. Ballast fluoresen lama tidak bisa dipakai ulang sama sekali; driver LED lama biasanya juga tidak, karena beban baru dan rating lama jarang cocok. Perhitungkan driver baru sejak awal — itu bagian termurah dari pekerjaan ini dan penyebab panggilan-balik paling umum."
+      },
+      {
+        "q": "Mukanya sudah menguning — apakah harus diganti?",
+        "a": "Ukur terhadap lembar baru dengan ketebalan sama, atau bandingkan sudut yang dibersihkan dengan bagian tengahnya. Bila selisihnya terlihat di siang hari, modul baru akan bekerja melalui filter, dan pelanggan akan menilai retrofitnya dari mukanya, bukan dari modulnya. Mengganti muka sering kali yang membuat pekerjaan tampak baru; membiarkannya membuat pemasangan yang benar pun tampak lelah."
+      },
+      {
+        "q": "Pelanggan bilang “sama seperti sebelumnya” — bagaimana itu masuk ke penawaran?",
+        "a": "Sebagai angka, atau sebagai frasa dengan pengali yang dinyatakan. “Sama seperti yang ada, diukur pada nilai lux tercatat di muka pada hari survei” atau “satu setengah kali kecerahan yang ada” keduanya bisa dikerjakan. “Sama seperti sebelumnya” sendirian tidak: itu tidak bisa diperiksa saat serah terima dan akan dinegosiasikan ulang saat serah terima."
+      }
+    ]
+  },
+  "module-cleaning": {
+    "title": "Membersihkan muka yang menyala tanpa membawa serta panelnya",
+    "standfirst": "Sebagian besar kerusakan panel dilakukan kainnya, bukan kotornya. Akrilik dan polikarbonat lunak, menahan muatan statis, dan pelarut di pembersih kaca biasa menyerangnya cukup perlahan sehingga retaknya muncul berpekan-pekan kemudian, saat lampunya menyala dan pelanggan sedang melihat.",
+    "sections": [
+      {
+        "h": "Debu bermuatan, dan kain kering hanya memindahkannya",
+        "p": "Muka plastik menumpuk muatan statis pada cuaca kering dan menahan debu seperti layar. Mengelapnya kering menyeret pasir di atas permukaan yang jauh lebih lunak daripada kaca, jadi sapuan pertama adalah tempat sebagian besar goresan halus dibuat. Tiup atau sikat dulu — sikat lembut atau blower mengangkat yang lepas. Lalu kain mikrofiber yang diperas hampir kering, dari atas ke bawah. Mikrofiber kering kedua mengambil lapisan airnya. Dua kain dan satu ember mengalahkan satu kain dan satu botol semprot, selalu."
+      },
+      {
+        "h": "Apa yang sebenarnya menyerang panel",
+        "p": "Alkohol, aseton, amonia, dan deterjen di pembersih kaca biasa adalah tersangka umumnya. Pada akrilik mereka melepaskan tegangan cetakan dan menghasilkan crazing — jaring retak halus yang hampir tak terlihat di bawah cahaya ruang dan sangat terlihat begitu modul di belakangnya menyala. Polikarbonat lebih diserang basa dan oleh pengelapan berulang yang mengikis kulit pengeras UV-nya, setelah itu ia menguning lebih cepat dari seharusnya. Air bertekanan tinggi adalah masalah terpisah: ia tidak membersihkan seal, ia mengujinya, dan biasanya ia menang di gland dan di sambungan."
+      },
+      {
+        "h": "Rutinitas yang muat di lembar pemeliharaan",
+        "p": "Matikan, biarkan modul mendingin, bekerja di tempat teduh bila mungkin. Sikat atau tiup dari atas ke bawah. Cuci dengan sabun netral dan air, satu bagian panel setiap kali, dan bilas sebelum sabunnya mengering. Ambil airnya dengan mikrofiber bersih, bukan dengan squeegee dan bukan dengan scraper. Jangan pernah steam, jangan pernah spons gosok, jangan pernah kain yang pernah jatuh ke lantai. Bila bagian dalam kotak harus dibersihkan, pakai sikat dan vakum alih-alih kain basah, dan lakukan pada musim kering agar kelembapannya punya tempat pergi."
+      },
+      {
+        "h": "Di mana pembersihan berubah menjadi klaim",
+        "p": "Goresan, crazing, bercak keruh tempat seseorang menggosok terlalu keras, air di dalam setelah dicuci: masing-masing berakhir di percakapan yang sama, dan hasilnya bergantung pada apa yang ditulis sebelum ada yang mengambil kain. Masukkan metode, produk, interval, dan siapa penanggung jawabnya ke lembar pemeliharaan, dan mintalah ditandatangani bersama serah terima. Lokasi pesisir, gerai makanan, dan muka dekat proyek konstruksi butuh interval lebih pendek daripada jalan perkantoran. Log pembersihan satu baris — tanggal, siapa, apa yang dipakai — tidak berbiaya dan menyelesaikan sebagian besar perdebatan ini pada menit pertama."
+      }
+    ],
+    "ratings": [
+      { "text": "debu bermuatan — tiup atau sikat sebelum kain menyentuhnya" },
+      { "text": "alkohol, aseton, amonia: crazing yang hanya tampak saat menyala" },
+      { "text": "dua mikrofiber, satu hampir kering — jangan scraper atau spons" },
+      { "text": "interval bergantung garam, gemuk, dan debu — ditulis, bukan diasumsikan" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya cukup pakai alkohol?",
+        "a": "Pada polikarbonat, sapuan cepat dengan sedikit alkohol biasanya ditoleransi. Pada akrilik itu perjudian: ia melepaskan tegangan dan crazing-nya bisa muncul berpekan kemudian, yang berarti kerusakannya mendarat setelah Anda meninggalkan lokasi. Untuk pembersihan sehari-hari, sabun netral dan air melakukan tugasnya tanpa risiko. Simpan pelarut untuk menghapus sisa perekat, pada area kecil, dan uji dulu di potongan sisa."
+      },
+      {
+        "q": "Bisakah dicuci dengan pressure washer?",
+        "a": "Dari jarak jauh, dengan kipas lebar dan tidak pernah diarahkan ke sambungan, gland, atau vent, biasanya ia bertahan. Diarahkan ke seal ia menjadi uji yang tidak pernah disertifikasi untuk seal itu, dan air menemukan gland lebih dulu karena di situlah toleransi antara kabel dan insert berada. Bila mukanya dekat jalan atau pesisir dan butuh pencucian sungguhan, anggarkan penggantian seal alih-alih menjanjikan itu tidak akan terjadi."
+      },
+      {
+        "q": "Seberapa sering harus dibersihkan?",
+        "a": "Nilailah dari apa yang mengendap di atasnya, bukan dari kalender. Muka di bawah pohon menampung getah dan serbuk; yang di atas cerobong dapur menampung gemuk yang berubah menjadi lapisan kusam; muka pesisir menampung garam yang menahan kelembapan. Di tempat-tempat itu bilasan bulanan mungkin tepat, dan di jalan darat yang bersih dua kali setahun cukup. Yang lebih penting daripada angkanya adalah intervalnya ditulis ke lembar pemeliharaan, agar pembersihan berhenti menjadi keputusan seseorang pada hari itu."
+      }
+    ]
+  },
+  "seasonal-thermal": {
+    "title": "Rancang untuk malam terdingin dan sore terpanas",
+    "standfirst": "Suhu menggerakkan dua hal di papan nama: resistansi tembaga dan tegangan maju modul. Keduanya bergerak dalam persentase satu digit, jadi tidak satu pun menjelaskan muka yang tampak separuh lebih redup di bulan Januari. Yang benar-benar gagal ada di dua ujungnya — driver yang tidak mau start pada minus sepuluh, dan kotak tersegel yang mencapai enam puluh di bawah matahari.",
+    "sections": [
+      {
+        "h": "Dua angka bergerak, keduanya sedikit",
+        "p": "Resistansi tembaga naik sekitar empat persepuluh persen per derajat, jadi jalur yang dihitung pada dua puluh derajat berada kira-kira sepuluh persen di bawah pada minus sepuluh dan lima belas persen di atas pada enam puluh. Tegangan maju modul turun saat sambungan menghangat, yang menarik ke arah sebaliknya: modul dingin menarik arus sedikit lebih kecil, yang panas sedikit lebih besar. Kedua efek mendarat di angka satu digit dan sebagian saling membatalkan, itulah sebabnya jatuh lima persen yang dirancang pada suhu ruang tidak menjadi bencana di musim dingin. Ukur muka di kedua ujung tahun sekali, dan Anda akan berhenti menyalahkan kabel untuk sesuatu yang sebenarnya diffuser kotor atau driver yang sudah menua."
+      },
+      {
+        "h": "Apa yang benar-benar gagal pada minus sepuluh",
+        "p": "Start dingin yang pertama. Kapasitor elektrolit kehilangan kapasitansi dan bertambah resistansi saat mendingin, dan driver yang dikutip untuk minus dua puluh bisa berkedip atau menolak start pada minus sepuluh setelah dua musim dingin. Mintalah suhu start, bukan rentang penyimpanan — keduanya baris berbeda di lembar data yang sama. Kedua, kondensasi: kotak tersegel bernapas melalui ventnya, dan air yang keluar pada tengah hari kembali pada pukul tiga pagi sebagai lapisan di sisi dalam diffuser dan di papan driver. Ketiga, materialnya: selubung kabel mengeras, insert gland tertarik keluar sumbu saat kabel ditekuk dalam keadaan dingin, dan akrilik lebih getas, jadi benturan saat pemasangan yang membuatnya retak, bukan anginnya."
+      },
+      {
+        "h": "Apa yang benar-benar gagal pada plus lima puluh",
+        "p": "Papan tersegel di bawah matahari berjalan jauh di atas suhu udara: modul menambah panas, kotaknya menahan, dan pelat belakangnya menghadap dinding. Itulah suhu yang benar-benar dilihat driver, dan itulah yang tidak ada di gambar mana pun. Driver yang dirating pada suhu sekitar empat puluh dan dipasang di tempat yang mencapai enam puluh sedang diminta melebihi labelnya, dan elektrolitnya yang membayar — kira-kira setiap sepuluh derajat memangkas separuh umur yang diasumsikan angka jamnya. Modulnya juga membayar: sambungan lebih panas berarti efisiensi lebih rendah dan penyusutan lumen lebih cepat, jadi muka yang benar saat serah terima lebih redup pada tahun ketiga tepat pada jam pelanggan melihatnya. Sore terpanas juga saat ujung jauh jalur paling lemah, karena resistansi tembaga berada di puncaknya justru ketika driver berada di titik terendahnya."
+      },
+      {
+        "h": "Periksa dua ujungnya, bukan rata-ratanya",
+        "p": "Jalankan hitungannya dua kali: sekali pada suhu start terendah yang bersedia Anda janjikan, sekali pada suhu kotak tertinggi yang bisa Anda pertahankan. Di sisi dingin, mintalah angka start secara tertulis dan, untuk apa pun di luar ruang, bersikeras pada vent agar airnya punya jalan keluar. Di sisi panas, ambil derating driver pada suhu kotak nyata alih-alih suhu sekitar di lembar data, dan jaga beban di separuh bawah dari sisanya. Untuk kabel, resistansi tambahan kecil pada hari panas sudah tertutup oleh margin sepuluh persen yang seharusnya Anda bawa; bila tidak, jalurnya memang sudah terlalu ketat pada suhu ruang sejak awal. Lalu ukur muka yang sama pada Februari dan Agustus, dan tulis kedua angkanya — pasangan pembacaan itulah yang menyelesaikan setiap perdebatan soal apakah papannya meredup atau pelanggannya yang terbiasa."
+      }
+    ],
+    "ratings": [
+      { "text": "sekitar empat persepuluh persen per derajat — beberapa persen, bukan mode kegagalan" },
+      { "text": "tegangan maju turun saat sambungan menghangat — menarik ke arah sebaliknya" },
+      { "text": "suhu start, bukan rentang penyimpanan — dan vent agar air bisa keluar" },
+      { "text": "derating pada suhu kotak nyata, lalu jaga beban di separuh bawah" }
+    ],
+    "faq": [
+      {
+        "q": "Ujung jauh lebih gelap di musim dingin — apakah itu jatuh tegangan?",
+        "a": "Biasanya bukan. Dingin menurunkan resistansi tembaga, jadi jatuhnya sedikit membaik, bukan memburuk. Yang memburuk di musim dingin adalah hal lain: diffuser kotor tampak lebih gelap di bawah langit kelabu rendah, driver mungkin start dengan lemah, dan mata beradaptasi berbeda saat senja. Ukur ujung jauh dan ujung dekat pada sore yang sama dengan meter sebelum mengubah apa pun — bila kedua ujung turun dengan proporsi sama, penyebabnya di hulu, bukan di kabel."
+      },
+      {
+        "q": "Drivernya tertulis minus dua puluh — apakah cukup?",
+        "a": "Hanya bila itu angka start dan drivernya baru. Angka di sebagian besar label adalah rentang penyimpanan atau operasi, bukan suhu tempat ia akan menyala andal setelah dua musim dingin, dan elektrolitnya menua. Untuk apa pun yang harus bekerja di ruang tak berpemanas, mintalah angka start secara tertulis, jaga beban moderat, dan pasang driver di tempat paling tidak dingin — jauh dari muka, lepas dari logam yang menyentuh bagian luar."
+      },
+      {
+        "q": "Mengapa papannya paling redup pada sore terpanas?",
+        "a": "Karena tiga hal memuncak bersamaan: modulnya paling panas sehingga paling tidak efisien, tembaganya pada resistansi tertinggi sehingga ujung jauh paling turun, dan drivernya paling dekat batas termalnya, tempat sebagian tipe mulai melipat balik. Bila penurunannya terlihat, perbaikannya biasanya elektrikal bukan optik — jalur tegangan rendah lebih pendek, konduktor lebih besar, atau catu daya ditempatkan lebih dekat ke beban."
+      }
+    ]
+  }
+}

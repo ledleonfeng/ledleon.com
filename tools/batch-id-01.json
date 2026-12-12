@@ -1,0 +1,128 @@
+{
+  "ip65-vs-ip67": {
+    "title": "IP65 atau IP67 — apa yang sebenarnya dijanjikan digit kedua",
+    "standfirst": "Pembeli membandingkan keduanya seolah yang satu versi lebih baik dari yang lain. Keduanya dua uji berbeda, dan pada papan nama bagian yang gagal lebih dulu biasanya masuknya kabel, bukan angka di label.",
+    "sections": [
+      {
+        "h": "Digit pertama soal debu, dan 6 adalah ujung jalannya",
+        "p": "Pada IP65 dan IP67 digit pertamanya identik: 6, kedap debu. Tidak ada 7 atau 8 di posisi itu — angka 6 berarti tidak ada debu yang masuk sama sekali dalam uji tersebut, dan di situlah skala berakhir. Jadi semua yang berbeda antara kedua rating itu ada di digit kedua, dan digit itu hanya soal air."
+      },
+      {
+        "h": "Digit kedua adalah uji berbeda, bukan nilai lebih tinggi",
+        "p": "IPX5 adalah nozel 6,3 mm pada 12,5 liter per menit dari jarak 3 meter, sedikitnya 3 menit. IPX6 melebarkan nozel ke 12,5 mm dan menaikkan aliran ke 100 liter per menit pada 100 kPa. IPX7 sama sekali bukan uji semprotan: selubung dimasukkan 1 meter ke dalam air selama 30 menit. IPX8 adalah rendam terus-menerus, dan kedalaman serta durasinya disepakati dengan produsen, bukan ditetapkan standar. Seal yang tahan pada 100 liter per menit belum tentu seal yang bertahan setengah jam di kedalaman satu meter — arah tekanan dan durasinya berbeda."
+      },
+      {
+        "h": "Pada papan nama, kegagalan jarang dimulai dari muka",
+        "p": "Modul yang lulus IP67 di laboratorium tetap gagal di lapangan bila masuknya kabel hanya gland biasa dan air mengalir turun menyusuri kabel. Itu sebabnya kami menentukan masuknya kabel, bukan hanya ratingnya: bodi cetak injeksi membentuk lensa dan rumah dalam satu tembakan, kabel keluar melalui bagian cetakan yang sama, dan lubang masuknya dipotong, bukan diberi gasket. Pada huruf timbul kami lebih memilih IP66 dengan masuk kabel yang dipotong daripada IP67 dengan grommet karet."
+      },
+      {
+        "h": "Cara kami memilih, menurut di mana air benar-benar mendarat",
+        "p": "Reveal beratap dan detail interior: IP65 cukup dan lebih murah. Huruf eksterior umum di bawah fasia: IP66. Posisi tempat air menggenang atau mengalir melintasi muka — huruf rendah, ambang, fasad pesisir: IP67 atau IP68 sesuai yang dinyatakan lembar data. Aturan yang kami pegang adalah menandai bagian terbuka pada gambar dan membiarkan kelasnya berubah di situ, bukan membeli angka tertinggi untuk seluruh jalur."
+      }
+    ],
+    "ratings": [
+      { "text": "Nozel 6,3 mm, 12,5 L/menit, 3 m, 3 menit" },
+      { "text": "Nozel 12,5 mm, 100 L/menit, 100 kPa" },
+      { "text": "Rendam 1 m, 30 menit" },
+      { "text": "Rendam terus-menerus, kedalaman dan waktu sesuai kesepakatan" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah IP65 dipakai di luar ruang?",
+        "a": "Bisa, di tempat yang beratap: di bawah kanopi, di dalam reveal, di belakang fasia. Ratingnya terhadap semprotan, bukan terhadap hujan yang datang miring dengan tekanan di belakangnya. Bila hurufnya menerima cuaca di muka, tentukan 66 atau lebih tinggi."
+      },
+      {
+        "q": "Apakah IP67 peningkatan langsung dari IP66?",
+        "a": "Tidak. IP66 adalah uji semprotan kuat dan IP67 adalah uji rendam sementara; lulus yang satu tidak berarti lulus yang lain. Sebuah produk bisa membawa keduanya, dan lembar datanya harus mencantumkan keduanya bila begitu."
+      },
+      {
+        "q": "Apakah IP68 yang paling dalam?",
+        "a": "IPX8 adalah kedalaman dan durasi apa pun yang dinyatakan dan diuji produsen — standarnya tidak menetapkan angka. Mintalah angka dalam meter dan menit sebelum menulis IP68 ke dalam spesifikasi."
+      }
+    ]
+  },
+  "12v-vs-24v": {
+    "title": "12 V atau 24 V — di mana keputusannya sebenarnya diambil",
+    "standfirst": "Kedua tegangan menyalakan modul yang sama pada kecerahan yang sama. Yang berubah adalah arus di jalur suplai, dan karena itu seberapa jauh satu jalur bisa berjalan sebelum modul terakhir meredup.",
+    "sections": [
+      {
+        "h": "Watt sama, arus separuh",
+        "p": "Daya adalah tegangan kali arus, jadi menggandakan tegangan memotong arus menjadi separuh untuk watt yang sama. Jalur 100 W menarik sekitar 8,3 A pada 12 V dan sekitar 4,2 A pada 24 V. Tidak ada yang berubah pada cahayanya — modul yang sama, digerakkan pada daya ratingnya, menghasilkan fluks yang sama pada kedua tegangan. Yang berubah adalah beban yang harus dibawa kabel dan yang harus dikeluarkan driver."
+      },
+      {
+        "h": "Batasnya bukan driver, melainkan jatuh tegangan sepanjang kabel",
+        "p": "Tembaga punya resistansi, dan setiap meter jalur kehilangan tegangan sebanding dengan arus yang melewatinya. Modul yang dirancang untuk 24 V masih menyala pada 21 V, hanya lebih redup, dan meredupnya ujung jauh satu jalur adalah keluhan paling umum pada papan yang sudah terpasang. Dengan kabel dan total watt yang sama, persentase jatuh pada 24 V kira-kira seperempat dari jatuh pada 12 V — itulah sebabnya jalur fasad panjang bisa disuplai dari satu ujung pada 24 V dan tidak bisa pada 12 V. Hitung di modul terjauh, bukan di terminal driver, dan pakai arus seluruh beban di hilirnya."
+      },
+      {
+        "h": "Apa yang 24 V bebankan pada Anda",
+        "p": "Driver ditentukan per tegangan dan driver 24 V tidak akan menjalankan rangkaian 12 V, jadi lokasi yang sudah punya driver 12 V tetap di 12 V kecuali drivernya ikut diganti. Tegangan juga tidak bisa dicampur dalam satu jalur: modul 24 V dalam jalur 12 V tetap gelap, dan modul 12 V dalam jalur 24 V kelebihan beban. Karena driver 24 V membawa watt yang sama pada separuh arus, ia sering menjadi cara lebih murah mencapai total beban besar pada satu catu daya — tetapi catu dayanya tetap harus diletakkan di tempat kering dan dalam suhu sekitar ratingnya."
+      },
+      {
+        "h": "Cara kami memutuskan pada satu pekerjaan",
+        "p": "Kami mulai dari modul terjauh lalu mundur: panjang jalur, total watt, jatuh yang diizinkan, lalu kabel yang menjaga jatuh itu di dalamnya. Jalur pendek dan kotak kecil pada suplai 12 V yang sudah ada tetap di 12 V. Jalur lebih dari sekitar sepuluh meter, fasad yang disuplai dari satu ujung, dan pekerjaan apa pun yang ingin satu catu daya untuk beban besar beralih ke 24 V. Pada kedua tegangan kami menjaga driver di bawah beban ratingnya alih-alih tepat di batasnya, dan kami menuliskan tegangan terhitung di modul terakhir ke dalam gambar agar tidak ada yang menemukannya di lokasi."
+      }
+    ],
+    "ratings": [
+      { "text": "sekitar 8,3 A per 100 W" },
+      { "text": "sekitar 4,2 A per 100 W" },
+      { "text": "kabel dan watt sama: 24 V kehilangan sekitar seperempat persentase dari 12 V" },
+      { "text": "tidak boleh dalam satu jalur — modul 24 V pada 12 V tetap gelap" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya menaruh modul 12 V dan 24 V pada satu driver?",
+        "a": "Tidak. Satu jalur satu tegangan. Modul 24 V pada jalur 12 V tetap gelap; modul 12 V pada jalur 24 V berjalan empat kali daya ratingnya dan tidak akan bertahan. Pecah pekerjaannya menjadi dua jalur."
+      },
+      {
+        "q": "Apakah 24 V lebih awet?",
+        "a": "Tidak dengan sendirinya. Umur datang dari suhu sambungan, dan itu datang dari arus gerak yang dirancang untuk modul. Yang dibeli 24 V adalah jatuh lebih kecil di ujung jalur — modul terakhir yang lebih redup juga lebih dingin, tetapi keuntungannya pada kerataan, bukan pada umur lebih panjang bagi modul di dekat driver."
+      },
+      {
+        "q": "Bisakah modul 24 V berjalan pada 12 V?",
+        "a": "Tidak. Di bawah tegangan ratingnya modul tidak menyala atau berjalan pada sebagian kecil fluksnya, dan driver melihat beban yang bukan peruntukannya. Pilih tegangannya dulu, lalu modulnya."
+      }
+    ]
+  },
+  "moulded-vs-potted": {
+    "title": "Cetak injeksi atau potting — lensa, bukan label, yang menentukan seal",
+    "standfirst": "Kedua cara bisa mencetak IP67 di karton. Keduanya menua berbeda, gagal berbeda, dan hanya satu yang memungkinkan Anda mengganti lensa tanpa membuang modulnya.",
+    "sections": [
+      {
+        "h": "Dua cara membangun bagian yang sama",
+        "p": "Pada modul cetak injeksi, lensa dan rumah adalah satu tembakan plastik optik: papan LED terpasang di dalam, kabel keluar melalui bodi cetakan yang sama, dan satu-satunya bukaan ditutup oleh cetakannya sendiri. Pada modul potting, elektronik duduk di dalam cangkang dan resin — epoksi atau poliuretan — dituang menutupinya lalu dikeraskan, sehingga papan, sambungan, dan masuknya kabel terkubur dalam satu blok. Keduanya sah. Bedanya ada pada apa yang terjadi di antarmuka: las plastik ke plastik di satu sisi, adhesi resin ke cangkang di sisi lain."
+      },
+      {
+        "h": "Apa yang dilakukan masing-masing saat menua",
+        "p": "Plastik optik untuk lensa dipilih karena kejernihan dan stabilitas UV; lensa cetakan mempertahankan transmisi dan bentuk sudutnya karena permukaan optiknya adalah permukaan cetakan, dibentuk sekali dan tidak pernah disentuh lagi. Resin potting lebih dulu material struktural, baru optik: di bawah panas dan UV banyak formulasi bergeser ke arah kuning, dan pergeserannya bertahap, jadi tidak ada yang sadar sampai dua modul bersebelahan tidak lagi sewarna. Resin juga menyusut saat mengeras, dan penyusutan itu menarik sambungan solder; modul yang lulus di pabrik bisa membuka sambungan setelah beberapa ratus siklus termal. Tidak satu pun dari kegagalan itu terlihat di label."
+      },
+      {
+        "h": "Di mana potting tetap menang",
+        "p": "Potting tidak butuh cetakan baja: cukup cangkang dan lini pengisian, jadi cocok untuk batch kecil, bentuk tidak lazim, dan panjang sekali jadi yang tidak akan pernah mengembalikan biaya cetakan. Blok terisi penuh juga sulit dikalahkan di tempat modul terkubur — di dalam dinding, di bawah coping, di lingkar air mancur — dan di tempat yang tidak akan pernah diservis. Rendam dalam biasanya lebih mudah disertifikasi pada blok padat daripada pada cetakan berdinding tipis, karena tidak ada volume udara dalam yang harus dimampatkan dan tidak ada seal kedua yang harus diuji. Bila pekerjaannya 200 unit dengan tapak tidak lazim, potting adalah jawaban yang jujur."
+      },
+      {
+        "h": "Cara kami memilih, dan apa yang tidak akan kami klaim",
+        "p": "Kami memakai bodi cetakan untuk katalog: biaya cetakan diamortisasi atas volume, lensanya optik sungguhan bukan penutup, dan masuknya kabel ditutup oleh tembakan yang sama yang membentuk rumahnya. Potting kami sisakan untuk pekerjaan OEM khusus yang bentuk atau jumlahnya meniadakan cetakan. Yang tidak kami klaim adalah bahwa salah satu cara secara universal lebih tahan air: modul cetakan dengan masuk kabel yang dipotong buruk tetap bocor, dan modul potting dengan kantong udara di belakang papan bisa pecah saat beku. Seal adalah proses, bukan material."
+      }
+    ],
+    "ratings": [
+      { "text": "lensa dan rumah satu tembakan; permukaan optik adalah permukaan cetakan" },
+      { "text": "resin mengisi cangkang; tidak ada volume udara dalam" },
+      { "text": "cetakan terbayar pada volume; cangkang tidak perlu cetakan" },
+      { "text": "lensa cetakan bisa diganti; blok potting tidak" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah modul potting lebih tahan air?",
+        "a": "Tidak otomatis. Blok padat menghapus satu jalur kegagalan — air berjalan di dalam rumah — tetapi menambah jalur lain, garis adhesi antara resin dan cangkang, plus tegangan susut pada sambungan. Mintalah uji asal ratingnya, bukan hanya ratingnya."
+      },
+      {
+        "q": "Apakah lensanya benar-benar menguning?",
+        "a": "Grade optik jauh lebih tahan daripada resin serbaguna, tetapi panas dan UV tetap menggeser keduanya. Uji praktisnya adalah rendam panas dan cahaya 1.000 jam pada dua sampel berdampingan, diukur pergeseran warnanya — bukan satu kalimat di lembar data."
+      },
+      {
+        "q": "Mana yang lebih murah pada 1.000 unit?",
+        "a": "Pada volume itu bodi cetakan biasanya berbiaya satuan lebih rendah, karena biaya cetakan tersebar atas seluruh produksi dan langkah perakitannya hilang. Di bawah beberapa ratus unit cetakan jarang terbayar dan potting menang. Mintalah kedua penawaran dengan biaya cetakan sebagai baris terpisah."
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "moisture-in-sign": {
+    "title": "Mengapa papan yang tersegel tetap berembun di dalam",
+    "standfirst": "IP67 pada modul tidak mengatakan apa pun tentang kotaknya. Apa yang mengembun, di mana udara masuk, dan empat perbaikan dalam urutan yang bekerja.",
+    "sections": [
+      {
+        "h": "Dari mana airnya datang",
+        "p": "Udara hangat membawa air; udara dingin tidak mampu. Pada 30 °C dan kelembapan relatif 80 % satu meter kubik menampung sekitar 24 g uap; didinginkan ke 15 °C ia menampung sekitar 13 g. Selisihnya mendarat di permukaan terdingin di dalam — biasanya pelat belakang aluminium dan akrilik, bukan modulnya. Kotak yang ditutup pada sore lembap sudah membawa air itu di dalam sejak awal."
+      },
+      {
+        "h": "Mengapa IP67 tidak menyelamatkan Anda",
+        "p": "IP67 merating modul terhadap debu dan rendam sementara. Ia tidak merating selubungnya, dan tidak mengatakan apa pun tentang siklus tekanan yang mendorong udara masuk dan keluar dua kali sehari. Udara masuk melalui gland kabel, gasket yang sudah mengambil set, lubang sekrup yang tidak tersegel, dan menyusuri serat kabel yang berakhir di kotak sambungan basah."
+      },
+      {
+        "h": "Empat perbaikan, dalam urutan ini",
+        "p": "Pertama, segel lubang masuknya: gland dengan insert yang cocok diameter kabelnya, dan gasket yang termampatkan, bukan tergencet. Kedua, bor saluran 3–4 mm dengan kasa stainless di titik terendah — air yang masuk harus bisa keluar. Ketiga, pasang vent ePTFE yang bernapas agar tekanan seimbang tanpa membawa tetesan. Keempat, rakit dan tutup pada cuaca kering, atau bersihkan dengan udara kering; desikan untuk pelayaran, bukan untuk lima tahun."
+      },
+      {
+        "h": "Membedakan keduanya",
+        "p": "Kabut merata di seluruh muka, paling tebal di bagian atas, adalah kondensasi: soal udara dan suhu, diperbaiki dengan vent. Tetesan jelas, aliran, atau air menggenang di tepi bawah adalah masuknya air: perbaiki lubang masuknya. Bila hanya muncul setelah malam dingin dan hilang menjelang siang, itu kondensasi dan tidak ada yang bocor."
+      }
+    ],
+    "ratings": [
+      { "text": "modul terlindung dari debu dan rendam sementara; tidak mengatakan apa pun soal kotaknya" },
+      { "text": "modul terlindung dari semprotan air; selubungnya tetap pertanyaan terpisah" },
+      { "text": "membran ePTFE melewatkan uap dan udara, menahan tetesan; tekanan seimbang tanpa air" },
+      { "text": "3–4 mm di titik terendah dengan kasa; satu-satunya jalan keluar bagi air yang masuk" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah kantong desikan memperbaikinya?",
+        "a": "Untuk kontainer, ya; di dalam papan nama, tidak. Kantongnya jenuh dalam beberapa pekan lalu menjadi sumber air. Pakai untuk pelayaran dan hentikan kebiasaan itu untuk papan yang terpasang."
+      },
+      {
+        "q": "Bisakah saya cukup menyegel kotaknya sepenuhnya?",
+        "a": "Tidak bisa. Ayunan 20 K mengubah tekanan dalam cukup untuk melenturkan gasket, dan udara bergerak. Entah beri ia jalur terkendali dengan vent, atau ia akan menemukan jalur yang tidak terkendali."
+      },
+      {
+        "q": "Apakah vent memasukkan air?",
+        "a": "Membran ePTFE melewatkan uap dan udara tetapi tidak air cair pada tekanan yang dilihat papan nama. Pasang di permukaan vertikal, membran menghadap samping atau ke bawah, jangan pernah ke atas tempat ia bisa tergenang."
+      }
+    ]
+  },
+  "face-brightness": {
+    "title": "Seberapa terang muka harus — dan apa yang memakan cahayanya",
+    "standfirst": "Angka lumen diukur di LED. Saat cahaya keluar dari akrilik, sekitar separuhnya sudah hilang. Tiga kerugian, tiga target, satu uji untuk lembar data.",
+    "sections": [
+      {
+        "h": "Tiga kerugian sebelum mencapai muka",
+        "p": "Modul berating 160 lm/W pada 0,72 W menghasilkan sekitar 115 lm. Akrilik opal biasanya melewatkan 40–55 % darinya, yang berwarna atau bertekstur lebih sedikit. Tumpang tindih antar modul membuang sedikit lagi, dan muka yang sudah terpasang dua tahun kehilangan beberapa persen karena kotoran. Angka realistis di muka adalah 45–60 lm dari 115 itu."
+      },
+      {
+        "h": "Apa yang sebenarnya dibutuhkan mata",
+        "p": "Titik awal, bukan hukum: muka interior ritel terbaca 1.000–2.000 cd/m², papan pinggir jalan di siang hari butuh 3.000–5.000, dan muka di bawah matahari langsung butuh lebih. Standar merek klien mengalahkan ketiganya. Luminans diukur di muka yang menyala, bukan di modulnya, jadi lembar data tanpa pembacaan muka hanya separuh spesifikasi."
+      },
+      {
+        "h": "Mengapa menambah modul adalah perbaikan yang mahal",
+        "p": "Menggandakan modul menggandakan watt, panas di belakang akrilik, dan beban pada kabel serta driver — dan panas itulah yang memperpendek L70. Periksa dulu bahan muka dan kedalamannya: opal yang lebih pekat bisa memakan seperlima keluaran untuk tampilan yang tetap diberikan grade lebih ringan. Ubah pitch kedua, daya ketiga."
+      },
+      {
+        "h": "Tiga angka yang perlu diminta",
+        "p": "Mintalah fluks pada arus gerak yang benar-benar dipakai, bukan pada arus laboratorium; sudut lensa beserta toleransinya; dan pembacaan luminans yang diambil pada kedalaman tertentu, melalui akrilik tertentu. Dengan ketiganya, perbandingan menjadi aritmetika. Tanpanya, angka lumen adalah hiasan dan lembar yang lebih terang biasanya hanya punya lensa lebih sempit."
+      }
+    ],
+    "ratings": [
+      { "text": "diukur di LED pada arus tertentu; bukan yang keluar dari muka" },
+      { "text": "40–55 % cahaya lewat; yang berwarna atau bertekstur lebih sedikit" },
+      { "text": "luminans di muka yang menyala; satu-satunya angka yang membandingkan dua papan" },
+      { "text": "menentukan pitch dan tumpang tindih; kotak dangkal butuh lebih banyak modul untuk kerataan yang sama" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah 160 lm/W cukup untuk papan pinggir jalan?",
+        "a": "Tergantung akriliknya, kedalamannya, dan pitch-nya, bukan modulnya sendiri. Melalui opal 45 % pada kedalaman 60 mm, modul itu memberi jauh di bawah 3.000 cd/m² di tepi jauh — kasus ketika angka lembar data memanjakkan papannya."
+      },
+      {
+        "q": "Bisakah kotak 60 mm mencapai 5.000 cd/m²?",
+        "a": "Hanya dengan pitch rapat, akrilik transmisi tinggi, dan watt banyak — dan saat itu panas menjadi batasnya, bukan cahaya. Pada titik itu jawaban jujurnya adalah kotak lebih dalam atau bahan muka berbeda, bukan driver lebih besar."
+      },
+      {
+        "q": "Apakah modul lebih terang selalu tampak lebih baik?",
+        "a": "Tidak. Pada malam hari mata menilai kerataan dan warna jauh sebelum menilai keluaran. Titik panas di depan lensa terbaca lebih buruk daripada muka sepuluh persen lebih redup tetapi rata, dan juga lebih buruk saat difoto."
+      }
+    ]
+  },
+  "cable-gauge": {
+    "title": "Ukuran kabel mana yang sebenarnya dibutuhkan jalur 24 V",
+    "standfirst": "Ukuran ditentukan oleh jatuh tegangan, bukan oleh apa yang muat di terminal. Lima penampang, satu tabel, dan dua angka yang menyelesaikan perdebatan.",
+    "sections": [
+      {
+        "h": "Jatuh mengikuti panjang dan arus, bukan watt",
+        "p": "Resistansi loop tembaga adalah 2 × 0,0172 × panjang ÷ penampang: panjang dalam meter, penampang dalam mm², hasilnya ohm. Pada 3 A sepanjang 10 m, 0,75 mm² kehilangan 1,38 V, yaitu 5,7 % dari 24 V. Jalur yang sama pada 1,5 mm² kehilangan 0,69 V, 2,9 %. Watt tidak pernah masuk rumus; yang masuk adalah arus di kepala jalur dan jarak ke modul terakhir."
+      },
+      {
+        "h": "Tabel yang menyelesaikan perdebatan",
+        "p": "3 A, 10 m, 24 V: 0,5 mm² jatuh 2,06 V, 8,6 %; 0,75 mm² 1,38 V, 5,7 %; 1,0 mm² 1,03 V, 4,3 %; 1,5 mm² 0,69 V, 2,9 %; 2,5 mm² 0,41 V, 1,7 %. Di bawah 5 % adalah batas kerja untuk jalur tegangan konstan. Di bawah 10 % masih menyala, tetapi ujung jauh terlihat turun dan driver berjalan lebih panas untuk keluaran yang sama."
+      },
+      {
+        "h": "Setengah tegangan, kabel yang sama gagal",
+        "p": "Watt yang sama pada 12 V menarik dua kali arus. Empat ampere sepanjang 20 m pada 0,75 mm² jatuh 3,67 V, yaitu 15,3 % dari 24 V dan 30,6 % dari 12 V. Jalur itu masih menyala, dan pelanggan melihat separuh papan lebih redup. Pada 12 V jalur utamanya biasanya naik satu atau dua penampang, atau driver dipindah dalam beberapa meter dari modul pertama."
+      },
+      {
+        "h": "Apa yang perlu ada di gambar",
+        "p": "Tulis tiga hal: penampang, jarak dari driver ke modul terakhir, dan arus di kepala jalur. Pertahankan satu penampang untuk seluruh jalur alih-alih menurunkan di sambungan, karena ekor tipis membatalkan batang yang tebal. Bila angkanya jatuh di antara dua penampang, ambil yang lebih besar; selisihnya sen per meter, dan alternatifnya adalah menarik ulang kabel di lokasi."
+      }
+    ],
+    "ratings": [
+      { "text": "muat di terminal, bukan untuk jalur 10 m: 8,6 % pada 3 A" },
+      { "text": "default yang umum: cukup sampai sekitar 10 m pada 3 A, 5,7 %" },
+      { "text": "batang aman untuk light box 24 V: 2,9 % pada 3 A" },
+      { "text": "batas jatuh kerja untuk jalur tegangan konstan; 10 % hanya menyala" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya pakai lebih tebal daripada hasil hitungan?",
+        "a": "Bisa, sampai sebatas yang diterima terminal dan gland. Tembaga lebih banyak hanya menurunkan jatuh dan panas; tidak pernah merugikan modul. Yang merugikan adalah ekor tipis di ujung batang tebal."
+      },
+      {
+        "q": "Apakah kabel diukur dari rating arus atau dari jatuh?",
+        "a": "Keduanya, tetapi menjawab pertanyaan berbeda: ampasitas menjaga tembaga tidak kepanasan, jatuh menentukan apakah ujung jauh masih tampak benar. Pada jalur 24 V sepanjang 10–30 m, jatuh biasanya lebih dulu mengikat."
+      },
+      {
+        "q": "Apakah 12 V butuh tabel berbeda?",
+        "a": "Rumus sama, tegangan separuh: setiap persentase menjadi dua kali untuk watt yang sama. Jalur yang baik pada 24 V sering tidak dapat diterima pada 12 V."
+      }
+    ]
+  }
+}

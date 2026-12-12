@@ -1,0 +1,128 @@
+{
+  "cri-and-white": {
+    "title": "Putih adalah tiga angka, bukan satu",
+    "standfirst": "Suhu warna mengatakan hangat atau dingin, CRI mengatakan seberapa jujur warna tampak di bawahnya, dan tint menentukan apakah putihnya terbaca bersih atau sedikit sakit. Pesan ketiganya atau Anda memesan kejutan.",
+    "sections": [
+      {
+        "h": "Tiga angka, tiga tugas berbeda",
+        "p": "Suhu warna menaruh cahaya pada sumbu hangat-dingin dan tidak mengatakan apa pun tentang mutunya. CRI menggambarkan bagaimana warna tampak di bawah cahaya itu dibandingkan dengan acuan. Tint — simpangan kecil ke hijau atau magenta dari kurva murni, ditulis sebagai nilai Duv — adalah yang membuat muka putih tampak bersih, sedikit hijau, atau sedikit merah muda. Sebuah papan bisa tepat 3000 K, CRI-nya lumayan, dan tetap tampak salah karena tidak ada yang menentukan tint-nya."
+      },
+      {
+        "h": "Apa yang diukur Ra, dan apa yang dilewatkannya",
+        "p": "Ra merata-ratakan delapan warna uji pastel terhadap lampu acuan, jadi ia angka umum yang baik dan penilai merah yang buruk. Merah pekat — R9 — dilaporkan terpisah dan sering rendah meski Ra terbaca 80. Itulah sebabnya makanan, kulit, dan warna merek yang hangat bisa tampak kusam di bawah lampu dengan Ra yang terhormat. Ra 90 lebih mahal dan layak di tempat kontennya berwarna; pada muka putih polos ia sebagian besar tak terlihat. Metode TM-30 yang lebih baru memakai jauh lebih banyak sampel dan melaporkan fidelitas serta gamut terpisah, yang lebih informatif tetapi lebih sulit dibandingkan antar pemasok."
+      },
+      {
+        "h": "Di mana angkanya menentukan pekerjaannya",
+        "p": "Light box putih polos tanpa konten tercetak: konsistensi antar modul dan CCT yang tepat yang penting, dan CRI di atas 80 jarang terlihat melalui diffuser. Grafis backlit dengan wajah, makanan, atau merah merek: Ra 90 dan minimum R9 yang dinyatakan layak dibayar. Konter perhiasan atau kosmetik: tint lebih penting daripada CRI, karena putih yang bergeser hijau membuat logam dan kulit tampak salah sebelum ada yang menyadari fidelitas warnanya. Tentukan Anda di kasus mana dari ketiganya sebelum penawaran, bukan setelah pemasangan."
+      },
+      {
+        "h": "Cara menuliskannya di pesanan",
+        "p": "Suhu beserta bin-nya, Ra dengan batas bawah, R9 dengan batas bawah bila warna penting, dan preferensi tint yang dinyatakan netral atau batas Duv. Lalu verifikasi di muka sebenarnya: ukur pada arus dan suhu nyata, foto terhadap kartu abu-abu, dan simpan foto itu bersama catatan batch. Langkah terakhir itulah yang menyelesaikan perdebatan, karena pembacaan spektrometer pada papan yang sudah jadi mengalahkan angka apa pun yang tercetak di lembar data."
+      }
+    ],
+    "ratings": [
+      { "text": "hangat atau dingin; tidak mengatakan apa pun soal kejujuran warna" },
+      { "text": "rata-rata delapan sampel pastel; skor umum" },
+      { "text": "merah pekat, dilaporkan sendiri dan sering rendah" },
+      { "text": "simpangan tint; yang membuat putih tampak bersih atau hijau" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah CRI lebih tinggi selalu lebih baik?",
+        "a": "Tidak pada muka putih polos: Anda membayar untuk sesuatu yang disembunyikan diffuser. Pada konten berwarna ia layak, dan itu pun R9 sama pentingnya dengan rata-ratanya. Beli CRI yang dibutuhkan kontennya, bukan yang dijadikan andalan brosur."
+      },
+      {
+        "q": "Apakah diffuser mengubah warnanya?",
+        "a": "Sedikit. Setiap diffuser putih menyerap tidak merata di seluruh spektrum, dan lembar lebih tebal atau lebih berpigmen menggeser tint lebih besar daripada suhu warnanya. Itulah sebabnya pemeriksaan akhir ada di muka yang sudah jadi, bukan pada modul telanjang di meja."
+      },
+      {
+        "q": "Mengapa putihnya tampak sedikit hijau?",
+        "a": "Duv positif — cahayanya berada di atas kurva murni, di sisi hijau — dan itu soal fosfor serta bin, bukan cacat. Katakan netral atau batas Duv di pesanan, dan bandingkan dua rol pada kondisi yang sama sebelum menolak satu batch."
+      }
+    ]
+  },
+  "ip68-conditions": {
+    "title": "IP68 adalah baris kosong sampai syaratnya ditulis",
+    "standfirst": "Angka delapan tidak punya kedalaman tetap dan tidak punya waktu tetap — pembuatnya yang menyediakan keduanya. Kecuali kedua angka itu ada di kontrak Anda, Anda membeli sebuah kata.",
+    "sections": [
+      {
+        "h": "Delapan adalah tingkat yang balik bertanya",
+        "p": "Tingkat lima, enam, dan tujuh sudah tetap: semprotan tertentu, atau satu meter selama tiga puluh menit. Tingkat delapan adalah rendam terus-menerus, dan standarnya sengaja menyerahkan kedalaman serta durasinya kepada produsen, karena pemakaian terus-menerus mencakup segala hal dari fitting air mancur sampai lampu dermaga. Jadi IP68 telanjang di lembar data bukan spesifikasi, melainkan undangan untuk bertanya. Yang bisa dipakai berbunyi seperti kalimat: dua meter, dua puluh empat jam, air tawar, sampel baru, diuji menurut klausul rendam pada standar masuknya benda asing."
+      },
+      {
+        "h": "Apa isi baris IP68 yang bisa dipakai",
+        "p": "Kedalaman, durasi, jenis air, kondisi sampel, dan klausul ujinya. Tambahkan suhu bila papannya berada di bawah matahari atau di ruang dingin, karena tekanan dan pemuaian berubah dengannya. Tambahkan aturan penerimaannya: tidak ada masuknya air yang merugikan, dan fungsinya masih dalam toleransi setelah rendam, bukan hanya bagian dalamnya kering. Bila pemasok tidak bisa menyebutkan kelima hal itu secara tertulis, angka yang ia kutip adalah pemasaran, dan harganya harus dibandingkan atas dasar itu."
+      },
+      {
+        "h": "Di mana papan IP68 tetap gagal",
+        "p": "Di masuknya kabel, di gasket setelah beberapa musim panas compression set, dan di sambungan tempat garam mengkristal lalu mencongkel sealnya terbuka. Uji rendam dilakukan pada satu suhu dan tidak menyiklusnya, jadi rumah yang lulus pada suhu ruang tetap bisa memompa air saat memanas di bawah matahari dan mendingin pada malam. Dan rumah IP68 biasanya tersegel tanpa vent, yang berarti kondensasi yang merusak papan IP67 punya jalan keluar bahkan lebih sedikit pada papan IP68."
+      },
+      {
+        "h": "Cara memasukkannya ke kontrak",
+        "p": "Tulis barisnya dengan kedalaman dan waktu, sebut klausul ujinya, dan tambahkan uji rendam artikel pertama untuk proyeknya plus uji rendam sampel per batch untuk pesanan ulang. Minta cadangan: satu gasket dan satu gland per sepuluh unit adalah asuransi murah. Lampirkan gambar pemasangan dengan lubang masuk menghadap ke bawah dan drip loop, dan nyatakan apa yang membatalkan ratingnya — kabel dipotong, lubang tambahan, gland ukuran salah. Maka angkanya punya makna yang bisa Anda tegakkan, bukan kata yang hanya bisa Anda ulang."
+      }
+    ],
+    "ratings": [
+      { "text": "kedalaman dan durasi disediakan pembuatnya, bukan oleh standarnya" },
+      { "text": "sebut klausul uji rendamnya, atau laporannya tidak bisa diperiksa" },
+      { "text": "artikel pertama plus satu sampel per batch, bukan satu uji sekali" },
+      { "text": "kabel dipotong, lubang tambahan, atau gland salah mengakhiri ratingnya" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya menentukan IP68 pada sepuluh meter?",
+        "a": "Bisa, tetapi rancangannya berubah: dinding lebih tebal, elektronik dipotong penuh, tanpa vent, gland lebih berat, dan uji nyata pada kedalaman itu. Perkirakan harga dan lead time bergerak, dan kemudahan servisnya turun. Bila kedalamannya hanya sesekali, IP67 yang dibangun benar dengan drainase baik biasanya pembelian yang lebih baik."
+      },
+      {
+        "q": "Apakah IP68 berarti saya bisa menguburnya?",
+        "a": "Tidak. Rendam dalam air bersih tidak mengatakan apa pun tentang tekanan tanah, drainase, akar, atau kimia tanah. Penguburan adalah masalah desain yang berbeda dan butuh spesifikasi sendiri, biasanya kelas perlindungan lebih tinggi plus perlindungan mekanis."
+      },
+      {
+        "q": "Mengapa IP68 jauh lebih mahal?",
+        "a": "Karena rumahnya, pottingnya, glandnya, dan pengujiannya semua berubah, dan setiap batch biasanya mendapat sampel rendam alih-alih sertifikat sekali jadi. Sebagian harganya adalah desain, sebagian adalah bukti. Tanyakan mana yang Anda bayar — bagian kedua itulah yang membuat klaimnya bisa dipakai."
+      }
+    ]
+  },
+  "batch-traceability": {
+    "title": "Label adalah satu-satunya pegangan yang Anda dapat",
+    "standfirst": "Kode lot, bin, tanggal, jumlah. Bila tidak tercetak, kegagalan pada tahun ketiga tidak bisa dilacak ke batch, rol, atau mesin — dan ia menjadi perdebatan alih-alih analisis.",
+    "sections": [
+      {
+        "h": "Apa yang harus ada di rol",
+        "p": "Kode lot atau batch, tanggal produksi, kode bin, jumlah, dan model. Itu minimum yang memungkinkan satu modul gagal dihubungkan ke rol yang dipakai pada muka itu, hari pembuatannya, dan mesin yang menjalankannya. Tanpanya, keluhan hanya bisa dirumuskan sebagai “sebagian gagal”, kalimat yang tidak bisa ditindaklanjuti insinyur mana pun. Mintalah skema kodenya dalam huruf Latin dan angka meski labelnya selain itu berbahasa Mandarin — kode yang tidak bisa diketik ulang bukan kode."
+      },
+      {
+        "h": "Apa yang disimpan, dan sampai kapan",
+        "p": "Satu modul emas ditempel pada labelnya sendiri, satu potong bahan muka sebenarnya, foto label rol, catatan komisioning dengan tegangan, arus, dan warna yang diukur di ujung jauh, serta spesifikasi yang ditandatangani. Simpan sampai garansi berakhir plus satu tahun, di laci kering, bukan di rak bengkel yang terkena matahari. Seluruh set berbiaya lebih kecil daripada satu modul pengganti dan hanya itulah yang menjawab “apa yang sebenarnya kami pasang” dua tahun kemudian."
+      },
+      {
+        "h": "Bagaimana satu kode mempersingkat keluhan",
+        "p": "Dengan kode lot pemasok bisa memeriksa apa lagi yang keluar dari batch itu, apakah keluhannya berulang, dan apakah kegagalannya di modul atau di hulunya. Tanpanya, jawaban aman satu-satunya adalah mengganti semuanya, yang entah membuang stok baik atau membiarkan penyebab sebenarnya tetap di tempat. Kode juga melindungi Anda dari kebalikannya: memvonis seluruh pesanan karena satu sambungan kabel buruk yang kebetulan ada di kotak pertama yang dibuka."
+      },
+      {
+        "h": "Jadikan kebiasaan di lokasi",
+        "p": "Empat kebiasaan menutupi hampir semuanya: foto label rol sebelum modul pertama dipasang, tandai posisi modul pada gambar menurut lot, simpan label rol kosong di folder proyek, dan tulis angka terukur pada hari komisioning. Tidak satu pun memakan lebih dari satu menit, dan bersama-sama mereka mengubah perdebatan di masa depan menjadi sekadar mencari data. Bila pemasok Anda tidak bisa mencetak kode yang bisa dipakai, itu sendiri informasi tentang bagaimana klaim nanti berjalan."
+      }
+    ],
+    "ratings": [
+      { "text": "kode yang menghubungkan modul gagal dengan rol dan tanggalnya" },
+      { "text": "satu modul yang disetujui, ditempel pada labelnya sendiri" },
+      { "text": "tegangan, arus, dan warna yang diukur di muka yang sudah jadi" },
+      { "text": "foto label sebelum modul pertama dipasang — satu menit" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah saya benar-benar perlu menyimpan sampel bertahun-tahun?",
+        "a": "Satu modul dan satu potong bahan muka, di laci, hampir tidak berbiaya dan langsung menyelesaikan “ini bukan yang kami setujui”. Tanpanya, kedua pihak berdebat dari ingatan, dan ingatan selalu memihak orang yang sedang berbicara."
+      },
+      {
+        "q": "Labelnya hanya berbahasa Mandarin — apakah itu masalah?",
+        "a": "Tidak, asalkan kodenya sendiri huruf Latin dan angka, dan Anda punya fotonya. Yang merusak ketertelusuran adalah kode yang tidak bisa diketik ulang ke surel atau spreadsheet. Mintalah skema kodenya sekali, tulis ke spesifikasi, dan foto setiap label rol alih-alih menyalinnya."
+      },
+      {
+        "q": "Apakah ini membantu ketika papannya dijual lagi?",
+        "a": "Ya. Folder berisi spesifikasi, kode batch, dan angka komisioning adalah yang memungkinkan garansi dialihkan atau pemilik kedua mengajukan klaim sama sekali. Sebagian besar garansi mati saat pindah tangan, bukan saat kegagalan."
+      }
+    ]
+  }
+}

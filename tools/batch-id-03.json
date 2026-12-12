@@ -1,0 +1,128 @@
+{
+  "power-supply-matching": {
+    "title": "Mencocokkan catu daya: tegangan konstan, arus konstan, dan seberapa besar margin yang nyata",
+    "standfirst": "Kegagalan lapangan paling umum di light box bukan modulnya — melainkan catu daya yang dijalankan 100 % di kotak tersegel selama dua musim panas. Dua keputusan menyiapkannya: regulasi mana yang dibutuhkan beban, dan margin berapa yang sebenarnya diminta kotak.",
+    "sections": [
+      {
+        "h": "Tegangan konstan atau arus konstan — bebannya yang menentukan",
+        "p": "Catu daya tegangan konstan menahan 12 V atau 24 V dan membiarkan beban menarik sekehendaknya. Itu benar untuk modul dan strip yang sudah membawa resistor atau driver onboard sendiri — arusnya ditetapkan di dalam produk. Catu daya arus konstan mematok ampere dan membiarkan tegangan bergerak, yang dibutuhkan rangkaian LED telanjang atau COB, karena di situ aruslah yang menentukan cahaya dan panasnya. Mencampur keduanya menghasilkan kegagalan klasik: catu CV pada rangkaian telanjang membiarkan arus naik saat LED menghangat sampai rangkaiannya matang; catu CC pada modul beresistor mendorong tegangan naik sampai ada yang menyerah. Baca label bebannya, bukan reputasi catu dayanya."
+      },
+      {
+        "h": "Margin bukan 20 % di semua tempat",
+        "p": "Watt di lembar data dikutip pada suhu sekitar yang tidak pernah dilihat kotak mana pun, dan kapasitor elektrolit kehilangan kapasitas seiring umur, jadi catu daya pada 100 % nameplate sudah di tepi pada hari pertama dan melewatinya pada tahun ketiga. Udara terbuka dan iklim sedang: jaga beban sekitar 80 % atau kurang. Kotak tersegel, matahari mengenai rumahnya, atau pasar panas: anggarkan 60–70 % dan perlakukan catu daya sebagai barang habis pakai dengan interval penggantian. Catu 200 W yang membawa 150 W di selubung berventilasi akan hidup bertahun-tahun lebih lama daripada catu 200 W yang membawa 195 W di kotak tersegel, dengan harga satu tingkat ukuran."
+      },
+      {
+        "h": "Arus masuk, MCB, dan beberapa catu daya pada satu sirkuit",
+        "p": "Setiap catu daya switching menarik lonjakan singkat saat dinyalakan untuk mengisi kapasitor masuknya, beberapa kali arus kerjanya selama beberapa milidetik. Satu catu daya tak terlihat oleh MCB; dua puluh pada satu sirkuit, dinyalakan bersamaan, bisa memicu MCB kurva C yang sudah benar ukurannya untuk beban kerja. Itu bukan gangguan, itu aritmetika — dan itulah sebabnya papan besar kadang butuh start bertahap atau kurva trip lebih tinggi. Bila pekerjaan trip saat dinyalakan tetapi berjalan normal sesudahnya, periksa arus masuk sebelum memeriksa kabel."
+      },
+      {
+        "h": "Peredupan: bagian yang diam-diam menyingkirkan catu daya murah",
+        "p": "Bila papan akan pernah diredupkan, putuskan protokolnya sebelum membeli: peredupan fasa trailing-edge butuh catu daya yang dinyatakan dapat diredupkan dan beban minimum, 0–10 V dan DALI butuh pasangan kontrol dan catu daya yang menerimanya, dan peredupan PWM frekuensi rendah adalah yang dilihat kamera sebagai banding. Sebagian besar signage luar ruang tidak pernah diredupkan, dan itu jawaban yang sah — tetapi catu daya yang dibeli sebagai non-dimmable tidak bisa dibuat dimmable kemudian dengan menambahkan kontroler. Untuk muka yang harus meredup mulus, tentukan DALI atau 0–10 V sejak awal dan lewati jalur triac sepenuhnya."
+      }
+    ],
+    "ratings": [
+      { "text": "volt tetap, beban menentukan ampere — untuk modul dan strip beresistor bawaan" },
+      { "text": "ampere tetap, volt bergerak — rangkaian telanjang dan COB" },
+      { "text": "kotak tersegel atau iklim panas: rencanakan 60–70 % nameplate, bukan 80 %" },
+      { "text": "arus masuk adalah milidetik beberapa kali arus kerja — memicu MCB, bukan kabel" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya menjalankan catu daya pada 100 % nameplate?",
+        "a": "Bisa, dan ia akan bekerja — sampai suhu selubung dan penuaan kapasitor menyusul. Nameplate adalah kondisi laboratorium; di kotak tersegel catu daya yang sama sudah melewati batas nyatanya. Ukur untuk 80 % di udara terbuka, 60 % sampai 70 % tersegel atau di pasar panas, dan kegagalannya pindah ke luar jendela garansi."
+      },
+      {
+        "q": "Satu catu 200 W atau dua 100 W?",
+        "a": "Dua, bila muka bisa dipecah menjadi dua bagian yang tetap tampak rata. Setiap catu berjalan lebih dingin dan lebih jauh dari batasnya, kegagalan mematikan satu bagian bukan seluruh muka, dan cadangan yang Anda bawa kecil. Ongkosnya kabel lebih banyak dan satu lagi lubang masuk selubung yang harus disekat benar."
+      },
+      {
+        "q": "MCB trip saat dinyalakan tetapi papannya berjalan normal. Apa itu?",
+        "a": "Hampir selalu arus masuk: beberapa catu daya mengisi kapasitor masuknya pada saat yang sama. Periksa jumlah catu daya per sirkuit dan kurva MCB sebelum menyentuh kabel; start bertahap atau kurva C yang dirating untuk arus masuk menyelesaikannya tanpa mengubah beban."
+      }
+    ]
+  },
+  "rgb-wiring": {
+    "title": "Pengkabelan RGB: common anode, common cathode, dan mengapa ujung jalur berubah warna",
+    "standfirst": "Modul RGB punya tiga kanal dan satu rel bersama. Rel mana yang dibagi menentukan cara kontroler menggerakkannya, dan rel bersama itu juga yang membawa jumlah ketiga arus — di situlah sebagian besar kesalahan warna berasal.",
+    "sections": [
+      {
+        "h": "Common anode dan common cathode tidak bisa ditukar",
+        "p": "Common anode membagi rel positif: modul duduk di +12 V atau +24 V, dan kontroler menarik negatif tiap kanal ke bawah untuk menyalakannya. Common cathode membagi negatif, dan kontroler memasukkan +V ke setiap kanal. Sambungkan modul common cathode ke kontroler common anode dan setiap kanal terhubung permanen melalui tingkat keluaran kontroler: muka menyala putih penuh meski kontroler mati, atau menunjukkan dua kanal yang tidak mau berganti. Ini keputusan pembelian, bukan perbaikan lapangan — modul tidak bisa dikonversi dengan menukar dua kabel."
+      },
+      {
+        "h": "Rating kontroler adalah arus, bukan jumlah modul",
+        "p": "Setiap kanal menarik arusnya sendiri, dan putih adalah ketiganya sekaligus, jadi arus putih adalah jumlah merah, hijau, dan biru. Kontroler berating 6 A per kanal bukan 6 A total: dengan putih 2 A per kanal ia sudah membawa 6 A di rel bersama. Ukur berdasarkan jumlahnya, pada warna yang benar-benar akan Anda tampilkan — campuran putih hangat bukan beban yang sama dengan putih penuh, dan muka yang menghabiskan sebagian besar umurnya pada satu warna memanaskan driver kanal itu paling keras. Mintalah arus per kanal pada tingkat gerak nyata modul, bukan pada nominal 20 mA."
+      },
+      {
+        "h": "Jatuh tegangan muncul sebagai warna, bukan sebagai peredupan",
+        "p": "Pada jalur panjang rel bersama membawa jumlah tiga arus, jadi ia jatuh lebih besar daripada rel satu kanal. Ujung jauh lalu mendapat tegangan lebih kecil, arus tiap kanal turun tidak merata karena ketiga warna punya tegangan maju berbeda, dan campurannya bergeser: sering ke arah merah di ujung, kadang ke arah hijau. Suntikkan daya ulang setiap beberapa meter pada rel bersama — dan pada sistem common anode, suntikkan ke rel positif, bukan ke keluaran kontroler. Bila ujungnya bergeser warna, menambah modul atau memperbesar catu daya tidak akan memperbaikinya; relnya yang kekurangan volt."
+      },
+      {
+        "h": "Mencampur ke putih, dan fringe yang tak terlihat pada sampel",
+        "p": "Putih dari RGB diatur oleh duty cycle PWM, jadi putih yang Anda setujui di meja pada satu kecerahan bisa bergeser lebih hangat atau lebih dingin pada kecerahan lain, dan ketiga kanal menua dengan laju berbeda. Bila putih adalah warna utama muka, pakai RGBW atau kanal putih khusus daripada meminta RGB memalsukannya. Terpisah dari itu, ketiga die berjarak beberapa milimeter di dalam satu lensa; dengan kotak dangkal atau sudut pandang lebar, setiap warna terproyeksi sedikit bergeser dan tepi area berterang menunjukkan fringe berwarna. Kotak lebih dalam dan diffuser menyembunyikannya; tidak ada bagian pengkabelan yang menghilangkannya."
+      }
+    ],
+    "ratings": [
+      { "text": "positif dibagi; kontroler menurunkan tiap kanal untuk menyalakannya" },
+      { "text": "negatif dibagi; kontroler memasukkan +V ke setiap kanal" },
+      { "text": "putih adalah R+G+B sekaligus — ukur kontroler dari jumlahnya" },
+      { "text": "cara campurannya diatur; frekuensi rendah yang ditangkap kamera sebagai banding" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah modul common cathode bekerja dengan kontroler common anode?",
+        "a": "Tidak. Kanalnya berakhir terhubung permanen melalui tingkat keluaran kontroler: putih penuh saat kontroler mati, atau kanal yang tidak mau berganti. Perbaiki saat pembelian — cocokkan rel bersama modul dengan tipe kontrolernya, dan pertahankan satu tipe untuk seluruh muka beserta modul cadangannya."
+      },
+      {
+        "q": "Berapa modul yang bisa digerakkan satu kontroler?",
+        "a": "Bagi rating arus per kanalnya dengan arus modul per kanal pada tingkat gerak Anda, lalu ambil hasil terkecil dari ketiganya. Sesudah itu periksa rel bersama: pada putih ia membawa jumlahnya, dan rel serta konektornya harus dirating untuk itu, bukan untuk satu kanal."
+      },
+      {
+        "q": "Mengapa ujung jauh jalur RGB saya tampak lebih merah?",
+        "a": "Rel bersama membawa tiga arus, jadi ia kehilangan lebih banyak volt daripada rel satu kanal; di ujung jauh arus tiap warna turun dengan jumlah berbeda karena tegangan majunya berbeda, dan merah biasanya mempertahankan arusnya lebih banyak. Suntik ulang pada rel bersama setiap beberapa meter — catu lebih besar atau modul lebih banyak tidak membantu."
+      }
+    ]
+  },
+  "cob-vs-smd": {
+    "title": "COB atau SMD — modul mana yang cocok untuk kotak Anda",
+    "standfirst": "Kedua nama menggambarkan cara die dipasang, dan satu perbedaan itu menentukan kedalaman, kerataan, kemudahan servis, dan apa yang terjadi ketika satu titik mati.",
+    "sections": [
+      {
+        "h": "Apa yang sebenarnya digambarkan kedua singkatan itu",
+        "p": "SMD berarti die dikemas lebih dulu — bodi 2835 atau 3030 dengan fosfornya sendiri dan pad solder sendiri — dan setiap paket mendapat lensanya sendiri. COB berarti die dilekatkan langsung ke papan, ditutup satu lapisan fosfor menerus dan satu lensa atau diffuser. Sisanya mengikuti: modul SMD punya satu pusat optik per paket, bar COB punya satu pusat optik seluruhnya."
+      },
+      {
+        "h": "Di mana COB menang: kotak dangkal, pitch pendek, satu bayangan",
+        "p": "Pada kotak 30 sampai 50 mm, titik-titik diskret pada pitch 100 mm masih tampak sebagai bercak lebih terang di belakang akrilik tipis, dan setiap titik melempar bayangannya sendiri ke sisi huruf. Bar COB pada watt yang sama menyebarkan fluks yang sama sepanjang garis menerus, jadi muka menjadi rata pada pitch yang tidak bisa dicapai tata letak SMD mana pun, dan ada lebih sedikit sambungan solder yang bisa retak pada papan yang bergetar. Yang Anda lepaskan adalah jangkauan: fluks yang sama keluar dari bukaan lebih lebar, jadi kotak dalam mendapat cahaya lebih sedikit di muka."
+      },
+      {
+        "h": "Di mana SMD menang: huruf dalam, radius ketat, servis satu titik",
+        "p": "Lensa 160° pada paket diskret menaruh fluks di tempat Anda membidik, jadi kedalaman sisi 120 mm terasa nyaman, bukan marginal. Huruf dengan radius ketat dan lebar beberapa sentimeter tetap butuh bodi kecil. Dan ketika satu titik gagal setelah dua musim dingin, modul SMD dibuka sekrupnya dan diganti dalam lima menit; bar COB gagal sebagai segmen, dan mengganti satu segmen pada muka yang sedang dipakai berarti seluruh jalur harus turun. Bagi toko papan nama yang menyervis pemasangannya sendiri, itu garis penentunya."
+      },
+      {
+        "h": "Angka yang tidak dicantumkan lebih dulu oleh kedua lembar data: suhu bodi",
+        "p": "COB memadatkan watt yang sama ke area lebih kecil, jadi sambungannya berjalan lebih panas pada arus gerak yang sama, dan fosfornya menua lebih cepat. Itu sebabnya bar COB butuh papan inti logam dan jalur termal nyata ke rumahnya, dan itu sebabnya perbandingan yang jujur adalah L70 pada Tc terukur, bukan lumen pada 25 °C. Mintalah Tc dan proyeksi L70 pada Tc itu dari kedua pemasok; COB yang mencapai 60 °C di barnya adalah produk berbeda dari yang diuji pada 45 °C, begitu pula modul SMD pada 75 °C."
+      }
+    ],
+    "ratings": [
+      { "text": "satu pusat optik per paket, lensa 160° umumnya, titik bisa diganti" },
+      { "text": "satu pemancar menerus, muka rata pada kedalaman 30–50 mm, gagal per segmen" },
+      { "text": "diukur di bodi modul di dalam kotak, bukan pada suhu sekitar 25 °C" },
+      { "text": "proyeksi 50.000 jam, sah hanya pada Tc tempat ia diproyeksikan" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah COB lebih terang daripada SMD?",
+        "a": "Tidak per watt. Keduanya berjalan 90 sampai 180 lm/W pada generasi die yang sama. COB tampak lebih terang karena fluksnya keluar dari area lebih besar yang menyala rata; SMD tampak lebih terang di satu titik karena fluks yang sama keluar dari lensa kecil. Pada sebuah muka, mata membaca kerataan sebelum membaca keluaran."
+      },
+      {
+        "q": "Bisakah saya mencampur bar COB dan modul SMD dalam satu kotak?",
+        "a": "Bisa, dan pada muka besar kadang itu jawaban yang tepat: COB untuk bidang lebar yang rata, SMD di tepi dan di dalam sisi sempit tempat jangkauan penting. Yang tidak boleh adalah mencampurnya pada jalur tegangan konstan yang sama tanpa memeriksa warna: binning berbeda dan geometri fosfor berbeda terbaca sebagai dua putih dalam satu muka."
+      },
+      {
+        "q": "Kotak saya 60 mm dalam — mana yang dipilih?",
+        "a": "Pada 60 mm keduanya bekerja, jadi pilihannya bergeser ke servis dan ukuran muka. Huruf kecil dan toko yang menyervis pekerjaannya sendiri: SMD pada pitch 50 sampai 60 mm. Muka rata besar yang keluhannya soal kerataan: bar COB, dan terima bahwa satu kegagalan mengambil satu segmen. Kirim potongannya dan kami beri kedua hitungan."
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "driver-derating": {
+    "title": "Mengapa driver 300 W bukan 300 W di dalam papan nama",
+    "standfirst": "Ratingnya membawa suhu dan kondisi pemasangan. Lepaskan keduanya dan angka yang bisa dipakai sekitar dua pertiga label.",
+    "sections": [
+      {
+        "h": "Label mengasumsikan suhu sekitar, dan itu bukan yang ada di dalam kotak",
+        "p": "Sebagian besar catu daya tegangan konstan dirating pada suhu sekitar 40 °C dan menurun sampai 60 °C, di mana keluarannya sering tinggal separuh. Suhu sekitar itu adalah udara di sekeliling catu dayanya, bukan cuaca di luar. Di dalam papan yang tertutup, udara berada kira-kira 15–20 °C di atas suhu luar pada sore musim panas, jadi hari 40 °C berarti 55–60 °C di drivernya — sudah di dasar kurvanya."
+      },
+      {
+        "h": "Kotak tersegel mengambil sekitar sepertiga sebelum beban dihitung",
+        "p": "Dua faktor kerja menjaga aritmetikanya jujur: sekitar 0,8 dari label untuk catu daya di udara terbuka, sekitar 0,65 di selubung tersegel. Unit 300 W karena itu memberi kira-kira 240 W terbuka dan 195 W tersegel. Pada 0,72 W per modul itu 333 modul terbuka dan 270 tersegel — sebelum margin apa pun untuk penuaan dan lonjakan saat start dingin."
+      },
+      {
+        "h": "Panas menua-kan driver perlahan, lalu sekaligus",
+        "p": "Bagian yang gagal lebih dulu adalah kapasitor elektrolit, dan penuaannya kira-kira berlipat dua untuk setiap 10 °C. Catu daya yang dikutip 30.000–50.000 jam berarti jam pada suhu bodi tertentu — tanpa suhu bodi itu angkanya tidak berarti apa-apa. Jalankan di dasar kurva deratingnya dan unit yang sama bisa kehilangan separuh umur harapannya sebelum modul pertama gagal."
+      },
+      {
+        "h": "Margin yang menjaga penawaran dari masalah",
+        "p": "Jaga beban di 50–70 % dari kapasitas terderating, bukan dari label. Pasang catu daya vertikal dengan 50 mm udara bersih di atas dan di bawahnya, jauhkan dari sudut kotak terpanas bila gambarnya memungkinkan, dan jangan pernah menaruh dua catu daya berhadapan. Bila beban jatuh di atas 70 % kapasitas terderating, naik satu ukuran: selisih harganya lebih kecil daripada satu kunjungan servis."
+      }
+    ],
+    "ratings": [
+      { "text": "bagian label yang bisa dipakai dengan catu daya di udara terbuka" },
+      { "text": "catu daya yang sama di dalam selubung tersegel" },
+      { "text": "setiap 10 °C lebih dingin kira-kira memangkas separuh penuaan kapasitor" },
+      { "text": "pita beban terhadap kapasitas terderating, bukan label" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya menjalankan catu 100 W pada 100 W?",
+        "a": "Hanya pada kondisi yang disebut lembar data: suhu sekitar tertentu, pemasangan terbuka, dan biasanya tidak terus-menerus. Di papan tersegel batas jujurnya sekitar 65 W. Label adalah batas, bukan titik kerja."
+      },
+      {
+        "q": "Apakah kipas menyelesaikannya?",
+        "a": "Ia mengembalikan sebagian besar derating, dan menambahkan part yang gagal di udara berdebu serta satu lubang di kotak yang tadinya tersegel. Pada signage luar ruang kipas biasanya kalah: bearing-nya menyerah sebelum kapasitornya akan menyerah. Lebih baik naikkan ukuran dan biarkan selubungnya tertutup."
+      },
+      {
+        "q": "Apakah 24 V terderating lebih ringan daripada 12 V?",
+        "a": "Derating termalnya sama. Yang berubah arusnya: separuh ampere untuk watt yang sama, jadi kabel lebih tipis, jatuh lebih kecil, dan panas di kabel lebih sedikit. Itulah sebabnya 24 V menjangkau lebih jauh pada tembaga yang sama."
+      }
+    ]
+  },
+  "acrylic-grade": {
+    "title": "Diffuser adalah produk kedua, bukan sekadar lembaran",
+    "standfirst": "Akrilik atau polistirena, cast atau extruded, 3 mm atau 5 mm — tiga pilihan yang menentukan transmisi, haze, dan berapa lama muka tetap putih.",
+    "sections": [
+      {
+        "h": "Ia menetapkan cahayanya sebelum modulnya",
+        "p": "Muka adalah tempat pelanggan melihat, dan setiap sifat yang ia nilai — kerataan, keputihan, seberapa baik modul tersembunyi, seberapa lebar sudut pandangnya terasa — ditetapkan oleh lembarnya, bukan oleh LED-nya. Modul bagus di belakang diffuser murah terbaca sebagai papan murah. Masukkan diffuser ke penawaran sebagai part yang ditentukan dengan grade dan ketebalan, bukan sebagai “akrilik putih”."
+      },
+      {
+        "h": "Akrilik atau polistirena, dan cast atau extruded",
+        "p": "Polistirena lebih murah dan, pada muka luar ruang, lebih cepat menguning di bawah UV dan panas; ia juga menjadi getas di dingin. Akrilik (PMMA) lebih mahal dan mempertahankan warnanya jauh lebih lama, itulah sebabnya ia menjadi default untuk apa pun yang terkena matahari. Di dalam akrilik, lembar cast lebih rata secara optik dan tahan pelarut serta bahan pembersih; lembar extruded lebih murah dan biasanya cukup untuk dalam ruang. Tanyakan mana yang ada di penawaran — selisih harganya nyata, dan begitu pula bedanya dalam lima tahun."
+      },
+      {
+        "h": "Apa yang dibeli ketebalan dan apa biayanya",
+        "p": "Lembar lebih tebal menyembunyikan modul lebih baik, menyebarkan setiap titik panas lebih lebar, dan menahan muka besar lebih rata. Ia juga memakan cahaya: setiap milimeter tambahan dan setiap poin beban pigmen mengambil beberapa persen transmisi, dan modulnya harus menutupinya. Tiga milimeter adalah muka light box yang umum; lima untuk bentang lebar, kotak dalam, dan muka yang harus tetap rata di bawah matahari. Menambah ketebalan untuk memperbaiki masalah pitch adalah cara yang mahal — perbaiki pitch-nya dulu."
+      },
+      {
+        "h": "Tiga hal yang perlu ada di pertanyaan",
+        "p": "Grade (PMMA atau PS, cast atau extruded), ketebalan, dan transmisi serta haze terukur pada ketebalan itu. Tambahkan apakah distabilkan UV bila muka terkena matahari, dan apakah dikirim dengan film pelindung di kedua sisinya. Pemasok yang bisa menjawab keempatnya menjual diffuser; yang menjawab “putih, 3 mm” menjual lembaran, dan bedanya terlihat di dinding pada malam hari."
+      }
+    ],
+    "ratings": [
+      { "text": "akrilik: mempertahankan warna di luar ruang, lebih mahal daripada PS" },
+      { "text": "polistirena: lebih murah, lebih cepat menguning di bawah UV dan panas" },
+      { "text": "lembar cast: lebih rata secara optik, tahan pelarut dan pembersih" },
+      { "text": "angka yang menentukan apakah modul terlihat menembus" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah akrilik lebih tebal membuat papannya lebih redup?",
+        "a": "Ya, beberapa persen per milimeter, dan beban pigmen sama pentingnya dengan ketebalannya. Itu jarang menjadi sebab muka tampak redup — pitch yang salah atau modul kekecilan biasanya penyebabnya. Ukur keduanya sebelum menyalahkan lembarnya."
+      },
+      {
+        "q": "Bisakah saya pakai polikarbonat?",
+        "a": "Untuk ketahanan vandal, bisa — ia menahan benturan yang tidak ditahan akrilik. Tetapi ia lebih cepat menguning, lebih mahal, dan grade optiknya lebih sulit ditentukan. Pakai di tempat muka akan terkena benturan; jangan pakai di tempat warnanya harus tetap putih bertahun-tahun."
+      },
+      {
+        "q": "Bagaimana menilai sampel tanpa laboratorium?",
+        "a": "Taruh satu modul tipe sebenarnya di belakangnya pada kedalaman sebenarnya, di ruangan gelap, dan foto kedua grade berdampingan dengan eksposur sama. Lalu biarkan keduanya di bawah matahari dua pekan dan bandingkan lagi. Dua sampel dan satu kamera menyelesaikan lebih banyak daripada satu lembar data."
+      }
+    ]
+  },
+  "ip-test-reality": {
+    "title": "IP67 adalah hasil laboratorium, bukan janji lapangan",
+    "standfirst": "Dua digit itu menggambarkan satu uji debu dan satu uji air pada sampel baru. Semua yang membunuh papan di luar ruang — matahari, garam, siklus panas, pressure washer — terjadi setelah uji itu selesai.",
+    "sections": [
+      {
+        "h": "Apa yang sebenarnya dijalani sampel",
+        "p": "Digit pertama adalah debu: angka enam berarti rumahnya duduk di ruang berdebu dengan vakum yang menarik udara melewatinya, dan tidak ada debu yang masuk. Digit kedua adalah air, dan setiap tingkat adalah uji berbeda, bukan versi lebih kuat dari yang sebelumnya. Enam adalah semprotan kuat dari nozel dua belas setengah milimeter pada jarak tiga meter selama tiga menit. Tujuh adalah rendam dalam air tawar pada kedalaman satu meter selama tiga puluh menit. Keduanya dilakukan pada sampel bersih, baru, belum menua, di laboratorium, sekali."
+      },
+      {
+        "h": "Tujuh tidak berarti lebih dalam, ia berarti sebentar",
+        "p": "Rendam satu meter selama tiga puluh menit adalah seluruh klaim dari angka tujuh. Papan di dalam lubang, dasar planter yang menampung hujan, pondasi di bawah muka air tanah — semuanya duduk di air lebih dalam dan lebih lama daripada ujinya. Delapan adalah rendam terus-menerus, tetapi pada kedalaman dan durasi yang dinyatakan pembuatnya, jadi dua digit itu sendiri hampir tidak memberi tahu apa pun: angka sesudahnya lebih penting. Bila pemasok menulis IP68 tanpa syarat, tidak ada klaim yang bisa diperiksa."
+      },
+      {
+        "h": "Uji berhenti sebelum bagian sulitnya mulai",
+        "p": "Tidak ada uji IP yang menerapkan ultraviolet, semprotan garam, atau seratus siklus termal. Ia tidak menua-kan gasket, tidak menggantung modul pada kabelnya, dan tidak menembakkannya dengan pressure washer — yang jauh melewati angka enam dan merupakan cara paling umum papan tersegel terisi air pada hari pembersihan. Dan kegagalan yang benar-benar dilihat orang adalah kondensasi: udara lembap hangat masuk pada siang hari, mendingin pada malam, air terbentuk di dalam, dan papannya “bocor” tanpa ada kebocoran sama sekali. Itulah sebabnya vent bernapas dan torsi gland yang benar berbuat lebih banyak untuk muka berumur lima tahun daripada satu digit lagi di label."
+      },
+      {
+        "h": "Apa yang diminta sebagai ganti label",
+        "p": "Empat hal: laporan uji, dengan kedalaman, durasi, laboratorium, dan tanggal, pada sampel konstruksi yang sama; bahan gasket, karena silikon lebih tahan daripada EPDM di bawah matahari dan panas; spesifikasi gland dan torsi pengencangannya; dan apakah rumahnya punya vent bernapas. Lalu pemasangannya: gland menghadap ke bawah, drip loop pada kabel, tidak ada yang terperangkap di tempat air menggenang. Kelima hal itu menentukan apakah angkanya bertahan dua musim dingin, dan tidak satu pun muncul di dua digit itu."
+      }
+    ],
+    "ratings": [
+      { "text": "semprotan: siraman kuat dari tiga meter, tiga menit" },
+      { "text": "rendam: air tawar, satu meter, tiga puluh menit, sampel baru" },
+      { "text": "rendam terus-menerus, tetapi hanya pada kedalaman dan waktu yang dinyatakan pembuatnya" },
+      { "text": "vent bernapas menyeimbangkan tekanan, sehingga kondensasi di dalam lebih sedikit" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah papan IP67 duduk di air menggenang?",
+        "a": "Tidak. Klaimnya tiga puluh menit pada satu meter, di air tawar, sekali. Air menggenang lebih dalam, lebih lama, dan sering bukan air tawar. Bila dudukannya bisa menahan air, perbaiki dudukannya sebelum membeli digit lebih tinggi."
+      },
+      {
+        "q": "Bisakah saya pressure wash papan tersegel?",
+        "a": "Anggap airnya akan masuk. Pressure washer jauh melewati angka enam, dan gland serta gasket adalah titik lemahnya. Cuci dengan tangan pada tekanan rendah, jauhkan nozel dari sambungan, dan periksa gasket sesudahnya."
+      },
+      {
+        "q": "Mengapa papan tersegel berembun setelah dua musim dingin?",
+        "a": "Hampir selalu kondensasi, bukan kebocoran: udara lembap masuk, mendingin, dan mengembalikan airnya di sisi dalam muka. Perbaikannya vent plus jalur bernapas, bukan sealant lebih banyak. Diagnosis lengkapnya ada di catatan tentang mengapa papan tersegel tetap berembun."
+      }
+    ]
+  }
+}

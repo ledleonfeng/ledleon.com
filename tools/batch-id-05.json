@@ -1,0 +1,128 @@
+{
+  "custom-cct": {
+    "title": "CCT khusus — berapa biaya sebenarnya dari “tepat 3800 K”",
+    "standfirst": "Bin standar diambil dari rak; CCT khusus adalah produksi fosfor. Di antara dua kata itu ada sampel, lead time, minimum, dan warna yang hanya bertahan bila Anda terus membelinya.",
+    "sections": [
+      {
+        "h": "Memilih bin dan mencampur fosfor bukan permintaan yang sama",
+        "p": "Sebagian besar proyek yang meminta 3800 K terlayani oleh bin 4000 K dan diffuser, atau bin 3500 K dan tata letak lebih terang. Bin yang ada adalah 2800–3200, 4000–4500, 6000–6500, dan di atas 10000 K. Minta CCT di antara itu dan jawabannya entah campuran — dua beban fosfor dicampur agar jatuh di antara bin, dengan sebaran MacAdam lebih lebar — atau produksi fosfor baru. Yang pertama adalah pemilihan; yang kedua adalah proyek."
+      },
+      {
+        "h": "Apa yang ditambahkan satu produksi: sampel, minimum, dan satu langkah ekstra",
+        "p": "Produksi khusus dimulai dari sampel fosfor yang Anda setujui di muka akrilik sungguhan, bukan di kertas putih. Lalu produksinya: minimumnya mengikuti ukuran batch model itu, jadi dikutip per model alih-alih sebagai angka yang bisa Anda rencanakan, dan lead time bertambah karena sampling dan uji ulang. Yang tidak berubah adalah fisikanya — die yang sama pada arus yang sama memberi fluks yang sama, apa pun label CCT-nya."
+      },
+      {
+        "h": "Warnanya hanya stabil bila bin-nya tetap dibuka",
+        "p": "Antara dua campuran CCT nominal yang sama biasanya ada undakan yang terlihat, dan antara dua tahun produksi ada undakan lagi. CCT khusus karena itu adalah hubungan, bukan pesanan pembelian: seseorang harus menyimpan beban fosfor itu, bin itu, catatan uji itu. Bila Anda berencana membeli sekali lalu memesan ulang tiga tahun kemudian, ambil bin standar dan simpan cadangan — Anda akan punya warna yang bisa dicocokkan daripada warna yang harus diciptakan ulang."
+      },
+      {
+        "h": "Muka menggeser warna lebih besar daripada labelnya",
+        "p": "Akrilik opal 3 mm dengan penstabil UV bisa menggeser CCT yang terkirim beberapa ratus kelvin dan menarik CRI turun satu atau dua poin; muka bertint menggesernya jauh lebih jauh. Jadi perdebatan 3700 atau 3900 K sering diselesaikan oleh mukanya, bukan oleh bin-nya. Setujui sampel melalui akrilik sebenarnya, pada kedalaman sebenarnya, dan ukur muka yang menyala — itulah warna yang akan dilihat pelanggan Anda, dan satu-satunya yang layak ditentukan."
+      }
+    ],
+    "ratings": [
+      { "text": "2800–3200 / 4000–4500 / 6000–6500 / di atas 10000 K, dari rak" },
+      { "text": "dua beban fosfor di antara bin; MacAdam lebih lebar, biasanya terlihat di samping bin murni" },
+      { "text": "batch produksi nyata: persetujuan sampel, minimum per model, lead time lebih panjang" },
+      { "text": "akrilik opal menggeser CCT terkirim ratusan kelvin; ukur menyala, bukan telanjang" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah Anda membuat tepat 3000 K?",
+        "a": "3000 K berada di dalam bin 2800–3200 K, jadi itu pemilihan bukan produksi khusus — dengan catatan bahwa satu modul mana pun di bin itu bisa terbaca 2950 atau 3100. Bila Anda butuh angka lebih ketat, itu bin lebih sempit, dan dikutip sebagai bin, bukan sebagai nama warna."
+      },
+      {
+        "q": "Apakah diffuser mengubah warnanya?",
+        "a": "Ya, dan biasanya lebih besar daripada satu langkah bin. Akrilik opal dengan penstabil UV menyerap biru sedikit lebih banyak, jadi muka terbaca lebih hangat daripada modul telanjangnya; muka bertint atau tercetak bergeser lebih jauh. Itulah sebabnya sampel disetujui dalam keadaan menyala, melalui muka, pada kedalaman nyata — dan sebabnya dua pemasok yang mengutip CCT sama tetap bisa mengirim dinding berbeda."
+      },
+      {
+        "q": "Berapa cadangan yang harus disimpan pekerjaan khusus?",
+        "a": "Cukup untuk mengganti satu muka terburuk plus beberapa, disimpan di karton yang sama dengan tanggal dan bin tertulis. Pada depan toko itu sering 5 sampai 10 %; pada fasad dengan banyak jalur kecil, hitung rangkaiannya, bukan persentasenya. Cadangan itulah yang mengubah warna khusus dari sekali jadi menjadi sesuatu yang bisa dirawat."
+      }
+    ]
+  },
+  "dark-stretch": {
+    "title": "Mengapa ujung jauh satu jalur meredup — dan apa yang benar-benar memperbaikinya",
+    "standfirst": "Huruf terakhir tidak lelah dan drivernya tidak lemah. Tembaga punya resistansi, dan jatuhnya adalah aritmetika yang bisa Anda hitung sebelum memesan catu daya yang salah.",
+    "sections": [
+      {
+        "h": "Aritmetikanya, dalam satu baris",
+        "p": "Tembaga pada 20 °C: 0,5 mm² sekitar 0,035 Ω per meter per konduktor, jadi jalur pergi-pulang 0,07 Ω per meter. Pada 2 A itu 0,14 V hilang untuk setiap meter kabel. Sepuluh meter ke huruf terakhir berbiaya 1,4 V — sekitar 12 % dari sistem 12 V dan 6 % dari yang 24 V. Keluaran cahaya mengikuti arus, bukan tegangan, tetapi jatuh 12 % cukup terlihat sebagai undakan, dan itulah sebabnya produk yang sama tampak baik di meja dan tidak rata di dinding."
+      },
+      {
+        "h": "Ukur di kedua ujung, dalam keadaan berbeban",
+        "p": "Pembacaan di catu daya tanpa beban hampir tidak memberi tahu apa pun. Nyalakan papannya, lalu ukur volt di terminal driver dan lagi di modul terakhir — selisihnya adalah tembaganya. Bila keduanya terbaca sama dan ujungnya tetap gelap, masalahnya modul atau sambungannya, bukan kabel. Bila terminal driver sendiri jatuh di bawah keluaran ratingnya saat berbeban, catu dayanya yang salah. Satu multimeter dan dua pembacaan memisahkan tiga perbaikan berbeda."
+      },
+      {
+        "h": "Empat perbaikan, menurut biayanya",
+        "p": "Pertama, suplai kedua ujung rangkaian: itu memangkas separuh arus di setiap jalur dan memotong jatuh menjadi seperempat, dengan ongkos satu kabel tambahan. Kedua, naik satu ukuran kabel — 0,75 mm² kira-kira dua pertiga resistansi 0,5 mm². Ketiga, pindah ke 24 V, yang memotong jatuh menjadi seperempat untuk watt yang sama. Keempat, pecah muka menjadi dua jalur dengan catu daya di dekat masing-masing. Membeli driver lebih besar tidak memperbaiki satu pun dari itu, karena jatuhnya terjadi sesudah driver."
+      },
+      {
+        "h": "Gejala mana menunjuk penyebab mana",
+        "p": "Seluruh papan redup merata, setiap huruf sama: setelan catu daya atau driver yang sudah di batasnya — bukan tembaga. Gradasi, paling terang di suplai dan paling redup di ujung jauh: jatuh tegangan, seperti di atas. Satu modul gelap di dalam huruf yang menyala: modul itu, konektornya, atau polaritasnya. Satu warna hilang di seluruh papan: kanal kontroler atau rel bersama. Berkedip pada satu sirkuit saja: sambungan, bukan catu dayanya. Menyortir gejalanya sebelum menyentuh apa pun menghemat kunjungan kedua."
+      }
+    ],
+    "ratings": [
+      { "text": "sekitar 0,07 Ω per meter pergi-pulang; 0,14 V hilang per meter pada 2 A" },
+      { "text": "1,4 V hilang pada 2 A — 12 % dari 12 V, 6 % dari 24 V" },
+      { "text": "memangkas separuh arus per jalur, memotong jatuh menjadi seperempat" },
+      { "text": "watt sama, arus seperempat, jatuh seperempat" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah catu daya lebih besar memperbaiki ujung yang gelap?",
+        "a": "Tidak. Catu daya menetapkan tegangan di terminalnya; kabel yang menentukan apa yang tiba di modul jauh. Unit lebih besar hanya membantu bila yang lama memang sudah jatuh saat berbeban — dan uji dua pembacaan menunjukkan itu dalam satu menit."
+      },
+      {
+        "q": "Seberapa panjang jalur 24 V boleh?",
+        "a": "Tetapkan batas dalam volt, bukan meter: jaga jatuh di bawah sekitar 5 %, yang untuk 24 V berarti 1,2 V. Dengan 0,5 mm² dan 2 A itu sedikit di atas delapan meter satu arah; naik ke 0,75 mm² atau suplai dua ujung dan angkanya kira-kira tiga kali. Hitung dengan arus nyata Anda, bukan maksimum nameplate."
+      },
+      {
+        "q": "Bisakah saya naikkan tegangan catu daya sedikit?",
+        "a": "Hanya dalam rentang trim dan hanya bila ujung dekat belum berada di maksimum modul. Menaikkan 12 V ke 13 V menerangkan ujung jauh tetapi menggerakkan meter pertama di atas rating, dan di situlah elektrolit di dalam modul serta fosfornya menua paling cepat. Suplai dua ujung atau kabel lebih tebal melakukan tugas yang sama tanpa mendorong apa pun melewati ratingnya."
+      }
+    ]
+  },
+  "flicker-diagnosis": {
+    "title": "Kedip: driver, dimmer, atau sambungan longgar",
+    "standfirst": "Tiga gangguan berbeda tampak sama bagi mata dan sangat berbeda bagi kamera ponsel pada 240 frame. Kenali frekuensinya lebih dulu; perbaikannya mengikuti.",
+    "sections": [
+      {
+        "h": "Tiga frekuensi, tiga gangguan",
+        "p": "Riak 100 atau 120 Hz — dua kali frekuensi jaringan — datang dari pemulusan catu daya dan biasanya tak terlihat sampai ada sesuatu yang bergerak cepat di kamera. Beberapa ratus hertz sampai beberapa kilohertz adalah PWM dimmer, terlihat sebagai banding di video dan sebagai strobo pada objek berputar. Berkedip lebih lambat dan tidak teratur setiap satu atau dua detik bukan frekuensi sama sekali: itu masalah termal atau kontak — driver yang melipat balik karena suhu berlebih, atau konektor yang memuai saat hangat."
+      },
+      {
+        "h": "Uji dengan ponsel tidak berbiaya",
+        "p": "Rekam muka yang menyala dalam gerak lambat — 240 frame per detik bila ponselnya mendukung — lalu telusuri frame demi frame. Pita gelap yang berjalan turun berarti PWM. Gemerlap halus dan merata pada dua kali frekuensi jaringan berarti riak. Satu kali padam setiap satu atau dua detik berarti lipat balik termal atau sambungan buruk. Ini memberi tahu Anda yang mana dari ketiganya sebelum membuka apa pun, dan juga memberi tahu apakah keluhan pelanggan soal cahayanya atau soal video yang ia rekam."
+      },
+      {
+        "h": "Empat penyebab yang perlu diperiksa lebih dulu",
+        "p": "Satu: dimmer yang tidak dirating untuk tegangan konstan — sebagian besar dimmer dinding adalah leading atau trailing edge untuk lampu jaringan dan akan bergetar pada catu 12 V. Dua: catu daya yang jauh di bawah beban ratingnya, tempat sebagian unit berdenyut alih-alih meregulasi. Tiga: netral bersama atau positif bersama yang membawa tiga warna, sehingga arus satu kanal memodulasi kecerahan kanal lain. Empat: konektor yang kencang secara mekanis tetapi longgar secara listrik, biasanya yang di ujung jalur tempat kabel paling keras ditarik."
+      },
+      {
+        "h": "Apa yang diganti, berurutan",
+        "p": "Ganti dimmer dengan yang ditentukan untuk tegangan konstan dan rentang beban, atau hentikan peredupan dan switch di sisi primer. Jalankan catu daya antara 60 dan 80 % ratingnya, jangan pernah 5 %. Beri setiap warna jalur kembalinya sendiri ke catu daya alih-alih rel bersama. Terminasi ulang konektor ujung dan tambahkan strain relief agar kabel bukan yang menahan sambungannya. Bila kedipnya bertahan setelah keempatnya, pasang meter di catu daya dan amati rel DC saat berkedip — pembacaan itu akan menyebut pelakunya."
+      }
+    ],
+    "ratings": [
+      { "text": "dua kali frekuensi jaringan, dari pemulusan catu daya; gemerlap halus, biasanya tak terlihat" },
+      { "text": "ratusan Hz sampai beberapa kHz, dari dimmer; pita di video, strobo pada part berputar" },
+      { "text": "jaga 60–80 % rating; sebagian catu daya berdenyut jauh di bawahnya" },
+      { "text": "satu jalur kembali per warna; rel bersama membuat satu kanal memodulasi kanal lain" }
+    ],
+    "faq": [
+      {
+        "q": "Kedipnya hanya muncul di kamera. Apakah papannya rusak?",
+        "a": "Belum tentu. Riak yang dirata-ratakan mata menjadi terlihat pada shutter 1/1000 s, dan itu normal untuk catu daya kapasitif sederhana. Ia menjadi cacat ketika pelanggan merekam papannya untuk media sosial, atau ketika kedipnya cukup dalam untuk terlihat langsung. Dalam hal itu tentukan catu daya dengan riak lebih rendah, bukan modul berbeda."
+      },
+      {
+        "q": "Bisakah dua catu daya pada satu papan saling mengalahkan?",
+        "a": "Hanya bila keluarannya diparalel tanpa pembagian. Jaga sisi DC tetap terpisah, masing-masing memberi rangkaiannya sendiri, dan hubungkan hanya bumi protektif. Bila satu kontroler bersama menggerakkan keduanya, ground sinyalnya menjadi titik bersama — itu tidak masalah, tetapi keluaran catu dayanya tidak boleh dijembatani untuk membuat satu catu lebih besar."
+      },
+      {
+        "q": "Apakah kabel lebih panjang memperburuk kedip?",
+        "a": "Untuk riak, tidak: jatuhnya sebagian besar resistif dan mulus. Itu penting untuk dua hal lain — arus masuk, di mana jalur panjang tipis tampak sebagai impedansi rendah saat dinyalakan, dan kopling, di mana kabel sinyal atau jaringan yang berjalan berdampingan menyuntikkan derau. Jauhkan catu daya dari beban dan sinyal dimmer dari kabel jaringan di tempat kabelnya panjang."
+      }
+    ]
+  }
+}

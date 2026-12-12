@@ -1,0 +1,128 @@
+{
+  "power-supply-placement": {
+    "title": "Di mana driver duduk menentukan berapa lama ia bertahan",
+    "standfirst": "Driver yang sama adalah part lima tahun di satu tempat dan part dua tahun di tempat lain, dan tidak ada yang berubah pada drivernya. Penempatan adalah empat keputusan — seberapa panas, seberapa jauh, bagaimana masuknya, bagaimana diservis — dan dua yang pertama saling tarik-menarik, itulah sebabnya jawabannya jarang “taruh di dalam kotak”.",
+    "sections": [
+      {
+        "h": "Empat pertanyaan, dalam urutan ini",
+        "p": "Pertama, berapa suhu di tempat ia akan duduk, pada pekan terburuk tahun itu. Kedua, seberapa panjang jalur tegangan rendah dari sana ke modul terakhir, karena panjang itulah dasar hitungan jatuh. Ketiga, bagaimana kabel benar-benar masuk, dan apakah ada ruang untuk gland dan drip loop. Keempat, bisakah seseorang mencapainya dengan obeng tanpa melepas muka. Jawab dengan urutan itu dan sebagian besar perdebatan penempatan hilang; jawab dengan urutan gambar biasanya datang, yaitu tidak ada, dan drivernya berakhir di mana pun ada celah."
+      },
+      {
+        "h": "Di dalam: kabel pendek, udara panas",
+        "p": "Di dalam menang di sisi listrik: jalur tegangan rendah sependek mungkin, jadi jatuhnya kecil dan ujung jauh cocok dengan ujung dekat. Di dalam kalah di sisi panas. Kotak tersegel tidak punya aliran udara, setiap watt yang dibuang driver menjadi panas di dalam kotak yang sama yang sudah menahan panas modul dan menyerap matahari di pelat belakangnya, dan suhu yang dilihat driver bisa jauh di atas suhu udara yang dikutip lembar data. Dua kebiasaan menjaga ini jujur: derating pada suhu kotak bukan pada suhu sekitar, dan jangan mengisi kotaknya — driver yang dipasang rata pada pelat belakang yang hangat, dengan terminal menghadap ke atas, sedang diminta untuk bertahan. Bila kotaknya cukup kecil sehingga driver menyentuh panas modul, ia tempatnya di luar."
+      },
+      {
+        "h": "Di luar: udara sejuk, kabel lebih panjang",
+        "p": "Memindahkan driver ke luar membeli suhu dan membayar dengan tembaga. Panjang ekstra itu masuk ke jumlah yang sama dengan jalur aslinya, jadi keputusan penempatan yang diambil karena alasan termal bisa diam-diam mengubah jatuh empat persen menjadi delapan. Hitung ulang dengan total panjang baru, bukan dengan menambahkan margin taksiran. Lalu beri selubungnya apa yang dulu diberikan kotaknya: rating setidaknya sepadan dengan papannya, pelindung matahari dengan udara di belakangnya alih-alih tutup yang diletakkan rata di atas, gland masuk dari bawah dengan drip loop, dan pengikat yang menahan berat kabel juga. Driver di dinding dengan kabel menjuntai dari terminalnya adalah klaim garansi yang sudah bertanggal."
+      },
+      {
+        "h": "Apa yang diinginkan inspektur maupun teknisi",
+        "p": "Catu daya yang bisa diisolasi, ditandai, dan dicapai. Diisolasi: sakelar atau breaker yang mematikan sisi tegangan rendah tanpa mematikan sepanjang jalan, dan yang tidak berada di balik pintu terkunci yang tidak ada kuncinya. Ditandai: label di selubung yang menyebut apa yang ia beri daya, pada tegangan berapa, dan di mana sirkuitnya mulai. Dicapai: cukup kelonggaran untuk menarik driver keluar dan menempelkan meter di terminalnya tanpa menahannya di udara, dan dudukan yang lepas dengan dua sekrup. Tambahkan diagram pengkabelan di dalam tutupnya, dan satu driver cadangan di rak untuk apa pun yang lebih dari satu jam perjalanan. Tidak satu pun dari ini rekayasa; semuanya adalah beda antara perbaikan dan pembongkaran."
+      }
+    ],
+    "ratings": [
+      { "text": "suhu kotak pada pekan terburuk, bukan suhu sekitar di lembar data" },
+      { "text": "panjang tegangan rendah dihitung ulang setiap kali driver dipindah" },
+      { "text": "masuk dari bawah, dengan drip loop dan vent yang bekerja" },
+      { "text": "isolasi, beri label, capai dengan meter — atau ia akan dipotong" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah driver masuk ke dalam kotak papannya?",
+        "a": "Bisa, bila Anda melakukan derating untuk suhu kotak, menjauhkan driver dari panas modul, dan memasangnya agar udara bisa lewat. Tidak, bila kotaknya tersegel, kecil, dan sudah penuh — driver sebesar itu di ruang itu sedang diminta gagal lebih awal, dan memindahkannya ke luar lebih murah daripada kunjungan kedua. Keputusannya adalah pembacaan suhu, bukan preferensi."
+      },
+      {
+        "q": "Bisakah ditaruh di atap?",
+        "a": "Bisa, dan atap termasuk tempat terpanas yang pernah menjadi lokasi driver: matahari penuh, tanpa naungan, dan permukaan yang menyimpan panas sampai malam. Bila tidak ada alternatif, pakai selubung berpelindung dengan udara di belakang dan di atasnya, jaga beban rendah, dan rencanakan jalur tegangan rendah beserta jatuhnya pada panjang nyata — posisi atap biasanya menambah puluhan meter. Periksa juga siapa yang diizinkan naik ke sana, karena driver yang tidak bisa dicapai siapa pun adalah driver yang tidak akan dirawat siapa pun."
+      },
+      {
+        "q": "Bisakah saya menarik kabel jaringan alih-alih kabel tegangan rendah panjang?",
+        "a": "Sering bisa, dan biasanya itu jawaban yang lebih murah pada jarak jauh, karena jatuh sepanjang jalur panjang pada tegangan jaringan dapat diabaikan sebagai perbandingan. Yang dibelinya dengan tembaga dibayarnya dengan tanggung jawab: kabelnya, proteksinya, isolasinya, dan selubungnya semua harus memenuhi aturan setempat untuk jaringan di luar ruang, dan pekerjaannya bukan lagi sesuatu yang bisa disetujui pemasang papan sendirian. Jauhkan driver dekat papannya, buat jalur jaringan cukup pendek untuk diinspeksi, dan jangan pernah mencampur kedua tegangan dalam satu selubung tanpa sekat dan label."
+      }
+    ]
+  },
+  "lens-choice": {
+    "title": "Sudut lensa, kedalaman, dan pitch: memilih optik untuk light box",
+    "standfirst": "Lensa 15° di kotak 40 mm menghasilkan titik terang; lensa 160° di kotak 200 mm menghasilkan panel kusam. Sudutnya hanya separuh keputusan — kedalaman dan pitch menentukan sisanya.",
+    "sections": [
+      {
+        "h": "Sudut di lembar adalah angka setengah daya",
+        "p": "Sudut sinar berarti lebar penuh pada setengah maksimum: sudut antara dua arah di mana intensitas turun ke 50 % puncaknya. Ia tidak mengatakan apa pun tentang cahaya di luar kerucut itu, dan tidak tentang seberapa rata bagian dalamnya terisi. Dua lensa yang sama-sama bertanda 120° bisa tampak berbeda pada modul yang sama, karena yang satu punya puncak datar dan yang lain puncak tajam dengan ekor panjang. Itulah sebabnya sudut saja tidak bisa dibandingkan antar pemasok — mintalah kurva distribusinya, atau taruh sampel pada diffuser yang sama dan foto keduanya."
+      },
+      {
+        "h": "Kedalaman menetapkan sudut tersempit yang bisa Anda pakai",
+        "p": "Modul duduk di belakang kotak dan diffuser adalah muka depannya. Cahaya harus menempuh kedalaman itu dan tetap tumpang tindih dengan tetangganya sebelum mencapai akrilik, atau panelnya memperlihatkan titik terang diskret. Sebagai titik awal, tetapkan pitch modul kira-kira sama dengan kedalaman kotak, lalu periksa sampelnya. Kotak dalam — 120 mm ke atas untuk huruf besar — menoleransi lensa 15–30°, dan itulah yang memasukkan cahaya ke sisi huruf tanpa menumpahkannya. Kotak dangkal, 40–60 mm, butuh 120–160° agar kerucutnya sudah cukup melebar saat mencapai diffuser."
+      },
+      {
+        "h": "Pitch dan sudut bergerak bersama, satu variabel setiap kali",
+        "p": "Melebarkan lensa tidak menambah cahaya. Lumen yang sama disebar ke area lebih lebar memberi pembacaan lebih rendah di meter dan panel lebih rata — berguna di kotak dangkal, tidak berguna bila kotaknya dalam dan dindingnya dekat. Menyempitkan lensa menaikkan pembacaan tengah dan risiko titik panas. Ketika panel tampak salah, ubah salah satu dari tiga — sudut, pitch, kedalaman — dan potret ulang kartu putih yang sama pada bidang diffuser. Dua perubahan sekaligus dan Anda tidak akan tahu mana yang membantu."
+      },
+      {
+        "h": "Apa yang perlu ada di pesanan",
+        "p": "Tulis sudut lensa dalam derajat, pitch modul dalam milimeter, kedalaman internal, grade diffuser, dan targetnya: entah rasio tengah ke tepi yang sudah Anda terima sebelumnya, atau iluminans di muka. Simpan nomor part lensa bersama nomor part modul — lensa dipasangkan ke holder tertentu, dan menukar holder antar seri biasanya menghilangkan seal-nya. Jangan campur dua sudut dalam satu kotak: panelnya akan menunjukkan dua zona, dan di bawah kamera sambungannya jelas meski mata memaafkannya."
+      }
+    ],
+    "ratings": [
+      { "text": "Lebar penuh pada setengah maksimum — titik 50 %, bukan tepi yang terlihat." },
+      { "text": "Pitch mulai kira-kira sebesar kedalaman, lalu sampel yang memutuskan." },
+      { "text": "Sudut, pitch, atau kedalaman — satu per satu, kartu putih yang sama." },
+      { "text": "Lensa dan holder berjalan bersama kode modulnya." }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya memakai lensa 15° di light box 40 mm?",
+        "a": "Tidak. Pada 40 mm kerucutnya belum cukup melebar untuk menumpang tindih dengan tetangganya, jadi panelnya memperlihatkan titik terang di belakang akrilik. Pakai 120–160° pada kedalaman itu, atau tambah kedalamannya."
+      },
+      {
+        "q": "Apakah lensa lebih lebar membuat papannya lebih terang?",
+        "a": "Tidak. Ia menyebar lumen yang sama ke area lebih besar: meter terbaca lebih rendah dan panel tampak lebih rata. Kecerahan datang dari jumlah modul dan arus gerak, bukan dari lensanya."
+      },
+      {
+        "q": "Apakah lensa bisa ditukar antar seri Anda?",
+        "a": "Hanya di tempat modulnya dirancang untuk lensa itu. Setiap lensa dipasangkan ke holder dan seal; nomor part pada modulnya memberi tahu Anda yang mana. Tanyakan sebelum mengganti."
+      }
+    ]
+  },
+  "warranty-claim-form": {
+    "title": "Klaim garansi adalah berkas, bukan keluhan",
+    "standfirst": "Empat puluh delapan jam pertama setelah papan gagal menentukan apakah klaimnya bisa dinilai sama sekali. Enam kolom, satu foto label, dan dua pembacaan tegangan menyelesaikan sebagian besar kasus sebelum ada yang mengirim apa pun.",
+    "sections": [
+      {
+        "h": "Tiga fakta hilang pada jam pertama",
+        "p": "Ketika muka menjadi gelap, naluri pertama adalah menurunkan panelnya dan memasang modul baru. Tindakan tunggal itu biasanya menghancurkan klaimnya: part yang gagal masuk tempat sampah, pengkabelannya terganggu, dan tidak ada yang menulis apa yang terbaca di meter. Tiga hal yang paling dulu lenyap adalah tanggal gejalanya mulai, label batch pada modul yang gagal, dan pengukuran yang diambil saat gangguannya masih ada. Foto labelnya sebelum menyentuh apa pun, tulis tanggal dan jamnya, dan ukur suplai di keluaran driver lalu lagi di ujung jauh jalur dengan papan masih menyala. Sepuluh menit kerja menentukan apakah percakapan berikutnya soal cacat atau soal pendapat."
+      },
+      {
+        "h": "Enam kolom yang membuat klaim bisa dinilai",
+        "p": "Satu: kode model dan kode lot, keduanya dibaca dari label, bukan dari faktur. Dua: jumlah yang terkena dibanding jumlah yang terpasang, plus tanggal pemasangan. Tiga: foto label, tajam, dengan kode penuh terbaca. Empat: gejalanya dengan tanggal mulai dan polanya — semua modul di jalur, satu modul, atau pita gelap di satu ujung. Lima: angka, bukan kata sifat — tegangan suplai di keluaran driver, tegangan suplai di ujung jauh, arus bila bisa dijepit, dan suhu sekitar atau suhu kotak. Enam: foto pada eksposur sama, muka menyala dan muka mati, plus satu close-up modul yang gagal. Klaim dengan keenamnya bisa dijawab dalam satu balasan. Klaim tanpanya berubah menjadi sepekan pertanyaan, dan pembacanya mulai mencurigai pemasangannya alih-alih partnya."
+      },
+      {
+        "h": "Penggantian, kredit, atau pengerjaan ulang adalah tiga jawaban berbeda",
+        "p": "Modul yang gagal dalam masa berlakunya biasanya diganti satuan, dan soal ongkos kirim diselesaikan oleh pihak yang salah. Kredit cocok untuk batch yang warnanya menyimpang tetapi masih bisa dipakai — panelnya tetap terpasang dan diskonnya dibukukan. Pengerjaan ulang berlaku bila gangguannya ada di pemasangan: driver yang diukur tanpa derating, kabel terlalu tipis untuk jalurnya, gland yang membiarkan air masuk. Menyortir klaim ke salah satu dari tiga ini lebih awal menghentikan perdebatan soal uang sebelum dimulai, karena masing-masing punya pemilik berbeda. Tanyakan mana yang sebenarnya diinginkan pelanggan sebelum mengusulkan: sebagian besar toko papan nama lebih memilih empat modul pada hari Selasa daripada nota kredit bulan depan."
+      },
+      {
+        "h": "Apa yang diam-diam membunuh klaim",
+        "p": "Tanpa label, karena modulnya dilap dengan pelarut dan cetakannya ikut lepas bersama debunya. Kabel dipotong, karena panelnya harus segera turun. Driver ditukar dengan apa pun yang ada di mobil, yang mengubah arus dan menyembunyikan penyebab aslinya. Dua batch dicampur dalam satu jalur, sehingga polanya tidak bisa dibaca lagi. Klaim diajukan pada bulan ketiga belas tanpa catatan pemeliharaan, pada papan yang tidak pernah dibersihkan. Tidak satu pun dari itu tidak jujur; begitulah penampakan pekan yang sibuk. Penangkalnya murah: foto label saat pemasangan, satu baris per papan di lembar pemeliharaan, dan aturan bahwa tidak ada yang diganti sebelum difoto."
+      }
+    ],
+    "ratings": [
+      { "text": "Foto kode lotnya sebelum panelnya diturunkan." },
+      { "text": "Suplai di keluaran driver dan di ujung jauh, papan masih menyala." },
+      { "text": "Ganti, kredit, atau pengerjaan ulang — putuskan sebelum membahas uang." },
+      { "text": "Jangan buang part yang gagal sampai penyebabnya disepakati." }
+    ],
+    "faq": [
+      {
+        "q": "Berapa lama saya punya waktu mengajukan klaim?",
+        "a": "Masa berlakunya berjalan dari tanggal faktur, bukan dari hari Anda menyadarinya, jadi ajukan segera saat gejalanya muncul — penundaan itulah yang membuat cacat tampak seperti keausan. Klaim terlambat tetap dibaca, tetapi catatan yang hilang tentang kapan mulainya melemahkannya."
+      },
+      {
+        "q": "Apakah saya harus mengirim balik modul yang gagal?",
+        "a": "Kirim bila penyebabnya diperdebatkan. Foto dan dua pembacaan tegangan menyelesaikan sebagian besar klaim tanpa ongkos kirim; partnya hanya perlu bepergian ketika pertanyaannya mengapa ia gagal, bukan apakah ia gagal."
+      },
+      {
+        "q": "Apakah Anda akan mengganti satu rol penuh untuk satu modul yang gagal?",
+        "a": "Penggantian dilakukan per part yang gagal kecuali polanya menyatakan lain. Bila kegagalan mengelompok pada satu kode lot atau satu jendela produksi, jawabannya berubah dan kami melihat batch-nya, bukan partnya."
+      }
+    ]
+  }
+}

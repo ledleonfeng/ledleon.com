@@ -1,0 +1,128 @@
+{
+  "module-vs-bar": {
+    "title": "Modul atau bar — dua cara menerangi muka yang sama",
+    "standfirst": "Keduanya menaruh dioda yang sama di belakang akrilik yang sama. Yang memisahkan keduanya adalah jumlah pusat optik, dan itu menentukan kedalaman, sudut, pengkabelan, dan bagaimana perbaikan berjalan.",
+    "sections": [
+      {
+        "h": "Modul adalah titik, bar adalah garis",
+        "p": "Modul membawa tiga sampai enam dioda dalam bodi cetakan kecil dengan lensanya sendiri, dan Anda memasang sebanyak yang diminta pitch. Bar membawa dua puluh sampai empat puluh pemancar pada papan kaku sepanjang sekitar satu meter, berjarak dari pabrik. Tidak ada yang berbeda pada cahayanya; yang berubah adalah seberapa banyak kendali yang Anda pegang. Dengan modul Anda memilih setiap posisi; dengan bar Anda memilih jalurnya dan jarak ke muka."
+      },
+      {
+        "h": "Kedalaman dan bahan muka menentukan sebelum harga",
+        "p": "Bar butuh 60 sampai 80 mm agar berhenti terbaca sebagai garis di belakang akrilik berdiffuser; di bawah itu polanya samar berulang. Modul pada pitch 100 sampai 130 mm terbaca sebagai titik-titik sampai akriliknya berjarak sedikitnya 80 mm. Huruf timbul dengan sisi 100 mm dan goresan 3 cm memakai modul, karena bar kaku tidak bisa berbelok atau masuk batang sempit. Muka datar 2 kali 4 m memakai bar, karena empat puluh modul untuk diikat dan enam puluh sambungan untuk dijaga kedap adalah pekerjaan yang berbeda."
+      },
+      {
+        "h": "Pengkabelan: rangkaian tiga puluh, suplai dua ujung",
+        "p": "Modul dirangkai tiga puluh per rangkaian, sembilan puluh bila suplai dua ujung, karena tembaga di harness 0,5 mm² menyerah lebih dulu daripada drivernya. Bar adalah satu konduktor menerus: bar 1,2 m pada 24 V kehilangan sekitar 3 % sepanjang panjangnya, jadi jalur lebih dari dua bar disuplai dari kedua ujung, bukan satu. Hitung jalur suplai Anda sebelum menghitung modul — kotak dengan empat rangkaian terpisah butuh empat jalur kembali ke catu daya, dan itu bagian yang dilupakan pemasang saat menghitung harga."
+      },
+      {
+        "h": "Servis: satu titik atau satu meter",
+        "p": "Modul yang gagal dibuka sekrupnya, dilepas klipnya, dan diganti dari stok dalam hitungan menit. Bar yang gagal membawa seluruh meternya, dan mencocokkan bar berumur dua tahun dengan batch baru adalah masalah warna, bukan masalah stok. Pada muka yang akan diservis dari tangga di jalan pertokoan, modul biasanya menang hanya dengan itu. Pada plafon berterang pabrik yang tidak akan pernah dibuka siapa pun, sambungan bar yang lebih sedikit menang. Pilih menurut siapa yang harus memanjat, bukan menurut harga per lumen."
+      }
+    ],
+    "ratings": [
+      { "text": "3–6 dioda, lensa sendiri, pitch 100–130 mm umumnya, servis per titik" },
+      { "text": "20–40 pemancar per meter, jarak tetap, butuh 60–80 mm ke muka" },
+      { "text": "30 per rangkaian, 90 dengan suplai dua ujung pada 0,5 mm²" },
+      { "text": "24 V kehilangan sekitar 3 % sepanjang 1,2 m; suplai dua ujung di atas dua bar" }
+    ],
+    "faq": [
+      {
+        "q": "Mana yang lebih murah per meter persegi?",
+        "a": "Pada muka datar besar, bar: lebih sedikit part, lebih sedikit sambungan, lebih sedikit tenaga. Pada bentuk tidak beraturan dan huruf sempit, modul, karena bar entah tidak muat atau harus dipotong, dan bar yang dipotong kehilangan seal ujungnya. Selisih material kecil dibanding selisih tenaga kerja, itulah sebabnya geometrinya yang menentukan."
+      },
+      {
+        "q": "Bisakah bar masuk ke dalam huruf timbul?",
+        "a": "Hanya pada goresan lurus panjang huruf besar, dan itu pun harus potongan pendek dengan ujung tersegel, bukan panjang stok. Untuk goresan 3 cm atau sudut mana pun, modul. Bila ragu, kirim outline huruf dan kedalaman sisinya; satu gambar cukup untuk menyelesaikannya."
+      },
+      {
+        "q": "Apakah bar perlu diffuser di atasnya?",
+        "a": "Tidak yang terpisah — muka akrilik adalah diffuser-nya, dan justru itulah sebabnya celah 60 sampai 80 mm penting. Bar dengan penutup opal sendiri ada untuk pemasangan terbuka, tempat penutupnya menjadi permukaan yang terlihat; harganya lebih tinggi per meter dan kehilangan sekitar 8 % fluks."
+      }
+    ]
+  },
+  "ce-vs-ul": {
+    "title": "CE dan UL — dua berkas, dua pertanyaan, tidak bisa saling menggantikan",
+    "standfirst": "CE menjawab “bolehkah ini dijual di UE”. UL menjawab “akankah inspektur Amerika menerimanya”. Standar berbeda, bukti berbeda, orang yang menandatangani berbeda.",
+    "sections": [
+      {
+        "h": "Deklarasi atau sertifikat — bedanya siapa yang memeriksa",
+        "p": "CE adalah deklarasi mandiri: produsen menulis deklarasi kesesuaian, menyimpan berkas teknis, dan membubuhkan tanda. Notified body masuk hanya untuk direktif tertentu — untuk modul LED biasa di bawah LVD dan EMC, biasanya tidak ada pihak luar selain berkas Anda sendiri. UL adalah sertifikasi pihak ketiga: laboratorium NRTL menguji terhadap UL 8750 untuk modul dan UL 1310 untuk catu dayanya, lalu mendaftarkan produknya dan menempatkan Anda di bawah layanan tindak lanjut yang menginspeksi pabrik."
+      },
+      {
+        "h": "Apa isi sebenarnya masing-masing berkas",
+        "p": "Berkas CE adalah deklarasi di atas kop surat yang menyebut produk, direktif, dan standar harmonis — untuk modul biasanya EN 62031 dan EN 62471 — ditandatangani orang yang berwenang, plus laporan uji, penilaian risiko, artwork label, dan petunjuknya. Berkas UL adalah sebuah nomor: laporan dengan konstruksi yang diuji, entri listing, dan prosedur tindak lanjutnya. Pembeli bisa memverifikasi nomor UL di direktori publik UL dalam sepuluh detik; tidak ada register publik setara untuk deklarasi CE. Itulah sebabnya “sertifikat” CE dari badan yang tidak dikenal bernilai kira-kira seharga kertasnya."
+      },
+      {
+        "h": "Mengapa yang satu tidak pernah mencakup yang lain",
+        "p": "Standarnya berbeda dalam asumsinya, bukan hanya penomorannya. EN 62031 bekerja dalam instalasi 230 V dan tabel jarak rambat serta jarak bebas LVD; UL 8750 mengasumsikan catu daya Kelas 2 dengan energi terbatas dan mengajukan pertanyaan berbeda soal jarak dan selubung. Produk yang dirancang pada yang lebih ketat dari keduanya biasanya lulus keduanya, tetapi laporannya terpisah dan tidak satu pun bisa dikonversi. Bila pemasok berkata “CE dan UL sama saja”, ia sedang memberi tahu Anda berkas mana yang tidak ia punya."
+      },
+      {
+        "h": "Menjalankan keduanya: berapa biayanya dan bagaimana urutannya",
+        "p": "Rancang pada angka termal dan jarak yang lebih ketat sekali, lalu uji dua kali. Dalam praktik itu berarti papan inti logam, titik Tc yang ditetapkan, distribusi 24 V, dan driver dengan label Kelas 2 yang sungguhan — keputusan yang juga membantu berkas UE. Jaga dua artwork label tetap terpisah: tanda CE di karton produk hanya-UL, atau tanda UL pada stok hanya-CE, adalah kesalahan yang mengakhiri hubungan dengan distributor. Anggarkan tindak lanjut UL sebagai biaya tahunan, bukan sekali bayar."
+      }
+    ],
+    "ratings": [
+      { "text": "deklarasi mandiri, EN 62031 + EN 62471 umumnya, tanpa register publik" },
+      { "text": "standar modul, diuji NRTL, entri listing dengan nomor berkas" },
+      { "text": "catu daya Kelas 2; pasangan itulah yang dicari inspektur" },
+      { "text": "inspeksi pabrik, biaya tahunan, bukan biaya sekali" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah sertifikat CE sama dengan deklarasi CE?",
+        "a": "Tidak. Dokumen yang diwajibkan hukum adalah deklarasi kesesuaian yang diterbitkan produsen. “Sertifikat” adalah sesuatu yang dijual rumah uji sebagai bukti pendukung, dan nilainya sebaik laboratorium di belakangnya. Untuk sebagian besar modul LED di bawah LVD dan EMC, notified body tidak diwajibkan sama sekali."
+      },
+      {
+        "q": "Apakah UL akan menerima laporan uji CE kami?",
+        "a": "Sebagai data latar, kadang bisa, bila laboratoriumnya terakreditasi dan laporannya mencakup konstruksi yang sama. Bukan sebagai bukti kepatuhan: UL menjalankan programnya sendiri dan tindak lanjutnya sendiri. Anggarkan rangkaian uji baru, dan perlakukan tumpang tindih apa pun sebagai potongan waktu engineering, bukan potongan sertifikat."
+      },
+      {
+        "q": "Bisakah satu driver dijual di kedua pasar?",
+        "a": "Bisa, bila dibangun pada batas Kelas 2 dan membawa kedua tanda — dan bila laporan UL menyebut model persisnya. Unit input lebar 100–240 V itu normal; yang tidak normal adalah unit hanya-230 V dengan tanda CE dijual ke pekerjaan 120 V, atau unit berlisting AS yang labelnya tidak pernah menyebut standar UE."
+      }
+    ]
+  },
+  "mcpcb-vs-fr4": {
+    "title": "Aluminium atau FR4 — papannya yang menentukan suhu bodi",
+    "standfirst": "Die tidak peduli papan itu disebut apa; ia peduli berapa derajat jarak antara dirinya dan udara. Angka itu ditentukan susunan lapisannya, bukan kata “aluminium” di penawaran.",
+    "sections": [
+      {
+        "h": "Satu watt, dua papan, satu perbedaan terukur",
+        "p": "Panas keluar dari modul melalui solder, tembaga, dielektrik, dan basis, dalam urutan itu. Dielektrik resin-gelas FR4 menghantar sekitar 0,1 sampai 0,3 W/mK; dielektrik papan berbasis aluminium biasanya 1 sampai 3 W/mK, dengan logam di bawahnya menyebar ke samping. Pada sepertiga watt per modul selisihnya kecil. Pada satu watt ke atas selisih itu muncul sebagai suhu bodi sepuluh derajat atau lebih lebih tinggi pada part FR4, dan itulah angka yang memperpendek L70."
+      },
+      {
+        "h": "Kapan FR4 adalah jawaban yang tepat",
+        "p": "Di bawah sekitar setengah watt per modul, dengan tembaga yang lapang dan udara terbuka di belakang muka, FR4 melakukan tugasnya dan lebih murah. Ia juga pilihan praktis untuk bentuk yang tidak bisa dirutekan ke papan aluminium dengan murah, dan untuk signage tugas ringan yang menyala enam jam semalam. Kesalahannya adalah mengambil rancangan FR4 untuk strip 12 V pada 0,2 W lalu menaikkan arusnya karena LED-nya mampu — die akan bertahan sementara papannya diam-diam memasak fosfornya."
+      },
+      {
+        "h": "Kata “aluminium” menyembunyikan variabelnya",
+        "p": "Dua papan yang sama-sama dijual sebagai aluminium bisa berbeda lebih jauh daripada FR4 dan papan aluminium. Yang penting: ketebalan dielektrik (75 µm versus 150 µm mengubah jalurnya), berat tembaga (1 oz versus 2 oz menyebar panas sebelum menukik menembus dielektrik), dan apakah pad termal di bawah setiap die benar-benar terhubung. Papan dielektrik tipis satu ons sering kali cukup — tetapi mintalah gambar susunan lapisannya, karena penawaran tidak akan menunjukkannya."
+      },
+      {
+        "h": "Cara menyelesaikannya tanpa laboratorium termal",
+        "p": "Jalankan kedua sampel selama tiga puluh menit pada arus rating di suhu sekitar yang akan dilihat papan, lalu baca bodinya dengan probe kontak di titik Tc yang ditandai. Bandingkan angka itu dengan dasar L70 di lembar data — bila lembar data diukur pada suhu sekitar 25 °C dan kotak Anda 45 °C, jamnya adalah ekstrapolasi, bukan janji. Kenaikan sepuluh derajat kira-kira memangkas separuh proyeksi umurnya, itulah sebabnya pembacaan ini lebih bernilai daripada nama papannya."
+      }
+    ],
+    "ratings": [
+      { "text": "FR4 resin-gelas 0,1–0,3 W/mK; berbasis aluminium 1–3 W/mK" },
+      { "text": "1 oz versus 2 oz mengubah penyebaran sebelum panas menukik menembus" },
+      { "text": "dibaca di titik bertanda, pada arus rating, setelah 30 menit" },
+      { "text": "proyeksi dari Tc; sepuluh derajat lebih hangat kira-kira memangkas separuhnya" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah strip 12 V berjalan di FR4?",
+        "a": "Bisa, dan sebagian besar strip daya rendah begitu. Kepadatan per meter yang penting: 60 dioda per meter pada arus rendah adalah kasus termal berbeda dari 120 dioda pada gerak penuh. Bila strip berjalan tersegel di dalam profil aluminium dengan diffuser, profilnya yang menyebarkan panas."
+      },
+      {
+        "q": "Apakah basis aluminium lebih tebal membantu?",
+        "a": "Lebih kecil daripada pengaruh dielektrik dan tembaga. Ketebalan menyebar panas ke samping pada jarak lebih jauh, yang penting pada modul panjang sempit dan hampir tidak berpengaruh pada bujur sangkar 30 mm. Dari 1,0 ke 1,6 mm normal untuk kekakuan; ke 3 mm membeli penyebaran dan berat, bukan die yang lebih dingin dengan sendirinya."
+      },
+      {
+        "q": "Bisakah modul FR4 dan aluminium dicampur dalam satu kotak?",
+        "a": "Secara fisik bisa, dan keduanya akan berjalan pada suhu bodi berbeda untuk arus yang sama — yang berarti laju peredupan berbeda selama bertahun-tahun. Bila keduanya duduk di muka yang sama, papan campuran itulah sebabnya satu ujung kotak bergeser lebih dulu. Campur seri dan watt dengan bebas; campur tipe papan hanya pada muka yang tidak akan dibandingkan berdampingan siapa pun."
+      }
+    ]
+  }
+}

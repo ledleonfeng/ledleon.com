@@ -1,0 +1,128 @@
+{
+  "depth-sets-pitch": {
+    "title": "Kedalaman menentukan pitch — menghitung light box sebelum memilih modul",
+    "standfirst": "Sebagian besar keluhan sudut gelap adalah soal geometri, bukan watt. Jarak dari lensa ke akrilik menentukan seberapa lebar modul boleh berjarak, dan angka itu ditetapkan sebelum model apa pun dipilih.",
+    "sections": [
+      {
+        "h": "Cahaya keluar dari lensa sebagai kerucut, dan kerucut melebar dengan jarak",
+        "p": "Modul dengan optik 160° melempar kerucut yang tapaknya tumbuh setiap milimeter antara lensa dan akrilik. Pada 60 mm lingkarannya kecil; pada 120 mm lebarnya kira-kira dua kali. Kerataan datang dari lingkaran-lingkaran itu yang saling tumpang tindih: setiap titik di muka sebaiknya diterangi sedikitnya dua tetangga, bukan satu modul tepat di bawahnya. Itu sebabnya kotak lebih dalam tahan terhadap pitch lebih lebar, dan yang dangkal tidak — kotak dangkal tidak pernah mendapat tumpang tindih itu, berapa pun watt yang Anda dorong ke dalamnya."
+      },
+      {
+        "h": "Rasio awal yang kami pakai",
+        "p": "Untuk interior putih dan modul 160°, kami mulai dengan pitch dalam milimeter kira-kira sama dengan kedalaman dalam milimeter: 80 mm dalam, pitch sekitar 80–100 mm; 120 mm dalam, pitch sekitar 110–140 mm. Optik lebih sempit mengubahnya — modul 120° butuh grid lebih rapat pada kedalaman yang sama karena kerucutnya lebih kecil. Interior gelap atau berkilau menelan cahaya dan juga meminta pitch lebih rapat. Perlakukan rasio itu sebagai titik awal untuk gambar, lalu konfirmasikan pada mock-up: satu meter profil sebenarnya, akrilik sebenarnya, dan modul sebenarnya, difoto di ruangan gelap, menyelesaikan lebih banyak perdebatan daripada tabel mana pun."
+      },
+      {
+        "h": "Menghitung modul, lalu watt",
+        "p": "Luas dibagi kuadrat pitch memberi hitungan pertama: muka 3 m × 1 m pada pitch 110 mm adalah 27 kolom kali 9 baris, 243 modul. Kalikan dengan watt modul dan Anda mendapat bebannya — pada 0,72 W itu sekitar 175 W untuk muka itu. Lalu periksa dua hal yang menentukan apakah gambarnya bertahan: jumlah modul per jalur suplai (lembar data menyatakan panjang rangkaian standar dan maksimum) dan jatuh tegangan di modul terjauh. Hitungan modul adalah geometri; watt adalah akibatnya. Membalik urutannya — memilih modul terang lalu berharap — adalah cara kotak berakhir dengan titik panas dan garis tengah gelap."
+      },
+      {
+        "h": "Apa yang sisi tepi lakukan pada perhitungan",
+        "p": "Baris luar membawa separuh cahaya baris dalam — tidak ada tetangga di sisi luar yang menumpuknya — jadi kotak yang tampak rata di tengah meredup di sepanjang sisi. Kami menahan baris pertama sedikitnya setengah pitch dari sisi, kadang sepertiga pitch pada kotak dalam, dan menerima cincin modul yang sedikit lebih rapat di dekat tepi. Pada kotak tipis alternatifnya lensa dengan sebaran lebih lebar di baris tepi. Mana pun, perbaikannya ada di gambar, bukan di driver: menaikkan arus mengangkat bagian tengah lebih cepat daripada tepi dan memperburuk gradasinya."
+      }
+    ],
+    "ratings": [
+      { "text": "kedalaman: mulai pitch 80–100 mm, interior putih, 160°" },
+      { "text": "kedalaman: mulai pitch 110–140 mm" },
+      { "text": "optik lebih sempit: rapatkan grid pada kedalaman yang sama" },
+      { "text": "baris pertama sedikitnya setengah pitch dari sisi" }
+    ],
+    "faq": [
+      {
+        "q": "Tidak bisakah saya pakai modul yang lebih terang?",
+        "a": "Kecerahan mengangkat titik-titiknya sekaligus celahnya. Pitch lebih rapat berbiaya modul; modul lebih terang berbiaya kontras. Pada kotak dangkal yang kedua mengubah muka menjadi pola titik pada total lumen yang sama, itulah sebabnya rasio itu ada."
+      },
+      {
+        "q": "Apakah kotak lebih dalam butuh lebih sedikit modul?",
+        "a": "Biasanya ya, pada ukuran muka yang sama: pitch lebih lebar berarti lebih sedikit unit. Penghematan modul sebagian terpakai pada rangka lebih dalam dan sisi lebih panjang, jadi bandingkan seluruh kotaknya, bukan jumlah modulnya."
+      },
+      {
+        "q": "Bagaimana dengan lensa 30°?",
+        "a": "Itu lampu sorot, bukan optik light box. Lensa sempit cocok untuk huruf dalam tempat sinar harus menempuh tabung panjang; pada muka rata ia memberi titik keras berapa pun pitch-nya. Cocokkan optik dengan geometrinya, bukan dengan angka terbaik di lembar data."
+      }
+    ]
+  },
+  "colour-consistency": {
+    "title": "Satu muka, satu bin — bagaimana konsistensi warna benar-benar dijaga",
+    "standfirst": "Dua modul bisa sama-sama “3000 K” dan tetap terbaca sebagai dua putih berbeda pada akrilik yang sama. Angka di label adalah pusat nominal; yang menentukan muka adalah bin, dan bin adalah wilayah, bukan titik.",
+    "sections": [
+      {
+        "h": "Bin adalah kotak pada peta warna, dan kotak punya sudut",
+        "p": "LED putih disortir berdasarkan koordinat kromatisitasnya ke dalam bin: wilayah terbatas pada peta CIE, biasanya segi empat beberapa langkah lebar dan sedikit lebih tinggi daripada lebarnya. Dua modul dalam bin yang sama bisa berada di sudut berlawanan kotak itu dan tetap disebut 3000 K — satu sedikit lebih hijau, satu sedikit lebih merah muda. Fluks dan tegangan maju dibin dengan cara yang sama, itulah sebabnya satu rol bisa cocok warnanya dan tetap punya sebaran kecerahan. Label menyatakan keluarga bin; hanya kode bin yang menyatakan sudutnya."
+      },
+      {
+        "h": "Pergeseran tint lebih terlihat daripada suhu warna",
+        "p": "Pembeli yang diminta membandingkan dua panel akan memaafkan selisih 200 K dan langsung menunjuk bercak hijau. Mata jauh lebih peka terhadap jarak dari lokus benda hitam — sumbu hijau ke merah muda — daripada terhadap posisi di sepanjangnya. Itu sebabnya dua rol bisa sama-sama terukur 4000 K dan tetap gagal saat berdampingan. Pada muka putih besar, dan terutama pada tingkat peredupan rendah saat pergeseran warna paling besar, modul bersebelahan dari wilayah duv berbeda terbaca sebagai noda, bukan sebagai cahaya. Mintalah toleransi duv, bukan hanya CCT."
+      },
+      {
+        "h": "Apa yang kami lakukan agar muka tetap rata",
+        "p": "Satu muka mendapat satu bin, satu lot bila pesananannya memungkinkan, dan kami mencantumkan kode bin di packing list alih-alih “3000 K”. Bila pekerjaan terlalu besar untuk satu lot kami mengukur dan menyortir: modul dikelompokkan menurut kromatisitas terukur sebelum masuk panel, dan kelompoknya dipisahkan ke huruf atau muka berbeda, bukan dicampur dalam satu. Akrilik adalah bagian dari warnanya: diffuser dengan sedikit tint menggeser seluruh muka, jadi mock-up memakai lembar sebenarnya, bukan sampel putih."
+      },
+      {
+        "h": "Apa yang perlu ditulis di pesanan pembelian",
+        "p": "Tulis kode bin, toleransi duv, CCT, dan CRI, lalu tambahkan satu kalimat: semua modul untuk satu muka dari satu lot. Mintalah rentang kromatisitas secara tertulis, bukan “warm white”. Bila pekerjaannya fasad dengan beberapa muka yang akan dilihat bersama, katakan pada tahap penawaran — itu mengubah cara kami menarik material, dan jauh lebih murah merencanakannya daripada memotret ulang. Dan simpan beberapa modul cadangan dari lot yang sama: pengganti dari produksi tahun depan tidak akan cocok, siapa pun produsennya."
+      }
+    ],
+    "ratings": [
+      { "text": "wilayah warna terbatas, bukan satu titik; kodenya menentukan sudut" },
+      { "text": "posisi di sepanjang lokus benda hitam — nilai di label" },
+      { "text": "jarak dari lokus, sumbu hijau ke merah muda yang pertama ditangkap mata" },
+      { "text": "satu muka, satu lot; pengganti harus dari lot yang sama" }
+    ],
+    "faq": [
+      {
+        "q": "Bisakah saya mencampur dua batch pada satu muka?",
+        "a": "Tidak, bila muka itu akan dilihat sebagai satu permukaan. Lot berbeda pada praktiknya adalah bin berbeda meski keduanya berlabel 3000 K. Pisahkan per huruf atau per muka, atau ukur dan sortir sebelum dipasang."
+      },
+      {
+        "q": "Apakah CRI tinggi memperbaiki ini?",
+        "a": "Tidak. CRI menggambarkan seberapa baik suatu cahaya menampilkan warna lain, bukan di mana putihnya sendiri berada. Modul CRI 90 bisa jauh dari lokus dan tetap CRI 90. Kedua angka menjawab pertanyaan berbeda dan keduanya perlu ada di spesifikasi."
+      },
+      {
+        "q": "Apakah 3000 K sama dari setiap pemasok?",
+        "a": "Tidak. 3000 K adalah titik nominal; bin di sekitarnya, dan toleransi duv yang diizinkan di dalam bin itu, adalah pilihan komersial. Dua pemasok bisa sama-sama akurat dan tetap tidak cocok satu sama lain. Bandingkan sampel berdampingan, di atas akrilik sebenarnya."
+      }
+    ]
+  },
+  "l70-and-warranty": {
+    "title": "L70 adalah proyeksi, garansi adalah janji — dan keduanya bukan angka yang sama",
+    "standfirst": "“L70 50.000 jam” di lembar data bukan uji yang berjalan enam tahun, dan garansi lima tahun tidak menjanjikan muka masih terang pada tahun kelima. Baca kedua angka itu terpisah, dan tanyakan pada suhu bodi berapa yang pertama diklaim.",
+    "sections": [
+      {
+        "h": "Apa yang diukur L70, dan apa yang tidak",
+        "p": "L70 adalah titik di mana modul diproyeksikan turun ke 70 % dari keluaran cahaya awalnya. Ia menggambarkan penyusutan, bukan kegagalan: modul pada L70 masih bekerja, hanya lebih redup daripada yang diasumsikan gambar. Itu penting pada papan nama karena seluruh muka menua bersama, jadi tetap rata — yang hilang kecerahan, bukan kerataan. Klaim umur juga mengasumsikan suhu bodi; modul yang sama dijalankan lebih panas tidak akan mencapai angka yang sama. L70 memberi tahu kapan muka akan tampak lelah, bukan kapan sesuatu akan rusak."
+      },
+      {
+        "h": "Dari mana 50.000 jam itu datang",
+        "p": "Tidak ada yang menjalankan uji enam tahun sebelum mencetak lembar data. Jalur yang lazim adalah LM-80: satu lot sampel dinuatakan selama jumlah jam tertentu pada beberapa suhu bodi, dengan fluks diukur berkala. TM-21 lalu mencocokkan kurva terukur itu dan mengekstrapolasi — dan metodenya membatasi seberapa jauh boleh mengekstrapolasi, itulah sebabnya kumpulan data 6.000 jam mendukung klaim puluhan ribu, bukan seratus ribu. Jadi angkanya adalah keluaran model. Sebaik sampelnya, suhunya, dan seberapa cocok modul produksi dengan yang diuji."
+      },
+      {
+        "h": "Garansi mencakup kegagalan, bukan peredupan",
+        "p": "Ketentuan garansi ditulis seputar kegagalan yang bisa Anda tunjuk: modul yang berhenti bekerja, air di dalam lensa, driver yang mati, batch yang tidak cocok. Hilangnya kecerahan secara bertahap biasanya dikecualikan, karena itu sifat desain bukan cacat — kalau tidak, setiap instalasi yang sudah matang akan jadi klaim. Baca pengecualiannya sebelum membandingkan dua garansi: apakah tenaga kerja dan ongkos kirim ditanggung lebih penting daripada jumlah tahunnya. Garansi lima tahun pada modul dan dua tahun pada driver adalah pembagian yang lazim dan jujur; garansi lima tahun yang hanya mengganti partnya, dengan ongkos kirim Anda, bernilai lebih kecil daripada kedengarannya."
+      },
+      {
+        "h": "Dua hal yang sebenarnya memperpendek umur",
+        "p": "Panas dan arus. Pemeliharaan lumen digerakkan suhu sambungan, dan suhu sambungan mengikuti arus gerak modul ditambah udara di sekitarnya; patokan industri kurang lebih setiap 10 °C lebih dingin menggandakan waktu ke penyusutan tertentu — perkiraan, bukan spesifikasi. Kotak tersegel dengan driver di dalamnya berjalan lebih panas daripada bagian yang sama di udara terbuka, dan kotak tanpa ventilasi pada fasad yang terkena matahari lebih panas lagi. Jadi langkah praktisnya tidak menarik: jaga driver di bawah beban ratingnya, beri kotak jalan bernapas, dan bila pekerjaan harus tersegel, taruh driver di luarnya."
+      }
+    ],
+    "ratings": [
+      { "text": "70 % dari fluks awal — ambang penyusutan, bukan titik kegagalan" },
+      { "text": "bagian yang diukur: jam pada suhu bodi tertentu" },
+      { "text": "metode ekstrapolasi, dengan batas seberapa jauh boleh" },
+      { "text": "suhu bodi tempat klaim dibuat — selalu tanyakan" }
+    ],
+    "faq": [
+      {
+        "q": "Apakah 50.000 jam berarti mati pada 50.000 jam?",
+        "a": "Tidak. Artinya modul diproyeksikan berada di 70 % keluaran hari pertamanya. Pada 50.000 jam ia masih menerangi papan, sekitar dua pertiga kecerahan yang diasumsikan gambar. Rencanakan instalasinya agar muka yang lebih redup bisa diterima, atau rencanakan penggantian."
+      },
+      {
+        "q": "Apakah garansi lima tahun sama dengan L70?",
+        "a": "Tidak, dan keduanya diukur berbeda. Garansi mencakup kegagalan dalam masa berlaku; L70 menggambarkan proyeksi penyusutan atas puluhan ribu jam. Modul bisa masih dalam garansi dan sudah jauh di bawah kecerahan aslinya, dan modul di luar garansi masih bisa berjalan pada 80 %."
+      },
+      {
+        "q": "Berapa biaya kotak yang panas bagi saya?",
+        "a": "Dalam proyeksi, banyak: sekitar setiap 10 °C tambahan suhu bodi kurang lebih memangkas separuh waktu ke penyusutan yang sama. Dalam praktik perbaikan termurah adalah menjauhkan driver dari volume tersegel dan menyisakan jalur ventilasi, yang biasanya lebih murah daripada satu modul tambahan per muka."
+      }
+    ]
+  }
+}
