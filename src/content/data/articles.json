@@ -8386,5 +8386,267 @@
         }
       }
     ]
+  },
+  {
+    "id": "warranty-claim-form",
+    "order": 33,
+    "date": "2026-12-12",
+    "reading": 6,
+    "series": [
+      "led-modules",
+      "custom-oem"
+    ],
+    "title": {
+      "en": "A Warranty Claim Is a File, Not a Complaint",
+      "zh": "索赔不是投诉，是一份档案",
+      "ar": "مطالبة الضمان ملف وليست شكوى",
+      "es": "Una reclamación de garantía es un expediente, no una queja",
+      "ru": "Гарантийная претензия — это дело, а не жалоба",
+      "de": "Eine Garantieforderung ist eine Akte, keine Beschwerde",
+      "fr": "Une réclamation de garantie est un dossier, pas une plainte",
+      "ja": "保証請求は苦情ではなく記録である",
+      "ko": "보증 청구는 불평이 아니라 기록이다"
+    },
+    "standfirst": {
+      "en": "The first forty-eight hours after a sign fails decide whether the claim can be assessed at all. Six fields, one label photo and two voltage readings settle most cases before anyone ships anything.",
+      "zh": "标识出问题后的头 48 小时，基本决定了这单索赔还能不能判。六个字段、一张标签照片、两个电压读数，多数案子在发货之前就能定下来。",
+      "ar": "أول ثمانٍ وأربعين ساعة بعد تعطل اللافتة تحدد إن كانت المطالبة قابلة للتقييم أصلاً. ستة حقول وصورة ملصق وقراءتا جهد تحسم معظم الحالات قبل شحن أي شيء.",
+      "es": "Las primeras cuarenta y ocho horas tras el fallo deciden si la reclamación se puede evaluar. Seis campos, una foto de la etiqueta y dos lecturas de tensión resuelven la mayoría de los casos antes de enviar nada.",
+      "ru": "Первые сорок восемь часов после отказа вывески решают, можно ли вообще оценить претензию. Шесть полей, фото этикетки и два замера напряжения закрывают большинство случаев до любой отправки.",
+      "de": "Die ersten achtundvierzig Stunden nach einem Ausfall entscheiden, ob die Forderung überhaupt prüfbar ist. Sechs Felder, ein Etikettfoto und zwei Spannungsmessungen klären die meisten Fälle, bevor etwas verschickt wird.",
+      "fr": "Les premières quarante-huit heures après une panne décident si la réclamation peut être évaluée. Six champs, une photo d’étiquette et deux mesures de tension règlent la plupart des cas avant tout envoi.",
+      "ja": "不具合が出てからの 48 時間が、請求を評価できるかどうかをほぼ決める。6 項目、ラベルの写真 1 枚、電圧の測定 2 点で、多くの案件は発送前に片づく。",
+      "ko": "사인에 문제가 생긴 뒤 48시간이 청구를 평가할 수 있는지를 좌우한다. 여섯 항목, 라벨 사진 한 장, 전압 측정 두 번이면 대부분의 건은 발송 전에 정리된다."
+    },
+    "sections": [
+      {
+        "h": {
+          "en": "Three facts disappear in the first hour",
+          "zh": "头一小时里会消失的三件事",
+          "ar": "ثلاثة حقائق تختفي في الساعة الأولى",
+          "es": "Tres datos desaparecen en la primera hora",
+          "ru": "Три факта исчезают в первый час",
+          "de": "Drei Angaben verschwinden in der ersten Stunde",
+          "fr": "Trois faits disparaissent dans la première heure",
+          "ja": "最初の 1 時間で消える三つの事実",
+          "ko": "첫 한 시간에 사라지는 세 가지 사실"
+        },
+        "p": {
+          "en": "When a face goes dark, the instinct is to take the panel down and put a new module in. That single act usually destroys the claim: the failed part goes in the bin, the wiring is disturbed, and nobody writes down what the meter read. The three things that vanish first are the date the symptom started, the batch label on the failed module, and the measurements taken while the fault was still present. Photograph the label before touching anything, write the date and time, and measure the supply at the driver output and again at the far end of the run with the sign still lit. Ten minutes of work decides whether the next conversation is about a defect or about opinion.",
+          "zh": "灯面一黑，人的第一反应是把面板拆下来换一颗新模组。这个动作往往直接把索赔毁掉：坏件进了垃圾桶，线被动过，表上的读数没人记。最先消失的三样东西是：症状出现的日期、坏模组上的批次标签、故障还在时测到的数据。动手之前先拍标签，写下日期和钟点，在灯还亮着的时候分别量电源输出端和线路末端。十分钟的动作，决定后面是谈缺陷还是谈看法。",
+          "ar": "حين ينطفئ الوجه، تكون ردة الفعل الأولى إنزال اللوحة وتركيب وحدة جديدة. هذا الفعل وحده يهدم المطالبة عادة: القطعة التالفة تذهب إلى القمامة، والأسلاك تُحرَّك، ولا أحد يكتب ما قرأه الجهاز. أول ثلاثة أشياء تختفي: تاريخ بدء العَرَض، وملصق الدفعة على الوحدة التالفة، والقياسات المأخوذة والعيب ما زال قائماً. صوّر الملصق قبل أن تلمس شيئاً، واكتب التاريخ والساعة، وقس الجهد عند مخرج المحول ثم عند نهاية الخط واللافتة مضاءة. عشر دقائق عمل تقرر ما إذا كان الحديث التالي عن عيب أم عن رأي.",
+          "es": "Cuando una cara se apaga, el impulso es descolgar el panel y poner un módulo nuevo. Ese solo acto suele destruir la reclamación: la pieza fallida va a la basura, el cableado se mueve y nadie anota lo que leyó el medidor. Los tres datos que desaparecen primero son la fecha en que empezó el síntoma, la etiqueta de lote del módulo fallido y las medidas tomadas con el fallo presente. Fotografíe la etiqueta antes de tocar nada, anote fecha y hora, y mida la alimentación a la salida de la fuente y otra vez al final de la línea con el cartel encendido. Diez minutos deciden si la siguiente conversación es sobre un defecto o sobre una opinión.",
+          "ru": "Когда полотно гаснет, первая реакция — снять панель и поставить новый модуль. Именно это обычно и убивает претензию: отказавшая деталь уходит в мусор, проводка сдвинута, а показания прибора никто не записал. Первыми исчезают три вещи: дата появления симптома, этикетка партии на отказавшем модуле и замеры, сделанные пока неисправность ещё была. Сфотографируйте этикетку до того, как что-то трогать, запишите дату и время, измерьте питание на выходе драйвера и ещё раз в конце линии, пока вывеска горит. Десять минут работы решают, будет ли следующий разговор про дефект или про мнение.",
+          "de": "Wenn eine Fläche dunkel wird, ist der erste Impuls, das Panel abzunehmen und ein neues Modul einzusetzen. Genau das zerstört meist die Forderung: das defekte Teil landet im Müll, die Verkabelung wird bewegt, und niemand notiert, was das Messgerät zeigte. Zuerst verschwinden drei Angaben: das Datum des Symptombeginns, das Chargenetikett am defekten Modul und die Messwerte, solange der Fehler noch anlag. Fotografieren Sie das Etikett, bevor Sie etwas anfassen, notieren Sie Datum und Uhrzeit, und messen Sie die Versorgung am Ausgang des Netzteils und erneut am Leitungsende, während das Schild noch leuchtet. Zehn Minuten entscheiden, ob das nächste Gespräch von einem Defekt oder von einer Meinung handelt.",
+          "fr": "Quand une face s’éteint, le réflexe est de déposer le panneau et de poser un module neuf. Ce seul geste détruit souvent la réclamation : la pièce défaillante part à la poubelle, le câblage bouge et personne ne note ce qu’affichait le multimètre. Les trois informations qui disparaissent en premier sont la date d’apparition du symptôme, l’étiquette de lot du module défaillant et les mesures prises alors que le défaut était encore présent. Photographiez l’étiquette avant de toucher à quoi que ce soit, notez date et heure, et mesurez l’alimentation en sortie d’alimentation puis en bout de ligne, enseigne allumée. Dix minutes décident si la conversation suivante porte sur un défaut ou sur une opinion.",
+          "ja": "面が暗くなると、まずパネルを外して新しいモジュールを入れ替えたくなる。その行為が請求を壊す。不良品はごみ箱へ、配線は動かされ、テスターの値は誰も書かない。最初に消えるのは、症状が出た日付、不良モジュールのロット表示、そして不具合が出ている間に測った値だ。触る前にラベルを撮り、日付と時刻を書き、点灯したまま電源の出力側と配線の末端で電圧を測る。10 分の作業が、次に交わす話が「不良」か「感想」かを決める。",
+          "ko": "면이 어두워지면 먼저 패널을 내리고 새 모듈을 넣고 싶어진다. 그 행동이 청구를 무너뜨린다. 불량품은 쓰레기통으로 가고, 배선은 건드려지고, 계기 판독값은 아무도 적지 않는다. 가장 먼저 사라지는 세 가지는 증상이 시작된 날짜, 불량 모듈의 로트 라벨, 그리고 고장이 남아 있을 때 잰 측정값이다. 손대기 전에 라벨을 찍고 날짜와 시각을 적고, 사인이 켜진 상태에서 전원 출력단과 배선 끝단의 전압을 각각 잰다. 10분의 작업이 다음 대화가 결함에 관한 것인지 의견에 관한 것인지를 정한다."
+        }
+      },
+      {
+        "h": {
+          "en": "Six fields that make a claim assessable",
+          "zh": "让索赔可判的六个字段",
+          "ar": "ستة حقول تجعل المطالبة قابلة للتقييم",
+          "es": "Seis campos que hacen evaluable una reclamación",
+          "ru": "Шесть полей, без которых претензию не оценить",
+          "de": "Sechs Felder, die eine Forderung prüfbar machen",
+          "fr": "Six champs qui rendent une réclamation évaluable",
+          "ja": "請求を評価可能にする 6 項目",
+          "ko": "청구를 평가 가능하게 만드는 여섯 항목"
+        },
+        "p": {
+          "en": "One: the model code and the lot code, both read from the label, not from the invoice. Two: quantity affected against quantity installed, plus the installation date. Three: a photograph of the label, sharp, with the full code readable. Four: the symptom with an onset date and a pattern — every module on the run, one module, or a dark band at one end. Five: numbers, not adjectives — supply voltage at the driver output, supply voltage at the far end, current if you can clamp it, and the ambient or box temperature. Six: photographs at the same exposure, face on and face off, plus one close-up of the failed module. A claim with these six can be answered in one reply. A claim without them turns into a week of questions, and the reader starts to suspect the installation rather than the part.",
+          "zh": "一，型号代码与批次代码，两个都从标签上读，不从发票上抄。二，受影响数量与已安装数量，加上安装日期。三，标签照片，要清楚、整串代码可读。四，症状：出现日期加分布形态——整条线全灭、单颗失效，还是一端出现一段暗带。五，数字而不是形容词：电源输出端电压、线路末端电压、能夹就夹一个电流、环境或箱内温度。六，同一曝光下灯亮与灯灭两张照片，再加一张坏件特写。带这六项，一次回复就能答；缺这六项，就会变成一周的追问，而对方会开始怀疑安装，而不是怀疑零件。",
+          "ar": "أولاً: رمز الموديل ورمز الدفعة، كلاهما من الملصق لا من الفاتورة. ثانياً: الكمية المتأثرة مقابل الكمية المركّبة وتاريخ التركيب. ثالثاً: صورة واضحة للملصق يظهر فيها الرمز كاملاً. رابعاً: العَرَض بتاريخ بدئه وبشكل توزيعه — كل الوحدات على الخط، أو وحدة واحدة، أو شريط معتم في أحد الطرفين. خامساً: أرقام لا صفات — جهد التغذية عند مخرج المحول، والجهد عند نهاية الخط، والتيار إن أمكن قياسه، ودرجة حرارة المحيط أو داخل الصندوق. سادساً: صورتان بالتعريض نفسه، والوجه مضاء ومطفأ، مع لقطة قريبة للوحدة التالفة. مطالبة بهذه الستة تُجاب برد واحد، ومطالبة بغيرها تتحول إلى أسبوع من الأسئلة، ويبدأ القارئ يشك في التركيب لا في القطعة.",
+          "es": "Uno: el código de modelo y el de lote, ambos leídos de la etiqueta, no de la factura. Dos: cantidad afectada frente a cantidad instalada, más la fecha de instalación. Tres: una fotografía nítida de la etiqueta con el código completo legible. Cuatro: el síntoma con fecha de inicio y patrón — todos los módulos de la línea, uno solo, o una banda oscura en un extremo. Cinco: números, no adjetivos — tensión a la salida de la fuente, tensión al final de la línea, corriente si puede medirla y temperatura ambiente o de caja. Seis: fotografías con la misma exposición, cara encendida y apagada, más un primer plano del módulo fallido. Con estos seis se responde en un mensaje; sin ellos se convierte en una semana de preguntas y el lector empieza a dudar de la instalación en lugar de la pieza.",
+          "ru": "Первое: код модели и код партии — оба с этикетки, а не из счёта. Второе: сколько затронуто против установленного, плюс дата монтажа. Третье: чёткое фото этикетки, где код читается целиком. Четвёртое: симптом с датой начала и характером — все модули на линии, один модуль или тёмная полоса у одного края. Пятое: цифры, а не прилагательные — напряжение на выходе драйвера, напряжение в конце линии, ток, если есть клещи, температура среды или короба. Шестое: снимки с одинаковой экспозицией, полотно включено и выключено, плюс крупный план отказавшего модуля. С этими шестью отвечают одним письмом; без них начинается неделя вопросов, и читающий начинает подозревать монтаж, а не деталь.",
+          "de": "Erstens: Modellcode und Chargencode, beide vom Etikett gelesen, nicht aus der Rechnung. Zweitens: betroffene Menge gegen installierte Menge, plus Montagedatum. Drittens: ein scharfes Foto des Etiketts mit vollständig lesbarem Code. Viertens: das Symptom mit Beginn und Muster — alle Module am Strang, ein Modul oder ein dunkles Band an einem Ende. Fünftens: Zahlen statt Adjektive — Versorgungsspannung am Netzteilausgang, Spannung am Leitungsende, Strom wenn eine Zange vorhanden ist, Umgebungs- oder Kastentemperatur. Sechstens: Fotos mit gleicher Belichtung, Fläche an und aus, dazu eine Nahaufnahme des defekten Moduls. Mit diesen sechs ist die Antwort ein Schreiben; ohne sie wird daraus eine Woche Fragen, und der Leser beginnt, die Montage zu verdächtigen statt das Teil.",
+          "fr": "Un : le code modèle et le code de lot, tous deux lus sur l’étiquette, pas sur la facture. Deux : la quantité touchée face à la quantité installée, plus la date de pose. Trois : une photo nette de l’étiquette où le code se lit en entier. Quatre : le symptôme avec sa date d’apparition et sa forme — tous les modules de la ligne, un seul, ou une bande sombre à une extrémité. Cinq : des chiffres, pas des adjectifs — tension en sortie d’alimentation, tension en bout de ligne, courant si une pince est disponible, température ambiante ou de caisson. Six : des photos à la même exposition, face allumée et éteinte, plus un gros plan du module défaillant. Avec ces six, la réponse tient en un message ; sans eux, c’est une semaine de questions et le lecteur commence à douter de la pose plutôt de la pièce.",
+          "ja": "一、型番とロット番号。どちらもラベルから読み、請求書から転記しない。二、影響した数と設置数、設置日。三、ラベルの鮮明な写真で、コード全体が読めること。四、症状の発生日と分布 ― 回路全体、1 個だけ、片端の暗い帯。五、形容詞ではなく数値 ― 電源出力側の電圧、末端の電圧、可能なら電流、周囲または箱内温度。六、同じ露出での点灯・消灯の 2 枚と、不良モジュールの接写。この 6 つがあれば返信は 1 通で済む。欠けると 1 週間の質問攻めになり、読み手は部品ではなく施工を疑い始める。",
+          "ko": "첫째, 모델 코드와 로트 코드. 둘 다 라벨에서 읽고 인보이스에서 옮겨 적지 않는다. 둘째, 영향 수량과 설치 수량, 설치일. 셋째, 코드 전체가 읽히는 선명한 라벨 사진. 넷째, 증상과 발생일, 분포 — 배선 전체, 한 개만, 한쪽 끝의 어두운 띠. 다섯째, 형용사가 아닌 숫자 — 전원 출력단 전압, 배선 끝단 전압, 가능하면 전류, 주위 또는 박스 내부 온도. 여섯째, 같은 노출의 점등·소등 사진 두 장과 불량 모듈 접사. 이 여섯 가지가 있으면 답장 한 통으로 끝나고, 없으면 일주일짜리 질문이 되며 읽는 쪽은 부품이 아니라 시공을 의심하기 시작한다."
+        }
+      },
+      {
+        "h": {
+          "en": "Replacement, credit or rework are three different answers",
+          "zh": "换货、折让、返工是三个不同答案",
+          "ar": "الاستبدال أو الخصم أو إعادة العمل ثلاثة أجوبة مختلفة",
+          "es": "Reposición, abono o rehacer son tres respuestas distintas",
+          "ru": "Замена, скидка или переделка — три разных ответа",
+          "de": "Ersatz, Gutschrift oder Nacharbeit sind drei verschiedene Antworten",
+          "fr": "Remplacement, avoir ou reprise sont trois réponses distinctes",
+          "ja": "交換・値引き・やり直しは別々の答え",
+          "ko": "교체, 크레딧, 재시공은 서로 다른 답이다"
+        },
+        "p": {
+          "en": "A failed module inside its term is normally replaced piece for piece, and the freight question is settled by whoever is wrong. A credit suits a batch that is off in colour but still usable — the panel stays up and the discount is booked. Rework applies when the fault is in the installation: a driver sized without derating, a cable too thin for the run, a gland that lets water in. Sorting the claim into one of these three early stops the argument about money before it starts, because each has a different owner. Ask which one the customer actually wants before proposing: most sign shops would rather have four modules on Tuesday than a credit note next month.",
+          "zh": "在保期内的单颗失效，通常按只换货，运费由责任方承担。折让适合一批颜色偏了但仍能用的货——面板不拆，差价入账。返工则用于故障出在安装：电源没留降额、线径对这条线路太细、进线口进水。早点把案子归到这三类里，钱的问题还没开始就结束了，因为三类各有各的责任人。提方案之前先问客户到底想要哪一种：多数标识厂宁愿周二拿到四颗模组，也不愿下个月拿一张折让单。",
+          "ar": "الوحدة التالفة داخل المدة تُستبدل عادة قطعة بقطعة، ومسألة الشحن يحسمها الطرف المخطئ. الخصم يناسب دفعة انحرف لونها لكنها ما زالت صالحة — تبقى اللوحة قائمة ويُسجَّل الخصم. إعادة العمل تُطبَّق حين يكون العيب في التركيب: محول بلا هامش تخفيض، أو كابل أرق من اللازم لهذا الطول، أو مدخل ماء يتسرب. تصنيف المطالبة في أحد هذه الثلاثة مبكراً ينهي الجدل على المال قبل أن يبدأ، لأن لكل نوع مسؤولاً مختلفاً. اسأل العميل أيها يريد فعلاً قبل أن تقترح: معظم ورش اللافتات تفضّل أربع وحدات يوم الثلاثاء على إشعار خصم الشهر القادم.",
+          "es": "Un módulo fallido dentro del plazo se repone pieza a pieza, y el porte lo asume quien se equivocó. El abono conviene a un lote desviado en color pero aún usable: el panel sigue montado y el descuento se registra. Rehacer aplica cuando el fallo está en la instalación: una fuente sin margen de desclasificación, un cable demasiado fino para el tramo, un prensaestopas que deja entrar agua. Clasificar la reclamación en una de las tres pronto evita la discusión sobre dinero, porque cada una tiene su responsable. Pregunte qué quiere realmente el cliente antes de proponer: la mayoría de talleres prefiere cuatro módulos el martes que una nota de crédito el mes que viene.",
+          "ru": "Отказавший модуль в пределах срока обычно меняют поштучно, а вопрос доставки решает тот, кто ошибся. Скидка подходит партии, ушедшей по цвету, но ещё рабочей: панель остаётся, разница проводится документом. Переделка — когда причина в монтаже: драйвер без запаса, слишком тонкий для этой длины кабель, сальник, пропускающий воду. Раннее отнесение претензии к одному из трёх вариантов снимает спор о деньгах, потому что у каждого свой ответственный. Спросите, чего хочет сам заказчик: большинству мастерских четыре модуля во вторник нужнее, чем скидочная бумага в следующем месяце.",
+          "de": "Ein defektes Modul innerhalb der Frist wird in der Regel Stück für Stück ersetzt, und die Fracht trägt, wer den Fehler verursacht hat. Eine Gutschrift passt zu einer Charge mit Farbabweichung, die noch brauchbar ist: das Panel bleibt hängen, der Abschlag wird gebucht. Nacharbeit gilt, wenn der Fehler in der Montage liegt: ein Netzteil ohne Derating-Reserve, ein zu dünnes Kabel für diese Länge, eine Verschraubung, die Wasser durchlässt. Die Forderung früh einer dieser drei zuzuordnen beendet den Geldstreit, bevor er beginnt, weil jede einen anderen Verursacher hat. Fragen Sie zuerst, was der Kunde wirklich will: die meisten Schilderbauer nehmen lieber vier Module am Dienstag als eine Gutschrift im nächsten Monat.",
+          "fr": "Un module défaillant dans le délai est normalement remplacé pièce par pièce, et le port est à la charge de celui qui s’est trompé. L’avoir convient à un lot décalé en couleur mais encore utilisable : le panneau reste en place et la remise est comptabilisée. La reprise vaut quand le défaut vient de la pose : alimentation sans marge de déclassement, câble trop fin pour la longueur, presse-étoupe qui laisse entrer l’eau. Classer la réclamation dans l’une des trois tôt arrête la discussion d’argent avant qu’elle commence, car chacune a son responsable. Demandez ce que le client veut vraiment avant de proposer : la plupart des ateliers préfèrent quatre modules mardi qu’un avoir le mois suivant.",
+          "ja": "保期内の 1 個不良は通常、個別交換で、送料は非のある側が持つ。値引きは色がずれたが使えるロットに向く。パネルは付けたまま、差額を処理する。やり直しは原因が施工にある場合だ。ディレーティング余裕のない電源、この長さには細すぎるケーブル、水が入るグランド。早い段階でこの三つに振り分ければ、金額の議論は始まる前に終わる。それぞれ責任者が違うからだ。提案の前に、顧客がどれを望むかを聞く。多くの看板工場は、来月の値引き票より火曜日に届く 4 個を選ぶ。",
+          "ko": "보증 기간 내 단품 불량은 보통 개별 교체이고, 운송비는 잘못한 쪽이 부담한다. 크레딧은 색이 어긋났지만 쓸 수 있는 로트에 맞는다. 패널은 그대로 두고 차액을 정리한다. 재시공은 원인이 시공에 있을 때다. 디레이팅 여유 없는 전원, 이 길이에 너무 가는 케이블, 물이 들어오는 글랜드. 초기에 이 셋 중 하나로 분류하면 금액 논쟁은 시작 전에 끝난다. 책임자가 각각 다르기 때문이다. 제안 전에 고객이 무엇을 원하는지 물어라. 대부분의 사인 공장은 다음 달 크레딧보다 화요일에 닿는 네 개를 택한다."
+        }
+      },
+      {
+        "h": {
+          "en": "What quietly kills a claim",
+          "zh": "哪些动作会悄悄毁掉索赔",
+          "ar": "ما يقتل المطالبة بهدوء",
+          "es": "Lo que mata una reclamación en silencio",
+          "ru": "Что тихо убивает претензию",
+          "de": "Was eine Forderung still erledigt",
+          "fr": "Ce qui tue une réclamation en silence",
+          "ja": "請求を静かに潰すもの",
+          "ko": "청구를 조용히 무너뜨리는 것"
+        },
+        "p": {
+          "en": "No label, because the module was wiped with solvent and the print came off with the dust. Cut cables, because the panel had to come down fast. A driver swapped for whatever the van had, which changes the current and hides the original cause. Two batches mixed into one run, so the pattern can no longer be read. A claim filed in month thirteen with no maintenance record, on a sign that was never cleaned. None of these are dishonest; they are what a busy week looks like. The countermeasure is cheap: a label photo at installation, one line per sign in a maintenance sheet, and the rule that nothing is replaced before it is photographed.",
+          "zh": "没有标签，因为用溶剂擦过，字和灰一起掉了。线被剪断，因为面板得赶紧拆下来。电源换成了车上现有的那只，电流变了，原始原因被盖住。两个批次混进了同一条线路，分布的规律读不出来了。第十三个月才提，且没有任何维护记录，标识从来没清过。这些都不是撒谎，只是一周太忙的样子。对策很便宜：安装时拍一张标签照，维护表上每个标识留一行，以及一条规矩——没拍照之前不换件。",
+          "ar": "لا ملصق، لأن الوحدة مُسحت بمذيب فذهب الطبع مع الغبار. كابلات مقطوعة، لأن اللوحة كان لا بد أن تنزل بسرعة. محول استُبدل بآخر كان في السيارة، فتغيّر التيار واختفى السبب الأصلي. دفعتان مختلطتان في خط واحد، فلم يبقَ شكل التوزيع قابلاً للقراءة. مطالبة في الشهر الثالث عشر بلا سجل صيانة، على لافتة لم تُنظَّف قط. لا شيء من هذا غش؛ هذا شكل أسبوع مزدحم. العلاج رخيص: صورة ملصق عند التركيب، وسطر لكل لافتة في جدول الصيانة، وقاعدة أن لا شيء يُستبدل قبل أن يُصوَّر.",
+          "es": "Sin etiqueta, porque el módulo se limpió con disolvente y la impresión se fue con el polvo. Cables cortados, porque el panel tenía que bajar rápido. Una fuente sustituida por la que había en la furgoneta, que cambia la corriente y esconde la causa original. Dos lotes mezclados en una línea, con lo que el patrón ya no se puede leer. Una reclamación en el mes trece sin registro de mantenimiento, sobre un cartel que nunca se limpió. Nada de esto es deshonesto; es el aspecto de una semana cargada. La contramedida es barata: una foto de la etiqueta al instalar, una línea por cartel en la hoja de mantenimiento y la regla de no sustituir nada antes de fotografiarlo.",
+          "ru": "Нет этикетки — модуль протёрли растворителем, и краска ушла вместе с пылью. Обрезаны кабели — панель надо было снять быстро. Драйвер заменён тем, что было в машине: ток изменился, и первоначальная причина исчезла. Две партии смешаны в одну линию, и характер распределения больше не читается. Претензия на тринадцатом месяце без записи об обслуживании, на вывеске, которую ни разу не мыли. Ничего из этого не обман — так выглядит загруженная неделя. Средство дешёвое: фото этикетки при монтаже, строка на каждую вывеску в листе обслуживания и правило не менять ничего, пока не сфотографировано.",
+          "de": "Kein Etikett, weil das Modul mit Lösungsmittel abgewischt wurde und der Druck mit dem Staub verschwand. Abgeschnittene Kabel, weil das Panel schnell herunter musste. Ein Netzteil ersetzt durch das, was im Auto lag — das ändert den Strom und verdeckt die ursprüngliche Ursache. Zwei Chargen in einem Strang, sodass das Muster nicht mehr lesbar ist. Eine Forderung im dreizehnten Monat ohne Wartungsnachweis, an einem Schild, das nie gereinigt wurde. Nichts davon ist unehrlich; so sieht eine volle Woche aus. Das Gegenmittel ist billig: ein Etikettfoto bei der Montage, eine Zeile pro Schild im Wartungsblatt und die Regel, dass nichts ersetzt wird, bevor es fotografiert ist.",
+          "fr": "Pas d’étiquette, parce que le module a été essuyé au solvant et l’impression est partie avec la poussière. Des câbles coupés, parce que le panneau devait descendre vite. Une alimentation remplacée par celle qui traînait dans la camionnette, ce qui change le courant et masque la cause d’origine. Deux lots mélangés sur une ligne, et le motif n’est plus lisible. Une réclamation au treizième mois sans carnet d’entretien, sur une enseigne jamais nettoyée. Rien de tout cela n’est malhonnête ; c’est à quoi ressemble une semaine chargée. Le remède est bon marché : une photo d’étiquette à la pose, une ligne par enseigne dans la fiche d’entretien, et la règle de ne rien remplacer avant de l’avoir photographié.",
+          "ja": "ラベルがない ― 溶剤で拭いたときに印字が埃と一緒に落ちたから。ケーブルが切られている ― パネルを急いで下ろす必要があったから。電源が車にあったものに交換され、電流が変わり元の原因が隠れた。2 つのロットが同じ回路に混ざり、分布が読めなくなった。13 か月目に、清掃記録もなく請求する ― 一度も掃除していない看板で。どれも不誠実ではない。忙しい一週間の姿だ。対策は安い。設置時にラベルの写真を 1 枚、看板ごとに保全表へ 1 行、そして「撮る前に交換しない」という規則。",
+          "ko": "라벨이 없다. 용제로 닦으면서 인쇄가 먼지와 함께 지워졌기 때문이다. 케이블이 잘려 있다. 패널을 급히 내려야 했기 때문이다. 전원이 차에 있던 것으로 바뀌어 전류가 달라지고 원래 원인이 가려졌다. 두 로트가 한 배선에 섞여 분포를 읽을 수 없다. 13개월째에 청구하면서 유지보수 기록이 없고, 한 번도 청소하지 않은 사인이다. 어느 것도 거짓은 아니다. 바쁜 한 주의 모습이다. 대책은 싸다. 설치 시 라벨 사진 한 장, 사인마다 유지보수 표에 한 줄, 그리고 찍기 전에는 교체하지 않는다는 규칙."
+        }
+      }
+    ],
+    "ratings": [
+      {
+        "code": "LABEL FIRST",
+        "text": {
+          "en": "Photograph the lot code before the panel comes down.",
+          "zh": "拆面板之前，先拍批次码。",
+          "ar": "صوّر رمز الدفعة قبل إنزال اللوحة.",
+          "es": "Fotografíe el código de lote antes de bajar el panel.",
+          "ru": "Сфотографируйте код партии до того, как снять панель.",
+          "de": "Chargencode fotografieren, bevor das Panel herunterkommt.",
+          "fr": "Photographiez le code de lot avant de déposer le panneau.",
+          "ja": "パネルを下ろす前にロット番号を撮る。",
+          "ko": "패널을 내리기 전에 로트 코드를 찍는다."
+        }
+      },
+      {
+        "code": "TWO READINGS",
+        "text": {
+          "en": "Supply at the driver output and at the far end, sign still lit.",
+          "zh": "电源输出端与线路末端各量一次，灯要还亮着。",
+          "ar": "الجهد عند مخرج المحول وعند نهاية الخط واللافتة مضاءة.",
+          "es": "Tensión a la salida de la fuente y al final de la línea, con el cartel encendido.",
+          "ru": "Напряжение на выходе драйвера и в конце линии, пока вывеска горит.",
+          "de": "Spannung am Netzteilausgang und am Leitungsende, Schild noch an.",
+          "fr": "Tension en sortie d’alimentation et en bout de ligne, enseigne allumée.",
+          "ja": "電源出力側と末端の 2 点、点灯したまま測る。",
+          "ko": "전원 출력단과 배선 끝단, 사인이 켜진 상태에서."
+        }
+      },
+      {
+        "code": "ONE ANSWER",
+        "text": {
+          "en": "Replace, credit or rework — decide which before discussing money.",
+          "zh": "换货、折让还是返工，先定性质再谈钱。",
+          "ar": "استبدال أو خصم أو إعادة عمل — حدّد النوع قبل الحديث عن المال.",
+          "es": "Reposición, abono o rehacer: decida cuál antes de hablar de dinero.",
+          "ru": "Замена, скидка или переделка — сначала тип, потом деньги.",
+          "de": "Ersatz, Gutschrift oder Nacharbeit — erst die Art, dann das Geld.",
+          "fr": "Remplacement, avoir ou reprise : décidez avant de parler d’argent.",
+          "ja": "交換・値引き・やり直し。金額の前に種類を決める。",
+          "ko": "교체·크레딧·재시공. 금액보다 유형을 먼저 정한다."
+        }
+      },
+      {
+        "code": "KEEP THE PART",
+        "text": {
+          "en": "Do not bin the failed piece until the cause is agreed.",
+          "zh": "原因没谈定之前，坏件不要丢。",
+          "ar": "لا تتخلص من القطعة التالفة قبل الاتفاق على السبب.",
+          "es": "No tire la pieza fallida hasta acordar la causa.",
+          "ru": "Не выбрасывайте отказавшую деталь, пока причина не согласована.",
+          "de": "Das defekte Teil nicht entsorgen, bevor die Ursache geklärt ist.",
+          "fr": "Ne jetez pas la pièce défaillante avant d’avoir convenu de la cause.",
+          "ja": "原因の合意まで不良品を捨てない。",
+          "ko": "원인이 합의되기 전에는 불량품을 버리지 않는다."
+        }
+      }
+    ],
+    "faq": [
+      {
+        "q": {
+          "en": "How long do I have to file a claim?",
+          "zh": "多久之内必须提索赔？",
+          "ar": "كم من الوقت لدي لتقديم مطالبة؟",
+          "es": "¿Cuánto tiempo tengo para reclamar?",
+          "ru": "Сколько времени есть на претензию?",
+          "de": "Wie lange habe ich Zeit für eine Forderung?",
+          "fr": "Combien de temps ai-je pour réclamer ?",
+          "ja": "請求できる期限はどのくらいですか？",
+          "ko": "청구 기한은 얼마나 되나요?"
+        },
+        "a": {
+          "en": "The term runs from the invoice date, not from the day you noticed, so file as soon as the symptom appears — the delay is what makes a defect look like wear. Late claims are still read, but a missing record of when it started weakens them.",
+          "zh": "保期从发票日期起算，不是从你发现那天起算，所以症状一出现就提——拖久了，缺陷会被看成磨损。晚提的案子仍然会看，但少了“何时开始”的记录，说服力就弱。",
+          "ar": "المدة تبدأ من تاريخ الفاتورة لا من يوم الاكتشاف، فتقدّم فور ظهور العَرَض — التأخير هو ما يجعل العيب يبدو كاهتراء. المطالبات المتأخرة تُقرأ أيضاً، لكن غياب سجل لبداية العَرَض يضعفها.",
+          "es": "El plazo corre desde la fecha de factura, no desde el día en que lo notó, así que reclame en cuanto aparezca el síntoma: el retraso es lo que hace que un defecto parezca desgaste. Las reclamaciones tardías se leen igual, pero sin registro de cuándo empezó pierden fuerza.",
+          "ru": "Срок идёт от даты счёта, а не от дня обнаружения, поэтому заявляйте, как только появился симптом: именно задержка превращает дефект в износ. Поздние претензии тоже рассматривают, но без записи о начале симптома они слабее.",
+          "de": "Die Frist läuft ab Rechnungsdatum, nicht ab dem Tag des Bemerktens — melden Sie also, sobald das Symptom auftritt: Die Verzögerung ist es, die einen Defekt wie Verschleiß aussehen lässt. Späte Forderungen werden ebenfalls gelesen, aber ohne Notiz zum Beginn sind sie schwächer.",
+          "fr": "Le délai court à partir de la date de facture, pas du jour où vous l’avez constaté : déclarez dès l’apparition du symptôme, car c’est le retard qui fait passer un défaut pour de l’usure. Les réclamations tardives sont lues aussi, mais sans trace du début elles pèsent moins.",
+          "ja": "期間は請求書の日付から起算され、気づいた日からではない。症状が出たらすぐに申告する。遅れが不良を劣化に見せるからだ。遅い請求も読みますが、いつ始まったかの記録がないと弱くなる。",
+          "ko": "기간은 인보이스 날짜부터이고 발견한 날부터가 아니다. 증상이 보이면 바로 제기하라. 지연이 결함을 마모처럼 보이게 한다. 늦은 청구도 읽지만 언제 시작됐는지 기록이 없으면 약해진다."
+        }
+      },
+      {
+        "q": {
+          "en": "Do I have to send the failed module back?",
+          "zh": "坏件一定要寄回来吗？",
+          "ar": "هل يجب إعادة الوحدة التالفة؟",
+          "es": "¿Tengo que devolver el módulo fallido?",
+          "ru": "Обязательно возвращать отказавший модуль?",
+          "de": "Muss das defekte Modul zurückgeschickt werden?",
+          "fr": "Faut-il renvoyer le module défaillant ?",
+          "ja": "不良モジュールは返送が必要ですか？",
+          "ko": "불량 모듈을 반송해야 하나요?"
+        },
+        "a": {
+          "en": "Send it when the cause is disputed. Photos and two voltage readings settle most claims without freight; the part only has to travel when the question is why it failed rather than whether it did.",
+          "zh": "原因有争议时才寄。照片加两个电压读数能定掉多数案子，不用运费；只有当问题从“是否失效”变成“为什么失效”时，坏件才需要上路。",
+          "ar": "أرسلها عندما يكون السبب محل خلاف. الصور وقراءتا الجهد تحسمان معظم المطالبات بلا شحن؛ القطعة لا تسافر إلا حين يصبح السؤال لماذا تلفت لا هل تلفت.",
+          "es": "Envíelo cuando la causa esté en disputa. Las fotos y dos lecturas de tensión resuelven la mayoría sin portes; la pieza solo viaja cuando la pregunta es por qué falló y no si falló.",
+          "ru": "Отправляйте, когда причина спорна. Фото и два замера закрывают большинство претензий без перевозки; деталь едет только тогда, когда вопрос не «сломался ли», а «почему сломался».",
+          "de": "Schicken Sie es, wenn die Ursache strittig ist. Fotos und zwei Spannungsmessungen klären die meisten Fälle ohne Fracht; das Teil reist nur, wenn die Frage lautet, warum es ausgefallen ist, und nicht, ob.",
+          "fr": "Renvoyez-le si la cause est contestée. Des photos et deux mesures de tension règlent la plupart des cas sans port ; la pièce ne voyage que lorsque la question est « pourquoi » et non « si ».",
+          "ja": "原因が争われる場合に返送する。写真と電圧 2 点で多くの請求は送料なしで決まる。部品が旅をするのは「壊れたか」ではなく「なぜ壊れたか」が問いになったときだ。",
+          "ko": "원인이 다퉈질 때 보낸다. 사진과 전압 두 번이면 대부분 운송 없이 정리된다. 부품이 이동하는 것은 '고장인가'가 아니라 '왜 고장인가'가 쟁점일 때다."
+        }
+      },
+      {
+        "q": {
+          "en": "Will you replace a whole reel for one failed module?",
+          "zh": "坏一颗就要换整盘吗？",
+          "ar": "هل تستبدلون بكرة كاملة بسبب وحدة تالفة؟",
+          "es": "¿Sustituyen un carrete entero por un módulo fallido?",
+          "ru": "Замените целую катушку из-за одного модуля?",
+          "de": "Wird eine ganze Rolle wegen eines Moduls ersetzt?",
+          "fr": "Remplacez-vous une bobine entière pour un module ?",
+          "ja": "1 個の不良でリール全体を交換しますか？",
+          "ko": "한 개 불량으로 릴 전체를 교체하나요?"
+        },
+        "a": {
+          "en": "Replacement is per failed piece unless the pattern says otherwise. When failures cluster in one lot code or one production window, the answer changes and we look at the batch rather than the piece.",
+          "zh": "除非分布说明另有问题，否则按只换。当失效集中在一个批次代码或一个生产窗口，答案就变了——那时看的是批次，不是单件。",
+          "ar": "الاستبدال قطعة بقطعة ما لم يقل التوزيع غير ذلك. عندما تتجمع الأعطال في رمز دفعة واحد أو نافذة إنتاج واحدة، يتغير الجواب وننظر إلى الدفعة لا إلى القطعة.",
+          "es": "La reposición es pieza a pieza salvo que el patrón diga otra cosa. Cuando los fallos se agrupan en un mismo código de lote o una misma ventana de producción, la respuesta cambia y miramos el lote, no la pieza.",
+          "ru": "Замена поштучная, если характер отказов не говорит об ином. Когда отказы собираются в один код партии или одно окно производства, ответ меняется: смотрим на партию, а не на деталь.",
+          "de": "Ersetzt wird Stück für Stück, solange das Muster nichts anderes sagt. Häufen sich Ausfälle in einem Chargencode oder einem Fertigungsfenster, ändert sich die Antwort, und wir sehen die Charge an, nicht das Teil.",
+          "fr": "Le remplacement se fait pièce par pièce, sauf si la répartition dit le contraire. Quand les pannes se concentrent sur un code de lot ou une fenêtre de production, la réponse change et nous regardons le lot, pas la pièce.",
+          "ja": "分布が別のことを示さない限り、個別交換です。故障が同一ロット番号や同一製造時期に集まる場合は答えが変わり、個体ではなくロットを見ます。",
+          "ko": "분포가 다른 것을 말하지 않는 한 개별 교체다. 고장이 같은 로트 코드나 같은 생산 구간에 몰리면 답이 달라지고, 개별이 아니라 로트를 본다."
+        }
+      }
+    ]
   }
 ]
