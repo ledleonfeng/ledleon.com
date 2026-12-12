@@ -174,6 +174,15 @@ ID_VD_FAQ.forEach((f, i) => {
   if (VD_FAQ[i]) { VD_FAQ[i].q.id = f.q; VD_FAQ[i].a.id = f.a; }
 });
 
+const VI_VD_FAQ: { q: string; a: string }[] = [
+  { q: 'Có phải cộng sụt áp của từng chuỗi không?', a: 'Không. Các chuỗi song song dùng chung một nguồn cấp và một mức sụt, nên chỉ tính dây một lần theo tổng dòng. Cộng lại là tính hai lần cùng một đoạn đồng.' },
+  { q: 'Vì sao 24 V giảm sụt áp còn một nửa?', a: 'Cùng số watt ở điện áp gấp đôi nghĩa là dòng một nửa, mà sụt áp bằng dòng nhân điện trở — nên còn một nửa. Tính theo tỷ lệ nguồn thì còn một phần tư: đó là lý do mặt dài thường đi 24 V.' },
+  { q: 'Chỉ cần nâng điện áp nguồn lên được không?', a: 'Được một chút, nếu nguồn có biến trở chỉnh và mô-đun chịu được mức trần. Nó cộng cùng một tỷ lệ ở mọi điểm, kể cả mô-đun đầu, và ăn vào dự phòng của nguồn. Dây và cách bố trí vẫn là cách rẻ nhất.' },
+];
+VI_VD_FAQ.forEach((f, i) => {
+  if (VD_FAQ[i]) { VD_FAQ[i].q.vi = f.q; VD_FAQ[i].a.vi = f.a; }
+});
+
 const IT_VD_FAQ: { q: string; a: string }[] = [
   { q: 'Devo sommare la caduta di ogni stringa?', a: 'No. Le stringhe in parallelo condividono un’alimentazione e una caduta, quindi dimensionate il cavo una volta sola sulla corrente totale. Sommarle conta due volte lo stesso rame.' },
   { q: 'Perché i 24 V dimezzano la caduta?', a: 'Stessa potenza al doppio della tensione significa metà corrente, e la caduta è corrente per resistenza. Come quota dell’alimentazione scende a un quarto: è il motivo per cui le facce lunghe vanno a 24 V.' },

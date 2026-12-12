@@ -140,6 +140,15 @@ ID_PS_FAQ.forEach((f, i) => {
   if (PS_FAQ[i]) { PS_FAQ[i].q.id = f.q; PS_FAQ[i].a.id = f.a; }
 });
 
+const VI_PS_FAQ: { q: string; a: string }[] = [
+  { q: 'Một nguồn 400 W gánh được 380 W mô-đun không?', a: 'Trên bàn thử thì được. Trong hộp kín suốt mùa hè thì không — đó là 95% định mức, và tụ điện phân sẽ hỏng trước. Ở mức 65%, cùng chiếc nguồn đó chỉ gánh 260 W, nên số nguồn thường nhiều hơn người ta tưởng.' },
+  { q: 'Nguồn lớn hơn có xử lý được sụt áp không?', a: 'Không. Sụt áp xảy ra trên dây sau nguồn; nguồn lớn hơn chỉ giữ đầu cực của nó tốt hơn khi tải. Tiết diện dây, mức 24 V hoặc cấp nguồn hai đầu mới là thứ đổi con số.' },
+  { q: 'Nên một nguồn lớn hay nhiều nguồn nhỏ?', a: 'Về watt, cỡ trung thường thắng; về lắp đặt, nguồn nhỏ đặt gần tải tiết kiệm đồng và làm hỏng hóc cục bộ. Hãy để dây được tính trước khi quyết: ở mặt dài, đồng thường đắt hơn mấy chiếc nguồn thêm.' },
+];
+VI_PS_FAQ.forEach((f, i) => {
+  if (PS_FAQ[i]) { PS_FAQ[i].q.vi = f.q; PS_FAQ[i].a.vi = f.a; }
+});
+
 const IT_PS_FAQ: { q: string; a: string }[] = [
   { q: 'Un solo alimentatore da 400 W può portare 380 W di moduli?', a: 'Sul banco sì. In un cassone sigillato per tutta un’estate no: è il 95% della targa, e l’elettrolitico sarà la prima vittima. Al 65% lo stesso alimentatore porta 260 W, ed è per questo che il conteggio di solito sorprende verso l’alto.' },
   { q: 'Un alimentatore più grande risolve la caduta di tensione?', a: 'No. La caduta avviene nel cavo dopo l’alimentatore; un alimentatore più grande tiene solo meglio i propri morsetti sotto carico. È la sezione del cavo, i 24 V o l’alimentazione ai due capi a spostare il numero.' },

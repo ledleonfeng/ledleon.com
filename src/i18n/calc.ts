@@ -100,6 +100,14 @@ ID_CALC_FAQ.forEach((f, i) => {
   if (CALC_FAQ[i]) { CALC_FAQ[i].q.id = f.q; CALC_FAQ[i].a.id = f.a; }
 });
 
+const VI_CALC_FAQ: { q: string; a: string }[] = [
+  { q: 'Vì sao số lượng nhảy khi tôi đổi độ sâu?', a: 'Bước đi theo độ sâu, số lượng đi theo bình phương của bước: giảm độ sâu một nửa thì số mô-đun trên cùng một mặt tăng gần bốn lần. Đó là phép tính mà hộp nông phải trả.' },
+  { q: 'Kết quả có gồm nguồn và dây không?', a: 'Dòng tải đã cho ra cỡ nguồn với dự phòng 20%; dây, đầu nối và số nguồn mỗi hộp báo theo từng dự án, vì chiều dài nhánh quyết định tiết diện dây.' },
+];
+VI_CALC_FAQ.forEach((f, i) => {
+  if (CALC_FAQ[i]) { CALC_FAQ[i].q.vi = f.q; CALC_FAQ[i].a.vi = f.a; }
+});
+
 const IT_CALC_FAQ: { q: string; a: string }[] = [
   { q: 'Perché il conteggio salta quando cambio la profondità?', a: 'Il passo segue la profondità e il numero segue il quadrato del passo: dimezzare la profondità quadruplica all’incirca i moduli a parità di faccia. È l’aritmetica che un cassone sottile fa pagare.' },
   { q: 'Il risultato include alimentatori e cavo?', a: 'La riga del carico dà la taglia dell’alimentatore con il 20% di margine; cavo, connettori e numero di alimentatori per cassone si quotano per progetto, perché la lunghezza della tratta decide la sezione.' },

@@ -136,6 +136,15 @@ ID_CS_FAQ.forEach((f, i) => {
   if (CS_FAQ[i]) { CS_FAQ[i].q.id = f.q; CS_FAQ[i].a.id = f.a; }
 });
 
+const VI_CS_FAQ: { q: string; a: string }[] = [
+  { q: 'Công cụ này có thay máy tính sụt áp không?', a: 'Không, đây là hai chiều của cùng một phép tính. Cái này hỏi dây nào giữ được giới hạn của bạn; cái kia hỏi dây đang có sẽ làm gì. Dùng cái này khi báo giá, cái kia khi có người khăng khăng giữ dây sẵn có tại công trình.' },
+  { q: 'Vì sao 5% mà không phải 3%?', a: 'Năm phần trăm là mức mà một mặt khuếch tán còn đọc ra đều. Ba phần trăm an toàn hơn và tốn thêm một bậc đồng: hãy chọn khi mặt dài, mô-đun chạy cao hoặc khách đặt hai biển cạnh nhau để so.' },
+  { q: 'Còn dây về thì sao?', a: 'Đã nằm trong công thức: nhánh được tính hai lần. Phần chưa có là đầu nối, mối nối và dây mạ thiếc: cộng thêm ít, và đó là lý do công cụ làm tròn lên chứ không làm tròn xuống.' },
+];
+VI_CS_FAQ.forEach((f, i) => {
+  if (CS_FAQ[i]) { CS_FAQ[i].q.vi = f.q; CS_FAQ[i].a.vi = f.a; }
+});
+
 const IT_CS_FAQ: { q: string; a: string }[] = [
   { q: 'Sostituisce il calcolatore di caduta di tensione?', a: 'No, sono le due direzioni della stessa somma. Questo chiede quale cavo tiene il vostro limite; l’altro chiede che cosa farà un cavo che avete già. Usate questo in fase di offerta, l’altro quando qualcuno insiste sul cavo già in cantiere.' },
   { q: 'Perché 5% e non 3%?', a: 'Il cinque per cento è il punto in cui una faccia diffusa si legge ancora uniforme. Il tre per cento è più sicuro e costa uno scatto di rame: prendetelo quando la faccia è lunga, il modulo è spinto o il cliente confronta due insegne una accanto all’altra.' },
