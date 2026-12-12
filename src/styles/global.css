@@ -28,7 +28,11 @@
     'Noto Sans Arabic', 'Geeza Pro', 'Noto Sans Hebrew', 'Arial Hebrew',
     'Noto Sans Thai', 'Leelawadee UI', 'Thonburi', 'Noto Sans Devanagari', 'Nirmala UI',
     'Noto Sans Greek', 'Noto Sans', 'Segoe UI', Roboto, Arial, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* Codes, figures and eyebrow labels. Kept on the operating system's monospace so a
+     first visit never pays for a second webfont: the numbers it renders are digits and
+     part codes, where every platform's own mono face is already correct. */
+  --font-mono: ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', SFMono-Regular, Menlo,
+    Consolas, 'Liberation Mono', 'Courier New', monospace;
 }
 
 *,
@@ -2109,6 +2113,17 @@ span[id] {
     background: #0b1725;
     border-bottom: 1px solid var(--line);
     padding: 12px;
+    /* On a short phone the open menu is taller than the screen: it scrolls inside
+       itself rather than pushing the page under the reader's thumb. */
+    max-height: calc(100dvh - 74px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  /* The page behind an open menu does not scroll, so a thumb aiming for a row does
+     not drag the hero instead. Removed the moment the panel closes. */
+  html.menu-open {
+    overflow: hidden;
   }
 
   .menu.open > li > a {

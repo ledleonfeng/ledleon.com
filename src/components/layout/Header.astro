@@ -120,6 +120,8 @@ const currentSeries = isProducts ? (bare.split('/')[2] || '') : '';
   const setOpen = (open: boolean) => {
     menu?.classList.toggle('open', open);
     burger?.setAttribute('aria-expanded', String(open));
+    /* A menu that covers the whole screen should own the scroll. */
+    document.documentElement.classList.toggle('menu-open', open);
   };
   burger?.addEventListener('click', () => setOpen(!menu?.classList.contains('open')));
   /* Escape closes the panel and puts focus back on the button, so a keyboard reader
@@ -129,5 +131,32 @@ const currentSeries = isProducts ? (bare.split('/')[2] || '') : '';
     if (!menu?.classList.contains('open')) return;
     setOpen(false);
     burger?.focus();
+  });
+  /* A tap on the page behind the panel closes it, the same way it does on a phone menu
+     anywhere else. The burger itself is excluded so its own handler is not run twice. */
+  document.addEventListener('pointerdown', (event) => {
+    if (!menu?.classList.contains('open')) return;
+    const target = event.target as Node | null;
+    if (!target) return;
+    if (menu.contains(target) || burger?.contains(target)) return;
+    setOpen(false);
+  });
+  /* Rotating a phone or resizing to desktop leaves no panel to close: the desktop bar
+     is CSS-only, so the class is dropped rather than left to reappear later. */
+  const wide = window.matchMedia('(min-width: 861px)');
+  const dropMenu = () => {
+    if (wide.matches) setOpen(false);
+  };
+  wide.addEventListener('change', dropMenu);
+  /* Returning to a page from the back/forward cache must not restore a locked scroll. */
+  window.addEventListener('pageshow', () => setOpen(false));
+
+  /* The language menu is a native <details>: clicking anywhere else closes it, which
+     native behaviour does not do on its own. */
+  document.addEventListener('click', (event) => {
+    const open = document.querySelector('details.lang-switch[open]');
+    if (!open) return;
+    if (open.contains(event.target as Node)) return;
+    open.removeAttribute('open');
   });
 </script>

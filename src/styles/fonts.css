@@ -1,4 +1,5 @@
-/* Self-hosted variable fonts, latin subset. Replaces the third-party CDN <link>. */
+/* Self-hosted variable font, latin subset. The monospace face is the system's own —
+   see --font-mono in global.css — so a page load costs one font, not two. */
 
 @font-face {
   font-family: 'Inter';
@@ -9,11 +10,15 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+/* Latin Extended and Vietnamese (ạ ả ấ ầ ẩ ẫ ậ ắ ằ ẳ ẵ ặ ẹ ẻ ẽ ế ề ể ễ ệ ỉ ị ọ ỏ ố ồ ổ ỗ ộ
+   ớ ờ ở ỡ ợ ụ ủ ứ ừ ử ữ ự ỳ ỵ ỷ ỹ) all sit above U+00FF. The same file is declared a second
+   time with the wider range: where the subset carries those glyphs they render in Inter,
+   and where it does not the browser falls back per character instead of per run. */
 @font-face {
-  font-family: 'JetBrains Mono';
+  font-family: 'Inter';
   font-style: normal;
-  font-weight: 100 800;
+  font-weight: 100 900;
   font-display: swap;
-  src: url('/fonts/jetbrains-mono-latin-var.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  src: url('/fonts/inter-latin-var.woff2') format('woff2');
+  unicode-range: U+0100-024F, U+1E00-1EFF, U+2C60-2C7F, U+A720-A7FF;
 }

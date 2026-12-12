@@ -119,7 +119,11 @@ const toTopLabel = TO_TOP[lang] ?? TO_TOP.en;
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="apple-mobile-web-app-title" content="LEDLEON" />
     <link rel="preload" href="/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/fonts/jetbrains-mono-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+
+    {/* Chrome-only, ignored elsewhere: a hover of 200 ms on a link is treated as intent,
+        so the next page is already in memory by the click. Conservative on purpose — no
+        prefetch on a cold page load, nothing speculative on a metered connection. */}
+    <script type="speculationrules" set:html={JSON.stringify({ prerender: [{ where: { href_matches: '/*' }, eagerness: 'conservative' }] })} />
 
     {schema.map((s) => (
       <script type="application/ld+json" set:html={JSON.stringify(s)} />
