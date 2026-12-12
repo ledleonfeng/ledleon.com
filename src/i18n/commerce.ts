@@ -354,6 +354,69 @@ RAW_CERT_FAQ[0].a.vi = 'Được. Hãy yêu cầu hồ sơ của đúng mã hàn
 RAW_CERT_FAQ[1].q.vi = 'Tờ khai CE có thay được UL không?';
 RAW_CERT_FAQ[1].a.vi = 'Không. Mỗi thị trường có một hệ thống riêng: tờ khai CE không nói gì về UL 8750, và hồ sơ UL cũng không nói gì về EN 62031. Ai trả lời “thay được” là đang cho bạn biết họ thiếu hồ sơ nào.';
 
+/* Indonesian. Same shape as the pt, it and vi blocks: key table first, then the
+   structured blocks (steps, lists, certificate rows, FAQ). */
+const ID_COMMERCE: Record<string, string> = {
+  'buy.crumb': 'Cara membeli',
+  'buy.title': 'Membeli modul LED: ukuran dulu, penawaran dalam sehari',
+  'buy.desc': 'Empat langkah dari gambar potongan sampai karton tersegel: ukuran, model dan jumlah, sampel uji, lalu produksi dengan laporan foto. Sertifikasi dan pengiriman mengikuti pasar tujuan.',
+  'buy.h1': 'Kirim gambar potongan, terima model dan jumlahnya',
+  'buy.lead': 'Sebagian besar email pertama hanya menanyakan harga tanpa menyebut kedalaman, jadi jawabannya hanya bisa berupa dugaan. Empat langkah di bawah ini jalur terpendek menuju angka yang bisa Anda teruskan ke klien.',
+  'buy.stepsEyebrow': 'Alur pesanan',
+  'buy.stepsTitle': 'Dari gambar ke karton tersegel',
+  'buy.prepEyebrow': 'Siapkan ini lebih dulu',
+  'buy.docsEyebrow': 'Dokumen yang menyertai kiriman',
+  'buy.faqEyebrow': 'Sebelum menulis email',
+  'buy.faqTitle': 'Tiga pertanyaan yang selalu ada di email pertama',
+  'buy.cta': 'Kirim ukuran',
+  'cert.crumb': 'Sertifikasi',
+  'cert.title': 'Sertifikasi — apa yang kami punya dan apa yang ikut terkirim',
+  'cert.desc': 'CE, RoHS, UL 8750, FCC Part 15, dan ISO 9001 — cakupan, lembaga penerbit, dan dokumen apa yang benar-benar menaunginya. Tidak ada lencana dipasang tanpa dokumen di belakangnya.',
+  'cert.h1': 'Apa yang tersertifikasi, oleh siapa, untuk model mana',
+  'cert.lead': 'Sertifikat yang tidak menyebut model Anda tidak ada gunanya. Mintalah dokumen untuk model yang benar-benar Anda beli, lalu cocokkan nomor model di sertifikat dengan yang ada di faktur.',
+  'cert.note': 'Nomor sertifikat dan daftar model yang dicakup menyertai penawaran, karena angka itu baru berarti bila berdampingan dengan nomor model. Di halaman ini tidak ada lencana yang dokumennya tidak ada.',
+  'cert.colStd': 'Standar',
+  'cert.colScope': 'Pasar',
+  'cert.colIssuer': 'Lembaga penerbit',
+  'cert.colUse': 'Diperlukan di',
+  'cert.faqEyebrow': 'Pertanyaan pembeli',
+  'cert.faqTitle': 'Dua pertanyaan yang menentukan berkas',
+};
+for (const key of Object.keys(ID_COMMERCE)) DICT[key].id = ID_COMMERCE[key];
+RAW_BUY_STEPS[0].t.id = 'Kirim ukuran';
+RAW_BUY_STEPS[0].d.id = 'Light box atau huruf timbul, lebar, tinggi, kedalaman, plus bahan muka. Satu foto potongan menjawab lebih banyak daripada satu paragraf deskripsi.';
+RAW_BUY_STEPS[1].t.id = 'Terima model, pitch, dan jumlah';
+RAW_BUY_STEPS[1].d.id = 'Dalam satu hari kerja: seri, pitch yang dihitung dari kedalaman Anda, jumlah modul, daya catu daya, dan perkiraan biaya sampai tujuan untuk pasar Anda.';
+RAW_BUY_STEPS[2].t.id = 'Nyalakan satu muka sebelum produksi';
+RAW_BUY_STEPS[2].d.id = 'Satu karton dengan harga dasar plus ongkos kirim, untuk menilai pitch dan warna pada akrilik sungguhan, bukan pada buku warna.';
+RAW_BUY_STEPS[3].t.id = 'Produksi dengan laporan foto';
+RAW_BUY_STEPS[3].d.id = 'Foto saat mulai, saat 70 %, dan saat pengemasan; lalu pemesanan slot pada rute yang dijelaskan halaman pasar Anda. Waktu laut dilaporkan per pelabuhan, bukan satu angka umum.';
+RAW_BUY_PREP.id = ['Aplikasi — light box, huruf timbul, atau bar lampu — dan bahan muka.', 'Pasar tujuan, karena sertifikasi dan colokan menentukan model.', 'Jumlah per model dan tanggal papan harus terpasang.'];
+RAW_BUY_DOCS.id = ['Lembar data model yang tepat: daya, fluks, sudut sinar, kelas IP, L70.', 'Berita acara pemeriksaan sesuai standar pasar Anda — CE, UL, RCM, ECAS.', 'Packing list: jumlah modul per karton dan panjang kabel.'];
+RAW_CERT_SCOPE['eea'].id = 'Kawasan Ekonomi Eropa';
+RAW_CERT_SCOPE['usca'].id = 'Amerika Serikat / Kanada';
+RAW_CERT_SCOPE['us'].id = 'Amerika Serikat';
+RAW_CERT_SCOPE['qms'].id = 'Semua pasar — sistem mutu';
+RAW_CERT_ISSUER['nb'].id = 'Badan pemberitahuan';
+RAW_CERT_ISSUER['lab'].id = 'Laboratorium uji';
+RAW_CERT_ISSUER['ul'].id = 'UL Solutions';
+RAW_CERT_ISSUER['cb'].id = 'Badan sertifikasi';
+RAW_CERT_USE['ce'].id = 'Jerman dan berkas kepatuhan setiap pembeli di UE';
+RAW_CERT_USE['rohs'].id = 'Setiap deklarasi impor ke UE';
+RAW_CERT_USE['ul'].id = 'Izin di Amerika Serikat dan Kanada; Kanada memerlukan cUL';
+RAW_CERT_USE['fcc'].id = 'Catu daya dan pengendali di Amerika Serikat';
+RAW_CERT_USE['iso9001'].id = 'Audit pemasok dan tender';
+RAW_BUY_FAQ[0].q.id = 'Berapa minimum ordernya?';
+RAW_BUY_FAQ[0].a.id = 'Satu karton untuk sampel. Jumlah produksi dilaporkan per model dan per pasar; angkanya ada di penawaran, di samping nomor model — bukan di halaman ini, karena itu akan salah bagi separuh pembaca.';
+RAW_BUY_FAQ[1].q.id = 'Berapa lama dari pesanan sampai kirim?';
+RAW_BUY_FAQ[1].a.id = 'Model yang tersedia keluar dalam tujuh sampai sepuluh hari; suhu warna khusus, label sendiri, atau karton sendiri menambah lima belas sampai dua puluh hari produksi. Waktu laut ada di halaman pasar Anda.';
+RAW_BUY_FAQ[2].q.id = 'Bisa pakai forwarder saya sendiri?';
+RAW_BUY_FAQ[2].a.id = 'Bisa — penawaran standar FOB Shenzhen, dan DDP bisa lewat forwarder Anda bila Anda ingin satu angka. Katakan sebelum pemesanan slot, bukan sesudahnya.';
+RAW_CERT_FAQ[0].q.id = 'Bisa lihat sertifikat sebelum memesan?';
+RAW_CERT_FAQ[0].a.id = 'Bisa. Minta dokumen untuk model yang sedang Anda pertimbangkan, lalu cocokkan nomor model di sertifikat dengan yang di faktur — langkah pencocokan itulah alasan melihatnya.';
+RAW_CERT_FAQ[1].q.id = 'Apakah deklarasi CE bisa menggantikan UL?';
+RAW_CERT_FAQ[1].a.id = 'Tidak. Setiap pasar punya sistem sendiri: deklarasi CE tidak menyebut apa pun soal UL 8750, dan berkas UL juga tidak menyebut EN 62031. Siapa pun yang menjawab “bisa menggantikan” sedang memberi tahu Anda dokumen mana yang tidak mereka punya.';
+
 /* Preview languages read the English copy until their wave lands. */
 export const BUY_STEPS = cleanDictList(RAW_BUY_STEPS) as { t: Record<Lang, string>; d: Record<Lang, string> }[];
 export const BUY_PREP = cleanDict(RAW_BUY_PREP) as Record<Lang, string[]>;

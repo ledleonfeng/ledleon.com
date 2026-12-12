@@ -124,6 +124,18 @@ for (const seriesId of Object.keys(VI_SPECS)) {
 }
 
 
+const ID_SPECS: Record<string, Record<string, string>> = {
+  'light-box-bars': { efficacy: 'optik difus sekunder' },
+  'led-strips': { efficacy: 'satu warna / RGB / COB', beam: 'neon fleksibel: 360° atau tekuk samping' },
+  'power-supplies': { ip: 'cetak injeksi / tahan hujan / tipe kotak' },
+  'custom-oem': { power: 'sesuai gambar', cct: 'Kelvin sesuai pesanan', ip: 'sesuai bodi' },
+};
+for (const seriesId of Object.keys(ID_SPECS)) {
+  for (const key of Object.keys(ID_SPECS[seriesId])) {
+    if (SPECS[seriesId]?.[key]) SPECS[seriesId][key].id = ID_SPECS[seriesId][key];
+  }
+}
+
 export function seriesSpec(lang: Lang, seriesId: string, key: string, fallback: string): string {
   const row = SPECS[seriesId]?.[key];
   if (!row) return fallback;

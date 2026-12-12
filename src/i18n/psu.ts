@@ -90,11 +90,56 @@ const IT_PSU: Record<string, string> = {
 };
 for (const k of Object.keys(IT_PSU)) if (DICT[k]) DICT[k].it = IT_PSU[k];
 
+/* Indonesian overlay. */
+const ID_PSU: Record<string, string> = {
+  'ps.title': 'Kalkulator ukuran catu daya untuk modul LED',
+  'ps.desc': 'Masukkan watt per modul, jumlah modul, ukuran catu daya, dan cara pemasangannya: keluar beban total, kapasitas terpakai per catu daya, jumlah catu daya, dan seberapa berat masing-masing bekerja.',
+  'ps.h1': 'Berapa catu daya, dan seberapa berat kerjanya',
+  'ps.lead': 'Catu daya yang dijalankan pada daya nominalnya di dalam kotak tertutup berumur pendek. Derating di bawah ini yang paling banyak dipakai pembuat signage: 80% di udara terbuka, 65% di dalam wadah tertutup.',
+  'ps.watt': 'Watt per modul',
+  'ps.count': 'Modul',
+  'ps.driver': 'Ukuran catu daya (W)',
+  'ps.enclosure': 'Pemasangan',
+  'ps.open': 'Udara terbuka — 80%',
+  'ps.sealed': 'Kotak tertutup — 65%',
+  'ps.results': 'Hasil perhitungan',
+  'ps.rLoad': 'Beban total',
+  'ps.rUsable': 'Terpakai per catu daya',
+  'ps.rDrivers': 'Catu daya dibutuhkan',
+  'ps.rPerDriver': 'Beban per catu daya',
+  'ps.rUtil': 'Porsi kapasitas terpasang',
+  'ps.rVerdict': 'Penilaian',
+  'ps.badgeLight': 'Ringan',
+  'ps.badgeBalanced': 'Seimbang',
+  'ps.badgeTight': 'Ketat',
+  'ps.msgLight': 'Jauh di bawah batas — catu daya lebih kecil, atau lebih sedikit, akan lebih murah dan lebih dingin saat menganggur.',
+  'ps.msgBalanced': 'Di dalam rentang yang paling banyak dibidik pemasang: cukup ruang untuk arus masuk dan siang yang panas, tidak terlalu longgar hingga catu daya menganggur.',
+  'ps.msgTight': 'Mendekati batas yang diizinkan pemasangan ini — pekan panas berikutnya akan terlihat sebagai kedip atau catu daya yang berumur pendek.',
+  'ps.note': 'Hanya aritmetika kondisi tunak. Arus masuk saat start dingin bisa beberapa kali arus kerja, itulah sebabnya catu daya dihitung dari beban kerja tetapi pemutus tidak; rugi-rugi kabel dan konektor menambah angka di atas.',
+  'ps.related': 'Aturan di balik 80% dan 65%: mencocokkan catu daya',
+  'ps.cta': 'Kirim daftar beban, terima rencana catu daya',
+  'ps.faqTitle': 'Tiga hal yang disembunyikan angka jumlah',
+  'ps.s1h': 'Mengapa 65%, bukan 100%',
+  'ps.s1p': 'Setiap watt yang ditarik beban keluar dari catu daya sebagai panas sekaligus cahaya, dan kotak tertutup hanya membuang panas itu lewat permukaannya. Pada beban nominal suhu dalam naik melewati batas kapasitor, dan elko adalah komponen pertama yang mati. Derating membeli umur kapasitor, bukan margin keamanan.',
+  'ps.s2h': 'Mengapa jumlahnya tidak pernah pas',
+  'ps.s2p': 'Catu daya tersedia dalam ukuran tetap dan beban datang dengan angka ganjil, jadi unit terakhir selalu terisi sebagian. Tempatkan catu daya di sepanjang jalur, bukan di satu sudut: jalur DC lebih pendek berarti jatuh tegangan lebih kecil, dan satu catu daya per zona berarti satu kegagalan hanya mematikan satu zona, bukan seluruh papan.',
+};
+for (const k of Object.keys(ID_PSU)) if (DICT[k]) DICT[k].id = ID_PSU[k];
+
 export function ps(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
 
 export const PS_FAQ = cleanDictList(RAW_PS_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
+const ID_PS_FAQ: { q: string; a: string }[] = [
+  { q: 'Satu catu daya 400 W bisa membawa modul 380 W?', a: 'Di bangku uji bisa. Di kotak tertutup sepanjang musim panas tidak: itu 95% dari nominal, dan elko akan jadi korban pertama. Pada 65% catu daya yang sama membawa 260 W, dan itulah sebabnya hasil hitungan biasanya mengejutkan ke arah lebih banyak.' },
+  { q: 'Catu daya lebih besar menyelesaikan jatuh tegangan?', a: 'Tidak. Jatuh tegangan terjadi di kabel setelah catu daya; catu daya lebih besar hanya menjaga terminalnya sendiri lebih baik di bawah beban. Penampang kabel, 24 V, atau catu daya yang masuk dari dua ujung yang mengubah angkanya.' },
+  { q: 'Sebaiknya satu catu daya besar atau beberapa yang kecil?', a: 'Dari sisi watt, ukuran menengah biasanya menang; dari sisi pemasangan, catu daya kecil dekat beban menghemat tembaga dan membuat kegagalan bersifat lokal. Minta kabel dihitung dulu sebelum memutuskan: pada muka yang panjang, tembaga sering lebih mahal daripada tambahan catu daya.' },
+];
+ID_PS_FAQ.forEach((f, i) => {
+  if (PS_FAQ[i]) { PS_FAQ[i].q.id = f.q; PS_FAQ[i].a.id = f.a; }
+});
+
 const IT_PS_FAQ: { q: string; a: string }[] = [
   { q: 'Un solo alimentatore da 400 W può portare 380 W di moduli?', a: 'Sul banco sì. In un cassone sigillato per tutta un’estate no: è il 95% della targa, e l’elettrolitico sarà la prima vittima. Al 65% lo stesso alimentatore porta 260 W, ed è per questo che il conteggio di solito sorprende verso l’alto.' },
   { q: 'Un alimentatore più grande risolve la caduta di tensione?', a: 'No. La caduta avviene nel cavo dopo l’alimentatore; un alimentatore più grande tiene solo meglio i propri morsetti sotto carico. È la sezione del cavo, i 24 V o l’alimentazione ai due capi a spostare il numero.' },

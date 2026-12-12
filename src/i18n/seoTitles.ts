@@ -271,6 +271,31 @@ RAW_HUB_SEO.tools.vi = {
 };
 
 
+/* Indonesian — series tails and the three hub titles. */
+const ID_SERIES_TAIL: Record<string, string> = {
+  'led-modules': '12/24 V, sudut 160°, 0,36–4 W',
+  'light-box-bars': 'DC24V, optik difus 170°',
+  'led-strips': 'COB, RGB, dan neon, IP20–IP67',
+  'power-supplies': 'cetak injeksi dan tipe kotak, 12/24 V',
+  'lenses-accessories': 'sudut sinar, klip, dan gasket',
+  'custom-oem': 'CCT, bodi, dan label sendiri',
+};
+for (const k of Object.keys(ID_SERIES_TAIL)) RAW_SERIES_TAIL[k].id = ID_SERIES_TAIL[k];
+
+RAW_HUB_SEO.products.id = {
+  title: 'Produk LED untuk signage: modul, bar, strip, dan catu daya',
+  desc: 'Enam seri dari satu pabrik: modul LED injeksi 12/24 V, bar untuk light box, strip dan neon, catu daya tahan cuaca, lensa, dan OEM sesuai pesanan.',
+};
+RAW_HUB_SEO.applications.id = {
+  title: 'Modul LED untuk light box, huruf timbul, dan papan toko',
+  desc: 'Empat panduan aplikasi: modul mana, pitch dan kedalaman berapa untuk light box, huruf timbul, signage ritel, dan pencahayaan arsitektural, lengkap dengan angka di balik tiap pilihan.',
+};
+RAW_HUB_SEO.tools.id = {
+  title: 'Kalkulator LED: jumlah modul, jatuh tegangan, catu daya, kabel',
+  desc: 'Empat kalkulator, tanpa pendaftaran dan tanpa email: berapa modul yang dibutuhkan satu papan, jatuh tegangan sepanjang jalur, ukuran catu daya dengan derating, dan penampang kabel minimum pada 5%.',
+};
+
+
 /* Filled at module load so a preview language reads the English tail instead of
    rendering "undefined — LEDLEON" into a <title>. Translations land per language wave.
    Both maps are keyed by series/hub first and language second, hence cleanDictMap. */

@@ -164,6 +164,21 @@ const VI_DICT: Record<string, string> = {
 };
 for (const key of Object.keys(VI_DICT)) DICT[key].vi = VI_DICT[key];
 
+/* Indonesian. */
+const ID_DICT: Record<string, string> = {
+  'gl.crumb': 'Glosarium',
+  'gl.title': 'Glosarium lampu signage — istilah yang dipakai pembeli dan inspektur',
+  'gl.desc': 'Enam belas istilah yang menentukan pesanan lampu signage: modul, SMD, COB, lensa, sudut sinar, pitch, efisiensi, suhu warna, CRI, bin, IP, L70, catu daya CV dan CC, jatuh tegangan, dan kedalaman huruf.',
+  'gl.lead': 'Setiap entri adalah satu kalimat yang bisa Anda kutip langsung ke penawaran atau ke surat untuk inspektur. Bila angkanya bergantung pada geometri Anda, entri itu menyebutkannya alih-alih memberi satu nilai umum.',
+  'gl.more': 'Baca catatan',
+  'gl.g1': 'Modul dan optik',
+  'gl.g2': 'Cahaya dan warna',
+  'gl.g3': 'Kerapatan dan umur pakai',
+  'gl.g4': 'Kelistrikan dan pemasangan',
+  'gl.indexDesc': 'Enam belas istilah lampu signage dalam satu halaman, satu kalimat praktis per entri.',
+};
+for (const key of Object.keys(ID_DICT)) DICT[key].id = ID_DICT[key];
+
 export function gl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

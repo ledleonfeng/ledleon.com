@@ -335,6 +335,33 @@ const VI_DICT: Record<string, string> = {
 };
 for (const key of Object.keys(VI_DICT)) DICT[key].vi = VI_DICT[key];
 
+/* Indonesian market chrome. The eight country pages themselves are in markets.json. */
+const ID_DICT: Record<string, string> = {
+  'mk.crumb': 'Pasar',
+  'mk.eyebrow': 'Pasar',
+  'mk.cta': 'Minta penawaran',
+  'mk.factsEyebrow': 'Kondisi setempat',
+  'mk.buyEyebrow': 'Cara membeli di pasar ini',
+  'mk.faqEyebrow': 'Pertanyaan pembeli',
+  'mk.faqTitle': 'Yang benar-benar ditanyakan pembeli di pasar ini',
+  'mk.otherTitle': 'Pasar lain',
+  'mk.allMarkets': 'Semua pasar',
+  'mk.indexTitle': 'Pasar yang kami layani',
+  'mk.indexLead': 'Delapan pasar, delapan set aturan. Setiap halaman hanya memuat hal yang benar-benar menentukan pesanan signage di sana: tegangan jaringan dan colokan, sertifikasi yang akan ditanyakan inspektur, kode impor, dan waktu kirim pintu ke pintu yang realistis.',
+  'mk.indexDesc': 'Pasokan modul LED per pasar: tegangan dan colokan, sertifikasi saat pemeriksaan, kode impor, bea masuk, dan waktu kirim nyata untuk Amerika Serikat, Inggris, Kanada, Australia, UEA, Jerman, Arab Saudi, dan Meksiko.',
+  'mk.indexSeo': 'Pasar ekspor: tegangan, sertifikasi, bea masuk, dan waktu kirim',
+  'mk.view': 'Buka halaman pasar',
+  'mk.days': 'hari ke pelabuhan',
+  'mk.factCurrency': 'Mata uang',
+  'mk.factVoltage': 'Jaringan / colokan',
+  'mk.factCerts': 'Sertifikasi yang diminta',
+  'mk.factTransit': 'Waktu laut',
+  'mk.factPorts': 'Pelabuhan utama',
+  'mk.factDuty': 'Kode impor',
+  'mk.note': 'Tegangan, bea masuk, dan waktu kirim hanya sebagai acuan dan berubah mengikuti tarif serta jadwal kapal — konfirmasikan ke broker bea cukai Anda sebelum mengutip ke klien.',
+};
+for (const key of Object.keys(ID_DICT)) DICT[key].id = ID_DICT[key];
+
 export function mk(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

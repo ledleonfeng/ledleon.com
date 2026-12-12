@@ -91,7 +91,51 @@ export function cs(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
 
+/* Indonesian overlay. */
+const ID_CS: Record<string, string> = {
+  'tools.t4name': 'Penampang kabel dari jatuh tegangan yang diizinkan',
+  'tools.t4desc': 'Tegangan, panjang, arus, dan batas jatuh dimasukkan; keluar penampang standar terkecil yang memenuhi.',
+  'cs.title': 'Kalkulator penampang kabel — ukuran terkecil untuk jalur 12 V atau 24 V',
+  'cs.desc': 'Masukkan tegangan suplai, panjang satu arah, arus beban, dan jatuh tegangan yang Anda izinkan. Keluar penampang tembaga minimum, ukuran standar berikutnya, dan jatuh tegangan yang benar-benar dihasilkan ukuran itu.',
+  'cs.h1': 'Kabel terkecil yang menjaga ujung jauh tetap jujur',
+  'cs.lead': 'Tentukan dulu jatuh tegangan yang bisa Anda terima — 5% adalah batas kerja pada jalur tegangan konstan — lalu biarkan hitungan menyebut penampangnya. Hasilnya hampir tidak pernah tepat pada ukuran yang bisa dibeli, karena itu alat ini membulatkan ke atas.',
+  'cs.voltage': 'Tegangan suplai (V)',
+  'cs.length': 'Panjang satu arah (m)',
+  'cs.current': 'Arus beban (A)',
+  'cs.limit': 'Jatuh tegangan yang diizinkan',
+  'cs.results': 'Hasil pada tembaga 20 °C',
+  'cs.rMin': 'Penampang minimum',
+  'cs.rPick': 'Ukuran standar berikutnya',
+  'cs.rDrop': 'Jatuh tegangan pada ukuran itu',
+  'cs.rPct': 'Porsi tegangan suplai',
+  'cs.rVerdict': 'Penilaian',
+  'cs.badgeOk': 'Ada di daftar',
+  'cs.badgeWarn': 'Berat',
+  'cs.badgeBad': 'Ubah rancangan',
+  'cs.ok': 'Ukuran yang bisa Anda pesan hari ini, dan jatuh tegangannya tetap di bawah batas.',
+  'cs.warn': 'Bisa, tetapi di atas 2,5 mm² tembaga mulai lebih mahal daripada masalahnya. Periksa panjang jalur dan posisi catu daya sebelum memesan.',
+  'cs.bad': 'Tidak ada penampang masuk akal yang menahan ini pada tegangan itu. Naikkan ke 24 V, dekatkan catu daya, atau bagi mukanya — kabel bukan ujung yang tepat untuk diperbaiki.',
+  'cs.note': 'Tembaga murni pada 20 °C, resistivitas 0,0172 Ω·mm²/m, jalur dihitung dua kali. Ukuran standar yang dipakai: 0,5; 0,75; 1,0; 1,5; 2,5; 4,0; 6,0 mm². Hambatan konektor, tembaga tinned pada suhu kerja, dan CCA semuanya menambah jatuh tegangan, jadi perlakukan hasil ini sebagai batas bawah.',
+  'cs.related': 'Alasan di balik angkanya, lengkap dengan tabel: ukuran kabel untuk jalur 24 V',
+  'cs.cta': 'Kirim tata letak, terima daftar kabel',
+  'cs.faqTitle': 'Tiga pertanyaan yang muncul',
+  'cs.s1h': 'Mengapa jawabannya minimum, bukan satu ukuran',
+  'cs.s1p': 'Rumus memberi penampang persis yang menahan jatuh tegangan, dan angka itu tidak berarti apa-apa bagi pemasok. Kabel dijual bertingkat, jadi jawaban yang berguna adalah tingkat pertama di atas hasil hitungan, lalu jatuh tegangan yang benar-benar dihasilkan tingkat itu.',
+  'cs.s2h': 'Kapan jawabannya berarti ubah rancangan',
+  'cs.s2p': 'Bila nilai minimum jatuh di atas 4 mm², kabel sudah berhenti menjadi bagian yang murah. Dua meter 12 V pada 10 A bisa menuntut tembaga lebih mahal daripada papannya. Pada titik itu 24 V memotong arus separuh, memindahkan catu daya memotong panjang jadi seperempat, dan membagi muka memotong arus sekali lagi — semuanya lebih murah daripada tembaganya.',
+};
+for (const k of Object.keys(ID_CS)) if (DICT[k]) DICT[k].id = ID_CS[k];
+
 export const CS_FAQ = cleanDictList(RAW_CS_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
+const ID_CS_FAQ: { q: string; a: string }[] = [
+  { q: 'Apakah ini menggantikan kalkulator jatuh tegangan?', a: 'Tidak, keduanya dua arah dari hitungan yang sama. Yang ini bertanya kabel mana yang menahan batas Anda; yang itu bertanya apa yang akan dilakukan kabel yang sudah terpasang. Pakai yang ini saat menawar, yang itu saat ada yang bersikeras dengan kabel yang sudah di lokasi.' },
+  { q: 'Mengapa 5%, bukan 3%?', a: 'Lima persen adalah titik di mana muka berdiffuser masih terbaca rata. Tiga persen lebih aman dan berharga satu tingkat tembaga lebih: ambil bila mukanya panjang, modulnya dipacu, atau klien membandingkan dua papan berdampingan.' },
+  { q: 'Bagaimana dengan konduktor baliknya?', a: 'Sudah ada di rumus: jalur dihitung dua kali. Yang belum masuk adalah konektor, sambungan, dan kawat tinned: menambah sedikit, dan itulah sebabnya alat ini membulatkan ke atas, bukan ke bawah.' },
+];
+ID_CS_FAQ.forEach((f, i) => {
+  if (CS_FAQ[i]) { CS_FAQ[i].q.id = f.q; CS_FAQ[i].a.id = f.a; }
+});
+
 const IT_CS_FAQ: { q: string; a: string }[] = [
   { q: 'Sostituisce il calcolatore di caduta di tensione?', a: 'No, sono le due direzioni della stessa somma. Questo chiede quale cavo tiene il vostro limite; l’altro chiede che cosa farà un cavo che avete già. Usate questo in fase di offerta, l’altro quando qualcuno insiste sul cavo già in cantiere.' },
   { q: 'Perché 5% e non 3%?', a: 'Il cinque per cento è il punto in cui una faccia diffusa si legge ancora uniforme. Il tre per cento è più sicuro e costa uno scatto di rame: prendetelo quando la faccia è lunga, il modulo è spinto o il cliente confronta due insegne una accanto all’altra.' },

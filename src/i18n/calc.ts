@@ -62,11 +62,44 @@ const IT_CALC: Record<string, string> = {
 };
 for (const k of Object.keys(IT_CALC)) if (DICT[k]) DICT[k].it = IT_CALC[k];
 
+/* Indonesian overlay. */
+const ID_CALC: Record<string, string> = {
+  'calc.crumb': 'Alat',
+  'calc.title': 'Berapa modul LED yang saya butuhkan? — kalkulator pitch dan jumlah',
+  'calc.desc': 'Masukkan lebar, tinggi, dan kedalaman kotak: keluar pitch, jumlah modul, jumlah rangkaian, beban dalam watt, dan ukuran catu daya. Titik awal untuk optik 160°, pitch bisa diubah.',
+  'calc.h1': 'Pitch, jumlah, dan beban — dari tiga angka',
+  'calc.lead': 'Aturan pitch di bawah berlaku untuk lensa 160°: mulai dari pitch dalam milimeter yang sama dengan kedalaman kotak dalam milimeter. Optik lebih sempit memungkinkan jarak lebih lebar — ubah pitch dan jumlahnya mengikuti.',
+  'calc.w': 'Lebar kotak (mm)',
+  'calc.h': 'Tinggi kotak (mm)',
+  'calc.depth': 'Kedalaman (mm)',
+  'calc.watt': 'Watt per modul',
+  'calc.pitch': 'Pitch (mm)',
+  'calc.results': 'Hasil',
+  'calc.rPitch': 'Pitch yang dipakai',
+  'calc.rModules': 'Modul',
+  'calc.rStrings': 'Rangkaian isi 30',
+  'calc.rWatts': 'Beban',
+  'calc.rPsu': 'Catu daya dengan margin 80%',
+  'calc.note': 'Ini hitungan jumlah, bukan desain pencahayaan. Lux pada akrilik bergantung pada diffuser dan bahan muka; bila muka harus mencapai angka lux dari klien, kirim geometrinya dan kami cocokkan dengan lembar data.',
+  'calc.cta': 'Periksa bersama kami',
+  'calc.faqTitle': 'Dua hal yang tidak bisa diketahui kalkulator',
+  'calc.related': 'Aritmetika di balik aturan: kedalaman menentukan pitch',
+};
+for (const k of Object.keys(ID_CALC)) if (DICT[k]) DICT[k].id = ID_CALC[k];
+
 export function cl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
 
 export const CALC_FAQ = cleanDictList(RAW_CALC_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
+const ID_CALC_FAQ: { q: string; a: string }[] = [
+  { q: 'Mengapa jumlahnya melonjak saat kedalaman saya ubah?', a: 'Pitch mengikuti kedalaman, dan jumlah mengikuti kuadrat pitch: kedalaman dipotong setengah membuat jumlah modul pada muka yang sama kurang lebih empat kali lipat. Itulah aritmetika yang harus dibayar oleh kotak yang tipis.' },
+  { q: 'Apakah hasilnya sudah termasuk catu daya dan kabel?', a: 'Baris beban memberi ukuran catu daya dengan margin 20%; kabel, konektor, dan jumlah catu daya per kotak dihitung per proyek, karena panjang jalur menentukan penampang.' },
+];
+ID_CALC_FAQ.forEach((f, i) => {
+  if (CALC_FAQ[i]) { CALC_FAQ[i].q.id = f.q; CALC_FAQ[i].a.id = f.a; }
+});
+
 const IT_CALC_FAQ: { q: string; a: string }[] = [
   { q: 'Perché il conteggio salta quando cambio la profondità?', a: 'Il passo segue la profondità e il numero segue il quadrato del passo: dimezzare la profondità quadruplica all’incirca i moduli a parità di faccia. È l’aritmetica che un cassone sottile fa pagare.' },
   { q: 'Il risultato include alimentatori e cavo?', a: 'La riga del carico dà la taglia dell’alimentatore con il 20% di margine; cavo, connettori e numero di alimentatori per cassone si quotano per progetto, perché la lunghezza della tratta decide la sezione.' },

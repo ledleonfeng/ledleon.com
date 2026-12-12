@@ -1070,6 +1070,107 @@ export const skuUi: Record<Lang, Dict> = {
     'models.count': '{n} mã',
     'models.view': 'Xem mã',
   },
+  id: {
+    'crumbs.home': 'Beranda',
+    'crumbs.products': 'Produk',
+    'sku.eyebrow': 'Model',
+    'sku.summary': '{power} W per modul · {ip} · sudut sinar {beam} · {size}',
+    'sku.datasheet': 'Nilai lembar data',
+    'sku.metaTail': 'Lembar data, gambar kerja, dan penawaran dalam satu hari kerja.',
+
+    'sku.overviewEyebrow': 'Ringkasan',
+    'sku.overviewTitle': 'Apa itu modul ini',
+    'sku.bodyEncapsulation':
+      'Modul cetak injeksi: lensa dan bodi dibentuk dalam satu kali cetak, sehingga chip LED, rangkaian, dan titik kontak tertutup dalam satu bodi kedap {ip}. Lensa sekunder yang menyatu dalam cetakan membagi cahaya pada {beam} — inilah yang menentukan kerataan permukaan huruf.',
+    'sku.bodyScope':
+      'Lembar data menetapkan model ini untuk light box satu sisi dan huruf timbul dengan kedalaman {min} sampai {max} cm. Kedalaman lebih menentukan daripada tinggi huruf: huruf dangkal butuh sudut lebar yang menempel di permukaan, huruf dalam butuh jangkauan lebih jauh.',
+    'sku.bodyCascade':
+      'Modul disambung seri pada catu daya tegangan konstan. Lembar data mengizinkan {std} modul per rangkaian sebagai standar dan maksimum {max} bila catu daya masuk dari dua ujung — susun dalam batas itu dan jaga kabel di ujung jauh tetap pendek.',
+    'sku.bodyNoEstimate':
+      'Halaman ini hanya mengulang apa yang tertulis di lembar data. Bila sebuah nilai tidak ada, selnya sengaja dibiarkan kosong alih-alih diisi perkiraan — tanyakan, kami cocokkan dengan berita acara pemeriksaan lot.',
+
+    'sku.specEyebrow': 'Spesifikasi',
+    'sku.specTitle': 'Seluruh nilai di lembar data',
+    'sku.specNote': 'Disalin dari lembar data model. Tanda hubung berarti lembar data tidak mencantumkan nilai tersebut.',
+
+    'sku.colourEyebrow': 'Warna',
+    'sku.colourTitle': 'Pilihan warna dan fluks tiap pilihan',
+    'sku.colourNote':
+      'Fluks per modul untuk setiap pilihan warna, sesuai lembar data. Varian multi-warna dibuat per proyek, bukan diambil dari stok.',
+
+    'sku.qualityEyebrow': 'Umur pakai',
+    'sku.qualityTitle': 'Umur pakai nominal dan syaratnya',
+    'sku.bodyQuality':
+      'Umur pakai L70 nominal {l70} jam, garansi {warranty} tahun. Rentang suhu kerja {optemp}; penyimpanan {stemp}. Angka dihitung pada 25 °C lingkungan, dan lembar data mengizinkan toleransi ±15 % pada intensitas cahaya.',
+
+    'sku.docEyebrow': 'Dokumen',
+    'sku.docTitle': 'Apa yang menyertai penawaran',
+    'sku.bodyDocs':
+      'Lembar data model, gambar dimensi, dan dokumen CE/RoHS yang kami miliki menyertai setiap penawaran. Berita acara pemeriksaan lot tersedia atas permintaan. Sertifikasi untuk pasar tertentu dikonfirmasi per pesanan, bukan dianggap otomatis.',
+
+    'sku.relatedEyebrow': 'Dalam seri ini',
+    'sku.relatedTitle': 'Model lain di seri ini',
+
+    'sku.faqEyebrow': 'Sebelum spesifikasi dikunci',
+    'sku.faqTitle': 'Tiga pertanyaan praktis',
+    'sku.faq1q': 'Satu catu daya bisa menjalankan berapa modul?',
+    'sku.faq1a':
+      'Maksimum {max} modul, standar {std} per rangkaian. Jaga dalam batas itu dan pilih catu daya dengan cadangan daya untuk rugi-rugi di kabel.',
+    'sku.faq2q': 'Cocok untuk huruf timbul yang dangkal?',
+    'sku.faq2a':
+      'Lembar data menetapkan kedalaman {min}–{max} cm. Di bawah itu, minta sampel sudut lebar daripada memaksa model ini melewati batasnya.',
+    'sku.faq3q': 'Bisa lihat berita acara pemeriksaan sebelum memesan?',
+    'sku.faq3a':
+      'Bisa. Kirim nomor model dan pasar tujuan, kami kirimkan lembar data, gambar kerja, dan sertifikasi yang berlaku untuk pasar tersebut.',
+
+    'sku.lbl.model': 'Model',
+    'sku.lbl.power': 'Daya per modul',
+    'sku.lbl.flux': 'Fluks cahaya',
+    'sku.lbl.efficacy': 'Efisiensi',
+    'sku.lbl.voltage': 'Tegangan masukan',
+    'sku.lbl.current': 'Arus maju',
+    'sku.lbl.cri': 'Indeks render warna',
+    'sku.lbl.beam': 'Sudut sinar',
+    'sku.lbl.ip': 'Kelas IP',
+    'sku.lbl.size': 'Dimensi',
+    'sku.lbl.weight': 'Berat',
+    'sku.lbl.l70': 'Umur pakai L70 nominal',
+    'sku.lbl.warranty': 'Garansi',
+    'sku.lbl.optemp': 'Suhu kerja',
+    'sku.lbl.stemp': 'Suhu penyimpanan',
+    'sku.lbl.colors': 'Warna',
+    'sku.lbl.scope': 'Kedalaman huruf / kotak',
+    'sku.lbl.cascade': 'Modul per catu daya',
+    'sku.lbl.code': 'Kode',
+    'sku.lbl.cct': 'Suhu warna',
+    'sku.lbl.fluxopt': 'Fluks per modul',
+    'sku.na': '—',
+    'sku.unit.w': 'W',
+    'sku.unit.lm': 'lm',
+    'sku.unit.lmw': 'lm/W',
+    'sku.unit.h': 'jam',
+    'sku.unit.g': 'g',
+    'sku.unit.y': 'tahun',
+    'sku.unit.cm': 'cm',
+    'sku.unit.pcs': 'buah',
+
+    'hl.eff180': 'Modul mencapai 180 lm/W — efisiensi tertinggi di katalog, untuk proyek yang anggaran dayanya ketat.',
+    'hl.maxPower': 'Daya per modul tertinggi di katalog, sehingga kotak dalam cukup dengan beberapa modul kuat alih-alih susunan rapat.',
+    'hl.slim': 'Tebal hanya {mm} mm — untuk huruf yang tidak menyisakan ruang di belakang permukaan.',
+    'hl.maxFlux': 'Fluks per modul tertinggi di seri ini, sehingga tata letak butuh lebih sedikit titik untuk mencapai iluminasi target.',
+    'hl.ip68': 'Mencapai IP68, tingkat kedap tertinggi di sini, untuk huruf luar ruang yang kena hujan miring.',
+    'hl.plain': 'Model umum: ukuran standar, sudut sinar standar, warna tersedia dalam empat bin putih.',
+
+    'sku.allModels': 'Semua model di seri ini',
+    'sku.backSeries': '← Kembali ke halaman seri',
+
+    'models.eyebrow': 'Model',
+    'models.title': 'Semua model yang angkanya kami terbitkan',
+    'models.note':
+      'Satu kartu per model, hanya memuat nilai yang ada di lembar data. Buka satu model untuk lembar lengkap, pilihan warna, dan batas rangkaian.',
+    'models.count': '{n} model',
+    'models.view': 'Lihat model',
+  },
 };
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */

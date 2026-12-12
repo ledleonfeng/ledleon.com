@@ -113,11 +113,67 @@ const IT_VDROP: Record<string, string> = {
 };
 for (const k of Object.keys(IT_VDROP)) if (DICT[k]) DICT[k].it = IT_VDROP[k];
 
+/* Indonesian overlay. */
+const ID_VDROP: Record<string, string> = {
+  'tools.crumb': 'Alat',
+  'tools.h1': 'Empat kalkulator, tanpa daftar, tanpa pintu email',
+  'tools.lead': 'Empat hitungan yang menentukan sebagian besar proyek signage sebelum satu modul pun dipesan: berapa modul yang dibutuhkan satu muka, apa yang dilakukan kabel pada tegangan di ujung jauh, berapa catu daya yang sebenarnya dibutuhkan beban, dan seberapa tebal kabel untuk menahan batas jatuh tegangan Anda.',
+  'tools.t1name': 'Jumlah modul dan pitch',
+  'tools.t1desc': 'Lebar, tinggi, dan kedalaman kotak masuk; pitch, jumlah modul, beban, dan ukuran catu daya keluar.',
+  'tools.t2name': 'Jatuh tegangan sepanjang jalur',
+  'tools.t2desc': 'Tegangan, penampang kabel, panjang, dan arus masuk; volt yang hilang dan volt yang tersisa di modul terakhir keluar.',
+  'tools.open': 'Buka',
+  'tools.t3name': 'Ukuran catu daya',
+  'tools.t3desc': 'Beban dan cara pemasangan masuk; kapasitas terpakai per catu daya, jumlah unit, dan seberapa berat kerjanya keluar.',
+  'tools.note': 'Keempat alat berjalan di browser. Tidak ada yang dikirim, tidak ada yang disimpan, dan alamat email tidak diminta.',
+  'vd.title': 'Kalkulator jatuh tegangan untuk jalur LED 12 V dan 24 V',
+  'vd.desc': 'Masukkan tegangan suplai, penampang kabel, panjang satu arah, dan arus beban: keluar hambatan loop, volt yang hilang, persentasenya, dan tegangan yang benar-benar diterima modul terakhir.',
+  'vd.h1': 'Apa yang sebenarnya diterima modul terakhir',
+  'vd.lead': 'Tembaga tetap mengikuti hukum Ohm, apakah gambar kerjanya menyebutnya atau tidak. Ini aritmetika yang sama dengan yang dikerjakan teknisi di lokasi memakai multimeter, hanya saja sebelum kabel ditarik.',
+  'vd.voltage': 'Tegangan suplai (V)',
+  'vd.section': 'Penampang kabel (mm²)',
+  'vd.length': 'Panjang satu arah (m)',
+  'vd.current': 'Arus beban (A)',
+  'vd.results': 'Hasil pada tembaga 20 °C',
+  'vd.rLoop': 'Hambatan loop',
+  'vd.rDrop': 'Volt yang hilang',
+  'vd.rPct': 'Porsi tegangan suplai',
+  'vd.rEnd': 'Tegangan di modul terakhir',
+  'vd.rVerdict': 'Penilaian',
+  'vd.badgeOk': 'Aman',
+  'vd.badgeWarn': 'Terlihat',
+  'vd.badgeBad': 'Terlalu besar',
+  'vd.ok': 'Aman — di bawah 5%, mata tidak bisa memisahkan ujung pangkal dan ujung jauh',
+  'vd.warn': 'Terlihat — 5% sampai 10% muncul sebagai ekor gelap pada muka yang besar',
+  'vd.bad': 'Terlalu besar — di atas 10% meter terakhir terbaca sebagai produk lain',
+  'vd.note': 'Tembaga murni pada 20 °C, resistivitas 0,0172 Ω·mm²/m, jalur dihitung dua kali. CCA, tembaga tinned pada suhu kerja, dan hambatan kontak konektor menambah angka ini; perlakukan hasilnya sebagai batas bawah, bukan batas atas.',
+  'vd.related': 'Versi lapangan dari aritmetika ini, lengkap dengan bacaan multimeter: mengapa satu jalur gelap di ujung jauh',
+  'vd.cta': 'Kirim tata letak, terima ukuran kabel',
+  'vd.faqTitle': 'Tiga pertanyaan yang muncul dari angka ini',
+  'vd.s1h': 'Mengapa jalurnya dihitung dua kali',
+  'vd.s1p': 'Arus keluar dari catu daya lewat satu konduktor dan kembali lewat konduktor lain, jadi jalur sepuluh meter berarti dua puluh meter tembaga di dalam rangkaian. Separuh angka jatuh tegangan yang disebut di lapangan berasal dari panjang yang dihitung sekali.',
+  'vd.s2h': 'Seperti apa bentuk persentasenya',
+  'vd.s2p': 'Keluaran cahaya mengikuti arus, bukan tegangan, tetapi pada muka berdiffuser yang panjang mata peka terhadap gradasi. Di bawah lima persen terbaca rata; sepuluh persen terbaca sebagai gradasi pada muka dua meter; dua puluh persen terbaca sebagai dua batch berbeda.',
+  'vd.f1a': 'Tidak. Rangkaian paralel berbagi suplai dan jatuh tegangan yang sama, jadi hitung kabel sekali untuk arus total. Menjumlahkannya menghitung ganda dan membeli kabel yang tidak perlu.',
+  'vd.f2a': 'Watt sama pada tegangan dua kali berarti arus separuh, dan jatuh tegangan adalah arus kali hambatan — jadi separuh. Sebagai porsi suplai turun jadi seperempat, itulah sebabnya muka panjang biasanya dipasang 24 V.',
+  'vd.f3a': 'Pada jalur pendek di dalam kotak kecil, ya — di bawah dua meter jatuh tegangan hilang dalam ketelitian pengukuran. Lebih dari itu, kabel lebih murah daripada kunjungan kedua, dan kunjungan itulah harga dari ekor yang gelap.',
+};
+for (const k of Object.keys(ID_VDROP)) if (DICT[k]) DICT[k].id = ID_VDROP[k];
+
 export function vd(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
 
 export const VD_FAQ = cleanDictList(RAW_VD_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
+const ID_VD_FAQ: { q: string; a: string }[] = [
+  { q: 'Apakah jatuh tegangan tiap rangkaian harus dijumlahkan?', a: 'Tidak. Rangkaian paralel berbagi satu suplai dan satu jatuh tegangan, jadi ukur kabel sekali untuk arus total. Menjumlahkannya menghitung tembaga yang sama dua kali.' },
+  { q: 'Mengapa 24 V memotong jatuh tegangan jadi separuh?', a: 'Watt sama pada tegangan dua kali berarti arus separuh, dan jatuh tegangan adalah arus kali hambatan. Sebagai porsi suplai turun jadi seperempat: itulah sebabnya muka panjang biasanya 24 V.' },
+  { q: 'Bisa hanya menaikkan tegangan suplai?', a: 'Sedikit, bila catu daya punya trimpot dan modul tahan batas atasnya. Kenaikannya sama persen di semua titik, termasuk modul pertama, dan memakan margin catu daya. Kabel dan tata letak tetap solusi yang paling murah.' },
+];
+ID_VD_FAQ.forEach((f, i) => {
+  if (VD_FAQ[i]) { VD_FAQ[i].q.id = f.q; VD_FAQ[i].a.id = f.a; }
+});
+
 const IT_VD_FAQ: { q: string; a: string }[] = [
   { q: 'Devo sommare la caduta di ogni stringa?', a: 'No. Le stringhe in parallelo condividono un’alimentazione e una caduta, quindi dimensionate il cavo una volta sola sulla corrente totale. Sommarle conta due volte lo stesso rame.' },
   { q: 'Perché i 24 V dimezzano la caduta?', a: 'Stessa potenza al doppio della tensione significa metà corrente, e la caduta è corrente per resistenza. Come quota dell’alimentazione scende a un quarto: è il motivo per cui le facce lunghe vanno a 24 V.' },
