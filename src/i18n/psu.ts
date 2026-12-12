@@ -59,6 +59,34 @@ const IT_PSU: Record<string, string> = {
   'ps.title': 'Calcolatore di dimensionamento dell’alimentatore per moduli LED',
   'ps.desc': 'Inserite watt per modulo, numero di moduli, taglia dell’alimentatore e tipo di installazione: ottenete il carico totale, la capacità utile per alimentatore, quante unità servono e quanto lavora ciascuna.',
   'ps.h1': 'Quanti alimentatori, e quanto lavorano',
+  'ps.lead': 'Un alimentatore fatto lavorare alla targa dentro un cassone chiuso vive poco. Il derating qui sotto è quello che usa quasi tutti i produttori di insegne: 80% all’aria aperta, 65% dentro un involucro sigillato.',
+  'ps.badgeLight': 'Leggero',
+  'ps.badgeBalanced': 'Equilibrato',
+  'ps.badgeTight': 'Al limite',
+  'ps.msgLight': 'Ben sotto il tetto: un alimentatore più piccolo, o meno unità, costerebbe meno e scalderebbe meno a vuoto.',
+  'ps.msgBalanced': 'Dentro la banda che quasi tutti gli installatori cercano: margine per lo spunto e per un pomeriggio caldo, senza far girare l’alimentatore a vuoto.',
+  'ps.msgTight': 'Vicino al tetto che questo montaggio consente: la prima settimana calda lo mostrerà come sfarfallio o come alimentatore dalla vita breve.',
+  'ps.note': 'Solo aritmetica a regime. All’avvio a freddo lo spunto può essere diverse volte la corrente di marcia: per questo l’alimentatore si dimensiona sul carico di marcia e l’interruttore no; le perdite di cavo e connettori si aggiungono al valore qui sopra.',
+  'ps.cta': 'Mandate la lista dei carichi, ricevete il piano alimentatori',
+  'ps.faqTitle': 'Tre cose che il conteggio nasconde',
+  'ps.s1h': 'Perché 65% e non 100%',
+  'ps.s1p': 'Ogni watt assorbito dal carico esce dall’alimentatore come calore oltre che come luce, e un cassone sigillato smaltisce quel calore solo dalla superficie. A carico di targa la temperatura interna supera il limite del condensatore, e l’elettrolitico è il primo pezzo a cedere. Il derating compra vita del condensatore, non margine di sicurezza.',
+  'ps.s2h': 'Perché il conteggio non torna mai esatto',
+  'ps.s2p': 'Gli alimentatori hanno taglie fisse e i carichi numeri dispari, quindi l’ultimo resta sempre in parte vuoto. Disponete gli alimentatori lungo la linea invece che in un angolo: tratte DC più corte significano meno caduta, e un alimentatore per zona significa che un guasto spegne una zona, non l’insegna.',
+  'ps.watt': 'Watt per modulo',
+  'ps.count': 'Moduli',
+  'ps.driver': 'Taglia alimentatore (W)',
+  'ps.enclosure': 'Montaggio',
+  'ps.open': 'Aria aperta — 80%',
+  'ps.sealed': 'Cassone sigillato — 65%',
+  'ps.results': 'Risultato del dimensionamento',
+  'ps.rLoad': 'Carico totale',
+  'ps.rUsable': 'Capacità utile per alimentatore',
+  'ps.rDrivers': 'Alimentatori necessari',
+  'ps.rPerDriver': 'Carico per alimentatore',
+  'ps.rUtil': 'Quota di capacità installata',
+  'ps.rVerdict': 'Valutazione',
+  'ps.related': 'Le regole dietro 80% e 65%: abbinare l’alimentatore',
 };
 for (const k of Object.keys(IT_PSU)) if (DICT[k]) DICT[k].it = IT_PSU[k];
 
@@ -67,3 +95,11 @@ export function ps(lang: Lang, key: string): string {
 }
 
 export const PS_FAQ = cleanDictList(RAW_PS_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
+const IT_PS_FAQ: { q: string; a: string }[] = [
+  { q: 'Un solo alimentatore da 400 W può portare 380 W di moduli?', a: 'Sul banco sì. In un cassone sigillato per tutta un’estate no: è il 95% della targa, e l’elettrolitico sarà la prima vittima. Al 65% lo stesso alimentatore porta 260 W, ed è per questo che il conteggio di solito sorprende verso l’alto.' },
+  { q: 'Un alimentatore più grande risolve la caduta di tensione?', a: 'No. La caduta avviene nel cavo dopo l’alimentatore; un alimentatore più grande tiene solo meglio i propri morsetti sotto carico. È la sezione del cavo, i 24 V o l’alimentazione ai due capi a spostare il numero.' },
+  { q: 'Conviene un solo alimentatore grande o diversi piccoli?', a: 'Per watt vincono di solito le taglie intermedie; per installazione, alimentatori piccoli vicino al carico risparmiano rame e rendono il guasto locale. Fate quotare il cavo prima di decidere: sulle facce lunghe il rame costa spesso più degli alimentatori in più.' },
+];
+IT_PS_FAQ.forEach((f, i) => {
+  if (PS_FAQ[i]) { PS_FAQ[i].q.it = f.q; PS_FAQ[i].a.it = f.a; }
+});

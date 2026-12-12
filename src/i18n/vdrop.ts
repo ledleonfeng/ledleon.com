@@ -78,6 +78,38 @@ const IT_VDROP: Record<string, string> = {
   'tools.t3desc': 'Carico e tipo di installazione in ingresso; capacità utile per alimentatore, numero di unità e regime di lavoro di ciascuna.',
   'tools.t4name': 'Sezione del cavo da una caduta ammessa',
   'tools.open': 'Apri',
+  'tools.note': 'Tutti e quattro gli strumenti girano nel browser. Niente viene inviato, niente viene memorizzato e non viene chiesto alcun indirizzo.',
+  'vd.h1': 'Che cosa arriva davvero all’ultimo modulo',
+  'vd.lead': 'Il rame obbedisce alla legge di Ohm, che il disegno lo dica o no. È la stessa aritmetica che fa l’elettricista in cantiere con il tester, fatta prima di tirare il cavo.',
+  'vd.badgeOk': 'Regolare',
+  'vd.badgeWarn': 'Visibile',
+  'vd.badgeBad': 'Troppa',
+  'vd.note': 'Rame puro a 20 °C, resistività 0,0172 Ω·mm²/m, tratta contata due volte. Rame rivestito in alluminio (CCA), rame stagnato in temperatura e resistenza di contatto dei connettori si aggiungono a questo valore: prendete il risultato come un minimo, non come un tetto.',
+  'vd.cta': 'Mandate il layout, ricevete la sezione del cavo',
+  'vd.faqTitle': 'Tre domande che il numero solleva',
+  'vd.s1h': 'Perché la tratta si conta due volte',
+  'vd.s1p': 'La corrente esce dall’alimentatore su un conduttore e torna sull’altro, quindi una tratta di dieci metri sono venti metri di rame nel circuito. Metà delle cadute dichiarate in cantiere nasce dall’aver contato la lunghezza una volta sola.',
+  'vd.s2h': 'Come si legge la percentuale',
+  'vd.s2p': 'Il flusso segue la corrente, non la tensione, ma su una faccia diffusa lunga l’occhio è sensibile ai gradienti. Sotto il cinque per cento si legge uniforme; al dieci per cento si legge un gradiente su una faccia da due metri; al venti per cento si leggono due lotti diversi.',
+  'vd.f1a': 'No. Le stringhe in parallelo condividono la stessa alimentazione e la stessa caduta, quindi dimensionate il cavo una volta sola sulla corrente totale. Sommarle conta due volte e compra cavo che non serve.',
+  'vd.f2a': 'Stessa potenza al doppio della tensione significa metà corrente, e la caduta è corrente per resistenza: quindi metà. Come quota dell’alimentazione scende a un quarto, ed è per questo che le facce lunghe si cablano di norma a 24 V.',
+  'vd.f3a': 'Sulle tratte corte dentro un cassone piccolo sì: sotto i due metri la caduta sparisce nella misura. Oltre, il cavo costa meno della seconda visita, e la visita è quello che ti costa una coda scura.',
+  'vd.title': 'Calcolatore di caduta di tensione per tratte LED a 12 V e 24 V',
+  'vd.desc': 'Inserite tensione di alimentazione, sezione del cavo, lunghezza di una via e corrente di carico: ottenete la resistenza d’anello, i volt persi, la percentuale e la tensione che arriva all’ultimo modulo.',
+  'vd.voltage': 'Tensione di alimentazione (V)',
+  'vd.section': 'Sezione del cavo (mm²)',
+  'vd.length': 'Lunghezza di una via (m)',
+  'vd.current': 'Corrente di carico (A)',
+  'vd.results': 'Risultato su rame a 20 °C',
+  'vd.rLoop': 'Resistenza d’anello',
+  'vd.rDrop': 'Volt persi',
+  'vd.rPct': 'Quota dell’alimentazione',
+  'vd.rEnd': 'Tensione all’ultimo modulo',
+  'vd.rVerdict': 'Valutazione',
+  'vd.ok': 'Regolare: sotto il 5% l’occhio non distingue testa e coda',
+  'vd.warn': 'Visibile: dal 5% al 10% su una faccia grande si vede una coda scura',
+  'vd.bad': 'Troppa: oltre il 10% l’ultimo metro si legge come un altro prodotto',
+  'vd.related': 'La versione sul campo di questa aritmetica, con le letture del tester: perché una tratta si spegne in fondo',
 };
 for (const k of Object.keys(IT_VDROP)) if (DICT[k]) DICT[k].it = IT_VDROP[k];
 
@@ -86,3 +118,11 @@ export function vd(lang: Lang, key: string): string {
 }
 
 export const VD_FAQ = cleanDictList(RAW_VD_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
+const IT_VD_FAQ: { q: string; a: string }[] = [
+  { q: 'Devo sommare la caduta di ogni stringa?', a: 'No. Le stringhe in parallelo condividono un’alimentazione e una caduta, quindi dimensionate il cavo una volta sola sulla corrente totale. Sommarle conta due volte lo stesso rame.' },
+  { q: 'Perché i 24 V dimezzano la caduta?', a: 'Stessa potenza al doppio della tensione significa metà corrente, e la caduta è corrente per resistenza. Come quota dell’alimentazione scende a un quarto: è il motivo per cui le facce lunghe vanno a 24 V.' },
+  { q: 'Posso semplicemente alzare la tensione di alimentazione?', a: 'Un poco, se l’alimentatore ha un trim e i moduli tollerano il fondo scala. Compra la stessa percentuale ovunque, anche al primo modulo, e mangia il margine dell’alimentatore. Cavo e layout sono la soluzione che costa meno.' },
+];
+IT_VD_FAQ.forEach((f, i) => {
+  if (VD_FAQ[i]) { VD_FAQ[i].q.it = f.q; VD_FAQ[i].a.it = f.a; }
+});

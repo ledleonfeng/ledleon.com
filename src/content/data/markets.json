@@ -13,7 +13,8 @@
       "fr": "États-Unis",
       "ja": "アメリカ",
       "ko": "미국",
-      "pt": "Estados Unidos"
+      "pt": "Estados Unidos",
+      "it": "Stati Uniti"
     },
     "currency": "USD",
     "mains": "120 V · 60 Hz · NEMA 5-15",
@@ -401,6 +402,44 @@
             "a": "Do estoque na China, três a cinco dias por aéreo para uma caixa pequena. Da reserva do primeiro embarque, no mesmo dia — e é por isso que defendemos 2 a 3% de reserva."
           }
         ]
+      },
+      "it": {
+        "title": "Moduli LED per insegne USA — UL 8750, 120 V, 30–35 giorni",
+        "desc": "Cassoni a 120 V, moduli UL 8750, alimentatori UL 1310, FCC Part 15, HTS 9405.42 e 30–35 giorni fino a Los Angeles o New York. Documenti, non depliant.",
+        "h1": "Moduli LED a iniezione e barre per cassoni luminosi per il mercato delle insegne statunitense",
+        "lead": "Un laboratorio di insegne americano compra su due punti: se il modulo porta una certificazione che l'ispezione accetta, e se il cassone resterà uniforme dopo un'estate a Phoenix. A entrambi si risponde con documenti, non con la foto di un campione.",
+        "sections": [
+          {
+            "h": "I 120 V li fa l'alimentatore, non il modulo",
+            "p": "I nostri moduli lavorano a 12 o 24 V CC; il lato 120 V 60 Hz è un alimentatore certificato dentro il cassone. UL 8750 copre il modulo, UL 1310 un alimentatore in classe 2: servono entrambi i fogli. Il modulo venduto senza il foglio dell'alimentatore è esattamente l'anello che salta in ispezione."
+          },
+          {
+            "h": "Che cosa deve dire la pratica doganale",
+            "p": "I moduli per insegne e le loro parti stanno sotto HTS 9405.42 e l'aliquota si muove con la Sezione 301 e con la tariffa annuale: fate confermare il codice dallo spedizioniere prima di quotare. La fattura commerciale deve descrivere la merce come la dichiarazione, altrimenti il container resta fermo."
+          },
+          {
+            "h": "Trentacinque giorni fino a Los Angeles, poi l'entroterra",
+            "p": "Calcolate 30–35 giorni porto a porto e altri 5–7 via terra. Mettete le scorte nel primo container: 2–3% di moduli più un alimentatore per cassone costano una frazione di una sostituzione aerea al terzo mese."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Servono moduli UL per un'insegna negli Stati Uniti?",
+            "a": "Quasi tutte le autorità competenti vogliono un componente riconosciuto secondo UL 8750 e un alimentatore certificato prima di approvare un'insegna autorizzata. I moduli non certificati passano in alcune giurisdizioni, ma la responsabilità resta all'installatore."
+          },
+          {
+            "q": "Potete fornire direttamente moduli a 120 V?",
+            "a": "I moduli sono a 12 o 24 V CC. Per un cassone a 120 V spediamo un alimentatore a tensione costante certificato, dimensionato sul carico: il gruppo è a 120 V alla spina e in bassa tensione dopo."
+          },
+          {
+            "q": "Quanto dazio pagherò sui moduli per insegne?",
+            "a": "HTS 9405.42 più le misure della Sezione 301 in vigore all'importazione. Dichiariamo il valore reale della transazione e inviamo la fattura commerciale con la riga HTS."
+          },
+          {
+            "q": "In quanto tempo sostituite un modulo guasto?",
+            "a": "Dal magazzino in Cina, tre-cinque giorni via aerea per un cartone piccolo. Dalle scorte della prima spedizione, lo stesso giorno: per questo insistiamo sul 2–3% di scorta."
+          }
+        ]
       }
     }
   },
@@ -418,7 +457,8 @@
       "fr": "Royaume-Uni",
       "ja": "イギリス",
       "ko": "영국",
-      "pt": "Reino Unido"
+      "pt": "Reino Unido",
+      "it": "Regno Unito"
     },
     "currency": "GBP",
     "mains": "230 V · 50 Hz · BS 1363",
@@ -806,6 +846,44 @@
             "a": "IP65 é o piso prático para caixa com face iluminada; vá para IP67 em obra de litoral ou onde a chuva é levada pelo vento. A peça que falha primeiro é a entrada de cabo, não a lente."
           }
         ]
+      },
+      "it": {
+        "title": "Moduli LED per insegne in UK — CE/UKCA, 230 V, 28–32 giorni",
+        "desc": "Cassoni 230 V 50 Hz per il Regno Unito: CE o UKCA, BS EN 62031, RoHS, 28–32 giorni a Felixstowe o Southampton, EORI e IVA all'importazione.",
+        "h1": "Moduli LED a iniezione e barre per cassoni luminosi per gli insegnisti britannici",
+        "lead": "Dopo la Brexit la domanda britannica non è «c'è il CE» ma «quale marcatura usa il fascicolo del mio cliente». Questo, insieme ai 230 V e a una tenuta IP da costa, è ciò che decide un ordine nel Regno Unito.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz e un cassone che vuole terra o doppio isolamento",
+            "p": "Un cassone metallico a 230 V vuole una terra fatta bene oppure un alimentatore in classe II; il cassone metallico con due conduttori e senza terra è l'errore di fascicolo più frequente nel Regno Unito. Chiedete la classe dell'alimentatore prima di disegnare l'involucro."
+          },
+          {
+            "h": "CE o UKCA: si decide dal fascicolo del cliente",
+            "p": "La Gran Bretagna accetta ancora la marcatura CE per quasi tutti gli apparecchi di illuminazione, e UKCA è la via parallela; l'Irlanda del Nord usa UKNI. Mandate dichiarazione e rapporti di prova, e tenete la lista dei modelli della dichiarazione identica alla fattura."
+          },
+          {
+            "h": "Felixstowe e Southampton, poi 28–32 giorni",
+            "p": "Calcolate 28–32 giorni fino a Felixstowe o Southampton. L'EORI serve prima che la nave parta, l'IVA all'importazione è al 20% e si recupera se siete registrati, e la tariffa britannica decide la voce sotto 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "La marcatura CE è ancora accettata nel Regno Unito?",
+            "a": "Per quasi tutta l'illuminazione la Gran Bretagna accetta ancora il CE, con UKCA come via parallela; l'Irlanda del Nord è un caso a parte. È il fascicolo di conformità del vostro importatore a decidere quale inviare: noi forniamo entrambi."
+          },
+          {
+            "q": "Si paga l'IVA sui moduli LED importati?",
+            "a": "Sì, 20% alla frontiera, recuperabile in dichiarazione se siete registrati. Il dazio dipende dalla voce della tariffa britannica, di norma sotto 9405 per le insegne illuminate e le loro parti."
+          },
+          {
+            "q": "Potete spedire DDP nel Regno Unito?",
+            "a": "Possiamo quotare DDP tramite uno spedizioniere, ma quasi tutti i compratori britannici preferiscono DAP con il proprio EORI, così l'IVA finisce nella loro dichiarazione. Vanno bene entrambe: ditecelo prima della prenotazione."
+          },
+          {
+            "q": "Che IP serve a un'insegna esterna nel Regno Unito?",
+            "a": "IP65 è il minimo pratico per un cassone illuminato in faccia; salite a IP67 sulle coste o dove la pioggia arriva spinta dal vento. Il pezzo che cede per primo è l'ingresso cavo, non la lente."
+          }
+        ]
       }
     }
   },
@@ -823,7 +901,8 @@
       "fr": "Canada",
       "ja": "カナダ",
       "ko": "캐나다",
-      "pt": "Canadá"
+      "pt": "Canadá",
+      "it": "Canada"
     },
     "currency": "CAD",
     "mains": "120 V · 60 Hz · CSA plug",
@@ -1211,6 +1290,44 @@
             "a": "Cerca de 32 a 38 dias até Vancouver mais 4 a 6 de ferrovia, ou seja, 38 a 45 dias porta a porta. Aéreo leva 5 a 7 dias se o serviço não puder esperar."
           }
         ]
+      },
+      "it": {
+        "title": "Moduli LED per insegne Canada — cUL/CSA, 120 V, 32–38 giorni",
+        "desc": "Cassoni 120 V 60 Hz con componenti cUL o CSA C22.2 No. 250.0, alimentatori ICES-003, HTS 9405.42 e 32–38 giorni fino a Vancouver o Montreal.",
+        "h1": "Moduli LED a iniezione e barre per cassoni luminosi per il settore insegne canadese",
+        "lead": "Sulla parete il Canada somiglia agli Stati Uniti; alla frontiera si comporta diversamente: marcatura canadese, etichetta bilingue e una tratta marittima più lunga. Sono queste tre cose a decidere più ordini del prezzo.",
+        "sections": [
+          {
+            "h": "cUL o CSA: una certificazione solo americana non basta",
+            "p": "La provincia ispeziona secondo il Canadian Electrical Code, quindi il modulo deve portare cUL o CSA, non solo UL. Consegniamo la scheda del modulo con il numero di fascicolo cUL e il certificato CSA dell'alimentatore in un unico pacchetto; dividerli fra due fornitori è il punto in cui l'ispezione si blocca."
+          },
+          {
+            "h": "Etichette bilingui e scheda in francese per il Québec",
+            "p": "Cartoni e istruzioni vogliono inglese e francese. In Québec il compratore chiederà anche la scheda tecnica in francese, non solo l'etichetta. Stampiamo entrambe le lingue sul cartone e teniamo il codice modello identico in tutte le lingue."
+          },
+          {
+            "h": "Trentotto giorni fino a Vancouver, poi ferrovia",
+            "p": "Calcolate 32–38 giorni fino a Vancouver o Prince Rupert e 4–6 via ferrovia fino a Toronto. La GST è al 5%, la HST al 13% in Ontario e al 15% nelle Marittime, e entrambe si recuperano se siete registrati."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Un modulo UL passa in Canada?",
+            "a": "Da solo no. Il Canadian Electrical Code chiede cUL o CSA: chiedete un componente a doppia certificazione con il numero di fascicolo cUL sulla scheda."
+          },
+          {
+            "q": "Le etichette devono essere bilingui?",
+            "a": "Per l'imballaggio destinato al consumatore sì: inglese e francese. Sul bene industriale il compratore di solito vuole comunque entrambe, e in Québec anche la scheda in francese."
+          },
+          {
+            "q": "Che imposta si paga alla frontiera?",
+            "a": "GST 5%, oppure HST dove si applica (13% in Ontario, 15% nelle Marittime). Entrambe sono crediti d'imposta recuperabili se siete registrati."
+          },
+          {
+            "q": "Quanto ci vuole da Shenzhen a Toronto, porta a porta?",
+            "a": "Circa 32–38 giorni fino a Vancouver più 4–6 di ferrovia, quindi 38–45 giorni porta a porta. Via aerea 5–7 giorni se il cantiere non può aspettare."
+          }
+        ]
       }
     }
   },
@@ -1228,7 +1345,8 @@
       "fr": "Australie",
       "ja": "オーストラリア",
       "ko": "호주",
-      "pt": "Austrália"
+      "pt": "Austrália",
+      "it": "Australia"
     },
     "currency": "AUD",
     "mains": "230 V · 50 Hz · AS/NZS 3112",
@@ -1616,6 +1734,44 @@
             "a": "Serviços diretos de Shenzhen e Ningbo para Sydney e Melbourne levam 16 a 20 dias com poucos transbordos. A Europa soma um transbordo e um trecho mais longo, e é daí que vêm as duas semanas extras."
           }
         ]
+      },
+      "it": {
+        "title": "Moduli LED per insegne in Australia — RCM, 230 V, 16–20 giorni",
+        "desc": "Cassoni 230 V 50 Hz per l'Australia: RCM, rapporti AS/NZS 60598 e 61347, pallet ISPM 15, GST 10% e 16–20 giorni fino a Sydney, Melbourne o Brisbane.",
+        "h1": "Moduli LED a iniezione e barre per cassoni luminosi per gli insegnisti australiani",
+        "lead": "L'Australia è la rotta marittima più rapida che gestiamo e la più severa in banchina: RCM prima dello sbarco, ISPM 15 sul pallet e un ispettore di quarantena che apre un cartone per una scheggia di legno.",
+        "sections": [
+          {
+            "h": "RCM è un'autodichiarazione, ma le prove le tiene l'importatore",
+            "p": "Il marchio RCM è autodichiarato, però è l'importatore a dover esibire le prove: AS/NZS 60598 per l'apparecchio, AS/NZS 61347 per l'alimentatore e un rapporto EMC. Spediamo i rapporti di prova insieme alla merce, così il fascicolo esiste prima che lo chieda un rivenditore o un certificatore."
+          },
+          {
+            "h": "ISPM 15 e un pallet pulito",
+            "p": "L'imballaggio in legno ha bisogno del timbro ISPM 15, e DAFF addebita la fumigazione se trova terra o corteccia. Spediamo su pallet trattati a calore e fotografiamo il timbro: il costo di un fermo in banchina vale più di un anno di pallet conformi."
+          },
+          {
+            "h": "Venti giorni fino a Sydney, la rotta più economica che gestiamo",
+            "p": "Calcolate 16–20 giorni fino a Sydney, Melbourne o Brisbane. La GST è al 10% alla frontiera, il dazio sotto 9405 di norma è nullo, e il nolo basso rende un primo ordine misto — moduli, alimentatori, cavo — più economico di tre spedizioni separate."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Serve l'RCM per i moduli LED in Australia?",
+            "a": "Per l'apparecchio assemblato sì: RCM più prove AS/NZS 60598. Modulo e alimentatore stanno dentro quella dichiarazione, quindi chiedete anche il rapporto AS/NZS 61347 dell'alimentatore."
+          },
+          {
+            "q": "I miei pallet verranno rifiutati in banchina?",
+            "a": "Solo se il legno è privo del timbro ISPM 15 o porta corteccia e terra. Spediamo pallet trattati a calore con il timbro fotografato, che è la prima cosa che DAFF controlla."
+          },
+          {
+            "q": "Che dazio e imposte si applicano?",
+            "a": "GST 10% alla frontiera, recuperabile se siete registrati. La maggior parte delle voci 9405 entra in franchigia con la tariffa australiana, ma fate confermare la voce concessionale dal vostro spedizioniere."
+          },
+          {
+            "q": "Perché l'Australia è più veloce dell'Europa?",
+            "a": "I servizi diretti da Shenzhen e Ningbo verso Sydney e Melbourne fanno 16–20 giorni con pochi trasbordi. L'Europa aggiunge un trasbordo e una tratta più lunga: è lì che nascono le due settimane in più."
+          }
+        ]
       }
     }
   },
@@ -1633,7 +1789,8 @@
       "fr": "Émirats arabes unis",
       "ja": "アラブ首長国連邦",
       "ko": "아랍에미리트",
-      "pt": "Emirados Árabes Unidos"
+      "pt": "Emirados Árabes Unidos",
+      "it": "Emirati Arabi Uniti"
     },
     "currency": "AED",
     "mains": "230 V · 50 Hz · G type",
@@ -2021,6 +2178,44 @@
             "a": "Árabe e inglês na caixa e na etiqueta de características, com modelo, tensão e classe IP. Caixa só em árabe ou só em inglês é retida com mais frequência na inspeção que a bilíngue."
           }
         ]
+      },
+      "it": {
+        "title": "Moduli LED per insegne negli EAU — ECAS, 230 V, 18–22 giorni",
+        "desc": "Moduli per gli Emirati: ECAS/EQM, G-mark, 230 V 50 Hz, Jebel Ali in 18–22 giorni, dazio 5% e IVA 5%, più il permesso comunale prima di salire.",
+        "h1": "Moduli LED a iniezione e barre per cassoni luminosi per gli installatori di insegne negli EAU",
+        "lead": "Negli Emirati il problema raramente è il modulo: è il fascicolo. Un cassone luminoso ha bisogno di un certificato di conformità per sdoganare e di un permesso comunale per essere installato, e non sono lo stesso documento.",
+        "sections": [
+          {
+            "h": "Prima ECAS, poi il Comune",
+            "p": "ECAS o EQM coprono il prodotto; il permesso comunale copre l'installazione, e ogni emirato gestisce il proprio. Chiedete al cliente in quale emirato va l'insegna prima di quotare: Dubai e Abu Dhabi non accettano le pratiche l'una dell'altra."
+          },
+          {
+            "h": "230 V, 50 Hz e spina tipo G",
+            "p": "La rete è 230 V 50 Hz con spina tipo G, quindi lo stesso alimentatore del Regno Unito con un cavo diverso. I cassoni esterni d'estate lavorano a 50 °C: deratizzate l'alimentatore del 20% o sceglietene uno tarato a 60 °C, altrimenti la prima estate lo trova."
+          },
+          {
+            "h": "Jebel Ali in venti giorni, e 5% due volte",
+            "p": "Calcolate 18–22 giorni fino a Jebel Ali o Khalifa. Il dazio è 5% con la tariffa GCC, l'IVA un altro 5%, e l'etichetta in arabo sul cartone viene controllata più spesso di quella in inglese."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Servono ECAS per i moduli LED negli EAU?",
+            "a": "I prodotti nel campo regolato dell'illuminazione vogliono conformità ECAS o EQM e il G-mark per il GCC. Chiedete il numero del certificato e verificate che copra il modello esatto, non solo la famiglia."
+          },
+          {
+            "q": "Un permesso comunale vale per tutti gli emirati?",
+            "a": "No. Ogni emirato rilascia il proprio permesso per insegne, quindi un cassone approvato a Dubai ha comunque bisogno di un fascicolo ad Abu Dhabi o Sharjah."
+          },
+          {
+            "q": "Come si gestiscono estati a 50 °C?",
+            "a": "Deratizzate l'alimentatore del 20%, o sceglietene uno tarato a 60 °C, e tenetelo fuori dalla zona più calda del cassone. La maggior parte dei guasti estivi è termica dell'alimentatore, non del LED."
+          },
+          {
+            "q": "Quali etichette sono richieste?",
+            "a": "Arabo e inglese sul cartone e sulla targhetta, con modello, tensione e classe IP. I cartoni solo arabo o solo inglese finiscono fermati in ispezione più spesso di quelli bilingui."
+          }
+        ]
       }
     }
   },
@@ -2038,7 +2233,8 @@
       "fr": "Allemagne",
       "ja": "ドイツ",
       "ko": "독일",
-      "pt": "Alemanha"
+      "pt": "Alemanha",
+      "it": "Germania"
     },
     "currency": "EUR",
     "mains": "230 V · 50 Hz · Schuko",
@@ -2426,6 +2622,44 @@
             "a": "Instruções e avisos de segurança têm de estar em alemão para o usuário final, e a caixa deve trazer nome e endereço do importador mais o símbolo WEEE. Imprimimos os dois sob pedido."
           }
         ]
+      },
+      "it": {
+        "title": "Moduli LED per insegne in Germania — CE, 230 V, 28–32 giorni",
+        "desc": "Cassoni 230 V per la Germania: dichiarazione CE, rapporti EN 62031 e EN 61347, WEEE e LUCID, TARIC 9405, IVA 19%, 28–32 giorni ad Amburgo.",
+        "h1": "Moduli LED a iniezione e barre per cassoni luminosi per i costruttori di insegne tedeschi",
+        "lead": "Un compratore tedesco non parte dal prezzo. Chiede la Konformitätserklärung, il rapporto EN 61347, il numero WEEE e la registrazione LUCID: se ne manca uno, la conversazione finisce lì.",
+        "sections": [
+          {
+            "h": "Il CE senza rapporto è un foglio di carta",
+            "p": "Mandate dichiarazione di conformità, rapporto EN 62031 del modulo e rapporto EN 61347 dell'alimentatore, tutti con lo stesso modello indicato. Una dichiarazione che elenca una famiglia mentre la fattura elenca una variante è il motivo più frequente per cui un compratore tedesco restituisce il fascicolo."
+          },
+          {
+            "h": "WEEE, LUCID e la legge sugli imballaggi",
+            "p": "Dal 2022 l'importatore ha bisogno della registrazione LUCID secondo la Verpackungsgesetz prima che arrivi il primo cartone, e di una registrazione WEEE per il prodotto elettrico. Sono obblighi del compratore, ma la spedizione resta ferma se i numeri mancano: chiedeteli prima di prenotare."
+          },
+          {
+            "h": "Amburgo in trenta giorni, IVA 19%",
+            "p": "Calcolate 28–32 giorni fino ad Amburgo o Bremerhaven, più lo sdoganamento. Si applica la TARIC 9405, l'IVA è al 19% e si recupera, e l'EORI con uno spedizioniere doganale deve essere pronto prima dell'arrivo della nave, non dopo."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Quali documenti serve a un insegnista tedesco?",
+            "a": "Dichiarazione di conformità, rapporto EN 62031 del modulo, rapporto EN 61347 dell'alimentatore, dichiarazione RoHS e lista modelli coerente con la fattura. I numeri WEEE e LUCID sono dell'importatore, ma noi stampiamo i simboli richiesti."
+          },
+          {
+            "q": "L'ENEC è obbligatorio in Germania?",
+            "a": "Per legge no: l'obbligo è il CE. L'ENEC è un marchio volontario di terza parte che i compratori tedeschi a volte preferiscono; possiamo quotare moduli già coperti da licenza ENEC se i volumi lo giustificano."
+          },
+          {
+            "q": "A quanto ammonta l'IVA all'importazione e si recupera?",
+            "a": "19% alla frontiera, recuperabile per intero come Vorsteuer se siete registrati ai fini IVA in Germania. Il dazio sotto TARIC 9405 è di norma a una cifra bassa e dipende dalla sottovoce esatta."
+          },
+          {
+            "q": "I cartoni devono avere testo tedesco?",
+            "a": "Istruzioni e avvertenze di sicurezza devono essere in tedesco per l'utente finale, e il cartone deve riportare nome e indirizzo dell'importatore più il simbolo WEEE. Li stampiamo su richiesta."
+          }
+        ]
       }
     }
   },
@@ -2443,7 +2677,8 @@
       "fr": "Arabie saoudite",
       "ja": "サウジアラビア",
       "ko": "사우디아라비아",
-      "pt": "Arábia Saudita"
+      "pt": "Arábia Saudita",
+      "it": "Arabia Saudita"
     },
     "currency": "SAR",
     "mains": "230 V · 60 Hz · type G",
@@ -2831,6 +3066,44 @@
             "a": "O gargalo é o registro do certificado, não a produção. Reserve duas a três semanas para o PCoC antes da produção, e depois 18 a 22 dias de mar. Pedidos repetidos pulam a primeira etapa."
           }
         ]
+      },
+      "it": {
+        "title": "Moduli LED per insegne in Arabia Saudita — SABER, 230 V",
+        "desc": "Certificati SABER di prodotto e di spedizione, 230 V 60 Hz, 50 °C di ambiente, etichettatura araba e 18–22 giorni fino a Jeddah o Dammam.",
+        "h1": "Moduli LED a iniezione per gli installatori di insegne sauditi",
+        "lead": "L'Arabia Saudita non è un mercato difficile da entrare: è un mercato difficile da entrare in ritardo. Il certificato si richiede prima della produzione, non dopo, e l'etichetta è in arabo prima che il cartone venga chiuso.",
+        "sections": [
+          {
+            "h": "SABER sono due certificati, non uno",
+            "p": "Il certificato di prodotto (PCoC) si registra per prodotto e per importatore, e deve esistere prima che si possa emettere il certificato di spedizione (SCoC). Merce senza SCoC non sdoga. Dato che il PCoC nomina l'importatore, cambiare distributore significa registrare di nuovo: mettetelo in conto prima del primo ordine, non durante."
+          },
+          {
+            "h": "60 Hz, 50 °C e cosa fanno a un modulo",
+            "p": "La frequenza di rete non arriva a un modulo in corrente continua, quindi un progetto a 50 Hz funziona a 60 Hz. È l'ambiente a contare: una facciata di Riad a luglio sta ben sopra i 50 °C dentro il cassone, e flusso e vita scendono con la temperatura di custodia. Chiedete la curva di derating, non un dato di flusso fotopico."
+          },
+          {
+            "h": "Etichettatura araba e permesso locale",
+            "p": "Cartone e targhetta portano l'arabo accanto all'inglese: nome del prodotto, modello, tensione, potenza, importatore. Il permesso per l'insegna lo rilascia il Comune o l'ente proprietario del sito, ed è un fascicolo separato dal SABER. Mettete in conto 18–22 giorni fino a Jeddah o Dammam, poi l'entroterra fino a Riad."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Serve SABER per i moduli LED?",
+            "a": "L'illuminazione per insegne e i suoi alimentatori rientrano nel campo dei prodotti elettrici regolato da SASO, quindi sì: un PCoC per il prodotto e uno SCoC per spedizione. Fate confermare il campo esatto al vostro importatore saudita, perché la piattaforma assegna il regolamento tecnico per famiglia di prodotto."
+          },
+          {
+            "q": "I 60 Hz cambiano il modulo o l'alimentatore?",
+            "a": "Il modulo lavora a 12 o 24 V CC, quindi la frequenza non lo riguarda. È l'alimentatore a vedere la rete: serve un alimentatore a tensione costante con ingresso universale marcato 50/60 Hz, e il fascicolo SABER deve riportare quella marcatura."
+          },
+          {
+            "q": "Il cartone può restare in inglese?",
+            "a": "No. Il bilingue arabo-inglese è lo standard operativo per i beni elettrici destinati al consumatore, e il nome dell'importatore deve comparire. Stampiamo il cartone sul vostro artwork una volta indicato l'importatore."
+          },
+          {
+            "q": "Quanto richiede il primo ordine?",
+            "a": "Il collo di bottiglia è la registrazione del certificato, non la produzione. Calcolate due-tre settimane per il PCoC prima della produzione, poi 18–22 giorni di mare. Gli ordini successivi saltano il primo passaggio."
+          }
+        ]
       }
     }
   },
@@ -2848,7 +3121,8 @@
       "fr": "Mexique",
       "ja": "メキシコ",
       "ko": "멕시코",
-      "pt": "México"
+      "pt": "México",
+      "it": "Messico"
     },
     "currency": "MXN",
     "mains": "127 V · 60 Hz · type A / B",
@@ -3234,6 +3508,44 @@
           {
             "q": "Dá para fazer DDP?",
             "a": "Só por meio de despachante mexicano, e o IVA continua sendo pago na importação. A maioria dos primeiros pedidos vai FOB Shenzhen com o despachante do importador; cotamos as duas formas quando o porto é definido."
+          }
+        ]
+      },
+      "it": {
+        "title": "Moduli LED per insegne in Messico — NOM, 127 V, 22–26 giorni",
+        "desc": "NOM-003-SCFI, etichettatura spagnola NOM-024-SCFI, 127 V 60 Hz, certificato in capo all'importatore e 22–26 giorni a Manzanillo o Veracruz.",
+        "h1": "Moduli LED a iniezione per le officine di insegne messicane",
+        "lead": "Il Messico è un mercato di carte con una tratta breve e una fattura molto lunga. Il certificato lo tiene l'importatore, quindi l'importatore fa parte della specifica.",
+        "sections": [
+          {
+            "h": "La NOM è dell'importatore, non nostra",
+            "p": "Un certificato NOM per prodotto elettrico viene rilasciato a una persona giuridica domiciliata in Messico e provato da un laboratorio approvato. Significa che lo tiene il vostro importatore, non la fabbrica, e l'etichetta deve riportare il suo nome e il suo RFC. Se cambiate importatore il certificato si riassegna: mettetelo nell'accordo, non dopo."
+          },
+          {
+            "h": "127 V, 60 Hz e lunghe file in un cassone caldo",
+            "p": "La monofase messicana è 127 V, quindi un alimentatore da 120 V lavora dentro la tolleranza — controllate comunque la marcatura. Più spesso il guasto non è la tensione ma il calore e la caduta su una faccia lunga: a 24 V la caduta su 20 m è un quarto di quella a 12 V, ed è per questo che i cassoni lunghi vanno specificati a 24 V."
+          },
+          {
+            "h": "Etichetta spagnola, e tratta breve",
+            "p": "L'informazione commerciale NOM-024 deve essere in spagnolo: importatore, RFC, modello, tensione, potenza, istruzioni, garanzia. Manzanillo o Veracruz sono a 22–26 giorni da Shenzhen, poi entroterra su gomma. La voce di dazio è HS 9405 con trattamento T-MEC e IVA 16% sul valore CIF."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Chi richiede il certificato NOM?",
+            "a": "L'importatore, come persona giuridica messicana, tramite un laboratorio di prova approvato. Noi forniamo campioni, fascicolo tecnico, schemi e certificati degli alimentatori; l'importatore firma e tiene la NOM."
+          },
+          {
+            "q": "I moduli a 12/24 V hanno qualcosa a che fare con i 127 V?",
+            "a": "Il modulo no, l'alimentatore sì. Specificate un alimentatore a tensione costante con ingresso universale marcato 100–240 V e verificate che la marcatura corrisponda al fascicolo NOM."
+          },
+          {
+            "q": "Cosa deve esserci sull'etichetta spagnola?",
+            "a": "Nome e RFC dell'importatore, paese d'origine, modello, dati elettrici, mese e anno, istruzioni e garanzia in spagnolo. Un'etichetta solo in inglese si ferma alla frontiera o dal rivenditore."
+          },
+          {
+            "q": "È possibile il DDP?",
+            "a": "Solo tramite uno spedizioniere doganale messicano, e l'IVA si paga comunque all'importazione. I primi ordini vanno di norma FOB Shenzhen con lo spedizioniere dell'importatore; quotiamo entrambe una volta nota la porta."
           }
         ]
       }

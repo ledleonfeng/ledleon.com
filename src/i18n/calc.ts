@@ -43,6 +43,22 @@ const IT_CALC: Record<string, string> = {
   'calc.title': 'Quanti moduli LED mi servono? — calcolatore di passo e quantità',
   'calc.desc': 'Inserite larghezza, altezza e profondità della cassa: ottenete il passo, il numero di moduli, il numero di serie, il carico in watt e la taglia dell’alimentatore. Punto di partenza per ottiche a 160°, passo modificabile.',
   'calc.h1': 'Passo, quantità e carico — da tre numeri',
+  'calc.lead': 'La regola del passo qui sotto vale per le lenti a 160°: si parte con il passo in millimetri pari alla profondità del cassone in millimetri. Ottiche più strette permettono passo più largo: modificate il passo e il numero segue.',
+  'calc.note': 'Un conteggio, non un progetto illuminotecnico. I lux sull’acrilico dipendono dal diffusore e dal materiale della faccia; se la faccia deve raggiungere i lux chiesti dal cliente, mandate la geometria e la verifichiamo sul datasheet.',
+  'calc.cta': 'Verifichiamolo insieme',
+  'calc.faqTitle': 'Due cose che il calcolatore non può sapere',
+  'calc.w': 'Larghezza cassone (mm)',
+  'calc.h': 'Altezza cassone (mm)',
+  'calc.depth': 'Profondità (mm)',
+  'calc.watt': 'Watt per modulo',
+  'calc.pitch': 'Passo (mm)',
+  'calc.results': 'Risultato',
+  'calc.rPitch': 'Passo in uso',
+  'calc.rModules': 'Moduli',
+  'calc.rStrings': 'Stringhe da 30',
+  'calc.rWatts': 'Carico',
+  'calc.rPsu': 'Alimentatore con 80% di margine',
+  'calc.related': 'L’aritmetica dietro la regola: la profondità decide il passo',
 };
 for (const k of Object.keys(IT_CALC)) if (DICT[k]) DICT[k].it = IT_CALC[k];
 
@@ -51,3 +67,10 @@ export function cl(lang: Lang, key: string): string {
 }
 
 export const CALC_FAQ = cleanDictList(RAW_CALC_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
+const IT_CALC_FAQ: { q: string; a: string }[] = [
+  { q: 'Perché il conteggio salta quando cambio la profondità?', a: 'Il passo segue la profondità e il numero segue il quadrato del passo: dimezzare la profondità quadruplica all’incirca i moduli a parità di faccia. È l’aritmetica che un cassone sottile fa pagare.' },
+  { q: 'Il risultato include alimentatori e cavo?', a: 'La riga del carico dà la taglia dell’alimentatore con il 20% di margine; cavo, connettori e numero di alimentatori per cassone si quotano per progetto, perché la lunghezza della tratta decide la sezione.' },
+];
+IT_CALC_FAQ.forEach((f, i) => {
+  if (CALC_FAQ[i]) { CALC_FAQ[i].q.it = f.q; CALC_FAQ[i].a.it = f.a; }
+});
