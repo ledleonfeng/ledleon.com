@@ -212,6 +212,40 @@ RAW_HUB_SEO.products.pt = {
   desc: 'Seis séries em uma fábrica: módulos LED injetados 12/24 V, barras para caixa de luz, fitas e néon, fontes à prova de água, lentes e OEM sob medida.',
 };
 
+/* Italian — series tails and the three hub titles. */
+const IT_SERIES_TAIL: Record<string, string> = {
+  'led-modules': '12/24 V, fascio 160°, 0,36–4 W',
+  'light-box-bars': 'DC24V, ottica diffusa 170°',
+  'led-strips': 'COB, RGB e neon, IP20–IP67',
+  'power-supplies': 'stagne e in scatola, 12/24 V',
+  'lenses-accessories': 'angoli di fascio, clip e guarnizioni',
+  'custom-oem': 'la vostra CCT, scocca ed etichetta',
+};
+for (const k of Object.keys(IT_SERIES_TAIL)) RAW_SERIES_TAIL[k].it = IT_SERIES_TAIL[k];
+
+RAW_HUB_SEO.products.it = {
+  title: 'Prodotti LED per insegne: moduli, barre, strisce e alimentatori',
+  desc: 'Sei serie in un solo stabilimento: moduli LED a iniezione 12/24 V, barre per cassoni luminosi, strisce e neon, alimentatori stagne, lenti e OEM su misura.',
+};
+RAW_HUB_SEO.applications.it = {
+  title: 'Moduli LED per cassoni luminosi, lettere scatolate e insegne',
+  desc: 'Quattro guide applicative: quale modulo, passo e profondità per cassoni, lettere scatolate, insegne retail e illuminazione architetturale, con i numeri che sostengono ogni scelta.',
+};
+RAW_HUB_SEO.tools.it = {
+  title: 'Calcolatrici LED: numero moduli, caduta di tensione, alimentatore, cavo',
+  desc: 'Quattro calcolatrici, senza registrazione e senza email: quanti moduli serve un’insegna, la caduta di tensione sulla linea, il dimensionamento dell’alimentatore con derating e la sezione minima al 5%.',
+};
+
+/* Portuguese hubs that were left in English on the first pt wave. */
+RAW_HUB_SEO.applications.pt = {
+  title: 'Módulos LED para caixas de luz, letras caixa e letreiros de loja',
+  desc: 'Quatro guias de aplicação: qual módulo, passo e profundidade para caixas de luz, letras caixa, comunicação visual de varejo e iluminação arquitetônica, com os números que sustentam cada escolha.',
+};
+RAW_HUB_SEO.tools.pt = {
+  title: 'Calculadoras LED: módulos, queda de tensão, driver e cabo',
+  desc: 'Quatro calculadoras, sem cadastro e sem e-mail: quantos módulos um letreiro precisa, a queda de tensão no trecho, o dimensionamento do driver com redução e a seção mínima em 5%.',
+};
+
 /* Filled at module load so a preview language reads the English tail instead of
    rendering "undefined — LEDLEON" into a <title>. Translations land per language wave.
    Both maps are keyed by series/hub first and language second, hence cleanDictMap. */

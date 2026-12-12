@@ -51,4 +51,9 @@ export const homeMeta: Record<Lang, { title: string; description: string }> = {
     description:
       'Módulos LED injetados para letras caixa e caixas de luz. IP65–IP68, até 180 lm/W, L70 > 50.000 h. Nove galpões, mais de 100 linhas, UL / CE / RoHS.',
   },
+  it: {
+    title: 'LEDLEON — Moduli LED a iniezione e illuminazione per insegne',
+    description:
+      'Moduli LED a iniezione per lettere scatolate e cassoni luminosi. IP65–IP68, fino a 180 lm/W, L70 > 50.000 h. Nove capannoni, oltre 100 linee, UL / CE / RoHS.',
+  },
 };

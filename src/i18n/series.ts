@@ -295,6 +295,35 @@ export const seriesUi: Record<Lang, Dict> = {
     'series.ctaLead': 'Informe a aplicação, o mercado e a quantidade. Respondemos em um dia útil com dois ou três modelos, o MOQ e uma estimativa de custo posto.',
   },
 
+  it: {
+    'crumbs.home': 'Home',
+    'crumbs.products': 'Prodotti',
+    'series.eyebrow': 'Serie',
+    'series.introCta': 'Richiedi un preventivo',
+    'series.overviewEyebrow': 'Panoramica',
+    'series.overviewTitle': 'Cosa risolve questa serie',
+    'series.hlEyebrow': 'Punti chiave',
+    'series.hlTitle': 'Cosa definisce questa serie',
+    'series.specEyebrow': 'Specifiche',
+    'series.specTitle': 'L’intervallo in una tabella',
+    'series.specNote': 'Valori da scheda tecnica, per modello. Un trattino significa che la scheda non dichiara quel valore.',
+    'series.appEyebrow': 'Applicazioni',
+    'series.appTitle': 'Dove viene specificata',
+    'series.faqEyebrow': 'Domande pratiche',
+    'series.faqTitle': 'Cosa chiedono prima di ordinare',
+    'series.nextEyebrow': 'Poi',
+    'series.nextTitle': 'Continua nella linea',
+    'series.allProducts': '← Tutti i prodotti',
+    'spec.power': 'Potenza',
+    'spec.voltage': 'Tensione',
+    'spec.efficacy': 'Efficienza / tipo',
+    'spec.beam': 'Fascio',
+    'spec.ip': 'Grado di protezione',
+    'spec.cct': 'Temperatura di colore',
+    'series.ctaTitle': 'Mandate il disegno, torniamo con una lista di modelli',
+    'series.ctaLead': 'Indicate applicazione, mercato e quantità. Rispondiamo entro un giorno lavorativo con due o tre modelli, il MOQ e una stima del costo sbarcato.',
+  },
+
 };
 
 export function st(lang: Lang, key: string): string {
