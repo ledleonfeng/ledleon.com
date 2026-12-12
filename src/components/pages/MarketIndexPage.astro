@@ -84,13 +84,27 @@ const marketCards = cards;
 <style>
   .mkt-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+    /* eight markets divide evenly into four or two columns; an auto-fit track of
+       five left two empty cells showing the line colour as a grey block */
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1px;
     background: var(--line);
     border: 1px solid var(--line);
     border-radius: var(--radius);
     overflow: hidden;
     margin: 40px 0 0;
+  }
+
+  @media (max-width: 1099px) {
+    .mkt-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 620px) {
+    .mkt-grid {
+      grid-template-columns: minmax(0, 1fr);
+    }
   }
   .mkt-card {
     display: flex;
