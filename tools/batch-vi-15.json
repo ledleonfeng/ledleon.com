@@ -1,0 +1,128 @@
+{
+  "power-supply-placement": {
+    "title": "Chỗ đặt nguồn quyết định nó sống được bao lâu",
+    "standfirst": "Cùng một chiếc nguồn là chi tiết năm năm ở chỗ này và chi tiết hai năm ở chỗ khác, mà không có gì về nguồn thay đổi. Vị trí là bốn quyết định — nóng bao nhiêu, xa bao nhiêu, cáp vào thế nào, bảo trì ra sao — và hai điều đầu kéo ngược nhau, nên câu trả lời hiếm khi là “đặt trong hộp”.",
+    "sections": [
+      {
+        "h": "Bốn câu hỏi, theo thứ tự này",
+        "p": "Một: nhiệt độ ở chỗ nó sẽ nằm, trong tuần tệ nhất của năm. Hai: nhánh hạ áp từ đó tới mô-đun cuối dài bao nhiêu, vì độ dài đó là cơ sở tính độ sụt. Ba: cáp vào thực sự bằng cách nào, và có đủ chỗ cho đầu xuyên cùng vòng dây chảy ngược không. Bốn: một người có với tới được bằng tua vít mà không phải tháo mặt hộp không. Trả lời theo đúng thứ tự đó thì phần lớn tranh cãi về vị trí biến mất; trả lời theo thứ tự bản vẽ thường tới — tức là không có — thì nguồn rơi vào chỗ nào còn trống."
+      },
+      {
+        "h": "Bên trong: dây ngắn, không khí nóng",
+        "p": "Bên trong thắng về điện: nhánh hạ áp ngắn nhất có thể, nên độ sụt nhỏ và đầu xa khớp đầu gần. Bên trong thua về nhiệt. Hộp kín không có luồng khí, mỗi watt nguồn thải ra thành nhiệt ngay trong cái hộp đang giữ nhiệt của mô-đun và hấp thụ nắng trên tấm sau, và nhiệt độ nguồn thấy có thể cao hơn hẳn nhiệt độ không khí mà bản thông số nêu. Hai thói quen giữ điều này trung thực: giảm tải theo nhiệt độ hộp thay vì theo môi trường, và đừng nhồi đầy hộp — một nguồn áp sát tấm sau ấm, đầu cực hướng lên, là đang bị đòi phải bền. Nếu hộp nhỏ tới mức nguồn chạm vào nhiệt của mô-đun, nó phải ra ngoài."
+      },
+      {
+        "h": "Bên ngoài: không khí mát, dây dài hơn",
+        "p": "Đưa nguồn ra ngoài mua được nhiệt độ và trả bằng đồng. Độ dài thêm đó đi vào cùng phép tính với nhánh ban đầu, nên một quyết định vị trí vì lý do nhiệt có thể âm thầm biến độ sụt bốn phần trăm thành tám. Hãy tính lại với tổng chiều dài mới, không phải bằng cách cộng thêm một mức dự phòng phỏng đoán. Rồi cho vỏ ngoài những gì cái hộp từng cho: cấp bảo vệ ít nhất bằng của biển, một tấm chắn nắng có không khí phía sau thay vì nắp đặt úp lên trên, đầu xuyên đi từ dưới lên với vòng dây chảy ngược, và bộ treo chịu được cả trọng lượng dây. Một nguồn trên tường với dây treo lủng lẳng từ đầu cực là một khiếu nại bảo hành đã có ngày."
+      },
+      {
+        "h": "Điều cả thanh tra lẫn thợ đều muốn",
+        "p": "Một nguồn có thể cắt điện, có nhãn và với tới được. Cắt được: một công tắc hoặc aptomat ngắt phía hạ áp mà không ngắt cả phố, và không nằm sau cánh cửa khoá mà không ai có chìa. Có nhãn: một nhãn trên vỏ ghi nó cấp cho gì, điện áp bao nhiêu, mạch bắt đầu ở đâu. Với tới được: đủ dư dây để kéo nguồn ra và kẹp đồng hồ vào đầu cực mà không phải giữ nó trên không, và một bộ treo tháo bằng hai vít. Thêm sơ đồ đấu dây dán trong nắp, và một nguồn dự phòng trên kệ cho mọi chỗ cách xa hơn một giờ. Không mục nào là kỹ thuật cao siêu; tất cả là khác biệt giữa một lần sửa và một lần tháo dỡ."
+      }
+    ],
+    "ratings": [
+      { "text": "nhiệt độ hộp trong tuần tệ nhất, không phải môi trường trên bản thông số" },
+      { "text": "chiều dài hạ áp phải tính lại mỗi lần dời nguồn" },
+      { "text": "cáp vào từ dưới, có vòng chảy ngược và van thở hoạt động" },
+      { "text": "cắt được, có nhãn, kẹp đồng hồ được — nếu không sẽ bị cắt bỏ" }
+    ],
+    "faq": [
+      {
+        "q": "Nguồn đặt trong hộp biển được không?",
+        "a": "Được, nếu bạn giảm tải theo nhiệt độ hộp, để nguồn tránh nhiệt của mô-đun và lắp sao cho không khí đi qua được. Không, nếu hộp kín, nhỏ và đã đầy — một nguồn cỡ đó trong khoảng đó là đang bị đòi hỏng sớm, và dời ra ngoài tốn ít hơn chuyến đi lần hai. Quyết định là một số đo nhiệt, không phải sở thích."
+      },
+      {
+        "q": "Đặt trên mái được không?",
+        "a": "Được, và mái là một trong những nơi nóng nhất mà nguồn từng bị lắp: nắng toàn phần, không bóng, và một bề mặt giữ nhiệt tới tối. Nếu không có lựa chọn khác, dùng vỏ có che, có không khí phía sau và phía trên, giữ tải thấp, và tính nhánh hạ áp cùng độ sụt theo chiều dài thật — vị trí trên mái thường cộng thêm vài chục mét. Cũng hãy kiểm ai được phép lên đó, vì một nguồn không ai với tới là một nguồn không ai bảo trì."
+      },
+      {
+        "q": "Tôi kéo điện lưới ra ngoài thay vì dây hạ áp dài được không?",
+        "a": "Thường được, và thường là câu trả lời rẻ hơn ở khoảng cách lớn, vì độ sụt trên nhánh dài ở điện áp lưới là không đáng kể. Cái nó mua bằng đồng thì trả bằng trách nhiệm: cáp, bảo vệ, cách ly và vỏ đều phải theo quy định địa phương cho điện lưới ngoài trời, và công việc không còn là thứ một thợ lắp biển tự nghiệm thu được. Hãy giữ nguồn gần biển, giữ nhánh lưới đủ ngắn để kiểm tra được, và tuyệt đối không trộn hai mức áp trong một vỏ mà không có vách ngăn và nhãn."
+      }
+    ]
+  },
+  "lens-choice": {
+    "title": "Góc thấu kính, độ sâu và bước: chọn quang học cho hộp đèn",
+    "standfirst": "Thấu kính 15° trong hộp 40 mm tạo điểm sáng; thấu kính 160° trong hộp 200 mm tạo một mặt phẳng xỉn. Góc chỉ là một nửa quyết định — độ sâu và bước quyết định phần còn lại.",
+    "sections": [
+      {
+        "h": "Góc trên tờ thông số là con số nửa công suất",
+        "p": "Góc chùm nghĩa là độ rộng đầy đủ tại nửa cực đại: góc giữa hai hướng mà cường độ đã giảm còn 50% đỉnh. Nó không nói gì về ánh sáng ngoài nón đó, và không nói gì về việc bên trong nón được lấp đều đến đâu. Hai thấu kính cùng ghi 120° có thể trông khác nhau trên cùng một mô-đun, vì một chiếc có đỉnh phẳng, chiếc kia có đỉnh nhọn với đuôi dài. Vì thế chỉ một góc thì không so được giữa các nhà cung cấp — hãy xin đường cong phân bố, hoặc đặt mẫu trên cùng tấm khuếch tán và chụp cả hai."
+      },
+      {
+        "h": "Độ sâu đặt góc hẹp nhất bạn được dùng",
+        "p": "Mô-đun nằm ở phía sau hộp và tấm khuếch tán là mặt trước. Ánh sáng phải đi hết độ sâu và vẫn chồng lên mô-đun bên cạnh trước khi tới tấm mica, nếu không mặt hộp hiện thành từng điểm sáng rời. Điểm khởi đầu: đặt bước xấp xỉ bằng độ sâu hộp, rồi kiểm bằng mẫu. Hộp sâu — từ 120 mm trở lên với chữ lớn — chịu được thấu kính 15–30°, đó là cách đưa sáng vào thành hồi của chữ nổi mà không tràn ra. Hộp nông 40–60 mm cần 120–160° để nón đã mở đủ rộng khi tới tấm khuếch tán."
+      },
+      {
+        "h": "Bước và góc đi cùng nhau, mỗi lần một biến",
+        "p": "Mở rộng thấu kính không thêm ánh sáng. Cùng lượng lumen trải trên diện tích rộng hơn cho số đọc thấp hơn trên đồng hồ và mặt phẳng đều hơn — có ích trong hộp nông, vô ích nếu hộp sâu và thành gần. Thu hẹp thấu kính làm tăng số đọc ở giữa và tăng rủi ro điểm chói. Khi mặt hộp trông sai, hãy đổi một trong ba — góc, bước, độ sâu — và chụp lại đúng thẻ trắng đó ở mặt phẳng tấm khuếch tán. Đổi hai thứ cùng lúc thì bạn sẽ không biết cái nào giúp."
+      },
+      {
+        "h": "Những gì ghi vào đơn",
+        "p": "Ghi góc thấu kính bằng độ, bước mô-đun bằng milimét, độ sâu bên trong, mác tấm khuếch tán và mục tiêu: hoặc tỷ lệ giữa tâm và mép mà bạn đã chấp nhận trước đó, hoặc độ rọi trên mặt hộp. Giữ mã thấu kính đi cùng mã mô-đun — thấu kính được khớp với một đế cụ thể, và đổi đế giữa các series thường mất mối kín. Đừng trộn hai góc trong một hộp: mặt hộp sẽ hiện hai vùng, và trên ảnh chụp đường ghép rất rõ dù mắt có thể bỏ qua."
+      }
+    ],
+    "ratings": [
+      { "text": "độ rộng đầy đủ tại nửa cực đại — điểm 50%, không phải mép nhìn thấy." },
+      { "text": "bước khởi điểm xấp xỉ độ sâu, rồi mẫu quyết định." },
+      { "text": "góc, bước hoặc độ sâu — mỗi lần một thứ, cùng một thẻ trắng." },
+      { "text": "thấu kính và đế đi cùng mã mô-đun." }
+    ],
+    "faq": [
+      {
+        "q": "Dùng thấu kính 15° trong hộp đèn 40 mm được không?",
+        "a": "Không. Ở 40 mm nón chưa mở đủ để chồng lên mô-đun bên cạnh, nên mặt hộp hiện điểm sáng sau tấm mica. Ở độ sâu đó hãy dùng 120–160°, hoặc tăng độ sâu."
+      },
+      {
+        "q": "Thấu kính rộng hơn có làm biển sáng hơn?",
+        "a": "Không. Nó trải cùng lượng lumen trên diện tích lớn hơn: đồng hồ đọc thấp hơn và mặt hộp trông đều hơn. Độ sáng đến từ số mô-đun và dòng chạy, không từ thấu kính."
+      },
+      {
+        "q": "Thấu kính có đổi được giữa các series của anh?",
+        "a": "Chỉ ở nơi mô-đun được thiết kế cho thấu kính đó. Mỗi thấu kính khớp với một đế và một mối kín; mã trên mô-đun cho biết là loại nào. Hãy hỏi trước khi thay thế."
+      }
+    ]
+  },
+  "warranty-claim-form": {
+    "title": "Khiếu nại bảo hành là một bộ hồ sơ, không phải một lời phàn nàn",
+    "standfirst": "Bốn mươi tám giờ đầu sau khi biển hỏng quyết định xem khiếu nại có được xem xét hay không. Sáu mục, một ảnh nhãn và hai số đo điện áp giải quyết phần lớn vụ việc trước khi ai phải gửi hàng đi.",
+    "sections": [
+      {
+        "h": "Ba dữ kiện biến mất trong giờ đầu",
+        "p": "Khi một mặt hộp tối đi, phản xạ là tháo tấm xuống và lắp mô-đun mới. Chính hành động đó thường phá huỷ khiếu nại: chi tiết hỏng vào thùng rác, dây bị xáo, và không ai ghi lại đồng hồ đọc được gì. Ba thứ biến mất trước tiên là ngày triệu chứng bắt đầu, nhãn lô trên mô-đun hỏng, và các số đo lấy khi lỗi còn đang hiện. Hãy chụp nhãn trước khi chạm vào bất cứ thứ gì, ghi ngày giờ, và đo nguồn tại đầu ra và đo lại ở đầu xa khi biển còn đang sáng. Mười phút làm việc quyết định cuộc nói chuyện tiếp theo là về một lỗi hay về một ý kiến."
+      },
+      {
+        "h": "Sáu mục làm khiếu nại xem xét được",
+        "p": "Một: mã model và mã lô, đọc từ nhãn, không đọc từ hoá đơn. Hai: số lượng ảnh hưởng trên số lượng đã lắp, kèm ngày lắp. Ba: ảnh nhãn, nét, đọc được toàn bộ mã. Bốn: triệu chứng kèm ngày bắt đầu và quy luật — toàn bộ mô-đun trên nhánh, một mô-đun, hay một dải tối ở một đầu. Năm: con số, không phải tính từ — điện áp nguồn tại đầu ra, điện áp tại đầu xa, dòng nếu kẹp được, và nhiệt độ môi trường hoặc trong hộp. Sáu: ảnh chụp cùng phơi sáng, mặt hộp bật và tắt, cộng một ảnh cận mô-đun hỏng. Khiếu nại có đủ sáu mục có thể được trả lời trong một lần. Thiếu thì thành một tuần hỏi đáp, và người đọc bắt đầu nghi khâu lắp thay vì nghi chi tiết."
+      },
+      {
+        "h": "Thay hàng, ghi có hay làm lại là ba câu trả lời khác nhau",
+        "p": "Mô-đun hỏng trong thời hạn thường được thay đúng chiếc, và câu hỏi cước do bên có lỗi quyết định. Ghi có hợp với một lô lệch màu nhưng vẫn dùng được — mặt hộp giữ nguyên và khoản giảm giá được ghi sổ. Làm lại áp dụng khi lỗi nằm ở khâu lắp: nguồn chọn không giảm tải, dây quá mảnh cho nhánh, đầu xuyên để nước vào. Phân loại khiếu nại vào một trong ba sớm sẽ chặn tranh cãi về tiền trước khi nó bắt đầu, vì mỗi loại có người chịu trách nhiệm khác nhau. Hãy hỏi khách thực sự muốn cái nào trước khi đề xuất: phần lớn xưởng biển thích có bốn mô-đun vào thứ Ba hơn là một giấy ghi có vào tháng sau."
+      },
+      {
+        "h": "Cái gì âm thầm giết một khiếu nại",
+        "p": "Không có nhãn, vì mô-đun bị lau bằng dung môi và lớp in trôi theo bụi. Dây bị cắt, vì tấm phải tháo xuống gấp. Nguồn bị đổi bằng thứ có sẵn trên xe, làm thay đổi dòng và che mất nguyên nhân gốc. Hai lô trộn vào một nhánh, nên không còn đọc được quy luật. Một khiếu nại nộp ở tháng thứ mười ba mà không có hồ sơ bảo trì, trên một cái biển chưa từng được vệ sinh. Không mục nào là gian dối; đó là hình ảnh của một tuần bận. Cách phòng rất rẻ: một ảnh nhãn lúc lắp, một dòng cho mỗi biển trong tờ bảo trì, và nguyên tắc không thay gì trước khi chụp ảnh."
+      }
+    ],
+    "ratings": [
+      { "text": "chụp mã lô trước khi tháo tấm xuống." },
+      { "text": "điện áp tại đầu ra nguồn và tại đầu xa, khi biển còn sáng." },
+      { "text": "thay, ghi có hay làm lại — quyết định trước khi bàn tới tiền." },
+      { "text": "đừng vứt chi tiết hỏng cho tới khi thống nhất nguyên nhân." }
+    ],
+    "faq": [
+      {
+        "q": "Tôi có bao lâu để nộp khiếu nại?",
+        "a": "Thời hạn tính từ ngày hoá đơn, không phải ngày bạn phát hiện, nên hãy nộp ngay khi triệu chứng xuất hiện — chậm trễ là thứ làm một lỗi trông giống hao mòn. Khiếu nại muộn vẫn được đọc, nhưng thiếu ghi nhận về thời điểm bắt đầu sẽ làm nó yếu đi."
+      },
+      {
+        "q": "Tôi có phải gửi trả mô-đun hỏng không?",
+        "a": "Gửi khi nguyên nhân còn tranh cãi. Ảnh và hai số đo điện áp giải quyết phần lớn khiếu nại mà không cần cước; chi tiết chỉ phải đi lại khi câu hỏi là vì sao nó hỏng chứ không phải nó có hỏng hay không."
+      },
+      {
+        "q": "Anh có thay cả cuộn vì một mô-đun hỏng không?",
+        "a": "Thay theo từng chiếc hỏng trừ khi quy luật cho thấy khác. Khi lỗi tập trung ở một mã lô hoặc một khoảng thời gian sản xuất, câu trả lời thay đổi và chúng tôi xem xét cả lô thay vì từng chiếc."
+      }
+    ]
+  }
+}
