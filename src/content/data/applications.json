@@ -28,6 +28,19 @@
       "pt": "Caixas de uma e duas faces, de uma aba de 6 cm até o friso inteiro de uma loja.",
       "it": "Cassoni a una o due facce, dal ritorno da 6 cm fino al fronte continuo di un negozio."
     },
+    "seoTitle": {
+      "en": "LED modules for light boxes and channel letters",
+      "zh": "灯箱与吸塑字用 LED 模组",
+      "ar": "موديولات LED لصناديق الإضاءة والحروف المجسمة",
+      "es": "Módulos LED para cajas de luz y letras corpóreas",
+      "ru": "LED-модули для лайтбоксов и объёмных букв",
+      "de": "LED-Module für Leuchtkästen und Profilbuchstaben",
+      "fr": "Modules LED pour caissons lumineux et lettres découpées",
+      "ja": "ライトボックス・チャンネルレター用LEDモジュール",
+      "ko": "라이트박스·채널레터용 LED 모듈",
+      "pt": "Módulos LED para caixas de luz e letras caixa",
+      "it": "Moduli LED per cassoni luminosi e lettere scatolate"
+    },
     "intro": {
       "en": "A light box is a brightness budget. The face decides how much light escapes, the module pitch decides whether you read it as dots or as an even field — and the two are decided together, before anything is ordered.",
       "de": "Ein Leuchtkasten ist ein Helligkeitsbudget. Die Scheibe bestimmt, wie viel Licht herauskommt, der Modulabstand entscheidet, ob man Punkte oder ein gleichmäßiges Feld sieht — und beides wird gemeinsam festgelegt, bevor bestellt wird.",
@@ -390,6 +403,19 @@
       "ko": "정면 발광·배면 발광·할로. 3 cm 되돌림부터 16 cm 캐비닛까지.",
       "pt": "Letras frontais, retroiluminadas e halo, de uma aba de 3 cm até um caixote de 16 cm.",
       "it": "Lettere a luce frontale, a luce posteriore e ad alone, dal ritorno da 3 cm al cassone da 16 cm."
+    },
+    "seoTitle": {
+      "en": "LED modules for channel letters and sign faces",
+      "zh": "发光字与招牌面板用 LED 模组",
+      "ar": "موديولات LED للحروف المجسمة وواجهات اللافتات",
+      "es": "Módulos LED para letras corpóreas y rótulos",
+      "ru": "LED-модули для объёмных букв и вывесок",
+      "de": "LED-Module für Profilbuchstaben und Schilder",
+      "fr": "Modules LED pour lettres découpées et enseignes",
+      "ja": "チャンネルレター・看板用LEDモジュール",
+      "ko": "채널레터·간판용 LED 모듈",
+      "pt": "Módulos LED para letras caixa e painéis",
+      "it": "Moduli LED per lettere scatolate e insegne"
     },
     "intro": {
       "en": "A channel letter is a small box with a difficult shape. The return depth decides the optic, the sealing decides the warranty, and the wiring decides whether the installer finishes on the first visit.",
@@ -769,6 +795,19 @@
       "pt": "Caixas de fachada, cabeceiras de gôndola e placas de balcão, onde a consistência de cor é a especificação visível.",
       "it": "Cassoni da negozio, testate da scaffale e insegne da banco, dove la costanza di colore è la specifica che si vede."
     },
+    "seoTitle": {
+      "en": "LED modules for retail signage and shop fronts",
+      "zh": "零售门店与店招用 LED 模组",
+      "ar": "موديولات LED للافتات التجزئة وواجهات المتاجر",
+      "es": "Módulos LED para rótulos comerciales y tiendas",
+      "ru": "LED-модули для вывесок магазинов и ритейла",
+      "de": "LED-Module für Ladenbau und Ladenfassaden",
+      "fr": "Modules LED pour enseignes de magasins",
+      "ja": "店舗看板・店頭向けLEDモジュール",
+      "ko": "매장 간판·쇼윈도용 LED 모듈",
+      "pt": "Módulos LED para fachadas de lojas",
+      "it": "Moduli LED per insegne di negozi e vetrine"
+    },
     "intro": {
       "en": "A retail sign is judged next to other retail signs. The failure a customer notices is not brightness — it is two panels of the same shop reading slightly different whites.",
       "de": "Ladenbeschilderung wird im Vergleich zu anderer Ladenbeschilderung beurteilt. Was Kunden bemerken, ist nicht die Helligkeit, sondern zwei Flächen desselben Ladens in leicht unterschiedlichem Weiß.",
@@ -1147,6 +1186,19 @@
       "ko": "옥외 글자, 파사드 사인, 매입 라인. 고정구가 사라져야 하는 작업입니다.",
       "pt": "Letras externas, letreiros de fachada e rasgos embutidos em que a fixação precisa desaparecer.",
       "it": "Lettere esterne, insegne di facciata e linee incassate dove il fissaggio deve sparire."
+    },
+    "seoTitle": {
+      "en": "LED modules for facade letters and linear lighting",
+      "zh": "幕墙字与线性照明用 LED 模组",
+      "ar": "موديولات LED لحروف الواجهات والإضاءة الخطية",
+      "es": "Módulos LED para fachadas y luz lineal",
+      "ru": "LED-модули для фасадных букв и линий",
+      "de": "LED-Module für Fassadenbuchstaben und Linien",
+      "fr": "Modules LED pour façades et lignes lumineuses",
+      "ja": "ファサード文字・ライン照明用LEDモジュール",
+      "ko": "파사드 문자·라인 조명용 LED 모듈",
+      "pt": "Módulos LED para fachadas e linhas",
+      "it": "Moduli LED per facciate e linee luminose"
     },
     "intro": {
       "en": "On a facade the module is never the object; the light is. That changes the brief: the housing has to sit inside a reveal, the cable has to run without a visible clip, and the beam has to be chosen so the surface is what the eye reads.",

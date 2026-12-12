@@ -29,11 +29,12 @@ const { entry, all, products, series, lang } = Astro.props;
 const d = entry.data;
 const name = d.name[lang] ?? d.name.en;
 const tagline = d.tagline[lang] ?? d.tagline.en;
+const seoTitle = d.seoTitle?.[lang] ?? d.seoTitle?.en ?? `${name} — ${tagline}`;
 ---
 
 <BaseLayout
   lang={lang}
-  title={`${name} — ${tagline}`}
+  title={seoTitle}
   description={d.intro[lang] ?? d.intro.en}
   path={`/applications/${entry.id}/`}
   langs={readyLangs('site')}

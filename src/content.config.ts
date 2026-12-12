@@ -127,6 +127,8 @@ const applications = defineCollection({
     order: z.number().default(99),
     name: loc,
     tagline: loc,
+    /** Short <title> per language. The `name — tagline` pair runs past 62 chars and gets cut mid-list. */
+    seoTitle: loc.optional(),
     intro: loc,
     /** Four figures a buyer can put on a specification sheet. Datasheet values only. */
     facts: z.array(z.object({ label: loc, value: z.string() })).default([]),

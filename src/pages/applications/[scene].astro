@@ -23,12 +23,13 @@ const lang: Lang = 'en';
 const d = entry.data;
 const name = d.name[lang] ?? d.name.en;
 const tagline = d.tagline[lang] ?? d.tagline.en;
+const seoTitle = d.seoTitle?.en ?? `${name} — ${tagline}`;
 ---
 
 <BaseLayout
   lang={lang}
   langs={readyLangs('site')}
-  title={`${name} — ${tagline}`}
+  title={seoTitle}
   description={d.intro[lang] ?? d.intro.en}
   path={`/applications/${entry.id}/`}
 >
