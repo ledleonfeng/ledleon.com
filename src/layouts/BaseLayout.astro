@@ -51,7 +51,7 @@ const alternateLocales = shipped.filter((l) => l !== lang).map((l) => LANG_META[
 const robots = noindex || !live;
 /* <title> and the meta description are trimmed to what a search result shows; the H1 and
    the body keep the full sentence. */
-const headTitle = metaTitle(title);
+const headTitle = metaTitle(title.includes('LEDLEON') ? title : `${title} — LEDLEON`);
 const headDescription = metaDescription(description);
 
 /* Back-to-top: the label is spoken by screen readers only, so it is short and in the
@@ -124,8 +124,11 @@ const toTopLabel = TO_TOP[lang] ?? TO_TOP.en;
   </head>
   <body id="top">
     {!live && <div class="lang-preview" role="note">{t(lang, 'notice.preview')}</div>}
+    {/* First tab stop on every page: a reader who tabs once can jump the whole bar and
+        the 24-entry language menu instead of walking through them. Hidden until focused. */}
+    <a class="skip-link" href="#main">{t(lang, 'a11y.skip')}</a>
     <Header lang={lang} langs={[...LANGS]} />
-    <main data-pagefind-body data-pagefind-ignore={robots ? '' : undefined}>
+    <main id="main" tabindex="-1" data-pagefind-body data-pagefind-ignore={robots ? '' : undefined}>
       <slot />
     </main>
     <Footer lang={lang} />
@@ -208,5 +211,41 @@ const toTopLabel = TO_TOP[lang] ?? TO_TOP.en;
     line-height: 1.5;
     padding: 7px 24px;
     text-align: center;
+  }
+
+  /* Off-screen until a keyboard reaches it; then a solid gold chip in the top-left,
+     above the sticky bar. */
+  .skip-link {
+    position: fixed;
+    top: 8px;
+    inset-inline-start: 8px;
+    z-index: 120;
+    padding: 10px 16px;
+    background: var(--gold);
+    color: #0b1520;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: var(--radius);
+    transform: translateY(-160%);
+    transition: transform 0.18s ease;
+  }
+
+  .skip-link:focus-visible,
+  .skip-link:focus {
+    transform: none;
+    /* a gold ring on a gold chip disappears; the dark ring keeps the focus obvious */
+    outline-color: #08121f;
+  }
+
+  /* Jumping to #main is a keyboard move, not a deep link into a section, so it should
+     not flash the whole page body the way an anchored section does. */
+  #main:target {
+    animation: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .skip-link {
+      transition: none;
+    }
   }
 </style>

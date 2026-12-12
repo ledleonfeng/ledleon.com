@@ -1641,3 +1641,40 @@ const HOME_EXTRA: Partial<Record<Lang, Dict>> = {
 /* Existing translations win, so a key added in the first wave is never overwritten by a
    later English fallback. */
 for (const lang of LANGS) ui[lang] = { ...(HOME_EXTRA[lang] ?? {}), ...ui[lang] };
+
+/* Screen-reader-only strings. Never seen, but they are the first thing a keyboard or
+   screen-reader visitor hears, so they are translated instead of left in English on a
+   Japanese or Arabic page. */
+const A11Y: Partial<Record<Lang, [string, string]>> = {
+  en: ['Skip to content', 'Menu'],
+  zh: ['跳到正文', '菜单'],
+  'zh-TW': ['跳至內容', '選單'],
+  ar: ['تخطَّ إلى المحتوى', 'القائمة'],
+  es: ['Saltar al contenido', 'Menú'],
+  pt: ['Ir para o conteúdo', 'Menu'],
+  fr: ['Aller au contenu', 'Menu'],
+  de: ['Zum Inhalt springen', 'Menü'],
+  ru: ['Перейти к содержимому', 'Меню'],
+  it: ['Vai al contenuto', 'Menu'],
+  ja: ['本文へスキップ', 'メニュー'],
+  ko: ['본문으로 건너뛰기', '메뉴'],
+  vi: ['Chuyển tới nội dung', 'Menu'],
+  th: ['ข้ามไปที่เนื้อหา', 'เมนู'],
+  pl: ['Przejdź do treści', 'Menu'],
+  nl: ['Naar de inhoud', 'Menu'],
+  tr: ['İçeriğe geç', 'Menü'],
+  cs: ['Přeskočit na obsah', 'Menu'],
+  id: ['Lewati ke konten', 'Menu'],
+  hi: ['सामग्री पर जाएँ', 'मेन्यू'],
+  ms: ['Langkau ke kandungan', 'Menu'],
+  ro: ['Sari la conținut', 'Meniu'],
+  he: ['דלג לתוכן', 'תפריט'],
+  el: ['Μετάβαση στο περιεχόμενο', 'Μενού'],
+};
+
+for (const lang of Object.keys(A11Y) as Lang[]) {
+  const pair = A11Y[lang];
+  if (!pair) continue;
+  ui[lang]['a11y.skip'] = pair[0];
+  ui[lang]['nav.menu'] = pair[1];
+}

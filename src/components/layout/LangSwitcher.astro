@@ -27,7 +27,7 @@ const hrefFor = (l: Lang) => localizePath(safeInner, l);
 ---
 
 <details class="lang-switch">
-  <summary class="locale">
+  <summary class="locale" aria-label={LANG_META[lang].english}>
     <span class="mono">{LANG_META[lang].code}</span>
     <span aria-hidden="true" style="opacity:.5">▾</span>
   </summary>
