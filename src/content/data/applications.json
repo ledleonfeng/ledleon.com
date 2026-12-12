@@ -12,7 +12,8 @@
       "fr": "Caissons lumineux",
       "ja": "ライトボックス",
       "ko": "라이트박스",
-      "pt": "Caixas de luz"
+      "pt": "Caixas de luz",
+      "it": "Cassoni luminosi"
     },
     "tagline": {
       "en": "Single- and double-sided boxes, from a 6 cm return to a full shopfront fascia.",
@@ -24,7 +25,8 @@
       "fr": "Caissons simple ou double face, du retour de 6 cm à la devanture complète.",
       "ja": "片面・両面のライトボックス。6 cm の見返しから店舗前面の全幅まで。",
       "ko": "단면·양면 라이트박스. 6 cm 되돌림부터 매장 전면 전체까지.",
-      "pt": "Caixas de uma e duas faces, de uma aba de 6 cm até o friso inteiro de uma loja."
+      "pt": "Caixas de uma e duas faces, de uma aba de 6 cm até o friso inteiro de uma loja.",
+      "it": "Cassoni a una o due facce, dal ritorno da 6 cm fino al fronte continuo di un negozio."
     },
     "intro": {
       "en": "A light box is a brightness budget. The face decides how much light escapes, the module pitch decides whether you read it as dots or as an even field — and the two are decided together, before anything is ordered.",
@@ -36,7 +38,8 @@
       "fr": "Un caisson lumineux est un budget de luminosité. La face décide de la lumière qui sort, le pas des modules décide si l’on voit des points ou un champ régulier — et les deux se décident ensemble, avant toute commande.",
       "ja": "ライトボックスは明るさの予算です。面材がどれだけ光を出すかを、モジュールピッチが点に見えるか均一な面に見えるかを決めます。両者は発注前に同時に決まります。",
       "ko": "라이트박스는 밝기 예산입니다. 면재가 빛이 나오는 양을, 모듈 피치가 점으로 보이는지 균일한 면으로 보이는지를 결정하며, 둘은 주문 전에 함께 정해집니다.",
-      "pt": "Uma caixa de luz é um orçamento de brilho. A face decide quanto de luz escapa, o passo dos módulos decide se o olho lê pontos ou um campo uniforme — e as duas coisas são decididas juntas, antes de qualquer pedido."
+      "pt": "Uma caixa de luz é um orçamento de brilho. A face decide quanto de luz escapa, o passo dos módulos decide se o olho lê pontos ou um campo uniforme — e as duas coisas são decididas juntas, antes de qualquer pedido.",
+      "it": "Un cassone luminoso è un budget di luminosità. La faccia decide quanta luce esce, il passo dei moduli decide se la si legge a punti o come campo uniforme — e le due cose si decidono insieme, prima di ordinare qualsiasi cosa."
     },
     "facts": [
       {
@@ -50,7 +53,8 @@
           "fr": "Profondeur",
           "ja": "奥行き",
           "ko": "박스 깊이",
-          "pt": "Profundidade da caixa"
+          "pt": "Profundidade da caixa",
+          "it": "Profondità del cassone"
         },
         "value": "6–16 cm"
       },
@@ -65,7 +69,8 @@
           "fr": "Faisceau",
           "ja": "配光",
           "ko": "배광",
-          "pt": "Feixe"
+          "pt": "Feixe",
+          "it": "Fascio"
         },
         "value": "160°–178°"
       },
@@ -80,7 +85,8 @@
           "fr": "Étanchéité",
           "ja": "密封",
           "ko": "밀봉",
-          "pt": "Vedação"
+          "pt": "Vedação",
+          "it": "Tenuta"
         },
         "value": "IP66–IP68"
       },
@@ -95,7 +101,8 @@
           "fr": "Efficacité",
           "ja": "効率",
           "ko": "효율",
-          "pt": "Eficácia"
+          "pt": "Eficácia",
+          "it": "Efficienza"
         },
         "value": "90–180 lm/W"
       }
@@ -112,7 +119,8 @@
           "fr": "La profondeur fixe le pas, pas les watts",
           "ja": "ピッチを決めるのは奥行きで、ワット数ではない",
           "ko": "피치를 정하는 것은 깊이, 와트가 아니다",
-          "pt": "A profundidade define o passo, não a potência"
+          "pt": "A profundidade define o passo, não a potência",
+          "it": "La profondità fissa il passo, non la potenza"
         },
         "body": {
           "en": "In a shallow box the face sits close to the module, so a wide optic puts light on the acrylic before it has room to spread and the pitch has to close up. At 16 cm the same module lights a wider circle and the count per square metre drops. Sizing by depth first, wattage second, is what keeps a face even instead of banded.",
@@ -124,7 +132,8 @@
           "fr": "Dans un caisson peu profond, la face est proche du module : un faisceau large atteint l’acrylique avant d’avoir pu s’étaler, et le pas doit se resserrer. À 16 cm, le même module éclaire un cercle plus large et le nombre au mètre carré baisse. Dimensionner d’abord par la profondeur, ensuite par les watts, voilà ce qui garde une face régulière plutôt que zonée.",
           "ja": "浅いボックスでは面材がモジュールに近く、広配光は光が広がる前にアクリルへ当たるため、ピッチを詰めざるを得ません。16 cm では同じモジュールがより広い円を照らし、1 m² あたりの個数が下がります。奥行きで決め、次にワット数で決めることで、面は縞にならず均一に保たれます。",
           "ko": "얕은 박스에서는 면재가 모듈에 가까워, 넓은 배광이 퍼지기 전에 아크릴에 닿으므로 피치를 좁혀야 합니다. 16 cm에서는 같은 모듈이 더 넓은 원을 비추고 ㎡당 개수가 줄어듭니다. 깊이로 먼저 정하고 와트로 다음에 정해야 면이 줄무늬 없이 균일합니다.",
-          "pt": "Numa caixa rasa a face fica colada ao módulo, então uma óptica larga joga luz no acrílico antes de ela ter espaço para abrir e o passo precisa fechar. A 16 cm o mesmo módulo ilumina um círculo maior e a conta por metro quadrado cai. Dimensionar pela profundidade primeiro e pela potência depois é o que mantém a face uniforme em vez de listrada."
+          "pt": "Numa caixa rasa a face fica colada ao módulo, então uma óptica larga joga luz no acrílico antes de ela ter espaço para abrir e o passo precisa fechar. A 16 cm o mesmo módulo ilumina um círculo maior e a conta por metro quadrado cai. Dimensionar pela profundidade primeiro e pela potência depois é o que mantém a face uniforme em vez de listrada.",
+          "it": "In un cassone basso la faccia sta vicina al modulo: un’ottica larga porta la luce sull’acrilico prima che abbia spazio per aprirsi, e il passo deve stringersi. A 16 cm lo stesso modulo illumina un cerchio più ampio e il numero per metro quadrato scende. Dimensionare prima sulla profondità e poi sulla potenza è ciò che tiene la faccia uniforme invece che a bande."
         }
       },
       {
@@ -138,7 +147,8 @@
           "fr": "Une alimentation par ligne — et comptez la chaîne",
           "ja": "1 系統に 1 電源、そして直列数を数える",
           "ko": "한 라인에 전원 하나, 그리고 직렬 수를 세라",
-          "pt": "Uma fonte por linha — e conte a série"
+          "pt": "Uma fonte por linha — e conte a série",
+          "it": "Un alimentatore per tratta — e contate la serie"
         },
         "body": {
           "en": "The modules run on a constant-voltage DC12/24V feed in strings. The datasheets give 30 modules as the standard string and 90 as the maximum with a double-ended feed. Designing inside the standard figure keeps the far end of the box as bright as the near end; pushing to the maximum is where the last section visibly dims against the first.",
@@ -150,7 +160,8 @@
           "fr": "Les modules fonctionnent en chaînes sur une alimentation stabilisée DC12/24V. Les fiches donnent 30 modules pour la chaîne standard et 90 au maximum avec une alimentation aux deux extrémités. Concevoir dans la valeur standard garde l’extrémité éloignée aussi lumineuse que la proche ; pousser au maximum, c’est là que le dernier tronçon se voit plus sombre que le premier.",
           "ja": "モジュールは定電圧 DC12/24V の給電で直列に動きます。データシートの標準直列数は 30 個、両端給電で最大 90 個です。標準値内で設計すればボックスの奥も手前と同じ明るさに保てます。上限まで詰めると、最後の区間が最初の区間より目に見えて暗くなります。",
           "ko": "모듈은 정전압 DC12/24V 급전에서 직렬로 동작합니다. 데이터시트의 표준 직렬 수는 30개, 양단 급전 시 최대 90개입니다. 표준값 안에서 설계하면 박스 먼 쪽도 가까운 쪽처럼 밝습니다. 상한까지 밀면 마지막 구간이 첫 구간보다 눈에 띄게 어두워집니다.",
-          "pt": "Os módulos trabalham em alimentação de tensão constante DC12/24V, em séries. As fichas dão 30 módulos como série padrão e 90 como máximo com alimentação pelas duas pontas. Projetar dentro do número padrão mantém o fim da caixa tão claro quanto o começo; forçar o máximo é onde o último trecho escurece visivelmente contra o primeiro."
+          "pt": "Os módulos trabalham em alimentação de tensão constante DC12/24V, em séries. As fichas dão 30 módulos como série padrão e 90 como máximo com alimentação pelas duas pontas. Projetar dentro do número padrão mantém o fim da caixa tão claro quanto o começo; forçar o máximo é onde o último trecho escurece visivelmente contra o primeiro.",
+          "it": "I moduli lavorano in serie su alimentazione a tensione costante DC12/24V. Le schede danno 30 moduli come serie standard e 90 come massimo con alimentazione alle due estremità. Restare dentro il dato standard tiene l’estremità lontana del cassone luminosa quanto quella vicina; spingersi al massimo è dove l’ultimo tratto si abbassa visibilmente rispetto al primo."
         }
       },
       {
@@ -164,7 +175,8 @@
           "fr": "Sur quoi nous chiffrons, ce que nous calculons",
           "ja": "何をもとに見積り、何を計算するか",
           "ko": "무엇으로 견적하고 무엇을 계산하는가",
-          "pt": "Do que a gente cota e o que a gente calcula"
+          "pt": "Do que a gente cota e o que a gente calcula",
+          "it": "Su cosa quotiamo e cosa calcoliamo"
         },
         "body": {
           "en": "Every box starts from the module datasheet: power per module, flux, beam, IP and the L70 figure in hours. What the datasheet does not state — the lux on your acrylic, the exact count for your face — depends on diffuser transmission and box geometry. We calculate that per drawing instead of printing a number that would be wrong for the next project.",
@@ -176,7 +188,8 @@
           "fr": "Chaque caisson part de la fiche du module : puissance, flux, faisceau, indice de protection et L70 en heures. Ce que la fiche ne dit pas — les lux sur votre acrylique, le nombre exact pour votre face — dépend de la transmission du diffuseur et de la géométrie. Nous le calculons plan par plan plutôt que d’imprimer un chiffre faux pour le projet suivant.",
           "ja": "どのボックスもモジュールのデータシートから始まります。1 個あたりの電力、光束、配光、保護等級、時間で表す L70。データシートにない値、つまり貴社のアクリル上の照度や貴社の面に必要な正確な個数は、拡散板の透過率と箱の形状で決まります。そこは次の案件で誤りになる数字を刷るのではなく、図面ごとに計算します。",
           "ko": "모든 박스는 모듈 데이터시트에서 출발합니다. 모듈당 전력, 광속, 배광, 보호 등급, 시간 기준 L70. 데이터시트에 없는 값, 즉 귀사 아크릴 위의 조도와 귀사 면에 필요한 정확한 개수는 확산판 투과율과 박스 형상에 달려 있습니다. 이 부분은 다음 프로젝트에서 틀릴 숫자를 인쇄하는 대신 도면마다 계산합니다.",
-          "pt": "Toda caixa parte da ficha do módulo: potência por módulo, fluxo, feixe, IP e o L70 em horas. O que a ficha não diz — o lux no seu acrílico, a contagem exata para a sua face — depende da transmissão do difusor e da geometria da caixa. Isso a gente calcula por desenho, em vez de imprimir um número que estaria errado no projeto seguinte."
+          "pt": "Toda caixa parte da ficha do módulo: potência por módulo, fluxo, feixe, IP e o L70 em horas. O que a ficha não diz — o lux no seu acrílico, a contagem exata para a sua face — depende da transmissão do difusor e da geometria da caixa. Isso a gente calcula por desenho, em vez de imprimir um número que estaria errado no projeto seguinte.",
+          "it": "Ogni cassone parte dalla scheda del modulo: potenza per modulo, flusso, fascio, IP e il valore L70 in ore. Quello che la scheda non dice — i lux sul vostro acrilico, il numero esatto per la vostra faccia — dipende dalla trasmissione del diffusore e dalla geometria del cassone. Lo calcoliamo disegno per disegno, invece di stampare un numero che sarebbe sbagliato al progetto successivo."
         }
       },
       {
@@ -190,7 +203,8 @@
           "fr": "Deux faces, une source",
           "ja": "2 面に 1 つの光源",
           "ko": "두 면, 하나의 광원",
-          "pt": "Duas faces, uma fonte de luz"
+          "pt": "Duas faces, uma fonte de luz",
+          "it": "Due facce, una sola sorgente"
         },
         "body": {
           "en": "A double-sided box is not a single-sided box lit twice. The same modules feed two faces, so each face receives roughly half the flux unless the count doubles, and the two faces are usually different materials — one clear acrylic, one frosted. Calculate each face on its own transmission, then decide whether one run serves both or two runs are cheaper than the extra modules. What you must not do is take a single-face layout, put a second face on it and expect the photograph from the first job.",
@@ -202,7 +216,8 @@
           "fr": "Un caisson double face n’est pas un simple face éclairé deux fois. Les mêmes modules alimentent deux faces : chacune reçoit environ la moitié du flux si le nombre ne double pas, et les faces sont souvent de matériaux différents — acrylique clair et acrylique dépoli. Calculez chaque face selon sa propre transmission, puis décidez si un seul tronçon sert les deux ou si deux tronçons coûtent moins que des modules en plus. Ce qu’il ne faut pas faire : reprendre une implantation simple face, ajouter la seconde et attendre la photo du chantier précédent.",
           "ja": "両面ボックスは、片面ボックスを二度点灯したものではありません。同じモジュールが 2 面を支えるため、本数を倍にしなければ各面は光束のおよそ半分しか受けません。しかも 2 面は材質が違うのが普通で、片方は透明アクリル、もう片方は艶消しです。それぞれの透過率で別々に計算し、1 系統で両面を賄うか、2 系統のほうがモジュール増設より安いかを決めます。やってはいけないのは、片面の配置に 2 枚目を足して前回と同じ写真を期待することです。",
           "ko": "양면 박스는 단면 박스를 두 번 밝히는 것이 아닙니다. 같은 모듈이 두 면을 담당하므로 개수를 두 배로 하지 않으면 각 면은 광속의 절반 정도만 받습니다. 두 면은 재질이 다른 경우가 보통이며 한쪽은 투명 아크릴, 다른 쪽은 무광입니다. 각 면의 투과율로 따로 계산한 뒤, 한 라인으로 양면을 감당할지 두 라인이 모듈 추가보다 싼지 결정하십시오. 하면 안 되는 것은 단면 배치에 두 번째 면을 붙여 이전 현장과 같은 사진을 기대하는 것입니다.",
-          "pt": "Uma caixa de duas faces não é uma caixa de uma face iluminada duas vezes. Os mesmos módulos alimentam duas faces, então cada face recebe mais ou menos metade do fluxo, a menos que a contagem dobre — e as duas faces normalmente são materiais diferentes, um acrílico cristal e um leitoso. Calcule cada face pela própria transmissão e depois decida se uma linha serve as duas ou se duas linhas saem mais baratas que os módulos extras. O que não se faz é pegar um layout de face única, acrescentar uma segunda face e esperar a foto do primeiro serviço."
+          "pt": "Uma caixa de duas faces não é uma caixa de uma face iluminada duas vezes. Os mesmos módulos alimentam duas faces, então cada face recebe mais ou menos metade do fluxo, a menos que a contagem dobre — e as duas faces normalmente são materiais diferentes, um acrílico cristal e um leitoso. Calcule cada face pela própria transmissão e depois decida se uma linha serve as duas ou se duas linhas saem mais baratas que os módulos extras. O que não se faz é pegar um layout de face única, acrescentar uma segunda face e esperar a foto do primeiro serviço.",
+          "it": "Un cassone a doppia faccia non è un cassone a faccia singola illuminato due volte. Gli stessi moduli servono due facce, quindi ogni faccia riceve circa metà del flusso se il numero non raddoppia, e le due facce sono di solito materiali diversi — una in acrilico trasparente, una smerigliata. Calcolate ogni faccia sulla propria trasmissione, poi decidete se una tratta serve entrambe o se due tratte costano meno dei moduli in più. Quello che non va fatto è prendere un layout a faccia singola, aggiungerci una seconda faccia e aspettarsi la foto del primo lavoro."
         }
       }
     ],
@@ -219,7 +234,8 @@
           "fr": "Optique étroite 60×15° pour les caissons dont la profondeur derrière la face dépasse la distance de face.",
           "ja": "面材の後ろに奥行きがある箱向けの狭角 60×15°。",
           "ko": "면재 뒤 깊이가 면 거리보다 큰 박스용 협각 60×15°입니다.",
-          "pt": "Óptica estreita de 60×15° para caixas com mais profundidade atrás da face do que distância até a face."
+          "pt": "Óptica estreita de 60×15° para caixas com mais profundidade atrás da face do que distância até a face.",
+          "it": "Un’ottica stretta 60×15° per cassoni con più profondità dietro la faccia che distanza dalla faccia."
         }
       },
       {
@@ -234,7 +250,8 @@
           "fr": "3 W et 260 lm par barre — le flux le plus élevé de la gamme, pour les grandes devantures où le nombre de pièces doit rester bas.",
           "ja": "1 本あたり 3 W・260 lm。バーの中で最大光束で、部品点数を抑えたい大きな店頭前面向けです。",
           "ko": "바당 3 W·260 lm로 바 시리즈 최대 광속이며, 부품 수를 낮춰야 하는 대형 전면용입니다.",
-          "pt": "3 W e 260 lm por barra — o maior fluxo da linha de barras, para fachadas grandes onde a quantidade de peças tem de ficar baixa."
+          "pt": "3 W e 260 lm por barra — o maior fluxo da linha de barras, para fachadas grandes onde a quantidade de peças tem de ficar baixa.",
+          "it": "3 W e 260 lm per barra — il flusso più alto della gamma a barre, per fronti grandi dove il numero di pezzi deve restare basso."
         }
       },
       {
@@ -249,7 +266,8 @@
           "fr": "220–250 lm à 3 W avec un faisceau 50×20° — le milieu de la gamme et le point de départ habituel d’un caisson de devanture.",
           "ja": "3 W で 220〜250 lm、50×20°。シリーズ中位で、店頭ボックスの通常の起点です。",
           "ko": "3 W에서 220~250 lm, 50×20°. 시리즈 중간이며 점포 박스의 일반적인 출발점입니다.",
-          "pt": "220–250 lm a 3 W com feixe de 50×20° — o meio da faixa e o ponto de partida habitual para caixa de loja."
+          "pt": "220–250 lm a 3 W com feixe de 50×20° — o meio da faixa e o ponto de partida habitual para caixa de loja.",
+          "it": "220–250 lm a 3 W con fascio 50×20° — il centro della gamma e il punto di partenza abituale per un cassone da negozio."
         }
       }
     ],
@@ -265,7 +283,8 @@
           "fr": "Combien de modules pour une face de 2 × 1 m ?",
           "ja": "2 × 1 m の面には何個必要ですか。",
           "ko": "2 × 1 m 면에 몇 개가 필요한가요?",
-          "pt": "Quantos módulos uma face de 2 × 1 m precisa?"
+          "pt": "Quantos módulos uma face de 2 × 1 m precisa?",
+          "it": "Quanti moduli servono per una faccia da 2 × 1 m?"
         },
         "a": {
           "en": "It depends on the depth and the acrylic. Send the drawing and the diffuser type; we return a layout with count, pitch and supply sizing rather than a figure that ignores your geometry.",
@@ -277,7 +296,8 @@
           "fr": "Cela dépend de la profondeur et de l’acrylique. Envoyez le plan et le type de diffuseur : nous renvoyons une implantation avec nombre, pas et dimensionnement de l’alimentation, pas un chiffre qui ignore votre géométrie.",
           "ja": "奥行きとアクリル次第です。図面と拡散板の種類をお送りいただければ、個数・ピッチ・電源選定を含む配置を返します。形状を無視した数字ではありません。",
           "ko": "깊이와 아크릴에 따라 다릅니다. 도면과 확산판 종류를 보내주시면 개수·피치·전원 선정이 포함된 배치를 회신합니다. 형상을 무시한 숫자가 아닙니다.",
-          "pt": "Depende da profundidade e do acrílico. Envie o desenho e o tipo de difusor; devolvemos um layout com contagem, passo e dimensionamento da fonte, em vez de um número que ignora a sua geometria."
+          "pt": "Depende da profundidade e do acrílico. Envie o desenho e o tipo de difusor; devolvemos um layout com contagem, passo e dimensionamento da fonte, em vez de um número que ignora a sua geometria.",
+          "it": "Dipende dalla profondità e dall’acrilico. Mandate il disegno e il tipo di diffusore; torniamo con un layout, il passo e il dimensionamento dell’alimentatore, non con un numero che ignora la vostra geometria."
         }
       },
       {
@@ -291,7 +311,8 @@
           "fr": "Une alimentation suffit-elle pour tout le caisson ?",
           "ja": "1 台の電源で箱全体を賄えますか。",
           "ko": "전원 하나로 박스 전체를 감당할 수 있나요?",
-          "pt": "Uma fonte alimenta a caixa inteira?"
+          "pt": "Uma fonte alimenta a caixa inteira?",
+          "it": "Un solo alimentatore può servire tutto il cassone?"
         },
         "a": {
           "en": "Up to the string limit on the datasheet — 30 modules standard, 90 maximum with a double-ended feed. Larger faces are split into parallel strings, and the supply is sized with headroom for cable loss.",
@@ -303,7 +324,8 @@
           "fr": "Jusqu’à la limite de chaîne de la fiche — 30 modules en standard, 90 au maximum avec alimentation aux deux extrémités. Les grandes faces sont divisées en chaînes parallèles, et l’alimentation est dimensionnée avec une marge pour les pertes de câble.",
           "ja": "データシートの直列数上限まで、標準 30 個、両端給電で最大 90 個です。大きな面は並列チェーンに分割し、電源はケーブル損失分の余裕を見て選定します。",
           "ko": "데이터시트 직렬 한도까지, 표준 30개, 양단 급전 시 최대 90개입니다. 큰 면은 병렬 체인으로 나누고 전원은 케이블 손실 여유를 두고 선정합니다.",
-          "pt": "Até o limite de série da ficha — 30 módulos como padrão, 90 no máximo com alimentação pelas duas pontas. Faces maiores são divididas em séries em paralelo, e a fonte é dimensionada com folga para a perda no cabo."
+          "pt": "Até o limite de série da ficha — 30 módulos como padrão, 90 no máximo com alimentação pelas duas pontas. Faces maiores são divididas em séries em paralelo, e a fonte é dimensionada com folga para a perda no cabo.",
+          "it": "Fino al limite di serie della scheda — 30 moduli standard, 90 massimo con alimentazione alle due estremità. Le facce più grandi si dividono in serie in parallelo e l’alimentatore si dimensiona con margine per le perdite di cavo."
         }
       },
       {
@@ -317,7 +339,8 @@
           "fr": "Les angles seront-ils plus sombres que le centre ?",
           "ja": "四隅は中心より暗くなりますか。",
           "ko": "모서리가 중앙보다 어두워지나요?",
-          "pt": "Os cantos vão ficar mais escuros que o centro?"
+          "pt": "Os cantos vão ficar mais escuros que o centro?",
+          "it": "Gli angoli risulteranno più scuri del centro?"
         },
         "a": {
           "en": "Edge falloff is a function of pitch and return depth. On shallow boxes we specify a wider beam so the corners are lit by the same modules as the centre, instead of adding a second row that shows as a line.",
@@ -329,7 +352,8 @@
           "fr": "La décroissance sur les bords dépend du pas et de la profondeur de retour. Sur les caissons peu profonds, nous prescrivons un faisceau plus large pour que les angles soient éclairés par les mêmes modules que le centre, au lieu d’ajouter une seconde rangée qui se voit comme une ligne.",
           "ja": "端部の減衰はピッチと見返しの深さで決まります。浅い箱では広い配光を指定し、隅も中央と同じモジュールで照らします。線として見える 2 列目を足すことはしません。",
           "ko": "가장자리 감쇠는 피치와 되돌림 깊이의 함수입니다. 얕은 박스에서는 더 넓은 배광을 지정해 모서리도 중앙과 같은 모듈로 비춥니다. 선으로 보이는 두 번째 열을 추가하지 않습니다.",
-          "pt": "A queda de borda é função do passo e da profundidade da aba. Em caixas rasas especificamos feixe mais largo para que os cantos sejam iluminados pelos mesmos módulos do centro, em vez de acrescentar uma segunda fileira que aparece como linha."
+          "pt": "A queda de borda é função do passo e da profundidade da aba. Em caixas rasas especificamos feixe mais largo para que os cantos sejam iluminados pelos mesmos módulos do centro, em vez de acrescentar uma segunda fileira que aparece como linha.",
+          "it": "La caduta ai bordi dipende dal passo e dalla profondità del ritorno. Sui cassoni bassi specifichiamo un fascio più largo, così gli angoli sono illuminati dagli stessi moduli del centro, invece di aggiungere una seconda fila che si vede come una riga."
         }
       }
     ],
@@ -351,7 +375,8 @@
       "fr": "Lettres boîtiers",
       "ja": "チャンネルレター",
       "ko": "채널 레터",
-      "pt": "Letras caixa"
+      "pt": "Letras caixa",
+      "it": "Lettere scatolate"
     },
     "tagline": {
       "en": "Front-lit, back-lit and halo letters, from a 3 cm return to a 16 cm cabinet.",
@@ -363,7 +388,8 @@
       "fr": "Lettres éclairées par l’avant, par l’arrière et en halo, du retour de 3 cm au caisson de 16 cm.",
       "ja": "前面発光・背面発光・ハロー。3 cm の見返しから 16 cm の筐体まで。",
       "ko": "정면 발광·배면 발광·할로. 3 cm 되돌림부터 16 cm 캐비닛까지.",
-      "pt": "Letras frontais, retroiluminadas e halo, de uma aba de 3 cm até um caixote de 16 cm."
+      "pt": "Letras frontais, retroiluminadas e halo, de uma aba de 3 cm até um caixote de 16 cm.",
+      "it": "Lettere a luce frontale, a luce posteriore e ad alone, dal ritorno da 3 cm al cassone da 16 cm."
     },
     "intro": {
       "en": "A channel letter is a small box with a difficult shape. The return depth decides the optic, the sealing decides the warranty, and the wiring decides whether the installer finishes on the first visit.",
@@ -375,7 +401,8 @@
       "fr": "Une lettre boîtier est un petit caisson de forme difficile. La profondeur de retour décide de l’optique, l’étanchéité de la garantie, et le câblage du fait que le poseur termine dès la première visite.",
       "ja": "チャンネルレターは形状の難しい小さな箱です。見返しの深さが配光を、密封が保証を、配線が施工者が一訪問で終えられるかを決めます。",
       "ko": "채널 레터는 형상이 까다로운 작은 박스입니다. 되돌림 깊이가 배광을, 밀봉이 보증을, 배선이 시공자가 한 번에 마무리할 수 있는지를 결정합니다.",
-      "pt": "Uma letra caixa é uma caixa pequena com forma difícil. A profundidade da aba define a óptica, a vedação define a garantia e a fiação define se o instalador termina na primeira visita."
+      "pt": "Uma letra caixa é uma caixa pequena com forma difícil. A profundidade da aba define a óptica, a vedação define a garantia e a fiação define se o instalador termina na primeira visita.",
+      "it": "Una lettera scatolata è un piccolo cassone dalla forma difficile. La profondità del ritorno decide l’ottica, la tenuta decide la garanzia, il cablaggio decide se l’installatore chiude al primo sopralluogo."
     },
     "facts": [
       {
@@ -389,7 +416,8 @@
           "fr": "Profondeur de retour",
           "ja": "見返し深さ",
           "ko": "되돌림 깊이",
-          "pt": "Profundidade da aba"
+          "pt": "Profundidade da aba",
+          "it": "Profondità del ritorno"
         },
         "value": "3–16 cm"
       },
@@ -404,7 +432,8 @@
           "fr": "Faisceau",
           "ja": "配光",
           "ko": "배광",
-          "pt": "Feixe"
+          "pt": "Feixe",
+          "it": "Fascio"
         },
         "value": "160°–178°"
       },
@@ -419,7 +448,8 @@
           "fr": "Étanchéité",
           "ja": "密封",
           "ko": "밀봉",
-          "pt": "Vedação"
+          "pt": "Vedação",
+          "it": "Tenuta"
         },
         "value": "IP66–IP68"
       },
@@ -434,7 +464,8 @@
           "fr": "Durée de vie",
           "ja": "定格寿命",
           "ko": "정격 수명",
-          "pt": "Vida útil"
+          "pt": "Vida útil",
+          "it": "Vita nominale"
         },
         "value": "L70 50,000 h"
       }
@@ -451,7 +482,8 @@
           "fr": "La profondeur de retour est le premier chiffre",
           "ja": "最初に見る数字は見返し深さ",
           "ko": "첫 번째 숫자는 되돌림 깊이",
-          "pt": "A profundidade da aba é o primeiro número"
+          "pt": "A profundidade da aba é o primeiro número",
+          "it": "Il primo numero è la profondità del ritorno"
         },
         "body": {
           "en": "Before wattage matters, the return depth decides everything. A 3 cm return leaves no room for spread, so the module sits close to the face and needs a wide, soft output. At 16 cm the same module becomes a point source: without a narrower optic the face burns in the middle and dies towards the stroke ends.",
@@ -463,7 +495,8 @@
           "fr": "Avant les watts, la profondeur de retour décide de tout. Un retour de 3 cm ne laisse pas de place à l’étalement : le module reste près de la face et demande une sortie large et douce. À 16 cm, le même module devient une source ponctuelle : sans optique plus étroite, la face brûle au milieu et s’éteint vers les extrémités du trait.",
           "ja": "ワット数より先に、見返し深さがすべてを決めます。3 cm の見返しは広がる余地がなく、モジュールは面材に近づき、広く柔らかな出力が必要です。16 cm では同じモジュールが点光源になり、狭い配光がなければ面の中央が焼け、画の端に向かって暗くなります。",
           "ko": "와트보다 먼저 되돌림 깊이가 모든 것을 결정합니다. 3 cm 되돌림은 퍼질 공간이 없어 모듈이 면재에 가깝고 넓고 부드러운 출력이 필요합니다. 16 cm에서는 같은 모듈이 점광원이 되어, 더 좁은 배광이 없으면 면 중앙이 타고 획 끝으로 갈수록 어두워집니다.",
-          "pt": "Antes de a potência importar, a profundidade da aba decide tudo. Uma aba de 3 cm não deixa espaço para abertura, então o módulo fica perto da face e precisa de saída larga e suave. A 16 cm o mesmo módulo vira fonte pontual: sem óptica mais fechada, a face queima no meio e morre em direção às pontas do traço."
+          "pt": "Antes de a potência importar, a profundidade da aba decide tudo. Uma aba de 3 cm não deixa espaço para abertura, então o módulo fica perto da face e precisa de saída larga e suave. A 16 cm o mesmo módulo vira fonte pontual: sem óptica mais fechada, a face queima no meio e morre em direção às pontas do traço.",
+          "it": "Prima ancora della potenza, la profondità del ritorno decide tutto. Un ritorno da 3 cm non lascia spazio per l’apertura: il modulo sta vicino alla faccia e chiede un’emissione larga e morbida. A 16 cm lo stesso modulo diventa una sorgente puntiforme: senza un’ottica più stretta la faccia si brucia al centro e si spegne verso le estremità del tratto."
         }
       },
       {
@@ -477,7 +510,8 @@
           "fr": "Une lettre extérieure est d’abord un problème d’étanchéité",
           "ja": "屋外の文字はまず密封の問題",
           "ko": "옥외 글자는 먼저 밀봉 문제",
-          "pt": "Letra externa é um problema de vedação"
+          "pt": "Letra externa é um problema de vedação",
+          "it": "Una lettera esterna è un problema di tenuta"
         },
         "body": {
           "en": "An exterior letter takes driven rain, freeze-thaw and summer heat. Our published modules are rated IP66 to IP68 with an operating range of −10 °C to +50 °C, and the injection-moulded body forms lens and housing in one shot rather than gluing a lens onto a carrier. The seal is what fails first in the field, so it is what we quote on.",
@@ -489,7 +523,8 @@
           "fr": "Une lettre extérieure subit pluie battante, gel-dégel et chaleur estivale. Nos modules publiés sont IP66 à IP68 avec une plage de −10 °C à +50 °C, et le corps injecté forme lentille et boîtier en une seule pièce au lieu de coller une lentille sur un support. C’est le joint qui lâche en premier sur site, donc c’est sur lui que nous chiffrons.",
           "ja": "屋外の文字は横殴りの雨、凍結融解、夏の暑さに耐えます。公開しているモジュールは IP66〜IP68、使用温度 −10〜+50 °C で、射出成形の本体はレンズと筐体を 1 ショットで成形し、レンズを台に接着する方式ではありません。現場で最初に壊れるのはシールなので、そこを見積りに含めます。",
           "ko": "옥외 글자는 몰아치는 비와 동결융해, 여름 고온을 견뎌야 합니다. 공개된 모듈은 IP66~IP68, 동작 온도 −10~+50 °C이며, 사출 본체가 렌즈와 하우징을 한 번에 성형하고 렌즈를 캐리어에 접착하지 않습니다. 현장에서 가장 먼저 실패하는 것이 밀봉이므로 견적도 그 기준으로 냅니다.",
-          "pt": "Uma letra externa pega chuva batida, gelo e degelo e calor de verão. Os módulos publicados aqui são IP66 a IP68, com faixa de operação de −10 °C a +50 °C, e o corpo injetado forma lente e carcaça numa só peça, em vez de colar uma lente sobre um suporte. O que falha primeiro em campo é a vedação, então é sobre ela que a gente cota."
+          "pt": "Uma letra externa pega chuva batida, gelo e degelo e calor de verão. Os módulos publicados aqui são IP66 a IP68, com faixa de operação de −10 °C a +50 °C, e o corpo injetado forma lente e carcaça numa só peça, em vez de colar uma lente sobre um suporte. O que falha primeiro em campo é a vedação, então é sobre ela que a gente cota.",
+          "it": "Una lettera esterna prende pioggia battente, gelo e disgelo, caldo estivo. I nostri moduli pubblicati sono IP66–IP68 con intervallo di esercizio da −10 °C a +50 °C, e il corpo stampato a iniezione forma lente e involucro in un solo colpo invece di incollare una lente su un supporto. Sul campo cede prima la tenuta: è su quella che quotiamo."
         }
       },
       {
@@ -503,7 +538,8 @@
           "fr": "Câbler dans un retour étroit",
           "ja": "狭い見返し内の配線",
           "ko": "좁은 되돌림 안의 배선",
-          "pt": "Fiação dentro de uma aba estreita"
+          "pt": "Fiação dentro de uma aba estreita",
+          "it": "Cablaggio dentro un ritorno stretto"
         },
         "body": {
           "en": "Letters are wired through the return, and the cable has to bend without pulling on the connector. Run the string along the stroke, stay inside the standard 30-module string, and put the entry point where an installer can reach it after the face is fitted. Send the letter drawing and we return a count per stroke, not per sign.",
@@ -515,7 +551,8 @@
           "fr": "Le câble passe dans le retour et doit pouvoir se plier sans tirer sur le connecteur. Faites courir la chaîne le long du trait, restez dans les 30 modules standard et placez l’entrée là où le poseur accède après la pose de la face. Envoyez le plan de la lettre : nous renvoyons un nombre par trait, pas par enseigne.",
           "ja": "ケーブルは見返しの中を通り、コネクタを引っ張らずに曲がる必要があります。画に沿って直列を這わせ、標準 30 個以内に収め、面材を付けた後に施工者が手の届く位置へ入線口を置きます。文字の図面をお送りください。看板単位ではなく画単位で個数を返します。",
           "ko": "케이블은 되돌림 안을 지나며 커넥터를 당기지 않고 구부러져야 합니다. 획을 따라 체인을 배치하고 표준 30개 이내로 유지하며, 면재를 장착한 뒤 시공자가 닿을 수 있는 곳에 인입점을 둡니다. 글자 도면을 보내주시면 간판 전체가 아니라 획당 개수를 회신합니다.",
-          "pt": "As letras são fiadas pela aba, e o cabo tem de curvar sem puxar o conector. Passe a série ao longo do traço, fique dentro da série padrão de 30 módulos e coloque o ponto de entrada onde o instalador alcança depois de a face estar montada. Envie o desenho da letra e devolvemos a contagem por traço, não por letreiro."
+          "pt": "As letras são fiadas pela aba, e o cabo tem de curvar sem puxar o conector. Passe a série ao longo do traço, fique dentro da série padrão de 30 módulos e coloque o ponto de entrada onde o instalador alcança depois de a face estar montada. Envie o desenho da letra e devolvemos a contagem por traço, não por letreiro.",
+          "it": "Le lettere si cablano passando nel ritorno, e il cavo deve piegarsi senza tirare il connettore. Fate correre la serie lungo il tratto, restate dentro la serie standard da 30 moduli e mettete il punto d’ingresso dove l’installatore arriva dopo aver montato la faccia. Mandate il disegno della lettera: torniamo con un conteggio per tratto, non per insegna."
         }
       },
       {
@@ -529,7 +566,8 @@
           "fr": "Lettres halo : l’entretoise est l’optique",
           "ja": "ハロー文字：スタンドオフが光学系",
           "ko": "할로 글자: 이격이 광학계",
-          "pt": "Letra halo: o afastamento é a óptica"
+          "pt": "Letra halo: o afastamento é a óptica",
+          "it": "Lettere ad alone: la distanza dal muro è l’ottica"
         },
         "body": {
           "en": "In a halo letter the light never touches the face; it leaves the back, hits the wall and comes back as a glow. That makes the standoff the optic: 60 to 80 mm gives a soft ring around the letter, 120 mm spreads it into a wash that loses the letter’s edge, and under 40 mm the wall reads as a hard bright band. Quote the wall material too — dark render swallows the glow, polished stone throws it back as a stripe. A sample on the real wall settles more than a photometric file.",
@@ -541,7 +579,8 @@
           "fr": "Dans une lettre halo, la lumière ne touche jamais la face : elle sort par l’arrière, frappe le mur et revient en halo. L’entretoise est donc l’optique : 60 à 80 mm donnent un anneau doux autour de la lettre, 120 mm l’étalent en un lavage qui efface le bord, et sous 40 mm le mur se lit comme une bande dure. Donnez aussi le matériau du mur : un enduit sombre avale le halo, une pierre polie le renvoie en rai. Un échantillon sur le vrai mur tranche plus qu’un fichier photométrique.",
           "ja": "ハロー文字では光は面に触れません。背面から出て壁に当たり、光暈として戻ります。つまりスタンドオフが光学系です。60〜80 mm なら文字の周りに柔らかな輪、120 mm では輪が広がって文字の輪郭が消え、40 mm 未満では壁が硬い明るい帯として見えます。壁の材質もお知らせください。暗い塗り壁は光暈を吸い、研磨石は筋として返します。実壁でのサンプルが配光データより決め手になります。",
           "ko": "할로 글자에서는 빛이 면에 닿지 않습니다. 뒤에서 나와 벽에 부딪혀 다시 광휘로 돌아옵니다. 따라서 이격 거리가 곧 광학계입니다. 60~80 mm면 글자 주위에 부드러운 고리가 생기고, 120 mm면 퍼져 글자 윤곽이 사라지며, 40 mm 미만이면 벽이 단단한 밝은 띠로 보입니다. 벽 재질도 알려 주십시오. 어두운 미장은 광휘를 먹고 연마 석재는 줄무늬로 되돌립니다. 실제 벽에서의 샘플이 배광 데이터보다 결정적입니다.",
-          "pt": "Na letra halo a luz nunca toca a face; ela sai pelo fundo, bate na parede e volta como brilho. Isso faz do afastamento a óptica: 60 a 80 mm dão um anel macio em volta da letra, 120 mm espalham num banho que perde a borda da letra, e abaixo de 40 mm a parede lê como faixa dura e clara. Cote também o material da parede — reboco escuro engole o brilho, pedra polida devolve como faixa. Uma amostra na parede real resolve mais que um arquivo fotométrico."
+          "pt": "Na letra halo a luz nunca toca a face; ela sai pelo fundo, bate na parede e volta como brilho. Isso faz do afastamento a óptica: 60 a 80 mm dão um anel macio em volta da letra, 120 mm espalham num banho que perde a borda da letra, e abaixo de 40 mm a parede lê como faixa dura e clara. Cote também o material da parede — reboco escuro engole o brilho, pedra polida devolve como faixa. Uma amostra na parede real resolve mais que um arquivo fotométrico.",
+          "it": "In una lettera ad alone la luce non tocca mai la faccia: esce dal retro, colpisce il muro e torna come bagliore. Per questo la distanza dal muro è l’ottica: 60–80 mm danno un alone morbido attorno alla lettera, 120 mm lo allargano in una lavata che perde il bordo della lettera, sotto i 40 mm il muro si legge come una banda chiara netta. Diteci anche il materiale del muro: un intonaco scuro assorbe il bagliore, una pietra lucida lo rimanda come striscia. Un campione sul muro vero risolve più di un file fotometrico."
         }
       }
     ],
@@ -558,7 +597,8 @@
           "fr": "1,2 W et 100–110 lm à 160° dans un corps de 49 mm — le module de volume pour les lettres à retour courant.",
           "ja": "49 mm 筐体で 1.2 W、100〜110 lm、160°。標準的な見返しの文字で最も使われるモジュールです。",
           "ko": "49 mm 본체에 1.2 W, 100~110 lm, 160°. 일반 되돌림 글자에 가장 많이 쓰이는 모듈입니다.",
-          "pt": "1,2 W e 100–110 lm a 160° em corpo de 49 mm — o módulo de volume para letras com aba normal."
+          "pt": "1,2 W e 100–110 lm a 160° em corpo de 49 mm — o módulo de volume para letras com aba normal.",
+          "it": "1,2 W e 100–110 lm a 160° in un corpo da 49 mm — il modulo di volume per lettere con ritorno normale."
         }
       },
       {
@@ -573,7 +613,8 @@
           "fr": "La même classe de 1,2 W dans un corps de 69 mm : un long trait demande moins de pièces pour rester continu.",
           "ja": "同じ 1.2 W クラスを 69 mm 筐体に。長い画でも少ない個数で連続性を保てます。",
           "ko": "같은 1.2 W 등급을 69 mm 본체에 담아 긴 획도 적은 개수로 연속성을 유지합니다.",
-          "pt": "A mesma classe de 1,2 W em corpo de 69 mm, para que um traço longo precise de menos peças para ficar contínuo."
+          "pt": "A mesma classe de 1,2 W em corpo de 69 mm, para que um traço longo precise de menos peças para ficar contínuo.",
+          "it": "La stessa classe da 1,2 W in un corpo da 69 mm: un tratto lungo resta continuo con meno pezzi."
         }
       },
       {
@@ -588,7 +629,8 @@
           "fr": "6 W et 510–550 lm par module pour les caissons profonds où une grille dense multiplierait les pièces au-delà du besoin.",
           "ja": "1 個 6 W、510〜550 lm。深い筐体向けで、密な配置は必要以上の部品点数になります。",
           "ko": "모듈당 6 W, 510~550 lm. 깊은 캐비닛용으로 조밀 배치는 필요한 것보다 부품 수를 늘립니다.",
-          "pt": "6 W e 510–550 lm por módulo para caixotes fundos onde uma grade densa custaria mais peças do que o serviço pede."
+          "pt": "6 W e 510–550 lm por módulo para caixotes fundos onde uma grade densa custaria mais peças do que o serviço pede.",
+          "it": "6 W e 510–550 lm per modulo per cassoni profondi, dove una griglia fitta significherebbe più pezzi del necessario."
         }
       },
       {
@@ -603,7 +645,8 @@
           "fr": "IP68 dans un corps de 29 × 9 mm — pour les lettres exposées aux intempéries sur une façade nue.",
           "ja": "29 × 9 mm 筐体で IP68。露出したファサードで天候にさらされる文字向けです。",
           "ko": "29 × 9 mm 본체에 IP68. 노출 파사드에서 날씨를 맞는 글자용입니다.",
-          "pt": "Classificado IP68 em corpo de 29 × 9 mm — para letras que pegam tempo em fachada exposta."
+          "pt": "Classificado IP68 em corpo de 29 × 9 mm — para letras que pegam tempo em fachada exposta.",
+          "it": "Dichiarato IP68 in un corpo da 29 × 9 mm — per lettere esposte su facciata."
         }
       }
     ],
@@ -619,7 +662,8 @@
           "fr": "Éclairage avant, arrière ou halo ?",
           "ja": "前面発光・背面発光・ハローのどれですか。",
           "ko": "정면, 배면, 할로 중 무엇인가요?",
-          "pt": "Frontal, retroiluminada ou halo?"
+          "pt": "Frontal, retroiluminada ou halo?",
+          "it": "Luce frontale, posteriore o alone?"
         },
         "a": {
           "en": "Front-lit letters need the module close to the face and a wide beam; halo letters need the light thrown backwards onto the wall, which is a different optic and a different count. Decide the effect first — the module follows from it.",
@@ -631,7 +675,8 @@
           "fr": "Les lettres éclairées par l’avant demandent un module près de la face et un faisceau large ; les lettres en halo projettent la lumière en arrière sur le mur, ce qui suppose une autre optique et un autre nombre. Décidez l’effet d’abord, le module suit.",
           "ja": "前面発光は面材の近くにモジュールを置き広配光を使います。ハローは光を後ろの壁へ投げるので、配光も個数も異なります。まず効果を決め、モジュールはそれに従います。",
           "ko": "정면 발광 글자는 모듈이 면재에 가깝고 넓은 배광이 필요합니다. 할로 글자는 빛을 뒤 벽으로 보내므로 배광과 개수가 다릅니다. 효과를 먼저 정하고 모듈이 따라갑니다.",
-          "pt": "Letra frontal precisa do módulo perto da face e de feixe largo; letra halo precisa da luz jogada para trás, na parede, o que é outra óptica e outra contagem. Decida o efeito primeiro — o módulo vem depois dele."
+          "pt": "Letra frontal precisa do módulo perto da face e de feixe largo; letra halo precisa da luz jogada para trás, na parede, o que é outra óptica e outra contagem. Decida o efeito primeiro — o módulo vem depois dele.",
+          "it": "Le lettere a luce frontale vogliono il modulo vicino alla faccia e un fascio largo; le lettere ad alone vogliono la luce buttata indietro sul muro, che è un’altra ottica e un altro conteggio. Decidete prima l’effetto: il modulo viene di conseguenza."
         }
       },
       {
@@ -645,7 +690,8 @@
           "fr": "Comment éviter les points chauds sur un retour peu profond ?",
           "ja": "浅い見返しで明るい斑点を避けるには。",
           "ko": "얕은 되돌림에서 핫스팟을 어떻게 피하나요?",
-          "pt": "Como evito manchas numa letra rasa?"
+          "pt": "Como evito manchas numa letra rasa?",
+          "it": "Come evito i punti caldi su una lettera bassa?"
         },
         "a": {
           "en": "Do not solve it with fewer modules. A wider optic and a slightly closer pitch spreads the light before it reaches the acrylic; reducing the count is what produces the visible bright spot over each module.",
@@ -657,7 +703,8 @@
           "fr": "Ne le réglez pas en réduisant le nombre de modules. Un faisceau plus large et un pas un peu plus serré étalent la lumière avant l’acrylique ; c’est justement la réduction du nombre qui crée la tache visible au-dessus de chaque module.",
           "ja": "個数を減らして解決しないでください。広い配光とやや詰めたピッチで、アクリルに届く前に光を広げます。個数を減らすことが、各モジュール上の明るい斑点の原因です。",
           "ko": "개수를 줄여 해결하지 마십시오. 더 넓은 배광과 조금 좁힌 피치가 아크릴에 닿기 전에 빛을 퍼뜨립니다. 개수를 줄이는 것이 모듈 위 핫스팟의 원인입니다.",
-          "pt": "Não resolva com menos módulos. Óptica mais larga e passo um pouco mais fechado espalham a luz antes de ela chegar ao acrílico; reduzir a contagem é o que produz a mancha clara visível sobre cada módulo."
+          "pt": "Não resolva com menos módulos. Óptica mais larga e passo um pouco mais fechado espalham a luz antes de ela chegar ao acrílico; reduzir a contagem é o que produz a mancha clara visível sobre cada módulo.",
+          "it": "Non risolvetelo con meno moduli. Un’ottica più larga e un passo leggermente più fitto distribuiscono la luce prima che arrivi all’acrilico; ridurre il numero è proprio ciò che produce la macchia chiara sopra ogni modulo."
         }
       },
       {
@@ -671,7 +718,8 @@
           "fr": "Fonctionnent-ils en 12 V et 24 V ?",
           "ja": "12 V と 24 V の両方で使えますか。",
           "ko": "12 V와 24 V 모두 가능한가요?",
-          "pt": "Esses módulos rodam em 12 V e em 24 V?"
+          "pt": "Esses módulos rodam em 12 V e em 24 V?",
+          "it": "Funzionano a 12 V e a 24 V?"
         },
         "a": {
           "en": "The published models list DC12/24V on the datasheet. Choose one voltage per sign and size the supply for it; mixing the two on one string is a common cause of failures that look like module faults.",
@@ -683,7 +731,8 @@
           "fr": "Les modèles publiés indiquent DC12/24V sur la fiche. Choisissez une seule tension par enseigne et dimensionnez l’alimentation en conséquence ; mélanger les deux sur une même chaîne provoque souvent des pannes qui ressemblent à des défauts de module.",
           "ja": "公開モデルはデータシートに DC12/24V と記載しています。看板ごとに片方の電圧を選び、それに合わせて電源を選定してください。1 本のチェーンで混在させると、モジュール故障に見える不具合のよくある原因になります。",
           "ko": "공개 모델은 데이터시트에 DC12/24V를 표기합니다. 간판마다 한 전압을 선택하고 그에 맞춰 전원을 선정하십시오. 한 체인에 두 전압을 섞는 것은 모듈 불량처럼 보이는 고장의 흔한 원인입니다.",
-          "pt": "Os modelos publicados trazem DC12/24V na ficha. Escolha uma tensão por letreiro e dimensione a fonte para ela; misturar as duas numa mesma série é causa comum de falhas que parecem defeito de módulo."
+          "pt": "Os modelos publicados trazem DC12/24V na ficha. Escolha uma tensão por letreiro e dimensione a fonte para ela; misturar as duas numa mesma série é causa comum de falhas que parecem defeito de módulo.",
+          "it": "I modelli pubblicati riportano DC12/24V a scheda. Scegliete una tensione per insegna e dimensionate l’alimentatore su quella; mescolare le due sulla stessa serie è una causa frequente di guasti che sembrano difetti dei moduli."
         }
       }
     ],
@@ -704,7 +753,8 @@
       "fr": "Enseignes de détail",
       "ja": "小売サイネージ",
       "ko": "리테일 사인",
-      "pt": "Comunicação visual de varejo"
+      "pt": "Comunicação visual de varejo",
+      "it": "Insegne per la vendita al dettaglio"
     },
     "tagline": {
       "en": "Shopfront boxes, shelf headers and counter signs, where colour consistency is the visible specification.",
@@ -716,7 +766,8 @@
       "fr": "Caissons de devanture, têtes de gondole et enseignes de comptoir, où la constance de couleur est la spécification visible.",
       "ja": "店頭ボックス、棚の見出し、カウンターサイン。ここでは色の一致性が見える仕様です。",
       "ko": "점포 박스, 진열대 헤더, 카운터 사인. 여기서는 색 일관성이 눈에 보이는 사양입니다.",
-      "pt": "Caixas de fachada, cabeceiras de gôndola e placas de balcão, onde a consistência de cor é a especificação visível."
+      "pt": "Caixas de fachada, cabeceiras de gôndola e placas de balcão, onde a consistência de cor é a especificação visível.",
+      "it": "Cassoni da negozio, testate da scaffale e insegne da banco, dove la costanza di colore è la specifica che si vede."
     },
     "intro": {
       "en": "A retail sign is judged next to other retail signs. The failure a customer notices is not brightness — it is two panels of the same shop reading slightly different whites.",
@@ -728,7 +779,8 @@
       "fr": "Une enseigne de détail se lit à côté d’autres enseignes. Le défaut que le client remarque n’est pas la luminosité, mais deux panneaux de la même boutique dont les blancs diffèrent légèrement.",
       "ja": "小売のサインは他のサインと並べて見られます。顧客が気づくのは明るさではなく、同じ店の 2 枚のパネルで白がわずかに違うことです。",
       "ko": "리테일 사인은 다른 사인과 나란히 보입니다. 고객이 알아차리는 것은 밝기가 아니라 같은 매장의 두 패널 흰색이 조금 다른 것입니다.",
-      "pt": "Um letreiro de varejo é julgado ao lado de outros letreiros de varejo. A falha que o cliente percebe não é brilho — são dois painéis da mesma loja lendo brancos ligeiramente diferentes."
+      "pt": "Um letreiro de varejo é julgado ao lado de outros letreiros de varejo. A falha que o cliente percebe não é brilho — são dois painéis da mesma loja lendo brancos ligeiramente diferentes.",
+      "it": "Un’insegna da negozio si giudica accanto alle altre insegne da negozio. Il difetto che il cliente nota non è la luminosità: sono due pannelli dello stesso negozio che leggono un bianco leggermente diverso."
     },
     "facts": [
       {
@@ -742,7 +794,8 @@
           "fr": "Bins de blanc",
           "ja": "白色ビン",
           "ko": "화이트 빈",
-          "pt": "Bins de branco"
+          "pt": "Bins de branco",
+          "it": "Bianchi disponibili"
         },
         "value": "2800–10000 K"
       },
@@ -757,7 +810,8 @@
           "fr": "Rendu des couleurs",
           "ja": "演色性",
           "ko": "연색성",
-          "pt": "Reprodução de cor"
+          "pt": "Reprodução de cor",
+          "it": "Resa cromatica"
         },
         "value": "Ra > 80"
       },
@@ -772,7 +826,8 @@
           "fr": "Plus petit module",
           "ja": "最小モジュール",
           "ko": "최소 모듈",
-          "pt": "Módulo mais baixo"
+          "pt": "Módulo mais baixo",
+          "it": "Modulo più piccolo"
         },
         "value": "0.36 W"
       },
@@ -787,7 +842,8 @@
           "fr": "Efficacité",
           "ja": "効率",
           "ko": "효율",
-          "pt": "Eficácia"
+          "pt": "Eficácia",
+          "it": "Efficienza"
         },
         "value": "≤ 180 lm/W"
       }
@@ -804,7 +860,8 @@
           "fr": "La constance de couleur est la spécification",
           "ja": "色の一致性こそが仕様",
           "ko": "색 일관성이 곧 사양",
-          "pt": "Consistência de cor é a especificação"
+          "pt": "Consistência de cor é a especificação",
+          "it": "La costanza di colore è la specifica"
         },
         "body": {
           "en": "Our whites are binned WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K and CW above 10000 K, with CRI above 80 on the published models. A project is quoted from one bin rather than from whatever is on the shelf, because two shades of white in one shopfront is the defect nobody photographs and everybody notices.",
@@ -816,7 +873,8 @@
           "fr": "Nos blancs sont triés en blanc chaud 2800–3200 K, neutre 4000–4500 K, blanc 6000–6500 K et froid au-dessus de 10 000 K, avec un IRC supérieur à 80 sur les modèles publiés. Un projet est chiffré depuis un seul bin, et non depuis ce qui reste en stock : deux nuances de blanc sur une même devanture, c’est le défaut que personne ne photographie et que tout le monde voit.",
           "ja": "白色は暖白 2800〜3200 K、中性白 4000〜4500 K、白色 6000〜6500 K、寒色 10000 K 以上に分級し、公開モデルは演色性 80 超です。案件は在庫ではなく 1 つのビンから見積ります。同じ店頭で白が 2 色あるのは、誰も撮らないのに全員が気づく欠陥です。",
           "ko": "저희 화이트는 온백 2800~3200 K, 중성백 4000~4500 K, 백색 6000~6500 K, 냉백 10000 K 이상으로 분류하며 공개 모델의 연색성은 80을 넘습니다. 프로젝트는 재고가 아니라 하나의 빈에서 견적합니다. 같은 점포에 두 가지 흰색이 있는 것은 아무도 사진을 찍지 않지만 모두가 알아차리는 결함입니다.",
-          "pt": "Nossos brancos são separados em WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K e CW acima de 10000 K, com CRI acima de 80 nos modelos publicados. Um projeto é cotado a partir de um bin, e não do que estiver na prateleira, porque dois tons de branco na mesma fachada é o defeito que ninguém fotografa e todo mundo vê."
+          "pt": "Nossos brancos são separados em WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K e CW acima de 10000 K, com CRI acima de 80 nos modelos publicados. Um projeto é cotado a partir de um bin, e não do que estiver na prateleira, porque dois tons de branco na mesma fachada é o defeito que ninguém fotografa e todo mundo vê.",
+          "it": "I nostri bianchi sono selezionati WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K e CW oltre 10000 K, con CRI sopra 80 sui modelli pubblicati. Un progetto si quota da un solo bin, non da quello che c’è a magazzino, perché due toni di bianco sullo stesso fronte sono il difetto che nessuno fotografa e tutti notano."
         }
       },
       {
@@ -830,7 +888,8 @@
           "fr": "La faible puissance sort la chaleur du caisson",
           "ja": "低電力が熱を箱の外へ",
           "ko": "저전력이 열을 박스 밖으로",
-          "pt": "Potência baixa mantém o calor fora da caixa"
+          "pt": "Potência baixa mantém o calor fora da caixa",
+          "it": "La bassa potenza tiene il calore fuori dal cassone"
         },
         "body": {
           "en": "A 0.36 W module at 180 lm/W does the visual work of a 0.6 W part and puts less heat behind the acrylic. In a sealed shopfront box that heat is what ages the diffuser over years, so efficiency is a lifetime decision rather than only an electricity one.",
@@ -842,7 +901,8 @@
           "fr": "Un module de 0,36 W à 180 lm/W fait le travail visuel d’une pièce de 0,6 W et dépose moins de chaleur derrière l’acrylique. Dans un caisson de devanture fermé, cette chaleur vieillit le diffuseur année après année : l’efficacité est un choix de durée de vie, pas seulement de facture.",
           "ja": "0.36 W・180 lm/W のモジュールは 0.6 W 品と同じ視覚効果を出し、アクリル背後に残す熱が少なくなります。密閉された店頭ボックスでは、その熱が年々拡散板を劣化させます。効率は電気代ではなく寿命の判断です。",
           "ko": "0.36 W·180 lm/W 모듈은 0.6 W 제품의 시각적 역할을 하면서 아크릴 뒤에 남는 열이 적습니다. 밀폐된 점포 박스에서 이 열이 해마다 확산판을 늙게 하므로, 효율은 전기요금이 아니라 수명 결정입니다.",
-          "pt": "Um módulo de 0,36 W a 180 lm/W faz o trabalho visual de uma peça de 0,6 W e deixa menos calor atrás do acrílico. Numa caixa de fachada selada é esse calor que envelhece o difusor ao longo dos anos, então eficiência é decisão de vida útil, não só de conta de luz."
+          "pt": "Um módulo de 0,36 W a 180 lm/W faz o trabalho visual de uma peça de 0,6 W e deixa menos calor atrás do acrílico. Numa caixa de fachada selada é esse calor que envelhece o difusor ao longo dos anos, então eficiência é decisão de vida útil, não só de conta de luz.",
+          "it": "Un modulo da 0,36 W a 180 lm/W fa il lavoro visivo di un pezzo da 0,6 W e mette meno calore dietro l’acrilico. In un cassone chiuso è quel calore a invecchiare il diffusore negli anni: l’efficienza è quindi una scelta di durata, non solo di corrente."
         }
       },
       {
@@ -856,7 +916,8 @@
           "fr": "Le pas selon la distance de lecture",
           "ja": "見る距離で決めるピッチ",
           "ko": "보는 거리로 정하는 피치",
-          "pt": "Passo para a distância de leitura"
+          "pt": "Passo para a distância de leitura",
+          "it": "Il passo si dimensiona sulla distanza di lettura"
         },
         "body": {
           "en": "A fascia read from across a street can carry a wider pitch than a counter header read at arm's length. We size retail layouts by viewing distance and box depth together, which is why the same module appears at different counts on two jobs that look identical in a photograph.",
@@ -868,7 +929,8 @@
           "fr": "Une devanture lue depuis l’autre côté de la rue supporte un pas plus large qu’une tête de comptoir lue à bout de bras. Nous dimensionnons les implantations retail par la distance de lecture et la profondeur ensemble : c’est pourquoi le même module apparaît en nombres différents sur deux chantiers identiques en photo.",
           "ja": "通りの向こうから読む前面は、腕の長さで読むカウンター見出しより広いピッチを使えます。小売の配置は視距離と箱の奥行きを合わせて決めます。写真で同じに見える 2 件で同じモジュールの個数が違うのはそのためです。",
           "ko": "길 건너에서 읽는 전면은 팔 길이에서 읽는 카운터 헤더보다 넓은 피치를 쓸 수 있습니다. 리테일 배치는 시거리와 박스 깊이를 함께 보고 정합니다. 사진에서 같아 보이는 두 현장에 같은 모듈의 개수가 다른 이유입니다.",
-          "pt": "Uma fachada lida do outro lado da rua aceita passo mais aberto que um cabeçalho de balcão lido à distância de braço. Dimensionamos layout de varejo pela distância de visão e pela profundidade da caixa juntas, e é por isso que o mesmo módulo aparece com contagens diferentes em dois serviços que parecem iguais na foto."
+          "pt": "Uma fachada lida do outro lado da rua aceita passo mais aberto que um cabeçalho de balcão lido à distância de braço. Dimensionamos layout de varejo pela distância de visão e pela profundidade da caixa juntas, e é por isso que o mesmo módulo aparece com contagens diferentes em dois serviços que parecem iguais na foto.",
+          "it": "Un fronte letto dall’altra parte della strada regge un passo più largo di una testata da banco letta a un braccio di distanza. Dimensioniamo i layout retail sulla distanza di osservazione e sulla profondità del cassone insieme: per questo lo stesso modulo compare con conteggi diversi su due lavori identici in fotografia."
         }
       },
       {
@@ -882,7 +944,8 @@
           "fr": "Remplacer un panneau trois ans après",
           "ja": "3 年後に 1 枚を交換する",
           "ko": "3년 뒤 한 장 교체",
-          "pt": "Trocar um painel três anos depois"
+          "pt": "Trocar um painel três anos depois",
+          "it": "Sostituire un pannello tre anni dopo"
         },
         "body": {
           "en": "The test of a retail lighting plan is a replacement, not a first installation. Three years on, the shop needs one panel redone and the original bin is gone. Two defences: order 5 to 10% spare of the same bin with the job and label the carton with the date, and accept that a new batch is a new colour unless the supplier keeps the bin open. A “close enough” white next to an aged panel is more visible than two panels that were never neighbours.",
@@ -894,7 +957,8 @@
           "fr": "L’épreuve d’un plan lumière retail, c’est le remplacement, pas la première pose. Trois ans plus tard, un panneau est refait et le lot d’origine a disparu. Deux parades : commander 5 à 10% de réserve du même bin avec le chantier et dater le carton, et admettre qu’un nouveau lot est une nouvelle couleur sauf si le fournisseur garde le bin ouvert. Un blanc « approchant » à côté d’un panneau vieilli se voit plus que deux panneaux qui n’ont jamais été voisins.",
           "ja": "小売照明の計画が試されるのは初回施工ではなく交換です。3 年後に 1 枚を張り替える頃、元のロットはありません。備えは 2 つ。同じビンの予備を 5〜10% 同時発注し、箱に日付を書くこと。そして、供給元がビンを維持しない限り新しいロットは新しい色だと認めること。「近い」白を経年したパネルの隣に置くと、隣り合ったことのない 2 枚より目立ちます。",
           "ko": "리테일 조명 계획의 시험은 첫 설치가 아니라 교체입니다. 3년 뒤 한 장을 다시 해야 하는데 원래 로트는 없습니다. 두 가지 대비책이 있습니다. 같은 빈의 예비품을 5~10% 함께 주문하고 상자에 날짜를 적는 것, 그리고 공급사가 빈을 유지하지 않는 한 새 로트는 새 색임을 인정하는 것입니다. 늙은 패널 옆의 '비슷한' 흰색은 한 번도 이웃한 적 없는 두 패널보다 눈에 띕니다.",
-          "pt": "O teste de um projeto de luz de varejo é a reposição, não a primeira instalação. Três anos depois a loja precisa refazer um painel e o bin original acabou. Duas defesas: pedir de 5 a 10% de reserva do mesmo bin junto com o serviço e anotar a data na caixa, e aceitar que lote novo é cor nova, a menos que o fornecedor mantenha o bin aberto. Um branco “quase igual” ao lado de um painel envelhecido aparece mais que dois painéis que nunca foram vizinhos."
+          "pt": "O teste de um projeto de luz de varejo é a reposição, não a primeira instalação. Três anos depois a loja precisa refazer um painel e o bin original acabou. Duas defesas: pedir de 5 a 10% de reserva do mesmo bin junto com o serviço e anotar a data na caixa, e aceitar que lote novo é cor nova, a menos que o fornecedor mantenha o bin aberto. Um branco “quase igual” ao lado de um painel envelhecido aparece mais que dois painéis que nunca foram vizinhos.",
+          "it": "La prova di un progetto retail è la sostituzione, non la prima installazione. Dopo tre anni il negozio deve rifare un pannello e il bin originale non c’è più. Due difese: ordinare il 5–10 % di ricambio dello stesso bin insieme al lavoro e annotare la data sul cartone, e mettere in conto che un lotto nuovo è un colore nuovo se il fornitore non tiene aperto il bin. Un bianco «abbastanza vicino» accanto a un pannello invecchiato si vede più di due pannelli che non sono mai stati vicini."
         }
       }
     ],
@@ -911,7 +975,8 @@
           "fr": "0,36 W à 180 lm/W dans un corps de 20 mm — le point de départ économe d’une implantation dense de devanture.",
           "ja": "20 mm 筐体で 0.36 W、180 lm/W。密な店頭配置の省電力な起点です。",
           "ko": "20 mm 본체에 0.36 W, 180 lm/W. 조밀한 점포 배치의 효율적 출발점입니다.",
-          "pt": "0,36 W a 180 lm/W em corpo de 20 mm — o ponto de partida eficiente para layout denso de fachada."
+          "pt": "0,36 W a 180 lm/W em corpo de 20 mm — o ponto de partida eficiente para layout denso de fachada.",
+          "it": "0,36 W a 180 lm/W in un corpo da 20 mm — il punto di partenza efficiente per un fronte fitto."
         }
       },
       {
@@ -926,7 +991,8 @@
           "fr": "0,72 W et 130 lm avec 175° d’ouverture, pour les caissons peu profonds où la lumière doit aller jusqu’aux bords.",
           "ja": "0.72 W、130 lm、175°。光を端まで届ける必要がある浅い箱向けです。",
           "ko": "0.72 W, 130 lm, 175° 확산. 빛을 가장자리까지 보내야 하는 얕은 박스용입니다.",
-          "pt": "0,72 W e 130 lm com abertura de 175°, para caixas rasas que precisam de luz empurrada até as bordas."
+          "pt": "0,72 W e 130 lm com abertura de 175°, para caixas rasas que precisam de luz empurrada até as bordas.",
+          "it": "0,72 W e 130 lm con apertura 175°, per cassoni bassi che vogliono la luce spinta fino ai bordi."
         }
       },
       {
@@ -941,7 +1007,8 @@
           "fr": "1,44 W et 260 lm quand le caisson est plus profond et que le pas peut se rouvrir.",
           "ja": "1.44 W、260 lm。箱が深く、ピッチを再び広げられる場合に。",
           "ko": "1.44 W, 260 lm. 박스가 더 깊어 피치를 다시 넓힐 수 있는 경우입니다.",
-          "pt": "1,44 W e 260 lm quando a caixa é mais funda e o passo pode abrir de novo."
+          "pt": "1,44 W e 260 lm quando a caixa é mais funda e o passo pode abrir de novo.",
+          "it": "1,44 W e 260 lm quando il cassone è più profondo e il passo può tornare ad aprirsi."
         }
       },
       {
@@ -956,7 +1023,8 @@
           "fr": "Un module de 28 mm à 0,6 W pour les retours étroits où un corps plus long ne pose pas à plat.",
           "ja": "28 mm、0.6 W。長い筐体が平らに収まらない狭い見返し向けです。",
           "ko": "28 mm, 0.6 W. 긴 본체가 평평하게 들어가지 않는 좁은 되돌림용입니다.",
-          "pt": "Um módulo de 28 mm a 0,6 W para abas estreitas onde um corpo mais longo não assenta plano."
+          "pt": "Um módulo de 28 mm a 0,6 W para abas estreitas onde um corpo mais longo não assenta plano.",
+          "it": "Un modulo da 28 mm a 0,6 W per ritorni stretti dove un corpo più lungo non appoggia in piano."
         }
       }
     ],
@@ -972,7 +1040,8 @@
           "fr": "Peut-on mélanger deux lots sur une même devanture ?",
           "ja": "同じ店頭で 2 ロットを混ぜられますか。",
           "ko": "같은 점포에 두 배치를 섞을 수 있나요?",
-          "pt": "Dá para misturar dois lotes numa fachada?"
+          "pt": "Dá para misturar dois lotes numa fachada?",
+          "it": "Si possono mescolare due lotti sullo stesso fronte?"
         },
         "a": {
           "en": "Only from the same bin and the same production run. Where a second delivery is unavoidable, we quote the bins together and flag the joint, so the difference — if any — falls where a mullion already breaks the face.",
@@ -984,7 +1053,8 @@
           "fr": "Uniquement du même bin et du même lot de production. Quand une seconde livraison est inévitable, nous chiffrons les bins ensemble et repérons le joint, pour que l’écart — s’il y en a — tombe là où un montant coupe déjà la face.",
           "ja": "同じビン、同じ製造ロットに限ります。2 回目の納品が避けられない場合は両ビンをまとめて見積り、継ぎ目を明示します。差があっても、方立で既に面が分かれる位置に収まります。",
           "ko": "같은 빈과 같은 생산 로트만 가능합니다. 두 번째 납품이 불가피하면 두 빈을 함께 견적하고 이음 위치를 표시해, 차이가 있더라도 이미 멀리언으로 면이 끊기는 곳에 오게 합니다.",
-          "pt": "Só do mesmo bin e da mesma rodada de produção. Quando uma segunda entrega é inevitável, cotamos os bins juntos e marcamos a emenda, para que a diferença — se houver — caia onde um montante já quebra a face."
+          "pt": "Só do mesmo bin e da mesma rodada de produção. Quando uma segunda entrega é inevitável, cotamos os bins juntos e marcamos a emenda, para que a diferença — se houver — caia onde um montante já quebra a face.",
+          "it": "Solo dallo stesso bin e dalla stessa produzione. Quando una seconda consegna è inevitabile, quotiamo i bin insieme e segnaliamo la giunzione, così l’eventuale differenza cade dove un montante rompe già la faccia."
         }
       },
       {
@@ -998,7 +1068,8 @@
           "fr": "Quel IRC demandent habituellement les marques retail ?",
           "ja": "小売ブランドは通常どの演色性を求めますか。",
           "ko": "리테일 브랜드는 보통 어느 정도 연색성을 요구하나요?",
-          "pt": "Que CRI as marcas de varejo costumam pedir?"
+          "pt": "Que CRI as marcas de varejo costumam pedir?",
+          "it": "Che CRI chiedono di solito i marchi retail?"
         },
         "a": {
           "en": "Above 80 is what the published models carry. When a brand asks for more, we say so per model instead of implying it — the datasheet figure is the only one we will put in a quotation.",
@@ -1010,7 +1081,8 @@
           "fr": "Les modèles publiés portent plus de 80. Quand une marque en demande davantage, nous le disons modèle par modèle au lieu de le suggérer : la seule valeur mise au devis est celle de la fiche.",
           "ja": "公開モデルは 80 超です。ブランドがそれ以上を求める場合は型番ごとにお伝えし、含みを持たせません。見積りに載せるのはデータシートの値だけです。",
           "ko": "공개 모델은 80을 넘습니다. 브랜드가 더 높은 값을 요구하면 모델별로 사실대로 말하며 암시하지 않습니다. 견적에는 데이터시트 값만 씁니다.",
-          "pt": "Acima de 80 é o que os modelos publicados trazem. Quando a marca pede mais, dizemos por modelo em vez de sugerir — o número da ficha é o único que entra em cotação."
+          "pt": "Acima de 80 é o que os modelos publicados trazem. Quando a marca pede mais, dizemos por modelo em vez de sugerir — o número da ficha é o único que entra em cotação.",
+          "it": "Sopra 80 è quello che portano i modelli pubblicati. Quando un marchio chiede di più, lo diciamo modello per modello invece di lasciarlo intendere: il dato di scheda è l’unico che mettiamo in un’offerta."
         }
       },
       {
@@ -1024,7 +1096,8 @@
           "fr": "Fournissez-vous la face acrylique ?",
           "ja": "アクリル面材も供給しますか。",
           "ko": "아크릴 면재도 공급하나요?",
-          "pt": "Vocês fornecem a face de acrílico?"
+          "pt": "Vocês fornecem a face de acrílico?",
+          "it": "Fornite anche la faccia in acrilico?"
         },
         "a": {
           "en": "No. The face is normally sourced locally to avoid freight damage, and we size the layout to the transmission figure the fabricator gives us. That is also why the module count is quoted per drawing rather than per square metre.",
@@ -1036,7 +1109,8 @@
           "fr": "Non. La face est en général achetée localement pour éviter la casse en fret, et nous dimensionnons l’implantation selon la transmission donnée par le façonnier. C’est aussi pourquoi le nombre est chiffré au plan, pas au mètre carré.",
           "ja": "いいえ。面材は輸送破損を避けて現地調達が一般的で、配置は加工業者から提示された透過率で決めます。個数を平米ではなく図面単位で見積る理由でもあります。",
           "ko": "아니요. 면재는 운송 파손을 피해 현지 조달이 일반적이며, 배치는 가공업체가 준 투과율로 정합니다. 개수를 ㎡가 아니라 도면 단위로 견적하는 이유이기도 합니다.",
-          "pt": "Não. A face normalmente é comprada localmente para evitar avaria de frete, e dimensionamos o layout pela transmissão que o fabricante nos informa. É também por isso que a contagem de módulos sai por desenho, não por metro quadrado."
+          "pt": "Não. A face normalmente é comprada localmente para evitar avaria de frete, e dimensionamos o layout pela transmissão que o fabricante nos informa. É também por isso que a contagem de módulos sai por desenho, não por metro quadrado.",
+          "it": "No. La faccia si compra di solito in loco per evitare danni da trasporto, e dimensioniamo il layout sul valore di trasmissione che ci dà il trasformatore. È anche per questo che il conteggio dei moduli si quota per disegno e non per metro quadrato."
         }
       }
     ],
@@ -1058,7 +1132,8 @@
       "fr": "Architecture",
       "ja": "建築",
       "ko": "건축",
-      "pt": "Arquitetura"
+      "pt": "Arquitetura",
+      "it": "Architettura"
     },
     "tagline": {
       "en": "Exterior letters, facade signs and recessed runs where the fixing has to disappear.",
@@ -1070,7 +1145,8 @@
       "fr": "Lettres extérieures, enseignes de façade et lignes encastrées où la fixation doit disparaître.",
       "ja": "屋外文字、ファサードサイン、埋め込みライン。固定具が見えないことが条件の用途です。",
       "ko": "옥외 글자, 파사드 사인, 매입 라인. 고정구가 사라져야 하는 작업입니다.",
-      "pt": "Letras externas, letreiros de fachada e rasgos embutidos em que a fixação precisa desaparecer."
+      "pt": "Letras externas, letreiros de fachada e rasgos embutidos em que a fixação precisa desaparecer.",
+      "it": "Lettere esterne, insegne di facciata e linee incassate dove il fissaggio deve sparire."
     },
     "intro": {
       "en": "On a facade the module is never the object; the light is. That changes the brief: the housing has to sit inside a reveal, the cable has to run without a visible clip, and the beam has to be chosen so the surface is what the eye reads.",
@@ -1082,7 +1158,8 @@
       "fr": "Sur une façade, l’objet n’est jamais le module, c’est la lumière. Cela change le brief : le boîtier doit tenir dans une feuillure, le câble courir sans clip visible, et le faisceau être choisi pour que l’œil lise la surface.",
       "ja": "ファサードでは主役はモジュールではなく光です。そのため要件が変わります。筐体は見切りの中に収まり、ケーブルは目立つクリップなしで通り、光は面が読まれるように配光を選びます。",
       "ko": "파사드에서 주인공은 모듈이 아니라 빛입니다. 그래서 요구가 달라집니다. 하우징은 홈 안에 들어가고, 케이블은 보이는 클립 없이 지나가고, 배광은 눈이 면을 읽도록 선택합니다.",
-      "pt": "Na fachada o módulo nunca é o objeto; a luz é. Isso muda o briefing: a carcaça tem de caber dentro de um rasgo, o cabo tem de correr sem clipe visível e o feixe tem de ser escolhido para que o olho leia a superfície."
+      "pt": "Na fachada o módulo nunca é o objeto; a luz é. Isso muda o briefing: a carcaça tem de caber dentro de um rasgo, o cabo tem de correr sem clipe visível e o feixe tem de ser escolhido para que o olho leia a superfície.",
+      "it": "Su una facciata il modulo non è mai il soggetto: lo è la luce. Questo cambia la richiesta: l’involucro deve stare dentro un incasso, il cavo deve correre senza clip in vista, e il fascio va scelto perché sia la superficie ciò che l’occhio legge."
     },
     "facts": [
       {
@@ -1096,7 +1173,8 @@
           "fr": "Étanchéité",
           "ja": "密封",
           "ko": "밀봉",
-          "pt": "Vedação"
+          "pt": "Vedação",
+          "it": "Tenuta"
         },
         "value": "IP66–IP68"
       },
@@ -1111,7 +1189,8 @@
           "fr": "Plage de service",
           "ja": "使用温度範囲",
           "ko": "동작 온도",
-          "pt": "Faixa de operação"
+          "pt": "Faixa de operação",
+          "it": "Intervallo di esercizio"
         },
         "value": "−10…+50 °C"
       },
@@ -1126,7 +1205,8 @@
           "fr": "Durée de vie",
           "ja": "定格寿命",
           "ko": "정격 수명",
-          "pt": "Vida útil"
+          "pt": "Vida útil",
+          "it": "Vita nominale"
         },
         "value": "L70 50,000 h"
       },
@@ -1141,7 +1221,8 @@
           "fr": "Profondeur",
           "ja": "奥行き範囲",
           "ko": "깊이 범위",
-          "pt": "Envelope de profundidade"
+          "pt": "Envelope de profundidade",
+          "it": "Ingombro in profondità"
         },
         "value": "3–16 cm"
       }
@@ -1158,7 +1239,8 @@
           "fr": "La fixation est le vrai problème de conception",
           "ja": "設計課題は固定具",
           "ko": "고정구가 진짜 설계 문제",
-          "pt": "A fixação é o problema de projeto"
+          "pt": "A fixação é o problema de projeto",
+          "it": "Il fissaggio è il problema di progetto"
         },
         "body": {
           "en": "An architectural sign is read at distance and in passing, so any bracket, clip or cable that catches light becomes the subject. Our part in that is the housing depth and the beam: a shallow body fits a narrow reveal, and a tighter optic keeps the light on the surface instead of washing the frame around it.",
@@ -1170,7 +1252,8 @@
           "fr": "Une enseigne architecturale se lit de loin et en passant : tout support, clip ou câble qui accroche la lumière devient le sujet. Notre part est la profondeur du boîtier et le faisceau : un corps fin entre dans une feuillure étroite, une optique plus serrée garde la lumière sur la surface au lieu de laver le cadre alentour.",
           "ja": "建築サインは遠景で、通りながら読まれます。光を拾うブラケット、クリップ、ケーブルは主役になってしまいます。当社の担当は筐体の奥行きと配光です。薄い本体は狭い見切りに入り、絞った配光は周囲の枠を洗わず面に光を留めます。",
           "ko": "건축 사인은 멀리서, 지나가며 읽힙니다. 빛을 잡는 브래킷·클립·케이블은 주인공이 됩니다. 저희 몫은 하우징 깊이와 배광입니다. 얇은 본체는 좁은 홈에 들어가고, 좁힌 배광은 주변 프레임을 씻지 않고 면에 빛을 붙듭니다.",
-          "pt": "Um letreiro arquitetônico é lido de longe e de passagem, então qualquer suporte, clipe ou cabo que pegue luz vira o assunto. Nossa parte nisso é a profundidade da carcaça e o feixe: um corpo baixo cabe em rasgo estreito, e uma óptica mais fechada mantém a luz na superfície em vez de lavar o caixilho em volta."
+          "pt": "Um letreiro arquitetônico é lido de longe e de passagem, então qualquer suporte, clipe ou cabo que pegue luz vira o assunto. Nossa parte nisso é a profundidade da carcaça e o feixe: um corpo baixo cabe em rasgo estreito, e uma óptica mais fechada mantém a luz na superfície em vez de lavar o caixilho em volta.",
+          "it": "Un’insegna architetturale si legge in lontananza e di passaggio: qualsiasi staffa, clip o cavo che prende luce diventa il soggetto. La nostra parte è la profondità dell’involucro e il fascio: un corpo basso entra in un incasso stretto, e un’ottica più stretta tiene la luce sulla superficie invece di lavare la cornice attorno."
         }
       },
       {
@@ -1184,7 +1267,8 @@
           "fr": "Le climat est un calendrier, pas un incident",
           "ja": "天候は予定であり、事故ではない",
           "ko": "날씨는 일정이지 사고가 아니다",
-          "pt": "Tempo é calendário, não incidente"
+          "pt": "Tempo é calendário, não incidente",
+          "it": "Il meteo è un programma, non un incidente"
         },
         "body": {
           "en": "Exterior work is specified against the worst week of the year: driven rain, freeze-thaw at −10 °C, a housing that expands in summer sun. IP66 to IP68, an operating range of −10 °C to +50 °C and an L70 rating of 50,000 hours are the figures we can put on a specification sheet. Anything beyond that is a test we would have to run first, and we will say so.",
@@ -1196,7 +1280,8 @@
           "fr": "Un ouvrage extérieur se spécifie sur la pire semaine de l’année : pluie battante, gel-dégel à −10 °C, boîtier qui se dilate au soleil d’été. IP66 à IP68, plage de −10 à +50 °C et L70 à 50 000 heures sont les chiffres que nous pouvons porter sur une fiche. Au-delà, c’est un essai à réaliser d’abord, et nous le dirons.",
           "ja": "屋外案件は 1 年で最も厳しい週を基準に規定します。横殴りの雨、−10 °C の凍結融解、夏の日射で膨張する筐体。IP66〜IP68、−10〜+50 °C、L70 50,000 時間が仕様書に書ける数値です。それを超える場合はまず試験が必要で、その旨を明示します。",
           "ko": "옥외 작업은 연중 가장 혹독한 주를 기준으로 규정합니다. 몰아치는 비, −10 °C 동결융해, 여름 햇빛에 팽창하는 하우징. IP66~IP68, −10~+50 °C, L70 50,000시간이 사양서에 쓸 수 있는 수치입니다. 그 이상은 먼저 시험해야 하며 그렇게 말씀드립니다.",
-          "pt": "Obra externa é especificada contra a pior semana do ano: chuva batida, gelo e degelo a −10 °C, carcaça que dilata no sol de verão. IP66 a IP68, faixa de operação de −10 °C a +50 °C e classificação L70 de 50.000 horas são os números que conseguimos colocar numa especificação. Qualquer coisa além disso é ensaio que teríamos de rodar antes, e a gente diz isso."
+          "pt": "Obra externa é especificada contra a pior semana do ano: chuva batida, gelo e degelo a −10 °C, carcaça que dilata no sol de verão. IP66 a IP68, faixa de operação de −10 °C a +50 °C e classificação L70 de 50.000 horas são os números que conseguimos colocar numa especificação. Qualquer coisa além disso é ensaio que teríamos de rodar antes, e a gente diz isso.",
+          "it": "Un’opera esterna si specifica contro la settimana peggiore dell’anno: pioggia battente, gelo e disgelo a −10 °C, un involucro che si dilata sotto il sole d’estate. IP66–IP68, intervallo di esercizio da −10 °C a +50 °C e una vita L70 di 50.000 ore sono i dati che possiamo mettere su una specifica. Oltre quello c’è una prova da fare prima, e lo diciamo."
         }
       },
       {
@@ -1210,7 +1295,8 @@
           "fr": "Une longue ligne veut un plan, pas une bobine",
           "ja": "長いラインに必要なのは計画で、巻線ではない",
           "ko": "긴 라인에는 릴이 아니라 계획이 필요하다",
-          "pt": "Trecho longo quer plano, não um rolo"
+          "pt": "Trecho longo quer plano, não um rolo",
+          "it": "Le linee lunghe vogliono un piano, non una bobina"
         },
         "body": {
           "en": "A facade run is a series of strings, not one cable. Put the joints where a maintenance lift can reach them, keep each string inside the datasheet limit — 30 modules standard, 90 with a double-ended feed — and the installation stops depending on one joint nobody can get to after the cladding closes.",
@@ -1222,7 +1308,8 @@
           "fr": "Une ligne de façade, ce sont des chaînes, pas un seul câble. Placez les jonctions là où une nacelle accède, gardez chaque chaîne dans la limite de la fiche — 30 modules en standard, 90 avec alimentation aux deux extrémités — et la pose cesse de dépendre d’un joint inaccessible une fois le bardage fermé.",
           "ja": "ファサードのラインは 1 本のケーブルではなく直列の連なりです。継ぎ目は保守リフトが届く位置に置き、各チェーンをデータシートの上限内、標準 30 個、両端給電で 90 個に収めます。そうすれば外装が閉じた後に手の届かない継ぎ目に依存しません。",
           "ko": "파사드 라인은 케이블 하나가 아니라 체인의 연속입니다. 접속부는 유지보수 리프트가 닿는 곳에 두고, 각 체인을 데이터시트 한도, 표준 30개, 양단 급전 시 90개 안에 유지하십시오. 그러면 마감 후 손이 닿지 않는 접속부에 의존하지 않습니다.",
-          "pt": "Um trecho de fachada é uma sequência de séries, não um cabo só. Coloque as emendas onde a plataforma de manutenção alcança, mantenha cada série dentro do limite da ficha — 30 módulos padrão, 90 com alimentação pelas duas pontas — e a instalação deixa de depender de uma emenda que ninguém alcança depois do fechamento do revestimento."
+          "pt": "Um trecho de fachada é uma sequência de séries, não um cabo só. Coloque as emendas onde a plataforma de manutenção alcança, mantenha cada série dentro do limite da ficha — 30 módulos padrão, 90 com alimentação pelas duas pontas — e a instalação deixa de depender de uma emenda que ninguém alcança depois do fechamento do revestimento.",
+          "it": "Una linea di facciata è una serie di tratte, non un cavo solo. Mettete le giunzioni dove arriva una piattaforma di manutenzione, tenete ogni tratta dentro il limite di scheda — 30 moduli standard, 90 con alimentazione alle due estremità — e l’installazione smette di dipendere da una giunzione che nessuno raggiunge più dopo che il rivestimento è chiuso."
         }
       },
       {
@@ -1236,7 +1323,8 @@
           "fr": "Corniche et lavage : viser, pas pousser",
           "ja": "コーブと洗い：出力ではなく狙い",
           "ko": "코브와 세척광: 출력이 아니라 조준",
-          "pt": "Sanca e banho: mirar, não só potência"
+          "pt": "Sanca e banho: mirar, não só potência",
+          "it": "Battiscopa e lavaggio: si punta, non si accende"
         },
         "body": {
           "en": "A cove is aimed, not lit. The lip hides the source and the wall carries the light, so what matters is where the beam lands: 150 to 250 mm below the lip for a soft gradient, further down if the wall is glossy and shows every scallop. Put the run far enough back that the eye at street level never sees the diode, and check the wall at night — a wash that looks even at noon can show every 100 mm step after dark.",
@@ -1248,7 +1336,8 @@
           "fr": "Une corniche se vise, elle ne s’éclaire pas. La lèvre cache la source et le mur porte la lumière : l’essentiel est où tombe le faisceau — 150 à 250 mm sous la lèvre pour un dégradé doux, plus bas si le mur est brillant et montre chaque feston. Reculez la ligne assez pour que l’œil au niveau de la rue ne voie jamais la diode, et vérifiez le mur de nuit : un lavage régulier à midi montre chaque marche de 100 mm une fois la nuit tombée.",
           "ja": "コーブは「狙う」もので「照らす」ものではありません。リップが光源を隠し、壁が光を運ぶので、光がどこに落ちるかが要点です。リップ下 150〜250 mm で柔らかなグラデーション、光沢のある壁ならさらに下げないと扇状のむらが出ます。通りの目線でダイオードが見えない位置まで引き、必ず夜に壁を確認してください。昼に均一に見える洗いでも、暗くなると 100 mm ごとの段が出ます。",
           "ko": "코브는 비추는 것이 아니라 겨냥하는 것입니다. 립이 광원을 가리고 벽이 빛을 나르므로 빛이 어디에 떨어지는지가 핵심입니다. 립 아래 150~250 mm면 부드러운 그라데이션이 생기고, 광택 벽이면 더 내려야 각 무늬가 드러나지 않습니다. 거리 눈높이에서 다이오드가 보이지 않을 만큼 물러나고, 반드시 밤에 벽을 확인하십시오. 낮에 고른 세척광도 어두워지면 100 mm 단차가 드러납니다.",
-          "pt": "Sanca é mira, não iluminação. O lábio esconde a fonte e a parede carrega a luz, então o que importa é onde o feixe cai: 150 a 250 mm abaixo do lábio para um degradê macio, mais embaixo se a parede for brilhante e mostrar cada escama. Recue a linha o suficiente para que o olho na calçada nunca veja o diodo, e confira a parede à noite — um banho que parece uniforme ao meio-dia pode mostrar cada degrau de 100 mm depois do escuro."
+          "pt": "Sanca é mira, não iluminação. O lábio esconde a fonte e a parede carrega a luz, então o que importa é onde o feixe cai: 150 a 250 mm abaixo do lábio para um degradê macio, mais embaixo se a parede for brilhante e mostrar cada escama. Recue a linha o suficiente para que o olho na calçada nunca veja o diodo, e confira a parede à noite — um banho que parece uniforme ao meio-dia pode mostrar cada degrau de 100 mm depois do escuro.",
+          "it": "Un battiscopa luminoso si punta, non si illumina. Il labbro nasconde la sorgente e il muro porta la luce, quindi conta dove arriva il fascio: 150–250 mm sotto il labbro per una sfumatura morbida, più in basso se il muro è lucido e mostra ogni onda. Arretrate la linea quanto basta perché l’occhio a livello strada non veda mai il diodo, e controllate il muro di notte: un lavaggio che sembra uniforme a mezzogiorno può mostrare ogni passo da 100 mm dopo il buio."
         }
       }
     ],
@@ -1265,7 +1354,8 @@
           "fr": "IP68 dans un corps de 29 × 9 mm — pour les positions où la pluie frappe directement la face.",
           "ja": "29 × 9 mm 筐体の IP68。面に直接雨が当たる位置向けです。",
           "ko": "29 × 9 mm 본체의 IP68. 면에 비가 직접 맞는 위치용입니다.",
-          "pt": "IP68 em corpo de 29 × 9 mm — para posições que pegam chuva direto na face."
+          "pt": "IP68 em corpo de 29 × 9 mm — para posições que pegam chuva direto na face.",
+          "it": "IP68 in un corpo da 29 × 9 mm — per posizioni che prendono la pioggia direttamente sulla faccia."
         }
       },
       {
@@ -1280,7 +1370,8 @@
           "fr": "6 W et 510–550 lm par module quand la surface éclairée est loin du plan de fixation.",
           "ja": "1 個 6 W、510〜550 lm。被照射面が取付面から遠い場合に。",
           "ko": "모듈당 6 W, 510~550 lm. 조명면이 고정면에서 먼 경우입니다.",
-          "pt": "6 W e 510–550 lm por módulo quando a superfície iluminada fica longe do plano de fixação."
+          "pt": "6 W e 510–550 lm por módulo quando a superfície iluminada fica longe do plano de fixação.",
+          "it": "6 W e 510–550 lm per modulo quando la superficie illuminata sta lontana dal piano di fissaggio."
         }
       },
       {
@@ -1295,7 +1386,8 @@
           "fr": "Une optique 60×15° qui entre dans une feuillure profonde au lieu de laver le cadre.",
           "ja": "深い見切りに届く 60×15°。枠を洗わない配光です。",
           "ko": "깊은 홈으로 들어가는 60×15°. 프레임을 씻지 않습니다.",
-          "pt": "Óptica de 60×15° que alcança dentro de um rasgo fundo em vez de lavar o caixilho."
+          "pt": "Óptica de 60×15° que alcança dentro de um rasgo fundo em vez de lavar o caixilho.",
+          "it": "Un’ottica 60×15° che entra in un incasso profondo invece di lavare la cornice."
         }
       },
       {
@@ -1310,7 +1402,8 @@
           "fr": "IP66 avec 160° d’ouverture pour les feuillures abritées et le détail architectural intérieur.",
           "ja": "IP66、160°。庇のある見切りや屋内の建築ディテール向けです。",
           "ko": "IP66, 160° 확산. 가려진 홈과 실내 건축 디테일용입니다.",
-          "pt": "IP66 com abertura de 160° para rasgos abrigados e detalhe arquitetônico interno."
+          "pt": "IP66 com abertura de 160° para rasgos abrigados e detalhe arquitetônico interno.",
+          "it": "IP66 con apertura 160° per incassi riparati e dettaglio architetturale d’interno."
         }
       }
     ],
@@ -1326,7 +1419,8 @@
           "fr": "Faut-il du IP68 sur toute la ligne ?",
           "ja": "全ラインで IP68 が必要ですか。",
           "ko": "라인 전체에 IP68이 필요한가요?",
-          "pt": "Precisa de IP68 no trecho inteiro?"
+          "pt": "Precisa de IP68 no trecho inteiro?",
+          "it": "Serve IP68 su tutta la linea?"
         },
         "a": {
           "en": "Only where water actually lands. Specifying the whole run at the highest class costs money for no benefit in sheltered positions — we mark the exposed sections on the drawing and let the class change there.",
@@ -1338,7 +1432,8 @@
           "fr": "Seulement là où l’eau arrive vraiment. Prescrire la classe maximale sur toute la ligne coûte cher sans bénéfice dans les zones abritées : nous marquons les tronçons exposés sur le plan et la classe change là.",
           "ja": "水が実際に当たる箇所だけです。庇のある位置まで最高等級にすると無駄なコストになります。図面上で露出区間を示し、そこで等級を切り替えます。",
           "ko": "물이 실제로 닿는 곳만입니다. 가려진 위치까지 최고 등급으로 정하면 비용만 늘어납니다. 도면에 노출 구간을 표시하고 그곳에서 등급을 바꿉니다.",
-          "pt": "Só onde a água realmente cai. Especificar o trecho todo na classe mais alta custa dinheiro sem benefício em posições abrigadas — marcamos os trechos expostos no desenho e deixamos a classe mudar ali."
+          "pt": "Só onde a água realmente cai. Especificar o trecho todo na classe mais alta custa dinheiro sem benefício em posições abrigadas — marcamos os trechos expostos no desenho e deixamos a classe mudar ali.",
+          "it": "Solo dove l’acqua arriva davvero. Specificare tutta la linea alla classe più alta costa senza vantaggio nelle posizioni riparate: segniamo sul disegno i tratti esposti e lì cambiamo classe."
         }
       },
       {
@@ -1352,7 +1447,8 @@
           "fr": "Et l’air salin en bord de mer ?",
           "ja": "海沿いの塩害はどうですか。",
           "ko": "해안 염해는 어떻게 하나요?",
-          "pt": "E o salitre em obra litorânea?"
+          "pt": "E o salitre em obra litorânea?",
+          "it": "E l’aria salata in costa?"
         },
         "a": {
           "en": "Salt mist is a test, not a rating, and we will not imply it from an IP figure. If a project is coastal, say so at enquiry stage — the answer is a material and sealing decision, not a different datasheet value.",
@@ -1364,7 +1460,8 @@
           "fr": "Le brouillard salin est un essai, pas une classe, et nous ne l’impliquerons pas depuis un indice IP. Si le projet est en bord de mer, dites-le dès la demande : la réponse est un choix de matériau et de joint, pas une autre valeur de fiche.",
           "ja": "塩水噴霧は試験であって等級ではなく、IP 値から含意しません。海沿いの案件はお問い合わせ時にご説明ください。答えは材料とシールの選択であり、データシートの別の値ではありません。",
           "ko": "염수 분무는 등급이 아니라 시험이며 IP 수치로 암시하지 않습니다. 해안 프로젝트는 문의 시 알려주십시오. 답은 재료와 밀봉 선택이며 데이터시트의 다른 값이 아닙니다.",
-          "pt": "Névoa salina é ensaio, não classificação, e não vamos sugerir isso a partir de um número de IP. Se o projeto é no litoral, diga já na consulta — a resposta é decisão de material e vedação, não outro valor de ficha."
+          "pt": "Névoa salina é ensaio, não classificação, e não vamos sugerir isso a partir de um número de IP. Se o projeto é no litoral, diga já na consulta — a resposta é decisão de material e vedação, não outro valor de ficha.",
+          "it": "La nebbia salina è una prova, non una classificazione, e non la deduciamo da un dato IP. Se il progetto è in costa, ditelo in fase di richiesta: la risposta è una scelta di materiale e tenuta, non un altro valore di scheda."
         }
       },
       {
@@ -1378,7 +1475,8 @@
           "fr": "Fournissez-vous des fichiers photométriques ?",
           "ja": "配光ファイルは提供していますか。",
           "ko": "측광 파일을 제공하나요?",
-          "pt": "Vocês fornecem arquivos fotométricos?"
+          "pt": "Vocês fornecem arquivos fotométricos?",
+          "it": "Fornite i file fotometrici?"
         },
         "a": {
           "en": "For the models where they exist, yes — ask per model code before specifying. The datasheet beam angle is always available; an IES file is a separate document and we will confirm which models have one rather than assume it.",
@@ -1390,7 +1488,8 @@
           "fr": "Pour les modèles qui en ont, oui — demandez par référence avant de spécifier. L’angle de faisceau de la fiche est toujours disponible ; un fichier IES est un document distinct et nous confirmons quels modèles en ont, au lieu de le supposer.",
           "ja": "用意のある型番は可能です。仕様確定前に型番でお問い合わせください。データシートの配光角は常にあります。IES ファイルは別文書で、どの型番にあるかを確認して回答します。",
           "ko": "있는 모델은 제공합니다. 사양 확정 전에 모델 코드로 문의하십시오. 데이터시트 배광각은 항상 있고, IES 파일은 별도 문서라 어떤 모델에 있는지 확인해 알려드립니다.",
-          "pt": "Para os modelos onde existem, sim — peça por código de modelo antes de especificar. O ângulo de feixe da ficha está sempre disponível; um arquivo IES é documento separado e confirmamos quais modelos têm, em vez de supor."
+          "pt": "Para os modelos onde existem, sim — peça por código de modelo antes de especificar. O ângulo de feixe da ficha está sempre disponível; um arquivo IES é documento separado e confirmamos quais modelos têm, em vez de supor.",
+          "it": "Per i modelli in cui esistono, sì: chiedete per codice prima di specificare. L’angolo di fascio di scheda c’è sempre; un file IES è un documento separato e confermiamo quali modelli lo hanno invece di darlo per scontato."
         }
       }
     ],
