@@ -1,0 +1,86 @@
+{
+  "power-supply-matching": {
+    "title": "Chọn nguồn phù hợp: ổn áp, ổn dòng, và dư tải bao nhiêu mới thật",
+    "standfirst": "Lỗi hiện trường phổ biến nhất trong hộp đèn không phải mô-đun mà là nguồn chạy 100% công suất trong hộp kín suốt hai mùa hè. Hai quyết định dẫn tới tình huống đó: tải cần kiểu ổn định nào, và hộp thực sự đòi bao nhiêu dư tải.",
+    "sections": [
+      {
+        "h": "Ổn áp hay ổn dòng — tải quyết định",
+        "p": "Nguồn ổn áp giữ 12 V hoặc 24 V và để tải tự lấy dòng theo nhu cầu. Cách này đúng cho mô-đun và dây LED đã có điện trở hoặc mạch nguồn trên sản phẩm — dòng đã được đặt sẵn bên trong. Nguồn ổn dòng cố định ampe và để điện áp trôi, đúng cho dãy LED trần hoặc COB, vì ở đó dòng quyết định cả ánh sáng lẫn nhiệt. Đổi lẫn hai kiểu sẽ gặp đúng những lỗi quen thuộc: nguồn ổn áp cấp cho dãy LED trần khiến dòng tăng dần khi LED nóng lên và dãy tự nướng mình; nguồn ổn dòng cấp cho mô-đun có điện trở lại đẩy điện áp lên cho đến khi có thứ gì đó chịu không nổi. Hãy đọc nhãn của tải, đừng đọc danh tiếng của nguồn."
+      },
+      {
+        "h": "Dư tải không phải 20% ở mọi nơi",
+        "p": "Công suất trên bản thông số được công bố ở nhiệt độ môi trường mà không hộp nào có, và tụ điện phân mất dung lượng theo thời gian, nên một nguồn chạy đúng 100% danh định đã ở sát giới hạn ngay ngày đầu và vượt qua nó vào năm thứ ba. Đặt ngoài trời thoáng và khí hậu ôn hoà: giữ tải khoảng 80% trở xuống. Hộp kín, vỏ hứng nắng, hoặc thị trường nóng: tính 60–70% và coi nguồn là chi tiết hao mòn có chu kỳ thay. Một nguồn 200 W gánh 150 W trong vỏ thông gió sẽ sống lâu hơn nhiều năm so với nguồn 200 W gánh 195 W trong hộp kín, với cái giá chỉ là nâng một cấp công suất."
+      },
+      {
+        "h": "Dòng khởi động, aptomat, và nhiều nguồn trên một mạch",
+        "p": "Mọi nguồn xung đều kéo một xung ngắn khi bật để nạp tụ đầu vào, lớn gấp vài lần dòng chạy, chỉ trong vài mili giây. Một nguồn thì aptomat không thấy; hai mươi nguồn trên một mạch bật cùng lúc có thể làm nhảy aptomat đường cong C vốn đã chọn đúng cho dòng chạy. Đó không phải lỗi mà là phép cộng — và là lý do một biển lớn đôi khi cần khởi động theo bậc hoặc dùng đường cong cắt cao hơn. Nếu công trình nhảy aptomat khi bật nhưng chạy bình thường sau đó, hãy xem dòng khởi động trước khi xem dây."
+      },
+      {
+        "h": "Giảm sáng: phần âm thầm loại bỏ các nguồn rẻ",
+        "p": "Nếu biển sẽ được giảm sáng, hãy chốt giao thức trước khi mua: dim cắt pha sau cần nguồn có công bố dim được và tải tối thiểu; 0–10 V và DALI cần một cặp dây điều khiển và nguồn nhận được tín hiệu đó; còn PWM tần số thấp chính là thứ camera ghi thành vệt sọc. Phần lớn biển ngoài trời không giảm sáng, và đó là câu trả lời hợp lý — nhưng một nguồn đã mua loại không dim thì không thể biến thành dim được bằng cách thêm bộ điều khiển. Với mặt hộp buộc phải giảm sáng mượt, hãy chỉ định DALI hoặc 0–10 V ngay từ đầu và bỏ hẳn hướng triac."
+      }
+    ],
+    "ratings": [
+      { "text": "điện áp cố định, tải quyết định dòng — cho mô-đun và dây có điện trở sẵn" },
+      { "text": "dòng cố định, điện áp trôi — cho dãy LED trần và COB" },
+      { "text": "hộp kín hoặc khí hậu nóng: tính 60–70% danh định, không phải 80%" },
+      { "text": "dòng khởi động chỉ vài mili giây nhưng gấp vài lần dòng chạy — làm nhảy aptomat, không làm hỏng dây" }
+    ],
+    "faq": [
+      {
+        "q": "Tôi có thể chạy nguồn đúng 100% danh định?",
+        "a": "Được, và nó sẽ chạy — cho đến khi nhiệt độ vỏ và sự lão hoá tụ bắt kịp. Danh định là điều kiện phòng thí nghiệm; trong hộp kín, cùng nguồn đó đã vượt giới hạn thực. Hãy chọn 80% khi thoáng, 60–70% khi kín hoặc ở thị trường nóng, và hỏng hóc sẽ rơi ra ngoài thời hạn bảo hành."
+      },
+      {
+        "q": "Một nguồn 200 W hay hai nguồn 100 W?",
+        "a": "Hai, nếu mặt hộp chia được thành hai nửa vẫn trông đều. Mỗi nguồn chạy mát hơn và xa giới hạn hơn, hỏng một cái chỉ mất một nửa thay vì cả mặt, và chiếc dự phòng bạn mang theo cũng nhỏ. Cái giá là thêm dây và thêm một chỗ luồn phải làm kín cho đúng."
+      },
+      {
+        "q": "Aptomat nhảy khi bật nhưng biển vẫn chạy bình thường. Vì sao?",
+        "a": "Gần như luôn là dòng khởi động: nhiều nguồn cùng nạp tụ đầu vào trong một khoảnh khắc. Hãy kiểm số nguồn trên mỗi mạch và đường cong aptomat trước khi động vào dây; khởi động theo bậc hoặc dùng đường cong C đủ cho dòng khởi động sẽ giải quyết mà không phải đổi tải."
+      }
+    ]
+  },
+  "rgb-wiring": {
+    "title": "Đi dây RGB: cực dương chung, cực âm chung, và vì sao cuối nhánh bị lệch màu",
+    "standfirst": "Mô-đun RGB có ba kênh và một đường ray dùng chung. Đường ray nào dùng chung sẽ quyết định cách bộ điều khiển lái nó, và đường ray dùng chung cũng là đường phải tải tổng dòng của cả ba kênh — đó là nguồn gốc của phần lớn lỗi màu.",
+    "sections": [
+      {
+        "h": "Cực dương chung và cực âm chung không thay thế được cho nhau",
+        "p": "Cực dương chung chia sẻ đường dương: mô-đun ở mức +12 V hoặc +24 V, và bộ điều khiển kéo cực âm của từng kênh xuống để bật. Cực âm chung chia sẻ đường âm, và bộ điều khiển đưa +V vào từng kênh. Đấu mô-đun cực âm chung vào bộ điều khiển cực dương chung thì mọi kênh bị nối thường trực qua tầng ra của bộ điều khiển: mặt hộp sáng trắng toàn bộ dù bộ điều khiển đang tắt, hoặc có hai kênh không chịu bật. Đây là quyết định khi mua hàng, không phải việc sửa ngoài hiện trường — không thể đổi bằng cách tráo hai dây."
+      },
+      {
+        "h": "Định mức của bộ điều khiển là dòng, không phải số mô-đun",
+        "p": "Mỗi kênh lấy dòng riêng, và màu trắng là cả ba kênh cùng lúc, nên dòng khi hiện trắng là tổng của đỏ, lục và lam. Bộ điều khiển ghi 6 A mỗi kênh không có nghĩa tổng 6 A: với trắng ở 2 A mỗi kênh, nó đã tải 6 A trên đường ray dùng chung. Hãy tính theo tổng, ở đúng màu bạn sẽ dùng — một hỗn hợp trắng ấm không có tải giống trắng toàn phần, và mặt hộp dành phần lớn thời gian cho một màu sẽ làm nóng kênh đó nhất. Hãy hỏi dòng từng kênh ở mức chạy thực của mô-đun, không phải ở 20 mA danh định."
+      },
+      {
+        "h": "Sụt áp hiện ra thành lệch màu, không phải thành tối",
+        "p": "Trên nhánh dài, đường ray dùng chung tải tổng ba dòng nên sụt nhiều hơn bất kỳ đường một kênh nào. Cuối nhánh nhận ít điện áp hơn, dòng từng kênh giảm không đều vì ba màu có điện áp thuận khác nhau, và hỗn hợp bị dịch: thường ngả đỏ ở cuối, đôi khi ngả lục. Hãy cấp bổ sung điện mỗi vài mét trên đường ray dùng chung — và với hệ cực dương chung thì cấp vào đường dương, không cấp vào đầu ra của bộ điều khiển. Nếu cuối nhánh lệch màu, thêm mô-đun hay nguồn lớn hơn không giải quyết được; thứ thiếu volt là đường ray."
+      },
+      {
+        "h": "Pha ra trắng, và viền màu không thấy được trên mẫu",
+        "p": "Màu trắng từ RGB được đặt bằng chu kỳ nhiệm vụ PWM, nên màu trắng bạn duyệt trên bàn ở một mức sáng có thể ngả ấm hoặc ngả lạnh ở mức khác, và ba kênh lão hoá với tốc độ khác nhau. Nếu trắng là màu chủ đạo của mặt hộp, hãy dùng RGBW hoặc một kênh trắng riêng thay vì bắt RGB giả lập. Ngoài ra, ba chip nằm cách nhau vài milimét trong cùng một thấu kính; với hộp nông hoặc góc nhìn rộng, mỗi màu chiếu hơi lệch và mép vùng sáng hiện một viền màu. Hộp sâu hơn và tấm khuếch tán che được điều đó; không có cách đấu dây nào xoá được nó."
+      }
+    ],
+    "ratings": [
+      { "text": "dương chung; bộ điều khiển kéo cực âm từng kênh để bật" },
+      { "text": "âm chung; bộ điều khiển đưa +V vào từng kênh" },
+      { "text": "trắng là R+G+B cùng lúc — tính bộ điều khiển theo tổng" },
+      { "text": "cách đặt hỗn hợp màu; tần số thấp là thứ camera ghi thành vệt sọc" }
+    ],
+    "faq": [
+      {
+        "q": "Mô-đun cực âm chung có chạy với bộ điều khiển cực dương chung?",
+        "a": "Không. Các kênh bị nối thường trực qua tầng ra của bộ điều khiển: trắng toàn phần dù bộ điều khiển tắt, hoặc các kênh không chịu bật. Hãy sửa ngay khi mua — khớp đường ray chung của mô-đun với kiểu bộ điều khiển, và giữ một kiểu cho cả mặt hộp lẫn mô-đun dự phòng."
+      },
+      {
+        "q": "Một bộ điều khiển lái được bao nhiêu mô-đun?",
+        "a": "Lấy định mức dòng mỗi kênh chia cho dòng mỗi kênh của mô-đun ở mức chạy của bạn, rồi lấy kết quả nhỏ nhất trong ba kênh. Sau đó kiểm đường ray dùng chung: khi hiện trắng nó tải tổng, nên đường ray và đầu nối phải chịu được mức đó chứ không phải mức một kênh."
+      },
+      {
+        "q": "Vì sao cuối nhánh RGB của tôi trông đỏ hơn?",
+        "a": "Đường ray dùng chung tải ba dòng nên mất nhiều volt hơn đường một kênh; ở cuối nhánh, dòng mỗi màu giảm một lượng khác nhau vì điện áp thuận khác nhau, và đỏ thường giữ được nhiều dòng hơn. Hãy cấp bổ sung trên đường ray dùng chung mỗi vài mét — nguồn lớn hơn hay thêm mô-đun đều không giúp."
+      }
+    ]
+  }
+}

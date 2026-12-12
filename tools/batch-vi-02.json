@@ -1,0 +1,86 @@
+{
+  "colour-consistency": {
+    "title": "Một mặt, một bin — độ đồng màu thực sự được giữ bằng cách nào",
+    "standfirst": "Hai mô-đun cùng ghi “3000 K” vẫn có thể cho hai sắc trắng khác nhau trên cùng một tấm mica. Con số trên nhãn là tâm danh định; thứ quyết định mặt hộp là bin, và bin là một vùng, không phải một điểm.",
+    "sections": [
+      {
+        "h": "Bin là một ô trên bản đồ màu, và ô thì có góc",
+        "p": "LED trắng được phân loại theo toạ độ màu thành các bin: một vùng giới hạn trên bản đồ CIE, thường là tứ giác rộng vài bước và cao hơn rộng một chút. Hai mô-đun cùng bin có thể nằm ở hai góc đối nhau của ô đó mà vẫn được gọi là 3000 K — một chiếc hơi ngả lục, một chiếc hơi ngả hồng. Quang thông và điện áp thuận cũng được chia bin theo cách đó, nên một cuộn dây có thể khớp màu mà vẫn lệch độ sáng. Nhãn ghi họ bin; chỉ mã bin mới cho biết nằm ở góc nào."
+      },
+      {
+        "h": "Lệch sắc dễ thấy hơn lệch nhiệt độ màu",
+        "p": "Người mua được yêu cầu so hai tấm sẽ bỏ qua chênh lệch 200 K và sẽ chỉ ngay vào một mảng xanh. Mắt nhạy với khoảng cách tới quỹ tích vật đen — trục xanh–hồng — hơn nhiều so với vị trí dọc theo quỹ tích. Vì thế hai cuộn dây đều đo được 4000 K vẫn có thể lệch khi đặt cạnh nhau. Trên một mặt trắng lớn, nhất là ở mức giảm sáng thấp nơi sắc màu lệch nhiều nhất, các mô-đun cạnh nhau thuộc vùng duv khác nhau hiện lên như vết bẩn chứ không như ánh sáng. Hãy hỏi dung sai duv, không chỉ hỏi CCT."
+      },
+      {
+        "h": "Chúng tôi làm gì để mặt hộp đều",
+        "p": "Một mặt dùng một bin, một lô khi đơn hàng cho phép, và chúng tôi ghi mã bin trên phiếu đóng gói thay vì ghi “3000 K”. Khi công trình quá lớn cho một lô, chúng tôi đo và phân loại: mô-đun được nhóm theo toạ độ màu đo được trước khi lên mặt hộp, và các nhóm được giữ cho từng chữ hoặc từng mặt riêng biệt, không trộn trong cùng một mặt. Tấm mica là một phần của màu: một tấm khuếch tán hơi ngả sẽ dịch màu cả mặt, nên mô hình thử phải dùng đúng tấm thực tế, không dùng mẫu trắng."
+      },
+      {
+        "h": "Nên ghi gì vào đơn đặt hàng",
+        "p": "Ghi mã bin, dung sai duv, CCT và CRI, thêm một câu: toàn bộ mô-đun cho một mặt lấy từ cùng một lô. Yêu cầu khoảng toạ độ màu bằng văn bản, đừng chỉ ghi “trắng ấm”. Nếu công trình là mặt tiền có nhiều mặt sẽ được nhìn cùng lúc, hãy nói ngay từ bước báo giá — điều đó thay đổi cách chúng tôi lấy vật tư, và lập kế hoạch luôn rẻ hơn nhiều so với làm lại. Và giữ vài mô-đun dự phòng cùng lô: hàng thay thế từ lô sản xuất năm sau sẽ không khớp, bất kể của hãng nào."
+      }
+    ],
+    "ratings": [
+      { "text": "một vùng màu có giới hạn, không phải một điểm; mã bin xác định góc" },
+      { "text": "vị trí dọc quỹ tích vật đen — giá trị trên nhãn" },
+      { "text": "khoảng cách tới quỹ tích, trục xanh–hồng mà mắt bắt được trước" },
+      { "text": "một mặt một lô; hàng thay thế phải cùng lô" }
+    ],
+    "faq": [
+      {
+        "q": "Tôi có thể trộn hai lô trên một mặt không?",
+        "a": "Không, nếu mặt đó sẽ được nhìn như một bề mặt. Các lô khác nhau trên thực tế là các bin khác nhau dù cùng ghi 3000 K. Hãy tách theo chữ hoặc theo mặt, hoặc đo và phân loại trước khi lắp."
+      },
+      {
+        "q": "CRI cao có khắc phục được không?",
+        "a": "Không. CRI mô tả cách ánh sáng tái hiện màu khác, không nói sắc trắng của chính nó nằm ở đâu. Mô-đun CRI 90 vẫn có thể lệch xa quỹ tích mà vẫn là CRI 90. Hai con số trả lời hai câu hỏi khác nhau và cả hai đều phải có trong bản đặc tả."
+      },
+      {
+        "q": "3000 K của mọi nhà cung cấp có giống nhau?",
+        "a": "Không. 3000 K là một điểm danh định; bin quanh nó và dung sai duv cho phép trong bin đó là lựa chọn thương mại. Hai nhà cung cấp đều có thể đúng mà vẫn không khớp nhau. Hãy so mẫu cạnh nhau, trên đúng tấm mica thực tế."
+      }
+    ]
+  },
+  "l70-and-warranty": {
+    "title": "L70 là dự phóng, bảo hành là cam kết — và hai con số không giống nhau",
+    "standfirst": "“L70 50.000 giờ” trên bản thông số không phải một phép thử chạy sáu năm, và bảo hành năm năm không hứa rằng mặt hộp vẫn còn sáng ở năm thứ năm. Hãy đọc hai con số riêng rẽ, và hỏi con số đầu được công bố ở nhiệt độ vỏ nào.",
+    "sections": [
+      {
+        "h": "L70 đo cái gì, và không đo cái gì",
+        "p": "L70 là điểm mà tại đó mô-đun được dự phóng giảm còn 70% quang thông ban đầu. Nó mô tả sự suy giảm, không phải hỏng hóc: mô-đun ở L70 vẫn hoạt động, chỉ tối hơn so với giả định trong bản vẽ. Điều đó quan trọng trên biển hiệu vì cả mặt hộp già đi cùng nhau nên vẫn đều — mất đi là độ sáng, không phải độ đồng đều. Công bố tuổi thọ cũng giả định một nhiệt độ vỏ; cùng mô-đun chạy nóng hơn sẽ không đạt con số đó. L70 cho biết khi nào mặt hộp trông mỏi, chứ không phải khi nào có thứ gì đó hỏng."
+      },
+      {
+        "h": "Con số 50.000 giờ từ đâu ra",
+        "p": "Không ai chạy thử sáu năm trước khi in bản thông số. Cách thông thường là LM-80: một lô mẫu được già hoá số giờ xác định ở vài mức nhiệt độ vỏ, đo quang thông theo chu kỳ. Sau đó TM-21 khớp đường cong đo được và ngoại suy — phương pháp này giới hạn mức ngoại suy, đó là lý do một bộ dữ liệu 6.000 giờ chỉ đỡ được công bố ở mức hàng chục nghìn giờ, không phải hàng trăm nghìn. Vậy con số là kết quả của một mô hình. Nó chỉ tốt bằng mẫu thử, bằng các mức nhiệt độ, và bằng việc mô-đun sản xuất có khớp với chiếc đã thử hay không."
+      },
+      {
+        "h": "Bảo hành bao hỏng hóc, không bao mờ dần",
+        "p": "Điều khoản bảo hành xoay quanh những hỏng hóc chỉ tay vào được: mô-đun ngừng sáng, nước vào trong thấu kính, nguồn chết, một lô không khớp màu. Suy giảm độ sáng từ từ thường bị loại trừ vì đó là đặc tính thiết kế chứ không phải lỗi — nếu không, mọi công trình đã lâu năm đều thành khiếu nại. Hãy đọc phần loại trừ trước khi so hai chế độ bảo hành: có bao công lắp và vận chuyển hay không quan trọng hơn số năm. Bảo hành năm năm cho mô-đun và hai năm cho nguồn là cách tách trung thực và phổ biến; bảo hành năm năm chỉ thay linh kiện, cước vận chuyển bên mua chịu, thì giá trị thấp hơn vẻ ngoài của nó."
+      },
+      {
+        "h": "Hai thứ thật sự rút ngắn tuổi thọ",
+        "p": "Nhiệt và dòng. Độ duy trì quang thông do nhiệt độ mối nối quyết định, và nhiệt độ mối nối theo dòng bạn chạy mô-đun cộng với không khí quanh nó; kinh nghiệm trong ngành là cứ mát hơn khoảng 10 °C thì thời gian tới một mức suy giảm nhất định tăng gấp đôi — đây là xấp xỉ, không phải thông số kỹ thuật. Một hộp kín có nguồn bên trong nóng hơn cùng linh kiện đặt ngoài trời, và hộp không có lỗ thoát trên mặt tiền hứng nắng còn nóng hơn. Nên việc cần làm rất bình thường: giữ nguồn dưới tải định mức, cho hộp một đường thở, và nếu công trình buộc phải kín thì đặt nguồn ra ngoài."
+      }
+    ],
+    "ratings": [
+      { "text": "70% quang thông ban đầu — ngưỡng suy giảm, không phải điểm hỏng" },
+      { "text": "phần được đo: số giờ ở các mức nhiệt độ vỏ xác định" },
+      { "text": "phương pháp ngoại suy, có giới hạn mức ngoại suy" },
+      { "text": "nhiệt độ vỏ tại đó công bố con số — luôn phải hỏi" }
+    ],
+    "faq": [
+      {
+        "q": "50.000 giờ có nghĩa là hỏng ở 50.000 giờ?",
+        "a": "Không. Nghĩa là mô-đun được dự phóng còn 70% quang thông ngày đầu. Ở 50.000 giờ nó vẫn chiếu sáng biển, ở khoảng hai phần ba độ sáng mà bản vẽ giả định. Hãy thiết kế để chấp nhận được mặt hộp tối hơn, hoặc lên kế hoạch thay."
+      },
+      {
+        "q": "Bảo hành năm năm có phải là L70?",
+        "a": "Không, và hai thứ được đo khác nhau. Bảo hành bao hỏng hóc trong thời hạn; L70 mô tả suy giảm dự phóng qua hàng chục nghìn giờ. Một mô-đun có thể còn trong bảo hành mà đã thấp hơn nhiều so với độ sáng ban đầu, và một mô-đun hết bảo hành vẫn có thể chạy ở 80%."
+      },
+      {
+        "q": "Hộp nóng làm tôi tốn bao nhiêu?",
+        "a": "Theo dự phóng thì rất nhiều: cứ thêm khoảng 10 °C nhiệt độ vỏ thì thời gian tới cùng mức suy giảm gần như giảm một nửa. Trên thực tế cách rẻ nhất là đưa nguồn ra khỏi khoang kín và để một đường thoát khí, thường tốn ít hơn một mô-đun thêm cho mỗi mặt."
+      }
+    ]
+  }
+}

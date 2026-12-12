@@ -1,0 +1,86 @@
+{
+  "custom-cct": {
+    "title": "CCT theo yêu cầu — “đúng 3800 K” thực sự tốn những gì",
+    "standfirst": "Bin tiêu chuẩn lấy từ kệ; CCT theo yêu cầu là một mẻ sản xuất huỳnh quang. Giữa hai chữ đó là một mẫu duyệt, một thời gian giao, một mức tối thiểu và một màu chỉ giữ được nếu bạn tiếp tục mua.",
+    "sections": [
+      {
+        "h": "Chọn bin và pha huỳnh quang không phải cùng một yêu cầu",
+        "p": "Phần lớn công trình hỏi 3800 K đều được đáp bằng bin 4000 K cộng tấm khuếch tán, hoặc bin 3500 K cộng bố cục sáng hơn. Các bin đang có là 2800–3200, 4000–4500, 6000–6500 và trên 10000 K. Hỏi một CCT nằm giữa các mức đó thì câu trả lời hoặc là pha trộn — hai mẻ huỳnh quang trộn để rơi vào khoảng giữa hai bin, với độ tán MacAdam rộng hơn — hoặc là một mẻ huỳnh quang mới. Cách đầu là lựa chọn; cách sau là một dự án."
+      },
+      {
+        "h": "Một mẻ sản xuất thêm gì: mẫu duyệt, mức tối thiểu, và một công đoạn",
+        "p": "Mẻ theo yêu cầu bắt đầu bằng mẫu huỳnh quang bạn duyệt trên đúng mặt mica thực tế, không phải trên tấm giấy trắng. Sau đó là chính mẻ chạy: mức tối thiểu theo cỡ lô của model đó, nên được báo theo từng model chứ không phải một con số bạn lập kế hoạch được, và thời gian giao tăng thêm phần lấy mẫu và thử lại. Điều không thay đổi là vật lý — cùng chip, cùng dòng thì cùng quang thông, bất kể nhãn CCT ghi gì."
+      },
+      {
+        "h": "Màu chỉ ổn định nếu bin còn mở",
+        "p": "Giữa hai lần pha cùng một CCT danh định thường có một bậc nhìn thấy được, và giữa hai năm sản xuất lại có thêm một bậc nữa. Vì thế CCT theo yêu cầu là một quan hệ, không phải một đơn đặt hàng: phải có người giữ mẻ huỳnh quang đó, bin đó, hồ sơ thử đó. Nếu bạn định mua một lần rồi ba năm sau đặt lại, hãy chọn bin tiêu chuẩn và giữ hàng dự phòng — bạn sẽ có một màu khớp được thay vì một màu phải tái tạo."
+      },
+      {
+        "h": "Mặt hộp dịch màu nhiều hơn nhãn",
+        "p": "Mica mờ 3 mm có chất ổn định UV có thể dịch CCT giao đi vài trăm kelvin và kéo CRI xuống một hai điểm; mặt có pha màu dịch còn xa hơn. Nên tranh luận 3700 hay 3900 K thường được giải quyết bằng mặt hộp, không bằng bin. Hãy duyệt mẫu qua đúng tấm mica, đúng độ sâu, và đo trên mặt đã sáng — đó là màu khách hàng sẽ thấy, và là màu duy nhất đáng đưa vào đặc tả."
+      }
+    ],
+    "ratings": [
+      { "text": "2800–3200 / 4000–4500 / 6000–6500 / trên 10000 K, có sẵn" },
+      { "text": "hai mẻ huỳnh quang cho khoảng giữa hai bin; MacAdam rộng hơn, thường thấy khác khi đặt cạnh bin thuần" },
+      { "text": "một mẻ sản xuất thật: duyệt mẫu, tối thiểu theo model, giao lâu hơn" },
+      { "text": "mica mờ dịch CCT giao đi vài trăm kelvin; đo khi đã sáng, không đo trần" }
+    ],
+    "faq": [
+      {
+        "q": "Anh có làm đúng 3000 K được không?",
+        "a": "3000 K nằm trong bin 2800–3200 K, nên đó là lựa chọn chứ không phải mẻ riêng — kèm lưu ý rằng một mô-đun bất kỳ trong bin đó có thể đo 2950 hoặc 3100. Nếu bạn cần con số chặt hơn, đó là bin hẹp hơn, và được báo giá như một bin hẹp, không phải như một tên màu."
+      },
+      {
+        "q": "Tấm khuếch tán có làm đổi màu không?",
+        "a": "Có, và thường nhiều hơn một bậc bin. Mica mờ có chất ổn định UV hấp thụ lam nhiều hơn một chút, nên mặt đọc ấm hơn mô-đun trần; mặt pha màu hoặc in còn dịch xa hơn. Đó là lý do mẫu được duyệt khi đã sáng, qua mặt hộp, ở đúng độ sâu — và cũng là lý do hai nhà cung cấp cùng ghi một CCT vẫn giao hai bức tường khác nhau."
+      },
+      {
+        "q": "Công trình đặt riêng nên giữ bao nhiêu dự phòng?",
+        "a": "Đủ thay mặt hộp hỏng nặng nhất cộng thêm vài chiếc, để trong cùng thùng, ghi ngày và mã bin lên đó. Với mặt tiền cửa hàng thường là 5 đến 10%; với mặt tiền có nhiều dãy nhỏ, hãy đếm số dãy chứ đừng tính phần trăm. Hàng dự phòng là thứ biến một màu đặt riêng thành thứ bạn bảo trì được."
+      }
+    ]
+  },
+  "dark-stretch": {
+    "title": "Vì sao cuối nhánh bị tối — và cách sửa thật sự",
+    "standfirst": "Những chữ cuối không mỏi và nguồn không yếu. Đồng có điện trở, và độ sụt là phép tính bạn làm được trước khi đặt mua sai nguồn.",
+    "sections": [
+      {
+        "h": "Phép tính, gói trong một dòng",
+        "p": "Đồng ở 20 °C: 0,5 mm² khoảng 0,035 Ω mỗi mét mỗi lõi, nên một đường đi và về là 0,07 Ω mỗi mét. Ở 2 A, mỗi mét dây mất 0,14 V. Mười mét ra tới chữ cuối mất 1,4 V — khoảng 12% với hệ 12 V và 6% với hệ 24 V. Quang thông theo dòng chứ không theo điện áp, nhưng sụt 12% đủ để nhìn ra thành bậc, và đó là lý do cùng một sản phẩm trông ổn trên bàn thử mà không đều trên tường."
+      },
+      {
+        "h": "Đo ở hai đầu, khi có tải",
+        "p": "Đọc điện áp tại nguồn khi chưa nối gì gần như không cho biết gì. Hãy bật biển lên, rồi đo volt tại đầu cực nguồn và đo lại tại mô-đun cuối — chênh lệch chính là đồng. Nếu cả hai đọc giống nhau mà đầu xa vẫn tối, vấn đề nằm ở mô-đun hoặc mối nối, không phải dây. Nếu chính đầu cực nguồn tụt dưới mức ra định mức khi có tải, nguồn có lỗi. Một đồng hồ và hai lần đọc tách được ba kiểu sửa khác nhau."
+      },
+      {
+        "h": "Bốn cách sửa, theo thứ tự chi phí",
+        "p": "Một: cấp từ hai đầu dãy — cách này giảm một nửa dòng trên mỗi đường và đưa độ sụt xuống một phần tư, đổi lại thêm một sợi dây. Hai: tăng một cấp tiết diện — 0,75 mm² có điện trở khoảng hai phần ba so với 0,5 mm². Ba: chuyển sang 24 V, giảm độ sụt còn một phần tư với cùng công suất. Bốn: chia mặt hộp thành hai nhánh, mỗi nhánh đặt nguồn gần. Mua nguồn lớn hơn không sửa được điều nào trong số đó, vì độ sụt xảy ra sau nguồn."
+      },
+      {
+        "h": "Triệu chứng nào ứng với nguyên nhân nào",
+        "p": "Cả biển tối đều, chữ nào cũng vậy: cài đặt nguồn hoặc nguồn đã chạm giới hạn — không phải đồng. Tối dần thành dốc, sáng nhất ở chỗ cấp và tối nhất ở đầu xa: sụt áp, như trên. Một mô-đun tối trong một chữ đang sáng: chính mô-đun đó, đầu nối hoặc cực tính. Mất một màu trên cả biển: kênh của bộ điều khiển hoặc đường ray chung. Nháy trên một mạch duy nhất: mối nối, không phải nguồn. Phân loại triệu chứng trước khi động vào bất cứ thứ gì sẽ tiết kiệm một chuyến đi lần hai."
+      }
+    ],
+    "ratings": [
+      { "text": "khoảng 0,07 Ω mỗi mét cả đi và về; 2 A thì mất 0,14 V mỗi mét" },
+      { "text": "ở 2 A mất 1,4 V — 12% với 12 V, 6% với 24 V" },
+      { "text": "giảm một nửa dòng mỗi đường, đưa độ sụt xuống một phần tư" },
+      { "text": "cùng watt, dòng còn một phần tư, độ sụt còn một phần tư" }
+    ],
+    "faq": [
+      {
+        "q": "Nguồn lớn hơn có sửa được đầu xa tối?",
+        "a": "Không. Nguồn đặt điện áp tại đầu cực của nó; dây quyết định cái gì tới được mô-đun xa. Nguồn lớn hơn chỉ giúp khi chiếc cũ đã tụt áp khi có tải — phép thử hai lần đọc cho thấy điều đó trong một phút."
+      },
+      {
+        "q": "Nhánh 24 V dài được bao nhiêu?",
+        "a": "Hãy đặt giới hạn bằng volt, không bằng mét: giữ độ sụt dưới khoảng 5%, với 24 V là 1,2 V. Với dây 0,5 mm² và 2 A thì hơi quá tám mét một chiều; lên 0,75 mm² hoặc cấp hai đầu thì tăng khoảng ba lần. Hãy tính với dòng thực tế của bạn, không phải mức tối đa trên nhãn."
+      },
+      {
+        "q": "Tôi chỉ cần nâng điện áp nguồn lên một chút?",
+        "a": "Chỉ trong khoảng chỉnh và chỉ khi đầu gần chưa ở mức tối đa của mô-đun. Nâng 12 V lên 13 V làm đầu xa sáng hơn nhưng quá áp mét đầu tiên, nơi tụ điện trong mô-đun và lớp huỳnh quang lão hoá nhanh nhất. Cấp hai đầu hoặc dùng dây dày hơn làm đúng việc đó mà không đẩy thứ gì vượt định mức."
+      }
+    ]
+  }
+}

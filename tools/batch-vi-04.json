@@ -1,0 +1,86 @@
+{
+  "cob-vs-smd": {
+    "title": "COB hay SMD — mô-đun nào hợp với hộp của bạn",
+    "standfirst": "Hai cái tên mô tả cách gắn chip, và chính khác biệt đó quyết định độ sâu, độ đều, khả năng sửa chữa và điều gì xảy ra khi một điểm sáng chết.",
+    "sections": [
+      {
+        "h": "Hai chữ viết tắt thực sự mô tả điều gì",
+        "p": "SMD nghĩa là chip được đóng gói trước — một thân 2835 hoặc 3030 có lớp huỳnh quang và chân hàn riêng — và mỗi gói có thấu kính riêng. COB nghĩa là các chip được gắn trực tiếp lên bo mạch, phủ một lớp huỳnh quang liên tục và một thấu kính hoặc tấm khuếch tán. Mọi thứ còn lại đều suy ra từ đó: mô-đun SMD có một tâm quang học cho mỗi gói, thanh COB chỉ có một tâm quang học cho cả thanh."
+      },
+      {
+        "h": "Nơi COB thắng: hộp nông, bước ngắn, một bóng đổ",
+        "p": "Trong hộp 30 đến 50 mm, các điểm rời ở bước 100 mm vẫn hiện thành điểm sáng sau tấm mica mỏng, và mỗi điểm đổ bóng riêng lên thành chữ. Thanh COB cùng công suất trải cùng quang thông trên một đường liên tục, nên mặt hộp đều ở mức bước mà không bố cục SMD nào đạt được, và có ít mối hàn hơn để nứt trên biển rung. Cái mất đi là tầm chiếu: cùng quang thông phát ra từ khẩu độ rộng hơn, nên hộp sâu nhận ít sáng hơn trên mặt."
+      },
+      {
+        "h": "Nơi SMD thắng: chữ sâu, bán kính nhỏ, sửa từng điểm",
+        "p": "Thấu kính 160° trên gói rời đặt quang thông đúng nơi bạn nhắm, nên thành hồi sâu 120 mm vẫn thoải mái chứ không mong manh. Chữ có bán kính nhỏ và bề rộng vài xentimét vốn đã cần thân nhỏ. Và khi một điểm hỏng sau hai mùa đông, mô-đun SMD chỉ cần tháo vít và thay trong năm phút; thanh COB hỏng cả một đoạn, và thay một đoạn trên mặt hộp đang hoạt động nghĩa là phải hạ cả dãy. Với xưởng biển tự bảo trì công trình của mình, đó là ranh giới quyết định."
+      },
+      {
+        "h": "Con số mà cả hai bản thông số đều không đặt lên đầu: nhiệt độ vỏ",
+        "p": "COB dồn cùng số watt vào diện tích nhỏ hơn, nên mối nối nóng hơn với cùng dòng chạy, và lớp huỳnh quang lão hoá nhanh hơn. Vì thế thanh COB cần bo mạch lõi kim loại và một đường dẫn nhiệt thật ra vỏ, và vì thế phép so sánh trung thực là L70 ở Tc đo được, không phải lumen ở 25 °C. Hãy hỏi cả hai nhà cung cấp Tc và dự phóng L70 tại Tc đó; một thanh COB lên tới 60 °C trên thân là sản phẩm khác với chiếc được thử ở 45 °C, và mô-đun SMD ở 75 °C cũng vậy."
+      }
+    ],
+    "ratings": [
+      { "text": "một tâm quang học cho mỗi gói, thấu kính thường 160°, thay được từng điểm" },
+      { "text": "một nguồn sáng liên tục, mặt đều ở độ sâu 30–50 mm, hỏng theo đoạn" },
+      { "text": "đo ở thân mô-đun trong hộp, không phải ở môi trường 25 °C" },
+      { "text": "dự phóng 50.000 giờ, chỉ đúng ở Tc đã dùng để dự phóng" }
+    ],
+    "faq": [
+      {
+        "q": "COB có sáng hơn SMD không?",
+        "a": "Không tính theo watt. Cả hai đều đạt 90 đến 180 lm/W ở cùng thế hệ chip. COB trông sáng hơn vì quang thông phát ra từ một vùng rộng, được chiếu đều; SMD trông sáng hơn ở một điểm vì cùng quang thông phát ra từ thấu kính nhỏ. Trên một mặt hộp, mắt đọc độ đều trước khi đọc công suất."
+      },
+      {
+        "q": "Tôi có thể trộn thanh COB và mô-đun SMD trong một hộp?",
+        "a": "Được, và với mặt hộp lớn đôi khi đó là câu trả lời đúng: COB cho vùng phẳng rộng, SMD ở mép và trong các thành hồi hẹp nơi cần tầm chiếu. Điều không được làm là trộn chúng trên cùng một nhánh ổn áp mà không kiểm màu: chia bin khác nhau và hình học huỳnh quang khác nhau sẽ hiện thành hai sắc trắng trên một mặt."
+      },
+      {
+        "q": "Hộp của tôi sâu 60 mm — chọn loại nào?",
+        "a": "Ở 60 mm cả hai đều được, nên lựa chọn chuyển sang bảo trì và kích thước mặt. Chữ nhỏ và xưởng tự bảo trì: SMD ở bước 50–60 mm. Mặt phẳng lớn nơi khách phàn nàn về độ đều: thanh COB, và chấp nhận rằng hỏng hóc sẽ mất một đoạn. Gửi mặt cắt, chúng tôi sẽ đưa cả hai phương án số lượng."
+      }
+    ]
+  },
+  "module-vs-bar": {
+    "title": "Mô-đun hay thanh — hai cách chiếu sáng cùng một mặt",
+    "standfirst": "Cả hai đặt cùng loại diode sau cùng tấm mica. Thứ phân biệt chúng là số tâm quang học, và điều đó quyết định độ sâu, góc, cách đi dây và cách sửa.",
+    "sections": [
+      {
+        "h": "Mô-đun là một điểm, thanh là một đường",
+        "p": "Mô-đun mang ba đến sáu diode trong một thân đúc nhỏ có thấu kính riêng, và bạn đặt bao nhiêu chiếc tuỳ theo bước. Thanh mang hai mươi đến bốn mươi điểm phát trên một bo mạch cứng dài khoảng một mét, khoảng cách do nhà máy đặt sẵn. Ánh sáng không khác gì; thứ thay đổi là bạn giữ được bao nhiêu quyền kiểm soát. Với mô-đun bạn chọn từng vị trí; với thanh bạn chọn chiều dài dãy và khoảng cách tới mặt hộp."
+      },
+      {
+        "h": "Độ sâu và vật liệu mặt quyết định trước cả giá",
+        "p": "Thanh cần 60 đến 80 mm để không còn hiện thành đường sau tấm mica khuếch tán; dưới mức đó hoa văn sẽ lặp lại mờ mờ. Mô-đun ở bước 100 đến 130 mm hiện thành từng điểm cho đến khi tấm mica cách ít nhất 80 mm. Chữ nổi có thành hồi 100 mm và nét 3 cm phải dùng mô-đun, vì thanh cứng không vào được góc hay nét hẹp. Mặt phẳng 2 × 4 m dùng thanh, vì bốn mươi mô-đun phải luồn dây và sáu mươi mối nối phải giữ kín nước là một công việc khác hẳn."
+      },
+      {
+        "h": "Đi dây: dãy ba mươi chiếc, cấp từ hai đầu",
+        "p": "Mô-đun mắc nối tiếp ba mươi chiếc một dãy, chín mươi chiếc nếu cấp từ hai đầu, vì đồng trong bó dây 0,5 mm² đuối trước khi nguồn đuối. Thanh là một dây dẫn liên tục: thanh 1,2 m ở 24 V mất khoảng 3% dọc chiều dài, nên dãy dài hơn hai thanh phải cấp từ hai đầu thay vì một đầu. Hãy đếm số đường cấp trước khi đếm số mô-đun — hộp có bốn dãy riêng cần bốn đường về nguồn, và đó là phần thợ lắp thường quên tính giá."
+      },
+      {
+        "h": "Bảo trì: một điểm hay một mét",
+        "p": "Mô-đun hỏng được tháo vít, tháo kẹp và thay từ kho trong vài phút. Thanh hỏng mang theo cả mét, và khớp một thanh hai năm tuổi với lô mới là vấn đề màu chứ không phải vấn đề tồn kho. Với mặt hộp sẽ được bảo trì từ thang trên phố buôn bán, chỉ riêng điều đó thường đủ để chọn mô-đun. Với trần nhà xưởng không ai mở ra bao giờ, ít mối nối của thanh lại thắng. Hãy chọn theo việc ai phải trèo lên, không theo giá mỗi lumen."
+      }
+    ],
+    "ratings": [
+      { "text": "3–6 diode, thấu kính riêng, bước thường 100–130 mm, sửa từng điểm" },
+      { "text": "20–40 điểm phát mỗi mét, khoảng cách cố định, cần 60–80 mm tới mặt" },
+      { "text": "30 chiếc một dãy, 90 chiếc khi cấp hai đầu với dây 0,5 mm²" },
+      { "text": "24 V mất khoảng 3% trên 1,2 m; quá hai thanh thì cấp hai đầu" }
+    ],
+    "faq": [
+      {
+        "q": "Loại nào rẻ hơn trên mỗi mét vuông?",
+        "a": "Với mặt phẳng lớn, thanh: ít chi tiết hơn, ít mối nối hơn, ít công hơn. Với hình dạng bất quy tắc và chữ hẹp, mô-đun, vì thanh hoặc không vào được hoặc phải cắt, mà cắt thì mất mối kín đầu. Chênh lệch vật tư nhỏ so với chênh lệch công, nên hình học là thứ quyết định."
+      },
+      {
+        "q": "Thanh có vào được trong chữ nổi không?",
+        "a": "Chỉ trong nét thẳng dài của chữ lớn, và khi đó phải là đoạn cắt ngắn có đầu bịt kín, không phải thanh nguyên chiều dài. Với nét 3 cm hoặc bất kỳ góc nào, dùng mô-đun. Nếu chưa chắc, gửi đường bao chữ và độ sâu thành hồi; chỉ cần một bản vẽ là rõ."
+      },
+      {
+        "q": "Thanh có cần thêm tấm khuếch tán bên trên?",
+        "a": "Không cần loại riêng — mặt mica chính là tấm khuếch tán, và đó đúng là lý do khoảng 60 đến 80 mm quan trọng. Thanh có nắp mờ riêng dành cho lắp lộ ra ngoài, khi đó nắp trở thành bề mặt nhìn thấy; loại này đắt hơn mỗi mét và mất khoảng 8% quang thông."
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "ce-vs-ul": {
+    "title": "CE và UL — hai bộ hồ sơ, hai câu hỏi, không thay thế nhau",
+    "standfirst": "CE trả lời câu “sản phẩm này có được bán ở EU không”. UL trả lời câu “thanh tra Mỹ có chấp nhận không”. Tiêu chuẩn khác nhau, bằng chứng khác nhau, người ký cũng khác nhau.",
+    "sections": [
+      {
+        "h": "Tuyên bố hay chứng nhận — khác nhau ở chỗ ai kiểm",
+        "p": "CE là tự công bố: nhà sản xuất viết bản tuyên bố hợp quy, lưu hồ sơ kỹ thuật và dán dấu. Tổ chức được thông báo chỉ tham gia với một số chỉ thị — với mô-đun LED thông thường thuộc LVD và EMC, thường không có ai bên ngoài hồ sơ của chính bạn kiểm. UL là chứng nhận của bên thứ ba: một phòng thử nghiệm được công nhận quốc gia thử theo UL 8750 cho mô-đun và UL 1310 cho nguồn, sau đó liệt kê sản phẩm và đưa bạn vào chế độ giám sát định kỳ có kiểm tra nhà máy."
+      },
+      {
+        "h": "Mỗi bộ hồ sơ thực sự chứa gì",
+        "p": "Hồ sơ CE là một bản tuyên bố trên giấy có tiêu đề, ghi tên sản phẩm, các chỉ thị và tiêu chuẩn hài hoà — với mô-đun thường là EN 62031 và EN 62471 — do người có thẩm quyền ký, kèm báo cáo thử nghiệm, đánh giá rủi ro, mẫu nhãn và tài liệu hướng dẫn. Hồ sơ UL là một con số: báo cáo mô tả kết cấu đã thử, một mục trong danh bạ và quy trình giám sát. Người mua có thể tra số UL trong danh bạ công khai của UL trong mười giây; bản tuyên bố CE không có sổ đăng ký công khai tương đương, nên một “giấy chứng nhận” CE từ tổ chức lạ chỉ đáng giá đúng tờ giấy đó."
+      },
+      {
+        "h": "Vì sao cái này không bao giờ bao cái kia",
+        "p": "Các tiêu chuẩn khác nhau ở giả định, không chỉ ở số hiệu. EN 62031 làm việc trong hệ lắp đặt 230 V và các bảng khoảng cách cách điện, khoảng hở của LVD; UL 8750 giả định nguồn Class 2 năng lượng giới hạn và hỏi những câu khác về khoảng cách và vỏ. Một sản phẩm thiết kế theo mức chặt hơn của cả hai thường đạt cả hai, nhưng báo cáo là hai bộ riêng và không thể chuyển đổi. Khi nhà cung cấp nói “CE và UL như nhau”, họ đang cho bạn biết họ thiếu bộ hồ sơ nào."
+      },
+      {
+        "h": "Chạy cả hai: chi phí và thứ tự",
+        "p": "Thiết kế theo con số nhiệt và khoảng cách chặt hơn một lần, rồi thử hai lần. Trên thực tế nghĩa là bo mạch lõi kim loại, một điểm Tc xác định, phân phối 24 V và nguồn có nhãn Class 2 thật — những quyết định cũng có lợi cho hồ sơ EU. Giữ hai mẫu nhãn riêng: dán dấu CE lên thùng của sản phẩm chỉ có UL, hoặc dán dấu UL lên hàng chỉ có CE, là sai sót chấm dứt quan hệ với nhà phân phối. Hãy tính chi phí giám sát UL như chi phí hằng năm, không phải khoản một lần."
+      }
+    ],
+    "ratings": [
+      { "text": "tự công bố, thường theo EN 62031 + EN 62471, không có sổ đăng ký công khai" },
+      { "text": "tiêu chuẩn mô-đun, do NRTL thử, có mục trong danh bạ kèm số hồ sơ" },
+      { "text": "nguồn Class 2; chính cặp đôi này là thứ thanh tra tìm" },
+      { "text": "kiểm tra nhà máy, chi phí hằng năm chứ không phải lệ phí một lần" }
+    ],
+    "faq": [
+      {
+        "q": "Giấy chứng nhận CE có giống bản tuyên bố CE?",
+        "a": "Không. Văn bản pháp lý bắt buộc là bản tuyên bố hợp quy do nhà sản xuất phát hành. “Giấy chứng nhận” là thứ một phòng thử bán cho bạn như bằng chứng hỗ trợ, và giá trị của nó đúng bằng phòng thử đứng sau. Với phần lớn mô-đun LED thuộc LVD và EMC, không bắt buộc phải có tổ chức được thông báo."
+      },
+      {
+        "q": "UL có chấp nhận báo cáo thử CE của chúng tôi?",
+        "a": "Có thể dùng làm dữ liệu tham khảo nếu phòng thử được công nhận và báo cáo bao đúng kết cấu đó, nhưng không dùng làm bằng chứng hợp quy: UL có chương trình và quy trình giám sát riêng. Hãy tính một loạt thử mới, và coi phần trùng lặp là khoản giảm thời gian kỹ thuật, không phải giảm phí chứng nhận."
+      },
+      {
+        "q": "Một nguồn có bán được ở cả hai thị trường?",
+        "a": "Được, nếu nó được chế tạo theo giới hạn Class 2 và mang cả hai dấu — và nếu báo cáo UL ghi đúng model. Loại đầu vào rộng 100–240 V là bình thường; điều không bình thường là một chiếc chỉ 230 V có dấu CE bán cho công trình 120 V, hoặc một chiếc đã liệt kê ở Mỹ mà nhãn không hề nhắc tiêu chuẩn EU."
+      }
+    ]
+  },
+  "mcpcb-vs-fr4": {
+    "title": "Nhôm hay FR4 — bo mạch quyết định nhiệt độ vỏ",
+    "standfirst": "Chip không quan tâm bo mạch tên là gì; nó quan tâm có bao nhiêu độ nằm giữa nó và không khí. Con số đó do kết cấu lớp quyết định, không phải do chữ “nhôm” trên báo giá.",
+    "sections": [
+      {
+        "h": "Một watt, hai loại bo, một khác biệt đo được",
+        "p": "Nhiệt rời mô-đun qua mối hàn, lớp đồng, lớp điện môi và lớp đế, theo đúng thứ tự đó. Lớp điện môi nhựa–sợi thuỷ tinh của FR4 dẫn khoảng 0,1 đến 0,3 W/mK; lớp điện môi của bo mạch nền nhôm thường 1 đến 3 W/mK, với lớp kim loại bên dưới tản nhiệt sang hai bên. Ở một phần ba watt mỗi mô-đun, khoảng cách rất nhỏ. Từ một watt trở lên, nó hiện ra thành nhiệt độ vỏ cao hơn mười độ hoặc hơn ở chiếc FR4, và đó chính là con số rút ngắn L70."
+      },
+      {
+        "h": "Khi FR4 là câu trả lời đúng",
+        "p": "Dưới khoảng nửa watt mỗi mô-đun, với lớp đồng rộng và không gian thoáng phía sau mặt hộp, FR4 làm tốt và rẻ hơn. Nó cũng là lựa chọn thực tế cho hình dạng mà bo nhôm không thể cắt với giá rẻ, và cho biển nhẹ chạy sáu giờ mỗi đêm. Sai lầm là lấy thiết kế FR4 dành cho dây 12 V ở 0,2 W rồi tăng dòng lên vì LED chịu được — chip sẽ sống trong khi bo mạch âm thầm nướng lớp huỳnh quang."
+      },
+      {
+        "h": "Chữ “nhôm” che giấu các biến số",
+        "p": "Hai bo mạch cùng bán là nhôm có thể khác nhau nhiều hơn mức khác biệt giữa một bo FR4 và một bo nhôm. Điều quan trọng: độ dày lớp điện môi (75 µm so với 150 µm thay đổi đường dẫn nhiệt), trọng lượng lớp đồng (1 oz so với 2 oz tản nhiệt trước khi nhiệt chui qua lớp điện môi), và việc miếng tản nhiệt dưới mỗi chip có thực sự được nối hay không. Bo điện môi mỏng, đồng 1 oz thường là đủ — nhưng hãy yêu cầu bản vẽ kết cấu lớp, vì báo giá sẽ không cho thấy."
+      },
+      {
+        "h": "Cách xác định mà không cần phòng thử nhiệt",
+        "p": "Chạy cả hai mẫu ba mươi phút ở dòng định mức trong môi trường mà biển sẽ gặp, rồi đọc nhiệt độ vỏ bằng đầu dò tiếp xúc tại điểm Tc đã đánh dấu. So con số đó với cơ sở L70 trên bản thông số — nếu bản thông số đo ở môi trường 25 °C mà hộp của bạn ở 45 °C thì số giờ là ngoại suy, không phải cam kết. Tăng mười độ gần như giảm một nửa tuổi thọ dự phóng, nên chỉ số này đáng giá hơn cái tên của bo mạch."
+      }
+    ],
+    "ratings": [
+      { "text": "FR4 nhựa–sợi thuỷ tinh 0,1–0,3 W/mK; nền nhôm 1–3 W/mK" },
+      { "text": "1 oz so với 2 oz thay đổi khả năng tản trước khi nhiệt chui qua lớp điện môi" },
+      { "text": "đọc tại điểm đánh dấu, ở dòng định mức, sau 30 phút" },
+      { "text": "dự phóng từ Tc; nóng hơn mười độ gần như giảm một nửa" }
+    ],
+    "faq": [
+      {
+        "q": "Dây 12 V có chạy được trên FR4?",
+        "a": "Được, và phần lớn dây công suất thấp đều chạy. Mật độ mỗi mét mới là điều quan trọng: 60 diode một mét ở dòng thấp là bài toán nhiệt khác với 120 diode chạy hết công suất. Nếu dây nằm kín trong thanh nhôm có tấm khuếch tán thì chính thanh nhôm đang tản nhiệt."
+      },
+      {
+        "q": "Đế nhôm dày hơn có giúp không?",
+        "a": "Ít hơn so với lớp điện môi và lớp đồng. Độ dày tản nhiệt sang hai bên trên quãng dài hơn, điều này có ý nghĩa với mô-đun dài hẹp và gần như không có ý nghĩa với miếng 30 mm vuông. Từ 1,0 lên 1,6 mm là bình thường để tăng độ cứng; lên 3 mm mua thêm khả năng tản và trọng lượng, không tự làm chip mát hơn."
+      },
+      {
+        "q": "Trộn mô-đun FR4 và nhôm trong một hộp được không?",
+        "a": "Về mặt vật lý thì được, và hai loại sẽ chạy ở nhiệt độ vỏ khác nhau với cùng dòng — nghĩa là tốc độ mờ dần khác nhau qua nhiều năm. Nếu chúng nằm trên cùng một mặt, chính việc trộn bo là lý do một đầu hộp lệch trước. Trộn series và công suất thoải mái; chỉ trộn loại bo trên những mặt không ai so cạnh nhau."
+      }
+    ]
+  }
+}

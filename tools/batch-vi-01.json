@@ -1,0 +1,170 @@
+{
+  "ip65-vs-ip67": {
+    "title": "IP65 hay IP67 — chữ số thứ hai thực sự cam kết điều gì",
+    "standfirst": "Người mua thường so hai loại này như thể cái này là bản tốt hơn của cái kia. Thực ra đây là hai phép thử khác nhau, và trên một biển hiệu, bộ phận hỏng trước thường là chỗ ra dây chứ không phải con số trên nhãn.",
+    "sections": [
+      {
+        "h": "Chữ số đầu nói về bụi, và 6 là mức cuối cùng",
+        "p": "Ở IP65 và IP67, chữ số đầu giống nhau: 6, kín bụi. Ở vị trí này không có 7 hay 8 — số 6 nghĩa là không có bụi lọt vào trong điều kiện thử, và thang đánh giá chỉ dừng ở đó. Vì vậy mọi khác biệt giữa hai cấp nằm ở chữ số thứ hai, và chữ số đó chỉ nói về nước."
+      },
+      {
+        "h": "Chữ số thứ hai là một phép thử khác, không phải điểm cao hơn",
+        "p": "IPX5 là vòi phun 6,3 mm, lưu lượng 12,5 lít mỗi phút, phun từ khoảng cách 3 m, tối thiểu 3 phút. IPX6 mở rộng vòi lên 12,5 mm và tăng lưu lượng lên 100 lít mỗi phút ở 100 kPa. IPX7 không còn là thử phun nữa: vỏ được nhúng ở độ sâu 1 m trong 30 phút. IPX8 là nhúng liên tục, độ sâu và thời gian do nhà sản xuất thoả thuận chứ tiêu chuẩn không ấn định con số. Một mối kín chịu được 100 lít mỗi phút không đương nhiên là mối kín sống sót nửa giờ ở độ sâu một mét — hướng áp lực và thời gian tác động đều khác."
+      },
+      {
+        "h": "Trên biển hiệu, hỏng hóc hiếm khi bắt đầu từ mặt trước",
+        "p": "Một mô-đun đạt IP67 trong phòng thí nghiệm vẫn hỏng ngoài hiện trường nếu chỗ ra dây chỉ là một đầu xuyên thông thường và nước chảy theo dây vào trong. Vì thế chúng tôi quy định cả chỗ ra dây, không chỉ cấp bảo vệ: thân đúc ép tạo thấu kính và vỏ trong một lần, dây đi ra qua chính chi tiết đúc đó, và đầu ra dây được rót keo thay vì chỉ ép zoăng. Với chữ nổi, chúng tôi chọn IP66 có đầu ra dây rót keo thay vì IP67 có zoăng cao su."
+      },
+      {
+        "h": "Cách chúng tôi chọn, theo nơi nước thực sự rơi vào",
+        "p": "Hốc chữ có mái che và chi tiết trong nhà: IP65 là đủ và rẻ hơn. Chữ ngoài trời thông thường dưới mái: IP66. Những vị trí nước đọng hoặc chảy ngang qua mặt — chữ thấp, bậu cửa, mặt tiền ven biển: IP67 hoặc IP68 theo đúng bản thông số công bố. Nguyên tắc chúng tôi theo là đánh dấu trên bản vẽ những đoạn phơi ra ngoài và để cấp bảo vệ thay đổi đúng ở đó, thay vì mua con số cao nhất cho toàn bộ hệ."
+      }
+    ],
+    "ratings": [
+      { "text": "vòi 6,3 mm, 12,5 L/phút, 3 m, 3 phút" },
+      { "text": "vòi 12,5 mm, 100 L/phút, 100 kPa" },
+      { "text": "nhúng ở 1 m, 30 phút" },
+      { "text": "nhúng liên tục, độ sâu và thời gian theo thoả thuận" }
+    ],
+    "faq": [
+      {
+        "q": "IP65 dùng ngoài trời được không?",
+        "a": "Được, ở nơi có che chắn: dưới mái, trong hốc chữ, sau tấm ốp. Cấp này được thử với tia phun, không thử với mưa xiên có áp lực phía sau. Nếu mặt chữ trực tiếp hứng thời tiết, hãy chọn 66 trở lên."
+      },
+      {
+        "q": "IP67 có phải bản nâng cấp của IP66?",
+        "a": "Không. IP66 là thử tia phun mạnh, IP67 là thử nhúng tạm thời; đạt cái này không suy ra cái kia. Một sản phẩm có thể mang cả hai, và khi đó bản thông số phải ghi cả hai."
+      },
+      {
+        "q": "IP68 có phải sâu nhất?",
+        "a": "IPX8 là độ sâu và thời gian do nhà sản xuất công bố và tự thử theo — tiêu chuẩn không ấn định con số. Hãy hỏi rõ số mét và số phút trước khi ghi IP68 vào bản đặc tả."
+      }
+    ]
+  },
+  "12v-vs-24v": {
+    "title": "12 V hay 24 V — quyết định thật sự nằm ở đâu",
+    "standfirst": "Hai mức điện áp cho cùng độ sáng trên cùng một mô-đun. Thứ thay đổi là dòng trong đường cấp, và do đó là chiều dài tối đa của một nhánh trước khi mô-đun cuối bị tối đi.",
+    "sections": [
+      {
+        "h": "Cùng công suất, dòng bằng một nửa",
+        "p": "Công suất bằng điện áp nhân dòng, nên gấp đôi điện áp thì dòng giảm một nửa với cùng công suất. Một nhánh 100 W lấy khoảng 8,3 A ở 12 V và khoảng 4,2 A ở 24 V. Ánh sáng không đổi — cùng mô-đun, chạy đúng công suất định mức, cho cùng quang thông ở cả hai mức áp. Thứ thay đổi là dây phải tải bao nhiêu và nguồn phải cấp bao nhiêu."
+      },
+      {
+        "h": "Giới hạn không nằm ở nguồn mà ở độ sụt trên dây",
+        "p": "Đồng có điện trở, và mỗi mét dây cấp mất điện áp tỷ lệ với dòng chạy qua. Mô-đun thiết kế cho 24 V vẫn sáng ở 21 V, chỉ là tối hơn, và tối dần ở cuối nhánh là phản ánh phổ biến nhất trên một biển đã hoàn thiện. Với cùng loại dây và cùng tổng công suất, độ sụt tính theo phần trăm ở 24 V chỉ khoảng một phần tư so với 12 V — đó là lý do một dãy mặt tiền dài có thể cấp từ một đầu ở 24 V nhưng không làm được ở 12 V. Hãy tính tại mô-đun xa nhất, không phải tại đầu cực nguồn, và dùng dòng của toàn bộ tải phía sau."
+      },
+      {
+        "h": "Cái giá của 24 V",
+        "p": "Nguồn được chọn theo điện áp và nguồn 24 V không chạy được dãy 12 V, nên công trình đã có nguồn 12 V thì giữ 12 V trừ khi thay cả nguồn. Cũng không được trộn điện áp trên một đường cấp: mô-đun 24 V trong nhánh 12 V sẽ không sáng, còn mô-đun 12 V trong nhánh 24 V bị quá áp. Vì nguồn 24 V mang cùng công suất với dòng bằng một nửa, đây thường là cách rẻ hơn để đạt tổng tải lớn trên một nguồn — nhưng nguồn vẫn phải đặt ở nơi khô ráo và trong khoảng nhiệt độ môi trường định mức."
+      },
+      {
+        "h": "Cách chúng tôi quyết trên một công trình",
+        "p": "Chúng tôi bắt đầu từ mô-đun xa nhất rồi tính ngược: chiều dài nhánh, tổng watt, độ sụt cho phép, rồi chọn dây giữ độ sụt trong mức đó. Nhánh ngắn và hộp nhỏ dùng nguồn 12 V sẵn có thì giữ 12 V. Nhánh dài hơn khoảng mười mét, mặt tiền cấp từ một đầu, và mọi công trình muốn một nguồn cho tải lớn đều chuyển sang 24 V. Ở cả hai mức áp, chúng tôi giữ nguồn dưới tải định mức thay vì chạy sát giới hạn, và ghi điện áp tính được tại mô-đun cuối vào bản vẽ để không ai phải phát hiện ra điều đó ở công trường."
+      }
+    ],
+    "ratings": [
+      { "text": "khoảng 8,3 A cho mỗi 100 W" },
+      { "text": "khoảng 4,2 A cho mỗi 100 W" },
+      { "text": "cùng dây và cùng watt: 24 V mất khoảng một phần tư độ sụt phần trăm so với 12 V" },
+      { "text": "không được trộn trên một đường cấp — mô-đun 24 V ở 12 V sẽ không sáng" }
+    ],
+    "faq": [
+      {
+        "q": "Tôi có thể gắn mô-đun 12 V và 24 V trên cùng một nguồn không?",
+        "a": "Không. Một đường cấp là một điện áp. Mô-đun 24 V trên đường 12 V sẽ không sáng; mô-đun 12 V trên đường 24 V chạy gấp bốn lần công suất định mức và sẽ không trụ được. Hãy tách công trình thành hai đường cấp."
+      },
+      {
+        "q": "24 V có bền hơn không?",
+        "a": "Tự nó thì không. Tuổi thọ đến từ nhiệt độ mối nối, và nhiệt đó đến từ dòng mà mô-đun được thiết kế. 24 V mang lại ít sụt áp hơn ở cuối nhánh — mô-đun cuối tối hơn cũng mát hơn, nhưng lợi ích nằm ở độ đều, không phải ở việc các mô-đun gần nguồn bền hơn."
+      },
+      {
+        "q": "Mô-đun 24 V chạy ở 12 V được không?",
+        "a": "Không. Dưới điện áp định mức, mô-đun hoặc không khởi động hoặc chạy với một phần quang thông, và nguồn phải gánh một tải không đúng thiết kế. Hãy chọn điện áp trước, rồi chọn mô-đun."
+      }
+    ]
+  },
+  "moulded-vs-potted": {
+    "title": "Đúc hay rót keo — thấu kính quyết định mối kín, không phải nhãn",
+    "standfirst": "Cả hai cách đều có thể in IP67 lên hộp. Chúng lão hoá khác nhau, hỏng khác nhau, và chỉ một cách cho phép thay thấu kính mà không phải bỏ cả mô-đun.",
+    "sections": [
+      {
+        "h": "Hai cách làm cùng một chi tiết",
+        "p": "Với mô-đun đúc, thấu kính và vỏ là một lần ép nhựa quang học: bo mạch LED được cố định bên trong, dây đi ra qua chính thân đúc đó, và mọi lỗ hở đều do khuôn đóng lại. Với mô-đun rót keo, linh kiện nằm trong một vỏ và nhựa — epoxy hoặc polyurethane — được rót lên rồi làm đông, nên bo mạch, mối hàn và chỗ ra dây cùng nằm trong một khối. Cả hai đều chính danh. Chúng khác nhau ở những mặt tiếp giáp: nhựa hàn liền với nhựa ở cách thứ nhất, nhựa rót bám dính vào vỏ ở cách thứ hai."
+      },
+      {
+        "h": "Mỗi cách lão hoá ra sao",
+        "p": "Nhựa quang học làm thấu kính được chọn vì độ trong và độ ổn định dưới UV; thấu kính đúc giữ được độ truyền qua và hình dạng chùm vì bề mặt quang học chính là bề mặt khuôn, tạo một lần và không bị chạm lại. Nhựa rót trước hết là vật liệu kết cấu, sau đó mới là vật liệu quang học: dưới nhiệt và UV, nhiều công thức ngả dần sang màu hổ phách, và ngả rất từ từ nên không ai để ý cho đến khi hai mô-đun cạnh nhau không còn khớp màu. Nhựa còn co khi đông, và độ co đó kéo mối hàn; một mô-đun đạt chuẩn ở nhà máy có thể nứt mối hàn sau vài trăm chu kỳ nhiệt. Cả hai kiểu hỏng đều không hiện trên nhãn."
+      },
+      {
+        "h": "Nơi rót keo vẫn thắng",
+        "p": "Rót keo không cần khuôn: chỉ cần một vỏ và một dây chuyền rót, nên hợp với lô nhỏ, hình dạng lạ và chiều dài làm một lần mà khuôn không bao giờ hoàn vốn. Một khối đặc cũng khó bì ở nơi mô-đun bị chôn — trong tường, dưới gờ, trong thành đài phun nước — và nơi sẽ không bao giờ có bảo trì. Nhúng sâu thường dễ chứng nhận hơn trên khối đặc so với vỏ đúc thành mỏng, vì không có thể tích khí bên trong để nén và không có mối kín thứ hai phải thử. Nếu công trình là 200 chiếc với kích thước lạ, rót keo là câu trả lời trung thực."
+      },
+      {
+        "h": "Cách chúng tôi chọn, và điều chúng tôi không tuyên bố",
+        "p": "Chúng tôi dùng thân đúc cho danh mục sản phẩm: chi phí khuôn được phân bổ theo sản lượng, thấu kính là quang học thật chứ không phải tấm che, và chỗ ra dây được đóng kín bằng chính lần ép tạo vỏ. Rót keo để dành cho hàng OEM theo yêu cầu, nơi hình dạng hoặc số lượng loại bỏ phương án khuôn. Điều chúng tôi không tuyên bố là cách nào chống nước tốt hơn một cách phổ quát: mô-đun đúc có chỗ ra dây rót kém vẫn rò, và mô-đun rót keo có túi khí sau bo mạch có thể nứt khi đóng băng. Mối kín là một quy trình, không phải một vật liệu."
+      }
+    ],
+    "ratings": [
+      { "text": "thấu kính và vỏ trong một lần ép; bề mặt quang học là bề mặt khuôn" },
+      { "text": "nhựa rót đầy vỏ; không có thể tích khí bên trong" },
+      { "text": "khuôn hoàn vốn theo sản lượng; vỏ rót keo thì không cần khuôn" },
+      { "text": "thấu kính đúc thay được; khối rót keo thì không" }
+    ],
+    "faq": [
+      {
+        "q": "Mô-đun rót keo có chống nước tốt hơn không?",
+        "a": "Không đương nhiên. Khối đặc loại bỏ một đường hỏng — nước đi bên trong vỏ — nhưng thêm một đường khác: mặt bám dính giữa nhựa và vỏ, cùng ứng suất co tác động lên mối hàn. Hãy hỏi phép thử nào sinh ra cấp bảo vệ đó, chứ không chỉ hỏi cấp bảo vệ."
+      },
+      {
+        "q": "Thấu kính có thật sự ngả vàng?",
+        "a": "Nhựa quang học chống ngả lâu hơn nhiều so với nhựa thông dụng, nhưng nhiệt và UV vẫn tác động lên cả hai. Phép thử thực tế là ngâm nhiệt và ánh sáng 1.000 giờ trên hai mẫu đặt cạnh nhau, đo độ lệch màu — không phải một câu trong bản thông số."
+      },
+      {
+        "q": "Ở 1.000 chiếc thì cách nào rẻ hơn?",
+        "a": "Ở sản lượng đó, thân đúc thường có giá đơn vị thấp hơn vì chi phí khuôn được trải trên cả lô và các bước lắp ráp biến mất. Dưới vài trăm chiếc, khuôn hiếm khi hoàn vốn và rót keo thắng. Hãy yêu cầu cả hai báo giá với chi phí khuôn ghi thành dòng riêng."
+      }
+    ]
+  },
+  "depth-sets-pitch": {
+    "title": "Độ sâu quyết định bước — tính hộp đèn trước khi chọn mô-đun",
+    "standfirst": "Phần lớn phàn nàn về góc tối là do hình học, không do công suất. Khoảng cách từ thấu kính tới tấm mica quyết định các mô-đun được đặt cách nhau bao xa, và con số đó được chốt trước khi chọn bất kỳ mã hàng nào.",
+    "sections": [
+      {
+        "h": "Ánh sáng rời thấu kính theo hình nón, và nón mở rộng theo khoảng cách",
+        "p": "Mô-đun có thấu kính 160° tạo một nón mà vệt sáng rộng dần theo từng milimét giữa thấu kính và tấm mica. Ở 60 mm vòng tròn còn nhỏ; ở 120 mm nó rộng gần gấp đôi. Độ đều đến từ việc các vòng tròn đó chồng lên nhau: mỗi điểm trên mặt phải được ít nhất hai mô-đun bên cạnh chiếu tới, chứ không phải một mô-đun nằm ngay dưới. Vì thế hộp sâu chịu được bước rộng hơn, còn hộp nông thì không — hộp nông không bao giờ có độ chồng đó, dù bạn đẩy thêm bao nhiêu watt."
+      },
+      {
+        "h": "Tỷ lệ khởi điểm chúng tôi dùng",
+        "p": "Với nội thất trắng và mô-đun 160°, chúng tôi khởi điểm bằng bước tính theo milimét xấp xỉ bằng độ sâu tính theo milimét: sâu 80 mm thì bước khoảng 80–100 mm; sâu 120 mm thì bước khoảng 110–140 mm. Thấu kính hẹp hơn sẽ thay đổi con số — mô-đun 120° cần lưới dày hơn ở cùng độ sâu vì nón sáng nhỏ hơn. Nội thất tối hoặc tráng gương ăn sáng và cũng cần bước dày hơn. Hãy coi tỷ lệ này là điểm khởi đầu cho bản vẽ, rồi xác nhận bằng mô hình thử: một mét đúng thanh nhôm thực tế, đúng tấm mica thực tế và đúng mô-đun thực tế, chụp trong phòng tối, giải quyết được nhiều tranh cãi hơn mọi bảng biểu."
+      },
+      {
+        "h": "Đếm mô-đun, rồi mới tới watt",
+        "p": "Diện tích chia cho bình phương bước cho ra số lượng ban đầu: mặt 3 m × 1 m với bước 110 mm là 27 cột nhân 9 hàng, 243 mô-đun. Nhân với công suất mỗi mô-đun là ra tải — ở 0,72 W là khoảng 175 W cho cả mặt. Sau đó kiểm hai điều quyết định bản vẽ có đứng được không: số mô-đun trên một đường cấp (bản thông số ghi chiều dài dãy tiêu chuẩn và tối đa) và độ sụt áp tại mô-đun xa nhất. Số lượng là hình học; công suất là hệ quả. Làm ngược lại — chọn một mô-đun sáng rồi hy vọng — là cách một hộp đèn có điểm sáng chói và một đường tối ở giữa."
+      },
+      {
+        "h": "Mép hộp ảnh hưởng gì tới phép tính",
+        "p": "Hàng ngoài cùng chỉ nhận một nửa ánh sáng so với hàng trong — bên ngoài không có mô-đun bên cạnh để chồng sáng — nên hộp trông đều ở giữa lại tối dần men theo thành hồi. Chúng tôi giữ hàng đầu cách thành hồi ít nhất nửa bước, có khi một phần ba bước với hộp sâu, và chấp nhận một vòng mô-đun dày hơn ở gần chu vi. Với hộp mỏng, cách khác là dùng thấu kính có góc rộng hơn cho các hàng mép. Cả hai cách đều phải sửa trong bản vẽ, không phải trong nguồn: tăng dòng làm vùng giữa sáng lên nhanh hơn vùng mép và khiến độ chênh tệ hơn."
+      }
+    ],
+    "ratings": [
+      { "text": "độ sâu: khởi điểm bước 80–100 mm, nội thất trắng, 160°" },
+      { "text": "độ sâu: khởi điểm bước 110–140 mm" },
+      { "text": "thấu kính hẹp hơn: lưới dày hơn ở cùng độ sâu" },
+      { "text": "hàng đầu cách thành hồi ít nhất nửa bước" }
+    ],
+    "faq": [
+      {
+        "q": "Tôi chỉ cần dùng mô-đun sáng hơn có được không?",
+        "a": "Độ sáng làm cả điểm sáng lẫn khoảng tối nổi lên. Bước dày hơn tốn thêm mô-đun; mô-đun sáng hơn tốn độ tương phản. Trên hộp nông, cách thứ hai biến mặt hộp thành một lưới điểm với cùng tổng quang thông — đó là lý do tỷ lệ này tồn tại."
+      },
+      {
+        "q": "Hộp sâu hơn có cần ít mô-đun hơn không?",
+        "a": "Thường là có, với cùng kích thước mặt: bước rộng hơn nghĩa là ít chiếc hơn. Phần tiết kiệm mô-đun lại tiêu vào khung sâu hơn và thành hồi dài hơn, nên hãy so cả hộp, không chỉ so số mô-đun."
+      },
+      {
+        "q": "Còn thấu kính 30° thì sao?",
+        "a": "Đó là đèn rọi, không phải quang học cho hộp đèn. Thấu kính hẹp hợp với chữ sâu, nơi chùm sáng phải đi một quãng dài trong lòng chữ; trên mặt phẳng, nó cho một điểm gắt bất kể bước. Hãy khớp quang học với hình học, không khớp với con số đẹp nhất trong bản thông số."
+      }
+    ]
+  }
+}
