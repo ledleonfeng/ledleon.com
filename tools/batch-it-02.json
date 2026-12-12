@@ -1,0 +1,44 @@
+{
+  "12v-vs-24v": {
+    "title": "12 V o 24 V: dove si decide davvero",
+    "standfirst": "Le due tensioni accendono lo stesso modulo alla stessa luminosità. Cambia la corrente che percorre la linea, e quindi quanto può essere lunga prima che l’ultimo modulo resti un po’ più fioco.",
+    "sections": [
+      {
+        "h": "Stessa potenza, metà corrente",
+        "p": "La potenza è tensione per corrente: raddoppiando la tensione si dimezza la corrente a parità di watt. Una linea da 100 W assorbe circa 8,3 A a 12 V e circa 4,2 A a 24 V. Sulla luce non cambia nulla: lo stesso modulo, pilotato alla sua potenza nominale, dà lo stesso flusso a entrambe le tensioni. Cambia quello che il cavo deve portare e quello che l’alimentatore deve erogare."
+      },
+      {
+        "h": "Il limite non è l’alimentatore, è la caduta lungo il cavo",
+        "p": "Il rame ha una resistenza e ogni metro di linea perde tensione in proporzione alla corrente che lo attraversa. Un modulo da 24 V si accende anche a 21 V, solo meno luminoso, e l’ultimo modulo più fioco è la lamentela più frequente su un’insegna già installata. A parità di cavo e di watt totali, la caduta percentuale a 24 V è circa un quarto di quella a 12 V: per questo una linea lunga su facciata si alimenta da un capo a 24 V e non a 12 V. Il conto va fatto sull’ultimo modulo, non ai morsetti dell’alimentatore, e con la corrente di tutto il carico a valle."
+      },
+      {
+        "h": "Quanto costa il 24 V",
+        "p": "Gli alimentatori sono specifici per tensione e un alimentatore da 24 V non pilota una serie da 12 V: un impianto che ha già alimentatori a 12 V resta a 12 V, a meno di sostituirli. Le tensioni non si mescolano nemmeno sulla stessa linea: un modulo da 24 V su una linea da 12 V resta spento, e un modulo da 12 V su una linea da 24 V lavora in sovratensione. Poiché un alimentatore da 24 V porta la stessa potenza con metà corrente, spesso è la via più economica per raggiungere un carico elevato con un solo alimentatore — che però deve comunque stare in un posto asciutto e entro la temperatura ambiente dichiarata."
+      },
+      {
+        "h": "Come decidiamo su un lavoro",
+        "p": "Partiamo dall’ultimo modulo e torniamo indietro: lunghezza della linea, watt totali, caduta ammessa, poi il cavo che tiene la caduta dentro quel limite. Linee corte e cassette piccole su un alimentatore a 12 V già presente restano a 12 V. Linee oltre una decina di metri, facciate alimentate da un capo e qualsiasi lavoro che voglia un solo alimentatore per un carico importante vanno a 24 V. In entrambi i casi teniamo l’alimentatore sotto il carico nominale invece che al limite, e scriviamo nel disegno la tensione calcolata sull’ultimo modulo, così nessuno la scopre in cantiere."
+      }
+    ],
+    "ratings": [
+      { "text": "circa 8,3 A ogni 100 W" },
+      { "text": "circa 4,2 A ogni 100 W" },
+      { "text": "stesso cavo e stessi watt: a 24 V la caduta percentuale è circa un quarto" },
+      { "text": "non ammesso sulla stessa linea: un modulo da 24 V a 12 V resta spento" }
+    ],
+    "faq": [
+      {
+        "q": "Posso mettere moduli da 12 V e da 24 V sullo stesso alimentatore?",
+        "a": "No. Una linea è una tensione. Un modulo da 24 V su una linea da 12 V resta spento; un modulo da 12 V su una linea da 24 V lavora a quattro volte la potenza nominale e non regge. Il lavoro va diviso in due linee."
+      },
+      {
+        "q": "Il 24 V dura di più?",
+        "a": "Non di per sé. La durata dipende dalla temperatura di giunzione, che dipende dalla corrente di pilotaggio per cui il modulo è progettato. Il 24 V compra meno caduta in fondo alla linea: un ultimo modulo più fioco è anche più fresco, ma il guadagno è nell’uniformità, non nella vita dei moduli vicini all’alimentatore."
+      },
+      {
+        "q": "Un modulo da 24 V può funzionare a 12 V?",
+        "a": "No. Sotto la tensione nominale il modulo o non si accende o lavora a una frazione del suo flusso, e l’alimentatore vede un carico per cui non è impostato. Si sceglie prima la tensione, poi il modulo."
+      }
+    ]
+  }
+}

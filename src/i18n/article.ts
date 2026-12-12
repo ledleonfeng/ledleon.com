@@ -108,6 +108,28 @@ export const articleUi: Record<Lang, Dict> = {
     'art.more': '다른 기술 노트',
     'art.moreLead': '한 글에 한 질문. 답은 카탈로그가 아니라 규격과 도면에서 나옵니다.',
   },
+  it: {
+    'art.crumbs': 'Note tecniche',
+    'art.inShort': 'In breve',
+    'art.faq': 'Le domande a cui risponde',
+    'art.related': 'Da leggere con',
+    'art.relatedLead': 'Le pagine in cui questi numeri entrano nella specifica.',
+    'art.min': 'min di lettura',
+    'art.back': 'Tutte le domande tecniche',
+    'art.more': 'Altre note tecniche',
+    'art.moreLead': 'Una nota per domanda: la risposta viene dalla norma e dal disegno, non dal catalogo.',
+  },
+  pt: {
+    'art.crumbs': 'Notas técnicas',
+    'art.inShort': 'Em resumo',
+    'art.faq': 'Perguntas que este texto responde',
+    'art.related': 'Leia junto com',
+    'art.relatedLead': 'As páginas em que estes números entram na especificação.',
+    'art.min': 'min de leitura',
+    'art.back': 'Todas as perguntas técnicas',
+    'art.more': 'Mais notas técnicas',
+    'art.moreLead': 'Uma nota por pergunta: a resposta vem da norma e do desenho, não do catálogo.',
+  },
 };
 
 export function at(lang: Lang, key: string): string {

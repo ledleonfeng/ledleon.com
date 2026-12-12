@@ -1,0 +1,44 @@
+{
+  "ip65-vs-ip67": {
+    "title": "IP65 o IP67: che cosa promette davvero la seconda cifra",
+    "standfirst": "I compratori li confrontano come se uno fosse la versione migliore dell’altro. Sono due prove diverse e, su un’insegna, il punto che cede per primo è di solito l’ingresso del cavo, non il numero sull’etichetta.",
+    "sections": [
+      {
+        "h": "La prima cifra riguarda la polvere, e il 6 è la fine della scala",
+        "p": "In IP65 e IP67 la prima cifra è identica: 6, a tenuta di polvere. In quella posizione non esistono 7 o 8: un 6 significa nessun ingresso di polvere nelle condizioni di prova, ed è il massimo della scala. Tutto ciò che distingue le due classificazioni sta quindi nella seconda cifra, e quella cifra parla soltanto di acqua."
+      },
+      {
+        "h": "La seconda cifra è una prova diversa, non un punteggio più alto",
+        "p": "IPX5 è un ugello da 6,3 mm a 12,5 litri al minuto da 3 metri, per almeno 3 minuti. IPX6 allarga l’ugello a 12,5 mm e porta la portata a 100 litri al minuto a 100 kPa. IPX7 non è più una prova a getto: l’involucro va a 1 metro sott’acqua per 30 minuti. IPX8 è immersione continua, con profondità e durata concordate con il costruttore invece che fissate dalla norma. Una tenuta che regge 100 litri al minuto non è automaticamente quella che sopravvive mezz’ora a un metro: cambiano la direzione della pressione e la durata."
+      },
+      {
+        "h": "Su un’insegna il guasto raramente parte dalla faccia",
+        "p": "Un modulo che passa IP67 in laboratorio può comunque cedere sul campo se l’ingresso del cavo è un pressacavo semplice e l’acqua scorre lungo il cavo. Per questo specifichiamo l’ingresso, non solo la classe: il corpo stampato a iniezione forma lente e involucro in un colpo solo, il cavo esce da quello stesso pezzo stampato e l’ingresso è incapsulato anziché guarnito. Su una lettera scatolata preferiamo IP66 con ingresso incapsulato a IP67 con un passacavo in gomma."
+      },
+      {
+        "h": "Come scegliamo, in base a dove arriva davvero l’acqua",
+        "p": "Nichel riparati e dettagli interni: IP65 basta ed è più economico. Lettere esterne sotto una fascia: IP66. Posizioni in cui l’acqua ristagna o scorre sulla faccia — lettere basse, davanzali, facciate in zona costiera: IP67 o IP68 come dichiarato nella scheda. La regola che seguiamo è segnare sul disegno i tratti esposti e cambiare classe lì, invece di comprare il numero più alto per tutta la fornitura."
+      }
+    ],
+    "ratings": [
+      { "text": "ugello 6,3 mm, 12,5 L/min, 3 m, 3 min" },
+      { "text": "ugello 12,5 mm, 100 L/min, 100 kPa" },
+      { "text": "immersione 1 m, 30 min" },
+      { "text": "immersione continua, profondità e durata concordate" }
+    ],
+    "faq": [
+      {
+        "q": "L’IP65 si può usare all’esterno?",
+        "a": "Sì, dove è riparato: sotto una pensilina, dentro un nichel, dietro una fascia. È classificato contro i getti, non contro la pioggia battente che arriva inclinata e con pressione. Se la lettera prende il maltempo sulla faccia, indicate 66 o più."
+      },
+      {
+        "q": "L’IP67 è un miglioramento diretto dell’IP66?",
+        "a": "No. IP66 è una prova a getto potente, IP67 è una prova di immersione temporanea: superare l’una non implica l’altra. Un prodotto può portare entrambe, e la scheda deve elencarle entrambe quando è così."
+      },
+      {
+        "q": "L’IP68 è il più profondo?",
+        "a": "IPX8 è la profondità e la durata che il costruttore dichiara e prova: la norma non fissa un numero. Chiedete il dato in metri e minuti prima di scrivere IP68 in specifica."
+      }
+    ]
+  }
+}

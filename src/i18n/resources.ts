@@ -181,6 +181,48 @@ export const resourcesUi: Record<Lang, Dict> = {
     'res.ctaBtn': '문의 보내기',
     'res.count': '개의 질문',
   },
+  it: {
+    'crumbs.home': 'Home',
+    'crumbs.resources': 'Domande tecniche',
+    'res.eyebrow': 'Domande tecniche',
+    'res.title': 'Tutte le domande dei compratori del sito, in una pagina',
+    'res.lead':
+      'Domande raccolte dalle pagine delle serie e delle applicazioni: quelle che fissano la specifica prima di parlare di prezzo. Ogni risposta rimanda alla sua pagina, con il disegno, la scheda tecnica e il modulo di richiesta accanto.',
+    'res.seriesEyebrow': 'Per serie',
+    'res.seriesTitle': 'Domande sul prodotto',
+    'res.seriesLead': 'Potenza, profondità, fascio e tenuta: i quattro numeri su cui gira un lavoro d’insegna.',
+    'res.appEyebrow': 'Per applicazione',
+    'res.appTitle': 'Domande sul montaggio',
+    'res.appLead':
+      'Che cosa cambia quando lo stesso modulo entra in un cassone luminoso, in una lettera scatolata, in una vetrina o su una facciata.',
+    'res.view': 'Apri la pagina',
+    'res.ctaTitle': 'La sua domanda non è qui?',
+    'res.ctaLead':
+      'Invii il disegno, il mercato e la quantità. Rispondiamo entro un giorno lavorativo con due o tre modelli e una stima del costo reso.',
+    'res.ctaBtn': 'Invia una richiesta',
+    'res.count': 'domande',
+  },
+  pt: {
+    'crumbs.home': 'Início',
+    'crumbs.resources': 'Perguntas técnicas',
+    'res.eyebrow': 'Perguntas técnicas',
+    'res.title': 'Todas as perguntas de comprador do site, em uma página',
+    'res.lead':
+      'Perguntas reunidas das páginas de série e de aplicação: as que fecham a especificação antes de falar de preço. Cada resposta leva de volta à página de origem, com o desenho, a ficha técnica e o formulário de consulta ao lado.',
+    'res.seriesEyebrow': 'Por série',
+    'res.seriesTitle': 'Perguntas sobre o produto',
+    'res.seriesLead': 'Potência, profundidade, facho e vedação: os quatro números de que depende um letreiro.',
+    'res.appEyebrow': 'Por aplicação',
+    'res.appTitle': 'Perguntas sobre a instalação',
+    'res.appLead':
+      'O que muda quando o mesmo módulo entra em uma caixa de luz, em uma letra caixa, em uma vitrine ou em uma fachada.',
+    'res.view': 'Abrir a página',
+    'res.ctaTitle': 'Sua pergunta não está aqui?',
+    'res.ctaLead':
+      'Envie o desenho, o mercado e a quantidade. Respondemos em um dia útil com dois ou três modelos e uma estimativa de custo posto no destino.',
+    'res.ctaBtn': 'Enviar consulta',
+    'res.count': 'perguntas',
+  },
 };
 
 export function rz(lang: Lang, key: string): string {

@@ -1,0 +1,44 @@
+{
+  "moulded-vs-potted": {
+    "title": "Stampato o incapsulato: decide la lente, non l’etichetta",
+    "standfirst": "Entrambe le strade possono stampare IP67 sulla scatola. Invecchiano in modo diverso, cedono in modo diverso, e solo una delle due permette di sostituire una lente senza buttare il modulo.",
+    "sections": [
+      {
+        "h": "Due modi di costruire lo stesso pezzo",
+        "p": "In un modulo stampato la lente e l’involucro sono un solo colpo di plastica ottica: la scheda LED è fissata all’interno, il cavo esce dallo stesso corpo stampato e le uniche aperture sono chiuse dallo stampo. In un modulo incapsulato l’elettronica sta in un guscio e una resina — epossidica o poliuretanica — viene colata sopra e lasciata indurire, così scheda, giunzioni e passaggio del cavo finiscono sepolti in un blocco unico. Entrambe sono legittime. Differiscono in ciò che accade alle interfacce: saldatura plastica-plastica in un caso, adesione resina-guscio nell’altro."
+      },
+      {
+        "h": "Come invecchia ciascuna",
+        "p": "Le plastiche ottiche per lenti si scelgono per trasparenza e stabilità agli UV; una lente stampata conserva trasmissione e forma del fascio perché la superficie ottica è la superficie dello stampo, formata una volta e mai più toccata. La resina di incapsulamento è prima un materiale strutturale e solo dopo un materiale ottico: sotto calore e UV molte formulazioni virano verso l’ambra, e la deriva è graduale, così nessuno se ne accorge finché due moduli adiacenti non sono più uguali. La resina ritira anche durante l’indurimento, e il ritiro tira le saldature: un modulo che passava in fabbrica può aprire una giunzione dopo qualche centinaio di cicli termici. Nessuno dei due guasti si legge su un’etichetta."
+      },
+      {
+        "h": "Dove l’incapsulamento vince ancora",
+        "p": "L’incapsulamento non richiede uno stampo: bastano un guscio e una linea di riempimento, quindi si adatta a lotti piccoli, forme fuori standard e lunghezze una tantum per cui uno stampo non si ripagherebbe mai. Un blocco pieno è anche difficile da battere dove il modulo è sepolto — dentro una parete, sotto un coprimuro, nel bordo di una fontana — e dove non verrà mai manutenuto. L’immersione profonda è di solito più facile da certificare su un blocco pieno che su uno stampato a parete sottile, perché non c’è volume d’aria interno da comprimere né una seconda tenuta da provare. Se il lavoro è di 200 pezzi con un ingombro insolito, l’incapsulamento è la risposta onesta."
+      },
+      {
+        "h": "Come scegliamo, e cosa non dichiariamo",
+        "p": "Usiamo corpi stampati per il catalogo: l’attrezzaggio si ammortizza sui volumi, la lente è un’ottica vera e non un coperchio, e il passaggio del cavo è chiuso dallo stesso colpo che forma l’involucro. L’incapsulamento lo riserviamo al lavoro OEM su misura, dove forma o quantità escludono lo stampo. Quello che non dichiariamo è che una delle due strade sia universalmente più impermeabile: un modulo stampato con un passaggio cavo incapsulato male perde, e un modulo incapsulato con una bolla d’aria dietro la scheda può creparsi in un ciclo di gelo. La tenuta è un processo, non un materiale."
+      }
+    ],
+    "ratings": [
+      { "text": "lente e involucro in un solo colpo; la superficie ottica è quella dello stampo" },
+      { "text": "la resina riempie il guscio; nessun volume d’aria interno" },
+      { "text": "lo stampo si ripaga sui volumi; il guscio non ne ha bisogno" },
+      { "text": "una lente stampata si sostituisce; un blocco incapsulato no" }
+    ],
+    "faq": [
+      {
+        "q": "Un modulo incapsulato è più impermeabile?",
+        "a": "Non automaticamente. Un blocco pieno elimina una via di guasto — l’acqua che viaggia dentro l’involucro — ma ne aggiunge un’altra: la linea di adesione tra resina e guscio, più lo stress da ritiro sulle giunzioni. Chiedete la prova da cui nasce la classe, non solo la classe."
+      },
+      {
+        "q": "La lente ingiallisce davvero?",
+        "a": "Le qualità ottiche resistono molto più a lungo di una resina generica, ma calore e UV muovono entrambe. La prova pratica è un invecchiamento di 1.000 ore a calore e luce su due campioni affiancati, misurando la deriva di colore: non una frase di scheda tecnica."
+      },
+      {
+        "q": "Quale costa meno su 1.000 pezzi?",
+        "a": "A quel volume il corpo stampato è di solito il costo unitario più basso, perché l’attrezzaggio si distribuisce sulla serie e le fasi di montaggio spariscono. Sotto qualche centinaio di pezzi lo stampo raramente si ripaga e vince l’incapsulamento. Chiedete entrambe le quotazioni con l’attrezzaggio come voce separata."
+      }
+    ]
+  }
+}
