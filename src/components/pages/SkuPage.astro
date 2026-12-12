@@ -154,7 +154,19 @@ const faq = [
   { q: sk(lang, 'sku.faq3q'), a: sk(lang, 'sku.faq3a') },
 ];
 
-const others = siblings.filter((x) => x.data.slug !== d.slug).slice(0, 3);
+// Walk the series in order rather than always showing the three most powerful models:
+// with a fixed "first three" the tail of every series had exactly one link pointing at
+// it, which is thin for crawlers and dead-ends the reader. A moving window means every
+// model appears on three neighbouring pages.
+const others: CollectionEntry<'products'>[] = [];
+const startIdx = siblings.findIndex((x) => x.data.slug === d.slug);
+for (let step = 1; step <= 3 && others.length < Math.min(3, siblings.length - 1); step++) {
+  const cand = siblings[(startIdx + step) % siblings.length];
+  if (cand && cand.data.slug !== d.slug && !others.some((o) => o.data.slug === cand.data.slug)) {
+    others.push(cand);
+  }
+}
+
 
 const crumbs = [
   { name: t(lang, 'nav.home'), url: home },
