@@ -16,7 +16,8 @@
       "ko": "LED 모듈",
       "pt": "Módulo LED",
       "vi": "Mô-đun LED",
-      "id": "Modul LED"
+      "id": "Modul LED",
+      "th": "โมดูล LED"
     },
     "def": {
       "en": "A sealed unit carrying the LEDs, their lens and the terminals, made to be screwed into a light box or a channel letter. Its job is to keep the light even and the water out, not to be replaced often.",
@@ -30,7 +31,8 @@
       "ko": "LED와 렌즈, 단자를 담은 밀폐 유닛으로 라이트박스나 채널레터에 나사로 고정합니다. 역할은 빛을 고르게 하고 물을 막는 것이지 자주 교체되는 것이 아닙니다.",
       "pt": "Peça selada que leva os LEDs, a lente e os terminais, feita para ser parafusada em uma caixa de luz ou em uma letra caixa. O trabalho dela é manter a luz uniforme e a água fora, não ser trocada com frequência.",
       "vi": "Một khối kín chứa chip LED, thấu kính và đầu nối, được bắt vít vào hộp đèn hoặc chữ nổi. Việc của nó là giữ ánh sáng đều và chặn nước, không phải để thay thường xuyên.",
-      "id": "Unit tersegel yang membawa LED, lensanya, dan terminal, dibuat untuk disekrup ke light box atau huruf timbul. Tugasnya menjaga cahaya tetap rata dan air tetap di luar, bukan untuk sering diganti."
+      "id": "Unit tersegel yang membawa LED, lensanya, dan terminal, dibuat untuk disekrup ke light box atau huruf timbul. Tugasnya menjaga cahaya tetap rata dan air tetap di luar, bukan untuk sering diganti.",
+      "th": "ชุดปิดสนิทที่รวม LED เลนส์ และขั้วต่อเข้าด้วยกัน ทำขึ้นเพื่อขันยึดเข้าตัวกล่องไฟหรือตัวอักษรนูน หน้าที่ของมันคือรักษาแสงให้สม่ำเสมอและกันน้ำ ไม่ใช่ให้ต้องเปลี่ยนบ่อย"
     }
   },
   {
@@ -50,7 +52,8 @@
       "ko": "SMD LED",
       "pt": "LED SMD",
       "vi": "LED SMD",
-      "id": "LED SMD"
+      "id": "LED SMD",
+      "th": "SMD LED"
     },
     "def": {
       "en": "Surface-mount device: the chip is soldered onto the board face instead of being wired through it. SMD parts spread light wide and even, which is why most signage modules use them.",
@@ -64,7 +67,8 @@
       "ko": "표면실장 부품으로, 칩을 기판 면에 직접 납땜하고 관통 배선을 쓰지 않습니다. 빛을 넓고 고르게 퍼뜨려 대부분의 사인 모듈이 SMD를 씁니다.",
       "pt": "Surface-mount device: o chip é soldado na face da placa em vez de atravessá-la. Componentes SMD espalham a luz de forma ampla e uniforme, e é por isso que quase todo módulo de sinalização usa SMD.",
       "vi": "Linh kiện dán bề mặt: chip được hàn lên mặt mạch thay vì xuyên qua mạch. Linh kiện SMD trải sáng rộng và đều, nên phần lớn mô-đun biển hiệu dùng loại này.",
-      "id": "Surface-mount device: chip disolder ke permukaan papan, bukan dikawatkan menembusnya. Komponen SMD menyebarkan cahaya lebar dan rata, itulah sebabnya sebagian besar modul signage memakainya."
+      "id": "Surface-mount device: chip disolder ke permukaan papan, bukan dikawatkan menembusnya. Komponen SMD menyebarkan cahaya lebar dan rata, itulah sebabnya sebagian besar modul signage memakainya.",
+      "th": "อุปกรณ์ยึดผิว: ชิปบัดกรีบนหน้าของแผ่นวงจรแทนที่จะเสียบผ่านรู ชิ้นส่วน SMD กระจายแสงกว้างและสม่ำเสมอ จึงเป็นเหตุผลที่โมดูลงานป้ายส่วนใหญ่ใช้"
     }
   },
   {
@@ -84,7 +88,8 @@
       "ko": "COB",
       "pt": "COB",
       "vi": "COB",
-      "id": "COB"
+      "id": "COB",
+      "th": "COB"
     },
     "def": {
       "en": "Chip-on-board: many small dies bonded directly to the board under one phosphor layer, so the light leaves from a single soft disc. It removes the dot pattern but concentrates heat in a small area.",
@@ -98,7 +103,8 @@
       "ko": "칩온보드로, 여러 소형 다이를 기판에 직접 실장하고 형광체층을 한 겹 덮어 부드러운 원판 형태의 빛을 냅니다. 점 무늬는 사라지지만 열이 좁은 면적에 집중됩니다.",
       "pt": "Chip-on-board: muitos chips pequenos colados direto na placa sob uma única camada de fósforo, então a luz sai de um disco macio. Resolve o ponto visível, mas concentra calor numa área pequena.",
       "vi": "Chip trên mạch: nhiều die nhỏ gắn trực tiếp lên mạch dưới một lớp huỳnh quang, nên ánh sáng phát ra từ một đĩa mềm liền. Cách này xóa vân điểm nhưng dồn nhiệt vào một vùng nhỏ.",
-      "id": "Chip-on-board: banyak die kecil dilekatkan langsung ke papan di bawah satu lapisan fosfor, sehingga cahaya keluar dari satu cakram lembut. Ia menghapus pola titik tetapi memusatkan panas di area kecil."
+      "id": "Chip-on-board: banyak die kecil dilekatkan langsung ke papan di bawah satu lapisan fosfor, sehingga cahaya keluar dari satu cakram lembut. Ia menghapus pola titik tetapi memusatkan panas di area kecil.",
+      "th": "Chip-on-board: ชิปเล็กจำนวนมากติดบนแผ่นใต้ชั้นฟอสเฟอร์ชั้นเดียว แสงจึงออกมาจากดิสก์นุ่ม ๆ แผ่นเดียว ช่วยลวดลายจุด แต่รวมความร้อนไว้ในพื้นที่เล็ก"
     }
   },
   {
@@ -118,7 +124,8 @@
       "ko": "렌즈",
       "pt": "Lente",
       "vi": "Thấu kính",
-      "id": "Lensa"
+      "id": "Lensa",
+      "th": "เลนส์"
     },
     "def": {
       "en": "The moulded optical part over the LED that shapes the beam and closes the module. A lens is a design decision, not a cover — its angle sets the pitch you can use.",
@@ -132,7 +139,8 @@
       "ko": "LED 위에 올라가 빔을 만들고 모듈을 닫는 사출 광학 부품입니다. 렌즈는 설계 판단이지 덮개가 아니며, 각도가 사용할 수 있는 피치를 정합니다.",
       "pt": "A peça óptica moldada sobre o LED que dá forma ao feixe e fecha o módulo. Lente é decisão de projeto, não tampa: o ângulo dela define o passo que você pode usar.",
       "vi": "Chi tiết quang học đúc phủ trên LED, định hình chùm sáng và đóng kín mô-đun. Thấu kính là một quyết định thiết kế, không phải tấm che — góc của nó quyết định bước bạn dùng được.",
-      "id": "Bagian optik cetakan di atas LED yang membentuk sudut sinar dan menutup modul. Lensa adalah keputusan desain, bukan penutup — sudutnya menentukan pitch yang bisa Anda pakai."
+      "id": "Bagian optik cetakan di atas LED yang membentuk sudut sinar dan menutup modul. Lensa adalah keputusan desain, bukan penutup — sudutnya menentukan pitch yang bisa Anda pakai.",
+      "th": "ชิ้นทัศนศาสตร์ขึ้นรูปเหนือ LED ที่กำหนดรูปทรงลำแสงและปิดโมดูล เลนส์คือการตัดสินใจด้านออกแบบ ไม่ใช่ฝาปิด มุมของมันกำหนด pitch ที่ใช้ได้"
     }
   },
   {
@@ -152,7 +160,8 @@
       "ko": "빔 각도",
       "pt": "Ângulo de feixe",
       "vi": "Góc chiếu",
-      "id": "Sudut sinar"
+      "id": "Sudut sinar",
+      "th": "มุมแสง"
     },
     "def": {
       "en": "The angle at which intensity falls to half its peak. A 160° module suits a shallow box, a 60° module throws further and needs fewer, more widely spaced modules.",
@@ -166,7 +175,8 @@
       "ko": "광도가 최대치의 절반으로 떨어지는 각도입니다. 160°는 얕은 박스에 맞고, 60°는 더 멀리 도달해 모듈 수를 줄이고 간격을 넓힐 수 있습니다.",
       "pt": "O ângulo em que a intensidade cai à metade do pico. Um módulo de 160° serve para caixa rasa; um de 60° joga mais longe e pede menos módulos, mais espaçados.",
       "vi": "Góc mà tại đó cường độ giảm còn một nửa giá trị đỉnh. Mô-đun 160° hợp hộp nông; mô-đun 60° đi xa hơn và cần ít mô-đun hơn, đặt thưa hơn.",
-      "id": "Sudut di mana intensitas turun menjadi separuh puncaknya. Modul 160° cocok untuk kotak dangkal, modul 60° melempar lebih jauh dan butuh lebih sedikit modul dengan jarak lebih lebar."
+      "id": "Sudut di mana intensitas turun menjadi separuh puncaknya. Modul 160° cocok untuk kotak dangkal, modul 60° melempar lebih jauh dan butuh lebih sedikit modul dengan jarak lebih lebar.",
+      "th": "มุมที่ความเข้มลดลงเหลือครึ่งหนึ่งของยอด โมดูล 160° เหมาะกับกล่องตื้น ส่วน 60° ยิงได้ไกลกว่าและใช้โมดูลน้อยชิ้นโดยเว้นระยะกว้างกว่า"
     }
   },
   {
@@ -186,7 +196,8 @@
       "ko": "모듈 피치",
       "pt": "Passo entre módulos",
       "vi": "Bước mô-đun",
-      "id": "Pitch modul"
+      "id": "Pitch modul",
+      "th": "pitch ของโมดูล"
     },
     "def": {
       "en": "The centre-to-centre distance between modules on a run. Depth and beam angle set it; as a starting point, pitch in millimetres equals box depth in millimetres for 160° optics.",
@@ -200,7 +211,8 @@
       "ko": "한 줄에서 모듈 중심 간 거리입니다. 깊이와 빔 각도가 정하며, 160° 광학계에서는 '간격 mm ≒ 박스 깊이 mm'를 출발점으로 삼습니다.",
       "pt": "Distância de centro a centro entre módulos em uma linha. Profundidade e ângulo de feixe definem o passo; como ponto de partida, em óptica de 160° o passo em milímetros é igual à profundidade da caixa em milímetros.",
       "vi": "Khoảng cách tâm-tâm giữa các mô-đun trên một dây. Độ sâu và góc chiếu quyết định nó; để khởi đầu, với quang học 160°, bước tính bằng milimét xấp xỉ độ sâu hộp tính bằng milimét.",
-      "id": "Jarak pusat ke pusat antar modul pada satu jalur. Kedalaman dan sudut sinar yang menentukannya; sebagai titik awal, pitch dalam milimeter sama dengan kedalaman kotak dalam milimeter untuk optik 160°."
+      "id": "Jarak pusat ke pusat antar modul pada satu jalur. Kedalaman dan sudut sinar yang menentukannya; sebagai titik awal, pitch dalam milimeter sama dengan kedalaman kotak dalam milimeter untuk optik 160°.",
+      "th": "ระยะจากศูนย์กลางถึงศูนย์กลางของโมดูลบนแนวสาย ความลึกกล่องกับมุมแสงเป็นตัวกำหนด ค่าตั้งต้น: pitch หน่วยมิลลิเมตรเท่ากับความลึกกล่องเป็นมิลลิเมตร สำหรับเลนส์ 160°"
     }
   },
   {
@@ -220,7 +232,8 @@
       "ko": "광효율",
       "pt": "Eficácia luminosa",
       "vi": "Quang hiệu",
-      "id": "Efisiensi cahaya"
+      "id": "Efisiensi cahaya",
+      "th": "ประสิทธิภาพแสง"
     },
     "def": {
       "en": "Lumens of output per watt drawn, in lm/W. The modules published here run 90 to 180 lm/W; what matters at the box is lumens after the lens and the diffuser.",
@@ -234,7 +247,8 @@
       "ko": "소비 1 W당 광속(lm/W)입니다. 게시된 모델은 90~180 lm/W이며, 박스에서 중요한 것은 렌즈와 확산판을 지난 뒤의 광속입니다.",
       "pt": "Lúmens de saída por watt consumido, em lm/W. Os módulos publicados aqui vão de 90 a 180 lm/W; o que conta dentro da caixa é o lúmen depois da lente e do difusor.",
       "vi": "Số lumen đầu ra trên mỗi watt tiêu thụ, tính bằng lm/W. Các mô-đun ở đây đạt 90 đến 180 lm/W; điều quan trọng tại hộp là số lumen sau thấu kính và bộ khuếch tán.",
-      "id": "Lumen keluaran per watt yang ditarik, dalam lm/W. Modul yang diterbitkan di sini berjalan 90 sampai 180 lm/W; yang penting di kotak adalah lumen setelah lensa dan diffuser."
+      "id": "Lumen keluaran per watt yang ditarik, dalam lm/W. Modul yang diterbitkan di sini berjalan 90 sampai 180 lm/W; yang penting di kotak adalah lumen setelah lensa dan diffuser.",
+      "th": "ลูเมนที่ออกต่อวัตต์ที่กิน หน่วย lm/W โมดูลที่เผยแพร่ที่นี่อยู่ที่ 90 ถึง 180 lm/W สิ่งที่สำคัญที่ตัวกล่องคือลูเมนหลังผ่านเลนส์และแผ่นกระจายแสง"
     }
   },
   {
@@ -254,7 +268,8 @@
       "ko": "색온도(CCT)",
       "pt": "Temperatura de cor (CCT)",
       "vi": "Nhiệt độ màu (CCT)",
-      "id": "Suhu warna (CCT)"
+      "id": "Suhu warna (CCT)",
+      "th": "อุณหภูมิสี (CCT)"
     },
     "def": {
       "en": "The warm-to-cool axis of white light, in kelvin. Whites here are binned WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K and CW above 10000 K.",
@@ -268,7 +283,8 @@
       "ko": "백색광의 난색에서 한색까지의 축을 켈빈으로 나타냅니다. 본 사이트는 온백 2800~3200 K, 중성백 4000~4500 K, 순백 6000~6500 K, 냉백 10000 K 이상입니다.",
       "pt": "O eixo do branco quente ao frio, em kelvin. Os brancos aqui são separados em WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K e CW acima de 10000 K.",
       "vi": "Trục ấm - lạnh của ánh sáng trắng, tính bằng kelvin. Màu trắng ở đây chia bin WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K và CW trên 10000 K.",
-      "id": "Sumbu hangat-dingin cahaya putih, dalam kelvin. Putih di sini dibin WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K, dan CW di atas 10000 K."
+      "id": "Sumbu hangat-dingin cahaya putih, dalam kelvin. Putih di sini dibin WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K, dan CW di atas 10000 K.",
+      "th": "แกนอุ่นถึงเย็นของแสงขาว หน่วยเคลวิน สีขาวที่นี่แบ่งเป็น WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K และ CW สูงกว่า 10000 K"
     }
   },
   {
@@ -288,7 +304,8 @@
       "ko": "연색성(CRI)",
       "pt": "Reprodução de cor (CRI)",
       "vi": "Độ hoàn màu (CRI)",
-      "id": "Render warna (CRI)"
+      "id": "Render warna (CRI)",
+      "th": "การแสดงสี (CRI)"
     },
     "def": {
       "en": "A number for how faithfully a white light shows colours against a reference. Above 80 is the practical floor for retail signage, where the brand colour is the product.",
@@ -302,7 +319,8 @@
       "ko": "백색광이 기준 대비 색을 얼마나 충실히 보여주는지 나타내는 수치입니다. 브랜드 컬러가 곧 상품인 유통 사인에서는 80 초과가 실무 하한입니다.",
       "pt": "Um número para o quanto o branco mostra as cores fielmente contra uma referência. Acima de 80 é o piso prático em sinalização de varejo, onde a cor da marca é o produto.",
       "vi": "Con số chỉ mức trung thực của ánh sáng trắng khi thể hiện màu so với mẫu chuẩn. Trên 80 là ngưỡng thực dụng cho biển bán lẻ, nơi màu thương hiệu chính là sản phẩm.",
-      "id": "Angka seberapa setia cahaya putih menampilkan warna terhadap acuan. Di atas 80 adalah batas praktis untuk signage ritel, tempat warna merek adalah produknya."
+      "id": "Angka seberapa setia cahaya putih menampilkan warna terhadap acuan. Di atas 80 adalah batas praktis untuk signage ritel, tempat warna merek adalah produknya.",
+      "th": "ตัวเลขที่บอกว่าแสงขาวแสดงสีได้ตรงตามค่าอ้างอิงแค่ไหน สูงกว่า 80 คือพื้นขั้นปฏิบัติสำหรับงานป้ายค้าปลีก ที่สีแบรนด์คือตัวสินค้าเอง"
     }
   },
   {
@@ -322,7 +340,8 @@
       "ko": "색상 빈",
       "pt": "Bin de cor",
       "vi": "Bin màu",
-      "id": "Bin warna"
+      "id": "Bin warna",
+      "th": "bin สี"
     },
     "def": {
       "en": "A narrow box in colour space that a production batch is sorted into, often drawn as a MacAdam ellipse. Same CCT is not same colour: a face built from one bin and repaired from another shows the repair.",
@@ -336,7 +355,8 @@
       "ko": "생산 로트를 분류하는 색공간의 좁은 구역으로, 보통 맥아담 타원으로 그립니다. 같은 CCT가 같은 색은 아니며, 다른 빈으로 보수하면 흔적이 보입니다.",
       "pt": "Uma caixa estreita no espaço de cor em que um lote de produção é classificado, muitas vezes desenhada como elipse de MacAdam. Mesma CCT não é mesma cor: uma face feita com um bin e reparada com outro mostra o reparo.",
       "vi": "Một ô hẹp trong không gian màu mà một lô sản xuất được phân vào, thường vẽ như ellipse MacAdam. Cùng CCT không phải cùng màu: một mặt làm từ bin này và sửa bằng bin khác sẽ lộ chỗ sửa.",
-      "id": "Kotak sempit dalam ruang warna tempat satu batch produksi disortir, sering digambar sebagai elips MacAdam. CCT sama bukan warna sama: muka yang dibangun dari satu bin dan diperbaiki dari bin lain memperlihatkan perbaikannya."
+      "id": "Kotak sempit dalam ruang warna tempat satu batch produksi disortir, sering digambar sebagai elips MacAdam. CCT sama bukan warna sama: muka yang dibangun dari satu bin dan diperbaiki dari bin lain memperlihatkan perbaikannya.",
+      "th": "กล่องแคบในปริภูมิสีที่ล็อตการผลิตถูกคัดเข้า มักวาดเป็นวงรี MacAdam CCT เดียวกันไม่ใช่สีเดียวกัน: หน้าที่สร้างจาก bin หนึ่งแล้วซ่อมด้วยอีก bin จะเห็นรอยซ่อม"
     }
   },
   {
@@ -356,7 +376,8 @@
       "ko": "IP 등급",
       "pt": "Grau de proteção (IP)",
       "vi": "Cấp bảo vệ IP",
-      "id": "Kelas IP"
+      "id": "Kelas IP",
+      "th": "ระดับ IP"
     },
     "def": {
       "en": "Two digits: solids first, water second. IP65 is dust-tight plus jet-resistant, IP67 adds short immersion, and passing the jet test does not imply passing immersion.",
@@ -370,7 +391,8 @@
       "ko": "두 자리로 앞은 고체, 뒤는 물입니다. IP65는 방진에 분사 방수, IP67은 단시간 침수가 더해지며, 분사 시험 통과가 침수 통과를 뜻하지 않습니다.",
       "pt": "Dois dígitos: sólidos primeiro, água depois. IP65 é estanque a pó mais resistente a jato, IP67 acrescenta imersão curta, e passar no jato não implica passar na imersão.",
       "vi": "Hai chữ số: chất rắn trước, nước sau. IP65 kín bụi và chịu tia phun, IP67 thêm ngâm ngắn; đạt thử tia phun không có nghĩa là đạt thử ngâm.",
-      "id": "Dua digit: padatan dulu, air kemudian. IP65 berarti kedap debu plus tahan semprotan, IP67 menambah rendam singkat, dan lulus uji semprotan tidak berarti lulus rendam."
+      "id": "Dua digit: padatan dulu, air kemudian. IP65 berarti kedap debu plus tahan semprotan, IP67 menambah rendam singkat, dan lulus uji semprotan tidak berarti lulus rendam.",
+      "th": "สองหลัก: ของแข็งก่อน น้ำทีหลัง IP65 คือกันฝุ่นสนิทและกันน้ำฉีด IP67 เพิ่มการจุ่มชั่วคราว และการผ่านทดสอบฉีดไม่ได้แปลว่าจะผ่านการจุ่ม"
     }
   },
   {
@@ -390,7 +412,8 @@
       "ko": "L70",
       "pt": "L70",
       "vi": "L70",
-      "id": "L70"
+      "id": "L70",
+      "th": "L70"
     },
     "def": {
       "en": "The hours until output falls to 70% of its initial value, projected from LM-80 data rather than measured live. Rated 50,000 h here, and it depends on case temperature.",
@@ -404,7 +427,8 @@
       "ko": "광속이 초기값의 70%로 떨어질 때까지의 시간이며, LM-80 데이터에서 예측한 값으로 실측이 아닙니다. 본 사이트는 50,000시간으로 표기하며 케이스 온도에 따라 달라집니다.",
       "pt": "As horas até a saída cair a 70% do valor inicial, projetadas a partir de dados LM-80 e não medidas ao vivo. Aqui a classificação é 50.000 h, e depende da temperatura da carcaça.",
       "vi": "Số giờ đến khi quang thông giảm còn 70% giá trị ban đầu, ngoại suy từ dữ liệu LM-80 chứ không đo trực tiếp. Ở đây định mức 50.000 giờ, và con số phụ thuộc nhiệt độ vỏ.",
-      "id": "Jam sampai keluaran turun ke 70 % dari nilai awalnya, diproyeksikan dari data LM-80, bukan diukur langsung. Dinilai 50.000 jam di sini, dan bergantung pada suhu bodi."
+      "id": "Jam sampai keluaran turun ke 70 % dari nilai awalnya, diproyeksikan dari data LM-80, bukan diukur langsung. Dinilai 50.000 jam di sini, dan bergantung pada suhu bodi.",
+      "th": "จำนวนชั่วโมงกว่าปริมาณแสงจะลดเหลือ 70 % ของค่าเริ่มต้น เป็นการคาดจากข้อมูล LM-80 ไม่ได้วัดสด ที่นี่กำหนด 50,000 ชม. และขึ้นกับอุณหภูมิตัวเรือน"
     }
   },
   {
@@ -424,7 +448,8 @@
       "ko": "정전압 전원",
       "pt": "Driver de tensão constante",
       "vi": "Nguồn ổn áp",
-      "id": "Catu daya tegangan konstan"
+      "id": "Catu daya tegangan konstan",
+      "th": "ดราฟเวอร์แรงดันคงที่"
     },
     "def": {
       "en": "A supply holding a fixed output voltage, usually 12 or 24 V, with the load deciding the current. Most signage modules are constant-voltage loads and need the supply sized to total wattage plus headroom.",
@@ -438,7 +463,8 @@
       "ko": "출력 전압을 고정하는 전원으로 보통 12 V 또는 24 V이며 전류는 부하가 정합니다. 사인 모듈 대부분은 정전압 부하이므로 총 와트에 여유를 더해 선정합니다.",
       "pt": "Fonte que mantém uma tensão de saída fixa, normalmente 12 ou 24 V, e deixa a carga definir a corrente. Quase todo módulo de sinalização é carga de tensão constante e pede fonte dimensionada pela potência total mais folga.",
       "vi": "Nguồn giữ điện áp ra cố định, thường 12 hoặc 24 V, để tải quyết định dòng. Phần lớn mô-đun biển hiệu là tải ổn áp và cần nguồn tính theo tổng công suất cộng phần dư.",
-      "id": "Catu daya yang menahan tegangan keluaran tetap, biasanya 12 atau 24 V, dengan beban yang menentukan arus. Sebagian besar modul signage adalah beban tegangan konstan dan butuh catu daya dihitung dari total watt plus margin."
+      "id": "Catu daya yang menahan tegangan keluaran tetap, biasanya 12 atau 24 V, dengan beban yang menentukan arus. Sebagian besar modul signage adalah beban tegangan konstan dan butuh catu daya dihitung dari total watt plus margin.",
+      "th": "แหล่งจ่ายที่ตรึงแรงดันขาออก เช่น 12 หรือ 24 V โดยโหลดเป็นตัวกำหนดกระแส โมดูลงานป้ายส่วนใหญ่เป็นโหลดแรงดันคงที่ และต้องการแหล่งจ่ายที่เผื่อกำลังรวมบวกส่วนสำรอง"
     }
   },
   {
@@ -458,7 +484,8 @@
       "ko": "정전류 전원",
       "pt": "Driver de corrente constante",
       "vi": "Nguồn ổn dòng",
-      "id": "Catu daya arus konstan"
+      "id": "Catu daya arus konstan",
+      "th": "ดราฟเวอร์กระแสคงที่"
     },
     "def": {
       "en": "A supply holding a fixed current and letting the voltage float within a range. It suits bare strings without per-module resistors, and a CC and a CV part cannot share one rail.",
@@ -472,7 +499,8 @@
       "ko": "전류를 고정하고 전압을 범위 내에서 변동시키는 전원입니다. 모듈별 저항이 없는 맨 스트링에 맞고, CC와 CV는 같은 회선에 섞을 수 없습니다.",
       "pt": "Fonte que mantém uma corrente fixa e deixa a tensão flutuar dentro de uma faixa. Serve para séries sem resistor por módulo, e uma peça CC não divide o mesmo ramal com uma CV.",
       "vi": "Nguồn giữ dòng cố định và để điện áp dao động trong một dải. Loại này hợp dây trần không có điện trở từng mô-đun, và nguồn ổn dòng không dùng chung đường với nguồn ổn áp.",
-      "id": "Catu daya yang menahan arus tetap dan membiarkan tegangan bergerak dalam rentang. Cocok untuk rangkaian telanjang tanpa resistor per modul, dan unit CC tidak bisa berbagi rel dengan unit CV."
+      "id": "Catu daya yang menahan arus tetap dan membiarkan tegangan bergerak dalam rentang. Cocok untuk rangkaian telanjang tanpa resistor per modul, dan unit CC tidak bisa berbagi rel dengan unit CV.",
+      "th": "แหล่งจ่ายที่ตรึงกระแสและปล่อยแรงดันลอยในช่วงหนึ่ง เหมาะกับสายเปลือยที่ไม่มีตัวต้านทานต่อโมดูล และชิ้นส่วน CC กับ CV ใช้รางเดียวกันไม่ได้"
     }
   },
   {
@@ -492,7 +520,8 @@
       "ko": "전압 강하",
       "pt": "Queda de tensão",
       "vi": "Sụt áp",
-      "id": "Jatuh tegangan"
+      "id": "Jatuh tegangan",
+      "th": "แรงดันตก"
     },
     "def": {
       "en": "The loss along a cable, proportional to current and length. At the same watts, doubling the voltage quarters the percentage drop — which is why 24 V runs reach further than 12 V.",
@@ -506,7 +535,8 @@
       "ko": "케이블 길이에 따른 손실로 전류와 길이에 비례합니다. 같은 와트에서 전압을 두 배로 하면 강하율이 1/4이 되어 24 V가 12 V보다 멀리 갑니다.",
       "pt": "A perda ao longo de um cabo, proporcional à corrente e ao comprimento. Com os mesmos watts, dobrar a tensão reduz o percentual de queda a um quarto — é por isso que trechos de 24 V vão mais longe que os de 12 V.",
       "vi": "Tổn thất dọc cáp, tỷ lệ với dòng và chiều dài. Cùng công suất, gấp đôi điện áp thì phần trăm sụt giảm còn một phần tư — đó là lý do đoạn 24 V đi xa hơn 12 V.",
-      "id": "Rugi sepanjang kabel, sebanding dengan arus dan panjang. Pada watt yang sama, menggandakan tegangan membuat persentase jatuh menjadi seperempat — itulah sebabnya jalur 24 V menjangkau lebih jauh daripada 12 V."
+      "id": "Rugi sepanjang kabel, sebanding dengan arus dan panjang. Pada watt yang sama, menggandakan tegangan membuat persentase jatuh menjadi seperempat — itulah sebabnya jalur 24 V menjangkau lebih jauh daripada 12 V.",
+      "th": "การสูญเสียตามสาย เป็นสัดส่วนกับกระแสและความยาว ที่กำลังเท่าเดิม การเพิ่มแรงดันเป็นสองเท่าลดเปอร์เซ็นต์ที่หายไปเหลือหนึ่งในสี่ นี่คือเหตุผลที่สาย 24 V ไปได้ไกลกว่า 12 V"
     }
   },
   {
@@ -526,7 +556,8 @@
       "ko": "리턴 깊이",
       "pt": "Profundidade da aba",
       "vi": "Độ sâu thân chữ",
-      "id": "Kedalaman sisi huruf"
+      "id": "Kedalaman sisi huruf",
+      "th": "ความลึกด้านข้าง (return depth)"
     },
     "def": {
       "en": "The depth of a channel letter’s side wall, measuring face to back. It decides how far the modules sit from the acrylic, and therefore which pitch and beam angle read as even.",
@@ -540,7 +571,8 @@
       "ko": "채널레터 측벽의 깊이로 앞면에서 뒷면까지입니다. 모듈과 아크릴의 거리를 정하고, 어떤 피치와 각도가 고르게 보이는지를 좌우합니다.",
       "pt": "A profundidade da parede lateral de uma letra caixa, medida da face ao fundo. Ela decide a que distância os módulos ficam do acrílico e, portanto, qual passo e qual ângulo de feixe leem como uniformes.",
       "vi": "Độ sâu thành bên của chữ nổi, đo từ mặt trước tới mặt sau. Nó quyết định mô-đun cách acrylic bao xa, và do đó bước cùng góc chiếu nào sẽ đọc thành đều.",
-      "id": "Kedalaman dinding samping huruf timbul, diukur dari muka ke belakang. Ini menentukan seberapa jauh modul dari akrilik, dan karena itu pitch serta sudut sinar mana yang terbaca rata."
+      "id": "Kedalaman dinding samping huruf timbul, diukur dari muka ke belakang. Ini menentukan seberapa jauh modul dari akrilik, dan karena itu pitch serta sudut sinar mana yang terbaca rata.",
+      "th": "ความลึกของผนังข้างตัวอักษรนูน วัดจากระนาบหน้าถึงด้านหลัง เป็นตัวกำหนดว่าโมดูลอยู่ห่างจากอะคริลิกเท่าไร และด้วยเหตุนั้นจึงกำหนดว่า pitch กับมุมแสงแบบไหนจะดูสม่ำเสมอ"
     }
   }
 ]
