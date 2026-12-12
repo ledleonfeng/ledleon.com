@@ -40,12 +40,28 @@ const metaTail: Partial<Record<Lang, string>> = {
   ja: `${models.length} 型番のデータシート値をすべて公開——1 営業日以内にお見積り。`,
   ko: `${models.length}개 모델의 데이터시트 값을 모두 공개 — 영업일 1일 내 견적.`,
 };
+const emptyTail: Partial<Record<Lang, string>> = {
+  en: 'Wattage, CCT and label to order — quote within one business day.',
+  zh: '功率、色温与标签按单定制——一个工作日内出报价。',
+  ar: 'القدرة وحرارة اللون والملصق حسب الطلب — عرض سعر خلال يوم عمل.',
+  es: 'Potencia, CCT y etiqueta a medida: cotización en un día hábil.',
+  ru: 'Мощность, CCT и этикетка под заказ — предложение в течение рабочего дня.',
+  de: 'Leistung, CCT und Etikett nach Wunsch — Angebot innerhalb eines Werktags.',
+  fr: 'Puissance, CCT et étiquette sur mesure — devis sous un jour ouvré.',
+  ja: 'ワット数・色温度・ラベルを特注——1 営業日以内にお見積り。',
+  ko: '출력·색온도·라벨 맞춤 — 영업일 1일 내 견적.',
+  pt: 'Potência, CCT e etiqueta sob medida — orçamento em um dia útil.',
+  it: 'Potenza, CCT ed etichetta su misura — offerta in un giorno lavorativo.',
+};
+const tail = models.length
+  ? metaTail[lang] ?? metaTail.en
+  : emptyTail[lang] ?? emptyTail.en;
 ---
 
 <BaseLayout
   lang={lang}
   title={`${name}: ${SERIES_TAIL[entry.id][lang]} — LEDLEON`}
-  description={`${tagline} ${metaTail[lang] ?? metaTail.en}`}
+  description={`${tagline} ${tail}`}
   path={`/products/${entry.id}/`}
   langs={readyLangs('products')}
 >

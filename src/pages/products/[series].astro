@@ -26,7 +26,9 @@ const { entry, all, models } = Astro.props;
 const lang: Lang = 'en';
 const d = entry.data;
 const title = `${d.name.en}: ${SERIES_TAIL[entry.id].en} — LEDLEON`;
-const description = `${d.tagline.en} ${models.length} models, every datasheet value on the model pages — quote within one business day.`;
+const description = models.length
+  ? `${d.tagline.en} ${models.length} models, every datasheet value on the model pages — quote within one business day.`
+  : `${d.tagline.en} Wattage, CCT and label to order — quote within one business day.`;
 ---
 
 <BaseLayout
