@@ -897,7 +897,7 @@
           "id": "Dinilai IP68 dalam bodi 29 × 9 mm — untuk huruf yang kena cuaca di fasad terbuka.",
           "th": "ระดับ IP68 ในตัวเรือน 29 × 9 มม. สำหรับตัวอักษรที่รับอากาศตรงบนผนังอาคาร",
           "zh-TW": "29 × 9 mm 本體，IP68——用於暴露立面上承受風雨的字。",
-          "hi": "29 × 9 मिमी बॉडी में IP68 रेटेड — खुली फ़साड पर मौसम झेलने वाले लेटर के लिए।"
+          "hi": "29 × 9 मिमी बॉडी में IP68 रेटेड — खुली फ़ासिया पर मौसम झेलने वाले लेटर के लिए।"
         }
       }
     ],
@@ -1580,7 +1580,7 @@
       "id": "Huruf eksterior, papan fasad, dan jalur tersembunyi tempat pengikat harus hilang.",
       "th": "ตัวอักษรภายนอก ป้ายผนังอาคาร และแนวฝังที่ตัวยึดต้องหายไป",
       "zh-TW": "戶外字、立面招牌與暗藏燈帶——固定件必須消失的那種做法。",
-      "hi": "बाहरी लेटर, फ़साड साइन और रिसेस्ड रन, जहाँ फिक्सिंग दिखनी ही नहीं चाहिए।"
+      "hi": "बाहरी लेटर, फ़ासिया साइन और रिसेस्ड रन, जहाँ फिक्सिंग दिखनी ही नहीं चाहिए।"
     },
     "seoTitle": {
       "en": "LED modules for facade letters and linear lighting",
@@ -1598,7 +1598,7 @@
       "id": "Modul LED untuk huruf fasad dan lampu linear",
       "th": "โมดูล LED สำหรับตัวอักษรผนังอาคารและไฟแนวยาว",
       "zh-TW": "幕牆字與線性照明用 LED 模組",
-      "hi": "फ़साड लेटर और लीनियर लाइटिंग के लिए LED मॉड्यूल"
+      "hi": "फ़ासिया लेटर और लीनियर लाइटिंग के लिए LED मॉड्यूल"
     },
     "intro": {
       "en": "On a facade the module is never the object; the light is. That changes the brief: the housing has to sit inside a reveal, the cable has to run without a visible clip, and the beam has to be chosen so the surface is what the eye reads.",
@@ -1616,7 +1616,7 @@
       "id": "Pada fasad, modul tidak pernah menjadi objeknya; cahayanya yang jadi objek. Itu mengubah brief: bodi harus duduk di dalam reveal, kabel harus berjalan tanpa klip terlihat, dan sudut sinar harus dipilih agar permukaan itulah yang dibaca mata.",
       "th": "บนผนังอาคาร โมดูลไม่เคยเป็นพระเอก แสงต่างหากที่ใช่ โจทย์จึงเปลี่ยน: ตัวเรือนต้องอยู่ในร่องผนัง สายต้องเดินโดยไม่เห็นคลิป และต้องเลือกลำแสงให้สิ่งที่ตาอ่านคือผิวผนัง",
       "zh-TW": "在立面上，模組從來不是主角，光才是。這會改寫任務書：殼體得塞進凹槽裡，線要走得看不見線卡，配光要選到眼睛讀到的是那個面。",
-      "hi": "फ़साड पर मॉड्यूल कभी विषय नहीं होता; रोशनी होती है। इससे ब्रीफ़ बदल जाता है: हाउसिंग रिवील के अंदर बैठे, केबल बिना दिखने वाले क्लिप के चले, और बीम ऐसा चुना जाए कि आँख सतह पढ़े।"
+      "hi": "फ़ासिया पर मॉड्यूल कभी विषय नहीं होता; रोशनी होती है। इससे ब्रीफ़ बदल जाता है: हाउसिंग रिवील के अंदर बैठे, केबल बिना दिखने वाले क्लिप के चले, और बीम ऐसा चुना जाए कि आँख सतह पढ़े।"
     },
     "facts": [
       {
@@ -1816,7 +1816,7 @@
           "id": "Jalur fasad adalah rangkaian-rangkaian, bukan satu kabel. Letakkan sambungan di tempat lift pemeliharaan bisa menjangkaunya, jaga setiap rangkaian di dalam batas lembar data — 30 modul standar, 90 dengan suplai dua ujung — dan pemasangan berhenti bergantung pada satu sambungan yang tak terjangkau setelah cladding menutup.",
           "th": "แนวไฟบนผนังคือชุดสายหลายช่วง ไม่ใช่สายเดียว วางจุดต่อในที่ที่รถกระเช้าซ่อมบำรุงเข้าถึง รักษาแต่ละสายให้อยู่ในขีดจำกัดเอกสารข้อมูล คือ 30 โมดูลมาตรฐาน และ 90 เมื่อป้อนสองด้าน การติดตั้งจึงไม่ขึ้นกับจุดต่อจุดเดียวที่ไม่มีใครเข้าถึงได้หลังปิดผิว",
           "zh-TW": "立面燈帶是一串一串的，不是一根電纜。把接頭放在檢修平臺夠得到的地方，每一串待在規格書限值內——標準 30 顆、雙端供電 90 顆——安裝就不再依賴某個封板之後就再也夠不到的接頭。",
-          "hi": "फ़साड का रन एक केबल नहीं, कई स्ट्रिंग होता है। जोड़ वहाँ रखें जहाँ मेंटेनेंस लिफ़्ट पहुँच सके, हर स्ट्रिंग डेटाशीट सीमा के भीतर रखें — मानक 30 मॉड्यूल, डबल-एंडेड फ़ीड के साथ 90 — ताकि इंस्टॉलेशन किसी एक ऐसे जोड़ पर न टिके जहाँ क्लैडिंग बंद होने के बाद कोई नहीं पहुँच सकता।"
+          "hi": "फ़ासिया का रन एक केबल नहीं, कई स्ट्रिंग होता है। जोड़ वहाँ रखें जहाँ मेंटेनेंस लिफ़्ट पहुँच सके, हर स्ट्रिंग डेटाशीट सीमा के भीतर रखें — मानक 30 मॉड्यूल, डबल-एंडेड फ़ीड के साथ 90 — ताकि इंस्टॉलेशन किसी एक ऐसे जोड़ पर न टिके जहाँ क्लैडिंग बंद होने के बाद कोई नहीं पहुँच सकता।"
         }
       },
       {
