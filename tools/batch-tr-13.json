@@ -1,0 +1,102 @@
+{
+ "cri-and-white": {
+  "title": "Beyaz bir sayı değil, üç sayıdır",
+  "standfirst": "Renk sıcaklığı sıcak mı soğuk mu der, CRI altında renklerin ne kadar dürüst göründüğünü söyler, ton ise beyazın temiz mi yoksa hafif hastalıklı mı okunduğuna karar verir. Üçünü de sipariş edin, yoksa bir sürpriz sipariş ediyorsunuz.",
+  "sections": [
+   {
+    "h": "Üç sayı, üç ayrı iş",
+    "p": "Renk sıcaklığı ışığı sıcaktan soğuğa eksenine koyar ve kalite hakkında hiçbir şey söylemez. CRI, renklerin o ışık altında bir referansa göre nasıl göründüğünü anlatır. Ton — saf eğriden küçük yeşil ya da macenta sapma, Duv değeri olarak yazılır — beyaz bir yüzün temiz, hafif yeşil ya da hafif pembe görünmesine neden olan şeydir. Bir tabela tam 3000 K tutturup makul bir CRI'ye sahip olabilir ve yine de yanlış görünebilir, çünkü kimse tonu belirtmemiştir."
+   },
+   {
+    "h": "Ra neyi ölçer, neyi atlar",
+    "p": "Ra, sekiz pastel test rengini bir referans lambaya göre ortalar; yani iyi bir genel sayı, kırmızılar için kötü bir yargıçtır. Doygun kırmızı — R9 — ayrı raporlanır ve Ra 80 okurken bile çoğu zaman düşüktür. Gıdanın, tenin ve sıcak marka renklerinin saygın bir Ra'ya sahip bir lamba altında donuk görünebilmesinin nedeni budur. Ra 90 daha pahalıdır ve içerik renkliyse değer; düz beyaz bir yüzde çoğunlukla görünmez. Daha yeni TM-30 yöntemi çok daha fazla numune kullanır ve renk sadakatini ve gamı ayrı raporlar; daha bilgilendiricidir ama tedarikçiler arasında karşılaştırması daha zordur."
+   },
+   {
+    "h": "Sayının işi belirlediği yer",
+    "p": "Baskı içermeyen düz beyaz bir ışıklı kutu: modüller arası tutarlılık ve doğru CCT önemlidir, 80'in üstü bir CRI difüzörden nadiren görünür. Yüzler, gıda ya da bir marka kırmızısı içeren arkadan aydınlatmalı bir grafik: Ra 90 ve belirtilmiş bir R9 alt sınırı için ödemeye değer. Mücevher ya da kozmetik tezgâhı: ton CRI'den önemlidir, çünkü yeşile kaymış bir beyaz, kimse renk sadakatini fark etmeden metali ve teni yanlış gösterir. Bu üç durumdan hangisinde olduğunuza montajdan sonra değil tekliften önce karar verin."
+   },
+   {
+    "h": "Siparişe nasıl yazılır",
+    "p": "Sıcaklık bölmesiyle, Ra bir alt sınırla, renk önemliyse R9 bir alt sınırla ve ton tercihi nötr ya da bir Duv sınırı olarak. Sonra gerçek yüzde doğrulayın: gerçek akım ve sıcaklıkta ölçün, gri kartın önünde fotoğraflayın ve o fotoğrafı parti kaydıyla birlikte saklayın. Tartışmaları bitiren adım budur, çünkü bitmiş tabelada alınmış bir spektrometre okuması, veri sayfasına basılmış her sayıyı yener."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "sıcak ya da soğuk; renk dürüstlüğü hakkında bir şey söylemez"
+   },
+   {
+    "text": "sekiz pastel numunenin ortalaması; genel bir puan"
+   },
+   {
+    "text": "doygun kırmızı, kendi başına raporlanır ve çoğu zaman düşüktür"
+   },
+   {
+    "text": "ton sapması; beyazı temiz ya da yeşil gösteren şey"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Daha yüksek CRI her zaman daha iyi mi?",
+    "a": "Düz beyaz bir yüzde değil: difüzörün gizlediği bir şeye para verirsiniz. Renkli içerikte değer ve o zaman bile R9 ortalamadan az önemli değildir. İçeriğin ihtiyacı olan CRI'yi alın, broşürün öne çıkardığını değil."
+   },
+   {
+    "q": "Difüzör rengi değiştirir mi?",
+    "a": "Bir miktar. Her beyaz difüzör spektrum boyunca eşit olmayan şekilde emer ve daha kalın ya da pigmentli levha tonu renk sıcaklığından daha fazla kaydırır. Son kontrolün tezgahtaki çıplak modülde değil bitmiş yüzde olmasının nedeni budur."
+   },
+   {
+    "q": "Beyaz neden hafif yeşil görünüyor?",
+    "a": "Pozitif bir Duv — ışık saf eğrinin üstünde, yeşil tarafta — ve bu bir kusur değil fosfor ve bölme sorusudur. Siparişte nötr ya da bir Duv sınırı yazın ve bütün bir partiyi reddetmeden önce iki makarayı aynı koşullarda karşılaştırın."
+   }
+  ]
+ },
+ "ip68-conditions": {
+  "title": "IP68, koşullar yazılmadıkça boş bir satırdır",
+  "standfirst": "Sekizin sabit bir derinliği ve sabit bir süresi yok — ikisini de üretici verir. O iki sayı sözleşmenizde değilse bir kelime satın almışsınız.",
+  "sections": [
+   {
+    "h": "Sekiz, size soru soran seviyedir",
+    "p": "Beş, altı ve yedi sabittir: tanımlı bir jet ya da bir metrede otuz dakika. Sekiz sürekli daldırmadır ve standart derinlik ile süreyi bilerek üreticiye bırakır, çünkü sürekli servis bir fıskiyeden liman fenerine kadar her şeyi kapsar. Yani veri sayfasındaki çıplak bir IP68 şartname değil, soru sorma davetidir. Kullanılabilir olanı bir cümle gibi okunur: iki metre, yirmi dört saat, tatlı su, yeni numune, su geçirmezlik standardının daldırma maddesine göre test edilmiş."
+   },
+   {
+    "h": "Kullanılabilir bir IP68 satırında ne olur",
+    "p": "Derinlik, süre, su tipi, numune durumu ve test maddesi. Tabela güneşte ya da soğuk odada duruyorsa sıcaklığı da ekleyin, çünkü basınç ve genleşme onunla değişir. Kabul kuralını da ekleyin: zararlı giriş yok ve daldırma sonrası işlev hâlâ tolerans içinde, yalnızca iç kısmın kuru olması değil. Bir tedarikçi bu beş maddeyi yazılı veremiyorsa verdiği sayı pazarlamadır ve fiyat da o temelde karşılaştırılmalı."
+   },
+   {
+    "h": "IP68 bir tabela nerede yine bozulur",
+    "p": "Kablo girişinde, birkaç yaz sıkıştırma deformasyonundan sonra contada ve tuzun kristalleşip contayı zorla açtığı eklemde. Daldırma testi tek bir sıcaklıkta yapılır ve çevrim uygulamaz; yani oda sıcaklığında geçen bir gövde, güneşte ısınıp gecede soğuduğunda hâlâ su pompalayabilir. Ve IP68 bir gövde genelde havalandırmasız sızdırmaz yapılır; yani IP67 bir tabelayı mahveden yoğuşmanın IP68 olandan çıkacak daha da az yolu vardır."
+   },
+   {
+    "h": "Sözleşmeye nasıl konur",
+    "p": "Satırı derinlik ve süreyle yazın, test maddesini adlandırın ve proje için bir ilk numune daldırma testi, tekrar siparişler için parti başına bir numune daldırma testi ekleyin. Yedek isteyin: on üniteye bir conta ve bir rakor ucuz bir sigortadır. Giriş aşağı bakacak ve damlama kıvrımı olacak şekilde bir montaj çizimi ekleyin ve derecelendirmeyi neyin düşürdüğünü yazın — kesilen kablolar, eklenen bir delik, yanlış boy rakor. O zaman sayının uygulanabilir bir anlamı olur, yalnızca tekrarlayabildiğiniz bir kelime değil."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "derinlik ve süre standardın değil üreticinin verdiğidir"
+   },
+   {
+    "text": "daldırma test maddesini adlandırın, yoksa rapor kontrol edilemez"
+   },
+   {
+    "text": "ilk numune artı parti başına bir numune, bir kez yapılan tek test değil"
+   },
+   {
+    "text": "kesilen kablolar, fazladan bir delik ya da yanlış rakor derecelendirmeyi bitirir"
+   }
+  ],
+  "faq": [
+   {
+    "q": "On metrede IP68 belirtebilir miyim?",
+    "a": "Evet, ama tasarım değişir: daha kalın duvarlar, tamamen dökümlü elektronik, havalandırma yok, daha ağır rakorlar ve o derinlikte gerçek bir test. Fiyatın ve terminin kaymasını, servis edilebilirliğin düşmesini bekleyin. Derinlik yalnızca ara sıraysa, iyi yapılmış ve drenajı doğru bir IP67 genelde daha iyi satın almadır."
+   },
+   {
+    "q": "IP68 gömdüğüm anlamına gelir mi?",
+    "a": "Hayır. Temiz suya daldırma toprak basıncı, drenaj, kökler ya da zemin kimyası hakkında hiçbir şey söylemez. Gömme ayrı bir tasarım sorunudur ve kendi şartnamesini ister; genelde daha yüksek bir koruma sınıfı artı mekanik koruma."
+   },
+   {
+    "q": "IP68 neden çok daha pahalı?",
+    "a": "Çünkü gövde, döküm, rakorlar ve testlerin hepsi değişir ve her parti genelde tek seferlik bir sertifika yerine bir daldırma numunesi alır. Fiyatın bir kısmı tasarımdır, bir kısmı kanıttır. Hangisine ödediğinizi sorun — iddiayı kullanılabilir yapan ikinci kısımdır."
+   }
+  ]
+ }
+}

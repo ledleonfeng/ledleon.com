@@ -208,3 +208,10 @@ withTW(IT_CALC_FAQ);
 IT_CALC_FAQ.forEach((f, i) => {
   if (CALC_FAQ[i]) { CALC_FAQ[i].q.it = f.q; CALC_FAQ[i].a.it = f.a; }
 });
+
+
+/* Turkish FAQ copy. */
+CALC_FAQ[0].q.tr = 'Derinliği değiştirdiğimde sayı neden fırlıyor';
+CALC_FAQ[0].a.tr = 'Aralık derinliği izler, sayı ise aralığın karesini: derinliği yarıya indirmek aynı yüz için modül sayısını kabaca dörde katlar. İnce kutunun maliyet baskısı tam bu aritmetikte.';
+CALC_FAQ[1].q.tr = 'Sonuç sürücüleri ve kabloyu içeriyor mu';
+CALC_FAQ[1].a.tr = 'Yük satırı sürücü gücünü %20 payla verir; kablo, konnektörler ve kutu başına sürücü sayısı proje bazında fiyatlanır, çünkü kesiti hat uzunluğu belirler.';

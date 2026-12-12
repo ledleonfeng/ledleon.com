@@ -1,0 +1,152 @@
+{
+ "power-supply-placement": {
+  "title": "Sürücünün nerede durduğu ne kadar dayanacağına karar verir",
+  "standfirst": "Aynı sürücü bir yerde beş yıllık, başka bir yerde iki yıllık bir parçadır ve sürücüde hiçbir şey değişmez. Yerleşim dört karardır — ne kadar sıcak, ne kadar uzak, kablo nasıl girer, nasıl servis edilir — ve ilk ikisi birbirine karşı çeker; 'kutuya koy' cevabının nadiren doğru olmasının nedeni budur.",
+  "sections": [
+   {
+    "h": "Bu sırayla dört soru",
+    "p": "Bir, yılın en kötü haftasında oturacağı yerde sıcaklık ne olacak. İki, oradan son modüle alçak gerilim hattı ne kadar uzun, çünkü düşüm o uzunluk üzerinden hesaplanır. Üç, kablo gerçekte nasıl girer, rakor ve damlama kıvrımı için yer var mı. Dört, bir kişi yüzü sökmeden tornavidayla ulaşabilir mi. Bu sırayla yanıtlarsanız yerleşim tartışmalarının çoğu kaybolur; çizimlerin genelde geldiği sırayla — yani hiç — yanıtlarsanız sürücü boşluk bulunan yere gider."
+   },
+   {
+    "h": "İçeride: kısa kablo, sıcak hava",
+    "p": "İçeride elektriksel tarafta kazanır: alçak gerilim hattı olabildiğince kısadır, yani düşüm küçük ve uzak uç yakın uçla eşleşir. İçeride ısıda kaybeder. Sızdırmaz kutuda hava akışı yoktur, sürücünün harcadığı her vat zaten modül ısısını taşıyan ve arka plakada güneşi emen aynı kutunun içinde ısıya dönüşür ve sürücünün gördüğü sıcaklık veri sayfasının verdiği hava sıcaklığının belirgin üstünde oturabilir. Bunu dürüst tutan iki alışkanlık var: derating'i ortamda değil kutu sıcaklığında yapın ve kutuyu doldurmayın — sıcak bir arka plakaya yatık, klemensleri yukarı bakan bir sürücüden dayanması isteniyordur. Kutu, sürücü modüllerin ısısına değecek kadar küçükse sürücünün yeri dışarısıdır."
+   },
+   {
+    "h": "Dışarıda: serin hava, daha uzun kablo",
+    "p": "Sürücüyü dışarı almak sıcaklık kazandırır, bakırla öder. O fazla uzunluk ilk hattın toplamına girer, yani ısıl nedenle verilmiş bir yerleşim kararı yüzde dörtlük bir düşümü sessizce sekize çevirebilir. Tahmini bir pay eklemek yerine yeni toplam uzunlukla yeniden hesaplayın. Sonra panoya kutunun eskiden verdiğini verin: en az tabelayla eşleşen bir koruma sınıfı, üstüne yatık bir kapak değil arkasında hava olan bir güneş siperi, aşağıdan giren rakorlar ve bir damlama kıvrımı ve kablonun ağırlığını da taşıyan bağlantılar. Klemenslerinden kablo sarkan duvardaki bir sürücü, üzerinde tarih yazılı bir garanti talebidir."
+   },
+   {
+    "h": "Hem denetçinin hem teknisyenin istediği",
+    "p": "Ayrılabilen, işaretlenmiş ve ulaşılabilen bir besleme. Ayrılabilen: alçak gerilim tarafını sokağı kesmeden kapatan ve kimsenin anahtarı olmayan kilitli bir kapının arkasında olmayan bir şalter ya da sigorta. İşaretlenmiş: panonun üstünde neyi beslediğini, hangi gerilimde ve devrenin nerede başladığını yazan bir etiket. Ulaşılabilen: sürücüyü dışarı çekip klemenslerine havada tutmadan ölçü aleti bağlamaya yetecek boşluk ve iki vidayla çıkan bir montaj. Kapağın içine bir bağlantı şeması ve bir saatten uzaktaki her şey için rafta bir yedek sürücü ekleyin. Bunların hiçbiri mühendislik değil; hepsi bir onarımla bir söküm arasındaki farktır."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "yılın en kötü haftasındaki kutu sıcaklığı, veri sayfası ortamı değil"
+   },
+   {
+    "text": "sürücü her taşındığında alçak gerilim uzunluğu yeniden hesaplanır"
+   },
+   {
+    "text": "girişler aşağıdan, damlama kıvrımı ve çalışan bir havalandırmayla"
+   },
+   {
+    "text": "ayır, etiketle, ölçü aletiyle ulaş — yoksa kesilip çıkarılır"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Sürücü tabela kutusunun içine konabilir mi?",
+    "a": "Kutu sıcaklığına göre derating yapar, sürücüyü modüllerin ısısından uzak tutar ve havanın yanından geçebileceği şekilde monte ederseniz evet. Kutu sızdırmaz, küçük ve zaten doluysa hayır — o boyda bir sürücüden o hacimde erken bozulması isteniyordur ve dışarı taşımak ikinci ziyaretten ucuza gelir. Karar bir tercih değil, bir sıcaklık okumasıdır."
+   },
+   {
+    "q": "Çatıya konabilir mi?",
+    "a": "Konabilir ve çatılar bir sürücünün monte edildiği en sıcak yerlerdendir: tam güneş, gölge yok ve akşama kadar ısı tutan bir yüzey. Alternatif yoksa arkasında ve üstünde hava olan siperli bir pano kullanın, yükü düşük tutun ve alçak gerilim hattını gerçek uzunluk üzerinden planlayın — çatı konumu genelde onlarca metre ekler. Oraya kimin çıkabileceğini de kontrol edin, çünkü kimsenin ulaşamadığı bir sürücü, kimsenin bakmayacağı bir sürücüdür."
+   },
+   {
+    "q": "Uzun alçak gerilim kablosu yerine şebeke çekebilir miyim?",
+    "a": "Çoğu zaman evet ve mesafede genelde daha ucuz cevaptır, çünkü şebeke geriliminde uzun hattaki düşüm kıyasla ihmal edilebilir. Bakırda kazandığını sorumlulukla öder: kablo, koruması, ayrılması ve panosu dış mekân şebekesi için yerel kurallara uymalı ve iş artık bir tabela montajcısının tek başına teslim edebileceği bir iş değildir. Sürücüyü tabelaya yakın tutun, şebeke hattını denetlenebilecek kadar kısa tutun ve iki gerilimi bir bariyer ve etiket olmadan aynı panoda karıştırmayın."
+   }
+  ]
+ },
+ "lens-choice": {
+  "title": "Hüzme açısı, derinlik ve modül aralığı: ışıklı kutu için optik seçimi",
+  "standfirst": "40 mm'lik bir kutuda 15° lens parlak noktalar yapar; 200 mm'lik bir kutuda 160° lens donuk bir panel yapar. Açı kararın yalnızca yarısıdır — gerisini derinlik ve aralık belirler.",
+  "sections": [
+   {
+    "h": "Veri sayfasındaki açı yarı güç değeridir",
+    "p": "Hüzme açısı, yarı maksimumda tam genişlik demektir: şiddetin tepe değerin %50'sine düştüğü iki yön arasındaki açı. O koninin dışındaki ışık hakkında hiçbir şey söylemez, içinin ne kadar eşit dolduğu hakkında da. İkisi de 120° yazılı iki lens aynı modülde farklı görünebilir, çünkü biri düz tepelidir, diğeri uzun kuyruklu keskin bir tepedir. Bir açının tek başına tedarikçiler arasında karşılaştırılamamasının nedeni budur — dağılım eğrisini isteyin ya da numuneleri aynı difüzöre koyup ikisini fotoğraflayın."
+   },
+   {
+    "h": "Derinlik, kullanabileceğiniz en dar açıyı belirler",
+    "p": "Modül kutunun arkasında durur, difüzör ön yüzdür. Işığın derinliği kat etmesi ve akriliğe ulaşmadan önce komşusuyla örtüşmesi gerekir, yoksa panel ayrı ayrı parlak noktalar gösterir. Başlangıç için modül aralığını kabaca kutu derinliğine eşitleyin, sonra bir numuneyle kontrol edin. Derin kutular — büyük harfler için 120 mm ve üstü — 15–30° lensleri tolere eder; kanal harfin dönüşlerine ışığı dökmeden sokan şey budur. Sığ kutular, 40–60 mm, 120–160° ister ki koni difüzöre çarptığında yeterince genişlemiş olsun."
+   },
+   {
+    "h": "Aralık ve açı birlikte hareket eder, birer birer",
+    "p": "Lensi genişletmek ışık eklemez. Aynı lümenler daha geniş bir alana yayılınca ölçü aleti daha düşük okur, panel düzleşir — sığ kutuda yararlı, kutu derinse ve duvarlar yakınsa yararsız. Lensi daraltmak merkez okumasını ve sıcak nokta riskini yükseltir. Panel yanlış göründüğünde üçünden birini — açı, aralık, derinlik — değiştirin ve aynı beyaz kartı difüzör düzleminde yeniden çekin. Aynı anda iki değişiklik yaparsanız hangisinin yardımcı olduğunu bilemezsiniz."
+   },
+   {
+    "h": "Siparişe ne yazılmalı",
+    "p": "Lens açısını derece, modül aralığını milimetre, iç derinliği, difüzör sınıfını ve hedefi yazın: ya daha önce kabul ettiğiniz bir merkez-kenar oranı ya da yüzdeki aydınlık düzeyi. Lens parça numarasını modül parça numarasıyla birlikte tutun — lens belirli bir yuvaya eşleşir ve seriler arasında yuva değiştirmek genelde sızdırmazlığı kaybettirir. Bir kutuda iki açıyı karıştırmayın: panel iki bölge gösterir ve kamerada ek yeri gözün affettiği yerde bile apaçık olur."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "yarı maksimumda tam genişlik — %50 noktaları, görünen kenar değil"
+   },
+   {
+    "text": "aralık kabaca derinlikten başlar, sonra numune karar verir"
+   },
+   {
+    "text": "açı, aralık ya da derinlik — birer birer, aynı beyaz kart"
+   },
+   {
+    "text": "lens ve yuvası modül koduyla birlikte gider"
+   }
+  ],
+  "faq": [
+   {
+    "q": "40 mm'lik bir ışıklı kutuda 15° lens kullanabilir miyim?",
+    "a": "Hayır. 40 mm'de koni komşusuyla örtüşecek kadar genişlememiştir, yani panel akriliğin arkasında parlak noktalar gösterir. O derinlikte 120–160° kullanın ya da derinliği artırın."
+   },
+   {
+    "q": "Daha geniş lens tabelayı daha parlak yapar mı?",
+    "a": "Hayır. Aynı lümenleri daha büyük bir alana yayar: ölçü aleti daha düşük okur, panel daha eşit görünür. Parlaklık modül sayısından ve sürme akımından gelir, lensten değil."
+   },
+   {
+    "q": "Lensler serileriniz arasında değiştirilebilir mi?",
+    "a": "Yalnızca modül o lens için tasarlandıysa. Her lens bir yuvaya ve bir contaya eşleşir; hangisi olduğunu modüldeki parça numarası söyler. Değiştirmeden önce sorun."
+   }
+  ]
+ },
+ "warranty-claim-form": {
+  "title": "Garanti talebi bir şikâyet değil, bir dosyadır",
+  "standfirst": "Tabela bozulduktan sonraki ilk kırk sekiz saat, talebin hiç değerlendirilip değerlendirilemeyeceğine karar verir. Altı alan, bir etiket fotoğrafı ve iki gerilim okuması, kimse bir şey göndermeden önce vakaların çoğunu kapatır.",
+  "sections": [
+   {
+    "h": "İlk saatte üç gerçek kaybolur",
+    "p": "Bir yüz karardığında içgüdü paneli sökmek ve yeni modül takmaktır. O tek hareket genelde talebi yok eder: bozulan parça çöpe gider, kablolama bozulur ve kimse ölçü aletinin ne okuduğunu yazmaz. İlk kaybolan üç şey belirtinin başladığı tarih, bozulan modüldeki parti etiketi ve arıza hâlâ varken alınmış ölçümlerdir. Hiçbir şeye dokunmadan etiketi fotoğraflayın, tarih ve saati yazın ve tabela hâlâ yanarken beslemeyi sürücü çıkışında ve tekrar hattın uzak ucunda ölçün. On dakikalık iş, bir sonraki sohbetin kusur hakkında mı yoksa görüş hakkında mı olacağına karar verir."
+   },
+   {
+    "h": "Bir talebi değerlendirilebilir kılan altı alan",
+    "p": "Bir: model kodu ve lot kodu, ikisi de faturadan değil etiketten. İki: etkilenen adet, kurulu adede karşı, artı montaj tarihi. Üç: etiketin net, tam kodun okunabildiği fotoğrafı. Dört: belirti, başlangıç tarihi ve bir desenle — hattaki her modül, tek bir modül ya da bir uçta koyu bir bant. Beş: sıfat değil sayı — sürücü çıkışında besleme gerilimi, uzak uçta besleme gerilimi, mümkünse pens ampermetreyle akım ve ortam ya da kutu sıcaklığı. Altı: aynı pozlamada, yüz açık ve yüz kapalı fotoğraflar, artı bozulan modülün bir yakın çekimi. Bu altısı olan bir talep tek cevapta yanıtlanır. Olmayan bir talep bir haftalık soruya dönüşür ve okuyan kişi parçadan çok montajdan şüphelenmeye başlar."
+   },
+   {
+    "h": "Değişim, kredi ya da yeniden işçilik üç ayrı cevaptır",
+    "p": "Süresi içinde bozulan bir modül normalde parça parça değiştirilir ve navlun sorusunu hatalı olan taraf kapatır. Kredi, rengi kaymış ama hâlâ kullanılabilir bir partiye uygundur — panel asılı kalır, indirim işlenir. Yeniden işçilik, arıza montajdaysa geçerlidir: derating yapılmadan boyutlandırılmış sürücü, hatta ince kablo, su alan rakor. Talebi bu üçünden birine erken oturtmak para tartışmasını başlamadan durdurur, çünkü her birinin sahibi farklıdır. Önermeden önce müşterinin hangisini istediğini sorun: tabela atölyelerinin çoğu gelecek ay bir kredi notu yerine salı günü dört modülü tercih eder."
+   },
+   {
+    "h": "Bir talebi sessizce ne öldürür",
+    "p": "Etiket yok, çünkü modül solventle silindi ve baskı tozla birlikte gitti. Kesilen kablolar, çünkü panel hızlıca sökülmesi gerekti. Servis aracında ne varsa onunla değiştirilen sürücü, bu da akımı değiştirip asıl nedeni gizler. Tek hatta karışmış iki parti, böylece desen artık okunamaz. On üçüncü ayda, hiç temizlenmemiş bir tabela için bakım kaydı olmadan açılmış talep. Bunların hiçbiri dürüstlük dışı değil; yoğun bir haftanın görüntüsü. Panzehir ucuz: montajda bir etiket fotoğrafı, her tabela için bakım föyünde bir satır ve hiçbir şeyin fotoğraflanmadan değiştirilmemesi kuralı."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "panel sökülmeden önce lot kodunu fotoğraflayın."
+   },
+   {
+    "text": "sürücü çıkışında ve uzak uçta besleme, tabela hâlâ yanarken."
+   },
+   {
+    "text": "değişim, kredi ya da yeniden işçilik — parayı konuşmadan karar verin."
+   },
+   {
+    "text": "neden üzerinde anlaşılana kadar bozulan parçayı atmayın."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Talep açmak için ne kadar sürem var?",
+    "a": "Süre fark ettiğiniz günden değil fatura tarihinden işler, yani belirti çıkar çıkmaz açın — gecikme bir kusuru aşınma gibi gösteren şeydir. Geç talepler yine okunur ama başlangıcının kaydı olmaması onları zayıflatır."
+   },
+   {
+    "q": "Bozulan modülü geri göndermem gerekiyor mu?",
+    "a": "Neden tartışmalıysa gönderin. Fotoğraflar ve iki gerilim okuması taleplerin çoğunu navlunsuz kapatır; parça yalnızca soru 'bozuldu mu' değil 'neden bozuldu' olduğunda yola çıkar."
+   },
+   {
+    "q": "Tek bozulan modül için bütün makarayı değiştirir misiniz?",
+    "a": "Desen aksini söylemedikçe değişim bozulan parça başınadır. Arızalar tek bir lot kodunda ya da tek bir üretim penceresinde kümelenirse cevap değişir ve parçaya değil partiye bakarız."
+   }
+  ]
+ }
+}

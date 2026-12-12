@@ -1,0 +1,102 @@
+{
+ "batch-traceability": {
+  "title": "Elinde kalan tek tutamak etikettir",
+  "standfirst": "Lot kodu, bölme, tarih, adet. Basılı değillerse üçüncü yıldaki bir arıza bir partiye, bir makaraya ya da bir makineye bağlanamaz — ve analiz değil tartışma olur.",
+  "sections": [
+   {
+    "h": "Makaranın üstünde ne olmalı",
+    "p": "Bir lot ya da parti kodu, üretim tarihi, bölme kodu, adet ve model. Bir arızalı modülün o yüzde kullanılan makaralara, üretildiği güne ve onları çalıştıran makineye bağlanmasını sağlayan asgari budur. Bunsuz bir şikâyet ancak 'bazıları bozuldu' diye kurulabilir; bu, hiçbir mühendisin üzerine iş yapamayacağı bir cümledir. Kod şemasını Latin harf ve rakamla isteyin, etiketin geri kalanı başka dilde olsa bile — kimsenin yeniden yazamadığı bir kod, kod değildir."
+   },
+   {
+    "h": "Neyi saklamalı, ne zamana kadar",
+    "p": "Kendi etiketiyle bantlanmış bir altın modül, gerçek yüz malzemesinden bir kare, makara etiketinin fotoğrafı, uzak uçta gerilim, akım ve renk ölçülmüş bir devreye alma kaydı ve imzalı şartname. Bunları garanti bitiminden bir yıl sonrasına kadar, kuru bir çekmecede saklayın; atölyede güneş alan bir raf değil. Bütün set bir yedek modülden ucuza gelir ve iki yıl sonra 'gerçekte ne kurmuştuk' sorusunu yanıtlayan tek şeydir."
+   },
+   {
+    "h": "Bir kod şikâyeti nasıl kısaltır",
+    "p": "Lot koduyla tedarikçi o partiden başka ne çıktığını, şikâyetin tekrarlayıp tekrarlamadığını ve arızanın modülde mi yoksa onun yukarısında mı olduğunu kontrol edebilir. Kod yoksa tek güvenli cevap her şeyi değiştirmektir; bu ya sağlam stoku harcar ya da gerçek nedeni yerinde bırakır. Bir kod sizi tersinden de korur: açılan ilk kutuda denk gelen tek bir kötü kablo ekinden dolayı bütün siparişi mahkûm etmekten."
+   },
+   {
+    "h": "Sahada alışkanlık hâline getirin",
+    "p": "Dört alışkanlık neredeyse her şeyi kapsar: ilk modül asılmadan önce makara etiketini fotoğraflayın, modül konumlarını çizimde lota göre işaretleyin, boş makara etiketini proje klasöründe saklayın ve ölçülen sayıları devreye alma günü yazın. Hiçbiri bir dakikadan uzun sürmez ve birlikte gelecekteki bir tartışmayı bir aramaya çevirir. Tedarikçiniz kullanılabilir bir kod basamıyorsa bu da bir talebin nasıl sonuçlanacağı hakkında bilgidir."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "arızalı modülü makaralarına ve tarihine bağlayan kod"
+   },
+   {
+    "text": "kendi etiketine bantlanmış bir onaylı modül"
+   },
+   {
+    "text": "bitmiş yüzde ölçülmüş gerilim, akım ve renk"
+   },
+   {
+    "text": "ilk modül asılmadan etiket fotoğrafı — bir dakika"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Gerçekten yıllarca numune saklamam gerekir mi?",
+    "a": "Bir modül ve bir kare yüz malzemesi, bir çekmecede, neredeyse hiçbir şeye mal olmaz ve 'onayladığımız bu değildi' itirazını anında bitirir. O olmadan iki taraf da hatırdan tartışır ve hatır her zaman konuşan kişinin lehinedir."
+   },
+   {
+    "q": "Etiket yalnızca başka dilde — bu sorun mu?",
+    "a": "Kodun kendisi Latin harf ve rakamsa ve fotoğrafı varsa değil. İzlenebilirliği bozan şey, bir e-postaya ya da tabloya yeniden yazılamayan koddur. Kod şemasını bir kez isteyin, şartnameye yazın ve her makara etiketini kopyalamak yerine fotoğraflayın."
+   },
+   {
+    "q": "Tabela devredilirken bu işe yarar mı?",
+    "a": "Evet. Şartnameyi, parti kodlarını ve devreye alma sayılarını içeren bir klasör, bir garanti devrinin ya da ikinci sahibin talep yapabilmesini sağlayan şeydir. Garantilerin çoğu arızada değil taşınmada ölür."
+   }
+  ]
+ },
+ "sign-retrofit": {
+  "title": "Yenileme katalogla değil mezura ile başlar",
+  "standfirst": "Eski bir kutuya yeni modül fiyatlamadan önce dört ölçü her şeye karar verir: kullanılabilir derinlik, yüzün durumu, sürücünün oturabileceği yer ve eski ışığın gerçekte nasıl yayıldığı. Bunları atlarsanız yeni ışık ya eskisinden sönük olur ya da görünür şekilde noktalı.",
+  "sections": [
+   {
+    "h": "Kataloğa girmeden önce dört sayı",
+    "p": "Arka plakadan yüze kullanılabilir derinlik; yüzün malzemesi ve yaşı; mevcut kablonun güzergâhı ve kesiti; eski besleme noktasının konumu. Derinlik, modüllerin difüzörden ne kadar uzakta durabileceğini ve dolayısıyla modül aralığını belirler. Yüzün yaşı önemlidir çünkü sararmış ya da bulanmış akrilik, parasını ödediğiniz fazladan ışığı yer. Kablo, 24 V'un hâlâ uzak uca ulaşıp ulaşmadığına karar verir. Besleme noktası ise sürücünün kutuya sığıp sığmadığına ya da rakorlu bitişik bir pano gerekip gerekmediğine."
+   },
+   {
+    "h": "Eski vat hedef değildir",
+    "p": "Floresan tüplerle kurulmuş bir kutu metrekare başına vatla boyutlandırılmıştı, yüzdeki ışıkla değil. O vatlar çevrilmez: aynı yüz aynı parlaklıkta LED'de genelde elektriksel gücün yarısından azını ister; 'aynı vatı koru' yaklaşımının fazla parlak bir kutu ve sıcak çalışan bir sürücü üretmesinin nedeni budur. Eski yüz hâlâ çalışıyorsa ölçün ya da müşterinin 'yaklaşık bu parlaklıkta'sını alıp çarpana teklife yazın. Sonra hedefi metrekare başına lümende belirleyin ve modül aralığı onu izlesin, tersi değil."
+   },
+   {
+    "h": "Derinlik aralığı, mesafe noktaları belirler",
+    "p": "Difüzöre yakın modüller eşit görünmek için daha sıkı bir aralık ister; uzaktaki modüller daha seyrek olabilir, ama yalnızca difüzörün onları karıştıracak kadar ayrılması varsa. Sığ bir kutuda dürüst seçenekler yandan aydınlatmalı bir yerleşim, daha yoğun bir aralık ya da hafif dokulu bir yüzü kabul etmektir. Derin kutuda risk öbür tarafa geçer: fazla yayılma, her modülün tam üstünde sıcak nokta ve karanlık köşeler. Siparişten önce ölçekli bir kesit çizin; yenileme hatalarının çoğu o çizimde görünür."
+   },
+   {
+    "h": "Herkesin unuttuğu dört parça",
+    "p": "Sürücünün nerede duracağı ve nasıl soğuyacağı — sızdırmaz kutuda hava akışı yoktur, yani açık hava için anma değerli bir sürücü ya derating'e girer ya da dışarı taşınır. Yeni kablonun nasıl gireceği — eski delikte rakor ve sızdırmazlık yoktur ve ilk yağmur onu bulur. Arka plakanın yapıştırmaya ya da vidalamaya yetecek kadar düz ve passız olup olmadığı; eğri bir plaka dalgalı bir yüze dönüşür. Ve bir sonraki kişinin onu nasıl servis edeceği: bir kapak ya da sökülebilir panel bırakın, yoksa ilk arıza bütün yüzün sökülmesi demektir."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "arka plakadan yüze kullanılabilir derinlik — ölçülür, tahmin edilmez"
+   },
+   {
+    "text": "metrekare başına lümen, modül aralığından önce yazılı kararlaştırılır"
+   },
+   {
+    "text": "derinliği ve difüzör mesafesini izler, asla eski vatı"
+   },
+   {
+    "text": "konum, hava akışı ve derating siparişten önce kararlaştırılır"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Eski beslemeyi tutabilir miyim?",
+    "a": "Yalnızca doğru çıkışlı ve yeni yüke yeterli payı olan bir sabit gerilim sürücüsüyse ve kutunun yaşında değilse. Eski floresan balastları hiç kullanılamaz; eski LED sürücüleri de genelde kullanılamaz, çünkü yeni yük ile eski anma değeri nadiren eşleşir. Yeni sürücüyü baştan fiyatlandırın — işin en ucuz parçası ve geri çağırmanın en yaygın nedenidir."
+   },
+   {
+    "q": "Yüz sararmış — değiştirmek zorunda mıyım?",
+    "a": "Aynı kalınlıkta yeni bir levhayla karşılaştırın ya da temizlenmiş bir köşeyi ortayla kıyaslayın. Gün ışığında fark görünüyorsa yeni modüller bir filtreden çalışacak ve müşteri yenilemeyi modüle değil yüze bakarak yargılayacak. Yüzü değiştirmek işi yeni gösteren şeydir; bırakmak doğru bir montajı bile yorgun gösterir."
+   },
+   {
+    "q": "Müşteri 'eskisi gibi' diyor — bu teklife nasıl girer?",
+    "a": "Bir sayı olarak ya da belirtilmiş bir çarpanla bir ifade olarak. 'Mevcutla aynı, keşif günü yüzde kaydedilen lüks değerinde ölçülmüş' ya da 'mevcut parlaklığın bir buçuk katı' ikisi de çalışır. Tek başına 'eskisi gibi' çalışmaz: teslimde kontrol edilemez ve teslimde yeniden pazarlık edilir."
+   }
+  ]
+ }
+}

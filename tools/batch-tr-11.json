@@ -1,0 +1,102 @@
+{
+ "ip-test-reality": {
+  "title": "IP67 bir laboratuvar sonucudur, saha sözü değil",
+  "standfirst": "İki rakam yeni bir numune üzerinde bir toz ve bir su testini anlatır. Bir tabelayı dış mekânda öldüren her şey — güneş, tuz, ısıl çevrim, basınçlı yıkama — test bittikten sonra olur.",
+  "sections": [
+   {
+    "h": "Rakamlar numuneyi gerçekte neye sokar",
+    "p": "İlk rakam tozdur: altı, gövdenin içinden vakumla hava çekilen bir toz odasında durduğu ve içeri toz girmediği anlamına gelir. İkincisi sudur ve her seviye bir öncekinin güçlüsü değil ayrı bir testtir. Altı, on iki buçuk milimetre lüleden üç metreden üç dakika boyunca güçlü bir jet demektir. Yedi, bir metrede otuz dakika tatlı suya daldırmadır. İkisi de temiz, yeni, yaşlanmamış bir numunede, laboratuvarda, bir kez yapılır."
+   },
+   {
+    "h": "Yedi daha derin değil, daha kısa demektir",
+    "p": "Bir metrede otuz dakika daldırma, yedinin bütün iddiasıdır. Bir çukurdaki tabela, yağmur tutan bir saksı kaidesi, yer altı su seviyesinin altındaki bir temel — hepsi testten daha derin ve daha uzun süre suda durur. Sekiz sürekli daldırmadır ama üreticinin belirttiği derinlik ve sürede; yani iki rakam tek başına neredeyse hiçbir şey söylemez, arkasındaki sayı daha önemlidir. Bir tedarikçi koşulsuz IP68 yazıyorsa kontrol edilecek bir iddia yoktur."
+   },
+   {
+    "h": "Test, zor kısım başlamadan biter",
+    "p": "Hiçbir IP testi UV, tuz sisi ya da yüz ısıl çevrim uygulamaz. Contayı yaşlandırmaz, modülü kablosundan asmaz ve ona basınçlı yıkama makinesi tutmaz — bu, altının çok ötesinde bir jet ve sızdırmaz bir tabelanın temizlik gününde dolmasının en yaygın yolu. İnsanların gerçekte gördüğü arıza ise yoğuşmadır: sıcak nemli hava gün içinde girer, gece soğur, su içeride oluşur ve tabela hiç sızıntı olmadan 'sızdırıyor' görünür. Beş yıllık bir yüz için etiketteki bir rakamdan çok nefes alan bir havalandırma ve doğru sıkılmış bir rakor işe yaramasının nedeni budur."
+   },
+   {
+    "h": "Etiket yerine ne istenmeli",
+    "p": "Dört şey: aynı yapıdaki bir numune üzerinde derinlik, süre, laboratuvar ve tarih belirten test raporu; conta malzemesi, çünkü silikon güneş ve ısı altında EPDM'den uzun dayanır; rakor şartnamesi ve sıkıldığı tork; ve gövdede havalandırma olup olmadığı. Sonra montaj: rakor aşağı, kabloda damlama kıvrımı, suyun birikebileceği yerde sıkışmış hiçbir şey. Bu beş madde rakamın iki kışı atlatıp atlatmayacağına karar verir ve hiçbiri o iki rakamın içinde görünmez."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "jetler: üç metreden güçlü püskürtme, üç dakika"
+   },
+   {
+    "text": "daldırma: tatlı su, bir metre, otuz dakika, yeni numune"
+   },
+   {
+    "text": "sürekli daldırma, ama yalnızca üreticinin belirttiği derinlik ve sürede"
+   },
+   {
+    "text": "nefes alan havalandırma basıncı eşitler, içeride daha az yoğuşma olur"
+   }
+  ],
+  "faq": [
+   {
+    "q": "IP67 bir tabela birikmiş suda durabilir mi?",
+    "a": "Hayır. İddia bir metrede otuz dakika, tatlı suda, bir kez. Birikmiş su daha derin, daha uzun ve çoğu zaman tatlı değil. Montaj su tutabiliyorsa daha yüksek bir rakam almadan önce montajı düzeltin."
+   },
+   {
+    "q": "Sızdırmaz bir tabelayı basınçlı suyla yıkayabilir miyim?",
+    "a": "İçeri gireceğini varsayın. Basınçlı yıkama altının çok ötesindedir ve zayıf noktalar rakor ile contadır. Düşük basınçla elle yıkayın, lüleyi eklemlerden uzak tutun ve sonrasında contayı kontrol edin."
+   },
+   {
+    "q": "Sızdırmaz bir tabela iki kış sonra neden buğulandı?",
+    "a": "Neredeyse her zaman sızıntı değil yoğuşma: nemli hava girdi, soğudu ve suyu yüzün iç tarafında geri verdi. Çözüm daha fazla mastik değil, havalandırma ve nefes alabilen bir yoldur. Tam teşhis, sızdırmaz tabelanın neden hâlâ buğulandığı notunda."
+   }
+  ]
+ },
+ "warranty-what-covers": {
+  "title": "Garanti bir süre artı bir listedir",
+  "standfirst": "Beş yıl, içinde ne olduğunu okuyana kadar hiçbir şey demektir: saat, sıcaklık, hangi parçalar, navlunu kim öder ve ne sessizce garantiyi düşürür.",
+  "sections": [
+   {
+    "h": "Sayı cümlenin en kısa parçasıdır",
+    "p": "Garanti bir süre artı koşullardır ve asıl işi koşullar yapar: azami çalışma sıcaklığı, azami saat, sürücünün içeride mi dışarıda mı olduğu ve talebin değişim, kredi mi yoksa kalan ömre göre oran mı olduğu. İki tedarikçi de beş yıl diyebilir; biri altmış derecede elli bin saati, diğeri kırk derecede yirmi beş bin saati kapsar. Süreyi, saat tavanını ve sıcaklığı teklife üç ayrı satır olarak yazın, çünkü sonra tartışılacakları yer orasıdır."
+   },
+   {
+    "h": "Normalde içeride olanlar",
+    "p": "Tipik olarak: günle ölçülen bir ölü doğum penceresi, normal kullanımda modül arızası, aynı dönemde sürücü arızası ve bir L değeri yazılmışsa lümen koruması. Çözümün değişim parçası mı kredi mi olduğunu okuyun — tabela çoktan duvardayken ikisi çok farklıdır. Başlangıç tarihini de okuyun: genelde montajda değil sevkiyatta başlar, yani yavaş bir proje tabela daha yanmadan aylar kaybedebilir."
+   },
+   {
+    "h": "Normalde dışarıda olanlar",
+    "p": "Yukarı bakan bir rakordan giren su, aşırı gerilim ve yıldırım, ters polarite, kesilmiş ya da uzatılmış kablolar, yüke uymayan sürücü, taşımada mekanik hasar ve değişimin işçiliği ile navlunu. Bunların hiçbiri gizli oyun değil — parça garantisinin normal sınırıdır. Siparişten önce tartışmaya değer olan tek şey kablodur: garanti kabloyu kestiğiniz an bitiyorsa konnektörlü sürüm isteyin, çünkü sahada biri onu mutlaka kesecektir."
+   },
+   {
+    "h": "Kavga etmeden nasıl talep edilir",
+    "p": "Bir talebi hızlı yapan dört şey var: etiketteki parti ya da lot kodu, arızanın ve aynı ünitedeki etiketin fotoğrafları, uzak uçta alınmış ölçü aleti okumaları (gerilim ve akım) ve montajın yapıldığı hâliyle fotoğrafı. Bir arızalı üniteyi saklayın ve partiyi hurdaya atmayın — tedarikçi atılanı analiz edemez. Aynı dört madde, gerçek neden montaj olduğunda da sizi korur, çünkü bunu tartışmadan önce gösterir."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "talebi genelde yıllar değil bu tavan belirler"
+   },
+   {
+    "text": "ölü doğum için günle sayılan kısa bir pencere"
+   },
+   {
+    "text": "ilk yıldan sonra değişim yerine parça kredisi"
+   },
+   {
+    "text": "kablonun kesilmesi, çoğu garantinin gerçekte bittiği yer"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Beş yıl, elli bin saatle aynı şey mi?",
+    "a": "Yalnızca tabela günde yirmi dört saat yanıyorsa. Gecede on iki saatle beş yıl yaklaşık yirmi iki bin saattir; yani yirmi beş bin saatlik bir tavan takvimin düşündürdüğünden dardır. İki teklifi karşılaştırmadan önce çarpma işlemini yapın."
+   },
+   {
+    "q": "Değişimde navlunu kim öder?",
+    "a": "Genelde iadeyi alıcı, gönderimi tedarikçi öder; ya da kimse ödemez ve parça bir sonraki siparişi bekler. Hangisi olduğunu yazılı sorun; küçük bir siparişte navlun modülden pahalıya gelebilir ve garantinin gerçek değeri odur."
+   },
+   {
+    "q": "Kablonun kesilmesi garantiyi düşürür mü?",
+    "a": "Çoğu enjeksiyon ve tam dökümlü modülde evet: sızdırmaz eklem garanti sınırıdır, çünkü su kesilen uçtan girer. Proje kesilmiş boy gerektiriyorsa konnektörlü sürümü sipariş edin ya da üretimden önce — ilk arızadan sonra değil — yazılı istisna isteyin."
+   }
+  ]
+ }
+}

@@ -310,3 +310,63 @@ withTW(TH_VD_FAQ);
 TH_VD_FAQ.forEach((f, i) => {
   if (VD_FAQ[i]) { VD_FAQ[i].q.th = f.q; VD_FAQ[i].a.th = f.a; }
 });
+
+
+/* Turkish tool copy. */
+const TR_VDROP: Record<string, string> = {
+  'tools.crumb': 'Araçlar',
+  'tools.h1': 'Dört hesaplayıcı, kayıt yok, e-posta kapısı yok',
+  'tools.lead': 'Tek bir modül sipariş edilmeden önce çoğu tabela projesine karar veren dört hesap: bir yüzün kaç modül istediği, kablonun uzak uçtaki gerilime ne yaptığı, yükün dürüstçe kaç sürücü istediği ve düşüm sınırınızı tutmak için kablonun ne kadar kalın olması gerektiği.',
+  'tools.t1name': 'Modül sayısı ve aralık',
+  'tools.t1desc': 'Kutu genişliği, yüksekliği ve derinliği girer; aralık, modül sayısı, yük ve sürücü gücü çıkar.',
+  'tools.t2name': 'Hat boyunca gerilim düşümü',
+  'tools.t2desc': 'Gerilim, kablo kesiti, uzunluk ve akım girer; kaybedilen volt ve son modülde kalan volt çıkar.',
+  'tools.open': 'Aç',
+  'tools.t3name': 'Güç kaynağı seçimi',
+  'tools.t3desc': 'Yük ve montaj girer; sürücü başına kullanılabilir kapasite, sürücü sayısı ve her birinin ne kadar zorlandığı çıkar.',
+  'tools.t4name': 'İzin verilen düşümden kablo kesiti',
+  'tools.note': 'Dört araç da tarayıcıda çalışır. Hiçbir şey gönderilmez, hiçbir şey saklanmaz, e-posta istenmez.',
+  'vd.title': '12 V ve 24 V LED hatları için gerilim düşümü hesaplayıcısı',
+  'vd.desc': 'Besleme gerilimi, kablo kesiti, tek yön uzunluk ve yük akımını girin: gidiş dönüş direncini, kaybedilen voltu, yüzdeyi ve son modülün gerçekte gördüğü gerilimi alın.',
+  'vd.h1': 'Son modül gerçekte ne alıyor',
+  'vd.lead': 'Bakır Ohm yasasına uyar, çizim öyle desin demesin. Bu, sahadaki bir elektrikçinin ölçü aletiyle yaptığı hesabın aynısı; kablo çekilmeden önce yapılmış hâli.',
+  'vd.voltage': 'Besleme gerilimi (V)',
+  'vd.section': 'Kablo kesiti (mm²)',
+  'vd.length': 'Tek yön uzunluk (m)',
+  'vd.current': 'Yük akımı (A)',
+  'vd.results': '20 °C bakırda sonuç',
+  'vd.rLoop': 'Gidiş dönüş direnci',
+  'vd.rDrop': 'Kaybedilen volt',
+  'vd.rPct': 'Beslemenin yüzdesi',
+  'vd.rEnd': 'Son modüldeki gerilim',
+  'vd.rVerdict': 'Değerlendirme',
+  'vd.badgeOk': 'Uygun',
+  'vd.badgeWarn': 'Görünür',
+  'vd.badgeBad': 'Fazla',
+  'vd.ok': 'Uygun: %5 altında, göz başı kuyruktan ayıramaz',
+  'vd.warn': 'Görünür: %5 ile %10 arası büyük bir yüzde koyu kuyruk olarak görünür',
+  'vd.bad': 'Fazla: %10 üstünde son metre başka bir ürün gibi okunur',
+  'vd.note': '20 °C de saf bakır, özdirenç 0,0172 Ω·mm²/m, gidiş dönüş iki kez sayılır. CCA, sıcakta kalaylı bakır ve konnektör temas direnci bu sayıya eklenir; sonucu tavan değil taban olarak alın.',
+  'vd.related': 'Bu aritmetiğin saha hâli, ölçü aleti okumalarıyla: bir hat neden uzak uçta karanlık kalır',
+  'vd.cta': 'Yerleşimi gönderin, kablo kesitini alın',
+  'vd.faqTitle': 'Sayının akla getirdiği üç soru',
+  'vd.s1h': 'Hat neden iki kez sayılır',
+  'vd.s1p': 'Akım sürücüden bir iletkenden çıkar, diğerinden döner; yani on metrelik bir hat devrede yirmi metre bakırdır. Sahada verilen düşümlerin yarısı uzunluğun bir kez sayılmasından gelir.',
+  'vd.s2h': 'Yüzde neye benzer',
+  'vd.s2p': 'Işık çıkışı gerilimi değil akımı izler, ama uzun ve dağıtılmış bir yüzde göz gradyanlara çok iyidir. Yüzde beşin altı eşit okunur; yüzde on iki metrelik bir yüzde gradyan okunur; yüzde yirmi iki ayrı parti gibi okunur.',
+  'vd.f1a': 'Hayır. Paralel stringler aynı beslemeyi ve aynı düşümü paylaşır, yani kabloyu toplam akıma göre bir kez boyutlandırın. Ayrı ayrı toplamak aynı bakırı iki kez sayar ve ihtiyacınız olmayan kablo aldırır.',
+  'vd.f2a': 'Aynı vat iki kat gerilimde yarı akım demektir, düşüm de akım çarpı direnç olduğundan yarıya iner. Beslemenin yüzdesi olarak dörtte bire düşer; uzun yüzlerin genelde 24 V ile kablolanmasının nedeni budur.',
+  'vd.f3a': 'Küçük bir kutunun içindeki kısa hatlarda evet: iki metrenin altında düşüm ölçümün içinde kaybolur. Ötesinde kablo ikinci ziyaretten ucuzdur ve koyu kuyruğun size maliyeti o ziyarettir.',
+};
+withTW(TR_VDROP);
+for (const k of Object.keys(TR_VDROP)) if (DICT[k]) DICT[k].tr = TR_VDROP[k];
+
+const TR_VD_FAQ: { q: string; a: string }[] = [
+  { q: 'Her stringin düşümünü topluyor muyum', a: 'Hayır. Paralel stringler tek beslemeyi ve tek düşümü paylaşır, kabloyu toplam akıma göre bir kez boyutlandırın. Ayrı ayrı toplamak aynı bakırı iki kez saymaktır.' },
+  { q: '24 V düşümü neden yarıya indirir', a: 'Aynı vat iki kat gerilimde yarı akım demek, düşüm de akım çarpı direnç. Beslemenin yüzdesi olarak dörtte bire iner; uzun yüzlerin 24 V ile çalışmasının nedeni.' },
+  { q: 'Beslemeyi biraz yükseltemez miyim', a: 'Beslemede trim varsa ve modüller aralıklarının üst ucunu tolere ediyorsa biraz. İlk modül dâhil her yerde aynı yüzdeyi satın alır ve sürücünün payını yer. Kablo ve yerleşim daha ucuz çözümdür.' },
+];
+withTW(TR_VD_FAQ);
+TR_VD_FAQ.forEach((f, i) => {
+  if (VD_FAQ[i]) { VD_FAQ[i].q.tr = f.q; VD_FAQ[i].a.tr = f.a; }
+});

@@ -1,0 +1,102 @@
+{
+ "driver-derating": {
+  "title": "300 W'lık bir sürücü neden tabelanın içinde 300 W değildir",
+  "standfirst": "Anma değerinin bir sıcaklığı ve bir montaj koşulu vardır. İkisini de kaldırın, kullanılabilir sayı etiketin yaklaşık üçte ikisi kalır.",
+  "sections": [
+   {
+    "h": "Etiket bir ortam sıcaklığı varsayar ve o, kutunun içindeki değildir",
+    "p": "Sabit gerilim beslemelerinin çoğu 40 °C ortamda anma değerlidir ve 60 °C'de derating'e girer; çıktı orada genelde yarıya iner. O ortam dışarıdaki hava değil, beslemenin etrafındaki havadır. Kapalı bir tabelanın içinde yaz öğleden sonrası hava dışarının yaklaşık 15–20 °C üstündedir; yani 40 °C'lik bir gün sürücüde 55–60 °C demektir — çoktan eğrisinin dibinde."
+   },
+   {
+    "h": "Sızdırmaz kutu, yük sayılmadan önce yaklaşık üçte birini alır",
+    "p": "Aritmetiği dürüst tutan iki çalışma katsayısı var: açık havadaki bir besleme için etiketin yaklaşık 0,8'i, sızdırmaz bir kutu içinde yaklaşık 0,65'i. Yani 300 W'lık bir ünite açıkta yaklaşık 240 W, sızdırmazda 195 W verir. Modül başına 0,72 W ile bu açıkta 333, sızdırmazda 270 modül eder — yaşlanma ve kalkış akımı için pay bırakmadan."
+   },
+   {
+    "h": "Isı sürücüyü yavaşça yaşlandırır, sonra bir anda",
+    "p": "İlk bozulan parçalar elektrolitik kondansatörlerdir ve yaşlanmaları her 10 °C'de kabaca ikiye katlanır. 30.000–50.000 saat olarak verilen bir ömür, belirtilen bir gövde sıcaklığında geçen saatlerdir — o gövde sıcaklığı olmadan sayı hiçbir şey söylemez. Üniteyi derating eğrisinin dibinde çalıştırırsanız aynı ürün, ilk modül bozulmadan beklenen ömrünün yarısını kaybedebilir."
+   },
+   {
+    "h": "Bir teklifi beladan uzak tutan pay",
+    "p": "Yükü etiketin değil, derating sonrası kapasitenin %50–70'inde tutun. Beslemeyi üstünde ve altında 50 mm açık hava kalacak şekilde dikey monte edin, çizim izin veriyorsa kutunun en sıcak köşesinden uzak tutun ve iki beslemeyi asla yüz yüze koymayın. Yük, derating sonrası kapasitenin %70'ini aşarsa bir boy büyütün: fiyat farkı bir servis ziyaretinden küçüktür."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "besleme açık havadayken etiketin kullanılabilir payı"
+   },
+   {
+    "text": "aynı besleme sızdırmaz bir kutu içinde"
+   },
+   {
+    "text": "her 10 °C serinlik kondansatör yaşlanmasını kabaca yarıya indirir"
+   },
+   {
+    "text": "yük bandı etikete değil derating sonrası kapasiteye göre"
+   }
+  ],
+  "faq": [
+   {
+    "q": "100 W'lık bir beslemeyi 100 W'ta çalıştırabilir miyim?",
+    "a": "Yalnızca veri sayfasının belirttiği koşullarda: belirtilen ortam, açık montaj ve genelde sürekli değil. Sızdırmaz bir tabelada dürüst tavan yaklaşık 65 W'tır. Etiket bir sınırdır, bir çalışma noktası değil."
+   },
+   {
+    "q": "Fan sorunu çözer mi?",
+    "a": "Derating'in çoğunu geri kazandırır, ama tozlu havada bozulan bir parça ve sızdırmaz olması gereken bir kutuda bir delik ekler. Dış mekân tabelalarında fan genelde kaybeder: yatağı, kondansatörlerin gideceği zamandan önce gider. Boy büyütüp kutuyu kapalı tutmak daha iyidir."
+   },
+   {
+    "q": "24 V, 12 V'tan daha az mı derating'e girer?",
+    "a": "Isıl derating aynıdır. Değişen akımdır: aynı vat için yarı amper, yani daha ince kablo, daha az düşüm ve kabloda daha az ısı. 24 V'un aynı bakırla daha uzağa gitmesinin nedeni budur."
+   }
+  ]
+ },
+ "acrylic-grade": {
+  "title": "Difüzör bir levha değil, ikinci bir üründür",
+  "standfirst": "Akrilik mi polistiren mi, döküm mü ekstrüzyon mu, 3 mm mi 5 mm mi — geçirgenliği, sisi ve yüzün ne kadar süre beyaz kaldığını belirleyen üç seçim.",
+  "sections": [
+   {
+    "h": "Işığı modülden önce o belirler",
+    "p": "Müşterinin baktığı yer yüzdür ve onun yargıladığı her özellik — eşitlik, beyazlık, modüllerin ne kadar gizlendiği, görüş konisinin ne kadar geniş hissettirdiği — LED'in değil levhanın belirlediğidir. Ucuz bir difüzörün arkasındaki iyi bir modül ucuz bir tabela gibi okunur. Difüzörü teklife 'beyaz akrilik' olarak değil, sınıfı ve kalınlığı belirtilmiş bir parça olarak koyun."
+   },
+   {
+    "h": "Akrilik mi polistiren mi, döküm mü ekstrüzyon mu",
+    "p": "Polistiren daha ucuzdur ama dış mekân yüzünde UV ve ısı altında daha çabuk sararır; soğukta da gevrekleşir. Akrilik (PMMA) daha pahalıdır ve rengini çok daha uzun süre korur; güneş gören her şey için varsayılan olmasının nedeni budur. Akrilik içinde döküm levha optik olarak daha eşittir ve solventlere, temizlik maddelerine direnir; ekstrüzyon levha daha ucuzdur ve iç mekânda genelde yeterlidir. Teklife hangisinin girdiğini sorun — fiyat farkı gerçektir, beş yıl sonraki fark da."
+   },
+   {
+    "h": "Kalınlığın ne kazandırdığı ve neye mal olduğu",
+    "p": "Daha kalın levha modülleri daha iyi gizler, her sıcak noktayı daha geniş yayar ve büyük bir yüzü daha düz tutar. Işığı da yer: her fazladan milimetre ve her pigment puanı geçirgenlikten birkaç yüzde alır ve modülün bunu geri kazanması gerekir. Işıklı kutu yüzünde yaygın kalınlık üç milimetredir; beş, geniş açıklıklar, derin kutular ve güneşte düz kalması gereken yüzler içindir. Modül aralığı sorununu kalınlaştırarak çözmek pahalı yoldur — önce aralığı düzeltin."
+   },
+   {
+    "h": "Talebe yazılması gereken üç şey",
+    "p": "Sınıf (PMMA mı PS mi, döküm mü ekstrüzyon mu), kalınlık ve o kalınlıkta ölçülmüş geçirgenlik ile sis. Yüz güneş görüyorsa UV stabilizatörlü olup olmadığını ve iki yüzünde koruma filmiyle gelip gelmediğini ekleyin. Dördünü de yanıtlayabilen tedarikçi bir difüzör satıyordur; 'beyaz, 3 mm' diyen bir levha satıyordur ve fark gece duvarda görünür."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "akrilik: dış mekânda rengini korur, PS'ten pahalıdır"
+   },
+   {
+    "text": "polistiren: daha ucuz, UV ve ısı altında daha çabuk sararır"
+   },
+   {
+    "text": "döküm levha: optik olarak daha eşit, solvent ve temizleyiciye dirençli"
+   },
+   {
+    "text": "modüllerin görünüp görünmediğine karar veren sayı"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Daha kalın akrilik tabelayı sönükleştirir mi?",
+    "a": "Evet, milimetre başına birkaç yüzde ve pigment yükü kalınlık kadar önemlidir. Bir yüzün sönük görünmesinin nedeni nadiren budur — genelde yanlış modül aralığı ya da küçük modüldür. Levhayı suçlamadan önce ikisini de ölçün."
+   },
+   {
+    "q": "Polikarbonat kullanabilir miyim?",
+    "a": "Darbe direnci için evet — akriliğin almadığı bir darbeyi alır. Ama daha çabuk sararır, daha pahalıdır ve optik sınıfını belirtmek daha zordur. Yüzün darbe alacağı yerde kullanın; rengin yıllarca beyaz kalması gereken yerde kullanmayın."
+   },
+   {
+    "q": "Laboratuvar olmadan numuneyi nasıl değerlendiririm?",
+    "a": "Gerçek tipte bir modülü gerçek derinlikte arkasına koyun, karanlık bir odada iki sınıfı aynı pozlamayla yan yana fotoğraflayın. Sonra ikisini iki hafta güneşte bırakıp yeniden karşılaştırın. İki numune ve bir kamera, bir veri sayfasından çok daha fazlasını netleştirir."
+   }
+  ]
+ }
+}

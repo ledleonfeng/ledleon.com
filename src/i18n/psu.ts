@@ -256,3 +256,52 @@ withTW(TH_PS_FAQ);
 TH_PS_FAQ.forEach((f, i) => {
   if (PS_FAQ[i]) { PS_FAQ[i].q.th = f.q; PS_FAQ[i].a.th = f.a; }
 });
+
+
+/* Turkish tool copy. */
+const TR_PSU: Record<string, string> = {
+  'tools.crumb': 'Araçlar',
+  'ps.title': 'LED modülleri için güç kaynağı seçme hesaplayıcısı',
+  'ps.desc': 'Modül başına vat, modül sayısı, sürücü gücü ve montaj biçimini girin: toplam yükü, sürücü başına kullanılabilir kapasiteyi, gereken sürücü sayısını ve her birinin ne kadar zorlandığını görün.',
+  'ps.h1': 'Kaç sürücü, ve ne kadar zorlanıyorlar',
+  'ps.lead': 'Kapalı bir kutuda etiket değerinde çalışan sürücü kısa ömürlüdür. Aşağıdaki derating, tabela üreticilerinin çoğunun kullandığı orandır: açık havada %80, sızdırmaz kutu içinde %65.',
+  'ps.watt': 'Modül başına vat',
+  'ps.count': 'Modül sayısı',
+  'ps.driver': 'Sürücü gücü (W)',
+  'ps.enclosure': 'Montaj',
+  'ps.open': 'Açık hava — %80',
+  'ps.sealed': 'Sızdırmaz kutu — %65',
+  'ps.results': 'Seçim sonucu',
+  'ps.rLoad': 'Toplam yük',
+  'ps.rUsable': 'Sürücü başına kullanılabilir',
+  'ps.rDrivers': 'Gereken sürücü',
+  'ps.rPerDriver': 'Sürücü başına yük',
+  'ps.rUtil': 'Kurulu kapasitenin kullanımı',
+  'ps.rVerdict': 'Değerlendirme',
+  'ps.badgeLight': 'Hafif',
+  'ps.badgeBalanced': 'Dengeli',
+  'ps.badgeTight': 'Sıkı',
+  'ps.msgLight': 'Tavanın çok altında — daha küçük bir sürücü ya da daha az sayı daha ucuza gelir ve boşta daha serin kalır.',
+  'ps.msgBalanced': 'Kurucuların çoğunun hedeflediği bantta: kalkış akımına ve sıcak bir öğleden sonraya yetecek pay var, sürücüyü boşta bırakmayacak kadar.',
+  'ps.msgTight': 'Bu montajın izin verdiği tavanın hemen yanında — gelecek sıcak hafta bunu titreşim ya da kısa ömürlü sürücü olarak gösterecek.',
+  'ps.note': 'Yalnızca kararlı hâl hesabı. Soğuk kalkıştaki kalkış akımı çalışma akımının birkaç katı olabilir; sürücü çalışma yüküne göre seçilir ama sigorta öyle seçilmez. Kablo ve konnektör kayıpları yukarıdaki sayının üstüne eklenir.',
+  'ps.related': '%80 ve %65’in arkasındaki kurallar: sürücüyü yüke eşleştirmek',
+  'ps.cta': 'Yük listesini gönderin, sürücü planını alın',
+  'ps.faqTitle': 'Sayının gizlediği üç şey',
+  'ps.s1h': 'Neden %100 değil %65',
+  'ps.s1p': 'Yükün çektiği her vat sürücüden ışık kadar ısı olarak da çıkar ve sızdırmaz kutu bu ısıyı yalnızca yüzeyinden atar. Etiket yükünde iç sıcaklık kondansatörün anma değerini aşar ve ilk ölen parça elektrolitiktir. Derating güvenlik payı değil kondansatör ömrü satın alır.',
+  'ps.s2h': 'Sayı neden hiç tam çıkmaz',
+  'ps.s2p': 'Sürücüler sabit güçlerde, yükler küsuratlı sayılarda gelir; son sürücü her zaman kısmen boş kalır. Sürücüleri bir köşeye yığmak yerine hat boyunca yerleştirin: kısa DC hatları daha az düşüm demektir ve bölge başına bir sürücü, bir arızanın tabelayı değil bir bölgeyi karartması demektir.',
+};
+withTW(TR_PSU);
+for (const k of Object.keys(TR_PSU)) if (DICT[k]) DICT[k].tr = TR_PSU[k];
+
+const TR_PS_FAQ: { q: string; a: string }[] = [
+  { q: '400 W bir sürücü 380 W modül taşıyabilir mi', a: 'Tezgahta evet. Sızdırmaz bir kutuda yaz boyunca hayır: bu etiketin %95’idir ve ilk kurban elektrolitik olur. %65’te aynı sürücü 260 W taşır; sayının insanları genelde yukarı doğru şaşırtmasının nedeni budur.' },
+  { q: 'Daha büyük sürücü gerilim düşümünü düzeltir mi', a: 'Hayır. Düşüm sürücüden sonra kabloda olur; daha büyük sürücü yalnızca yük altında klemenslerini daha iyi tutar. Sayıyı değiştiren şey kesit, 24 V ya da iki uçtan beslemedir.' },
+  { q: 'Tek büyük sürücü mü, birkaç küçük sürücü mü daha ucuz', a: 'Vat başına genelde orta güçler kazanır; montaj bütününde yüke yakın küçük sürücüler bakırı korur ve arızayı yerelleştirir. Karar vermeden önce kabloyu fiyatlandırın: uzun yüzlerde bakır, fazladan sürücülerden pahalıya gelir.' },
+];
+withTW(TR_PS_FAQ);
+TR_PS_FAQ.forEach((f, i) => {
+  if (PS_FAQ[i]) { PS_FAQ[i].q.tr = f.q; PS_FAQ[i].a.tr = f.a; }
+});

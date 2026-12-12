@@ -1,0 +1,102 @@
+{
+ "flicker-diagnosis": {
+  "title": "Titreşim: sürücü mü, dimmer mı, gevşek bir ek mi",
+  "standfirst": "Üç ayrı arıza göze aynı görünür, 240 karede bir telefon kamerasına tamamen farklı. Önce frekansı belirleyin; onarım ondan çıkar.",
+  "sections": [
+   {
+    "h": "Üç frekans, üç arıza",
+    "p": "100 ya da 120 Hz dalgalanma — şebekenin iki katı — beslemenin filtrelemesinden gelir ve kamera önünde hızlı bir şey geçmedikçe genelde görünmez. Birkaç yüz hertzden birkaç kilohertze kadar olan dimmer'ın PWM'idir; videoda bant olarak, dönen bir cisimde strobe olarak görünür. Bir iki saniyede bir gelen daha yavaş, düzensiz yanıp sönme frekans değildir: ısıl ya da temas sorunudur — sıcaklık yüzünden geri çekilen bir sürücü ya da ısınınca genleşen bir konnektör."
+   },
+   {
+    "h": "Telefon testi hiçbir şeye mal olmaz",
+    "p": "Yanan yüzü ağır çekimde filme alın — telefon destekliyorsa saniyede 240 kare — ve kare kare ilerleyin. Karede aşağı kayan görünür koyu bantlar PWM demektir. Şebekenin iki katında ince, eşit bir pırıltı dalgalanmadır. Bir iki saniyede bir tek bir kesinti ısıl geri çekilme ya da kötü bir ektir. Bu, hiçbir şeyi açmadan önce üçünden hangisine sahip olduğunuzu söyler ve müşterinin şikâyetinin ışıkla mı yoksa ışığın çektiği videoyla mı ilgili olduğunu da söyler."
+   },
+   {
+    "h": "Önce bakmaya değer dört neden",
+    "p": "Bir: sabit gerilim için anma değeri olmayan bir dimmer — duvar dimmer'larının çoğu şebeke lambaları için faz kesmelidir ve 12 V bir beslemede cıvıldar. İki: anma yükünün çok altında çalışan bir besleme; bazı üniteler orada regülasyon yerine darbe verir. Üç: ortak nötr ya da üç rengi taşıyan ortak artı; bir kanalın akımı diğerinin parlaklığını modüle eder. Dört: mekanik olarak sıkı ama elektriksel olarak gevşek bir konnektör; genelde kablonun en çok çekildiği hattın sonundaki."
+   },
+   {
+    "h": "Sırayla neyi değiştirmeli",
+    "p": "Dimmer'ı sabit gerilim ve yük aralığı için belirtilmiş biriyle değiştirin ya da dimming'i bırakıp primerden anahtarlayın. Beslemeyi anma değerinin %60–80'i arasında çalıştırın, asla %5'te değil. Her renge ortak ray yerine kendi dönüşünü verin. Son konnektörü yeniden kapatın ve kablo gerginliğini alacak bir kelepçe ekleyin ki eklemi kablo tutmasın. Titreşim dördünü de atlatırsa beslemeye bir ölçü aleti bağlayın ve yanıp sönerken DC rayı izleyin — o okuma suçluyu adıyla söyler."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "şebekenin iki katı, beslemenin filtrelemesinden; ince eşit pırıltı, genelde görünmez"
+   },
+   {
+    "text": "yüzlerce Hz ile birkaç kHz arası, dimmer'dan; videoda bant, dönen parçada strobe"
+   },
+   {
+    "text": "anma değerinin %60–80'inde tutun; bazı beslemeler altında darbe verir"
+   },
+   {
+    "text": "renk başına bir dönüş; ortak ray bir kanalın diğerini modüle etmesine izin verir"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Titreşim yalnızca kamerada çıkıyor. Tabela arızalı mı?",
+    "a": "Şart değil. Gözün ortalamayla yok saydığı dalgalanma 1/1000 s perdede görünür olur ve basit kapasitif bir besleme için bu normaldir. Müşteri tabelayı sosyal medya için filme aldığında ya da titreşim doğrudan görülecek kadar derin olduğunda kusur olur. O durumda başka modül değil, daha düşük dalgalanmalı bir besleme belirtin."
+   },
+   {
+    "q": "Bir tabelada iki besleme birbirini bozar mı?",
+    "a": "Yalnızca çıkışları paylaşımsız paralellenirse. DC taraflarını ayrı tutun, her biri kendi string'lerini beslesin, yalnızca koruma toprağını birleştirin. İkisini de ortak bir kontrolör sürüyorsa sinyal toprağı ortak nokta olur — bu sorun değil, ama tek daha büyük besleme yapmak için çıkışlar köprülenmemeli."
+   },
+   {
+    "q": "Daha uzun kablo titreşimi artırır mı?",
+    "a": "Dalgalanma için hayır: düşüm çoğunlukla dirençlidir ve düzdür. İki başka şey için önemlidir — kalkış akımı, uzun ince bir hattın açılışta düşük empedans gibi görünmesi, ve kuplaj, sinyal ya da şebeke kablosunun yanında gitmesinin gürültü basması. Beslemeyi yüke yakın, dimmer sinyalini kablonun uzun olduğu yerde şebekeden uzak tutun."
+   }
+  ]
+ },
+ "moisture-in-sign": {
+  "title": "Sızdırmaz bir tabela neden hâlâ içten buğulanır",
+  "standfirst": "Modüldeki IP67 kutu hakkında hiçbir şey söylemez. Neyin yoğuştuğu, havanın nereden girdiği ve işe yarayan sırayla dört çözüm.",
+  "sections": [
+   {
+    "h": "Su nereden gelir",
+    "p": "Sıcak hava su taşır; soğuk hava taşıyamaz. 30 °C ve %80 bağıl nemde bir metreküp havada yaklaşık 24 g buhar vardır; 15 °C'ye soğuduğunda yaklaşık 13 g tutar. Aradaki fark içerideki en soğuk yüzeye düşer — genelde modüle değil alüminyum arka plakaya ve akriliğe. Nemli bir öğleden sonra kapatılan bir kutu o suyla birlikte başlar."
+   },
+   {
+    "h": "IP67 neden kurtarmaz",
+    "p": "IP67 modülü toza ve geçici daldırmaya karşı derecelendirir. Kutuyu derecelendirmez ve günde iki kez hava içeri itip dışarı çeken basınç çevrimi hakkında hiçbir şey söylemez. Hava kablo rakorlarından, şeklini kaybetmiş contalardan, sızdırmaz olmayan vida deliklerinden ve ıslak bir bağlantı kutusunda biten bir kablonun telleri arasından girer."
+   },
+   {
+    "h": "Dört çözüm, bu sırayla",
+    "p": "Bir, girişleri sızdırmaz yapın: kablo çapına uyan inserti olan bir rakor ve ezilen değil sıkıştırılan bir conta. İki, en alt noktaya paslanmaz tel elekli 3–4 mm bir tahliye deliği açın — giren su çıkabilmelidir. Üç, basıncı damlacık taşımadan eşitleyen nefes alabilen bir ePTFE havalandırma takın. Dört, kuru havada monte edip kapatın ya da kuru havayla temizleyin; silika jel yolculuk içindir, beş yıl için değil."
+   },
+   {
+    "h": "İkisini ayırmak",
+    "p": "Yüz boyunca eşit, en çok üstte olan bir pus yoğuşmadır: hava ve sıcaklık, havalandırmayla çözülür. Belirgin damlacıklar, akıntı izleri ya da alt kenarda biriken su giriştir: girişi onarın. Yalnızca soğuk bir gecenin ardından çıkıp öğlene doğru kayboluyorsa yoğuşmadır ve hiçbir yerden sızıntı yoktur."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "modül toza ve geçici daldırmaya karşı korunur; kutu hakkında bir şey söylemez"
+   },
+   {
+    "text": "modül su jetlerine karşı korunur; kutu hâlâ ayrı bir sorudur"
+   },
+   {
+    "text": "ePTFE zar buharı ve havayı geçirir, damlacığı durdurur; basınç susuz eşitlenir"
+   },
+   {
+    "text": "en alt noktada elekli 3–4 mm; giren suyun tek çıkışı"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Silika jel paketi sorunu çözer mi?",
+    "a": "Sevkiyat konteyneri için evet; bir tabelanın içinde hayır. Paket haftalar içinde doyar ve sonra su kaynağına dönüşür. Yolculuk için kullanın, monte edilmiş tabelalarda alışkanlığı bırakın."
+   },
+   {
+    "q": "Kutuyu tamamen kapatamaz mıyım?",
+    "a": "Kapatamazsınız. 20 K'lik bir salınım iç basıncı contayı esnetecek kadar değiştirir ve hava hareket eder. Ya havalandırmayla kontrollü bir yol verirsiniz ya da hava kontrolsüz bir yol bulur."
+   },
+   {
+    "q": "Havalandırma su alır mı?",
+    "a": "ePTFE zar buharı ve havayı geçirir ama bir tabelanın gördüğü basınçlarda sıvı suyu geçirmez. Dikey bir yüzeye, zar yana ya da aşağı bakacak şekilde monte edin; asla su birikebilecek şekilde yukarı bakmasın."
+   }
+  ]
+ }
+}

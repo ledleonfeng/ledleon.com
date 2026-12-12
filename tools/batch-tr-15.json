@@ -1,0 +1,102 @@
+{
+ "module-cleaning": {
+  "title": "Yanan bir yüzü paneli götürmeden temizlemek",
+  "standfirst": "Panel hasarının çoğunu kir değil bez yapar. Akrilik ve polikarbonat yumuşaktır, statik yük tutar ve sıradan cam temizleyicilerin solventleri onlara yeterince yavaş saldırır ki çatlak ancak haftalar sonra, ışık yanarken ve müşteri bakarken ortaya çıksın.",
+  "sections": [
+   {
+    "h": "Toz yüklüdür; kuru bez onu yalnızca kaydırır",
+    "p": "Plastik bir yüz kuru havada statik yük biriktirir ve tozu bir ekran gibi tutar. Kuru silmek, camdan çok daha yumuşak bir yüzeyde kum tanelerini sürükler; ince çiziklerin çoğu ilk geçişte oluşur. Önce üfleyin ya da fırçalayın — yumuşak bir fırça ya da bir hava üfleyici gevşek olanı kaldırır. Sonra neredeyse kuru sıkılmış bir mikrofiber bezle yukarıdan aşağı çalışın. İkinci kuru mikrofiber su filmini alır. İki bez ve bir kova, bir bez ve bir sprey şişesini her seferinde yener."
+   },
+   {
+    "h": "Panele gerçekte ne saldırır",
+    "p": "Alkol, aseton, amonyak ve sıradan cam temizleyicideki deterjan olağan şüphelilerdir. Akrilikte kalıplama gerilmesini boşaltıp kılcal çatlak ağı yaparlar — oda ışığında neredeyse görünmez, arkasındaki modüller yandığı an çok görünür bir ağ. Polikarbonata alkali maddeler ve UV ile sertleşmiş derisini aşındıran tekrarlı silme daha çok saldırır; sonrasında olması gerekenden hızlı sararır. Yüksek basınçlı su ayrı bir sorundur: contayı temizlemez, test eder ve genelde rakor ile eklemde kazanır."
+   },
+   {
+    "h": "Bakım föyüne sığan bir rutin",
+    "p": "Kapatın, modüllerin soğumasını bekleyin, mümkünse gölgede çalışın. Yukarıdan aşağı fırçalayın ya da üfleyin. Nötr sabun ve suyla, her seferinde bir panel bölümü yıkayın ve sabun kurumadan durulayın. Suyu silecek ya da kazıyıcıyla değil temiz bir mikrofiberle alın. Asla buharlı yıkama, asla ovalama süngeri, asla yere düşmüş bir bez. Kutunun içi temizlenecekse ıslak bez yerine fırça ve elektrikli süpürge kullanın ve nemin gidecek yeri olsun diye kurak mevsimde yapın."
+   },
+   {
+    "h": "Temizliğin talebe dönüştüğü yer",
+    "p": "Çizikler, kılcal çatlaklar, birinin çok bastırmasıyla oluşan bulanık bir leke, yıkamadan sonra içeride su: her biri aynı sohbetle biter ve sonuç, biri bezi eline almadan önce ne yazıldığına bağlıdır. Yöntemi, ürünleri, aralığı ve sorumlu kişiyi bakım föyüne yazın ve teslimle birlikte imzalatın. Kıyı şeridindeki yerler, gıda işletmeleri ve şantiye komşusu yüzler bir ofis sokağından daha kısa aralık ister. Tek satırlık bir temizlik kaydı — tarih, kim, ne kullanıldı — hiçbir şeye mal olmaz ve bu tartışmaların çoğunu ilk dakikada bitirir."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "toz yüklüdür — herhangi bir bez dokunmadan önce üfleyin ya da fırçalayın"
+   },
+   {
+    "text": "alkol, aseton, amonyak: yalnızca yanarken görünen kılcal çatlak"
+   },
+   {
+    "text": "iki mikrofiber, biri neredeyse kuru — asla kazıyıcı ya da sünger"
+   },
+   {
+    "text": "aralık tuza, grese ve toza bağlı — yazılır, varsayılmaz"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Sadece alkol kullansam olmaz mı?",
+    "a": "Polikarbonatta az alkolle hızlı bir silme genelde tolere edilir. Akrilikte bir kumardır: gerilmeyi boşaltır ve kılcal çatlak haftalar sonra çıkabilir, yani hasar siz sahadan ayrıldıktan sonra gelir. Günlük temizlikte nötr sabun ve su işi risksiz yapar. Solventi yapışkan kalıntısı için, küçük bir alanda saklayın ve önce bir artık parçada deneyin."
+   },
+   {
+    "q": "Basınçlı yıkama makinesiyle yıkanabilir mi?",
+    "a": "Uzaktan, geniş bir fanla ve asla bir ekleme, rakora ya da havalandırmaya doğrultmadan genelde atlatır. Bir contaya doğrultulduğunda contanın hiç sertifikalandırılmadığı bir teste dönüşür ve su önce rakoru bulur, çünkü kablo ile insert arasındaki tolerans oradadır. Yüz bir yol ya da kıyı yakınındaysa ve gerçek yıkama gerekiyorsa, olmayacağını vaat etmek yerine conta değişimini bütçeleyin."
+   },
+   {
+    "q": "Ne sıklıkla temizlenmeli?",
+    "a": "Takvime değil, üzerine ne çöktüğüne bakarak karar verin. Ağaç altındaki bir yüz reçine ve polen toplar; mutfak bacası üstündeki gres toplayıp donuk bir film yapar; kıyıdaki yüz nem tutan tuz toplar. Oralarda aylık bir durulama doğru olabilir, temiz ve iç kesimde bir sokakta yılda iki kez yeter. Sayıdan önemlisi aralığın bakım föyüne yazılmasıdır, böylece temizlik o gün birinin kararı olmaktan çıkar."
+   }
+  ]
+ },
+ "seasonal-thermal": {
+  "title": "En soğuk geceye ve en sıcak öğleden sonraya göre tasarlayın",
+  "standfirst": "Sıcaklık bir tabelada iki şeyi oynatır: bakırın direncini ve modüllerin ileri gerilimini. İkisi de tek haneli yüzdelerle oynar, yani ocakta yarı yarıya sönük görünen bir yüzü hiçbiri açıklamaz. Gerçekte bozulan şey iki uçta durur — eksi onda çalışmayan bir sürücü ve güneşte altmışa ulaşan sızdırmaz bir kutu.",
+  "sections": [
+   {
+    "h": "İki sayı oynar, ikisi de az",
+    "p": "Bakır direnci derece başına yaklaşık binde dört yükselir; yirmi derecede hesaplanan bir hat eksi onda kabaca yüzde on düşük, altmışta yüzde on beş yüksek oturur. Jonksiyon ısındıkça modülün ileri gerilimi düşer ve ters yöne çeker: soğuk modül biraz az, sıcak modül biraz fazla akım çeker. İki etki de tek haneli kalır ve kısmen birbirini götürür; oda sıcaklığında tasarlanmış yüzde beşlik bir düşümün kışın felakete dönüşmemesinin nedeni budur. Yüzü yılda iki uçta bir kez ölçün, gerçekte kirli bir difüzör ya da yaşlanmış bir sürücü olan şey için kabloyu suçlamayı bırakırsınız."
+   },
+   {
+    "h": "Eksi onda gerçekte ne bozulur",
+    "p": "İlk olan soğuk kalkış. Elektrolitik kondansatörler soğudukça kapasite kaybedip direnç kazanır ve eksi yirmi için verilmiş bir sürücü iki kış sonra eksi onda titreyebilir ya da hiç çalışmayabilir. Depolama aralığını değil kalkış sıcaklığını isteyin — aynı veri sayfasında farklı satırlardır. İkincisi yoğuşma: sızdırmaz bir kutu havalandırmasından nefes alır ve öğlen çıkan su sabah üçte difüzörün iç yüzünde ve sürücü kartında film olarak geri gelir. Üçüncüsü malzemeler: kablo kılıfları sertleşir, kablo soğukta büküldüğünde rakor inserti eksenden kaçar ve akrilik daha gevrektir; yani onu çatlatan rüzgâr değil montaj sırasındaki darbedir."
+   },
+   {
+    "h": "Artı ellide gerçekte ne bozulur",
+    "p": "Güneşteki sızdırmaz bir tabela hava sıcaklığının çok üstünde çalışır: modüller ısı ekler, kutu onu tutar, arka plaka duvara bakar. Sürücünün gerçekte gördüğü sıcaklık odur ve hiçbir çizimde yoktur. Kırk ortam için anma değerli olup altmışa ulaşan yere monte edilen bir sürücü, etiketinden fazlası isteniyordur ve bunun bedelini elektrolitikleri öder — kabaca her on derece, saat sayısının varsaydığı ömrü yarıya indirir. Modüller de öder: daha sıcak jonksiyon daha düşük verim ve daha hızlı lümen kaybı demektir; yani teslimde doğru olan yüz, üçüncü yılda tam müşterinin baktığı saatte daha sönüktür. En sıcak öğleden sonra, hattın uzak ucunun da en zayıf olduğu zamandır, çünkü bakır direnci tam sürücü en düşükteyken en yüksektir."
+   },
+   {
+    "h": "Ortalamayı değil iki ucu kontrol edin",
+    "p": "Sayıları iki kez çalıştırın: bir kez vaat etmeye razı olduğunuz en düşük kalkış sıcaklığında, bir kez savunabileceğiniz en yüksek kutu sıcaklığında. Soğuk tarafta kalkış değerini yazılı isteyin ve dış mekân için ne varsa suyun çıkışı olsun diye havalandırmada ısrar edin. Sıcak tarafta sürücünün derating'ini veri sayfası ortamında değil gerçek kutu sıcaklığında alın ve yükü kalandan alt yarıda tutun. Kablo için sıcak günün hafif fazla direnci, taşımanız gereken yüzde onluk payla zaten karşılanır; karşılanmıyorsa hat oda sıcaklığında baştan fazla dardı. Sonra aynı yüzü şubatta ve ağustosta ölçün ve iki sayıyı da yazın — tabelanın sönükleştiği mi yoksa müşterinin alıştığı mı tartışmasını bitiren okuma çifti budur."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "derece başına yaklaşık binde dört — birkaç yüzde, bir arıza biçimi değil"
+   },
+   {
+    "text": "jonksiyon ısındıkça ileri gerilim düşer — ters yöne çeker"
+   },
+   {
+    "text": "depolama aralığı değil kalkış sıcaklığı — ve su çıkabilsin diye havalandırma"
+   },
+   {
+    "text": "gerçek kutu sıcaklığında derating, sonra yükü alt yarıda tut"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Kışın uzak uç daha karanlık — bu gerilim düşümü mü?",
+    "a": "Genelde değil. Soğuk bakır direncini düşürür, yani düşüm biraz iyileşir, kötüleşmez. Kışın kötüleşen her şeydir: kirli bir difüzör düşük gri gökyüzüne karşı daha karanlık görünür, sürücü zayıf kalkıyor olabilir ve göz alacakaranlıkta farklı uyum sağlar. Bir şeyi değiştirmeden önce aynı öğleden sonra uzak ve yakın ucu ölçü aletiyle ölçün — ikisi de aynı oranda düştüyse neden kabloda değil yukarıdadır."
+   },
+   {
+    "q": "Sürücü eksi yirmi diyor — bu yeter mi?",
+    "a": "Yalnızca bu kalkış değeriyse ve sürücü yeniyse. Etiketlerin çoğundaki sayı depolama ya da çalışma aralığıdır, iki kış sonra güvenilir şekilde kalkacağı sıcaklık değil; elektrolitikler de yaşlanır. Isıtılmayan bir yerde çalışması gereken her şey için kalkış değerini yazılı isteyin, yükü ölçülü tutun ve sürücüyü en az soğuk olan yere monte edin — yüzden uzakta, dışarıya değen metalden ayrı."
+   },
+   {
+    "q": "Tabela neden en sıcak öğleden sonra en sönük?",
+    "a": "Çünkü üç şey aynı anda zirve yapar: modüller en sıcaktır ve dolayısıyla en verimsizdir, bakır en yüksek direncindedir ve uzak uç en çok çöker, sürücü ısıl sınırına en yakındır; bazı tiplerin geri çekilmeye başladığı yer orasıdır. Çökme görünüyorsa çözüm genelde optik değil elektrikseldir — daha kısa bir alçak gerilim hattı, daha büyük kesit ya da yüke daha yakın bir besleme."
+   }
+  ]
+ }
+}

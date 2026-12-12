@@ -1,0 +1,102 @@
+{
+ "face-brightness": {
+  "title": "Yüz ne kadar parlak olmalı — ve ışığı ne yiyor",
+  "standfirst": "Lümen değeri LED'de ölçülür. Işık akrilikten çıktığında yaklaşık yarısı gitmiştir. Üç kayıp, üç hedef, veri sayfası için tek test.",
+  "sections": [
+   {
+    "h": "Yüzden önce üç kayıp",
+    "p": "0,72 W'ta 160 lm/W anma değerli bir modül yaklaşık 115 lm verir. Opal akrilik tipik olarak bunun %40–55'ini geçirir, renkli ya da dokulu yüz daha azını. Modüller arasındaki örtüşme biraz daha harcar, iki yıldır asılı duran bir yüz kire birkaç puan kaybeder. O 115 lm'den yüze gerçekçi olarak 45–60 lm ulaşır."
+   },
+   {
+    "h": "Gözün gerçekte ihtiyacı olan",
+    "p": "Yasa değil başlangıç noktası: bir mağaza içi yüz 1.000–2.000 cd/m² okunur, gün ışığında bir yol kenarı tabela 3.000–5.000 ister, doğrudan güneş alan bir yüz daha fazlasını. Müşterinin marka standardı üçünü de ezer. Luminans modülde değil yanan yüzde ölçülür; yüz okuması olmayan bir veri sayfası yarım bir şartnamedir."
+   },
+   {
+    "h": "Neden daha çok modül pahalı çözümdür",
+    "p": "Modülleri ikiye katlamak vatı, akrilik altındaki ısıyı, kablo ve sürücü üzerindeki yükü ikiye katlar — ve L70'i kısaltan şey ısıdır. Önce yüz malzemesine ve derinliğe bakın: daha yoğun bir opal, daha hafif bir sınıfın zaten verdiği görünüm için çıktının beşte birine mal olabilir. Önce modül aralığını, sonra gücü değiştirin."
+   },
+   {
+    "h": "İstenmesi gereken üç sayı",
+    "p": "Akıyı laboratuvar akımında değil gerçekte kullanılan sürme akımında isteyin; lens açısını toleransıyla; ve belirtilen derinlikte, belirtilen akrilikten alınmış bir luminans okuması. Bu üçüyle karşılaştırma aritmetiktir. Bunlar olmadan lümen değeri süstür ve genelde daha parlak olan sayfa yalnızca daha dar lenslidir."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "belirtilen akımda LED'de ölçülür; yüzden çıkan değildir"
+   },
+   {
+    "text": "ışığın %40–55'i geçer; renkli ya da dokulu yüzde daha az"
+   },
+   {
+    "text": "yanan yüzde luminans; iki tabelayı karşılaştıran tek sayı"
+   },
+   {
+    "text": "modül aralığını ve örtüşmeyi belirler; sığ kutu aynı eşitlik için daha çok modül ister"
+   }
+  ],
+  "faq": [
+   {
+    "q": "160 lm/W bir yol kenarı tabela için yeter mi?",
+    "a": "Akriliğe, derinliğe ve modül aralığına bağlı, yalnızca modüle değil. 60 mm derinlikte %45 opalden geçen o modül uzak kenarda 3.000 cd/m²'nin belirgin altında kalır — veri sayfası sayısının tabelayı pohpohladığı durum budur."
+   },
+   {
+    "q": "60 mm bir kutu 5.000 cd/m²'ye ulaşabilir mi?",
+    "a": "Yalnızca sıkı bir modül aralığı, yüksek geçirgenlikli akrilik ve çok vatla — ve o zaman sınır ışık değil ısı olur. O noktada dürüst cevap daha büyük sürücü değil, daha derin bir kutu ya da başka bir yüz malzemesidir."
+   },
+   {
+    "q": "Daha parlak modül her zaman daha iyi mi görünür?",
+    "a": "Hayır. Gece göz, çıktıyı yargılamadan çok önce eşitliği ve rengi yargılar. Lens önündeki bir sıcak nokta, yüzde on daha sönük ama eşit bir yüzden kötü okunur ve daha kötü fotoğraflanır."
+   }
+  ]
+ },
+ "cable-gauge": {
+  "title": "24 V bir hat gerçekte hangi kablo kesitini ister",
+  "standfirst": "Kesiti klemense sığan değil, düşüm belirler. Beş kesit, bir tablo ve tartışmayı bitiren iki sayı.",
+  "sections": [
+   {
+    "h": "Düşüm vatı değil uzunluğu ve akımı izler",
+    "p": "Bir bakır gidiş-dönüşün direnci 2 × 0,0172 × uzunluk ÷ kesit'tir: uzunluk metre, kesit mm², sonuç ohm. 10 m'de 3 A'da 0,75 mm² 1,38 V kaybeder, yani 24 V'un %5,7'si. Aynı hat 1,5 mm²'de 0,69 V, %2,9 kaybeder. Vat formüle hiç girmez; hattın başındaki akım ve son modüle olan mesafe girer."
+   },
+   {
+    "h": "Tartışmayı bitiren tablo",
+    "p": "3 A, 10 m, 24 V: 0,5 mm² 2,06 V, %8,6; 0,75 mm² 1,38 V, %5,7; 1,0 mm² 1,03 V, %4,3; 1,5 mm² 0,69 V, %2,9; 2,5 mm² 0,41 V, %1,7. Sabit gerilim hatları için çalışma sınırı %5'in altıdır. %10'un altı hâlâ yanar ama uzak uç gözle görülür şekilde düşer ve sürücü aynı çıktı için daha sıcak çalışır."
+   },
+   {
+    "h": "Voltajı yarıya indirin, aynı kablo yetmez",
+    "p": "Aynı vat 12 V'ta iki kat akım çeker. 20 m'de 4 A, 0,75 mm² üzerinde 3,67 V kaybeder; bu 24 V'un %15,3'ü, 12 V'un %30,6'sıdır. O hat hâlâ yanar ve müşteri tabelanın yarısını daha sönük görür. 12 V'ta ana hat genelde bir iki kesit yukarı çıkar ya da sürücü ilk modülün birkaç metre yakınına taşınır."
+   },
+   {
+    "h": "Çizime ne yazılmalı",
+    "p": "Üç şey yazın: kesit, sürücüden son modüle mesafe ve hattın başındaki akım. Eklerde kesit düşürmek yerine bütün hat boyunca tek kesit tutun, çünkü ince bir kuyruk kalın bir gövdeyi boşa çıkarır. Sayılar iki kesitin arasına düşerse büyüğünü alın; fark metre başına kuruştur, alternatifi sahada yeniden kablolamadır."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "klemense sığar, 10 m'lik hatta sığmaz: 3 A'da %8,6"
+   },
+   {
+    "text": "yaygın varsayılan: 3 A'da yaklaşık 10 m'ye kadar uygun, %5,7"
+   },
+   {
+    "text": "24 V ışıklı kutular için güvenli ana hat: 3 A'da %2,9"
+   },
+   {
+    "text": "sabit gerilim hatlarında çalışma düşüm sınırı; %10 yalnızca yanar"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Hesabın söylediğinden daha kalın kullanabilir miyim?",
+    "a": "Evet, klemens ve rakorun kabul ettiği kadar. Fazla bakır yalnızca düşümü ve ısıyı azaltır; modüle hiç zarar vermez. Zarar veren, kalın bir gövdenin ucundaki ince kuyruktur."
+   },
+   {
+    "q": "Kablo akım taşıma kapasitesine göre mi, düşüme göre mi seçilir?",
+    "a": "İkisi de, ama farklı soruları yanıtlarlar: kapasite bakırın aşırı ısınmasını önler, düşüm uzak ucun hâlâ doğru görünüp görünmediğine karar verir. 10–30 m'lik 24 V hatlarında genelde önce düşüm bağlar."
+   },
+   {
+    "q": "12 V başka bir tablo ister mi?",
+    "a": "Aynı formül, yarı voltaj: aynı vat için her yüzde ikiye katlanır. 24 V'ta sorunsuz olan bir hat 12 V'ta çoğu zaman kabul edilemez."
+   }
+  ]
+ }
+}

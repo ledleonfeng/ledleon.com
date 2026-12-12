@@ -1,0 +1,102 @@
+{
+ "gasket-and-gland": {
+  "title": "Conta sıkıştırmayla sızdırmaz, mastikle değil",
+  "standfirst": "Conta malzemesi, kanal, vida sırası ve kablo girişi bir gövdenin beş yıl kuru kalıp kalmayacağını belirler. Kapağın etrafına çekilen silikon hiçbir şeyi belirlemez.",
+  "sections": [
+   {
+    "h": "Eklem bir yaydır, boşluk dolgusu değil",
+    "p": "Bir conta ancak sıkıştırıldığı sürece sızdırmaz — genelde kalınlığının yaklaşık dörtte biri kuraldır — ve ancak geri itebildiği sürece sızdırmazlığını korur. Kanal derinliğinin, shore sertliğinin ve vida torkunun markadan daha önemli olmasının nedeni budur. Çapraz sırayla iki geçişte sıkın, montaj sırasında contayı kuru ve temiz tutun ve asla kanala gerdirerek oturtmayın: gerdirilmiş conta köşelerde daha incedir ve suyun ilk gittiği yer köşelerdir."
+   },
+   {
+    "h": "Kauçuğu ilk yıl için değil üçüncü yıl için seçin",
+    "p": "Silikon derin soğuktan sıcak gövdelere kadar esnekliğini korur ve güneş gören bir tabelada güvenli varsayılandır. EPDM UV, ozon ve suya iyi dayanır ve daha ucuzdur, ama yağlarla ve bazı temizlik maddeleriyle şişer. Neopren ikisinin arasındadır ve gres ile solventin olduğu yerde tercihtir. Malzeme ne olursa olsun üçüncü yılı belirleyen sayı kalıcı deformasyondur: kauçuğun bir yaz boyunca sıkıştırıldıktan sonra geri kazanamadığı kalınlık. Bunu isteyin ve uçları yapıştırılmış dört düz şerit yerine köşeye kalıplanmış kapalı bir halka tercih edin."
+   },
+   {
+    "h": "Su kapağa değil kablo girişine girer",
+    "p": "Bize sorulan ıslak tabelaların çoğunda kapak kurudur, rakor ıslaktır. Rakorun sızdırmaz inserti bir kablo aralığına göre ölçülendirilir: o aralığın altındaki bir kablo kavranamaz ve ne kadar sıkarsanız sıkayın düzelmez. Dış çapı doğru alın, somunu üreticinin torkuna göre sıkın, girişin altında bir damlama kıvrımı bırakın, giriş aşağı baksın ve kullanılmayan girişleri sertifikalı bir tıpayla kapatın — boş bir deliğe sıkılan silikon conta değil, gecikmeli bir hunidir."
+   },
+   {
+    "h": "Önce sızdırmaz yapın, sonra nefes almasına izin verin",
+    "p": "Tamamen sızdırmaz bir kutu yine de kendi malzemelerinden nefes alır; her ısınma havayı dışarı iter, her soğuma nemli havayı en zayıf noktadan içeri çeker. Membran havalandırma bu basıncı yavaşça eşitler, sıvı suyu dışarıda tutar ve yoğuşmayı belirgin şekilde azaltır. Sıçramanın ulaşamayacağı bir yere, mümkünse gölgeye, membran aşağı bakacak şekilde takın ve tahliye deliğinin yanına koymayın — su birikintisinin yanındaki havalandırma bir fitildir. Sızdırmaz bir tabelayı kuru bir tabelaya çeviren parça budur."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "derin soğuktan sıcak gövdelere esnek kalır, daha pahalıdır"
+   },
+   {
+    "text": "UV, ozon ve suya karşı iyi; yağlarla şişer"
+   },
+   {
+    "text": "çapraz sıra, iki geçiş, üreticinin değerine göre"
+   },
+   {
+    "text": "yoğuşmayı içeriden durduran parça"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Kapağın etrafına silikon çeksem olmaz mı?",
+    "a": "Sorunu bir sezon gizler. Mastik yüzeylere yapışır, sıkıştırmaya değil; yani eklem gövdeyle birlikte hareket etmeyi bırakır ve kutu ısınıp soğuduğunda köşelerden çatlar. Ayrıca bir sonraki servisi kazıma işine çevirir. Conta ve doğru tork beş yılda daha ucuza gelir."
+   },
+   {
+    "q": "Daha büyük rakor daha iyi sızdırmaz mı?",
+    "a": "Hayır. Rakor, belirtilen aralık içinde kablonun dış çapına uymalıdır. Büyük olursa insert kavrayamaz ve su kılıf boyunca geçer; küçük olursa kablo girmez ve biri zorlar. İkisi de aynı ıslak kutuda biter."
+   },
+   {
+    "q": "Lens yazın neden dışa doğru kabarır?",
+    "a": "İçerideki hava ısıyla genleşir ve sızdırmaz kutunun onu koyacak yeri yoktur, gerilimi yüz taşır. Havalandırma bunu kaynağında çözer ve geceleri ters etkiyi de durdurur; soğuyan kutu en zayıf eklentiden nemli havayı içeri çeker."
+   }
+  ]
+ },
+ "cct-bin-reality": {
+  "title": "3000 K bir etikettir, bir nokta değil",
+  "standfirst": "3000 K etiketli her makara bir tolerans kutusunun içinde bir yerdedir. İki metrelik beyaz bir yüzde o kutu görülecek kadar geniştir — bölme yazılmadıkça.",
+  "sections": [
+   {
+    "h": "Renk sıcaklığı genişliği olan bir çizgidir",
+    "p": "Renk sıcaklığı bir eğri üzerinde tanımlanır ve gerçek bir LED ona yakın durur, üzerinde değil. Fosfordaki üretim yayılımı her makarayı biraz kaydırır ve veri sayfasındaki tolerans bunu kabul edendir. İki makara da 3000 K'de doğru olabilir ve yine de büyük beyaz bir yüzde müşterinin ek yeri göreceği kadar farklı olabilir. Etiket hedefi anlatır; hedeften uzaklığı anlatmaz."
+   },
+   {
+    "h": "Bölmeler, elipsler, adımlar — yardımcı olan tek kelimeler",
+    "p": "Sektör hedef noktanın çevresine küçük elipsler çizer ve bölme bunlardan birinin içine çizilmiş bir kutudur. Üç adımlı bölme beş adımlıdan dardır; sayı izin verilen elipsin büyüklüğüdür, yani küçük olan daha iyidir ve satın alınması daha zordur. Aynı bölmeden, aynı üretim partisinden ve aynı gerilim bölmesinden iki makara bir yüzde eşleşir; yalnızca 3000 K etiketini paylaşan iki makara eşleşmeyebilir. E-postada vaat edilen değil, makara etiketinde basılı bölme kodunu isteyin."
+   },
+   {
+    "h": "Uyumsuzluk ilk nerede görünür",
+    "p": "Elindeki en büyük kesintisiz beyaz yüzde, iki makaranın birleştiği yerde ve ortam ışığının artık yardım etmediği akşamda. Farklı partilerden iki modül yan yana durduğunda ve biri diğerinden biraz daha sert sürüldüğünde de görünür, çünkü akım çıktıyla birlikte rengi de kaydırır. Yüzü gece, tabela yanarken ve başka ışık yokken kontrol edin, komşu üniteleri aynı anda kontrol edin — tezgahtaki tek modül neredeyse hiçbir şey söylemez."
+   },
+   {
+    "h": "Bir siparişe nasıl sabitlenir",
+    "p": "Satın alma siparişine dört satır: renk sıcaklığı, bölme (yüz büyükse üç adım), akı bölmesi ve gerilim bölmesi, artı bütün yüzün tek bir üretim partisinden geldiğine dair bir cümle. Onaylanan rengin bir altın numunesini saklayın ve makara etiketinin yanında fotoğraflayın. İkinci sipariş birinciden sıcak geldiğinde o dört satır, bir talep ile bir sohbet arasındaki farktır."
+   }
+  ],
+  "ratings": [
+   {
+    "text": "eğri üzerindeki hedef; uzaklık hakkında bir şey söylemez"
+   },
+   {
+    "text": "elipsin içine çizilen kutu — satın alınabilen tek şey"
+   },
+   {
+    "text": "üç, beşten dardır; küçük daha iyi ve daha pahalı"
+   },
+   {
+    "text": "bütün yüz için tek üretim partisi, siparişe yazılmış"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Bir tabelada 3000 K ile 4000 K karıştırabilir miyim?",
+    "a": "Yalnızca bilerek, bir tasarım olarak: sıcak bir gövde ile daha soğuk bir vurgu çizgisi kasıtlı okunur, rastgele bir bölünme ise hata okunur. Kasıtlıysa iki ayrı şartname ve iki ayrı parti olarak ele alın ve üretimden önce maketini yapın."
+   },
+   {
+    "q": "İkinci sipariş neden daha sıcak göründü?",
+    "a": "Çünkü sipariş hiçbir şeyi sabitlememişti: farklı fosfor partisi, farklı bölme ya da aynı 3000 K etiketiyle farklı gerilim bölmesi. Bu bir kusur değil, belirtilmemiş bir satın almadır. Bölmeyi ve partiyi belirterek ve iki tarafın da bakabileceği altın numuneyi saklayarak düzeltilir."
+   },
+   {
+    "q": "Sürücü rengi değiştirir mi?",
+    "a": "Evet, biraz. Bir modülü anma akımının üstünde sürmek rengi kaydırır ve ömrü kısaltır; derin PWM dimming de hafifçe kaydırabilir. Bir yüzdeki komşu modüllerin aynı bölmede olduğu kadar aynı sürücü ayarında olması gerektiğinin nedeni budur."
+   }
+  ]
+ }
+}

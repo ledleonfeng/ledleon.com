@@ -248,3 +248,50 @@ withTW(TH_CS_FAQ);
 TH_CS_FAQ.forEach((f, i) => {
   if (CS_FAQ[i]) { CS_FAQ[i].q.th = f.q; CS_FAQ[i].a.th = f.a; }
 });
+
+
+/* Turkish tool copy. */
+const TR_CSIZE: Record<string, string> = {
+  'tools.t4name': 'İzin verilen düşümden kablo kesiti',
+  'tools.t4desc': 'Gerilim, uzunluk, akım ve izin verilen düşüm girer; bunu tutan en küçük standart kesit çıkar.',
+  'cs.title': 'Kablo kesiti hesaplayıcısı — 12 V veya 24 V hat için en küçük kesit',
+  'cs.desc': 'Besleme gerilimi, tek yön uzunluk, yük akımı ve izin verdiğiniz düşümü girin. Asgari bakır kesitini, bir üst standart kesiti ve o kesitin gerçekte verdiği düşümü alın.',
+  'cs.h1': 'Uzak ucu dürüst tutan en küçük kablo',
+  'cs.lead': 'Önce katlanabileceğiniz düşümü belirleyin — sabit gerilim hatlarında çalışma sınırı %5’tir — sonra kesiti aritmetik söylesin. Neredeyse hiç satın alınabilir bir ölçüye denk gelmez, bu yüzden araç yukarı yuvarlar.',
+  'cs.voltage': 'Besleme gerilimi (V)',
+  'cs.length': 'Tek yön uzunluk (m)',
+  'cs.current': 'Yük akımı (A)',
+  'cs.limit': 'İzin verilen düşüm',
+  'cs.results': '20 °C bakırda sonuç',
+  'cs.rMin': 'Asgari kesit',
+  'cs.rPick': 'Bir üst standart kesit',
+  'cs.rDrop': 'O kesitteki düşüm',
+  'cs.rPct': 'Beslemenin yüzdesi',
+  'cs.rVerdict': 'Değerlendirme',
+  'cs.badgeOk': 'Listede',
+  'cs.badgeWarn': 'Ağır',
+  'cs.badgeBad': 'Tasarımı değiştirin',
+  'cs.ok': 'Bugün sipariş edebileceğiniz bir ölçü ve düşüm sınırın altında kalıyor.',
+  'cs.warn': 'İşe yarar ama 2,5 mm² üstünde bakır, çözdüğü sorundan pahalı olmaya başlar. Siparişten önce hat uzunluğunu ve sürücünün yerini kontrol edin.',
+  'cs.bad': 'Bu gerilimde bunu tutacak makul bir kesit yok. 24 V geçin, sürücüyü yaklaştırın ya da yüzü bölün; düzeltilecek yer kablo değil.',
+  'cs.note': '20 °C de saf bakır, özdirenç 0,0172 Ω·mm²/m, gidiş dönüş iki kez sayılır. Kullanılan standart kesitler: 0,5 / 0,75 / 1,0 / 1,5 / 2,5 / 4,0 / 6,0 mm². Konnektör direnci, sıcakta kalaylı bakır ve CCA düşüme eklenir; sonucu taban olarak alın.',
+  'cs.related': 'Sayıların arkasındaki gerekçe, tam tabloyla: 24 V bir hat hangi kesiti ister',
+  'cs.cta': 'Yerleşimi gönderin, kablo listesini alın',
+  'cs.faqTitle': 'Bunun akla getirdiği üç soru',
+  'cs.s1h': 'Cevap neden bir ölçü değil bir alt sınır',
+  'cs.s1p': 'Formül düşümü tutacak tam kesiti verir ve o sayı bir tedarikçi için anlamsızdır. Kablolar kademeli gelir, yani işe yarayan cevap hesabın üstündeki ilk kademe ve o kademenin gerçekte ürettiği düşümdür.',
+  'cs.s2h': 'Cevap ne zaman tasarımı değiştir der',
+  'cs.s2p': 'Asgari kesit 4 mm² üstüne çıkıyorsa kablo ucuz parça olmaktan çıkmıştır. 12 V 10 A ile iki metre, tabelanın değerinden fazla bakır isteyebilir. O noktada 24 V akımı yarıya indirir, sürücüyü yaklaştırmak uzunluğu dörtte bire çeker, yüzü bölmek akımı bir kez daha yarıya indirir; hepsi bakırdan ucuza gelir.',
+};
+withTW(TR_CSIZE);
+for (const k of Object.keys(TR_CSIZE)) if (DICT[k]) DICT[k].tr = TR_CSIZE[k];
+
+const TR_CS_FAQ: { q: string; a: string }[] = [
+  { q: 'Bu, gerilim düşümü hesaplayıcısının yerini alır mı', a: 'Hayır, aynı hesabın iki yönüdür. Buradaki sınırımı hangi kablo tutar diye sorar; öteki elimdeki kablo ne yapar diye. Bunu teklif aşamasında, ötekini sahada zaten kablo varsa ve biri ısrar ediyorsa kullanın.' },
+  { q: 'Neden %3 değil %5', a: 'Yüzde beş, dağıtılmış bir yüzün hâlâ eşit okunduğu yerdir. Yüzde üç daha güvenlidir ve bir kademe bakıra mal olur; yüz uzunsa, modül sert sürülüyorsa ya da müşteri iki tabelayı yan yana kıyaslıyorsa onu seçin.' },
+  { q: 'Dönüş iletkeni ne olacak', a: 'Formülde zaten var: gidiş dönüş iki kez sayılır. Formülde olmayan konnektör, ek ve kalaylı tel; bunlar biraz ekler, aracın aşağı değil yukarı yuvarlamasının nedeni de budur.' },
+];
+withTW(TR_CS_FAQ);
+TR_CS_FAQ.forEach((f, i) => {
+  if (CS_FAQ[i]) { CS_FAQ[i].q.tr = f.q; CS_FAQ[i].a.tr = f.a; }
+});
