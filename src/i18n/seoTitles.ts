@@ -246,6 +246,31 @@ RAW_HUB_SEO.tools.pt = {
   desc: 'Quatro calculadoras, sem cadastro e sem e-mail: quantos módulos um letreiro precisa, a queda de tensão no trecho, o dimensionamento do driver com redução e a seção mínima em 5%.',
 };
 
+/* Vietnamese — series tails and the three hub titles. */
+const VI_SERIES_TAIL: Record<string, string> = {
+  'led-modules': '12/24 V, góc 160°, 0,36–4 W',
+  'light-box-bars': 'DC24V, quang học khuếch tán 170°',
+  'led-strips': 'COB, RGB và neon, IP20–IP67',
+  'power-supplies': 'đúc kín và dạng hộp, 12/24 V',
+  'lenses-accessories': 'góc chiếu, kẹp và gioăng',
+  'custom-oem': 'CCT, vỏ và nhãn riêng của bạn',
+};
+for (const k of Object.keys(VI_SERIES_TAIL)) RAW_SERIES_TAIL[k].vi = VI_SERIES_TAIL[k];
+
+RAW_HUB_SEO.products.vi = {
+  title: 'Sản phẩm LED cho biển hiệu: mô-đun, thanh, dây và nguồn',
+  desc: 'Sáu dòng sản phẩm từ một xưởng: mô-đun LED đúc 12/24 V, thanh cho hộp đèn, dây và neon, nguồn chống nước, thấu kính và OEM theo yêu cầu.',
+};
+RAW_HUB_SEO.applications.vi = {
+  title: 'Mô-đun LED cho hộp đèn, chữ nổi và biển cửa hàng',
+  desc: 'Bốn hướng dẫn ứng dụng: chọn mô-đun nào, bước và độ sâu bao nhiêu cho hộp đèn, chữ nổi, biển bán lẻ và chiếu sáng kiến trúc, kèm con số cho từng lựa chọn.',
+};
+RAW_HUB_SEO.tools.vi = {
+  title: 'Máy tính LED: số mô-đun, sụt áp, nguồn, dây',
+  desc: 'Bốn công cụ tính, không cần đăng ký, không chặn email: một biển cần bao nhiêu mô-đun, sụt áp trên đoạn dây, chọn nguồn có giảm tải, và tiết diện dây nhỏ nhất giữ trong 5%.',
+};
+
+
 /* Filled at module load so a preview language reads the English tail instead of
    rendering "undefined — LEDLEON" into a <title>. Translations land per language wave.
    Both maps are keyed by series/hub first and language second, hence cleanDictMap. */

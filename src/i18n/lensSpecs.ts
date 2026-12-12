@@ -46,6 +46,16 @@ const SPECS: Record<string, Record<string, string>> = {
   },
 };
 
+const VI_LENS: Record<string, string> = {
+  beam: '160° – 178° và biên dạng theo yêu cầu',
+  efficacy: 'Quang học PC, ổn định UV',
+  ip: 'khớp với vỏ mô-đun',
+};
+for (const key of Object.keys(VI_LENS)) {
+  if (SPECS[key]) SPECS[key].vi = VI_LENS[key];
+}
+
+
 export function lensSpec(lang: Lang, key: string, fallback: string): string {
   const row = SPECS[key];
   if (!row) return fallback;

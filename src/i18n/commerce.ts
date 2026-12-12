@@ -291,6 +291,69 @@ RAW_CERT_FAQ[0].a.it = 'Sì. Chiedete il documento del codice che state valutand
 RAW_CERT_FAQ[1].q.it = 'Una dichiarazione CE copre la UL?';
 RAW_CERT_FAQ[1].a.it = 'No. Ogni mercato ha il suo regime: una dichiarazione CE non dice nulla sulla UL 8750, e un file UL non dice nulla sulla EN 62031. Chi risponde «sì» vi sta dicendo quale documento non ha.';
 
+/* Vietnamese. Same shape as the pt and it blocks: key table first, then the
+   structured blocks (steps, lists, certificate rows, FAQ). */
+const VI_COMMERCE: Record<string, string> = {
+  'buy.crumb': 'Cách mua hàng',
+  'buy.title': 'Mua mô-đun LED: có kích thước trước, báo giá trong một ngày',
+  'buy.desc': 'Bốn bước từ bản vẽ mặt cắt đến thùng hàng đã đóng gói: kích thước, mã hàng và số lượng, mẫu thử, rồi sản xuất kèm báo cáo ảnh. Chứng nhận và vận chuyển tùy theo thị trường.',
+  'buy.h1': 'Gửi bản vẽ mặt cắt, nhận lại mã hàng và số lượng',
+  'buy.lead': 'Phần lớn email đầu tiên chỉ hỏi giá mà không nói độ sâu, nên câu trả lời chỉ có thể là phỏng đoán. Bốn bước dưới đây là đường ngắn nhất để có một con số báo lại cho khách của bạn.',
+  'buy.stepsEyebrow': 'Quy trình đặt hàng',
+  'buy.stepsTitle': 'Từ bản vẽ đến thùng hàng đã đóng gói',
+  'buy.prepEyebrow': 'Chuẩn bị sẵn những thông tin này',
+  'buy.docsEyebrow': 'Hồ sơ đi kèm hàng',
+  'buy.faqEyebrow': 'Trước khi viết email',
+  'buy.faqTitle': 'Ba câu hỏi luôn có trong email đầu tiên',
+  'buy.cta': 'Gửi kích thước',
+  'cert.crumb': 'Chứng nhận',
+  'cert.title': 'Chứng nhận — chúng tôi có gì và gửi gì kèm hàng',
+  'cert.desc': 'CE, RoHS, UL 8750, FCC Part 15 và ISO 9001 — phạm vi, đơn vị cấp và hồ sơ thực sự bao phủ những gì. Không có huy hiệu nào được đăng khi thiếu hồ sơ phía sau.',
+  'cert.h1': 'Được chứng nhận những gì, do ai cấp và cho những mã hàng nào',
+  'cert.lead': 'Một chứng nhận không nêu đúng mã hàng của bạn thì không có giá trị. Hãy yêu cầu hồ sơ của đúng mã hàng đang mua, rồi đối chiếu mã trên biên bản với mã trên hóa đơn.',
+  'cert.note': 'Số chứng nhận và danh sách mã hàng được bao phủ đi kèm báo giá, vì con số chỉ có nghĩa khi đặt cạnh một mã hàng. Trên trang này không có huy hiệu nào thiếu hồ sơ phía sau.',
+  'cert.colStd': 'Tiêu chuẩn',
+  'cert.colScope': 'Thị trường',
+  'cert.colIssuer': 'Đơn vị cấp',
+  'cert.colUse': 'Nơi được yêu cầu',
+  'cert.faqEyebrow': 'Câu hỏi của người mua',
+  'cert.faqTitle': 'Hai câu hỏi quyết định bộ hồ sơ',
+};
+for (const key of Object.keys(VI_COMMERCE)) DICT[key].vi = VI_COMMERCE[key];
+RAW_BUY_STEPS[0].t.vi = 'Gửi kích thước';
+RAW_BUY_STEPS[0].d.vi = 'Hộp đèn hay chữ nổi, chiều rộng, chiều cao, độ sâu, kèm vật liệu mặt trước. Một tấm ảnh mặt cắt trả lời được nhiều hơn một đoạn mô tả.';
+RAW_BUY_STEPS[1].t.vi = 'Nhận mã hàng, bước và số lượng';
+RAW_BUY_STEPS[1].d.vi = 'Trong một ngày làm việc: dòng sản phẩm, bước tính từ độ sâu của bạn, số mô-đun, công suất nguồn và ước tính chi phí về tận nơi cho thị trường của bạn.';
+RAW_BUY_STEPS[2].t.vi = 'Thắp sáng một mặt trước khi sản xuất';
+RAW_BUY_STEPS[2].d.vi = 'Một thùng theo giá gốc cộng cước, để đánh giá bước và màu trên acrylic thật chứ không phải trên bảng màu.';
+RAW_BUY_STEPS[3].t.vi = 'Sản xuất kèm báo cáo ảnh';
+RAW_BUY_STEPS[3].d.vi = 'Ảnh khi bắt đầu, khi đạt 70% và khi đóng gói; sau đó đặt chỗ trên tuyến mà trang thị trường của bạn mô tả. Thời gian đi biển báo theo từng cảng, không dùng một con số chung.';
+RAW_BUY_PREP.vi = ['Ứng dụng — hộp đèn, chữ nổi hay dải đèn — và vật liệu mặt trước.', 'Thị trường, vì chứng nhận và phích cắm quyết định mã hàng.', 'Số lượng theo từng mã hàng và ngày tấm biển phải treo lên.'];
+RAW_BUY_DOCS.vi = ['Bản thông số của đúng mã hàng: công suất, quang thông, góc chiếu, cấp bảo vệ, L70.', 'Biên bản kiểm tra theo các tiêu chuẩn thị trường của bạn yêu cầu — CE, UL, RCM, ECAS.', 'Phiếu đóng gói: số mô-đun mỗi thùng và chiều dài dây.'];
+RAW_CERT_SCOPE['eea'].vi = 'Khu vực Kinh tế châu Âu';
+RAW_CERT_SCOPE['usca'].vi = 'Hoa Kỳ / Canada';
+RAW_CERT_SCOPE['us'].vi = 'Hoa Kỳ';
+RAW_CERT_SCOPE['qms'].vi = 'Mọi thị trường — hệ thống chất lượng';
+RAW_CERT_ISSUER['nb'].vi = 'Tổ chức được chỉ định';
+RAW_CERT_ISSUER['lab'].vi = 'Phòng thử nghiệm';
+RAW_CERT_ISSUER['ul'].vi = 'UL Solutions';
+RAW_CERT_ISSUER['cb'].vi = 'Tổ chức chứng nhận';
+RAW_CERT_USE['ce'].vi = 'Đức và hồ sơ tuân thủ của mọi khách mua trong EU';
+RAW_CERT_USE['rohs'].vi = 'Mọi tờ khai nhập khẩu vào EU';
+RAW_CERT_USE['ul'].vi = 'Giấy phép tại Hoa Kỳ và Canada; Canada cần cUL';
+RAW_CERT_USE['fcc'].vi = 'Nguồn và bộ điều khiển tại Hoa Kỳ';
+RAW_CERT_USE['iso9001'].vi = 'Đánh giá nhà cung cấp và đấu thầu';
+RAW_BUY_FAQ[0].q.vi = 'Đơn hàng tối thiểu là bao nhiêu?';
+RAW_BUY_FAQ[0].a.vi = 'Một thùng cho mẫu. Số lượng sản xuất được báo theo từng mã hàng và từng thị trường; con số nằm trong báo giá, cạnh mã hàng — không đặt ở trang này, vì như vậy sẽ sai với một nửa số người đọc.';
+RAW_BUY_FAQ[1].q.vi = 'Từ lúc đặt hàng đến khi giao hàng mất bao lâu?';
+RAW_BUY_FAQ[1].a.vi = 'Mã hàng có sẵn xuất trong bảy đến mười ngày; nhiệt độ màu theo yêu cầu, nhãn riêng hoặc thùng riêng cộng thêm mười lăm đến hai mươi ngày sản xuất. Thời gian đi biển nằm ở trang thị trường của bạn.';
+RAW_BUY_FAQ[2].q.vi = 'Tôi có thể dùng đơn vị vận tải của mình không?';
+RAW_BUY_FAQ[2].a.vi = 'Được — báo giá mặc định là FOB Thâm Quyến, và DDP có thể đi qua đơn vị vận tải nếu bạn muốn một con số duy nhất. Hãy nói trước khi đặt chỗ, đừng nói sau.';
+RAW_CERT_FAQ[0].q.vi = 'Tôi có thể xem chứng nhận trước khi đặt hàng không?';
+RAW_CERT_FAQ[0].a.vi = 'Được. Hãy yêu cầu hồ sơ của đúng mã hàng bạn đang cân nhắc, rồi đối chiếu mã trên biên bản với mã trên hóa đơn — chính bước đối chiếu đó mới là lý do phải xem.';
+RAW_CERT_FAQ[1].q.vi = 'Tờ khai CE có thay được UL không?';
+RAW_CERT_FAQ[1].a.vi = 'Không. Mỗi thị trường có một hệ thống riêng: tờ khai CE không nói gì về UL 8750, và hồ sơ UL cũng không nói gì về EN 62031. Ai trả lời “thay được” là đang cho bạn biết họ thiếu hồ sơ nào.';
+
 /* Preview languages read the English copy until their wave lands. */
 export const BUY_STEPS = cleanDictList(RAW_BUY_STEPS) as { t: Record<Lang, string>; d: Record<Lang, string> }[];
 export const BUY_PREP = cleanDict(RAW_BUY_PREP) as Record<Lang, string[]>;

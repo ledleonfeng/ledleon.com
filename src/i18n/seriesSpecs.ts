@@ -111,6 +111,19 @@ const SPECS: Record<string, Record<string, Record<string, string>>> = {
   },
 };
 
+const VI_SPECS: Record<string, Record<string, string>> = {
+  'light-box-bars': { efficacy: 'quang học khuếch tán bậc hai' },
+  'led-strips': { efficacy: 'một màu / RGB / COB', beam: 'neon dẻo: 360° hoặc uốn ngang' },
+  'power-supplies': { ip: 'đúc kín / chống mưa / dạng hộp' },
+  'custom-oem': { power: 'theo bản vẽ', cct: 'Kelvin theo yêu cầu', ip: 'theo vỏ' },
+};
+for (const seriesId of Object.keys(VI_SPECS)) {
+  for (const key of Object.keys(VI_SPECS[seriesId])) {
+    if (SPECS[seriesId]?.[key]) SPECS[seriesId][key].vi = VI_SPECS[seriesId][key];
+  }
+}
+
+
 export function seriesSpec(lang: Lang, seriesId: string, key: string, fallback: string): string {
   const row = SPECS[seriesId]?.[key];
   if (!row) return fallback;
