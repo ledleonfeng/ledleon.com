@@ -188,4 +188,32 @@ const hrefFor = (l: Lang) => localizePath(safeInner, l);
       left: 0;
     }
   }
+  /* Phones: give the panel the whole header as its containing block (the details
+     wrapper is only ~57 px wide), so 12 px side insets fit a 320 px screen in both
+     writing directions. */
+  @media (max-width: 520px) {
+    .lang-switch {
+      position: static;
+    }
+
+    .lang-panel,
+    :global([dir='rtl']) .lang-panel {
+      position: absolute;
+      left: 12px;
+      right: 12px;
+      top: calc(100% + 6px);
+      width: auto;
+      max-width: none;
+      margin-inline: 0;
+    }
+
+    .lang-list {
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+    }
+
+    .lang-list a {
+      padding: 11px 8px;
+    }
+  }
 </style>

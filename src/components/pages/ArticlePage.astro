@@ -371,7 +371,7 @@ const faqSchema = {
   }
   @media (min-width: 900px) {
     .art-rel-list {
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
     }
   }
 </style>

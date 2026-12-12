@@ -198,12 +198,13 @@ const breadcrumbLd = {
 <style>
   .calc-grid {
     display: grid;
-    grid-template-columns: minmax(260px, 0.9fr) minmax(320px, 1.1fr);
+    grid-template-columns: minmax(min(260px, 100%), 0.9fr) minmax(min(320px, 100%), 1.1fr);
     gap: 56px;
     align-items: start;
   }
   .calc-form {
     display: flex;
+    min-width: 0;
     flex-direction: column;
     gap: 18px;
   }
@@ -262,7 +263,7 @@ const breadcrumbLd = {
   }
   @media (max-width: 860px) {
     .calc-grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
       gap: 34px;
     }
   }

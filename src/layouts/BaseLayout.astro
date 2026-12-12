@@ -53,6 +53,36 @@ const robots = noindex || !live;
    the body keep the full sentence. */
 const headTitle = metaTitle(title);
 const headDescription = metaDescription(description);
+
+/* Back-to-top: the label is spoken by screen readers only, so it is short and in the
+   page's own language rather than a generic English string. */
+const TO_TOP: Partial<Record<Lang, string>> = {
+  en: 'Back to top',
+  zh: '回到顶部',
+  'zh-TW': '回到頂部',
+  ar: 'إلى أعلى الصفحة',
+  es: 'Volver arriba',
+  pt: 'Voltar ao topo',
+  fr: 'Retour en haut',
+  de: 'Nach oben',
+  ru: 'Наверх',
+  it: 'Torna su',
+  ja: 'ページ上部へ戻る',
+  ko: '맨 위로',
+  vi: 'Lên đầu trang',
+  th: 'กลับขึ้นด้านบน',
+  pl: 'Do góry',
+  nl: 'Naar boven',
+  tr: 'Yukarı dön',
+  cs: 'Nahoru',
+  id: 'Kembali ke atas',
+  hi: 'ऊपर जाएँ',
+  ms: 'Kembali ke atas',
+  ro: 'Înapoi sus',
+  he: 'חזרה למעלה',
+  el: 'Επιστροφή στην κορυφή',
+};
+const toTopLabel = TO_TOP[lang] ?? TO_TOP.en;
 ---
 
 <!doctype html>
@@ -92,13 +122,48 @@ const headDescription = metaDescription(description);
       <script type="application/ld+json" set:html={JSON.stringify(s)} />
     ))}
   </head>
-  <body>
+  <body id="top">
     {!live && <div class="lang-preview" role="note">{t(lang, 'notice.preview')}</div>}
     <Header lang={lang} langs={[...LANGS]} />
     <main data-pagefind-body data-pagefind-ignore={robots ? '' : undefined}>
       <slot />
     </main>
     <Footer lang={lang} />
+
+    {/* Revealed by the script below once the reader is in the last screens of the page.
+        An anchor to #top works even if the script never runs. */}
+    <a class="to-top" href="#top" data-to-top aria-label={toTopLabel} title={toTopLabel}>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+        <path d="M12 19V6M5.5 12.5 12 6l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </a>
+  <script is:inline>
+    /* Back to top: show it once the reader is near the end of the page, hide it again
+       at the top. rAF-throttled, no listeners on resize beyond one cheap reading. */
+    (function () {
+      var btn = document.querySelector('[data-to-top]');
+      if (!btn) return;
+      var ticking = false;
+      function nearBottom() {
+        var doc = document.documentElement;
+        var remaining = doc.scrollHeight - (window.scrollY + window.innerHeight);
+        return window.scrollY > window.innerHeight * 0.6 && remaining < window.innerHeight * 1.2;
+      }
+      function paint() {
+        ticking = false;
+        btn.classList.toggle('is-visible', nearBottom());
+      }
+      function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(paint);
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      window.addEventListener('load', paint, { once: true });
+      paint();
+    })();
+  </script>
   <script is:inline>
     /* A static page keeps rewriting its layout while fonts and images decode, and
        scroll-behavior is smooth, so the browser's first jump to #rfq can land a screen

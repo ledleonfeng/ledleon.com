@@ -31,13 +31,10 @@ const year = new Date().getFullYear();
           </span>
         </div>
         <p style="font-size:13px;color:#9FB0C4;max-width:280px">{t(lang, 'footer.about')}</p>
-        <p style="margin-top:16px;font-size:12px;color:var(--gold);letter-spacing:.06em">
-          {t(lang, 'footer.slogan')}
-        </p>
       </div>
 
       <div class="fcol">
-        <h2>{t(lang, 'footer.products')}</h2>
+        <h2><a href={localizePath('/products/', lang)}>{t(lang, 'footer.products')}</a></h2>
         <ul>
           {
             series.slice(0, 5).map((s) => (
@@ -50,9 +47,8 @@ const year = new Date().getFullYear();
       </div>
 
       <div class="fcol">
-        <h2>{t(lang, 'footer.resources')}</h2>
+        <h2><a href={localizePath('/resources/', lang)}>{t(lang, 'footer.resources')}</a></h2>
         <ul>
-          <li><a href={localizePath('/resources/', lang)}>{t(lang, 'nav.resources')}</a></li>
           <li><a href={localizePath('/markets/', lang)}>{mk(lang, 'mk.crumb')}</a></li>
           <li><a href={localizePath('/glossary/', lang)}>{gl(lang, 'gl.crumb')}</a></li>
           <li><a href={localizePath('/how-to-buy/', lang)}>{cm(lang, 'buy.crumb')}</a></li>
@@ -62,7 +58,6 @@ const year = new Date().getFullYear();
           <li><a href={localizePath('/tools/power-supply/', lang)}>{vd(lang, 'tools.t3name')}</a></li>
           <li><a href={localizePath('/tools/cable-size/', lang)}>{cs(lang, 'tools.t4name')}</a></li>
           <li><a href={`${home}#trust`}>{t(lang, 'nav.factory')}</a></li>
-          <li><a href={`${home}#countries`}>{t(lang, 'countries.eyebrow')}</a></li>
           <li><a href={`${home}#rfq`}>{t(lang, 'nav.quote')}</a></li>
         </ul>
       </div>
