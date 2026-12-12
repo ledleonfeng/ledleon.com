@@ -215,3 +215,17 @@ CALC_FAQ[0].q.tr = 'Derinliği değiştirdiğimde sayı neden fırlıyor';
 CALC_FAQ[0].a.tr = 'Aralık derinliği izler, sayı ise aralığın karesini: derinliği yarıya indirmek aynı yüz için modül sayısını kabaca dörde katlar. İnce kutunun maliyet baskısı tam bu aritmetikte.';
 CALC_FAQ[1].q.tr = 'Sonuç sürücüleri ve kabloyu içeriyor mu';
 CALC_FAQ[1].a.tr = 'Yük satırı sürücü gücünü %20 payla verir; kablo, konnektörler ve kutu başına sürücü sayısı proje bazında fiyatlanır, çünkü kesiti hat uzunluğu belirler.';
+
+/* Malay tool copy — module count. */
+const MS_CALC: Record<string, string> = {
+  'calc.h1': 'Jarak modul, bilangan dan beban — daripada tiga angka',
+  'calc.lead': 'Peraturan jarak di bawah untuk kanta 160°: mulakan dengan jarak dalam milimeter sama dengan kedalaman kotak dalam milimeter. Optik yang lebih sempit membenarkan jarak lebih lebar — ubah jarak, bilangan mengikut.',
+  'calc.note': 'Ini kiraan bilangan, bukan reka bentuk pencahayaan. Lux pada akrilik juga bergantung pada penyebar dan bahan muka; jika muka mesti mencapai angka lux yang ditetapkan pelanggan, hantar geometrinya dan kami semak dengan helaian data.',
+  'calc.faqTitle': 'Dua perkara yang kalkulator tidak boleh tahu',
+  'calc.related': 'Aritmetik di sebalik peraturan: kedalaman menentukan jarak',
+};
+for (const key of Object.keys(MS_CALC)) { const row = DICT[key]; if (row) row.ms = MS_CALC[key]; }
+CALC_FAQ[0].q.ms = 'Mengapa bilangan melonjak apabila saya ubah kedalaman?';
+CALC_FAQ[0].a.ms = 'Jarak mengikut kedalaman, dan bilangan mengikut kuasa dua jarak: separuh kedalaman bermakna kira-kira empat kali ganda modul untuk muka yang sama. Itulah aritmetik yang dibayar oleh kotak nipis.';
+CALC_FAQ[1].q.ms = 'Adakah hasilnya termasuk pemacu dan kabel?';
+CALC_FAQ[1].a.ms = 'Baris beban memberi saiz pemacu dengan rizab dua puluh peratus; kabel, penyambung dan bilangan pemacu setiap kotak dikuotasi mengikut projek, kerana panjang larian menentukan keratan kabel.';

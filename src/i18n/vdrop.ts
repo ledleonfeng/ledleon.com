@@ -370,3 +370,31 @@ withTW(TR_VD_FAQ);
 TR_VD_FAQ.forEach((f, i) => {
   if (VD_FAQ[i]) { VD_FAQ[i].q.tr = f.q; VD_FAQ[i].a.tr = f.a; }
 });
+
+/* Malay tool copy — tools index and voltage drop. */
+const MS_VD: Record<string, string> = {
+  'tools.h1': 'Empat kalkulator, tanpa daftar, tanpa pintu e-mel',
+  'tools.lead': 'Empat kiraan yang menentukan kebanyakan projek papan tanda sebelum satu modul pun dipesan: berapa modul yang diperlukan satu muka, apa yang kabel lakukan pada voltan di hujung jauh, berapa pemacu yang benar-benar diperlukan beban, dan seberapa tebal kabel untuk menahan had kejatuhan anda.',
+  'tools.t1desc': 'Lebar, tinggi dan kedalaman kotak masuk; jarak, bilangan modul, beban dan saiz pemacu keluar.',
+  'tools.t2desc': 'Voltan, keratan kabel, panjang dan arus masuk; volt yang hilang dan volt yang tinggal di modul terakhir keluar.',
+  'tools.t3desc': 'Beban dan pemasangan masuk; kapasiti boleh guna setiap pemacu, bilangan pemacu dan sejauh mana setiap satu bekerja keluar.',
+  'tools.t4desc': 'Voltan, panjang, arus dan kejatuhan yang dibenarkan masuk; keratan piawai terkecil yang menahannya keluar.',
+  'tools.note': 'Keempat-empat alat berjalan dalam pelayar. Tiada apa dihantar, tiada apa disimpan, dan tiada alamat diminta.',
+  'vd.h1': 'Apa yang sebenarnya diterima modul terakhir',
+  'vd.lead': 'Kuprum mematuhi hukum Ohm sama ada lukisan menyatakannya atau tidak. Ini aritmetik yang sama yang dibuat juruelektrik tapak dengan meter, dilakukan sebelum kabel ditarik.',
+  'vd.note': 'Kuprum tulen pada 20 °C, kerintangan 0.0172 Ω·mm²/m, gelung dikira dua kali. CCA, kuprum bertimah pada suhu dan rintangan sentuhan penyambung semuanya menambah angka ini; anggap hasilnya sebagai lantai, bukan siling.',
+  'vd.faqTitle': 'Tiga soalan yang dibangkitkan angka ini',
+  'vd.s1h': 'Mengapa larian dikira dua kali',
+  'vd.s1p': 'Arus keluar dari pemacu pada satu konduktor dan kembali pada yang lain, jadi larian sepuluh meter ialah dua puluh meter kuprum dalam litar. Separuh kejatuhan yang disebut di tapak datang daripada mengira panjang sekali sahaja.',
+  'vd.s2h': 'Rupa peratus itu',
+  'vd.s2p': 'Keluaran cahaya mengikut arus, bukan voltan, tetapi pada muka berselerak yang panjang mata sangat peka pada kecerunan. Di bawah lima peratus terbaca sekata; sepuluh peratus terbaca sebagai kecerunan pada muka dua meter; dua puluh peratus terbaca sebagai dua kelompok berbeza.',
+};
+for (const key of Object.keys(MS_VD)) { const row = DICT[key]; if (row) row.ms = MS_VD[key]; }
+VD_FAQ[0].q.ms = 'Adakah saya tambah kejatuhan setiap rangkaian?';
+VD_FAQ[0].a.ms = 'Tidak. Rangkaian selari berkongsi satu suapan dan satu kejatuhan, jadi saizkan kabel untuk jumlah arus sekali sahaja. Menambahnya bermakna mengira kuprum yang sama dua kali.';
+VD_FAQ[1].q.ms = 'Mengapa 24 V memotong separuh kejatuhan?';
+VD_FAQ[1].a.ms = 'Watt sama pada dua kali voltan bermakna separuh arus, dan kejatuhan ialah arus darab rintangan. Sebagai bahagian bekalan ia jatuh kepada satu perempat — sebab itulah muka panjang berjalan pada 24 V.';
+VD_FAQ[2].q.ms = 'Bolehkah saya hanya naikkan voltan bekalan?';
+VD_FAQ[2].a.ms = 'Sedikit, jika bekalan mempunyai pelaras dan modul menerima hujung atas julatnya. Ia membeli peratus yang sama di semua tempat, termasuk pada modul pertama, dan ia memakan rizab pemacu. Kabel dan susun atur lebih murah.';
+DICT['vd.related'].ms = 'Versi lapangan bagi aritmetik ini, dengan bacaan meter: mengapa satu larian menjadi gelap di hujung jauh';
+DICT['vd.cta'].ms = 'Hantar susun atur, terima saiz kabel';

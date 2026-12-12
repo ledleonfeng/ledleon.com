@@ -324,6 +324,28 @@ resourcesUi.tr = {
 };
 withTW(resourcesUi);
 
+/* Malay — resources index and the enquiry block reused at the foot of every note. */
+const MS_RES: Dict = {
+  'crumbs.home': 'Laman utama',
+  'crumbs.resources': 'Soal jawab teknikal',
+  'res.eyebrow': 'Soal jawab teknikal',
+  'res.title': 'Semua soalan pembeli di laman ini, di satu tempat',
+  'res.lead':
+    'Soalan pembeli yang dikumpul daripada halaman siri produk dan halaman aplikasi — yang menentukan spesifikasi sebelum harga dibincangkan. Setiap jawapan berpaut kembali ke halaman asalnya, dengan lukisan, helaian data dan borang pertanyaan di sebelahnya.',
+  'res.seriesEyebrow': 'Mengikut siri',
+  'res.seriesTitle': 'Soalan tentang produk',
+  'res.seriesLead': 'Kuasa, kedalaman, sudut dan pengedapan — empat angka yang menentukan kerja papan tanda.',
+  'res.appEyebrow': 'Mengikut aplikasi',
+  'res.appTitle': 'Soalan tentang pemasangan',
+  'res.appLead': 'Apa yang berubah apabila modul yang sama masuk ke kotak cahaya, huruf timbul, muka kedai atau fasad.',
+  'res.view': 'Buka halaman',
+  'res.ctaTitle': 'Soalan anda tiada di sini?',
+  'res.ctaLead': 'Hantar lukisan, pasaran dan kuantiti. Kami jawab dengan dua atau tiga model serta anggaran kos sampai dalam satu hari bekerja.',
+  'res.ctaBtn': 'Hantar pertanyaan',
+  'res.count': 'soalan',
+};
+resourcesUi.ms = { ...resourcesUi.en, ...MS_RES };
+
 export function rz(lang: Lang, key: string): string {
   return resourcesUi[lang]?.[key] ?? resourcesUi.en[key] ?? key;
 }

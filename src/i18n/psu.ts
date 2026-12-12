@@ -305,3 +305,24 @@ withTW(TR_PS_FAQ);
 TR_PS_FAQ.forEach((f, i) => {
   if (PS_FAQ[i]) { PS_FAQ[i].q.tr = f.q; PS_FAQ[i].a.tr = f.a; }
 });
+
+/* Malay tool copy — power supply sizing. */
+const MS_PS: Record<string, string> = {
+  'ps.h1': 'Berapa pemacu, dan sejauh mana ia bekerja',
+  'ps.lead': 'Pemacu yang dijalankan pada kadar papan namanya dalam kotak tertutup hidup singkat. Penurunan kadar di bawah ialah yang digunakan kebanyakan pembuat papan tanda: 80% di udara terbuka, 65% di dalam selongsong tertutup.',
+  'ps.note': 'Aritmetik keadaan mantap sahaja. Arus masuk semasa mula sejuk boleh beberapa kali arus berjalan, sebab itu pemacu disaizkan pada beban berjalan tetapi pemutus litar tidak; kehilangan kabel dan penyambung ditambah di atas angka itu.',
+  'ps.faqTitle': 'Tiga perkara yang disembunyikan oleh bilangan',
+  'ps.s1h': 'Mengapa 65% dan bukan 100%',
+  'ps.s1p': 'Setiap watt yang ditarik beban meninggalkan pemacu sebagai haba dan juga cahaya, dan kotak tertutup hanya membuang haba itu melalui permukaannya. Pada beban papan nama suhu dalaman memanjat melepasi kadar kapasitor, dan elektrolitik ialah bahagian pertama yang mati. Penurunan kadar itu membeli hayat kapasitor, bukan margin keselamatan.',
+  'ps.s2h': 'Mengapa bilangannya tidak pernah tepat',
+  'ps.s2p': 'Pemacu datang dalam saiz tetap dan beban datang dalam angka ganjil, jadi pemacu terakhir selalu sebahagiannya kosong. Letakkan pemacu di sepanjang larian dan bukan di satu penjuru: larian DC lebih pendek bermakna kejatuhan kurang, dan satu pemacu setiap zon bermakna kegagalan mengambil satu zon, bukan seluruh papan tanda.',
+};
+for (const key of Object.keys(MS_PS)) { const row = DICT[key]; if (row) row.ms = MS_PS[key]; }
+PS_FAQ[0].q.ms = 'Bolehkah satu pemacu 400 W membawa 380 W modul?';
+PS_FAQ[0].a.ms = 'Di bangku, boleh. Dalam kotak tertutup sepanjang musim panas, tidak — itu 95% papan nama, dan elektrolitik akan menjadi korban pertama. Pada 65% pemacu yang sama membawa 260 W, sebab itu bilangannya biasanya mengejutkan orang.';
+PS_FAQ[1].q.ms = 'Adakah pemacu lebih besar membaiki kejatuhan voltan?';
+PS_FAQ[1].a.ms = 'Tidak. Kejatuhan berlaku dalam kabel selepas pemacu; pemacu lebih besar hanya memegang terminalnya lebih baik di bawah beban. Keratan kabel, 24 V, atau menyuap kedua-dua hujung itulah yang menggerakkan angka itu.';
+PS_FAQ[2].q.ms = 'Adakah lebih murah guna satu pemacu besar atau beberapa yang kecil?';
+PS_FAQ[2].a.ms = 'Bagi setiap watt, saiz pertengahan biasanya menang; bagi setiap pemasangan, pemacu kecil berhampiran beban menjimatkan kuprum dan menjadikan kegagalan setempat. Harga kabel dahulu sebelum memutuskan — pada muka panjang kuprum sering lebih mahal daripada pemacu tambahan.';
+DICT['ps.related'].ms = 'Peraturan di sebalik 80% dan 65%: memadankan bekalan kuasa';
+DICT['ps.cta'].ms = 'Hantar senarai beban, terima rancangan pemacu';

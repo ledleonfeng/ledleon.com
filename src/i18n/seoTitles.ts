@@ -390,6 +390,33 @@ for (const cat of Object.keys(TR_HUB) as ('applications' | 'tools' | 'products')
   RAW_HUB_SEO[cat].tr = TR_HUB[cat];
 }
 
+/* Malay — series tails and the three hub titles. */
+const MS_SERIES_TAIL: Record<string, string> = {
+  'led-modules': '12/24 V, sudut 160°, 0.36–4 W',
+  'light-box-bars': 'DC24V, optik difus 170°',
+  'led-strips': 'COB, RGB dan neon, IP20–IP67',
+  'power-supplies': 'tertanam damar dan jenis kotak, 12/24 V',
+  'lenses-accessories': 'sudut pancaran, klip dan gasket',
+  'custom-oem': 'CCT, selongsong dan label anda',
+};
+for (const k of Object.keys(MS_SERIES_TAIL)) {
+  // @ts-expect-error partial language map
+  RAW_SERIES_TAIL[k].ms = MS_SERIES_TAIL[k];
+}
+
+RAW_HUB_SEO.products.ms = {
+  title: 'Produk papan tanda LED: modul, bar, jalur dan pemacu',
+  desc: 'Enam siri dari satu kilang: modul LED suntikan 12/24 V, bar kotak cahaya, jalur dan neon, pemacu kalis air, kanta dan OEM tersuai.',
+};
+RAW_HUB_SEO.applications.ms = {
+  title: 'Modul LED untuk kotak cahaya, huruf timbul dan papan kedai',
+  desc: 'Empat panduan aplikasi: modul mana, jarak dan kedalaman berapa untuk kotak cahaya, huruf timbul, papan tanda runcit dan pencahayaan seni bina, dengan angka di sebalik setiap pilihan.',
+};
+RAW_HUB_SEO.tools.ms = {
+  title: 'Kalkulator LED: bilangan modul, kejatuhan voltan, pemacu, kabel',
+  desc: 'Empat kalkulator, tanpa pendaftaran dan tanpa e-mel: berapa modul satu papan tanda perlukan, kejatuhan voltan sepanjang larian, saiz pemacu dengan penurunan kadar, dan kabel terkecil yang menahan 5%.',
+};
+
 export const SERIES_TAIL: Record<string, Record<Lang, string>> = cleanDictMap(RAW_SERIES_TAIL);
 export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> =
   cleanDictMap(RAW_HUB_SEO) as Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>>;

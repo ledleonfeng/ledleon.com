@@ -295,3 +295,25 @@ withTW(TR_CS_FAQ);
 TR_CS_FAQ.forEach((f, i) => {
   if (CS_FAQ[i]) { CS_FAQ[i].q.tr = f.q; CS_FAQ[i].a.tr = f.a; }
 });
+
+/* Malay tool copy — cable size. */
+const MS_CS: Record<string, string> = {
+  'tools.t4desc': 'Voltan, panjang, arus dan kejatuhan yang dibenarkan masuk; keratan piawai terkecil yang menahannya keluar.',
+  'cs.h1': 'Kabel terkecil yang menjaga hujung jauh jujur',
+  'cs.lead': 'Tentukan dahulu kejatuhan yang boleh anda tanggung — 5% ialah had kerja pada larian voltan tetap — kemudian biar aritmetik menamakan keratannya. Ia hampir tidak pernah mendarat pada saiz yang boleh dibeli, jadi alat ini membundarkan ke atas.',
+  'cs.note': 'Kuprum tulen pada 20 °C, kerintangan 0.0172 Ω·mm²/m, gelung dikira dua kali. Saiz piawai digunakan: 0.5, 0.75, 1.0, 1.5, 2.5, 4.0, 6.0 mm². Rintangan penyambung, kuprum bertimah pada suhu dan CCA semuanya menambah kejatuhan, jadi anggap hasilnya sebagai lantai.',
+  'cs.faqTitle': 'Tiga soalan yang dibangkitkan ini',
+  'cs.s1h': 'Mengapa jawapannya minimum, bukan saiz',
+  'cs.s1p': 'Formula memberi keratan tepat yang akan menahan kejatuhan, dan angka itu tidak bermakna kepada pembekal. Kabel datang dalam langkah, jadi jawapan berguna ialah langkah pertama di atas pengiraan, dan kemudian kejatuhan yang benar-benar dihasilkan langkah itu.',
+  'cs.s2h': 'Apabila jawapannya menyuruh ubah reka bentuk',
+  'cs.s2p': 'Jika minimum mendarat di atas 4 mm², kabel sudah berhenti menjadi bahagian murah. Dua meter 12 V pada 10 A boleh meminta lebih kuprum daripada nilai papan tanda itu. Pada ketika itu 24 V memotong separuh arus, memindahkan pemacu memotong satu perempat panjang, dan membahagi muka memotong separuh arus lagi — semuanya lebih murah daripada kuprum.',
+};
+for (const key of Object.keys(MS_CS)) { const row = DICT[key]; if (row) row.ms = MS_CS[key]; }
+CS_FAQ[0].q.ms = 'Adakah ini menggantikan kalkulator kejatuhan voltan?';
+CS_FAQ[0].a.ms = 'Tidak, ia dua arah bagi kiraan yang sama. Yang ini bertanya kabel mana yang menahan had anda; yang satu lagi bertanya apa yang akan dilakukan kabel yang sudah anda ada. Guna yang ini semasa sebut harga, yang satu lagi apabila seseorang berkeras menggunakan kabel sedia ada.';
+CS_FAQ[1].q.ms = 'Mengapa 5% dan bukan 3%?';
+CS_FAQ[1].a.ms = 'Lima peratus ialah tempat muka berselerak masih terbaca sekata. Tiga peratus lebih selamat dan berharga satu langkah kuprum; ambil ia apabila muka panjang, modul dipandu kuat, atau pelanggan membandingkan dua papan tanda sebelah menyebelah.';
+CS_FAQ[2].q.ms = 'Bagaimana dengan konduktor balik?';
+CS_FAQ[2].a.ms = 'Ia sudah ada dalam formula: gelung dikira dua kali. Yang tiada di dalamnya ialah penyambung, sambungan dan helai bertimah — semuanya menambah sedikit, sebab itu alat membundarkan ke atas dan bukan ke bawah.';
+DICT['cs.related'].ms = 'Alasan di sebalik angka ini, dengan jadual penuh: keratan kabel yang diperlukan larian 24 V';
+DICT['cs.cta'].ms = 'Hantar susun atur, terima senarai kabel';
