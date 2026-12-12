@@ -32,7 +32,7 @@ const READY = {
   home: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it'],
   products: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it'],
   site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it'],
-  notes: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'it'],
+  notes: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'it', 'pt'],
 };
 
 /** @param {string} page absolute URL of a built page */

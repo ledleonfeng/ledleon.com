@@ -1,0 +1,170 @@
+{
+  "face-brightness": {
+    "title": "Quanta luz a face precisa ter — e o que come essa luz",
+    "standfirst": "O número de lúmen é medido no LED. Quando a luz sai do acrílico, cerca da metade já se foi. Três perdas, três metas, um ensaio para a ficha técnica.",
+    "sections": [
+      {
+        "h": "Três perdas antes da face",
+        "p": "Um módulo de 160 lm/W a 0,72 W faz cerca de 115 lm. Acrílico opalino normalmente transmite 40–55% disso, e menos se for tingido ou texturizado. A sobreposição entre módulos perde um pouco mais, e uma face no ar há dois anos perde alguns por cento para a sujeira. Um número realista na face é 45–60 lm daqueles 115."
+      },
+      {
+        "h": "O que o olho precisa de fato",
+        "p": "Pontos de partida, não lei: a face de um interior de loja lê entre 1.000 e 2.000 cd/m², um letreiro de beira de estrada à luz do dia precisa de 3.000 a 5.000, e uma face sob sol direto precisa de mais. O padrão de marca do cliente manda sobre os três. A luminância é medida na face acesa, não no módulo, então uma ficha sem leitura de face é meia especificação."
+      },
+      {
+        "h": "Por que mais módulos é a correção cara",
+        "p": "Dobrar os módulos dobra os watts, o calor sob o acrílico e a carga no cabo e na fonte — e calor é o que encurta o L70. Confira primeiro o material da face e a profundidade: um opalino mais denso pode custar um quinto do rendimento por um visual que uma chapa mais clara entrega de todo jeito. Mude o passo depois, a potência por último."
+      },
+      {
+        "h": "Os três números a pedir",
+        "p": "Peça fluxo na corrente realmente usada, não numa corrente de laboratório; o ângulo da lente com a tolerância; e uma leitura de luminância medida numa profundidade declarada, através de um acrílico declarado. Com esses três, a comparação é aritmética. Sem eles, o número de lúmen é decoração, e a ficha mais clara em geral só tem lente mais fechada."
+      }
+    ],
+    "ratings": [
+      { "text": "medido no LED, não na face" },
+      { "text": "40–55% de transmissão típica" },
+      { "text": "medido na face acesa" },
+      { "text": "sem profundidade o número não vale" }
+    ],
+    "faq": [
+      {
+        "q": "160 lm/W é suficiente para um letreiro de estrada?",
+        "a": "Depende do acrílico, da profundidade e do passo, não só do módulo. Através de opalino de 45% a 60 mm de profundidade, esse módulo entrega bem abaixo de 3.000 cd/m² na borda distante — o caso em que o número da ficha lisonjeia o letreiro."
+      },
+      {
+        "q": "Uma caixa de 60 mm chega a 5.000 cd/m²?",
+        "a": "Só com passo apertado, acrílico de alta transmissão e muito watt — e aí o calor vira o limite, não a luz. Nesse ponto a resposta honesta é caixa mais funda ou outro material de face, não fonte maior."
+      },
+      {
+        "q": "Módulo mais claro sempre fica melhor?",
+        "a": "Não. À noite o olho julga uniformidade e cor muito antes de julgar rendimento. Um ponto quente na frente da lente lê pior que uma face dez por cento mais fraca e uniforme, e também fotografa pior."
+      }
+    ]
+  },
+  "cable-gauge": {
+    "title": "Qual bitola uma linha de 24 V realmente precisa",
+    "standfirst": "A bitola é decidida pela queda, não pelo que cabe no borne. Cinco seções, uma tabela e dois números que encerram a discussão.",
+    "sections": [
+      {
+        "h": "A queda segue comprimento e corrente, não watts",
+        "p": "A resistência de um laço de cobre é 2 × 0,0172 × comprimento ÷ seção: comprimento em metros, seção em mm², resultado em ohms. A 3 A em 10 m, 0,75 mm² perde 1,38 V, que são 5,7% de 24 V. O mesmo trecho em 1,5 mm² perde 0,69 V, 2,9%. Watts não entram na fórmula; entram a corrente no início do trecho e a distância até o último módulo."
+      },
+      {
+        "h": "A tabela que encerra a discussão",
+        "p": "3 A, 10 m, 24 V: 0,5 mm² cai 2,06 V, 8,6%; 0,75 mm² 1,38 V, 5,7%; 1,0 mm² 1,03 V, 4,3%; 1,5 mm² 0,69 V, 2,9%; 2,5 mm² 0,41 V, 1,7%. Abaixo de 5% é o limite de trabalho para linhas de tensão constante. Abaixo de 10% ainda acende, mas a ponta fica visivelmente fraca e a fonte roda mais quente para o mesmo rendimento."
+      },
+      {
+        "h": "Corte a tensão pela metade e o mesmo cabo reprova",
+        "p": "A mesma potência em 12 V puxa o dobro da corrente. Quatro ampères em 20 m com 0,75 mm² caem 3,67 V, o que é 15,3% de 24 V e 30,6% de 12 V. Esse trecho ainda acende, e o cliente vê metade do letreiro mais fraco. Em 12 V o tronco costuma subir uma ou duas seções, ou a fonte se aproxima de alguns metros do primeiro módulo."
+      },
+      {
+        "h": "O que deve estar no desenho",
+        "p": "Escreva três coisas: seção, distância da fonte até o último módulo e corrente no início do trecho. Mantenha uma seção para o trecho inteiro em vez de reduzir nas emendas, porque uma cauda fina desfaz um tronco grosso. Se os números caem entre duas seções, pegue a maior; a diferença é de centavos por metro, e a alternativa é refazer a fiação na obra."
+      }
+    ],
+    "ratings": [
+      { "text": "2,06 V a 3 A em 10 m" },
+      { "text": "1,38 V, 5,7% de queda" },
+      { "text": "0,69 V, 2,9% de queda" },
+      { "text": "limite de trabalho da linha" }
+    ],
+    "faq": [
+      {
+        "q": "Posso usar cabo mais grosso que o cálculo?",
+        "a": "Pode, até o que o borne e o prensa-cabo aceitam. Mais cobre só reduz queda e calor; nunca prejudica o módulo. O que prejudica é cauda fina no fim de um tronco grosso."
+      },
+      {
+        "q": "O cabo é dimensionado por ampacidade ou por queda?",
+        "a": "Pelos dois, mas respondem perguntas diferentes: a ampacidade evita que o cobre esquente, a queda decide se a ponta ainda fica certa. Em linhas de 24 V de 10 a 30 m, a queda costuma ser o limite primeiro."
+      },
+      {
+        "q": "12 V precisa de outra tabela?",
+        "a": "Mesma fórmula, metade dos volts: cada porcentagem dobra para a mesma potência. Um trecho que está bom em 24 V muitas vezes não é aceitável em 12 V."
+      }
+    ]
+  },
+  "driver-derating": {
+    "title": "Por que uma fonte de 300 W não são 300 W dentro de um letreiro",
+    "standfirst": "A especificação traz uma temperatura e uma condição de montagem. Tire as duas e o número utilizável fica em cerca de dois terços do rótulo.",
+    "sections": [
+      {
+        "h": "O rótulo supõe um ambiente, e não é o da caixa",
+        "p": "A maioria das fontes de tensão constante é declarada a 40 °C de ambiente e derate até 60 °C, onde a saída costuma ser metade. Esse ambiente é o ar em volta da fonte, não o tempo lá fora. Dentro de um letreiro fechado o ar fica uns 15–20 °C acima do exterior numa tarde de verão, então um dia de 40 °C significa 55–60 °C na fonte — já no fundo da curva."
+      },
+      {
+        "h": "Uma caixa fechada tira cerca de um terço antes de contar a carga",
+        "p": "Dois fatores de trabalho mantêm a conta honesta: cerca de 0,8 do rótulo para fonte ao ar livre, cerca de 0,65 em invólucro fechado. Uma unidade de 300 W dá então uns 240 W aberta e 195 W fechada. A 0,72 W por módulo são 333 módulos aberta e 270 fechada — antes de qualquer margem para envelhecimento e para o pico de partida a frio."
+      },
+      {
+        "h": "O calor envelhece a fonte devagar, depois de uma vez",
+        "p": "As peças que falham primeiro são os capacitores eletrolíticos, e o envelhecimento deles aproximadamente dobra a cada 10 °C. Uma fonte declarada em 30.000–50.000 horas significa horas numa temperatura de carcaça declarada — sem essa temperatura o número não diz nada. Rode no fundo da curva de derating e a mesma unidade pode perder metade da vida esperada antes de o primeiro módulo falhar."
+      },
+      {
+        "h": "A margem que mantém o orçamento fora de encrenca",
+        "p": "Mantenha a carga entre 50 e 70% da capacidade já derated, não do rótulo. Monte a fonte na vertical com 50 mm de ar livre acima e abaixo, mantenha-a fora do canto mais quente da caixa se o desenho permitir, e nunca ponha duas fontes frente a frente. Se a carga cai acima de 70% da capacidade derated, suba um tamanho: a diferença de preço é menor que uma visita de manutenção."
+      }
+    ],
+    "ratings": [
+      { "text": "fator ao ar livre" },
+      { "text": "fator em caixa fechada" },
+      { "text": "10 °C a mais, vida pela metade" },
+      { "text": "50–70% do derated, não do rótulo" }
+    ],
+    "faq": [
+      {
+        "q": "Posso rodar uma fonte de 100 W a 100 W?",
+        "a": "Só nas condições que a ficha nomeia: ambiente declarado, montagem aberta e em geral não continuamente. Num letreiro fechado, o teto honesto é cerca de 65 W. O rótulo é um limite, não um ponto de trabalho."
+      },
+      {
+        "q": "Um ventilador resolve?",
+        "a": "Devolve a maior parte do derating, e acrescenta uma peça que falha em ar empoeirado e um furo numa caixa que estava vedada. Em letreiro externo o ventilador costuma perder: o rolamento vai antes do que os capacitores iriam. Melhor subir um tamanho e manter o invólucro fechado."
+      },
+      {
+        "q": "24 V derate menos que 12 V?",
+        "a": "O derating térmico é o mesmo. O que muda é a corrente: metade dos ampères para os mesmos watts, então cabo mais fino, menos queda e menos calor na fiação. É por isso que 24 V vai mais longe no mesmo cobre."
+      }
+    ]
+  },
+  "acrylic-grade": {
+    "title": "O difusor é um segundo produto, não uma chapa",
+    "standfirst": "Acrílico ou poliestireno, fundido ou extrudado, 3 mm ou 5 mm — três escolhas que decidem transmissão, névoa e por quanto tempo a face continua branca.",
+    "sections": [
+      {
+        "h": "Ele define a luz antes do módulo",
+        "p": "A face é onde o cliente olha, e cada propriedade por que ele a julga — uniformidade, brancura, quanto os módulos se escondem, quão largo o cone de visão parece — é definida pela chapa, não pelo LED. Um módulo bom atrás de um difusor barato lê como letreiro barato. Coloque o difusor no orçamento como peça especificada, com grau e espessura, não como “acrílico branco”."
+      },
+      {
+        "h": "Acrílico ou poliestireno, e fundido ou extrudado",
+        "p": "O poliestireno é mais barato e, numa face externa, amarela mais cedo sob UV e calor; também fica quebradiço no frio. O acrílico (PMMA) custa mais e mantém a cor por muito mais tempo, e é por isso que é o padrão para tudo que o sol alcança. Dentro do acrílico, a chapa fundida é opticamente mais uniforme e resiste a solventes e produtos de limpeza; a extrudada é mais barata e em geral basta em interior. Pergunte qual está no orçamento — a diferença de preço é real, e a de cinco anos também."
+      },
+      {
+        "h": "O que a espessura compra e o que custa",
+        "p": "Chapa mais grossa esconde melhor os módulos, espalha cada ponto quente por uma área maior e mantém uma face grande mais plana. Também come luz: cada milímetro a mais e cada ponto de carga de pigmento tira alguns por cento de transmissão, e o módulo tem de repor. Três milímetros é a face comum de caixa de luz; cinco é para vãos largos, caixas fundas e faces que precisam ficar planas no sol. Engrossar para resolver problema de passo é o caminho caro — corrija o passo primeiro."
+      },
+      {
+        "h": "As três coisas a colocar na consulta",
+        "p": "Grau (PMMA ou PS, fundido ou extrudado), espessura e transmissão e névoa medidas nessa espessura. Acrescente se tem estabilizador UV no caso de face exposta ao sol e se vem com filme de proteção nos dois lados. Um fornecedor que responde às quatro está vendendo um difusor; um que responde “branco, 3 mm” está vendendo uma chapa, e a diferença aparece na parede à noite."
+      }
+    ],
+    "ratings": [
+      { "text": "mantém a cor; padrão em face externa" },
+      { "text": "mais barato, amarela mais cedo" },
+      { "text": "mais uniforme, resiste a solvente" },
+      { "text": "medida na espessura real" }
+    ],
+    "faq": [
+      {
+        "q": "Acrílico mais grosso deixa o letreiro mais fraco?",
+        "a": "Deixa, alguns por cento por milímetro, e a carga de pigmento pesa tanto quanto a espessura. Raramente é o motivo de uma face parecer fraca — passo errado ou módulo subdimensionado costuma ser. Meça os dois antes de culpar a chapa."
+      },
+      {
+        "q": "Posso usar policarbonato?",
+        "a": "Para resistência a vandalismo, sim — aguenta impacto que o acrílico não aguenta. Mas amarela mais rápido, custa mais e seu grau óptico é mais difícil de especificar. Use onde a face vai levar pancada; não use onde a cor precisa ficar branca por anos."
+      },
+      {
+        "q": "Como julgar uma amostra sem laboratório?",
+        "a": "Ponha um módulo do tipo real atrás dela na profundidade real, em sala escura, e fotografe os dois graus lado a lado com a mesma exposição. Depois deixe os dois no sol por duas semanas e compare de novo. Duas amostras e uma câmera resolvem mais que uma ficha."
+      }
+    ]
+  }
+}

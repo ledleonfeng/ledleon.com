@@ -1,0 +1,170 @@
+{
+  "cob-vs-smd": {
+    "title": "COB ou SMD: qual módulo entra na sua caixa",
+    "standfirst": "Os dois nomes descrevem como o chip é montado, e essa única diferença decide profundidade, uniformidade, manutenção e o que acontece quando um ponto morre.",
+    "sections": [
+      {
+        "h": "O que as duas siglas descrevem de fato",
+        "p": "SMD significa que o chip é encapsulado primeiro — um corpo 2835 ou 3030 com o próprio fósforo e as próprias áreas de solda — e cada componente recebe a própria lente. COB significa que os chips são ligados direto na placa, cobertos por uma camada contínua de fósforo e uma lente ou difusor. Todo o resto decorre disso: um módulo SMD tem um centro óptico por componente, uma barra COB tem um centro óptico no total."
+      },
+      {
+        "h": "Onde o COB ganha: caixa rasa, passo curto, uma sombra só",
+        "p": "Numa caixa de 30 a 50 mm, pontos discretos com passo de 100 mm ainda aparecem como manchas claras atrás de acrílico fino, e cada ponto projeta a própria sombra no retorno da letra. Uma barra COB na mesma potência espalha o mesmo fluxo numa linha contínua, então a face uniformiza num passo que nenhum arranjo SMD alcança, e há menos soldas para trincar num letreiro que vibra. O que você abre mão é alcance: o mesmo fluxo sai por uma abertura maior, então uma caixa funda recebe menos luz na face."
+      },
+      {
+        "h": "Onde o SMD ganha: letras fundas, raio apertado, manutenção ponto a ponto",
+        "p": "Uma lente de 160° num componente discreto põe o fluxo onde você aponta, então 120 mm de retorno ficam confortáveis em vez de no limite. Letras com raio apertado e poucos centímetros de largura precisam de corpos pequenos de qualquer forma. E quando um ponto falha depois de dois invernos, o módulo SMD é desparafusado e trocado em cinco minutos; uma barra COB falha como segmento, e trocar um segmento numa face em operação significa descer a linha inteira. Para uma oficina que faz a manutenção das próprias instalações, essa é a linha decisória."
+      },
+      {
+        "h": "O número que nenhuma ficha põe em primeiro: a temperatura de carcaça",
+        "p": "O COB concentra a mesma potência numa área menor, então a junção roda mais quente com a mesma corrente, e o fósforo envelhece mais rápido. É por isso que a barra COB precisa de placa de núcleo metálico e caminho térmico real até a carcaça, e por isso a comparação honesta é L70 na Tc medida, não lúmen a 25 °C. Peça aos dois fornecedores a Tc e a projeção L70 nessa Tc; um COB que bate 60 °C na barra é outro produto do que o ensaiado a 45 °C, e um SMD a 75 °C também."
+      }
+    ],
+    "ratings": [
+      { "text": "um centro óptico por componente" },
+      { "text": "um centro óptico por metro" },
+      { "text": "medido, não estimado" },
+      { "text": "na Tc, não a 25 °C" }
+    ],
+    "faq": [
+      {
+        "q": "COB é mais claro que SMD?",
+        "a": "Não por watt. Os dois andam entre 90 e 180 lm/W na mesma geração de chips. O COB parece mais claro porque o fluxo sai de uma área maior e uniforme; o SMD parece mais claro num ponto porque o mesmo fluxo sai de uma lente pequena. Numa face, o olho lê uniformidade antes de ler rendimento."
+      },
+      {
+        "q": "Posso misturar barras COB e módulos SMD numa caixa?",
+        "a": "Pode, e numa face grande às vezes é a resposta certa: COB no campo plano largo, SMD nas bordas e dentro de retornos estreitos onde o alcance importa. O que não se pode é misturar na mesma linha de tensão constante sem conferir cor: binagem diferente e geometria de fósforo diferente aparecem como dois brancos na mesma face."
+      },
+      {
+        "q": "Minha caixa tem 60 mm de profundidade — qual?",
+        "a": "Com 60 mm os dois funcionam, então a escolha passa para manutenção e tamanho da face. Letras pequenas e oficina que faz a própria manutenção: SMD com passo de 50 a 60 mm. Face plana grande em que a reclamação do cliente é uniformidade: barras COB, aceitando que uma falha apaga um segmento. Mande o corte e devolvemos as duas contagens."
+      }
+    ]
+  },
+  "module-vs-bar": {
+    "title": "Módulo ou barra: dois jeitos de acender a mesma face",
+    "standfirst": "Os dois põem os mesmos diodos atrás do mesmo acrílico. O que os separa é o número de centros ópticos, e isso decide profundidade, cantos, fiação e como vai a manutenção.",
+    "sections": [
+      {
+        "h": "Módulo é ponto, barra é linha",
+        "p": "Um módulo leva três a seis diodos num corpo pequeno moldado com lente própria, e você posiciona quantos o passo exigir. Uma barra leva vinte a quarenta emissores numa placa rígida ao longo de um metro mais ou menos, já espaçados de fábrica. Nada na luz é diferente; o que muda é quanto controle fica com você. Com módulos você escolhe cada posição; com barras você escolhe a linha e a distância até a face."
+      },
+      {
+        "h": "Profundidade e material da face decidem antes do preço",
+        "p": "Uma barra precisa de 60 a 80 mm para deixar de aparecer como linha atrás de acrílico difuso; abaixo disso o padrão se repete fracamente. Módulos com passo de 100 a 130 mm aparecem como pontos até o acrílico ficar a pelo menos 80 mm. Letras caixa com 100 mm de retorno e traço de 3 cm pedem módulos, porque barra rígida não faz curva nem entra em haste estreita. Uma face plana de 2 por 4 m pede barras, porque quarenta módulos para amarrar e sessenta emendas para manter estanques é outro tipo de serviço."
+      },
+      {
+        "h": "Fiação: linhas de trinta, alimentação nas duas pontas",
+        "p": "Módulos se encadeiam trinta por linha, noventa com alimentação nas duas pontas, porque o cobre de um chicote de 0,5 mm² desiste antes da fonte. A barra é um condutor contínuo: uma barra de 1,2 m em 24 V perde cerca de 3% ao longo do comprimento, então trechos além de duas barras recebem alimentação nas duas pontas em vez de uma. Conte as alimentações antes de contar os módulos — uma caixa com quatro linhas separadas precisa de quatro retornos até a fonte, e é essa a parte que o instalador esquece de orçar."
+      },
+      {
+        "h": "Manutenção: um ponto ou um metro",
+        "p": "Um módulo com falha é desparafusado, desencaixado e trocado do estoque em minutos. Uma barra com falha leva o metro inteiro junto, e casar uma barra de dois anos com um lote novo é problema de cor, não de estoque. Numa face que será mantida de escada numa rua comercial, os módulos costumam ganhar só por isso. Num teto iluminado de fábrica que ninguém vai abrir, as menos emendas da barra ganham. Escolha por quem precisa subir, não por preço por lúmen."
+      }
+    ],
+    "ratings": [
+      { "text": "um centro óptico por posição" },
+      { "text": "um centro óptico por metro" },
+      { "text": "trinta por linha; noventa com as duas pontas" },
+      { "text": "some no fim da linha antes da fonte" }
+    ],
+    "faq": [
+      {
+        "q": "Qual sai mais barato por metro quadrado?",
+        "a": "Numa face plana grande, as barras: menos peças, menos emendas, menos mão de obra. Em formas irregulares e letras estreitas, os módulos, porque a barra ou não cabe ou tem de ser cortada, e barra cortada perde a vedação da ponta. A diferença de material é pequena diante da de mão de obra, e é por isso que a geometria decide."
+      },
+      {
+        "q": "Uma barra entra dentro de letra caixa?",
+        "a": "Só nos traços retos e longos de letras grandes, e aí tem de ser um trecho curto com ponta vedada, não um comprimento de estoque. Para traço de 3 cm ou qualquer curva, módulos. Em dúvida, mande o contorno da letra e a profundidade do retorno; resolve-se com um desenho."
+      },
+      {
+        "q": "Barras precisam de difusor em cima?",
+        "a": "Não um separado — a face de acrílico é o difusor, e é exatamente por isso que a folga de 60 a 80 mm importa. Existem barras com cobertura opalina própria para montagem exposta, onde a cobertura passa a ser a superfície visível; custam mais por metro e perdem cerca de 8% do fluxo."
+      }
+    ]
+  },
+  "ce-vs-ul": {
+    "title": "CE e UL: dois dossiês, duas perguntas, nenhuma substituição",
+    "standfirst": "CE responde “pode ser vendido na UE”. UL responde “o inspetor americano vai aceitar”. Normas diferentes, evidências diferentes, pessoas diferentes que assinam.",
+    "sections": [
+      {
+        "h": "Declaração ou certificado — a diferença é quem verifica",
+        "p": "CE é autodeclaração: o fabricante redige a declaração de conformidade, mantém o dossiê técnico e aplica a marca. Um organismo notificado entra só em certas diretivas — para um módulo de LED comum sob LVD e EMC, normalmente ninguém fora do seu próprio dossiê entra. UL é certificação de terceira parte: um laboratório reconhecido nacionalmente ensaia pela UL 8750 o módulo e pela UL 1310 a fonte, lista o produto e coloca você sob um serviço de acompanhamento que inspeciona a fábrica."
+      },
+      {
+        "h": "O que cada dossiê contém de fato",
+        "p": "O dossiê CE é uma declaração em papel timbrado nomeando o produto, as diretivas e as normas harmonizadas — para módulo, em geral EN 62031 e EN 62471 — assinada por quem tem autoridade, mais relatórios de ensaio, análise de risco, arte da etiqueta e instruções. O dossiê UL é um número: relatório com a construção ensaiada, entrada de listagem e procedimento de acompanhamento. Um comprador verifica o número UL no diretório público da UL em dez segundos; não existe registro público equivalente para uma declaração CE, e é por isso que um “certificado” CE de organismo desconhecido vale mais ou menos o papel."
+      },
+      {
+        "h": "Por que um nunca cobre o outro",
+        "p": "As normas diferem nas premissas, não só na numeração. A EN 62031 trabalha dentro de instalação de 230 V e das tabelas de distâncias e folgas da LVD; a UL 8750 supõe fonte Classe 2 com energia limitada e faz outras perguntas sobre espaçamento e invólucro. Um produto projetado pelo mais rígido dos dois costuma passar nos dois, mas os relatórios são separados e nenhum se converte. Quando um fornecedor diz “CE e UL são a mesma coisa”, está informando qual dossiê ele não tem."
+      },
+      {
+        "h": "Rodar os dois: quanto custa e em que ordem",
+        "p": "Projete pelos números mais rígidos de térmica e espaçamento uma vez, depois ensaie duas vezes. Na prática isso significa placa de núcleo metálico, ponto Tc definido, distribuição em 24 V e fonte com rótulo Classe 2 de verdade — decisões que também ajudam o dossiê europeu. Mantenha as duas artes de etiqueta separadas: marca CE na caixa de um produto só UL, ou marca UL em estoque só CE, é o erro que encerra a relação com um distribuidor. Orce o acompanhamento UL como custo anual, não como despesa única."
+      }
+    ],
+    "ratings": [
+      { "text": "autodeclaração do fabricante, dossiê técnico" },
+      { "text": "ensaio de terceira parte para o módulo" },
+      { "text": "ensaio de terceira parte para a fonte" },
+      { "text": "inspeção anual de fábrica" }
+    ],
+    "faq": [
+      {
+        "q": "Certificado CE é o mesmo que declaração CE?",
+        "a": "Não. O documento exigido por lei é a declaração de conformidade, emitida pelo fabricante. “Certificado” é algo que um laboratório vende como evidência de apoio, e vale o que vale o laboratório por trás. Para a maioria dos módulos de LED sob LVD e EMC, organismo notificado não é exigido."
+      },
+      {
+        "q": "A UL aceita nossos relatórios CE?",
+        "a": "Como dado de contexto, às vezes, se o laboratório for acreditado e o relatório cobrir a mesma construção. Não como evidência de conformidade: a UL roda o próprio programa e o próprio acompanhamento. Orce uma série nova de ensaios e trate qualquer sobreposição como desconto em engenharia, não no certificado."
+      },
+      {
+        "q": "Uma fonte pode ser vendida nos dois mercados?",
+        "a": "Sim, se for construída nos limites Classe 2, trouxer as duas marcas e o relatório UL nomear o modelo exato. Unidades de entrada ampla 100–240 V são normais; o que não é normal é uma unidade só 230 V com marca CE vendida para um trabalho em 120 V, ou uma unidade listada nos EUA cujo rótulo nunca menciona as normas europeias."
+      }
+    ]
+  },
+  "mcpcb-vs-fr4": {
+    "title": "Alumínio ou FR4: a placa decide a temperatura de carcaça",
+    "standfirst": "O chip não liga para o nome da placa; liga para quantos graus existem entre ele e o ar. Esse número é definido pela pilha de camadas, não pela palavra “alumínio” na cotação.",
+    "sections": [
+      {
+        "h": "Um watt, duas placas, uma diferença mensurável",
+        "p": "O calor sai do módulo por solda, cobre, dielétrico e base, nessa ordem. O dielétrico resina-vidro do FR4 conduz em torno de 0,1 a 0,3 W/mK; o de uma placa com base de alumínio costuma ficar entre 1 e 3 W/mK, com o metal embaixo espalhando para os lados. A um terço de watt por módulo a diferença é pequena. A um watt e acima ela aparece como temperatura de carcaça dez graus ou mais alta na peça FR4, e é esse número que encurta o L70."
+      },
+      {
+        "h": "Quando o FR4 é a resposta certa",
+        "p": "Abaixo de mais ou menos meio watt por módulo, com cobre generoso e ar livre atrás da face, o FR4 dá conta e custa menos. É também a escolha prática para formatos em que placa de alumínio não se roteia barato, e para letreiro de baixo regime que roda seis horas por noite. O erro é pegar um projeto FR4 feito para fita de 12 V a 0,2 W e subir a corrente porque o LED aguenta — o chip sobrevive enquanto a placa cozinha o fósforo em silêncio."
+      },
+      {
+        "h": "A palavra “alumínio” esconde as variáveis",
+        "p": "Duas placas vendidas como alumínio podem diferir mais entre si do que um FR4 e uma de alumínio. O que importa: espessura do dielétrico (75 µm contra 150 µm muda o caminho), peso de cobre (1 oz contra 2 oz espalha o calor antes de ele mergulhar no dielétrico) e se o pad térmico sob cada chip está de fato conectado. Uma placa de dielétrico fino e uma onça costuma bastar — mas peça o desenho da pilha, porque a cotação não mostra."
+      },
+      {
+        "h": "Como resolver isso sem laboratório térmico",
+        "p": "Rode as duas amostras por trinta minutos na corrente nominal, no ambiente que o letreiro vai ver, e leia a carcaça com sonda de contato no ponto Tc marcado. Compare com a base do L70 na ficha — se a ficha foi medida a 25 °C de ambiente e sua caixa fica a 45 °C, as horas são extrapolação, não promessa. Dez graus a mais reduzem a vida projetada aproximadamente pela metade, e é por isso que essa leitura vale mais que o nome da placa."
+      }
+    ],
+    "ratings": [
+      { "text": "0,1–0,3 W/mK no FR4; 1–3 no alumínio" },
+      { "text": "1 oz contra 2 oz espalha antes do dielétrico" },
+      { "text": "mesmo ponto, mesma corrente, mesma caixa" },
+      { "text": "declarado num ambiente que você não tem" }
+    ],
+    "faq": [
+      {
+        "q": "Uma fita de 12 V pode rodar em FR4?",
+        "a": "Pode, e a maioria das fitas de baixa potência roda. O que importa é a densidade por metro: 60 diodos por metro com corrente baixa é outro caso térmico que 120 diodos em acionamento pleno. Se a fita corre vedada dentro de perfil de alumínio com difusor, o perfil é que está espalhando."
+      },
+      {
+        "q": "Base de alumínio mais grossa ajuda?",
+        "a": "Menos que o dielétrico e o cobre. A espessura espalha calor lateralmente por uma distância maior, o que importa num módulo longo e estreito e quase nada num quadrado de 30 mm. Passar de 1,0 para 1,6 mm é normal por rigidez; ir a 3 mm compra espalhamento e peso, não um chip mais frio por si."
+      },
+      {
+        "q": "Posso misturar módulos FR4 e de alumínio numa caixa?",
+        "a": "Fisicamente sim, e os dois vão rodar em temperaturas de carcaça diferentes para a mesma corrente — o que significa ritmos de depreciação diferentes ao longo dos anos. Se ficam na mesma face, a placa misturada é o motivo de uma ponta da caixa desviar primeiro. Misture série e potência à vontade; misture tipo de placa só em faces que ninguém vai comparar lado a lado."
+      }
+    ]
+  }
+}

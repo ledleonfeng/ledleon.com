@@ -1,0 +1,170 @@
+{
+  "ip65-vs-ip67": {
+    "title": "IP65 ou IP67: o que o segundo dígito realmente promete",
+    "standfirst": "Os compradores comparam os dois como se um fosse uma versão melhor do outro. São dois ensaios diferentes e, num letreiro, a peça que falha primeiro costuma ser a entrada do cabo, não o número na etiqueta.",
+    "sections": [
+      {
+        "h": "O primeiro dígito é poeira, e o 6 é o fim da linha",
+        "p": "Em IP65 e IP67 o primeiro dígito é idêntico: 6, estanque à poeira. Não existe 7 nem 8 nessa posição — um 6 significa nenhuma entrada de poeira no ensaio, e é até onde a escala vai. Tudo o que difere entre as duas classificações está, portanto, no segundo dígito, e esse dígito trata só de água."
+      },
+      {
+        "h": "O segundo dígito é outro ensaio, não uma nota maior",
+        "p": "IPX5 é um bico de 6,3 mm a 12,5 litros por minuto, a 3 metros, por no mínimo 3 minutos. IPX6 alarga o bico para 12,5 mm e sobe a vazão para 100 litros por minuto a 100 kPa. IPX7 deixa de ser ensaio de jato: o invólucro vai a 1 metro de profundidade por 30 minutos. IPX8 é imersão contínua, e profundidade e duração são acordadas com o fabricante em vez de fixadas pela norma. Uma vedação que aguenta 100 litros por minuto não é automaticamente a que sobrevive meia hora a um metro — a direção da pressão e a duração são diferentes."
+      },
+      {
+        "h": "Num letreiro, a falha raramente começa na face",
+        "p": "Um módulo que passa IP67 em laboratório ainda falha em campo se a entrada do cabo for um prensa-cabo comum e a água escorrer pelo cabo. Por isso especificamos a entrada, não só a classificação: o corpo injetado forma lente e carcaça num único disparo, o cabo sai por essa mesma peça moldada, e a entrada é encapsulada em vez de vedada por borracha. Numa letra caixa, preferimos IP66 com entrada encapsulada a IP67 com um passa-cabo de borracha."
+      },
+      {
+        "h": "Como escolhemos, por onde a água realmente chega",
+        "p": "Revelos abrigados e detalhe interno: IP65 basta e sai mais barato. Letras externas comuns sob um friso: IP66. Posições onde a água acumula ou escorre pela face — letras baixas, peitoris, fachadas litorâneas: IP67 ou IP68 conforme o datasheet declara. A regra que seguimos é marcar no desenho os trechos expostos e deixar a classe mudar ali, em vez de comprar o número mais alto para a linha inteira."
+      }
+    ],
+    "ratings": [
+      { "text": "bico de 6,3 mm, 12,5 L/min, 3 m, 3 min" },
+      { "text": "bico de 12,5 mm, 100 L/min, 100 kPa" },
+      { "text": "imersão a 1 m, 30 min" },
+      { "text": "imersão contínua, profundidade e tempo por acordo" }
+    ],
+    "faq": [
+      {
+        "q": "IP65 pode ser usado ao ar livre?",
+        "a": "Sim, onde houver abrigo: sob marquise, dentro de um revelo, atrás de um friso. Ele é classificado contra jatos, não contra chuva batida chegando em ângulo com pressão atrás. Se a letra recebe tempo na face, especifique 66 ou acima."
+      },
+      {
+        "q": "IP67 é um upgrade direto do IP66?",
+        "a": "Não. IP66 é ensaio de jato potente e IP67 é ensaio de imersão temporária; passar num não implica o outro. Um produto pode ter os dois, e o datasheet deve listar os dois quando for o caso."
+      },
+      {
+        "q": "IP68 é o mais profundo?",
+        "a": "IPX8 é a profundidade e a duração que o fabricante declara e ensaia — a norma não fixa um número. Peça o valor em metros e minutos antes de escrever IP68 numa especificação."
+      }
+    ]
+  },
+  "12v-vs-24v": {
+    "title": "12 V ou 24 V: onde a decisão realmente acontece",
+    "standfirst": "As duas tensões acendem o mesmo módulo com a mesma luminosidade. O que muda é a corrente na alimentação e, portanto, até onde a linha pode ir antes de o último módulo escurecer.",
+    "sections": [
+      {
+        "h": "Mesma potência, metade da corrente",
+        "p": "Potência é tensão vezes corrente, então dobrar a tensão corta a corrente pela metade para a mesma potência. Uma linha de 100 W puxa cerca de 8,3 A em 12 V e cerca de 4,2 A em 24 V. Nada na luz muda — o mesmo módulo, na potência nominal, entrega o mesmo fluxo nas duas tensões. O que muda é o que o cabo precisa carregar e o que a fonte precisa entregar."
+      },
+      {
+        "h": "O limite não é a fonte, é a queda ao longo do cabo",
+        "p": "O cobre tem resistência, e cada metro de alimentação perde tensão proporcionalmente à corrente que passa por ele. Um módulo projetado para 24 V ainda acende a 21 V, só que mais fraco, e o escurecimento na ponta da linha é a reclamação mais comum num letreiro pronto. Com o mesmo cabo e a mesma potência total, a queda percentual em 24 V é cerca de um quarto da queda em 12 V — por isso uma fachada longa pode ser alimentada por uma ponta em 24 V e não pode em 12 V. Calcule no módulo mais distante, não nos bornes da fonte, e use a corrente de toda a carga a jusante."
+      },
+      {
+        "h": "O que o 24 V custa",
+        "p": "As fontes são especificadas por tensão, e uma fonte de 24 V não toca uma linha de 12 V, então um local que já tem fontes de 12 V fica em 12 V a menos que a fonte também seja trocada. As tensões também não se misturam numa mesma alimentação: um módulo de 24 V numa linha de 12 V fica apagado, e um de 12 V numa linha de 24 V fica sobrealimentado. Como as fontes de 24 V carregam a mesma potência com metade da corrente, elas costumam ser o caminho mais barato para chegar a uma carga total alta numa única fonte — mas a fonte ainda precisa ficar em local seco e dentro da temperatura ambiente nominal."
+      },
+      {
+        "h": "Como decidimos num trabalho",
+        "p": "Começamos pelo módulo mais distante e voltamos: comprimento da linha, potência total, queda admissível e, então, o cabo que mantém a queda dentro disso. Linhas curtas e caixas pequenas numa fonte de 12 V existente ficam em 12 V. Linhas acima de uns dez metros, fachadas alimentadas por uma ponta e qualquer trabalho que queira uma fonte só para uma carga grande vão para 24 V. Em qualquer das tensões mantemos a fonte abaixo da carga nominal em vez de no limite, e escrevemos no desenho a tensão calculada no último módulo, para ninguém descobrir isso na obra."
+      }
+    ],
+    "ratings": [
+      { "text": "cerca de 8,3 A por 100 W" },
+      { "text": "cerca de 4,2 A por 100 W" },
+      { "text": "mesmo cabo e potência: 24 V perde cerca de um quarto do percentual do 12 V" },
+      { "text": "não é permitido na mesma alimentação — módulo de 24 V em 12 V fica apagado" }
+    ],
+    "faq": [
+      {
+        "q": "Posso ligar módulos de 12 V e de 24 V na mesma fonte?",
+        "a": "Não. Uma alimentação é uma tensão. Um módulo de 24 V numa alimentação de 12 V fica apagado; um de 12 V numa de 24 V trabalha com quatro vezes a potência nominal e não sobrevive. Divida o trabalho em duas alimentações."
+      },
+      {
+        "q": "O 24 V dura mais?",
+        "a": "Não por si só. A vida vem da temperatura de junção, e essa vem da corrente de trabalho para a qual o módulo foi projetado. O que o 24 V compra é menos queda no fim da linha — um último módulo mais fraco também é mais frio, mas o ganho está na uniformidade, não em vida maior para os módulos perto da fonte."
+      },
+      {
+        "q": "Um módulo de 24 V pode rodar em 12 V?",
+        "a": "Não. Abaixo da tensão nominal o módulo ou não acende ou trabalha com uma fração do fluxo, e a fonte vê uma carga para a qual não foi ajustada. Escolha a tensão primeiro, depois o módulo."
+      }
+    ]
+  },
+  "moulded-vs-potted": {
+    "title": "Injetado ou encapsulado: a lente, não a etiqueta, decide a vedação",
+    "standfirst": "Os dois caminhos podem imprimir IP67 na caixa. Envelhecem de forma diferente, falham de forma diferente, e só um deles permite trocar a lente sem jogar o módulo fora.",
+    "sections": [
+      {
+        "h": "Duas maneiras de construir a mesma peça",
+        "p": "Num módulo injetado, a lente e a carcaça são um único disparo de plástico óptico: a placa de LED fica fixada dentro, o cabo sai pelo mesmo corpo moldado, e as únicas aberturas são fechadas pelo próprio molde. Num módulo encapsulado, a eletrônica fica numa casca e uma resina — epóxi ou poliuretano — é vertida sobre ela e curada, de modo que placa, soldas e entrada do cabo ficam enterradas num bloco só. Os dois são legítimos. Diferem no que acontece nas interfaces: solda plástico-plástico num caso, adesão resina-casca no outro."
+      },
+      {
+        "h": "O que cada um faz ao envelhecer",
+        "p": "Os plásticos ópticos para lente são escolhidos por transparência e estabilidade a UV; uma lente injetada mantém a transmissão e a forma do facho porque a superfície óptica é a superfície do molde, formada uma vez e nunca mais tocada. A resina de encapsulamento é um material estrutural primeiro e óptico depois: sob calor e UV, muitas formulações caminham para o âmbar, e o desvio é gradual, então ninguém percebe até dois módulos vizinhos não combinarem mais. A resina também encolhe ao curar, e esse encolhimento puxa as soldas; um módulo que passou na fábrica pode abrir uma junta depois de algumas centenas de ciclos térmicos. Nenhuma das duas falhas aparece na etiqueta."
+      },
+      {
+        "h": "Onde o encapsulamento ainda ganha",
+        "p": "Encapsular não precisa de aço: uma casca e uma linha de enchimento, então serve lotes pequenos, formatos estranhos e comprimentos avulsos onde um molde nunca se pagaria. Um bloco totalmente cheio também é difícil de bater onde o módulo fica enterrado — dentro de parede, sob soleira, no contorno de uma fonte — e onde nada será mantido. Imersão profunda costuma ser mais fácil de certificar num bloco sólido do que numa peça moldada de parede fina, porque não há volume de ar interno a comprimir nem segunda vedação a ensaiar. Se o trabalho é 200 peças de um formato fora do padrão, o encapsulamento é a resposta honesta."
+      },
+      {
+        "h": "Como escolhemos, e o que não prometemos",
+        "p": "Usamos corpos injetados no catálogo: a ferramenta se dilui no volume, a lente é óptica de verdade e não uma tampa, e a entrada do cabo é fechada pelo mesmo disparo que forma a carcaça. O encapsulamento fica reservado ao OEM sob medida, onde o formato ou a quantidade inviabilizam um molde. O que não prometemos é que um dos caminhos seja universalmente mais estanque: um módulo injetado com entrada de cabo mal encapsulada vaza, e um módulo encapsulado com bolha de ar atrás da placa pode rachar no congelamento. A vedação é um processo, não um material."
+      }
+    ],
+    "ratings": [
+      { "text": "lente e carcaça num único disparo; a superfície óptica é a do molde" },
+      { "text": "a resina preenche a casca; sem volume de ar interno" },
+      { "text": "o molde se paga no volume; a casca não precisa de molde" },
+      { "text": "a lente injetada pode ser trocada; o bloco encapsulado não" }
+    ],
+    "faq": [
+      {
+        "q": "Um módulo encapsulado é mais estanque?",
+        "a": "Não automaticamente. Um bloco sólido elimina um caminho de falha — água viajando dentro da carcaça — mas acrescenta outro, a linha de adesão entre resina e casca, além do estresse de encolhimento nas soldas. Peça o ensaio de onde veio a classificação, não só a classificação."
+      },
+      {
+        "q": "A lente realmente amarela?",
+        "a": "Gradações ópticas resistem muito mais que resina de uso geral, mas calor e UV movem as duas. O teste prático é 1.000 horas de calor e luz em dois corpos lado a lado, medindo o desvio de cor — não uma frase de datasheet."
+      },
+      {
+        "q": "Qual sai mais barato em 1.000 peças?",
+        "a": "Nesse volume o corpo injetado costuma ter custo unitário menor, porque a ferramenta se espalha pela tiragem e as etapas de montagem desaparecem. Abaixo de algumas centenas de peças o molde raramente se paga e o encapsulamento ganha. Peça os dois orçamentos com a ferramenta numa linha separada."
+      }
+    ]
+  },
+  "depth-sets-pitch": {
+    "title": "Profundidade define o passo: dimensionar a caixa de luz antes de escolher o módulo",
+    "standfirst": "A maioria das reclamações de canto escuro é geometria, não potência. A distância da lente ao acrílico decide a que distância os módulos podem ficar, e esse número é definido antes de qualquer modelo ser escolhido.",
+    "sections": [
+      {
+        "h": "A luz sai da lente num cone, e o cone abre com a distância",
+        "p": "Um módulo com óptica de 160° projeta um cone cuja pegada cresce a cada milímetro entre lente e acrílico. A 60 mm o círculo é pequeno; a 120 mm ele tem quase o dobro de largura. A uniformidade vem da sobreposição desses círculos: cada ponto da face deve receber luz de pelo menos dois vizinhos, não de um módulo logo abaixo. É por isso que uma caixa funda tolera passo maior e uma rasa não — a rasa nunca ganha a sobreposição, não importa quantos watts você empurre para dentro."
+      },
+      {
+        "h": "A proporção inicial que usamos",
+        "p": "Para interior branco e módulo de 160°, começamos com passo em milímetros aproximadamente igual à profundidade em milímetros: 80 mm de profundidade, passo de cerca de 80–100 mm; 120 mm de profundidade, passo de cerca de 110–140 mm. Ópticas mais fechadas mudam isso — um módulo de 120° pede malha mais apertada na mesma profundidade, porque o cone é menor. Interiores escuros ou espelhados comem luz e também querem passo mais apertado. Trate a proporção como ponto de partida do desenho e confirme num mock-up: um metro do perfil real, o acrílico real e o módulo real, fotografados em sala escura, resolvem mais discussões que qualquer tabela."
+      },
+      {
+        "h": "Contar módulos, depois watts",
+        "p": "Área dividida pelo passo ao quadrado dá uma primeira contagem: uma face de 3 m × 1 m com passo de 110 mm são 27 colunas por 9 linhas, 243 módulos. Multiplique pela potência do módulo e você tem a carga — a 0,72 W são cerca de 175 W para a face. Depois confira as duas coisas que decidem se o desenho sobrevive: o número de módulos por alimentação (o datasheet informa o comprimento padrão e o máximo da linha) e a queda de tensão no módulo mais distante. A contagem é geometria; a potência é consequência. Fazer ao contrário — escolher um módulo forte e torcer — é como uma caixa termina com pontos quentes e uma linha central escura."
+      },
+      {
+        "h": "O que a borda faz com o cálculo",
+        "p": "A fileira externa carrega metade da luz de uma fileira interna — não há vizinho do lado de fora para sobrepor — então uma caixa que parece uniforme no meio escurece junto ao retorno. Mantemos a primeira fileira a pelo menos meio passo do retorno, às vezes um terço de passo em caixas fundas, e aceitamos um anel de módulos um pouco mais apertado no perímetro. Em caixas finas, a alternativa é uma lente de abertura maior nas fileiras de borda. De qualquer forma, a correção pertence ao desenho, não à fonte: subir a corrente levanta o meio mais rápido que a borda e piora o gradiente."
+      }
+    ],
+    "ratings": [
+      { "text": "profundidade: comece com passo de 80–100 mm, interior branco, 160°" },
+      { "text": "profundidade: comece com passo de 110–140 mm" },
+      { "text": "óptica mais fechada: aperte a malha na mesma profundidade" },
+      { "text": "primeira fileira a pelo menos meio passo do retorno" }
+    ],
+    "faq": [
+      {
+        "q": "Não dá para usar um módulo mais forte?",
+        "a": "Brilho levanta tanto os pontos quanto os vãos. Passo mais apertado custa módulos; módulo mais forte custa contraste. Numa caixa rasa o segundo transforma a face num padrão de pontos com o mesmo fluxo total, e é por isso que a proporção existe."
+      },
+      {
+        "q": "Uma caixa mais funda precisa de menos módulos?",
+        "a": "Normalmente sim, no mesmo tamanho de face: passo maior significa menos unidades. A economia em módulos é parcialmente gasta numa moldura mais funda e retornos mais longos, então compare a caixa inteira, não a contagem de módulos."
+      },
+      {
+        "q": "E uma lente de 30°?",
+        "a": "Isso é spot, não óptica de caixa de luz. Lentes fechadas servem letras fundas onde o facho precisa viajar muito dentro do tubo; numa face plana elas dão ponto duro qualquer que seja o passo. Case a óptica com a geometria, não com o melhor número do datasheet."
+      }
+    ]
+  }
+}

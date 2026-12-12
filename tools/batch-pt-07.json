@@ -1,0 +1,170 @@
+{
+  "cri-and-white": {
+    "title": "Branco são três números, não um",
+    "standfirst": "A temperatura de cor diz quente ou frio, o CRI diz quão honestas as cores parecem embaixo dela, e o tint decide se o branco lê limpo ou meio doente. Peça os três ou está pedindo uma surpresa.",
+    "sections": [
+      {
+        "h": "Três números, três trabalhos diferentes",
+        "p": "A temperatura de cor coloca a luz no eixo quente-frio e não diz nada sobre qualidade. O CRI descreve como as cores aparecem sob essa luz em comparação com uma referência. O tint — o pequeno desvio verde ou magenta em relação à curva pura, escrito como valor de Duv — é o que faz uma face branca parecer limpa, levemente esverdeada ou levemente rosada. Um letreiro pode acertar 3000 K exatamente, ter CRI decente e ainda parecer errado porque ninguém especificou o tint."
+      },
+      {
+        "h": "O que o Ra mede, e o que ele pula",
+        "p": "O Ra faz a média de oito cores pastel de teste contra uma lâmpada de referência, então é um bom número geral e um mau juiz de vermelhos. O vermelho saturado — R9 — é informado à parte e costuma ser baixo mesmo quando o Ra lê 80. É por isso que comida, pele e cores de marca quentes podem parecer opacas sob uma lâmpada de Ra respeitável. Um Ra de 90 custa mais e vale onde o conteúdo é colorido; numa face branca lisa ele é praticamente invisível. O método mais novo, TM-30, usa muito mais amostras e informa fidelidade e gama separadamente, o que é mais informativo e mais difícil de comparar entre fornecedores."
+      },
+      {
+        "h": "Onde o número decide o trabalho",
+        "p": "Caixa de luz branca lisa, sem conteúdo impresso: consistência entre módulos e a CCT certa importam, e CRI acima de 80 raramente se vê através do difusor. Gráfico backlight com rostos, comida ou um vermelho de marca: Ra 90 e um mínimo de R9 declarado valem o custo. Balcão de joalheria ou cosmético: o tint importa mais que o CRI, porque um branco deslocado para o verde faz metal e pele parecerem errados antes de alguém notar fidelidade de cor. Decida em qual dos três casos você está antes do orçamento, não depois da instalação."
+      },
+      {
+        "h": "Como escrever isso no pedido",
+        "p": "Temperatura com seu bin, Ra com piso, R9 com piso se a cor importa, e uma preferência de tint declarada como neutro ou como limite de Duv. Depois verifique na face real: meça na corrente e na temperatura reais, fotografe ao lado de um cartão cinza e guarde essa foto com o registro do lote. O último passo é o que encerra discussão, porque uma leitura de espectrômetro feita no letreiro pronto vale mais que qualquer número impresso numa ficha."
+      }
+    ],
+    "ratings": [
+      { "text": "quente ou frio, nada sobre qualidade" },
+      { "text": "média de oito pastéis, não vê vermelho" },
+      { "text": "vermelho saturado, informado à parte" },
+      { "text": "o desvio verde-magenta" }
+    ],
+    "faq": [
+      {
+        "q": "CRI mais alto é sempre melhor?",
+        "a": "Não numa face branca lisa: você paga por algo que o difusor esconde. Em conteúdo colorido vale, e mesmo aí o R9 pesa tanto quanto a média. Compre o CRI que o conteúdo precisa, não o que o folheto destaca."
+      },
+      {
+        "q": "O difusor muda a cor?",
+        "a": "Um pouco. Todo difusor branco absorve de forma desigual no espectro, e chapa mais grossa ou mais pigmentada desloca o tint mais que a temperatura de cor. É por isso que a verificação final pertence à face pronta, não a um módulo nu na bancada."
+      },
+      {
+        "q": "Por que o branco parece levemente verde?",
+        "a": "Um Duv positivo — a luz fica acima da curva pura, do lado do verde — e é questão de fósforo e de bin, não defeito. Diga neutro ou um limite de Duv no pedido, e compare dois rolos nas mesmas condições antes de rejeitar um lote inteiro."
+      }
+    ]
+  },
+  "ip68-conditions": {
+    "title": "IP68 é uma linha em branco até as condições serem escritas",
+    "standfirst": "O oito não tem profundidade fixa nem tempo fixo — o fabricante fornece os dois. Se esses dois números não estão no seu contrato, você comprou uma palavra.",
+    "sections": [
+      {
+        "h": "Oito é o nível que devolve uma pergunta",
+        "p": "Os níveis cinco, seis e sete são fixos: um jato definido, ou um metro por trinta minutos. O nível oito é imersão contínua, e a norma deixa de propósito a profundidade e a duração para o fabricante, porque serviço contínuo cobre desde uma peça de fonte até um farol de porto. Então um IP68 solto numa ficha não é especificação, é convite a perguntar. Um utilizável lê como frase: dois metros, vinte e quatro horas, água doce, corpo novo, ensaiado pela cláusula de imersão da norma de proteção contra ingresso."
+      },
+      {
+        "h": "O que uma linha de IP68 utilizável contém",
+        "p": "Profundidade, duração, tipo de água, condição do corpo de prova e a cláusula de ensaio. Acrescente temperatura se o letreiro fica no sol ou em câmara fria, porque pressão e dilatação mudam com ela. Acrescente a regra de aceitação: nenhum ingresso prejudicial e funcionamento ainda dentro da tolerância depois do banho, não só interior seco. Se um fornecedor não produz esses cinco itens por escrito, o número que ele cita é marketing, e o preço deve ser comparado nessa base."
+      },
+      {
+        "h": "Onde um letreiro IP68 ainda falha",
+        "p": "Na entrada do cabo, na guarnição depois de alguns verões de deformação permanente, e na junta onde o sal cristalizou e abriu a vedação. O ensaio de imersão é feito numa temperatura e não a cicla, então um invólucro que passa à temperatura ambiente ainda pode bombear água quando aquece no sol e esfria à noite. E um invólucro IP68 costuma ser fechado sem respiro, o que significa que a condensação que arruína um letreiro IP67 tem ainda menos saídas num IP68."
+      },
+      {
+        "h": "Como colocar isso no contrato",
+        "p": "Escreva a linha com profundidade e tempo, nomeie a cláusula de ensaio e acrescente um ensaio de imersão de primeira peça para o projeto mais um corpo de prova por lote nos pedidos repetidos. Exija sobressalentes: uma guarnição e um prensa-cabo por dez unidades é seguro barato. Anexe um desenho de montagem com entrada para baixo e alça de gotejamento, e declare o que anula a classificação — cabos cortados, furo acrescentado, prensa-cabo de tamanho errado. Então o número tem um significado que você pode exigir, em vez de uma palavra que você só pode repetir."
+      }
+    ],
+    "ratings": [
+      { "text": "profundidade e tempo, escritos" },
+      { "text": "a cláusula de ensaio, nomeada" },
+      { "text": "primeira peça e amostra por lote" },
+      { "text": "corte, furo novo, prensa-cabo errado" }
+    ],
+    "faq": [
+      {
+        "q": "Posso especificar IP68 a dez metros?",
+        "a": "Pode, mas o projeto muda: paredes mais grossas, eletrônica totalmente encapsulada, sem respiro, prensa-cabos reforçados e ensaio real nessa profundidade. Espere preço e prazo se moverem, e espere manutenção pior. Se a profundidade é ocasional, um IP67 bem construído com boa drenagem costuma ser a compra melhor."
+      },
+      {
+        "q": "IP68 significa que posso enterrar?",
+        "a": "Não. Imersão em água limpa não diz nada sobre pressão de solo, drenagem, raízes ou química do terreno. Enterrar é outro problema de projeto e precisa da própria especificação, em geral classe de proteção mais alta além de proteção mecânica."
+      },
+      {
+        "q": "Por que IP68 é tão mais caro?",
+        "a": "Porque invólucro, encapsulamento, prensa-cabos e ensaio mudam todos, e cada lote normalmente leva um corpo de prova ao banho em vez de um certificado único. Parte do preço é projeto, parte é evidência. Pergunte por qual você está pagando — a segunda é o que torna a pretensão utilizável."
+      }
+    ]
+  },
+  "batch-traceability": {
+    "title": "A etiqueta é a única alça que você tem",
+    "standfirst": "Código de lote, bin, data, quantidade. Se não estão impressos, uma falha no terceiro ano não pode ser rastreada até um lote, um rolo ou uma máquina — e vira discussão em vez de análise.",
+    "sections": [
+      {
+        "h": "O que precisa estar no rolo",
+        "p": "Um código de lote, a data de produção, o código de bin, a quantidade e o modelo. É o mínimo que permite ligar um módulo com falha aos rolos usados naquela face, ao dia em que foram feitos e à máquina que os rodou. Sem isso, uma reclamação só pode ser escrita como “alguns falharam”, que é frase com a qual nenhum engenheiro pode agir. Peça o esquema de código em letras latinas e dígitos mesmo quando a etiqueta estiver no resto em chinês — código que ninguém consegue redigitar não é código."
+      },
+      {
+        "h": "O que guardar, e até quando",
+        "p": "Um módulo de referência colado na própria etiqueta, um quadrado do material real da face, uma foto da etiqueta do rolo, um registro de comissionamento com tensão, corrente e cor medidas na ponta, e a especificação assinada. Guarde até o fim da garantia mais um ano, numa gaveta seca, não numa prateleira da oficina onde o sol alcança. O conjunto custa menos que um módulo de reposição e é a única coisa que responde “o que instalamos de fato” dois anos depois."
+      },
+      {
+        "h": "Como um código encurta uma reclamação",
+        "p": "Com o código de lote o fornecedor pode ver o que mais saiu daquele lote, se a reclamação se repete e se a falha está no módulo ou antes dele. Sem o código, a única resposta segura é substituir tudo, o que ou desperdiça estoque bom ou deixa a causa real no lugar. O código também protege do contrário: condenar um pedido inteiro por causa de uma emenda de cabo ruim que por acaso estava na primeira caixa aberta."
+      },
+      {
+        "h": "Transforme em hábito na obra",
+        "p": "Quatro hábitos cobrem quase tudo: fotografar a etiqueta do rolo antes de o primeiro módulo subir, marcar no desenho as posições dos módulos por lote, guardar a etiqueta vazia do rolo na pasta do projeto e anotar os números medidos no dia do comissionamento. Nenhum leva mais de um minuto, e juntos transformam uma discussão futura em consulta. Se seu fornecedor não imprime um código utilizável, isso já é informação sobre como vai correr uma reivindicação."
+      }
+    ],
+    "ratings": [
+      { "text": "o que amarra o módulo ao rolo" },
+      { "text": "um módulo colado à própria etiqueta" },
+      { "text": "tensão e corrente da ponta, no dia" },
+      { "text": "a etiqueta do rolo, não transcrita" }
+    ],
+    "faq": [
+      {
+        "q": "Preciso mesmo guardar amostra por anos?",
+        "a": "Um módulo e um quadrado de material da face, numa gaveta, custam quase nada e resolvem “não foi isso que aprovamos” na hora. Sem isso, os dois lados discutem de memória, e memória sempre favorece quem está falando."
+      },
+      {
+        "q": "A etiqueta só tem chinês — isso é problema?",
+        "a": "Não, se o código em si for letras latinas e dígitos e você tiver uma foto dele. O que quebra a rastreabilidade é código que não se redigita num e-mail ou numa planilha. Peça o esquema uma vez, escreva na especificação e fotografe toda etiqueta de rolo em vez de transcrever."
+      },
+      {
+        "q": "Isso ajuda quando o letreiro é revendido?",
+        "a": "Ajuda. Uma pasta com a especificação, os códigos de lote e os números de comissionamento é o que permite uma garantia ser transferida ou um segundo dono reclamar. A maioria das garantias morre numa mudança, não numa falha."
+      }
+    ]
+  },
+  "sign-retrofit": {
+    "title": "Um retrofit começa com trena, não com catálogo",
+    "standfirst": "Antes de orçar módulos novos para uma caixa velha, quatro medidas decidem tudo: profundidade útil, estado da face, onde a fonte pode ficar e como a luz antiga estava realmente distribuída. Pule e a luz nova fica mais fraca que a antiga ou visivelmente pontuada.",
+    "sections": [
+      {
+        "h": "Quatro números antes do catálogo",
+        "p": "Profundidade útil da chapa de fundo até a face; material e idade da face; rota e seção do cabo existente; e posição do ponto de alimentação antigo. A profundidade define a que distância os módulos podem ficar do difusor e, portanto, o passo. A idade da face importa porque acrílico amarelado ou com névoa come a luz extra que você está pagando. O cabo decide se 24 V ainda chega à ponta. O ponto de alimentação decide se a fonte cabe dentro da caixa, ou precisa de um invólucro adjacente com prensa-cabo."
+      },
+      {
+        "h": "A potência antiga não é a meta",
+        "p": "Uma caixa construída em torno de tubos fluorescentes foi dimensionada em watts por metro quadrado, não em luz na face. Esses watts não se traduzem: a mesma face no mesmo brilho costuma precisar de menos da metade da potência elétrica em LED, e é por isso que “manter a mesma potência” gera uma caixa clara demais e uma fonte rodando quente. Meça a face antiga se ainda funciona, ou pegue o “mais ou menos deste brilho” do cliente e escreva o multiplicador no orçamento. Depois fixe a meta em lúmens por metro quadrado e deixe o passo seguir dela, não o contrário."
+      },
+      {
+        "h": "Profundidade define o passo, distância define os pontos",
+        "p": "Módulos mais perto do difusor precisam de passo mais apertado para parecer uniformes; mais longe podem ser espaçados, mas só se o difusor tiver separação bastante para misturá-los. Numa caixa rasa as opções honestas são layout lateral, passo mais denso ou aceitar uma face levemente texturizada. Numa caixa funda o risco muda de lado: espalhamento demais, pontos quentes logo acima de cada módulo e cantos escuros. Desenhe um corte em escala antes de pedir; a maioria dos erros de retrofit aparece nesse desenho."
+      },
+      {
+        "h": "As quatro peças que todo mundo esquece",
+        "p": "Onde a fonte fica e como é resfriada — caixa vedada não tem fluxo de ar, então fonte declarada para ar livre precisa ser derated ou mudar para fora. Como o cabo novo entra — o furo antigo não tem prensa-cabo nem vedação, e a primeira chuva acha. Se a chapa de fundo está plana e sem ferrugem o bastante para colar ou parafusar; chapa empenada vira face ondulada. E como a próxima pessoa faz a manutenção: deixe uma escotilha ou painel removível, senão a primeira falha significa tirar a face inteira."
+      }
+    ],
+    "ratings": [
+      { "text": "medida, não estimada" },
+      { "text": "em lúmens por m², não em watts" },
+      { "text": "segue a profundidade" },
+      { "text": "fora do volume vedado ou derated" }
+    ],
+    "faq": [
+      {
+        "q": "Posso manter a fonte antiga?",
+        "a": "Só se for fonte de tensão constante com a saída certa e folga suficiente para a carga nova, e só se não tiver a idade da caixa. Reatores fluorescentes antigos não se reaproveitam de jeito nenhum; fontes de LED antigas em geral também não, porque a carga nova e o nominal antigo raramente casam. Inclua uma fonte nova no preço desde o início — é a peça mais barata do serviço e a causa mais comum de retorno."
+      },
+      {
+        "q": "A face amarelou — tem de ser trocada?",
+        "a": "Meça contra uma chapa nova da mesma espessura, ou compare um canto limpo com o meio. Se a diferença é visível à luz do dia, os módulos novos trabalham através de um filtro, e o cliente vai julgar o retrofit pela face, não pelo módulo. Trocar a face costuma ser o que faz o serviço parecer novo; mantê-la faz até uma instalação correta parecer cansada."
+      },
+      {
+        "q": "O cliente diz “igual a antes” — como isso entra no orçamento?",
+        "a": "Como número, ou como frase com multiplicador declarado. “Igual ao existente, medido em valor de lux registrado na face no dia do levantamento” ou “uma vez e meia o brilho existente” são os dois utilizáveis. “Igual a antes” sozinho não é: não se verifica na entrega e vai ser renegociado na entrega."
+      }
+    ]
+  }
+}

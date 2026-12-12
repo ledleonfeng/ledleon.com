@@ -1,0 +1,212 @@
+{
+  "module-cleaning": {
+    "title": "Limpar uma face acesa sem levar o painel junto",
+    "standfirst": "A maior parte do dano ao painel é feita pelo pano, não pela sujeira. Acrílico e policarbonato são moles, seguram carga estática, e os solventes do limpa-vidros comum os atacam devagar o bastante para a trinca aparecer semanas depois, quando a luz está acesa e o cliente está olhando.",
+    "sections": [
+      {
+        "h": "A poeira é carregada, e pano seco só a empurra",
+        "p": "Uma face plástica acumula carga estática em tempo seco e segura poeira como uma tela. Passar pano seco arrasta grão sobre uma superfície muito mais mole que o vidro, então a primeira passada é onde nascem os riscos finos. Sopre ou escove primeiro — pincel macio ou soprador tiram o que está solto. Depois um pano de microfibra torcido até quase secar, de cima para baixo. Um segundo pano seco tira o filme de água. Dois panos e um balde vencem um pano e um borrifador, sempre."
+      },
+      {
+        "h": "O que realmente ataca o painel",
+        "p": "Álcool, acetona, amônia e o detergente do limpa-vidros comum são os suspeitos de sempre. No acrílico eles aliviam tensão de moldagem e produzem crazing — uma teia de trincas finas quase invisível sob luz ambiente e muito visível no instante em que os módulos atrás acendem. O policarbonato sofre mais com álcalis e com a limpeza repetida que desgasta sua camada endurecida a UV, depois da qual amarela mais rápido do que deveria. Água de alta pressão é outro problema: não limpa uma vedação, testa, e em geral ganha no prensa-cabo e na junta."
+      },
+      {
+        "h": "Uma rotina que cabe numa ficha de manutenção",
+        "p": "Desligue, deixe os módulos esfriarem, trabalhe à sombra se possível. Escove ou sopre de cima para baixo. Lave com sabão neutro e água, uma seção do painel por vez, e enxágue antes de o sabão secar. Tire a água com microfibra limpa, não com rodo e não com espátula. Nunca vapor, nunca esponja abrasiva, nunca pano que caiu no chão. Se precisar limpar o interior da caixa, use pincel e aspirador em vez de pano molhado, e faça na estação seca para a umidade ter para onde ir."
+      },
+      {
+        "h": "Onde a limpeza vira reclamação",
+        "p": "Riscos, crazing, uma mancha fosca onde alguém esfregou demais, água dentro depois da lavagem: cada um termina na mesma conversa, e o resultado depende do que foi escrito antes de alguém pegar o pano. Coloque método, produtos, intervalo e responsável na ficha de manutenção, e faça assinar na entrega. Faces no litoral, em restaurante e perto de obra precisam de intervalo mais curto que a de uma rua de escritórios. Um registro de uma linha — data, quem, o que usou — não custa nada e resolve a maioria dessas discussões no primeiro minuto."
+      }
+    ],
+    "ratings": [
+      { "text": "a poeira gruda na face" },
+      { "text": "crazing no acrílico, semanas depois" },
+      { "text": "microfibra torcida, não pano seco" },
+      { "text": "o intervalo está na ficha" }
+    ],
+    "faq": [
+      {
+        "q": "Posso usar só álcool?",
+        "a": "No policarbonato, uma passada rápida com pouco álcool costuma ser tolerada. No acrílico é aposta: alivia tensão e o crazing pode aparecer semanas depois, ou seja, o dano chega depois de você ter saído da obra. Para limpeza cotidiana, sabão neutro e água resolve sem risco. Guarde solvente para tirar resíduo de adesivo, em área pequena, e teste num retalho primeiro."
+      },
+      {
+        "q": "Pode lavar com alta pressão?",
+        "a": "De longe, com leque largo e nunca apontada para junta, prensa-cabo ou respiro, costuma sobreviver. Apontada para uma vedação, vira ensaio para o qual a vedação nunca foi certificada, e a água acha o prensa-cabo primeiro porque é ali que mora a tolerância entre cabo e inserto. Se a face fica perto de rua ou de litoral e precisa de lavagem de verdade, orce a troca da vedação em vez de prometer que não vai acontecer."
+      },
+      {
+        "q": "Com que frequência limpar?",
+        "a": "Julgue pelo que se deposita, não pelo calendário. Face sob árvores junta seiva e pólen; sobre chaminé de cozinha junta gordura que vira filme opaco; no litoral junta sal que segura umidade. Nesses lugares um enxágue mensal pode ser o certo, e numa rua limpa do interior duas vezes por ano basta. Mais importante que o número é o intervalo estar escrito na ficha, para a limpeza deixar de ser decisão de alguém no dia."
+      }
+    ]
+  },
+  "seasonal-thermal": {
+    "title": "Projete para a noite mais fria e a tarde mais quente",
+    "standfirst": "A temperatura mexe em duas coisas num letreiro: a resistência do cobre e a tensão direta dos módulos. As duas variam em porcentuais de um dígito, então nenhuma explica uma face que parece metade do brilho em janeiro. O que realmente falha está nos dois extremos — uma fonte que não parte a menos dez e uma caixa fechada que chega a sessenta no sol.",
+    "sections": [
+      {
+        "h": "Dois números se movem, os dois pouco",
+        "p": "A resistência do cobre sobe cerca de quatro décimos de por cento por grau, então um trecho calculado a vinte graus fica uns dez por cento abaixo a menos dez e uns quinze por cento acima a sessenta. A tensão direta do módulo cai quando a junção esquenta, o que puxa para o outro lado: módulo frio puxa um pouco menos de corrente, quente um pouco mais. Os dois efeitos ficam em um dígito e em parte se cancelam, e é por isso que uma queda de cinco por cento projetada à temperatura ambiente não vira desastre no inverno. Meça a face nos dois extremos do ano uma vez e você para de culpar o cabo pelo que é difusor sujo ou fonte envelhecida."
+      },
+      {
+        "h": "O que realmente falha a menos dez",
+        "p": "A partida a frio é a primeira. Capacitores eletrolíticos perdem capacitância e ganham resistência ao esfriar, e uma fonte declarada para menos vinte pode cintilar ou não partir a menos dez depois de dois invernos. Peça a temperatura de partida, não a faixa de armazenamento — são linhas diferentes na mesma ficha. Segundo, condensação: uma caixa vedada respira pelo respiro, e a água que sai ao meio-dia volta às três da manhã como filme na parte interna do difusor e na placa da fonte. Terceiro, os materiais: capas de cabo endurecem, o inserto do prensa-cabo sai de eixo quando o cabo é dobrado frio, e o acrílico fica mais quebradiço, então a pancada na instalação é o que trinca, não o vento."
+      },
+      {
+        "h": "O que realmente falha a mais cinquenta",
+        "p": "Um letreiro vedado ao sol roda bem acima da temperatura do ar: os módulos somam calor, a caixa retém, e a chapa de fundo encara a parede. É essa a temperatura que a fonte vê de fato, e é a que não está em desenho nenhum. Uma fonte declarada para quarenta de ambiente e instalada onde chega a sessenta está sendo cobrada além do rótulo, e os eletrolíticos pagam — a cada dez graus, aproximadamente, a vida que o número de horas supunha cai pela metade. Os módulos também pagam: junções mais quentes significam eficácia menor e depreciação de fluxo mais rápida, então a face que estava certa na entrega fica mais fraca no terceiro ano exatamente na hora em que o cliente olha. A tarde mais quente é também quando a ponta da linha está mais fraca, porque a resistência do cobre está no máximo justo quando a fonte está no mínimo."
+      },
+      {
+        "h": "Verifique os dois extremos, não a média",
+        "p": "Faça as contas duas vezes: uma na menor temperatura de partida que você aceita prometer, outra na maior temperatura de caixa que você consegue defender. No lado frio, peça o número de partida por escrito e, para qualquer coisa ao ar livre, exija respiro para a água ter saída. No lado quente, use o derating da fonte na temperatura real da caixa, não no ambiente da ficha, e mantenha a carga na metade inferior do que sobra. Para o cabo, a resistência extra de um dia quente já está coberta pela margem de dez por cento que você deveria carregar; se não está, o trecho já estava apertado à temperatura ambiente. Depois meça a mesma face em fevereiro e em agosto e anote os dois números — esse par de leituras resolve toda discussão sobre se o letreiro ficou mais fraco ou o cliente se acostumou."
+      }
+    ],
+    "ratings": [
+      { "text": "0,4% por grau, efeito pequeno" },
+      { "text": "cai com o calor, puxa ao contrário" },
+      { "text": "partida e condensação" },
+      { "text": "60 °C na caixa, derating real" }
+    ],
+    "faq": [
+      {
+        "q": "A ponta fica mais escura no inverno — é queda de tensão?",
+        "a": "Normalmente não. O frio baixa a resistência do cobre, então a queda melhora um pouco, não piora. O que piora no inverno é o resto: difusor sujo parece mais escuro contra um céu cinza baixo, a fonte pode estar partindo fraca, e o olho se adapta diferente ao anoitecer. Meça a ponta e o início na mesma tarde com multímetro antes de mudar qualquer coisa — se as duas caíram na mesma proporção, a causa está antes, não no cabo."
+      },
+      {
+        "q": "A fonte diz menos vinte — basta?",
+        "a": "Só se esse for o número de partida e a fonte for nova. O número na maioria dos rótulos é faixa de armazenamento ou de operação, não a temperatura em que ela parte de forma confiável depois de dois invernos, e eletrolíticos envelhecem. Para qualquer coisa que tenha de funcionar em ambiente sem aquecimento, peça partida por escrito, mantenha a carga modesta e monte a fonte onde é menos frio — longe da face, fora do metal que toca o exterior."
+      },
+      {
+        "q": "Por que o letreiro fica mais fraco na tarde mais quente?",
+        "a": "Porque três coisas chegam ao pico juntas: os módulos estão mais quentes e portanto menos eficientes, o cobre está na maior resistência e a ponta cai mais, e a fonte está mais perto do limite térmico, que é onde alguns tipos começam a reduzir. Se a queda é visível, a correção costuma ser elétrica e não óptica — trecho de baixa tensão mais curto, condutor maior ou fonte mais perto da carga."
+      }
+    ]
+  },
+  "power-supply-placement": {
+    "title": "Onde a fonte fica decide quanto ela dura",
+    "standfirst": "A mesma fonte é peça de cinco anos num lugar e de dois anos em outro, e nada nela muda. Posicionar são quatro decisões — quão quente, quão longe, como entra, como se faz manutenção — e as duas primeiras puxam em sentidos opostos, e é por isso que a resposta raramente é “põe dentro da caixa”.",
+    "sections": [
+      {
+        "h": "Quatro perguntas, nesta ordem",
+        "p": "Primeiro, qual a temperatura onde ela vai ficar, na pior semana do ano. Segundo, qual o comprimento do trecho de baixa tensão dali até o último módulo, porque é sobre esse comprimento que a queda é calculada. Terceiro, como o cabo entra de fato, e se há espaço para prensa-cabo e alça de gotejamento. Quarto, se uma pessoa alcança a fonte com chave de fenda sem tirar a face. Responda nessa ordem e a maioria das discussões de posicionamento desaparece; responda na ordem em que os desenhos costumam chegar, que é nenhuma, e a fonte acaba onde sobrou vão."
+      },
+      {
+        "h": "Dentro: cabo curto, ar quente",
+        "p": "Dentro ganha no elétrico: o trecho de baixa tensão é o mais curto possível, então a queda é pequena e a ponta casa com o início. Dentro perde no calor. Caixa vedada não tem fluxo de ar, cada watt que a fonte desperdiça vira calor dentro da mesma caixa que já segura o calor dos módulos e absorve sol na chapa de fundo, e a temperatura que a fonte vê pode ficar bem acima do ambiente citado na ficha. Dois hábitos mantêm isso honesto: derating na temperatura da caixa em vez do ambiente, e não encher a caixa — fonte montada deitada contra chapa quente, com os bornes para cima, está sendo cobrada a durar. Se a caixa é pequena a ponto de a fonte encostar no calor dos módulos, ela pertence ao lado de fora."
+      },
+      {
+        "h": "Fora: ar fresco, cabo mais longo",
+        "p": "Tirar a fonte compra temperatura e paga em cobre. Esse comprimento extra entra na mesma soma do trecho original, então uma decisão de posição tomada por térmica pode transformar, sem aviso, quatro por cento de queda em oito. Recalcule com o comprimento total novo, não somando uma margem chutada. Depois dê ao invólucro o que a caixa dava: classificação pelo menos igual à do letreiro, proteção solar com ar atrás em vez de tampa deitada em cima, prensa-cabos entrando por baixo com alça de gotejamento, e fixações que aguentem o peso do cabo. Fonte na parede com o cabo pendurado nos bornes é reclamação de garantia com data marcada."
+      },
+      {
+        "h": "O que o inspetor e o técnico querem",
+        "p": "Uma fonte que possa ser seccionada, identificada e alcançada. Seccionada: um interruptor ou disjuntor que mate o lado de baixa tensão sem apagar a rua, e que não fique atrás de porta trancada cuja chave ninguém tem. Identificada: etiqueta no invólucro dizendo o que alimenta, em que tensão e onde o circuito começa. Alcançada: folga de cabo suficiente para puxar a fonte e pôr o multímetro nos bornes sem segurá-la no ar, e fixação que sai com dois parafusos. Acrescente um diagrama dentro da tampa e uma fonte sobressalente na prateleira para tudo que fica a mais de uma hora de distância. Nada disso é engenharia; tudo isso é a diferença entre um conserto e uma remoção."
+      }
+    ],
+    "ratings": [
+      { "text": "da caixa, não do tempo lá fora" },
+      { "text": "com chave de fenda, sem tirar a face" },
+      { "text": "por baixo, com alça de gotejamento" },
+      { "text": "seccionar, identificar, alcançar" }
+    ],
+    "faq": [
+      {
+        "q": "A fonte pode ficar dentro da caixa do letreiro?",
+        "a": "Pode, se você fizer o derating pela temperatura da caixa, mantiver a fonte fora do calor dos módulos e montar de forma que o ar passe por ela. Não, se a caixa é vedada, pequena e já cheia — uma fonte desse tamanho naquele espaço está sendo pedida para falhar cedo, e mover para fora custa menos que a segunda visita. A decisão é uma leitura de temperatura, não uma preferência."
+      },
+      {
+        "q": "Pode ficar no telhado?",
+        "a": "Pode, e telhados estão entre os lugares mais quentes onde uma fonte já foi instalada: sol pleno, sem sombra e uma superfície que guarda calor até a noite. Se não houver alternativa, use invólucro com proteção e ar atrás e acima, mantenha a carga baixa e planeje o trecho de baixa tensão e sua queda no comprimento real — posição no telhado costuma somar dezenas de metros. Confira também quem tem permissão de subir, porque fonte que ninguém alcança é fonte que ninguém mantém."
+      },
+      {
+        "q": "Posso levar a rede até lá em vez de um cabo longo de baixa tensão?",
+        "a": "Muitas vezes sim, e costuma ser a resposta mais barata na distância, porque a queda num trecho longo em tensão de rede é desprezível em comparação. O que ela compra em cobre, paga em responsabilidade: o cabo, a proteção, o seccionamento e o invólucro precisam atender as regras locais para rede ao ar livre, e o serviço deixa de ser algo que um montador de letreiro assina sozinho. Mantenha a fonte perto do letreiro, o trecho de rede curto o bastante para ser inspecionado, e nunca misture as duas tensões no mesmo invólucro sem barreira e etiqueta."
+      }
+    ]
+  },
+  "lens-choice": {
+    "title": "Ângulo da lente, profundidade e passo: escolher a óptica de uma caixa de luz",
+    "standfirst": "Uma lente de 15° numa caixa de 40 mm faz pontos brilhantes; uma de 160° numa caixa de 200 mm faz um painel opaco. O ângulo é só metade da decisão — profundidade e passo decidem o resto.",
+    "sections": [
+      {
+        "h": "O ângulo da ficha é um número de meia potência",
+        "p": "Ângulo de facho significa largura total à meia potência: o ângulo entre as duas direções em que a intensidade caiu a 50% do pico. Não diz nada sobre a luz fora desse cone nem sobre quão uniformemente o interior é preenchido. Duas lentes marcadas 120° podem parecer diferentes no mesmo módulo, porque uma tem topo achatado e a outra pico agudo com caudas longas. É por isso que ângulo sozinho não se compara entre fornecedores — peça a curva de distribuição, ou ponha amostras no mesmo difusor e fotografe as duas."
+      },
+      {
+        "h": "A profundidade define o ângulo mais fechado que você pode usar",
+        "p": "O módulo fica no fundo da caixa e o difusor é a face da frente. A luz precisa percorrer a profundidade e ainda se sobrepor à do vizinho antes de chegar ao acrílico, senão o painel mostra pontos claros separados. Como ponto de partida, faça o passo aproximadamente igual à profundidade e confira numa amostra. Caixas fundas — 120 mm ou mais em letras grandes — toleram lentes de 15–30°, que é o que leva luz aos retornos de uma letra caixa sem derramar. Caixas rasas, de 40–60 mm, precisam de 120–160° para o cone ter aberto o bastante ao chegar ao difusor."
+      },
+      {
+        "h": "Passo e ângulo andam juntos, uma variável por vez",
+        "p": "Abrir a lente não acrescenta luz. Os mesmos lúmens espalhados numa área maior dão leitura menor no aparelho e painel mais plano — útil em caixa rasa, inútil se a caixa é funda e as paredes são próximas. Fechar a lente sobe a leitura no centro e o risco de ponto quente. Quando o painel parece errado, mude uma das três coisas — ângulo, passo, profundidade — e fotografe o mesmo cartão branco no plano do difusor. Duas mudanças ao mesmo tempo e você não vai saber qual ajudou."
+      },
+      {
+        "h": "O que colocar no pedido",
+        "p": "Escreva o ângulo da lente em graus, o passo em milímetros, a profundidade interna, o grau do difusor e o alvo: ou uma razão centro-borda que você já aceitou antes, ou a iluminância na face. Mantenha o código da lente junto do código do módulo — a lente casa com um suporte específico, e trocar suporte entre séries costuma perder a vedação. Não misture dois ângulos numa caixa: o painel mostra duas zonas, e na câmera a emenda é óbvia mesmo quando o olho perdoa."
+      }
+    ],
+    "ratings": [
+      { "text": "largura total à meia potência" },
+      { "text": "define o ângulo mais fechado" },
+      { "text": "uma variável por ensaio" },
+      { "text": "a lente casa com o suporte" }
+    ],
+    "faq": [
+      {
+        "q": "Posso usar lente de 15° numa caixa de 40 mm?",
+        "a": "Não. A 40 mm o cone não abriu o bastante para se sobrepor ao vizinho, então o painel mostra pontos claros atrás do acrílico. Use 120–160° nessa profundidade, ou aumente a profundidade."
+      },
+      {
+        "q": "Lente mais aberta deixa o letreiro mais claro?",
+        "a": "Não. Ela espalha os mesmos lúmens numa área maior: o aparelho lê menos e o painel parece mais uniforme. Brilho vem de quantidade de módulos e corrente de acionamento, não da lente."
+      },
+      {
+        "q": "As lentes são intercambiáveis entre as séries?",
+        "a": "Só onde o módulo foi projetado para aquela lente. Cada lente casa com um suporte e uma vedação; o código no módulo diz qual. Pergunte antes de substituir."
+      }
+    ]
+  },
+  "warranty-claim-form": {
+    "title": "Reclamação de garantia é um dossiê, não uma queixa",
+    "standfirst": "As primeiras quarenta e oito horas depois de um letreiro falhar decidem se a reclamação pode sequer ser avaliada. Seis campos, uma foto de etiqueta e duas leituras de tensão resolvem a maioria dos casos antes de alguém enviar qualquer coisa.",
+    "sections": [
+      {
+        "h": "Três fatos somem na primeira hora",
+        "p": "Quando uma face apaga, o instinto é descer o painel e pôr módulo novo. Esse ato único costuma destruir a reclamação: a peça com falha vai para o lixo, a fiação é mexida e ninguém anota o que o multímetro lia. As três coisas que somem primeiro são a data em que o sintoma começou, a etiqueta de lote do módulo com falha e as medições feitas enquanto a falha ainda existia. Fotografe a etiqueta antes de tocar em qualquer coisa, anote data e hora, e meça a fonte na saída e de novo na ponta do trecho com o letreiro ainda aceso. Dez minutos de trabalho decidem se a próxima conversa é sobre defeito ou sobre opinião."
+      },
+      {
+        "h": "Seis campos que tornam a reclamação avaliável",
+        "p": "Um: código do modelo e código de lote, os dois lidos na etiqueta, não na nota fiscal. Dois: quantidade afetada contra quantidade instalada, mais a data de instalação. Três: uma foto da etiqueta, nítida, com o código inteiro legível. Quatro: o sintoma com data de início e padrão — todos os módulos da linha, um módulo, ou uma faixa escura numa ponta. Cinco: números, não adjetivos — tensão na saída da fonte, tensão na ponta, corrente se puder medir com alicate, e a temperatura ambiente ou da caixa. Seis: fotos na mesma exposição, face acesa e face apagada, mais um close do módulo com falha. Uma reclamação com esses seis pode ser respondida numa única mensagem. Uma reclamação sem eles vira uma semana de perguntas, e quem lê começa a suspeitar da instalação em vez da peça."
+      },
+      {
+        "h": "Reposição, crédito ou retrabalho são três respostas diferentes",
+        "p": "Módulo com falha dentro do prazo normalmente é reposto peça por peça, e a questão do frete é resolvida por quem está errado. O crédito serve a um lote fora de cor mas ainda utilizável — o painel fica no lugar e o desconto entra. Retrabalho se aplica quando a falha está na instalação: fonte dimensionada sem derating, cabo fino demais para o trecho, prensa-cabo que deixa entrar água. Separar a reclamação em uma dessas três cedo evita a discussão sobre dinheiro antes de ela começar, porque cada uma tem um responsável diferente. Pergunte qual das três o cliente realmente quer antes de propor: a maioria das oficinas prefere quatro módulos na terça a uma nota de crédito no mês seguinte."
+      },
+      {
+        "h": "O que mata uma reclamação em silêncio",
+        "p": "Falta de etiqueta, porque o módulo foi limpo com solvente e a impressão saiu com a poeira. Cabos cortados, porque o painel teve de descer rápido. Fonte trocada pelo que havia na van, o que muda a corrente e esconde a causa original. Dois lotes misturados na mesma linha, de modo que o padrão já não se lê. Reclamação aberta no décimo terceiro mês sem registro de manutenção, num letreiro que nunca foi limpo. Nada disso é desonestidade; é o que uma semana cheia parece. A contramedida é barata: foto da etiqueta na instalação, uma linha por letreiro na ficha de manutenção e a regra de que nada é trocado antes de ser fotografado."
+      }
+    ],
+    "ratings": [
+      { "text": "antes de tocar em qualquer coisa" },
+      { "text": "saída da fonte e ponta" },
+      { "text": "seis campos, uma resposta" },
+      { "text": "não descarte antes da análise" }
+    ],
+    "faq": [
+      {
+        "q": "Quanto tempo tenho para abrir uma reclamação?",
+        "a": "O prazo corre da data da nota fiscal, não do dia em que você notou, então abra assim que o sintoma aparecer — o atraso é o que faz um defeito parecer desgaste. Reclamações tardias continuam sendo lidas, mas a falta de registro de quando começou as enfraquece."
+      },
+      {
+        "q": "Tenho de devolver o módulo com falha?",
+        "a": "Devolva quando a causa estiver em disputa. Fotos e duas leituras de tensão resolvem a maioria das reclamações sem frete; a peça só precisa viajar quando a pergunta é por que falhou, e não se falhou."
+      },
+      {
+        "q": "Vocês repõem um rolo inteiro por um módulo com falha?",
+        "a": "A reposição é por peça, a menos que o padrão diga o contrário. Quando as falhas se agrupam num código de lote ou numa janela de produção, a resposta muda e olhamos o lote em vez da peça."
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "colour-consistency": {
+    "title": "Uma face, um bin: como a consistência de cor é realmente mantida",
+    "standfirst": "Dois módulos podem ser ambos “3000 K” e ainda aparecer como dois brancos diferentes no mesmo acrílico. O número na etiqueta é um centro nominal; o que decide a face é o bin, e o bin é uma região, não um ponto.",
+    "sections": [
+      {
+        "h": "Um bin é uma caixa no mapa de cor, e caixas têm cantos",
+        "p": "LEDs brancos são classificados pelas coordenadas de cromaticidade em bins: uma região delimitada no mapa CIE, em geral um quadrilátero com poucos passos de largura e um pouco mais alto que largo. Dois módulos no mesmo bin podem estar em cantos opostos dessa caixa e ainda serem chamados de 3000 K — um levemente mais esverdeado, outro levemente mais rosado. Fluxo e tensão direta são binados do mesmo jeito, e é por isso que um rolo pode estar casado em cor e ainda ter uma faixa de brilho. A etiqueta informa a família de bin; só o código do bin informa o canto."
+      },
+      {
+        "h": "O desvio de tonalidade aparece mais que a temperatura de cor",
+        "p": "Um comprador que compara dois painéis perdoa 200 K de diferença e aponta a mancha esverdeada na hora. O olho é bem mais sensível à distância do locus do corpo negro — o eixo verde-rosa — do que à posição ao longo dele. Por isso dois rolos podem medir 4000 K e ainda falhar lado a lado. Numa face branca grande, e sobretudo em níveis baixos de dimerização, onde o desvio de cor é maior, módulos vizinhos de regiões de duv diferentes aparecem como manchas, não como luz. Peça a tolerância de duv, não só a CCT."
+      },
+      {
+        "h": "O que fazemos para manter a face uniforme",
+        "p": "Uma face recebe um bin, um lote quando o pedido permite, e informamos o código do bin na lista de embalagem em vez de “3000 K”. Quando o trabalho é grande demais para um lote, medimos e separamos: os módulos são agrupados pela cromaticidade medida antes de irem para o painel, e os grupos ficam em letras ou faces separadas, nunca misturados dentro de uma. O acrílico faz parte da cor: um difusor com leve tonalidade desloca a face inteira, então o mock-up usa a chapa real, não uma amostra branca."
+      },
+      {
+        "h": "O que colocar no pedido de compra",
+        "p": "Escreva o código do bin, a tolerância de duv, a CCT e o CRI, e acrescente uma frase: todos os módulos de uma face de um único lote. Peça a faixa de cromaticidade por escrito, não “branco quente”. Se o trabalho é uma fachada com várias faces vistas juntas, diga isso na cotação — muda a forma como separamos o material e é muito mais barato planejar do que refazer. E guarde alguns módulos sobressalentes do mesmo lote: a reposição da produção do ano seguinte não vai casar, qualquer que seja o fabricante."
+      }
+    ],
+    "ratings": [
+      { "text": "uma região de cor delimitada, não um ponto; o código define o canto" },
+      { "text": "o centro nominal, não a caixa em volta dele" },
+      { "text": "distância do locus do corpo negro — o eixo verde-rosa" },
+      { "text": "um lote por face; reposição do mesmo lote" }
+    ],
+    "faq": [
+      {
+        "q": "Posso misturar dois lotes numa face?",
+        "a": "Não, se a face será vista como uma superfície. Lotes diferentes são bins diferentes na prática, mesmo quando os dois estão rotulados 3000 K. Separe por letra ou por face, ou meça e ordene antes de montar."
+      },
+      {
+        "q": "Um CRI alto resolve isso?",
+        "a": "Não. O CRI descreve como a luz reproduz outras cores, não onde está o próprio branco. Um módulo de CRI 90 pode estar bem longe do locus e continuar sendo CRI 90. São dois números que respondem a perguntas diferentes, e os dois pertencem à especificação."
+      },
+      {
+        "q": "3000 K é igual em qualquer fornecedor?",
+        "a": "Não. 3000 K é um ponto nominal; o bin em volta dele, e a tolerância de duv aceita dentro desse bin, são escolhas comerciais. Dois fornecedores podem estar ambos corretos e não casar entre si. Compare amostras lado a lado, no acrílico real."
+      }
+    ]
+  },
+  "l70-and-warranty": {
+    "title": "L70 é uma projeção, garantia é uma promessa — e não são o mesmo número",
+    "standfirst": "“L70 50.000 h” numa ficha técnica não é um ensaio que rodou seis anos, e uma garantia de cinco anos não promete que a face ainda estará clara no quinto ano. Leia os dois números separadamente e pergunte a que temperatura de carcaça o primeiro foi declarado.",
+    "sections": [
+      {
+        "h": "O que o L70 mede, e o que não mede",
+        "p": "L70 é o ponto em que se projeta que um módulo caiu para 70% do fluxo inicial. Descreve depreciação, não falha: um módulo em L70 ainda funciona, só está mais fraco do que o desenho supunha. Num letreiro isso importa porque a face inteira envelhece junto, então continua uniforme — a perda é de brilho, não de uniformidade. As declarações de vida também supõem uma temperatura de carcaça; o mesmo módulo rodando mais quente não chega ao mesmo número. O L70 diz quando esperar uma face com ar de cansada, não quando algo vai quebrar."
+      },
+      {
+        "h": "De onde vêm as 50.000 horas",
+        "p": "Ninguém roda um ensaio de seis anos antes de imprimir uma ficha técnica. O caminho habitual é a LM-80: um lote de amostras é envelhecido por um número definido de horas em várias temperaturas de carcaça, com fluxo medido em intervalos. A TM-21 então ajusta essa curva medida e extrapola — e o método limita até onde pode extrapolar, e é por isso que um conjunto de 6.000 horas sustenta uma declaração na casa das dezenas de milhares, não de cem mil. O número é, portanto, saída de um modelo. Vale o que valem as amostras, as temperaturas e o fato de o módulo de produção ser o mesmo que foi ensaiado."
+      },
+      {
+        "h": "A garantia cobre falha, não depreciação",
+        "p": "Os termos de garantia são escritos em torno de falhas que se pode apontar: um módulo que para de funcionar, água dentro da lente, uma fonte que morre, um lote que não casa. Perda gradual de brilho normalmente fica de fora, porque é propriedade do projeto e não defeito — do contrário toda instalação madura viraria reclamação. Leia as exclusões antes de comparar duas garantias: se mão de obra e frete estão cobertos importa mais que o número de anos. Cinco anos no módulo e dois na fonte é uma divisão comum e honesta; uma garantia de cinco anos que só troca a peça, no seu frete, vale menos do que parece."
+      },
+      {
+        "h": "As duas coisas que realmente encurtam a vida",
+        "p": "Calor e corrente. A manutenção de fluxo é comandada pela temperatura de junção, e a temperatura de junção segue a corrente com que você aciona o módulo mais o ar em volta; a regra prática do setor é que a cada 10 °C a menos o tempo para uma dada depreciação dobra — aproximação, não especificação. Uma caixa fechada com fonte dentro roda mais quente que as mesmas peças ao ar, e uma caixa sem respiro numa fachada ao sol, mais quente ainda. Então o movimento prático é sem glamour: mantenha a fonte abaixo da carga nominal, dê à caixa um caminho para respirar e, se o trabalho precisa ser fechado, ponha a fonte fora dela."
+      }
+    ],
+    "ratings": [
+      { "text": "70% do fluxo inicial, projetado" },
+      { "text": "horas medidas em várias temperaturas de carcaça" },
+      { "text": "ajuste e extrapolação do conjunto LM-80" },
+      { "text": "a temperatura de carcaça em que a declaração vale" }
+    ],
+    "faq": [
+      {
+        "q": "50.000 h significa que morre em 50.000 h?",
+        "a": "Não. Significa que se projeta o módulo a 70% do fluxo do primeiro dia. Com 50.000 horas ele ainda ilumina o letreiro, com cerca de dois terços do brilho que o desenho supunha. Planeje a instalação para que uma face mais fraca seja aceitável, ou planeje a troca."
+      },
+      {
+        "q": "Garantia de cinco anos é o mesmo que L70?",
+        "a": "Não, e são medidos de formas diferentes. A garantia cobre falha dentro do prazo; o L70 descreve depreciação projetada em dezenas de milhares de horas. Um módulo pode estar na garantia e já bem abaixo do brilho original, e um módulo fora da garantia pode ainda rodar a 80%."
+      },
+      {
+        "q": "Quanto me custa uma caixa quente?",
+        "a": "Em projeção, muito: a cada 10 °C de temperatura de carcaça a mais, o tempo para a mesma depreciação cai aproximadamente pela metade. Na prática, a correção mais barata é manter a fonte fora do volume fechado e deixar um caminho de ventilação, o que costuma custar menos que um módulo extra por face."
+      }
+    ]
+  },
+  "power-supply-matching": {
+    "title": "Escolher a fonte: tensão constante, corrente constante e quanta folga é real",
+    "standfirst": "A falha de campo mais comum numa caixa de luz não é o módulo — é uma fonte rodando a 100% numa caixa fechada por dois verões. Duas decisões armam isso: que regulação a carga precisa e quanta folga a caixa realmente exige.",
+    "sections": [
+      {
+        "h": "Tensão constante ou corrente constante — a carga decide",
+        "p": "Uma fonte de tensão constante segura 12 V ou 24 V e deixa a carga puxar o que quiser. É o correto para módulos e fitas que já trazem seus resistores ou driver embutido — a corrente é definida dentro do produto. Uma fonte de corrente constante fixa os ampères e deixa a tensão flutuar, que é o que uma linha de LED nua ou um COB precisa, porque ali é a corrente que define a luz e o calor. Cruzar as duas dá as falhas clássicas: fonte CV numa linha nua deixa a corrente subir conforme os LEDs esquentam e a linha cozinha; fonte CC num módulo com resistor sobe a tensão até algo ceder. Leia a etiqueta da carga, não a reputação da fonte."
+      },
+      {
+        "h": "Folga não é 20% em todo lugar",
+        "p": "A potência da ficha técnica é declarada num ambiente que caixa nenhuma vê, e capacitores eletrolíticos perdem capacitância com a idade, então uma fonte a 100% da placa já está no limite no primeiro dia e passa dele no terceiro ano. Ar livre e clima ameno: mantenha a carga em cerca de 80% ou menos. Caixa fechada, sol na carcaça ou mercado quente: reserve 60–70% e trate a fonte como item de desgaste, com intervalo de troca. Uma fonte de 200 W carregando 150 W em invólucro ventilado sobrevive anos mais que uma de 200 W carregando 195 W numa caixa fechada, pelo preço de um tamanho acima."
+      },
+      {
+        "h": "Inrush, disjuntores e várias fontes no mesmo circuito",
+        "p": "Toda fonte chaveada puxa um pico curto na energização para carregar os capacitores de entrada, várias vezes a corrente de trabalho por alguns milissegundos. Uma fonte é invisível para um disjuntor; vinte num circuito, energizadas juntas, podem desarmar um MCB curva C corretamente dimensionado para a carga de trabalho. Não é defeito, é aritmética — e é por isso que um letreiro grande às vezes precisa de partida escalonada ou de curva mais alta. Se um trabalho desarma na partida e depois roda bem, olhe o inrush antes da fiação."
+      },
+      {
+        "h": "Dimerização: a parte que descarta fontes baratas em silêncio",
+        "p": "Se o letreiro vai dimerizar algum dia, decida o protocolo antes de comprar: dimmer de fase de borda precisa de fonte declarada dimerizável e carga mínima; 0–10 V e DALI precisam de par de controle e fonte que aceite; e PWM em baixa frequência é o que a câmera vê como faixa. A maioria das fachadas externas nunca dimeriza, e isso é resposta legítima — mas uma fonte comprada como não dimerizável não se torna dimerizável depois acrescentando um controlador. Para uma face que precisa dimerizar suave, especifique DALI ou 0–10 V desde o início e dispense o caminho triac."
+      }
+    ],
+    "ratings": [
+      { "text": "segura a tensão, a carga decide a corrente" },
+      { "text": "segura a corrente, a tensão flutua" },
+      { "text": "não misture as duas regulações na mesma carga" },
+      { "text": "várias fontes na partida somam picos" }
+    ],
+    "faq": [
+      {
+        "q": "Posso rodar uma fonte a 100% da placa?",
+        "a": "Pode, e vai funcionar — até a temperatura do invólucro e o envelhecimento dos capacitores cobrarem. A placa é condição de laboratório; numa caixa fechada a mesma fonte já está acima do limite real. Dimensione para 80% ao ar e 60% a 70% em caixa fechada ou mercado quente, e a falha sai da janela de garantia."
+      },
+      {
+        "q": "Uma fonte de 200 W ou duas de 100 W?",
+        "a": "Duas, se a face puder ser dividida em metades que ainda pareçam iguais. Cada fonte roda mais fria e mais longe do limite, uma falha apaga metade em vez da face inteira, e a sobressalente que você carrega é pequena. O custo é mais cabo e mais uma entrada de invólucro para vedar direito."
+      },
+      {
+        "q": "O disjuntor desarma na partida mas o letreiro roda bem. O que é?",
+        "a": "Quase sempre inrush: várias fontes carregando os capacitores de entrada no mesmo instante. Confira o número de fontes por circuito e a curva do disjuntor antes de mexer na fiação; partida escalonada ou curva C dimensionada para o inrush resolve sem mudar a carga."
+      }
+    ]
+  },
+  "rgb-wiring": {
+    "title": "Ligação RGB: ânodo comum, cátodo comum e por que a ponta da linha muda de cor",
+    "standfirst": "Um módulo RGB tem três canais e um barramento compartilhado. Qual barramento é compartilhado decide como o controlador o aciona, e é também o que carrega a soma das três correntes — de onde vem a maioria das falhas de cor.",
+    "sections": [
+      {
+        "h": "Ânodo comum e cátodo comum não são intercambiáveis",
+        "p": "Ânodo comum compartilha o positivo: o módulo fica em +12 V ou +24 V e o controlador puxa o negativo de cada canal para baixo para acender. Cátodo comum compartilha o negativo, e o controlador injeta +V em cada canal. Ligue um módulo de cátodo comum a um controlador de ânodo comum e cada canal fica permanentemente ligado pelo estágio de saída do controlador: a face acende em branco pleno com o controlador desligado, ou mostra dois canais que não comutam. É decisão de compra, não conserto de campo — um módulo não se converte trocando dois fios."
+      },
+      {
+        "h": "A especificação do controlador é corrente, não número de módulos",
+        "p": "Cada canal puxa a própria corrente, e branco são os três ao mesmo tempo, então a corrente de branco é a soma de vermelho, verde e azul. Um controlador de 6 A por canal não são 6 A no total: com branco a 2 A por canal ele já carrega 6 A no barramento compartilhado. Dimensione pela soma, na cor que a face vai realmente mostrar — uma mistura de branco quente não é a mesma carga que branco pleno, e uma face que passa a maior parte da vida numa cor esquenta mais o driver daquele canal. Peça a corrente por canal no nível de acionamento real do módulo, não num 20 mA nominal."
+      },
+      {
+        "h": "A queda de tensão aparece como cor, não como perda de brilho",
+        "p": "Numa linha longa o barramento compartilhado carrega a soma das três correntes, então cai mais que qualquer barramento de canal único. A ponta recebe menos tensão, a corrente de cada canal cai de forma desigual porque as três cores têm tensões diretas diferentes, e a mistura desloca: muitas vezes para o vermelho na ponta, às vezes para o verde. Reinjete alimentação a cada poucos metros no barramento compartilhado — e, num sistema de ânodo comum, injete no positivo, não na saída do controlador. Se a ponta muda de cor, acrescentar módulos ou uma fonte maior não resolve; é o barramento que está sem volts."
+      },
+      {
+        "h": "Misturar branco, e a franja que a amostra não mostra",
+        "p": "O branco do RGB é definido pelo ciclo de trabalho do PWM, então o branco que você aprova na bancada num brilho pode puxar mais quente ou mais frio em outro, e os três canais envelhecem em ritmos diferentes. Se branco é a cor principal da face, use RGBW ou um canal branco dedicado em vez de pedir ao RGB que finja. Separadamente, os três chips ficam a poucos milímetros um do outro dentro da mesma lente; com caixa rasa ou ângulo de visão amplo, cada cor projeta um pouco deslocada e a borda de uma área acesa mostra franja colorida. Caixas mais fundas e difusores escondem isso; nada na fiação remove."
+      }
+    ],
+    "ratings": [
+      { "text": "positivo compartilhado; o controlador puxa o negativo" },
+      { "text": "negativo compartilhado; o controlador injeta no positivo" },
+      { "text": "branco = R + G + B no barramento comum" },
+      { "text": "define a mistura, por canal" }
+    ],
+    "faq": [
+      {
+        "q": "Um módulo de cátodo comum funciona com controlador de ânodo comum?",
+        "a": "Não. Os canais ficam permanentemente ligados pelo estágio de saída: branco pleno com o controlador desligado, ou canais que não comutam. Resolva na compra — case o barramento comum do módulo com o tipo do controlador e mantenha um tipo só na face inteira e nos sobressalentes."
+      },
+      {
+        "q": "Quantos módulos um controlador toca?",
+        "a": "Divida a corrente por canal declarada pela corrente por canal do módulo no seu nível de acionamento e fique com o menor dos três resultados. Depois confira o barramento compartilhado: em branco ele carrega a soma, e barramento e conectores precisam ser dimensionados para isso, não para um canal."
+      },
+      {
+        "q": "Por que a ponta da minha linha RGB parece mais vermelha?",
+        "a": "O barramento compartilhado carrega três correntes, então perde mais volts que um de canal único; na ponta a corrente de cada cor cai em quantidade diferente porque as tensões diretas diferem, e o vermelho costuma manter mais corrente. Reinjete no barramento a cada poucos metros — fonte maior ou mais módulos não ajudam."
+      }
+    ]
+  }
+}

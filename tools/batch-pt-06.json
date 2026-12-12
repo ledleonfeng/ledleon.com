@@ -1,0 +1,170 @@
+{
+  "ip-test-reality": {
+    "title": "IP67 é resultado de laboratório, não promessa de campo",
+    "standfirst": "Os dois dígitos descrevem um ensaio de poeira e um de água num corpo novo. Tudo o que mata um letreiro lá fora — sol, sal, ciclos térmicos, lavadora de alta pressão — acontece depois que o ensaio termina.",
+    "sections": [
+      {
+        "h": "O que os dígitos realmente fazem com o corpo de prova",
+        "p": "O primeiro dígito é poeira: um seis significa que o invólucro ficou numa câmara de pó com vácuo puxando ar através dele, e nenhum pó entrou. O segundo é água, e cada nível é um ensaio diferente, não uma versão mais forte do anterior. Um seis é jato potente de bico de doze e meio milímetros a três metros por três minutos. Um sete é imersão em água doce a um metro por trinta minutos. Os dois são feitos num corpo limpo, novo, sem envelhecimento, em laboratório, uma vez."
+      },
+      {
+        "h": "Sete não quer dizer mais fundo, quer dizer por pouco tempo",
+        "p": "Imersão a um metro por trinta minutos é toda a pretensão de um sete. Um letreiro num poço, um vaso que acumula chuva, um embasamento abaixo do lençol — todos ficam em água mais funda e por mais tempo que o ensaio. Um oito é imersão contínua, mas na profundidade e pelo tempo que o fabricante declara, então os dois dígitos sozinhos quase não dizem nada: o número depois deles importa mais. Quando um fornecedor escreve IP68 sem condições, não há pretensão a verificar."
+      },
+      {
+        "h": "O ensaio para antes de começar a parte difícil",
+        "p": "Nenhum ensaio IP aplica ultravioleta, névoa salina ou cem ciclos térmicos. Não envelhece a guarnição, não pendura o módulo pelo cabo e não dispara uma lavadora de alta pressão nele — jato muito além de um seis e o jeito mais comum de um letreiro vedado encher num dia de limpeza. E a falha que as pessoas realmente veem é condensação: ar quente e úmido entra de dia, esfria à noite, forma água por dentro, e o letreiro “vaza” sem vazamento nenhum. É por isso que um respiro e o torque correto do prensa-cabo fazem mais por uma face de cinco anos do que outro dígito no rótulo."
+      },
+      {
+        "h": "O que pedir em vez do rótulo",
+        "p": "Quatro coisas: o relatório de ensaio, com profundidade, duração, laboratório e data, num corpo da mesma construção; o material da guarnição, porque silicone dura mais que EPDM no sol e no calor; a especificação do prensa-cabo e o torque com que foi apertado; e se o invólucro tem respiro. Depois vem a montagem: prensa-cabo para baixo, alça de gotejamento no cabo, nada preso onde a água para. Esses cinco itens decidem se o número sobrevive a dois invernos, e nenhum deles aparece nos dois dígitos."
+      }
+    ],
+    "ratings": [
+      { "text": "jato de 12,5 mm a 3 m, 3 min" },
+      { "text": "imersão a 1 m, 30 min, uma vez" },
+      { "text": "profundidade e tempo declarados pelo fabricante" },
+      { "text": "resolve o que o ensaio não vê" }
+    ],
+    "faq": [
+      {
+        "q": "Um letreiro IP67 pode ficar em água parada?",
+        "a": "Não. A pretensão é trinta minutos a um metro, em água doce, uma vez. Água parada é mais funda, por mais tempo, e muitas vezes não é doce. Se a montagem pode reter água, corrija a montagem antes de comprar um dígito mais alto."
+      },
+      {
+        "q": "Posso lavar com alta pressão um letreiro vedado?",
+        "a": "Suponha que vai entrar. A lavadora é muito além de um seis, e o prensa-cabo e a guarnição são os pontos fracos. Lave à mão com pressão baixa, mantenha o bico longe das juntas e confira a guarnição depois."
+      },
+      {
+        "q": "Por que um letreiro vedado embaçou depois de dois invernos?",
+        "a": "Quase sempre condensação, não vazamento: ar úmido entrou, esfriou e devolveu a água na parte interna da face. A correção é respiro mais caminho respirável, não mais vedante. O diagnóstico completo está na nota sobre por que um letreiro vedado ainda embaça."
+      }
+    ]
+  },
+  "warranty-what-covers": {
+    "title": "Garantia é um prazo mais uma lista",
+    "standfirst": "Cinco anos não significa nada até você ler o que está dentro: horas, temperatura, quais peças, quem paga o frete e o que anula tudo em silêncio.",
+    "sections": [
+      {
+        "h": "O número é a parte mais curta da frase",
+        "p": "Uma garantia é um prazo mais condições, e as condições fazem o trabalho de verdade: temperatura máxima de operação, limite de horas, se a fonte está dentro ou fora, e se a solução é peça, crédito ou pro-rata. Dois fornecedores podem dizer cinco anos enquanto um cobre cinquenta mil horas a sessenta graus e o outro vinte e cinco mil a quarenta. Coloque prazo, limite de horas e temperatura no orçamento como três linhas separadas, porque é assim que vão ser discutidos depois."
+      },
+      {
+        "h": "O que normalmente está dentro",
+        "p": "Tipicamente: uma janela de peça morta na chegada medida em dias, falha do módulo em uso normal, falha da fonte no mesmo período e manutenção de fluxo se um número L estiver escrito. Leia se a solução é peça de reposição ou crédito — são coisas muito diferentes quando o letreiro já está na parede. E leia a data de início: costuma começar no embarque, não na instalação, então um projeto lento pode perder meses antes de o letreiro acender."
+      },
+      {
+        "h": "O que normalmente está fora",
+        "p": "Água que entrou por prensa-cabo voltado para cima, sobretensão e raio, polaridade invertida, cabos cortados ou emendados, fonte não casada com a carga, dano mecânico no manuseio, e a mão de obra e o frete da troca. Nada disso é pegadinha escondida — é a fronteira normal de uma garantia de peças. A única que vale discutir antes de comprar é o cabo: se a garantia morre no momento em que você corta o cabo, peça a versão conectorizada, porque na obra alguém sempre corta."
+      },
+      {
+        "h": "Como reclamar sem briga",
+        "p": "Quatro coisas tornam a reclamação rápida: o código de lote da etiqueta, fotos da falha e da etiqueta na mesma peça, leituras de multímetro na ponta (tensão e corrente) e uma foto da montagem como foi feita. Guarde uma unidade com falha e não descarte o lote — o fornecedor não analisa o que foi jogado fora. Os mesmos quatro itens também protegem você quando a causa real é a instalação, porque mostram isso cedo em vez de depois da discussão."
+      }
+    ],
+    "ratings": [
+      { "text": "o limite que o calendário esconde" },
+      { "text": "peça morta na chegada, em dias" },
+      { "text": "crédito proporcional, não peça" },
+      { "text": "cortar o cabo pode encerrar a garantia" }
+    ],
+    "faq": [
+      {
+        "q": "Cinco anos é o mesmo que cinquenta mil horas?",
+        "a": "Só se o letreiro queima vinte e quatro horas por dia. A doze horas por noite, cinco anos são cerca de vinte e duas mil horas, então um limite de vinte e cinco mil é mais apertado do que o calendário sugere. Faça a multiplicação antes de comparar duas propostas."
+      },
+      {
+        "q": "Quem paga o frete de uma reposição?",
+        "a": "Normalmente o comprador paga a devolução e o fornecedor paga o envio, ou ninguém paga nada e a peça espera o próximo pedido. Pergunte qual é, por escrito; num pedido pequeno o frete pode custar mais que o módulo, e esse é o valor real da garantia."
+      },
+      {
+        "q": "Cortar o cabo anula a garantia?",
+        "a": "Na maioria dos módulos moldados e encapsulados, sim: a junta vedada é a fronteira da garantia, porque a ponta cortada é por onde a água entra. Se o projeto precisa de comprimentos cortados, peça a versão conectorizada ou uma exceção por escrito antes da produção, não depois da primeira falha."
+      }
+    ]
+  },
+  "gasket-and-gland": {
+    "title": "Vedação funciona por compressão, não por vedante",
+    "standfirst": "O material da guarnição, o canal, a ordem dos parafusos e a entrada do cabo decidem se um invólucro fica seco por cinco anos. Silicone em volta da tampa não decide nada.",
+    "sections": [
+      {
+        "h": "A junta é uma mola, não um preenchimento de vão",
+        "p": "Uma guarnição só veda enquanto está sendo comprimida — cerca de um quarto da espessura é a regra usual — e só continua vedando enquanto consegue empurrar de volta. É por isso que profundidade do canal, dureza Shore e torque dos parafusos importam mais que a marca. Aperte em cruz, em duas passadas, mantenha a guarnição seca e limpa durante a montagem e nunca a estique dentro do canal: guarnição esticada fica mais fina nos cantos, e é pelos cantos que a água entra primeiro."
+      },
+      {
+        "h": "Escolha a borracha para o terceiro ano, não para o primeiro",
+        "p": "O silicone mantém a flexibilidade do frio profundo ao invólucro quente e é o padrão seguro em letreiro exposto ao sol. O EPDM resiste bem a UV, ozônio e água e custa menos, mas incha com óleos e alguns produtos de limpeza. O neoprene fica no meio e é a escolha onde há graxa e solvente. Seja qual for o material, o número que decide o terceiro ano é a deformação permanente por compressão: quanta espessura a borracha não recupera depois de um verão comprimida. Peça esse número e prefira guarnição em laço fechado, moldada no canto, a quatro tiras retas coladas nas pontas."
+      },
+      {
+        "h": "A água entra pela entrada do cabo, não pela tampa",
+        "p": "A maioria dos letreiros molhados que nos chegam tem tampa seca e prensa-cabo molhado. O inserto de vedação do prensa-cabo é dimensionado para uma faixa de cabo: cabo abaixo dessa faixa não é agarrado, e nenhum aperto resolve. Acerte o diâmetro externo, aperte a porca no torque do fabricante, deixe uma alça de gotejamento abaixo da entrada, mantenha a entrada voltada para baixo e tampe as entradas não usadas com plugue certificado — silicone num furo vazio não é vedação, é funil com atraso."
+      },
+      {
+        "h": "Vede, depois deixe respirar",
+        "p": "Uma caixa totalmente vedada ainda respira pelos próprios materiais, e cada aquecimento empurra ar para fora enquanto cada resfriamento puxa ar úmido para dentro pelo ponto mais fraco. Um respiro de membrana equaliza essa pressão devagar, mantém água líquida fora e corta bastante a condensação. Instale onde o respingo não alcança, à sombra se possível, membrana para baixo, e não ao lado de um dreno — respiro ao lado de poça é pavio. É essa a peça que transforma um letreiro vedado num letreiro seco."
+      }
+    ],
+    "ratings": [
+      { "text": "flexível do frio ao calor" },
+      { "text": "barato, incha com óleo" },
+      { "text": "em cruz, duas passadas" },
+      { "text": "equaliza sem deixar entrar água" }
+    ],
+    "faq": [
+      {
+        "q": "Posso só passar silicone em volta da tampa?",
+        "a": "Esconde o problema por uma estação. O vedante adere às superfícies, não à compressão, então a junta deixa de acompanhar o invólucro e trinca nos cantos quando a caixa aquece e esfria. Também transforma a próxima manutenção em raspagem. Guarnição e torque correto custam menos em cinco anos."
+      },
+      {
+        "q": "Prensa-cabo maior veda melhor?",
+        "a": "Não. O prensa-cabo precisa casar com o diâmetro externo do cabo dentro da faixa declarada. Maior, o inserto não agarra e a água passa pela capa; menor, o cabo não entra e alguém força. Os dois terminam na mesma caixa molhada."
+      },
+      {
+        "q": "Por que a lente arqueia para fora no verão?",
+        "a": "O ar interno expande com o calor e uma caixa vedada não tem para onde mandar, então a face sofre a tensão. Um respiro resolve na origem e também evita o efeito inverso à noite, quando a caixa esfriando puxa ar úmido pela junta mais fraca."
+      }
+    ]
+  },
+  "cct-bin-reality": {
+    "title": "3000 K é um rótulo, não um ponto",
+    "standfirst": "Todo rolo rotulado 3000 K fica em algum lugar dentro de uma caixa de tolerância. Numa face branca de dois metros, essa caixa é larga o bastante para se ver — a menos que o bin esteja escrito.",
+    "sections": [
+      {
+        "h": "Temperatura de cor é uma linha com largura",
+        "p": "A temperatura de cor é definida sobre uma curva, e um LED real fica perto dela, não sobre ela. A dispersão de fabricação no fósforo desloca cada rolo um pouco, e a tolerância da ficha é o que admite isso. Dois rolos podem estar ambos corretos em 3000 K e ainda diferir o suficiente para o cliente ver a emenda numa face branca grande. O rótulo descreve o alvo; não descreve a distância até o alvo."
+      },
+      {
+        "h": "Bins, elipses, passos — as únicas palavras que ajudam",
+        "p": "Em volta do ponto alvo a indústria desenha elipses pequenas, e um bin é uma caixa desenhada dentro de uma delas. Um bin de três passos é mais apertado que um de cinco; o número é o tamanho da elipse permitida, então menor é melhor e mais difícil de comprar. Dois rolos do mesmo bin, do mesmo lote de produção e do mesmo bin de tensão casam numa face; dois rolos que só compartilham o rótulo 3000 K podem não casar. Peça o código do bin impresso na etiqueta do rolo, não prometido por e-mail."
+      },
+      {
+        "h": "Onde a diferença aparece primeiro",
+        "p": "Na maior face branca contínua que você tem, na emenda entre dois rolos, e à noite, quando a luz ambiente deixa de ajudar. Também aparece quando dois módulos de lotes diferentes ficam lado a lado e um é acionado um pouco mais forte que o outro, porque a corrente desloca a cor além do fluxo. Confira a face à noite, com o letreiro aceso e nenhuma outra luz, e confira unidades vizinhas ao mesmo tempo — um módulo isolado na bancada quase não diz nada."
+      },
+      {
+        "h": "Como travar isso num pedido",
+        "p": "Quatro linhas no pedido: temperatura de cor, bin (três passos se a face for grande), bin de fluxo e bin de tensão, mais uma frase dizendo que a face inteira vem de um único lote de produção. Guarde uma amostra de referência da cor aprovada e fotografe ao lado da etiqueta do rolo. Quando o segundo pedido chega mais quente que o primeiro, essas quatro linhas são a diferença entre uma reclamação e uma conversa."
+      }
+    ],
+    "ratings": [
+      { "text": "o alvo, não a distância até ele" },
+      { "text": "a caixa dentro da elipse" },
+      { "text": "menor é mais apertado" },
+      { "text": "um lote por face, escrito" }
+    ],
+    "faq": [
+      {
+        "q": "Posso misturar 3000 K e 4000 K num letreiro?",
+        "a": "Só de propósito, como desenho: um corpo quente com uma linha de destaque mais fria lê como intencional, enquanto uma divisão aleatória lê como erro. Se for intencional, trate como duas especificações e dois lotes separados, e faça o mock-up antes de produzir."
+      },
+      {
+        "q": "Por que o segundo pedido ficou mais quente?",
+        "a": "Porque nada no pedido fixava isso: lote de fósforo diferente, bin diferente ou bin de tensão diferente com o mesmo rótulo 3000 K. Não é defeito, é compra sem especificação. Corrija especificando bin e lote, e mantendo a amostra de referência que os dois lados podem olhar."
+      },
+      {
+        "q": "A fonte muda a cor?",
+        "a": "Muda um pouco. Acionar um módulo acima da corrente nominal desloca a cor e encurta a vida; dimerização PWM profunda também pode deslocar levemente. É por isso que módulos vizinhos numa face devem estar no mesmo ajuste de fonte, além do mesmo bin."
+      }
+    ]
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "custom-cct": {
+    "title": "CCT sob medida: quanto custa de verdade “exatamente 3800 K”",
+    "standfirst": "Um bin padrão é tirado da prateleira; uma CCT sob medida é uma rodada de produção de fósforo. Entre as duas palavras ficam uma amostra, um prazo, um mínimo e uma cor que só se mantém se você continuar comprando.",
+    "sections": [
+      {
+        "h": "Escolher um bin e misturar fósforo não são o mesmo pedido",
+        "p": "A maioria dos projetos que pede 3800 K se resolve com um bin de 4000 K e um difusor, ou com um bin de 3500 K e um arranjo mais forte. Os bins que existem são 2800–3200, 4000–4500, 6000–6500 e acima de 10000 K. Pedir uma CCT entre eles tem duas respostas possíveis: uma mistura — duas cargas de fósforo combinadas para cair entre bins, com dispersão MacAdam mais larga — ou uma rodada nova de fósforo. A primeira é seleção; a segunda é projeto."
+      },
+      {
+        "h": "O que uma rodada acrescenta: amostra, mínimo e uma etapa a mais",
+        "p": "Uma rodada sob medida começa com uma amostra de fósforo que você aprova numa face de acrílico real, não num cartão branco. Depois vem a rodada em si: o mínimo segue o tamanho de batelada daquele modelo, então é cotado por modelo em vez de ser um número com que você possa planejar, e o prazo cresce com a amostragem e o novo ensaio. O que não muda é a física — o mesmo chip na mesma corrente dá o mesmo fluxo, diga o que disser o rótulo da CCT."
+      },
+      {
+        "h": "A cor só é estável se o bin continuar aberto",
+        "p": "Entre duas misturas da mesma CCT nominal costuma haver um degrau visível, e entre dois anos de produção há outro. Uma CCT sob medida é, portanto, uma relação, não um pedido: alguém precisa manter aquela carga de fósforo, aquele bin, aquele registro de ensaio. Se você pretende comprar uma vez e repetir em três anos, fique num bin padrão e guarde sobressalentes — terá uma cor que consegue casar em vez de uma que precisa recriar."
+      },
+      {
+        "h": "A face desloca a cor mais que o rótulo",
+        "p": "Um acrílico opalino de 3 mm com estabilizador UV pode deslocar a CCT entregue em algumas centenas de kelvin e derrubar o CRI em um ou dois pontos; uma face com tonalidade desloca bem mais. Então a discussão sobre 3700 ou 3900 K costuma ser resolvida pela face, não pelo bin. Aprove a amostra através do acrílico real, na profundidade real, e meça a face acesa — é a cor que seu cliente vai ver, e a única que vale especificar."
+      }
+    ],
+    "ratings": [
+      { "text": "escolha de prateleira, prazo curto" },
+      { "text": "duas cargas de fósforo; dispersão mais larga" },
+      { "text": "rodada dedicada, mínimo e prazo próprios" },
+      { "text": "acrílico real desloca centenas de kelvin" }
+    ],
+    "faq": [
+      {
+        "q": "Dá para fazer exatamente 3000 K?",
+        "a": "3000 K fica dentro do bin 2800–3200, então é seleção e não rodada sob medida — com a ressalva de que qualquer módulo daquele bin pode medir 2950 ou 3100. Se você precisa de um número mais apertado, isso é um bin mais estreito, e é cotado como tal, não como nome de cor."
+      },
+      {
+        "q": "O difusor muda a cor?",
+        "a": "Muda, e em geral mais que um degrau de bin. Acrílico opalino com estabilizador UV absorve um pouco mais de azul, então a face parece mais quente que o módulo nu; uma face tingida ou impressa desloca mais. É por isso que a amostra é aprovada acesa, através da face, na profundidade real — e por isso dois fornecedores com a mesma CCT podem entregar paredes diferentes."
+      },
+      {
+        "q": "Quantos sobressalentes um trabalho sob medida deve guardar?",
+        "a": "O suficiente para repor a pior face isolada mais alguns, na mesma caixa, com data e bin escritos nela. Numa fachada de loja costuma ser 5 a 10%; numa fachada com muitas linhas pequenas, conte as linhas, não a porcentagem. O sobressalente é o que transforma uma cor sob medida de peça única em algo que se mantém."
+      }
+    ]
+  },
+  "dark-stretch": {
+    "title": "Por que a ponta da linha escurece — e o que realmente resolve",
+    "standfirst": "As últimas letras não estão cansadas e a fonte não está fraca. O cobre tem resistência, e a queda é aritmética que você faz antes de comprar a fonte errada.",
+    "sections": [
+      {
+        "h": "A conta, em uma linha",
+        "p": "Cobre a 20 °C: 0,5 mm² é cerca de 0,035 Ω por metro por condutor, então ida e volta dá 0,07 Ω por metro. A 2 A são 0,14 V perdidos por metro de cabo. Dez metros até a última letra custam 1,4 V — cerca de 12% de um sistema de 12 V e 6% de um de 24 V. A luz segue a corrente, não a tensão, mas 12% já se vê como degrau, e é por isso que o mesmo produto parece bom na bancada e desigual na parede."
+      },
+      {
+        "h": "Meça nas duas pontas, sob carga",
+        "p": "Uma leitura na fonte sem nada ligado não diz quase nada. Ligue o letreiro, meça a tensão nos bornes da fonte e de novo no último módulo — a diferença é o cobre. Se as duas leem igual e a ponta continua escura, o problema são os módulos ou a emenda, não o cabo. Se o próprio borne da fonte cai abaixo da saída nominal sob carga, a fonte está com problema. Um multímetro e duas leituras separam três consertos diferentes."
+      },
+      {
+        "h": "Quatro correções, por ordem de custo",
+        "p": "Primeiro, alimente as duas pontas da linha: isso corta pela metade a corrente em cada caminho e reduz a queda a um quarto, ao custo de um cabo extra. Segundo, suba uma bitola — 0,75 mm² tem cerca de dois terços da resistência de 0,5 mm². Terceiro, vá para 24 V, que reduz a queda a um quarto para os mesmos watts. Quarto, divida a face em duas linhas com uma fonte perto de cada. Comprar uma fonte maior não resolve nenhuma delas, porque a queda acontece depois da fonte."
+      },
+      {
+        "h": "Qual sintoma aponta qual causa",
+        "p": "Letreiro inteiro uniformemente fraco, toda letra igual: ajuste da fonte ou fonte já no limite — não é cobre. Gradiente, mais claro na alimentação e mais fraco no fim: queda de tensão, como acima. Um módulo apagado dentro de uma letra acesa: aquele módulo, seu conector ou a polaridade. Uma cor faltando no letreiro todo: o canal do controlador ou o barramento comum. Cintilação em um circuito só: uma emenda, não a fonte. Separar o sintoma antes de mexer economiza uma segunda visita."
+      }
+    ],
+    "ratings": [
+      { "text": "0,07 Ω por metro, ida e volta" },
+      { "text": "1,4 V perdidos a 2 A" },
+      { "text": "corrente pela metade, queda a um quarto" },
+      { "text": "queda a um quarto para os mesmos watts" }
+    ],
+    "faq": [
+      {
+        "q": "Uma fonte maior resolve a ponta escura?",
+        "a": "Não. A fonte fixa a tensão nos bornes; o cabo decide o que chega ao módulo do fim. Uma unidade maior só ajuda se a antiga já estava caindo sob carga — o que o teste de duas leituras mostra em um minuto."
+      },
+      {
+        "q": "Qual o comprimento máximo de uma linha de 24 V?",
+        "a": "Estabeleça o limite em volts, não em metros: mantenha a queda abaixo de cerca de 5%, que em 24 V são 1,2 V. Com 0,5 mm² e 2 A isso é pouco mais de oito metros em um sentido; com 0,75 mm² ou alimentação nas duas pontas, quase triplica. Calcule com a corrente real, não com o máximo da placa."
+      },
+      {
+        "q": "Posso só subir um pouco a tensão da fonte?",
+        "a": "Só dentro da faixa de ajuste e só se a ponta próxima não estiver já no máximo do módulo. Subir 12 V para 13 V clareia o fim mas sobrecarrega o primeiro metro, que é onde o eletrolítico do módulo e o fósforo envelhecem mais rápido. Alimentar as duas pontas ou usar cabo mais grosso faz o mesmo sem empurrar nada além do nominal."
+      }
+    ]
+  },
+  "flicker-diagnosis": {
+    "title": "Cintilação: fonte, dimmer ou emenda solta",
+    "standfirst": "Três defeitos diferentes parecem iguais a olho nu e completamente diferentes para a câmera do celular a 240 quadros. Identifique a frequência primeiro; o conserto vem dela.",
+    "sections": [
+      {
+        "h": "Três frequências, três defeitos",
+        "p": "Uma ondulação de 100 ou 120 Hz — o dobro da rede — vem da filtragem da fonte e costuma ser invisível até algo se mover rápido na câmera. De algumas centenas de hertz a alguns quilohertz é o PWM de um dimmer, visto como faixas no vídeo e como estroboscopia num objeto girando. Piscadas lentas e irregulares, de um ou dois segundos, não são frequência nenhuma: são problema térmico ou de contato — uma fonte reduzindo por sobretemperatura, ou um conector que dilata quando aquece."
+      },
+      {
+        "h": "O teste do celular não custa nada",
+        "p": "Filme a face acesa em câmera lenta — 240 quadros por segundo se o aparelho oferecer — e avance quadro a quadro. Faixas escuras visíveis descendo pela imagem significam PWM. Um tremeluzir fino e uniforme no dobro da rede significa ondulação. Uma queda única a cada um ou dois segundos significa redução térmica ou emenda ruim. Isso diz qual dos três você tem antes de abrir qualquer coisa, e também diz se a reclamação do cliente é sobre a luz ou sobre o vídeo que ele gravou dela."
+      },
+      {
+        "h": "As quatro causas que valem checar primeiro",
+        "p": "Um: dimmer não especificado para tensão constante — a maioria dos dimmers de parede é de fase, para lâmpadas de rede, e vai chiar numa fonte de 12 V. Dois: fonte rodando muito abaixo da carga nominal, onde algumas unidades pulsam em vez de regular. Três: neutro compartilhado ou positivo comum carregando três cores, de modo que a corrente de um canal modula o brilho de outro. Quatro: conector mecanicamente apertado mas eletricamente solto, em geral o do fim da linha, onde o cabo foi puxado com mais força."
+      },
+      {
+        "h": "O que trocar, em ordem",
+        "p": "Substitua o dimmer por um especificado para tensão constante e para a faixa de carga, ou dispense a dimerização e comute o primário. Rode a fonte entre 60 e 80% do nominal, nunca a 5%. Dê a cada cor o próprio retorno até a fonte em vez de um barramento comum. Refaça o terminal da ponta e acrescente alívio de tração, para o cabo não ser o que segura a emenda. Se a cintilação sobrevive às quatro, ponha o multímetro na fonte e observe o barramento DC enquanto ela pisca — essa leitura nomeia o culpado."
+      }
+    ],
+    "ratings": [
+      { "text": "ondulação da fonte, dobro da rede" },
+      { "text": "dimmer; faixas na câmera" },
+      { "text": "fonte muito abaixo do nominal pulsa" },
+      { "text": "retorno compartilhado acopla os canais" }
+    ],
+    "faq": [
+      {
+        "q": "A cintilação só aparece na câmera. O letreiro está com defeito?",
+        "a": "Não necessariamente. Ondulação que o olho integra aparece com obturador de 1/1000 s, e isso é normal numa fonte capacitiva simples. Vira defeito quando o cliente filma o letreiro para redes sociais, ou quando a cintilação é profunda o bastante para ser vista a olho nu. Nesse caso, especifique fonte com menos ondulação, não outro módulo."
+      },
+      {
+        "q": "Duas fontes no mesmo letreiro podem brigar?",
+        "a": "Só se as saídas forem paraleladas sem compartilhamento. Mantenha os lados DC separados, cada um alimentando as próprias linhas, e ligue só o terra de proteção. Se um controlador comum aciona as duas, o terra de sinal dele vira o ponto comum — isso é aceitável, mas as saídas das fontes não podem ser interligadas para virar uma fonte maior."
+      },
+      {
+        "q": "Cabo mais longo piora a cintilação?",
+        "a": "Para ondulação, não: a queda é sobretudo resistiva e suave. Importa em duas outras coisas — inrush, onde um trecho longo e fino parece baixa impedância na partida, e acoplamento, onde um cabo de sinal ou de rede correndo ao lado injeta ruído. Mantenha a fonte perto da carga e o sinal do dimmer longe da rede nos trechos longos."
+      }
+    ]
+  },
+  "moisture-in-sign": {
+    "title": "Por que um letreiro vedado ainda embaça por dentro",
+    "standfirst": "IP67 no módulo não diz nada sobre a caixa. O que condensa, por onde o ar entra e quatro correções na ordem que funciona.",
+    "sections": [
+      {
+        "h": "De onde vem a água",
+        "p": "Ar quente carrega água; ar frio não consegue. A 30 °C e 80% de umidade relativa, um metro cúbico guarda cerca de 24 g de vapor; resfriado a 15 °C, guarda cerca de 13 g. A diferença se deposita na superfície mais fria lá dentro — em geral a chapa de alumínio do fundo e o acrílico, não o módulo. Uma caixa fechada numa tarde úmida já começa com essa água dentro."
+      },
+      {
+        "h": "Por que o IP67 não salva",
+        "p": "O IP67 classifica o módulo contra poeira e imersão temporária. Não classifica o invólucro e não diz nada sobre o ciclo de pressão que empurra ar para dentro e para fora duas vezes por dia. O ar entra por prensa-cabos, por guarnições que tomaram forma, por furos de parafuso sem vedação e pelas veias de um cabo que termina em caixa de junção molhada."
+      },
+      {
+        "h": "Quatro correções, nesta ordem",
+        "p": "Primeiro, vede as entradas: prensa-cabo com o inserto que casa com o diâmetro do cabo, e guarnição comprimida, não esmagada. Segundo, faça um dreno de 3–4 mm com tela inox no ponto mais baixo — a água que entra precisa sair. Terceiro, instale um respiro de ePTFE para a pressão equalizar sem carregar gotas. Quarto, monte e feche com tempo seco, ou purgue com ar seco; sílica gel é para o transporte, não para cinco anos."
+      },
+      {
+        "h": "Distinguir uma coisa da outra",
+        "p": "Névoa uniforme na face, mais densa no topo, é condensação: ar e temperatura, resolve com respiro. Gotas nítidas, escorridos ou água parada na borda inferior é infiltração: corrija a entrada. Se aparece só depois de uma noite fria e some até o meio-dia, é condensação e não há vazamento."
+      }
+    ],
+    "ratings": [
+      { "text": "o módulo, não o invólucro" },
+      { "text": "abrigo, não imersão" },
+      { "text": "equaliza pressão sem gotas" },
+      { "text": "3–4 mm no ponto mais baixo" }
+    ],
+    "faq": [
+      {
+        "q": "Um saquinho de sílica resolve?",
+        "a": "Para o contêiner, sim; dentro de um letreiro, não. O saquinho satura em semanas e depois vira fonte de água. Use no transporte e abandone o hábito em letreiro instalado."
+      },
+      {
+        "q": "Posso simplesmente vedar a caixa por completo?",
+        "a": "Não consegue. Uma variação de 20 K muda a pressão interna o suficiente para deformar a guarnição, e o ar se move. Ou você dá um caminho controlado com respiro, ou ele encontra um não controlado."
+      },
+      {
+        "q": "O respiro deixa entrar água?",
+        "a": "Uma membrana de ePTFE passa vapor e ar, mas não água líquida nas pressões que um letreiro vê. Monte em superfície vertical, membrana de lado ou para baixo, nunca para cima, onde possa acumular."
+      }
+    ]
+  }
+}
