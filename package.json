@@ -4,9 +4,10 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
+    "qa": "python tools/qa.py",
+    "check": "npm run build && npm run qa",
     "preview": "astro preview"
   },
   "keywords": [],

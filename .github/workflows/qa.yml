@@ -1,0 +1,36 @@
+name: QA
+
+# Every push and every pull request builds the site and runs the same gate that
+# runs locally (tools/qa.py). A translation regression — an English sentence left
+# on an indexed page, an English spec value, a dead internal link, an alternate
+# pointing at a noindex page — fails the job instead of shipping.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-and-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+      - name: QA gate
+        run: python tools/qa.py

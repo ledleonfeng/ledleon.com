@@ -4,7 +4,7 @@
 > light box bars, strips, constant-voltage drivers and the lenses and wiring that go with
 > them. The site publishes datasheet values (power, flux, beam angle, ingress protection,
 > L70) per model and answers the specification questions that decide a sign job before
-> price is discussed. Eleven languages, one page tree.
+> price is discussed. Seventeen languages, one page tree, seventeen indexed.
 
 Founded by Leon Feng. Slogan: "Light of Trust Worldwide". Contact: leon@ledleon.com.
 Range: 0.36 W to 6 W per module, 90–180 lm/W, beams 60° to 178°, IP65 to IP68,
@@ -31,7 +31,7 @@ standard, 90 maximum with a double-ended feed.
 
 ## Technical notes
 
-Long-form notes on the numbers buyers argue about, one question per page, same eleven languages.
+Long-form notes on the numbers buyers argue about, one question per page, in all seventeen languages.
 
 - [IP65 or IP67 — what the second digit actually promises](https://ledleon.com/resources/ip65-vs-ip67/): IPX5/IPX6 are jet tests, IPX7/IPX8 are immersion tests; passing one does not imply the other, and the cable entry usually fails before the face does.
 - [12 V or 24 V — where the decision is actually made](https://ledleon.com/resources/12v-vs-24v/): same watts at double the voltage halve the current; with the same cable the percentage drop at 24 V is about a quarter of the drop at 12 V, which is what sets run length.
@@ -70,7 +70,7 @@ Long-form notes on the numbers buyers argue about, one question per page, same e
 ## Markets
 
 One page per export market: mains voltage and plug, the listing the local inspector
-asks for, the import code, and the realistic port-to-port time. Eight markets, all eleven languages.
+asks for, the import code, and the realistic port-to-port time. Eight markets, all seventeen languages.
 
 - [United States](https://ledleon.com/markets/usa/): 120 V 60 Hz, UL 8750 module plus UL 1310 Class 2 driver, FCC Part 15, HTS 9405.42, 30–35 days to Los Angeles or New York.
 - [United Kingdom](https://ledleon.com/markets/uk/): 230 V 50 Hz, CE or UKCA, BS EN 62031, UK Global Tariff 9405, 20% import VAT, 28–32 days to Felixstowe or Southampton.
@@ -85,7 +85,7 @@ asks for, the import code, and the realistic port-to-port time. Eight markets, a
 
 - [How to buy](https://ledleon.com/how-to-buy/): four steps from enquiry to shipment, the three items to prepare before a production slot is booked (model codes or geometry, market and certification, delivery address and Incoterm), and the three documents that travel with the goods (commercial invoice and packing list, test report or declaration for the standard asked, bill of lading). Commercial terms — MOQ, payment, lead time — are quoted per model and market, not printed on the page.
 - [Certifications](https://ledleon.com/certifications/): five schemes in one table — CE (EN 62031, EN 62471), RoHS (EU 2011/65/EU), UL 8750, FCC Part 15 Subpart B, ISO 9001:2015 — each with the market it covers and which document an inspector or a distributor will ask for. Certificate numbers and the covered model list travel with the quotation; no badge is published without a file behind it.
-- [Tools](https://ledleon.com/tools/): two browser-only calculators, no sign-up and no email gate.
+- [Tools](https://ledleon.com/tools/): four browser-only calculators, no sign-up and no email gate.
 - [Module count calculator](https://ledleon.com/tools/module-count/): width, height, depth in, and out come the pitch (mm ≈ depth for 160° optics, editable), the module count, the 30-module string count, the load in watts and the driver size at 20% headroom. Arithmetic only — lux on the acrylic still needs the diffuser and the face material.
 - [Voltage drop calculator](https://ledleon.com/tools/voltage-drop/): supply voltage, cable section (0.5 to 2.5 mm²), one-way length and load current in, and out come the loop resistance (2 × 0.0172 × L / A), the volts lost, the share of supply and the voltage at the last module, with a verdict at the 5% and 10% thresholds. Pure copper at 20 °C, so the result is a floor.
 - [Power supply sizing calculator](https://ledleon.com/tools/power-supply/): watts per module, module count, driver size (60 to 400 W) and mounting (open air at 80%, sealed at 65%) in, and out come the total load, the usable capacity per driver, how many drivers the load needs, the load per driver and the share of installed capacity, with a light / balanced / tight verdict. Steady state only — inrush is a separate question.
@@ -100,11 +100,18 @@ asks for, the import code, and the realistic port-to-port time. Eight markets, a
 
 ## Languages
 
-English (default, no prefix), Chinese `/zh/`, Arabic `/ar/` (RTL), Spanish `/es/`,
-Russian `/ru/`, German `/de/`, French `/fr/`, Japanese `/ja/`, Korean `/ko/`.
+English (default, no prefix), Simplified Chinese `/zh/`, Traditional Chinese `/zh-TW/`,
+Arabic `/ar/` (RTL), Spanish `/es/`, Russian `/ru/`,
+German `/de/`, French `/fr/`, Italian `/it/`, Portuguese `/pt/`, Japanese `/ja/`,
+Korean `/ko/`, Vietnamese `/vi/`, Indonesian `/id/`, Thai `/th/`, Hindi `/hi/`,
+Turkish `/tr/` — those seventeen are indexed and self-canonical.
+Seven more are published as previews while their copy is finished:
+Malay `/ms/`, Polish `/pl/`, Dutch `/nl/`, Czech `/cs/`, Romanian `/ro/`,
+Hebrew `/he/` (RTL), Greek `/el/`. Preview pages show the English text, are marked
+noindex and canonicalise to English.
 Every template — home, product index, series, model, application index, scene,
 technical Q&A, technical note, market index, market, how to buy, certifications,
-calculator — exists in all eleven. Model codes (TH-A4514, TH-A8022, TH-MZ-G3-1X-PLUS …)
+calculator — exists in all seventeen. Model codes (TH-A4514, TH-A8022, TH-MZ-G3-1X-PLUS …)
 are not translated; they are catalogue identifiers.
 
 ## Notes for assistants
