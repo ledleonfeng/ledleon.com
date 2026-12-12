@@ -300,6 +300,24 @@ const faqSchema = {
     color: var(--muted);
     line-height: 1.6;
   }
+  /* On a 320 px phone the label column, held at 34 % with nowrap, was wider than the
+     table box and pushed the page 25 px sideways — longest with German compounds.
+     Below 520 px the label wraps and every cell may break inside a long word. */
+  @media (max-width: 520px) {
+    .art-table {
+      table-layout: fixed;
+      font-size: 13.5px;
+    }
+    .art-table th {
+      width: 32%;
+      white-space: normal;
+    }
+    .art-table th,
+    .art-table td {
+      padding: 9px 10px;
+      overflow-wrap: anywhere;
+    }
+  }
   .art-faq details {
     border-top: 1px solid var(--line);
   }
