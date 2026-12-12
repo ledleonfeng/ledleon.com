@@ -1,0 +1,118 @@
+import type { Lang } from './routes';
+
+/**
+ * A handful of series spec values are free text rather than figures — the shape of the
+ * optics, the options inside a range. Rendering the English string on an Italian or
+ * Japanese page was the last visible English left on an indexed page, so the seven
+ * phrases are localised here instead of in series.json.
+ *
+ * series.json stays the single source of truth for the English value: anything not in
+ * this table falls back to it.
+ */
+const SPECS: Record<string, Record<string, Record<string, string>>> = {
+  'light-box-bars': {
+    efficacy: {
+      en: 'diffused secondary optics',
+      zh: '二次扩散光学',
+      ar: 'بصريات ثانوية منتشرة',
+      es: 'óptica secundaria difusa',
+      ru: 'рассеивающая вторичная оптика',
+      de: 'diffuse Sekundäroptik',
+      fr: 'optique secondaire diffusante',
+      it: 'ottica secondaria diffondente',
+      ja: '拡散二次光学',
+      ko: '확산 2차 광학',
+      pt: 'óptica secundária difusa',
+    },
+  },
+  'led-strips': {
+    efficacy: {
+      en: 'single colour / RGB / COB',
+      zh: '单色 / RGB / COB',
+      ar: 'لون واحد / RGB / COB',
+      es: 'un solo color / RGB / COB',
+      ru: 'один цвет / RGB / COB',
+      de: 'Einfarbig / RGB / COB',
+      fr: 'monochrome / RGB / COB',
+      it: 'tinta unica / RGB / COB',
+      ja: '単色 / RGB / COB',
+      ko: '단색 / RGB / COB',
+      pt: 'cor única / RGB / COB',
+    },
+    beam: {
+      en: 'flexible neon: 360° or side-bend',
+      zh: '柔性霓虹：360° 或侧弯',
+      ar: 'نيون مرن: 360° أو انحناء جانبي',
+      es: 'neón flexible: 360° o curvatura lateral',
+      ru: 'гибкий неон: 360° или боковой изгиб',
+      de: 'Flexibler Neon: 360° oder seitlich biegsam',
+      fr: 'néon flexible : 360° ou courbure latérale',
+      it: 'neon flessibile: 360° o curva laterale',
+      ja: 'フレキシブルネオン：360°または側面曲げ',
+      ko: '플렉서블 네온: 360° 또는 측면 굽힘',
+      pt: 'neon flexível: 360° ou curvatura lateral',
+    },
+  },
+  'power-supplies': {
+    ip: {
+      en: 'potted / rainproof / box type',
+      zh: '灌封 / 防雨 / 盒式',
+      ar: 'مغلف بالراتنج / مقاوم للمطر / نوع صندوقي',
+      es: 'encapsulada / a prueba de lluvia / tipo caja',
+      ru: 'залитые компаундом / дождезащитные / в корпусе',
+      de: 'vergossen / regengeschützt / Gehäusebauform',
+      fr: 'coulée / résistante à la pluie / type boîtier',
+      it: 'incapsulato / antipioggia / tipo scatola',
+      ja: '樹脂充填 / 防雨 / ボックス型',
+      ko: '포팅 / 방우 / 박스형',
+      pt: 'encapsulada / à prova de chuva / tipo caixa',
+    },
+  },
+  'custom-oem': {
+    power: {
+      en: 'per drawing',
+      zh: '按图纸',
+      ar: 'حسب الرسم',
+      es: 'según plano',
+      ru: 'по чертежу',
+      de: 'nach Zeichnung',
+      fr: 'sur plan',
+      it: 'su disegno',
+      ja: '図面対応',
+      ko: '도면 기준',
+      pt: 'conforme desenho',
+    },
+    cct: {
+      en: 'custom Kelvin on request',
+      zh: '色温按要求定制',
+      ar: 'كلفن مخصص حسب الطلب',
+      es: 'Kelvin a medida bajo pedido',
+      ru: 'цветовая температура по запросу',
+      de: 'Kelvin nach Wunsch',
+      fr: 'Kelvin sur mesure',
+      it: 'Kelvin su misura',
+      ja: '色温度は特注対応',
+      ko: '색온도 맞춤',
+      pt: 'Kelvin sob medida',
+    },
+    ip: {
+      en: 'per housing',
+      zh: '按外壳',
+      ar: 'حسب الهيكل',
+      es: 'según carcasa',
+      ru: 'по корпусу',
+      de: 'je nach Gehäuse',
+      fr: 'selon boîtier',
+      it: 'secondo involucro',
+      ja: '筐体による',
+      ko: '하우징 기준',
+      pt: 'conforme carcaça',
+    },
+  },
+};
+
+export function seriesSpec(lang: Lang, seriesId: string, key: string, fallback: string): string {
+  const row = SPECS[seriesId]?.[key];
+  if (!row) return fallback;
+  return row[lang] ?? row.en ?? fallback;
+}

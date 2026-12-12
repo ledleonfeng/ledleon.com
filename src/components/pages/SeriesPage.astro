@@ -7,6 +7,7 @@ import { localizePath, type Lang } from '../../i18n/routes';
 import { sceneIdForTag } from '../../lib/scene';
 import { SITE } from '../../lib/seo';
 import { lensSpec } from '../../i18n/lensSpecs';
+import { seriesSpec } from '../../i18n/seriesSpecs';
 import CTABand from '../sections/CTABand.astro';
 
 interface Props {
@@ -53,8 +54,12 @@ const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? r
 const intro = pick(d.intro);
 const overview = pick(d.overview);
 
-const specText = (key: string, value?: string) =>
-  value && entry.id === 'lenses-accessories' ? lensSpec(lang, key, value) : value;
+const specText = (key: string, value?: string) => {
+  if (!value) return value;
+  return entry.id === 'lenses-accessories'
+    ? lensSpec(lang, key, value)
+    : seriesSpec(lang, entry.id, key, value);
+};
 
 const rawSpecs: Array<[string, string | undefined]> = [
   ['power', specText('power', d.specs?.power)],
