@@ -69,7 +69,7 @@ export type PageKind = 'home' | 'products' | 'site' | 'notes';
 export const READY: Record<PageKind, Lang[]> = {
   home: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW', 'hi'],
   products: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW', 'hi'],
-  site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW'],
+  site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW', 'hi'],
   notes: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'it', 'pt', 'vi', 'id', 'th', 'zh-TW'],
 };
 

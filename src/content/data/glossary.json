@@ -18,7 +18,8 @@
       "vi": "Mô-đun LED",
       "id": "Modul LED",
       "th": "โมดูล LED",
-      "zh-TW": "LED 模組"
+      "zh-TW": "LED 模組",
+      "hi": "LED मॉड्यूल"
     },
     "def": {
       "en": "A sealed unit carrying the LEDs, their lens and the terminals, made to be screwed into a light box or a channel letter. Its job is to keep the light even and the water out, not to be replaced often.",
@@ -34,7 +35,8 @@
       "vi": "Một khối kín chứa chip LED, thấu kính và đầu nối, được bắt vít vào hộp đèn hoặc chữ nổi. Việc của nó là giữ ánh sáng đều và chặn nước, không phải để thay thường xuyên.",
       "id": "Unit tersegel yang membawa LED, lensanya, dan terminal, dibuat untuk disekrup ke light box atau huruf timbul. Tugasnya menjaga cahaya tetap rata dan air tetap di luar, bukan untuk sering diganti.",
       "th": "ชุดปิดสนิทที่รวม LED เลนส์ และขั้วต่อเข้าด้วยกัน ทำขึ้นเพื่อขันยึดเข้าตัวกล่องไฟหรือตัวอักษรนูน หน้าที่ของมันคือรักษาแสงให้สม่ำเสมอและกันน้ำ ไม่ใช่ให้ต้องเปลี่ยนบ่อย",
-      "zh-TW": "一個封好的單元，裡面是燈珠、透鏡和接線端子，用螺絲固定進燈箱或字殼。它的職責是讓光勻、把水擋在外面，而不是經常被更換。"
+      "zh-TW": "一個封好的單元，裡面是燈珠、透鏡和接線端子，用螺絲固定進燈箱或字殼。它的職責是讓光勻、把水擋在外面，而不是經常被更換。",
+      "hi": "एक सीलबंद यूनिट जिसमें LED, उनका लेंस और टर्मिनल होते हैं, और जिसे लाइट बॉक्स या चैनल लेटर में पेंच से लगाया जाता है। इसका काम रोशनी एक समान रखना और पानी बाहर रोकना है, बार-बार बदला जाना नहीं।"
     }
   },
   {
@@ -56,7 +58,8 @@
       "vi": "LED SMD",
       "id": "LED SMD",
       "th": "SMD LED",
-      "zh-TW": "SMD 燈珠"
+      "zh-TW": "SMD 燈珠",
+      "hi": "SMD LED"
     },
     "def": {
       "en": "Surface-mount device: the chip is soldered onto the board face instead of being wired through it. SMD parts spread light wide and even, which is why most signage modules use them.",
@@ -72,7 +75,8 @@
       "vi": "Linh kiện dán bề mặt: chip được hàn lên mặt mạch thay vì xuyên qua mạch. Linh kiện SMD trải sáng rộng và đều, nên phần lớn mô-đun biển hiệu dùng loại này.",
       "id": "Surface-mount device: chip disolder ke permukaan papan, bukan dikawatkan menembusnya. Komponen SMD menyebarkan cahaya lebar dan rata, itulah sebabnya sebagian besar modul signage memakainya.",
       "th": "อุปกรณ์ยึดผิว: ชิปบัดกรีบนหน้าของแผ่นวงจรแทนที่จะเสียบผ่านรู ชิ้นส่วน SMD กระจายแสงกว้างและสม่ำเสมอ จึงเป็นเหตุผลที่โมดูลงานป้ายส่วนใหญ่ใช้",
-      "zh-TW": "表面貼裝器件：晶片直接焊在板面上，而不是穿過板子接線。SMD 的出光寬而勻，所以多數招牌模組用它。"
+      "zh-TW": "表面貼裝器件：晶片直接焊在板面上，而不是穿過板子接線。SMD 的出光寬而勻，所以多數招牌模組用它。",
+      "hi": "सरफ़ेस-माउंट डिवाइस: चिप बोर्ड के किनारे से तार गुज़रने के बजाय बोर्ड की सतह पर सोल्डर होती है। SMD पार्ट्स रोशनी चौड़ी और एक समान फैलाते हैं, इसलिए ज़्यादातर साइनेज मॉड्यूल इन्हीं का इस्तेमाल करते हैं।"
     }
   },
   {
@@ -94,7 +98,8 @@
       "vi": "COB",
       "id": "COB",
       "th": "COB",
-      "zh-TW": "COB 整合光源"
+      "zh-TW": "COB 整合光源",
+      "hi": "COB"
     },
     "def": {
       "en": "Chip-on-board: many small dies bonded directly to the board under one phosphor layer, so the light leaves from a single soft disc. It removes the dot pattern but concentrates heat in a small area.",
@@ -110,7 +115,8 @@
       "vi": "Chip trên mạch: nhiều die nhỏ gắn trực tiếp lên mạch dưới một lớp huỳnh quang, nên ánh sáng phát ra từ một đĩa mềm liền. Cách này xóa vân điểm nhưng dồn nhiệt vào một vùng nhỏ.",
       "id": "Chip-on-board: banyak die kecil dilekatkan langsung ke papan di bawah satu lapisan fosfor, sehingga cahaya keluar dari satu cakram lembut. Ia menghapus pola titik tetapi memusatkan panas di area kecil.",
       "th": "Chip-on-board: ชิปเล็กจำนวนมากติดบนแผ่นใต้ชั้นฟอสเฟอร์ชั้นเดียว แสงจึงออกมาจากดิสก์นุ่ม ๆ แผ่นเดียว ช่วยลวดลายจุด แต่รวมความร้อนไว้ในพื้นที่เล็ก",
-      "zh-TW": "板上晶片：多顆小晶粒直接貼在板上，共覆一層熒光層，光從一整片柔和的面發出。它消掉了點狀光斑，但把熱量集中在一小塊面積上。"
+      "zh-TW": "板上晶片：多顆小晶粒直接貼在板上，共覆一層熒光層，光從一整片柔和的面發出。它消掉了點狀光斑，但把熱量集中在一小塊面積上。",
+      "hi": "चिप-ऑन-बोर्ड: कई छोटी डाई एक ही फ़ॉस्फ़र परत के नीचे सीधे बोर्ड पर बॉन्ड होती हैं, इसलिए रोशनी एक मुलायम चक्र से निकलती है। यह बिंदुओं का पैटर्न हटा देता है, पर गर्मी छोटे क्षेत्र में जमा करता है।"
     }
   },
   {
@@ -132,7 +138,8 @@
       "vi": "Thấu kính",
       "id": "Lensa",
       "th": "เลนส์",
-      "zh-TW": "透鏡"
+      "zh-TW": "透鏡",
+      "hi": "लेंस"
     },
     "def": {
       "en": "The moulded optical part over the LED that shapes the beam and closes the module. A lens is a design decision, not a cover — its angle sets the pitch you can use.",
@@ -148,7 +155,8 @@
       "vi": "Chi tiết quang học đúc phủ trên LED, định hình chùm sáng và đóng kín mô-đun. Thấu kính là một quyết định thiết kế, không phải tấm che — góc của nó quyết định bước bạn dùng được.",
       "id": "Bagian optik cetakan di atas LED yang membentuk sudut sinar dan menutup modul. Lensa adalah keputusan desain, bukan penutup — sudutnya menentukan pitch yang bisa Anda pakai.",
       "th": "ชิ้นทัศนศาสตร์ขึ้นรูปเหนือ LED ที่กำหนดรูปทรงลำแสงและปิดโมดูล เลนส์คือการตัดสินใจด้านออกแบบ ไม่ใช่ฝาปิด มุมของมันกำหนด pitch ที่ใช้ได้",
-      "zh-TW": "壓在燈珠上、負責配光並把模組封住的那片射出成型光學件。透鏡是設計決策，不是蓋子——它的角度決定了你能用多大間距。"
+      "zh-TW": "壓在燈珠上、負責配光並把模組封住的那片射出成型光學件。透鏡是設計決策，不是蓋子——它的角度決定了你能用多大間距。",
+      "hi": "LED के ऊपर का मोल्डेड ऑप्टिकल हिस्सा जो बीम को आकार देता है और मॉड्यूल को बंद करता है। लेंस डिज़ाइन का फ़ैसला है, ढक्कन नहीं — इसका कोण तय करता है कि आप कौन-सी पिच इस्तेमाल कर सकते हैं।"
     }
   },
   {
@@ -170,7 +178,8 @@
       "vi": "Góc chiếu",
       "id": "Sudut sinar",
       "th": "มุมแสง",
-      "zh-TW": "光束角"
+      "zh-TW": "光束角",
+      "hi": "बीम एंगल"
     },
     "def": {
       "en": "The angle at which intensity falls to half its peak. A 160° module suits a shallow box, a 60° module throws further and needs fewer, more widely spaced modules.",
@@ -186,7 +195,8 @@
       "vi": "Góc mà tại đó cường độ giảm còn một nửa giá trị đỉnh. Mô-đun 160° hợp hộp nông; mô-đun 60° đi xa hơn và cần ít mô-đun hơn, đặt thưa hơn.",
       "id": "Sudut di mana intensitas turun menjadi separuh puncaknya. Modul 160° cocok untuk kotak dangkal, modul 60° melempar lebih jauh dan butuh lebih sedikit modul dengan jarak lebih lebar.",
       "th": "มุมที่ความเข้มลดลงเหลือครึ่งหนึ่งของยอด โมดูล 160° เหมาะกับกล่องตื้น ส่วน 60° ยิงได้ไกลกว่าและใช้โมดูลน้อยชิ้นโดยเว้นระยะกว้างกว่า",
-      "zh-TW": "光強掉到峰值一半時所張開的角度。160° 的模組適合淺箱，60° 的模組打得更遠，可以用更少的模組、更大的間距。"
+      "zh-TW": "光強掉到峰值一半時所張開的角度。160° 的模組適合淺箱，60° 的模組打得更遠，可以用更少的模組、更大的間距。",
+      "hi": "वह कोण जहाँ तीव्रता अपने शिखर से आधी रह जाती है। 160° मॉड्यूल कम गहराई के बॉक्स के लिए ठीक है, 60° मॉड्यूल दूर तक जाता है और कम, पर अधिक दूरी पर लगे मॉड्यूल माँगता है।"
     }
   },
   {
@@ -208,7 +218,8 @@
       "vi": "Bước mô-đun",
       "id": "Pitch modul",
       "th": "pitch ของโมดูล",
-      "zh-TW": "模組間距"
+      "zh-TW": "模組間距",
+      "hi": "मॉड्यूल पिच"
     },
     "def": {
       "en": "The centre-to-centre distance between modules on a run. Depth and beam angle set it; as a starting point, pitch in millimetres equals box depth in millimetres for 160° optics.",
@@ -224,7 +235,8 @@
       "vi": "Khoảng cách tâm-tâm giữa các mô-đun trên một dây. Độ sâu và góc chiếu quyết định nó; để khởi đầu, với quang học 160°, bước tính bằng milimét xấp xỉ độ sâu hộp tính bằng milimét.",
       "id": "Jarak pusat ke pusat antar modul pada satu jalur. Kedalaman dan sudut sinar yang menentukannya; sebagai titik awal, pitch dalam milimeter sama dengan kedalaman kotak dalam milimeter untuk optik 160°.",
       "th": "ระยะจากศูนย์กลางถึงศูนย์กลางของโมดูลบนแนวสาย ความลึกกล่องกับมุมแสงเป็นตัวกำหนด ค่าตั้งต้น: pitch หน่วยมิลลิเมตรเท่ากับความลึกกล่องเป็นมิลลิเมตร สำหรับเลนส์ 160°",
-      "zh-TW": "一排模組中心到中心的距離。由深度和光束角決定；起點可以按「間距毫米數 ≈ 箱體深度毫米數」來取（160° 透鏡）。"
+      "zh-TW": "一排模組中心到中心的距離。由深度和光束角決定；起點可以按「間距毫米數 ≈ 箱體深度毫米數」來取（160° 透鏡）。",
+      "hi": "एक रन पर मॉड्यूल के केंद्र से केंद्र की दूरी। गहराई और बीम एंगल इसे तय करते हैं; शुरुआत के तौर पर 160° ऑप्टिक्स के लिए पिच के मिलीमीटर बॉक्स की गहराई के मिलीमीटर के बराबर लें।"
     }
   },
   {
@@ -246,7 +258,8 @@
       "vi": "Quang hiệu",
       "id": "Efisiensi cahaya",
       "th": "ประสิทธิภาพแสง",
-      "zh-TW": "光效"
+      "zh-TW": "光效",
+      "hi": "ल्यूमिनस एफिकेसी"
     },
     "def": {
       "en": "Lumens of output per watt drawn, in lm/W. The modules published here run 90 to 180 lm/W; what matters at the box is lumens after the lens and the diffuser.",
@@ -262,7 +275,8 @@
       "vi": "Số lumen đầu ra trên mỗi watt tiêu thụ, tính bằng lm/W. Các mô-đun ở đây đạt 90 đến 180 lm/W; điều quan trọng tại hộp là số lumen sau thấu kính và bộ khuếch tán.",
       "id": "Lumen keluaran per watt yang ditarik, dalam lm/W. Modul yang diterbitkan di sini berjalan 90 sampai 180 lm/W; yang penting di kotak adalah lumen setelah lensa dan diffuser.",
       "th": "ลูเมนที่ออกต่อวัตต์ที่กิน หน่วย lm/W โมดูลที่เผยแพร่ที่นี่อยู่ที่ 90 ถึง 180 lm/W สิ่งที่สำคัญที่ตัวกล่องคือลูเมนหลังผ่านเลนส์และแผ่นกระจายแสง",
-      "zh-TW": "每瓦輸入換來的流明數，單位 lm/W。這裡公佈的模組在 90 到 180 lm/W；真正決定箱體亮度的是過了透鏡和擴散板之後的流明。"
+      "zh-TW": "每瓦輸入換來的流明數，單位 lm/W。這裡公佈的模組在 90 到 180 lm/W；真正決定箱體亮度的是過了透鏡和擴散板之後的流明。",
+      "hi": "खपत हुए प्रति वाट पर निकले ल्यूमेन, lm/W में। यहाँ प्रकाशित मॉड्यूल 90 से 180 lm/W चलते हैं; बॉक्स पर मायने वे ल्यूमेन रखते हैं जो लेंस और डिफ्यूज़र के बाद बचते हैं।"
     }
   },
   {
@@ -284,7 +298,8 @@
       "vi": "Nhiệt độ màu (CCT)",
       "id": "Suhu warna (CCT)",
       "th": "อุณหภูมิสี (CCT)",
-      "zh-TW": "色溫（CCT）"
+      "zh-TW": "色溫（CCT）",
+      "hi": "कलर टेम्परेचर (CCT)"
     },
     "def": {
       "en": "The warm-to-cool axis of white light, in kelvin. Whites here are binned WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K and CW above 10000 K.",
@@ -300,7 +315,8 @@
       "vi": "Trục ấm - lạnh của ánh sáng trắng, tính bằng kelvin. Màu trắng ở đây chia bin WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K và CW trên 10000 K.",
       "id": "Sumbu hangat-dingin cahaya putih, dalam kelvin. Putih di sini dibin WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K, dan CW di atas 10000 K.",
       "th": "แกนอุ่นถึงเย็นของแสงขาว หน่วยเคลวิน สีขาวที่นี่แบ่งเป็น WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K และ CW สูงกว่า 10000 K",
-      "zh-TW": "白光從暖到冷的那條軸，用開爾文表示。這裡的白光分檔：暖白 2800–3200 K、中性白 4000–4500 K、正白 6000–6500 K、冷白 10000 K 以上。"
+      "zh-TW": "白光從暖到冷的那條軸，用開爾文表示。這裡的白光分檔：暖白 2800–3200 K、中性白 4000–4500 K、正白 6000–6500 K、冷白 10000 K 以上。",
+      "hi": "सफ़ेद रोशनी का गर्म-से-ठंडा अक्ष, केल्विन में। यहाँ सफ़ेद WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K और CW 10000 K से ऊपर बिन होते हैं।"
     }
   },
   {
@@ -322,7 +338,8 @@
       "vi": "Độ hoàn màu (CRI)",
       "id": "Render warna (CRI)",
       "th": "การแสดงสี (CRI)",
-      "zh-TW": "顯色指數"
+      "zh-TW": "顯色指數",
+      "hi": "कलर रेंडरिंग (CRI)"
     },
     "def": {
       "en": "A number for how faithfully a white light shows colours against a reference. Above 80 is the practical floor for retail signage, where the brand colour is the product.",
@@ -338,7 +355,8 @@
       "vi": "Con số chỉ mức trung thực của ánh sáng trắng khi thể hiện màu so với mẫu chuẩn. Trên 80 là ngưỡng thực dụng cho biển bán lẻ, nơi màu thương hiệu chính là sản phẩm.",
       "id": "Angka seberapa setia cahaya putih menampilkan warna terhadap acuan. Di atas 80 adalah batas praktis untuk signage ritel, tempat warna merek adalah produknya.",
       "th": "ตัวเลขที่บอกว่าแสงขาวแสดงสีได้ตรงตามค่าอ้างอิงแค่ไหน สูงกว่า 80 คือพื้นขั้นปฏิบัติสำหรับงานป้ายค้าปลีก ที่สีแบรนด์คือตัวสินค้าเอง",
-      "zh-TW": "衡量白光還原顏色忠實程度的數值。零售招牌以品牌色為賣點，80 以上是實際底線。"
+      "zh-TW": "衡量白光還原顏色忠實程度的數值。零售招牌以品牌色為賣點，80 以上是實際底線。",
+      "hi": "एक संख्या कि सफ़ेद रोशनी रंगों को संदर्भ के मुक़ाबले कितनी सच्चाई से दिखाती है। रिटेल साइनेज के लिए 80 से ऊपर व्यवहारिक न्यूनतम है, जहाँ ब्रांड का रंग ही उत्पाद है।"
     }
   },
   {
@@ -360,7 +378,8 @@
       "vi": "Bin màu",
       "id": "Bin warna",
       "th": "bin สี",
-      "zh-TW": "色區（bin）"
+      "zh-TW": "色區（bin）",
+      "hi": "कलर बिन"
     },
     "def": {
       "en": "A narrow box in colour space that a production batch is sorted into, often drawn as a MacAdam ellipse. Same CCT is not same colour: a face built from one bin and repaired from another shows the repair.",
@@ -376,7 +395,8 @@
       "vi": "Một ô hẹp trong không gian màu mà một lô sản xuất được phân vào, thường vẽ như ellipse MacAdam. Cùng CCT không phải cùng màu: một mặt làm từ bin này và sửa bằng bin khác sẽ lộ chỗ sửa.",
       "id": "Kotak sempit dalam ruang warna tempat satu batch produksi disortir, sering digambar sebagai elips MacAdam. CCT sama bukan warna sama: muka yang dibangun dari satu bin dan diperbaiki dari bin lain memperlihatkan perbaikannya.",
       "th": "กล่องแคบในปริภูมิสีที่ล็อตการผลิตถูกคัดเข้า มักวาดเป็นวงรี MacAdam CCT เดียวกันไม่ใช่สีเดียวกัน: หน้าที่สร้างจาก bin หนึ่งแล้วซ่อมด้วยอีก bin จะเห็นรอยซ่อม",
-      "zh-TW": "生產批次被分進去的一小塊顏色空間，常畫成麥克亞當橢圓。同色溫不等於同顏色：整面用一個色區、修補時換了另一個色區，修補痕跡一眼就看出來。"
+      "zh-TW": "生產批次被分進去的一小塊顏色空間，常畫成麥克亞當橢圓。同色溫不等於同顏色：整面用一個色區、修補時換了另一個色區，修補痕跡一眼就看出來。",
+      "hi": "रंग-अंतरिक्ष का एक संकरा बॉक्स जिसमें प्रोडक्शन बैच छाँटा जाता है, अक्सर मैकएडम इलिप्स के रूप में खींचा जाता है। एक ही CCT का मतलब एक ही रंग नहीं: एक बिन से बना फेस दूसरे बिन से मरम्मत पाने पर मरम्मत दिखा देता है।"
     }
   },
   {
@@ -398,7 +418,8 @@
       "vi": "Cấp bảo vệ IP",
       "id": "Kelas IP",
       "th": "ระดับ IP",
-      "zh-TW": "防護等級（IP）"
+      "zh-TW": "防護等級（IP）",
+      "hi": "IP रेटिंग"
     },
     "def": {
       "en": "Two digits: solids first, water second. IP65 is dust-tight plus jet-resistant, IP67 adds short immersion, and passing the jet test does not imply passing immersion.",
@@ -414,7 +435,8 @@
       "vi": "Hai chữ số: chất rắn trước, nước sau. IP65 kín bụi và chịu tia phun, IP67 thêm ngâm ngắn; đạt thử tia phun không có nghĩa là đạt thử ngâm.",
       "id": "Dua digit: padatan dulu, air kemudian. IP65 berarti kedap debu plus tahan semprotan, IP67 menambah rendam singkat, dan lulus uji semprotan tidak berarti lulus rendam.",
       "th": "สองหลัก: ของแข็งก่อน น้ำทีหลัง IP65 คือกันฝุ่นสนิทและกันน้ำฉีด IP67 เพิ่มการจุ่มชั่วคราว และการผ่านทดสอบฉีดไม่ได้แปลว่าจะผ่านการจุ่ม",
-      "zh-TW": "兩位數：前一位防固體，後一位防水。IP65 是防塵加防噴水，IP67 多了短時浸水；過了噴水測試不等於過了浸水測試。"
+      "zh-TW": "兩位數：前一位防固體，後一位防水。IP65 是防塵加防噴水，IP67 多了短時浸水；過了噴水測試不等於過了浸水測試。",
+      "hi": "दो अंक: पहले ठोस के लिए, फिर पानी के लिए। IP65 धूल-रोधी और जेट-रोधी है, IP67 में थोड़ी देर डुबकी जुड़ती है, और जेट टेस्ट पास करना डुबकी पास करना नहीं है।"
     }
   },
   {
@@ -436,7 +458,8 @@
       "vi": "L70",
       "id": "L70",
       "th": "L70",
-      "zh-TW": "L70 光衰壽命"
+      "zh-TW": "L70 光衰壽命",
+      "hi": "L70"
     },
     "def": {
       "en": "The hours until output falls to 70% of its initial value, projected from LM-80 data rather than measured live. Rated 50,000 h here, and it depends on case temperature.",
@@ -452,7 +475,8 @@
       "vi": "Số giờ đến khi quang thông giảm còn 70% giá trị ban đầu, ngoại suy từ dữ liệu LM-80 chứ không đo trực tiếp. Ở đây định mức 50.000 giờ, và con số phụ thuộc nhiệt độ vỏ.",
       "id": "Jam sampai keluaran turun ke 70 % dari nilai awalnya, diproyeksikan dari data LM-80, bukan diukur langsung. Dinilai 50.000 jam di sini, dan bergantung pada suhu bodi.",
       "th": "จำนวนชั่วโมงกว่าปริมาณแสงจะลดเหลือ 70 % ของค่าเริ่มต้น เป็นการคาดจากข้อมูล LM-80 ไม่ได้วัดสด ที่นี่กำหนด 50,000 ชม. และขึ้นกับอุณหภูมิตัวเรือน",
-      "zh-TW": "光通量掉到初始值 70% 所需的小時數，由 LM-80 資料推算，不是實測出來的。這裡標稱 5 萬小時，且取決於外殼溫度。"
+      "zh-TW": "光通量掉到初始值 70% 所需的小時數，由 LM-80 資料推算，不是實測出來的。這裡標稱 5 萬小時，且取決於外殼溫度。",
+      "hi": "वे घंटे जब तक आउटपुट अपनी शुरुआती रोशनी के 70% पर आ जाता है, LM-80 डेटा से अनुमानित, लाइव मापा नहीं। यहाँ 50,000 घंटे रेटेड, और यह केस के तापमान पर निर्भर है।"
     }
   },
   {
@@ -474,7 +498,8 @@
       "vi": "Nguồn ổn áp",
       "id": "Catu daya tegangan konstan",
       "th": "ดราฟเวอร์แรงดันคงที่",
-      "zh-TW": "恆壓電源"
+      "zh-TW": "恆壓電源",
+      "hi": "कॉन्स्टेंट-वोल्टेज ड्राइवर"
     },
     "def": {
       "en": "A supply holding a fixed output voltage, usually 12 or 24 V, with the load deciding the current. Most signage modules are constant-voltage loads and need the supply sized to total wattage plus headroom.",
@@ -490,7 +515,8 @@
       "vi": "Nguồn giữ điện áp ra cố định, thường 12 hoặc 24 V, để tải quyết định dòng. Phần lớn mô-đun biển hiệu là tải ổn áp và cần nguồn tính theo tổng công suất cộng phần dư.",
       "id": "Catu daya yang menahan tegangan keluaran tetap, biasanya 12 atau 24 V, dengan beban yang menentukan arus. Sebagian besar modul signage adalah beban tegangan konstan dan butuh catu daya dihitung dari total watt plus margin.",
       "th": "แหล่งจ่ายที่ตรึงแรงดันขาออก เช่น 12 หรือ 24 V โดยโหลดเป็นตัวกำหนดกระแส โมดูลงานป้ายส่วนใหญ่เป็นโหลดแรงดันคงที่ และต้องการแหล่งจ่ายที่เผื่อกำลังรวมบวกส่วนสำรอง",
-      "zh-TW": "輸出固定電壓的電源，通常是 12 V 或 24 V，電流由負載決定。多數招牌模組是恆壓負載，選電源按總瓦數再加餘量。"
+      "zh-TW": "輸出固定電壓的電源，通常是 12 V 或 24 V，電流由負載決定。多數招牌模組是恆壓負載，選電源按總瓦數再加餘量。",
+      "hi": "ऐसी सप्लाई जो आउटपुट वोल्टेज स्थिर रखती है, आमतौर पर 12 या 24 V, और करंट लोड तय करता है। ज़्यादातर साइनेज मॉड्यूल कॉन्स्टेंट-वोल्टेज लोड हैं और सप्लाई कुल वाट के साथ हेडरूम जोड़कर तय करनी पड़ती है।"
     }
   },
   {
@@ -512,7 +538,8 @@
       "vi": "Nguồn ổn dòng",
       "id": "Catu daya arus konstan",
       "th": "ดราฟเวอร์กระแสคงที่",
-      "zh-TW": "恆流電源"
+      "zh-TW": "恆流電源",
+      "hi": "कॉन्स्टेंट-करंट ड्राइवर"
     },
     "def": {
       "en": "A supply holding a fixed current and letting the voltage float within a range. It suits bare strings without per-module resistors, and a CC and a CV part cannot share one rail.",
@@ -528,7 +555,8 @@
       "vi": "Nguồn giữ dòng cố định và để điện áp dao động trong một dải. Loại này hợp dây trần không có điện trở từng mô-đun, và nguồn ổn dòng không dùng chung đường với nguồn ổn áp.",
       "id": "Catu daya yang menahan arus tetap dan membiarkan tegangan bergerak dalam rentang. Cocok untuk rangkaian telanjang tanpa resistor per modul, dan unit CC tidak bisa berbagi rel dengan unit CV.",
       "th": "แหล่งจ่ายที่ตรึงกระแสและปล่อยแรงดันลอยในช่วงหนึ่ง เหมาะกับสายเปลือยที่ไม่มีตัวต้านทานต่อโมดูล และชิ้นส่วน CC กับ CV ใช้รางเดียวกันไม่ได้",
-      "zh-TW": "固定電流、讓電壓在一段範圍內浮動的電源。適合沒有逐顆電阻的燈串；恆流件和恆壓件不能接在同一條迴路上。"
+      "zh-TW": "固定電流、讓電壓在一段範圍內浮動的電源。適合沒有逐顆電阻的燈串；恆流件和恆壓件不能接在同一條迴路上。",
+      "hi": "ऐसी सप्लाई जो करंट स्थिर रखती है और वोल्टेज को एक दायरे में तैरने देती है। यह बिना प्रति-मॉड्यूल रेज़िस्टर वाली सादी स्ट्रिंग के लिए ठीक है, और CC तथा CV पार्ट एक ही रेल साझा नहीं कर सकते।"
     }
   },
   {
@@ -550,7 +578,8 @@
       "vi": "Sụt áp",
       "id": "Jatuh tegangan",
       "th": "แรงดันตก",
-      "zh-TW": "壓降"
+      "zh-TW": "壓降",
+      "hi": "वोल्टेज ड्रॉप"
     },
     "def": {
       "en": "The loss along a cable, proportional to current and length. At the same watts, doubling the voltage quarters the percentage drop — which is why 24 V runs reach further than 12 V.",
@@ -566,7 +595,8 @@
       "vi": "Tổn thất dọc cáp, tỷ lệ với dòng và chiều dài. Cùng công suất, gấp đôi điện áp thì phần trăm sụt giảm còn một phần tư — đó là lý do đoạn 24 V đi xa hơn 12 V.",
       "id": "Rugi sepanjang kabel, sebanding dengan arus dan panjang. Pada watt yang sama, menggandakan tegangan membuat persentase jatuh menjadi seperempat — itulah sebabnya jalur 24 V menjangkau lebih jauh daripada 12 V.",
       "th": "การสูญเสียตามสาย เป็นสัดส่วนกับกระแสและความยาว ที่กำลังเท่าเดิม การเพิ่มแรงดันเป็นสองเท่าลดเปอร์เซ็นต์ที่หายไปเหลือหนึ่งในสี่ นี่คือเหตุผลที่สาย 24 V ไปได้ไกลกว่า 12 V",
-      "zh-TW": "沿導線損失的電壓，與電流和長度成正比。同樣瓦數下，電壓翻倍，壓降的百分比降到四分之一——這就是 24 V 能跑得比 12 V 遠的原因。"
+      "zh-TW": "沿導線損失的電壓，與電流和長度成正比。同樣瓦數下，電壓翻倍，壓降的百分比降到四分之一——這就是 24 V 能跑得比 12 V 遠的原因。",
+      "hi": "केबल पर हुई हानि, जो करंट और लंबाई के अनुपात में बढ़ती है। उतने ही वाट पर वोल्टेज दोगुना करने से प्रतिशत हानि चौथाई रह जाती है — इसीलिए 24 V के रन 12 V से दूर तक पहुँचते हैं।"
     }
   },
   {
@@ -588,7 +618,8 @@
       "vi": "Độ sâu thân chữ",
       "id": "Kedalaman sisi huruf",
       "th": "ความลึกด้านข้าง (return depth)",
-      "zh-TW": "字邊深度"
+      "zh-TW": "字邊深度",
+      "hi": "रिटर्न डेप्थ"
     },
     "def": {
       "en": "The depth of a channel letter’s side wall, measuring face to back. It decides how far the modules sit from the acrylic, and therefore which pitch and beam angle read as even.",
@@ -604,7 +635,8 @@
       "vi": "Độ sâu thành bên của chữ nổi, đo từ mặt trước tới mặt sau. Nó quyết định mô-đun cách acrylic bao xa, và do đó bước cùng góc chiếu nào sẽ đọc thành đều.",
       "id": "Kedalaman dinding samping huruf timbul, diukur dari muka ke belakang. Ini menentukan seberapa jauh modul dari akrilik, dan karena itu pitch serta sudut sinar mana yang terbaca rata.",
       "th": "ความลึกของผนังข้างตัวอักษรนูน วัดจากระนาบหน้าถึงด้านหลัง เป็นตัวกำหนดว่าโมดูลอยู่ห่างจากอะคริลิกเท่าไร และด้วยเหตุนั้นจึงกำหนดว่า pitch กับมุมแสงแบบไหนจะดูสม่ำเสมอ",
-      "zh-TW": "字殼側壁的深度，從字面到背板。它決定模組離亞克力有多遠，也就決定了用多大間距、什麼角度看起來才是勻的。"
+      "zh-TW": "字殼側壁的深度，從字面到背板。它決定模組離亞克力有多遠，也就決定了用多大間距、什麼角度看起來才是勻的。",
+      "hi": "चैनल लेटर की बग़ल की दीवार की गहराई, फेस से पीछे तक नापी गई। यह तय करती है मॉड्यूल ऐक्रिलिक से कितनी दूर बैठते हैं, और इसलिए कौन-सी पिच और बीम एंगल एक समान दिखते हैं।"
     }
   }
 ]

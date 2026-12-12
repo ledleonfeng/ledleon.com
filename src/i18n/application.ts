@@ -373,6 +373,31 @@ export const appUi: Record<Lang, Dict> = {
   },
 
 };
+/* Hindi — the four scene pages keep their copy in applications.json; this is the frame. */
+appUi.hi = {
+  'ap.eyebrow': 'उपयोग',
+  'ap.indexEyebrow': 'उपयोग',
+  'ap.indexTitle': 'ये मॉड्यूल कहाँ लगते हैं',
+  'ap.indexLead': 'चार स्थितियाँ ज़्यादातर काम कवर करती हैं: एक बॉक्स जिसमें एक जैसी रोशनी भरनी है, एक अक्षर जो मौसम झेले, एक दुकान का मुख जिसका रंग जाँचा जाए, और एक फ़साड जहाँ फिक्सिंग दिखनी ही नहीं चाहिए। हर पेज बताता है नतीजा क्या तय करता है और हम किन मॉडल से शुरू करेंगे।',
+  'ap.factsTitle': 'पूरी रेंज में जो आंकड़े टिकते हैं',
+  'ap.sectionEyebrow': 'स्पेसिफिकेशन कैसे होता है',
+  'ap.sectionTitle': 'नतीजा क्या तय करता है',
+  'ap.modelsEyebrow': 'शुरुआती बिंदु',
+  'ap.modelsTitle': 'जो मॉडल हम पहले कोट करेंगे',
+  'ap.modelsNote': 'हर कार्ड वह डेटाशीट मान बताता है जिसकी वजह से उस मॉडल से शुरू करना बनता है। यह शुरुआत है, इकलौता विकल्प नहीं — ड्रॉइंग तय करती है।',
+  'ap.viewModel': 'मॉडल देखें',
+  'ap.faqEyebrow': 'काम के सवाल',
+  'ap.faqTitle': 'स्पेसिफाई करने से पहले खरीदार क्या पूछते हैं',
+  'ap.otherEyebrow': 'दूसरे उपयोग',
+  'ap.otherTitle': 'तीन और स्थितियाँ',
+  'ap.allApplications': '← सभी उपयोग',
+  'ap.seriesEyebrow': 'यहाँ इस्तेमाल होने वाली सीरीज़',
+  'ap.crumbHome': 'होम',
+  'ap.crumbApplications': 'उपयोग',
+  'ap.notSureTitle': 'तय नहीं हो रहा कौन-सा लागू है?',
+  'ap.notSureBody': 'ड्रॉइंग, बाज़ार और मात्रा भेज दें। हम दो-तीन मॉडल, उस ज्यामिति के लिए मॉड्यूल की संख्या और लैंडेड कॉस्ट का अनुमान एक कार्यदिवस में भेजते हैं।',
+  'ap.ctaQuote': 'पूछताछ भेजें',
+};
 withTW(appUi);
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */

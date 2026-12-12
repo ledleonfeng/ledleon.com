@@ -204,3 +204,17 @@ for (const key of Object.keys(TH_DICT)) DICT[key].th = TH_DICT[key];
 export function gl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
+
+/* Hindi — the sixteen definitions live in glossary.json; this is the page chrome. */
+const HI_DICT: Record<string, string> = {
+  'gl.crumb': 'शब्दावली',
+  'gl.title': 'साइनेज लाइटिंग की शब्दावली — वे शब्द जो खरीदार और इंस्पेक्टर इस्तेमाल करते हैं',
+  'gl.desc': 'सोलह शब्द जो साइनेज लाइटिंग का ऑर्डर तय करते हैं: मॉड्यूल, SMD, COB, लेंस, बीम एंगल, पिच, एफिकेसी, कलर टेम्परेचर, CRI, बिन, IP, L70, CV और CC ड्राइवर, वोल्टेज ड्रॉप तथा रिटर्न डेप्थ।',
+  'gl.lead': 'हर प्रविष्टि एक वाक्य है जिसे आप सीधे कोटेशन या इंस्पेक्टर को भेजे ईमेल में रख सकते हैं। जहाँ संख्या आपकी ज्यामिति पर निर्भर है, प्रविष्टि यही कहती है — कोई सार्वभौमिक मान नहीं देती।',
+  'gl.more': 'नोट पढ़ें',
+  'gl.g1': 'मॉड्यूल और ऑप्टिक्स',
+  'gl.g2': 'रोशनी और रंग',
+  'gl.g3': 'सीलिंग और उम्र',
+  'gl.g4': 'इलेक्ट्रिकल और इंस्टॉल',
+};
+for (const key of Object.keys(HI_DICT)) DICT[key].hi = HI_DICT[key];

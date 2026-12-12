@@ -127,6 +127,36 @@ export function cl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
 
+
+/* Hindi tool copy — module count and pitch. */
+const HI_CALC: Record<string, string> = {
+  'calc.crumb': 'टूल',
+  'calc.title': 'कितने LED मॉड्यूल चाहिए? — पिच और संख्या कैलकुलेटर',
+  'calc.desc': 'बॉक्स की चौड़ाई, ऊँचाई और गहराई डालें: पिच, मॉड्यूल संख्या, स्ट्रिंग संख्या, वाट में लोड और ड्राइवर का साइज़ मिलेगा। 160° ऑप्टिक्स के लिए शुरुआती बिंदु, पिच बदली जा सकती है।',
+  'calc.h1': 'तीन संख्याओं से पिच, संख्या और लोड',
+  'calc.lead': 'नीचे दिया नियम 160° लेंस के लिए है: पिच के मिलीमीटर बॉक्स की गहराई के मिलीमीटर के बराबर लेकर शुरू करें। संकरा ऑप्टिक ज़्यादा दूरी देता है — पिच बदलें, संख्या साथ बदल जाएगी।',
+  'calc.w': 'बॉक्स की चौड़ाई (मिमी)',
+  'calc.h': 'बॉक्स की ऊँचाई (मिमी)',
+  'calc.depth': 'गहराई (मिमी)',
+  'calc.watt': 'प्रति मॉड्यूल वाट',
+  'calc.pitch': 'पिच (मिमी)',
+  'calc.results': 'नतीजा',
+  'calc.rPitch': 'इस्तेमाल हुई पिच',
+  'calc.rModules': 'मॉड्यूल',
+  'calc.rStrings': '30 के स्ट्रिंग',
+  'calc.rWatts': 'लोड',
+  'calc.rPsu': '80% हेडरूम पर ड्राइवर',
+  'calc.note': 'यह संख्या है, लाइटिंग डिज़ाइन नहीं। ऐक्रिलिक पर लक्स डिफ्यूज़र और फेस के मटीरियल पर निर्भर है; अगर फेस को ग्राहक के लक्स आंकड़े तक पहुँचना है, ज्यामिति भेजें और हम डेटाशीट से मिलाकर जाँचेंगे।',
+  'calc.cta': 'हमसे जाँच कराएं',
+  'calc.faqTitle': 'दो बातें जो कैलकुलेटर नहीं जान सकता',
+  'calc.related': 'नियम के पीछे का गणित: गहराई पिच तय करती है'
+};
+for (const key of Object.keys(HI_CALC)) DICT[key].hi = HI_CALC[key];
+RAW_CALC_FAQ[0].q.hi = 'गहराई बदलने पर संख्या क्यों उछलती है?';
+RAW_CALC_FAQ[0].a.hi = 'पिच गहराई के पीछे चलती है और संख्या पिच के वर्ग के पीछे: गहराई आधी करने पर उसी फेस के लिए मॉड्यूल लगभग चार गुना हो जाते हैं। पतले बॉक्स की क़ीमत इसी गणित में है।';
+RAW_CALC_FAQ[1].q.hi = 'क्या नतीजे में ड्राइवर और केबल शामिल हैं?';
+RAW_CALC_FAQ[1].a.hi = 'लोड वाली पंक्ति 20% हेडरूम के साथ ड्राइवर का साइज़ देती है; केबल, कनेक्टर और प्रति बॉक्स कितने ड्राइवर — यह प्रोजेक्ट के हिसाब से कोट होता है, क्योंकि रन की लंबाई केबल का साइज़ तय करती है।';
+
 export const CALC_FAQ = cleanDictList(RAW_CALC_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
 const ID_CALC_FAQ: { q: string; a: string }[] = [
   { q: 'Mengapa jumlahnya melonjak saat kedalaman saya ubah?', a: 'Pitch mengikuti kedalaman, dan jumlah mengikuti kuadrat pitch: kedalaman dipotong setengah membuat jumlah modul pada muka yang sama kurang lebih empat kali lipat. Itulah aritmetika yang harus dibayar oleh kotak yang tipis.' },
