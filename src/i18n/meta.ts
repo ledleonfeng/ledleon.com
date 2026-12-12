@@ -80,7 +80,7 @@ export const homeMeta: Record<Lang, { title: string; description: string }> = {
   tr: {
     title: 'LEDLEON — Enjeksiyon LED Modülleri ve Tabela Işığı',
     description:
-      'Kanal harf ve ışıklı kutular için enjeksiyonla kalıplanmış LED modülleri. IP65–IP68, 180 lm/W’a kadar, L70 ömrü 50.000 saatin üstünde. Dokuz fabrika binası, 100’den fazla hat, UL / CE / RoHS.',
+      'Kanal harf ve ışıklı kutu için enjeksiyon LED modülleri. IP65–IP68, 180 lm/W’a kadar verim, L70 > 50.000 saat ve UL / CE / RoHS; fabrikadan doğrudan teklif.',
   },
 };
 withTW(homeMeta);

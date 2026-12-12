@@ -191,6 +191,109 @@ for (const seriesId of Object.keys(TR_SPECS)) {
   }
 }
 
+/* Late-wave languages plus the one value that stayed English on every non-English
+   series page: led-modules efficacy. Kept as data, not prose, so every page of a
+   language reads in that language. */
+const SPEC_FILL: Record<string, Record<string, string>> = {
+  'led-modules|efficacy': {
+    en: 'up to 180 lm/W',
+    zh: '最高 180 lm/W',
+    ar: 'حتى 180 lm/W',
+    es: 'hasta 180 lm/W',
+    ru: 'до 180 лм/Вт',
+    de: 'bis 180 lm/W',
+    fr: 'jusqu’à 180 lm/W',
+    it: 'fino a 180 lm/W',
+    ja: '最大 180 lm/W',
+    ko: '최대 180 lm/W',
+    pt: 'até 180 lm/W',
+    vi: 'tới 180 lm/W',
+    id: 'hingga 180 lm/W',
+    th: 'สูงถึง 180 lm/W',
+    hi: '180 lm/W तक',
+    tr: '180 lm/W’a kadar',
+    ms: 'sehingga 180 lm/W',
+    pl: 'do 180 lm/W',
+    nl: 'tot 180 lm/W',
+    cs: 'až 180 lm/W',
+    ro: 'până la 180 lm/W',
+    he: 'עד 180 lm/W',
+    el: 'έως 180 lm/W',
+  },
+  'light-box-bars|efficacy': {
+    ms: 'optik sekunder difus',
+    pl: 'optyka dyfuzyjna wtórna',
+    nl: 'diffuse secundaire optiek',
+    cs: 'difuzní sekundární optika',
+    ro: 'optică secundară difuză',
+    he: 'אופטיקה משנית מפוזרת',
+    el: 'διάχυτη δευτερεύουσα οπτική',
+  },
+  'led-strips|efficacy': {
+    ms: 'satu warna / RGB / COB',
+    pl: 'jeden kolor / RGB / COB',
+    nl: 'één kleur / RGB / COB',
+    cs: 'jednobarevné / RGB / COB',
+    ro: 'o singură culoare / RGB / COB',
+    he: 'צבע אחד / RGB / COB',
+    el: 'μονόχρωμο / RGB / COB',
+  },
+  'led-strips|beam': {
+    ms: 'neon fleksibel: 360° atau bengkok sisi',
+    pl: 'neon giętki: 360° lub zgięcie boczne',
+    nl: 'flexibele neon: 360° of zijwaarts gebogen',
+    cs: 'flexibilní neon: 360° nebo boční ohyb',
+    ro: 'neon flexibil: 360° sau îndoire laterală',
+    he: 'ניאון גמיש: 360° או כיפוף צד',
+    el: 'εύκαμπτο νέον: 360° ή πλάγια κάμψη',
+  },
+  'power-supplies|ip': {
+    ms: 'dituang penuh / tahan hujan / jenis kotak',
+    pl: 'zalewane / deszczoodporne / w obudowie',
+    nl: 'volgegoten / regenbestendig / kastmodel',
+    cs: 'zalévané / odolné proti dešti / boxové',
+    ro: 'turnate / rezistente la ploaie / tip cutie',
+    he: 'יצוק בשרף / עמיד לגשם / מסוג קופסה',
+    el: 'χυτό σε ρητίνη / ανθεκτικό στη βροχή / τύπου κουτιού',
+  },
+  'custom-oem|power': {
+    ms: 'mengikut lukisan',
+    pl: 'według rysunku',
+    nl: 'volgens tekening',
+    cs: 'podle výkresu',
+    ro: 'conform desenului',
+    he: 'לפי שרטוט',
+    el: 'βάσει σχεδίου',
+  },
+  'custom-oem|cct': {
+    ms: 'Kelvin tersuai atas permintaan',
+    pl: 'Kelvin na zamówienie',
+    nl: 'Kelvin op verzoek',
+    cs: 'Kelvin na zakázku',
+    ro: 'Kelvin la cerere',
+    he: 'קלווין לפי דרישה',
+    el: 'Kelvin κατά παραγγελία',
+  },
+  'custom-oem|ip': {
+    ms: 'mengikut rumah lampu',
+    pl: 'według obudowy',
+    nl: 'afhankelijk van behuizing',
+    cs: 'podle krytu',
+    ro: 'în funcție de carcasă',
+    he: 'לפי בית הנורה',
+    el: 'ανάλογα με το περίβλημα',
+  },
+};
+withTW(SPEC_FILL);
+for (const pair of Object.keys(SPEC_FILL)) {
+  const [seriesId, field] = pair.split('|');
+  if (!SPECS[seriesId]) SPECS[seriesId] = {};
+  if (!SPECS[seriesId][field]) SPECS[seriesId][field] = { en: '' };
+  for (const lang of Object.keys(SPEC_FILL[pair])) {
+    SPECS[seriesId][field][lang] = SPEC_FILL[pair][lang];
+  }
+}
+
 export function seriesSpec(lang: Lang, seriesId: string, key: string, fallback: string): string {
   const row = SPECS[seriesId]?.[key];
   if (!row) return fallback;

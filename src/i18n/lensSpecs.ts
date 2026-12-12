@@ -97,6 +97,41 @@ for (const key of Object.keys(TR_LENS)) {
   if (SPECS[key]) SPECS[key].tr = TR_LENS[key];
 }
 
+/* The same seven late-wave languages, for the three free-text lens values. */
+const LENS_FILL: Record<string, Record<string, string>> = {
+  beam: {
+    ms: '160° – 178° dan profil tersuai',
+    pl: '160° – 178° i profile na zamówienie',
+    nl: '160° – 178° en profielen op maat',
+    cs: '160° – 178° a profily na zakázku',
+    ro: '160° – 178° și profile la cerere',
+    he: '160° – 178° ופרופילים לפי דרישה',
+    el: '160° – 178° και προφίλ κατά παραγγελία',
+  },
+  efficacy: {
+    ms: 'optik PC, stabil UV',
+    pl: 'optyka PC, stabilizowana UV',
+    nl: 'pc-optiek, UV-gestabiliseerd',
+    cs: 'PC optika, UV stabilizovaná',
+    ro: 'optică PC, stabilizată UV',
+    he: 'אופטיקה PC, מיוצבת UV',
+    el: 'οπτικά PC, σταθεροποιημένα UV',
+  },
+  ip: {
+    ms: 'dipadankan dengan bodi modul',
+    pl: 'dopasowana do obudowy modułu',
+    nl: 'afgestemd op de modulebehuizing',
+    cs: 'sladěno s krytem modulu',
+    ro: 'potrivită carcasei modulului',
+    he: 'מותאמת לבית המודול',
+    el: 'εναρμονισμένη με το περίβλημα του module',
+  },
+};
+for (const key of Object.keys(LENS_FILL)) {
+  if (!SPECS[key]) SPECS[key] = { en: '' };
+  for (const lang of Object.keys(LENS_FILL[key])) SPECS[key][lang] = LENS_FILL[key][lang];
+}
+
 export function lensSpec(lang: Lang, key: string, fallback: string): string {
   const row = SPECS[key];
   if (!row) return fallback;
