@@ -156,7 +156,7 @@ const articles = defineCollection({
     standfirst: loc,
     sections: z.array(z.object({ h: loc, p: loc })).default([]),
     /** The four spec rows that decide the question, straight from the standard */
-    ratings: z.array(z.object({ code: z.string(), text: loc })).default([]),
+    ratings: z.array(z.object({ code: z.union([z.string(), loc]), text: loc })).default([]),
     faq: z.array(z.object({ q: loc, a: loc })).default([]),
   }),
 });

@@ -6,6 +6,7 @@ import { sk, skt } from '../../i18n/sku';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { sceneIdForTag } from '../../lib/scene';
 import { SITE } from '../../lib/seo';
+import { lensSpec } from '../../i18n/lensSpecs';
 import CTABand from '../sections/CTABand.astro';
 
 interface Props {
@@ -52,13 +53,16 @@ const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? r
 const intro = pick(d.intro);
 const overview = pick(d.overview);
 
+const specText = (key: string, value?: string) =>
+  value && entry.id === 'lenses-accessories' ? lensSpec(lang, key, value) : value;
+
 const rawSpecs: Array<[string, string | undefined]> = [
-  ['power', d.specs?.power],
-  ['voltage', d.specs?.voltage],
-  ['efficacy', d.specs?.efficacy],
-  ['beam', d.specs?.beam],
-  ['ip', d.specs?.ip],
-  ['cct', d.specs?.cct],
+  ['power', specText('power', d.specs?.power)],
+  ['voltage', specText('voltage', d.specs?.voltage)],
+  ['efficacy', specText('efficacy', d.specs?.efficacy)],
+  ['beam', specText('beam', d.specs?.beam)],
+  ['ip', specText('ip', d.specs?.ip)],
+  ['cct', specText('cct', d.specs?.cct)],
 ];
 const specRows = rawSpecs.filter((row): row is [string, string] => Boolean(row[1]));
 

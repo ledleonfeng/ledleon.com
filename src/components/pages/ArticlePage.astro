@@ -17,13 +17,15 @@ interface Props {
     title: Record<string, string>;
     standfirst: Record<string, string>;
     sections: { h: Record<string, string>; p: Record<string, string> }[];
-    ratings: { code: string; text: Record<string, string> }[];
+    ratings: { code: string | Record<string, string>; text: Record<string, string> }[];
     faq: { q: Record<string, string>; a: Record<string, string> }[];
   };
 }
 const { lang, article } = Astro.props;
 
 const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en ?? '') : '');
+
+const codeOf = (c: string | Record<string, string>) => (typeof c === 'string' ? c : pick(c));
 
 const seriesAll = await getCollection('series');
 const otherNotes = (await getCollection('articles'))
@@ -130,7 +132,7 @@ const faqSchema = {
             article.ratings.map((r) => (
               <tr>
                 <th scope="row">
-                  <bdi dir="ltr">{r.code}</bdi>
+                  <bdi dir="ltr">{codeOf(r.code)}</bdi>
                 </th>
                 <td>{pick(r.text)}</td>
               </tr>

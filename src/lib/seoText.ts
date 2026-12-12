@@ -31,6 +31,12 @@ export function metaTitle(input: string, max = 62): string {
     const i = s.lastIndexOf(sep, max);
     if (i >= 25) cuts.push(i);
   }
+  // A clause boundary reads better than a word cut when no dash or colon fits:
+  // "…: primero la geometría" instead of "…, cotización".
+  for (const sep of [', ', '، ']) {
+    const i = s.lastIndexOf(sep, max);
+    if (i >= 35) cuts.push(i);
+  }
   if (cuts.length) return s.slice(0, Math.max(...cuts)).trim();
 
   // 2. A complete first sentence.

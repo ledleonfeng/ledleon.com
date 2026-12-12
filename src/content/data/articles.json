@@ -8546,7 +8546,18 @@
         }
       },
       {
-        "code": "ONE ANSWER",
+        "code": {
+            "en": "ONE ANSWER",
+            "zh": "一个结论",
+            "ar": "قرار واحد",
+            "es": "UNA RESPUESTA",
+            "ru": "ОДНО РЕШЕНИЕ",
+            "de": "EINE ANTWORT",
+            "fr": "UNE RÉPONSE",
+            "ja": "結論は一つ",
+            "ko": "결론 하나",
+            "pt": "UMA RESPOSTA"
+          },
         "text": {
           "en": "Replace, credit or rework — decide which before discussing money.",
           "zh": "换货、折让还是返工，先定性质再谈钱。",
@@ -8560,7 +8571,18 @@
         }
       },
       {
-        "code": "KEEP THE PART",
+        "code": {
+            "en": "KEEP THE PART",
+            "zh": "留下坏件",
+            "ar": "احتفظ بالقطعة",
+            "es": "GUARDE LA PIEZA",
+            "ru": "СОХРАНИТЕ ДЕТАЛЬ",
+            "de": "TEIL AUFBEWAHREN",
+            "fr": "GARDEZ LA PIÈCE",
+            "ja": "不良品は保管",
+            "ko": "불량품 보관",
+            "pt": "GUARDE A PEÇA"
+          },
         "text": {
           "en": "Do not bin the failed piece until the cause is agreed.",
           "zh": "原因没谈定之前，坏件不要丢。",
