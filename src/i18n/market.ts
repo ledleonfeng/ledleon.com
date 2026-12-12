@@ -138,6 +138,20 @@ const DICT: Record<string, Record<Lang, string>> = {
     ja: '市場別の LED モジュール供給。電源電圧とプラグ、検査で求められる認証、輸入コード、関税、現実的な輸送日数を米国・英国・カナダ・豪州・UAE・ドイツについて。',
     ko: '시장별 LED 모듈 공급. 전원 전압과 플러그, 검사에서 요구하는 인증, 수입 코드, 관세, 현실적인 운송 기간을 미국·영국·캐나다·호주·UAE·독일 기준으로 정리했습니다.',
   },
+  /* Title tag for the hub. The H1 stays "Markets we ship to"; the tag carries the
+     four things buyers search for per market, which the plain H1 does not. */
+  'mk.indexSeo': {
+    en: 'Export markets: mains, certification, duty and transit',
+    zh: 'LED 模组出口市场：市电、认证、关税与到货时间',
+    ar: 'أسواق التصدير: الجهد والشهادة والرسوم ومدة الشحن',
+    es: 'Mercados de exportación: tensión, certificación, arancel y plazo',
+    ru: 'Рынки экспорта: напряжение, сертификат, пошлина, срок',
+    de: 'Exportmärkte: Netzspannung, Zertifikat, Zoll und Laufzeit',
+    fr: 'Marchés d’export : tension, certification, droits et délais',
+    ja: '輸出市場：電源電圧・認証・関税・輸送日数',
+    ko: '수출 시장: 전원 전압·인증·관세·운송 기간',
+    pt: 'Mercados de exportação: tensão, certificação, imposto e prazo',
+  },
   'mk.view': {
     en: 'Open market page',
     zh: '查看市场页',

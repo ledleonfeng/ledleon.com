@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import { canonical, buildAlternates, organizationSchema, websiteSchema, type Alternate } from '../lib/seo';
+import { metaTitle, metaDescription } from '../lib/seoText';
 import { dirOf, LANGS, LANG_META, type Lang } from '../i18n/routes';
 import { t } from '../i18n/ui';
 import Header from '../components/layout/Header.astro';
@@ -14,6 +15,8 @@ interface Props {
   path: string;
   alternates?: Alternate[];
   noindex?: boolean;
+  /** 404 and other utility pages: no canonical, nothing to consolidate. */
+  omitCanonical?: boolean;
   ogImage?: string;
   /** Languages this page actually exists in — drives the hreflang cluster. */
   langs?: Lang[];
@@ -28,6 +31,7 @@ const {
   path,
   alternates = undefined as Alternate[] | undefined,
   noindex = false,
+  omitCanonical = false,
   ogImage = 'https://ledleon.com/og-default.jpg',
   langs,
   schemaExtra = [] as Record<string, unknown>[],
@@ -45,6 +49,10 @@ const schema = [organizationSchema(), websiteSchema(lang), ...schemaExtra];
 const shipped = langs ?? [...LANGS];
 const alternateLocales = shipped.filter((l) => l !== lang).map((l) => LANG_META[l].ogLocale);
 const robots = noindex || !live;
+/* <title> and the meta description are trimmed to what a search result shows; the H1 and
+   the body keep the full sentence. */
+const headTitle = metaTitle(title);
+const headDescription = metaDescription(description);
 ---
 
 <!doctype html>
@@ -52,18 +60,18 @@ const robots = noindex || !live;
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>{title}</title>
-    <meta name="description" content={description} />
-    <link rel="canonical" href={canonicalUrl} />
+    <title>{headTitle}</title>
+    <meta name="description" content={headDescription} />
+    {!omitCanonical && <link rel="canonical" href={canonicalUrl} />}
     {robots && <meta name="robots" content="noindex,follow" />}
 
     {alternateList.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LEDLEON" />
-    <meta property="og:title" content={title} />
-    <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:title" content={headTitle} />
+    <meta property="og:description" content={headDescription} />
+    {!omitCanonical && <meta property="og:url" content={canonicalUrl} />}
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
