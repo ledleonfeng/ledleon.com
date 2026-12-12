@@ -136,6 +136,18 @@ for (const seriesId of Object.keys(ID_SPECS)) {
   }
 }
 
+const TH_SPECS: Record<string, Record<string, string>> = {
+  'light-box-bars': { efficacy: 'เลนส์ทุติยภูมิแบบกระจายแสง' },
+  'led-strips': { efficacy: 'สีเดียว / RGB / COB', beam: 'นีออนดัดโค้ง: 360° หรือดัดข้าง' },
+  'power-supplies': { ip: 'หล่อเรซิน / กันฝน / แบบกล่อง' },
+  'custom-oem': { power: 'ตามแบบ', cct: 'เคลวินตามสั่ง', ip: 'ตามตัวเรือน' },
+};
+for (const seriesId of Object.keys(TH_SPECS)) {
+  for (const key of Object.keys(TH_SPECS[seriesId])) {
+    if (SPECS[seriesId]?.[key]) SPECS[seriesId][key].th = TH_SPECS[seriesId][key];
+  }
+}
+
 export function seriesSpec(lang: Lang, seriesId: string, key: string, fallback: string): string {
   const row = SPECS[seriesId]?.[key];
   if (!row) return fallback;

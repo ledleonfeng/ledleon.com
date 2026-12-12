@@ -383,7 +383,37 @@ export const seriesUi: Record<Lang, Dict> = {
     'series.ctaTitle': 'Kirim gambar kerja, kami balas dengan daftar model',
     'series.ctaLead':
       'Beri tahu aplikasi, negara tujuan, dan jumlahnya. Dalam satu hari kerja kami balas dengan dua atau tiga model, MOQ, dan perkiraan biaya sampai tujuan.',
+  },  th: {
+    'crumbs.home': 'หน้าแรก',
+    'crumbs.products': 'สินค้า',
+    'series.eyebrow': 'ซีรีส์สินค้า',
+    'series.introCta': 'ขอใบเสนอราคา',
+    'series.overviewEyebrow': 'ภาพรวม',
+    'series.overviewTitle': 'ซีรีส์นี้ใช้กับงานแบบไหน',
+    'series.hlEyebrow': 'งานวิศวกรรม',
+    'series.hlTitle': 'อะไรเป็นตัวตัดสินผล',
+    'series.specEyebrow': 'ช่วงค่าทางเทคนิค',
+    'series.specTitle': 'ค่าที่ใช้ทั่วทั้งซีรีส์',
+    'series.specNote':
+      'ตัวเลขเหล่านี้อธิบายซีรีส์โดยรวม แต่ละรุ่นมีเอกสารข้อมูลของตัวเอง — ขอใบของรุ่นที่คุณกำลังกำหนดสเปก',
+    'series.appEyebrow': 'การใช้งาน',
+    'series.appTitle': 'ใช้ที่ไหน',
+    'series.faqEyebrow': 'คำถามจากผู้ซื้อ',
+    'series.faqTitle': 'สามคำถามที่ตัดสินการสั่งซื้อ',
+    'series.nextEyebrow': 'อยู่ในแคตตาล็อกเช่นกัน',
+    'series.nextTitle': 'ซีรีส์อื่น ๆ',
+    'series.allProducts': '← ซีรีส์สินค้าทั้งหมด',
+    'spec.power': 'กำลังไฟ',
+    'spec.voltage': 'แรงดัน',
+    'spec.efficacy': 'ประสิทธิภาพ / ชนิด',
+    'spec.beam': 'มุมแสง',
+    'spec.ip': 'ระดับการกันน้ำกันฝุ่น',
+    'spec.cct': 'อุณหภูมิสี',
+    'series.ctaTitle': 'ส่งแบบมา รับรายการรุ่นกลับไป',
+    'series.ctaLead':
+      'บอกการใช้งาน ตลาด และจำนวน เราตอบพร้อมรุ่นสองถึงสามรุ่น MOQ และประมาณการต้นทุนถึงปลายทาง ภายในหนึ่งวันทำการ',
   },
+
 };
 
 export function st(lang: Lang, key: string): string {

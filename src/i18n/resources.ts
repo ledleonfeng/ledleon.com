@@ -261,7 +261,26 @@ export const resourcesUi: Record<Lang, Dict> = {
       'Kirim gambar kerja, negara tujuan, dan jumlahnya. Kami balas dalam satu hari kerja dengan dua atau tiga model dan perkiraan biaya sampai tujuan.',
     'res.ctaBtn': 'Kirim permintaan',
     'res.count': 'pertanyaan',
+  },  th: {
+    'crumbs.home': 'หน้าแรก',
+    'crumbs.resources': 'ถาม-ตอบทางเทคนิค',
+    'res.eyebrow': 'ถาม-ตอบทางเทคนิค',
+    'res.title': 'รวมคำถามก่อนซื้อจากทั้งเว็บไว้ในหน้าเดียว',
+    'res.lead':
+      'คำถามที่ดึงมาจากหน้าซีรีส์และหน้าการใช้งาน คือคำถามที่กำหนดสเปกก่อนจะคุยเรื่องราคา แต่ละคำตอบลิงก์กลับไปยังหน้าต้นทาง พร้อมแบบ เอกสารข้อมูล และแบบฟอร์มสอบถามอยู่ข้าง ๆ',
+    'res.seriesEyebrow': 'ตามซีรีส์',
+    'res.seriesTitle': 'คำถามเกี่ยวกับสินค้า',
+    'res.seriesLead': 'กำลังไฟ ความลึก การกระจายแสง และการกันน้ำ สี่ตัวเลขที่ตัดสินงานป้าย',
+    'res.appEyebrow': 'ตามการใช้งาน',
+    'res.appTitle': 'คำถามเกี่ยวกับการติดตั้ง',
+    'res.appLead': 'อะไรเปลี่ยนไปเมื่อโมดูลตัวเดียวกันถูกใส่ในไลต์บ็อกซ์ ตัวอักษรนูน หน้าร้าน หรือ facade',
+    'res.view': 'เปิดหน้านี้',
+    'res.ctaTitle': 'ไม่พบคำถามของคุณ?',
+    'res.ctaLead': 'ส่งแบบ ตลาด และจำนวนมาให้เรา เราตอบภายในหนึ่งวันทำการ พร้อมรุ่น 2–3 รุ่นและประมาณการต้นทุนถึงปลายทาง',
+    'res.ctaBtn': 'ส่งคำถาม',
+    'res.count': 'คำถาม',
   },
+
 };
 
 export function rz(lang: Lang, key: string): string {

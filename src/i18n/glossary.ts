@@ -179,6 +179,21 @@ const ID_DICT: Record<string, string> = {
 };
 for (const key of Object.keys(ID_DICT)) DICT[key].id = ID_DICT[key];
 
+/* Thai. */
+const TH_DICT: Record<string, string> = {
+  'gl.crumb': 'อภิธานศัพท์',
+  'gl.title': 'อภิธานศัพท์ไฟป้าย — คำที่ผู้ซื้อและผู้ตรวจใช้',
+  'gl.desc': 'สิบหกคำที่ตัดสินออเดอร์ไฟป้าย: โมดูล SMD COB เลนส์ มุมแสง pitch ประสิทธิภาพ อุณหภูมิสี CRI bin ระดับ IP L70 ดราฟเวอร์ CV และ CC แรงดันตก และความลึกของตัวอักษร',
+  'gl.lead': 'แต่ละรายการเป็นประโยคเดียวที่ยกไปใส่ในใบเสนอราคาหรือจดหมายถึงผู้ตรวจได้เลย ถ้าตัวเลขยังขึ้นกับรูปทรงงานของคุณ รายการนั้นจะบอกไว้ตรง ๆ แทนที่จะให้ค่ากลางค่าเดียว',
+  'gl.more': 'อ่านบันทึก',
+  'gl.g1': 'โมดูลและทัศนศาสตร์',
+  'gl.g2': 'แสงและสี',
+  'gl.g3': 'การกันน้ำและอายุใช้งาน',
+  'gl.g4': 'ไฟฟ้าและการติดตั้ง',
+  'gl.indexDesc': 'สิบหกคำศัพท์ไฟป้ายในหน้าเดียว หนึ่งประโยคใช้ได้จริงต่อรายการ',
+};
+for (const key of Object.keys(TH_DICT)) DICT[key].th = TH_DICT[key];
+
 export function gl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

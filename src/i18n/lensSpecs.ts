@@ -65,6 +65,15 @@ for (const key of Object.keys(ID_LENS)) {
   if (SPECS[key]) SPECS[key].id = ID_LENS[key];
 }
 
+const TH_LENS: Record<string, string> = {
+  beam: '160° – 178° และโปรไฟล์ตามสั่ง',
+  efficacy: 'เลนส์ PC ทนแสง UV',
+  ip: 'จับคู่กับตัวเรือนโมดูล',
+};
+for (const key of Object.keys(TH_LENS)) {
+  if (SPECS[key]) SPECS[key].th = TH_LENS[key];
+}
+
 export function lensSpec(lang: Lang, key: string, fallback: string): string {
   const row = SPECS[key];
   if (!row) return fallback;

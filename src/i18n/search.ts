@@ -184,7 +184,21 @@ export const searchUi: Record<Lang, Record<string, string>> = {
     'search.empty': 'Tidak ada yang cocok dengan “{q}”. Coba nomor model (TH-A4514), nama seri, atau aplikasi seperti “huruf timbul”.',
     'search.hint': 'Mulai dari nomor model, nama seri, atau jenis papan yang sedang Anda buat. Hasilnya langsung menuju halaman yang memuat angkanya.',
     'search.nojs': 'Pencarian memerlukan JavaScript. Setiap seri juga bisa dibuka dari menu Produk.',
+  },  th: {
+    'search.eyebrow': 'ค้นหา',
+    'search.title': 'ค้นหารุ่น ซีรีส์ หรือการใช้งาน',
+    'search.lead': 'ดัชนีครอบคลุมหน้าของรุ่น ซีรีส์ และการใช้งานทั้งหมด รวมถึงค่าต่าง ๆ ในเอกสารข้อมูล เช่น ระดับ IP กำลังไฟ และมุมแสง',
+    'search.aria': 'ค้นหาในเว็บไซต์',
+    'search.placeholder': 'TH-A4514, บาร์ไลต์บ็อกซ์, IP68, ตัวอักษรนูน…',
+    'search.submit': 'ค้นหา',
+    'search.loading': 'กำลังค้นหา…',
+    'search.count': '{n} ผลลัพธ์สำหรับ “{q}”',
+    'search.one': '1 ผลลัพธ์สำหรับ “{q}”',
+    'search.empty': 'ไม่พบสิ่งใดที่ตรงกับ “{q}” ลองใส่รหัสรุ่น (TH-A4514) ชื่อซีรีส์ หรือประเภทงานป้าย เช่น “ตัวอักษรนูน”',
+    'search.hint': 'เริ่มจากรหัสรุ่น ชื่อซีรีส์ หรือประเภทป้ายที่คุณกำลังทำ ผลลัพธ์จะพาไปยังหน้าที่มีตัวเลขเหล่านั้นโดยตรง',
+    'search.nojs': 'การค้นหาต้องใช้ JavaScript ทุกซีรีส์ยังเปิดได้จากเมนูสินค้า',
   },
+
 };
 
 export const sq = (lang: Lang, key: string): string => searchUi[lang]?.[key] ?? searchUi.en[key] ?? key;

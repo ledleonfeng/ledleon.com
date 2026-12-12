@@ -299,6 +299,36 @@ RAW_HUB_SEO.tools.id = {
 /* Filled at module load so a preview language reads the English tail instead of
    rendering "undefined — LEDLEON" into a <title>. Translations land per language wave.
    Both maps are keyed by series/hub first and language second, hence cleanDictMap. */
+const TH_TAIL: Record<string, string> = {
+  'led-modules': '12/24 V มุม 160° 0.36–4 W',
+  'light-box-bars': 'DC24V เลนส์กระจายแสง 170°',
+  'led-strips': 'COB, RGB และนีออน, IP20–IP67',
+  'power-supplies': 'แบบปิดผนึกและแบบกล่อง 12/24 V',
+  'lenses-accessories': 'มุมเลนส์ คลิป และปะเก็น',
+  'custom-oem': 'CCT ตัวเรือน และฉลากตามคุณ',
+};
+for (const key of Object.keys(TH_TAIL)) {
+  if (RAW_SERIES_TAIL[key]) RAW_SERIES_TAIL[key].th = TH_TAIL[key];
+}
+
+const TH_HUB: Record<'applications' | 'tools' | 'products', { title: string; desc: string }> = {
+  products: {
+    title: 'สินค้า LED สำหรับงานป้าย: โมดูล บาร์ สตรีป และดราฟเวอร์',
+    desc: 'หกซีรีส์ผลิตในโรงงานเดียวกัน: โมดูล LED ฉีดขึ้นรูป 12/24 V บาร์ไลต์บ็อกซ์ สตรีปและนีออน ดราฟเวอร์กันน้ำ เลนส์ และงาน OEM ตามสั่ง',
+  },
+  applications: {
+    title: 'โมดูล LED สำหรับไลต์บ็อกซ์ ตัวอักษรนูน และป้ายหน้าร้าน',
+    desc: 'คู่มือการใช้งานสี่ชุด: เลือกโมดูล pitch และความลึกอย่างไรสำหรับไลต์บ็อกซ์ ตัวอักษรนูน ป้ายหน้าร้าน และไฟสถาปัตยกรรม พร้อมตัวเลขเบื้องหลังทุกทางเลือก',
+  },
+  tools: {
+    title: 'เครื่องคำนวณ LED: จำนวนโมดูล แรงดันตก ดราฟเวอร์ สายไฟ',
+    desc: 'เครื่องคำนวณสี่ตัว ไม่ต้องสมัคร ไม่ต้องกรอกอีเมล: ป้ายหนึ่งป้ายต้องใช้กี่โมดูล แรงดันตกตลอดเส้นทาง ขนาดดราฟเวอร์เมื่อคิด derating และสายที่เล็กที่สุดที่ยังคุมแรงดันตกไว้ 5%',
+  },
+};
+for (const cat of Object.keys(TH_HUB) as ('applications' | 'tools' | 'products')[]) {
+  RAW_HUB_SEO[cat].th = TH_HUB[cat];
+}
+
 export const SERIES_TAIL: Record<string, Record<Lang, string>> = cleanDictMap(RAW_SERIES_TAIL);
 export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> =
   cleanDictMap(RAW_HUB_SEO) as Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>>;

@@ -362,6 +362,33 @@ const ID_DICT: Record<string, string> = {
 };
 for (const key of Object.keys(ID_DICT)) DICT[key].id = ID_DICT[key];
 
+/* Thai market chrome. The eight country pages themselves are in markets.json. */
+const TH_DICT: Record<string, string> = {
+  'mk.crumb': 'ตลาด',
+  'mk.eyebrow': 'ตลาด',
+  'mk.cta': 'ขอใบเสนอราคา',
+  'mk.factsEyebrow': 'สภาพท้องถิ่น',
+  'mk.buyEyebrow': 'วิธีซื้อในตลาดนี้',
+  'mk.faqEyebrow': 'คำถามจากผู้ซื้อ',
+  'mk.faqTitle': 'สิ่งที่ผู้ซื้อในตลาดนี้ถามจริง ๆ',
+  'mk.otherTitle': 'ตลาดอื่น ๆ',
+  'mk.allMarkets': 'ตลาดทั้งหมด',
+  'mk.indexTitle': 'ตลาดที่เราจัดส่ง',
+  'mk.indexLead': 'แปดตลาด แปดชุดกฎ แต่ละหน้ารวมเฉพาะสิ่งที่ตัดสินออเดอร์งานป้ายที่นั่นจริง ๆ: แรงดันไฟบ้านและปลั๊ก ใบรับรองที่ผู้ตรวจจะถาม รหัสนำเข้า และเวลาขนส่งจากประตูถึงประตูตามจริง',
+  'mk.indexDesc': 'การส่งมอบโมดูล LED แยกตามตลาด: แรงดันและปลั๊ก ใบรับรองตอนตรวจสอบ รหัสนำเข้า ภาษี และเวลาขนส่งจริงสำหรับสหรัฐฯ สหราชอาณาจักร แคนาดา ออสเตรเลีย สหรัฐอาหรับเอมิเรตส์ เยอรมนี ซาอุดีอาระเบีย และเม็กซิโก',
+  'mk.indexSeo': 'ตลาดส่งออก: แรงดัน ใบรับรอง ภาษี และเวลาขนส่ง',
+  'mk.view': 'เปิดหน้าตลาด',
+  'mk.days': 'วันถึงท่าเรือ',
+  'mk.factCurrency': 'สกุลเงิน',
+  'mk.factVoltage': 'ไฟบ้าน / ปลั๊ก',
+  'mk.factCerts': 'ใบรับรองที่ต้องมี',
+  'mk.factTransit': 'เวลาทางเรือ',
+  'mk.factPorts': 'ท่าเรือหลัก',
+  'mk.factDuty': 'รหัสนำเข้า',
+  'mk.note': 'แรงดัน ภาษี และเวลาขนส่งเป็นเพียงข้อมูลอ้างอิง และเปลี่ยนตามอัตราภาษีกับตารางเรือ — โปรดยืนยันกับตัวแทนพิธีการศุลกากรก่อนเสนอราคาให้ลูกค้า',
+};
+for (const key of Object.keys(TH_DICT)) DICT[key].th = TH_DICT[key];
+
 export function mk(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

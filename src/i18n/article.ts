@@ -151,7 +151,18 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'Semua tanya jawab teknis',
     'art.more': 'Catatan teknis lainnya',
     'art.moreLead': 'Satu catatan satu pertanyaan, dijawab dari standar dan gambar kerja, bukan dari katalog.',
+  },  th: {
+    'art.crumbs': 'บันทึกทางเทคนิค',
+    'art.inShort': 'สรุปสั้น ๆ',
+    'art.faq': 'คำถามที่บทความนี้ตอบ',
+    'art.related': 'อ่านควบกับ',
+    'art.relatedLead': 'หน้าที่ตัวเลขเหล่านี้ถูกเขียนลงในสเปก',
+    'art.min': 'นาทีในการอ่าน',
+    'art.back': 'ถาม-ตอบทางเทคนิคทั้งหมด',
+    'art.more': 'บันทึกทางเทคนิคอื่น ๆ',
+    'art.moreLead': 'หนึ่งบันทึกตอบหนึ่งคำถาม คำตอบมาจากมาตรฐานและแบบก่อสร้าง ไม่ใช่จากแคตตาล็อก',
   },
+
 };
 
 export function at(lang: Lang, key: string): string {

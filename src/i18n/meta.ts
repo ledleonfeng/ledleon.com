@@ -66,4 +66,9 @@ export const homeMeta: Record<Lang, { title: string; description: string }> = {
     description:
       'Modul LED cetak injeksi untuk huruf timbul dan light box. IP65–IP68, hingga 180 lm/W, L70 lebih dari 50.000 jam. Sembilan gedung pabrik, 100+ lini produksi, UL / CE / RoHS.',
   },
+  th: {
+    title: 'LEDLEON — โมดูล LED ฉีดขึ้นรูปและผู้ผลิตไฟป้าย',
+    description:
+      'โมดูล LED ฉีดขึ้นรูปสำหรับตัวอักษรนูนและไลต์บ็อกซ์ กันน้ำระดับ IP65–IP68 ประสิทธิภาพแสงถึง 180 lm/W อายุ L70 เกิน 50,000 ชั่วโมง โรงงานเก้าอาคาร สายการผลิตกว่า 100 สาย UL / CE / RoHS',
+  },
 };

@@ -343,7 +343,34 @@ export const appUi: Record<Lang, Dict> = {
     'ap.notSureBody':
       'Kirim gambar kerja, negara tujuan, dan jumlahnya. Kami balas dengan dua atau tiga model, jumlah modul untuk geometri tersebut, dan perkiraan biaya sampai tujuan dalam satu hari kerja.',
     'ap.ctaQuote': 'Kirim permintaan',
+  },  th: {
+    'ap.eyebrow': 'การใช้งาน',
+    'ap.indexEyebrow': 'การใช้งาน',
+    'ap.indexTitle': 'โมดูลเหล่านี้ถูกกำหนดสเปกใช้ที่ไหน',
+    'ap.indexLead':
+      'สี่สถานการณ์ครอบคลุมงานส่วนใหญ่: กล่องที่ต้องเติมแสงให้สม่ำเสมอ ตัวอักษรที่ต้องทนดินฟ้าอากาศ หน้าร้านที่ถูกตัดสินด้วยสี และ facade ที่ต้องซ่อนจุดยึด แต่ละหน้าระบุว่าอะไรเป็นตัวตัดสินผล และเราจะเริ่มจากรุ่นไหน',
+    'ap.factsTitle': 'ตัวเลขที่ใช้ได้ทั้งซีรีส์',
+    'ap.sectionEyebrow': 'กำหนดสเปกอย่างไร',
+    'ap.sectionTitle': 'อะไรเป็นตัวตัดสินผล',
+    'ap.modelsEyebrow': 'จุดเริ่มต้น',
+    'ap.modelsTitle': 'รุ่นที่เราจะเสนอเป็นลำดับแรก',
+    'ap.modelsNote':
+      'การ์ดแต่ละใบระบุค่าจากเอกสารข้อมูลที่ทำให้รุ่นนั้นน่าเริ่มต้นด้วย เป็นจุดเริ่มต้น ไม่ใช่ทางเลือกเดียว แบบก่อสร้างเป็นตัวตัดสิน',
+    'ap.viewModel': 'ดูรุ่นนี้',
+    'ap.faqEyebrow': 'คำถามใช้งานจริง',
+    'ap.faqTitle': 'สิ่งที่ลูกค้าถามก่อนกำหนดสเปก',
+    'ap.otherEyebrow': 'การใช้งานอื่น ๆ',
+    'ap.otherTitle': 'อีกสามสถานการณ์',
+    'ap.allApplications': '← การใช้งานทั้งหมด',
+    'ap.seriesEyebrow': 'ซีรีส์ที่ใช้ในงานนี้',
+    'ap.crumbHome': 'หน้าแรก',
+    'ap.crumbApplications': 'การใช้งาน',
+    'ap.notSureTitle': 'ยังไม่แน่ใจว่าเข้าเคสไหน?',
+    'ap.notSureBody':
+      'ส่งแบบ ตลาด และจำนวนมาให้เรา เราตอบด้วยรุ่นสองถึงสามรุ่น จำนวนโมดูลที่เหมาะกับรูปทรงนั้น และประมาณการต้นทุนถึงปลายทาง ภายในหนึ่งวันทำการ',
+    'ap.ctaQuote': 'ส่งคำถาม',
   },
+
 };
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */
