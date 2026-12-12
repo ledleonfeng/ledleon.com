@@ -1,7 +1,37 @@
 [
-  { "id": "ce", "name": "CE", "standard": "EN 62031 / EN 62471", "scope": "European Economic Area", "issuer": "Notified body" },
-  { "id": "rohs", "name": "RoHS", "standard": "EU 2011/65/EU", "scope": "European Economic Area", "issuer": "Test laboratory" },
-  { "id": "ul", "name": "UL", "standard": "UL 8750", "scope": "United States / Canada", "issuer": "UL Solutions" },
-  { "id": "fcc", "name": "FCC", "standard": "Part 15 Subpart B", "scope": "United States", "issuer": "Test laboratory" },
-  { "id": "iso9001", "name": "ISO 9001", "standard": "ISO 9001:2015", "scope": "Quality management", "issuer": "Certification body" }
+  {
+    "id": "ce",
+    "name": "CE",
+    "standard": "EN 62031 / EN 62471",
+    "scope": "European Economic Area",
+    "issuer": "Notified body"
+  },
+  {
+    "id": "rohs",
+    "name": "RoHS",
+    "standard": "EU 2011/65/EU",
+    "scope": "European Economic Area",
+    "issuer": "Test laboratory"
+  },
+  {
+    "id": "ul",
+    "name": "UL",
+    "standard": "UL 8750",
+    "scope": "United States / Canada",
+    "issuer": "UL Solutions"
+  },
+  {
+    "id": "fcc",
+    "name": "FCC",
+    "standard": "Part 15 Subpart B",
+    "scope": "United States",
+    "issuer": "Test laboratory"
+  },
+  {
+    "id": "iso9001",
+    "name": "ISO 9001",
+    "standard": "ISO 9001:2015",
+    "scope": "Quality management",
+    "issuer": "Certification body"
+  }
 ]

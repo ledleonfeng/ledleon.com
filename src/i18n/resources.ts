@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 
 type Dict = Record<string, string>;
@@ -282,6 +283,7 @@ export const resourcesUi: Record<Lang, Dict> = {
   },
 
 };
+withTW(resourcesUi);
 
 export function rz(lang: Lang, key: string): string {
   return resourcesUi[lang]?.[key] ?? resourcesUi.en[key] ?? key;

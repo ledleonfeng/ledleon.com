@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
+import { execFileSync } from 'node:child_process';
 
 /* The language registry lives in src/i18n/routes.ts. It is duplicated here because the
    config is plain .mjs and the sitemap integration needs a literal locale map. Keep the
@@ -29,10 +30,10 @@ const HREFLANG = {
    Holding every page back until the slowest one is finished would keep working
    product pages out of the index for weeks. */
 const READY = {
-  home: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th'],
-  products: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th'],
-  site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th'],
-  notes: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'it', 'pt', 'vi', 'id', 'th'],
+  home: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW'],
+  products: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW'],
+  site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW'],
+  notes: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'it', 'pt', 'vi', 'id', 'th', 'zh-TW'],
 };
 
 /** @param {string} page absolute URL of a built page */
@@ -47,6 +48,17 @@ const keep = (page) => {
     rest.length === 0 ? 'home' : rest[0] === 'products' ? 'products' : rest[0] === 'resources' ? 'notes' : 'site';
   return READY[kind].includes(lang);
 };
+
+/* The sitemap had no <lastmod> at all, which leaves the whole 1,176-URL set to be
+   re-crawled on the search engine's own schedule. The honest value is the commit date:
+   it changes when the copy changes and stays still when a deploy only rebuilds. */
+let LASTMOD = new Date().toISOString();
+try {
+  const iso = execFileSync('git', ['log', '-1', '--format=%cI'], { encoding: 'utf8' }).trim();
+  if (iso) LASTMOD = iso;
+} catch {
+  /* No git in the build image: a build-time stamp is still better than nothing. */
+}
 
 // https://astro.build/config
 export default defineConfig({
@@ -64,6 +76,7 @@ export default defineConfig({
     sitemap({
       filter: keep,
       i18n: { defaultLocale: 'en', locales: HREFLANG },
+      serialize: (item) => ({ ...item, lastmod: LASTMOD }),
     }),
   ],
   /* The design system is one shared sheet of about 30 kB and the same on every page.

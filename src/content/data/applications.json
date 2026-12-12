@@ -16,7 +16,8 @@
       "it": "Cassoni luminosi",
       "vi": "Hộp đèn",
       "id": "Light box",
-      "th": "กล่องไฟ"
+      "th": "กล่องไฟ",
+      "zh-TW": "燈箱"
     },
     "tagline": {
       "en": "Single- and double-sided boxes, from a 6 cm return to a full shopfront fascia.",
@@ -32,7 +33,8 @@
       "it": "Cassoni a una o due facce, dal ritorno da 6 cm fino al fronte continuo di un negozio.",
       "vi": "Hộp một mặt và hai mặt, từ thân 6 cm đến cả mặt dựng cửa hàng.",
       "id": "Kotak satu dan dua sisi, dari sisi samping 6 cm sampai fasia depan toko penuh.",
-      "th": "กล่องไฟหน้าเดียวและสองหน้า ตั้งแต่ความลึกข้าง 6 ซม. ถึงป้ายหน้าร้านเต็มผืน"
+      "th": "กล่องไฟหน้าเดียวและสองหน้า ตั้งแต่ความลึกข้าง 6 ซม. ถึงป้ายหน้าร้านเต็มผืน",
+      "zh-TW": "單面與雙面燈箱，從 6 cm 邊框到整幅店面門楣。"
     },
     "seoTitle": {
       "en": "LED modules for light boxes and channel letters",
@@ -48,7 +50,8 @@
       "it": "Moduli LED per cassoni luminosi e lettere scatolate",
       "vi": "Mô-đun LED cho hộp đèn và chữ nổi",
       "id": "Modul LED untuk light box dan huruf timbul",
-      "th": "โมดูล LED สำหรับกล่องไฟและตัวอักษรนูน"
+      "th": "โมดูล LED สำหรับกล่องไฟและตัวอักษรนูน",
+      "zh-TW": "燈箱與吸塑字用 LED 模組"
     },
     "intro": {
       "en": "A light box is a brightness budget. The face decides how much light escapes, the module pitch decides whether you read it as dots or as an even field — and the two are decided together, before anything is ordered.",
@@ -64,7 +67,8 @@
       "it": "Un cassone luminoso è un budget di luminosità. La faccia decide quanta luce esce, il passo dei moduli decide se la si legge a punti o come campo uniforme — e le due cose si decidono insieme, prima di ordinare qualsiasi cosa.",
       "vi": "Hộp đèn là một bài toán ngân sách ánh sáng. Mặt trước quyết định bao nhiêu ánh sáng thoát ra, bước mô-đun quyết định mắt đọc thành điểm rời hay thành một mặt đều — và hai điều đó phải được quyết cùng nhau, trước khi đặt bất cứ thứ gì.",
       "id": "Light box adalah anggaran kecerahan. Mukanya menentukan berapa banyak cahaya yang keluar, pitch modul menentukan apakah terbaca sebagai titik atau sebagai bidang rata — dan keduanya diputuskan bersama, sebelum apa pun dipesan.",
-      "th": "กล่องไฟคือการจัดงบความสว่าง หน้าป้ายเป็นตัวกำหนดว่าแสงออกมาได้เท่าไร ส่วน pitch ของโมดูลเป็นตัวกำหนดว่าคนอ่านจะเห็นเป็นจุดหรือเป็นผืนสม่ำเสมอ และสองเรื่องนี้ต้องตัดสินพร้อมกันก่อนจะสั่งของ"
+      "th": "กล่องไฟคือการจัดงบความสว่าง หน้าป้ายเป็นตัวกำหนดว่าแสงออกมาได้เท่าไร ส่วน pitch ของโมดูลเป็นตัวกำหนดว่าคนอ่านจะเห็นเป็นจุดหรือเป็นผืนสม่ำเสมอ และสองเรื่องนี้ต้องตัดสินพร้อมกันก่อนจะสั่งของ",
+      "zh-TW": "燈箱是一筆亮度預算。面板決定有多少光透出來，模組間距決定眼睛讀到的是光點還是一片均勻，而這兩件事要在下單之前一起定下來。"
     },
     "facts": [
       {
@@ -82,7 +86,8 @@
           "it": "Profondità del cassone",
           "vi": "Độ sâu hộp",
           "id": "Kedalaman kotak",
-          "th": "ความลึกกล่อง"
+          "th": "ความลึกกล่อง",
+          "zh-TW": "箱體深度"
         },
         "value": "6–16 cm"
       },
@@ -101,7 +106,8 @@
           "it": "Fascio",
           "vi": "Góc chiếu",
           "id": "Sudut sinar",
-          "th": "ลำแสง"
+          "th": "ลำแสง",
+          "zh-TW": "配光"
         },
         "value": "160°–178°"
       },
@@ -120,7 +126,8 @@
           "it": "Tenuta",
           "vi": "Cấp bảo vệ",
           "id": "Penyekatan",
-          "th": "การกันน้ำ"
+          "th": "การกันน้ำ",
+          "zh-TW": "密封等級"
         },
         "value": "IP66–IP68"
       },
@@ -139,7 +146,8 @@
           "it": "Efficienza",
           "vi": "Quang hiệu",
           "id": "Efisiensi",
-          "th": "ประสิทธิภาพแสง"
+          "th": "ประสิทธิภาพแสง",
+          "zh-TW": "光效"
         },
         "value": "90–180 lm/W"
       }
@@ -160,7 +168,8 @@
           "it": "La profondità fissa il passo, non la potenza",
           "vi": "Độ sâu quyết định bước, không phải công suất",
           "id": "Kedalaman menentukan pitch, bukan watt",
-          "th": "ความลึกเป็นตัวกำหนด pitch ไม่ใช่วัตต์"
+          "th": "ความลึกเป็นตัวกำหนด pitch ไม่ใช่วัตต์",
+          "zh-TW": "深度決定間距，不是瓦數"
         },
         "body": {
           "en": "In a shallow box the face sits close to the module, so a wide optic puts light on the acrylic before it has room to spread and the pitch has to close up. At 16 cm the same module lights a wider circle and the count per square metre drops. Sizing by depth first, wattage second, is what keeps a face even instead of banded.",
@@ -176,7 +185,8 @@
           "it": "In un cassone basso la faccia sta vicina al modulo: un’ottica larga porta la luce sull’acrilico prima che abbia spazio per aprirsi, e il passo deve stringersi. A 16 cm lo stesso modulo illumina un cerchio più ampio e il numero per metro quadrato scende. Dimensionare prima sulla profondità e poi sulla potenza è ciò che tiene la faccia uniforme invece che a bande.",
           "vi": "Trong hộp nông, mặt trước nằm sát mô-đun, nên một quang học rộng sẽ đưa ánh sáng lên acrylic trước khi nó kịp trải ra và bước phải khép lại. Ở 16 cm, cùng mô-đun đó chiếu một vòng rộng hơn và số lượng trên mỗi mét vuông giảm. Tính theo độ sâu trước, công suất sau — đó là cách giữ mặt phẳng đều thay vì bị vệt.",
           "id": "Pada kotak dangkal muka berada dekat dengan modul, jadi optik lebar menaruh cahaya di akrilik sebelum sempat menyebar dan pitch harus dirapatkan. Pada 16 cm modul yang sama menerangi lingkaran lebih lebar dan jumlah per meter persegi turun. Menentukan ukuran dari kedalaman lebih dulu, watt kemudian, itulah yang menjaga muka tetap rata, bukan bergaris.",
-          "th": "ในกล่องตื้น หน้าป้ายอยู่ใกล้โมดูล เลนส์กว้างจึงทิ้งแสงลงบนอะคริลิกก่อนที่จะมีที่ให้กระจาย และ pitch ต้องถี่ขึ้น ที่ความลึก 16 ซม. โมดูลเดียวกันส่องเป็นวงกว้างขึ้น จำนวนต่อตารางเมตรจึงลดลง การกำหนดขนาดจากความลึกก่อนแล้วค่อยดูวัตต์ คือวิธีที่ทำให้หน้าป้ายสม่ำเสมอไม่เป็นแถบ"
+          "th": "ในกล่องตื้น หน้าป้ายอยู่ใกล้โมดูล เลนส์กว้างจึงทิ้งแสงลงบนอะคริลิกก่อนที่จะมีที่ให้กระจาย และ pitch ต้องถี่ขึ้น ที่ความลึก 16 ซม. โมดูลเดียวกันส่องเป็นวงกว้างขึ้น จำนวนต่อตารางเมตรจึงลดลง การกำหนดขนาดจากความลึกก่อนแล้วค่อยดูวัตต์ คือวิธีที่ทำให้หน้าป้ายสม่ำเสมอไม่เป็นแถบ",
+          "zh-TW": "淺箱裡面板離模組很近，寬配光還沒等光鋪開就先打在亞克力上，間距只能收緊。到 16 cm，同一顆模組能照更大一圈，每平方米的顆數隨之下降。先按深度定，再按瓦數定，面板才會均勻而不是一道一道。"
         }
       },
       {
@@ -194,7 +204,8 @@
           "it": "Un alimentatore per tratta — e contate la serie",
           "vi": "Một nguồn cho cả đoạn — và hãy đếm dây",
           "id": "Satu catu daya per jalur — dan hitung rangkaiannya",
-          "th": "หนึ่งแหล่งจ่ายต่อหนึ่งแนว และนับจำนวนในสาย"
+          "th": "หนึ่งแหล่งจ่ายต่อหนึ่งแนว และนับจำนวนในสาย",
+          "zh-TW": "一條迴路一臺電源——並且數清串長"
         },
         "body": {
           "en": "The modules run on a constant-voltage DC12/24V feed in strings. The datasheets give 30 modules as the standard string and 90 as the maximum with a double-ended feed. Designing inside the standard figure keeps the far end of the box as bright as the near end; pushing to the maximum is where the last section visibly dims against the first.",
@@ -210,7 +221,8 @@
           "it": "I moduli lavorano in serie su alimentazione a tensione costante DC12/24V. Le schede danno 30 moduli come serie standard e 90 come massimo con alimentazione alle due estremità. Restare dentro il dato standard tiene l’estremità lontana del cassone luminosa quanto quella vicina; spingersi al massimo è dove l’ultimo tratto si abbassa visibilmente rispetto al primo.",
           "vi": "Mô-đun chạy trên nguồn 12/24 V ổn áp theo từng dây. Bản thông số ghi 30 mô-đun là dây tiêu chuẩn và 90 là mức tối đa khi cấp hai đầu. Thiết kế trong mức tiêu chuẩn thì đầu xa của hộp vẫn sáng như đầu gần; đẩy tới mức tối đa là lúc đoạn cuối tối hẳn so với đoạn đầu.",
           "id": "Modul berjalan pada suplai tegangan konstan DC12/24V dalam rangkaian. Lembar data memberi 30 modul sebagai rangkaian standar dan 90 sebagai maksimum dengan suplai dua ujung. Merancang di dalam angka standar menjaga ujung jauh kotak sama terang dengan ujung dekat; mendorong ke maksimum adalah saat bagian terakhir terlihat meredup dibanding yang pertama.",
-          "th": "โมดูลทำงานบนไฟ DC12/24V แบบแรงดันคงที่ต่อกันเป็นสาย เอกสารข้อมูลระบุ 30 โมดูลเป็นสายมาตรฐาน และ 90 โมดูลเป็นค่าสูงสุดเมื่อป้อนไฟสองด้าน ออกแบบภายในค่ามาตรฐานจะทำให้ปลายไกลของกล่องสว่างเท่าปลายใกล้ การดันไปถึงค่าสูงสุดคือจุดที่ช่วงท้ายเริ่มหรี่ลงจนเห็นได้ชัดเมื่อเทียบกับช่วงแรก"
+          "th": "โมดูลทำงานบนไฟ DC12/24V แบบแรงดันคงที่ต่อกันเป็นสาย เอกสารข้อมูลระบุ 30 โมดูลเป็นสายมาตรฐาน และ 90 โมดูลเป็นค่าสูงสุดเมื่อป้อนไฟสองด้าน ออกแบบภายในค่ามาตรฐานจะทำให้ปลายไกลของกล่องสว่างเท่าปลายใกล้ การดันไปถึงค่าสูงสุดคือจุดที่ช่วงท้ายเริ่มหรี่ลงจนเห็นได้ชัดเมื่อเทียบกับช่วงแรก",
+          "zh-TW": "模組在恆壓 DC12/24V 的迴路裡成串工作。規格書給的常溫串長是 30 顆，雙端供電最多 90 顆。按標準值設計，箱體遠端和近端一樣亮；頂到上限，最後一組就會肉眼可見地比第一組暗。"
         }
       },
       {
@@ -228,7 +240,8 @@
           "it": "Su cosa quotiamo e cosa calcoliamo",
           "vi": "Chúng tôi báo giá dựa trên gì và tính những gì",
           "id": "Dari mana kami mengutip, dan apa yang kami hitung",
-          "th": "ที่เราอ้างอิง และที่เราคำนวณ"
+          "th": "ที่เราอ้างอิง และที่เราคำนวณ",
+          "zh-TW": "我們照什麼報價，又替你算什麼"
         },
         "body": {
           "en": "Every box starts from the module datasheet: power per module, flux, beam, IP and the L70 figure in hours. What the datasheet does not state — the lux on your acrylic, the exact count for your face — depends on diffuser transmission and box geometry. We calculate that per drawing instead of printing a number that would be wrong for the next project.",
@@ -244,7 +257,8 @@
           "it": "Ogni cassone parte dalla scheda del modulo: potenza per modulo, flusso, fascio, IP e il valore L70 in ore. Quello che la scheda non dice — i lux sul vostro acrilico, il numero esatto per la vostra faccia — dipende dalla trasmissione del diffusore e dalla geometria del cassone. Lo calcoliamo disegno per disegno, invece di stampare un numero che sarebbe sbagliato al progetto successivo.",
           "vi": "Mọi hộp đều bắt đầu từ bản thông số mô-đun: công suất mỗi mô-đun, quang thông, góc chiếu, cấp bảo vệ và con số L70 tính theo giờ. Những gì bản thông số không nêu — độ lux trên acrylic của bạn, số lượng chính xác cho mặt của bạn — phụ thuộc độ truyền của bộ khuếch tán và hình học hộp. Chúng tôi tính theo từng bản vẽ thay vì in một con số sẽ sai cho dự án sau.",
           "id": "Setiap kotak dimulai dari lembar data modul: daya per modul, fluks, sudut sinar, IP, dan angka L70 dalam jam. Yang tidak dicantumkan lembar data — lux pada akrilik Anda, jumlah persis untuk muka Anda — bergantung pada transmisi diffuser dan geometri kotak. Itu kami hitung per gambar, bukan mencetak angka yang akan salah untuk proyek berikutnya.",
-          "th": "ทุกกล่องเริ่มจากเอกสารข้อมูลโมดูล: กำลังต่อโมดูล ฟลักซ์ ลำแสง ระดับ IP และค่า L70 เป็นชั่วโมง สิ่งที่เอกสารไม่ได้ระบุ คือลักซ์บนอะคริลิกของคุณ และจำนวนที่แน่นอนของหน้าป้ายคุณ ซึ่งขึ้นกับการผ่านแสงของแผ่นกระจายแสงและรูปทรงกล่อง เราคำนวณจากแบบจริงของแต่ละงาน ไม่พิมพ์ตัวเลขที่งานถัดไปจะใช้ไม่ได้"
+          "th": "ทุกกล่องเริ่มจากเอกสารข้อมูลโมดูล: กำลังต่อโมดูล ฟลักซ์ ลำแสง ระดับ IP และค่า L70 เป็นชั่วโมง สิ่งที่เอกสารไม่ได้ระบุ คือลักซ์บนอะคริลิกของคุณ และจำนวนที่แน่นอนของหน้าป้ายคุณ ซึ่งขึ้นกับการผ่านแสงของแผ่นกระจายแสงและรูปทรงกล่อง เราคำนวณจากแบบจริงของแต่ละงาน ไม่พิมพ์ตัวเลขที่งานถัดไปจะใช้ไม่ได้",
+          "zh-TW": "每個箱體都從模組規格書起算：單顆功率、光通量、配光、防護等級，以及以小時計的 L70。規格書沒寫的——你亞克力上的照度、你這塊面板的確切顆數——取決於擴散板透過率與箱體幾何。這部分我們按圖紙逐個算，而不是印一個到下一個專案就錯的數字。"
         }
       },
       {
@@ -262,7 +276,8 @@
           "it": "Due facce, una sola sorgente",
           "vi": "Hai mặt, một nguồn sáng",
           "id": "Dua muka, satu sumber cahaya",
-          "th": "สองหน้า หนึ่งแหล่งแสง"
+          "th": "สองหน้า หนึ่งแหล่งแสง",
+          "zh-TW": "兩個面，一份光"
         },
         "body": {
           "en": "A double-sided box is not a single-sided box lit twice. The same modules feed two faces, so each face receives roughly half the flux unless the count doubles, and the two faces are usually different materials — one clear acrylic, one frosted. Calculate each face on its own transmission, then decide whether one run serves both or two runs are cheaper than the extra modules. What you must not do is take a single-face layout, put a second face on it and expect the photograph from the first job.",
@@ -278,7 +293,8 @@
           "it": "Un cassone a doppia faccia non è un cassone a faccia singola illuminato due volte. Gli stessi moduli servono due facce, quindi ogni faccia riceve circa metà del flusso se il numero non raddoppia, e le due facce sono di solito materiali diversi — una in acrilico trasparente, una smerigliata. Calcolate ogni faccia sulla propria trasmissione, poi decidete se una tratta serve entrambe o se due tratte costano meno dei moduli in più. Quello che non va fatto è prendere un layout a faccia singola, aggiungerci una seconda faccia e aspettarsi la foto del primo lavoro.",
           "vi": "Hộp hai mặt không phải hộp một mặt được chiếu hai lần. Cùng số mô-đun cấp cho hai mặt, nên mỗi mặt nhận khoảng một nửa quang thông trừ khi số lượng gấp đôi, và hai mặt thường khác vật liệu — một mặt acrylic trong, một mặt mờ. Tính từng mặt theo độ truyền của nó, rồi quyết định một dây phục vụ cả hai hay hai dây rẻ hơn phần mô-đun tăng thêm. Điều không được làm là lấy bố trí một mặt, gắn thêm mặt thứ hai rồi mong bức ảnh giống công trình đầu.",
           "id": "Kotak dua sisi bukan kotak satu sisi yang dinyalakan dua kali. Modul yang sama memberi dua muka, jadi setiap muka menerima kira-kira separuh fluks kecuali jumlahnya digandakan, dan kedua muka biasanya bahan berbeda — satu akrilik bening, satu frosted. Hitung setiap muka pada transmisinya sendiri, lalu putuskan apakah satu jalur melayani keduanya atau dua jalur lebih murah daripada tambahan modul. Yang tidak boleh: mengambil tata letak satu muka, menambah muka kedua, lalu berharap hasilnya seperti foto dari pekerjaan pertama.",
-          "th": "กล่องสองหน้าไม่ใช่กล่องหน้าเดียวที่ถูกส่องสองครั้ง โมดูลชุดเดียวกันป้อนสองหน้า แต่ละหน้าจึงได้รับฟลักซ์ราวครึ่งเดียว เว้นแต่จะเพิ่มจำนวนเป็นสองเท่า และสองหน้ามักเป็นวัสดุต่างกัน หน้าหนึ่งอะคริลิกใส อีกหน้าอะคริลิกฝ้า ให้คำนวณแต่ละหน้าตามการผ่านแสงของมันเอง แล้วตัดสินว่าจะใช้แนวเดียวป้อนทั้งสองหน้า หรือแยกสองแนวจะถูกกว่าการเพิ่มโมดูล สิ่งที่ห้ามทำคือเอาเลย์เอาต์หน้าเดียวไปวางหน้าที่สองแล้วคาดหวังภาพถ่ายแบบงานแรก"
+          "th": "กล่องสองหน้าไม่ใช่กล่องหน้าเดียวที่ถูกส่องสองครั้ง โมดูลชุดเดียวกันป้อนสองหน้า แต่ละหน้าจึงได้รับฟลักซ์ราวครึ่งเดียว เว้นแต่จะเพิ่มจำนวนเป็นสองเท่า และสองหน้ามักเป็นวัสดุต่างกัน หน้าหนึ่งอะคริลิกใส อีกหน้าอะคริลิกฝ้า ให้คำนวณแต่ละหน้าตามการผ่านแสงของมันเอง แล้วตัดสินว่าจะใช้แนวเดียวป้อนทั้งสองหน้า หรือแยกสองแนวจะถูกกว่าการเพิ่มโมดูล สิ่งที่ห้ามทำคือเอาเลย์เอาต์หน้าเดียวไปวางหน้าที่สองแล้วคาดหวังภาพถ่ายแบบงานแรก",
+          "zh-TW": "雙面箱不是單面箱點兩遍。同一批模組要供兩個面，若不把數量翻倍，每個面大約只拿到一半光通；而且兩個面通常材質不同——一面透明亞克力、一面磨砂。按各自的透光率分別算，再決定是一路供兩面，還是兩路比多加模組更便宜。最不該做的，是拿單面排布直接加一塊麵板，然後指望出片跟上一單一樣。"
         }
       }
     ],
@@ -299,7 +315,8 @@
           "it": "Un’ottica stretta 60×15° per cassoni con più profondità dietro la faccia che distanza dalla faccia.",
           "vi": "Quang học hẹp 60×15° cho hộp có nhiều độ sâu phía sau mặt hơn khoảng cách tới mặt.",
           "id": "Optik sempit 60×15° untuk kotak yang kedalamannya di belakang muka lebih besar daripada jarak ke muka.",
-          "th": "เลนส์แคบ 60×15° สำหรับกล่องที่ความลึกหลังหน้าป้ายมากกว่าระยะจากหน้า"
+          "th": "เลนส์แคบ 60×15° สำหรับกล่องที่ความลึกหลังหน้าป้ายมากกว่าระยะจากหน้า",
+          "zh-TW": "60×15° 的窄配光，用於面板之後還有深度的箱體。"
         }
       },
       {
@@ -318,7 +335,8 @@
           "it": "3 W e 260 lm per barra — il flusso più alto della gamma a barre, per fronti grandi dove il numero di pezzi deve restare basso.",
           "vi": "3 W và 260 lm mỗi thanh — quang thông cao nhất trong dòng thanh, cho mặt dựng lớn cần ít chi tiết.",
           "id": "3 W dan 260 lm per bar — fluks tertinggi di rentang bar, untuk fasia besar yang jumlah komponennya harus tetap sedikit.",
-          "th": "3 W และ 260 lm ต่อบาร์ ฟลักซ์สูงสุดในกลุ่มบาร์ สำหรับป้ายหน้าร้านผืนใหญ่ที่ต้องคุมจำนวนชิ้นให้ต่ำ"
+          "th": "3 W และ 260 lm ต่อบาร์ ฟลักซ์สูงสุดในกลุ่มบาร์ สำหรับป้ายหน้าร้านผืนใหญ่ที่ต้องคุมจำนวนชิ้นให้ต่ำ",
+          "zh-TW": "每條約 3 W、260 lm，是燈條系列裡光通最高的一檔，用於必須壓低件數的大幅門楣。"
         }
       },
       {
@@ -337,7 +355,8 @@
           "it": "220–250 lm a 3 W con fascio 50×20° — il centro della gamma e il punto di partenza abituale per un cassone da negozio.",
           "vi": "220–250 lm ở 3 W với góc 50×20° — khoảng giữa dải và là điểm khởi đầu thường dùng cho hộp mặt dựng cửa hàng.",
           "id": "220–250 lm pada 3 W dengan sudut 50×20° — bagian tengah rentang dan titik awal yang biasa untuk kotak depan toko.",
-          "th": "220–250 lm ที่ 3 W ลำแสง 50×20° อยู่กลางกลุ่ม และเป็นจุดเริ่มต้นปกติของกล่องหน้าร้าน"
+          "th": "220–250 lm ที่ 3 W ลำแสง 50×20° อยู่กลางกลุ่ม และเป็นจุดเริ่มต้นปกติของกล่องหน้าร้าน",
+          "zh-TW": "3 W 下 220–250 lm，50×20° 配光——系列中段，也是店面燈箱通常的起手型號。"
         }
       }
     ],
@@ -357,7 +376,8 @@
           "it": "Quanti moduli servono per una faccia da 2 × 1 m?",
           "vi": "Một mặt 2 × 1 m cần bao nhiêu mô-đun?",
           "id": "Berapa modul yang dibutuhkan muka 2 × 1 m?",
-          "th": "หน้าป้าย 2 × 1 ม. ต้องใช้กี่โมดูล"
+          "th": "หน้าป้าย 2 × 1 ม. ต้องใช้กี่โมดูล",
+          "zh-TW": "2 × 1 m 的面需要多少顆？"
         },
         "a": {
           "en": "It depends on the depth and the acrylic. Send the drawing and the diffuser type; we return a layout with count, pitch and supply sizing rather than a figure that ignores your geometry.",
@@ -373,7 +393,8 @@
           "it": "Dipende dalla profondità e dall’acrilico. Mandate il disegno e il tipo di diffusore; torniamo con un layout, il passo e il dimensionamento dell’alimentatore, non con un numero che ignora la vostra geometria.",
           "vi": "Tùy độ sâu và loại acrylic. Gửi bản vẽ và loại khuếch tán; chúng tôi trả lại bố trí kèm số lượng, bước và công suất nguồn, thay vì một con số bỏ qua hình học của bạn.",
           "id": "Tergantung kedalaman dan akriliknya. Kirim gambar dan jenis diffuser; kami balas tata letak dengan jumlah, pitch, dan ukuran catu daya, bukan angka yang mengabaikan geometri Anda.",
-          "th": "ขึ้นกับความลึกและอะคริลิก ส่งแบบและชนิดแผ่นกระจายแสงมา เราจะส่งเลย์เอาต์กลับพร้อมจำนวน pitch และขนาดแหล่งจ่าย แทนที่จะให้ตัวเลขที่มองข้ามรูปทรงของคุณ"
+          "th": "ขึ้นกับความลึกและอะคริลิก ส่งแบบและชนิดแผ่นกระจายแสงมา เราจะส่งเลย์เอาต์กลับพร้อมจำนวน pitch และขนาดแหล่งจ่าย แทนที่จะให้ตัวเลขที่มองข้ามรูปทรงของคุณ",
+          "zh-TW": "取決於深度與亞克力。把圖紙和擴散板型號發來，我們回一份含顆數、間距與電源選型的排布，而不是一個不顧你幾何的估算數。"
         }
       },
       {
@@ -391,7 +412,8 @@
           "it": "Un solo alimentatore può servire tutto il cassone?",
           "vi": "Một nguồn cấp được cả hộp không?",
           "id": "Bisakah satu catu daya memberi seluruh kotak?",
-          "th": "แหล่งจ่ายตัวเดียวเลี้ยงทั้งกล่องได้ไหม"
+          "th": "แหล่งจ่ายตัวเดียวเลี้ยงทั้งกล่องได้ไหม",
+          "zh-TW": "一臺電源能帶整個箱體嗎？"
         },
         "a": {
           "en": "Up to the string limit on the datasheet — 30 modules standard, 90 maximum with a double-ended feed. Larger faces are split into parallel strings, and the supply is sized with headroom for cable loss.",
@@ -407,7 +429,8 @@
           "it": "Fino al limite di serie della scheda — 30 moduli standard, 90 massimo con alimentazione alle due estremità. Le facce più grandi si dividono in serie in parallelo e l’alimentatore si dimensiona con margine per le perdite di cavo.",
           "vi": "Tới giới hạn dây trong bản thông số — 30 mô-đun tiêu chuẩn, 90 tối đa khi cấp hai đầu. Mặt lớn hơn được chia thành các dây song song, và nguồn được chọn dư cho tổn thất trên dây.",
           "id": "Sampai batas rangkaian pada lembar data — 30 modul standar, 90 maksimum dengan suplai dua ujung. Muka lebih besar dipecah menjadi rangkaian paralel, dan catu daya dihitung dengan ruang untuk rugi kabel.",
-          "th": "ได้จนถึงขีดจำกัดสายในเอกสารข้อมูล คือ 30 โมดูลมาตรฐาน และ 90 เมื่อป้อนสองด้าน หน้าป้ายที่ใหญ่กว่านั้นจะแบ่งเป็นสายขนาน และแหล่งจ่ายถูกเลือกให้เผื่อการสูญเสียในสาย"
+          "th": "ได้จนถึงขีดจำกัดสายในเอกสารข้อมูล คือ 30 โมดูลมาตรฐาน และ 90 เมื่อป้อนสองด้าน หน้าป้ายที่ใหญ่กว่านั้นจะแบ่งเป็นสายขนาน และแหล่งจ่ายถูกเลือกให้เผื่อการสูญเสียในสาย",
+          "zh-TW": "到規格書上的串長上限為止——標準 30 顆，雙端供電最多 90 顆。更大的面拆成並聯串，電源按線損留餘量選型。"
         }
       },
       {
@@ -425,7 +448,8 @@
           "it": "Gli angoli risulteranno più scuri del centro?",
           "vi": "Bốn góc có tối hơn giữa không?",
           "id": "Apakah sudutnya akan terlihat lebih gelap dari tengah?",
-          "th": "มุมกล่องจะดูมืดกว่าตรงกลางไหม"
+          "th": "มุมกล่องจะดูมืดกว่าตรงกลางไหม",
+          "zh-TW": "四個角會比中心暗嗎？"
         },
         "a": {
           "en": "Edge falloff is a function of pitch and return depth. On shallow boxes we specify a wider beam so the corners are lit by the same modules as the centre, instead of adding a second row that shows as a line.",
@@ -441,7 +465,8 @@
           "it": "La caduta ai bordi dipende dal passo e dalla profondità del ritorno. Sui cassoni bassi specifichiamo un fascio più largo, così gli angoli sono illuminati dagli stessi moduli del centro, invece di aggiungere una seconda fila che si vede come una riga.",
           "vi": "Vùng tối ở mép là hàm của bước và độ sâu thân. Với hộp nông, chúng tôi chỉ định góc rộng hơn để góc được chính các mô-đun giữa chiếu tới, thay vì thêm một hàng thứ hai lộ thành đường.",
           "id": "Penurunan di tepi adalah fungsi pitch dan kedalaman sisi samping. Pada kotak dangkal kami memakai sudut lebih lebar agar sudut diterangi modul yang sama dengan tengah, bukan menambah baris kedua yang terlihat sebagai garis.",
-          "th": "แสงตกที่ขอบขึ้นกับ pitch และความลึกด้านข้าง ในกล่องตื้นเราเลือกลำแสงกว้างขึ้นเพื่อให้โมดูลชุดเดียวส่องถึงมุม แทนการเพิ่มแถวที่สองซึ่งจะเห็นเป็นเส้น"
+          "th": "แสงตกที่ขอบขึ้นกับ pitch และความลึกด้านข้าง ในกล่องตื้นเราเลือกลำแสงกว้างขึ้นเพื่อให้โมดูลชุดเดียวส่องถึงมุม แทนการเพิ่มแถวที่สองซึ่งจะเห็นเป็นเส้น",
+          "zh-TW": "邊緣衰減由間距和回深決定。淺箱我們指定更寬的配光，讓角部由與中心同一批模組照亮，而不是再加一排看得見接縫的燈。"
         }
       }
     ],
@@ -467,7 +492,8 @@
       "it": "Lettere scatolate",
       "vi": "Chữ nổi",
       "id": "Huruf timbul",
-      "th": "ตัวอักษรนูน"
+      "th": "ตัวอักษรนูน",
+      "zh-TW": "樹脂字與立體字"
     },
     "tagline": {
       "en": "Front-lit, back-lit and halo letters, from a 3 cm return to a 16 cm cabinet.",
@@ -483,7 +509,8 @@
       "it": "Lettere a luce frontale, a luce posteriore e ad alone, dal ritorno da 3 cm al cassone da 16 cm.",
       "vi": "Chữ sáng mặt, sáng lưng và halo, từ thân 3 cm đến hộp 16 cm.",
       "id": "Huruf front-lit, back-lit, dan halo, dari sisi 3 cm sampai bodi 16 cm.",
-      "th": "ตัวอักษรนูนแบบเรืองหน้า เรืองหลัง และฮาโล ตั้งแต่ความลึกข้าง 3 ซม. ถึงตู้ 16 ซม."
+      "th": "ตัวอักษรนูนแบบเรืองหน้า เรืองหลัง และฮาโล ตั้งแต่ความลึกข้าง 3 ซม. ถึงตู้ 16 ซม.",
+      "zh-TW": "正面發光、背面發光與光暈字，從 3 cm 邊框到 16 cm 箱體。"
     },
     "seoTitle": {
       "en": "LED modules for channel letters and sign faces",
@@ -499,7 +526,8 @@
       "it": "Moduli LED per lettere scatolate e insegne",
       "vi": "Mô-đun LED cho chữ nổi và mặt biển",
       "id": "Modul LED untuk huruf timbul dan muka papan",
-      "th": "โมดูล LED สำหรับตัวอักษรนูนและหน้าป้าย"
+      "th": "โมดูล LED สำหรับตัวอักษรนูนและหน้าป้าย",
+      "zh-TW": "發光字與招牌面板用 LED 模組"
     },
     "intro": {
       "en": "A channel letter is a small box with a difficult shape. The return depth decides the optic, the sealing decides the warranty, and the wiring decides whether the installer finishes on the first visit.",
@@ -515,7 +543,8 @@
       "it": "Una lettera scatolata è un piccolo cassone dalla forma difficile. La profondità del ritorno decide l’ottica, la tenuta decide la garanzia, il cablaggio decide se l’installatore chiude al primo sopralluogo.",
       "vi": "Chữ nổi là một chiếc hộp nhỏ có hình dáng khó. Độ sâu thân quyết định quang học, cách làm kín quyết định bảo hành, và cách đi dây quyết định thợ lắp có xong trong lần đầu hay không.",
       "id": "Huruf timbul adalah kotak kecil dengan bentuk yang sulit. Kedalaman sisi menentukan optik, penyekatan menentukan garansi, dan pengkabelan menentukan apakah pemasang selesai pada kunjungan pertama.",
-      "th": "ตัวอักษรนูนคือกล่องเล็กที่มีรูปทรงยาก ความลึกด้านข้างเป็นตัวกำหนดเลนส์ การกันน้ำเป็นตัวกำหนดการรับประกัน และการเดินสายเป็นตัวกำหนดว่าช่างจะติดตั้งจบในครั้งแรกหรือไม่"
+      "th": "ตัวอักษรนูนคือกล่องเล็กที่มีรูปทรงยาก ความลึกด้านข้างเป็นตัวกำหนดเลนส์ การกันน้ำเป็นตัวกำหนดการรับประกัน และการเดินสายเป็นตัวกำหนดว่าช่างจะติดตั้งจบในครั้งแรกหรือไม่",
+      "zh-TW": "立體字是一個形狀刁鑽的小箱體。邊框深度決定配光，密封決定質保，走線決定安裝師傅能不能一趟收工。"
     },
     "facts": [
       {
@@ -533,7 +562,8 @@
           "it": "Profondità del ritorno",
           "vi": "Độ sâu thân chữ",
           "id": "Kedalaman sisi",
-          "th": "ความลึกด้านข้าง"
+          "th": "ความลึกด้านข้าง",
+          "zh-TW": "邊框深度"
         },
         "value": "3–16 cm"
       },
@@ -552,7 +582,8 @@
           "it": "Fascio",
           "vi": "Góc chiếu",
           "id": "Sudut sinar",
-          "th": "ลำแสง"
+          "th": "ลำแสง",
+          "zh-TW": "配光"
         },
         "value": "160°–178°"
       },
@@ -571,7 +602,8 @@
           "it": "Tenuta",
           "vi": "Cấp bảo vệ",
           "id": "Penyekatan",
-          "th": "การกันน้ำ"
+          "th": "การกันน้ำ",
+          "zh-TW": "密封等級"
         },
         "value": "IP66–IP68"
       },
@@ -590,7 +622,8 @@
           "it": "Vita nominale",
           "vi": "Tuổi thọ định mức",
           "id": "Umur nominal",
-          "th": "อายุที่กำหนด"
+          "th": "อายุที่กำหนด",
+          "zh-TW": "額定壽命"
         },
         "value": "L70 50,000 h"
       }
@@ -611,7 +644,8 @@
           "it": "Il primo numero è la profondità del ritorno",
           "vi": "Độ sâu thân là con số đầu tiên",
           "id": "Kedalaman sisi adalah angka pertama",
-          "th": "ความลึกด้านข้างคือตัวเลขตัวแรก"
+          "th": "ความลึกด้านข้างคือตัวเลขตัวแรก",
+          "zh-TW": "邊框深度是第一個數"
         },
         "body": {
           "en": "Before wattage matters, the return depth decides everything. A 3 cm return leaves no room for spread, so the module sits close to the face and needs a wide, soft output. At 16 cm the same module becomes a point source: without a narrower optic the face burns in the middle and dies towards the stroke ends.",
@@ -627,7 +661,8 @@
           "it": "Prima ancora della potenza, la profondità del ritorno decide tutto. Un ritorno da 3 cm non lascia spazio per l’apertura: il modulo sta vicino alla faccia e chiede un’emissione larga e morbida. A 16 cm lo stesso modulo diventa una sorgente puntiforme: senza un’ottica più stretta la faccia si brucia al centro e si spegne verso le estremità del tratto.",
           "vi": "Trước khi công suất có ý nghĩa, độ sâu thân quyết định mọi thứ. Thân 3 cm không còn chỗ để trải sáng, nên mô-đun nằm sát mặt và cần đầu ra rộng, mềm. Ở 16 cm, cùng mô-đun đó thành nguồn điểm: không có quang học hẹp hơn thì mặt cháy ở giữa và tối dần về phía cuối nét.",
           "id": "Sebelum watt menjadi penting, kedalaman sisi menentukan segalanya. Sisi 3 cm tidak menyisakan ruang untuk penyebaran, jadi modul menempel ke muka dan butuh keluaran lebar dan lembut. Pada 16 cm modul yang sama menjadi sumber titik: tanpa optik lebih sempit muka terbakar di tengah dan mati ke arah ujung goresan.",
-          "th": "ก่อนที่วัตต์จะมีความหมาย ความลึกด้านข้างตัดสินทุกอย่าง ความลึก 3 ซม. ไม่มีที่ให้แสงกระจาย โมดูลจึงอยู่ชิดหน้าและต้องให้แสงกว้างและนุ่ม ที่ 16 ซม. โมดูลเดียวกันกลายเป็นจุดกำเนิดแสง ถ้าไม่มีเลนส์แคบกว่า หน้าป้ายจะสว่างจ้าตรงกลางและหรี่ลงตอนปลายเส้น"
+          "th": "ก่อนที่วัตต์จะมีความหมาย ความลึกด้านข้างตัดสินทุกอย่าง ความลึก 3 ซม. ไม่มีที่ให้แสงกระจาย โมดูลจึงอยู่ชิดหน้าและต้องให้แสงกว้างและนุ่ม ที่ 16 ซม. โมดูลเดียวกันกลายเป็นจุดกำเนิดแสง ถ้าไม่มีเลนส์แคบกว่า หน้าป้ายจะสว่างจ้าตรงกลางและหรี่ลงตอนปลายเส้น",
+          "zh-TW": "在談瓦數之前，邊框深度已經決定了一切。3 cm 的邊框沒有擴散空間，模組只能貼近面板，需要寬而柔的光。到 16 cm，同一顆模組變成一個點光源：沒有更窄的配光，面板中間會燒出一塊亮斑，向筆畫兩端迅速暗下去。"
         }
       },
       {
@@ -645,7 +680,8 @@
           "it": "Una lettera esterna è un problema di tenuta",
           "vi": "Chữ ngoài trời là bài toán làm kín",
           "id": "Huruf luar ruang adalah masalah penyekatan",
-          "th": "ตัวอักษรภายนอกคือปัญหาการกันน้ำ"
+          "th": "ตัวอักษรภายนอกคือปัญหาการกันน้ำ",
+          "zh-TW": "戶外字首先是密封問題"
         },
         "body": {
           "en": "An exterior letter takes driven rain, freeze-thaw and summer heat. Our published modules are rated IP66 to IP68 with an operating range of −10 °C to +50 °C, and the injection-moulded body forms lens and housing in one shot rather than gluing a lens onto a carrier. The seal is what fails first in the field, so it is what we quote on.",
@@ -661,7 +697,8 @@
           "it": "Una lettera esterna prende pioggia battente, gelo e disgelo, caldo estivo. I nostri moduli pubblicati sono IP66–IP68 con intervallo di esercizio da −10 °C a +50 °C, e il corpo stampato a iniezione forma lente e involucro in un solo colpo invece di incollare una lente su un supporto. Sul campo cede prima la tenuta: è su quella che quotiamo.",
           "vi": "Chữ ngoài trời chịu mưa xiên, chu kỳ đóng băng - tan và nắng mùa hè. Các mô-đun chúng tôi công bố đạt IP66 đến IP68, dải làm việc −10 °C đến +50 °C, và thân đúc phun tạo thấu kính cùng vỏ trong một lần thay vì dán thấu kính lên đế. Zoăng là chỗ hỏng trước ở công trình, nên đó là chỗ chúng tôi báo giá.",
           "id": "Huruf luar ruang menerima hujan miring, beku-cair, dan panas musim panas. Modul yang kami terbitkan dinilai IP66 sampai IP68 dengan rentang kerja −10 °C sampai +50 °C, dan bodi cetak injeksi membentuk lensa dan rumah dalam satu tembakan, bukan merekatkan lensa ke carrier. Seal adalah yang pertama gagal di lapangan, jadi itulah yang kami cantumkan.",
-          "th": "ตัวอักษรที่อยู่ภายนอกต้องรับฝนที่ถูกพัดกระหน่ำ การแข็งตัวและละลายที่ −10 °C และความร้อนในฤดูร้อน โมดูลที่เราเผยแพร่ได้ระดับ IP66 ถึง IP68 พร้อมช่วงอุณหภูมิใช้งาน −10 °C ถึง +50 °C และตัวเรือนฉีดขึ้นรูปเป็นเลนส์กับเรือนในชิ้นเดียว ไม่ใช่การติดเลนส์ลงบนตัวพา สิ่งที่พังก่อนในหน้างานคือซีล เราจึงระบุและรับประกันที่ซีล"
+          "th": "ตัวอักษรที่อยู่ภายนอกต้องรับฝนที่ถูกพัดกระหน่ำ การแข็งตัวและละลายที่ −10 °C และความร้อนในฤดูร้อน โมดูลที่เราเผยแพร่ได้ระดับ IP66 ถึง IP68 พร้อมช่วงอุณหภูมิใช้งาน −10 °C ถึง +50 °C และตัวเรือนฉีดขึ้นรูปเป็นเลนส์กับเรือนในชิ้นเดียว ไม่ใช่การติดเลนส์ลงบนตัวพา สิ่งที่พังก่อนในหน้างานคือซีล เราจึงระบุและรับประกันที่ซีล",
+          "zh-TW": "戶外字要挨斜風雨、凍融和夏季高溫。我們公佈的模組為 IP66 至 IP68，工作溫度 −10 °C 到 +50 °C，射出成型本體一次成型出透鏡與殼體，而不是把透鏡粘到支架上。現場最先失效的往往就是密封，所以我們報價也報在這一項上。"
         }
       },
       {
@@ -679,7 +716,8 @@
           "it": "Cablaggio dentro un ritorno stretto",
           "vi": "Đi dây trong thân hẹp",
           "id": "Pengkabelan di dalam sisi yang sempit",
-          "th": "การเดินสายในความลึกข้างที่แคบ"
+          "th": "การเดินสายในความลึกข้างที่แคบ",
+          "zh-TW": "窄邊框裡怎麼走線"
         },
         "body": {
           "en": "Letters are wired through the return, and the cable has to bend without pulling on the connector. Run the string along the stroke, stay inside the standard 30-module string, and put the entry point where an installer can reach it after the face is fitted. Send the letter drawing and we return a count per stroke, not per sign.",
@@ -695,7 +733,8 @@
           "it": "Le lettere si cablano passando nel ritorno, e il cavo deve piegarsi senza tirare il connettore. Fate correre la serie lungo il tratto, restate dentro la serie standard da 30 moduli e mettete il punto d’ingresso dove l’installatore arriva dopo aver montato la faccia. Mandate il disegno della lettera: torniamo con un conteggio per tratto, non per insegna.",
           "vi": "Chữ được đi dây qua thân, và dây phải uốn mà không kéo vào đầu nối. Cho dây chạy dọc nét, giữ trong mức 30 mô-đun tiêu chuẩn, và đặt điểm vào dây ở chỗ thợ còn với tới sau khi đã gắn mặt. Gửi bản vẽ chữ, chúng tôi trả về số lượng theo từng nét, không phải theo cả biển.",
           "id": "Huruf dikabelkan melalui sisi, dan kabel harus bisa menekuk tanpa menarik konektor. Jalankan rangkaian sepanjang goresan, tetap di dalam rangkaian standar 30 modul, dan tempatkan titik masuk di tempat pemasang bisa menjangkaunya setelah muka terpasang. Kirim gambar huruf dan kami balas jumlah per goresan, bukan per papan.",
-          "th": "ตัวอักษรเดินสายผ่านความลึกด้านข้าง และสายต้องงอได้โดยไม่ดึงขั้วต่อ ให้เดินสายตามแนวเส้น อยู่ในสายมาตรฐาน 30 โมดูล และวางจุดเข้าสายในที่ที่ช่างเอื้อมถึงได้หลังจากติดหน้าป้ายแล้ว ส่งแบบตัวอักษรมา เราจะคืนจำนวนต่อเส้น ไม่ใช่ต่อป้าย"
+          "th": "ตัวอักษรเดินสายผ่านความลึกด้านข้าง และสายต้องงอได้โดยไม่ดึงขั้วต่อ ให้เดินสายตามแนวเส้น อยู่ในสายมาตรฐาน 30 โมดูล และวางจุดเข้าสายในที่ที่ช่างเอื้อมถึงได้หลังจากติดหน้าป้ายแล้ว ส่งแบบตัวอักษรมา เราจะคืนจำนวนต่อเส้น ไม่ใช่ต่อป้าย",
+          "zh-TW": "線走在邊框裡，必須能彎，又不能拽到接外掛。沿筆畫布串，待在標準 30 顆以內，進線點放在裝好面板後師傅還夠得著的位置。把字的圖紙發來，我們按每根筆畫回數量，而不是按整塊招牌。"
         }
       },
       {
@@ -713,7 +752,8 @@
           "it": "Lettere ad alone: la distanza dal muro è l’ottica",
           "vi": "Chữ halo: khoảng cách chính là quang học",
           "id": "Huruf halo: jarak dudukan adalah optiknya",
-          "th": "ตัวอักษรฮาโล: ระยะยืนคือเลนส์"
+          "th": "ตัวอักษรฮาโล: ระยะยืนคือเลนส์",
+          "zh-TW": "背發光字：支架間距就是配光"
         },
         "body": {
           "en": "In a halo letter the light never touches the face; it leaves the back, hits the wall and comes back as a glow. That makes the standoff the optic: 60 to 80 mm gives a soft ring around the letter, 120 mm spreads it into a wash that loses the letter’s edge, and under 40 mm the wall reads as a hard bright band. Quote the wall material too — dark render swallows the glow, polished stone throws it back as a stripe. A sample on the real wall settles more than a photometric file.",
@@ -729,7 +769,8 @@
           "it": "In una lettera ad alone la luce non tocca mai la faccia: esce dal retro, colpisce il muro e torna come bagliore. Per questo la distanza dal muro è l’ottica: 60–80 mm danno un alone morbido attorno alla lettera, 120 mm lo allargano in una lavata che perde il bordo della lettera, sotto i 40 mm il muro si legge come una banda chiara netta. Diteci anche il materiale del muro: un intonaco scuro assorbe il bagliore, una pietra lucida lo rimanda come striscia. Un campione sul muro vero risolve più di un file fotometrico.",
           "vi": "Trong chữ halo, ánh sáng không chạm mặt chữ; nó ra phía sau, đập vào tường và quay lại thành quầng. Vì vậy khoảng cách chính là quang học: 60 đến 80 mm cho quầng mềm quanh chữ, 120 mm làm nó loang thành vệt và mất cạnh chữ, dưới 40 mm thì tường đọc thành dải sáng cứng. Cũng cần nói vật liệu tường — vữa tối nuốt quầng, đá bóng trả nó lại thành vệt. Một mẫu thử trên đúng bức tường quyết định nhiều hơn một file trắc quang.",
           "id": "Pada huruf halo cahaya tidak pernah menyentuh muka; ia keluar dari belakang, mengenai dinding dan kembali sebagai pendar. Itu membuat jarak dudukan menjadi optiknya: 60 sampai 80 mm memberi cincin lembut di sekitar huruf, 120 mm menyebarkannya menjadi basuhan yang menghilangkan tepi huruf, dan di bawah 40 mm dinding terbaca sebagai pita terang keras. Sebutkan juga bahan dindingnya — plester gelap menelan pendar, batu poles memantulkannya sebagai garis. Sampel di dinding sungguhan lebih menentukan daripada file fotometri.",
-          "th": "ในตัวอักษรฮาโล แสงไม่แตะหน้าป้ายเลย มันออกจากด้านหลัง กระทบผนัง แล้วกลับมาเป็นเรืองแสง ดังนั้นระยะยืนจึงทำหน้าที่เป็นเลนส์: 60 ถึง 80 มม. ให้วงนุ่มรอบตัวอักษร 120 มม. กระจายเป็นผืนจนเสียขอบตัวอักษร และต่ำกว่า 40 มม. ผนังจะเห็นเป็นแถบสว่างแข็ง ต้องบอกวัสดุผนังด้วย ผนังสีเข้มกลืนแสงเรือง ส่วนหินขัดมันสะท้อนกลับเป็นเส้น ตัวอย่างบนผนังจริงตัดสินได้มากกว่าไฟล์โฟโตเมตริก"
+          "th": "ในตัวอักษรฮาโล แสงไม่แตะหน้าป้ายเลย มันออกจากด้านหลัง กระทบผนัง แล้วกลับมาเป็นเรืองแสง ดังนั้นระยะยืนจึงทำหน้าที่เป็นเลนส์: 60 ถึง 80 มม. ให้วงนุ่มรอบตัวอักษร 120 มม. กระจายเป็นผืนจนเสียขอบตัวอักษร และต่ำกว่า 40 มม. ผนังจะเห็นเป็นแถบสว่างแข็ง ต้องบอกวัสดุผนังด้วย ผนังสีเข้มกลืนแสงเรือง ส่วนหินขัดมันสะท้อนกลับเป็นเส้น ตัวอย่างบนผนังจริงตัดสินได้มากกว่าไฟล์โฟโตเมตริก",
+          "zh-TW": "背發光字裡，光根本不碰字面：它從背面出來打在牆上，再反回來形成光暈。所以支架間距就是配光——60 到 80 mm 會在字周圍形成一圈柔光，120 mm 散成一片、把字的輪廓沖掉，40 mm 以下牆面會讀成一道硬亮帶。牆面材質也要一起報：深色塗料吃光，拋光石材會把它反成一條亮痕。在真牆面上做一塊樣比看配光檔案管用。"
         }
       }
     ],
@@ -750,7 +791,8 @@
           "it": "1,2 W e 100–110 lm a 160° in un corpo da 49 mm — il modulo di volume per lettere con ritorno normale.",
           "vi": "1,2 W và 100–110 lm ở 160° trong thân 49 mm — mô-đun phổ thông cho chữ có thân bình thường.",
           "id": "1,2 W dan 100–110 lm pada 160° dalam bodi 49 mm — modul volume untuk huruf dengan sisi normal.",
-          "th": "1.2 W และ 100–110 lm ที่ 160° ในตัวเรือน 49 มม. โมดูลหลักสำหรับตัวอักษรที่มีความลึกข้างปกติ"
+          "th": "1.2 W และ 100–110 lm ที่ 160° ในตัวเรือน 49 มม. โมดูลหลักสำหรับตัวอักษรที่มีความลึกข้างปกติ",
+          "zh-TW": "49 mm 本體裡 1.2 W、100–110 lm、160°——邊框正常的字用它的量最大。"
         }
       },
       {
@@ -769,7 +811,8 @@
           "it": "La stessa classe da 1,2 W in un corpo da 69 mm: un tratto lungo resta continuo con meno pezzi.",
           "vi": "Cùng cấp 1,2 W trong thân 69 mm, nên một nét dài cần ít chi tiết hơn để giữ liền mạch.",
           "id": "Kelas 1,2 W yang sama dalam bodi 69 mm, jadi goresan panjang butuh lebih sedikit komponen agar tetap menerus.",
-          "th": "คลาส 1.2 W เดียวกันในตัวเรือน 69 มม. เส้นยาวจึงใช้ชิ้นน้อยลงและยังต่อเนื่อง"
+          "th": "คลาส 1.2 W เดียวกันในตัวเรือน 69 มม. เส้นยาวจึงใช้ชิ้นน้อยลงและยังต่อเนื่อง",
+          "zh-TW": "同為 1.2 W 檔，裝進 69 mm 本體，長筆畫用更少的顆數就能連成線。"
         }
       },
       {
@@ -788,7 +831,8 @@
           "it": "6 W e 510–550 lm per modulo per cassoni profondi, dove una griglia fitta significherebbe più pezzi del necessario.",
           "vi": "6 W và 510–550 lm mỗi mô-đun cho hộp sâu, nơi lưới dày sẽ thành nhiều chi tiết hơn mức công trình cần.",
           "id": "6 W dan 510–550 lm per modul untuk bodi dalam yang bila diisi rapat akan meminta lebih banyak komponen daripada kebutuhan.",
-          "th": "6 W และ 510–550 lm ต่อโมดูล สำหรับตู้ลึกที่การวางตารางถี่จะใช้ชิ้นมากเกินงาน"
+          "th": "6 W และ 510–550 lm ต่อโมดูล สำหรับตู้ลึกที่การวางตารางถี่จะใช้ชิ้นมากเกินงาน",
+          "zh-TW": "單顆 6 W、510–550 lm，用於深箱體——密排會讓件數超出工程實際需要。"
         }
       },
       {
@@ -807,7 +851,8 @@
           "it": "Dichiarato IP68 in un corpo da 29 × 9 mm — per lettere esposte su facciata.",
           "vi": "Định mức IP68 trong thân 29 × 9 mm — cho chữ chịu thời tiết trên mặt dựng lộ.",
           "id": "Dinilai IP68 dalam bodi 29 × 9 mm — untuk huruf yang kena cuaca di fasad terbuka.",
-          "th": "ระดับ IP68 ในตัวเรือน 29 × 9 มม. สำหรับตัวอักษรที่รับอากาศตรงบนผนังอาคาร"
+          "th": "ระดับ IP68 ในตัวเรือน 29 × 9 มม. สำหรับตัวอักษรที่รับอากาศตรงบนผนังอาคาร",
+          "zh-TW": "29 × 9 mm 本體，IP68——用於暴露立面上承受風雨的字。"
         }
       }
     ],
@@ -827,7 +872,8 @@
           "it": "Luce frontale, posteriore o alone?",
           "vi": "Chữ sáng mặt, sáng lưng hay halo?",
           "id": "Front-lit, back-lit, atau halo?",
-          "th": "เรืองหน้า เรืองหลัง หรือฮาโล"
+          "th": "เรืองหน้า เรืองหลัง หรือฮาโล",
+          "zh-TW": "正面光、背光還是光暈？"
         },
         "a": {
           "en": "Front-lit letters need the module close to the face and a wide beam; halo letters need the light thrown backwards onto the wall, which is a different optic and a different count. Decide the effect first — the module follows from it.",
@@ -843,7 +889,8 @@
           "it": "Le lettere a luce frontale vogliono il modulo vicino alla faccia e un fascio largo; le lettere ad alone vogliono la luce buttata indietro sul muro, che è un’altra ottica e un altro conteggio. Decidete prima l’effetto: il modulo viene di conseguenza.",
           "vi": "Chữ sáng mặt cần mô-đun sát mặt và góc rộng; chữ halo cần ánh sáng hắt ra sau lên tường, tức quang học khác và số lượng khác. Quyết định hiệu ứng trước — mô-đun theo sau.",
           "id": "Huruf front-lit butuh modul dekat muka dan sudut lebar; huruf halo butuh cahaya dilempar ke belakang ke dinding, yang berarti optik dan jumlah berbeda. Putuskan efeknya dulu — modul mengikuti.",
-          "th": "ตัวอักษรเรืองหน้าต้องให้โมดูลอยู่ชิดหน้าและลำแสงกว้าง ตัวอักษรฮาโลต้องยิงแสงย้อนไปที่ผนัง ซึ่งเป็นเลนส์คนละแบบและจำนวนคนละชุด ให้ตัดสินผลลัพธ์ที่ต้องการก่อน โมดูลจะตามมาเอง"
+          "th": "ตัวอักษรเรืองหน้าต้องให้โมดูลอยู่ชิดหน้าและลำแสงกว้าง ตัวอักษรฮาโลต้องยิงแสงย้อนไปที่ผนัง ซึ่งเป็นเลนส์คนละแบบและจำนวนคนละชุด ให้ตัดสินผลลัพธ์ที่ต้องการก่อน โมดูลจะตามมาเอง",
+          "zh-TW": "正面發光的字要模組貼近面板、用寬配光；光暈字要把光打到背後的牆上，配光和顆數都不同。先定效果，模組跟著效果走。"
         }
       },
       {
@@ -861,7 +908,8 @@
           "it": "Come evito i punti caldi su una lettera bassa?",
           "vi": "Làm sao tránh điểm sáng gắt trên chữ nông?",
           "id": "Bagaimana menghindari titik panas pada huruf dangkal?",
-          "th": "ทำอย่างไรไม่ให้เกิดจุดสว่างบนตัวอักษรตื้น"
+          "th": "ทำอย่างไรไม่ให้เกิดจุดสว่างบนตัวอักษรตื้น",
+          "zh-TW": "淺邊框怎麼避免亮斑？"
         },
         "a": {
           "en": "Do not solve it with fewer modules. A wider optic and a slightly closer pitch spreads the light before it reaches the acrylic; reducing the count is what produces the visible bright spot over each module.",
@@ -877,7 +925,8 @@
           "it": "Non risolvetelo con meno moduli. Un’ottica più larga e un passo leggermente più fitto distribuiscono la luce prima che arrivi all’acrilico; ridurre il numero è proprio ciò che produce la macchia chiara sopra ogni modulo.",
           "vi": "Đừng giải bằng cách giảm số mô-đun. Quang học rộng hơn và bước khép lại một chút sẽ trải sáng trước khi tới acrylic; giảm số lượng chính là thứ tạo ra vết sáng thấy rõ trên mỗi mô-đun.",
           "id": "Jangan diselesaikan dengan mengurangi modul. Optik lebih lebar dan pitch sedikit lebih rapat menyebarkan cahaya sebelum mencapai akrilik; mengurangi jumlah justru yang menghasilkan bercak terang di atas setiap modul.",
-          "th": "อย่าแก้ด้วยการลดจำนวนโมดูล เลนส์ที่กว้างขึ้นและ pitch ที่ถี่ขึ้นเล็กน้อยช่วยกระจายแสงก่อนถึงอะคริลิก การลดจำนวนคือสิ่งที่ทำให้เกิดจุดสว่างเหนือโมดูลแต่ละตัว"
+          "th": "อย่าแก้ด้วยการลดจำนวนโมดูล เลนส์ที่กว้างขึ้นและ pitch ที่ถี่ขึ้นเล็กน้อยช่วยกระจายแสงก่อนถึงอะคริลิก การลดจำนวนคือสิ่งที่ทำให้เกิดจุดสว่างเหนือโมดูลแต่ละตัว",
+          "zh-TW": "不要靠減顆數解決。更寬的配光和稍密的間距能讓光在到達亞克力前鋪開；減顆數恰恰是每個模組上方出現亮斑的原因。"
         }
       },
       {
@@ -895,7 +944,8 @@
           "it": "Funzionano a 12 V e a 24 V?",
           "vi": "Có chạy được 12 V và 24 V không?",
           "id": "Bisakah berjalan pada 12 V dan 24 V?",
-          "th": "ใช้ได้ทั้ง 12 V และ 24 V ไหม"
+          "th": "ใช้ได้ทั้ง 12 V และ 24 V ไหม",
+          "zh-TW": "12 V 和 24 V 都能用嗎？"
         },
         "a": {
           "en": "The published models list DC12/24V on the datasheet. Choose one voltage per sign and size the supply for it; mixing the two on one string is a common cause of failures that look like module faults.",
@@ -911,7 +961,8 @@
           "it": "I modelli pubblicati riportano DC12/24V a scheda. Scegliete una tensione per insegna e dimensionate l’alimentatore su quella; mescolare le due sulla stessa serie è una causa frequente di guasti che sembrano difetti dei moduli.",
           "vi": "Các mô-đun công bố ghi DC12/24V trong bản thông số. Chọn một điện áp cho mỗi biển và tính nguồn theo điện áp đó; trộn hai loại trên một dây là nguyên nhân hỏng thường gặp, trông như lỗi mô-đun.",
           "id": "Model yang diterbitkan mencantumkan DC12/24V pada lembar data. Pilih satu tegangan per papan dan hitung catu daya untuk itu; mencampur keduanya dalam satu rangkaian adalah penyebab umum kegagalan yang terlihat seperti modul rusak.",
-          "th": "รุ่นที่เผยแพร่ระบุ DC12/24V ในเอกสารข้อมูล ให้เลือกแรงดันเดียวต่อป้ายหนึ่งป้ายและกำหนดขนาดแหล่งจ่ายตามนั้น การผสมสองแรงดันในสายเดียวกันเป็นสาเหตุทั่วไปของอาการเสียที่ดูเหมือนโมดูลเสีย"
+          "th": "รุ่นที่เผยแพร่ระบุ DC12/24V ในเอกสารข้อมูล ให้เลือกแรงดันเดียวต่อป้ายหนึ่งป้ายและกำหนดขนาดแหล่งจ่ายตามนั้น การผสมสองแรงดันในสายเดียวกันเป็นสาเหตุทั่วไปของอาการเสียที่ดูเหมือนโมดูลเสีย",
+          "zh-TW": "公佈的型號在規格書上標註 DC12/24V。一塊招牌只選一種電壓並按它選電源；一條串上混兩種電壓，是看起來像模組故障的常見原因。"
         }
       }
     ],
@@ -936,7 +987,8 @@
       "it": "Insegne per la vendita al dettaglio",
       "vi": "Biển bán lẻ",
       "id": "Signage ritel",
-      "th": "ป้ายค้าปลีก"
+      "th": "ป้ายค้าปลีก",
+      "zh-TW": "零售店招"
     },
     "tagline": {
       "en": "Shopfront boxes, shelf headers and counter signs, where colour consistency is the visible specification.",
@@ -952,7 +1004,8 @@
       "it": "Cassoni da negozio, testate da scaffale e insegne da banco, dove la costanza di colore è la specifica che si vede.",
       "vi": "Hộp mặt dựng, đầu kệ và biển quầy, nơi độ đồng màu là chỉ tiêu nhìn thấy được.",
       "id": "Kotak depan toko, header rak, dan papan konter, tempat konsistensi warna menjadi spesifikasi yang terlihat.",
-      "th": "กล่องหน้าร้าน ป้ายชั้นวาง และป้ายเคาน์เตอร์ ที่ความสม่ำเสมอของสีคือข้อกำหนดที่มองเห็นได้"
+      "th": "กล่องหน้าร้าน ป้ายชั้นวาง และป้ายเคาน์เตอร์ ที่ความสม่ำเสมอของสีคือข้อกำหนดที่มองเห็นได้",
+      "zh-TW": "店面燈箱、貨架頭牌與櫃檯燈箱——在這裡，色彩一致性就是那條看得見的規格。"
     },
     "seoTitle": {
       "en": "LED modules for retail signage and shop fronts",
@@ -968,7 +1021,8 @@
       "it": "Moduli LED per insegne di negozi e vetrine",
       "vi": "Mô-đun LED cho biển bán lẻ và mặt dựng cửa hàng",
       "id": "Modul LED untuk signage ritel dan depan toko",
-      "th": "โมดูล LED สำหรับป้ายค้าปลีกและหน้าร้าน"
+      "th": "โมดูล LED สำหรับป้ายค้าปลีกและหน้าร้าน",
+      "zh-TW": "零售門店與店招用 LED 模組"
     },
     "intro": {
       "en": "A retail sign is judged next to other retail signs. The failure a customer notices is not brightness — it is two panels of the same shop reading slightly different whites.",
@@ -984,7 +1038,8 @@
       "it": "Un’insegna da negozio si giudica accanto alle altre insegne da negozio. Il difetto che il cliente nota non è la luminosità: sono due pannelli dello stesso negozio che leggono un bianco leggermente diverso.",
       "vi": "Biển bán lẻ được đánh giá bên cạnh những biển bán lẻ khác. Lỗi khách nhận ra không phải độ sáng — mà là hai tấm của cùng một cửa hàng đọc thành hai sắc trắng hơi khác nhau.",
       "id": "Papan ritel dinilai bersebelahan dengan papan ritel lain. Kegagalan yang dilihat pelanggan bukan kecerahan — melainkan dua panel dari toko yang sama terbaca putih sedikit berbeda.",
-      "th": "ป้ายค้าปลีกถูกตัดสินเทียบกับป้ายค้าปลีกอื่น สิ่งที่ลูกค้าสังเกตไม่ใช่ความสว่าง แต่เป็นสองแผงของร้านเดียวกันที่ขาวต่างเฉดกันเล็กน้อย"
+      "th": "ป้ายค้าปลีกถูกตัดสินเทียบกับป้ายค้าปลีกอื่น สิ่งที่ลูกค้าสังเกตไม่ใช่ความสว่าง แต่เป็นสองแผงของร้านเดียวกันที่ขาวต่างเฉดกันเล็กน้อย",
+      "zh-TW": "零售店招是跟別的店招並排被看的。顧客注意到的不是亮度，而是同一家店的兩塊面板白得稍微不一樣。"
     },
     "facts": [
       {
@@ -1002,7 +1057,8 @@
           "it": "Bianchi disponibili",
           "vi": "Bin trắng",
           "id": "Bin putih",
-          "th": "bin สีขาว"
+          "th": "bin สีขาว",
+          "zh-TW": "白游標段"
         },
         "value": "2800–10000 K"
       },
@@ -1021,7 +1077,8 @@
           "it": "Resa cromatica",
           "vi": "Độ hoàn màu",
           "id": "Render warna",
-          "th": "การแสดงสี"
+          "th": "การแสดงสี",
+          "zh-TW": "顯色指數"
         },
         "value": "Ra > 80"
       },
@@ -1040,7 +1097,8 @@
           "it": "Modulo più piccolo",
           "vi": "Mô-đun nhỏ nhất",
           "id": "Modul terkecil",
-          "th": "โมดูลกำลังต่ำสุด"
+          "th": "โมดูลกำลังต่ำสุด",
+          "zh-TW": "最小模組功率"
         },
         "value": "0.36 W"
       },
@@ -1059,7 +1117,8 @@
           "it": "Efficienza",
           "vi": "Quang hiệu",
           "id": "Efisiensi",
-          "th": "ประสิทธิภาพแสง"
+          "th": "ประสิทธิภาพแสง",
+          "zh-TW": "光效"
         },
         "value": "≤ 180 lm/W"
       }
@@ -1080,7 +1139,8 @@
           "it": "La costanza di colore è la specifica",
           "vi": "Độ đồng màu là chỉ tiêu",
           "id": "Konsistensi warna adalah spesifikasinya",
-          "th": "ความสม่ำเสมอของสีคือข้อกำหนด"
+          "th": "ความสม่ำเสมอของสีคือข้อกำหนด",
+          "zh-TW": "色彩一致性就是規格"
         },
         "body": {
           "en": "Our whites are binned WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K and CW above 10000 K, with CRI above 80 on the published models. A project is quoted from one bin rather than from whatever is on the shelf, because two shades of white in one shopfront is the defect nobody photographs and everybody notices.",
@@ -1096,7 +1156,8 @@
           "it": "I nostri bianchi sono selezionati WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K e CW oltre 10000 K, con CRI sopra 80 sui modelli pubblicati. Un progetto si quota da un solo bin, non da quello che c’è a magazzino, perché due toni di bianco sullo stesso fronte sono il difetto che nessuno fotografa e tutti notano.",
           "vi": "Màu trắng của chúng tôi được chia bin WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K và CW trên 10000 K, với CRI trên 80 ở các mô-đun công bố. Một dự án được báo theo một bin chứ không theo thứ đang có trên kệ, vì hai sắc trắng trong một mặt dựng là lỗi không ai chụp ảnh nhưng ai cũng thấy.",
           "id": "Putih kami dibin WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K, dan CW di atas 10000 K, dengan CRI di atas 80 pada model yang diterbitkan. Proyek dikutip dari satu bin, bukan dari apa yang ada di rak, karena dua nuansa putih dalam satu depan toko adalah cacat yang tidak difoto siapa pun dan dilihat semua orang.",
-          "th": "สีขาวของเราแบ่ง bin เป็น WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K และ CW สูงกว่า 10000 K โดยรุ่นที่เผยแพร่มี CRI สูงกว่า 80 งานหนึ่งงานจะเสนอราคาจาก bin เดียว ไม่ใช่จากอะไรก็ตามที่มีในสต็อก เพราะสีขาวสองเฉดในหน้าร้านเดียวคือข้อบกพร่องที่ไม่มีใครถ่ายรูป แต่ทุกคนเห็น"
+          "th": "สีขาวของเราแบ่ง bin เป็น WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K และ CW สูงกว่า 10000 K โดยรุ่นที่เผยแพร่มี CRI สูงกว่า 80 งานหนึ่งงานจะเสนอราคาจาก bin เดียว ไม่ใช่จากอะไรก็ตามที่มีในสต็อก เพราะสีขาวสองเฉดในหน้าร้านเดียวคือข้อบกพร่องที่ไม่มีใครถ่ายรูป แต่ทุกคนเห็น",
+          "zh-TW": "我們的白光分檔為暖白 2800–3200 K、中性白 4000–4500 K、正白 6000–6500 K，冷白 10000 K 以上，公佈型號的顯色指數高於 80。專案按同一檔報價，而不是按貨架上剩什麼——同一店面裡兩種白，是沒人拍下來但所有人都會看見的缺陷。"
         }
       },
       {
@@ -1114,7 +1175,8 @@
           "it": "La bassa potenza tiene il calore fuori dal cassone",
           "vi": "Công suất thấp giữ nhiệt khỏi hộp",
           "id": "Daya rendah menjauhkan panas dari kotak",
-          "th": "กำลังต่ำช่วยลดความร้อนในกล่อง"
+          "th": "กำลังต่ำช่วยลดความร้อนในกล่อง",
+          "zh-TW": "低功率讓熱量留在箱外"
         },
         "body": {
           "en": "A 0.36 W module at 180 lm/W does the visual work of a 0.6 W part and puts less heat behind the acrylic. In a sealed shopfront box that heat is what ages the diffuser over years, so efficiency is a lifetime decision rather than only an electricity one.",
@@ -1130,7 +1192,8 @@
           "it": "Un modulo da 0,36 W a 180 lm/W fa il lavoro visivo di un pezzo da 0,6 W e mette meno calore dietro l’acrilico. In un cassone chiuso è quel calore a invecchiare il diffusore negli anni: l’efficienza è quindi una scelta di durata, non solo di corrente.",
           "vi": "Một mô-đun 0,36 W ở 180 lm/W làm phần việc thị giác của một linh kiện 0,6 W và để ít nhiệt phía sau acrylic hơn. Trong hộp mặt dựng kín, chính nhiệt đó làm bộ khuếch tán già đi theo năm, nên hiệu suất là quyết định về tuổi thọ chứ không chỉ về tiền điện.",
           "id": "Modul 0,36 W pada 180 lm/W melakukan kerja visual modul 0,6 W dan menaruh panas lebih sedikit di belakang akrilik. Dalam kotak depan toko yang tertutup, panas itulah yang menua-kan diffuser selama bertahun-tahun, jadi efisiensi adalah keputusan umur, bukan hanya soal listrik.",
-          "th": "โมดูล 0.36 W ที่ 180 lm/W ทำงานเชิงภาพเท่ากับชิ้นส่วน 0.6 W และทิ้งความร้อนหลังอะคริลิกน้อยกว่า ในกล่องหน้าร้านที่ปิดสนิท ความร้อนนั้นคือสิ่งที่ทำให้แผ่นกระจายแสงเสื่อมตามปี ประสิทธิภาพจึงเป็นการตัดสินใจเรื่องอายุใช้งาน ไม่ใช่แค่เรื่องค่าไฟ"
+          "th": "โมดูล 0.36 W ที่ 180 lm/W ทำงานเชิงภาพเท่ากับชิ้นส่วน 0.6 W และทิ้งความร้อนหลังอะคริลิกน้อยกว่า ในกล่องหน้าร้านที่ปิดสนิท ความร้อนนั้นคือสิ่งที่ทำให้แผ่นกระจายแสงเสื่อมตามปี ประสิทธิภาพจึงเป็นการตัดสินใจเรื่องอายุใช้งาน ไม่ใช่แค่เรื่องค่าไฟ",
+          "zh-TW": "0.36 W、180 lm/W 的模組做出 0.6 W 件的視覺效果，留在亞克力背後的熱更少。在密閉的門店燈箱裡，這份熱正是逐年把擴散板烤老的原因，所以效率首先是壽命決策，不只是電費決策。"
         }
       },
       {
@@ -1148,7 +1211,8 @@
           "it": "Il passo si dimensiona sulla distanza di lettura",
           "vi": "Bước theo khoảng cách đọc",
           "id": "Pitch untuk jarak baca",
-          "th": "pitch ตามระยะที่คนอ่าน"
+          "th": "pitch ตามระยะที่คนอ่าน",
+          "zh-TW": "按觀看距離定間距"
         },
         "body": {
           "en": "A fascia read from across a street can carry a wider pitch than a counter header read at arm's length. We size retail layouts by viewing distance and box depth together, which is why the same module appears at different counts on two jobs that look identical in a photograph.",
@@ -1164,7 +1228,8 @@
           "it": "Un fronte letto dall’altra parte della strada regge un passo più largo di una testata da banco letta a un braccio di distanza. Dimensioniamo i layout retail sulla distanza di osservazione e sulla profondità del cassone insieme: per questo lo stesso modulo compare con conteggi diversi su due lavori identici in fotografia.",
           "vi": "Mặt dựng đọc từ bên kia đường chịu được bước rộng hơn đầu kệ đọc trong tầm tay. Chúng tôi tính bố trí bán lẻ theo khoảng cách nhìn và độ sâu hộp cùng lúc, nên cùng một mô-đun xuất hiện với số lượng khác nhau ở hai công trình trông giống nhau trong ảnh.",
           "id": "Fasia yang dibaca dari seberang jalan bisa memakai pitch lebih lebar daripada header konter yang dibaca sejauh lengan. Kami menghitung tata letak ritel dari jarak pandang dan kedalaman kotak bersama-sama, itulah sebabnya modul yang sama muncul dengan jumlah berbeda pada dua pekerjaan yang terlihat sama di foto.",
-          "th": "ป้ายหน้าร้านที่อ่านจากอีกฟากถนนใช้ pitch กว้างกว่าป้ายชั้นวางที่อ่านในระยะแขนได้ เรากำหนดเลย์เอาต์ค้าปลีกจากระยะมองและความลึกกล่องพร้อมกัน ด้วยเหตุนี้งานสองงานที่ดูเหมือนกันในภาพถ่ายจึงใช้โมดูลเดียวกันในจำนวนต่างกัน"
+          "th": "ป้ายหน้าร้านที่อ่านจากอีกฟากถนนใช้ pitch กว้างกว่าป้ายชั้นวางที่อ่านในระยะแขนได้ เรากำหนดเลย์เอาต์ค้าปลีกจากระยะมองและความลึกกล่องพร้อมกัน ด้วยเหตุนี้งานสองงานที่ดูเหมือนกันในภาพถ่ายจึงใช้โมดูลเดียวกันในจำนวนต่างกัน",
+          "zh-TW": "隔街看的門楣可以比手臂距離看的櫃檯頭牌用更寬的間距。我們按觀看距離與箱體深度一起定零售排布，這也解釋了為什麼兩個在照片里長得一樣的工程，同一顆模組的顆數會不同。"
         }
       },
       {
@@ -1182,7 +1247,8 @@
           "it": "Sostituire un pannello tre anni dopo",
           "vi": "Thay một tấm sau ba năm",
           "id": "Mengganti satu panel tiga tahun kemudian",
-          "th": "เปลี่ยนแผงเดียวในอีกสามปี"
+          "th": "เปลี่ยนแผงเดียวในอีกสามปี",
+          "zh-TW": "三年後換一塊麵板"
         },
         "body": {
           "en": "The test of a retail lighting plan is a replacement, not a first installation. Three years on, the shop needs one panel redone and the original bin is gone. Two defences: order 5 to 10% spare of the same bin with the job and label the carton with the date, and accept that a new batch is a new colour unless the supplier keeps the bin open. A “close enough” white next to an aged panel is more visible than two panels that were never neighbours.",
@@ -1198,7 +1264,8 @@
           "it": "La prova di un progetto retail è la sostituzione, non la prima installazione. Dopo tre anni il negozio deve rifare un pannello e il bin originale non c’è più. Due difese: ordinare il 5–10 % di ricambio dello stesso bin insieme al lavoro e annotare la data sul cartone, e mettere in conto che un lotto nuovo è un colore nuovo se il fornitore non tiene aperto il bin. Un bianco «abbastanza vicino» accanto a un pannello invecchiato si vede più di due pannelli che non sono mai stati vicini.",
           "vi": "Phép thử của một phương án chiếu sáng bán lẻ là lần thay thế, không phải lần lắp đầu. Ba năm sau, cửa hàng cần làm lại một tấm và bin gốc không còn. Hai cách phòng: đặt thêm 5 đến 10% cùng bin ngay từ đầu và ghi ngày lên thùng, và chấp nhận rằng lô mới là màu mới trừ khi nhà cung cấp giữ bin đó mở. Một sắc trắng “gần đủ” cạnh tấm đã cũ lộ hơn hai tấm chưa từng nằm cạnh nhau.",
           "id": "Ujian rencana lampu ritel adalah penggantian, bukan pemasangan pertama. Tiga tahun kemudian, toko perlu satu panel diperbaiki dan bin aslinya sudah tidak ada. Dua pertahanan: pesan cadangan 5 sampai 10 % dari bin yang sama bersama pekerjaan dan tulis tanggal di karton, dan terima bahwa batch baru adalah warna baru kecuali pemasok menahan bin itu. Putih yang “cukup dekat” di samping panel yang sudah tua lebih terlihat daripada dua panel yang sejak awal bukan tetangga.",
-          "th": "บททดสอบของแผนไฟค้าปลีกคือการเปลี่ยนทดแทน ไม่ใช่การติดตั้งครั้งแรก ผ่านไปสามปี ร้านต้องทำแผงหนึ่งใหม่ แต่ bin เดิมหมดแล้ว มีสองเกราะป้องกัน: สั่งสำรอง 5 ถึง 10 % จาก bin เดียวกันมาพร้อมงานและจดวันที่บนกล่อง และยอมรับว่าล็อตใหม่คือสีใหม่ เว้นแต่ผู้ผลิตจะคง bin นั้นไว้ สีขาวที่ว่าใกล้พอแล้วข้างแผงที่เสื่อมนั้นเห็นชัดกว่าสองแผงที่ไม่เคยอยู่ข้างกัน"
+          "th": "บททดสอบของแผนไฟค้าปลีกคือการเปลี่ยนทดแทน ไม่ใช่การติดตั้งครั้งแรก ผ่านไปสามปี ร้านต้องทำแผงหนึ่งใหม่ แต่ bin เดิมหมดแล้ว มีสองเกราะป้องกัน: สั่งสำรอง 5 ถึง 10 % จาก bin เดียวกันมาพร้อมงานและจดวันที่บนกล่อง และยอมรับว่าล็อตใหม่คือสีใหม่ เว้นแต่ผู้ผลิตจะคง bin นั้นไว้ สีขาวที่ว่าใกล้พอแล้วข้างแผงที่เสื่อมนั้นเห็นชัดกว่าสองแผงที่ไม่เคยอยู่ข้างกัน",
+          "zh-TW": "零售照明方案真正的考試不是首次安裝，而是三年後換一塊。那時原批次早沒了。兩道防線：隨單多備 5% 到 10% 同批次模組，箱上寫清日期；以及承認新批次就是新顏色，除非供應商把這個 bin 一直留著。「差不多」的白挨著一塊老化的面板，比兩塊互不相鄰的面板顯眼得多。"
         }
       }
     ],
@@ -1219,7 +1286,8 @@
           "it": "0,36 W a 180 lm/W in un corpo da 20 mm — il punto di partenza efficiente per un fronte fitto.",
           "vi": "0,36 W ở 180 lm/W trong thân 20 mm — điểm khởi đầu tiết kiệm cho bố trí mặt dựng dày.",
           "id": "0,36 W pada 180 lm/W dalam bodi 20 mm — titik awal yang efisien untuk tata letak depan toko yang rapat.",
-          "th": "0.36 W ที่ 180 lm/W ในตัวเรือน 20 มม. จุดเริ่มต้นที่ประหยัดสำหรับเลย์เอาต์หน้าร้านแบบแน่น"
+          "th": "0.36 W ที่ 180 lm/W ในตัวเรือน 20 มม. จุดเริ่มต้นที่ประหยัดสำหรับเลย์เอาต์หน้าร้านแบบแน่น",
+          "zh-TW": "20 mm 本體裡 0.36 W、180 lm/W——密排店面排布的省電起點。"
         }
       },
       {
@@ -1238,7 +1306,8 @@
           "it": "0,72 W e 130 lm con apertura 175°, per cassoni bassi che vogliono la luce spinta fino ai bordi.",
           "vi": "0,72 W và 130 lm với góc trải 175°, cho hộp nông cần đẩy sáng ra mép.",
           "id": "0,72 W dan 130 lm dengan sebaran 175°, untuk kotak dangkal yang butuh cahaya didorong ke tepi.",
-          "th": "0.72 W และ 130 lm ลำแสง 175° สำหรับกล่องตื้นที่ต้องดันแสงไปถึงขอบ"
+          "th": "0.72 W และ 130 lm ลำแสง 175° สำหรับกล่องตื้นที่ต้องดันแสงไปถึงขอบ",
+          "zh-TW": "0.72 W、130 lm、175° 擴散角，用於需要把光推到邊上的淺箱。"
         }
       },
       {
@@ -1257,7 +1326,8 @@
           "it": "1,44 W e 260 lm quando il cassone è più profondo e il passo può tornare ad aprirsi.",
           "vi": "1,44 W và 260 lm khi hộp sâu hơn và bước có thể mở lại.",
           "id": "1,44 W dan 260 lm bila kotak lebih dalam dan pitch bisa dibuka lagi.",
-          "th": "1.44 W และ 260 lm เมื่อกล่องลึกขึ้นและเปิด pitch ได้อีกครั้ง"
+          "th": "1.44 W และ 260 lm เมื่อกล่องลึกขึ้นและเปิด pitch ได้อีกครั้ง",
+          "zh-TW": "1.44 W、260 lm，用於箱體更深、間距可以重新拉開的場合。"
         }
       },
       {
@@ -1276,7 +1346,8 @@
           "it": "Un modulo da 28 mm a 0,6 W per ritorni stretti dove un corpo più lungo non appoggia in piano.",
           "vi": "Mô-đun 28 mm ở 0,6 W cho thân hẹp, nơi thân dài hơn không nằm phẳng được.",
           "id": "Modul 28 mm pada 0,6 W untuk sisi sempit yang tidak memungkinkan bodi lebih panjang duduk rata.",
-          "th": "โมดูล 28 มม. ที่ 0.6 W สำหรับความลึกข้างแคบที่ตัวเรือนยาวกว่านี้วางราบไม่ได้"
+          "th": "โมดูล 28 มม. ที่ 0.6 W สำหรับความลึกข้างแคบที่ตัวเรือนยาวกว่านี้วางราบไม่ได้",
+          "zh-TW": "28 mm 本體、0.6 W，用於更長本體放不平的窄邊框。"
         }
       }
     ],
@@ -1296,7 +1367,8 @@
           "it": "Si possono mescolare due lotti sullo stesso fronte?",
           "vi": "Có trộn hai lô trong một mặt dựng không?",
           "id": "Bisakah dua batch dicampur dalam satu depan toko?",
-          "th": "ใช้สองล็อตผสมกันในหน้าร้านเดียวได้ไหม"
+          "th": "ใช้สองล็อตผสมกันในหน้าร้านเดียวได้ไหม",
+          "zh-TW": "同一店面能混兩批貨嗎？"
         },
         "a": {
           "en": "Only from the same bin and the same production run. Where a second delivery is unavoidable, we quote the bins together and flag the joint, so the difference — if any — falls where a mullion already breaks the face.",
@@ -1312,7 +1384,8 @@
           "it": "Solo dallo stesso bin e dalla stessa produzione. Quando una seconda consegna è inevitabile, quotiamo i bin insieme e segnaliamo la giunzione, così l’eventuale differenza cade dove un montante rompe già la faccia.",
           "vi": "Chỉ khi cùng bin và cùng lô sản xuất. Nếu buộc phải có lần giao thứ hai, chúng tôi báo các bin cùng nhau và đánh dấu mối nối, để chênh lệch — nếu có — rơi vào chỗ đã có thanh đố chia mặt.",
           "id": "Hanya dari bin dan jalur produksi yang sama. Bila kiriman kedua tak terhindarkan, kami mengutip bin-nya bersama dan menandai sambungannya, sehingga perbedaan — bila ada — jatuh di tempat mullion sudah memecah muka.",
-          "th": "ได้เฉพาะจาก bin เดียวกันและรอบผลิตเดียวกัน เมื่อจำเป็นต้องส่งรอบสอง เราจะเสนอ bin ทั้งสองพร้อมกันและทำเครื่องหมายรอยต่อไว้ ความต่าง (ถ้ามี) จะตกตรงที่เสาโครงสร้างแบ่งหน้าป้ายอยู่แล้ว"
+          "th": "ได้เฉพาะจาก bin เดียวกันและรอบผลิตเดียวกัน เมื่อจำเป็นต้องส่งรอบสอง เราจะเสนอ bin ทั้งสองพร้อมกันและทำเครื่องหมายรอยต่อไว้ ความต่าง (ถ้ามี) จะตกตรงที่เสาโครงสร้างแบ่งหน้าป้ายอยู่แล้ว",
+          "zh-TW": "只能同檔同生產批。確實要補第二批時，我們把兩檔一起報價並標出接縫位置，讓差異（如果有）落在本來就被豎框斷開的地方。"
         }
       },
       {
@@ -1330,7 +1403,8 @@
           "it": "Che CRI chiedono di solito i marchi retail?",
           "vi": "Thương hiệu bán lẻ thường yêu cầu CRI bao nhiêu?",
           "id": "CRI berapa yang biasanya diminta merek ritel?",
-          "th": "แบรนด์ค้าปลีกมักขอ CRI เท่าไร"
+          "th": "แบรนด์ค้าปลีกมักขอ CRI เท่าไร",
+          "zh-TW": "零售品牌通常要求多少顯色？"
         },
         "a": {
           "en": "Above 80 is what the published models carry. When a brand asks for more, we say so per model instead of implying it — the datasheet figure is the only one we will put in a quotation.",
@@ -1346,7 +1420,8 @@
           "it": "Sopra 80 è quello che portano i modelli pubblicati. Quando un marchio chiede di più, lo diciamo modello per modello invece di lasciarlo intendere: il dato di scheda è l’unico che mettiamo in un’offerta.",
           "vi": "Trên 80 là mức các mô-đun công bố đạt. Khi thương hiệu yêu cầu cao hơn, chúng tôi nói rõ theo từng mã thay vì ngụ ý — con số trong bản thông số là con số duy nhất chúng tôi đưa vào báo giá.",
           "id": "Di atas 80 adalah yang dibawa model terbitan. Bila merek meminta lebih, kami mengatakannya per model alih-alih menyiratkannya — angka lembar data adalah satu-satunya yang kami masukkan ke penawaran.",
-          "th": "รุ่นที่เผยแพร่มีค่าสูงกว่า 80 เมื่อแบรนด์ขอมากกว่านั้น เราจะบอกเป็นรายรุ่น ไม่ใช่พูดเป็นนัย ตัวเลขในเอกสารข้อมูลคือตัวเลขเดียวที่เราจะใส่ในใบเสนอราคา"
+          "th": "รุ่นที่เผยแพร่มีค่าสูงกว่า 80 เมื่อแบรนด์ขอมากกว่านั้น เราจะบอกเป็นรายรุ่น ไม่ใช่พูดเป็นนัย ตัวเลขในเอกสารข้อมูลคือตัวเลขเดียวที่เราจะใส่ในใบเสนอราคา",
+          "zh-TW": "公佈型號做到 80 以上。品牌要更高時，我們按型號如實說，而不是含糊暗示——報價裡只會寫規格書上的那個值。"
         }
       },
       {
@@ -1364,7 +1439,8 @@
           "it": "Fornite anche la faccia in acrilico?",
           "vi": "Có cấp mặt acrylic không?",
           "id": "Apakah Anda memasok muka akrilik?",
-          "th": "คุณจัดหาอะคริลิกหน้าป้ายด้วยไหม"
+          "th": "คุณจัดหาอะคริลิกหน้าป้ายด้วยไหม",
+          "zh-TW": "你們供亞克力面板嗎？"
         },
         "a": {
           "en": "No. The face is normally sourced locally to avoid freight damage, and we size the layout to the transmission figure the fabricator gives us. That is also why the module count is quoted per drawing rather than per square metre.",
@@ -1380,7 +1456,8 @@
           "it": "No. La faccia si compra di solito in loco per evitare danni da trasporto, e dimensioniamo il layout sul valore di trasmissione che ci dà il trasformatore. È anche per questo che il conteggio dei moduli si quota per disegno e non per metro quadrato.",
           "vi": "Không. Mặt thường được mua tại chỗ để tránh hỏng khi vận chuyển, và chúng tôi tính bố trí theo độ truyền mà đơn vị gia công cung cấp. Đó cũng là lý do số mô-đun được báo theo bản vẽ chứ không theo mét vuông.",
           "id": "Tidak. Muka biasanya dicari lokal untuk menghindari kerusakan pengiriman, dan kami menghitung tata letak sesuai angka transmisi dari fabrikator. Itu juga sebabnya jumlah modul dikutip per gambar, bukan per meter persegi.",
-          "th": "ไม่ครับ หน้าป้ายปกติจัดหาจากท้องถิ่นเพื่อเลี่ยงความเสียหายจากการขนส่ง และเรากำหนดเลย์เอาต์ตามค่าการผ่านแสงที่ผู้ผลิตแผ่นแจ้งมา ด้วยเหตุนี้จำนวนโมดูลจึงเสนอเป็นรายแบบ ไม่ใช่ต่อตารางเมตร"
+          "th": "ไม่ครับ หน้าป้ายปกติจัดหาจากท้องถิ่นเพื่อเลี่ยงความเสียหายจากการขนส่ง และเรากำหนดเลย์เอาต์ตามค่าการผ่านแสงที่ผู้ผลิตแผ่นแจ้งมา ด้วยเหตุนี้จำนวนโมดูลจึงเสนอเป็นรายแบบ ไม่ใช่ต่อตารางเมตร",
+          "zh-TW": "不供。面板一般在本地採購以免運輸破損，我們按加工廠給的透過率來定排布。這也是顆數按圖紙而不按平方米報的原因。"
         }
       }
     ],
@@ -1406,7 +1483,8 @@
       "it": "Architettura",
       "vi": "Kiến trúc",
       "id": "Arsitektural",
-      "th": "งานสถาปัตยกรรม"
+      "th": "งานสถาปัตยกรรม",
+      "zh-TW": "建築照明"
     },
     "tagline": {
       "en": "Exterior letters, facade signs and recessed runs where the fixing has to disappear.",
@@ -1422,7 +1500,8 @@
       "it": "Lettere esterne, insegne di facciata e linee incassate dove il fissaggio deve sparire.",
       "vi": "Chữ ngoài trời, biển mặt dựng và dải âm, nơi phụ kiện phải biến mất.",
       "id": "Huruf eksterior, papan fasad, dan jalur tersembunyi tempat pengikat harus hilang.",
-      "th": "ตัวอักษรภายนอก ป้ายผนังอาคาร และแนวฝังที่ตัวยึดต้องหายไป"
+      "th": "ตัวอักษรภายนอก ป้ายผนังอาคาร และแนวฝังที่ตัวยึดต้องหายไป",
+      "zh-TW": "戶外字、立面招牌與暗藏燈帶——固定件必須消失的那種做法。"
     },
     "seoTitle": {
       "en": "LED modules for facade letters and linear lighting",
@@ -1438,7 +1517,8 @@
       "it": "Moduli LED per facciate e linee luminose",
       "vi": "Mô-đun LED cho chữ mặt dựng và chiếu sáng tuyến",
       "id": "Modul LED untuk huruf fasad dan lampu linear",
-      "th": "โมดูล LED สำหรับตัวอักษรผนังอาคารและไฟแนวยาว"
+      "th": "โมดูล LED สำหรับตัวอักษรผนังอาคารและไฟแนวยาว",
+      "zh-TW": "幕牆字與線性照明用 LED 模組"
     },
     "intro": {
       "en": "On a facade the module is never the object; the light is. That changes the brief: the housing has to sit inside a reveal, the cable has to run without a visible clip, and the beam has to be chosen so the surface is what the eye reads.",
@@ -1454,7 +1534,8 @@
       "it": "Su una facciata il modulo non è mai il soggetto: lo è la luce. Questo cambia la richiesta: l’involucro deve stare dentro un incasso, il cavo deve correre senza clip in vista, e il fascio va scelto perché sia la superficie ciò che l’occhio legge.",
       "vi": "Trên mặt dựng, mô-đun không bao giờ là đối tượng; ánh sáng mới là. Điều đó đổi đề bài: vỏ phải nằm trong hốc, dây phải đi mà không lộ kẹp, và góc chiếu phải chọn sao cho bề mặt là thứ mắt đọc.",
       "id": "Pada fasad, modul tidak pernah menjadi objeknya; cahayanya yang jadi objek. Itu mengubah brief: bodi harus duduk di dalam reveal, kabel harus berjalan tanpa klip terlihat, dan sudut sinar harus dipilih agar permukaan itulah yang dibaca mata.",
-      "th": "บนผนังอาคาร โมดูลไม่เคยเป็นพระเอก แสงต่างหากที่ใช่ โจทย์จึงเปลี่ยน: ตัวเรือนต้องอยู่ในร่องผนัง สายต้องเดินโดยไม่เห็นคลิป และต้องเลือกลำแสงให้สิ่งที่ตาอ่านคือผิวผนัง"
+      "th": "บนผนังอาคาร โมดูลไม่เคยเป็นพระเอก แสงต่างหากที่ใช่ โจทย์จึงเปลี่ยน: ตัวเรือนต้องอยู่ในร่องผนัง สายต้องเดินโดยไม่เห็นคลิป และต้องเลือกลำแสงให้สิ่งที่ตาอ่านคือผิวผนัง",
+      "zh-TW": "在立面上，模組從來不是主角，光才是。這會改寫任務書：殼體得塞進凹槽裡，線要走得看不見線卡，配光要選到眼睛讀到的是那個面。"
     },
     "facts": [
       {
@@ -1472,7 +1553,8 @@
           "it": "Tenuta",
           "vi": "Cấp bảo vệ",
           "id": "Penyekatan",
-          "th": "การกันน้ำ"
+          "th": "การกันน้ำ",
+          "zh-TW": "密封等級"
         },
         "value": "IP66–IP68"
       },
@@ -1491,7 +1573,8 @@
           "it": "Intervallo di esercizio",
           "vi": "Dải nhiệt độ làm việc",
           "id": "Rentang kerja",
-          "th": "ช่วงอุณหภูมิใช้งาน"
+          "th": "ช่วงอุณหภูมิใช้งาน",
+          "zh-TW": "工作溫度"
         },
         "value": "−10…+50 °C"
       },
@@ -1510,7 +1593,8 @@
           "it": "Vita nominale",
           "vi": "Tuổi thọ định mức",
           "id": "Umur nominal",
-          "th": "อายุที่กำหนด"
+          "th": "อายุที่กำหนด",
+          "zh-TW": "額定壽命"
         },
         "value": "L70 50,000 h"
       },
@@ -1529,7 +1613,8 @@
           "it": "Ingombro in profondità",
           "vi": "Dải độ sâu",
           "id": "Amplop kedalaman",
-          "th": "ช่วงความลึก"
+          "th": "ช่วงความลึก",
+          "zh-TW": "深度範圍"
         },
         "value": "3–16 cm"
       }
@@ -1550,7 +1635,8 @@
           "it": "Il fissaggio è il problema di progetto",
           "vi": "Phụ kiện mới là bài toán thiết kế",
           "id": "Pengikat adalah masalah desainnya",
-          "th": "ตัวยึดคือปัญหาการออกแบบ"
+          "th": "ตัวยึดคือปัญหาการออกแบบ",
+          "zh-TW": "固定件才是設計難題"
         },
         "body": {
           "en": "An architectural sign is read at distance and in passing, so any bracket, clip or cable that catches light becomes the subject. Our part in that is the housing depth and the beam: a shallow body fits a narrow reveal, and a tighter optic keeps the light on the surface instead of washing the frame around it.",
@@ -1566,7 +1652,8 @@
           "it": "Un’insegna architetturale si legge in lontananza e di passaggio: qualsiasi staffa, clip o cavo che prende luce diventa il soggetto. La nostra parte è la profondità dell’involucro e il fascio: un corpo basso entra in un incasso stretto, e un’ottica più stretta tiene la luce sulla superficie invece di lavare la cornice attorno.",
           "vi": "Biển kiến trúc được đọc từ xa và khi đi ngang, nên bất kỳ giá, kẹp hay dây nào bắt sáng đều thành chủ thể. Phần của chúng tôi trong đó là độ sâu vỏ và góc chiếu: thân nông vừa hốc hẹp, quang học khép hơn giữ ánh sáng trên bề mặt thay vì tràn lên khung quanh nó.",
           "id": "Papan arsitektural dibaca dari jarak dan sambil lewat, jadi braket, klip, atau kabel yang menangkap cahaya menjadi subjeknya. Bagian kami di situ adalah kedalaman bodi dan sudut sinar: bodi tipis masuk ke reveal sempit, dan optik lebih sempit menjaga cahaya di permukaan alih-alih membasuh rangka di sekitarnya.",
-          "th": "ป้ายงานสถาปัตยกรรมถูกอ่านในระยะไกลและขณะเดินผ่าน ขาแขวน คลิป หรือสายใดที่รับแสงจะกลายเป็นตัวเอกทันที ส่วนของเราคือความลึกตัวเรือนและลำแสง: ตัวเรือนตื้นใส่ร่องแคบได้ และเลนส์ที่แคบกว่าจะคุมแสงไว้บนผิวแทนที่จะสาดไปโดนกรอบรอบ ๆ"
+          "th": "ป้ายงานสถาปัตยกรรมถูกอ่านในระยะไกลและขณะเดินผ่าน ขาแขวน คลิป หรือสายใดที่รับแสงจะกลายเป็นตัวเอกทันที ส่วนของเราคือความลึกตัวเรือนและลำแสง: ตัวเรือนตื้นใส่ร่องแคบได้ และเลนส์ที่แคบกว่าจะคุมแสงไว้บนผิวแทนที่จะสาดไปโดนกรอบรอบ ๆ",
+          "zh-TW": "建築招牌是遠看、邊走邊看的，任何反光的支架、卡扣或線纜都會變成主角。我們能管的是殼體深度與配光：薄本體進得了窄凹槽，收緊的配光把光留在面上，而不是把周圍的框一起洗亮。"
         }
       },
       {
@@ -1584,7 +1671,8 @@
           "it": "Il meteo è un programma, non un incidente",
           "vi": "Thời tiết là lịch, không phải sự cố",
           "id": "Cuaca adalah jadwal, bukan insiden",
-          "th": "อากาศคือตารางเวลา ไม่ใช่เหตุการณ์"
+          "th": "อากาศคือตารางเวลา ไม่ใช่เหตุการณ์",
+          "zh-TW": "天氣是排期，不是意外"
         },
         "body": {
           "en": "Exterior work is specified against the worst week of the year: driven rain, freeze-thaw at −10 °C, a housing that expands in summer sun. IP66 to IP68, an operating range of −10 °C to +50 °C and an L70 rating of 50,000 hours are the figures we can put on a specification sheet. Anything beyond that is a test we would have to run first, and we will say so.",
@@ -1600,7 +1688,8 @@
           "it": "Un’opera esterna si specifica contro la settimana peggiore dell’anno: pioggia battente, gelo e disgelo a −10 °C, un involucro che si dilata sotto il sole d’estate. IP66–IP68, intervallo di esercizio da −10 °C a +50 °C e una vita L70 di 50.000 ore sono i dati che possiamo mettere su una specifica. Oltre quello c’è una prova da fare prima, e lo diciamo.",
           "vi": "Công trình ngoài trời được chỉ định theo tuần xấu nhất trong năm: mưa xiên, đóng băng - tan ở −10 °C, vỏ giãn nở dưới nắng hè. IP66 đến IP68, dải làm việc −10 °C đến +50 °C và định mức L70 50.000 giờ là những con số chúng tôi đưa được vào bản chỉ định. Vượt quá đó là phép thử chúng tôi phải chạy trước, và chúng tôi sẽ nói rõ.",
           "id": "Pekerjaan luar ruang ditentukan terhadap pekan terburuk tahun itu: hujan miring, beku-cair pada −10 °C, bodi yang memuai di bawah matahari musim panas. IP66 sampai IP68, rentang kerja −10 °C sampai +50 °C, dan penilaian L70 50.000 jam adalah angka yang bisa kami cantumkan di lembar spesifikasi. Di luar itu adalah uji yang harus kami jalankan lebih dulu, dan kami akan mengatakannya.",
-          "th": "งานภายนอกกำหนดเผื่อสัปดาห์ที่แย่ที่สุดของปี: ฝนที่ถูกพัดกระหน่ำ การแข็งตัวและละลายที่ −10 °C ตัวเรือนที่ขยายในแดดฤดูร้อน IP66 ถึง IP68 ช่วงใช้งาน −10 °C ถึง +50 °C และค่า L70 ที่ 50,000 ชั่วโมง คือตัวเลขที่เราใส่ในเอกสารข้อกำหนดได้ สิ่งที่เกินกว่านั้นคือการทดสอบที่เราต้องทำก่อน และเราจะบอกตามตรง"
+          "th": "งานภายนอกกำหนดเผื่อสัปดาห์ที่แย่ที่สุดของปี: ฝนที่ถูกพัดกระหน่ำ การแข็งตัวและละลายที่ −10 °C ตัวเรือนที่ขยายในแดดฤดูร้อน IP66 ถึง IP68 ช่วงใช้งาน −10 °C ถึง +50 °C และค่า L70 ที่ 50,000 ชั่วโมง คือตัวเลขที่เราใส่ในเอกสารข้อกำหนดได้ สิ่งที่เกินกว่านั้นคือการทดสอบที่เราต้องทำก่อน และเราจะบอกตามตรง",
+          "zh-TW": "戶外工程是按一年裡最糟的那一週來定的：斜風雨、−10 °C 的凍融、夏季暴曬下膨脹的殼體。IP66 至 IP68、−10 °C 到 +50 °C 的工作範圍、L70 五萬小時，這些是能寫進規格書的數。超出的部分得先做測試，我們會直接說明。"
         }
       },
       {
@@ -1618,7 +1707,8 @@
           "it": "Le linee lunghe vogliono un piano, non una bobina",
           "vi": "Đoạn dài cần phương án, không chỉ cuộn dây",
           "id": "Jalur panjang butuh rencana, bukan gulungan",
-          "th": "แนวยาวต้องการแผน ไม่ใช่รีลเดียว"
+          "th": "แนวยาวต้องการแผน ไม่ใช่รีลเดียว",
+          "zh-TW": "長距離要的是方案，不是一卷線"
         },
         "body": {
           "en": "A facade run is a series of strings, not one cable. Put the joints where a maintenance lift can reach them, keep each string inside the datasheet limit — 30 modules standard, 90 with a double-ended feed — and the installation stops depending on one joint nobody can get to after the cladding closes.",
@@ -1634,7 +1724,8 @@
           "it": "Una linea di facciata è una serie di tratte, non un cavo solo. Mettete le giunzioni dove arriva una piattaforma di manutenzione, tenete ogni tratta dentro il limite di scheda — 30 moduli standard, 90 con alimentazione alle due estremità — e l’installazione smette di dipendere da una giunzione che nessuno raggiunge più dopo che il rivestimento è chiuso.",
           "vi": "Một đoạn mặt dựng là nhiều dây, không phải một sợi cáp. Đặt mối nối ở chỗ xe nâng bảo trì với tới, giữ mỗi dây trong giới hạn bản thông số — 30 mô-đun tiêu chuẩn, 90 khi cấp hai đầu — và việc lắp đặt không còn phụ thuộc vào một mối nối không ai chạm được sau khi ốp xong.",
           "id": "Jalur fasad adalah rangkaian-rangkaian, bukan satu kabel. Letakkan sambungan di tempat lift pemeliharaan bisa menjangkaunya, jaga setiap rangkaian di dalam batas lembar data — 30 modul standar, 90 dengan suplai dua ujung — dan pemasangan berhenti bergantung pada satu sambungan yang tak terjangkau setelah cladding menutup.",
-          "th": "แนวไฟบนผนังคือชุดสายหลายช่วง ไม่ใช่สายเดียว วางจุดต่อในที่ที่รถกระเช้าซ่อมบำรุงเข้าถึง รักษาแต่ละสายให้อยู่ในขีดจำกัดเอกสารข้อมูล คือ 30 โมดูลมาตรฐาน และ 90 เมื่อป้อนสองด้าน การติดตั้งจึงไม่ขึ้นกับจุดต่อจุดเดียวที่ไม่มีใครเข้าถึงได้หลังปิดผิว"
+          "th": "แนวไฟบนผนังคือชุดสายหลายช่วง ไม่ใช่สายเดียว วางจุดต่อในที่ที่รถกระเช้าซ่อมบำรุงเข้าถึง รักษาแต่ละสายให้อยู่ในขีดจำกัดเอกสารข้อมูล คือ 30 โมดูลมาตรฐาน และ 90 เมื่อป้อนสองด้าน การติดตั้งจึงไม่ขึ้นกับจุดต่อจุดเดียวที่ไม่มีใครเข้าถึงได้หลังปิดผิว",
+          "zh-TW": "立面燈帶是一串一串的，不是一根電纜。把接頭放在檢修平臺夠得到的地方，每一串待在規格書限值內——標準 30 顆、雙端供電 90 顆——安裝就不再依賴某個封板之後就再也夠不到的接頭。"
         }
       },
       {
@@ -1652,7 +1743,8 @@
           "it": "Battiscopa e lavaggio: si punta, non si accende",
           "vi": "Hốc và trải: ngắm, không phải công suất",
           "id": "Cove dan basuhan: arahkan, bukan keluarkan",
-          "th": "cove และการฉายแสง: เล็ง ไม่ใช่กำลัง"
+          "th": "cove และการฉายแสง: เล็ง ไม่ใช่กำลัง",
+          "zh-TW": "燈槽與洗牆：靠瞄準，不靠功率"
         },
         "body": {
           "en": "A cove is aimed, not lit. The lip hides the source and the wall carries the light, so what matters is where the beam lands: 150 to 250 mm below the lip for a soft gradient, further down if the wall is glossy and shows every scallop. Put the run far enough back that the eye at street level never sees the diode, and check the wall at night — a wash that looks even at noon can show every 100 mm step after dark.",
@@ -1668,7 +1760,8 @@
           "it": "Un battiscopa luminoso si punta, non si illumina. Il labbro nasconde la sorgente e il muro porta la luce, quindi conta dove arriva il fascio: 150–250 mm sotto il labbro per una sfumatura morbida, più in basso se il muro è lucido e mostra ogni onda. Arretrate la linea quanto basta perché l’occhio a livello strada non veda mai il diodo, e controllate il muro di notte: un lavaggio che sembra uniforme a mezzogiorno può mostrare ogni passo da 100 mm dopo il buio.",
           "vi": "Hốc trần là để ngắm, không phải để chiếu. Mép che giấu nguồn sáng và bức tường mang ánh sáng, nên điều quan trọng là chùm sáng rơi vào đâu: 150 đến 250 mm dưới mép cho gradient mềm, xa hơn nếu tường bóng và lộ từng vệt sóng. Đặt dải lùi đủ xa để mắt ở mặt đường không thấy diode, và kiểm tra tường vào ban đêm — một lớp trải trông đều lúc giữa trưa có thể lộ từng bước 100 mm sau khi trời tối.",
           "id": "Cove diarahkan, bukan diterangi. Bibirnya menyembunyikan sumber dan dinding yang membawa cahayanya, jadi yang penting adalah di mana sinar mendarat: 150 sampai 250 mm di bawah bibir untuk gradasi lembut, lebih ke bawah bila dinding mengilap dan memperlihatkan setiap gelombang. Letakkan jalur cukup ke belakang agar mata di permukaan jalan tidak pernah melihat dioda, dan periksa dinding pada malam hari — basuhan yang terlihat rata siang bisa memperlihatkan setiap undakan 100 mm setelah gelap.",
-          "th": "cove คือการเล็ง ไม่ใช่การส่อง ริมผนังซ่อนแหล่งแสงและผนังเป็นตัวพาแสง สิ่งที่สำคัญคือลำแสงตกตรงไหน: ต่ำจากริม 150 ถึง 250 มม. ให้เกรเดียนต์นุ่ม ลึกลงไปอีกถ้าผนังมันและโชว์ทุกหยัก ให้วางแนวถอยหลังพอที่คนบนถนนจะไม่เห็นไดโอด และตรวจผนังตอนกลางคืน การฉายที่ดูสม่ำเสมอตอนเที่ยงอาจเผยทุกช่วง 100 มม. หลังมืด"
+          "th": "cove คือการเล็ง ไม่ใช่การส่อง ริมผนังซ่อนแหล่งแสงและผนังเป็นตัวพาแสง สิ่งที่สำคัญคือลำแสงตกตรงไหน: ต่ำจากริม 150 ถึง 250 มม. ให้เกรเดียนต์นุ่ม ลึกลงไปอีกถ้าผนังมันและโชว์ทุกหยัก ให้วางแนวถอยหลังพอที่คนบนถนนจะไม่เห็นไดโอด และตรวจผนังตอนกลางคืน การฉายที่ดูสม่ำเสมอตอนเที่ยงอาจเผยทุกช่วง 100 มม. หลังมืด",
+          "zh-TW": "燈槽是「瞄」出來的，不是「點」出來的。燈簷遮住光源、牆面承光，真正決定效果的是光落在哪裡：簷下 150 到 250 mm 出柔和漸變，牆面如果是有光澤的，就要再往下壓，否則每一處扇貝紋都顯形。燈帶要退得足夠深，讓街面視線看不到燈珠；並且一定在夜間看牆——中午看著均勻的洗牆，天黑後每一段 100 mm 的接縫都會出來。"
         }
       }
     ],
@@ -1689,7 +1782,8 @@
           "it": "IP68 in un corpo da 29 × 9 mm — per posizioni che prendono la pioggia direttamente sulla faccia.",
           "vi": "IP68 trong thân 29 × 9 mm — cho vị trí chịu mưa trực tiếp trên mặt.",
           "id": "IP68 dalam bodi 29 × 9 mm — untuk posisi yang kena hujan langsung di muka.",
-          "th": "IP68 ในตัวเรือน 29 × 9 มม. สำหรับตำแหน่งที่รับฝนตรงหน้าป้าย"
+          "th": "IP68 ในตัวเรือน 29 × 9 มม. สำหรับตำแหน่งที่รับฝนตรงหน้าป้าย",
+          "zh-TW": "29 × 9 mm 本體裡的 IP68——用於正面直接淋雨的位置。"
         }
       },
       {
@@ -1708,7 +1802,8 @@
           "it": "6 W e 510–550 lm per modulo quando la superficie illuminata sta lontana dal piano di fissaggio.",
           "vi": "6 W và 510–550 lm mỗi mô-đun khi bề mặt được chiếu nằm xa mặt phẳng lắp.",
           "id": "6 W dan 510–550 lm per modul bila permukaan yang diterangi jauh dari bidang pemasangan.",
-          "th": "6 W และ 510–550 lm ต่อโมดูล เมื่อผิวที่ถูกส่องอยู่ไกลจากระนาบติดตั้ง"
+          "th": "6 W และ 510–550 lm ต่อโมดูล เมื่อผิวที่ถูกส่องอยู่ไกลจากระนาบติดตั้ง",
+          "zh-TW": "單顆 6 W、510–550 lm，用於發光面離固定面較遠的場合。"
         }
       },
       {
@@ -1727,7 +1822,8 @@
           "it": "Un’ottica 60×15° che entra in un incasso profondo invece di lavare la cornice.",
           "vi": "Quang học 60×15° đi sâu vào hốc thay vì tràn lên khung.",
           "id": "Optik 60×15° yang menjangkau ke dalam reveal, bukan membasuh rangkanya.",
-          "th": "เลนส์ 60×15° ที่ยิงลึกเข้าไปในร่อง แทนการสาดโดนกรอบ"
+          "th": "เลนส์ 60×15° ที่ยิงลึกเข้าไปในร่อง แทนการสาดโดนกรอบ",
+          "zh-TW": "60×15° 配光，打進深凹槽，而不是把框洗亮。"
         }
       },
       {
@@ -1746,7 +1842,8 @@
           "it": "IP66 con apertura 160° per incassi riparati e dettaglio architetturale d’interno.",
           "vi": "IP66 với góc trải 160° cho hốc có mái che và chi tiết kiến trúc trong nhà.",
           "id": "IP66 dengan sebaran 160° untuk reveal beratap dan detail arsitektural interior.",
-          "th": "IP66 ลำแสง 160° สำหรับร่องที่กำบังและงานรายละเอียดสถาปัตยกรรมภายใน"
+          "th": "IP66 ลำแสง 160° สำหรับร่องที่กำบังและงานรายละเอียดสถาปัตยกรรมภายใน",
+          "zh-TW": "IP66、160° 擴散，用於有遮擋的凹槽與室內建築細部。"
         }
       }
     ],
@@ -1766,7 +1863,8 @@
           "it": "Serve IP68 su tutta la linea?",
           "vi": "Có cần IP68 cho cả đoạn không?",
           "id": "Apakah IP68 perlu untuk seluruh jalur?",
-          "th": "ต้องใช้ IP68 ทั้งแนวไหม"
+          "th": "ต้องใช้ IP68 ทั้งแนวไหม",
+          "zh-TW": "整條線都要 IP68 嗎？"
         },
         "a": {
           "en": "Only where water actually lands. Specifying the whole run at the highest class costs money for no benefit in sheltered positions — we mark the exposed sections on the drawing and let the class change there.",
@@ -1782,7 +1880,8 @@
           "it": "Solo dove l’acqua arriva davvero. Specificare tutta la linea alla classe più alta costa senza vantaggio nelle posizioni riparate: segniamo sul disegno i tratti esposti e lì cambiamo classe.",
           "vi": "Chỉ ở nơi nước thực sự rơi vào. Chỉ định cả đoạn ở cấp cao nhất là tốn tiền mà không lợi gì ở vị trí có mái — chúng tôi đánh dấu các đoạn lộ trên bản vẽ và để cấp đổi đúng chỗ đó.",
           "id": "Hanya di tempat air benar-benar mendarat. Menentukan seluruh jalur pada kelas tertinggi memakan biaya tanpa manfaat di posisi beratap — kami menandai bagian terbuka pada gambar dan membiarkan kelasnya berubah di situ.",
-          "th": "เฉพาะจุดที่มีน้ำลงจริง การกำหนดทั้งแนวที่ระดับสูงสุดสิ้นเปลืองโดยไม่ได้อะไรในตำแหน่งที่กำบัง เราจะทำเครื่องหมายช่วงที่รับอากาศบนแบบให้ และปล่อยให้ระดับเปลี่ยนตรงนั้น"
+          "th": "เฉพาะจุดที่มีน้ำลงจริง การกำหนดทั้งแนวที่ระดับสูงสุดสิ้นเปลืองโดยไม่ได้อะไรในตำแหน่งที่กำบัง เราจะทำเครื่องหมายช่วงที่รับอากาศบนแบบให้ และปล่อยให้ระดับเปลี่ยนตรงนั้น",
+          "zh-TW": "只在水真正落到的位置。全線上最高等級，在有遮擋的位置是白花錢——我們在圖上標出暴露段，等級就在那裡變。"
         }
       },
       {
@@ -1800,7 +1899,8 @@
           "it": "E l’aria salata in costa?",
           "vi": "Còn muối biển ven bờ thì sao?",
           "id": "Bagaimana dengan udara asin pesisir?",
-          "th": "แล้วไอเค็มชายทะเลล่ะ"
+          "th": "แล้วไอเค็มชายทะเลล่ะ",
+          "zh-TW": "海邊鹽霧怎麼辦？"
         },
         "a": {
           "en": "Salt mist is a test, not a rating, and we will not imply it from an IP figure. If a project is coastal, say so at enquiry stage — the answer is a material and sealing decision, not a different datasheet value.",
@@ -1816,7 +1916,8 @@
           "it": "La nebbia salina è una prova, non una classificazione, e non la deduciamo da un dato IP. Se il progetto è in costa, ditelo in fase di richiesta: la risposta è una scelta di materiale e tenuta, non un altro valore di scheda.",
           "vi": "Sương muối là một phép thử, không phải một định mức, và chúng tôi không suy ra nó từ con số IP. Nếu công trình ven biển, hãy nói ngay từ lúc hỏi — câu trả lời là quyết định về vật liệu và làm kín, không phải một giá trị khác trong bản thông số.",
           "id": "Kabut asin adalah uji, bukan rating, dan kami tidak akan menyiratkannya dari angka IP. Bila proyeknya pesisir, katakan pada tahap pertanyaan — jawabannya keputusan material dan penyekatan, bukan angka lembar data yang lain.",
-          "th": "ละอองเกลือคือการทดสอบ ไม่ใช่ระดับที่กำหนด และเราจะไม่สื่อว่ารองรับได้จากตัวเลข IP ถ้างานอยู่ชายทะเล บอกตั้งแต่ตอนสอบถาม คำตอบคือการเลือกวัสดุและซีล ไม่ใช่ค่าอื่นในเอกสารข้อมูล"
+          "th": "ละอองเกลือคือการทดสอบ ไม่ใช่ระดับที่กำหนด และเราจะไม่สื่อว่ารองรับได้จากตัวเลข IP ถ้างานอยู่ชายทะเล บอกตั้งแต่ตอนสอบถาม คำตอบคือการเลือกวัสดุและซีล ไม่ใช่ค่าอื่นในเอกสารข้อมูล",
+          "zh-TW": "鹽霧是測試專案，不是等級，我們不會從 IP 數字去暗示它。專案靠海請在詢價時說明——答案是材料與密封的選擇，不是一個不同的規格書數值。"
         }
       },
       {
@@ -1834,7 +1935,8 @@
           "it": "Fornite i file fotometrici?",
           "vi": "Có cung cấp file trắc quang không?",
           "id": "Apakah Anda menyediakan file fotometri?",
-          "th": "มีไฟล์โฟโตเมตริกให้ไหม"
+          "th": "มีไฟล์โฟโตเมตริกให้ไหม",
+          "zh-TW": "提供配光檔案嗎？"
         },
         "a": {
           "en": "For the models where they exist, yes — ask per model code before specifying. The datasheet beam angle is always available; an IES file is a separate document and we will confirm which models have one rather than assume it.",
@@ -1850,7 +1952,8 @@
           "it": "Per i modelli in cui esistono, sì: chiedete per codice prima di specificare. L’angolo di fascio di scheda c’è sempre; un file IES è un documento separato e confermiamo quali modelli lo hanno invece di darlo per scontato.",
           "vi": "Với những mã có, có — hỏi theo từng mã trước khi chỉ định. Góc chiếu trong bản thông số luôn có; file IES là tài liệu riêng và chúng tôi sẽ xác nhận mã nào có thay vì mặc định.",
           "id": "Untuk model yang punya, ya — tanyakan per kode model sebelum menentukan spesifikasi. Sudut sinar dari lembar data selalu tersedia; file IES adalah dokumen terpisah dan kami akan memastikan model mana yang punya, bukan menganggapnya ada.",
-          "th": "มีสำหรับรุ่นที่มี ถามเป็นรหัสรุ่นก่อนกำหนดสเปก มุมลำแสงในเอกสารข้อมูลมีเสมอ ส่วนไฟล์ IES เป็นเอกสารแยก เราจะยืนยันว่ารุ่นไหนมีให้ แทนที่จะถือว่ามี"
+          "th": "มีสำหรับรุ่นที่มี ถามเป็นรหัสรุ่นก่อนกำหนดสเปก มุมลำแสงในเอกสารข้อมูลมีเสมอ ส่วนไฟล์ IES เป็นเอกสารแยก เราจะยืนยันว่ารุ่นไหนมีให้ แทนที่จะถือว่ามี",
+          "zh-TW": "有的型號提供，請在下單前按型號程式碼問。規格書上的配光角一直都有；IES 檔案是另一份文件，我們會逐個確認哪些型號有，而不是預設都有。"
         }
       }
     ],

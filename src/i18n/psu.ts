@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 import { cleanDictList } from './fill';
 
@@ -37,6 +38,7 @@ const DICT: Record<string, Record<Lang, string>> = {
   'ps.s2h': { en: 'Why the count is never exact', zh: '为什么台数永远算不准', ar: 'لماذا لا يكون العدد دقيقاً أبداً', es: 'Por qué el número nunca es exacto', ru: 'Почему число никогда не точное', de: 'Warum die Zahl nie exakt ist', fr: 'Pourquoi le nombre n’est jamais exact', ja: '台数が必ず端数になる理由', ko: '대수가 정확할 수 없는 이유', pt: 'Por que a contagem nunca é exata', vi: 'Vì sao số nguồn không bao giờ chẵn' },
   'ps.s2p': { en: 'Drivers come in fixed sizes and loads come in odd numbers, so the last driver is always partly empty. Place the drivers along the run rather than in one corner: shorter DC runs mean less drop, and one driver per zone means a failure takes out a zone, not the sign.', zh: '电源是固定档位，负载是零碎数字，最后一台总是半空。把电源沿线路分布而不是都堆在一个角落：直流段更短、压降更小；一个分区一台电源，坏一台只黑一个区，不会整块黑。', ar: 'المصادر بأحجام ثابتة والأحمال بأرقام غير منتظمة، فالمصدر الأخير يبقى فارغاً جزئياً. وزّع المصادر على طول الخط لا في زاوية واحدة: مسافات DC أقصر وهبوط أقل، ومصدر لكل منطقة يعني أن العطل يطفئ منطقة لا اللافتة.', es: 'Las fuentes vienen en escalones y las cargas en números impares: la última siempre queda medio vacía. Reparta las fuentes a lo largo, no en una esquina: tramos DC más cortos, menos caída, y una fuente por zona hace que un fallo apague una zona, no el rótulo.', ru: 'Блоки идут фиксированными ступенями, нагрузки — дробными числами, поэтому последний всегда полупустой. Ставьте блоки вдоль линии, а не в один угол: короче DC-участки, меньше падение; блок на зону — отказ гасит зону, а не всю вывеску.', de: 'Netzteile gibt es in Stufen, Lasten in krummen Zahlen — das letzte bleibt halb leer. Verteilen Sie die Netzteile entlang der Strecke statt in einer Ecke: kürzere DC-Wege, weniger Abfall, und ein Ausfall nimmt eine Zone, nicht das Schild.', fr: 'Les alimentations ont des tailles fixes et les charges des chiffres impairs : la dernière reste à moitié vide. Répartissez-les le long du tracé plutôt que dans un coin : moins de chute en continu, et une panne éteint une zone, pas l’enseigne.', ja: '電源は決まった容量刻み、負荷は半端な数なので最後の 1 台は必ず余ります。隅にまとめず線に沿って配置すると、直流区間が短く降下も小さく、1 台故障でも消えるのはその区画だけです。', ko: '전원은 정해진 용량 단위, 부하는 반올림 없는 숫자라 마지막 한 대는 항상 남습니다. 한쪽 구석에 몰지 말고 선을 따라 배치하면 DC 구간이 짧아 강하가 줄고, 구역별 전원이면 고장 시 그 구역만 꺼집니다.', pt: 'Drivers vêm em portes fixos e cargas vêm em números ímpares, então o último driver sempre fica em parte vazio. Distribua os drivers ao longo do trecho em vez de concentrar num canto: trechos DC mais curtos significam menos queda, e um driver por zona faz uma falha derrubar uma zona, não o letreiro.', vi: 'Nguồn có cỡ cố định còn tải thì ra số lẻ, nên nguồn cuối luôn thiếu tải. Hãy đặt nguồn rải dọc tuyến thay vì dồn một góc: đoạn DC ngắn hơn thì sụt áp ít hơn, và mỗi vùng một nguồn thì hỏng một nguồn chỉ mất một vùng, không mất cả biển.' },
 };
+withTW(DICT);
 
 const RAW_PS_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
@@ -52,6 +54,7 @@ const RAW_PS_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, st
     a: { en: 'Per watt, the mid sizes usually win; per installation, small drivers near the load save copper and make a failure local. Price the cable before deciding — on long faces the copper often costs more than the extra drivers.', zh: '按瓦单价，中等规格通常最划算；按整套安装，靠近负载的小电源省铜、故障也只影响局部。决定前先把线材报价算进去——长面上铜常常比多出来的电源更贵。', ar: 'لكل واط، الأحجام المتوسطة هي الأفضل عادةً؛ ولكل تركيب، المصادر الصغيرة قرب الحمل توفّر النحاس وتجعل العطل محلياً. سعّر الكابل قبل القرار — على الأوجه الطويلة يكون النحاس أغلى من المصادر الإضافية غالباً.', es: 'Por vatio suelen ganar los tamaños medios; por instalación, fuentes pequeñas cerca de la carga ahorran cobre y localizan el fallo. Cotice el cable antes de decidir: en caras largas el cobre suele costar más que las fuentes extra.', ru: 'В расчёте на ватт обычно выигрывают средние; в расчёте на монтаж малые блоки у нагрузки экономят медь и локализуют отказ. Считайте кабель до решения — на длинных плоскостях медь часто дороже лишних блоков.', de: 'Pro Watt gewinnen meist die mittleren Größen; pro Installation sparen kleine Netzteile nahe der Last Kupfer und halten einen Ausfall lokal. Kabel vorher kalkulieren — auf langen Flächen kostet Kupfer oft mehr als die zusätzlichen Netzteile.', fr: 'Au watt, les tailles moyennes gagnent ; à l’installation, de petites alimentations près de la charge économisent le cuivre et localisent la panne. Chiffrez le câble avant de décider : sur les grandes faces il coûte souvent plus que les alimentations en plus.', ja: 'ワット単価では中間容量が有利、設置全体では負荷の近くに小さい電源を置く方が銅線を節約し故障も局部化します。決める前にケーブルを試算してください。長い面では銅の方が高くつくことが多いです。', ko: '와트당으로는 중간 용량이 유리하고, 설치 전체로는 부하 근처의 작은 전원이 동을 아끼고 고장을 국소화합니다. 결정 전에 케이블 값을 계산하십시오. 긴 면에서는 동이 추가 전원보다 비싼 경우가 많습니다.', pt: 'Mais, não menos. Um invólucro selado só perde calor pela superfície, então 65% é o teto prático; em caixa metálica fechada no sol, fique abaixo disso.' },
   },
 ];
+withTW(RAW_PS_FAQ);
 
 /* Italian tool copy. */
 const IT_PSU: Record<string, string> = {
@@ -88,6 +91,7 @@ const IT_PSU: Record<string, string> = {
   'ps.rVerdict': 'Valutazione',
   'ps.related': 'Le regole dietro 80% e 65%: abbinare l’alimentatore',
 };
+withTW(IT_PSU);
 for (const k of Object.keys(IT_PSU)) if (DICT[k]) DICT[k].it = IT_PSU[k];
 
 /* Indonesian overlay. */
@@ -124,6 +128,7 @@ const ID_PSU: Record<string, string> = {
   'ps.s2h': 'Mengapa jumlahnya tidak pernah pas',
   'ps.s2p': 'Catu daya tersedia dalam ukuran tetap dan beban datang dengan angka ganjil, jadi unit terakhir selalu terisi sebagian. Tempatkan catu daya di sepanjang jalur, bukan di satu sudut: jalur DC lebih pendek berarti jatuh tegangan lebih kecil, dan satu catu daya per zona berarti satu kegagalan hanya mematikan satu zona, bukan seluruh papan.',
 };
+withTW(ID_PSU);
 for (const k of Object.keys(ID_PSU)) if (DICT[k]) DICT[k].id = ID_PSU[k];
 
 export function ps(lang: Lang, key: string): string {
@@ -136,6 +141,7 @@ const ID_PS_FAQ: { q: string; a: string }[] = [
   { q: 'Catu daya lebih besar menyelesaikan jatuh tegangan?', a: 'Tidak. Jatuh tegangan terjadi di kabel setelah catu daya; catu daya lebih besar hanya menjaga terminalnya sendiri lebih baik di bawah beban. Penampang kabel, 24 V, atau catu daya yang masuk dari dua ujung yang mengubah angkanya.' },
   { q: 'Sebaiknya satu catu daya besar atau beberapa yang kecil?', a: 'Dari sisi watt, ukuran menengah biasanya menang; dari sisi pemasangan, catu daya kecil dekat beban menghemat tembaga dan membuat kegagalan bersifat lokal. Minta kabel dihitung dulu sebelum memutuskan: pada muka yang panjang, tembaga sering lebih mahal daripada tambahan catu daya.' },
 ];
+withTW(PS_FAQ);
 ID_PS_FAQ.forEach((f, i) => {
   if (PS_FAQ[i]) { PS_FAQ[i].q.id = f.q; PS_FAQ[i].a.id = f.a; }
 });
@@ -145,6 +151,7 @@ const VI_PS_FAQ: { q: string; a: string }[] = [
   { q: 'Nguồn lớn hơn có xử lý được sụt áp không?', a: 'Không. Sụt áp xảy ra trên dây sau nguồn; nguồn lớn hơn chỉ giữ đầu cực của nó tốt hơn khi tải. Tiết diện dây, mức 24 V hoặc cấp nguồn hai đầu mới là thứ đổi con số.' },
   { q: 'Nên một nguồn lớn hay nhiều nguồn nhỏ?', a: 'Về watt, cỡ trung thường thắng; về lắp đặt, nguồn nhỏ đặt gần tải tiết kiệm đồng và làm hỏng hóc cục bộ. Hãy để dây được tính trước khi quyết: ở mặt dài, đồng thường đắt hơn mấy chiếc nguồn thêm.' },
 ];
+withTW(VI_PS_FAQ);
 VI_PS_FAQ.forEach((f, i) => {
   if (PS_FAQ[i]) { PS_FAQ[i].q.vi = f.q; PS_FAQ[i].a.vi = f.a; }
 });
@@ -154,6 +161,7 @@ const IT_PS_FAQ: { q: string; a: string }[] = [
   { q: 'Un alimentatore più grande risolve la caduta di tensione?', a: 'No. La caduta avviene nel cavo dopo l’alimentatore; un alimentatore più grande tiene solo meglio i propri morsetti sotto carico. È la sezione del cavo, i 24 V o l’alimentazione ai due capi a spostare il numero.' },
   { q: 'Conviene un solo alimentatore grande o diversi piccoli?', a: 'Per watt vincono di solito le taglie intermedie; per installazione, alimentatori piccoli vicino al carico risparmiano rame e rendono il guasto locale. Fate quotare il cavo prima di decidere: sulle facce lunghe il rame costa spesso più degli alimentatori in più.' },
 ];
+withTW(IT_PS_FAQ);
 IT_PS_FAQ.forEach((f, i) => {
   if (PS_FAQ[i]) { PS_FAQ[i].q.it = f.q; PS_FAQ[i].a.it = f.a; }
 });
@@ -192,6 +200,7 @@ const TH_PSU: Record<string, string> = {
   'ps.s2h': 'ทำไมจำนวนตัวไม่เคยลงตัว',
   'ps.s2p': 'ดราฟเวอร์มีขนาดตายตัว ส่วนโหลดเป็นเลขไม่กลม ตัวสุดท้ายจึงเต็มไม่สุดเสมอ วางดราฟเวอร์กระจายตามแนวสายแทนที่จะกองไว้มุมเดียว: ช่วง DC สั้นลงแรงดันตกก็น้อยลง และหนึ่งโซนหนึ่งดราฟเวอร์หมายถึงเสียตัวหนึ่งดับแค่โซนนั้น ไม่ดับทั้งป้าย',
 };
+withTW(TH_PSU);
 for (const k of Object.keys(TH_PSU)) if (DICT[k]) DICT[k].th = TH_PSU[k];
 
 const TH_PS_FAQ: { q: string; a: string }[] = [
@@ -199,6 +208,7 @@ const TH_PS_FAQ: { q: string; a: string }[] = [
   { q: 'ดราฟเวอร์ใหญ่ขึ้นช่วยแก้แรงดันตกไหม', a: 'ไม่ช่วย แรงดันตกเกิดที่สายหลังจากดราฟเวอร์ ดราฟเวอร์ใหญ่ขึ้นเพียงรักษาขั้วของตัวเองได้ดีขึ้นตอนมีโหลด สิ่งที่เปลี่ยนตัวเลขคือขนาดสาย การใช้ 24 V หรือการป้อนไฟสองด้าน' },
   { q: 'ควรใช้ดราฟเวอร์ใหญ่ตัวเดียวหรือหลายตัวเล็ก', a: 'ด้านวัตต์ ขนาดกลางมักชนะ ด้านติดตั้ง ดราฟเวอร์เล็กที่อยู่ใกล้โหลดประหยัดทองแดงและทำให้ความเสียหายจำกัดอยู่จุดเดียว ให้คำนวณสายก่อนตัดสินใจ: บนหน้าป้ายที่ยาว ทองแดงมักแพงกว่าดราฟเวอร์ที่เพิ่มขึ้น' },
 ];
+withTW(TH_PS_FAQ);
 TH_PS_FAQ.forEach((f, i) => {
   if (PS_FAQ[i]) { PS_FAQ[i].q.th = f.q; PS_FAQ[i].a.th = f.a; }
 });

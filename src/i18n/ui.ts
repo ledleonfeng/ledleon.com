@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import { LANGS, type Lang } from './routes';
 
 type Dict = Record<string, string>;
@@ -1339,6 +1340,7 @@ export const ui: Record<Lang, Dict> = {
     'notice.preview': '此語系仍在翻譯中——在完成校對前，下方內容以英文顯示。',
   },
 };
+withTW(ui);
 
 export function t(lang: Lang, key: string): string {
   return ui[lang]?.[key] ?? ui.en[key] ?? key;
@@ -1894,6 +1896,7 @@ const HOME_EXTRA: Partial<Record<Lang, Dict>> = {
     'cta.step3p': '姓名、Email、WhatsApp，一個工作天內回覆。',
   },
 };
+withTW(HOME_EXTRA);
 
 /* Existing translations win, so a key added in the first wave is never overwritten by a
    later English fallback. */
@@ -1928,6 +1931,7 @@ const A11Y: Partial<Record<Lang, [string, string]>> = {
   he: ['דלג לתוכן', 'תפריט'],
   el: ['Μετάβαση στο περιεχόμενο', 'Μενού'],
 };
+withTW(A11Y);
 
 for (const lang of Object.keys(A11Y) as Lang[]) {
   const pair = A11Y[lang];

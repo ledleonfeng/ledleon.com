@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 import { cleanDict, cleanDictList, cleanDictMap } from './fill';
 
@@ -29,6 +30,7 @@ const DICT: Record<string, Record<Lang, string>> = {
   'cert.faqEyebrow': { en: 'Buyer questions', zh: '买家问题', ar: 'أسئلة المشترين', es: 'Preguntas de compradores', ru: 'Вопросы покупателей', de: 'Fragen von Käufern', fr: 'Questions d’acheteurs', ja: '買い手の質問', ko: '구매자 질문' },
   'cert.faqTitle': { en: 'Two questions that decide the file', zh: '决定这份文件的两个问题', ar: 'سؤالان يحددان الملف', es: 'Dos preguntas que deciden el expediente', ru: 'Два вопроса, которые решают дело', de: 'Zwei Fragen, die die Akte entscheiden', fr: 'Deux questions qui décident le dossier', ja: '書類を決める 2 つの質問', ko: '서류를 결정하는 두 가지 질문' },
 };
+withTW(DICT);
 
 const RAW_BUY_STEPS: { t: Partial<Record<Lang, string>>; d: Partial<Record<Lang, string>> }[] = [
   {
@@ -88,6 +90,7 @@ const RAW_BUY_STEPS: { t: Partial<Record<Lang, string>>; d: Partial<Record<Lang,
     },
   },
 ];
+withTW(RAW_BUY_STEPS);
 
 const RAW_BUY_PREP: Partial<Record<Lang, string[]>> = {
   en: ['The application — light box, channel letter or strip run — and the face material.', 'The market, because the certification and the plug decide the model.', 'Quantity per model, and the date the sign has to be up.'],
@@ -100,6 +103,7 @@ const RAW_BUY_PREP: Partial<Record<Lang, string[]>> = {
   ja: ['用途（ライトボックス、チャンネルレター、テープ）と面板の材質。', '市場。認証とプラグで型番が決まるためです。', '型番ごとの数量と、サインを掲げる期限。'],
   ko: ['용도(라이트박스, 채널레터, 스트립)와 전면 재질.', '시장. 인증과 플러그가 모델을 정하기 때문입니다.', '모델별 수량과 사인이 걸려야 하는 날짜.'],
 };
+withTW(RAW_BUY_PREP);
 
 const RAW_BUY_DOCS: Partial<Record<Lang, string[]>> = {
   en: ['Datasheet with power, flux, beam, IP and L70 for the exact model code.', 'Test reports for the standards your market asks for — CE, UL, RCM, ECAS.', 'Packing list with modules per carton and the string length.'],
@@ -112,6 +116,7 @@ const RAW_BUY_DOCS: Partial<Record<Lang, string[]>> = {
   ja: ['該当型番のデータシート（電力・光束・配光角・IP・L70）。', '市場が求める規格の試験報告書 — CE、UL、RCM、ECAS。', '梱包明細（カートンあたり本数と列の長さ）。'],
   ko: ['해당 모델 코드의 데이터시트(전력, 광속, 빔, IP, L70).', '시장이 요구하는 규격의 시험 성적서 — CE, UL, RCM, ECAS.', '포장 명세(카톤당 모듈 수와 스트링 길이).'],
 };
+withTW(RAW_BUY_DOCS);
 
 const RAW_CERT_SCOPE: Record<string, Partial<Record<Lang, string>>> = {
   eea: { en: 'European Economic Area', zh: '欧洲经济区', ar: 'المنطقة الاقتصادية الأوروبية', es: 'Espacio Económico Europeo', ru: 'ЕЭЗ', de: 'EWR', fr: 'EEE', ja: '欧州経済領域', ko: '유럽경제지역' },
@@ -119,6 +124,7 @@ const RAW_CERT_SCOPE: Record<string, Partial<Record<Lang, string>>> = {
   us: { en: 'United States', zh: '美国', ar: 'الولايات المتحدة', es: 'EE. UU.', ru: 'США', de: 'USA', fr: 'États-Unis', ja: '米国', ko: '미국' },
   qms: { en: 'Every market — quality system', zh: '全部市场——质量体系', ar: 'كل الأسواق — نظام جودة', es: 'Todos los mercados — sistema de calidad', ru: 'Все рынки — система качества', de: 'Alle Märkte — Qualitätssystem', fr: 'Tous les marchés — système qualité', ja: 'すべての市場 — 品質システム', ko: '모든 시장 — 품질 시스템' },
 };
+withTW(RAW_CERT_SCOPE);
 
 const RAW_CERT_ISSUER: Record<string, Partial<Record<Lang, string>>> = {
   nb: { en: 'Notified body', zh: '公告机构', ar: 'جهة مُبلغة', es: 'Organismo notificado', ru: 'Нотифицированный орган', de: 'Benannte Stelle', fr: 'Organisme notifié', ja: '適合性評価機関', ko: '공인 인증기관' },
@@ -126,6 +132,7 @@ const RAW_CERT_ISSUER: Record<string, Partial<Record<Lang, string>>> = {
   ul: { en: 'UL Solutions', zh: 'UL Solutions', ar: 'UL Solutions', es: 'UL Solutions', ru: 'UL Solutions', de: 'UL Solutions', fr: 'UL Solutions', ja: 'UL Solutions', ko: 'UL Solutions' },
   cb: { en: 'Certification body', zh: '认证机构', ar: 'جهة اعتماد', es: 'Organismo de certificación', ru: 'Орган по сертификации', de: 'Zertifizierungsstelle', fr: 'Organisme de certification', ja: '認証機関', ko: '인증기관' },
 };
+withTW(RAW_CERT_ISSUER);
 
 const RAW_CERT_USE: Record<string, Partial<Record<Lang, string>>> = {
   ce: { en: 'Germany, and every EU buyer’s compliance file', zh: '德国，以及每个欧盟买家的合规档案', ar: 'ألمانيا وملف المطابقة لكل مشترٍ في الاتحاد الأوروبي', es: 'Alemania y el expediente de cada comprador de la UE', ru: 'Германия и дело каждого покупателя из ЕС', de: 'Deutschland und jede EU-Compliance-Akte', fr: 'Allemagne et tout dossier de conformité UE', ja: 'ドイツ、および EU バイヤーの適合ファイル', ko: '독일과 모든 EU 구매자의 적합성 파일' },
@@ -134,6 +141,7 @@ const RAW_CERT_USE: Record<string, Partial<Record<Lang, string>>> = {
   fcc: { en: 'US drivers and controllers', zh: '美国的电源与控制器', ar: 'المصادر ووحدات التحكم في الولايات المتحدة', es: 'Fuentes y controladores en EE. UU.', ru: 'Блоки и контроллеры для США', de: 'Netzteile und Controller in den USA', fr: 'Alimentations et contrôleurs aux États-Unis', ja: '米国の電源・コントローラ', ko: '미국 전원과 컨트롤러' },
   iso9001: { en: 'Supplier audits and tenders', zh: '供应商审核与投标', ar: 'تدقيق الموردين والمناقصات', es: 'Auditorías de proveedor y licitaciones', ru: 'Аудиты поставщиков и тендеры', de: 'Lieferantenaudits und Ausschreibungen', fr: 'Audits fournisseurs et appels d’offres', ja: 'サプライヤー監査・入札', ko: '공급사 심사와 입찰' },
 };
+withTW(RAW_CERT_USE);
 
 const RAW_BUY_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
@@ -149,6 +157,7 @@ const RAW_BUY_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, s
     a: { en: 'Yes — FOB Shenzhen is the default quote, and DDP is available through a forwarder if you would rather have one number. Tell us before the booking, not after.', zh: '可以。默认报 FOB 深圳；想要一个到岸总价，也可以走货代做 DDP。订舱前说，不要等订完再说。', ar: 'نعم — عرض السعر الافتراضي FOB شنشن، وDDP متاح عبر وكيل شحن إن فضّلت رقمًا واحدًا. أخبرنا قبل الحجز لا بعده.', es: 'Sí: la cotización por defecto es FOB Shenzhen, y hay DDP a través de un transitario si prefiere una sola cifra. Díganoslo antes de reservar, no después.', ru: 'Да — по умолчанию FOB Шэньчжэнь; DDP возможен через экспедитора, если нужна одна цифра. Скажите до букинга, а не после.', de: 'Ja — Standard ist FOB Shenzhen, DDP ist über einen Spediteur möglich, wenn Sie eine Zahl bevorzugen. Sagen Sie es vor der Buchung, nicht danach.', fr: 'Oui : le devis par défaut est FOB Shenzhen, et le DDP est possible via un transitaire si vous préférez un seul chiffre. Dites-le avant la réservation, pas après.', ja: '可能です。標準は FOB 深セン、1 つの数字がよければ乙仲経由で DDP もできます。予約の前にご指示ください。', ko: '가능합니다. 기본은 FOB 선전이며, 하나의 숫자를 원하시면 포워더를 통해 DDP도 가능합니다. 부킹 전에 알려 주십시오.' },
   },
 ];
+withTW(RAW_BUY_FAQ);
 
 const RAW_CERT_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
@@ -160,6 +169,7 @@ const RAW_CERT_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, 
     a: { en: 'No. Each market runs its own scheme: a CE declaration says nothing about UL 8750, and a UL file says nothing about EN 62031. A supplier who answers “yes” to this is telling you which documents they do not have.', zh: '不能。每个市场各有一套：CE 声明对 UL 8750 一个字都不算，UL 文件对 EN 62031 也一样。谁答「能覆盖」，等于告诉你他缺哪份文件。', ar: 'لا. كل سوق له نظامه: إقرار CE لا يقول شيئًا عن UL 8750، وملف UL لا يقول شيئًا عن EN 62031. ومن يجيب بـ«نعم» يخبرك أي وثيقة تنقصه.', es: 'No. Cada mercado tiene su esquema: una declaración CE no dice nada sobre UL 8750, y un expediente UL nada sobre EN 62031. Quien responda «sí» le está diciendo qué documento le falta.', ru: 'Нет. У каждого рынка своя схема: декларация CE ничего не говорит об UL 8750, а файл UL — об EN 62031. Кто ответит «да», скажет вам, какого документа у него нет.', de: 'Nein. Jeder Markt hat sein eigenes System: eine CE-Erklärung sagt nichts über UL 8750, eine UL-Akte nichts über EN 62031. Wer hier „ja“ sagt, verrät, welches Dokument fehlt.', fr: 'Non. Chaque marché a son schéma : une déclaration CE ne dit rien de l’UL 8750, et un dossier UL rien de l’EN 62031. Celui qui répond « oui » vous indique le document qui lui manque.', ja: 'いいえ。市場ごとに制度が別です。CE 宣言は UL 8750 について何も語らず、UL ファイルは EN 62031 について何も語りません。「はい」と答える相手は、持っていない書類を告白しているのです。', ko: '아니요. 시장마다 제도가 다릅니다. CE 선언은 UL 8750에 대해 아무 말도 하지 않고, UL 파일은 EN 62031에 대해 아무 말도 하지 않습니다. "가능하다"고 답하는 공급사는 없는 서류를 말하는 것입니다.' },
   },
 ];
+withTW(RAW_CERT_FAQ);
 
 export function cm(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
@@ -193,6 +203,7 @@ const PT_COMMERCE: Record<string, string> = {
   'cert.faqEyebrow': 'Perguntas de compradores',
   'cert.faqTitle': 'Duas perguntas que decidem o dossiê',
 };
+withTW(PT_COMMERCE);
 for (const key of Object.keys(PT_COMMERCE)) DICT[key].pt = PT_COMMERCE[key];
 RAW_BUY_STEPS[0].t.pt = 'Envie a geometria';
 RAW_BUY_STEPS[0].d.pt = 'Caixa ou letra, largura, altura e profundidade, mais o material da face. Uma foto da seção responde mais que um parágrafo de descrição.';
@@ -256,6 +267,7 @@ const IT_COMMERCE: Record<string, string> = {
   'cert.faqEyebrow': 'Domande dei compratori',
   'cert.faqTitle': 'Due domande che decidono il fascicolo',
 };
+withTW(IT_COMMERCE);
 for (const key of Object.keys(IT_COMMERCE)) DICT[key].it = IT_COMMERCE[key];
 RAW_BUY_STEPS[0].t.it = 'Inviate la geometria';
 RAW_BUY_STEPS[0].d.it = 'Cassone o lettera, larghezza, altezza e profondità, più il materiale della faccia. Una foto della sezione risponde più di un paragrafo di descrizione.';
@@ -319,6 +331,7 @@ const VI_COMMERCE: Record<string, string> = {
   'cert.faqEyebrow': 'Câu hỏi của người mua',
   'cert.faqTitle': 'Hai câu hỏi quyết định bộ hồ sơ',
 };
+withTW(VI_COMMERCE);
 for (const key of Object.keys(VI_COMMERCE)) DICT[key].vi = VI_COMMERCE[key];
 RAW_BUY_STEPS[0].t.vi = 'Gửi kích thước';
 RAW_BUY_STEPS[0].d.vi = 'Hộp đèn hay chữ nổi, chiều rộng, chiều cao, độ sâu, kèm vật liệu mặt trước. Một tấm ảnh mặt cắt trả lời được nhiều hơn một đoạn mô tả.';
@@ -382,6 +395,7 @@ const ID_COMMERCE: Record<string, string> = {
   'cert.faqEyebrow': 'Pertanyaan pembeli',
   'cert.faqTitle': 'Dua pertanyaan yang menentukan berkas',
 };
+withTW(ID_COMMERCE);
 for (const key of Object.keys(ID_COMMERCE)) DICT[key].id = ID_COMMERCE[key];
 RAW_BUY_STEPS[0].t.id = 'Kirim ukuran';
 RAW_BUY_STEPS[0].d.id = 'Light box atau huruf timbul, lebar, tinggi, kedalaman, plus bahan muka. Satu foto potongan menjawab lebih banyak daripada satu paragraf deskripsi.';
@@ -444,6 +458,7 @@ const TH_DICT: Record<string, string> = {
   'cert.faqEyebrow': 'คำถามจากผู้ซื้อ',
   'cert.faqTitle': 'สองคำถามที่ตัดสินเอกสารชุดนี้',
 };
+withTW(TH_DICT);
 for (const key of Object.keys(TH_DICT)) DICT[key].th = TH_DICT[key];
 
 RAW_BUY_STEPS[0].t.th = 'ส่งขนาดมา';

@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 import { cleanDictList } from './fill';
 
@@ -49,6 +50,7 @@ const DICT: Record<string, Record<Lang, string>> = {
   'vd.f2a': { en: 'Same watts at twice the voltage means half the current, and drop is current times resistance — so half. As a share of supply it falls to a quarter, which is why long faces are usually wired at 24 V.', zh: '同样的瓦数、双倍电压，电流减半；压降等于电流乘电阻，所以减半。占电源的比例则降到四分之一，长面通常走 24V 就是这个原因。', ar: 'نفس الواط على ضعف الجهد يعني نصف التيار، والهبوط تيار مضروب في مقاومة، أي النصف. ونسبته إلى المصدر تصبح الربع، ولهذا تُوصَّل الأوجه الطويلة على 24 فولت.', es: 'Los mismos vatios al doble de tensión son la mitad de corriente, y la caída es corriente por resistencia: la mitad. Como porcentaje cae a un cuarto; por eso las caras largas van a 24 V.', ru: 'Те же ватты при вдвое большем напряжении — вдвое меньший ток, а падение это ток на сопротивление: половина. В процентах — четверть, поэтому длинные плоскости обычно на 24 В.', de: 'Gleiche Watt bei doppelter Spannung heißt halber Strom, und Abfall ist Strom mal Widerstand: halb so viel. Als Anteil ein Viertel — deshalb laufen lange Flächen meist auf 24 V.', fr: 'Mêmes watts à tension double, moitié du courant, et la chute est courant fois résistance : moitié. En pourcentage, un quart — d’où le 24 V sur les grandes faces.', ja: '同じワットで電圧 2 倍なら電流は半分。降下は電流×抵抗なので半分。電源比では 1/4 になり、長い面を 24V で組む理由です。', ko: '같은 와트에서 전압이 두 배면 전류는 절반이고, 강하는 전류 곱하기 저항이므로 절반입니다. 전원 대비로는 1/4이 되어 긴 면을 24V로 배선합니다.', pt: 'A mesma potência no dobro da tensão significa metade da corrente, e a queda é corrente vezes resistência — então metade. Como fatia da alimentação cai para um quarto, e é por isso que faces longas costumam ir em 24 V.', vi: 'Cùng số watt ở gấp đôi điện áp nghĩa là một nửa dòng, mà sụt áp bằng dòng nhân điện trở — nên cũng một nửa. Tính theo tỷ lệ nguồn thì chỉ còn một phần tư, đó là lý do các mặt dài thường đi 24 V.' },
   'vd.f3a': { en: 'On short runs inside a small box, yes — under two metres the drop disappears into the measurement. Beyond that the cable is cheaper than the second visit, and the visit is what a dark tail costs you.', zh: '小箱内的短线路可以——两米以内压降小到测不出来。超过这个长度，粗线比二次上门便宜，而尾巴偏暗的代价就是那次上门。', ar: 'في الخطوط القصيرة داخل صندوق صغير نعم — تحت مترين يختفي الهبوط في حدود القياس. بعد ذلك الكابل أرخص من الزيارة الثانية، والزيارة هي ثمن الذيل الداكن.', es: 'En tramos cortos dentro de una caja pequeña sí: bajo dos metros la caída se pierde en la medida. Más allá, el cable es más barato que la segunda visita, y la visita es lo que cuesta una cola oscura.', ru: 'На коротких линиях в малом коробе — да: до двух метров падение теряется в погрешности. Дальше кабель дешевле второго выезда, а выезд и есть цена тёмного хвоста.', de: 'Auf kurzen Strecken in kleinem Kasten ja — unter zwei Metern verschwindet der Abfall im Messbereich. Darüber ist Kabel billiger als der zweite Einsatz, und der Einsatz ist der Preis des dunklen Endes.', fr: 'Sur de courtes lignes dans un petit caisson, oui : sous deux mètres la chute disparaît dans la mesure. Au-delà, le câble coûte moins qu’une seconde visite, et la visite est le prix d’une queue sombre.', ja: '小さな箱の短い配線なら可能です。2 m 未満では測定誤差に埋もれます。それを超えると、再訪問よりケーブルの方が安い。暗い端の代償が再訪問です。', ko: '작은 박스 안의 짧은 배선은 가능합니다. 2 m 이내면 측정 오차에 묻힙니다. 그 이상은 재방문보다 케이블이 쌉니다. 어두운 끝의 대가는 재방문입니다.', pt: 'Em trechos curtos dentro de uma caixa pequena, sim — abaixo de dois metros a queda some na medição. Acima disso, o cabo sai mais barato que a segunda visita, e a visita é o preço de uma cauda escura.', vi: 'Với tuyến ngắn trong hộp nhỏ thì được — dưới hai mét, mức sụt chìm vào sai số đo. Dài hơn thì tiền dây vẫn rẻ hơn một chuyến quay lại, và chuyến quay lại chính là cái giá của một vệt tối ở đầu xa.' },
 };
+withTW(DICT);
 
 const RAW_VD_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
@@ -64,6 +66,7 @@ const RAW_VD_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, st
     a: { en: 'A little, if the supply has a trim and the modules tolerate the top of their range. It buys the same percentage everywhere, including at the first module, and it eats the driver’s margin. Cable and layout are the cheaper fix.', zh: '电源有微调、模组也吃得住上限时可以稍微调。但它是全线一起加，第一颗也跟着超，还吃掉电源余量；改线径和布点更便宜。', ar: 'قليلاً، إن كان للمصدر ضبط دقيق والوحدات تتحمل أعلى نطاقها. لكنه يرفع النسبة في كل مكان حتى أول وحدة، ويأكل هامش المصدر. الكابل والتوزيع أرخص.', es: 'Un poco, si la fuente tiene ajuste y los módulos toleran el tope de su rango. Sube el mismo porcentaje en todas partes, incluso en el primer módulo, y se come el margen. Cable y reparto son más baratos.', ru: 'Немного — если у блока есть подстройка и модули держат верх диапазона. Но это поднимает всё, включая первый модуль, и съедает запас блока. Кабель и разводка дешевле.', de: 'Etwas, wenn das Netzteil einen Trimmer hat und die Module das obere Ende vertragen. Es hebt überall an, auch am ersten Modul, und frisst die Reserve. Kabel und Aufteilung sind billiger.', fr: 'Un peu, si l’alimentation a un réglage et que les modules tiennent le haut de leur plage. Cela remonte partout, y compris au premier module, et mange la marge. Câble et implantation coûtent moins.', ja: '微調整があり、モジュールが上限に耐えるなら少しは可能です。ただし最初の 1 本も含めて全体が上がり、電源の余裕を食います。ケーブルと配置の方が安価です。', ko: '전원에 미세 조정이 있고 모듈이 상한을 견디면 조금은 가능합니다. 다만 첫 모듈까지 전체가 올라가고 전원 여유를 잡아먹습니다. 케이블과 배치가 더 쌉니다.', pt: 'Um pouco, se a fonte tiver ajuste e os módulos tolerarem o topo da faixa. Isso compra a mesma porcentagem em tudo, inclusive no primeiro módulo, e come a margem do driver.' },
   },
 ];
+withTW(RAW_VD_FAQ);
 
 /* Italian tool copy. */
 const IT_VDROP: Record<string, string> = {
@@ -111,6 +114,7 @@ const IT_VDROP: Record<string, string> = {
   'vd.bad': 'Troppa: oltre il 10% l’ultimo metro si legge come un altro prodotto',
   'vd.related': 'La versione sul campo di questa aritmetica, con le letture del tester: perché una tratta si spegne in fondo',
 };
+withTW(IT_VDROP);
 for (const k of Object.keys(IT_VDROP)) if (DICT[k]) DICT[k].it = IT_VDROP[k];
 
 /* Indonesian overlay. */
@@ -158,6 +162,7 @@ const ID_VDROP: Record<string, string> = {
   'vd.f2a': 'Watt sama pada tegangan dua kali berarti arus separuh, dan jatuh tegangan adalah arus kali hambatan — jadi separuh. Sebagai porsi suplai turun jadi seperempat, itulah sebabnya muka panjang biasanya dipasang 24 V.',
   'vd.f3a': 'Pada jalur pendek di dalam kotak kecil, ya — di bawah dua meter jatuh tegangan hilang dalam ketelitian pengukuran. Lebih dari itu, kabel lebih murah daripada kunjungan kedua, dan kunjungan itulah harga dari ekor yang gelap.',
 };
+withTW(ID_VDROP);
 for (const k of Object.keys(ID_VDROP)) if (DICT[k]) DICT[k].id = ID_VDROP[k];
 
 export function vd(lang: Lang, key: string): string {
@@ -170,6 +175,7 @@ const ID_VD_FAQ: { q: string; a: string }[] = [
   { q: 'Mengapa 24 V memotong jatuh tegangan jadi separuh?', a: 'Watt sama pada tegangan dua kali berarti arus separuh, dan jatuh tegangan adalah arus kali hambatan. Sebagai porsi suplai turun jadi seperempat: itulah sebabnya muka panjang biasanya 24 V.' },
   { q: 'Bisa hanya menaikkan tegangan suplai?', a: 'Sedikit, bila catu daya punya trimpot dan modul tahan batas atasnya. Kenaikannya sama persen di semua titik, termasuk modul pertama, dan memakan margin catu daya. Kabel dan tata letak tetap solusi yang paling murah.' },
 ];
+withTW(VD_FAQ);
 ID_VD_FAQ.forEach((f, i) => {
   if (VD_FAQ[i]) { VD_FAQ[i].q.id = f.q; VD_FAQ[i].a.id = f.a; }
 });
@@ -179,6 +185,7 @@ const VI_VD_FAQ: { q: string; a: string }[] = [
   { q: 'Vì sao 24 V giảm sụt áp còn một nửa?', a: 'Cùng số watt ở điện áp gấp đôi nghĩa là dòng một nửa, mà sụt áp bằng dòng nhân điện trở — nên còn một nửa. Tính theo tỷ lệ nguồn thì còn một phần tư: đó là lý do mặt dài thường đi 24 V.' },
   { q: 'Chỉ cần nâng điện áp nguồn lên được không?', a: 'Được một chút, nếu nguồn có biến trở chỉnh và mô-đun chịu được mức trần. Nó cộng cùng một tỷ lệ ở mọi điểm, kể cả mô-đun đầu, và ăn vào dự phòng của nguồn. Dây và cách bố trí vẫn là cách rẻ nhất.' },
 ];
+withTW(VI_VD_FAQ);
 VI_VD_FAQ.forEach((f, i) => {
   if (VD_FAQ[i]) { VD_FAQ[i].q.vi = f.q; VD_FAQ[i].a.vi = f.a; }
 });
@@ -188,6 +195,7 @@ const IT_VD_FAQ: { q: string; a: string }[] = [
   { q: 'Perché i 24 V dimezzano la caduta?', a: 'Stessa potenza al doppio della tensione significa metà corrente, e la caduta è corrente per resistenza. Come quota dell’alimentazione scende a un quarto: è il motivo per cui le facce lunghe vanno a 24 V.' },
   { q: 'Posso semplicemente alzare la tensione di alimentazione?', a: 'Un poco, se l’alimentatore ha un trim e i moduli tollerano il fondo scala. Compra la stessa percentuale ovunque, anche al primo modulo, e mangia il margine dell’alimentatore. Cavo e layout sono la soluzione che costa meno.' },
 ];
+withTW(IT_VD_FAQ);
 IT_VD_FAQ.forEach((f, i) => {
   if (VD_FAQ[i]) { VD_FAQ[i].q.it = f.q; VD_FAQ[i].a.it = f.a; }
 });
@@ -235,6 +243,7 @@ const TH_VDROP: Record<string, string> = {
   'vd.s2h': 'เปอร์เซ็นต์ที่เห็นด้วยตามันคืออะไร',
   'vd.s2p': 'ปริมาณแสงตามกระแส ไม่ได้ตามแรงดันตรง ๆ แต่บนหน้าป้ายที่ยาวและกระจายแสง ตาจะไวต่อการไล่ระดับ ต่ำกว่าห้าเปอร์เซ็นต์อ่านว่าเรียบ สิบเปอร์เซ็นต์อ่านเป็นไล่ระดับบนหน้าสองเมตร ยี่สิบเปอร์เซ็นต์อ่านเป็นคนละล็อต',
 };
+withTW(TH_VDROP);
 for (const k of Object.keys(TH_VDROP)) if (DICT[k]) DICT[k].th = TH_VDROP[k];
 
 const TH_VD_FAQ: { q: string; a: string }[] = [
@@ -242,6 +251,7 @@ const TH_VD_FAQ: { q: string; a: string }[] = [
   { q: 'ทำไม 24 V ลดแรงดันตกได้ครึ่งหนึ่ง', a: 'กำลังเท่าเดิมที่แรงดันสองเท่าหมายถึงกระแสครึ่งหนึ่ง และแรงดันตกเท่ากับกระแสคูณความต้านทาน จึงเหลือครึ่ง เมื่อคิดเป็นสัดส่วนของแหล่งจ่ายเหลือหนึ่งในสี่ นี่คือเหตุผลที่หน้าป้ายยาวมักเดิน 24 V' },
   { q: 'เพิ่มแรงดันที่แหล่งจ่ายขึ้นไปเลยได้ไหม', a: 'ได้เล็กน้อย ถ้าแหล่งจ่ายมีตัวปรับและโมดูลรับปลายช่วงได้ มันเพิ่มเปอร์เซ็นต์เดียวกันทุกจุดรวมถึงโมดูลตัวแรก และกินส่วนเผื่อของแหล่งจ่าย สายและการวางผังยังเป็นทางที่ถูกที่สุด' },
 ];
+withTW(TH_VD_FAQ);
 TH_VD_FAQ.forEach((f, i) => {
   if (VD_FAQ[i]) { VD_FAQ[i].q.th = f.q; VD_FAQ[i].a.th = f.a; }
 });

@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 import { cleanDictMap } from './fill';
 
@@ -74,6 +75,7 @@ const RAW_SERIES_TAIL: Record<string, Partial<Record<Lang, string>>> = {
     ko: '맞춤 CCT·하우징·라벨',
   },
 };
+withTW(RAW_SERIES_TAIL);
 
 const RAW_HUB_SEO: Record<
   'applications' | 'tools' | 'products',
@@ -194,6 +196,7 @@ const RAW_HUB_SEO: Record<
     },
   },
 };
+withTW(RAW_HUB_SEO);
 
 /* Portuguese (pt-BR) — product family wave. Assigned rather than inlined so the
    tables above stay one row per family and one column per language. */
@@ -205,6 +208,7 @@ const PT_SERIES_TAIL: Record<string, string> = {
   'lenses-accessories': 'ângulos de feixe, clipes e juntas',
   'custom-oem': 'sua CCT, carcaça e etiqueta',
 };
+withTW(PT_SERIES_TAIL);
 for (const k of Object.keys(PT_SERIES_TAIL)) RAW_SERIES_TAIL[k].pt = PT_SERIES_TAIL[k];
 
 RAW_HUB_SEO.products.pt = {
@@ -221,6 +225,7 @@ const IT_SERIES_TAIL: Record<string, string> = {
   'lenses-accessories': 'angoli di fascio, clip e guarnizioni',
   'custom-oem': 'la vostra CCT, scocca ed etichetta',
 };
+withTW(IT_SERIES_TAIL);
 for (const k of Object.keys(IT_SERIES_TAIL)) RAW_SERIES_TAIL[k].it = IT_SERIES_TAIL[k];
 
 RAW_HUB_SEO.products.it = {
@@ -255,6 +260,7 @@ const VI_SERIES_TAIL: Record<string, string> = {
   'lenses-accessories': 'góc chiếu, kẹp và gioăng',
   'custom-oem': 'CCT, vỏ và nhãn riêng của bạn',
 };
+withTW(VI_SERIES_TAIL);
 for (const k of Object.keys(VI_SERIES_TAIL)) RAW_SERIES_TAIL[k].vi = VI_SERIES_TAIL[k];
 
 RAW_HUB_SEO.products.vi = {
@@ -280,6 +286,7 @@ const ID_SERIES_TAIL: Record<string, string> = {
   'lenses-accessories': 'sudut sinar, klip, dan gasket',
   'custom-oem': 'CCT, bodi, dan label sendiri',
 };
+withTW(ID_SERIES_TAIL);
 for (const k of Object.keys(ID_SERIES_TAIL)) RAW_SERIES_TAIL[k].id = ID_SERIES_TAIL[k];
 
 RAW_HUB_SEO.products.id = {
@@ -307,6 +314,7 @@ const TH_TAIL: Record<string, string> = {
   'lenses-accessories': 'มุมเลนส์ คลิป และปะเก็น',
   'custom-oem': 'CCT ตัวเรือน และฉลากตามคุณ',
 };
+withTW(TH_TAIL);
 for (const key of Object.keys(TH_TAIL)) {
   if (RAW_SERIES_TAIL[key]) RAW_SERIES_TAIL[key].th = TH_TAIL[key];
 }
@@ -325,6 +333,7 @@ const TH_HUB: Record<'applications' | 'tools' | 'products', { title: string; des
     desc: 'เครื่องคำนวณสี่ตัว ไม่ต้องสมัคร ไม่ต้องกรอกอีเมล: ป้ายหนึ่งป้ายต้องใช้กี่โมดูล แรงดันตกตลอดเส้นทาง ขนาดดราฟเวอร์เมื่อคิด derating และสายที่เล็กที่สุดที่ยังคุมแรงดันตกไว้ 5%',
   },
 };
+withTW(TH_HUB);
 for (const cat of Object.keys(TH_HUB) as ('applications' | 'tools' | 'products')[]) {
   RAW_HUB_SEO[cat].th = TH_HUB[cat];
 }

@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 /**
  * Short row labels for the "the numbers" table on every technical note.
  *
@@ -81,6 +82,7 @@ const CODES: Row[] = [
   { en: 'ONE ANSWER', it: 'UNA RISPOSTA', zh: '一次答复', pt: 'UMA RESPOSTA', de: 'EINE ANTWORT', es: 'UNA RESPUESTA', fr: 'UNE RÉPONSE', ja: '一つの回答', ko: '한 번의 답', ru: 'ОДИН ОТВЕТ', ar: 'جواب واحد' },
   { en: 'KEEP THE PART', it: 'TENETE IL PEZZO', zh: '留住坏件', pt: 'GUARDE A PEÇA', de: 'TEIL BEHALTEN', es: 'GUARDE LA PIEZA', fr: 'GARDEZ LA PIÈCE', ja: '不良品を保管', ko: '불량품 보관', ru: 'СОХРАНИТЕ ДЕТАЛЬ', ar: 'احتفظ بالقطعة' },
 ];
+withTW(CODES);
 
 const LOOKUP = new Map<string, Row>();
 for (const row of CODES) LOOKUP.set(row.en, row);

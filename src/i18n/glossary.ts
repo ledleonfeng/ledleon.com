@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 
 /**
@@ -116,6 +117,7 @@ const DICT: Record<string, Record<Lang, string>> = {
     ko: '사인 조명 16개 용어를 한 페이지에. 각각 실무에 쓸 수 있는 한 문장으로 정리했습니다.',
   },
 };
+withTW(DICT);
 
 
 /* Portuguese (pt-BR). Assigned at load because the table above is keyed by
@@ -132,6 +134,7 @@ const PT_DICT: Record<string, string> = {
   'gl.g4': 'Elétrica e instalação',
   'gl.indexDesc': 'Dezesseis termos de iluminação para letreiros em uma página, cada um em uma frase prática.',
 };
+withTW(PT_DICT);
 for (const key of Object.keys(PT_DICT)) DICT[key].pt = PT_DICT[key];
 
 /* Italian. */
@@ -147,6 +150,7 @@ const IT_DICT: Record<string, string> = {
   'gl.g4': 'Elettrico e installazione',
   'gl.indexDesc': 'Sedici termini di illuminazione per insegne in una pagina, ognuno in una frase pratica.',
 };
+withTW(IT_DICT);
 for (const key of Object.keys(IT_DICT)) DICT[key].it = IT_DICT[key];
 
 /* Vietnamese. */
@@ -162,6 +166,7 @@ const VI_DICT: Record<string, string> = {
   'gl.g4': 'Điện và lắp đặt',
   'gl.indexDesc': 'Mười sáu thuật ngữ chiếu sáng biển hiệu trên một trang, mỗi mục một câu thực dụng.',
 };
+withTW(VI_DICT);
 for (const key of Object.keys(VI_DICT)) DICT[key].vi = VI_DICT[key];
 
 /* Indonesian. */
@@ -177,6 +182,7 @@ const ID_DICT: Record<string, string> = {
   'gl.g4': 'Kelistrikan dan pemasangan',
   'gl.indexDesc': 'Enam belas istilah lampu signage dalam satu halaman, satu kalimat praktis per entri.',
 };
+withTW(ID_DICT);
 for (const key of Object.keys(ID_DICT)) DICT[key].id = ID_DICT[key];
 
 /* Thai. */
@@ -192,6 +198,7 @@ const TH_DICT: Record<string, string> = {
   'gl.g4': 'ไฟฟ้าและการติดตั้ง',
   'gl.indexDesc': 'สิบหกคำศัพท์ไฟป้ายในหน้าเดียว หนึ่งประโยคใช้ได้จริงต่อรายการ',
 };
+withTW(TH_DICT);
 for (const key of Object.keys(TH_DICT)) DICT[key].th = TH_DICT[key];
 
 export function gl(lang: Lang, key: string): string {

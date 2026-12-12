@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 
 type Dict = Record<string, string>;
@@ -372,6 +373,7 @@ export const appUi: Record<Lang, Dict> = {
   },
 
 };
+withTW(appUi);
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */
 export function ap(lang: Lang, key: string): string {

@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 
 /**
@@ -110,6 +111,7 @@ const SPECS: Record<string, Record<string, Record<string, string>>> = {
     },
   },
 };
+withTW(SPECS);
 
 const VI_SPECS: Record<string, Record<string, string>> = {
   'light-box-bars': { efficacy: 'quang học khuếch tán bậc hai' },
@@ -117,6 +119,7 @@ const VI_SPECS: Record<string, Record<string, string>> = {
   'power-supplies': { ip: 'đúc kín / chống mưa / dạng hộp' },
   'custom-oem': { power: 'theo bản vẽ', cct: 'Kelvin theo yêu cầu', ip: 'theo vỏ' },
 };
+withTW(VI_SPECS);
 for (const seriesId of Object.keys(VI_SPECS)) {
   for (const key of Object.keys(VI_SPECS[seriesId])) {
     if (SPECS[seriesId]?.[key]) SPECS[seriesId][key].vi = VI_SPECS[seriesId][key];
@@ -130,6 +133,7 @@ const ID_SPECS: Record<string, Record<string, string>> = {
   'power-supplies': { ip: 'cetak injeksi / tahan hujan / tipe kotak' },
   'custom-oem': { power: 'sesuai gambar', cct: 'Kelvin sesuai pesanan', ip: 'sesuai bodi' },
 };
+withTW(ID_SPECS);
 for (const seriesId of Object.keys(ID_SPECS)) {
   for (const key of Object.keys(ID_SPECS[seriesId])) {
     if (SPECS[seriesId]?.[key]) SPECS[seriesId][key].id = ID_SPECS[seriesId][key];
@@ -142,6 +146,7 @@ const TH_SPECS: Record<string, Record<string, string>> = {
   'power-supplies': { ip: 'หล่อเรซิน / กันฝน / แบบกล่อง' },
   'custom-oem': { power: 'ตามแบบ', cct: 'เคลวินตามสั่ง', ip: 'ตามตัวเรือน' },
 };
+withTW(TH_SPECS);
 for (const seriesId of Object.keys(TH_SPECS)) {
   for (const key of Object.keys(TH_SPECS[seriesId])) {
     if (SPECS[seriesId]?.[key]) SPECS[seriesId][key].th = TH_SPECS[seriesId][key];

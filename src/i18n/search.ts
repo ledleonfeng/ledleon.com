@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 
 export const searchUi: Record<Lang, Record<string, string>> = {
@@ -200,5 +201,6 @@ export const searchUi: Record<Lang, Record<string, string>> = {
   },
 
 };
+withTW(searchUi);
 
 export const sq = (lang: Lang, key: string): string => searchUi[lang]?.[key] ?? searchUi.en[key] ?? key;

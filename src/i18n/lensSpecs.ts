@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 
 /**
@@ -45,12 +46,14 @@ const SPECS: Record<string, Record<string, string>> = {
     pt: 'ajustada à carcaça do módulo',
   },
 };
+withTW(SPECS);
 
 const VI_LENS: Record<string, string> = {
   beam: '160° – 178° và biên dạng theo yêu cầu',
   efficacy: 'Quang học PC, ổn định UV',
   ip: 'khớp với vỏ mô-đun',
 };
+withTW(VI_LENS);
 for (const key of Object.keys(VI_LENS)) {
   if (SPECS[key]) SPECS[key].vi = VI_LENS[key];
 }
@@ -61,6 +64,7 @@ const ID_LENS: Record<string, string> = {
   efficacy: 'optik PC, stabil terhadap UV',
   ip: 'sesuai bodi modul',
 };
+withTW(ID_LENS);
 for (const key of Object.keys(ID_LENS)) {
   if (SPECS[key]) SPECS[key].id = ID_LENS[key];
 }
@@ -70,6 +74,7 @@ const TH_LENS: Record<string, string> = {
   efficacy: 'เลนส์ PC ทนแสง UV',
   ip: 'จับคู่กับตัวเรือนโมดูล',
 };
+withTW(TH_LENS);
 for (const key of Object.keys(TH_LENS)) {
   if (SPECS[key]) SPECS[key].th = TH_LENS[key];
 }

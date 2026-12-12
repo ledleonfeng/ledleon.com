@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 import { cleanDictList } from './fill';
 
@@ -36,6 +37,7 @@ const DICT: Record<string, Record<Lang, string>> = {
   'cs.s2h': { en: 'When the answer says change the design', zh: '什么时候答案是在说改设计', ar: 'متى يعني الجواب تغيير التصميم', es: 'Cuándo la respuesta pide cambiar el diseño', ru: 'Когда ответ означает «меняйте схему»', de: 'Wann die Antwort „Aufbau ändern“ heißt', fr: 'Quand la réponse dit de changer la conception', ja: '答えが設計変更を意味するとき', ko: '답이 설계 변경을 뜻할 때', pt: 'Quando a resposta é mudar o projeto', vi: 'Khi nào kết quả nói phải đổi thiết kế' },
   'cs.s2p': { en: 'If the minimum lands above 4 mm², the cable has stopped being the cheap part. Two metres of 12 V at 10 A can ask for more copper than the sign is worth. At that point 24 V halves the current, moving the driver quarters the length, and splitting the face halves the current again — all cheaper than the copper.', zh: '最小截面一旦超过 4 mm²，线材就不再是便宜的那一头。12V、10A 跑两米，有时要的铜比这块灯箱还贵。到这个地步：改 24V 电流减半，挪近驱动长度变四分之一，把面拆开电流再减半——都比买铜便宜。', ar: 'إذا تجاوز أصغر مقطع 4 مم² فقد توقف الكابل عن كونه الجزء الرخيص. متران على 12 فولت بـ10 أمبير قد يطلبان نحاساً أغلى من اللافتة. عندها 24 فولت ينصّف التيار، وتقريب المشغل يخفض الطول إلى الربع، وتقسيم الوجه ينصّف التيار مرة أخرى — وكلها أرخص من النحاس.', es: 'Si el mínimo pasa de 4 mm², el cable dejó de ser la parte barata. Dos metros a 12 V y 10 A pueden pedir más cobre de lo que vale el cartel. Ahí el 24 V reduce la corriente a la mitad, acercar el driver deja un cuarto de longitud y dividir la cara vuelve a reducir la corriente: todo más barato que el cobre.', ru: 'Если минимум выше 4 мм², кабель перестал быть дешёвой частью. Два метра на 12 В при 10 А могут потребовать меди дороже самой вывески. Тогда 24 В вдвое снижает ток, перенос драйвера даёт четверть длины, деление плоскости снова вдвое снижает ток — всё дешевле меди.', de: 'Liegt das Minimum über 4 mm², ist das Kabel nicht mehr der billige Teil. Zwei Meter bei 12 V und 10 A können mehr Kupfer verlangen, als das Schild wert ist. Dann halbiert 24 V den Strom, ein näherer Treiber viertelt die Länge, und eine geteilte Fläche halbiert den Strom erneut — alles billiger als Kupfer.', fr: 'Si le minimum dépasse 4 mm², le câble n’est plus la partie bon marché. Deux mètres en 12 V à 10 A peuvent demander plus de cuivre que l’enseigne ne vaut. Alors le 24 V divise le courant par deux, rapprocher le driver divise la longueur par quatre, diviser la face divise encore le courant : tout coûte moins que le cuivre.', ja: '最小値が 4 mm² を超えると、ケーブルは安い側ではなくなります。12 V・10 A の 2 m が看板より高い銅を要求することがあります。その時点で、24 V にすれば電流は半分、ドライバを寄せれば長さは 1/4、面を分ければ電流はさらに半分。どれも銅より安く済みます。', ko: '최소값이 4mm²를 넘으면 케이블은 더 이상 싼 부품이 아닙니다. 12V·10A 2m가 간판 값보다 비싼 구리를 요구할 수 있습니다. 그때는 24V로 전류를 절반, 드라이버를 가까이해 길이를 1/4, 면을 나눠 전류를 다시 절반으로 줄입니다. 모두 구리보다 쌉니다.', pt: 'Se o mínimo cair acima de 4 mm², o cabo deixou de ser a parte barata. Dois metros em 12 V com 10 A podem pedir mais cobre do que o letreiro vale. Nesse ponto, 24 V corta a corrente pela metade, aproximar o driver divide o comprimento por quatro, e dividir a face corta a corrente de novo — tudo mais barato que o cobre.', vi: 'Nếu mức tối thiểu vượt 4 mm² thì dây đã thôi là phần rẻ. Hai mét 12 V ở 10 A có thể đòi nhiều đồng hơn giá trị tấm biển. Lúc đó 24 V giảm nửa dòng, dời nguồn lại gần giảm bốn lần chiều dài, chia đôi mặt giảm nửa dòng lần nữa — đều rẻ hơn đồng.' },
 };
+withTW(DICT);
 
 const RAW_CS_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
@@ -51,6 +53,7 @@ const RAW_CS_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, st
     a: { en: 'It is already in the formula: the loop is counted twice. What is not in it is the connector, the joint and the tinned strand — those add a little, which is why the tool rounds up rather than down.', zh: '公式里已经含了：回路按两倍长度算。没含的是接头、对接点和镀锡铜丝，这些会再加一点，所以工具向上取档，不向下。', ar: 'هو داخل المعادلة أصلاً: الحلقة محسوبة مرتين. وغير المحسوب هو الوصلة والنقطة الوسطية والشعيرة المعلَّبة، وهي تضيف قليلاً، ولهذا ترفع الأداة إلى الأعلى لا إلى الأسفل.', es: 'Ya está en la fórmula: el bucle cuenta dos veces. Lo que no está es el conector, la unión y el hilo estañado: suman un poco, por eso la herramienta redondea hacia arriba y no hacia abajo.', ru: 'Он уже в формуле: петля считается дважды. Чего нет — клемма, соединение и лужёная жила: они добавляют немного, поэтому инструмент округляет вверх, а не вниз.', de: 'Er steckt schon in der Formel: die Schleife zählt doppelt. Nicht enthalten sind Klemme, Verbinder und verzinnte Litze — sie addieren etwas, darum rundet das Werkzeug auf und nicht ab.', fr: 'Il est déjà dans la formule : la boucle compte deux fois. Ce qui n’y est pas, c’est le connecteur, le raccord et le brin étamé : ils ajoutent un peu, d’où l’arrondi au-dessus.', ja: '式に入っています。往復で 2 倍に数えています。入っていないのは端子・接続点・錫メッキ線で、これらは少し加算されます。だから上へ丸めます。', ko: '식에 이미 들어 있습니다. 왕복 2배로 계산합니다. 빠진 것은 단자, 접속점, 주석 도금 심선이고 이들이 조금 더합니다. 그래서 위로 올림합니다.', pt: 'Não. A queda que importa aqui é a do lado DC, depois do driver, onde a tensão é baixa e a corrente é alta. Um cabo adequado em 220 V pode ser fino demais em 24 V.' },
   },
 ];
+withTW(RAW_CS_FAQ);
 
 /* Italian tool copy. */
 const IT_CSIZE: Record<string, string> = {
@@ -85,6 +88,7 @@ const IT_CSIZE: Record<string, string> = {
   'cs.bad': 'Nessuna sezione sensata tiene questo carico a quella tensione. Passate a 24 V, avvicinate l’alimentatore o dividete la faccia: il cavo è l’estremità sbagliata su cui intervenire.',
   'cs.related': 'Il ragionamento dietro i numeri, con la tabella completa: quale sezione serve a una tratta a 24 V',
 };
+withTW(IT_CSIZE);
 for (const k of Object.keys(IT_CSIZE)) if (DICT[k]) DICT[k].it = IT_CSIZE[k];
 
 export function cs(lang: Lang, key: string): string {
@@ -124,6 +128,7 @@ const ID_CS: Record<string, string> = {
   'cs.s2h': 'Kapan jawabannya berarti ubah rancangan',
   'cs.s2p': 'Bila nilai minimum jatuh di atas 4 mm², kabel sudah berhenti menjadi bagian yang murah. Dua meter 12 V pada 10 A bisa menuntut tembaga lebih mahal daripada papannya. Pada titik itu 24 V memotong arus separuh, memindahkan catu daya memotong panjang jadi seperempat, dan membagi muka memotong arus sekali lagi — semuanya lebih murah daripada tembaganya.',
 };
+withTW(ID_CS);
 for (const k of Object.keys(ID_CS)) if (DICT[k]) DICT[k].id = ID_CS[k];
 
 export const CS_FAQ = cleanDictList(RAW_CS_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
@@ -132,6 +137,7 @@ const ID_CS_FAQ: { q: string; a: string }[] = [
   { q: 'Mengapa 5%, bukan 3%?', a: 'Lima persen adalah titik di mana muka berdiffuser masih terbaca rata. Tiga persen lebih aman dan berharga satu tingkat tembaga lebih: ambil bila mukanya panjang, modulnya dipacu, atau klien membandingkan dua papan berdampingan.' },
   { q: 'Bagaimana dengan konduktor baliknya?', a: 'Sudah ada di rumus: jalur dihitung dua kali. Yang belum masuk adalah konektor, sambungan, dan kawat tinned: menambah sedikit, dan itulah sebabnya alat ini membulatkan ke atas, bukan ke bawah.' },
 ];
+withTW(CS_FAQ);
 ID_CS_FAQ.forEach((f, i) => {
   if (CS_FAQ[i]) { CS_FAQ[i].q.id = f.q; CS_FAQ[i].a.id = f.a; }
 });
@@ -141,6 +147,7 @@ const VI_CS_FAQ: { q: string; a: string }[] = [
   { q: 'Vì sao 5% mà không phải 3%?', a: 'Năm phần trăm là mức mà một mặt khuếch tán còn đọc ra đều. Ba phần trăm an toàn hơn và tốn thêm một bậc đồng: hãy chọn khi mặt dài, mô-đun chạy cao hoặc khách đặt hai biển cạnh nhau để so.' },
   { q: 'Còn dây về thì sao?', a: 'Đã nằm trong công thức: nhánh được tính hai lần. Phần chưa có là đầu nối, mối nối và dây mạ thiếc: cộng thêm ít, và đó là lý do công cụ làm tròn lên chứ không làm tròn xuống.' },
 ];
+withTW(VI_CS_FAQ);
 VI_CS_FAQ.forEach((f, i) => {
   if (CS_FAQ[i]) { CS_FAQ[i].q.vi = f.q; CS_FAQ[i].a.vi = f.a; }
 });
@@ -150,6 +157,7 @@ const IT_CS_FAQ: { q: string; a: string }[] = [
   { q: 'Perché 5% e non 3%?', a: 'Il cinque per cento è il punto in cui una faccia diffusa si legge ancora uniforme. Il tre per cento è più sicuro e costa uno scatto di rame: prendetelo quando la faccia è lunga, il modulo è spinto o il cliente confronta due insegne una accanto all’altra.' },
   { q: 'E il conduttore di ritorno?', a: 'È già nella formula: la tratta è contata due volte. Quello che non c’è sono il connettore, il giunto e il filo stagnato: aggiungono poco, ed è per questo che lo strumento arrotonda per eccesso e non per difetto.' },
 ];
+withTW(IT_CS_FAQ);
 IT_CS_FAQ.forEach((f, i) => {
   if (CS_FAQ[i]) { CS_FAQ[i].q.it = f.q; CS_FAQ[i].a.it = f.a; }
 });
@@ -186,6 +194,7 @@ const TH_CS: Record<string, string> = {
   'cs.s2h': 'เมื่อไรคำตอบคือเปลี่ยนแบบ',
   'cs.s2p': 'ถ้าค่าต่ำสุดเกิน 4 mm² สายก็ไม่ใช่ส่วนที่ถูกแล้ว สองเมตรที่ 12 V 10 A อาจต้องใช้ทองแดงแพงกว่าตัวป้าย ตอนนั้น 24 V ลดกระแสลงครึ่งหนึ่ง เลื่อนดราฟเวอร์เข้ามาลดความยาวเหลือหนึ่งในสี่ และแบ่งหน้าลดกระแสอีกครึ่ง ถูกกว่าซื้อทองแดงทั้งหมด',
 };
+withTW(TH_CS);
 for (const k of Object.keys(TH_CS)) if (DICT[k]) DICT[k].th = TH_CS[k];
 
 const TH_CS_FAQ: { q: string; a: string }[] = [
@@ -193,6 +202,7 @@ const TH_CS_FAQ: { q: string; a: string }[] = [
   { q: 'ทำไมตัวเลขบอกให้ใช้สายใหญ่กว่าที่คาด', a: 'เพราะแรงดันตกเป็นสัดส่วนกำลังสองของกระแส และที่ 12 V กระแสสูงเป็นสองเท่าของ 24 V งานป้ายยาวจึงมักไม่ใช่เรื่องสาย แต่เป็นการเปลี่ยนไปใช้ 24 V หรือแบ่งหน้าให้สั้นลง' },
   { q: 'ใช้สายทองแดงชุบดีบุกหรือ CCA ได้ไหม', a: 'ได้ แต่ค่านี้คิดจากทองแดงบริสุทธิ์ที่ 20 °C สาย CCA มีความต้านทานสูงกว่า และทองแดงที่ร้อนก็สูงขึ้นตามอุณหภูมิ ถ้าใช้สายเหล่านี้ ให้เผื่อขนาดขึ้นหนึ่งขั้นหรือลดความยาวลง' },
 ];
+withTW(TH_CS_FAQ);
 TH_CS_FAQ.forEach((f, i) => {
   if (CS_FAQ[i]) { CS_FAQ[i].q.th = f.q; CS_FAQ[i].a.th = f.a; }
 });

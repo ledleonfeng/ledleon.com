@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 
 /**
@@ -252,6 +253,7 @@ const DICT: Record<string, Record<Lang, string>> = {
     ko: '전압·관세·운송 기간은 참고치이며 관세율표와 선복에 따라 달라집니다. 고객에게 견적을 내기 전에 포워더와 확인하십시오.',
   },
 };
+withTW(DICT);
 
 
 /* Portuguese (pt-BR). Assigned at load because the table above is keyed by
@@ -279,6 +281,7 @@ const PT_DICT: Record<string, string> = {
   'mk.factDuty': 'Código de importação',
   'mk.note': 'Tensão, imposto e trânsito são indicativos e mudam com a tarifa e a escala — confirme com o seu despachante antes de cotar para um cliente.',
 };
+withTW(PT_DICT);
 for (const key of Object.keys(PT_DICT)) DICT[key].pt = PT_DICT[key];
 
 /* Italian market chrome. The eight country pages themselves are in markets.json. */
@@ -306,6 +309,7 @@ const IT_DICT: Record<string, string> = {
   'mk.faqTitle': 'Quello che i compratori di questo mercato chiedono davvero',
   'mk.otherTitle': 'Altri mercati',
 };
+withTW(IT_DICT);
 for (const key of Object.keys(IT_DICT)) DICT[key].it = IT_DICT[key];
 
 /* Vietnamese market chrome. The eight country pages themselves are in markets.json. */
@@ -333,6 +337,7 @@ const VI_DICT: Record<string, string> = {
   'mk.factDuty': 'Mã nhập khẩu',
   'mk.note': 'Điện áp, thuế và thời gian vận chuyển chỉ là tham khảo và thay đổi theo biểu thuế cùng lịch tàu — hãy xác nhận với đại lý hải quan trước khi báo giá cho khách.',
 };
+withTW(VI_DICT);
 for (const key of Object.keys(VI_DICT)) DICT[key].vi = VI_DICT[key];
 
 /* Indonesian market chrome. The eight country pages themselves are in markets.json. */
@@ -360,6 +365,7 @@ const ID_DICT: Record<string, string> = {
   'mk.factDuty': 'Kode impor',
   'mk.note': 'Tegangan, bea masuk, dan waktu kirim hanya sebagai acuan dan berubah mengikuti tarif serta jadwal kapal — konfirmasikan ke broker bea cukai Anda sebelum mengutip ke klien.',
 };
+withTW(ID_DICT);
 for (const key of Object.keys(ID_DICT)) DICT[key].id = ID_DICT[key];
 
 /* Thai market chrome. The eight country pages themselves are in markets.json. */
@@ -387,6 +393,7 @@ const TH_DICT: Record<string, string> = {
   'mk.factDuty': 'รหัสนำเข้า',
   'mk.note': 'แรงดัน ภาษี และเวลาขนส่งเป็นเพียงข้อมูลอ้างอิง และเปลี่ยนตามอัตราภาษีกับตารางเรือ — โปรดยืนยันกับตัวแทนพิธีการศุลกากรก่อนเสนอราคาให้ลูกค้า',
 };
+withTW(TH_DICT);
 for (const key of Object.keys(TH_DICT)) DICT[key].th = TH_DICT[key];
 
 export function mk(lang: Lang, key: string): string {

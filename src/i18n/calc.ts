@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 import { cleanDictList } from './fill';
 
@@ -25,6 +26,7 @@ const DICT: Record<string, Record<Lang, string>> = {
   'calc.faqTitle': { en: 'Two things the calculator cannot know', zh: '计算器不知道的两件事', ar: 'أمران لا تعرفهما الحاسبة', es: 'Dos cosas que la calculadora no sabe', ru: 'Две вещи, которых калькулятор не знает', de: 'Zwei Dinge, die der Rechner nicht weiß', fr: 'Deux choses que le calculateur ignore', ja: '計算機が知らない 2 つのこと', ko: '계산기가 모르는 두 가지', pt: 'Duas coisas que a calculadora não sabe', vi: 'Hai điều máy tính không thể biết' },
   'calc.related': { en: 'The arithmetic behind the rule: depth sets the pitch', zh: '规则背后的算术：深度决定间距', ar: 'الحساب خلف القاعدة: العمق يحدد المسافة', es: 'La aritmética de la regla: la profundidad fija el paso', ru: 'Арифметика правила: глубина задаёт шаг', de: 'Die Rechnung hinter der Regel: Die Tiefe setzt den Abstand', fr: 'L’arithmétique derrière la règle : la profondeur fixe le pas', ja: '規則の計算：深さがピッチを決める', ko: '규칙의 산수: 깊이가 피치를 정한다', pt: 'A aritmética por trás da regra: a profundidade define o passo', vi: 'Phép tính đứng sau quy tắc: độ sâu quyết định bước' },
 };
+withTW(DICT);
 
 const RAW_CALC_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
@@ -36,6 +38,7 @@ const RAW_CALC_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, 
     a: { en: 'The load line gives you the driver size with 20% headroom; cable, connectors and the number of drivers per box are quoted per project, because run length decides the cable section.', zh: '负载那一行已经按 20% 余量给了电源规格；线材、接头以及一箱配几个电源按项目报，因为走线长度决定线径。', ar: 'سطر الحمل يعطيك حجم المصدر بهامش 20%؛ أما الكبل والموصلات وعدد المصادر لكل صندوق فتُسعَّر لكل مشروع، لأن طول الخط يحدد مقطع الكبل.', es: 'La línea de carga le da el tamaño de fuente con 20% de margen; cable, conectores y número de fuentes por caja se cotizan por proyecto, porque la longitud decide la sección.', ru: 'Строка нагрузки даёт размер блока с запасом 20%; кабель, разъёмы и число блоков на короб считаются по проекту — длина линии определяет сечение.', de: 'Die Lastzeile liefert die Netzteilgröße mit 20% Reserve; Kabel, Stecker und Netzteile je Kasten werden pro Projekt kalkuliert, weil die Länge den Querschnitt bestimmt.', fr: 'La ligne de charge donne la taille d’alimentation avec 20% de marge ; câble, connecteurs et nombre d’alimentations par caisson sont chiffrés par projet, la longueur décidant la section.', ja: '負荷の行が 20% 余裕込みの電源容量です。ケーブル・コネクタ・1 箱あたりの電源台数は案件ごとにお見積もりします。線長で断面が決まるためです。', ko: '부하 행이 20% 여유를 포함한 전원 용량입니다. 케이블, 커넥터, 박스당 전원 수는 프로젝트별로 견적합니다. 배선 길이가 단면을 정하기 때문입니다.', pt: 'Não. Ela conta módulos, não lux. A transmissão do acrílico leitoso fica na faixa de 40–55% segundo o fabricante, e o número final de lux depende disso e da cor da face — por isso a conferência é por desenho.' },
   },
 ];
+withTW(RAW_CALC_FAQ);
 
 /* Thai tool copy. */
 const TH_CALC: Record<string, string> = {
@@ -60,6 +63,7 @@ const TH_CALC: Record<string, string> = {
   'calc.faqTitle': 'สองเรื่องที่เครื่องคำนวณไม่รู้',
   'calc.related': 'คณิตศาสตร์เบื้องหลังกฎ: ความลึกกำหนด pitch',
 };
+withTW(TH_CALC);
 for (const key of Object.keys(TH_CALC)) DICT[key].th = TH_CALC[key];
 
 RAW_CALC_FAQ[0].q.th = 'ทำไมจำนวนกระโดดเมื่อเปลี่ยนความลึก';
@@ -90,6 +94,7 @@ const IT_CALC: Record<string, string> = {
   'calc.rPsu': 'Alimentatore con 80% di margine',
   'calc.related': 'L’aritmetica dietro la regola: la profondità decide il passo',
 };
+withTW(IT_CALC);
 for (const k of Object.keys(IT_CALC)) if (DICT[k]) DICT[k].it = IT_CALC[k];
 
 /* Indonesian overlay. */
@@ -115,6 +120,7 @@ const ID_CALC: Record<string, string> = {
   'calc.faqTitle': 'Dua hal yang tidak bisa diketahui kalkulator',
   'calc.related': 'Aritmetika di balik aturan: kedalaman menentukan pitch',
 };
+withTW(ID_CALC);
 for (const k of Object.keys(ID_CALC)) if (DICT[k]) DICT[k].id = ID_CALC[k];
 
 export function cl(lang: Lang, key: string): string {
@@ -126,6 +132,7 @@ const ID_CALC_FAQ: { q: string; a: string }[] = [
   { q: 'Mengapa jumlahnya melonjak saat kedalaman saya ubah?', a: 'Pitch mengikuti kedalaman, dan jumlah mengikuti kuadrat pitch: kedalaman dipotong setengah membuat jumlah modul pada muka yang sama kurang lebih empat kali lipat. Itulah aritmetika yang harus dibayar oleh kotak yang tipis.' },
   { q: 'Apakah hasilnya sudah termasuk catu daya dan kabel?', a: 'Baris beban memberi ukuran catu daya dengan margin 20%; kabel, konektor, dan jumlah catu daya per kotak dihitung per proyek, karena panjang jalur menentukan penampang.' },
 ];
+withTW(CALC_FAQ);
 ID_CALC_FAQ.forEach((f, i) => {
   if (CALC_FAQ[i]) { CALC_FAQ[i].q.id = f.q; CALC_FAQ[i].a.id = f.a; }
 });
@@ -134,6 +141,7 @@ const VI_CALC_FAQ: { q: string; a: string }[] = [
   { q: 'Vì sao số lượng nhảy khi tôi đổi độ sâu?', a: 'Bước đi theo độ sâu, số lượng đi theo bình phương của bước: giảm độ sâu một nửa thì số mô-đun trên cùng một mặt tăng gần bốn lần. Đó là phép tính mà hộp nông phải trả.' },
   { q: 'Kết quả có gồm nguồn và dây không?', a: 'Dòng tải đã cho ra cỡ nguồn với dự phòng 20%; dây, đầu nối và số nguồn mỗi hộp báo theo từng dự án, vì chiều dài nhánh quyết định tiết diện dây.' },
 ];
+withTW(VI_CALC_FAQ);
 VI_CALC_FAQ.forEach((f, i) => {
   if (CALC_FAQ[i]) { CALC_FAQ[i].q.vi = f.q; CALC_FAQ[i].a.vi = f.a; }
 });
@@ -142,6 +150,7 @@ const IT_CALC_FAQ: { q: string; a: string }[] = [
   { q: 'Perché il conteggio salta quando cambio la profondità?', a: 'Il passo segue la profondità e il numero segue il quadrato del passo: dimezzare la profondità quadruplica all’incirca i moduli a parità di faccia. È l’aritmetica che un cassone sottile fa pagare.' },
   { q: 'Il risultato include alimentatori e cavo?', a: 'La riga del carico dà la taglia dell’alimentatore con il 20% di margine; cavo, connettori e numero di alimentatori per cassone si quotano per progetto, perché la lunghezza della tratta decide la sezione.' },
 ];
+withTW(IT_CALC_FAQ);
 IT_CALC_FAQ.forEach((f, i) => {
   if (CALC_FAQ[i]) { CALC_FAQ[i].q.it = f.q; CALC_FAQ[i].a.it = f.a; }
 });

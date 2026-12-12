@@ -1,3 +1,4 @@
+import { withTW } from './tw';
 import type { Lang } from './routes';
 
 export const homeMeta: Record<Lang, { title: string; description: string }> = {
@@ -72,3 +73,4 @@ export const homeMeta: Record<Lang, { title: string; description: string }> = {
       'โมดูล LED ฉีดขึ้นรูปสำหรับตัวอักษรนูนและไลต์บ็อกซ์ กันน้ำระดับ IP65–IP68 ประสิทธิภาพแสงถึง 180 lm/W อายุ L70 เกิน 50,000 ชั่วโมง โรงงานเก้าอาคาร สายการผลิตกว่า 100 สาย UL / CE / RoHS',
   },
 };
+withTW(homeMeta);

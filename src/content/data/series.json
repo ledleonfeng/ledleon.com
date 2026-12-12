@@ -16,7 +16,8 @@
       "it": "Moduli LED a iniezione",
       "vi": "Mô-đun LED đúc",
       "id": "Modul LED Injeksi",
-      "th": "โมดูล LED แบบฉีด"
+      "th": "โมดูล LED แบบฉีด",
+      "zh-TW": "射出成型 LED 模組"
     },
     "tagline": {
       "en": "Seven series from 0.36 W to 4 W. Full encapsulation, 160°+ beam, IP65–IP68.",
@@ -32,7 +33,8 @@
       "it": "Sette serie da 0,36 W a 4 W. Incapsulamento totale, fascio 160°+, IP65–IP68.",
       "vi": "Bảy dòng từ 0,36 W đến 4 W. Đúc kín toàn phần, góc chiếu 160° trở lên, IP65–IP68.",
       "id": "Tujuh seri dari 0,36 W sampai 4 W. Tercetak penuh, sudut 160° ke atas, IP65–IP68.",
-      "th": "เจ็ดซีรีส์ขึ้นรูปแบบฉีด ตั้งแต่ 0.36 W ถึง 4 W ในช่วงที่ใช้งานจริงสำหรับตัวอักษรนูนและกล่องไฟ"
+      "th": "เจ็ดซีรีส์ขึ้นรูปแบบฉีด ตั้งแต่ 0.36 W ถึง 4 W ในช่วงที่ใช้งานจริงสำหรับตัวอักษรนูนและกล่องไฟ",
+      "zh-TW": "七個系列，功率 0.36 W 至 4 W。全灌封，160°+ 出光，IP65–IP68。"
     },
     "featured": "TH-A4514",
     "applications": [
@@ -53,7 +55,8 @@
       "it": "Sette serie a iniezione da 0,36 W a 4 W — l’intervallo con cui si costruiscono davvero lettere scatolate e cassoni luminosi. Ogni modulo esce dallo stampo completamente incapsulato: lente, PCB e uscita cavo sono un pezzo sigillato, non tre pezzi incollati.",
       "vi": "Bảy dòng mô-đun đúc từ 0,36 W đến 4 W — đúng dải dùng để làm chữ nổi và hộp đèn. Mỗi mô-đun ra khỏi khuôn đều được đúc kín toàn phần: thấu kính, mạch và chỗ ra dây là một chi tiết kín, không phải ba chi tiết dán lại.",
       "id": "Tujuh seri cetak injeksi dari 0,36 W sampai 4 W — rentang yang benar-benar dipakai membangun huruf timbul dan light box. Setiap modul keluar dari cetakan dalam keadaan tersegel penuh: lensa, PCB, dan keluarnya kabel menjadi satu bagian kedap, bukan tiga bagian yang dilem.",
-      "th": "เจ็ดซีรีส์ขึ้นรูปแบบฉีด ตั้งแต่ 0.36 W ถึง 4 W ซึ่งเป็นช่วงที่สร้างตัวอักษรนูนและกล่องไฟจริง ๆ ทุกโมดูลออกจากแม่พิมพ์มาแบบห่อหุ้มสนิท: เลนส์ แผ่นวงจร และทางออกสาย เป็นชิ้นเดียวกันที่ปิดผนึก ไม่ใช่สามชิ้นที่ติดกาวเข้าหากัน"
+      "th": "เจ็ดซีรีส์ขึ้นรูปแบบฉีด ตั้งแต่ 0.36 W ถึง 4 W ซึ่งเป็นช่วงที่สร้างตัวอักษรนูนและกล่องไฟจริง ๆ ทุกโมดูลออกจากแม่พิมพ์มาแบบห่อหุ้มสนิท: เลนส์ แผ่นวงจร และทางออกสาย เป็นชิ้นเดียวกันที่ปิดผนึก ไม่ใช่สามชิ้นที่ติดกาวเข้าหากัน",
+      "zh-TW": "七個射出成型系列，功率 0.36 W 至 4 W——真正用來做發光字和燈箱的那一檔。每隻模組出模即全封裝：透鏡、線路板與出線口是一個密封件，而不是三個粘在一起。"
     },
     "overview": {
       "en": "The matrix is built on SMD 2835 chips at 12 V or 24 V constant voltage, with beam angles from 160° upward and 3000 K, 4000 K and 6500 K as standard colours at CRI 80. Because we mould the lens and pot the housing in the same building, a colour shift between batches is caught at the mould rather than on your assembly line. IP65 to IP68 covers everything from an indoor light box to a pylon sign standing in monsoon rain.",
@@ -69,7 +72,8 @@
       "it": "La matrice parte da chip SMD 2835 a 12 V o 24 V in tensione costante, con angoli di fascio da 160° in su e 3000 K, 4000 K e 6500 K come colori standard a CRI 80. Poiché stampiamo la lente e incapsuliamo l’involucro nello stesso stabilimento, uno scostamento di colore tra lotti si intercetta allo stampo e non sulla vostra linea di montaggio. Da IP65 a IP68 si copre tutto, dal cassone interno alla torre pubblicitaria sotto monsone.",
       "vi": "Dải sản phẩm dựng trên chip SMD 2835, 12 V hoặc 24 V ổn áp, góc chiếu từ 160° trở lên, ba màu tiêu chuẩn 3000 K, 4000 K và 6500 K ở CRI 80. Vì thấu kính được đúc và vỏ được rót keo trong cùng một xưởng, lệch màu giữa các lô bị chặn ngay ở khuôn chứ không lọt xuống dây chuyền của bạn. IP65 đến IP68 phủ từ hộp đèn trong nhà đến trụ biển đứng ngoài mưa gió.",
       "id": "Matriks ini dibangun di atas chip SMD 2835 pada tegangan konstan 12 V atau 24 V, sudut sinar dari 160° ke atas, dengan 3000 K, 4000 K, dan 6500 K sebagai warna standar pada CRI 80. Karena lensa dicetak dan bodi diisi resin di gedung yang sama, pergeseran warna antar batch tertangkap di cetakan, bukan di lini perakitan Anda. IP65 sampai IP68 mencakup segalanya, dari light box dalam ruang sampai papan pylon yang berdiri di hujan muson.",
-      "th": "เมทริกซ์นี้สร้างบนชิป SMD 2835 ที่แรงดันคงที่ 12 V หรือ 24 V มุมแสงตั้งแต่ 160° ขึ้นไป และสีมาตรฐาน 3000 K, 4000 K และ 6500 K ที่ CRI 80 เพราะเราขึ้นรูปเลนส์และหล่อเรือนในโรงเดียวกัน สีเพี้ยนระหว่างล็อตจึงถูกจับได้ที่แม่พิมพ์ ไม่ใช่ที่สายประกอบของคุณ ระดับ IP65 ถึง IP68 ครอบคลุมตั้งแต่กล่องไฟในร่มจนถึงป้ายสูงที่ยืนอยู่กลางฝนมรสุม"
+      "th": "เมทริกซ์นี้สร้างบนชิป SMD 2835 ที่แรงดันคงที่ 12 V หรือ 24 V มุมแสงตั้งแต่ 160° ขึ้นไป และสีมาตรฐาน 3000 K, 4000 K และ 6500 K ที่ CRI 80 เพราะเราขึ้นรูปเลนส์และหล่อเรือนในโรงเดียวกัน สีเพี้ยนระหว่างล็อตจึงถูกจับได้ที่แม่พิมพ์ ไม่ใช่ที่สายประกอบของคุณ ระดับ IP65 ถึง IP68 ครอบคลุมตั้งแต่กล่องไฟในร่มจนถึงป้ายสูงที่ยืนอยู่กลางฝนมรสุม",
+      "zh-TW": "基板用 SMD 2835 燈珠，12 V 或 24 V 恆壓，配光從 160° 起，3000 K、4000 K、6500 K 為 CRI 80 的標準色。透鏡成型與殼體灌封都在同一個廠裡，批次間的色差在模具上就被攔住，而不是在你的裝配線上。IP65 到 IP68，從室內燈箱到暴雨裡的立式招牌都覆蓋得到。"
     },
     "highlights": [
       {
@@ -87,7 +91,8 @@
           "it": "Incapsulamento totale",
           "vi": "Đúc kín toàn phần",
           "id": "Tersegel penuh",
-          "th": "ห่อหุ้มสนิททั้งชิ้น"
+          "th": "ห่อหุ้มสนิททั้งชิ้น",
+          "zh-TW": "全封裝"
         },
         "text": {
           "en": "Lens, PCB and cable exit potted as one part. No capillary path for water, no adhesive line to fail after two summers.",
@@ -103,7 +108,8 @@
           "it": "Lente, PCB e uscita cavo sigillati in un solo pezzo. Nessun percorso capillare per l’acqua, nessuna linea di adesivo che cede dopo due estati.",
           "vi": "Thấu kính, mạch và chỗ ra dây được rót thành một khối. Không có đường mao dẫn cho nước, không có mối keo nào bong sau hai mùa nắng.",
           "id": "Lensa, PCB, dan keluarnya kabel diisi resin sebagai satu bagian. Tidak ada jalur kapiler untuk air, tidak ada garis perekat yang lepas setelah dua musim panas.",
-          "th": "เลนส์ แผ่นวงจร และทางออกสาย หล่อเป็นชิ้นเดียว ไม่มีทางให้น้ำซึมตามเส้นเลือดฝอย ไม่มีแนวกาวที่พังหลังผ่านสองฤดูร้อน"
+          "th": "เลนส์ แผ่นวงจร และทางออกสาย หล่อเป็นชิ้นเดียว ไม่มีทางให้น้ำซึมตามเส้นเลือดฝอย ไม่มีแนวกาวที่พังหลังผ่านสองฤดูร้อน",
+          "zh-TW": "透鏡、線路板與出線口灌成一個整體。沒有毛細水路，也沒有兩年後就開膠的膠線。"
         }
       },
       {
@@ -121,7 +127,8 @@
           "it": "Fascio 160°+, senza punto caldo",
           "vi": "Góc 160° trở lên, không điểm sáng gắt",
           "id": "Sudut 160° ke atas, tanpa titik panas",
-          "th": "ลำแสง 160°+ ไม่มีจุดสว่าง"
+          "th": "ลำแสง 160°+ ไม่มีจุดสว่าง",
+          "zh-TW": "160°+ 配光，不出光斑"
         },
         "text": {
           "en": "The moulded lens spreads light across the letter face instead of projecting a bright circle onto it.",
@@ -137,7 +144,8 @@
           "it": "La lente stampata distribuisce la luce sul fronte della lettera invece di proiettarvi un cerchio luminoso.",
           "vi": "Thấu kính đúc trải ánh sáng khắp mặt chữ thay vì chiếu một vòng sáng tròn lên đó.",
           "id": "Lensa cetakan menyebarkan cahaya ke seluruh permukaan huruf, bukan memproyeksikan bulatan terang ke atasnya.",
-          "th": "เลนส์ขึ้นรูปกระจายแสงทั่วหน้าตัวอักษร แทนการฉายวงสว่างกลมลงไป"
+          "th": "เลนส์ขึ้นรูปกระจายแสงทั่วหน้าตัวอักษร แทนการฉายวงสว่างกลมลงไป",
+          "zh-TW": "模壓透鏡把光鋪在字面上，而不是在字面上投一個亮圓。"
         }
       },
       {
@@ -155,7 +163,8 @@
           "it": "Colore stabile tra lotti",
           "vi": "Màu giữ ổn định giữa các lô",
           "id": "Warna terjaga antar batch",
-          "th": "คุมสีได้ทุกล็อต"
+          "th": "คุมสีได้ทุกล็อต",
+          "zh-TW": "批次間顏色穩定"
         },
         "text": {
           "en": "Bins are selected against a fixed reference, so a re-order in March matches the sign you shipped in November.",
@@ -171,7 +180,8 @@
           "it": "I bin sono scelti su un riferimento fisso, così un riordino a marzo corrisponde all’insegna spedita a novembre.",
           "vi": "Các bin được chọn theo một mẫu chuẩn cố định, nên đơn đặt lại vào tháng Ba vẫn khớp với tấm biển giao hồi tháng Mười một.",
           "id": "Bin dipilih terhadap acuan tetap, jadi pesanan ulang di bulan Maret sama dengan papan yang Anda kirim bulan November.",
-          "th": "bin ถูกคัดเทียบกับค่าอ้างอิงคงที่ สั่งซ้ำในเดือนมีนาคมก็ยังตรงกับป้ายที่ส่งไปเดือนพฤศจิกายน"
+          "th": "bin ถูกคัดเทียบกับค่าอ้างอิงคงที่ สั่งซ้ำในเดือนมีนาคมก็ยังตรงกับป้ายที่ส่งไปเดือนพฤศจิกายน",
+          "zh-TW": "分光按固定基準取 bin，三月補單和去年十一月出廠的招牌仍然對得上。"
         }
       },
       {
@@ -189,7 +199,8 @@
           "it": "L70 > 50.000 h",
           "vi": "L70 > 50.000 giờ",
           "id": "L70 > 50.000 jam",
-          "th": "L70 > 50,000 ชม."
+          "th": "L70 > 50,000 ชม.",
+          "zh-TW": "L70 > 50,000 小時"
         },
         "text": {
           "en": "Rated to 50,000 hours at 70 % lumen maintenance, with a three-year warranty behind it.",
@@ -205,7 +216,8 @@
           "it": "Dichiarati 50.000 ore al 70 % di mantenimento del flusso, con tre anni di garanzia dietro.",
           "vi": "Định mức 50.000 giờ ở mức duy trì 70% quang thông, kèm bảo hành ba năm.",
           "id": "Dinilai 50.000 jam pada pemeliharaan lumen 70 %, dengan garansi tiga tahun di belakangnya.",
-          "th": "กำหนดที่ 50,000 ชั่วโมงเมื่อฟลักซ์เหลือ 70 % พร้อมการรับประกันสามปี"
+          "th": "กำหนดที่ 50,000 ชั่วโมงเมื่อฟลักซ์เหลือ 70 % พร้อมการรับประกันสามปี",
+          "zh-TW": "額定 50,000 小時、70 % 光通維持，背後是三年質保。"
         }
       }
     ],
@@ -233,7 +245,8 @@
           "it": "Quale serie va in una lettera scatolata profonda 60 mm?",
           "vi": "Dòng nào hợp với chữ nổi sâu 60 mm?",
           "id": "Seri mana yang cocok untuk huruf timbul sedalam 60 mm?",
-          "th": "ซีรีส์ไหนเหมาะกับตัวอักษรนูนลึก 60 มม."
+          "th": "ซีรีส์ไหนเหมาะกับตัวอักษรนูนลึก 60 มม.",
+          "zh-TW": "60 mm 深的發光字該配哪個系列？"
         },
         "a": {
           "en": "Depth is set by the beam, not the wattage. Tell us the letter depth and face material and we will return two or three models to test in that cavity.",
@@ -249,7 +262,8 @@
           "it": "La profondità la decide il fascio, non la potenza. Diteci profondità della lettera e materiale del fronte e vi torniamo con due o tre modelli da provare in quella cavità.",
           "vi": "Độ sâu do góc chiếu quyết định, không phải công suất. Cho chúng tôi biết độ sâu chữ và vật liệu mặt trước, chúng tôi trả lại hai hoặc ba mã để bạn thử trong đúng khoang đó.",
           "id": "Kedalaman ditentukan oleh sudut sinar, bukan watt. Beri tahu kedalaman huruf dan bahan mukanya, kami balas dua atau tiga model untuk diuji di rongga itu.",
-          "th": "ความลึกเป็นตัวกำหนดลำแสง ไม่ใช่วัตต์ บอกความลึกตัวอักษรและวัสดุหน้า เราจะส่งสองสามรุ่นกลับไปให้ทดลองในช่องนั้น"
+          "th": "ความลึกเป็นตัวกำหนดลำแสง ไม่ใช่วัตต์ บอกความลึกตัวอักษรและวัสดุหน้า เราจะส่งสองสามรุ่นกลับไปให้ทดลองในช่องนั้น",
+          "zh-TW": "深度由配光決定，不是功率。告訴我們字深和麵板材質，我們回兩三個適合在該腔體裡試打的型號。"
         }
       },
       {
@@ -267,7 +281,8 @@
           "it": "Posso mescolare 12 V e 24 V sulla stessa insegna?",
           "vi": "Có thể trộn 12 V và 24 V trên cùng một biển không?",
           "id": "Bisakah 12 V dan 24 V dicampur pada satu papan?",
-          "th": "ใช้ 12 V กับ 24 V ผสมในป้ายเดียวได้ไหม"
+          "th": "ใช้ 12 V กับ 24 V ผสมในป้ายเดียวได้ไหม",
+          "zh-TW": "同一個招牌能混用 12 V 和 24 V 嗎？"
         },
         "a": {
           "en": "Not on the same driver circuit. 24 V halves the current for the same wattage, which is why long runs and large letters are usually specified at 24 V.",
@@ -283,7 +298,8 @@
           "it": "Non sullo stesso circuito dell’alimentatore. A pari potenza i 24 V dimezzano la corrente, ed è per questo che linee lunghe e lettere grandi si specificano di norma a 24 V.",
           "vi": "Không trên cùng một mạch nguồn. 24 V giảm một nửa dòng cho cùng công suất, nên các đoạn dài và chữ lớn thường được chỉ định 24 V.",
           "id": "Tidak pada rangkaian catu daya yang sama. 24 V memotong arus separuh untuk watt yang sama, itulah sebabnya jalur panjang dan huruf besar biasanya dispesifikasikan 24 V.",
-          "th": "ไม่ได้บนวงจรดราฟเวอร์เดียวกัน 24 V ลดกระแสลงครึ่งหนึ่งที่กำลังเท่ากัน จึงมักกำหนด 24 V สำหรับแนวยาวและตัวอักษรใหญ่"
+          "th": "ไม่ได้บนวงจรดราฟเวอร์เดียวกัน 24 V ลดกระแสลงครึ่งหนึ่งที่กำลังเท่ากัน จึงมักกำหนด 24 V สำหรับแนวยาวและตัวอักษรใหญ่",
+          "zh-TW": "同一條驅動迴路不行。同樣功率下 24 V 電流減半，所以長距離和大字一般按 24 V 設計。"
         }
       },
       {
@@ -301,7 +317,8 @@
           "it": "Qual è l’ordine minimo?",
           "vi": "Đơn hàng tối thiểu bao nhiêu?",
           "id": "Berapa minimum ordernya?",
-          "th": "ยอดสั่งซื้อขั้นต่ำเท่าไร"
+          "th": "ยอดสั่งซื้อขั้นต่ำเท่าไร",
+          "zh-TW": "起訂量是多少？"
         },
         "a": {
           "en": "Standard modules start at 1,000 pcs per model. Mixed-model orders are counted together, and small quantities can be quoted from stock.",
@@ -317,7 +334,8 @@
           "it": "I moduli standard partono da 1.000 pezzi per modello. Gli ordini misti si sommano, e piccole quantità possono essere quotate da stock.",
           "vi": "Mô-đun tiêu chuẩn từ 1.000 chiếc mỗi mã. Đơn trộn nhiều mã được cộng gộp, số lượng nhỏ có thể báo từ hàng có sẵn.",
           "id": "Modul standar mulai 1.000 pcs per model. Pesanan campur model dihitung bersama, dan jumlah kecil bisa ditawarkan dari stok.",
-          "th": "โมดูลมาตรฐานเริ่มที่ 1,000 ชิ้นต่อรุ่น สั่งหลายรุ่นนับรวมกันได้ และจำนวนน้อยอาจเสนอราคาจากสต็อกได้"
+          "th": "โมดูลมาตรฐานเริ่มที่ 1,000 ชิ้นต่อรุ่น สั่งหลายรุ่นนับรวมกันได้ และจำนวนน้อยอาจเสนอราคาจากสต็อกได้",
+          "zh-TW": "標準型號每款 1,000 只起。混款訂單合併計數，小批次也可以按現貨報。"
         }
       }
     ]
@@ -339,7 +357,8 @@
       "it": "Barre per cassoni luminosi",
       "vi": "Thanh hộp đèn",
       "id": "Bar Light Box",
-      "th": "บาร์ไฟกล่องไฟ"
+      "th": "บาร์ไฟกล่องไฟ",
+      "zh-TW": "燈箱燈條"
     },
     "tagline": {
       "en": "Diffused secondary optics, 178° output, DC24V constant voltage.",
@@ -355,7 +374,8 @@
       "it": "Ottica secondaria diffusa, emissione 178°, DC24V in tensione costante.",
       "vi": "Quang học khuếch tán bậc hai, đầu ra 178°, DC24V ổn áp.",
       "id": "Optik sekunder berdiffuser, keluaran 178°, tegangan konstan DC24V.",
-      "th": "บาร์สำหรับกล่องไฟที่หน้าป้ายอยู่ชิดแหล่งแสงและโมดูลแบบจุดจะทิ้งเงาของตัวเองลงบนอะคริลิก"
+      "th": "บาร์สำหรับกล่องไฟที่หน้าป้ายอยู่ชิดแหล่งแสงและโมดูลแบบจุดจะทิ้งเงาของตัวเองลงบนอะคริลิก",
+      "zh-TW": "二次配光擴散，178° 出光，DC24V 恆壓。"
     },
     "applications": [
       "light-boxes"
@@ -374,7 +394,8 @@
       "it": "Barre per cassoni luminosi dove il fronte sta vicino alla sorgente e un modulo puntuale stamperebbe la propria ombra sull’acrilico. Ottica secondaria diffusa e emissione a 178° distribuiscono la luce invece di puntarla.",
       "vi": "Thanh cho hộp đèn có mặt trước sát nguồn sáng, nơi một mô-đun điểm sẽ in bóng của chính nó lên acrylic. Quang học khuếch tán bậc hai và đầu ra 178° trải đều ánh sáng thay vì dồn thành chùm.",
       "id": "Bar untuk light box yang mukanya dekat dengan sumber cahaya, sehingga modul titik akan mencetak bayangannya sendiri di akrilik. Optik sekunder berdiffuser dan keluaran 178° menyebarkan cahaya alih-alih mengarahkannya.",
-      "th": "บาร์สำหรับกล่องไฟที่หน้าป้ายอยู่ชิดแหล่งแสง และโมดูลแบบจุดจะพิมพ์เงาของตัวเองลงบนอะคริลิก เลนส์ทุติยภูมิแบบกระจายแสงร่วมกับมุมออก 178° กระจายแสงแทนการเล็งเป็นจุด"
+      "th": "บาร์สำหรับกล่องไฟที่หน้าป้ายอยู่ชิดแหล่งแสง และโมดูลแบบจุดจะพิมพ์เงาของตัวเองลงบนอะคริลิก เลนส์ทุติยภูมิแบบกระจายแสงร่วมกับมุมออก 178° กระจายแสงแทนการเล็งเป็นจุด",
+      "zh-TW": "燈箱用的燈條：面板貼著光源，點光源會在亞克力上印出自己的影子。二次擴散光學加 178° 出光，把光鋪開而不是打出去。"
     },
     "overview": {
       "en": "Two families: TH-BG-T1 for single-sided boxes, TH-BG-T4 for double-sided boxes that must read the same on both faces. DC24V constant voltage means a long run can share one supply instead of carrying a driver per bar. The diffuser and the housing come from our own moulds, which is why the fall-off at the frame edge stays soft rather than banded.",
@@ -390,7 +411,8 @@
       "it": "Due famiglie: TH-BG-T1 per cassoni a una faccia, TH-BG-T4 per cassoni a due facce che devono leggere uguali su entrambi i lati. Il DC24V in tensione costante permette a una linea lunga di condividere un solo alimentatore invece di portare un driver per barra. Diffusore e involucro escono dai nostri stampi, ed è per questo che la caduta sul bordo del telaio resta morbida invece che a bande.",
       "vi": "Hai nhóm: TH-BG-T1 cho hộp một mặt, TH-BG-T4 cho hộp hai mặt cần đọc giống nhau ở cả hai bên. DC24V ổn áp cho phép một đoạn dài dùng chung một nguồn thay vì mang theo một driver cho mỗi thanh. Bộ khuếch tán và vỏ ra từ khuôn của chính xưởng, nên vùng tối sát khung vẫn mềm chứ không thành vệt.",
       "id": "Dua keluarga: TH-BG-T1 untuk kotak satu sisi, TH-BG-T4 untuk kotak dua sisi yang harus terbaca sama di kedua muka. Tegangan konstan DC24V berarti satu jalur panjang bisa berbagi satu catu daya, bukan membawa driver per bar. Diffuser dan bodi berasal dari cetakan kami sendiri, itulah sebabnya penurunan cahaya di tepi rangka tetap lembut, tidak bergaris.",
-      "th": "สองตระกูล: TH-BG-T1 สำหรับกล่องหน้าเดียว และ TH-BG-T4 สำหรับกล่องสองหน้าที่ต้องอ่านเหมือนกันทั้งสองหน้า แบบแรงดันคงที่ DC24V ทำให้แนวยาวใช้แหล่งจ่ายร่วมกันได้ แทนที่จะพาดราฟเวอร์ไปทุกบาร์ แผ่นกระจายแสงและตัวเรือนมาจากแม่พิมพ์ของเราเอง แสงที่ตกตรงขอบกรอบจึงยังนุ่ม ไม่เป็นแถบ"
+      "th": "สองตระกูล: TH-BG-T1 สำหรับกล่องหน้าเดียว และ TH-BG-T4 สำหรับกล่องสองหน้าที่ต้องอ่านเหมือนกันทั้งสองหน้า แบบแรงดันคงที่ DC24V ทำให้แนวยาวใช้แหล่งจ่ายร่วมกันได้ แทนที่จะพาดราฟเวอร์ไปทุกบาร์ แผ่นกระจายแสงและตัวเรือนมาจากแม่พิมพ์ของเราเอง แสงที่ตกตรงขอบกรอบจึงยังนุ่ม ไม่เป็นแถบ",
+      "zh-TW": "兩個系列：TH-BG-T1 用於單面燈箱，TH-BG-T4 用於雙面必須一致的雙面燈箱。DC24V 恆壓讓一條長燈帶共用一臺電源，而不是每根燈條配一個驅動器。擴散板與殼體都出自我們自己的模具，所以邊框處的衰減是柔的，不會出現條帶。"
     },
     "highlights": [
       {
@@ -408,7 +430,8 @@
           "it": "Emissione 178°",
           "vi": "Đầu ra 178°",
           "id": "Keluaran 178°",
-          "th": "มุมออก 178°"
+          "th": "มุมออก 178°",
+          "zh-TW": "178° 出光"
         },
         "text": {
           "en": "Light reaches the frame edge without a bright band across the middle of the face.",
@@ -424,7 +447,8 @@
           "it": "La luce raggiunge il bordo del telaio senza una banda chiara al centro del fronte.",
           "vi": "Ánh sáng tới được sát khung mà không tạo dải sáng chói giữa mặt.",
           "id": "Cahaya mencapai tepi rangka tanpa pita terang melintang di tengah muka.",
-          "th": "แสงไปถึงขอบกรอบโดยไม่เกิดแถบสว่างพาดกลางหน้าป้าย"
+          "th": "แสงไปถึงขอบกรอบโดยไม่เกิดแถบสว่างพาดกลางหน้าป้าย",
+          "zh-TW": "光能到邊框，面板中間不會出現一條亮帶。"
         }
       },
       {
@@ -442,7 +466,8 @@
           "it": "Uniforme anche su cassoni bassi",
           "vi": "Đều cả trên hộp nông",
           "id": "Rata pada kotak dangkal",
-          "th": "สม่ำเสมอบนกล่องตื้น"
+          "th": "สม่ำเสมอบนกล่องตื้น",
+          "zh-TW": "淺箱體也均勻"
         },
         "text": {
           "en": "Diffused secondary optics keep the face uniform at depths where bare modules would show.",
@@ -458,7 +483,8 @@
           "it": "L’ottica secondaria diffusa tiene uniforme il fronte a profondità dove i moduli nudi si vedrebbero.",
           "vi": "Quang học khuếch tán bậc hai giữ mặt phẳng đều ở những độ sâu mà mô-đun trần sẽ lộ điểm.",
           "id": "Optik sekunder berdiffuser menjaga muka tetap rata pada kedalaman di mana modul telanjang akan terlihat titiknya.",
-          "th": "เลนส์ทุติยภูมิแบบกระจายแสงรักษาหน้าป้ายให้สม่ำเสมอในความลึกที่โมดูลเปลือยจะเห็นจุด"
+          "th": "เลนส์ทุติยภูมิแบบกระจายแสงรักษาหน้าป้ายให้สม่ำเสมอในความลึกที่โมดูลเปลือยจะเห็นจุด",
+          "zh-TW": "在裸模組會顯出光斑的深度上，擴散二次光學仍讓面板保持均勻。"
         }
       },
       {
@@ -476,7 +502,8 @@
           "it": "Un alimentatore per linea",
           "vi": "Một nguồn cho cả đoạn",
           "id": "Satu catu daya per jalur",
-          "th": "หนึ่งแหล่งจ่ายต่อหนึ่งแนว"
+          "th": "หนึ่งแหล่งจ่ายต่อหนึ่งแนว",
+          "zh-TW": "一條線一臺電源"
         },
         "text": {
           "en": "DC24V constant voltage lets a long bar run share a single supply, cutting driver count and junction boxes.",
@@ -492,7 +519,8 @@
           "it": "Il DC24V in tensione costante permette a una linea lunga di condividere un solo alimentatore, riducendo alimentatori e scatole di derivazione.",
           "vi": "DC24V ổn áp cho phép cả đoạn thanh dài dùng chung một nguồn, giảm số driver và hộp nối.",
           "id": "Tegangan konstan DC24V memungkinkan jalur bar panjang berbagi satu catu daya, memotong jumlah driver dan kotak sambung.",
-          "th": "แรงดันคงที่ DC24V ทำให้แนวบาร์ยาวใช้แหล่งจ่ายตัวเดียว ลดจำนวนดราฟเวอร์และกล่องต่อสาย"
+          "th": "แรงดันคงที่ DC24V ทำให้แนวบาร์ยาวใช้แหล่งจ่ายตัวเดียว ลดจำนวนดราฟเวอร์และกล่องต่อสาย",
+          "zh-TW": "DC24V 恆壓讓長燈條共用一臺電源，減少驅動器數量和接線盒。"
         }
       },
       {
@@ -510,7 +538,8 @@
           "it": "Stampato in casa",
           "vi": "Khuôn tự làm",
           "id": "Dicetak sendiri",
-          "th": "ขึ้นรูปเองในโรงงาน"
+          "th": "ขึ้นรูปเองในโรงงาน",
+          "zh-TW": "自廠模具"
         },
         "text": {
           "en": "Diffuser and housing come from our own moulds, so optical performance does not drift between production lots.",
@@ -526,7 +555,8 @@
           "it": "Diffusore e involucro escono dai nostri stampi, così la resa ottica non deriva tra lotti.",
           "vi": "Bộ khuếch tán và vỏ ra từ khuôn của xưởng, nên hiệu quả quang học không trôi giữa các lô.",
           "id": "Diffuser dan bodi dari cetakan kami sendiri, sehingga performa optik tidak bergeser antar lot produksi.",
-          "th": "แผ่นกระจายแสงและตัวเรือนมาจากแม่พิมพ์ของเรา สมรรถนะทางแสงจึงไม่เพี้ยนระหว่างล็อตผลิต"
+          "th": "แผ่นกระจายแสงและตัวเรือนมาจากแม่พิมพ์ของเรา สมรรถนะทางแสงจึงไม่เพี้ยนระหว่างล็อตผลิต",
+          "zh-TW": "擴散板與殼體來自我們自己的模具，光學表現不會在批次之間漂移。"
         }
       }
     ],
@@ -551,7 +581,8 @@
           "it": "Possono sostituire i moduli in un cassone esistente?",
           "vi": "Có thay được mô-đun trong hộp đang dùng không?",
           "id": "Bisakah ini menggantikan modul di kotak yang sudah ada?",
-          "th": "ใช้แทนโมดูลในกล่องเดิมได้ไหม"
+          "th": "ใช้แทนโมดูลในกล่องเดิมได้ไหม",
+          "zh-TW": "能在既有燈箱裡替換模組嗎？"
         },
         "a": {
           "en": "Usually yes, if the box runs on 24 V. Send the internal depth and the face material — bar spacing changes with both.",
@@ -567,7 +598,8 @@
           "it": "Di norma sì, se il cassone lavora a 24 V. Mandate la profondità interna e il materiale del fronte — la spaziatura delle barre cambia con entrambi.",
           "vi": "Thường là được, nếu hộp chạy 24 V. Gửi độ sâu bên trong và vật liệu mặt trước — bước thanh thay đổi theo cả hai.",
           "id": "Biasanya bisa, bila kotaknya berjalan 24 V. Kirim kedalaman dalam dan bahan muka — jarak antar bar berubah mengikuti keduanya.",
-          "th": "โดยทั่วไปได้ ถ้ากล่องใช้ 24 V ส่งความลึกภายในและวัสดุหน้ามา ระยะห่างบาร์เปลี่ยนตามทั้งสองอย่าง"
+          "th": "โดยทั่วไปได้ ถ้ากล่องใช้ 24 V ส่งความลึกภายในและวัสดุหน้ามา ระยะห่างบาร์เปลี่ยนตามทั้งสองอย่าง",
+          "zh-TW": "多數可以，前提是燈箱走 24 V。把內深和麵板材質發我們——燈條間距兩者都會影響。"
         }
       },
       {
@@ -585,7 +617,8 @@
           "it": "Una faccia o due facce?",
           "vi": "Một mặt hay hai mặt?",
           "id": "Satu sisi atau dua sisi?",
-          "th": "หน้าเดียวหรือสองหน้า"
+          "th": "หน้าเดียวหรือสองหน้า",
+          "zh-TW": "單面還是雙面？"
         },
         "a": {
           "en": "T1 for single-face boxes, T4 where both faces must match. Mixing them in one box leaves one face visibly brighter.",
@@ -601,7 +634,8 @@
           "it": "T1 per cassoni a una faccia, T4 dove entrambe le facce devono corrispondere. Mescolarli nello stesso cassone lascia una faccia visibilmente più chiara.",
           "vi": "T1 cho hộp một mặt, T4 cho hộp cần hai mặt khớp nhau. Trộn hai loại trong một hộp sẽ để một mặt sáng hơn thấy rõ.",
           "id": "T1 untuk kotak satu muka, T4 bila kedua muka harus sama. Mencampur keduanya dalam satu kotak membuat satu muka terlihat lebih terang.",
-          "th": "T1 สำหรับกล่องหน้าเดียว T4 สำหรับที่ทั้งสองหน้าต้องตรงกัน การผสมสองแบบในกล่องเดียวจะทำให้หน้าหนึ่งสว่างกว่าอย่างเห็นได้ชัด"
+          "th": "T1 สำหรับกล่องหน้าเดียว T4 สำหรับที่ทั้งสองหน้าต้องตรงกัน การผสมสองแบบในกล่องเดียวจะทำให้หน้าหนึ่งสว่างกว่าอย่างเห็นได้ชัด",
+          "zh-TW": "單面箱用 T1，兩面都要一致用 T4。混在一個箱裡，會有一面明顯更亮。"
         }
       },
       {
@@ -619,7 +653,8 @@
           "it": "Fornite anche l’alimentatore?",
           "vi": "Có cấp kèm nguồn không?",
           "id": "Apakah catu dayanya termasuk?",
-          "th": "ขายดราฟเวอร์ด้วยไหม"
+          "th": "ขายดราฟเวอร์ด้วยไหม",
+          "zh-TW": "電源也由你們供嗎？"
         },
         "a": {
           "en": "Yes. 24 V rainproof and waterproof supplies are in the same catalogue, so the bar run and the driver are sized together before shipping.",
@@ -635,7 +670,8 @@
           "it": "Sì. Gli alimentatori 24 V antipioggia e stagni sono nello stesso catalogo, così la linea di barre e l’alimentatore si dimensionano insieme prima della spedizione.",
           "vi": "Có. Nguồn 24 V chống mưa và chống nước nằm trong cùng danh mục, nên đoạn thanh và nguồn được tính cùng nhau trước khi giao.",
           "id": "Ya. Catu daya tahan hujan dan tahan air 24 V ada di katalog yang sama, jadi jalur bar dan driver dihitung bersama sebelum kirim.",
-          "th": "ขายครับ แหล่งจ่าย 24 V ชนิดกันฝนและกันน้ำอยู่ในแคตตาล็อกเดียวกัน แนวบาร์และดราฟเวอร์จึงถูกกำหนดขนาดพร้อมกันก่อนส่งของ"
+          "th": "ขายครับ แหล่งจ่าย 24 V ชนิดกันฝนและกันน้ำอยู่ในแคตตาล็อกเดียวกัน แนวบาร์และดราฟเวอร์จึงถูกกำหนดขนาดพร้อมกันก่อนส่งของ",
+          "zh-TW": "是。24 V 防雨與防水電源在同一份目錄裡，出貨前燈條與驅動器一起核算。"
         }
       }
     ]
@@ -657,7 +693,8 @@
       "it": "Strisce LED e neon",
       "vi": "Dải LED và neon",
       "id": "Strip LED & Neon",
-      "th": "แถบ LED และนีออน"
+      "th": "แถบ LED และนีออน",
+      "zh-TW": "LED 燈帶與霓虹"
     },
     "tagline": {
       "en": "Single colour, RGB, COB dot-free and flexible neon. IP20 to IP67.",
@@ -673,7 +710,8 @@
       "it": "Tinta unica, RGB, COB senza punti e neon flessibile. IP20–IP67.",
       "vi": "Một màu, RGB, COB không điểm sáng và neon dẻo. IP20 đến IP67.",
       "id": "Satu warna, RGB, COB tanpa titik, dan neon fleksibel. IP20 sampai IP67.",
-      "th": "สีเดี่ยว RGB COB ไม่มีจุด และนีออนยืดหยุ่น ระดับ IP20 ถึง IP67"
+      "th": "สีเดี่ยว RGB COB ไม่มีจุด และนีออนยืดหยุ่น ระดับ IP20 ถึง IP67",
+      "zh-TW": "單色、RGB、COB 無光斑與柔性霓虹。IP20 至 IP67。"
     },
     "applications": [
       "facade-lighting",
@@ -693,7 +731,8 @@
       "it": "Tinta unica, RGB, COB senza punti e neon flessibile, IP20–IP67. Si specificano quando la luce è l’elemento visibile: velette, bordi, profili e lettere costruite con tubo a vista.",
       "vi": "Một màu, RGB, COB không điểm sáng và neon dẻo, IP20 đến IP67. Dùng khi chính ánh sáng là chi tiết nhìn thấy: hốc trần, viền, đường bao, và chữ làm bằng ống hở.",
       "id": "Satu warna, RGB, COB tanpa titik, dan neon fleksibel, IP20 sampai IP67. Dispesifikasikan ketika cahayanya sendiri yang menjadi elemen terlihat: cove, tepi, outline, dan huruf yang dibangun dengan tabung terbuka.",
-      "th": "สีเดี่ยว RGB COB แบบไม่มีจุด และนีออนยืดหยุ่น ระดับ IP20 ถึง IP67 ใช้เมื่อแสงเองคือองค์ประกอบที่มองเห็น: ร่องเพดาน ขอบ โครงเส้น และตัวอักษรที่สร้างจากท่อเปลือย"
+      "th": "สีเดี่ยว RGB COB แบบไม่มีจุด และนีออนยืดหยุ่น ระดับ IP20 ถึง IP67 ใช้เมื่อแสงเองคือองค์ประกอบที่มองเห็น: ร่องเพดาน ขอบ โครงเส้น และตัวอักษรที่สร้างจากท่อเปลือย",
+      "zh-TW": "單色、RGB、COB 無光點與柔性霓虹，IP20 到 IP67。用於燈本身就是可見元素的地方：燈槽、邊線、輪廓，以及用外露燈管做的字。"
     },
     "overview": {
       "en": "The range splits by what the eye sees. Standard strips go inside a box where they are never looked at directly. COB is for continuous lines that must show no dots at close range. Flexible neon is where the light is the sign, outdoors, and has to survive cleaning and weather. Cut marks, adhesive backing and connectors share the same pitch as the strip, so a run can be extended on site without soldering.",
@@ -709,7 +748,8 @@
       "it": "La gamma si divide per ciò che l’occhio vede. Le strisce standard vanno dentro un cassone dove non si guardano mai direttamente. Il COB serve per linee continue che non devono mostrare punti da vicino. Il neon flessibile è il caso in cui la luce è l’insegna, all’esterno, e deve reggere pulizia e intemperie. Segni di taglio, adesivo e connettori condividono lo stesso passo della striscia, così una linea si prolunga in cantiere senza saldare.",
       "vi": "Dải sản phẩm chia theo thứ mắt nhìn thấy. Dải tiêu chuẩn nằm trong hộp, không ai nhìn trực tiếp. COB dành cho đường liền mạch không được lộ điểm ở khoảng cách gần. Neon dẻo là nơi ánh sáng chính là tấm biển, ngoài trời, và phải chịu được vệ sinh lẫn thời tiết. Vạch cắt, keo dán và đầu nối dùng chung một bước, nên tại công trình có thể nối dài mà không cần hàn.",
       "id": "Rentang ini dibagi menurut apa yang dilihat mata. Strip standar masuk ke dalam kotak tempat ia tidak pernah dilihat langsung. COB untuk garis menerus yang tidak boleh memperlihatkan titik pada jarak dekat. Neon fleksibel dipakai ketika cahaya itulah papannya, di luar ruang, dan harus tahan dibersihkan serta tahan cuaca. Tanda potong, perekat punggung, dan konektor memakai pitch yang sama dengan strip, sehingga jalur bisa diperpanjang di lokasi tanpa menyolder.",
-      "th": "กลุ่มนี้แบ่งตามสิ่งที่ตาเห็น แถบมาตรฐานอยู่ในกล่องที่ไม่มีใครมองตรง ๆ COB สำหรับเส้นต่อเนื่องที่ไม่ควรเห็นจุดในระยะใกล้ ส่วนนีออนยืดหยุ่นคือที่ที่แสงเป็นตัวป้ายเอง อยู่กลางแจ้ง และต้องทนการทำความสะอาดกับอากาศ จุดตัด แผ่นกาวหลัง และขั้วต่อใช้ระยะเดียวกันกับแถบ แนวจึงต่อเพิ่มหน้างานได้โดยไม่ต้องบัดกรี"
+      "th": "กลุ่มนี้แบ่งตามสิ่งที่ตาเห็น แถบมาตรฐานอยู่ในกล่องที่ไม่มีใครมองตรง ๆ COB สำหรับเส้นต่อเนื่องที่ไม่ควรเห็นจุดในระยะใกล้ ส่วนนีออนยืดหยุ่นคือที่ที่แสงเป็นตัวป้ายเอง อยู่กลางแจ้ง และต้องทนการทำความสะอาดกับอากาศ จุดตัด แผ่นกาวหลัง และขั้วต่อใช้ระยะเดียวกันกับแถบ แนวจึงต่อเพิ่มหน้างานได้โดยไม่ต้องบัดกรี",
+      "zh-TW": "按眼睛看到什麼來分。標準燈帶裝在看不見的箱體裡。COB 用於近距離不能出現光點的連續線條。柔性霓虹是燈即招牌、在戶外、還要經得起清洗與天氣。剪下標記、背膠與聯結器同一節距，現場可以直接延長，不用焊接。"
     },
     "highlights": [
       {
@@ -727,7 +767,8 @@
           "it": "COB senza punti",
           "vi": "COB không điểm sáng",
           "id": "COB tanpa titik",
-          "th": "COB ไม่มีจุด"
+          "th": "COB ไม่มีจุด",
+          "zh-TW": "COB 無光點"
         },
         "text": {
           "en": "A continuous phosphor layer instead of discrete chips — no dots at close viewing distance.",
@@ -743,7 +784,8 @@
           "it": "Uno strato continuo di fosforo al posto di chip discreti — nessun punto a distanza ravvicinata.",
           "vi": "Một lớp huỳnh quang liền thay cho các chip rời — không thấy điểm ở khoảng cách gần.",
           "id": "Lapisan fosfor menerus, bukan chip terpisah — tidak ada titik pada jarak lihat dekat.",
-          "th": "ชั้นฟอสเฟอร์ต่อเนื่องแทนชิปแยกเม็ด จึงไม่เห็นจุดในระยะมองใกล้"
+          "th": "ชั้นฟอสเฟอร์ต่อเนื่องแทนชิปแยกเม็ด จึงไม่เห็นจุดในระยะมองใกล้",
+          "zh-TW": "連續熒光層替代分立燈珠——近距離看不到點。"
         }
       },
       {
@@ -761,7 +803,8 @@
           "it": "Da IP20 a IP67",
           "vi": "IP20 đến IP67",
           "id": "IP20 sampai IP67",
-          "th": "IP20 ถึง IP67"
+          "th": "IP20 ถึง IP67",
+          "zh-TW": "IP20 到 IP67"
         },
         "text": {
           "en": "Indoor coves and outdoor neon from one supplier, so colour matches across a project instead of across three vendors.",
@@ -777,7 +820,8 @@
           "it": "Velette interne e neon esterno da un solo fornitore, così il colore corrisponde su tutto il progetto e non tra tre rivenditori.",
           "vi": "Hốc trần trong nhà và neon ngoài trời từ một nguồn cung, nên màu khớp trong cả dự án thay vì khớp giữa ba nhà cung cấp.",
           "id": "Cove dalam ruang dan neon luar ruang dari satu pemasok, jadi warna cocok dalam satu proyek, bukan lintas tiga vendor.",
-          "th": "ร่องในร่มและนีออนภายนอกจากผู้ผลิตรายเดียว สีจึงตรงกันทั้งโครงการ ไม่ใช่ตรงกันข้ามสามเจ้า"
+          "th": "ร่องในร่มและนีออนภายนอกจากผู้ผลิตรายเดียว สีจึงตรงกันทั้งโครงการ ไม่ใช่ตรงกันข้ามสามเจ้า",
+          "zh-TW": "室內燈槽到戶外霓虹同一家供，整個專案的顏色對得上，而不是三家供應商各對一次。"
         }
       },
       {
@@ -795,7 +839,8 @@
           "it": "Taglio e connessione in cantiere",
           "vi": "Cắt và nối tại công trình",
           "id": "Potong dan sambung di lokasi",
-          "th": "ตัดและต่อหน้างาน"
+          "th": "ตัดและต่อหน้างาน",
+          "zh-TW": "現場剪接"
         },
         "text": {
           "en": "Cut marks and connectors share one pitch, so installers extend runs without a soldering iron.",
@@ -811,7 +856,8 @@
           "it": "Segni di taglio e connettori condividono un passo, così l’installatore prolunga senza saldatore.",
           "vi": "Vạch cắt và đầu nối cùng một bước, thợ lắp nối dài được mà không cần mỏ hàn.",
           "id": "Tanda potong dan konektor memakai satu pitch, jadi pemasang memperpanjang jalur tanpa solder.",
-          "th": "จุดตัดและขั้วต่อใช้ระยะเดียวกัน ช่างจึงต่อแนวเพิ่มได้โดยไม่ต้องใช้หัวบัดกรี"
+          "th": "จุดตัดและขั้วต่อใช้ระยะเดียวกัน ช่างจึงต่อแนวเพิ่มได้โดยไม่ต้องใช้หัวบัดกรี",
+          "zh-TW": "剪下標記與聯結器同一節距，安裝工不用烙鐵也能延長。"
         }
       },
       {
@@ -829,7 +875,8 @@
           "it": "RGB e tinta unica",
           "vi": "RGB và một màu",
           "id": "RGB dan satu warna",
-          "th": "RGB และสีเดี่ยว"
+          "th": "RGB และสีเดี่ยว",
+          "zh-TW": "RGB 與單色"
         },
         "text": {
           "en": "Both built on the same PCB width, so a mixed scheme uses one profile and one clip set.",
@@ -845,7 +892,8 @@
           "it": "Entrambi sulla stessa larghezza di PCB, così uno schema misto usa un profilo e un set di clip.",
           "vi": "Cả hai dựng trên cùng một khổ mạch, nên phương án trộn màu dùng một loại profile và một bộ kẹp.",
           "id": "Keduanya dibangun pada lebar PCB yang sama, jadi skema campuran memakai satu profil dan satu set klip.",
-          "th": "ทั้งสองสร้างบนความกว้างแผ่นวงจรเดียวกัน แบบผสมจึงใช้โปรไฟล์เดียวและชุดคลิปเดียว"
+          "th": "ทั้งสองสร้างบนความกว้างแผ่นวงจรเดียวกัน แบบผสมจึงใช้โปรไฟล์เดียวและชุดคลิปเดียว",
+          "zh-TW": "兩者同一板寬，混排方案只需一種型材、一套卡扣。"
         }
       }
     ],
@@ -870,7 +918,8 @@
           "it": "COB o striscia standard per una veletta?",
           "vi": "Hốc trần nên dùng COB hay dải tiêu chuẩn?",
           "id": "COB atau strip standar untuk cove?",
-          "th": "ร่องเพดานใช้ COB หรือแถบมาตรฐาน"
+          "th": "ร่องเพดานใช้ COB หรือแถบมาตรฐาน",
+          "zh-TW": "燈槽用 COB 還是標準燈帶？"
         },
         "a": {
           "en": "If the cove is deep enough that you only see reflected light, standard strip is the cheaper choice. If the strip face is visible, use COB — dots are the first thing a client notices.",
@@ -886,7 +935,8 @@
           "it": "Se la veletta è abbastanza profonda da vedere solo luce riflessa, la striscia standard costa meno. Se il fronte della striscia è visibile, usate il COB — i punti sono la prima cosa che il cliente nota.",
           "vi": "Nếu hốc đủ sâu để chỉ thấy ánh sáng phản xạ, dải tiêu chuẩn là lựa chọn rẻ hơn. Nếu mặt dải lộ ra, dùng COB — điểm sáng là thứ khách nhận ra đầu tiên.",
           "id": "Bila cove cukup dalam sehingga Anda hanya melihat cahaya pantul, strip standar lebih murah. Bila muka strip terlihat, pakai COB — titik adalah hal pertama yang dilihat klien.",
-          "th": "ถ้าร่องลึกพอที่เห็นแต่แสงสะท้อน แถบมาตรฐานถูกกว่า ถ้าเห็นหน้าแถบ ให้ใช้ COB เพราะจุดคือสิ่งแรกที่ลูกค้าสังเกต"
+          "th": "ถ้าร่องลึกพอที่เห็นแต่แสงสะท้อน แถบมาตรฐานถูกกว่า ถ้าเห็นหน้าแถบ ให้ใช้ COB เพราะจุดคือสิ่งแรกที่ลูกค้าสังเกต",
+          "zh-TW": "只看得到反射光、槽夠深時，標準燈帶更省。燈帶面本身可見就用 COB——客戶第一眼看到的就是光點。"
         }
       },
       {
@@ -904,7 +954,8 @@
           "it": "Il neon flessibile si piega in cantiere?",
           "vi": "Neon dẻo uốn được tại công trình không?",
           "id": "Bisakah neon fleksibel ditekuk di lokasi?",
-          "th": "นีออนยืดหยุ่นดัดหน้างานได้ไหม"
+          "th": "นีออนยืดหยุ่นดัดหน้างานได้ไหม",
+          "zh-TW": "柔性霓虹能現場折彎嗎？"
         },
         "a": {
           "en": "It bends in one plane down to the radius on the datasheet. Tight corners are better made with a moulded corner piece than forced.",
@@ -920,7 +971,8 @@
           "it": "Si piega su un piano fino al raggio indicato in scheda. Gli angoli stretti si fanno meglio con un pezzo d’angolo stampato che forzando la curva.",
           "vi": "Uốn được trong một mặt phẳng xuống tới bán kính ghi trong bản thông số. Góc gắt nên làm bằng khối góc đúc thay vì ép uốn.",
           "id": "Bisa dalam satu bidang sampai radius pada lembar data. Sudut tajam lebih baik dibuat dengan potongan sudut cetakan daripada dipaksa.",
-          "th": "ดัดได้ในระนาบเดียวจนถึงรัศมีที่ระบุในเอกสารข้อมูล มุมแคบควรใช้ชิ้นมุมขึ้นรูปดีกว่าฝืนดัด"
+          "th": "ดัดได้ในระนาบเดียวจนถึงรัศมีที่ระบุในเอกสารข้อมูล มุมแคบควรใช้ชิ้นมุมขึ้นรูปดีกว่าฝืนดัด",
+          "zh-TW": "在單一平面內可彎到規格書標註的半徑。急角建議用成型轉角件，不要硬折。"
         }
       },
       {
@@ -938,7 +990,8 @@
           "it": "IP67 è immergibile?",
           "vi": "IP67 có lặn được không?",
           "id": "Apakah IP67 bisa direndam?",
-          "th": "IP67 จุ่มน้ำได้ไหม"
+          "th": "IP67 จุ่มน้ำได้ไหม",
+          "zh-TW": "IP67 能泡水嗎？"
         },
         "a": {
           "en": "IP67 survives temporary immersion. For permanent underwater use, specify IP68 and tell us the depth so the seal is chosen for it.",
@@ -954,7 +1007,8 @@
           "it": "IP67 regge un’immersione temporanea. Per uso permanente sott’acqua specificate IP68 e diteci la profondità, così la tenuta viene scelta per quella.",
           "vi": "IP67 chịu ngâm tạm thời. Dùng thường xuyên dưới nước thì chọn IP68 và cho biết độ sâu để chọn đúng zoăng.",
           "id": "IP67 tahan rendam sementara. Untuk pemakaian tetap di bawah air, minta IP68 dan sebutkan kedalamannya agar seal dipilih sesuai.",
-          "th": "IP67 ทนการจุ่มชั่วคราว ถ้าใช้ใต้น้ำถาวร ให้กำหนด IP68 และบอกความลึก เพื่อเลือกซีลให้เหมาะ"
+          "th": "IP67 ทนการจุ่มชั่วคราว ถ้าใช้ใต้น้ำถาวร ให้กำหนด IP68 และบอกความลึก เพื่อเลือกซีลให้เหมาะ",
+          "zh-TW": "IP67 可承受臨時浸水。要長期水下，請指定 IP68 並告知水深，密封按水深選。"
         }
       }
     ]
@@ -976,7 +1030,8 @@
       "it": "Alimentatori",
       "vi": "Nguồn điện",
       "id": "Catu Daya",
-      "th": "แหล่งจ่ายไฟ"
+      "th": "แหล่งจ่ายไฟ",
+      "zh-TW": "電源"
     },
     "tagline": {
       "en": "Waterproof, rainproof and box-type drivers. 12V/24V, 300–400 W.",
@@ -992,7 +1047,8 @@
       "it": "Alimentatori stagni, antipioggia e in custodia. 12V/24V, 300–400 W.",
       "vi": "Nguồn chống nước, chống mưa và dạng hộp. 12V/24V, 300–400 W.",
       "id": "Catu daya tahan air, tahan hujan, dan tipe kotak. 12V/24V, 300–400 W.",
-      "th": "ดราฟเวอร์กันน้ำ กันฝน และแบบกล่อง ที่ 12 V และ 24 V กำลัง 300 W ถึง 400 W"
+      "th": "ดราฟเวอร์กันน้ำ กันฝน และแบบกล่อง ที่ 12 V และ 24 V กำลัง 300 W ถึง 400 W",
+      "zh-TW": "防水、防雨與箱式驅動電源。12V/24V，300–400 W。"
     },
     "applications": [
       "channel-letters",
@@ -1012,7 +1068,8 @@
       "it": "Alimentatori stagni, antipioggia e in custodia a 12 V e 24 V, da 300 W a 400 W. Forniti come parte dello stesso sistema dei moduli, così il carico si calcola prima che l’ordine parta e non dopo un guasto.",
       "vi": "Nguồn chống nước, chống mưa và dạng hộp ở 12 V và 24 V, 300 W đến 400 W. Cấp như một phần của cùng hệ thống với mô-đun, nên tải được tính trước khi đơn hàng xuất đi chứ không phải sau một sự cố.",
       "id": "Driver tahan air, tahan hujan, dan tipe kotak pada 12 V dan 24 V, 300 W sampai 400 W. Dipasok sebagai bagian dari sistem yang sama dengan modul, sehingga beban dihitung sebelum pesanan dikirim, bukan setelah ada kegagalan.",
-      "th": "ดราฟเวอร์กันน้ำ กันฝน และแบบกล่อง ที่ 12 V และ 24 V กำลัง 300 W ถึง 400 W ส่งมาเป็นส่วนหนึ่งของระบบเดียวกับโมดูล โหลดจึงถูกคำนวณก่อนของออก ไม่ใช่หลังเกิดอาการเสีย"
+      "th": "ดราฟเวอร์กันน้ำ กันฝน และแบบกล่อง ที่ 12 V และ 24 V กำลัง 300 W ถึง 400 W ส่งมาเป็นส่วนหนึ่งของระบบเดียวกับโมดูล โหลดจึงถูกคำนวณก่อนของออก ไม่ใช่หลังเกิดอาการเสีย",
+      "zh-TW": "防水、防雨與箱式驅動器，12 V 與 24 V，300 W 至 400 W。與模組作為同一套系統供貨，負載在出貨前就算清楚，而不是等出故障之後。"
     },
     "overview": {
       "en": "Three housings for three installation realities: fully potted for exterior signs where rain hits the housing directly, rainproof for sheltered canopies, and ventilated box type for plant rooms where heat has somewhere to go. Output is constant voltage. Because the driver and the module come from one supplier, a warranty claim cannot be passed between two companies.",
@@ -1028,7 +1085,8 @@
       "it": "Tre involucri per tre realtà di installazione: completamente incapsulato per insegne esterne dove la pioggia batte direttamente, antipioggia per pensiline riparate, e in custodia ventilata per locali tecnici dove il calore ha dove andare. L’uscita è in tensione costante. Poiché alimentatore e modulo vengono da un solo fornitore, una richiesta in garanzia non può essere scaricata tra due aziende.",
       "vi": "Ba kiểu vỏ cho ba tình huống lắp đặt: rót keo toàn phần cho biển ngoài trời nơi mưa đập trực tiếp vào vỏ, chống mưa cho mái che, và dạng hộp thông gió cho phòng kỹ thuật nơi nhiệt có chỗ thoát. Đầu ra là ổn áp. Vì nguồn và mô-đun cùng một nguồn cung, một yêu cầu bảo hành không bị đẩy qua lại giữa hai công ty.",
       "id": "Tiga bodi untuk tiga kenyataan pemasangan: tercetak penuh untuk papan luar ruang yang kena hujan langsung, tahan hujan untuk kanopi beratap, dan tipe kotak berventilasi untuk ruang mesin tempat panas punya jalan keluar. Keluarannya tegangan konstan. Karena driver dan modul datang dari satu pemasok, klaim garansi tidak bisa dilempar antara dua perusahaan.",
-      "th": "สามตัวเรือนสำหรับสามสภาพติดตั้งจริง: หล่อเต็มสำหรับป้ายภายนอกที่ฝนกระแทกตัวเรือนตรง ๆ แบบกันฝนสำหรับหลังคาที่กำบัง และแบบกล่องมีช่องระบายสำหรับห้องเครื่องที่ความร้อนมีที่ไป ขาออกเป็นแรงดันคงที่ เพราะดราฟเวอร์และโมดูลมาจากผู้ผลิตรายเดียว การเคลมประกันจึงไม่ถูกโยนไปมาระหว่างสองบริษัท"
+      "th": "สามตัวเรือนสำหรับสามสภาพติดตั้งจริง: หล่อเต็มสำหรับป้ายภายนอกที่ฝนกระแทกตัวเรือนตรง ๆ แบบกันฝนสำหรับหลังคาที่กำบัง และแบบกล่องมีช่องระบายสำหรับห้องเครื่องที่ความร้อนมีที่ไป ขาออกเป็นแรงดันคงที่ เพราะดราฟเวอร์และโมดูลมาจากผู้ผลิตรายเดียว การเคลมประกันจึงไม่ถูกโยนไปมาระหว่างสองบริษัท",
+      "zh-TW": "三種殼體對應三種安裝現實：全灌封用於雨水直接打在殼體上的戶外招牌，防雨型用於有雨棚的位置，帶通風的箱式用於配電間這種熱量有處可去的地方。輸出為恆壓。驅動器與模組出自同一家，質保不會在兩家公司之間來回推。"
     },
     "highlights": [
       {
@@ -1046,7 +1104,8 @@
           "it": "300–400 W",
           "vi": "300–400 W",
           "id": "300–400 W",
-          "th": "300–400 W"
+          "th": "300–400 W",
+          "zh-TW": "300–400 W"
         },
         "text": {
           "en": "One supply carries a full sign face, reducing driver count and the junction boxes that go with them.",
@@ -1062,7 +1121,8 @@
           "it": "Un alimentatore porta un fronte intero, riducendo il numero di alimentatori e le scatole di derivazione che li accompagnano.",
           "vi": "Một nguồn gánh trọn một mặt biển, giảm số driver và số hộp nối đi kèm.",
           "id": "Satu catu daya membawa satu muka papan penuh, mengurangi jumlah driver dan kotak sambung yang menyertainya.",
-          "th": "แหล่งจ่ายตัวเดียวรับหน้าป้ายเต็มผืน ลดจำนวนดราฟเวอร์และกล่องต่อสายที่ตามมา"
+          "th": "แหล่งจ่ายตัวเดียวรับหน้าป้ายเต็มผืน ลดจำนวนดราฟเวอร์และกล่องต่อสายที่ตามมา",
+          "zh-TW": "一臺電源帶滿一個招牌面，減少驅動器數量與隨之而來的接線盒。"
         }
       },
       {
@@ -1080,7 +1140,8 @@
           "it": "12 V e 24 V",
           "vi": "12 V và 24 V",
           "id": "12 V dan 24 V",
-          "th": "12 V และ 24 V"
+          "th": "12 V และ 24 V",
+          "zh-TW": "12 V 與 24 V"
         },
         "text": {
           "en": "Match the module voltage exactly. 24 V halves the current for the same wattage on long runs.",
@@ -1096,7 +1157,8 @@
           "it": "Corrispondenza esatta alla tensione dei moduli. A pari potenza i 24 V dimezzano la corrente sulle linee lunghe.",
           "vi": "Khớp đúng điện áp mô-đun. 24 V giảm một nửa dòng cho cùng công suất trên đoạn dài.",
           "id": "Cocokkan persis dengan tegangan modul. 24 V memotong arus separuh untuk watt yang sama pada jalur panjang.",
-          "th": "จับคู่แรงดันกับโมดูลให้ตรง ที่กำลังเท่ากันบนแนวยาว 24 V ลดกระแสลงครึ่งหนึ่ง"
+          "th": "จับคู่แรงดันกับโมดูลให้ตรง ที่กำลังเท่ากันบนแนวยาว 24 V ลดกระแสลงครึ่งหนึ่ง",
+          "zh-TW": "與模組電壓嚴格對應。長距離同一功率下，24 V 電流減半。"
         }
       },
       {
@@ -1114,7 +1176,8 @@
           "it": "Tre involucri",
           "vi": "Ba kiểu vỏ",
           "id": "Tiga bodi",
-          "th": "สามตัวเรือน"
+          "th": "สามตัวเรือน",
+          "zh-TW": "三種殼體"
         },
         "text": {
           "en": "Potted, rainproof and box type for exterior, canopy and plant-room installation.",
@@ -1130,7 +1193,8 @@
           "it": "Incapsulato, antipioggia e in custodia per installazione esterna, sotto pensilina e in locale tecnico.",
           "vi": "Rót keo, chống mưa và dạng hộp cho lắp ngoài trời, dưới mái và trong phòng kỹ thuật.",
           "id": "Tercetak, tahan hujan, dan tipe kotak untuk pemasangan luar, kanopi, dan ruang mesin.",
-          "th": "แบบหล่อเต็ม แบบกันฝน และแบบกล่อง สำหรับติดตั้งภายนอก ใต้หลังคา และห้องเครื่อง"
+          "th": "แบบหล่อเต็ม แบบกันฝน และแบบกล่อง สำหรับติดตั้งภายนอก ใต้หลังคา และห้องเครื่อง",
+          "zh-TW": "灌封、防雨、箱式，分別對應戶外、雨棚下與配電間安裝。"
         }
       },
       {
@@ -1148,7 +1212,8 @@
           "it": "Dimensionati sul carico",
           "vi": "Tính theo tải thực",
           "id": "Dihitung sesuai beban",
-          "th": "กำหนดขนาดตามโหลด"
+          "th": "กำหนดขนาดตามโหลด",
+          "zh-TW": "按負載選型"
         },
         "text": {
           "en": "We size the driver against the actual module count and leave headroom for inrush at switch-on.",
@@ -1164,7 +1229,8 @@
           "it": "Dimensioniamo l’alimentatore sul numero reale di moduli e lasciamo margine per la corrente di spunto all’accensione.",
           "vi": "Chúng tôi chọn nguồn theo số mô-đun thực tế và để dư cho dòng khởi động lúc bật.",
           "id": "Kami menghitung driver terhadap jumlah modul sebenarnya dan menyisakan ruang untuk arus masuk saat dinyalakan.",
-          "th": "เรากำหนดดราฟเวอร์จากจำนวนโมดูลจริง และเผื่อกระแสพุ่งตอนเปิด"
+          "th": "เรากำหนดดราฟเวอร์จากจำนวนโมดูลจริง และเผื่อกระแสพุ่งตอนเปิด",
+          "zh-TW": "按實際模組數量算驅動器，並留出開機浪湧的餘量。"
         }
       }
     ],
@@ -1189,7 +1255,8 @@
           "it": "Quanto margine devo lasciare?",
           "vi": "Nên để dư bao nhiêu?",
           "id": "Berapa margin yang sebaiknya disisakan?",
-          "th": "ควรเผื่อกำลังไว้เท่าไร"
+          "th": "ควรเผื่อกำลังไว้เท่าไร",
+          "zh-TW": "要留多少餘量？"
         },
         "a": {
           "en": "Plan for about 20 % above the connected load. Drivers dislike running at 100 % in a closed box, and inrush on switch-on is higher than the steady figure.",
@@ -1205,7 +1272,8 @@
           "it": "Circa il 20 % sopra il carico collegato. Gli alimentatori mal tollerano il 100 % in un vano chiuso, e lo spunto all’accensione è più alto del valore di regime.",
           "vi": "Tính khoảng 20% trên tải đấu nối. Nguồn không thích chạy 100% trong hộp kín, và dòng khởi động khi bật cao hơn con số ổn định.",
           "id": "Rencanakan sekitar 20 % di atas beban terpasang. Driver tidak suka bekerja pada 100 % di kotak tertutup, dan arus masuk saat menyala lebih tinggi dari angka tunak.",
-          "th": "เผื่อประมาณ 20 % เหนือโหลดที่ต่ออยู่ ดราฟเวอร์ไม่ชอบทำงานที่ 100 % ในกล่องปิด และกระแสพุ่งตอนเปิดสูงกว่าค่ากระแสคงที่"
+          "th": "เผื่อประมาณ 20 % เหนือโหลดที่ต่ออยู่ ดราฟเวอร์ไม่ชอบทำงานที่ 100 % ในกล่องปิด และกระแสพุ่งตอนเปิดสูงกว่าค่ากระแสคงที่",
+          "zh-TW": "按接入負載的 20 % 左右規劃。驅動器不喜歡在密閉箱裡滿負荷執行，開機浪湧也高於穩態值。"
         }
       },
       {
@@ -1223,7 +1291,8 @@
           "it": "Stagno o antipioggia?",
           "vi": "Chống nước hay chống mưa?",
           "id": "Tahan air atau tahan hujan?",
-          "th": "กันน้ำหรือกันฝน"
+          "th": "กันน้ำหรือกันฝน",
+          "zh-TW": "防水還是防雨？"
         },
         "a": {
           "en": "Waterproof where rain can hit the housing directly. Rainproof only under a canopy — the difference is the gasket and the potted output.",
@@ -1239,7 +1308,8 @@
           "it": "Stagno dove la pioggia può colpire l’involucro direttamente. Antipioggia solo sotto pensilina — la differenza è la guarnizione e l’uscita incapsulata.",
           "vi": "Chống nước khi mưa có thể đập trực tiếp vào vỏ. Chống mưa chỉ dùng dưới mái che — khác nhau ở zoăng và đầu ra rót keo.",
           "id": "Tahan air bila hujan bisa mengenai bodi langsung. Tahan hujan hanya di bawah kanopi — bedanya ada pada gasket dan keluaran yang diisi resin.",
-          "th": "กันน้ำเมื่อฝนกระแทกตัวเรือนได้ตรง ๆ กันฝนใช้ใต้หลังคาเท่านั้น ต่างกันที่ปะเก็นและการหล่อขาออก"
+          "th": "กันน้ำเมื่อฝนกระแทกตัวเรือนได้ตรง ๆ กันฝนใช้ใต้หลังคาเท่านั้น ต่างกันที่ปะเก็นและการหล่อขาออก",
+          "zh-TW": "雨水會直接打到殼體上用防水；只在雨棚下用防雨。差別在密封圈與灌封出線。"
         }
       },
       {
@@ -1257,7 +1327,8 @@
           "it": "Posso usare un 220 V in un mercato a 110 V?",
           "vi": "Dùng được nguồn 220 V ở thị trường 110 V không?",
           "id": "Bisakah unit 220 V dipakai di pasar 110 V?",
-          "th": "ใช้เครื่อง 220 V ในตลาด 110 V ได้ไหม"
+          "th": "ใช้เครื่อง 220 V ในตลาด 110 V ได้ไหม",
+          "zh-TW": "220 V 的機器能用在 110 V 市場嗎？"
         },
         "a": {
           "en": "No. Input voltage is fixed at order time and cannot be converted in the field, so state the destination market when you request the quotation.",
@@ -1273,7 +1344,8 @@
           "it": "No. La tensione d’ingresso è fissata all’ordine e non si converte in campo, quindi indicate il mercato di destinazione quando chiedete il preventivo.",
           "vi": "Không. Điện áp vào chốt theo đơn và không đổi được tại chỗ, nên hãy nói rõ thị trường đích khi yêu cầu báo giá.",
           "id": "Tidak. Tegangan masukan ditetapkan saat pesanan dan tidak bisa diubah di lapangan, jadi sebutkan negara tujuan saat meminta penawaran.",
-          "th": "ไม่ได้ แรงดันขาเข้าถูกกำหนดตอนสั่งและแปลงหน้างานไม่ได้ จึงต้องบอกตลาดปลายทางตอนขอใบเสนอราคา"
+          "th": "ไม่ได้ แรงดันขาเข้าถูกกำหนดตอนสั่งและแปลงหน้างานไม่ได้ จึงต้องบอกตลาดปลายทางตอนขอใบเสนอราคา",
+          "zh-TW": "不行。輸入電壓在下單時固定，現場無法轉換，詢價時請說明目的市場。"
         }
       }
     ]
@@ -1295,7 +1367,8 @@
       "it": "Lenti e accessori",
       "vi": "Thấu kính và phụ kiện",
       "id": "Lensa & Aksesori",
-      "th": "เลนส์และอุปกรณ์"
+      "th": "เลนส์และอุปกรณ์",
+      "zh-TW": "透鏡與配件"
     },
     "tagline": {
       "en": "Optical lenses moulded in-house, plus harnesses, adhesive backing and mounting kits.",
@@ -1311,7 +1384,8 @@
       "it": "Lenti ottiche stampate in casa, più cablaggi, adesivo e kit di montaggio.",
       "vi": "Thấu kính quang học đúc tại xưởng, kèm dây, keo dán và bộ lắp.",
       "id": "Lensa optik dicetak sendiri, plus harness, perekat punggung, dan kit pemasangan.",
-      "th": "เลนส์ทัศนศาสตร์ขึ้นรูปเอง พร้อมสาย harness แผ่นกาวหลัง และชุดยึดติดตั้ง"
+      "th": "เลนส์ทัศนศาสตร์ขึ้นรูปเอง พร้อมสาย harness แผ่นกาวหลัง และชุดยึดติดตั้ง",
+      "zh-TW": "自產光學透鏡，以及線束、背膠與安裝配件。"
     },
     "applications": [
       "channel-letters"
@@ -1330,7 +1404,8 @@
       "it": "Lenti ottiche stampate in casa, più cablaggi, adesivo e kit di montaggio. Sono i pezzi che decidono se un modulo legge come componente o come luce finita.",
       "vi": "Thấu kính quang học đúc tại xưởng, kèm dây, keo dán và bộ lắp. Đây là những chi tiết quyết định một mô-đun trông như linh kiện hay như một chiếc đèn đã hoàn chỉnh.",
       "id": "Lensa optik dicetak sendiri, plus harness, perekat punggung, dan kit pemasangan. Inilah komponen yang menentukan apakah sebuah modul terbaca sebagai komponen atau sebagai lampu jadi.",
-      "th": "เลนส์ทัศนศาสตร์ขึ้นรูปในโรงงานของเราเอง พร้อมสาย harness แผ่นกาวหลัง และชุดติดตั้ง เหล่านี้คือชิ้นส่วนที่ตัดสินว่าโมดูลจะอ่านเป็นชิ้นส่วนหรือเป็นโคมที่เสร็จแล้ว"
+      "th": "เลนส์ทัศนศาสตร์ขึ้นรูปในโรงงานของเราเอง พร้อมสาย harness แผ่นกาวหลัง และชุดติดตั้ง เหล่านี้คือชิ้นส่วนที่ตัดสินว่าโมดูลจะอ่านเป็นชิ้นส่วนหรือเป็นโคมที่เสร็จแล้ว",
+      "zh-TW": "自廠成型的光學透鏡，加上線束、背膠與安裝件。模組看起來是零件還是成品燈具，取決於這些件。"
     },
     "overview": {
       "en": "A lens is designed around the chip, not around a catalogue number: beam angle, uniformity and the cut-off at the edge of a letter face are all set by the profile. Because the mould is ours, a custom angle is a tooling decision rather than a sourcing project. Harnesses, connectors, double-sided backing and clip sets come from the same building, so a kit arrives complete and nobody stops the line for a missing bracket.",
@@ -1346,7 +1421,8 @@
       "it": "Una lente si progetta intorno al chip, non a un numero di catalogo: angolo di fascio, uniformità e taglio sul bordo del fronte della lettera li imposta il profilo. Poiché lo stampo è nostro, un angolo su misura è una decisione di attrezzaggio e non un progetto di acquisto. Cablaggi, connettori, adesivo double-sided e set di clip escono dallo stesso capannone, così il kit arriva completo e nessuno ferma la linea per una staffa mancante.",
       "vi": "Thấu kính được thiết kế quanh chip, không quanh một mã trong danh mục: góc chiếu, độ đều và đường cắt ở mép mặt chữ đều do biên dạng quyết định. Vì khuôn là của xưởng, một góc riêng là quyết định làm khuôn chứ không phải một dự án tìm nguồn. Dây, đầu nối, keo hai mặt và bộ kẹp ra từ cùng một xưởng, nên bộ phụ kiện đến đầy đủ và không ai phải dừng dây chuyền vì thiếu một chiếc kẹp.",
       "id": "Lensa dirancang mengikuti chip, bukan nomor katalog: sudut sinar, kerataan, dan batas potong di tepi muka huruf semuanya ditentukan oleh profil. Karena cetakannya milik kami, sudut khusus adalah keputusan perkakas, bukan proyek pengadaan. Harness, konektor, perekat dua sisi, dan set klip datang dari gedung yang sama, jadi kit tiba lengkap dan tidak ada yang menghentikan lini karena braket kurang.",
-      "th": "เลนส์ถูกออกแบบรอบชิป ไม่ใช่รอบรหัสในแคตตาล็อก: มุมลำแสง ความสม่ำเสมอ และการตัดแสงที่ขอบหน้าตัวอักษร ล้วนกำหนดโดยโปรไฟล์ เพราะแม่พิมพ์เป็นของเรา มุมพิเศษจึงเป็นการตัดสินใจเรื่องเครื่องมือ ไม่ใช่โครงการจัดหา สาย harness ขั้วต่อ แผ่นกาวสองหน้า และชุดคลิปมาจากโรงเดียวกัน ชุดจึงมาครบและไม่มีใครต้องหยุดไลน์เพราะขาดขายึด"
+      "th": "เลนส์ถูกออกแบบรอบชิป ไม่ใช่รอบรหัสในแคตตาล็อก: มุมลำแสง ความสม่ำเสมอ และการตัดแสงที่ขอบหน้าตัวอักษร ล้วนกำหนดโดยโปรไฟล์ เพราะแม่พิมพ์เป็นของเรา มุมพิเศษจึงเป็นการตัดสินใจเรื่องเครื่องมือ ไม่ใช่โครงการจัดหา สาย harness ขั้วต่อ แผ่นกาวสองหน้า และชุดคลิปมาจากโรงเดียวกัน ชุดจึงมาครบและไม่มีใครต้องหยุดไลน์เพราะขาดขายึด",
+      "zh-TW": "透鏡圍繞燈珠設計，而不是圍繞目錄號：配光角、均勻度、字面邊緣的截止都由型面決定。模具是自己的，改角度是開模決定，不是採購專案。線束、聯結器、雙面背膠與卡扣出自同一棟廠房，所以一套件到貨是齊的，不會因為少一個支架停線。"
     },
     "highlights": [
       {
@@ -1364,7 +1440,8 @@
           "it": "Stampi propri",
           "vi": "Khuôn của mình",
           "id": "Cetakan sendiri",
-          "th": "แม่พิมพ์ของเราเอง"
+          "th": "แม่พิมพ์ของเราเอง",
+          "zh-TW": "自有模具"
         },
         "text": {
           "en": "A beam angle change is a mould change here, not a supplier negotiation.",
@@ -1380,7 +1457,8 @@
           "it": "Cambiare angolo di fascio qui è cambiare lo stampo, non negoziare con un fornitore.",
           "vi": "Đổi góc chiếu ở đây là đổi khuôn, không phải thương lượng với nhà cung cấp.",
           "id": "Perubahan sudut sinar di sini adalah perubahan cetakan, bukan negosiasi dengan pemasok.",
-          "th": "การเปลี่ยนมุมแสงคือการเปลี่ยนแม่พิมพ์ที่นี่ ไม่ใช่การเจรจากับซัพพลายเออร์"
+          "th": "การเปลี่ยนมุมแสงคือการเปลี่ยนแม่พิมพ์ที่นี่ ไม่ใช่การเจรจากับซัพพลายเออร์",
+          "zh-TW": "改配光角在這裡是改模具，不是跟供應商談條件。"
         }
       },
       {
@@ -1398,7 +1476,8 @@
           "it": "Kit completo",
           "vi": "Bộ phụ kiện đầy đủ",
           "id": "Kit lengkap",
-          "th": "ชุดครบ"
+          "th": "ชุดครบ",
+          "zh-TW": "成套交付"
         },
         "text": {
           "en": "Lens, harness, backing and clips ship together — no missing part on the assembly line.",
@@ -1414,7 +1493,8 @@
           "it": "Lente, cablaggio, adesivo e clip partono insieme — nessun pezzo mancante in linea.",
           "vi": "Thấu kính, dây, keo và kẹp đi cùng nhau — không thiếu chi tiết nào trên dây chuyền.",
           "id": "Lensa, harness, perekat, dan klip dikirim bersama — tidak ada komponen kurang di lini perakitan.",
-          "th": "เลนส์ สาย harness แผ่นกาวหลัง และคลิป ส่งมาพร้อมกัน ไม่มีชิ้นส่วนขาดบนสายประกอบ"
+          "th": "เลนส์ สาย harness แผ่นกาวหลัง และคลิป ส่งมาพร้อมกัน ไม่มีชิ้นส่วนขาดบนสายประกอบ",
+          "zh-TW": "透鏡、線束、背膠與卡扣一起走——裝配線上不缺件。"
         }
       },
       {
@@ -1432,7 +1512,8 @@
           "it": "Uniformità sul bordo",
           "vi": "Đều ở mép",
           "id": "Rata di tepi",
-          "th": "สม่ำเสมอที่ขอบ"
+          "th": "สม่ำเสมอที่ขอบ",
+          "zh-TW": "邊緣均勻度"
         },
         "text": {
           "en": "Profiles tuned for letter faces, where the fall-off at the return is what the eye catches first.",
@@ -1448,7 +1529,8 @@
           "it": "Profili messi a punto per i fronti delle lettere, dove l’occhio coglie per primo la caduta sul ritorno.",
           "vi": "Biên dạng chỉnh cho mặt chữ, nơi vùng tối ở chỗ gấp là thứ mắt bắt gặp trước.",
           "id": "Profil disetel untuk muka huruf, tempat penurunan cahaya di sisi samping huruf yang pertama ditangkap mata.",
-          "th": "โปรไฟล์ปรับมาสำหรับหน้าตัวอักษร ที่แสงตกตรงความลึกด้านข้างคือสิ่งที่ตาจับก่อน"
+          "th": "โปรไฟล์ปรับมาสำหรับหน้าตัวอักษร ที่แสงตกตรงความลึกด้านข้างคือสิ่งที่ตาจับก่อน",
+          "zh-TW": "型面針對字面調過——回深處的衰減才是眼睛先看到的。"
         }
       },
       {
@@ -1466,7 +1548,8 @@
           "it": "Angolo su misura",
           "vi": "Góc theo yêu cầu",
           "id": "Sudut khusus",
-          "th": "มุมพิเศษ"
+          "th": "มุมพิเศษ",
+          "zh-TW": "定製角度"
         },
         "text": {
           "en": "From a drawing to a sample without leaving the factory.",
@@ -1482,7 +1565,8 @@
           "it": "Dal disegno al campione senza uscire dallo stabilimento.",
           "vi": "Từ bản vẽ đến mẫu mà không ra khỏi xưởng.",
           "id": "Dari gambar ke sampel tanpa keluar pabrik.",
-          "th": "จากแบบถึงตัวอย่างโดยไม่ต้องออกนอกโรงงาน"
+          "th": "จากแบบถึงตัวอย่างโดยไม่ต้องออกนอกโรงงาน",
+          "zh-TW": "從圖紙到樣品，不出廠門。"
         }
       }
     ],
@@ -1507,7 +1591,8 @@
           "it": "Riuscite ad adattare una lente al nostro modulo esistente?",
           "vi": "Có khớp thấu kính với mô-đun hiện có của chúng tôi không?",
           "id": "Bisakah lensa dicocokkan dengan modul kami yang sudah ada?",
-          "th": "จับคู่เลนส์กับโมดูลเดิมของเราได้ไหม"
+          "th": "จับคู่เลนส์กับโมดูลเดิมของเราได้ไหม",
+          "zh-TW": "能配我們現有的模組嗎？"
         },
         "a": {
           "en": "Send the module footprint and the chip position. If an existing mould is close we adjust the profile; if not, we quote a new tool.",
@@ -1523,7 +1608,8 @@
           "it": "Mandate l’ingombro del modulo e la posizione del chip. Se uno stampo esistente è vicino, adattiamo il profilo; altrimenti quotiamo un’attrezzatura nuova.",
           "vi": "Gửi kích thước chân mô-đun và vị trí chip. Nếu khuôn có sẵn gần khớp, chúng tôi chỉnh biên dạng; nếu không, chúng tôi báo giá khuôn mới.",
           "id": "Kirim footprint modul dan posisi chip. Bila cetakan yang ada sudah dekat, profil kami setel; bila tidak, kami tawarkan cetakan baru.",
-          "th": "ส่งขนาด footprint ของโมดูลและตำแหน่งชิปมา ถ้าแม่พิมพ์ที่มีอยู่ใกล้เคียงเราปรับโปรไฟล์ให้ ถ้าไม่ เราจะเสนอราคาแม่พิมพ์ใหม่"
+          "th": "ส่งขนาด footprint ของโมดูลและตำแหน่งชิปมา ถ้าแม่พิมพ์ที่มีอยู่ใกล้เคียงเราปรับโปรไฟล์ให้ ถ้าไม่ เราจะเสนอราคาแม่พิมพ์ใหม่",
+          "zh-TW": "把模組外形與燈珠位置發來。有接近的模具就調型面，沒有就報新開模。"
         }
       },
       {
@@ -1541,7 +1627,8 @@
           "it": "Vendete le lenti da sole?",
           "vi": "Có bán thấu kính riêng không?",
           "id": "Apakah lensa dijual terpisah?",
-          "th": "ขายเลนส์แยกชิ้นไหม"
+          "th": "ขายเลนส์แยกชิ้นไหม",
+          "zh-TW": "透鏡能單獨買嗎？"
         },
         "a": {
           "en": "Yes, as spares or to customers who assemble elsewhere. A minimum quantity applies because they are moulded in runs.",
@@ -1557,7 +1644,8 @@
           "it": "Sì, come ricambi o a clienti che assemblano altrove. Si applica una quantità minima perché sono stampate a lotti.",
           "vi": "Có, như phụ tùng hoặc cho khách tự lắp ở nơi khác. Có số lượng tối thiểu vì thấu kính được đúc theo lô.",
           "id": "Ya, sebagai suku cadang atau untuk pelanggan yang merakit di tempat lain. Ada jumlah minimum karena dicetak per batch.",
-          "th": "ขาย เป็นอะไหล่หรือให้ลูกค้าที่ประกอบเอง มีจำนวนขั้นต่ำเพราะขึ้นรูปเป็นรอบ"
+          "th": "ขาย เป็นอะไหล่หรือให้ลูกค้าที่ประกอบเอง มีจำนวนขั้นต่ำเพราะขึ้นรูปเป็นรอบ",
+          "zh-TW": "可以，作為備件，或給自行組裝的客戶。因為是按批成型，有起訂量。"
         }
       },
       {
@@ -1575,7 +1663,8 @@
           "it": "Quanto serve per una lente nuova?",
           "vi": "Làm thấu kính mới mất bao lâu?",
           "id": "Berapa lama lensa baru?",
-          "th": "เลนส์ใหม่ใช้เวลานานแค่ไหน"
+          "th": "เลนส์ใหม่ใช้เวลานานแค่ไหน",
+          "zh-TW": "新透鏡要多久？"
         },
         "a": {
           "en": "A new mould is quoted with its own sample schedule — it runs longer than a production order and is priced as tooling, separately from the parts.",
@@ -1591,7 +1680,8 @@
           "it": "Un nuovo stampo si quota con il proprio piano campioni — richiede più tempo di un ordine di produzione ed è prezzato come attrezzatura, separatamente dai pezzi.",
           "vi": "Khuôn mới được báo giá kèm lịch mẫu riêng — dài hơn một đơn sản xuất và được tính như chi phí khuôn, tách khỏi tiền linh kiện.",
           "id": "Cetakan baru ditawarkan dengan jadwal sampelnya sendiri — lebih lama dari pesanan produksi dan dihargai sebagai perkakas, terpisah dari komponennya.",
-          "th": "แม่พิมพ์ใหม่มีตารางตัวอย่างของตัวเอง ยาวกว่าคำสั่งผลิตปกติ และคิดเป็นค่าเครื่องมือแยกจากค่าชิ้นส่วน"
+          "th": "แม่พิมพ์ใหม่มีตารางตัวอย่างของตัวเอง ยาวกว่าคำสั่งผลิตปกติ และคิดเป็นค่าเครื่องมือแยกจากค่าชิ้นส่วน",
+          "zh-TW": "新模具單獨報週期——比量產訂單長，按開模計價，與零件價格分開。"
         }
       }
     ]
@@ -1613,7 +1703,8 @@
       "it": "OEM / ODM su misura",
       "vi": "OEM / ODM theo yêu cầu",
       "id": "OEM / ODM Khusus",
-      "th": "OEM / ODM ตามสั่ง"
+      "th": "OEM / ODM ตามสั่ง",
+      "zh-TW": "定製 OEM / ODM"
     },
     "tagline": {
       "en": "Private label silkscreen, custom CCT and wattage, bespoke packaging.",
@@ -1629,7 +1720,8 @@
       "it": "Serigrafia private label, CCT e potenza su misura, imballo dedicato.",
       "vi": "In lụa nhãn riêng, nhiệt độ màu và công suất theo yêu cầu, bao bì riêng.",
       "id": "Sablon label sendiri, CCT dan watt sesuai pesanan, kemasan khusus.",
-      "th": "สกรีนแบรนด์คุณ CCT และวัตต์ตามสั่ง บรรจุภัณฑ์เฉพาะ"
+      "th": "สกรีนแบรนด์คุณ CCT และวัตต์ตามสั่ง บรรจุภัณฑ์เฉพาะ",
+      "zh-TW": "絲印貼牌、定製色溫與功率、專屬包裝。"
     },
     "applications": [
       "channel-letters",
@@ -1649,7 +1741,8 @@
       "it": "Serigrafia private label, CCT e potenza su misura, imballo dedicato. Per distributori e aziende di insegne che hanno bisogno che il prodotto porti il loro nome, non il nostro.",
       "vi": "In lụa nhãn riêng, nhiệt độ màu và công suất theo yêu cầu, bao bì riêng. Dành cho nhà phân phối và công ty biển hiệu cần sản phẩm mang tên mình, không phải tên chúng tôi.",
       "id": "Sablon label sendiri, CCT dan watt sesuai pesanan, kemasan khusus. Untuk distributor dan perusahaan signage yang ingin produknya membawa nama mereka, bukan nama kami.",
-      "th": "สกรีนแบรนด์ตัวเอง CCT และวัตต์ตามสั่ง บรรจุภัณฑ์เฉพาะ สำหรับตัวแทนจำหน่ายและบริษัทป้ายที่ต้องการให้สินค้าแบรนด์ตัวเอง ไม่ใช่ของเรา"
+      "th": "สกรีนแบรนด์ตัวเอง CCT และวัตต์ตามสั่ง บรรจุภัณฑ์เฉพาะ สำหรับตัวแทนจำหน่ายและบริษัทป้ายที่ต้องการให้สินค้าแบรนด์ตัวเอง ไม่ใช่ของเรา",
+      "zh-TW": "私標絲印、定製色溫與功率、專屬包裝。給需要產品掛自己名字、而不是我們名字的經銷商與招牌公司。"
     },
     "overview": {
       "en": "OEM work starts with the drawing, not the catalogue: a housing, a chip, an angle and a label. Tooling is quoted separately from production, so the cost of a custom part is visible instead of buried in the unit price. Packaging, manuals and barcodes are produced to your artwork, and a pre-production sample is approved before the run starts. Your brand appears on the part; ours does not.",
@@ -1665,7 +1758,8 @@
       "it": "Il lavoro OEM parte dal disegno, non dal catalogo: un involucro, un chip, un angolo e un’etichetta. L’attrezzaggio è quotato separatamente dalla produzione, così il costo di un pezzo su misura è visibile invece che nascosto nel prezzo unitario. Imballo, manuali e codici a barre si producono sulla vostra grafica, e un campione pre-produzione viene approvato prima dell’avvio del lotto. Il vostro marchio compare sul pezzo; il nostro no.",
       "vi": "Công việc OEM bắt đầu từ bản vẽ, không từ danh mục: một vỏ, một chip, một góc và một nhãn. Chi phí khuôn được báo riêng khỏi sản xuất, nên tiền của một chi tiết riêng hiện ra rõ thay vì nằm lẫn trong giá đơn vị. Bao bì, tài liệu và mã vạch sản xuất theo file của bạn, và mẫu trước sản xuất được duyệt trước khi chạy lô. Thương hiệu của bạn xuất hiện trên sản phẩm; của chúng tôi thì không.",
       "id": "Pekerjaan OEM dimulai dari gambar, bukan katalog: bodi, chip, sudut, dan label. Perkakas ditawarkan terpisah dari produksi, jadi biaya komponen khusus terlihat, tidak terkubur dalam harga satuan. Kemasan, manual, dan barcode dibuat sesuai artwork Anda, dan sampel pra-produksi disetujui sebelum produksi berjalan. Merek Anda muncul di komponen; merek kami tidak.",
-      "th": "งาน OEM เริ่มจากแบบ ไม่ใช่แคตตาล็อก: ตัวเรือน ชิป มุมแสง และฉลาก ค่าเครื่องมือคิดแยกจากค่าผลิต ต้นทุนชิ้นส่วนพิเศษจึงมองเห็นได้ ไม่ถูกฝังในราคาต่อหน่วย บรรจุภัณฑ์ คู่มือ และบาร์โค้ดผลิตตาม artwork ของคุณ และตัวอย่างก่อนผลิตต้องได้รับการอนุมัติก่อนเริ่มเดินไลน์ แบรนด์ของคุณอยู่บนชิ้นงาน ของเราไม่อยู่"
+      "th": "งาน OEM เริ่มจากแบบ ไม่ใช่แคตตาล็อก: ตัวเรือน ชิป มุมแสง และฉลาก ค่าเครื่องมือคิดแยกจากค่าผลิต ต้นทุนชิ้นส่วนพิเศษจึงมองเห็นได้ ไม่ถูกฝังในราคาต่อหน่วย บรรจุภัณฑ์ คู่มือ และบาร์โค้ดผลิตตาม artwork ของคุณ และตัวอย่างก่อนผลิตต้องได้รับการอนุมัติก่อนเริ่มเดินไลน์ แบรนด์ของคุณอยู่บนชิ้นงาน ของเราไม่อยู่",
+      "zh-TW": "OEM 從圖紙開始，不從目錄開始：殼體、燈珠、角度、標籤。模具費與量產分開報，定製件的成本是看得見的，而不是埋進單價。包裝、說明書與條碼按你的檔案做，量產前先確認產前樣。產品上出現你的品牌，不出現我們的。"
     },
     "highlights": [
       {
@@ -1683,7 +1777,8 @@
           "it": "Il vostro nome sul pezzo",
           "vi": "Tên bạn trên sản phẩm",
           "id": "Nama Anda di komponen",
-          "th": "ชื่อคุณบนชิ้นงาน"
+          "th": "ชื่อคุณบนชิ้นงาน",
+          "zh-TW": "你的名字在件上"
         },
         "text": {
           "en": "Silkscreen, label and packaging carry your brand. Ours does not appear anywhere on the product.",
@@ -1699,7 +1794,8 @@
           "it": "Serigrafia, etichetta e imballo portano il vostro marchio. Il nostro non compare da nessuna parte sul prodotto.",
           "vi": "In lụa, nhãn và bao bì mang thương hiệu của bạn. Của chúng tôi không xuất hiện ở đâu trên sản phẩm.",
           "id": "Sablon, label, dan kemasan membawa merek Anda. Merek kami tidak muncul di mana pun pada produk.",
-          "th": "สกรีน ฉลาก และบรรจุภัณฑ์เป็นแบรนด์คุณ ของเราไม่ปรากฏที่ใดบนสินค้า"
+          "th": "สกรีน ฉลาก และบรรจุภัณฑ์เป็นแบรนด์คุณ ของเราไม่ปรากฏที่ใดบนสินค้า",
+          "zh-TW": "絲印、標籤與包裝都帶你的品牌。產品上任何位置都不出現我們的。"
         }
       },
       {
@@ -1717,7 +1813,8 @@
           "it": "CCT e potenza su misura",
           "vi": "Nhiệt độ màu và công suất riêng",
           "id": "CCT dan watt khusus",
-          "th": "CCT และวัตต์ตามสั่ง"
+          "th": "CCT และวัตต์ตามสั่ง",
+          "zh-TW": "定製色溫與功率"
         },
         "text": {
           "en": "A specific Kelvin or a specific wattage, built to the drawing rather than to the nearest catalogue item.",
@@ -1733,7 +1830,8 @@
           "it": "Un Kelvin specifico o una potenza specifica, costruiti sul disegno invece che sull’articolo di catalogo più vicino.",
           "vi": "Một độ Kelvin cụ thể hay một mức công suất cụ thể, làm theo bản vẽ chứ không theo mã gần nhất trong danh mục.",
           "id": "Kelvin tertentu atau watt tertentu, dibangun sesuai gambar, bukan mengikuti item katalog terdekat.",
-          "th": "เคลวินที่ระบุหรือวัตต์ที่ระบุ สร้างตามแบบ ไม่ใช่เลือกจากรายการที่ใกล้ที่สุด"
+          "th": "เคลวินที่ระบุหรือวัตต์ที่ระบุ สร้างตามแบบ ไม่ใช่เลือกจากรายการที่ใกล้ที่สุด",
+          "zh-TW": "指定的開爾文或指定的功率，按圖紙做，而不是湊到最近的一個目錄型號。"
         }
       },
       {
@@ -1751,7 +1849,8 @@
           "it": "Attrezzaggio dichiarato",
           "vi": "Chi phí khuôn công khai",
           "id": "Perkakas ditawarkan terbuka",
-          "th": "ค่าเครื่องมือชัดเจน"
+          "th": "ค่าเครื่องมือชัดเจน",
+          "zh-TW": "模具費透明"
         },
         "text": {
           "en": "Mould cost is its own line, so the unit price stays comparable with the standard part.",
@@ -1767,7 +1866,8 @@
           "it": "Il costo dello stampo è una voce a sé, così il prezzo unitario resta confrontabile con il pezzo standard.",
           "vi": "Tiền khuôn là một dòng riêng, nên giá đơn vị vẫn so được với hàng tiêu chuẩn.",
           "id": "Biaya cetakan menjadi baris sendiri, sehingga harga satuan tetap sebanding dengan komponen standar.",
-          "th": "ค่าแม่พิมพ์เป็นรายการของตัวเอง ราคาต่อหน่วยจึงเทียบกับชิ้นมาตรฐานได้"
+          "th": "ค่าแม่พิมพ์เป็นรายการของตัวเอง ราคาต่อหน่วยจึงเทียบกับชิ้นมาตรฐานได้",
+          "zh-TW": "模具是獨立一行，單價與標準件仍然可比。"
         }
       },
       {
@@ -1785,7 +1885,8 @@
           "it": "Campione prima del lotto",
           "vi": "Mẫu trước khi chạy lô",
           "id": "Sampel sebelum produksi",
-          "th": "ตัวอย่างก่อนผลิต"
+          "th": "ตัวอย่างก่อนผลิต",
+          "zh-TW": "量產前先試樣"
         },
         "text": {
           "en": "A pre-production sample is approved in writing before mass production starts.",
@@ -1801,7 +1902,8 @@
           "it": "Un campione pre-produzione viene approvato per iscritto prima dell’avvio della produzione.",
           "vi": "Mẫu trước sản xuất được duyệt bằng văn bản trước khi bắt đầu sản xuất hàng loạt.",
           "id": "Sampel pra-produksi disetujui tertulis sebelum produksi massal dimulai.",
-          "th": "ตัวอย่างก่อนผลิตได้รับการอนุมัติเป็นลายลักษณ์อักษรก่อนเริ่มผลิตจำนวนมาก"
+          "th": "ตัวอย่างก่อนผลิตได้รับการอนุมัติเป็นลายลักษณ์อักษรก่อนเริ่มผลิตจำนวนมาก",
+          "zh-TW": "產前樣書面確認後才開量產。"
         }
       }
     ],
@@ -1827,7 +1929,8 @@
           "it": "Qual è il minimo per il private label?",
           "vi": "Nhãn riêng cần tối thiểu bao nhiêu?",
           "id": "Berapa minimum untuk label sendiri?",
-          "th": "สั่งแบรนด์ตัวเองขั้นต่ำเท่าไร"
+          "th": "สั่งแบรนด์ตัวเองขั้นต่ำเท่าไร",
+          "zh-TW": "私標的最小量是多少？"
         },
         "a": {
           "en": "Silkscreen on a standard module starts at the standard MOQ. A new housing or a new lens is a tooling project with its own minimum.",
@@ -1843,7 +1946,8 @@
           "it": "La serigrafia su un modulo standard parte dal MOQ standard. Un involucro nuovo o una lente nuova sono un progetto di attrezzaggio con un minimo proprio.",
           "vi": "In lụa trên mô-đun tiêu chuẩn bắt đầu từ mức tối thiểu tiêu chuẩn. Vỏ mới hoặc thấu kính mới là dự án khuôn với mức tối thiểu riêng.",
           "id": "Sablon pada modul standar mulai dari MOQ standar. Bodi baru atau lensa baru adalah proyek perkakas dengan minimum sendiri.",
-          "th": "สกรีนบนโมดูลมาตรฐานเริ่มที่ MOQ ปกติ ส่วนตัวเรือนใหม่หรือเลนส์ใหม่เป็นงานเครื่องมือที่มีขั้นต่ำของตัวเอง"
+          "th": "สกรีนบนโมดูลมาตรฐานเริ่มที่ MOQ ปกติ ส่วนตัวเรือนใหม่หรือเลนส์ใหม่เป็นงานเครื่องมือที่มีขั้นต่ำของตัวเอง",
+          "zh-TW": "標準模組上的絲印按標準起訂量走。新殼體或新透鏡屬於開模專案，有自己的起訂量。"
         }
       },
       {
@@ -1861,7 +1965,8 @@
           "it": "Firmate un NDA?",
           "vi": "Có ký NDA không?",
           "id": "Apakah kalian menandatangani NDA?",
-          "th": "เซ็น NDA ไหม"
+          "th": "เซ็น NDA ไหม",
+          "zh-TW": "會籤保密協議嗎？"
         },
         "a": {
           "en": "Yes, before any drawings are exchanged. Your artwork and drawings are not shown to other customers.",
@@ -1877,7 +1982,8 @@
           "it": "Sì, prima di qualsiasi scambio di disegni. Le vostre grafiche e i disegni non vengono mostrati ad altri clienti.",
           "vi": "Có, trước khi trao đổi bất kỳ bản vẽ nào. File thiết kế và bản vẽ của bạn không được cho khách khác xem.",
           "id": "Ya, sebelum ada gambar yang dipertukarkan. Artwork dan gambar Anda tidak ditunjukkan ke pelanggan lain.",
-          "th": "เซ็นก่อนแลกแบบกัน artwork และแบบของคุณจะไม่ถูกแสดงให้ลูกค้ารายอื่น"
+          "th": "เซ็นก่อนแลกแบบกัน artwork และแบบของคุณจะไม่ถูกแสดงให้ลูกค้ารายอื่น",
+          "zh-TW": "會，在任何圖紙交換之前。你的檔案與圖紙不會給其他客戶看。"
         }
       },
       {
@@ -1895,7 +2001,8 @@
           "it": "Di chi è lo stampo?",
           "vi": "Khuôn thuộc về ai?",
           "id": "Siapa pemilik cetakannya?",
-          "th": "แม่พิมพ์เป็นของใคร"
+          "th": "แม่พิมพ์เป็นของใคร",
+          "zh-TW": "模具歸誰？"
         },
         "a": {
           "en": "Agreed at quotation. Tooling can be customer-owned, in which case it is never used for another buyer.",
@@ -1911,7 +2018,8 @@
           "it": "Si concorda in fase di preventivo. L’attrezzatura può essere del cliente, e in quel caso non viene mai usata per un altro acquirente.",
           "vi": "Thỏa thuận khi báo giá. Khuôn có thể thuộc khách, khi đó không bao giờ dùng cho người mua khác.",
           "id": "Disepakati saat penawaran. Perkakas bisa dimiliki pelanggan, dan bila demikian tidak pernah dipakai untuk pembeli lain.",
-          "th": "ตกลงกันตอนเสนอราคา ค่าเครื่องมือเป็นของลูกค้าได้ และในกรณีนั้นจะไม่ถูกใช้กับผู้ซื้อรายอื่น"
+          "th": "ตกลงกันตอนเสนอราคา ค่าเครื่องมือเป็นของลูกค้าได้ และในกรณีนั้นจะไม่ถูกใช้กับผู้ซื้อรายอื่น",
+          "zh-TW": "報價時約定。可以歸客戶所有，那樣我們不會用它給別的買家生產。"
         }
       }
     ]
