@@ -192,3 +192,18 @@ withTW(articleUi);
 export function at(lang: Lang, key: string): string {
   return articleUi[lang]?.[key] ?? articleUi.en[key] ?? key;
 }
+
+/* Malay — article chrome. The 33 notes are merged one batch at a time into
+   articles.json by tools/merge-lang.py so each one can be checked before it goes in. */
+const MS_ART: Record<string, string> = {
+  'art.crumbs': 'Nota teknikal',
+  'art.inShort': 'Ringkasnya',
+  'art.faq': 'Soalan yang dijawab di sini',
+  'art.related': 'Dibaca bersama',
+  'art.relatedLead': 'Halaman tempat angka ini masuk ke dalam spesifikasi.',
+  'art.min': 'min bacaan',
+  'art.back': 'Semua soal jawab teknikal',
+  'art.more': 'Nota teknikal lain',
+  'art.moreLead': 'Satu soalan satu nota, dijawab daripada piawaian dan lukisan, bukan daripada katalog.',
+};
+Object.assign(articleUi, { ms: { ...(articleUi.ms ?? {}), ...MS_ART } });
