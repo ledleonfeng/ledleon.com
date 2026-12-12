@@ -1,0 +1,170 @@
+{
+  "ip68-conditions": {
+    "title": "L’IP68 è una riga vuota finché non ci sono le condizioni",
+    "standfirst": "L’otto non ha una profondità fissa né un tempo fisso: li fornisce il costruttore. Se quei due numeri non sono nel contratto, avete comprato una parola.",
+    "sections": [
+      {
+        "h": "Otto è il livello che vi restituisce una domanda",
+        "p": "I livelli cinque, sei e sette sono fissi: un getto definito, oppure un metro per trenta minuti. Il livello otto è immersione continua, e la norma lascia di proposito profondità e durata al costruttore, perché il servizio continuo copre tutto, dal raccordo di una fontana a una luce da banchina. Quindi un IP68 nudo su un datasheet non è una specifica: è un invito a chiedere. Uno utilizzabile si legge come una frase: due metri, ventiquattro ore, acqua dolce, campione nuovo, provato secondo il comma dell’immersione della norma sulla protezione contro la penetrazione."
+      },
+      {
+        "h": "Che cosa contiene una riga IP68 utilizzabile",
+        "p": "Profondità, durata, tipo d’acqua, condizione del campione e comma di prova. Aggiungete la temperatura se l’insegna sta al sole o in una cella frigorifera, perché pressione e dilatazione cambiano con essa. Aggiungete la regola di accettazione: nessuna penetrazione dannosa, e la funzione ancora dentro tolleranza dopo la permanenza in acqua, non solo l’interno asciutto. Se un fornitore non sa mettere questi cinque punti per iscritto, il numero che sta citando è marketing, e il prezzo va confrontato su quella base."
+      },
+      {
+        "h": "Dove un’insegna IP68 fallisce comunque",
+        "p": "Al passaggio del cavo, sulla guarnizione dopo qualche estate di deformazione permanente, e sul giunto dove il sale ha cristallizzato e ha fatto leva sulla tenuta. La prova di immersione si fa a una temperatura e non la cicla, quindi un contenitore che passa a temperatura ambiente può ancora pompare acqua quando scalda al sole e si raffredda di notte. E un contenitore IP68 è di solito chiuso senza sfiato: la condensa che rovina un’insegna IP67 ha ancora meno vie d’uscita in una IP68."
+      },
+      {
+        "h": "Come metterlo nel contratto",
+        "p": "Scrivete la riga con profondità e tempo, nominate il comma di prova, e aggiungete una prova di immersione sul primo pezzo più una prova su un campione per lotto per gli ordini ripetuti. Pretendete i ricambi: una guarnizione e un pressacavo ogni dieci pezzi sono un’assicurazione a buon mercato. Allegare un disegno di montaggio con il passaggio verso il basso e un’ansa di gocciolamento, e dichiarate che cosa annulla la classificazione: cavi tagliati, un foro aggiunto, un pressacavo di misura sbagliata. Allora il numero ha un significato che potete far rispettare, invece di una parola che potete solo ripetere."
+      }
+    ],
+    "ratings": [
+      { "text": "profondità e durata le fornisce il costruttore, non la norma" },
+      { "text": "nominate il comma della prova di immersione, o il rapporto non è verificabile" },
+      { "text": "primo pezzo più un campione per lotto, non una prova una volta sola" },
+      { "text": "cavi tagliati, un foro in più o un pressacavo sbagliato chiudono la classificazione" }
+    ],
+    "faq": [
+      {
+        "q": "Posso specificare IP68 a dieci metri?",
+        "a": "Sì, ma il progetto cambia: pareti più spesse, elettronica completamente incapsulata, niente sfiato, pressacavi più robusti e una prova vera a quella profondità. Aspettatevi che prezzo e tempi si muovano, e che la manutenibilità scenda. Se la profondità è solo occasionale, un IP67 ben fatto con un buono scarico è di solito l’acquisto migliore."
+      },
+      {
+        "q": "IP68 significa che posso interrarlo?",
+        "a": "No. L’immersione in acqua pulita non dice nulla su pressione del terreno, drenaggio, radici o chimica del suolo. L’interro è un problema di progetto diverso e vuole una specifica propria, di solito una classe di protezione più alta più una protezione meccanica."
+      },
+      {
+        "q": "Perché l’IP68 costa così tanto di più?",
+        "a": "Perché cambiano contenitore, incapsulamento, pressacavi e prove, e ogni lotto di solito ha un campione immerso invece di un certificato una tantum. Una parte del prezzo è il progetto, una parte è la prova. Chiedete quale delle due state pagando: la seconda è quella che rende utilizzabile la promessa."
+      }
+    ]
+  },
+  "batch-traceability": {
+    "title": "L’etichetta è l’unica presa che avete",
+    "standfirst": "Codice di lotto, bin, data, quantità. Se non sono stampati, un guasto al terzo anno non si riconduce a un lotto, a una bobina o a una macchina — e diventa una discussione invece di un’analisi.",
+    "sections": [
+      {
+        "h": "Che cosa deve esserci sulla bobina",
+        "p": "Un codice di lotto, una data di produzione, il codice di bin, la quantità e il modello. È il minimo che permette di collegare un modulo guasto alle bobine usate su quella faccia, al giorno in cui sono state fatte e alla macchina che le ha lavorate. Senza, un reclamo si può solo formulare come «alcuni si sono guastati», che è una frase su cui nessun tecnico può agire. Chiedete lo schema dei codici in lettere latine e cifre anche quando l’etichetta è per il resto in cinese: un codice che nessuno può ridigitare non è un codice."
+      },
+      {
+        "h": "Che cosa conservare, e fino a quando",
+        "p": "Un modulo di riferimento attaccato alla propria etichetta, un quadrato del materiale reale della faccia, una fotografia dell’etichetta della bobina, un verbale di messa in servizio con tensione, corrente e colore misurati in testa, e la specifica firmata. Teneteli fino alla fine della garanzia più un anno, in un cassetto asciutto, non su uno scaffale in officina dove arriva il sole. L’intero set costa meno di un modulo di ricambio ed è l’unica cosa che risponde a «che cosa abbiamo installato davvero» due anni dopo."
+      },
+      {
+        "h": "Come un codice accorcia un reclamo",
+        "p": "Con un codice di lotto il fornitore può controllare che altro è uscito da quel lotto, se il reclamo si ripete e se il guasto è nel modulo o a monte. Senza, l’unica risposta sicura è sostituire tutto, il che o spreca stock buono o lascia la causa vera al suo posto. Un codice vi protegge anche dall’opposto: condannare un ordine intero per un giunto difettoso che si trovava nella prima scatola aperta."
+      },
+      {
+        "h": "Fatene un’abitudine in cantiere",
+        "p": "Quattro abitudini coprono quasi tutto: fotografate l’etichetta della bobina prima che salga il primo modulo, segnate sul disegno le posizioni dei moduli per lotto, tenete l’etichetta della bobina vuota nella cartella del progetto e scrivete i numeri misurati il giorno della messa in servizio. Nessuna richiede più di un minuto, e insieme trasformano una futura discussione in una ricerca."
+      }
+    ],
+    "ratings": [
+      { "text": "il codice che collega un modulo guasto alle sue bobine e alla data" },
+      { "text": "un modulo approvato, attaccato alla propria etichetta" },
+      { "text": "tensione, corrente e colore misurati sulla faccia finita" },
+      { "text": "foto dell’etichetta prima del primo modulo: un minuto" }
+    ],
+    "faq": [
+      {
+        "q": "Devo davvero tenere un campione per anni?",
+        "a": "Un modulo e un quadrato di materiale di faccia, in un cassetto, costano quasi nulla e chiudono subito il «questo non è quello che abbiamo approvato». Senza, entrambe le parti discutono a memoria, e la memoria favorisce sempre chi sta parlando."
+      },
+      {
+        "q": "L’etichetta è solo in cinese: è un problema?",
+        "a": "Non se il codice è in lettere latine e cifre e ne avete una foto. Quello che rompe la tracciabilità è un codice che non si può ridigitare in una mail o in un foglio. Chiedete lo schema una volta, scrivetelo nella specifica e fotografate ogni etichetta invece di trascriverla."
+      },
+      {
+        "q": "Serve anche quando l’insegna viene rivenduta?",
+        "a": "Sì. Una cartella con la specifica, i codici di lotto e i numeri di messa in servizio è ciò che permette a un trasferimento di garanzia o a un secondo proprietario di reclamare. La maggior parte delle garanzie muore in un trasloco, non in un guasto."
+      }
+    ]
+  },
+  "sign-retrofit": {
+    "title": "Un retrofit comincia con un metro a nastro, non con un catalogo",
+    "standfirst": "Prima di quotare moduli nuovi per un cassone vecchio, quattro misure decidono tutto: profondità utile, stato della faccia, dove può stare l’alimentatore e come era davvero distribuita la luce vecchia. Saldatele e la luce nuova è più scura della vecchia o visibilmente a puntini.",
+    "sections": [
+      {
+        "h": "Quattro numeri prima del catalogo",
+        "p": "Profondità utile dalla piastra posteriore alla faccia; materiale ed età della faccia; percorso e sezione del cavo esistente; posizione del vecchio punto di alimentazione. La profondità fissa quanto i moduli possono stare lontani dal diffondente e quindi il passo. L’età della faccia conta perché un acrilico ingiallito o velato si mangia la luce in più che state pagando. Il cavo decide se il 24 V arriva ancora in testa. Il punto di alimentazione decide se l’alimentatore entra nella scatola o se serve un contenitore adiacente con un pressacavo."
+      },
+      {
+        "h": "I watt vecchi non sono l’obiettivo",
+        "p": "Un cassone costruito intorno a tubi fluorescenti era dimensionato in watt per metro quadro, non in luce sulla faccia. Quei watt non si traducono: la stessa faccia alla stessa luminosità chiede spesso meno della metà della potenza elettrica in LED, ed è per questo che «teniamo gli stessi watt» produce un cassone troppo luminoso e un alimentatore che scalda. Misurate la faccia vecchia se funziona ancora, oppure prendete il «più o meno così luminosa» del cliente e scrivete il moltiplicatore nel preventivo. Poi fissate l’obiettivo in lumen per metro quadro e lasciate che il passo lo segua, non il contrario."
+      },
+      {
+        "h": "La profondità fissa il passo, la distanza fissa i puntini",
+        "p": "Moduli più vicini al diffondente chiedono un passo più stretto per sembrare uniformi; moduli più lontani si possono distanziare, ma solo se il diffondente ha abbastanza separazione per fonderli. In un cassone basso le opzioni oneste sono un layout a luce laterale, un passo più fitto, o accettare una faccia leggermente texturizzata. In un cassone profondo il rischio si sposta dall’altra parte: troppa distanza, punti caldi sopra ogni modulo e angoli scuri. Disegnate una sezione in scala prima di ordinare: la maggior parte degli errori di retrofit si vede in quel disegno."
+      },
+      {
+        "h": "I quattro pezzi che tutti dimenticano",
+        "p": "Dove sta l’alimentatore e come si raffredda — una scatola chiusa non ha ricambio d’aria, quindi un alimentatore dato per aria aperta va derograto o spostato fuori. Come entra il cavo nuovo — il foro vecchio non ha pressacavo né tenuta, e la prima pioggia lo trova. Se la piastra posteriore è abbastanza piana e senza ruggine per incollare o avvitare; una piastra imbarcata diventa una faccia con le onde. E come la manuterrà il prossimo: lasciate uno sportello o un pannello smontabile, altrimenti il primo guasto significa smontare tutta la faccia."
+      }
+    ],
+    "ratings": [
+      { "text": "profondità utile, dalla piastra alla faccia: misurata, non stimata" },
+      { "text": "lumen per metro quadro, concordati per iscritto prima del passo" },
+      { "text": "segue profondità e distanza dal diffondente, mai i watt vecchi" },
+      { "text": "posizione, ricambio d’aria e deroga decisi prima dell’ordine" }
+    ],
+    "faq": [
+      {
+        "q": "Posso tenere l’alimentatore vecchio?",
+        "a": "Solo se è un alimentatore in tensione costante con l’uscita giusta e margine sufficiente per il carico nuovo, e solo se non ha l’età del cassone. I vecchi reattori per fluorescenti non si possono riusare per niente; i vecchi alimentatori LED di solito nemmeno, perché carico nuovo e targa vecchia raramente coincidono. Mettete da subito un alimentatore nuovo nel prezzo: è il pezzo più economico del lavoro e la causa più comune di un secondo intervento."
+      },
+      {
+        "q": "La faccia è ingiallita: va sostituita?",
+        "a": "Misuratela contro un foglio nuovo dello stesso spessore, o confrontate un angolo pulito con il centro. Se la differenza si vede in pieno giorno, i moduli nuovi lavoreranno attraverso un filtro, e il cliente giudicherà il retrofit dalla faccia, non dal modulo. Sostituire la faccia è spesso ciò che fa sembrare nuovo il lavoro; lasciarla fa sembrare stanco anche un impianto corretto."
+      },
+      {
+        "q": "Il cliente dice «come prima»: come entra in un preventivo?",
+        "a": "Come numero, o come frase con un moltiplicatore dichiarato. «Come l’esistente, misurato a un valore di lux registrato sulla faccia il giorno del sopralluogo» oppure «una volta e mezzo la luminosità esistente» vanno bene entrambi. «Come prima» da solo no: non è verificabile alla consegna e verrà rinegoziato alla consegna."
+      }
+    ]
+  },
+  "module-cleaning": {
+    "title": "Pulire una faccia accesa senza portarsi via il pannello",
+    "standfirst": "La maggior parte dei danni al pannello li fa il panno, non lo sporco. Acrilico e policarbonato sono morbidi, tengono la carica statica, e i solventi dei normali detergenti per vetri li attaccano abbastanza lentamente che la crepa compare settimane dopo, quando la luce è accesa e il cliente sta guardando.",
+    "sections": [
+      {
+        "h": "La polvere è carica, e un panno asciutto la sposta soltanto",
+        "p": "Una faccia in plastica accumula carica statica con il tempo asciutto e trattiene la polvere come uno schermo. Passarci sopra un panno asciutto trascina granelli su una superficie molto più morbida del vetro, quindi è la prima passata quella che fa la maggior parte dei graffi fini. Soffiate o spazzate prima — una spazzola morbida o un soffiatore sollevano ciò che è sciolto. Poi un panno in microfibra strizzato quasi asciutto, dall’alto verso il basso. Un secondo panno in microfibra asciutto toglie la pellicola d’acqua. Due panni e un secchio battono un panno e uno spruzzatore, ogni volta."
+      },
+      {
+        "h": "Che cosa attacca davvero il pannello",
+        "p": "Alcol, acetone, ammoniaca e il detergente dei normali prodotti per vetri sono i sospetti di sempre. Sull’acrilico allentano le tensioni di stampaggio e producono il crazing — una ragnatela di crepe fini quasi invisibili con la luce di casa e molto visibili nel momento in cui si accendono i moduli dietro. Il policarbonato è attaccato di più dagli alcali e dallo strofinare ripetuto che consuma la sua pelle indurita agli UV, dopo di che ingiallisce più in fretta del dovuto. L’acqua ad alta pressione è un problema a parte: non pulisce una tenuta, la mette alla prova, e di solito vince sul pressacavo e sul giunto."
+      },
+      {
+        "h": "Una routine che sta su un foglio di manutenzione",
+        "p": "Spegnete, lasciate raffreddare i moduli, lavorate all’ombra se possibile. Spazzolate o soffiate dall’alto verso il basso. Lavate con sapone neutro e acqua, una porzione di pannello per volta, e risciacquate prima che il sapone asciughi. Togliete l’acqua con una microfibra pulita, non con un tergivetro e non con un raschietto. Mai vapore, mai una spugna abrasiva, mai un panno caduto per terra. Se va pulito l’interno della scatola, usate spazzola e aspiratore invece di un panno bagnato, e fatelo nella stagione asciutta così l’umidità ha dove andare."
+      },
+      {
+        "h": "Dove la pulizia diventa un reclamo",
+        "p": "Graffi, crazing, una chiazza velata dove qualcuno ha strofinato troppo, acqua dentro dopo un lavaggio: ognuno di questi finisce nella stessa conversazione, e l’esito dipende da che cosa era scritto prima che qualcuno prendesse in mano un panno. Mettete metodo, prodotti, intervallo e responsabile nel foglio di manutenzione, e fatelo firmare alla consegna. I siti costieri, i punti ristoro e le facce vicine a un cantiere chiedono un intervallo più breve di una via di uffici. Un registro di pulizia di una riga — data, chi, che cosa è stato usato — non costa nulla e chiude la maggior parte di queste discussioni al primo minuto."
+      }
+    ],
+    "ratings": [
+      { "text": "la polvere è carica: soffiate o spazzate prima che un panno la tocchi" },
+      { "text": "alcol, acetone, ammoniaca: crazing che si vede solo accesa" },
+      { "text": "due microfibre, una quasi asciutta: mai raschietti o spugne abrasive" },
+      { "text": "l’intervallo dipende da sale, grasso e polvere: scritto, non supposto" }
+    ],
+    "faq": [
+      {
+        "q": "Posso usare semplicemente l’alcol?",
+        "a": "Sul policarbonato una passata rapida con poco alcol di solito è tollerata. Sull’acrilico è un azzardo: allenta le tensioni e il crazing può comparire settimane dopo, il che significa che il danno arriva quando avete già lasciato il cantiere. Per la pulizia quotidiana, sapone neutro e acqua fanno il lavoro senza rischio. Tenete il solvente per togliere residui di adesivo, su una zona piccola, e provatelo prima su uno scarto."
+      },
+      {
+        "q": "Si può lavare con l’idropulitrice?",
+        "a": "Da lontano, con un getto a ventaglio largo e mai puntato su un giunto, un pressacavo o uno sfiato, di solito sopravvive. Puntata su una tenuta diventa una prova per cui quella tenuta non è mai stata certificata, e l’acqua trova prima il pressacavo perché è lì che vive la tolleranza fra cavo e inserto. Se la faccia è vicina a una strada o a una costa e ha bisogno di un lavaggio vero, mettete in budget la sostituzione delle tenute invece di promettere che non succederà."
+      },
+      {
+        "q": "Ogni quanto va pulita?",
+        "a": "Giudicate da quello che si deposita, non dal calendario. Una faccia sotto gli alberi raccoglie linfa e polline; una sopra una cappa di cucina raccoglie grasso che diventa una pellicola opaca; una faccia costiera raccoglie sale che trattiene umidità. In quei posti un risciacquo mensile può essere giusto, e in una via interna pulita due volte l’anno basta. Più del numero conta che l’intervallo sia scritto nel foglio di manutenzione, così la pulizia smette di essere una decisione del giorno."
+      }
+    ]
+  }
+}

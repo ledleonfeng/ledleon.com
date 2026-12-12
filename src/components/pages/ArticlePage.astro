@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { at } from '../../i18n/article';
+import { ratingCode } from '../../i18n/ratingCodes';
 import { rz } from '../../i18n/resources';
 import { t } from '../../i18n/ui';
 import { SITE } from '../../lib/seo';
@@ -25,7 +26,8 @@ const { lang, article } = Astro.props;
 
 const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en ?? '') : '');
 
-const codeOf = (c: string | Record<string, string>) => (typeof c === 'string' ? c : pick(c));
+const codeOf = (c: string | Record<string, string>) =>
+  typeof c === 'string' ? ratingCode(lang, c) : (c[lang] ?? ratingCode(lang, c.en ?? ''));
 
 const seriesAll = await getCollection('series');
 const otherNotes = (await getCollection('articles'))

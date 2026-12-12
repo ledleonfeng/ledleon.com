@@ -1,0 +1,170 @@
+{
+  "seasonal-thermal": {
+    "title": "Progettate per la notte più fredda e il pomeriggio più caldo",
+    "standfirst": "La temperatura muove due cose in un’insegna: la resistenza del rame e la tensione diretta dei moduli. Entrambe si muovono di percentuali a una cifra, quindi nessuna delle due spiega una faccia che a gennaio sembra metà. Quello che si guasta davvero sta ai due estremi: un alimentatore che non parte a meno dieci, e una scatola sigillata che al sole arriva a sessanta.",
+    "sections": [
+      {
+        "h": "Due numeri si muovono, entrambi di poco",
+        "p": "La resistenza del rame sale di circa quattro decimi di punto percentuale per grado, quindi una tratta calcolata a venti gradi sta circa il dieci per cento sotto a meno dieci e il quindici sopra a sessanta. La tensione diretta dei moduli scende quando la giunzione scalda, e tira dall’altra parte: un modulo freddo assorbe un po’ meno corrente, uno caldo un po’ di più. Entrambi gli effetti restano a una cifra e in parte si annullano, ed è per questo che una caduta del cinque per cento progettata a temperatura ambiente non diventa un disastro d’inverno. Misurate la faccia ai due estremi dell’anno una volta, e smetterete di dare la colpa al cavo per quello che è davvero un diffondente sporco o un alimentatore invecchiato."
+      },
+      {
+        "h": "Che cosa si guasta davvero a meno dieci",
+        "p": "L’avviamento a freddo è il primo. I condensatori elettrolitici perdono capacità e guadagnano resistenza quando si raffreddano, e un alimentatore dichiarato per meno venti può sfarfallare o rifiutarsi a meno dieci dopo due inverni. Chiedete la temperatura di avviamento, non il campo di stoccaggio: sono righe diverse sullo stesso datasheet. Secondo, la condensa: una scatola sigillata respira dal suo sfiato, e l’acqua che esce a mezzogiorno torna alle tre di notte come velo sul lato interno del diffondente e sulla scheda dell’alimentatore. Terzo, i materiali: le guaine dei cavi si irrigidiscono, l’inserto del pressacavo si sfila fuori asse quando il cavo viene piegato a freddo, e l’acrilico è più fragile, quindi è la botta durante l’installazione a incrinarlo, non il vento."
+      },
+      {
+        "h": "Che cosa si guasta davvero a più cinquanta",
+        "p": "Un’insegna sigillata al sole lavora molto sopra la temperatura dell’aria: i moduli aggiungono calore, la scatola lo trattiene, e la piastra posteriore è rivolta al muro. Quella è la temperatura che l’alimentatore vede davvero, ed è quella che non compare su nessun disegno. Un alimentatore dato per quaranta gradi di ambiente e montato dove ne trova sessanta viene sollecitato oltre la targa, e i suoi elettrolitici pagano: circa ogni dieci gradi dimezzano la vita che il dato in ore presupponeva. Pagano anche i moduli: giunzioni più calde significano efficienza più bassa e decadimento del flusso più rapido, quindi la faccia corretta alla consegna è più scura al terzo anno esattamente nell’ora in cui il cliente la guarda. Il pomeriggio più caldo è anche quello in cui la testa lontana è più debole, perché la resistenza del rame è al massimo proprio quando l’alimentatore è al minimo."
+      },
+      {
+        "h": "Controllate i due estremi, non la media",
+        "p": "Fate i conti due volte: una alla temperatura di avviamento più bassa che siete disposti a promettere, una alla temperatura di scatola più alta che potete difendere. Sul lato freddo, chiedete il dato di avviamento per iscritto e, per tutto ciò che sta all’aperto, insistite su uno sfiato così l’acqua ha un’uscita. Sul lato caldo, prendete la deroga dell’alimentatore alla temperatura reale della scatola invece che all’ambiente del datasheet, e tenete il carico nella metà inferiore di quello che resta. Per il cavo, la resistenza un po’ più alta di una giornata calda è già coperta dal margine del dieci per cento che dovreste portare; se non lo è, la tratta era già troppo tirata a temperatura ambiente. Poi misurate la stessa faccia a febbraio e ad agosto, e scrivete entrambi i numeri: quella coppia di letture chiude ogni discussione sul fatto che l’insegna sia diventata più scura o che il cliente ci si sia abituato."
+      }
+    ],
+    "ratings": [
+      { "text": "circa quattro decimi di punto per grado: qualche percento, non un modo di guastarsi" },
+      { "text": "la tensione diretta scende quando la giunzione scalda: tira dall’altra parte" },
+      { "text": "temperatura di avviamento, non campo di stoccaggio — e uno sfiato per l’acqua" },
+      { "text": "derogate alla temperatura reale della scatola, poi tenete il carico nella metà bassa" }
+    ],
+    "faq": [
+      {
+        "q": "D’inverno la testa è più scura: è la caduta di tensione?",
+        "a": "Di solito no. Il freddo abbassa la resistenza del rame, quindi la caduta migliora leggermente, non peggiora. Quello che peggiora d’inverno è tutto il resto: un diffondente sporco sembra più scuro contro un cielo grigio basso, l’alimentatore può avviarsi debolmente, e l’occhio si adatta diversamente al crepuscolo. Misurate con un tester la testa e l’inizio nello stesso pomeriggio prima di cambiare qualcosa: se sono calate della stessa proporzione, la causa è a monte, non nel cavo."
+      },
+      {
+        "q": "L’alimentatore dice meno venti: basta?",
+        "a": "Solo se quello è il dato di avviamento e l’alimentatore è nuovo. Il numero sulla maggior parte delle etichette è il campo di stoccaggio o di esercizio, non la temperatura alla quale si accenderà in modo affidabile dopo due inverni, e gli elettrolitici invecchiano. Per tutto ciò che deve funzionare in un locale non riscaldato, chiedete l’avviamento per iscritto, tenete il carico modesto e montate l’alimentatore dove fa meno freddo — lontano dalla faccia, fuori dal metallo che tocca l’esterno."
+      },
+      {
+        "q": "Perché l’insegna è più scura nel pomeriggio più caldo?",
+        "a": "Perché tre cose raggiungono il picco insieme: i moduli sono più caldi e quindi meno efficienti, il rame è alla resistenza più alta e la testa lontana cede di più, e l’alimentatore è più vicino al suo limite termico, dove alcuni tipi iniziano a rientrare. Se il cedimento si vede, il rimedio è di solito elettrico e non ottico: una tratta in bassa tensione più corta, un conduttore più grande, o un alimentatore più vicino al carico."
+      }
+    ]
+  },
+  "power-supply-placement": {
+    "title": "Dove sta l’alimentatore decide quanto dura",
+    "standfirst": "Lo stesso alimentatore è un pezzo da cinque anni in un posto e da due in un altro, e dell’alimentatore non cambia niente. La posizione è quattro decisioni — quanto caldo, quanto lontano, come si entra, come si manutiene — e le prime due tirano in direzioni opposte, ed è per questo che la risposta è raramente «mettetelo nella scatola».",
+    "sections": [
+      {
+        "h": "Quattro domande, in quest’ordine",
+        "p": "Primo, qual è la temperatura dove starà, nella settimana peggiore dell’anno. Secondo, quanto è lunga la tratta in bassa tensione da lì all’ultimo modulo, perché su quella lunghezza si calcola la caduta. Terzo, come entra davvero il cavo, e c’è spazio per un pressacavo e un’ansa di gocciolamento. Quarto, una persona può arrivarci con un cacciavite senza smontare la faccia. Rispondete in quest’ordine e la maggior parte delle discussioni sulla posizione sparisce; rispondete nell’ordine in cui arrivano di solito i disegni, cioè nessuno, e l’alimentatore finisce dove c’era un buco."
+      },
+      {
+        "h": "Dentro: cavo corto, aria calda",
+        "p": "Dentro vince sul lato elettrico: la tratta in bassa tensione è la più corta possibile, quindi la caduta è piccola e la testa lontana somiglia a quella vicina. Dentro perde sul calore. Una scatola sigillata non ha ricambio d’aria, ogni watt che l’alimentatore dissipa diventa calore nella stessa scatola che già trattiene il calore dei moduli e assorbe sole sulla piastra posteriore, e la temperatura che l’alimentatore vede può stare ben sopra quella dell’aria dichiarata nel datasheet. Due abitudini tengono onesto il conto: derogate alla temperatura della scatola e non all’ambiente, e non riempite la scatola — un alimentatore montato piatto contro una piastra calda, con i morsetti verso l’alto, sta chiedendo di durare poco. Se la scatola è così piccola che l’alimentatore tocca il calore dei moduli, il suo posto è fuori."
+      },
+      {
+        "h": "Fuori: aria fresca, cavo più lungo",
+        "p": "Spostare l’alimentatore fuori compra temperatura e paga in rame. Quella lunghezza in più entra nella stessa somma della tratta originale, quindi una decisione presa per il calore può trasformare in silenzio una caduta del quattro per cento in una dell’otto. Ricalcolate con la lunghezza totale nuova, non aggiungendo un margine stimato. Poi date al contenitore quello che la scatola gli dava: una classificazione almeno pari a quella dell’insegna, una schermatura solare con aria dietro invece di un coperchio appoggiato sopra, pressacavi che entrano dal basso con un’ansa di gocciolamento, e fissaggi che reggono anche il peso del cavo. Un alimentatore su una parete con il cavo che penzola dai morsetti è un reclamo in garanzia con la data scritta sopra."
+      },
+      {
+        "h": "Quello che vogliono sia l’ispettore sia il tecnico",
+        "p": "Un alimentatore che si possa sezionare, marcare e raggiungere. Sezionare: un interruttore o un magnetotermico che toglie la bassa tensione senza togliere la corrente alla strada, e che non stia dietro una porta chiusa di cui nessuno ha la chiave. Marcare: un’etichetta sul contenitore che dica che cosa alimenta, a che tensione e dove comincia il circuito. Raggiungere: abbastanza gioco per tirare fuori l’alimentatore e mettere un tester sui morsetti senza tenerlo per aria, e un fissaggio che si toglie con due viti. Aggiungete uno schema di cablaggio dentro il coperchio, e un alimentatore di scorta a magazzino per tutto ciò che dista più di un’ora. Niente di questo è ingegneria; tutto questo è la differenza fra una riparazione e uno smontaggio."
+      }
+    ],
+    "ratings": [
+      { "text": "la temperatura della scatola nella settimana peggiore, non l’ambiente del datasheet" },
+      { "text": "la lunghezza in bassa tensione si ricalcola ogni volta che l’alimentatore si sposta" },
+      { "text": "ingressi dal basso, con ansa di gocciolamento e uno sfiato che funziona" },
+      { "text": "sezionare, marcare, raggiungere col tester: o verrà tagliato fuori" }
+    ],
+    "faq": [
+      {
+        "q": "L’alimentatore può stare dentro la scatola dell’insegna?",
+        "a": "Sì, se derogate per la temperatura della scatola, tenete l’alimentatore fuori dal calore dei moduli e lo montate in modo che l’aria gli passi accanto. No, se la scatola è sigillata, piccola e già piena: un alimentatore di quella taglia in quello spazio sta chiedendo di guastarsi presto, e spostarlo fuori costa meno del secondo intervento. La decisione è una lettura di temperatura, non una preferenza."
+      },
+      {
+        "q": "Può stare sul tetto?",
+        "a": "Può, e i tetti sono fra i posti più caldi in cui un alimentatore venga mai installato: sole pieno, nessun’ombra e una superficie che accumula calore fino a sera. Se non c’è alternativa, usate un contenitore schermato con aria dietro e sopra, tenete il carico basso, e calcolate la tratta in bassa tensione e la sua caduta sulla lunghezza reale: una posizione sul tetto aggiunge di solito decine di metri. Controllate anche chi è autorizzato a salirci, perché un alimentatore che nessuno raggiunge è un alimentatore che nessuno manuterrà."
+      },
+      {
+        "q": "Posso portare la rete invece di un lungo cavo in bassa tensione?",
+        "a": "Spesso sì, ed è di solito la risposta più economica a distanza, perché la caduta su una tratta lunga a tensione di rete è trascurabile al confronto. Quello che guadagna in rame lo paga in responsabilità: cavo, protezione, sezionamento e contenitore devono rispettare le regole locali per la rete all’aperto, e il lavoro non è più qualcosa che un installatore di insegne può firmare da solo. Tenete l’alimentatore vicino all’insegna, tenete la tratta di rete abbastanza corta da essere ispezionata, e non mescolate mai le due tensioni in un contenitore senza una barriera e un’etichetta."
+      }
+    ]
+  },
+  "lens-choice": {
+    "title": "Angolo della lente, profondità e passo: scegliere l’ottica per un cassone",
+    "standfirst": "Una lente da 15° in un cassone da 40 mm fa puntini luminosi; una da 160° in un cassone da 200 mm fa un pannello piatto. L’angolo è solo metà della decisione: profondità e passo fanno il resto.",
+    "sections": [
+      {
+        "h": "L’angolo sul foglio è un dato a metà potenza",
+        "p": "L’angolo del fascio è la larghezza totale a metà massimo: l’angolo fra le due direzioni in cui l’intensità è scesa al 50 % del picco. Non dice nulla sulla luce fuori da quel cono, e nulla su quanto uniformemente è riempito dentro. Due lenti entrambe marcate 120° possono sembrare diverse sullo stesso modulo, perché una ha la sommità piatta e l’altra un picco netto con code lunghe. È per questo che un angolo da solo non si confronta fra fornitori: chiedete la curva di distribuzione, o mettete i campioni sullo stesso diffondente e fotografateli entrambi."
+      },
+      {
+        "h": "La profondità fissa l’angolo più stretto che potete usare",
+        "p": "Un modulo sta in fondo al cassone e il diffondente è la faccia davanti. La luce deve percorrere la profondità e sovrapporsi ancora al vicino prima di raggiungere l’acrilico, o il pannello mostra puntini luminosi distinti. Come punto di partenza, mettete il passo dei moduli all’incirca uguale alla profondità del cassone, poi verificate su un campione. I cassoni profondi — 120 mm e oltre per le lettere grandi — tollerano lenti da 15–30°, che è ciò che porta luce nei ritorni di una lettera scatolata senza disperderla. I cassoni bassi, 40–60 mm, chiedono 120–160° perché il cono si sia allargato abbastanza quando arriva al diffondente."
+      },
+      {
+        "h": "Passo e angolo si muovono insieme, una variabile per volta",
+        "p": "Allargare la lente non aggiunge luce. Gli stessi lumen distribuiti su un’area più ampia danno una lettura più bassa al tester e un pannello più piatto: utile in un cassone basso, inutile se il cassone è profondo e le pareti sono vicine. Stringere la lente alza la lettura al centro e il rischio di un punto caldo. Quando un pannello sembra sbagliato, cambiate una delle tre cose — angolo, passo, profondità — e rifotografate la stessa carta bianca sul piano del diffondente. Due cambi insieme e non saprete quale ha aiutato."
+      },
+      {
+        "h": "Che cosa scrivere sull’ordine",
+        "p": "Scrivete l’angolo della lente in gradi, il passo dei moduli in millimetri, la profondità interna, la gradazione del diffondente e l’obiettivo: o un rapporto centro-bordo che avete già accettato, o l’illuminamento sulla faccia. Tenete il codice della lente insieme al codice del modulo: una lente è accoppiata a un portalente preciso, e cambiare portalente fra serie di solito fa perdere la tenuta. Non mescolate due angoli nello stesso cassone: il pannello mostrerà due zone, e davanti a una fotocamera la giunta è evidente anche quando l’occhio la perdona."
+      }
+    ],
+    "ratings": [
+      { "text": "larghezza totale a metà massimo: i punti al 50 %, non il bordo visibile" },
+      { "text": "il passo parte all’incirca dalla profondità, poi decide un campione" },
+      { "text": "angolo, passo o profondità: uno per volta, stessa carta bianca" },
+      { "text": "lente e portalente viaggiano con il codice del modulo" }
+    ],
+    "faq": [
+      {
+        "q": "Posso usare una lente da 15° in un cassone da 40 mm?",
+        "a": "No. A 40 mm il cono non si è allargato abbastanza per sovrapporsi al vicino, quindi il pannello mostra punti luminosi dietro l’acrilico. A quella profondità usate 120–160°, oppure aumentate la profondità."
+      },
+      {
+        "q": "Una lente più larga rende l’insegna più luminosa?",
+        "a": "No. Distribuisce gli stessi lumen su un’area più grande: il tester legge più basso e il pannello sembra più uniforme. La luminosità viene dal numero di moduli e dalla corrente di pilotaggio, non dalla lente."
+      },
+      {
+        "q": "Le lenti sono intercambiabili fra le vostre serie?",
+        "a": "Solo dove il modulo è stato progettato per quella lente. Ogni lente è accoppiata a un portalente e a una tenuta; il codice sul modulo vi dice quale. Chiedete prima di sostituire."
+      }
+    ]
+  },
+  "warranty-claim-form": {
+    "title": "Un reclamo in garanzia è un fascicolo, non una lamentela",
+    "standfirst": "Le prime quarantotto ore dopo il guasto di un’insegna decidono se il reclamo è valutabile. Sei campi, una foto dell’etichetta e due letture di tensione chiudono la maggior parte dei casi prima che qualcuno spedisca qualcosa.",
+    "sections": [
+      {
+        "h": "Tre fatti spariscono nella prima ora",
+        "p": "Quando una faccia si spegne, l’istinto è smontare il pannello e mettere un modulo nuovo. Quell’unico gesto di solito distrugge il reclamo: il pezzo guasto finisce nel bidone, il cablaggio viene disturbato e nessuno scrive che cosa leggeva il tester. Le tre cose che spariscono per prime sono la data in cui è comparso il sintomo, l’etichetta di lotto sul modulo guasto e le misure prese mentre il guasto era ancora presente. Fotografate l’etichetta prima di toccare qualsiasi cosa, scrivete data e ora, e misurate l’alimentazione all’uscita dell’alimentatore e di nuovo in testa alla linea con l’insegna ancora accesa. Dieci minuti di lavoro decidono se la conversazione successiva riguarda un difetto o un’opinione."
+      },
+      {
+        "h": "Sei campi che rendono valutabile un reclamo",
+        "p": "Uno: codice modello e codice di lotto, letti entrambi dall’etichetta, non dalla fattura. Due: quantità coinvolta rispetto alla quantità installata, più la data di installazione. Tre: una fotografia dell’etichetta, nitida, con tutto il codice leggibile. Quattro: il sintomo con data di inizio e uno schema — tutti i moduli della linea, un solo modulo, o una banda scura a un estremo. Cinque: numeri, non aggettivi — tensione all’uscita dell’alimentatore, tensione in testa alla linea, corrente se potete pinzarla, e la temperatura ambiente o di scatola. Sei: fotografie alla stessa esposizione, faccia accesa e faccia spenta, più un primo piano del modulo guasto. Un reclamo con questi sei si risolve in una risposta. Un reclamo senza diventa una settimana di domande, e chi legge inizia a sospettare l’installazione invece del pezzo."
+      },
+      {
+        "h": "Sostituzione, nota di credito o rifacimento sono tre risposte diverse",
+        "p": "Un modulo guasto dentro il termine di solito si sostituisce pezzo per pezzo, e la questione del trasporto la chiude chi ha sbagliato. Una nota di credito si adatta a un lotto fuori colore ma ancora utilizzabile: il pannello resta su e lo sconto si registra. Il rifacimento vale quando il guasto è nell’installazione: un alimentatore dimensionato senza deroga, un cavo troppo sottile per la tratta, un pressacavo che lascia entrare acqua. Inquadrare il reclamo in una di queste tre presto ferma la discussione sui soldi prima che cominci, perché ognuna ha un responsabile diverso. Chiedete che cosa vuole davvero il cliente prima di proporre: la maggior parte delle officine di insegne preferisce quattro moduli martedì a una nota di credito il mese prossimo."
+      },
+      {
+        "h": "Che cosa uccide un reclamo in silenzio",
+        "p": "Nessuna etichetta, perché il modulo è stato pulito con solvente e la stampa è venuta via con la polvere. Cavi tagliati, perché il pannello andava smontato in fretta. Un alimentatore sostituito con quello che c’era sul furgone, che cambia la corrente e nasconde la causa originale. Due lotti mescolati in una sola linea, così lo schema non si legge più. Un reclamo presentato al tredicesimo mese senza registro di manutenzione, su un’insegna mai pulita. Niente di tutto questo è disonesto: è l’aspetto di una settimana piena. Il contromisura costa poco: una foto dell’etichetta all’installazione, una riga per insegna in un foglio di manutenzione, e la regola che niente si sostituisce prima di essere fotografato."
+      }
+    ],
+    "ratings": [
+      { "text": "fotografate il codice di lotto prima di smontare il pannello" },
+      { "text": "alimentazione all’uscita dell’alimentatore e in testa, insegna ancora accesa" },
+      { "text": "sostituzione, nota di credito o rifacimento: decidete prima di parlare di soldi" },
+      { "text": "non buttate il pezzo guasto prima di aver concordato la causa" }
+    ],
+    "faq": [
+      {
+        "q": "Quanto tempo ho per presentare un reclamo?",
+        "a": "Il termine decorre dalla data della fattura, non dal giorno in cui ve ne siete accorti, quindi presentatelo appena compare il sintomo: è il ritardo che fa sembrare un difetto un’usura. I reclami tardivi si leggono comunque, ma la mancanza del registro di quando è iniziato li indebolisce."
+      },
+      {
+        "q": "Devo rispedire il modulo guasto?",
+        "a": "Spedítelo quando la causa è contestata. Foto e due letture di tensione chiudono la maggior parte dei reclami senza trasporto; il pezzo deve viaggiare solo quando la domanda è perché si è guastato, non se si è guastato."
+      },
+      {
+        "q": "Sostituite una bobina intera per un modulo guasto?",
+        "a": "La sostituzione è per pezzo guasto, a meno che lo schema non dica altro. Quando i guasti si concentrano in un codice di lotto o in una finestra di produzione, la risposta cambia e guardiamo il lotto invece del pezzo."
+      }
+    ]
+  }
+}
