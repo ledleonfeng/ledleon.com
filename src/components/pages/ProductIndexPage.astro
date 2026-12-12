@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import { t } from '../../i18n/ui';
 import { st } from '../../i18n/series';
 import { localizePath, type Lang } from '../../i18n/routes';
+import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
 
 interface Props {
@@ -12,6 +13,40 @@ interface Props {
 const { lang } = Astro.props;
 const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
 const pad = (n: number) => String(n).padStart(2, '0');
+
+const selfPath = localizePath('/products/', lang);
+const hubName = t(lang, 'nav.products');
+
+const crumbs = [
+  { name: t(lang, 'nav.home'), url: localizePath('/', lang) },
+  { name: hubName, url: selfPath },
+];
+
+const schemaLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      item: `${SITE}${c.url}`,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `${hubName} — LEDLEON`,
+    url: `${SITE}${selfPath}`,
+    description: t(lang, 'products.lead'),
+    hasPart: series.map((s) => ({
+      '@type': 'CollectionPage',
+      name: s.data.name[lang] ?? s.data.name.en,
+      url: `${SITE}${localizePath(`/products/${s.id}/`, lang)}`,
+    })),
+    isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+  },
+];
 ---
 
 <section class="s-hero s-hero-index">
@@ -47,3 +82,5 @@ const pad = (n: number) => String(n).padStart(2, '0');
 </section>
 
 <CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(schemaLd)} />
