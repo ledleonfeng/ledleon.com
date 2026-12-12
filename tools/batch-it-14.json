@@ -1,0 +1,170 @@
+{
+  "dark-stretch": {
+    "title": "Perché la testa lontana di una linea si spegne — e che cosa la risolve davvero",
+    "standfirst": "Le ultime lettere non sono stanche e l’alimentatore non è debole. Il rame ha una resistenza, e la caduta è aritmetica: si calcola prima di ordinare l’alimentatore sbagliato.",
+    "sections": [
+      {
+        "h": "L’aritmetica, in una riga",
+        "p": "Rame a 20 °C: 0,5 mm² sono circa 0,035 Ω per metro per conduttore, quindi andata e ritorno fanno 0,07 Ω al metro. A 2 A sono 0,14 V persi per ogni metro di cavo. Dieci metri fino all’ultima lettera costano 1,4 V: circa il 12 % di un impianto a 12 V e il 6 % di uno a 24 V. Il flusso segue la corrente, non la tensione, ma un 12 % di caduta si vede come uno scalino — ed è per questo che lo stesso prodotto sembra a posto sul banco e disomogeneo sul muro."
+      },
+      {
+        "h": "Misurare ai due capi, sotto carico",
+        "p": "Una lettura all’alimentatore senza niente collegato non dice quasi nulla. Accendete l’insegna, poi misurate i volt ai morsetti dell’alimentatore e di nuovo all’ultimo modulo: la differenza è il rame. Se i due valori coincidono e la testa resta scura, il problema è nei moduli o nel giunto, non nel cavo. Se è il morsetto dell’alimentatore a cedere sotto carico, l’alimentatore è fuori specifica. Un tester e due letture separano tre riparazioni diverse."
+      },
+      {
+        "h": "Quattro rimedi, in ordine di quanto costano",
+        "p": "Primo, alimentare i due capi della linea: la corrente in ogni percorso si dimezza e la caduta scende a un quarto, al costo di un cavo in più. Secondo, salire di sezione: 0,75 mm² è circa due terzi della resistenza di 0,5 mm². Terzo, passare a 24 V, che riduce la caduta a un quarto a parità di watt. Quarto, dividere la faccia in due tratte con un alimentatore vicino a ciascuna. Comprare un alimentatore più grande non risolve niente di tutto questo, perché la caduta avviene dopo l’alimentatore."
+      },
+      {
+        "h": "Quale sintomo indica quale causa",
+        "p": "Insegna tutta uniformemente più scura, ogni lettera uguale: regolazione dell’alimentatore o alimentatore già al limite, non il rame. Un gradiente, più chiara dove arriva l’alimentazione e più scura in fondo: caduta di tensione, come sopra. Un modulo spento dentro una lettera accesa: quel modulo, il suo connettore o la polarità. Un colore assente su tutta l’insegna: il canale del controller o la linea comune. Sfarfallio su un solo circuito: un giunto, non l’alimentatore. Ordinare il sintomo prima di toccare qualcosa evita un secondo intervento."
+      }
+    ],
+    "ratings": [
+      { "text": "circa 0,07 Ω al metro andata e ritorno; 0,14 V persi al metro a 2 A" },
+      { "text": "1,4 V persi a 2 A — 12 % di 12 V, 6 % di 24 V" },
+      { "text": "dimezza la corrente per percorso, porta la caduta a un quarto" },
+      { "text": "a parità di watt, un quarto della corrente e un quarto della caduta" }
+    ],
+    "faq": [
+      {
+        "q": "Un alimentatore più grande risolve la testa scura?",
+        "a": "No. L’alimentatore fissa la tensione ai suoi morsetti; è il cavo a decidere quanto arriva all’ultimo modulo. Un modello più potente aiuta solo se il vecchio cedeva già sotto carico — e la prova delle due letture lo dice in un minuto."
+      },
+      {
+        "q": "Quanto può essere lunga una linea a 24 V?",
+        "a": "Fissate un limite in volt, non in metri: tenete la caduta sotto il 5 % circa, che a 24 V sono 1,2 V. Con 0,5 mm² e 2 A sono poco più di otto metri per tratta; con 0,75 mm² o alimentando i due capi si arriva a circa il triplo. Calcolate con la corrente reale, non con il massimo di targa."
+      },
+      {
+        "q": "Posso semplicemente alzare un po’ la tensione?",
+        "a": "Solo dentro il campo di regolazione e solo se la testa vicina non è già al massimo del modulo. Portare 12 V a 13 V schiarisce il fondo ma sovralimenta il primo metro, dove l’elettrolitico nel modulo e il fosforo invecchiano prima. Alimentare i due capi o usare un cavo più grosso fa lo stesso senza spingere niente oltre il limite."
+      }
+    ]
+  },
+  "flicker-diagnosis": {
+    "title": "Sfarfallio: alimentatore, dimmer o un giunto lento",
+    "standfirst": "Tre guasti diversi sembrano uguali a occhio e completamente diversi alla fotocamera di un telefono a 240 fotogrammi. Prima identificate la frequenza: la riparazione discende da lì.",
+    "sections": [
+      {
+        "h": "Tre frequenze, tre guasti",
+        "p": "Un’ondulazione a 100 o 120 Hz — il doppio della rete — viene dal filtraggio dell’alimentatore ed è di solito invisibile finché qualcosa si muove veloce davanti alla fotocamera. Da qualche centinaio di hertz a qualche chilohertz è il PWM di un dimmer: si vede come bande nel video e come stroboscopia su un oggetto che gira. Un lampeggio più lento e irregolare, ogni uno o due secondi, non è frequenza: è un problema termico o di contatto — un alimentatore che rientra per sovratemperatura, o un connettore che si dilata quando scalda."
+      },
+      {
+        "h": "La prova col telefono non costa nulla",
+        "p": "Filmate la faccia accesa in slow motion — 240 fotogrammi al secondo se il telefono lo permette — e scorrete fotogramma per fotogramma. Bande scure che attraversano l’inquadratura indicano PWM. Un tremolio fine e uniforme al doppio della rete indica ondulazione. Un singolo vuoto ogni uno o due secondi indica un rientro termico o un giunto difettoso. Questo vi dice quale dei tre avete prima di aprire qualsiasi cosa, e anche se il reclamo del cliente riguarda la luce o il video che ne ha fatto."
+      },
+      {
+        "h": "Le quattro cause da controllare per prime",
+        "p": "Uno: un dimmer non previsto per la tensione costante — la maggior parte dei dimmer da parete è a taglio di fase per lampade di rete e sul 12 V si comporta in modo imprevedibile. Due: un alimentatore molto sotto il carico nominale, dove alcuni modelli pulsano invece di regolare. Tre: un neutro condiviso o un positivo comune che porta tre colori, così la corrente di un canale modula la luminosità di un altro. Quattro: un connettore meccanicamente stretto ma elettricamente lento, di solito quello in fondo alla linea dove il cavo è stato tirato di più."
+      },
+      {
+        "h": "Che cosa cambiare, in ordine",
+        "p": "Sostituite il dimmer con uno specificato per tensione costante e per il campo di carico, oppure rinunciate alla regolazione e commutate il primario. Fate lavorare l’alimentatore fra il 60 e l’80 % del nominale, mai al 5 %. Date a ogni colore il proprio ritorno all’alimentatore invece di una linea comune. Rifate il connettore di testa e aggiungete uno scarico di trazione, così non è il cavo a tenere il giunto. Se lo sfarfallio sopravvive a tutti e quattro, mettete un tester sull’alimentatore e osservate la continua mentre lampeggia: quella lettura nomina il colpevole."
+      }
+    ],
+    "ratings": [
+      { "text": "doppio della rete, dal filtraggio dell’alimentatore; tremolio fine, di solito invisibile" },
+      { "text": "da centinaia di Hz a qualche kHz, dal dimmer; bande nel video, stroboscopia sulle parti in rotazione" },
+      { "text": "tenete il 60–80 % del nominale; alcuni alimentatori pulsano molto sotto" },
+      { "text": "un ritorno per colore; una linea comune fa modulare un canale sull’altro" }
+    ],
+    "faq": [
+      {
+        "q": "Lo sfarfallio si vede solo in video. L’insegna è difettosa?",
+        "a": "Non per forza. Un’ondulazione che l’occhio media diventa visibile con un otturatore da 1/1000 s, ed è normale per un alimentatore capacitivo semplice. Diventa un difetto quando il cliente filma l’insegna per i social, o quando lo sfarfallio è profondo al punto da vedersi a occhio. In quel caso specificate un alimentatore con ondulazione più bassa, non un modulo diverso."
+      },
+      {
+        "q": "Due alimentatori sulla stessa insegna possono darsi fastidio?",
+        "a": "Solo se le uscite sono messe in parallelo senza condivisione. Tenete separati i lati in continua, ciascuno con le proprie linee, e collegate solo la terra di protezione. Se un controller comune pilota entrambi, la sua massa di segnale diventa il punto condiviso: va bene, ma le uscite degli alimentatori non vanno ponticellate per farne una più grande."
+      },
+      {
+        "q": "Un cavo più lungo peggiora lo sfarfallio?",
+        "a": "Per l’ondulazione no: la caduta è in prevalenza resistiva e regolare. Conta per altre due cose — lo spunto, dove una tratta lunga e sottile si comporta come bassa impedenza all’accensione, e l’accoppiamento, dove un cavo di segnale o di rete che corre affiancato inietta disturbo. Tenete l’alimentatore vicino al carico e il segnale del dimmer lontano dalla rete dove il cavo è lungo."
+      }
+    ]
+  },
+  "moisture-in-sign": {
+    "title": "Perché un’insegna sigillata si appanna comunque dentro",
+    "standfirst": "L’IP67 sul modulo non dice niente sulla scatola. Che cosa condensa, da dove entra l’aria e quattro rimedi nell’ordine che funziona.",
+    "sections": [
+      {
+        "h": "Da dove arriva l’acqua",
+        "p": "L’aria calda porta acqua; l’aria fredda non può. A 30 °C e 80 % di umidità relativa un metro cubo contiene circa 24 g di vapore; raffreddato a 15 °C ne contiene circa 13 g. La differenza si deposita sulla superficie più fredda all’interno — di solito la lamiera posteriore in alluminio e l’acrilico, non il modulo. Una scatola chiusa in un pomeriggio umido parte con quell’acqua già dentro."
+      },
+      {
+        "h": "Perché l’IP67 non vi salva",
+        "p": "L’IP67 classifica il modulo contro polvere e immersione temporanea. Non classifica il contenitore e non dice nulla sul ciclo di pressione che spinge aria dentro e fuori due volte al giorno. L’aria entra dai pressacavi, dalle guarnizioni che hanno preso la forma, dai fori delle viti non sigillati e lungo i fili di un cavo che termina in una scatola di derivazione bagnata."
+      },
+      {
+        "h": "Quattro rimedi, in questo ordine",
+        "p": "Primo, sigillate i passaggi: un pressacavo con l’inserto che corrisponde al diametro del cavo, e una guarnizione compressa, non schiacciata. Secondo, praticate uno scarico da 3–4 mm con rete in acciaio inox nel punto più basso: l’acqua che entra deve poter uscire. Terzo, montate uno sfiato in ePTFE traspirante, così la pressione si equalizza senza trasportare gocce. Quarto, assemblate e chiudete con tempo asciutto, o lavate con aria secca; il disseccante serve per il viaggio, non per cinque anni."
+      },
+      {
+        "h": "Distinguere i due casi",
+        "p": "Velo uniforme su tutta la faccia, più denso in alto, è condensa: aria e temperatura, si risolve con uno sfiato. Gocce distinte, colature o acqua ferma sul bordo inferiore sono infiltrazione: va sistemato il passaggio. Se compare solo dopo una notte fredda e sparisce verso mezzogiorno, è condensa e non c’è nessuna perdita."
+      }
+    ],
+    "ratings": [
+      { "text": "modulo protetto da polvere e immersione temporanea; nulla sulla scatola" },
+      { "text": "modulo protetto contro getti d’acqua; il contenitore resta una questione separata" },
+      { "text": "la membrana ePTFE lascia passare vapore e aria, blocca le gocce; la pressione si equalizza senza acqua" },
+      { "text": "3–4 mm nel punto più basso con rete; l’unica uscita per l’acqua entrata" }
+    ],
+    "faq": [
+      {
+        "q": "Una busta di disseccante risolve?",
+        "a": "Per il container sì; dentro un’insegna no. Una busta si satura in poche settimane e poi diventa una fonte d’acqua. Usatela per il viaggio e toglietela dall’abitudine per le insegne installate."
+      },
+      {
+        "q": "Posso sigillare la scatola completamente?",
+        "a": "Non potete. Un salto di 20 K cambia la pressione interna quanto basta a flettere la guarnizione, e l’aria si muove. O le date un percorso controllato con uno sfiato, o se ne troverà uno non controllato."
+      },
+      {
+        "q": "Lo sfiato fa entrare acqua?",
+        "a": "Una membrana in ePTFE lascia passare vapore e aria ma non acqua liquida alle pressioni che vede un’insegna. Montatela su una superficie verticale, con la membrana di lato o verso il basso, mai rivolta in alto dove può raccogliere acqua."
+      }
+    ]
+  },
+  "face-brightness": {
+    "title": "Quanto deve essere luminosa la faccia — e che cosa si mangia la luce",
+    "standfirst": "Il dato in lumen si misura sul LED. Quando la luce esce dall’acrilico ne è già sparita circa la metà. Tre perdite, tre obiettivi, una prova da chiedere nel datasheet.",
+    "sections": [
+      {
+        "h": "Tre perdite prima della faccia",
+        "p": "Un modulo da 160 lm/W a 0,72 W produce circa 115 lm. L’acrilico opale ne lascia passare di norma il 40–55 %, meno se colorato o texturizzato. La sovrapposizione fra moduli ne spreca un po’, e una faccia in opera da due anni perde qualche punto per lo sporco. Un valore realistico sulla faccia è 45–60 lm da quei 115."
+      },
+      {
+        "h": "Di che cosa ha bisogno l’occhio",
+        "p": "Valori di partenza, non legge: una faccia interna per il retail legge 1.000–2.000 cd/m², un’insegna stradale di giorno ne chiede 3.000–5.000, e una faccia al sole diretto ancora di più. Lo standard di marca del cliente prevale su tutti e tre. La luminanza si misura sulla faccia accesa, non sul modulo: un datasheet senza lettura di faccia è solo metà specifica."
+      },
+      {
+        "h": "Perché aggiungere moduli è il rimedio caro",
+        "p": "Raddoppiare i moduli raddoppia i watt, il calore sotto l’acrilico e il carico su cavo e alimentatore — e il calore è ciò che accorcia l’L70. Controllate prima il materiale della faccia e la profondità: un opale più denso può costare un quinto dell’emissione per un aspetto che una gradazione più chiara dà comunque. Cambiate il passo per secondo, la potenza per terza."
+      },
+      {
+        "h": "I tre numeri da chiedere",
+        "p": "Chiedete il flusso alla corrente di esercizio reale, non a una corrente di laboratorio; l’angolo del fascio con la sua tolleranza; e una lettura di luminanza presa a una profondità dichiarata, attraverso un acrilico dichiarato. Con questi tre un confronto è aritmetica. Senza, il dato in lumen è decorazione e il foglio più luminoso di solito ha solo una lente più stretta."
+      }
+    ],
+    "ratings": [
+      { "text": "misurato sul LED a una corrente dichiarata; non è quello che esce dalla faccia" },
+      { "text": "il 40–55 % della luce passa; meno se colorato o texturizzato" },
+      { "text": "luminanza sulla faccia accesa; l’unico numero che confronta due insegne" },
+      { "text": "fissa passo e sovrapposizione; un cassone basso chiede più moduli per la stessa uniformità" }
+    ],
+    "faq": [
+      {
+        "q": "160 lm/W bastano per un’insegna stradale?",
+        "a": "Dipende dall’acrilico, dalla profondità e dal passo, non dal solo modulo. Attraverso un opale al 45 % a 60 mm di profondità quel modulo dà ben sotto i 3.000 cd/m² sul bordo lontano: è il caso in cui il dato del datasheet lusinga l’insegna."
+      },
+      {
+        "q": "Un cassone da 60 mm può arrivare a 5.000 cd/m²?",
+        "a": "Solo con passo stretto, acrilico ad alta trasmissione e molti watt — e allora il limite diventa il calore, non la luce. A quel punto la risposta onesta è un cassone più profondo o un materiale di faccia diverso, non un alimentatore più grande."
+      },
+      {
+        "q": "Un modulo più luminoso è sempre meglio?",
+        "a": "No. Di notte l’occhio giudica uniformità e colore molto prima dell’emissione. Un punto caldo davanti a una lente legge peggio di una faccia più scura del dieci per cento e uniforme, e viene peggio anche in fotografia."
+      }
+    ]
+  }
+}

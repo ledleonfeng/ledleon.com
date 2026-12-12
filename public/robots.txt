@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-# AI crawlers — explicitly allowed so LEDLEON can be cited by assistants
+# Search and answer engines — allowed so LEDLEON can be cited
 User-agent: GPTBot
 Allow: /
 

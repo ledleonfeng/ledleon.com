@@ -1,0 +1,170 @@
+{
+  "cable-gauge": {
+    "title": "Che sezione serve davvero a una linea a 24 V",
+    "standfirst": "La sezione la decide la caduta, non quello che entra nel morsetto. Cinque sezioni, una tabella e due numeri che chiudono la discussione.",
+    "sections": [
+      {
+        "h": "La caduta segue lunghezza e corrente, non i watt",
+        "p": "La resistenza di un anello di rame è 2 × 0,0172 × lunghezza ÷ sezione: lunghezza in metri, sezione in mm², risultato in ohm. A 3 A su 10 m, 0,75 mm² perde 1,38 V, cioè il 5,7 % di 24 V. La stessa tratta in 1,5 mm² perde 0,69 V, il 2,9 %. I watt non entrano mai nella formula; ci entrano la corrente in testa alla linea e la distanza dall’ultimo modulo."
+      },
+      {
+        "h": "La tabella che chiude la discussione",
+        "p": "3 A, 10 m, 24 V: 0,5 mm² perde 2,06 V, 8,6 %; 0,75 mm² 1,38 V, 5,7 %; 1,0 mm² 1,03 V, 4,3 %; 1,5 mm² 0,69 V, 2,9 %; 2,5 mm² 0,41 V, 1,7 %. Sotto il 5 % è il limite di lavoro per le linee in tensione costante. Sotto il 10 % l’insegna si accende ancora, ma la testa è visibilmente più scura e l’alimentatore scalda di più a pari uscita."
+      },
+      {
+        "h": "Dimezzate i volt e lo stesso cavo non basta più",
+        "p": "A 12 V la stessa potenza assorbe il doppio della corrente. Quattro ampere su 20 m con 0,75 mm² fanno 3,67 V di caduta, cioè il 15,3 % di 24 V e il 30,6 % di 12 V. Quella tratta si accende lo stesso, e il cliente vede metà insegna più scura. Sul 12 V la dorsale sale di solito di una o due sezioni, oppure l’alimentatore si avvicina a pochi metri dal primo modulo."
+      },
+      {
+        "h": "Che cosa va scritto nel disegno",
+        "p": "Scrivete tre cose: sezione, distanza dall’alimentatore all’ultimo modulo e corrente in testa alla linea. Tenete una sola sezione per tutta la tratta invece di scalare ai giunti, perché una coda sottile annulla una dorsale grossa. Se il calcolo cade fra due sezioni, prendete la maggiore: la differenza è di centesimi al metro, e l’alternativa è rifare il cablaggio in cantiere."
+      }
+    ],
+    "ratings": [
+      { "text": "entra nel morsetto, non in una tratta da 10 m: 8,6 % a 3 A" },
+      { "text": "il default diffuso: va bene fino a circa 10 m a 3 A, 5,7 %" },
+      { "text": "la dorsale sicura per i cassoni a 24 V: 2,9 % a 3 A" },
+      { "text": "limite di lavoro per le linee in tensione costante; al 10 % si accende e basta" }
+    ],
+    "faq": [
+      {
+        "q": "Posso esagerare con la sezione?",
+        "a": "Sì, fino a quello che accettano morsetto e pressacavo. Più rame abbassa solo caduta e calore; al modulo non fa mai male. Fa male una coda sottile in fondo a una dorsale grossa."
+      },
+      {
+        "q": "Il cavo si dimensiona sulla portata o sulla caduta?",
+        "a": "Su entrambe, ma rispondono a domande diverse: la portata evita che il rame scaldi, la caduta decide se la testa lontana è ancora presentabile. Su tratte a 24 V da 10–30 m di solito comanda la caduta."
+      },
+      {
+        "q": "Il 12 V ha bisogno di un’altra tabella?",
+        "a": "Stessa formula, metà dei volt: ogni percentuale raddoppia a parità di watt. Una tratta che va bene a 24 V spesso non è accettabile a 12 V."
+      }
+    ]
+  },
+  "driver-derating": {
+    "title": "Perché un alimentatore da 300 W non è da 300 W dentro un’insegna",
+    "standfirst": "Il dato di targa ha attaccati una temperatura e un tipo di montaggio. Togliete entrambi e il numero utilizzabile è circa due terzi dell’etichetta.",
+    "sections": [
+      {
+        "h": "L’etichetta presuppone una temperatura ambiente, e non è quella dentro la scatola",
+        "p": "La maggior parte degli alimentatori in tensione costante è data a 40 °C di ambiente e deroga fino a 60 °C, dove l’uscita spesso si dimezza. Quell’ambiente è l’aria intorno all’alimentatore, non il tempo fuori. Dentro un’insegna chiusa, in un pomeriggio d’estate, l’aria sta circa 15–20 °C sopra l’esterno: una giornata a 40 °C significa 55–60 °C sull’alimentatore, già in fondo alla sua curva."
+      },
+      {
+        "h": "Una scatola chiusa si prende circa un terzo prima ancora del carico",
+        "p": "Due fattori di lavoro tengono onesta l’aritmetica: circa 0,8 dell’etichetta per un alimentatore in aria aperta, circa 0,65 in un contenitore chiuso. Un modello da 300 W dà quindi circa 240 W all’aperto e 195 W chiuso. A 0,72 W per modulo sono 333 moduli all’aperto e 270 chiuso — prima di qualsiasi margine per l’invecchiamento e per lo spunto a freddo."
+      },
+      {
+        "h": "Il calore invecchia l’alimentatore piano, poi tutto insieme",
+        "p": "I pezzi che cedono per primi sono i condensatori elettrolitici, e il loro invecchiamento raddoppia all’incirca ogni 10 °C. Un alimentatore dichiarato 30.000–50.000 ore significa ore a una temperatura di carcassa dichiarata: senza quella temperatura il numero non dice nulla. Fatelo lavorare in fondo alla curva di deroga e lo stesso modello può perdere metà della vita attesa prima che si guasti il primo modulo."
+      },
+      {
+        "h": "Il margine che tiene un preventivo fuori dai guai",
+        "p": "Tenete il carico al 50–70 % della capacità dopo la deroga, non dell’etichetta. Montate l’alimentatore in verticale con 50 mm d’aria libera sopra e sotto, tenetelo fuori dall’angolo più caldo della scatola se il disegno lo consente, e non mettete mai due alimentatori faccia a faccia. Se il carico supera il 70 % della capacità dopo deroga, salite di taglia: la differenza di prezzo è minore di un intervento in cantiere."
+      }
+    ],
+    "ratings": [
+      { "text": "quota utilizzabile dell’etichetta con l’alimentatore in aria aperta" },
+      { "text": "lo stesso alimentatore dentro un contenitore chiuso" },
+      { "text": "ogni 10 °C in meno dimezza circa l’invecchiamento dei condensatori" },
+      { "text": "fascia di carico riferita alla capacità dopo deroga, non all’etichetta" }
+    ],
+    "faq": [
+      {
+        "q": "Posso usare un alimentatore da 100 W a 100 W?",
+        "a": "Solo nelle condizioni che il datasheet nomina: ambiente dichiarato, montaggio aperto e di solito non in continuo. In un’insegna chiusa il tetto onesto è circa 65 W. L’etichetta è un limite, non un punto di lavoro."
+      },
+      {
+        "q": "Una ventola risolve?",
+        "a": "Recupera gran parte della deroga e aggiunge un pezzo che si guasta nell’aria polverosa e un foro in una scatola che era sigillata. Nell’insegna esterna la ventola di solito perde: il suo cuscinetto cede prima dei condensatori. Meglio salire di taglia e tenere il contenitore chiuso."
+      },
+      {
+        "q": "Il 24 V deroga meno del 12 V?",
+        "a": "La deroga termica è la stessa. Cambia la corrente: metà degli ampere a parità di watt, quindi cavo più sottile, meno caduta e meno calore nel cablaggio. È per questo che il 24 V arriva più lontano con lo stesso rame."
+      }
+    ]
+  },
+  "acrylic-grade": {
+    "title": "Il diffondente è un secondo prodotto, non un foglio",
+    "standfirst": "Acrilico o polistirene, colato o estruso, 3 o 5 mm: tre scelte che decidono trasmissione, velo e quanto a lungo la faccia resta bianca.",
+    "sections": [
+      {
+        "h": "Fissa la luce prima del modulo",
+        "p": "La faccia è dove guarda il cliente, e ogni proprietà con cui la giudica — uniformità, bianco, quanto si nascondono i moduli, quanto è ampio il cono di visione — la decide il foglio, non il LED. Un buon modulo dietro un diffondente economico legge come un’insegna economica. Mettete il diffondente nel preventivo come parte specificata, con gradazione e spessore, non come «acrilico bianco»."
+      },
+      {
+        "h": "Acrilico o polistirene, e colato o estruso",
+        "p": "Il polistirene costa meno e, su una faccia esterna, ingiallisce prima sotto UV e calore; inoltre diventa fragile al freddo. L’acrilico (PMMA) costa di più e tiene il colore molto più a lungo, ed è per questo il default per tutto ciò che vede il sole. Dentro l’acrilico, il foglio colato è otticamente più uniforme e resiste a solventi e detergenti; il foglio estruso costa meno e di solito basta per l’interno. Chiedete quale dei due c’è nel preventivo: la differenza di prezzo è reale, e lo è anche quella a cinque anni."
+      },
+      {
+        "h": "Che cosa compra lo spessore e quanto costa",
+        "p": "Un foglio più spesso nasconde meglio i moduli, allarga ogni punto caldo e tiene piatta una faccia grande. Ma si mangia luce: ogni millimetro in più e ogni punto di carica di pigmento tolgono qualche percento di trasmissione, e il modulo deve recuperarlo. Tre millimetri sono lo spessore tipico della faccia di un cassone; cinque per campate larghe, cassoni profondi e facce che devono restare piane al sole. Ispessire per correggere un problema di passo è la strada cara: prima si corregge il passo."
+      },
+      {
+        "h": "Le tre cose da mettere nella richiesta",
+        "p": "Gradazione (PMMA o PS, colato o estruso), spessore, e trasmissione e velo misurati su quello spessore. Aggiungete se è stabilizzato UV quando la faccia vede il sole, e se arriva con pellicola protettiva su entrambi i lati. Un fornitore che risponde a tutti e quattro vende un diffondente; uno che risponde «bianco, 3 mm» vende un foglio, e la differenza si vede sul muro di notte."
+      }
+    ],
+    "ratings": [
+      { "text": "acrilico: tiene il colore all’aperto, costa più del PS" },
+      { "text": "polistirene: costa meno, ingiallisce prima con UV e calore" },
+      { "text": "foglio colato: più uniforme otticamente, resiste a solventi e detergenti" },
+      { "text": "il numero che decide se i moduli si vedono attraverso" }
+    ],
+    "faq": [
+      {
+        "q": "Un acrilico più spesso rende l’insegna più scura?",
+        "a": "Sì, di qualche percento per millimetro, e la carica di pigmento conta quanto lo spessore. Raramente è il motivo per cui una faccia sembra scura: di solito lo è un passo sbagliato o un modulo sottodimensionato. Misurate entrambi prima di dare la colpa al foglio."
+      },
+      {
+        "q": "Posso usare il policarbonato?",
+        "a": "Per la resistenza al vandalismo sì: assorbe un urto che l’acrilico non assorbe. Ma ingiallisce prima, costa di più e la sua gradazione ottica è più difficile da specificare. Usatelo dove la faccia verrà colpita; non usatelo dove il colore deve restare bianco per anni."
+      },
+      {
+        "q": "Come giudico un campione senza laboratorio?",
+        "a": "Mettete dietro un modulo del tipo reale, alla profondità reale, in una stanza buia, e fotografate le due gradazioni affiancate con la stessa esposizione. Poi lasciatele entrambe al sole per due settimane e confrontate di nuovo. Due campioni e una fotocamera risolvono più di un datasheet."
+      }
+    ]
+  },
+  "ip-test-reality": {
+    "title": "L’IP67 è un risultato di laboratorio, non una promessa in campo",
+    "standfirst": "Le due cifre descrivono una prova polvere e una prova acqua su un campione nuovo. Tutto ciò che uccide un’insegna all’aperto — sole, sale, cicli termici, idropulitrice — succede dopo la fine della prova.",
+    "sections": [
+      {
+        "h": "Che cosa fanno davvero passare le cifre al campione",
+        "p": "La prima cifra è la polvere: un sei significa che il contenitore è stato in una camera di polvere con un vuoto che aspirava aria attraverso, e non è entrata polvere. La seconda è l’acqua, e ogni livello è una prova diversa, non una versione più forte della precedente. Un sei è un getto potente da un ugello da dodici millimetri e mezzo a tre metri per tre minuti. Un sette è l’immersione in acqua dolce a un metro per trenta minuti. Entrambe si fanno su un campione pulito, nuovo e non invecchiato, in laboratorio, una volta."
+      },
+      {
+        "h": "Sette non vuol dire più profondo, vuol dire per poco",
+        "p": "L’immersione a un metro per trenta minuti è tutta la promessa di un sette. Un’insegna in una buca, una base di fioriera che raccoglie pioggia, una fondazione sotto il livello di falda: tutte stanno in acqua più profonda e più a lungo della prova. Un otto è immersione continua, ma alla profondità e per la durata che dichiara il costruttore, quindi le due cifre da sole non dicono quasi nulla: conta di più il numero che le segue. Quando un fornitore scrive IP68 senza condizioni, non c’è nessuna promessa da verificare."
+      },
+      {
+        "h": "La prova finisce prima che cominci la parte difficile",
+        "p": "Nessuna prova IP applica ultravioletto, nebbia salina o cento cicli termici. Non invecchia la guarnizione, non appende il modulo per il cavo e non gli spara un’idropulitrice addosso — che è un getto ben oltre il sei e il modo più comune in cui un’insegna sigillata si riempie il giorno delle pulizie. E il guasto che si vede davvero è la condensa: aria calda e umida entra di giorno, di notte si raffredda, l’acqua si forma dentro, e l’insegna «perde» senza nessuna perdita. È per questo che uno sfiato e la coppia giusta sul pressacavo fanno più per una faccia che deve durare cinque anni di un’altra cifra sull’etichetta."
+      },
+      {
+        "h": "Che cosa chiedere al posto dell’etichetta",
+        "p": "Quattro cose: il rapporto di prova, con profondità, durata, laboratorio e data, su un campione della stessa costruzione; il materiale della guarnizione, perché il silicone dura più di EPDM al sole e al calore; la specifica del pressacavo e la coppia con cui è stato serrato; e se il contenitore ha uno sfiato. Poi il montaggio: pressacavo verso il basso, un’ansa di gocciolamento nel cavo, niente intrappolato dove l’acqua ristagna. Quei cinque punti decidono se il numero sopravvive a due inverni, e nessuno di loro compare nelle due cifre."
+      }
+    ],
+    "ratings": [
+      { "text": "getti: spruzzo forte da tre metri, tre minuti" },
+      { "text": "immersione: acqua dolce, un metro, trenta minuti, campione nuovo" },
+      { "text": "immersione continua, ma solo alla profondità e per il tempo dichiarati dal costruttore" },
+      { "text": "uno sfiato equalizza la pressione, così dentro si forma meno condensa" }
+    ],
+    "faq": [
+      {
+        "q": "Un’insegna IP67 può stare in acqua ferma?",
+        "a": "No. La promessa è trenta minuti a un metro, in acqua dolce, una volta. L’acqua ferma è più profonda, più lunga e spesso non dolce. Se il montaggio può trattenere acqua, sistemate il montaggio prima di comprare una cifra più alta."
+      },
+      {
+        "q": "Posso lavare un’insegna sigillata con l’idropulitrice?",
+        "a": "Date per scontato che entri. Un’idropulitrice è ben oltre il sei, e pressacavo e guarnizione sono i punti deboli. Lavate a mano a bassa pressione, tenete l’ugello lontano dai giunti e controllate la guarnizione dopo."
+      },
+      {
+        "q": "Perché un’insegna sigillata si è appannata dopo due inverni?",
+        "a": "Quasi sempre condensa, non perdita: l’aria umida è entrata, si è raffreddata e ha restituito l’acqua sul lato interno della faccia. Il rimedio è uno sfiato più un percorso traspirante, non altro sigillante. La diagnosi completa è nella nota sul perché un’insegna sigillata si appanna comunque."
+      }
+    ]
+  }
+}

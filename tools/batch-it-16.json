@@ -1,0 +1,170 @@
+{
+  "warranty-what-covers": {
+    "title": "La garanzia è una durata più un elenco",
+    "standfirst": "Cinque anni non vogliono dire niente finché non leggete che cosa ci sta dentro: ore, temperatura, quali pezzi, chi paga il trasporto e che cosa la annulla in silenzio.",
+    "sections": [
+      {
+        "h": "Il numero è la parte più corta della frase",
+        "p": "Una garanzia è una durata più condizioni, e sono le condizioni a fare il lavoro vero: una temperatura massima di esercizio, un tetto di ore, se l’alimentatore è dentro o fuori, e se il rimedio è sostituzione, nota di credito o pro-rata. Due fornitori possono dire entrambi cinque anni mentre uno copre cinquantamila ore a sessanta gradi e l’altro venticinquemila a quaranta. Mettete durata, tetto di ore e temperatura nel preventivo su tre righe separate, perché è così che se ne discuterà dopo."
+      },
+      {
+        "h": "Che cosa c’è di solito dentro",
+        "p": "Di norma: una finestra per il guasto all’arrivo misurata in giorni, il guasto del modulo in uso normale, il guasto dell’alimentatore nello stesso periodo, e il mantenimento del flusso se c’è un numero L scritto. Leggete se il rimedio è un pezzo di ricambio o una nota di credito: sono cose molto diverse quando l’insegna è già sul muro. E leggete la data di decorrenza: di solito parte dalla spedizione, non dall’installazione, quindi un progetto lento può perdere mesi prima ancora che l’insegna sia accesa."
+      },
+      {
+        "h": "Che cosa c’è di solito fuori",
+        "p": "Acqua entrata da un pressacavo rivolto in alto, sovratensione e fulmini, polarità invertita, cavi tagliati o prolungati, un alimentatore non dimensionato sul carico, danni meccanici nella movimentazione, e manodopera e trasporto della sostituzione. Non sono trucchi nascosti: sono il confine normale di una garanzia sui pezzi. Quello su cui vale la pena discutere prima di ordinare è il cavo: se la garanzia muore nel momento in cui tagliate il cavo, chiedete una versione connettorizzata, perché in cantiere qualcuno lo taglierà sempre."
+      },
+      {
+        "h": "Come reclamare senza litigare",
+        "p": "Quattro cose rendono rapido un reclamo: il codice di lotto dall’etichetta, fotografie del guasto e dell’etichetta sulla stessa unità, letture di tester prese in testa (tensione e corrente) e una fotografia del montaggio così com’è stato fatto. Tenete un’unità guasta e non rottamate il lotto: un fornitore non può analizzare ciò che è stato buttato. Le stesse quattro cose vi proteggono anche quando la causa vera è l’installazione, perché la mostrano subito invece che dopo la discussione."
+      }
+    ],
+    "ratings": [
+      { "text": "il tetto che di solito decide il reclamo, non gli anni" },
+      { "text": "una finestra breve per il guasto all’arrivo, contata in giorni" },
+      { "text": "nota di credito sui pezzi invece della sostituzione dopo il primo anno" },
+      { "text": "il taglio del cavo è dove finisce davvero la maggior parte delle garanzie" }
+    ],
+    "faq": [
+      {
+        "q": "Cinque anni sono la stessa cosa di cinquantamila ore?",
+        "a": "Solo se l’insegna sta accesa ventiquattro ore al giorno. A dodici ore per notte, cinque anni sono circa ventiduemila ore, quindi un tetto di venticinquemila è più stretto di quanto suggerisca il calendario. Fate la moltiplicazione prima di confrontare due offerte."
+      },
+      {
+        "q": "Chi paga il trasporto di un ricambio?",
+        "a": "Di solito l’acquirente paga il reso e il fornitore paga l’invio, oppure non paga nessuno e il pezzo aspetta l’ordine successivo. Chiedete per iscritto quale dei tre casi vale: su un ordine piccolo il trasporto può costare più del modulo, e quello è il valore reale della garanzia."
+      },
+      {
+        "q": "Tagliare il cavo annulla la garanzia?",
+        "a": "Sulla maggior parte dei moduli iniettati e incapsulati sì: il giunto sigillato è il confine della garanzia, perché è dal taglio che entra l’acqua. Se il progetto richiede lunghezze tagliate, ordinate la versione connettorizzata o chiedete un’eccezione scritta prima della produzione, non dopo il primo guasto."
+      }
+    ]
+  },
+  "gasket-and-gland": {
+    "title": "Una tenuta funziona per compressione, non per sigillante",
+    "standfirst": "Materiale della guarnizione, sede, ordine delle viti e passaggio del cavo decidono se un contenitore resta asciutto cinque anni. Il silicone intorno al coperchio non decide niente.",
+    "sections": [
+      {
+        "h": "Il giunto è una molla, non un riempitivo",
+        "p": "Una guarnizione tiene solo mentre è compressa — circa un quarto del suo spessore è la regola usuale — e continua a tenere solo finché riesce a spingere indietro. È per questo che profondità della sede, durezza Shore e coppia delle viti contano più della marca. Serrate a croce in due passate, tenete la guarnizione asciutta e pulita durante il montaggio, e non tiratela mai dentro la sede: una guarnizione stirata è più sottile agli angoli, e gli angoli sono il primo posto dove arriva l’acqua."
+      },
+      {
+        "h": "Scegliete la gomma per il terzo anno, non per il primo",
+        "p": "Il silicone tiene l’elasticità dal freddo intenso ai contenitori caldi ed è il default sicuro su un’insegna esposta al sole. L’EPDM resiste bene a UV, ozono e acqua e costa meno, ma si gonfia con oli e alcuni detergenti. Il neoprene sta in mezzo ed è la scelta dove ci sono grassi e solventi. Qualunque sia il materiale, il numero che decide il terzo anno è la deformazione permanente: quanta parte dello spessore la gomma non recupera dopo un’estate compressa. Chiedetelo, e preferite una guarnizione in anello chiuso, stampata sull’angolo, a quattro strisce dritte incollate alle estremità."
+      },
+      {
+        "h": "L’acqua entra dal passaggio del cavo, non dal coperchio",
+        "p": "La maggior parte delle insegne bagnate di cui ci chiedono conto ha il coperchio asciutto e il pressacavo bagnato. L’inserto di tenuta del pressacavo è dimensionato su un intervallo di diametri: un cavo sotto quell’intervallo non si lascia afferrare, e nessuna stretta lo sistema. Prendete il diametro esterno giusto, serrate il dado alla coppia del costruttore, lasciate un’ansa di gocciolamento sotto il passaggio, tenete il passaggio rivolto verso il basso e chiudete i fori non usati con un tappo certificato: il silicone in un foro libero non è una tenuta, è un imbuto con un ritardo."
+      },
+      {
+        "h": "Sigillate, poi lasciate respirare",
+        "p": "Una scatola completamente chiusa respira comunque attraverso i propri materiali, e ogni riscaldamento spinge aria fuori mentre ogni raffreddamento tira dentro aria umida dal punto più debole. Uno sfiato a membrana equalizza quella pressione lentamente, tiene fuori l’acqua liquida e riduce molto la condensa. Montatelo dove gli schizzi non arrivano, all’ombra se possibile, con la membrana verso il basso, e non accanto a uno scarico: uno sfiato vicino a una pozza è uno stoppino. È il pezzo che trasforma un’insegna sigillata in un’insegna asciutta."
+      }
+    ],
+    "ratings": [
+      { "text": "resta elastico dal freddo intenso ai contenitori caldi, costa di più" },
+      { "text": "buono contro UV, ozono e acqua; si gonfia con gli oli" },
+      { "text": "a croce, due passate, alla coppia del costruttore" },
+      { "text": "il pezzo che ferma la condensa dall’interno" }
+    ],
+    "faq": [
+      {
+        "q": "Posso semplicemente mettere silicone intorno al coperchio?",
+        "a": "Nasconde il problema per una stagione. Il sigillante si lega alle superfici, non alla compressione, quindi il giunto smette di muoversi con il contenitore e si crepa agli angoli quando la scatola scalda e raffredda. Inoltre rende la manutenzione successiva un lavoro di raschietto. Una guarnizione e la coppia giusta costano meno in cinque anni."
+      },
+      {
+        "q": "Un pressacavo più grande tiene meglio?",
+        "a": "No. Il pressacavo deve corrispondere al diametro esterno del cavo dentro il suo intervallo dichiarato. Troppo grande, l’inserto non afferra e l’acqua passa lungo la guaina; troppo piccolo, il cavo non entra e qualcuno lo forzerà. Entrambi finiscono nella stessa scatola bagnata."
+      },
+      {
+        "q": "Perché d’estate la lente si inarca verso l’esterno?",
+        "a": "L’aria dentro si dilata con il calore e una scatola chiusa non ha dove metterla, così è la faccia a prendersi la sollecitazione. Uno sfiato risolve all’origine e ferma anche l’effetto inverso di notte, quando la scatola che si raffredda tira aria umida dal giunto più debole."
+      }
+    ]
+  },
+  "cct-bin-reality": {
+    "title": "3000 K è un’etichetta, non un punto",
+    "standfirst": "Ogni bobina etichettata 3000 K sta da qualche parte dentro una scatola di tolleranza. Su una faccia bianca da due metri quella scatola si vede — a meno che il bin non sia scritto.",
+    "sections": [
+      {
+        "h": "La temperatura di colore è una linea con una larghezza",
+        "p": "La temperatura di colore è definita su una curva, e un LED reale le sta vicino, non sopra. La dispersione di produzione del fosforo sposta ogni bobina un po’, e la tolleranza del datasheet è ciò che lo ammette. Due bobine possono essere entrambe corrette a 3000 K e differire abbastanza che il cliente vede la giunta su una faccia bianca grande. L’etichetta descrive l’obiettivo; non descrive la distanza dall’obiettivo."
+      },
+      {
+        "h": "Bin, ellissi, passi — le uniche parole che aiutano",
+        "p": "Intorno al punto obiettivo l’industria disegna piccole ellissi, e un bin è una scatola disegnata dentro una di esse. Un bin a tre passi è più stretto di uno a cinque; il numero è la dimensione dell’ellisse ammessa, quindi più piccolo è meglio ed è più difficile da comprare. Due bobine dello stesso bin, dello stesso lotto di produzione e dello stesso bin di tensione si accordano su una faccia; due bobine che condividono solo l’etichetta 3000 K può darsi di no. Chiedete il codice di bin stampato sull’etichetta della bobina, non promesso in una mail."
+      },
+      {
+        "h": "Dove si vede prima la differenza",
+        "p": "Sulla faccia bianca continua più grande che avete, alla giunta fra due bobine, e la sera quando la luce ambiente smette di aiutare. Si vede anche quando due moduli di lotti diversi stanno affiancati e uno è pilotato un po’ più forte dell’altro, perché la corrente sposta il colore oltre all’emissione. Controllate la faccia di notte con l’insegna accesa e nessun’altra luce, e controllate unità adiacenti nello stesso momento: un singolo modulo sul banco non dice quasi nulla."
+      },
+      {
+        "h": "Come fissarlo in un ordine",
+        "p": "Quattro righe sull’ordine: temperatura di colore, bin (tre passi se la faccia è grande), bin di flusso e bin di tensione, più una frase che tutta la faccia viene da un solo lotto di produzione. Tenete un campione di riferimento del colore approvato e fotografatelo accanto all’etichetta della bobina. Quando il secondo ordine arriva più caldo del primo, quelle quattro righe sono la differenza fra un reclamo e una conversazione."
+      }
+    ],
+    "ratings": [
+      { "text": "l’obiettivo sulla curva; non dice nulla sulla distanza" },
+      { "text": "la scatola disegnata dentro l’ellisse: l’unica cosa acquistabile" },
+      { "text": "tre è più stretto di cinque; più piccolo è meglio e più caro" },
+      { "text": "un solo lotto di produzione per tutta la faccia, scritto nell’ordine" }
+    ],
+    "faq": [
+      {
+        "q": "Posso mescolare 3000 K e 4000 K nella stessa insegna?",
+        "a": "Solo di proposito, come progetto: un corpo caldo con una linea d’accento più fredda legge come intenzionale, mentre una divisione casuale legge come errore. Se è intenzionale, trattatela come due specifiche separate e due lotti separati, e fate un mock-up prima della produzione."
+      },
+      {
+        "q": "Perché il secondo ordine sembrava più caldo?",
+        "a": "Perché niente nell’ordine lo vincolava: un lotto di fosforo diverso, un bin diverso, o un bin di tensione diverso con la stessa etichetta 3000 K. Non è un difetto, è un acquisto non specificato. Si corregge specificando bin e lotto, e tenendo il campione di riferimento che entrambe le parti possono guardare."
+      },
+      {
+        "q": "L’alimentatore cambia il colore?",
+        "a": "Sì, un po’. Pilotare un modulo sopra la corrente nominale sposta il colore e accorcia la vita; anche una regolazione PWM profonda può spostarlo leggermente. È per questo che moduli adiacenti sulla stessa faccia devono stare sulla stessa regolazione dell’alimentatore oltre che sullo stesso bin."
+      }
+    ]
+  },
+  "cri-and-white": {
+    "title": "Il bianco sono tre numeri, non uno",
+    "standfirst": "La temperatura di colore dice caldo o freddo, il CRI dice quanto onesti sembrano i colori sotto, e la tinta decide se il bianco legge pulito o leggermente malato. Ordinate tutti e tre, o state ordinando una sorpresa.",
+    "sections": [
+      {
+        "h": "Tre numeri, tre lavori diversi",
+        "p": "La temperatura di colore mette la luce sull’asse caldo-freddo e non dice nulla sulla qualità. Il CRI descrive come appaiono i colori sotto quella luce rispetto a un riferimento. La tinta — il piccolo scostamento verso il verde o il magenta rispetto alla curva pura, scritto come valore Duv — è ciò che fa sembrare una faccia bianca pulita, leggermente verde o leggermente rosa. Un’insegna può centrare esattamente 3000 K, avere un CRI decente e sembrare comunque sbagliata perché nessuno ha specificato la tinta."
+      },
+      {
+        "h": "Che cosa misura l’Ra e che cosa salta",
+        "p": "L’Ra fa la media di otto colori pastello di prova rispetto a una lampada di riferimento, quindi è un buon numero generale e un cattivo giudice dei rossi. Il rosso saturo — R9 — si riporta a parte ed è spesso basso anche quando l’Ra legge 80. È per questo che cibo, pelle e colori caldi di marca possono sembrare spenti sotto una lampada con un Ra rispettabile. Un Ra di 90 costa di più e vale la pena dove il contenuto è colorato; su una faccia bianca semplice è quasi invisibile. Il metodo più recente TM-30 usa molti più campioni e riporta fedeltà e gamma separatamente: più informativo, ma più difficile da confrontare fra fornitori."
+      },
+      {
+        "h": "Dove il numero decide il lavoro",
+        "p": "Un cassone bianco senza contenuto stampato: contano l’uniformità fra moduli e la CCT giusta, e un CRI sopra 80 si vede raramente attraverso il diffondente. Una grafica retroilluminata con volti, cibo o un rosso di marca: Ra 90 e un minimo di R9 dichiarato valgono il prezzo. Un banco di gioielleria o di cosmetici: la tinta conta più del CRI, perché un bianco spostato sul verde fa sembrare sbagliati metallo e pelle prima che qualcuno noti la fedeltà dei colori. Decidete in quale dei tre casi siete prima del preventivo, non dopo l’installazione."
+      },
+      {
+        "h": "Come scriverlo sull’ordine",
+        "p": "Temperatura con il suo bin, Ra con un minimo, R9 con un minimo se il colore conta, e una preferenza di tinta dichiarata come neutra o con un limite di Duv. Poi verificate sulla faccia reale: misurate alla corrente e alla temperatura effettive, fotografate accanto a una carta grigia e tenete quella foto con il record di lotto. L’ultimo passaggio è quello che chiude le discussioni, perché una lettura allo spettrometro fatta sull’insegna finita batte qualsiasi numero stampato su un datasheet."
+      }
+    ],
+    "ratings": [
+      { "text": "caldo o freddo; non dice nulla sull’onestà dei colori" },
+      { "text": "la media di otto campioni pastello: un punteggio generale" },
+      { "text": "il rosso saturo, riportato a parte e spesso basso" },
+      { "text": "lo scostamento di tinta: ciò che fa sembrare il bianco pulito o verde" }
+    ],
+    "faq": [
+      {
+        "q": "Un CRI più alto è sempre meglio?",
+        "a": "Non su una faccia bianca semplice: pagate qualcosa che il diffondente nasconde. Su contenuti colorati vale la pena, e anche lì l’R9 conta quanto la media. Comprate il CRI che serve al contenuto, non quello che mette in testa il catalogo."
+      },
+      {
+        "q": "Il diffondente cambia il colore?",
+        "a": "Un po’. Ogni diffondente bianco assorbe in modo non uniforme sullo spettro, e un foglio più spesso o più pigmentato sposta la tinta più della temperatura di colore. È per questo che il controllo finale va fatto sulla faccia finita, non su un modulo nudo sul banco."
+      },
+      {
+        "q": "Perché il bianco sembra leggermente verde?",
+        "a": "Un Duv positivo — la luce sta sopra la curva pura, dal lato verde — ed è una questione di fosforo e di bin, non un difetto. Dite neutro o mettete un limite di Duv nell’ordine, e confrontate due bobine nelle stesse condizioni prima di rifiutare un lotto intero."
+      }
+    ]
+  }
+}
