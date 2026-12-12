@@ -428,3 +428,34 @@ withTW(appUi);
 export function ap(lang: Lang, key: string): string {
   return appUi[lang]?.[key] ?? appUi.en[key] ?? key;
 }
+
+/* Malay application pages. Four situations, four different failure modes — the copy
+   keeps that distinction instead of one generic "high quality light" paragraph. */
+const MS_AP: Dict = {
+  'ap.eyebrow': 'Aplikasi',
+  'ap.indexEyebrow': 'Aplikasi',
+  'ap.indexTitle': 'Di mana modul ini digunakan',
+  'ap.indexLead':
+    'Empat situasi meliputi sebahagian besar kerja: kotak yang perlu dipenuhi cahaya sekata, huruf yang perlu menahan cuaca, muka kedai yang dinilai dari segi warna, dan fasad di mana pengikat perlu hilang. Setiap halaman menyatakan apa yang menentukan hasilnya dan model mana yang kami mulakan.',
+  'ap.factsTitle': 'Angka yang kekal merentas julat',
+  'ap.sectionEyebrow': 'Cara ia ditetapkan',
+  'ap.sectionTitle': 'Apa yang menentukan hasilnya',
+  'ap.modelsEyebrow': 'Titik mula',
+  'ap.modelsTitle': 'Model yang kami sebut harga dahulu',
+  'ap.modelsNote':
+    'Setiap kad menamakan nilai helaian data yang menjadikan model itu wajar dimulakan. Ia titik mula, bukan satu-satunya pilihan — lukisan yang menentukan.',
+  'ap.viewModel': 'Lihat model',
+  'ap.faqEyebrow': 'Soalan praktikal',
+  'ap.faqTitle': 'Apa yang pembeli tanya sebelum menetapkan',
+  'ap.otherEyebrow': 'Aplikasi lain',
+  'ap.otherTitle': 'Tiga situasi lagi',
+  'ap.allApplications': '← Semua aplikasi',
+  'ap.seriesEyebrow': 'Julat produk yang digunakan di sini',
+  'ap.crumbHome': 'Laman utama',
+  'ap.crumbApplications': 'Aplikasi',
+  'ap.notSureTitle': 'Tidak pasti yang mana satu?',
+  'ap.notSureBody':
+    'Hantar lukisan, pasaran dan kuantiti. Kami balas dengan dua atau tiga model, bilangan modul untuk geometri itu dan anggaran kos sampai dalam satu hari bekerja.',
+  'ap.ctaQuote': 'Hantar pertanyaan',
+};
+appUi.ms = { ...(appUi.ms ?? {}), ...MS_AP };
