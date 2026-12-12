@@ -1,4 +1,5 @@
 import type { Lang } from './routes';
+import { cleanDict, cleanDictList, cleanDictMap } from './fill';
 
 /** Chrome + copy for /how-to-buy/ and /certifications/. */
 
@@ -29,7 +30,7 @@ const DICT: Record<string, Record<Lang, string>> = {
   'cert.faqTitle': { en: 'Two questions that decide the file', zh: '决定这份文件的两个问题', ar: 'سؤالان يحددان الملف', es: 'Dos preguntas que deciden el expediente', ru: 'Два вопроса, которые решают дело', de: 'Zwei Fragen, die die Akte entscheiden', fr: 'Deux questions qui décident le dossier', ja: '書類を決める 2 つの質問', ko: '서류를 결정하는 두 가지 질문' },
 };
 
-export const BUY_STEPS: { t: Record<Lang, string>; d: Record<Lang, string> }[] = [
+const RAW_BUY_STEPS: { t: Partial<Record<Lang, string>>; d: Partial<Record<Lang, string>> }[] = [
   {
     t: { en: 'Send the geometry', zh: '把尺寸发过来', ar: 'أرسل الأبعاد', es: 'Envíe la geometría', ru: 'Пришлите геометрию', de: 'Geometrie senden', fr: 'Envoyez la géométrie', ja: '寸法を送る', ko: '치수를 보내세요' },
     d: {
@@ -88,7 +89,7 @@ export const BUY_STEPS: { t: Record<Lang, string>; d: Record<Lang, string> }[] =
   },
 ];
 
-export const BUY_PREP: Record<Lang, string[]> = {
+const RAW_BUY_PREP: Partial<Record<Lang, string[]>> = {
   en: ['The application — light box, channel letter or strip run — and the face material.', 'The market, because the certification and the plug decide the model.', 'Quantity per model, and the date the sign has to be up.'],
   zh: ['用途——灯箱、字壳还是灯带——以及面板材质。', '目标市场，因为认证和插头决定型号。', '每个型号的数量，以及招牌必须挂上去的日期。'],
   ar: ['التطبيق — صندوق إضاءة أو حرف بارز أو شريط — ومادة الوجه.', 'السوق، لأن الشهادة والقابس يحددان الطراز.', 'الكمية لكل طراز، والتاريخ الذي يجب أن تُركَّب فيه اللافتة.'],
@@ -100,7 +101,7 @@ export const BUY_PREP: Record<Lang, string[]> = {
   ko: ['용도(라이트박스, 채널레터, 스트립)와 전면 재질.', '시장. 인증과 플러그가 모델을 정하기 때문입니다.', '모델별 수량과 사인이 걸려야 하는 날짜.'],
 };
 
-export const BUY_DOCS: Record<Lang, string[]> = {
+const RAW_BUY_DOCS: Partial<Record<Lang, string[]>> = {
   en: ['Datasheet with power, flux, beam, IP and L70 for the exact model code.', 'Test reports for the standards your market asks for — CE, UL, RCM, ECAS.', 'Packing list with modules per carton and the string length.'],
   zh: ['针对具体型号的数据表：功率、光通量、光束角、防护等级、L70。', '你所在市场要的标准的检测报告——CE、UL、RCM、ECAS。', '装箱单：每箱模组数、灯串长度。'],
   ar: ['صحيفة بيانات للطراز المحدد: القدرة والتدفق وزاوية الشعاع وIP وL70.', 'تقارير اختبار للمعايير التي يطلبها سوقك — CE وUL وRCM وECAS.', 'قائمة تعبئة بعدد الوحدات في الكرتون وطول السلسلة.'],
@@ -112,21 +113,21 @@ export const BUY_DOCS: Record<Lang, string[]> = {
   ko: ['해당 모델 코드의 데이터시트(전력, 광속, 빔, IP, L70).', '시장이 요구하는 규격의 시험 성적서 — CE, UL, RCM, ECAS.', '포장 명세(카톤당 모듈 수와 스트링 길이).'],
 };
 
-export const CERT_SCOPE: Record<string, Record<Lang, string>> = {
+const RAW_CERT_SCOPE: Record<string, Partial<Record<Lang, string>>> = {
   eea: { en: 'European Economic Area', zh: '欧洲经济区', ar: 'المنطقة الاقتصادية الأوروبية', es: 'Espacio Económico Europeo', ru: 'ЕЭЗ', de: 'EWR', fr: 'EEE', ja: '欧州経済領域', ko: '유럽경제지역' },
   usca: { en: 'United States / Canada', zh: '美国 / 加拿大', ar: 'الولايات المتحدة وكندا', es: 'EE. UU. / Canadá', ru: 'США / Канада', de: 'USA / Kanada', fr: 'États-Unis / Canada', ja: '米国・カナダ', ko: '미국·캐나다' },
   us: { en: 'United States', zh: '美国', ar: 'الولايات المتحدة', es: 'EE. UU.', ru: 'США', de: 'USA', fr: 'États-Unis', ja: '米国', ko: '미국' },
   qms: { en: 'Every market — quality system', zh: '全部市场——质量体系', ar: 'كل الأسواق — نظام جودة', es: 'Todos los mercados — sistema de calidad', ru: 'Все рынки — система качества', de: 'Alle Märkte — Qualitätssystem', fr: 'Tous les marchés — système qualité', ja: 'すべての市場 — 品質システム', ko: '모든 시장 — 품질 시스템' },
 };
 
-export const CERT_ISSUER: Record<string, Record<Lang, string>> = {
+const RAW_CERT_ISSUER: Record<string, Partial<Record<Lang, string>>> = {
   nb: { en: 'Notified body', zh: '公告机构', ar: 'جهة مُبلغة', es: 'Organismo notificado', ru: 'Нотифицированный орган', de: 'Benannte Stelle', fr: 'Organisme notifié', ja: '適合性評価機関', ko: '공인 인증기관' },
   lab: { en: 'Test laboratory', zh: '检测实验室', ar: 'مختبر اختبار', es: 'Laboratorio de ensayo', ru: 'Испытательная лаборатория', de: 'Prüflabor', fr: 'Laboratoire d’essai', ja: '試験機関', ko: '시험기관' },
   ul: { en: 'UL Solutions', zh: 'UL Solutions', ar: 'UL Solutions', es: 'UL Solutions', ru: 'UL Solutions', de: 'UL Solutions', fr: 'UL Solutions', ja: 'UL Solutions', ko: 'UL Solutions' },
   cb: { en: 'Certification body', zh: '认证机构', ar: 'جهة اعتماد', es: 'Organismo de certificación', ru: 'Орган по сертификации', de: 'Zertifizierungsstelle', fr: 'Organisme de certification', ja: '認証機関', ko: '인증기관' },
 };
 
-export const CERT_USE: Record<string, Record<Lang, string>> = {
+const RAW_CERT_USE: Record<string, Partial<Record<Lang, string>>> = {
   ce: { en: 'Germany, and every EU buyer’s compliance file', zh: '德国，以及每个欧盟买家的合规档案', ar: 'ألمانيا وملف المطابقة لكل مشترٍ في الاتحاد الأوروبي', es: 'Alemania y el expediente de cada comprador de la UE', ru: 'Германия и дело каждого покупателя из ЕС', de: 'Deutschland und jede EU-Compliance-Akte', fr: 'Allemagne et tout dossier de conformité UE', ja: 'ドイツ、および EU バイヤーの適合ファイル', ko: '독일과 모든 EU 구매자의 적합성 파일' },
   rohs: { en: 'Any EU import declaration', zh: '任何欧盟进口申报', ar: 'أي بيان استيراد في الاتحاد الأوروبي', es: 'Cualquier declaración de importación en la UE', ru: 'Любая декларация при ввозе в ЕС', de: 'Jede EU-Einfuhranmeldung', fr: 'Toute déclaration d’import UE', ja: 'EU 輸入申告全般', ko: '모든 EU 수입 신고' },
   ul: { en: 'US and Canadian permits; cUL needed in Canada', zh: '美国与加拿大的许可；加拿大要 cUL', ar: 'تصاريح الولايات المتحدة وكندا؛ وكندا تحتاج cUL', es: 'Permisos de EE. UU. y Canadá; Canadá exige cUL', ru: 'Разрешения США и Канады; в Канаде нужен cUL', de: 'US- und kanadische Genehmigungen; Kanada braucht cUL', fr: 'Permis US et canadiens ; le Canada exige cUL', ja: '米国・カナダの許可。カナダは cUL が必要', ko: '미국·캐나다 허가. 캐나다는 cUL 필요' },
@@ -134,7 +135,7 @@ export const CERT_USE: Record<string, Record<Lang, string>> = {
   iso9001: { en: 'Supplier audits and tenders', zh: '供应商审核与投标', ar: 'تدقيق الموردين والمناقصات', es: 'Auditorías de proveedor y licitaciones', ru: 'Аудиты поставщиков и тендеры', de: 'Lieferantenaudits und Ausschreibungen', fr: 'Audits fournisseurs et appels d’offres', ja: 'サプライヤー監査・入札', ko: '공급사 심사와 입찰' },
 };
 
-export const BUY_FAQ: { q: Record<Lang, string>; a: Record<Lang, string> }[] = [
+const RAW_BUY_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
     q: { en: 'What is the minimum order?', zh: '起订量多少？', ar: 'ما الحد الأدنى للطلب؟', es: '¿Cuál es el pedido mínimo?', ru: 'Каков минимальный заказ?', de: 'Wie hoch ist die Mindestbestellmenge?', fr: 'Quel est le minimum de commande ?', ja: '最小ロットは？', ko: '최소 주문량은?' },
     a: { en: 'One carton for a sample. Production quantities are quoted per model and per market, and the number sits in the quotation next to the model code — not on this page, where it would be wrong for half the buyers reading it.', zh: '打样一箱起。量产数量按型号、按市场报，数字写在报价单上、和型号并排——不写在这页，因为写死之后对一半的读者都是错的。', ar: 'كرتون واحد للعيّنة. أما كميات الإنتاج فتُسعَّر لكل طراز وسوق، ويظهر الرقم في عرض السعر بجانب رمز الطراز، لا على هذه الصفحة حيث سيكون خاطئًا لنصف القرّاء.', es: 'Una caja para muestra. Las cantidades de producción se cotizan por modelo y mercado, y la cifra va en la cotización junto al código, no aquí, donde sería errónea para la mitad de los lectores.', ru: 'Один короб на образец. Серийные количества считаются по модели и рынку, и цифра стоит в предложении рядом с кодом, а не здесь, где она была бы неверна для половины читателей.', de: 'Ein Karton als Muster. Serienmengen werden je Modell und Markt kalkuliert, die Zahl steht im Angebot neben dem Modellcode — nicht hier, wo sie für die Hälfte der Leser falsch wäre.', fr: 'Un carton pour un échantillon. Les quantités de série sont chiffrées par modèle et par marché, et le chiffre figure dans le devis à côté du code — pas ici, où il serait faux pour la moitié des lecteurs.', ja: 'サンプルは 1 カートンから。量産数量は型番・市場ごとに見積もり、数字は型番の隣に記載します。このページに書くと読む人の半分には誤った数字になるためです。', ko: '샘플은 한 카톤부터입니다. 양산 수량은 모델과 시장별로 견적하며, 숫자는 모델 코드 옆에 표기합니다. 이 페이지에 적으면 절반의 독자에게 틀린 값이 되기 때문입니다.' },
@@ -149,7 +150,7 @@ export const BUY_FAQ: { q: Record<Lang, string>; a: Record<Lang, string> }[] = [
   },
 ];
 
-export const CERT_FAQ: { q: Record<Lang, string>; a: Record<Lang, string> }[] = [
+const RAW_CERT_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
     q: { en: 'Can I see the certificate before ordering?', zh: '下单前能看到证书吗？', ar: 'هل أرى الشهادة قبل الطلب؟', es: '¿Puedo ver el certificado antes de pedir?', ru: 'Можно увидеть сертификат до заказа?', de: 'Kann ich das Zertifikat vor der Bestellung sehen?', fr: 'Puis-je voir le certificat avant de commander ?', ja: '発注前に証明書を見られますか？', ko: '주문 전에 인증서를 볼 수 있나요?' },
     a: { en: 'Yes. Ask for the file for the model code you are considering, and check that the code on the report matches the code on the invoice — that check is the whole point of asking.', zh: '可以。就你正在考虑的那个型号索要文件，然后把报告上的型号和发票上的型号对一遍——这一步才是「要看证书」的真正意义。', ar: 'نعم. اطلب الملف لرمز الطراز الذي تفكر فيه، وقارن الرمز في التقرير بالرمز في الفاتورة — فهذا التحقق هو كل الهدف من الطلب.', es: 'Sí. Pida el archivo del código que está considerando y compruebe que el código del informe coincide con el de la factura: esa comprobación es el sentido de pedirlo.', ru: 'Да. Просите файл на рассматриваемый код и сверьте код в протоколе с кодом в инвойсе — в этой сверке весь смысл запроса.', de: 'Ja. Fragen Sie die Akte für den infrage kommenden Code an und prüfen Sie, ob der Code im Bericht mit dem auf der Rechnung übereinstimmt — genau das ist der Sinn der Frage.', fr: 'Oui. Demandez le dossier du code envisagé et vérifiez que le code du rapport correspond à celui de la facture : c’est tout l’intérêt de la demande.', ja: '可能です。検討中の型番の書類を求め、報告書の型番と送り状の型番が一致するか確認してください。そこが「見せてもらう」意味です。', ko: '가능합니다. 검토 중인 모델 코드의 서류를 요청하고, 성적서의 코드가 송장의 코드와 일치하는지 확인하십시오. 그것이 요청의 목적입니다.' },
@@ -163,3 +164,13 @@ export const CERT_FAQ: { q: Record<Lang, string>; a: Record<Lang, string> }[] = 
 export function cm(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
+
+/* Preview languages read the English copy until their wave lands. */
+export const BUY_STEPS = cleanDictList(RAW_BUY_STEPS) as { t: Record<Lang, string>; d: Record<Lang, string> }[];
+export const BUY_PREP = cleanDict(RAW_BUY_PREP) as Record<Lang, string[]>;
+export const BUY_DOCS = cleanDict(RAW_BUY_DOCS) as Record<Lang, string[]>;
+export const CERT_SCOPE = cleanDictMap(RAW_CERT_SCOPE) as Record<string, Record<Lang, string>>;
+export const CERT_ISSUER = cleanDictMap(RAW_CERT_ISSUER) as Record<string, Record<Lang, string>>;
+export const CERT_USE = cleanDictMap(RAW_CERT_USE) as Record<string, Record<Lang, string>>;
+export const BUY_FAQ = cleanDictList(RAW_BUY_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
+export const CERT_FAQ = cleanDictList(RAW_CERT_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];

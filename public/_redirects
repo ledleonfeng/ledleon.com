@@ -1,0 +1,9 @@
+# Cloudflare Pages redirects.
+#
+# English is served without a prefix (https://ledleon.com/products/…), which is the form
+# that has been indexed since launch. Links written the other way — /en/… from old
+# sitemaps, ad decks or agency documents — are 301'd onto the canonical URL instead of
+# 404ing. Every other language keeps its prefix, so nothing else is rewritten here.
+
+/en/*   /:splat   301
+/en     /        301

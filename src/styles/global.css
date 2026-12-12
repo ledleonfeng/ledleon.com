@@ -19,8 +19,15 @@
   --line-gold: rgba(255, 183, 3, 0.28);
   --radius: 4px;
   --max: 1280px;
+  /* Inter carries the Latin base. The rest are script fallbacks, in the order a reader's
+     own system is most likely to resolve them: CJK, Arabic, Hebrew, Thai, Devanagari,
+     Greek, Cyrillic. No extra webfont request — these resolve from the OS, so the 24
+     languages cost nothing until a language gets a dedicated display face. */
   --font-sans: 'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans', 'Yu Gothic',
-    'Malgun Gothic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans Arabic', 'Segoe UI', Roboto, Arial, sans-serif;
+    'Malgun Gothic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans TC', 'Microsoft JhengHei',
+    'Noto Sans Arabic', 'Geeza Pro', 'Noto Sans Hebrew', 'Arial Hebrew',
+    'Noto Sans Thai', 'Leelawadee UI', 'Thonburi', 'Noto Sans Devanagari', 'Nirmala UI',
+    'Noto Sans Greek', 'Noto Sans', 'Segoe UI', Roboto, Arial, sans-serif;
   --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
@@ -2322,13 +2329,17 @@ html[lang='ar'] .eyebrow {
   unicode-bidi: isolate;
 }
 
-/* Figures that carry a unit or a plus sign ("50,000 h", "60+") must keep Latin order. */
+/* Figures that carry a unit or a plus sign ("50,000 h", "60+") must keep Latin order.
+   The direction override also moves the element's start/end edges to LTR, so the figures
+   would sit at the left of an RTL cell while their labels sat at the right. Pinning the
+   alignment keeps figure and label on the same edge in both directions. */
 [dir='rtl'] .chip b,
 [dir='rtl'] .trust-cell b,
 [dir='rtl'] .ccard .code,
 [dir='rtl'] .ccard .meta {
   direction: ltr;
   unicode-bidi: isolate;
+  text-align: right;
 }
 
 /* Datasheet values ("100–110 lm", "49*14*7.2 mm", "IP67") start with a figure, so

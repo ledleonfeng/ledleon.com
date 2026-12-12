@@ -1,4 +1,5 @@
 import type { Lang } from './routes';
+import { cleanDictList } from './fill';
 
 /** Chrome + copy for the module-count calculator (/tools/module-count/). */
 
@@ -25,7 +26,7 @@ const DICT: Record<string, Record<Lang, string>> = {
   'calc.related': { en: 'The arithmetic behind the rule: depth sets the pitch', zh: '规则背后的算术：深度决定间距', ar: 'الحساب خلف القاعدة: العمق يحدد المسافة', es: 'La aritmética de la regla: la profundidad fija el paso', ru: 'Арифметика правила: глубина задаёт шаг', de: 'Die Rechnung hinter der Regel: Die Tiefe setzt den Abstand', fr: 'L’arithmétique derrière la règle : la profondeur fixe le pas', ja: '規則の計算：深さがピッチを決める', ko: '규칙의 산수: 깊이가 피치를 정한다' },
 };
 
-export const CALC_FAQ: { q: Record<Lang, string>; a: Record<Lang, string> }[] = [
+const RAW_CALC_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
     q: { en: 'Why does the count jump when I change the depth?', zh: '为什么一改深度，数量就跳？', ar: 'لماذا يقفز العدد عندما أغير العمق؟', es: '¿Por qué salta la cantidad al cambiar la profundidad?', ru: 'Почему количество скачет при смене глубины?', de: 'Warum springt die Zahl, wenn ich die Tiefe ändere?', fr: 'Pourquoi le compte saute-t-il quand je change la profondeur ?', ja: '深さを変えると本数が大きく変わるのはなぜ？', ko: '깊이를 바꾸면 수량이 왜 크게 변하나요?' },
     a: { en: 'The pitch follows the depth, and the count follows the square of the pitch: halving the depth roughly quadruples the modules for the same face. That is the arithmetic a thin box punishes.', zh: '间距跟着深度走，数量跟间距的平方走：深度减半，同一块面大致要多四倍的模组。薄箱的成本压力就在这条式子里。', ar: 'المسافة تتبع العمق، والعدد يتبع مربع المسافة: خفض العمق إلى النصف يضاعف الوحدات نحو أربع مرات لنفس الوجه. هذا هو حساب الصندوق الرقيق.', es: 'El paso sigue a la profundidad y la cantidad al cuadrado del paso: reducir la profundidad a la mitad casi cuadruplica los módulos de una misma cara.', ru: 'Шаг следует за глубиной, количество — за квадратом шага: уменьшение глубины вдвое почти вчетверо увеличивает число модулей на том же лице.', de: 'Der Abstand folgt der Tiefe, die Zahl dem Quadrat des Abstands: halbe Tiefe bedeutet fast vierfache Modulzahl auf derselben Fläche.', fr: 'Le pas suit la profondeur, la quantité suit le carré du pas : diviser la profondeur par deux quadruple presque les modules sur une même face.', ja: 'ピッチは深さに従い、本数はピッチの二乗に従います。深さを半分にすると同じ面でモジュールはほぼ 4 倍。薄い箱のコストはこの式に出ます。', ko: '피치는 깊이를 따르고 수량은 피치의 제곱을 따릅니다. 깊이를 절반으로 줄이면 같은 면에 모듈이 거의 네 배 필요합니다.' },
@@ -39,3 +40,5 @@ export const CALC_FAQ: { q: Record<Lang, string>; a: Record<Lang, string> }[] = 
 export function cl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
+
+export const CALC_FAQ = cleanDictList(RAW_CALC_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];

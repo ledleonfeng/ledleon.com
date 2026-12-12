@@ -1,7 +1,8 @@
 ---
 import '../styles/global.css';
 import { canonical, buildAlternates, organizationSchema, websiteSchema, type Alternate } from '../lib/seo';
-import { dirOf, LANGS, LANG_META, type Lang } from '../i18n/routes';
+import { dirOf, isIndexed, LANGS, LANG_META, type Lang } from '../i18n/routes';
+import { t } from '../i18n/ui';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
 
@@ -32,24 +33,29 @@ const {
   schemaExtra = [] as Record<string, unknown>[],
 } = Astro.props;
 
-const canonicalUrl = canonical(path, lang);
-const alternateList = alternates ?? buildAlternates(path, langs);
+/* A language that is not translated yet keeps its route (so the switcher never lands on a
+   404) but must not enter the index as duplicate English. It is marked noindex and its
+   canonical points at the English original, which is also what the reader can act on. */
+const preview = !isIndexed(lang);
+const canonicalUrl = canonical(path, preview ? 'en' : lang);
+const alternateList = preview ? [] : alternates ?? buildAlternates(path, langs);
 const schema = [organizationSchema(), websiteSchema(lang), ...schemaExtra];
 /* og:locale:alternate takes OG locale ids (de_DE), not hreflang codes (de).
-   Only the languages this page actually ships in are advertised. */
-const shipped = langs ?? [...LANGS];
+   Only the languages this page actually ships translated are advertised. */
+const shipped = (langs ?? [...LANGS]).filter(isIndexed);
 const alternateLocales = shipped.filter((l) => l !== lang).map((l) => LANG_META[l].ogLocale);
+const robots = noindex || preview;
 ---
 
 <!doctype html>
-<html lang={lang} dir={dirOf(lang)}>
+<html lang={LANG_META[lang].hreflang} dir={dirOf(lang)}>
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonicalUrl} />
-    {noindex && <meta name="robots" content="noindex,follow" />}
+    {robots && <meta name="robots" content="noindex,follow" />}
 
     {alternateList.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
 
@@ -79,10 +85,25 @@ const alternateLocales = shipped.filter((l) => l !== lang).map((l) => LANG_META[
     ))}
   </head>
   <body>
-    <Header lang={lang} langs={langs} />
-    <main data-pagefind-body data-pagefind-ignore={noindex ? '' : undefined}>
+    {preview && <div class="lang-preview" role="note">{t(lang, 'notice.preview')}</div>}
+    <Header lang={lang} langs={[...LANGS]} />
+    <main data-pagefind-body data-pagefind-ignore={robots ? '' : undefined}>
       <slot />
     </main>
     <Footer lang={lang} />
   </body>
 </html>
+
+<style>
+  /* Shown only while a language is still being translated. Deliberately quiet: it is a
+     status line, not a warning, and it never moves the header. */
+  .lang-preview {
+    background: #0b1725;
+    border-bottom: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.5;
+    padding: 7px 24px;
+    text-align: center;
+  }
+</style>

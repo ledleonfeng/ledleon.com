@@ -1,4 +1,5 @@
 import type { Lang } from './routes';
+import { cleanDictList } from './fill';
 
 /** Copy for the tools hub (/tools/) and the voltage-drop calculator (/tools/voltage-drop/). */
 
@@ -49,7 +50,7 @@ const DICT: Record<string, Record<Lang, string>> = {
   'vd.f3a': { en: 'On short runs inside a small box, yes — under two metres the drop disappears into the measurement. Beyond that the cable is cheaper than the second visit, and the visit is what a dark tail costs you.', zh: '小箱内的短线路可以——两米以内压降小到测不出来。超过这个长度，粗线比二次上门便宜，而尾巴偏暗的代价就是那次上门。', ar: 'في الخطوط القصيرة داخل صندوق صغير نعم — تحت مترين يختفي الهبوط في حدود القياس. بعد ذلك الكابل أرخص من الزيارة الثانية، والزيارة هي ثمن الذيل الداكن.', es: 'En tramos cortos dentro de una caja pequeña sí: bajo dos metros la caída se pierde en la medida. Más allá, el cable es más barato que la segunda visita, y la visita es lo que cuesta una cola oscura.', ru: 'На коротких линиях в малом коробе — да: до двух метров падение теряется в погрешности. Дальше кабель дешевле второго выезда, а выезд и есть цена тёмного хвоста.', de: 'Auf kurzen Strecken in kleinem Kasten ja — unter zwei Metern verschwindet der Abfall im Messbereich. Darüber ist Kabel billiger als der zweite Einsatz, und der Einsatz ist der Preis des dunklen Endes.', fr: 'Sur de courtes lignes dans un petit caisson, oui : sous deux mètres la chute disparaît dans la mesure. Au-delà, le câble coûte moins qu’une seconde visite, et la visite est le prix d’une queue sombre.', ja: '小さな箱の短い配線なら可能です。2 m 未満では測定誤差に埋もれます。それを超えると、再訪問よりケーブルの方が安い。暗い端の代償が再訪問です。', ko: '작은 박스 안의 짧은 배선은 가능합니다. 2 m 이내면 측정 오차에 묻힙니다. 그 이상은 재방문보다 케이블이 쌉니다. 어두운 끝의 대가는 재방문입니다.' },
 };
 
-export const VD_FAQ: { q: Record<Lang, string>; a: Record<Lang, string> }[] = [
+const RAW_VD_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
     q: { en: 'Do I add the drop of every string together?', zh: '每一串的压降要相加吗？', ar: 'هل أجمع هبوط كل سلسلة؟', es: '¿Sumo la caída de cada cadena?', ru: 'Складывать падение всех цепочек?', de: 'Addiere ich die Abfälle aller Stränge?', fr: 'Faut-il additionner la chute de chaque chaîne ?', ja: '各列の降下を足すのですか？', ko: '각 스트링의 강하를 더하나요?' },
     a: { en: 'No. Parallel strings share one feed and one drop, so size the cable for the total current once. Adding them counts the same copper twice.', zh: '不用。并联灯串共用一段馈线和同一个压降，按总电流算一次即可。相加等于把同一段铜算两遍。', ar: 'لا. السلاسل المتوازية تشترك في مغذٍ واحد وهبوط واحد، فاحسب الكابل على التيار الكلي مرة واحدة.', es: 'No. Las cadenas en paralelo comparten una alimentación y una caída: dimensione el cable una vez para el total.', ru: 'Нет. Параллельные цепочки делят один подвод и одно падение — считайте кабель на суммарный ток один раз.', de: 'Nein. Parallele Stränge teilen eine Zuleitung und einen Abfall: einmal auf den Gesamtstrom auslegen.', fr: 'Non. Les chaînes en parallèle partagent une alimentation et une chute : dimensionnez une fois pour le total.', ja: 'いいえ。並列の列は 1 本の幹線と 1 つの降下を共有します。総電流で一度だけ計算してください。', ko: '아니요. 병렬 스트링은 하나의 급전선과 하나의 강하를 공유합니다. 총 전류로 한 번만 계산하십시오.' },
@@ -68,3 +69,4 @@ export function vd(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
 
+export const VD_FAQ = cleanDictList(RAW_VD_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];

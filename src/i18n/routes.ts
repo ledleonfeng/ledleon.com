@@ -1,22 +1,61 @@
 /**
  * Language registry.
  *
- * Order is the switch order used in the language menu and in hreflang output:
- * English → Chinese → Arabic → Spanish → Russian → German → French → Japanese → Korean.
+ * Order follows the 2026-12-12 24-language plan: English base, then the markets we sell
+ * into most, then the long tail. Codes are URL segments; `hreflang` is the BCP-47 value
+ * Google wants in <link rel="alternate">.
+ *
+ * Two tiers:
+ *   LANGS          every language the site can render (24)
+ *   INDEXED_LANGS  languages whose content is translated, so pages may be indexed,
+ *                  listed in the sitemap and clustered with hreflang
+ * A language in LANGS but not in INDEXED_LANGS renders with English fallback for the
+ * parts not translated yet, carries `noindex,follow` and a canonical pointing at the
+ * English page. That keeps 24 working routes without pushing duplicate English pages
+ * into the index. Flipping a language into INDEXED_LANGS is the last step of its wave.
  */
-export const LANGS = ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'] as const;
+export const LANGS = [
+  'en',
+  'es',
+  'pt',
+  'fr',
+  'de',
+  'ru',
+  'ar',
+  'it',
+  'ja',
+  'ko',
+  'vi',
+  'th',
+  'pl',
+  'nl',
+  'tr',
+  'cs',
+  'id',
+  'hi',
+  'ms',
+  'ro',
+  'he',
+  'el',
+  'zh',
+  'zh-TW',
+] as const;
 export type Lang = (typeof LANGS)[number];
 
 /** Languages written right-to-left. Everything else is LTR. */
-export const RTL_LANGS: readonly Lang[] = ['ar'];
+export const RTL_LANGS: readonly Lang[] = ['ar', 'he'];
 
-/**
- * Languages that ship the complete page set. As of the 2026-12-11 batch every template
- * (home, product index, series, model, application index, scene, search) exists in all
- * nine languages, so this list no longer gates routing — it is kept for the places that
- * still distinguish "core" from "extended" (sitemap priority hints, editorial checks).
- */
-export const CORE_LANGS: Lang[] = ['en', 'de', 'es'];
+/** Languages that ship fully translated content: indexed, sitemap, every hreflang cluster. */
+export const INDEXED_LANGS: Lang[] = ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'];
+
+export function isIndexed(lang: Lang): boolean {
+  return INDEXED_LANGS.includes(lang);
+}
+
+/** Subset of a language list that search engines may see. */
+export function indexedOnly(list: readonly Lang[]): Lang[] {
+  return list.filter(isIndexed);
+}
 
 export type LangMeta = {
   /** Short code shown in the switcher. */
@@ -25,23 +64,51 @@ export type LangMeta = {
   native: string;
   /** Name in English, for tooltips and the schema. */
   english: string;
-  /** BCP-47 value for hreflang. */
+  /** BCP-47 value for hreflang and for the <html lang> attribute. */
   hreflang: string;
   /** Open Graph locale. */
   ogLocale: string;
+  /** Script family, used to pick a font stack. */
+  script?: 'latin' | 'cyrillic' | 'arabic' | 'hebrew' | 'devanagari' | 'thai' | 'greek' | 'cjk';
 };
 
 export const LANG_META: Record<Lang, LangMeta> = {
-  en: { code: 'EN', native: 'English', english: 'English', hreflang: 'en', ogLocale: 'en_US' },
-  zh: { code: '中文', native: '简体中文', english: 'Chinese', hreflang: 'zh-Hans', ogLocale: 'zh_CN' },
-  ar: { code: 'AR', native: 'العربية', english: 'Arabic', hreflang: 'ar', ogLocale: 'ar_AR' },
-  es: { code: 'ES', native: 'Español', english: 'Spanish', hreflang: 'es', ogLocale: 'es_ES' },
-  ru: { code: 'RU', native: 'Русский', english: 'Russian', hreflang: 'ru', ogLocale: 'ru_RU' },
-  de: { code: 'DE', native: 'Deutsch', english: 'German', hreflang: 'de', ogLocale: 'de_DE' },
-  fr: { code: 'FR', native: 'Français', english: 'French', hreflang: 'fr', ogLocale: 'fr_FR' },
-  ja: { code: 'JP', native: '日本語', english: 'Japanese', hreflang: 'ja', ogLocale: 'ja_JP' },
-  ko: { code: 'KR', native: '한국어', english: 'Korean', hreflang: 'ko', ogLocale: 'ko_KR' },
+  en: { code: 'EN', native: 'English', english: 'English', hreflang: 'en', ogLocale: 'en_US', script: 'latin' },
+  es: { code: 'ES', native: 'Español', english: 'Spanish', hreflang: 'es', ogLocale: 'es_ES', script: 'latin' },
+  pt: { code: 'PT', native: 'Português', english: 'Portuguese', hreflang: 'pt', ogLocale: 'pt_BR', script: 'latin' },
+  fr: { code: 'FR', native: 'Français', english: 'French', hreflang: 'fr', ogLocale: 'fr_FR', script: 'latin' },
+  de: { code: 'DE', native: 'Deutsch', english: 'German', hreflang: 'de', ogLocale: 'de_DE', script: 'latin' },
+  ru: { code: 'RU', native: 'Русский', english: 'Russian', hreflang: 'ru', ogLocale: 'ru_RU', script: 'cyrillic' },
+  ar: { code: 'AR', native: 'العربية', english: 'Arabic', hreflang: 'ar', ogLocale: 'ar_AR', script: 'arabic' },
+  it: { code: 'IT', native: 'Italiano', english: 'Italian', hreflang: 'it', ogLocale: 'it_IT', script: 'latin' },
+  ja: { code: 'JA', native: '日本語', english: 'Japanese', hreflang: 'ja', ogLocale: 'ja_JP', script: 'cjk' },
+  ko: { code: 'KO', native: '한국어', english: 'Korean', hreflang: 'ko', ogLocale: 'ko_KR', script: 'cjk' },
+  vi: { code: 'VI', native: 'Tiếng Việt', english: 'Vietnamese', hreflang: 'vi', ogLocale: 'vi_VN', script: 'latin' },
+  th: { code: 'TH', native: 'ไทย', english: 'Thai', hreflang: 'th', ogLocale: 'th_TH', script: 'thai' },
+  pl: { code: 'PL', native: 'Polski', english: 'Polish', hreflang: 'pl', ogLocale: 'pl_PL', script: 'latin' },
+  nl: { code: 'NL', native: 'Nederlands', english: 'Dutch', hreflang: 'nl', ogLocale: 'nl_NL', script: 'latin' },
+  tr: { code: 'TR', native: 'Türkçe', english: 'Turkish', hreflang: 'tr', ogLocale: 'tr_TR', script: 'latin' },
+  cs: { code: 'CS', native: 'Čeština', english: 'Czech', hreflang: 'cs', ogLocale: 'cs_CZ', script: 'latin' },
+  id: { code: 'ID', native: 'Bahasa Indonesia', english: 'Indonesian', hreflang: 'id', ogLocale: 'id_ID', script: 'latin' },
+  hi: { code: 'HI', native: 'हिन्दी', english: 'Hindi', hreflang: 'hi', ogLocale: 'hi_IN', script: 'devanagari' },
+  ms: { code: 'MS', native: 'Bahasa Melayu', english: 'Malay', hreflang: 'ms', ogLocale: 'ms_MY', script: 'latin' },
+  ro: { code: 'RO', native: 'Română', english: 'Romanian', hreflang: 'ro', ogLocale: 'ro_RO', script: 'latin' },
+  he: { code: 'HE', native: 'עברית', english: 'Hebrew', hreflang: 'he', ogLocale: 'he_IL', script: 'hebrew' },
+  el: { code: 'EL', native: 'Ελληνικά', english: 'Greek', hreflang: 'el', ogLocale: 'el_GR', script: 'greek' },
+  zh: { code: 'ZH', native: '简体中文', english: 'Chinese (Simplified)', hreflang: 'zh-Hans', ogLocale: 'zh_CN', script: 'cjk' },
+  'zh-TW': { code: 'ZHT', native: '繁體中文', english: 'Chinese (Traditional)', hreflang: 'zh-Hant', ogLocale: 'zh_TW', script: 'cjk' },
 };
+
+/**
+ * Fallback reader for the per-language dictionaries.
+ *
+ * Every dictionary on the site is a `{ en: ..., [lang]: ... }` map. During a translation
+ * wave a language can be missing a key; reading through `pick` shows the English string
+ * instead of an empty node, and no template has to repeat `?? .en`.
+ */
+export function pick<T>(map: Partial<Record<Lang, T>>, lang: Lang): T {
+  return (map[lang] ?? map.en) as T;
+}
 
 export function dirOf(lang: Lang): 'ltr' | 'rtl' {
   return RTL_LANGS.includes(lang) ? 'rtl' : 'ltr';
@@ -59,6 +126,22 @@ export const COUNTRY_LANG: Record<string, Lang> = {
   au: 'en',
   ae: 'en',
   de: 'de',
+  br: 'pt',
+  mx: 'es',
+  it: 'it',
+  nl: 'nl',
+  pl: 'pl',
+  tr: 'tr',
+  vn: 'vi',
+  th: 'th',
+  id: 'id',
+  my: 'ms',
+  ro: 'ro',
+  il: 'he',
+  gr: 'el',
+  cz: 'cs',
+  in: 'hi',
+  kr: 'ko',
 };
 
 /**
@@ -83,14 +166,7 @@ export function localizePath(path: string, lang: Lang): string {
   return `/${lang}${clean}`;
 }
 
-/**
- * Path that is guaranteed to exist for a language.
- *
- * Until the 2026-12-11 batch this had to shunt the six extended languages back to the
- * English tree, because their inner pages were not built yet. All templates now exist in
- * all nine languages, so the function is an alias of localizePath — kept as a named entry
- * point so call sites read as "this link must resolve in the reader's language".
- */
+/** Named entry point: "this link must resolve in the reader's language". */
 export function innerPath(path: string, lang: Lang): string {
   return localizePath(path, lang);
 }
@@ -99,3 +175,10 @@ export function innerPath(path: string, lang: Lang): string {
 export function hreflangOf(lang: Lang): string {
   return LANG_META[lang].hreflang;
 }
+
+/** Switcher grouping, purely informational. */
+export const LANG_GROUPS: { id: string; langs: Lang[] }[] = [
+  { id: 'europe', langs: ['en', 'de', 'fr', 'es', 'pt', 'it', 'nl', 'pl', 'cs', 'ro', 'el', 'tr', 'ru'] },
+  { id: 'mea', langs: ['ar', 'he'] },
+  { id: 'apac', langs: ['zh', 'zh-TW', 'ja', 'ko', 'vi', 'th', 'id', 'ms', 'hi'] },
+];

@@ -29,7 +29,7 @@ const { entry, all, models, lang } = Astro.props;
 const d = entry.data;
 const name = d.name[lang] ?? d.name.en;
 const tagline = d.tagline[lang] ?? d.tagline.en;
-const metaTail: Record<Lang, string> = {
+const metaTail: Partial<Record<Lang, string>> = {
   en: `${models.length} models with every datasheet value — quote within one business day.`,
   zh: `${models.length} 个型号的规格书数据全部公开——一个工作日内出报价。`,
   ar: `${models.length} طرازات بكل قيم صحيفة البيانات — عرض سعر خلال يوم عمل.`,
@@ -45,7 +45,7 @@ const metaTail: Record<Lang, string> = {
 <BaseLayout
   lang={lang}
   title={`${name}: ${SERIES_TAIL[entry.id][lang]} — LEDLEON`}
-  description={`${tagline} ${metaTail[lang]}`}
+  description={`${tagline} ${metaTail[lang] ?? metaTail.en}`}
   path={`/products/${entry.id}/`}
   langs={[...LANGS]}
 >

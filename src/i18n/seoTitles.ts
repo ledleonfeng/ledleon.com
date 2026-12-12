@@ -1,11 +1,12 @@
 import type { Lang } from './routes';
+import { cleanDictMap } from './fill';
 
 /* Long-tail qualifiers for the six series pages. The series name is already a product
    noun, so the qualifier after the colon carries the searchable specifics — voltage,
    beam, IP class, form factor — instead of repeating the noun. Keep it under ~35
    characters so the full title stays inside the 60–65 character display window. */
 
-export const SERIES_TAIL: Record<string, Record<Lang, string>> = {
+const RAW_SERIES_TAIL: Record<string, Partial<Record<Lang, string>>> = {
   'led-modules': {
     en: '12/24 V, 160° beam, 0.36–4 W',
     zh: '12/24 V，160° 配光，0.36–4 W',
@@ -74,7 +75,10 @@ export const SERIES_TAIL: Record<string, Record<Lang, string>> = {
   },
 };
 
-export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> = {
+const RAW_HUB_SEO: Record<
+  'applications' | 'tools' | 'products',
+  Partial<Record<Lang, { title: string; desc: string }>>
+> = {
   products: {
     en: {
       title: 'LED Signage Products: Modules, Bars, Strips and Drivers',
@@ -190,3 +194,10 @@ export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang,
     },
   },
 };
+
+/* Filled at module load so a preview language reads the English tail instead of
+   rendering "undefined — LEDLEON" into a <title>. Translations land per language wave.
+   Both maps are keyed by series/hub first and language second, hence cleanDictMap. */
+export const SERIES_TAIL: Record<string, Record<Lang, string>> = cleanDictMap(RAW_SERIES_TAIL);
+export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> =
+  cleanDictMap(RAW_HUB_SEO) as Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>>;

@@ -1,4 +1,4 @@
-import { LANGS, LANG_META, localizePath, hreflangOf, type Lang } from '../i18n/routes';
+import { LANGS, LANG_META, localizePath, hreflangOf, isIndexed, type Lang } from '../i18n/routes';
 
 export const SITE = 'https://ledleon.com';
 
@@ -7,15 +7,19 @@ export type Alternate = { hreflang: string; href: string };
 /**
  * Builds a complete hreflang cluster for a logical page.
  *
- * Every template now exists in all nine languages, so the default is the full set. A page
- * that genuinely ships in fewer languages (a one-off landing page, for instance) must pass
- * its own `available` list — pointing the cluster at a 404 is worse than a short cluster.
+ * Only languages whose content is actually translated take part: a preview language
+ * renders English fallback and is `noindex`, so pointing an alternate at it would tell
+ * Google to index a duplicate. A preview page therefore gets an empty cluster and a
+ * canonical aimed at the English original.
  */
 export function buildAlternates(path: string, available: Lang[] = [...LANGS]): Alternate[] {
-  const list: Alternate[] = available.map((lang) => ({
-    hreflang: hreflangOf(lang),
-    href: `${SITE}${localizePath(path, lang)}`,
-  }));
+  const list: Alternate[] = available
+    .filter(isIndexed)
+    .map((lang) => ({
+      hreflang: hreflangOf(lang),
+      href: `${SITE}${localizePath(path, lang)}`,
+    }));
+  if (list.length === 0) return [];
   list.push({ hreflang: 'x-default', href: `${SITE}${localizePath(path, 'en')}` });
   return list;
 }
@@ -59,7 +63,7 @@ export function websiteSchema(lang: Lang) {
     '@type': 'WebSite',
     name: 'LEDLEON',
     url: `${SITE}${localizePath('/', lang)}`,
-    inLanguage: lang,
+    inLanguage: LANG_META[lang].hreflang,
     potentialAction: {
       '@type': 'SearchAction',
       target: {
