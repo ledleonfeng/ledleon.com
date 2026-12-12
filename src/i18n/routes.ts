@@ -67,9 +67,9 @@ export type PageKind = 'home' | 'products' | 'site' | 'notes';
  * must be mirrored in the READY table in astro.config.mjs so the sitemap agrees.
  */
 export const READY: Record<PageKind, Lang[]> = {
-  home: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
-  products: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
-  site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
+  home: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt'],
+  products: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt'],
+  site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt'],
   notes: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
 };
 

@@ -234,6 +234,34 @@ export const appUi: Record<Lang, Dict> = {
     'ap.notSureBody': '도면과 시장, 수량을 보내주십시오. 영업일 1일 내에 모델 2~3개와 해당 형상의 모듈 수량, 도착 원가 추정을 회신합니다.',
     'ap.ctaQuote': '문의 보내기',
   },
+  pt: {
+    'ap.eyebrow': 'Aplicação',
+    'ap.indexEyebrow': 'Aplicações',
+    'ap.indexTitle': 'Onde esses módulos são especificados',
+    'ap.indexLead':
+      'Quatro situações cobrem a maior parte do trabalho: uma caixa a preencher com luz uniforme, uma letra que precisa resistir ao tempo, uma fachada de loja julgada pela cor e uma superfície arquitetônica onde a fixação tem de desaparecer. Cada página diz o que decide o resultado e com quais modelos começaríamos.',
+    'ap.factsTitle': 'Números que valem para toda a linha',
+    'ap.sectionEyebrow': 'Como se especifica',
+    'ap.sectionTitle': 'O que decide o resultado',
+    'ap.modelsEyebrow': 'Pontos de partida',
+    'ap.modelsTitle': 'Modelos que cotaríamos primeiro',
+    'ap.modelsNote':
+      'Cada cartão cita o valor de ficha que faz o modelo valer como ponto de partida. É um começo, não a única opção — o desenho decide.',
+    'ap.viewModel': 'Ver modelo',
+    'ap.faqEyebrow': 'Perguntas práticas',
+    'ap.faqTitle': 'O que o comprador pergunta antes de especificar',
+    'ap.otherEyebrow': 'Outras aplicações',
+    'ap.otherTitle': 'Mais três situações',
+    'ap.allApplications': '← Todas as aplicações',
+    'ap.seriesEyebrow': 'Linhas usadas aqui',
+    'ap.crumbHome': 'Início',
+    'ap.crumbApplications': 'Aplicações',
+    'ap.notSureTitle': 'Não sabe qual se aplica?',
+    'ap.notSureBody':
+      'Envie o desenho, o mercado e a quantidade. Respondemos com dois ou três modelos, a contagem de módulos para aquela geometria e uma estimativa de custo posto em um dia útil.',
+    'ap.ctaQuote': 'Enviar consulta',
+  },
+
 };
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */

@@ -363,6 +363,44 @@
             "a": "중국 재고에서 작은 박스는 항공 3~5일. 첫 선적에 넣은 예비품에서는 당일입니다. 그래서 2~3% 예비를 권합니다."
           }
         ]
+      },
+      "pt": {
+        "title": "Módulos LED para letreiros nos EUA — UL 8750, 120 V, 30–35 dias",
+        "desc": "Caixas de 120 V, módulos UL 8750, drivers UL 1310, FCC Parte 15, HTS 9405.42 e 30–35 dias até Los Angeles ou Nova York. Peça o certificado, não o folheto.",
+        "h1": "Módulos LED injetados e barras para caixa de luz para o mercado de letreiros dos EUA",
+        "lead": "Uma oficina de letreiros nos EUA compra por duas coisas: se o módulo tem certificação que o inspetor aceita, e se a caixa continua uniforme depois de um verão em Phoenix. As duas respostas vêm de documentos, não de foto de amostra.",
+        "sections": [
+          {
+            "h": "Os 120 V vêm do driver, não do módulo",
+            "p": "Nossos módulos trabalham em 12 ou 24 V DC; o lado de 120 V 60 Hz é um driver certificado dentro da caixa. A UL 8750 cobre o módulo e a UL 1310 cobre fonte Classe 2 — peça as duas folhas. Módulo vendido sem a folha da fonte é a peça que reprova na inspeção."
+          },
+          {
+            "h": "O que o arquivo de importação tem de dizer",
+            "p": "Módulos de letreiro e suas partes ficam sob o HTS 9405.42, e a alíquota muda com a Seção 301 e com a tabela anual, então confirme o número com o seu despachante antes de cotar. A fatura comercial tem de descrever a mercadoria do mesmo jeito que a declaração, ou o contêiner fica parado."
+          },
+          {
+            "h": "Trinta e cinco dias até Los Angeles, e depois o trecho interno",
+            "p": "Conte 30 a 35 dias porto a porto e mais 5 a 7 no trecho interno. Coloque reserva no primeiro contêiner: 2 a 3% de módulos mais um driver por caixa custa uma fração de uma reposição aérea no terceiro mês."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Preciso de módulo com UL para um letreiro nos EUA?",
+            "a": "A maioria dos inspetores quer componente reconhecido na UL 8750 e fonte certificada antes de liberar letreiro com alvará. Módulo sem certificação passa em algumas jurisdições, mas a responsabilidade fica com o instalador."
+          },
+          {
+            "q": "Vocês fornecem módulos de 120 V direto?",
+            "a": "Os módulos são 12 ou 24 V DC. Para caixa de 120 V embarcamos um driver de tensão constante certificado, dimensionado pela carga, de modo que o conjunto é 120 V na tomada e baixa tensão depois dela."
+          },
+          {
+            "q": "Quanto de imposto vou pagar em módulos de letreiro?",
+            "a": "HTS 9405.42 mais o que estiver em vigor da Seção 301 no momento do desembaraço. Declaramos o valor real da transação e enviamos a fatura comercial com a linha do HTS nela."
+          },
+          {
+            "q": "Em quanto tempo vocês repõem um módulo com falha?",
+            "a": "Do estoque na China, três a cinco dias por aéreo para uma caixa pequena. Da reserva do primeiro embarque, no mesmo dia — e é por isso que defendemos 2 a 3% de reserva."
+          }
+        ]
       }
     }
   },
@@ -728,6 +766,44 @@
           {
             "q": "영국 야외 사인에 필요한 IP는?",
             "a": "전면 발광 박스는 IP65가 실무 하한이고, 해안이나 비바람이 치는 곳은 IP67입니다. 먼저 망가지는 것은 렌즈가 아니라 케이블 인입구입니다."
+          }
+        ]
+      },
+      "pt": {
+        "title": "Módulos LED para fabricantes de letreiro no Reino Unido — CE/UKCA, 230 V, 28–32 dias",
+        "desc": "Caixas de luz 230 V 50 Hz para o mercado britânico: documentação CE ou UKCA, BS EN 62031, RoHS, Felixstowe ou Southampton em 28–32 dias, EORI e IVA de importação pelo seu despachante.",
+        "h1": "Módulos LED injetados e barras para caixa de luz para fabricantes de letreiro do Reino Unido",
+        "lead": "Depois do Brexit a pergunta de documentação no Reino Unido não é “é CE”, é “qual marcação o arquivo do meu cliente usa”. Isso, mais 230 V e uma classificação IP de litoral, é o que uma oficina britânica realmente decide.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz, e uma caixa que pede aterramento ou isolação dupla",
+            "p": "Uma caixa de luz metálica em 230 V precisa de aterramento correto ou de um driver Classe II; caixa metálica com alimentação de dois fios e sem terra é a falha de documentação mais comum no Reino Unido. Pergunte a classe do driver antes de desenhar o invólucro."
+          },
+          {
+            "h": "CE ou UKCA — decida pelo arquivo do cliente",
+            "p": "A Grã-Bretanha ainda aceita a marcação CE para a maioria dos produtos de iluminação, e a UKCA é a rota paralela; a Irlanda do Norte usa UKNI. Envie a declaração e os relatórios de ensaio, e mantenha a lista de modelos da declaração idêntica à da fatura."
+          },
+          {
+            "h": "Felixstowe e Southampton, em 28 a 32 dias",
+            "p": "Conte 28 a 32 dias até Felixstowe ou Southampton. O EORI é necessário antes de o navio zarpar, o IVA de importação é 20% e recuperável se você for registrado, e a Tarifa Global do Reino Unido define a linha de imposto sob 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "A marcação CE ainda é aceita no Reino Unido?",
+            "a": "Para a maioria dos produtos de iluminação a Grã-Bretanha segue aceitando CE, com a UKCA como rota paralela; a Irlanda do Norte é diferente. O arquivo de conformidade do importador decide qual enviar — fornecemos os dois conjuntos."
+          },
+          {
+            "q": "Pago IVA em módulos LED importados?",
+            "a": "Sim, 20% de IVA de importação na fronteira, recuperável na sua declaração se você for registrado. O imposto de importação depende da linha da Tarifa Global, normalmente sob 9405 para letreiros iluminados e partes."
+          },
+          {
+            "q": "Vocês embarcam DDP para o Reino Unido?",
+            "a": "Cotamos DDP via agente, mas a maioria dos compradores britânicos prefere DAP com o próprio EORI, para o IVA cair na declaração deles. As duas formas funcionam; avise antes do booking."
+          },
+          {
+            "q": "Que IP um letreiro externo precisa no Reino Unido?",
+            "a": "IP65 é o piso prático para caixa com face iluminada; vá para IP67 em obra de litoral ou onde a chuva é levada pelo vento. A peça que falha primeiro é a entrada de cabo, não a lente."
           }
         ]
       }
@@ -1097,6 +1173,44 @@
             "a": "밴쿠버까지 32~38일, 철도 4~6일로 총 38~45일입니다. 일정이 급하면 항공 5~7일입니다."
           }
         ]
+      },
+      "pt": {
+        "title": "Módulos LED para oficinas de letreiro no Canadá — cUL/CSA, 120 V, 32–38 dias",
+        "desc": "Caixas 120 V 60 Hz com componentes cUL ou CSA C22.2 No. 250.0, drivers ICES-003, HTS 9405.42, GST 5% e 32–38 dias até Vancouver, Prince Rupert ou Montreal.",
+        "h1": "Módulos LED injetados e barras para caixa de luz para o mercado de letreiros do Canadá",
+        "lead": "O Canadá parece os EUA na parede e se comporta diferente na fronteira: marca de certificação canadense, rótulo bilíngue e um trecho marítimo mais longo. Esses três decidem mais pedidos do que o preço.",
+        "sections": [
+          {
+            "h": "cUL ou CSA — certificação só dos EUA não basta",
+            "p": "A província inspeciona pelo Código Elétrico Canadense, então o módulo precisa de marca cUL ou CSA, não só UL. Fornecemos a folha do módulo com o número do arquivo cUL e o certificado CSA do driver no mesmo pacote; dividir entre dois fornecedores é onde a inspeção trava."
+          },
+          {
+            "h": "Rótulos bilíngues, e arquivo em francês se você vende no Quebec",
+            "p": "Caixas e instruções precisam de inglês e francês. No Quebec, conte com o comprador pedindo a ficha em francês além do rótulo. Imprimimos os dois idiomas na caixa e mantemos o código de modelo idêntico entre os idiomas."
+          },
+          {
+            "h": "Trinta e oito dias até Vancouver, depois ferrovia",
+            "p": "Conte 32 a 38 dias até Vancouver ou Prince Rupert e 4 a 6 dias de ferrovia até Toronto. O GST é 5%, o HST é 13% em Ontário e 15% nas Marítimas, e os dois são recuperáveis se você for registrado."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Um módulo com UL passa no Canadá?",
+            "a": "Não só com isso. O Código Elétrico Canadense exige marca cUL ou CSA, então peça componente com dupla certificação e o número do arquivo cUL na folha."
+          },
+          {
+            "q": "Os rótulos têm de ser bilíngues?",
+            "a": "Para embalagem de consumo, sim: inglês e francês. Para bem de indústria o comprador normalmente também quer os dois, e no Quebec ele pede a ficha em francês."
+          },
+          {
+            "q": "Que imposto pago na fronteira?",
+            "a": "GST 5%, ou HST onde se aplica (13% em Ontário, 15% nas Marítimas). Os dois são crédito de imposto recuperável se você for registrado no GST."
+          },
+          {
+            "q": "Quanto tempo de Shenzhen a Toronto, porta a porta?",
+            "a": "Cerca de 32 a 38 dias até Vancouver mais 4 a 6 de ferrovia, ou seja, 38 a 45 dias porta a porta. Aéreo leva 5 a 7 dias se o serviço não puder esperar."
+          }
+        ]
       }
     }
   },
@@ -1462,6 +1576,44 @@
           {
             "q": "호주가 유럽보다 빠른 이유는?",
             "a": "선전·닝보에서 시드니·멜버른으로 가는 직항 서비스가 16~20일이고 환적이 적습니다. 유럽은 환적과 긴 구간이 더해져 2주가 늘어납니다."
+          }
+        ]
+      },
+      "pt": {
+        "title": "Módulos LED para fabricantes de letreiro na Austrália — RCM, 230 V, 16–20 dias",
+        "desc": "Caixas 230 V 50 Hz para a Austrália: marcação RCM, evidência AS/NZS 60598 e 61347, madeira ISPM 15, GST 10% e 16–20 dias até Sydney, Melbourne ou Brisbane.",
+        "h1": "Módulos LED injetados e barras para caixa de luz para fabricantes de letreiro australianos",
+        "lead": "A Austrália é a rota marítima mais rápida que operamos e a mais rigorosa no cais: RCM antes de desembarcar, ISPM 15 no pallet e um inspetor de quarentena que abre caixa por causa de uma lasca de madeira.",
+        "sections": [
+          {
+            "h": "RCM é uma declaração que você precisa sustentar",
+            "p": "A marca RCM é autodeclarada, mas quem guarda a evidência é o importador: AS/NZS 60598 para a luminária, AS/NZS 61347 para o driver e um relatório de EMC. Enviamos os relatórios de ensaio junto com o embarque para o arquivo existir antes de um varejista ou certificador pedir."
+          },
+          {
+            "h": "ISPM 15 e um pallet limpo",
+            "p": "Embalagem de madeira precisa do selo ISPM 15, e o DAFF cobra fumigação se encontrar terra ou casca. Embarcamos em pallets tratados termicamente e fotografamos o selo; o custo de uma retenção é maior que um ano de pallets conformes."
+          },
+          {
+            "h": "Vinte dias até Sydney, e a rota mais barata que operamos",
+            "p": "Conte 16 a 20 dias até Sydney, Melbourne ou Brisbane. O GST é 10% na fronteira, o imposto sob 9405 normalmente é zero, e o frete baixo faz um primeiro pedido misto — módulos, drivers, cabo — sair mais barato que três embarques separados."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Preciso de RCM para módulos LED na Austrália?",
+            "a": "Para a luminária montada, sim: RCM com evidência AS/NZS 60598. O módulo e o driver ficam dentro dessa declaração, então peça também o relatório AS/NZS 61347 do driver."
+          },
+          {
+            "q": "Meus pallets serão recusados no cais?",
+            "a": "Só se a madeira não tiver selo ISPM 15 ou trouxer casca e terra. Embarcamos pallets tratados termicamente com o selo fotografado, que é o que o DAFF confere primeiro."
+          },
+          {
+            "q": "Que imposto e taxa se aplicam?",
+            "a": "GST 10% na fronteira, recuperável se você for registrado. A maioria das linhas 9405 entra sem imposto pela Tarifa Australiana, mas confirme o item concessional com o seu despachante."
+          },
+          {
+            "q": "Por que a Austrália é mais rápida que a Europa?",
+            "a": "Serviços diretos de Shenzhen e Ningbo para Sydney e Melbourne levam 16 a 20 dias com poucos transbordos. A Europa soma um transbordo e um trecho mais longo, e é daí que vêm as duas semanas extras."
           }
         ]
       }
@@ -1831,6 +1983,44 @@
             "a": "카톤과 명판에 아랍어와 영어, 모델·전압·IP 등급을 표기합니다. 단일 언어 카톤은 검사에서 더 자주 억류됩니다."
           }
         ]
+      },
+      "pt": {
+        "title": "Módulos LED para sinalização nos Emirados — ECAS, 230 V, 18–22 dias",
+        "desc": "Módulos para os Emirados: conformidade ECAS/EQM, marca G, 230 V 50 Hz, Jebel Ali em 18–22 dias, 5% de imposto e 5% de IVA, mais a licença municipal que a caixa de luz precisa antes de subir.",
+        "h1": "Módulos LED injetados e barras para caixa de luz para instaladores dos Emirados",
+        "lead": "Nos Emirados o módulo raramente é o problema; o arquivo é. Uma caixa de luz precisa de certificado de conformidade para desembaraçar e de licença municipal para ser instalada, e não são o mesmo documento.",
+        "sections": [
+          {
+            "h": "ECAS primeiro, município depois",
+            "p": "ECAS ou EQM cobrem o produto; a licença municipal cobre a instalação, e cada emirado tem a sua. Pergunte ao cliente em qual emirado o letreiro entra antes de cotar — Dubai e Abu Dhabi não aceitam a papelada um do outro."
+          },
+          {
+            "h": "230 V, 50 Hz e plugue tipo G",
+            "p": "A rede é 230 V 50 Hz com plugue G, então o mesmo driver do Reino Unido com outro cabo. Caixas externas rodam a 50 °C de ambiente no verão: reduza o driver em 20% ou especifique um modelo para 60 °C, ou o primeiro verão encontra o problema."
+          },
+          {
+            "h": "Jebel Ali em vinte dias, e 5% duas vezes",
+            "p": "Conte 18 a 22 dias até Jebel Ali ou Khalifa. O imposto é 5% pela tarifa do CCG, o IVA mais 5%, e o rótulo em árabe na caixa é conferido com mais frequência que o em inglês."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Módulos LED precisam de ECAS nos Emirados?",
+            "a": "Produtos no escopo regulado de iluminação precisam de conformidade ECAS ou EQM, e da marca G para o CCG. Peça o número do certificado e confira se cobre o modelo exato, não só a família."
+          },
+          {
+            "q": "Uma licença municipal cobre todos os emirados?",
+            "a": "Não. Cada emirado emite a própria licença de sinalização, então uma caixa aprovada em Dubai ainda precisa de arquivo em Abu Dhabi ou Sharjah."
+          },
+          {
+            "q": "Como lidar com verões de 50 °C?",
+            "a": "Reduza o driver em 20%, ou especifique um para 60 °C de ambiente, e mantenha o driver fora da parte mais quente da caixa. A maioria das falhas de verão é térmica do driver, não do LED."
+          },
+          {
+            "q": "Que rótulos são exigidos?",
+            "a": "Árabe e inglês na caixa e na etiqueta de características, com modelo, tensão e classe IP. Caixa só em árabe ou só em inglês é retida com mais frequência na inspeção que a bilíngue."
+          }
+        ]
       }
     }
   },
@@ -2196,6 +2386,44 @@
           {
             "q": "카톤에 독일어가 필요한가요?",
             "a": "최종 사용자용 설명과 안전 표시는 독일어여야 하고, 카톤에 수입자 명칭·주소와 WEEE 기호가 있어야 합니다. 요청 시 둘 다 인쇄합니다."
+          }
+        ]
+      },
+      "pt": {
+        "title": "Módulos LED para fabricantes de letreiro na Alemanha — CE, 230 V, 28–32 dias",
+        "desc": "Caixas 230 V para a Alemanha: declaração CE, relatórios EN 62031 e EN 61347, registro WEEE e LUCID de embalagem, TARIC 9405, 19% de IVA e 28–32 dias até Hamburgo ou Bremerhaven.",
+        "h1": "Módulos LED injetados e barras para caixa de luz para fabricantes de letreiro alemães",
+        "lead": "O comprador alemão não começa discutindo preço. Ele pede a Konformitätserklärung, o relatório EN 61347, o número WEEE e o registro LUCID — e se faltar um, a conversa termina ali.",
+        "sections": [
+          {
+            "h": "CE sem relatório é uma folha de papel",
+            "p": "Envie a declaração de conformidade, o relatório EN 62031 do módulo e o relatório EN 61347 do driver, todos nomeando o mesmo modelo. Declaração que lista uma família enquanto a fatura lista uma variante é o motivo mais comum de o comprador alemão devolver o arquivo."
+          },
+          {
+            "h": "WEEE, LUCID e a lei de embalagem",
+            "p": "Desde 2022 o importador precisa de registro LUCID sob a Verpackungsgesetz antes de a primeira caixa chegar, e de registro WEEE para o item elétrico. Os dois são dever do comprador, mas o embarque fica preso se os números faltarem — peça antes do booking."
+          },
+          {
+            "h": "Hamburgo em trinta dias, 19% de IVA",
+            "p": "Conte 28 a 32 dias até Hamburgo ou Bremerhaven, mais o desembaraço. Aplica-se o TARIC 9405, o IVA é 19% e recuperável, e o EORI mais o despachante têm de estar prontos antes de o navio chegar, não depois."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Que documentos um fabricante alemão precisa de vocês?",
+            "a": "Declaração de conformidade, relatório EN 62031 do módulo, relatório EN 61347 do driver, declaração RoHS e a lista de modelos igual à fatura. Os números WEEE e LUCID são do importador, mas imprimimos os símbolos exigidos."
+          },
+          {
+            "q": "ENEC é obrigatório na Alemanha?",
+            "a": "Legalmente não — a exigência legal é CE. ENEC é uma marca voluntária de terceira parte que compradores alemães às vezes preferem; podemos cotar módulos já cobertos por licença ENEC se o volume justificar."
+          },
+          {
+            "q": "Quanto é o IVA de importação e dá para recuperar?",
+            "a": "19% na fronteira, recuperável integralmente como Vorsteuer se você for registrado no IVA na Alemanha. O imposto sob TARIC 9405 costuma ser de um dígito baixo e depende da subposição exata."
+          },
+          {
+            "q": "As caixas precisam de texto em alemão?",
+            "a": "Instruções e avisos de segurança têm de estar em alemão para o usuário final, e a caixa deve trazer nome e endereço do importador mais o símbolo WEEE. Imprimimos os dois sob pedido."
           }
         ]
       }
@@ -2565,6 +2793,44 @@
             "a": "병목은 증명 등록이며 생산이 아닙니다. 생산 전 PCoC에 2~3주, 이후 해상 18~22일입니다. 재주문은 첫 단계를 건너뜁니다."
           }
         ]
+      },
+      "pt": {
+        "title": "Módulos LED para sinalização na Arábia Saudita — SABER, 230 V, 18–22 dias",
+        "desc": "Certificados de produto e de embarque SABER, 230 V 60 Hz, 50 °C de ambiente, rotulagem em árabe e 18–22 dias até Jidá ou Dammam. O que o arquivo aduaneiro precisa antes de o contêiner sair.",
+        "h1": "Módulos LED injetados para instaladores de sinalização na Arábia Saudita",
+        "lead": "A Arábia Saudita não é um mercado difícil de entrar; é um mercado difícil de entrar atrasado. O certificado é solicitado antes da produção, não depois, e o rótulo é em árabe antes de a caixa ser fechada.",
+        "sections": [
+          {
+            "h": "SABER são dois certificados, não um",
+            "p": "O certificado de produto (PCoC) é registrado por produto e por importador, e tem de existir antes de o certificado de embarque (SCoC) ser emitido. Mercadoria sem SCoC não desembaraça. Como o PCoC nomeia o importador, trocar de distribuidor significa registrar de novo — planeje isso antes do primeiro pedido, não durante."
+          },
+          {
+            "h": "60 Hz, 50 °C, e o que isso faz com o módulo",
+            "p": "A frequência da rede não chega a um módulo DC, então projeto de 50 Hz funciona em 60 Hz. O ambiente chega: uma fachada em Riade em julho fica bem acima de 50 °C dentro da caixa, e fluxo e vida útil caem com a temperatura da carcaça. Peça a curva de redução, não um número de fluxo fotópico."
+          },
+          {
+            "h": "Rotulagem em árabe e a licença local",
+            "p": "A caixa e o rótulo levam árabe ao lado do inglês — nome do produto, modelo, tensão, potência, importador. A licença de sinalização em si é emitida pelo município ou pela autoridade dona do local, e é arquivo separado do SABER. Conte 18 a 22 dias até Jidá ou Dammam e depois o trecho interno até Riade."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Preciso de SABER para módulos LED?",
+            "a": "Iluminação de letreiro e seus drivers entram no escopo de produto elétrico regulado pela SASO, então sim: um PCoC para o produto e um SCoC por embarque. Confirme o escopo exato com o seu importador saudita, porque a plataforma atribui o regulamento técnico por família de produto."
+          },
+          {
+            "q": "60 Hz muda o módulo ou o driver?",
+            "a": "O módulo roda em 12 ou 24 V DC, então a frequência não o afeta. Quem vê a rede é o driver; você quer uma fonte de tensão constante com entrada ampla e marcação 50/60 Hz, e o arquivo SABER deve mostrar essa marcação."
+          },
+          {
+            "q": "A caixa pode ficar só em inglês?",
+            "a": "Não. Bilíngue árabe e inglês é o padrão de trabalho para bem elétrico de consumo, e o nome do importador tem de aparecer. Imprimimos a caixa com a sua arte depois que o importador for definido."
+          },
+          {
+            "q": "Quanto tempo leva o primeiro pedido?",
+            "a": "O gargalo é o registro do certificado, não a produção. Reserve duas a três semanas para o PCoC antes da produção, e depois 18 a 22 dias de mar. Pedidos repetidos pulam a primeira etapa."
+          }
+        ]
       }
     }
   },
@@ -2930,6 +3196,44 @@
           {
             "q": "DDP가 가능한가요?",
             "a": "멕시코 관세사 경유로만 가능하며 수입 시 IVA는 부과됩니다. 첫 주문은 FOB 선전과 수입자 관세사 조합이 많고, 항구가 정해지면 두 방식을 모두 제시합니다."
+          }
+        ]
+      },
+      "pt": {
+        "title": "Módulos LED para sinalização no México — NOM, 127 V, 22–26 dias",
+        "desc": "Segurança NOM-003-SCFI com rotulagem em espanhol NOM-024-SCFI, 127 V 60 Hz, um importador mexicano que detém o certificado e 22–26 dias até Manzanillo ou Veracruz.",
+        "h1": "Módulos LED injetados para oficinas de letreiro no México",
+        "lead": "O México é um mercado de papelada com trecho marítimo curto e fatura muito longa. O certificado é do importador, então o importador faz parte da especificação.",
+        "sections": [
+          {
+            "h": "A NOM é do importador, não nossa",
+            "p": "O certificado NOM de produto elétrico é emitido a uma pessoa jurídica domiciliada no México, ensaiado por laboratório aprovado. Ou seja, quem detém é o seu importador, não a fábrica, e o rótulo tem de trazer o nome e o RFC dele. Se você troca de importador, o certificado é transferido — coloque isso no acordo desde o início."
+          },
+          {
+            "h": "127 V, 60 Hz, e trechos longos em caixa quente",
+            "p": "A monofásica mexicana é 127 V, então um driver de 120 V trabalha dentro da tolerância, mas confira a marcação. Mais frequentemente a falha não é tensão, é calor e queda de tensão em face longa: em 24 V a queda em 20 m é um quarto da de 12 V, e é por isso que caixas longas devem ser especificadas em 24 V."
+          },
+          {
+            "h": "Rótulo em espanhol, e o trecho marítimo é curto",
+            "p": "A informação comercial NOM-024 tem de estar em espanhol: importador, RFC, modelo, tensão, potência, instruções, garantia. Manzanillo ou Veracruz fica a 22 a 26 dias de Shenzhen, depois caminhão no trecho interno. A linha de imposto é HS 9405 com tratamento T-MEC e 16% de IVA sobre o valor CIF."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Quem solicita o certificado NOM?",
+            "a": "O importador, como pessoa jurídica mexicana, por meio de laboratório aprovado. Fornecemos amostras, arquivo técnico, esquemas e certificados do driver; o importador assina e detém a NOM."
+          },
+          {
+            "q": "Módulos de 12/24 V se importam com 127 V?",
+            "a": "O módulo não; o driver sim. Especifique fonte de tensão constante com entrada ampla marcada para 100–240 V e confira se a marcação do rótulo bate com o arquivo NOM."
+          },
+          {
+            "q": "O que tem de estar no rótulo em espanhol?",
+            "a": "Nome e RFC do importador, país de origem, modelo, características elétricas, mês e ano, instruções e garantia em espanhol. Rótulo só em inglês trava na fronteira ou no varejista."
+          },
+          {
+            "q": "Dá para fazer DDP?",
+            "a": "Só por meio de despachante mexicano, e o IVA continua sendo pago na importação. A maioria dos primeiros pedidos vai FOB Shenzhen com o despachante do importador; cotamos as duas formas quando o porto é definido."
           }
         ]
       }
