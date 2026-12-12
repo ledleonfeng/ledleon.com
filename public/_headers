@@ -13,6 +13,12 @@
 /pagefind/*
   Cache-Control: public, max-age=604800
 
+# The web app manifest needs its own content type; Pages would otherwise guess
+# octet-stream for .webmanifest, and some crawlers refuse it.
+/site.webmanifest
+  Content-Type: application/manifest+json
+  Cache-Control: public, max-age=86400
+
 # Root-level images keep their names across deploys, so a day is the safe ceiling:
 # crawlers and social cards refetch them, while repeat visitors still skip the round trip.
 /*.jpg
