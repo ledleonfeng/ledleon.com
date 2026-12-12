@@ -618,6 +618,99 @@ const TR_CERT_FAQ: { q: string; a: string }[] = [
 ];
 TR_CERT_FAQ.forEach((x, i) => { if (RAW_CERT_FAQ[i]) { RAW_CERT_FAQ[i].q.tr = x.q; RAW_CERT_FAQ[i].a.tr = x.a; } });
 
+/* Malay (ms) — /how-to-buy/ and /certifications/.
+   Written as Malay trade correspondence, not a gloss of the English: the order path
+   keeps its four beats, and certificate text keeps the exact standard numbers. */
+const MS_COMMERCE: Record<string, string> = {
+  'buy.crumb': 'Cara beli',
+  'buy.title': 'Cara beli modul LED: geometri dahulu, sebut harga dalam sehari',
+  'buy.desc':
+    'Empat langkah dari lukisan keratan ke karton terbungkus: geometri, model dan kuantiti, sampel, kemudian pengeluaran dengan laporan bergambar. Perakuan dan transit mengikut pasaran.',
+  'buy.h1': 'Hantar lukisan keratan, terima model dan kuantiti',
+  'buy.lead':
+    'Kebanyakan e-mel pertama bertanya harga tanpa kedalaman, dan jawapannya hanya boleh menjadi agakan. Empat langkah di bawah ialah jalan terpendek ke angka yang boleh anda sebut kepada pelanggan anda sendiri.',
+  'buy.stepsEyebrow': 'Laluan pesanan',
+  'buy.stepsTitle': 'Dari lukisan ke karton terbungkus',
+  'buy.prepEyebrow': 'Sediakan ini',
+  'buy.docsEyebrow': 'Apa yang bergerak bersama barang',
+  'buy.faqEyebrow': 'Sebelum anda menulis',
+  'buy.faqTitle': 'Tiga soalan yang ada dalam setiap e-mel pertama',
+  'buy.cta': 'Hantar geometri',
+  'cert.crumb': 'Perakuan',
+  'cert.title': 'Perakuan — apa yang kami pegang, dan apa yang kami hantar bersama barang',
+  'cert.desc':
+    'CE, RoHS, UL 8750, FCC Part 15 dan ISO 9001 — skop, pengeluar sijil dan apa yang sebenarnya diliputi fail itu. Tiada lencana disiarkan tanpa dokumen di belakangnya.',
+  'cert.h1': 'Apa yang diperakui, oleh siapa, dan merangkumi model mana',
+  'cert.lead':
+    'Sijil tidak bernilai jika ia tidak menamakan model anda. Minta fail untuk kod model tepat yang anda beli, dan bandingkan kod pada laporan dengan kod pada invois.',
+  'cert.note':
+    'Nombor sijil dan senarai model yang diliputi diberi bersama sebut harga, kerana nombor hanya bermakna di sebelah kod model. Tiada apa di laman ini dipaparkan sebagai lencana tanpa dokumen di belakangnya.',
+  'cert.colStd': 'Piawaian',
+  'cert.colScope': 'Pasaran',
+  'cert.colIssuer': 'Dikeluarkan oleh',
+  'cert.colUse': 'Di mana ia diminta',
+  'cert.faqEyebrow': 'Soalan pembeli',
+  'cert.faqTitle': 'Dua soalan yang menentukan fail itu',
+};
+for (const key of Object.keys(MS_COMMERCE)) DICT[key].ms = MS_COMMERCE[key];
+
+RAW_BUY_STEPS[0].t.ms = 'Hantar geometri';
+RAW_BUY_STEPS[0].d.ms =
+  'Kotak atau huruf, lebar, tinggi dan kedalaman, serta bahan muka. Satu foto keratan menjawab lebih banyak daripada satu perenggan huraian.';
+RAW_BUY_STEPS[1].t.ms = 'Terima model, jarak dan kuantiti';
+RAW_BUY_STEPS[1].d.ms =
+  'Satu hari bekerja, dengan siri, jarak yang dikira dari kedalaman anda, bilangan modul, saiz pemacu dan anggaran kos mendarat untuk pasaran anda.';
+RAW_BUY_STEPS[2].t.ms = 'Cahayakan satu muka sebelum kelompok';
+RAW_BUY_STEPS[2].d.ms =
+  'Satu karton pada kos tambah tambang, supaya jarak dan warna boleh dinilai pada akrilik sebenar, bukan pada carta warna.';
+RAW_BUY_STEPS[3].t.ms = 'Pengeluaran dengan laporan bergambar';
+RAW_BUY_STEPS[3].d.ms =
+  'Foto pada permulaan, pada 70% dan selepas dibungkus; kemudian tempahan pada laluan yang diterangkan halaman pasaran anda. Transit laut disebut mengikut pelabuhan, bukan satu angka sejagat.';
+
+RAW_BUY_PREP.ms = [
+  'Aplikasi — kotak cahaya, huruf kanal atau jalur — dan bahan muka.',
+  'Pasaran, kerana perakuan dan palam menentukan model.',
+  'Kuantiti setiap model, dan tarikh papan tanda itu mesti terpasang.',
+];
+RAW_BUY_DOCS.ms = [
+  'Helaian data dengan kuasa, fluks, pancaran, IP dan L70 untuk kod model tepat.',
+  'Laporan ujian bagi piawaian yang diminta pasaran anda — CE, UL, RCM, ECAS.',
+  'Senarai pembungkusan dengan bilangan modul setiap karton dan panjang untaian.',
+];
+
+RAW_CERT_SCOPE['eea'].ms = 'Kawasan Ekonomi Eropah';
+RAW_CERT_SCOPE['usca'].ms = 'Amerika Syarikat / Kanada';
+RAW_CERT_SCOPE['us'].ms = 'Amerika Syarikat';
+RAW_CERT_SCOPE['qms'].ms = 'Semua pasaran — sistem kualiti';
+
+RAW_CERT_ISSUER['nb'].ms = 'Badan notifikasi';
+RAW_CERT_ISSUER['lab'].ms = 'Makmal ujian';
+RAW_CERT_ISSUER['ul'].ms = 'UL Solutions';
+RAW_CERT_ISSUER['cb'].ms = 'Badan pensijilan';
+
+RAW_CERT_USE['ce'].ms = 'Jerman, dan fail pematuhan setiap pembeli EU';
+RAW_CERT_USE['rohs'].ms = 'Mana-mana perisytiharan import EU';
+RAW_CERT_USE['ul'].ms = 'Permit AS dan Kanada; Kanada perlukan cUL';
+RAW_CERT_USE['fcc'].ms = 'Pemacu dan pengawal AS';
+RAW_CERT_USE['iso9001'].ms = 'Audit pembekal dan tender';
+
+RAW_BUY_FAQ[0].q.ms = 'Apakah kuantiti pesanan minimum?';
+RAW_BUY_FAQ[0].a.ms =
+  'Satu karton untuk sampel. Kuantiti pengeluaran disebut mengikut model dan pasaran, dan angkanya terletak pada sebut harga di sebelah kod model — bukan di halaman ini, kerana di sini ia akan salah bagi separuh pembaca.';
+RAW_BUY_FAQ[1].q.ms = 'Berapa lama dari pesanan ke penghantaran?';
+RAW_BUY_FAQ[1].a.ms =
+  'Model stok keluar dalam tujuh hingga sepuluh hari; CCT tersuai, label sendiri atau karton khusus menambah lima belas hingga dua puluh hari pada pengeluaran. Transit laut ada di halaman pasaran negara anda.';
+RAW_BUY_FAQ[2].q.ms = 'Bolehkah saya guna ejen pengangkutan saya sendiri?';
+RAW_BUY_FAQ[2].a.ms =
+  'Boleh — sebut harga lalai ialah FOB Shenzhen, dan DDP tersedia melalui ejen pengangkutan jika anda lebih suka satu angka. Beritahu kami sebelum tempahan, bukan selepasnya.';
+
+RAW_CERT_FAQ[0].q.ms = 'Bolehkah saya lihat sijil sebelum membuat pesanan?';
+RAW_CERT_FAQ[0].a.ms =
+  'Boleh. Minta fail untuk kod model yang anda pertimbangkan, dan pastikan kod pada laporan sepadan dengan kod pada invois — semakan itu ialah seluruh tujuan bertanya.';
+RAW_CERT_FAQ[1].q.ms = 'Adakah perisytiharan CE meliputi UL?';
+RAW_CERT_FAQ[1].a.ms =
+  'Tidak. Setiap pasaran menjalankan skemanya sendiri: perisytiharan CE tidak berkata apa-apa tentang UL 8750, dan fail UL tidak berkata apa-apa tentang EN 62031. Pembekal yang menjawab “boleh” sedang memberitahu anda dokumen mana yang dia tiada.';
+
 export const BUY_STEPS = cleanDictList(RAW_BUY_STEPS) as { t: Record<Lang, string>; d: Record<Lang, string> }[];
 export const BUY_PREP = cleanDict(RAW_BUY_PREP) as Record<Lang, string[]>;
 export const BUY_DOCS = cleanDict(RAW_BUY_DOCS) as Record<Lang, string[]>;

@@ -235,3 +235,24 @@ const HI_SEARCH: Record<string, string> = {
   'search.nojs': 'खोज के लिए JavaScript चाहिए। हर सीरीज़ उत्पाद मेन्यू से भी खुलती है।',
 };
 searchUi.hi = { ...(searchUi.hi ?? {}), ...HI_SEARCH };
+
+/* Malay — the search page is reached from the header icon on every page, so this
+   block also removes the last English chrome strings from ms market and tool pages. */
+const MS_SEARCH: Record<string, string> = {
+  'search.eyebrow': 'Carian',
+  'search.title': 'Cari model, siri atau aplikasi',
+  'search.lead':
+    'Indeks meliputi setiap halaman model, siri dan aplikasi, termasuk nilai helaian data seperti kelas IP, kuasa dan sudut pancaran.',
+  'search.aria': 'Cari di laman ini',
+  'search.placeholder': 'TH-A4514, bar kotak cahaya, IP68, huruf kanal…',
+  'search.submit': 'Cari',
+  'search.loading': 'Mencari…',
+  'search.count': '{n} hasil untuk “{q}”',
+  'search.one': '1 hasil untuk “{q}”',
+  'search.empty':
+    'Tiada yang sepadan dengan “{q}”. Cuba nombor model (TH-A4514), nama siri, atau aplikasi seperti “huruf kanal”.',
+  'search.hint':
+    'Mulakan dengan nombor bahagian, satu siri, atau jenis papan tanda yang anda bina. Hasilnya terus ke halaman yang membawa angka itu.',
+  'search.nojs': 'Carian memerlukan JavaScript. Setiap siri juga boleh dicapai dari menu Produk.',
+};
+searchUi.ms = MS_SEARCH;

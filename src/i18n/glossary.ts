@@ -232,3 +232,21 @@ const HI_DICT: Record<string, string> = {
   'gl.g4': 'इलेक्ट्रिकल और इंस्टॉल',
 };
 for (const key of Object.keys(HI_DICT)) DICT[key].hi = HI_DICT[key];
+
+/* Malay — sixteen definitions live in glossary.json; this is the page chrome. */
+const MS_DICT: Record<string, string> = {
+  'gl.crumb': 'Glosari',
+  'gl.title': 'Glosari papan tanda LED — perkataan yang digunakan pembeli dan pemeriksa',
+  'gl.desc':
+    'Enam belas istilah yang menentukan pesanan pencahayaan papan tanda: modul, SMD, COB, kanta, sudut pancaran, jarak, kecekapan, CCT, CRI, bin, IP, L70, pemacu CV dan CC, susutan voltan, kedalaman dinding.',
+  'gl.lead':
+    'Setiap entri ialah satu ayat yang boleh anda letakkan dalam sebut harga atau e-mel kepada pemeriksa. Di mana angkanya bergantung pada geometri anda, entri itu menyatakannya dan tidak memberi angka sejagat.',
+  'gl.more': 'Baca nota',
+  'gl.g1': 'Modul dan optik',
+  'gl.g2': 'Cahaya dan warna',
+  'gl.g3': 'Kedap dan hayat',
+  'gl.g4': 'Elektrik dan pemasangan',
+  'gl.indexDesc':
+    'Enam belas istilah pencahayaan papan tanda dalam satu halaman: modul, sudut pancaran, jarak, kecekapan, CCT, CRI, bin, IP, L70, pemacu CV/CC, susutan voltan dan kedalaman dinding — masing-masing dalam satu ayat yang boleh dipakai.',
+};
+for (const key of Object.keys(MS_DICT)) DICT[key].ms = MS_DICT[key];

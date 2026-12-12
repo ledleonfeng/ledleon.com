@@ -451,3 +451,35 @@ for (const key of Object.keys(TR_DICT)) DICT[key].tr = TR_DICT[key];
 export function mk(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
+
+/* Malay market pages. The chrome is neutral; the eight market pages carry their own
+   rules (duty line, VAT rate, listing body, realistic transit) and those numbers are
+   never rounded or re-expressed — only the surrounding sentence is Malay. */
+const MS_MARKET: Record<string, string> = {
+  'mk.crumb': 'Pasaran',
+  'mk.eyebrow': 'Pasaran',
+  'mk.cta': 'Minta sebut harga',
+  'mk.factsEyebrow': 'Keadaan setempat',
+  'mk.buyEyebrow': 'Cara pembelian di sini',
+  'mk.faqEyebrow': 'Soalan pembeli',
+  'mk.faqTitle': 'Apa yang pembeli di pasaran ini sebenarnya tanya',
+  'mk.otherTitle': 'Pasaran lain',
+  'mk.allMarkets': 'Semua pasaran',
+  'mk.indexTitle': 'Pasaran yang kami hantar',
+  'mk.indexLead':
+    'Lapan pasaran, lapan set peraturan. Setiap halaman membawa apa yang sebenarnya menentukan pesanan papan tanda di sana: voltan bekalan dan palam, penyenaraian yang akan diminta pemeriksa, kod import, dan masa dari pintu ke pintu yang realistik.',
+  'mk.indexDesc':
+    'Bekalan modul LED mengikut pasaran: voltan bekalan dan palam, perakuan yang diminta pemeriksa, kod import, duti dan transit realistik untuk AS, UK, Kanada, Australia, UAE, Jerman, Arab Saudi dan Mexico.',
+  'mk.indexSeo': 'Pasaran eksport: bekalan utama, perakuan, duti dan transit',
+  'mk.view': 'Buka halaman pasaran',
+  'mk.days': 'hari ke pelabuhan',
+  'mk.factCurrency': 'Mata wang',
+  'mk.factVoltage': 'Bekalan / palam',
+  'mk.factCerts': 'Penyenaraian diminta',
+  'mk.factTransit': 'Transit laut',
+  'mk.factPorts': 'Pelabuhan utama',
+  'mk.factDuty': 'Kod import',
+  'mk.note':
+    'Voltan, duti dan transit ialah indikatif dan berubah mengikut jadual tarif serta pelayaran — sahkan dengan broker anda sebelum anda sebut harga kepada pelanggan.',
+};
+for (const key of Object.keys(MS_MARKET)) DICT[key].ms = MS_MARKET[key];

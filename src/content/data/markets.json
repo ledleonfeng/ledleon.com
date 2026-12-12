@@ -19,7 +19,8 @@
       "id": "Amerika Serikat",
       "zh-TW": "美國",
       "hi": "संयुक्त राज्य अमेरिका",
-      "tr": "Amerika Birleşik Devletleri"
+      "tr": "Amerika Birleşik Devletleri",
+      "ms": "Amerika Syarikat"
     },
     "currency": "USD",
     "mains": "120 V · 60 Hz · NEMA 5-15",
@@ -673,6 +674,44 @@
             "a": "Çin'deki stoktan küçük bir koli için havayla üç–beş gün. İlk sevkiyattaki yedeklerden aynı gün — %2–3 yedek istememizin nedeni de bu."
           }
         ]
+      },
+      "ms": {
+        "title": "Modul LED untuk Kedai Papan Tanda AS — UL 8750, 120 V, 30–35 Hari",
+        "desc": "Kotak papan tanda 120 V, modul UL 8750, pemacu UL 1310, FCC Part 15, HTS 9405.42 dan 30–35 hari ke Los Angeles atau New York. Minta penyenaraian, bukan risalah.",
+        "h1": "Modul LED suntikan dan bar kotak cahaya untuk industri papan tanda AS",
+        "lead": "Kedai papan tanda AS membeli atas dua perkara: sama ada modul membawa perakuan yang diterima AHJ, dan sama ada kotak masih sekata selepas musim panas Phoenix. Kedua-duanya dijawab dengan dokumen, bukan dengan foto sampel.",
+        "sections": [
+          {
+            "h": "120 V datang dari pemacu, bukan modul",
+            "p": "Modul kami berjalan pada 12 atau 24 V DC; bahagian 120 V 60 Hz ialah pemacu berperakuan di dalam kotak. UL 8750 meliputi modul dan UL 1310 meliputi bekalan Kelas 2 — minta kedua-dua helaian. Modul yang dijual tanpa helaian bekalan ialah bahagian yang gagal pemeriksaan."
+          },
+          {
+            "h": "Apa yang fail kastam perlu nyatakan",
+            "p": "Modul papan tanda dan bahagiannya berada di bawah HTS 9405.42, dan kadarnya berubah dengan Seksyen 301 serta jadual tahunan, jadi minta broker anda sahkan nombor itu sebelum anda sebut harga. Invois komersial perlu menerangkan barang seperti dalam entri, jika tidak kontena tertahan."
+          },
+          {
+            "h": "Tiga puluh lima hari ke Los Angeles, kemudian ke pedalaman",
+            "p": "Rancang 30 hingga 35 hari dari pelabuhan ke pelabuhan dan 5 hingga 7 hari lagi ke pedalaman. Masukkan alat ganti dalam kontena pertama: 2 hingga 3% modul serta satu pemacu setiap kotak berharga sebahagian kecil daripada penggantian melalui udara pada bulan ketiga."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Adakah saya perlu modul tersenarai UL untuk papan tanda di AS?",
+            "a": "Kebanyakan AHJ mahukan komponen diiktiraf kepada UL 8750 dan bekalan berperakuan sebelum meluluskan papan tanda berizin. Modul tanpa penyenaraian boleh terlepas di sesetengah bidang kuasa, tetapi liabilitinya kekal pada pemasang."
+          },
+          {
+            "q": "Bolehkah anda membekalkan modul 120 V terus?",
+            "a": "Modul ialah 12 atau 24 V DC. Untuk kotak 120 V kami hantar pemacu voltan tetap berperakuan yang disaizkan mengikut beban, jadi pemasangan ialah 120 V di palam dan voltan rendah selepasnya."
+          },
+          {
+            "q": "Duti apa yang saya bayar untuk modul papan tanda LED?",
+            "a": "HTS 9405.42 serta apa-apa tindakan Seksyen 301 yang berkuat kuasa semasa entri. Kami mengisytiharkan nilai transaksi sebenar dan menghantar invois komersial dengan baris HTS padanya."
+          },
+          {
+            "q": "Berapa cepat anda boleh ganti modul yang rosak?",
+            "a": "Dari stok di China, tiga hingga lima hari melalui udara untuk karton kecil. Dari alat ganti dalam penghantaran pertama anda, hari yang sama — sebab itu kami menyarankan 2 hingga 3% alat ganti."
+          }
+        ]
       }
     }
   },
@@ -696,7 +735,8 @@
       "id": "Inggris Raya",
       "zh-TW": "英國",
       "hi": "ब्रिटेन",
-      "tr": "Birleşik Krallık"
+      "tr": "Birleşik Krallık",
+      "ms": "United Kingdom"
     },
     "currency": "GBP",
     "mains": "230 V · 50 Hz · BS 1363",
@@ -1350,6 +1390,44 @@
             "a": "Yüzü aydınlatılan kutu için pratik taban IP65'tir; kıyı işlerinde veya yağmur rüzgârla geliyorsa IP67'ye çıkın. İlk bozulan parça lens değil, kablo girişidir."
           }
         ]
+      },
+      "ms": {
+        "title": "Modul LED untuk Pembuat Papan Tanda UK — CE/UKCA, 230 V, 28–32 Hari",
+        "desc": "Kotak cahaya 230 V 50 Hz untuk pasaran UK: dokumen CE atau UKCA, BS EN 62031, RoHS, Felixstowe atau Southampton dalam 28–32 hari, EORI dan VAT import diurus broker anda.",
+        "h1": "Modul LED suntikan dan bar kotak cahaya untuk pembuat papan tanda UK",
+        "lead": "Sejak Brexit, soalan dokumen UK bukan “adakah ia CE” tetapi “penandaan mana yang digunakan fail pelanggan saya”. Itu, bersama 230 V dan penarafan IP pesisir, ialah apa yang sebenarnya diputuskan kedai papan tanda British.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz, dan kotak yang perlu pembumian atau penebat berganda",
+            "p": "Kotak cahaya logam pada 230 V perlu pembumian betul atau pemacu Kelas II; kotak logam dengan suapan dua teras tanpa pembumian ialah kegagalan dokumen UK yang paling biasa. Tanya kelas pemacu sebelum anda mereka bentuk selongsong."
+          },
+          {
+            "h": "CE atau UKCA — tentukan dari fail pelanggan",
+            "p": "Great Britain masih menerima penandaan CE untuk kebanyakan produk pencahayaan, dan UKCA ialah laluan selari; Ireland Utara menggunakan UKNI. Hantar deklarasi dan laporan ujian sekali, dan pastikan senarai model pada deklarasi sama dengan invois."
+          },
+          {
+            "h": "Felixstowe dan Southampton, kemudian 28 hingga 32 hari",
+            "p": "Rancang 28 hingga 32 hari ke Felixstowe atau Southampton. EORI anda diperlukan sebelum kontena belayar, VAT import ialah 20% dan boleh dituntut semula jika anda berdaftar VAT, dan Tarif Global UK menentukan baris duti di bawah 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Adakah penandaan CE masih diterima di UK?",
+            "a": "Untuk kebanyakan produk pencahayaan, Great Britain terus menerima penandaan CE, dengan UKCA sebagai laluan selari; Ireland Utara berbeza lagi. Fail pematuhan pengimport anda menentukan yang mana satu dihantar — kami membekalkan mana-mana set."
+          },
+          {
+            "q": "Adakah saya bayar VAT untuk modul LED yang diimport?",
+            "a": "Ya, VAT import 20% di sempadan, boleh dituntut dalam penyata VAT anda jika berdaftar. Duti bergantung pada baris Tarif Global UK, biasanya di bawah 9405 untuk papan tanda bercahaya dan bahagiannya."
+          },
+          {
+            "q": "Bolehkah anda hantar DDP ke UK?",
+            "a": "Kami boleh sebut harga DDP melalui ejen pengangkutan, tetapi kebanyakan pembeli UK lebih suka DAP dengan EORI mereka sendiri supaya VAT masuk dalam penyata mereka. Kedua-duanya boleh; beritahu kami sebelum tempahan."
+          },
+          {
+            "q": "Penarafan IP apa yang diperlukan papan tanda luar di UK?",
+            "a": "IP65 ialah tahap praktikal untuk kotak muka bercahaya; naik ke IP67 untuk kerja pesisir atau di tempat hujan dipukul angin. Bahagian yang gagal dahulu ialah kemasukan kabel, bukan kanta."
+          }
+        ]
       }
     }
   },
@@ -1373,7 +1451,8 @@
       "id": "Kanada",
       "zh-TW": "加拿大",
       "hi": "कनाडा",
-      "tr": "Kanada"
+      "tr": "Kanada",
+      "ms": "Kanada"
     },
     "currency": "CAD",
     "mains": "120 V · 60 Hz · CSA plug",
@@ -2027,6 +2106,44 @@
             "a": "Vancouver'a yaklaşık 32–38 gün, üstüne demiryoluyla 4–6 gün; yani kapıdan kapıya 38–45 gün. İş bekleyemiyorsa havayla 5–7 gün."
           }
         ]
+      },
+      "ms": {
+        "title": "Modul LED untuk Kedai Papan Tanda Kanada — cUL/CSA, 120 V, 32–38 Hari",
+        "desc": "Kotak 120 V 60 Hz dengan komponen cUL atau CSA C22.2 No. 250.0, pemacu ICES-003, HTS 9405.42, GST 5%, dan 32–38 hari ke Vancouver, Prince Rupert atau Montreal.",
+        "h1": "Modul LED suntikan dan bar kotak cahaya untuk industri papan tanda Kanada",
+        "lead": "Kanada kelihatan seperti AS di dinding tetapi berbeza di sempadan: tanda penyenaraian Kanada, label dwibahasa, dan laluan laut lebih panjang. Tiga perkara itu menentukan lebih banyak pesanan daripada harga.",
+        "sections": [
+          {
+            "h": "cUL atau CSA — penyenaraian AS sahaja tidak cukup",
+            "p": "Wilayah memeriksa mengikut Kod Elektrik Kanada, jadi modul perlu tanda cUL atau CSA, bukan hanya UL. Kami membekalkan helaian modul dengan nombor fail cUL dan sijil CSA pemacu sebagai satu pakej; berpecah antara dua pembekal ialah tempat pemeriksaan tersekat."
+          },
+          {
+            "h": "Label dwibahasa, dan fail Perancis jika anda berjualan di Quebec",
+            "p": "Karton dan arahan perlu bahasa Inggeris dan Perancis. Di Quebec, jangkakan pembeli meminta helaian data Perancis selain label. Kami mencetak kedua-dua bahasa pada karton, dan mengekalkan kod model yang sama merentas bahasa."
+          },
+          {
+            "h": "Tiga puluh lapan hari ke Vancouver, kemudian kereta api",
+            "p": "Rancang 32 hingga 38 hari ke Vancouver atau Prince Rupert dan 4 hingga 6 hari melalui kereta api ke Toronto. GST ialah 5%, HST 13% di Ontario dan 15% di Maritimes, dan kedua-duanya boleh dituntut jika anda berdaftar."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Adakah modul tersenarai UL lulus di Kanada?",
+            "a": "Bukan dengan sendirinya. Kod Elektrik Kanada mahukan tanda cUL atau CSA, jadi minta komponen dwisenarai dengan nombor fail cUL pada helaiannya."
+          },
+          {
+            "q": "Adakah label mesti dwibahasa?",
+            "a": "Untuk pembungkusan yang dilihat pengguna, ya: Inggeris dan Perancis. Untuk barangan perdagangan pembeli biasanya masih mahu kedua-duanya, dan pembeli Quebec meminta helaian data Perancis."
+          },
+          {
+            "q": "Cukai apa yang saya bayar di sempadan?",
+            "a": "GST 5%, atau HST di tempat ia terpakai (13% Ontario, 15% Maritimes). Kedua-duanya kredit cukai input yang boleh dituntut jika anda berdaftar GST."
+          },
+          {
+            "q": "Berapa lama dari Shenzhen ke Toronto dari pintu ke pintu?",
+            "a": "Kira-kira 32 hingga 38 hari ke Vancouver ditambah 4 hingga 6 melalui kereta api, jadi 38 hingga 45 hari dari pintu ke pintu. Udara 5 hingga 7 hari jika kerja tidak boleh menunggu."
+          }
+        ]
       }
     }
   },
@@ -2050,7 +2167,8 @@
       "id": "Australia",
       "zh-TW": "澳大利亞",
       "hi": "ऑस्ट्रेलिया",
-      "tr": "Avustralya"
+      "tr": "Avustralya",
+      "ms": "Australia"
     },
     "currency": "AUD",
     "mains": "230 V · 50 Hz · AS/NZS 3112",
@@ -2704,6 +2822,44 @@
             "a": "Shenzhen ve Ningbo'dan Sydney ile Melbourne'a doğrudan seferler 16–20 gün sürer ve aktarma sayısı azdır. Avrupa'ya bir aktarma ve daha uzun bir ayak eklenir; fazladan iki hafta buradan gelir."
           }
         ]
+      },
+      "ms": {
+        "title": "Modul LED untuk Pembuat Papan Tanda Australia — RCM, 230 V, 16–20 Hari",
+        "desc": "Kotak 230 V 50 Hz untuk Australia: penandaan RCM, bukti AS/NZS 60598 dan 61347, kayu ISPM 15, GST 10% dan 16–20 hari ke Sydney, Melbourne atau Brisbane.",
+        "h1": "Modul LED suntikan dan bar kotak cahaya untuk pembuat papan tanda Australia",
+        "lead": "Australia ialah laluan laut terpantas kami dan yang paling ketat di dermaga: RCM sebelum ia mendarat, ISPM 15 pada palet, dan pemeriksa kuarantin yang akan membuka karton kerana serpihan kayu.",
+        "sections": [
+          {
+            "h": "RCM ialah pengakuan yang perlu anda sokong",
+            "p": "Tanda RCM diisytiharkan sendiri, tetapi pengimport memegang buktinya: AS/NZS 60598 untuk luminaire, AS/NZS 61347 untuk pemacu, dan laporan EMC. Kami menghantar laporan ujian bersama penghantaran supaya fail itu wujud sebelum peruncit atau pensijil bertanya."
+          },
+          {
+            "h": "ISPM 15 dan palet bersih",
+            "p": "Pembungkusan kayu perlu cap ISPM 15, dan DAFF akan mengenakan bayaran pengasapan jika tanah atau kulit kayu ditemui. Kami menghantar atas palet dirawat haba dan memfoto capnya; kos satu tahanan lebih tinggi daripada setahun palet patuh."
+          },
+          {
+            "h": "Dua puluh hari ke Sydney, dan laluan termurah kami",
+            "p": "Rancang 16 hingga 20 hari ke Sydney, Melbourne atau Brisbane. GST ialah 10% di sempadan, duti di bawah 9405 biasanya bebas, dan tambang rendah menjadikan pesanan pertama bercampur — modul, pemacu, kabel — lebih murah daripada tiga penghantaran berasingan."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Adakah saya perlu RCM untuk modul LED di Australia?",
+            "a": "Untuk luminaire yang dipasang, ya: RCM serta bukti AS/NZS 60598. Modul dan pemacu berada dalam pengakuan itu, jadi minta juga laporan AS/NZS 61347 pemacu."
+          },
+          {
+            "q": "Adakah palet saya akan ditolak di dermaga?",
+            "a": "Hanya jika kayu tiada cap ISPM 15 atau membawa kulit kayu dan tanah. Kami menghantar palet dirawat haba dengan cap difoto, dan itulah yang DAFF periksa dahulu."
+          },
+          {
+            "q": "Duti dan cukai apa yang terpakai?",
+            "a": "GST 10% di sempadan, boleh dituntut jika berdaftar. Kebanyakan baris 9405 masuk bebas duti di bawah Tarif Australia, tetapi sahkan item konsesi dengan broker anda."
+          },
+          {
+            "q": "Mengapa Australia lebih cepat daripada Eropah?",
+            "a": "Perkhidmatan langsung dari Shenzhen dan Ningbo ke Sydney dan Melbourne berjalan 16 hingga 20 hari dengan sedikit pemindahan. Eropah menambah satu pemindahan dan laluan lebih panjang, di situlah dua minggu tambahan datang."
+          }
+        ]
       }
     }
   },
@@ -2727,7 +2883,8 @@
       "id": "Uni Emirat Arab",
       "zh-TW": "阿聯酋",
       "hi": "संयुक्त अरब अमीरात",
-      "tr": "Birleşik Arap Emirlikleri"
+      "tr": "Birleşik Arap Emirlikleri",
+      "ms": "Emiriah Arab Bersatu"
     },
     "currency": "AED",
     "mains": "230 V · 50 Hz · G type",
@@ -3381,6 +3538,44 @@
             "a": "Koli ve anma etiketinde Arapça ve İngilizce; model, gerilim ve IP sınıfıyla birlikte. Yalnızca Arapça veya yalnızca İngilizce koliler, iki dilli olanlardan daha sık denetimde bekletilir."
           }
         ]
+      },
+      "ms": {
+        "title": "Modul LED untuk Papan Tanda UAE — ECAS, 230 V, 18–22 Hari",
+        "desc": "Modul papan tanda untuk UAE: pematuhan ECAS/EQM, G-mark, 230 V 50 Hz, Jebel Ali dalam 18–22 hari, duti 5% dan VAT 5%, serta kelulusan perbandaran yang diperlukan kotak cahaya sebelum ia dipasang.",
+        "h1": "Modul LED suntikan dan bar kotak cahaya untuk kontraktor papan tanda UAE",
+        "lead": "Di Emiriah, modul jarang menjadi masalahnya; failnya. Kotak cahaya perlu sijil pematuhan untuk melepasi kastam dan permit perbandaran untuk dipasang, dan kedua-duanya bukan dokumen yang sama.",
+        "sections": [
+          {
+            "h": "ECAS dahulu, perbandaran kemudian",
+            "p": "ECAS atau EQM meliputi produk; permit perbandaran meliputi pemasangan, dan setiap emiriah menjalankan sistemnya sendiri. Tanya pelanggan anda emiriah mana papan tanda itu akan dipasang sebelum anda sebut harga — Dubai dan Abu Dhabi tidak menerima dokumen satu sama lain."
+          },
+          {
+            "h": "230 V, 50 Hz dan palam jenis G",
+            "p": "Bekalan utama ialah 230 V 50 Hz dengan palam G, jadi pemacu sama seperti UK dengan set kord berbeza. Kotak luar beroperasi pada 50 °C persekitaran pada musim panas: turunkan kadar pemacu 20% atau tetapkan unit bertaraf 60 °C, jika tidak musim panas pertama akan menemukannya."
+          },
+          {
+            "h": "Jebel Ali dalam dua puluh hari, dan 5% dua kali",
+            "p": "Rancang 18 hingga 22 hari ke Jebel Ali atau Khalifa. Duti 5% di bawah tarif GCC, VAT 5% lagi, dan label Arab pada karton lebih kerap diperiksa daripada label Inggeris."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Adakah modul LED perlu ECAS di UAE?",
+            "a": "Produk dalam skop pencahayaan terkawal perlu pematuhan ECAS atau EQM, dan G-mark untuk GCC. Minta nombor sijil dan pastikan ia meliputi model tepat, bukan hanya keluarga."
+          },
+          {
+            "q": "Bolehkah satu kelulusan perbandaran meliputi semua emiriah?",
+            "a": "Tidak. Setiap emiriah mengeluarkan permit papan tanda sendiri, jadi kotak yang diluluskan di Dubai masih perlu fail di Abu Dhabi atau Sharjah."
+          },
+          {
+            "q": "Bagaimana menangani musim panas 50 °C?",
+            "a": "Turunkan kadar pemacu 20%, atau tetapkan unit bertaraf 60 °C persekitaran, dan jauhkan pemacu dari bahagian paling panas dalam kotak. Kebanyakan kegagalan musim panas ialah terma pemacu, bukan LED."
+          },
+          {
+            "q": "Label apa yang diperlukan?",
+            "a": "Arab dan Inggeris pada karton dan label penarafan, dengan model, voltan dan kelas IP. Karton Arab sahaja atau Inggeris sahaja lebih kerap ditahan semasa pemeriksaan daripada yang dwibahasa."
+          }
+        ]
       }
     }
   },
@@ -3404,7 +3599,8 @@
       "id": "Jerman",
       "zh-TW": "德國",
       "hi": "जर्मनी",
-      "tr": "Almanya"
+      "tr": "Almanya",
+      "ms": "Jerman"
     },
     "currency": "EUR",
     "mains": "230 V · 50 Hz · Schuko",
@@ -4058,6 +4254,44 @@
             "a": "Kullanım talimatları ve güvenlik notları son kullanıcı için Almanca olmalı; kolide ithalatçının adı, adresi ve WEEE sembolü bulunmalı. İkisini de talep üzerine basıyoruz."
           }
         ]
+      },
+      "ms": {
+        "title": "Modul LED untuk Pembina Papan Tanda Jerman — CE, 230 V, 28–32 Hari",
+        "desc": "Kotak 230 V untuk Jerman: deklarasi CE, laporan ujian EN 62031 dan EN 61347, WEEE dan pendaftaran pembungkusan LUCID, TARIC 9405, VAT 19% dan 28–32 hari ke Hamburg atau Bremerhaven.",
+        "h1": "Modul LED suntikan dan bar kotak cahaya untuk pembina papan tanda Jerman",
+        "lead": "Pembeli Jerman tidak akan berdebat tentang harga dahulu. Dia meminta Konformitätserklärung, laporan EN 61347, nombor WEEE dan pendaftaran LUCID — dan jika satu tiada, perbualan berhenti di situ.",
+        "sections": [
+          {
+            "h": "CE tanpa laporan hanyalah sekeping kertas",
+            "p": "Hantar deklarasi pematuhan, laporan EN 62031 untuk modul dan laporan EN 61347 untuk pemacu, semuanya menamakan model yang sama. Deklarasi yang menyenaraikan keluarga manakala invois menyenaraikan varian ialah sebab paling biasa pembeli Jerman memulangkan fail."
+          },
+          {
+            "h": "WEEE, LUCID dan undang-undang pembungkusan",
+            "p": "Sejak 2022 pengimport perlu pendaftaran LUCID di bawah Verpackungsgesetz sebelum karton pertama tiba, dan pendaftaran WEEE untuk item elektrik. Kedua-duanya kewajipan pembeli, tetapi penghantaran ditahan jika nombor tiada — jadi minta sebelum tempahan."
+          },
+          {
+            "h": "Hamburg dalam tiga puluh hari, VAT 19%",
+            "p": "Rancang 28 hingga 32 hari ke Hamburg atau Bremerhaven, ditambah pelepasan kastam. TARIC 9405 terpakai, VAT 19% dan boleh dituntut, dan EORI serta ejen kastam mesti sedia sebelum kapal tiba, bukan selepasnya."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Dokumen apa yang diperlukan pembina papan tanda Jerman daripada kami?",
+            "a": "Deklarasi pematuhan, laporan modul EN 62031, laporan pemacu EN 61347, pernyataan RoHS dan senarai model yang sepadan dengan invois. Nombor WEEE dan LUCID milik pengimport, tetapi kami mencetak simbol yang diperlukan."
+          },
+          {
+            "q": "Adakah ENEC diperlukan di Jerman?",
+            "a": "Tidak dari segi undang-undang — CE keperluan undang-undang. ENEC ialah tanda pihak ketiga secara sukarela yang kadang-kadang disukai pembeli Jerman; kami boleh sebut harga modul yang sudah diliputi lesen ENEC jika volum wajar."
+          },
+          {
+            "q": "Berapa VAT import dan bolehkah saya tuntut semula?",
+            "a": "19% di sempadan, boleh dituntut sepenuhnya sebagai Vorsteuer jika anda berdaftar VAT di Jerman. Duti di bawah TARIC 9405 biasanya satu digit rendah dan bergantung pada subpos tepat."
+          },
+          {
+            "q": "Adakah karton perlu teks Jerman?",
+            "a": "Arahan dan nota keselamatan mesti dalam bahasa Jerman untuk pengguna akhir, dan karton perlu membawa nama serta alamat pengimport berserta simbol WEEE. Kami mencetak kedua-duanya atas permintaan."
+          }
+        ]
       }
     }
   },
@@ -4081,7 +4315,8 @@
       "id": "Arab Saudi",
       "zh-TW": "沙烏地阿拉伯",
       "hi": "सऊदी अरब",
-      "tr": "Suudi Arabistan"
+      "tr": "Suudi Arabistan",
+      "ms": "Arab Saudi"
     },
     "currency": "SAR",
     "mains": "230 V · 60 Hz · type G",
@@ -4735,6 +4970,44 @@
             "a": "Uzun olan üretim değil, sertifika kaydıdır. Üretimden önce PCoC için iki–üç hafta, sonra denizde 18–22 gün ayırın. Tekrar siparişlerde ilk adım atlanır."
           }
         ]
+      },
+      "ms": {
+        "title": "Modul LED untuk Papan Tanda Arab Saudi — SABER, 230 V, 18–22 Hari",
+        "desc": "Sijil produk dan penghantaran SABER, 230 V 60 Hz, persekitaran 50 °C, pelabelan Arab dan 18–22 hari ke Jeddah atau Dammam. Apa yang fail kastam perlukan sebelum kontena bertolak.",
+        "h1": "Modul LED suntikan untuk kontraktor papan tanda Arab Saudi",
+        "lead": "Arab Saudi bukan pasaran yang sukar dimasuki; ia pasaran yang sukar dimasuki lewat. Sijil dipohon sebelum pengeluaran, bukan selepasnya, dan label sudah Arab sebelum karton ditutup.",
+        "sections": [
+          {
+            "h": "SABER ialah dua sijil, bukan satu",
+            "p": "Sijil produk (PCoC) didaftarkan mengikut produk dan mengikut pengimport, dan ia mesti wujud sebelum sijil penghantaran (SCoC) boleh dikeluarkan. Barang tanpa SCoC tidak dilepaskan. Kerana PCoC menamakan pengimport, menukar pengedar bermakna mendaftar semula — rancang itu sebelum pesanan pertama, bukan semasanya."
+          },
+          {
+            "h": "60 Hz, 50 °C, dan kesannya pada modul",
+            "p": "Frekuensi bekalan tidak sampai ke modul DC, jadi reka bentuk 50 Hz berfungsi pada 60 Hz. Persekitaran tidak: fasad Riyadh pada Julai berada jauh melebihi 50 °C di dalam kotak, dan output lumen serta hayat kedua-duanya menurun dengan suhu selongsong. Minta lengkung penurunan kadar, bukan angka fluks fotopik."
+          },
+          {
+            "h": "Pelabelan Arab dan permit tempatan",
+            "p": "Karton dan label membawa Arab bersama Inggeris — nama produk, model, voltan, watt, pengimport. Permit papan tanda itu sendiri dikeluarkan oleh perbandaran atau pihak berkuasa yang memiliki tapak, dan ia fail berasingan daripada SABER. Peruntukkan 18 hingga 22 hari ke Jeddah atau Dammam, kemudian ke pedalaman ke Riyadh."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Adakah saya perlu SABER untuk modul LED?",
+            "a": "Pencahayaan papan tanda dan pemacunya termasuk dalam skop produk elektrik yang dikawal SASO, jadi ya: PCoC untuk produk dan SCoC setiap penghantaran. Sahkan skop tepat dengan pengimport Saudi anda, kerana platform menetapkan peraturan teknikal mengikut keluarga produk."
+          },
+          {
+            "q": "Adakah 60 Hz mengubah modul atau pemacu?",
+            "a": "Modul berjalan pada 12 atau 24 V DC, jadi frekuensi tidak berkaitan dengannya. Pemacu yang melihat bekalan utama; bekalan voltan tetap masukan luas bertanda 50/60 Hz ialah yang anda mahu, dan fail SABER perlu menunjukkan penandaan itu."
+          },
+          {
+            "q": "Bolehkah karton kekal dalam bahasa Inggeris?",
+            "a": "Tidak. Dwibahasa Arab dan Inggeris ialah piawai kerja untuk barangan elektrik yang dilihat pengguna, dan nama pengimport mesti muncul. Kami mencetak karton mengikut seni anda setelah pengimport dinamakan."
+          },
+          {
+            "q": "Berapa lama pesanan pertama diambil?",
+            "a": "Pendaftaran sijil ialah tiang panjangnya, bukan pengeluaran. Peruntukkan dua hingga tiga minggu untuk PCoC sebelum kelompok, kemudian 18 hingga 22 hari di laut. Pesanan berulang melangkau langkah pertama."
+          }
+        ]
       }
     }
   },
@@ -4758,7 +5031,8 @@
       "id": "Meksiko",
       "zh-TW": "墨西哥",
       "hi": "मैक्सिको",
-      "tr": "Meksika"
+      "tr": "Meksika",
+      "ms": "Mexico"
     },
     "currency": "MXN",
     "mains": "127 V · 60 Hz · type A / B",
@@ -5410,6 +5684,44 @@
           {
             "q": "DDP mümkün mü?",
             "a": "Yalnızca Meksikalı bir gümrük müşaviri üzerinden ve IVA ithalatta yine ödenir. İlk siparişlerin çoğu ithalatçının müşaviriyle FOB Shenzhen gider; liman belli olduğunda ikisini de teklif ediyoruz."
+          }
+        ]
+      },
+      "ms": {
+        "title": "Modul LED untuk Papan Tanda Mexico — NOM, 127 V, 22–26 Hari",
+        "desc": "Keselamatan NOM-003-SCFI dengan pelabelan Sepanyol NOM-024-SCFI, 127 V 60 Hz, pengimport Mexico yang memegang sijil, dan 22–26 hari ke Manzanillo atau Veracruz.",
+        "h1": "Modul LED suntikan untuk kedai papan tanda Mexico",
+        "lead": "Mexico ialah pasaran dokumen dengan laluan laut pendek dan invois yang sangat panjang. Sijil dipegang pengimport, jadi pengimport ialah sebahagian daripada spesifikasi.",
+        "sections": [
+          {
+            "h": "NOM milik pengimport, bukan kami",
+            "p": "Sijil NOM untuk produk elektrik dikeluarkan kepada entiti sah berdomisil di Mexico, diuji oleh makmal yang diluluskan. Itu bermakna pengimport anda, bukan kilang, memegangnya, dan label mesti membawa nama serta RFC mereka. Jika anda menukar pengimport, sijil dipindahkan — bina itu dalam urusan, bukan selepasnya."
+          },
+          {
+            "h": "127 V, 60 Hz, dan larian panjang dalam kotak panas",
+            "p": "Fasa tunggal Mexico ialah 127 V, jadi pemacu 120 V berjalan dalam toleransinya, tetapi periksa penandaannya. Lebih kerap kegagalan bukan voltan tetapi haba dan susutan voltan pada muka panjang: pada 24 V susutan sepanjang 20 m ialah suku daripada pada 12 V, sebab itu kotak panjang patut ditetapkan pada 24 V."
+          },
+          {
+            "h": "Label Sepanyol, dan laluan laut pendek",
+            "p": "Maklumat komersial NOM-024 mesti dalam bahasa Sepanyol: pengimport, RFC, model, voltan, watt, arahan, waranti. Manzanillo atau Veracruz ialah 22 hingga 26 hari dari Shenzhen, kemudian ke pedalaman melalui trak. Baris duti ialah HS 9405 dengan layanan T-MEC dan IVA 16% atas nilai CIF."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Siapa yang memohon sijil NOM?",
+            "a": "Pengimport, sebagai entiti sah Mexico, melalui makmal ujian yang diluluskan. Kami membekalkan sampel, fail teknikal, skema dan sijil pemacu; pengimport menandatangani dan memegang NOM."
+          },
+          {
+            "q": "Adakah modul 12/24 V mengambil kira 127 V?",
+            "a": "Modul tidak; pemacu ya. Tetapkan bekalan voltan tetap masukan luas bertanda 100–240 V, dan pastikan penandaan pada label sepadan dengan fail NOM."
+          },
+          {
+            "q": "Apa yang mesti ada pada label Sepanyol?",
+            "a": "Nama dan RFC pengimport, negara asal, model, penarafan elektrik, bulan dan tahun, arahan serta waranti dalam bahasa Sepanyol. Label yang dicetak hanya dalam bahasa Inggeris tersekat di sempadan atau di peruncit."
+          },
+          {
+            "q": "Adakah DDP mungkin?",
+            "a": "Hanya melalui broker kastam Mexico, dan IVA masih dibayar semasa import. Kebanyakan pesanan pertama berjalan FOB Shenzhen dengan broker pengimport; kami sebut harga kedua-duanya setelah pelabuhan diketahui."
           }
         ]
       }
