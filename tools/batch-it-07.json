@@ -1,0 +1,44 @@
+{
+  "power-supply-matching": {
+    "title": "Abbinare un alimentatore: tensione costante, corrente costante e quanta riserva è reale",
+    "standfirst": "Il guasto più frequente in un cassone luminoso non è il modulo: è un alimentatore tenuto al 100% dentro un cassone sigillato per due estati. Due decisioni lo preparano: quale regolazione chiede il carico e quanta riserva pretende davvero il cassone.",
+    "sections": [
+      {
+        "h": "Tensione costante o corrente costante: decide il carico",
+        "p": "Un alimentatore a tensione costante mantiene 12 V o 24 V e lascia che il carico assorba quello che serve. È corretto per moduli e strisce che hanno già le proprie resistenze o il driver a bordo: la corrente è fissata dentro il prodotto. Un alimentatore a corrente costante fissa gli ampere e lascia fluttuare la tensione: è ciò che serve a una stringa di LED nudi o a un COB, dove la corrente determina luce e calore. Incrociare le due cose produce i guasti classici: un alimentatore CV su una stringa nuda lascia salire la corrente mentre i LED scaldano, e la stringa si cuoce; un alimentatore CC su un modulo con resistenze alza la tensione finché qualcosa cede. Leggete l’etichetta del carico, non la reputazione dell’alimentatore."
+      },
+      {
+        "h": "La riserva non è del 20% ovunque",
+        "p": "La potenza di scheda è dichiarata a una temperatura ambiente che nessun cassone vede, e i condensatori elettrolitici perdono capacità con l’età: un alimentatore al 100% del nominale è già al limite il primo giorno e oltre al terzo anno. Aria aperta e clima mite: tenete il carico intorno all’80% o meno. Cassone sigillato, sole sul contenitore o mercato caldo: mettete in conto 60–70% e trattate l’alimentatore come un materiale di consumo con un intervallo di sostituzione. Un alimentatore da 200 W che porta 150 W in un contenitore ventilato sopravvive anni in più di uno da 200 W che porta 195 W in uno sigillato, al prezzo di una taglia in su."
+      },
+      {
+        "h": "Spunto, interruttori e più alimentatori sullo stesso circuito",
+        "p": "Ogni alimentatore switching assorbe all’accensione un picco breve per caricare i condensatori d’ingresso: alcune volte la corrente di regime per pochi millisecondi. Un alimentatore è invisibile a un interruttore; venti sullo stesso circuito, energizzati insieme, possono far scattare un magnetotermico curva C correttamente dimensionato sul carico di regime. Non è un guasto, è aritmetica: ed è per questo che un’insegna grande a volte richiede un avvio scaglionato o una curva più alta. Se un lavoro scatta all’accensione e poi funziona, guardate lo spunto prima del cablaggio."
+      },
+      {
+        "h": "Dimming: la parte che esclude in silenzio gli alimentatori economici",
+        "p": "Se l’insegna verrà dimmerata, decidete il protocollo prima di comprare: il dimming a taglio di fase finale richiede un alimentatore dichiarato dimmerabile e un carico minimo; 0–10 V e DALI richiedono una coppia di comando e un alimentatore che la accetti; il PWM a bassa frequenza è ciò che le telecamere vedono come bande. La maggior parte delle insegne esterne non viene mai dimmerata, e questa è una risposta legittima: ma un alimentatore comprato come non dimmerabile non si rende dimmerabile dopo aggiungendo un controller. Per una faccia che deve dimmerare in modo fluido, indicate DALI o 0–10 V fin dall’inizio e saltate del tutto la via triac."
+      }
+    ],
+    "ratings": [
+      { "text": "volt fissi, il carico fissa gli ampere: per moduli e strisce con resistenze integrate" },
+      { "text": "ampere fissi, volt liberi: stringhe nude e COB" },
+      { "text": "cassone sigillato o clima caldo: prevedere 60–70% del nominale, non 80%" },
+      { "text": "lo spunto dura millisecondi a più volte la corrente di regime: fa scattare gli interruttori, non i cavi" }
+    ],
+    "faq": [
+      {
+        "q": "Posso usare un alimentatore al 100% del nominale?",
+        "a": "Potete, e funzionerà, finché la temperatura del contenitore e l’invecchiamento dei condensatori non si fanno sentire. Il nominale è una condizione di laboratorio; in un cassone sigillato lo stesso alimentatore è già oltre il suo limite reale. Dimensionate all’80% all’aria aperta, al 60–70% in sigillato o in mercato caldo, e il guasto esce dalla finestra di garanzia."
+      },
+      {
+        "q": "Un alimentatore da 200 W o due da 100 W?",
+        "a": "Due, se la faccia si può dividere in metà che restano uniformi. Ogni alimentatore lavora più fresco e più lontano dal limite, un guasto spegne una metà invece dell’intera faccia, e la scorta che tenete è piccola. Il costo è più cavo e un ingresso in più da sigillare bene."
+      },
+      {
+        "q": "Il magnetotermico scatta all’accensione ma l’insegna funziona. Che cos’è?",
+        "a": "Quasi sempre lo spunto: più alimentatori che caricano i condensatori d’ingresso nello stesso istante. Controllate quanti alimentatori per circuito e la curva dell’interruttore prima di toccare il cablaggio; un avvio scaglionato o una curva C adeguata allo spunto risolve senza cambiare il carico."
+      }
+    ]
+  }
+}

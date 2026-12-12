@@ -1,0 +1,44 @@
+{
+  "ce-vs-ul": {
+    "title": "CE e UL: due fascicoli, due domande, nessuna sostituzione",
+    "standfirst": "Il CE risponde a «questo si può vendere nell’UE». Lo UL risponde a «l’ispettore americano lo accetterà». Norme diverse, prove diverse, persone diverse che firmano.",
+    "sections": [
+      {
+        "h": "Una dichiarazione o un certificato: la differenza è chi controlla",
+        "p": "Il CE è un’autodichiarazione: il fabbricante redige la dichiarazione di conformità, tiene il fascicolo tecnico e appone il marchio. Un organismo notificato entra solo per certe direttive: per un semplice modulo LED sotto LVD ed EMC, di solito nessuno fuori dal vostro fascicolo interviene. Lo UL è una certificazione di terza parte: un laboratorio riconosciuto a livello nazionale prova secondo UL 8750 per il modulo e UL 1310 per l’alimentatore, poi elenca il prodotto e vi mette sotto un servizio di sorveglianza che ispeziona la fabbrica."
+      },
+      {
+        "h": "Che cosa contiene davvero ciascun fascicolo",
+        "p": "Il fascicolo CE è una dichiarazione su carta intestata che nomina il prodotto, le direttive e le norme armonizzate — per un modulo di solito EN 62031 ed EN 62471 — firmata da chi ne ha l’autorità, più rapporti di prova, una valutazione dei rischi, l’artwork dell’etichetta e le istruzioni. Il fascicolo UL è un numero: un rapporto con la costruzione provata, una voce di elenco e la procedura di sorveglianza. Un compratore verifica il numero UL nell’elenco pubblico di UL in dieci secondi; per una dichiarazione CE non esiste un registro pubblico equivalente, ed è per questo che un «certificato» CE rilasciato da un ente sconosciuto vale più o meno la carta."
+      },
+      {
+        "h": "Perché uno non copre mai l’altro",
+        "p": "Le norme differiscono nelle ipotesi, non solo nella numerazione. EN 62031 lavora dentro un impianto a 230 V e nelle tabelle di distanze in aria e superficiali della LVD; UL 8750 presuppone un alimentatore Class 2 a energia limitata e pone domande diverse su distanze e involucro. Un prodotto progettato sul più severo dei due di solito passa entrambi, ma i rapporti sono separati e nessuno dei due si converte. Quando un fornitore dice «CE e UL sono la stessa cosa», vi sta dicendo quale fascicolo non ha."
+      },
+      {
+        "h": "Correre entrambi: quanto costa e in che ordine",
+        "p": "Progettate una volta sui numeri termici e di distanza più severi, poi provate due volte. In pratica significa scheda a nucleo metallico, punto Tc definito, distribuzione a 24 V e un alimentatore con una vera etichetta Class 2: decisioni che aiutano anche il fascicolo UE. Tenete separati i due artwork di etichetta: il marchio CE sul cartone di un prodotto solo UL, o il marchio UL su stock solo CE, è l’errore che chiude un rapporto con un distributore. Mettete la sorveglianza UL a budget come costo annuo, non una tantum."
+      }
+    ],
+    "ratings": [
+      { "text": "autodichiarazione, tipicamente EN 62031 + EN 62471, nessun registro pubblico" },
+      { "text": "norma di prodotto, provata da un NRTL, voce di elenco con numero di fascicolo" },
+      { "text": "alimentatore Class 2: è l’abbinamento che l’ispettore cerca" },
+      { "text": "ispezioni in fabbrica, un costo annuo, non una tariffa una tantum" }
+    ],
+    "faq": [
+      {
+        "q": "Un certificato CE è la stessa cosa di una dichiarazione CE?",
+        "a": "No. Il documento richiesto per legge è la dichiarazione di conformità, emessa dal fabbricante. Un «certificato» è ciò che un laboratorio vi vende come prova di supporto, e vale quanto il laboratorio che lo firma. Per la maggior parte dei moduli LED sotto LVD ed EMC non serve alcun organismo notificato."
+      },
+      {
+        "q": "UL accetterà i nostri rapporti di prova CE?",
+        "a": "Come dati di contesto, a volte, se il laboratorio è accreditato e il rapporto copre la stessa costruzione. Non come prova di conformità: UL gestisce un proprio programma e una propria sorveglianza. Mettete in budget una nuova serie di prove e trattate l’eventuale sovrapposizione come sconto sul tempo di engineering, non sul certificato."
+      },
+      {
+        "q": "Un alimentatore può essere venduto in entrambi i mercati?",
+        "a": "Sì, se è costruito entro i limiti Class 2 e porta entrambi i marchi, e se il rapporto UL nomina il modello esatto. Le unità a ingresso universale 100–240 V sono normali; non è normale un’unità solo 230 V con marchio CE venduta su un lavoro a 120 V, né un’unità listata negli USA la cui etichetta non cita mai le norme UE."
+      }
+    ]
+  }
+}

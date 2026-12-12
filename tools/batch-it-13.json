@@ -1,0 +1,44 @@
+{
+  "custom-cct": {
+    "title": "CCT su misura: quanto costa davvero «esattamente 3800 K»",
+    "standfirst": "Un bin standard si prende dallo scaffale; una CCT su misura è una produzione di fosforo. Tra le due parole stanno un campione, un tempo di consegna, un minimo e un colore che tiene solo se continuate a comprarlo.",
+    "sections": [
+      {
+        "h": "Scegliere un bin e comporre un fosforo non sono la stessa richiesta",
+        "p": "La maggior parte dei progetti che chiedono 3800 K si serve con un bin 4000 K e un diffondente, oppure con un bin 3500 K e un layout più fitto. I bin che esistono sono 2800–3200, 4000–4500, 6000–6500 e oltre 10000 K. Chiedete una CCT in mezzo e la risposta è o una miscela — due cariche di fosforo mescolate per cadere tra i bin, con una dispersione MacAdam più larga — o una nuova produzione di fosforo. La prima è una selezione; la seconda è un progetto."
+      },
+      {
+        "h": "Che cosa aggiunge una produzione: campione, minimo e un passaggio in più",
+        "p": "Una produzione su misura parte da un campione di fosforo che approvate su una faccia acrilica vera, non su un cartoncino bianco. Poi la produzione: il minimo segue la dimensione del lotto di quel modello, quindi si quota per modello e non come un numero su cui programmare, e il tempo di consegna cresce per il campionamento e le riprove. Quello che non cambia è la fisica: lo stesso die alla stessa corrente dà lo stesso flusso, qualunque cosa dica l’etichetta della CCT."
+      },
+      {
+        "h": "Il colore è stabile solo se il bin resta aperto",
+        "p": "Tra due miscele della stessa CCT nominale c’è di solito un gradino visibile, e tra due anni di produzione ce n’è un altro. Una CCT su misura è quindi una relazione, non un ordine: qualcuno deve tenere quella carica di fosforo, quel bin, quel registro di prova. Se pensate di comprare una volta e riordinare fra tre anni, prendete un bin standard e tenetevi le scorte: avrete un colore che potete far combaciare invece di uno da ricreare."
+      },
+      {
+        "h": "È la faccia a spostare il colore, più dell’etichetta",
+        "p": "Un acrilico opale da 3 mm con stabilizzante UV può spostare la CCT consegnata di qualche centinaio di kelvin e abbassare il CRI di un punto o due; una faccia colorata la sposta molto di più. Per questo la discussione tra 3700 e 3900 K spesso la chiude la faccia, non il bin. Approvate il campione attraverso l’acrilico vero, alla profondità vera, e misurate la faccia accesa: quello è il colore che vedrà il cliente, e l’unico che vale la pena specificare."
+      }
+    ],
+    "ratings": [
+      { "text": "2800–3200 / 4000–4500 / 6000–6500 / oltre 10000 K, da scaffale" },
+      { "text": "due cariche di fosforo tra i bin; MacAdam più largo, di solito visibile accanto a un bin puro" },
+      { "text": "un lotto di produzione vero: approvazione campione, minimo per modello, consegna più lunga" },
+      { "text": "l’acrilico opale sposta la CCT di centinaia di kelvin: misurare acceso, non a nudo" }
+    ],
+    "faq": [
+      {
+        "q": "Potete fare esattamente 3000 K?",
+        "a": "3000 K sta dentro il bin 2800–3200 K, quindi è una selezione e non una produzione su misura — con l’avvertenza che un singolo modulo di quel bin può leggere 2950 o 3100. Se serve un numero più stretto, quello è un bin più ristretto, e si quota come tale, non come un nome di colore."
+      },
+      {
+        "q": "Il diffondente cambia il colore?",
+        "a": "Sì, e di solito più di un gradino di bin. L’acrilico opale con stabilizzante UV assorbe un po’ più di blu, quindi la faccia legge più calda del modulo nudo; una faccia colorata o stampata si sposta ancora. È per questo che il campione si approva acceso, attraverso la faccia, alla profondità reale, e per questo due fornitori che quotano la stessa CCT possono consegnare pareti diverse."
+      },
+      {
+        "q": "Quante scorte deve tenere un lavoro su misura?",
+        "a": "Quante bastano a sostituire la faccia singola peggiore più qualcuna, tenute nello stesso cartone con data e bin scritti sopra. Su una vetrina è spesso il 5–10%; su una facciata con molte linee piccole contate le stringhe, non la percentuale. La scorta è ciò che trasforma un colore su misura da una tantum in qualcosa che si può mantenere."
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "mcpcb-vs-fr4": {
+    "title": "Alluminio o FR4: è la scheda a decidere la temperatura di caso",
+    "standfirst": "Al die non importa come si chiama la scheda: gli importa quanti gradi ci sono tra lui e l’aria. Quel numero lo fissa la stratigrafia, non la parola «alluminio» sul preventivo.",
+    "sections": [
+      {
+        "h": "Un watt, due schede, una differenza misurabile",
+        "p": "Il calore esce da un modulo passando per saldatura, rame, dielettrico e base, in quest’ordine. Il dielettrico resina-vetro del FR4 conduce circa 0,1–0,3 W/mK; quello di una scheda con base in alluminio sta tipicamente su 1–3 W/mK, con il metallo sotto che distribuisce lateralmente. A un terzo di watt per modulo la differenza è piccola. A un watt e oltre si manifesta come una temperatura di caso più alta di dieci gradi o più sul pezzo in FR4, ed è quel numero che accorcia L70."
+      },
+      {
+        "h": "Quando il FR4 è la risposta giusta",
+        "p": "Sotto circa mezzo watt per modulo, con rame abbondante e aria aperta dietro la faccia, il FR4 fa il suo lavoro e costa meno. È anche la scelta pratica per forme in cui una scheda in alluminio non si freserebbe a buon mercato, e per insegne a basso servizio che stanno accese sei ore a notte. L’errore è prendere un progetto FR4 nato per strisce a 12 V da 0,2 W e alzare la corrente perché il LED la regge: il die sopravvive mentre la scheda cuoce il fosforo in silenzio."
+      },
+      {
+        "h": "La parola «alluminio» nasconde le variabili",
+        "p": "Due schede vendute entrambe come alluminio possono differire più di quanto differiscano un FR4 e una scheda in alluminio. Contano: lo spessore del dielettrico (75 µm contro 150 µm cambia il percorso), il peso del rame (1 oz contro 2 oz distribuisce il calore prima che affondi nel dielettrico) e se il pad termico sotto ogni die è davvero connesso. Una scheda a dielettrico sottile e 1 oz spesso va bene: ma chiedete il disegno della stratigrafia, perché il preventivo non lo mostra."
+      },
+      {
+        "h": "Come chiuderla senza un laboratorio termico",
+        "p": "Fate girare entrambi i campioni per trenta minuti alla corrente nominale, nell’ambiente che l’insegna vedrà, poi leggete il caso con una sonda a contatto sul punto Tc marcato. Confrontate quel numero con la base L70 della scheda: se la scheda è stata misurata a 25 °C di ambiente e il vostro cassone sta a 45 °C, le ore sono un’estrapolazione, non una promessa. Dieci gradi in più dimezzano all’incirca la vita stimata, ed è per questo che quella lettura vale più del nome della scheda."
+      }
+    ],
+    "ratings": [
+      { "text": "FR4 resina-vetro 0,1–0,3 W/mK; base alluminio 1–3 W/mK" },
+      { "text": "1 oz contro 2 oz cambia la diffusione prima che il calore affondi" },
+      { "text": "lettura sul punto marcato, alla corrente nominale, dopo 30 minuti" },
+      { "text": "una proiezione dalla Tc; dieci gradi in più la dimezzano circa" }
+    ],
+    "faq": [
+      {
+        "q": "Una striscia a 12 V può stare su FR4?",
+        "a": "Sì, e la maggior parte delle strisce a bassa potenza ci sta. Conta la densità al metro: 60 diodi al metro a corrente bassa sono un caso termico diverso da 120 diodi a pieno regime. Se la striscia lavora sigillata dentro un profilo in alluminio con diffondente, è il profilo a fare la diffusione."
+      },
+      {
+        "q": "Una base in alluminio più spessa aiuta?",
+        "a": "Meno di quanto aiutino dielettrico e rame. Lo spessore distribuisce il calore lateralmente su una distanza maggiore, cosa che conta su un modulo lungo e stretto e quasi per niente su un quadrato da 30 mm. Passare da 1,0 a 1,6 mm è normale per rigidità; arrivare a 3 mm compra diffusione e peso, non un die più fresco di per sé."
+      },
+      {
+        "q": "Posso mescolare moduli FR4 e alluminio nello stesso cassone?",
+        "a": "Fisicamente sì, e i due lavoreranno a temperature di caso diverse a parità di corrente: quindi a velocità di decadimento diverse negli anni. Se stanno sulla stessa faccia, la scheda mista è la ragione per cui un capo del cassone deriva prima. Mescolate serie e potenza liberamente; mescolate tipi di scheda solo su facce che nessuno confronterà affiancate."
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "cob-vs-smd": {
+    "title": "COB o SMD: quale modulo va nel vostro cassone",
+    "standfirst": "I due nomi descrivono come è montato il die, e quella sola differenza decide profondità, uniformità, riparabilità e che cosa succede quando un punto muore.",
+    "sections": [
+      {
+        "h": "Che cosa descrivono davvero le due sigle",
+        "p": "SMD significa che il die viene prima incapsulato in un package — un corpo 2835 o 3030 con il proprio fosforo e i propri pad di saldatura — e ogni package riceve la propria lente. COB significa che i die sono incollati direttamente sulla scheda, coperti da uno strato continuo di fosforo e da una sola lente o diffondente. Il resto viene di conseguenza: un modulo SMD ha un centro ottico per package, una barra COB ha un solo centro ottico in tutto."
+      },
+      {
+        "h": "Dove vince il COB: cassone basso, passo stretto, un’ombra sola",
+        "p": "In un cassone da 30–50 mm i punti discreti a passo 100 mm si vedono ancora come macchie più chiare dietro un acrilico sottile, e ogni punto proietta la propria ombra sul ritorno di una lettera. Una barra COB alla stessa potenza distribuisce lo stesso flusso su una linea continua, quindi la faccia si uniforma a un passo che nessun layout SMD raggiunge, e ci sono meno saldature da crepare in un’insegna che vibra. Quello che si perde è la portata: lo stesso flusso esce da un’apertura più larga, quindi un cassone profondo riceve meno luce sulla faccia."
+      },
+      {
+        "h": "Dove vince l’SMD: lettere profonde, raggio stretto, riparazione puntuale",
+        "p": "Una lente a 160° su un package discreto mette il flusso dove lo si punta, quindi un ritorno da 120 mm è comodo anziché al limite. Le lettere con raggio stretto e pochi centimetri di larghezza hanno comunque bisogno di corpi piccoli. E quando un punto cede dopo due inverni, un modulo SMD si svita e si sostituisce in cinque minuti; una barra COB cede come segmento, e sostituire un segmento su una faccia in esercizio significa smontare l’intera linea. Per un laboratorio che fa manutenzione ai propri impianti, quella è la riga che decide."
+      },
+      {
+        "h": "Il numero che nessuna scheda mette per primo: la temperatura di caso",
+        "p": "Il COB concentra gli stessi watt su un’area più piccola, quindi la giunzione lavora più calda a parità di corrente di pilotaggio, e il fosforo invecchia prima. È per questo che una barra COB richiede una scheda a nucleo metallico e un percorso termico reale verso l’involucro, e che il confronto onesto è L70 alla Tc misurata, non i lumen a 25 °C. Chiedete a entrambi i fornitori la Tc e la proiezione L70 a quella Tc: un COB che arriva a 60 °C sulla barra è un prodotto diverso da quello provato a 45 °C, e così un modulo SMD a 75 °C."
+      }
+    ],
+    "ratings": [
+      { "text": "un centro ottico per package, lente tipica a 160°, punto sostituibile" },
+      { "text": "un emettitore continuo, faccia uniforme a 30–50 mm di profondità, guasto per segmento" },
+      { "text": "misurata sul corpo del modulo nel cassone, non a 25 °C di ambiente" },
+      { "text": "proiezione 50.000 h, valida solo alla Tc per cui è stata calcolata" }
+    ],
+    "faq": [
+      {
+        "q": "Il COB è più luminoso dell’SMD?",
+        "a": "Non per watt. Entrambi stanno tra 90 e 180 lm/W nella stessa generazione di die. Il COB sembra più luminoso perché il flusso esce da un’area più grande e illuminata in modo uniforme; l’SMD sembra più luminoso in un punto perché lo stesso flusso esce da una lente piccola. Su una faccia l’occhio legge prima l’uniformità dell’emissione."
+      },
+      {
+        "q": "Posso mescolare barre COB e moduli SMD nello stesso cassone?",
+        "a": "Si può, e su una faccia grande a volte è la risposta giusta: COB per il campo largo e piatto, SMD sui bordi e dentro i ritorni stretti dove conta la portata. Quello che non si può fare è mescolarli sulla stessa linea a tensione costante senza controllare il colore: bin e geometria del fosforo diversi si leggono come due bianchi su una faccia sola."
+      },
+      {
+        "q": "Il mio cassone è profondo 60 mm: quale dei due?",
+        "a": "A 60 mm funzionano entrambi, quindi la scelta si sposta su manutenzione e dimensione della faccia. Lettere piccole e un laboratorio che cura i propri lavori: SMD con passo 50–60 mm. Una faccia grande e piatta dove il cliente lamenta l’uniformità: barre COB, accettando che un guasto porti via un segmento. Mandate la sezione e vi diamo entrambi i conteggi."
+      }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "depth-sets-pitch": {
+    "title": "La profondità decide il passo: dimensionare il cassone prima di scegliere il modulo",
+    "standfirst": "Quasi tutte le lamentele sugli angoli scuri sono geometria, non watt. La distanza tra lente e acrilico decide quanto possono stare distanti i moduli, e quel numero si fissa prima di scegliere un modello.",
+    "sections": [
+      {
+        "h": "La luce esce dalla lente a cono, e il cono si allarga con la distanza",
+        "p": "Un modulo con ottica a 160° proietta un cono la cui impronta cresce a ogni millimetro tra lente e acrilico. A 60 mm il cerchio è piccolo; a 120 mm è largo circa il doppio. L’uniformità nasce dalla sovrapposizione di quei cerchi: ogni punto della faccia dovrebbe essere illuminato da almeno due vicini, non da un modulo esattamente sotto. Per questo un cassone profondo tollera un passo più largo e uno basso no: il cassone basso non ottiene la sovrapposizione, per quanti watt ci si spinga dentro."
+      },
+      {
+        "h": "Il rapporto di partenza che usiamo",
+        "p": "Per interno bianco e modulo a 160°, partiamo con un passo in millimetri circa pari alla profondità in millimetri: 80 mm di profondità, passo 80–100 mm; 120 mm di profondità, passo 110–140 mm. Ottiche più strette cambiano il conto: un modulo a 120° richiede una griglia più fitta a parità di profondità, perché il suo cono è più piccolo. Gli interni scuri o a specchio mangiano luce e vogliono anch’essi un passo più stretto. Il rapporto è un punto di partenza per il disegno: la conferma si fa su un mock-up — un metro del profilo vero, l’acrilico vero, il modulo vero, fotografati al buio — che chiude più discussioni di qualsiasi tabella."
+      },
+      {
+        "h": "Prima il numero di moduli, poi i watt",
+        "p": "Area divisa per il passo al quadrato dà un primo conteggio: una faccia di 3 m × 1 m con passo 110 mm sono 27 colonne per 9 righe, 243 moduli. Moltiplicando per la potenza del modulo si ottiene il carico: a 0,72 W sono circa 175 W per la faccia. Poi si controllano le due cose che decidono se il disegno regge: quanti moduli per linea di alimentazione (la scheda dichiara la lunghezza standard e quella massima della serie) e la caduta di tensione sull’ultimo modulo. Il conteggio è geometria; i watt sono una conseguenza. Fare il contrario — scegliere un modulo luminoso e sperare — è come un cassone finisce con punti caldi e una linea centrale scura."
+      },
+      {
+        "h": "Che cosa fa il bordo al conto",
+        "p": "La fila esterna porta metà della luce di una fila interna: fuori non ha un vicino che la sovrapponga, quindi un cassone uniforme al centro si spegne lungo il ritorno. Teniamo la prima fila ad almeno mezzo passo dal ritorno, a volte un terzo di passo sui cassoni profondi, e accettiamo un anello di moduli leggermente più fitto vicino al perimetro. Sui cassoni sottili l’alternativa è una lente più larga sulle file di bordo. In entrambi i casi la correzione sta nel disegno, non nell’alimentatore: alzare la corrente solleva il centro più del bordo e peggiora il gradiente."
+      }
+    ],
+    "ratings": [
+      { "text": "profondità: partire da passo 80–100 mm, interno bianco, 160°" },
+      { "text": "profondità: partire da passo 110–140 mm" },
+      { "text": "ottica più stretta: griglia più fitta a parità di profondità" },
+      { "text": "prima fila ad almeno mezzo passo dal ritorno" }
+    ],
+    "faq": [
+      {
+        "q": "Non basta un modulo più luminoso?",
+        "a": "La luminosità alza le macchie e anche i vuoti. Un passo più fitto costa moduli; un modulo più luminoso costa contrasto. Su un cassone basso la seconda scelta trasforma la faccia in una griglia di punti a parità di lumen totali: è per questo che esiste il rapporto."
+      },
+      {
+        "q": "Un cassone più profondo richiede meno moduli?",
+        "a": "Di solito sì, a parità di faccia: un passo più largo significa meno unità. Il risparmio sui moduli si spende in parte in telaio più profondo e ritorni più lunghi, quindi si confronta il cassone intero, non il numero di moduli."
+      },
+      {
+        "q": "E una lente a 30°?",
+        "a": "Quella è un proiettore, non un’ottica da cassone. Le lenti strette servono nelle lettere profonde, dove il fascio deve percorrere un tubo lungo; su una faccia piana danno un punto duro qualunque sia il passo. L’ottica si abbina alla geometria, non al numero migliore della scheda."
+      }
+    ]
+  }
+}

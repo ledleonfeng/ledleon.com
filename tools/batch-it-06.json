@@ -1,0 +1,44 @@
+{
+  "l70-and-warranty": {
+    "title": "L70 è una proiezione, la garanzia è una promessa: e non sono lo stesso numero",
+    "standfirst": "«L70 50.000 h» in scheda non è una prova durata sei anni, e una garanzia di cinque anni non promette che la faccia sarà ancora luminosa al quinto anno. Leggete i due numeri separatamente e chiedete a quale temperatura di caso è stato dichiarato il primo.",
+    "sections": [
+      {
+        "h": "Che cosa misura L70, e che cosa no",
+        "p": "L70 è il punto in cui si stima che un modulo sia sceso al 70% del flusso iniziale. Descrive il decadimento, non il guasto: un modulo a L70 funziona ancora, è solo più fioco di quanto il disegno presupponesse. Su un’insegna questo conta perché l’intera faccia invecchia insieme, quindi resta uniforme: la perdita è di luminosità, non di uniformità. Le dichiarazioni di durata presuppongono anche una temperatura di caso: lo stesso modulo fatto lavorare più caldo non arriva alla stessa cifra. L70 dice quando aspettarsi una faccia stanca, non quando qualcosa si romperà."
+      },
+      {
+        "h": "Da dove arrivano le 50.000 ore",
+        "p": "Nessuno esegue una prova di sei anni prima di stampare una scheda. La via usuale è LM-80: un lotto campione viene invecchiato per un numero definito di ore a diverse temperature di caso, misurando il flusso a intervalli. TM-21 poi adatta la curva misurata ed estrapola — e il metodo limita quanto si può estrapolare, ed è per questo che un set di 6.000 ore sostiene una dichiarazione nell’ordine delle decine di migliaia di ore, non delle centinaia di migliaia. Il numero è quindi l’uscita di un modello. Vale quanto valgono i campioni, le temperature e la corrispondenza tra modulo di produzione e modulo provato."
+      },
+      {
+        "h": "La garanzia copre il guasto, non l’affievolimento",
+        "p": "Le condizioni di garanzia si scrivono sui guasti che si possono indicare: un modulo che smette di funzionare, acqua dentro la lente, un alimentatore che muore, un lotto che non combacia. La perdita graduale di luminosità è di norma esclusa, perché è una proprietà di progetto e non un difetto: altrimenti ogni installazione matura diventerebbe un reclamo. Leggete le esclusioni prima di confrontare due garanzie: se coprono manodopera e trasporto conta più del numero di anni. Cinque anni sul modulo e due sull’alimentatore è una ripartizione comune e onesta; una garanzia di cinque anni che sostituisce solo il pezzo, con trasporto a vostro carico, vale meno di quanto sembra."
+      },
+      {
+        "h": "Le due cose che accorciano davvero la vita",
+        "p": "Calore e corrente. Il mantenimento del flusso dipende dalla temperatura di giunzione, e questa segue la corrente con cui pilotate il modulo più l’aria in cui sta; la regola pratica di settore è che ogni 10 °C in meno raddoppia circa il tempo per un dato decadimento: un’approssimazione, non una specifica. Un cassone sigillato con l’alimentatore dentro lavora più caldo degli stessi componenti all’aria aperta, e un cassone senza sfogo su una facciata al sole ancora di più. La mossa pratica è poco elegante: tenere l’alimentatore sotto il carico nominale, dare al cassone un modo di respirare e, se il lavoro deve essere sigillato, mettere l’alimentatore fuori."
+      }
+    ],
+    "ratings": [
+      { "text": "70% del flusso iniziale: una soglia di decadimento, non un punto di guasto" },
+      { "text": "la parte misurata: ore a temperature di caso definite" },
+      { "text": "il metodo di estrapolazione, con un limite a quanto può spingersi" },
+      { "text": "la temperatura di caso a cui è dichiarata la durata: chiedetela sempre" }
+    ],
+    "faq": [
+      {
+        "q": "50.000 h significa che si guasta a 50.000 h?",
+        "a": "No. Significa che si stima che il modulo sia al 70% del flusso del primo giorno. A 50.000 ore sta ancora illuminando l’insegna, a circa due terzi della luminosità prevista dal disegno. Progettate l’installazione perché una faccia più fioca sia accettabile, oppure programmate una sostituzione."
+      },
+      {
+        "q": "Una garanzia di cinque anni equivale a L70?",
+        "a": "No, e si misurano in modo diverso. La garanzia copre il guasto entro il termine; L70 descrive un decadimento stimato su decine di migliaia di ore. Un modulo può essere in garanzia e già ben sotto la luminosità iniziale, e un modulo fuori garanzia può lavorare ancora all’80%."
+      },
+      {
+        "q": "Quanto mi costa un cassone caldo?",
+        "a": "In proiezione, molto: ogni 10 °C in più di temperatura di caso dimezza circa il tempo per lo stesso decadimento. In pratica la correzione più economica è tenere l’alimentatore fuori dal volume sigillato e lasciare un percorso di sfogo, che di solito costa meno di un modulo in più per faccia."
+      }
+    ]
+  }
+}

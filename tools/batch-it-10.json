@@ -1,0 +1,44 @@
+{
+  "module-vs-bar": {
+    "title": "Modulo o barra: due modi di illuminare la stessa faccia",
+    "standfirst": "Entrambi mettono gli stessi diodi dietro lo stesso acrilico. A separarli è il numero di centri ottici, e questo decide profondità, angoli, cablaggio e come va una riparazione.",
+    "sections": [
+      {
+        "h": "Un modulo è un punto, una barra è una linea",
+        "p": "Un modulo porta da tre a sei diodi in un piccolo corpo stampato con la propria lente, e se ne mettono quanti ne chiede il passo. Una barra porta da venti a quaranta emettitori su una scheda rigida lungo un metro circa, distanziati in fabbrica. Sulla luce non cambia nulla; cambia quanto controllo resta in mano. Con i moduli scegliete ogni posizione; con le barre scegliete la linea e la distanza dalla faccia."
+      },
+      {
+        "h": "Profondità e materiale della faccia decidono prima del prezzo",
+        "p": "Una barra ha bisogno di 60–80 mm per non leggersi come una linea dietro un acrilico diffondente; sotto quella distanza il disegno si ripete debolmente. Moduli a passo 100–130 mm si leggono come punti finché l’acrilico non sta ad almeno 80 mm. Le lettere scatolate con ritorno da 100 mm e tratti da 3 cm vogliono moduli, perché una barra rigida non gira un angolo né entra in un gambo stretto. Una faccia piana di 2 × 4 m vuole barre, perché quaranta moduli da incrociare e sessanta giunzioni da tenere stagne sono un altro lavoro."
+      },
+      {
+        "h": "Cablaggio: stringhe da trenta, alimentazione ai due capi",
+        "p": "I moduli si concatenano in stringhe da trenta, novanta con alimentazione ai due capi, perché il rame di un cablaggio da 0,5 mm² cede prima dell’alimentatore. Una barra è un conduttore continuo: una barra da 1,2 m a 24 V perde circa il 3% sulla sua lunghezza, quindi oltre due barre si alimenta dai due capi invece che da uno. Contate le alimentazioni prima di contare i moduli: un cassone con quattro stringhe separate richiede quattro linee di ritorno all’alimentatore, ed è la parte che gli installatori dimenticano di prezzare."
+      },
+      {
+        "h": "Manutenzione: un punto o un metro",
+        "p": "Un modulo guasto si svita, si sgancia e si sostituisce dalla scorta in pochi minuti. Una barra guasta porta con sé il suo metro intero, e far combaciare una barra di due anni con un lotto nuovo è un problema di colore, non di magazzino. Su una faccia che verrà manutenuta da una scala in una via commerciale, i moduli di solito vincono solo su questo. Su un controsoffitto di capannone che nessuno aprirà mai, vincono le meno giunzioni della barra. Scegliete in base a chi deve salire, non al prezzo per lumen."
+      }
+    ],
+    "ratings": [
+      { "text": "3–6 diodi, lente propria, passo tipico 100–130 mm, riparazione puntuale" },
+      { "text": "20–40 emettitori al metro, spaziatura fissa, servono 60–80 mm dalla faccia" },
+      { "text": "30 per catena, 90 con alimentazione ai due capi su 0,5 mm²" },
+      { "text": "a 24 V perde circa il 3% su 1,2 m; oltre due barre alimentate ai due capi" }
+    ],
+    "faq": [
+      {
+        "q": "Quale costa meno al metro quadrato?",
+        "a": "Su una faccia grande e piatta, le barre: meno pezzi, meno giunzioni, meno manodopera. Su forme irregolari e lettere strette, i moduli, perché una barra o non entra o va tagliata, e una barra tagliata perde la tenuta di testa. La differenza di materiale è piccola accanto a quella di manodopera: per questo decide la geometria."
+      },
+      {
+        "q": "Una barra può entrare in una lettera scatolata?",
+        "a": "Solo nei tratti lunghi e dritti delle lettere grandi, e comunque come pezzo tagliato corto con testa sigillata, non come lunghezza di magazzino. Per un tratto da 3 cm o per qualsiasi angolo, moduli. In caso di dubbio mandate il contorno della lettera e la profondità del ritorno: basta un disegno per chiudere la questione."
+      },
+      {
+        "q": "Le barre hanno bisogno di un diffondente sopra?",
+        "a": "Non di uno separato: il diffondente è la faccia acrilica, ed è esattamente per questo che contano i 60–80 mm. Esistono barre con copertura opale propria per il montaggio a vista, dove la copertura diventa la superficie visibile; costano di più al metro e perdono circa l’8% del flusso."
+      }
+    ]
+  }
+}

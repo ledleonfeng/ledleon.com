@@ -1,0 +1,44 @@
+{
+  "colour-consistency": {
+    "title": "Una faccia, un bin: come si tiene davvero la coerenza di colore",
+    "standfirst": "Due moduli possono essere entrambi «3000 K» e leggersi come due bianchi diversi sullo stesso acrilico. Il numero sull’etichetta è un centro nominale; a decidere la faccia è il bin, e il bin è una regione, non un punto.",
+    "sections": [
+      {
+        "h": "Un bin è un rettangolo sulla mappa del colore, e i rettangoli hanno angoli",
+        "p": "I LED bianchi vengono selezionati per coordinate di cromaticità in bin: una regione delimitata sulla mappa CIE, di solito un quadrilatero largo qualche passo e leggermente più alto che largo. Due moduli nello stesso bin possono stare in angoli opposti di quel rettangolo ed essere entrambi chiamati 3000 K: uno un po’ più verde, uno un po’ più rosa. Flusso e tensione diretta si selezionano allo stesso modo, ed è per questo che una bobina può essere abbinata nel colore e avere comunque una dispersione di luminosità. L’etichetta dichiara la famiglia di bin; solo il codice del bin dichiara l’angolo."
+      },
+      {
+        "h": "La deriva di tinta si vede più della temperatura di colore",
+        "p": "Chi confronta due pannelli perdona 200 K di differenza e indica subito una macchia verde. L’occhio è molto più sensibile alla distanza dal luogo del corpo nero — l’asse verde–rosa — che alla posizione lungo di esso. È per questo che due bobine possono misurare entrambe 4000 K e fallire affiancate. Su una faccia bianca grande, e soprattutto alle basse intensità di dimming dove lo scostamento è massimo, moduli adiacenti con duv diversi si leggono come macchie, non come luce. Chiedete la tolleranza duv, non solo la CCT."
+      },
+      {
+        "h": "Che cosa facciamo per tenere la faccia uniforme",
+        "p": "Una faccia prende un bin, e un lotto quando l’ordine lo consente; il codice del bin finisce sulla distinta di imballo invece di «3000 K». Quando un lavoro è troppo grande per un solo lotto, misuriamo e selezioniamo: i moduli vengono raggruppati per cromaticità misurata prima di andare sul pannello, e i gruppi restano su lettere o facce separate invece di mescolarsi dentro la stessa. L’acrilico fa parte del colore: un diffondente leggermente colorato sposta l’intera faccia, quindi il mock-up usa la lastra vera, non un campione bianco."
+      },
+      {
+        "h": "Che cosa scrivere nell’ordine",
+        "p": "Scrivete il codice del bin, la tolleranza duv, la CCT e il CRI, e aggiungete una frase: tutti i moduli per una faccia da un solo lotto. Chiedete per iscritto l’intervallo di cromaticità, non «bianco caldo». Se il lavoro è una facciata con più facce che si vedranno insieme, ditelo in fase di quotazione: cambia il modo in cui preleviamo il materiale, e pianificarlo costa molto meno che rifare le foto. Tenetevi inoltre qualche modulo di scorta dello stesso lotto: un ricambio della produzione dell’anno dopo non combacerà, qualunque sia il fornitore."
+      }
+    ],
+    "ratings": [
+      { "text": "una regione di colore delimitata, non un punto: il codice definisce l’angolo" },
+      { "text": "posizione lungo il luogo del corpo nero: il valore in etichetta" },
+      { "text": "distanza dal luogo, asse verde–rosa: quello che l’occhio coglie per primo" },
+      { "text": "una faccia, un lotto; i ricambi devono venire dallo stesso lotto" }
+    ],
+    "faq": [
+      {
+        "q": "Posso mescolare due lotti su una faccia?",
+        "a": "No, se la faccia si vedrà come una superficie unica. Lotti diversi sono bin diversi nella pratica, anche quando entrambi sono etichettati 3000 K. Separateli per lettera o per faccia, oppure misurate e selezionate prima del montaggio."
+      },
+      {
+        "q": "Un CRI alto risolve questo?",
+        "a": "No. Il CRI descrive come una luce rende gli altri colori, non dove sta il suo bianco. Un modulo a 90 CRI può essere lontano dal luogo del corpo nero ed essere comunque 90 CRI. I due numeri rispondono a domande diverse e vanno entrambi in specifica."
+      },
+      {
+        "q": "Il 3000 K è uguale presso ogni fornitore?",
+        "a": "No. 3000 K è un punto nominale; il bin intorno e la tolleranza duv ammessa dentro quel bin sono scelte commerciali. Due fornitori possono essere entrambi accurati e non combaciare tra loro. Confrontate campioni affiancati, sull’acrilico vero."
+      }
+    ]
+  }
+}

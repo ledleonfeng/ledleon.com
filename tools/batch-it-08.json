@@ -1,0 +1,44 @@
+{
+  "rgb-wiring": {
+    "title": "Cablaggio RGB: anodo comune, catodo comune e perché la coda della linea vira di colore",
+    "standfirst": "Un modulo RGB ha tre canali e un polo in comune. Quale polo sia condiviso decide come lo pilota il controller, ed è anche quello che porta la somma delle tre correnti: da lì arriva la maggior parte dei guasti di colore.",
+    "sections": [
+      {
+        "h": "Anodo comune e catodo comune non sono intercambiabili",
+        "p": "L’anodo comune condivide il positivo: il modulo sta a +12 V o +24 V e il controller porta a massa il negativo di ciascun canale per accenderlo. Il catodo comune condivide il negativo, e il controller manda +V su ogni canale. Collegate un modulo a catodo comune a un controller ad anodo comune e ogni canale resta permanentemente connesso attraverso lo stadio di uscita del controller: la faccia si accende in bianco pieno con il controller spento, oppure mostra due canali che non commutano. È una decisione di acquisto, non una riparazione in campo: un modulo non si converte invertendo due fili."
+      },
+      {
+        "h": "La portata del controller è una corrente, non un numero di moduli",
+        "p": "Ogni canale assorbe la propria corrente, e il bianco è tutti e tre insieme: la corrente del bianco è la somma di rosso, verde e blu. Un controller dichiarato 6 A per canale non è 6 A totali: con un bianco a 2 A per canale sta già portando 6 A sul polo comune. Dimensionate sulla somma, al colore che mostrerete davvero — una miscela bianco caldo non è lo stesso carico del bianco pieno, e una faccia che vive quasi sempre su un colore scalda di più il driver di quel canale. Chiedete la corrente per canale al livello di pilotaggio reale del modulo, non a un 20 mA nominale."
+      },
+      {
+        "h": "La caduta di tensione si vede come colore, non come dimming",
+        "p": "Su una linea lunga il polo comune porta la somma di tre correnti, quindi perde più tensione di quanto farebbe la linea di un solo canale. In fondo arriva meno tensione, la corrente di ogni canale scende in modo diverso perché i tre colori hanno tensioni dirette diverse, e la miscela si sposta: spesso verso il rosso in coda, a volte verso il verde. Reiniettate l’alimentazione ogni pochi metri sul polo comune — e in un impianto ad anodo comune reiniettate sul positivo, non sull’uscita del controller. Se la coda vira di colore, aggiungere moduli o un alimentatore più grande non risolve: è la linea che manca di volt."
+      },
+      {
+        "h": "Comporre il bianco, e la frangia che non si vede sul campione",
+        "p": "Il bianco da RGB si ottiene con il ciclo di lavoro PWM, quindi il bianco che approvate in banco a una certa intensità può virare più caldo o più freddo a un’altra, e i tre canali invecchiano a velocità diverse. Se il bianco è il colore principale della faccia, usate RGBW o un canale bianco dedicato invece di chiedere all’RGB di simularlo. Inoltre i tre die stanno a pochi millimetri l’uno dall’altro dentro un’unica lente: con un cassone basso o un angolo di visione ampio ogni colore proietta leggermente spostato e il bordo di una zona illuminata mostra una frangia colorata. Cassoni più profondi e diffondenti la nascondono; nessun cablaggio la elimina."
+      }
+    ],
+    "ratings": [
+      { "text": "positivo in comune: il controller porta a massa ogni canale per accenderlo" },
+      { "text": "negativo in comune: il controller manda +V su ogni canale" },
+      { "text": "il bianco è R+G+B insieme: dimensionate il controller sulla somma" },
+      { "text": "come si imposta la miscela; la bassa frequenza è ciò che le telecamere leggono come bande" }
+    ],
+    "faq": [
+      {
+        "q": "Un modulo a catodo comune può funzionare con un controller ad anodo comune?",
+        "a": "No. I canali restano permanentemente connessi attraverso lo stadio di uscita del controller: bianco pieno a controller spento, oppure canali che non commutano. Si risolve in acquisto: abbinate il polo comune del modulo al tipo di controller e tenete un solo tipo su tutta la faccia e sui moduli di scorta."
+      },
+      {
+        "q": "Quanti moduli può pilotare un controller?",
+        "a": "Dividete la sua corrente per canale per la corrente del modulo per canale al vostro livello di pilotaggio e prendete il più piccolo dei tre risultati. Poi controllate il polo comune: sul bianco porta la somma, e linea e connettori devono essere dimensionati per quella, non per un canale."
+      },
+      {
+        "q": "Perché la coda della mia linea RGB sembra più rossa?",
+        "a": "Il polo comune porta tre correnti, quindi perde più volt di una linea a canale singolo; in fondo la corrente di ogni colore cala di una quantità diversa perché le tensioni dirette differiscono, e il rosso di solito conserva più corrente. Reiniettate sul polo comune ogni pochi metri: alimentatori più grandi o più moduli non aiutano."
+      }
+    ]
+  }
+}
