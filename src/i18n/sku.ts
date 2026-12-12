@@ -1461,3 +1461,103 @@ const HI_SKU: Record<string, string> = {
   'models.view': 'मॉडल देखें',
 };
 skuUi.hi = { ...(skuUi.hi ?? {}), ...HI_SKU };
+
+/* Malay model-page copy. Placeholders ({power}, {ip}, {max} …) are kept verbatim:
+   the template fills them from each model's datasheet. Units are localised where
+   Malay uses a word ("tahun", "unit") and left as symbols where the trade reads
+   them as symbols (W, lm, lm/W, cm). */
+const MS_SKU: Dict = {
+  'crumbs.home': 'Laman utama',
+  'crumbs.products': 'Produk',
+  'sku.eyebrow': 'Model',
+  'sku.summary': '{power} W modul · {ip} · pancaran {beam} · {size}',
+  'sku.datasheet': 'Angka helaian data',
+  'sku.metaTail': 'Helaian data, lukisan dan sebut harga dalam satu hari bekerja.',
+  'sku.overviewEyebrow': 'Ringkasan',
+  'sku.overviewTitle': 'Apa modul ini',
+  'sku.bodyEncapsulation':
+    'Modul acuan suntikan: kanta dan selongsong dibentuk dalam satu tembakan, jadi LED, papan litar dan sesentuh berada di dalam badan termeterai bertaraf {ip}. Optik sekunder acuan menyebarkan cahaya ke {beam}, dan inilah bahagian yang menentukan sekata atau tidak muka huruf menyala.',
+  'sku.bodyScope':
+    'Helaian data menilai model ini untuk kotak cahaya satu muka dan huruf timbul antara {min} hingga {max} cm dalam. Kedalaman lebih penting daripada tinggi huruf: huruf cetek perlu pancaran lebar dekat dengan muka, huruf dalam perlu jangkauan.',
+  'sku.bodyCascade':
+    'Modul disambung bersiri pada bekalan voltan tetap. Helaian data membenarkan {std} modul setiap rentetan sebagai piawai dan {max} sebagai maksimum dengan suapan dua hujung — rancang susun atur dalam had itu dan pastikan larian kabel pendek di hujung jauh.',
+  'sku.bodyNoEstimate':
+    'Halaman ini hanya mengulang apa yang dinyatakan helaian data. Jika sesuatu nilai tiada, ruang itu dibiarkan kosong dengan sengaja dan bukan diisi dengan anggaran — tanya kami dan kami akan mengesahkannya dengan rekod ujian kelompok itu.',
+  'sku.specEyebrow': 'Spesifikasi',
+  'sku.specTitle': 'Nilai penuh helaian data',
+  'sku.specNote': 'Disalin daripada helaian data model. Sengkang bermaksud helaian data tidak menyatakan nilai itu.',
+  'sku.colourEyebrow': 'Warna',
+  'sku.colourTitle': 'Pilihan dan fluks setiap pilihan',
+  'sku.colourNote':
+    'Fluks setiap modul bagi setiap pilihan warna, seperti tersenarai dalam helaian data. Set warna campuran dibina mengikut projek, bukan dari stok.',
+  'sku.qualityEyebrow': 'Jangka hayat',
+  'sku.qualityTitle': 'Hayat ternilai dan syaratnya',
+  'sku.bodyQuality':
+    'Hayat L70 ternilai ialah {l70} jam dengan waranti {warranty} tahun. Julat operasi {optemp}; penyimpanan {stemp}. Angka disebut pada 25 °C persekitaran, dan helaian data membenarkan toleransi ±15 % pada keamatan bercahaya.',
+  'sku.docEyebrow': 'Dokumen',
+  'sku.docTitle': 'Apa yang kami hantar bersama sebut harga',
+  'sku.bodyDocs':
+    'Helaian data model, lukisan dimensi dan dokumen CE/RoHS yang kami pegang dihantar bersama setiap sebut harga. Rekod ujian kelompok tersedia atas permintaan. Perakuan untuk pasaran destinasi tertentu disahkan mengikut pesanan, bukan diandaikan.',
+  'sku.relatedEyebrow': 'Siri sama',
+  'sku.relatedTitle': 'Model lain dalam julat ini',
+  'sku.faqEyebrow': 'Sebelum anda menetapkan',
+  'sku.faqTitle': 'Tiga soalan praktikal',
+  'sku.faq1q': 'Berapa banyak modul boleh saya jalankan pada satu suapan kuasa?',
+  'sku.faq1a':
+    'Sehingga {max} modul, dengan {std} sebagai rentetan piawai. Kekal dalam jumlah itu dan saizkan bekalan kuasa dengan ruang untuk kehilangan kabel.',
+  'sku.faq2q': 'Sesuaikah untuk huruf cetek?',
+  'sku.faq2a':
+    'Helaian data menilainya untuk kedalaman {min}–{max} cm. Di bawah julat itu, minta model pancaran lebar dan jangan paksa model ini.',
+  'sku.faq3q': 'Bolehkah saya lihat laporan ujian sebelum membuat pesanan?',
+  'sku.faq3a':
+    'Boleh. Hantar kod model dan pasaran destinasi, kami pulangkan helaian data, lukisan dan perakuan yang kami pegang untuk pasaran itu.',
+  'sku.lbl.model': 'Model',
+  'sku.lbl.power': 'Kuasa setiap modul',
+  'sku.lbl.flux': 'Fluks bercahaya',
+  'sku.lbl.efficacy': 'Kecekapan',
+  'sku.lbl.voltage': 'Voltan masukan',
+  'sku.lbl.current': 'Arus hadapan',
+  'sku.lbl.cri': 'Pemaparan warna',
+  'sku.lbl.beam': 'Sudut pancaran',
+  'sku.lbl.ip': 'Tahap perlindungan',
+  'sku.lbl.size': 'Dimensi',
+  'sku.lbl.weight': 'Berat',
+  'sku.lbl.l70': 'Hayat L70 ternilai',
+  'sku.lbl.warranty': 'Waranti',
+  'sku.lbl.optemp': 'Suhu operasi',
+  'sku.lbl.stemp': 'Suhu penyimpanan',
+  'sku.lbl.colors': 'Warna tersedia',
+  'sku.lbl.scope': 'Kedalaman huruf / kotak',
+  'sku.lbl.cascade': 'Modul setiap suapan',
+  'sku.lbl.code': 'Kod',
+  'sku.lbl.cct': 'Suhu warna',
+  'sku.lbl.fluxopt': 'Fluks setiap modul',
+  'sku.na': '—',
+  'sku.unit.w': 'W',
+  'sku.unit.lm': 'lm',
+  'sku.unit.lmw': 'lm/W',
+  'sku.unit.h': 'jam',
+  'sku.unit.g': 'g',
+  'sku.unit.y': 'tahun',
+  'sku.unit.cm': 'cm',
+  'sku.unit.pcs': 'unit',
+  'hl.eff180':
+    'Modul kelas 180 lm/W — kecekapan tertinggi dalam katalog ini, untuk projek yang bajet wattnya menjadi kekangan.',
+  'hl.maxPower':
+    'Output tertinggi setiap modul dalam katalog ini, dibina untuk kotak dalam di mana modul lebih sedikit tetapi lebih kuat mengalahkan grid padat.',
+  'hl.slim':
+    'Tebalnya hanya {mm} mm — untuk huruf di mana kedalaman dinding tepi hampir tidak meninggalkan ruang di belakang muka.',
+  'hl.maxFlux':
+    'Fluks tertinggi setiap modul dalam julat ini, jadi susun atur perlukan lebih sedikit keping untuk mencapai lux sasaran.',
+  'hl.ip68': 'Bertaraf IP68, kelas kedap tertinggi di sini, untuk huruf luar yang terkena hujan lebat.',
+  'hl.plain': 'Model pukal: dimensi piawai, pancaran piawai, dan pilihan warna stok merentas empat bin putih.',
+  'sku.allModels': 'Semua model dalam siri ini',
+  'sku.backSeries': '← Kembali ke siri',
+  'models.eyebrow': 'Model',
+  'models.title': 'Setiap model yang angkanya kami terbitkan',
+  'models.note':
+    'Satu kad setiap model, masing-masing hanya membawa nilai yang dinyatakan helaian datanya. Buka model untuk jadual penuh, pilihan warna dan had rentetan.',
+  'models.count': '{n} model',
+  'models.view': 'Lihat model',
+};
+skuUi.ms = { ...(skuUi.ms ?? {}), ...MS_SKU };
