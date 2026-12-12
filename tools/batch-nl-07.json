@@ -1,0 +1,86 @@
+{
+  "flicker-diagnosis": {
+    "title": "Flikkering: voeding, dimmer of een losse verbinding",
+    "standfirst": "Drie verschillende storingen zien er voor het oog hetzelfde uit en voor een telefooncamera op 240 beelden heel anders. Bepaal eerst de frequentie; de reparatie volgt daaruit.",
+    "sections": [
+      {
+        "h": "Drie frequenties, drie storingen",
+        "p": "Een rimpel van 100 of 120 Hz — twee keer netfrequentie — komt van de afvlakking in de voeding en is meestal onzichtbaar tot er iets snels voor de camera beweegt. Enkele honderden hertz tot een paar kilohertz is de PWM van een dimmer, te zien als banden in video en als stroboscoop op een draaiend voorwerp. Langzamer, onregelmatig knipperen om de seconde of twee is helemaal geen frequentie: het is een warmte- of contactprobleem — een voeding die terugregelt op overtemperatuur, of een connector die uitzet als hij warm wordt."
+      },
+      {
+        "h": "De telefoontest kost niets",
+        "p": "Film het verlichte vlak in slow motion — 240 beelden per seconde als de telefoon dat biedt — en stap er beeld voor beeld door. Zichtbare donkere banden die door het beeld zakken betekenen PWM. Een fijn, gelijkmatig geflikker op twee keer netfrequentie betekent rimpel. Eén uitval om de seconde of twee betekent terugregelen op temperatuur of een slechte verbinding. Dat vertelt u welke van de drie u hebt voordat u iets opent, en het vertelt ook of de klacht van de klant over het licht gaat of over de video die hij ervan maakte."
+      },
+      {
+        "h": "De vier oorzaken die het eerst de moeite waard zijn",
+        "p": "Eén: een dimmer die niet voor constante spanning is bedoeld — de meeste wanddimmers zijn leading of trailing edge voor netlampen en gaan klapperen op een 12 V-voeding. Twee: een voeding die ver onder haar nominale last draait, waar sommige units gaan pulseren in plaats van regelen. Drie: een gedeelde nul of een gedeelde plus die drie kleuren draagt, zodat de stroom van het ene kanaal de helderheid van het andere moduleert. Vier: een connector die mechanisch vastzit maar elektrisch los is, meestal die aan het einde van de lijn waar het hardst aan de kabel is getrokken."
+      },
+      {
+        "h": "Wat u vervangt, in welke volgorde",
+        "p": "Vervang de dimmer door een die voor constante spanning en het lastbereik is opgegeven, of laat dimmen vallen en schakel de primaire zijde. Laat de voeding tussen 60 en 80 % van haar vermogen draaien, nooit op 5 %. Geef elke kleur een eigen retour naar de voeding in plaats van een gedeelde rail. Zet de eindconnector opnieuw aan en voeg trekontlasting toe, zodat de kabel niet het deel is dat de verbinding houdt. Overleeft de flikkering alle vier, zet dan een meter op de voeding en kijk naar de DC-rail terwijl het knippert — die meting noemt de schuldige."
+      }
+    ],
+    "ratings": [
+      { "text": "twee keer netfrequentie, uit de afvlakking van de voeding; fijn gelijkmatig geflikker, meestal onzichtbaar" },
+      { "text": "honderden Hz tot een paar kHz, uit de dimmer; banden in video, stroboscoop op draaiende delen" },
+      { "text": "houd 60–80 % van het vermogen; sommige voedingen pulseren ver daaronder" },
+      { "text": "één retour per kleur; een gedeelde rail laat één kanaal een ander moduleren" }
+    ],
+    "faq": [
+      {
+        "q": "De flikkering is alleen op camera te zien. Is de reclame dan defect?",
+        "a": "Niet per se. Rimpel die het oog wegmiddelt wordt zichtbaar bij een sluitertijd van 1/1000 s, en dat is normaal voor een eenvoudige capacitieve voeding. Het wordt een defect wanneer de klant de reclame filmt voor social media, of wanneer de flikkering diep genoeg is om direct te zien. Specificeer in dat geval een voeding met lagere rimpel, geen andere module."
+      },
+      {
+        "q": "Kunnen twee voedingen op één reclame elkaar tegenwerken?",
+        "a": "Alleen als hun uitgangen parallel zijn gezet zonder deling. Houd de DC-zijden gescheiden, elk met eigen strings, en verbind alleen de beschermende aarde. Stuurt een gemeenschappelijke controller beide, dan wordt zijn signaalaarde het gedeelde punt — dat is prima, maar de uitgangen van de voedingen mogen niet worden doorverbonden om één grotere voeding te maken."
+      },
+      {
+        "q": "Maakt een langere kabel de flikkering erger?",
+        "a": "Voor rimpel niet: de val is grotendeels resistief en glad. Het maakt uit voor twee andere dingen — inschakelstroom, waarbij een lange dunne lijn bij het inschakelen als lage impedantie werkt, en koppeling, waarbij een signaal- of netkabel ernaast ruis injecteert. Houd de voeding dicht bij de last en het dimsignaal weg van netvoeding waar de kabel lang is."
+      }
+    ]
+  },
+  "moisture-in-sign": {
+    "title": "Waarom een dichte reclame van binnen toch beslaat",
+    "standfirst": "IP67 op de module zegt niets over de bak. Wat condenseert, waar de lucht binnenkomt, en vier oplossingen in de volgorde die werkt.",
+    "sections": [
+      {
+        "h": "Waar het water vandaan komt",
+        "p": "Warme lucht draagt water; koude lucht kan dat niet. Bij 30 °C en 80 % relatieve vochtigheid bevat een kubieke meter ongeveer 24 g damp; afgekoeld tot 15 °C is dat ongeveer 13 g. Het verschil slaat neer op het koudste oppervlak binnen — meestal de aluminium achterplaat en het acryl, niet de module. Een bak die op een vochtige middag wordt gesloten, begint met dat water al binnen."
+      },
+      {
+        "h": "Waarom IP67 u niet redt",
+        "p": "IP67 classificeert de module tegen stof en tijdelijke onderdompeling. Het classificeert de behuizing niet, en zegt niets over de drukcyclus die twee keer per dag lucht naar binnen en naar buiten duwt. Lucht komt binnen via wartels, pakkingen die hun vorm hebben verloren, niet-afgedichte schroefgaten en langs de aders van een kabel die in een natte lasdoos eindigt."
+      },
+      {
+        "h": "Vier oplossingen, in deze volgorde",
+        "p": "Eerst de doorvoeren afdichten: een wartel met het inzetstuk dat bij de kabeldiameter past, en een pakking die wordt samengedrukt, niet platgedrukt. Tweede: boor een afvoer van 3–4 mm met RVS-gaas op het laagste punt — water dat binnenkomt moet eruit kunnen. Derde: monteer een ademende ePTFE-vent, zodat de druk zich vereffent zonder druppels mee te nemen. Vierde: assembleer en sluit bij droog weer, of spoel met droge lucht; silicagel is voor de reis, niet voor vijf jaar."
+      },
+      {
+        "h": "De twee uit elkaar houden",
+        "p": "Egaal waas over het vlak, het ergst bovenaan, is condens: lucht en temperatuur, te verhelpen met een vent. Losse druppels, strepen of water dat op de onderrand staat is indringing: dicht de doorvoer af. Verschijnt het alleen na een koude nacht en trekt het tegen de middag weg, dan is het condens en lekt er niets."
+      }
+    ],
+    "ratings": [
+      { "text": "module beschermd tegen stof en tijdelijke onderdompeling; zegt niets over de bak" },
+      { "text": "module beschermd tegen waterstralen; de behuizing is nog een aparte vraag" },
+      { "text": "ePTFE-membraan laat damp en lucht door, houdt druppels tegen; druk vereffent zonder water" },
+      { "text": "3–4 mm op het laagste punt met gaas; de enige uitweg voor water dat binnenkwam" }
+    ],
+    "faq": [
+      {
+        "q": "Lost een zakje silicagel het op?",
+        "a": "Voor de container wel; in een reclame niet. Een zakje raakt in weken verzadigd en wordt dan een waterbron. Gebruik het voor de reis en laat de gewoonte vallen voor geïnstalleerde reclame."
+      },
+      {
+        "q": "Kan ik de bak niet gewoon helemaal dichtmaken?",
+        "a": "Dat kan niet. Een schommeling van 20 K verandert de inwendige druk genoeg om de pakking te laten werken, en lucht beweegt. Geef haar een gecontroleerde weg met een vent, of ze vindt een ongecontroleerde."
+      },
+      {
+        "q": "Laat een vent water binnen?",
+        "a": "Een ePTFE-membraan laat damp en lucht door, maar geen vloeibaar water bij de drukken die een reclame ziet. Monteer het op een verticaal vlak, membraan zijwaarts of omlaag, nooit omhoog waar water kan blijven staan."
+      }
+    ]
+  }
+}

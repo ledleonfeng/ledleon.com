@@ -1,0 +1,86 @@
+{
+  "cob-vs-smd": {
+    "title": "COB of SMD — welke module hoort in uw bak",
+    "standfirst": "De twee namen beschrijven hoe de die is gemonteerd, en dat ene verschil bepaalt diepte, gelijkmatigheid, repareerbaarheid en wat er gebeurt als één punt sterft.",
+    "sections": [
+      {
+        "h": "Wat de twee letters echt beschrijven",
+        "p": "SMD betekent dat de die eerst wordt verpakt — een 2835- of 3030-behuizing met eigen fosfor en eigen soldeerpads — en elk package krijgt zijn eigen lens. COB betekent dat de dies direct op de print worden gebond, bedekt door één doorlopende fosforlaag en één lens of diffuser. Al het andere volgt: een SMD-module heeft één optisch centrum per package, een COB-balk heeft er in totaal één."
+      },
+      {
+        "h": "Waar COB wint: ondiepe bak, korte steek, één schaduw",
+        "p": "In een bak van 30 tot 50 mm tonen losse punten op 100 mm steek nog als heldere stippen achter dun acryl, en elk punt werpt zijn eigen schaduw op de zijkant van een letter. Een COB-balk spreidt hetzelfde wattage over een doorlopende lijn, zodat het vlak egaal wordt op een steek die geen SMD-indeling haalt, en er zijn minder soldeerverbindingen die in een trillende reclame kunnen scheuren. Wat u inlevert is reikwijdte: dezelfde flux vertrekt uit een groter apertuur, dus een diepe bak krijgt minder licht op het vlak."
+      },
+      {
+        "h": "Waar SMD wint: diepe letters, krappe radius, service per punt",
+        "p": "Een 160°-lens op een los package zet de flux waar u hem richt, dus 120 mm zijkantdiepte is comfortabel in plaats van marginaal. Letters met een krappe radius en een paar centimeter breedte hebben sowieso kleine lichamen nodig. En als één punt na twee winters bezwijkt, wordt een SMD-module in vijf minuten losgeschroefd en vervangen; een COB-balk valt uit als segment, en een segment vervangen op een vlak dat in dienst is betekent dat de hele lijn eraf moet. Voor een reclamebedrijf dat zijn eigen installaties onderhoudt, is dat de beslissende lijn."
+      },
+      {
+        "h": "Het getal dat geen datasheet vooraan zet: behuizingstemperatuur",
+        "p": "COB stopt dezelfde watts in een kleiner oppervlak, dus de junctie wordt heter bij dezelfde stroom, en de fosfor veroudert sneller. Daarom vraagt een COB-balk een metaalcore-print en een echte warmteweg naar de behuizing, en daarom is de eerlijke vergelijking L70 bij gemeten Tc, niet lumen bij 25 °C. Vraag beide leveranciers naar Tc en de L70-projectie bij die Tc; een COB die 60 °C op de balk haalt is een ander product dan de geteste op 45 °C, en een SMD-module op 75 °C ook."
+      }
+    ],
+    "ratings": [
+      { "text": "één optisch centrum per package, lens doorgaans 160°, vervangbaar punt" },
+      { "text": "één doorlopende emitter, egaal vlak bij 30–50 mm diepte, faalt per segment" },
+      { "text": "gemeten op het modulelichaam in de bak, niet bij 25 °C omgeving" },
+      { "text": "L70-projectie van 50.000 uur, alleen geldig bij de Tc waarvoor ze is geprojecteerd" }
+    ],
+    "faq": [
+      {
+        "q": "Is COB feller dan SMD?",
+        "a": "Niet per watt. Beide halen 90 tot 180 lm/W uit dezelfde generatie dies. COB lijkt feller omdat de flux uit een groter, gelijkmatig verlicht vlak komt; SMD lijkt feller op één punt omdat dezelfde flux uit een kleine lens komt. Op een vlak leest het oog eerst gelijkmatigheid, dan opbrengst."
+      },
+      {
+        "q": "Kan ik COB-balken en SMD-modules in één bak mengen?",
+        "a": "Het kan, en op een groot vlak is het soms het juiste antwoord: COB voor het brede platte veld, SMD aan de randen en in smalle zijkanten waar reikwijdte telt. Wat niet kan, is ze op dezelfde constante-spanningslijn zetten zonder de kleur te controleren: andere binning en andere fosforgeometrie lezen als twee witten in één vlak."
+      },
+      {
+        "q": "Mijn bak is 60 mm diep — welke dan?",
+        "a": "Op 60 mm werken beide, dus de keuze verschuift naar service en vlakgrootte. Kleine letters en een bedrijf dat zijn eigen werk onderhoudt: SMD op 50 tot 60 mm steek. Een groot plat vlak waar gelijkmatigheid de klacht van de klant is: COB-balken, en accepteer dat een storing een segment kost. Stuur de doorsnede en we geven beide aantallen."
+      }
+    ]
+  },
+  "module-vs-bar": {
+    "title": "Module of balk — twee manieren om hetzelfde vlak te verlichten",
+    "standfirst": "Beide zetten dezelfde diodes achter hetzelfde acryl. Wat ze scheidt is het aantal optische centra, en dat bepaalt diepte, hoeken, bedrading en hoe een reparatie verloopt.",
+    "sections": [
+      {
+        "h": "Een module is een punt, een balk is een lijn",
+        "p": "Een module draagt drie tot zes diodes in een klein gegoten lichaam met eigen lens, en u plaatst er zoveel als de steek vraagt. Een balk draagt twintig tot veertig emitters op een starre print over ongeveer een meter, op fabrieksafstand. Aan het licht verandert niets; wat verandert is hoeveel controle u houdt. Met modules kiest u elke positie; met balken kiest u de lijn en de afstand tot het vlak."
+      },
+      {
+        "h": "Diepte en vlakmateriaal beslissen vóór de prijs",
+        "p": "Een balk heeft 60 tot 80 mm nodig om niet meer als lijn achter diffuus acryl te lezen; daaronder herhaalt het patroon zich vaag. Modules op 100 tot 130 mm steek lezen als losse punten tot het acryl minstens 80 mm weg is. Doosletters met 100 mm zijkant en stelen van 3 cm nemen modules, omdat een starre balk geen hoek om kan en niet in een smalle steel past. Een plat vlak van 2 bij 4 m neemt balken, omdat veertig modules rijgen en zestig verbindingen waterdicht houden een ander karwei is."
+      },
+      {
+        "h": "Bedrading: strings van dertig, voeding aan beide uiteinden",
+        "p": "Modules ketenen dertig per string, negentig op een voeding aan beide uiteinden, omdat het koper in een kabelboom van 0,5 mm² eerder op is dan de voeding. Een balk is één doorlopende geleider: een balk van 1,2 m op 24 V verliest ongeveer 3 % over haar lengte, dus lijnen verder dan twee balken worden aan beide kanten gevoed in plaats van aan één. Tel uw voedingen voordat u uw modules telt — een bak met vier aparte strings vraagt vier lijnen terug naar de voeding, en dat is het deel dat monteurs vergeten te prijzen."
+      },
+      {
+        "h": "Service: één punt of één meter",
+        "p": "Een uitgevallen module wordt losgeschroefd, losgeklikt en in minuten uit voorraad vervangen. Een uitgevallen balk neemt haar hele meter mee, en een balk van twee jaar oud matchen met een nieuwe batch is een kleurprobleem, geen voorraadprobleem. Op een vlak dat vanaf een ladder in een winkelstraat onderhouden wordt, winnen modules daar alleen al op. Op een fabrieksplafond dat niemand ooit openmaakt, winnen de minder verbindingen van de balk. Kies op wie er moet klimmen, niet op prijs per lumen."
+      }
+    ],
+    "ratings": [
+      { "text": "3–6 diodes, eigen lens, doorgaans 100–130 mm steek, service per punt" },
+      { "text": "20–40 emitters per meter, vaste afstand, vraagt 60–80 mm tot het vlak" },
+      { "text": "30 per keten, 90 met voeding aan beide uiteinden bij 0,5 mm²" },
+      { "text": "24 V verliest ongeveer 3 % over 1,2 m; verder dan twee balken aan beide kanten voeden" }
+    ],
+    "faq": [
+      {
+        "q": "Wat is goedkoper per vierkante meter?",
+        "a": "Op een groot plat vlak balken: minder onderdelen, minder verbindingen, minder arbeid. Op onregelmatige vormen en smalle letters modules, omdat een balk niet past of geknipt moet worden, en een geknipte balk haar eindafdichting verliest. Het materiaalverschil is klein naast het arbeidsverschil, en daarom beslist de geometrie."
+      },
+      {
+        "q": "Kan een balk in een doosletter?",
+        "a": "Alleen in de lange rechte stelen van grote letters, en dan als kort geknipt stuk met afgedicht uiteinde, niet als standaardlengte. Voor een steel van 3 cm of welke hoek dan ook: modules. Twijfelt u, stuur dan de letteromtrek en de zijkantdiepte; één tekening beslecht het."
+      },
+      {
+        "q": "Hebben balken een diffuser nodig?",
+        "a": "Geen aparte — het acrylvlak is de diffuser, en precies daarom is die 60 tot 80 mm speling belangrijk. Balken met eigen opaal kap bestaan voor zichtbare montage, waar de kap het zichtbare oppervlak wordt; ze kosten meer per meter en verliezen ongeveer 8 % van de flux."
+      }
+    ]
+  }
+}

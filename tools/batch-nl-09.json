@@ -1,0 +1,86 @@
+{
+  "driver-derating": {
+    "title": "Waarom een voeding van 300 W in een reclame geen 300 W is",
+    "standfirst": "Aan het vermogen hangen een temperatuur en een montagevoorwaarde. Haal die twee weg en het bruikbare getal is ongeveer twee derde van het etiket.",
+    "sections": [
+      {
+        "h": "Het etiket gaat uit van een omgevingstemperatuur, en het is niet die in de bak",
+        "p": "De meeste constante-spanningvoedingen zijn opgegeven bij 40 °C omgeving en regelen terug naar 60 °C, waar de uitgang vaak de helft is. Die omgeving is de lucht rond de voeding, niet het weer buiten. In een gesloten reclame zit de lucht op een zomermiddag ongeveer 15–20 °C boven buiten, dus een dag van 40 °C betekent 55–60 °C bij de voeding — al onderaan haar curve."
+      },
+      {
+        "h": "Een gesloten bak kost ongeveer een derde voordat de last meetelt",
+        "p": "Twee werkfactoren houden de rekening eerlijk: ongeveer 0,8 van het etiket voor een voeding in open lucht, ongeveer 0,65 in een gesloten behuizing. Een unit van 300 W geeft dus ongeveer 240 W open en 195 W gesloten. Bij 0,72 W per module zijn dat 333 modules open en 270 gesloten — nog vóór enige marge voor veroudering en inschakelpiek."
+      },
+      {
+        "h": "Warmte veroudert de voeding langzaam, en dan plotseling",
+        "p": "De onderdelen die het eerst bezwijken zijn de elco’s, en hun veroudering verdubbelt ongeveer per 10 °C. Een voeding die 30.000–50.000 uur opgeeft, bedoelt uren bij een opgegeven behuizingstemperatuur — zonder die temperatuur zegt het getal niets. Laat haar onderaan de deratingcurve draaien en dezelfde unit kan de helft van haar verwachte leven verliezen voordat de eerste module uitvalt."
+      },
+      {
+        "h": "De marge die een offerte uit de problemen houdt",
+        "p": "Houd de last op 50–70 % van de gederateerde capaciteit, niet van het etiket. Monteer de voeding verticaal met 50 mm vrije lucht boven en onder, houd haar uit de heetste hoek van de bak als de tekening dat toelaat, en zet nooit twee voedingen tegen elkaar. Komt de last boven 70 % van de gederateerde capaciteit uit, ga dan een maat omhoog: het prijsverschil is kleiner dan één servicerit."
+      }
+    ],
+    "ratings": [
+      { "text": "bruikbaar deel van het etiket met de voeding in open lucht" },
+      { "text": "dezelfde voeding in een gesloten behuizing" },
+      { "text": "elke 10 °C koeler halveert ongeveer de veroudering van de elco" },
+      { "text": "lastband tegen gederateerde capaciteit, niet tegen het etiket" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik een voeding van 100 W op 100 W laten draaien?",
+        "a": "Alleen onder de voorwaarden die de datasheet noemt: opgegeven omgeving, open montage, en meestal niet continu. In een gesloten reclame is het eerlijke plafond ongeveer 65 W. Het etiket is een grens, geen werkpunt."
+      },
+      {
+        "q": "Lost een ventilator het op?",
+        "a": "Hij wint het grootste deel van de derating terug, en voegt een onderdeel toe dat in stoffige lucht bezwijkt plus een gat in een bak die dicht was. Bij buitenreclame verliest de ventilator meestal: zijn lager gaat eerder dan de elco’s zouden zijn gegaan. Beter is een maat groter en de behuizing dicht houden."
+      },
+      {
+        "q": "Regelt 24 V minder terug dan 12 V?",
+        "a": "De thermische derating is dezelfde. Wat verandert is de stroom: half zoveel ampère bij hetzelfde wattage, dus dunnere kabel, minder val en minder warmte in de bedrading. Daarom komt 24 V verder op hetzelfde koper."
+      }
+    ]
+  },
+  "acrylic-grade": {
+    "title": "De diffuser is een tweede product, geen plaat",
+    "standfirst": "Acryl of polystyreen, gegoten of geëxtrudeerd, 3 mm of 5 mm — drie keuzes die bepalen hoeveel licht erdoor gaat, hoeveel waas er is en hoe lang het vlak wit blijft.",
+    "sections": [
+      {
+        "h": "Het bepaalt het licht vóór de module dat doet",
+        "p": "Het vlak is waar de klant naar kijkt, en elke eigenschap waarop hij het beoordeelt — gelijkmatigheid, witheid, hoe goed de modules verborgen blijven, hoe wijd de kijkhoek aanvoelt — wordt door de plaat bepaald, niet door de LED. Een goede module achter een goedkope diffuser leest als een goedkope reclame. Zet de diffuser in de offerte als gespecificeerd onderdeel met kwaliteit en dikte, niet als ‘wit acryl’."
+      },
+      {
+        "h": "Acryl of polystyreen, en gegoten of geëxtrudeerd",
+        "p": "Polystyreen is goedkoper en vergeelt in een buitenvlak sneller onder UV en warmte; het wordt ook bros in de kou. Acryl (PMMA) kost meer en houdt zijn kleur veel langer, daarom is het de standaard voor alles wat de zon raakt. Binnen acryl is gegoten plaat optisch gelijkmatiger en bestand tegen oplosmiddelen en reinigingsmiddelen; geëxtrudeerde plaat is goedkoper en binnen meestal goed genoeg. Vraag welke in de offerte zit — het prijsverschil is echt, en het verschil na vijf jaar ook."
+      },
+      {
+        "h": "Wat dikte oplevert en wat het kost",
+        "p": "Dikkere plaat verbergt de modules beter, spreidt elke hotspot wijder en houdt een groot vlak vlakker. Ze eet ook licht: elke extra millimeter en elk punt pigment kost een paar procent transmissie, en de module moet dat terugverdienen. Drie millimeter is het gangbare lichtbakvlak; vijf is voor brede overspanningen, diepe bakken en vlakken die in de zon vlak moeten blijven. Dikker maken om een steekprobleem op te lossen is de dure kant op — los eerst de steek op."
+      },
+      {
+        "h": "De drie dingen die in de aanvraag horen",
+        "p": "Kwaliteit (PMMA of PS, gegoten of geëxtrudeerd), dikte, en gemeten transmissie en waas bij die dikte. Voeg toe of het UV-gestabiliseerd is als het vlak zon ziet, en of het met beschermfolie aan beide zijden wordt geleverd. Een leverancier die alle vier kan beantwoorden verkoopt een diffuser; een die ‘wit, 3 mm’ antwoordt verkoopt een plaat, en het verschil zie je ’s nachts op de muur."
+      }
+    ],
+    "ratings": [
+      { "text": "acryl: houdt zijn kleur buiten, kost meer dan PS" },
+      { "text": "polystyreen: goedkoper, vergeelt sneller onder UV en warmte" },
+      { "text": "gegoten plaat: optisch gelijkmatiger, bestand tegen oplosmiddelen en reinigers" },
+      { "text": "het getal dat bepaalt of modules erdoorheen te zien zijn" }
+    ],
+    "faq": [
+      {
+        "q": "Maakt dikker acryl de reclame doffer?",
+        "a": "Ja, met een paar procent per millimeter, en de pigmenthoeveelheid telt even zwaar als de dikte. Het is zelden de reden dat een vlak dof oogt — een verkeerde steek of een te kleine module meestal wel. Meet beide voordat u de plaat de schuld geeft."
+      },
+      {
+        "q": "Kan ik polycarbonaat gebruiken?",
+        "a": "Voor inbraakwerendheid wel — het vangt een klap op die acryl niet op. Maar het vergeelt sneller, kost meer en de optische kwaliteit is lastiger te specificeren. Gebruik het waar op het vlak wordt geslagen; niet waar de kleur jarenlang wit moet blijven."
+      },
+      {
+        "q": "Hoe beoordeel ik een monster zonder lab?",
+        "a": "Zet één module van het echte type erachter op de echte diepte, in een donkere kamer, en fotografeer beide kwaliteiten naast elkaar met dezelfde belichting. Laat beide daarna twee weken in de zon liggen en vergelijk opnieuw. Twee monsters en één camera beslechten meer dan een datasheet."
+      }
+    ]
+  }
+}

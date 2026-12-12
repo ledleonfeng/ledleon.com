@@ -459,3 +459,33 @@ const MS_AP: Dict = {
   'ap.ctaQuote': 'Hantar pertanyaan',
 };
 appUi.ms = { ...(appUi.ms ?? {}), ...MS_AP };
+
+/* nl overlay */
+const NL_AP: Dict = {
+  'ap.eyebrow': 'Toepassing',
+  'ap.indexEyebrow': 'Toepassingen',
+  'ap.indexTitle': 'Waar deze modules worden gespecificeerd',
+  'ap.indexLead':
+    'Vier situaties dekken het meeste werk: een bak die gelijkmatig gevuld moet worden, een letter die weer moet doorstaan, een winkelpui die op kleur wordt beoordeeld, en een gevel waar de bevestiging moet verdwijnen. Elke pagina zegt wat het resultaat beslist en met welke modellen we zouden beginnen.',
+  'ap.factsTitle': 'Getallen die voor de hele reeks gelden',
+  'ap.sectionEyebrow': 'Hoe het gespecificeerd wordt',
+  'ap.sectionTitle': 'Wat het resultaat beslist',
+  'ap.modelsEyebrow': 'Startpunten',
+  'ap.modelsTitle': 'Modellen die we als eerste zouden offeren',
+  'ap.modelsNote':
+    'Elke kaart noemt de datasheetwaarde die het model een startpunt maakt. Een startpunt, niet de enige optie — de tekening beslist.',
+  'ap.viewModel': 'Model bekijken',
+  'ap.faqEyebrow': 'Praktische vragen',
+  'ap.faqTitle': 'Wat inkopers vragen voordat ze specificeren',
+  'ap.otherEyebrow': 'Andere toepassingen',
+  'ap.otherTitle': 'Nog drie situaties',
+  'ap.allApplications': '← Alle toepassingen',
+  'ap.seriesEyebrow': 'Hier gebruikte productreeksen',
+  'ap.crumbHome': 'Home',
+  'ap.crumbApplications': 'Toepassingen',
+  'ap.notSureTitle': 'Niet zeker welke geldt?',
+  'ap.notSureBody':
+    'Stuur de tekening, de markt en de aantallen. We antwoorden met twee of drie modellen, het moduleaantal voor die geometrie en een landed-cost-schatting binnen één werkdag.',
+  'ap.ctaQuote': 'Aanvraag versturen',
+};
+appUi.nl = { ...(appUi.nl ?? {}), ...NL_AP };

@@ -1,0 +1,86 @@
+{
+  "custom-cct": {
+    "title": "CCT op maat — wat “precies 3800 K” echt kost",
+    "standfirst": "Een standaardbin wordt van de plank gepakt; een CCT op maat is een productierun fosfor. Tussen die twee woorden zitten een sample, een levertijd, een minimum en een kleur die alleen standhoudt als u blijft inkopen.",
+    "sections": [
+      {
+        "h": "Een bin kiezen en een fosfor mengen is niet dezelfde vraag",
+        "p": "De meeste projecten die om 3800 K vragen, worden gediend met een 4000 K-bin en een diffuser, of met een 3500 K-bin en een fellere indeling. De bins die bestaan zijn 2800–3200, 4000–4500, 6000–6500 en boven 10.000 K. Vraagt u een CCT tussen die gebieden, dan is het antwoord ofwel een blend — twee fosforladingen gemengd om tussen bins uit te komen, met een wijdere MacAdam-spreiding — ofwel een nieuwe fosforrun. Het eerste is een selectie; het tweede is een project."
+      },
+      {
+        "h": "Wat een run toevoegt: sample, minimum en een extra stap",
+        "p": "Een run op maat begint met een fosformonster dat u goedkeurt op een echt acrylvlak, niet op een witte kaart. Dan de run zelf: het minimum volgt de batchgrootte van dat model, dus het wordt per model geoffreerd in plaats van als een getal waarop u kunt plannen, en de levertijd groeit met het samplen en het opnieuw testen. Wat niet verandert is de fysica — dezelfde die bij dezelfde stroom geeft dezelfde flux, wat het CCT-label ook zegt."
+      },
+      {
+        "h": "De kleur is alleen stabiel als de bin open blijft",
+        "p": "Tussen twee blends van dezelfde nominale CCT zit meestal een zichtbare stap, en tussen twee productiejaren nog een. Een CCT op maat is daarom een relatie, geen inkooporder: iemand moet die fosforlading, die bin en dat testrecord blijven vasthouden. Wilt u één keer kopen en over drie jaar nabestellen, neem dan een standaardbin en houd reserve — dan hebt u een kleur die u kunt matchen in plaats van een die u opnieuw moet maken."
+      },
+      {
+        "h": "Het vlak verschuift de kleur meer dan het label",
+        "p": "Opaal acryl van 3 mm met UV-stabilisator kan de geleverde CCT met een paar honderd kelvin verschuiven en de CRI een punt of twee laten zakken; een getint vlak verschuift veel verder. De discussie over 3700 of 3900 K wordt dus vaak door het vlak beslecht, niet door de bin. Keur het monster goed door het echte acryl, op de echte diepte, en meet het verlichte vlak — dat is de kleur die uw klant ziet, en de enige die het waard is om te specificeren."
+      }
+    ],
+    "ratings": [
+      { "text": "2800–3200 / 4000–4500 / 6000–6500 / boven 10.000 K, van de plank" },
+      { "text": "twee fosforladingen tussen bins; wijdere MacAdam, meestal zichtbaar naast een zuivere bin" },
+      { "text": "een echte productiebatch: samplegoedkeuring, minimum per model, langere levertijd" },
+      { "text": "opaal acryl verschuift de geleverde CCT met honderden kelvin; meet verlicht, niet kaal" }
+    ],
+    "faq": [
+      {
+        "q": "Kunnen jullie precies 3000 K maken?",
+        "a": "3000 K ligt binnen de bin 2800–3200, dus het is een selectie en geen run op maat — met de kanttekening dat elke afzonderlijke module in die bin 2950 of 3100 kan lezen. Hebt u een strakker getal nodig, dan is dat een nauwere bin, en die wordt als zodanig geoffreerd, niet als kleurnaam."
+      },
+      {
+        "q": "Verandert de diffuser de kleur?",
+        "a": "Ja, en meestal meer dan een bin-stap. Opaal acryl met UV-stabilisator absorbeert iets meer blauw, waardoor het vlak warmer leest dan de kale module; een getint of bedrukt vlak verschuift verder. Daarom wordt het monster verlicht goedgekeurd, door het vlak, op de echte diepte — en daarom kunnen twee leveranciers met dezelfde CCT toch verschillende wanden leveren."
+      },
+      {
+        "q": "Hoeveel reserve moet een project op maat aanhouden?",
+        "a": "Genoeg om het ergste enkele vlak te vervangen plus een paar, in dezelfde doos met datum en bin erop geschreven. Op een winkelpui is dat vaak 5 tot 10 %; op een gevel met veel kleine lijnen telt u de strings, niet het percentage. De reserve is wat een kleur op maat van eenmalig naar onderhoudbaar maakt."
+      }
+    ]
+  },
+  "dark-stretch": {
+    "title": "Waarom het verre einde van een lijn dof wordt — en wat het echt oplost",
+    "standfirst": "De laatste letters zijn niet moe en de voeding is niet zwak. Koper heeft weerstand, en die val is rekenwerk dat u kunt doen voordat u de verkeerde voeding bestelt.",
+    "sections": [
+      {
+        "h": "De som, in één regel",
+        "p": "Koper bij 20 °C: 0,5 mm² is ongeveer 0,035 Ω per meter per ader, dus heen en terug 0,07 Ω per meter. Bij 2 A is dat 0,14 V verlies per meter kabel. Tien meter naar de laatste letter kost 1,4 V — ongeveer 12 % van een 12 V-systeem en 6 % van een 24 V-systeem. Lichtopbrengst volgt de stroom, niet de spanning, maar 12 % val is genoeg om als stap te zien, en daarom ziet hetzelfde product er op een werkbank prima uit en op een muur ongelijk."
+      },
+      {
+        "h": "Meet aan beide uiteinden, onder last",
+        "p": "Een meting bij de voeding zonder iets aangesloten zegt bijna niets. Zet de reclame aan, meet dan de spanning op de klemmen van de voeding en nog eens bij de laatste module — het verschil is het koper. Lezen beide hetzelfde en is het einde nog donker, dan zit het probleem in de modules of de verbinding, niet in de kabel. Zakt de klem van de voeding zelf onder last onder haar nominale uitgang, dan is de voeding aan de beurt. Eén meter en twee metingen scheiden drie verschillende reparaties."
+      },
+      {
+        "h": "Vier oplossingen, in volgorde van wat ze kosten",
+        "p": "Eerst: voed de string aan beide uiteinden, dat halveert de stroom per pad en brengt de val naar een kwart, voor de prijs van één extra kabel. Tweede: een maat dikker — 0,75 mm² heeft ongeveer twee derde van de weerstand van 0,5 mm². Derde: naar 24 V, dat deelt de val door vier bij hetzelfde wattage. Vierde: splits het vlak in twee lijnen met een voeding bij elk. Een grotere voeding kopen lost geen van deze op, want de val ontstaat ná de voeding."
+      },
+      {
+        "h": "Welk symptoom naar welke oorzaak wijst",
+        "p": "Hele reclame gelijkmatig dof, elke letter hetzelfde: instelling van de voeding of een voeding die al op haar grens zit — geen koper. Een verloop, helderst bij de voeding en dofst aan het verre einde: spanningsval, zoals hierboven. Eén module donker binnen een verlichte letter: die module, haar connector of de polariteit. Eén kleur ontbreekt over de hele reclame: het kanaal van de controller of de gedeelde rail. Flikkering op één circuit: een verbinding, niet de voeding. Het symptoom sorteren voordat u iets aanraakt bespaart een tweede bezoek."
+      }
+    ],
+    "ratings": [
+      { "text": "ongeveer 0,07 Ω per meter heen en terug; 0,14 V verlies per meter bij 2 A" },
+      { "text": "1,4 V verlies bij 2 A — 12 % van 12 V, 6 % van 24 V" },
+      { "text": "halveert de stroom per pad, brengt de val naar een kwart" },
+      { "text": "zelfde watts, kwart van de stroom, kwart van de val" }
+    ],
+    "faq": [
+      {
+        "q": "Lost een grotere voeding een donker einde op?",
+        "a": "Nee. De voeding zet de spanning op haar klemmen; de kabel bepaalt wat er bij de verste module aankomt. Een grotere unit helpt alleen als de oude al onder last zakte — wat de tweemetingstest in een minuut laat zien."
+      },
+      {
+        "q": "Hoe lang mag een 24 V-lijn zijn?",
+        "a": "Zet de grens in volt, niet in meters: houd de val onder ongeveer 5 %, wat bij 24 V 1,2 V is. Met 0,5 mm² en 2 A is dat iets meer dan acht meter enkele reis; ga naar 0,75 mm² of voed beide uiteinden en het wordt ruwweg drie keer zo lang. Reken met uw werkelijke stroom, niet met het naamplaatmaximum."
+      },
+      {
+        "q": "Kan ik de voedingsspanning gewoon wat hoger zetten?",
+        "a": "Alleen binnen het trimbereik en alleen als het nabije einde nog niet op het maximum van de module zit. 12 V naar 13 V tilt het verre einde op maar drijft de eerste meter op, en daar verouderen de elco in de module en de fosfor het snelst. Beide uiteinden voeden of een dikkere kabel doet hetzelfde zonder iets over zijn spec te duwen."
+      }
+    ]
+  }
+}

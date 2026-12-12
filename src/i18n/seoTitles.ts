@@ -417,6 +417,33 @@ RAW_HUB_SEO.tools.ms = {
   desc: 'Empat kalkulator, tanpa pendaftaran dan tanpa e-mel: berapa modul satu papan tanda perlukan, kejatuhan voltan sepanjang larian, saiz pemacu dengan penurunan kadar, dan kabel terkecil yang menahan 5%.',
 };
 
+/* Dutch — series tails and the three hub titles. */
+const NL_TAIL: Record<string, string> = {
+  'led-modules': '12/24 V, 160° bundel, 0,36–4 W',
+  'light-box-bars': 'DC 24 V, 170° diffuse optiek',
+  'led-strips': 'COB, RGB en neon, IP20–IP67',
+  'power-supplies': 'gegoten en in behuizing, 12/24 V',
+  'lenses-accessories': 'bundelhoeken, clips en pakkingen',
+  'custom-oem': 'uw CCT, behuizing en label',
+};
+for (const k of Object.keys(NL_TAIL)) {
+  // @ts-expect-error partial language map
+  RAW_SERIES_TAIL[k].nl = NL_TAIL[k];
+}
+
+RAW_HUB_SEO.products.nl = {
+  title: 'LED-reclameproducten: modules, balken, strips en drivers',
+  desc: 'Zes series uit één fabriek: gespuitgietde LED-modules 12/24 V, balken voor lichtbakken, strips en neon, waterdichte drivers, lenzen en OEM-productie.',
+};
+RAW_HUB_SEO.applications.nl = {
+  title: 'LED-modules voor lichtbakken, doosletters en winkelpuien',
+  desc: 'Vier toepassingsgidsen: welke module, welke steek en welke diepte voor lichtbakken, doosletters, winkelreclame en architectuur, met de getallen achter elke keuze.',
+};
+RAW_HUB_SEO.tools.nl = {
+  title: 'LED-calculators: moduleaantal, spanningsval, driver, kabel',
+  desc: 'Vier calculators, zonder registratie en zonder e-mail: hoeveel modules een reclame nodig heeft, de spanningsval over een lijn, de voeding met derating, en de kleinste kabel die 5 % houdt.',
+};
+
 export const SERIES_TAIL: Record<string, Record<Lang, string>> = cleanDictMap(RAW_SERIES_TAIL);
 export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> =
   cleanDictMap(RAW_HUB_SEO) as Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>>;

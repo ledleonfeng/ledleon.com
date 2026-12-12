@@ -1,0 +1,86 @@
+{
+  "face-brightness": {
+    "title": "Hoe helder het vlak moet zijn — en wat het licht opeet",
+    "standfirst": "Het lumengetal wordt bij de LED gemeten. Tegen de tijd dat het licht het acryl verlaat, is ongeveer de helft weg. Drie verliezen, drie doelen, één test voor de datasheet.",
+    "sections": [
+      {
+        "h": "Drie verliezen vóór het vlak",
+        "p": "Een module van 160 lm/W bij 0,72 W maakt ongeveer 115 lm. Opaal acryl laat daar doorgaans 40–55 % van door, getint of gestructureerd minder. Overlap tussen modules verspilt nog wat, en een vlak dat twee jaar hangt verliest een paar procent aan vuil. Een realistisch getal op het vlak is 45–60 lm uit die 115."
+      },
+      {
+        "h": "Wat het oog echt nodig heeft",
+        "p": "Startpunten, geen wet: een retailinterieurvlak leest op 1.000–2.000 cd/m², een wegwijzer in daglicht vraagt 3.000–5.000, en een vlak in directe zon meer. De merkstandaard van de klant gaat boven alle drie. Luminantie wordt op het verlichte vlak gemeten, niet bij de module, dus een datasheet zonder vlakmeting is maar de helft van een specificatie."
+      },
+      {
+        "h": "Waarom meer modules de dure oplossing is",
+        "p": "Verdubbelen van de modules verdubbelt de watts, de warmte onder het acryl en de last op kabel en voeding — en warmte is wat L70 verkort. Controleer eerst vlakmateriaal en diepte: een dichter opaal kan een vijfde van de opbrengst kosten voor een look die een lichtere kwaliteit ook levert. Verander daarna de steek, en pas daarna het vermogen."
+      },
+      {
+        "h": "De drie getallen die u moet vragen",
+        "p": "Vraag flux bij de stroom die werkelijk wordt gebruikt, niet bij een laboratoriumstroom; de lenshoek met tolerantie; en een luminantiemeting op een opgegeven diepte, door een opgegeven acryl. Met die drie is een vergelijking rekenwerk. Zonder die drie is het lumengetal decoratie en heeft het fellere blad meestal gewoon een nauwere lens."
+      }
+    ],
+    "ratings": [
+      { "text": "gemeten bij de LED op een opgegeven stroom; niet wat het vlak verlaat" },
+      { "text": "40–55 % van het licht komt door; getint of gestructureerd minder" },
+      { "text": "luminantie op het verlichte vlak; het enige getal dat twee reclames vergelijkt" },
+      { "text": "bepaalt steek en overlap; een ondiepe bak vraagt meer modules voor dezelfde gelijkmatigheid" }
+    ],
+    "faq": [
+      {
+        "q": "Is 160 lm/W genoeg voor een wegwijzer?",
+        "a": "Hangt af van acryl, diepte en steek, niet van de module alleen. Door 45 % opaal op 60 mm diepte levert die module ruim onder 3.000 cd/m² aan de verre rand — het geval waarin het datasheetgetal de reclame mooier maakt dan ze is."
+      },
+      {
+        "q": "Kan een bak van 60 mm 5.000 cd/m² halen?",
+        "a": "Alleen met een krappe steek, hoogtransparant acryl en veel watts — en dan wordt warmte de grens, niet licht. Het eerlijke antwoord is dan een diepere bak of een ander vlakmateriaal, geen grotere voeding."
+      },
+      {
+        "q": "Ziet een fellere module er altijd beter uit?",
+        "a": "Nee. ’s Nachts beoordeelt het oog gelijkmatigheid en kleur ruim voordat het opbrengst beoordeelt. Een hotspot voor een lens leest slechter dan een vlak dat tien procent doffer en egaal is, en het fotografeert ook slechter."
+      }
+    ]
+  },
+  "cable-gauge": {
+    "title": "Welke kabeldoorsnede een 24 V-lijn echt nodig heeft",
+    "standfirst": "De doorsnede wordt door de val bepaald, niet door wat in de klem past. Vijf doorsneden, één tabel, en twee getallen die de discussie beslechten.",
+    "sections": [
+      {
+        "h": "Val volgt lengte en stroom, niet watts",
+        "p": "De weerstand van een koperlus is 2 × 0,0172 × lengte ÷ doorsnede: lengte in meters, doorsnede in mm², uitkomst in ohm. Bij 3 A over 10 m verliest 0,75 mm² 1,38 V, dat is 5,7 % van 24 V. Dezelfde lijn in 1,5 mm² verliest 0,69 V, 2,9 %. Watts komen nooit in de formule; de stroom aan het begin van de lijn en de afstand tot de laatste module wel."
+      },
+      {
+        "h": "De tabel die de discussie beslecht",
+        "p": "3 A, 10 m, 24 V: 0,5 mm² verliest 2,06 V, 8,6 %; 0,75 mm² 1,38 V, 5,7 %; 1,0 mm² 1,03 V, 4,3 %; 1,5 mm² 0,69 V, 2,9 %; 2,5 mm² 0,41 V, 1,7 %. Onder 5 % is de werklimiet op constante-spanninglijnen. Onder 10 % brandt het nog, maar het verre einde is zichtbaar doffer en de voeding draait heter voor dezelfde opbrengst."
+      },
+      {
+        "h": "Halveer de volt en dezelfde kabel faalt",
+        "p": "Hetzelfde wattage op 12 V trekt twee keer de stroom. Vier ampère over 20 m op 0,75 mm² verliest 3,67 V, dat is 15,3 % van 24 V en 30,6 % van 12 V. Die lijn brandt nog, en de klant ziet de helft van de reclame doffer. Op 12 V gaat de hoofdader meestal één of twee maten omhoog, of de voeding verhuist naar een paar meter van de eerste module."
+      },
+      {
+        "h": "Wat er op de tekening hoort",
+        "p": "Schrijf drie dingen op: doorsnede, afstand van voeding tot laatste module, en stroom aan het begin van de lijn. Houd één doorsnede voor de hele lijn in plaats van bij verbindingen te verjongen, want een dunne staart maakt een dikke hoofdader ongedaan. Komt u tussen twee doorsneden uit, neem dan de grotere; het verschil is centen per meter, en het alternatief is op locatie opnieuw bedraden."
+      }
+    ],
+    "ratings": [
+      { "text": "past in de klem, niet bij een lijn van 10 m: 8,6 % bij 3 A" },
+      { "text": "de gangbare standaard: goed tot ongeveer 10 m bij 3 A, 5,7 %" },
+      { "text": "de veilige hoofdader voor 24 V-lichtbakken: 2,9 % bij 3 A" },
+      { "text": "werklimiet voor constante-spanninglijnen; 10 % brandt alleen nog" }
+    ],
+    "faq": [
+      {
+        "q": "Mag ik dikker dan de berekening zegt?",
+        "a": "Ja, tot wat klem en wartel aankunnen. Meer koper verlaagt alleen val en warmte; het schaadt de module nooit. Wat schaadt is een dunne staart aan het eind van een dikke hoofdader."
+      },
+      {
+        "q": "Wordt de kabel op stroombelastbaarheid of op val gekozen?",
+        "a": "Beide, maar ze beantwoorden verschillende vragen: belastbaarheid houdt het koper van oververhitting af, val bepaalt of het verre einde er nog goed uitziet. Op 24 V-lijnen van 10–30 m is de val meestal de eerste grens."
+      },
+      {
+        "q": "Heeft 12 V een andere tabel nodig?",
+        "a": "Dezelfde formule, de helft van de volt: elk percentage verdubbelt bij hetzelfde wattage. Een lijn die op 24 V goed is, is op 12 V vaak niet acceptabel."
+      }
+    ]
+  }
+}

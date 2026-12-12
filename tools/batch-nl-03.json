@@ -1,0 +1,86 @@
+{
+  "power-supply-matching": {
+    "title": "Een voeding matchen: constante spanning, constante stroom, en hoeveel marge echt is",
+    "standfirst": "De meest voorkomende storing in een lichtbak is niet de module, maar een voeding die twee zomers op 100 % in een gesloten kast draait. Twee beslissingen leggen dat vast: welke regeling de last nodig heeft, en welke marge de kast echt eist.",
+    "sections": [
+      {
+        "h": "Constante spanning of constante stroom — de last beslist",
+        "p": "Een constante-spanningsvoeding houdt 12 V of 24 V en laat de last nemen wat ze nodig heeft. Dat is juist voor modules en strips die hun eigen weerstanden of driver aan boord hebben — de stroom is in het product ingesteld. Een constante-stroomvoeding legt de ampères vast en laat de spanning meelopen, wat een kale LED-string of een COB nodig heeft, omdat daar de stroom het licht en de warmte bepaalt. Draai ze om en u krijgt de klassieke storingen: een CV-voeding op een kale string laat de stroom oplopen naarmate de LED’s warm worden en de string kookt; een CC-voeding op een weerstandsmodule duwt de spanning op tot er iets bezwijkt. Lees het label van de last, niet de reputatie van de voeding."
+      },
+      {
+        "h": "Marge is niet overal 20 %",
+        "p": "Datasheetwattage wordt opgegeven bij een omgevingstemperatuur die geen kast ooit haalt, en elco’s verliezen capaciteit terwijl ze verouderen; een voeding op 100 % van de naamplaat zit dus op dag één al op de rand en in jaar drie erover. Open lucht en een mild klimaat: houd de last op ongeveer 80 % of lager. Gesloten kast, zon op de behuizing of een hete markt: reken 60–70 % en behandel de voeding als een slijtdeel met een vervangingsinterval. Een voeding van 200 W die 150 W draagt in een geventileerde behuizing overleeft een voeding van 200 W die 195 W draagt in een gesloten kast met jaren, voor de prijs van één maat groter."
+      },
+      {
+        "h": "Inschakelstroom, automaten en meerdere voedingen op één circuit",
+        "p": "Elke schakelvoeding trekt bij inschakelen een korte piek om haar ingangscondensatoren te laden, enkele malen de bedrijfsstroom gedurende een paar milliseconden. Eén voeding ziet een automaat niet; twintig op één circuit, samen ingeschakeld, kunnen een automaat met C-karakteristiek laten trippen die voor de bedrijfslast correct is. Dat is geen fout, het is rekenwerk — en daarom heeft een grote reclame soms een gefaseerde start of een hogere karakteristiek nodig. Trippt een project bij het inschakelen en draait het daarna prima, kijk dan naar de inschakelstroom voordat u naar de bedrading kijkt."
+      },
+      {
+        "h": "Dimmen: het deel dat goedkope voedingen stil uitsluit",
+        "p": "Wordt de reclame ooit gedimd, kies het protocol dan vóór de aankoop: faseafsnijding aan de achterflank vraagt een voeding die als dimbaar is opgegeven plus een minimale last, 0–10 V en DALI vragen een stuurpaar en een voeding die het accepteert, en PWM op lage frequentie is wat camera’s als banding zien. De meeste buitenreclame wordt nooit gedimd, en dat is een legitiem antwoord — maar een voeding die als niet-dimbaar is gekocht, maakt u later niet dimbaar door er een controller bij te zetten. Moet een vlak soepel dimmen, specificeer dan vanaf het begin DALI of 0–10 V en sla de triac-route helemaal over."
+      }
+    ],
+    "ratings": [
+      { "text": "vaste spanning, last bepaalt ampères — voor modules en strips met ingebouwde weerstanden" },
+      { "text": "vaste ampères, spanning loopt mee — kale strings en COB" },
+      { "text": "gesloten kast of heet klimaat: reken 60–70 % van de naamplaat, geen 80 %" },
+      { "text": "inschakelstroom is milliseconden van enkele malen de bedrijfsstroom — die tript automaten, geen draden" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik een voeding op 100 % van de naamplaat draaien?",
+        "a": "Het kan, en het werkt — tot de temperatuur in de behuizing en de veroudering van de elco’s u inhalen. De naamplaat is een labconditie; in een gesloten kast zit dezelfde voeding al over haar werkelijke grens. Reken 80 % in open lucht, 60 tot 70 % gesloten of in een hete markt, en de storing schuift buiten het garantievenster."
+      },
+      {
+        "q": "Eén voeding van 200 W of twee van 100 W?",
+        "a": "Twee, als het vlak in helften te splitsen is die nog egaal lijken. Elke voeding draait koeler en verder van haar grens, een storing treft de helft in plaats van het hele vlak, en de reserve die u aanhoudt is klein. De prijs is meer kabel en één extra doorvoer die u goed moet afdichten."
+      },
+      {
+        "q": "De automaat tript bij het inschakelen, maar de reclame draait daarna prima. Wat is het?",
+        "a": "Bijna altijd inschakelstroom: meerdere voedingen die op hetzelfde moment hun ingangscondensatoren laden. Controleer het aantal voedingen per circuit en de karakteristiek van de automaat voordat u aan de bedrading komt; een gefaseerde start of een C-karakteristiek die op die piek is berekend lost het op zonder de last te veranderen."
+      }
+    ]
+  },
+  "rgb-wiring": {
+    "title": "RGB bedraden: gemeenschappelijke anode, gemeenschappelijke kathode, en waarom de staart van een lijn de verkeerde kleur krijgt",
+    "standfirst": "Een RGB-module heeft drie kanalen en één gedeelde rail. Welke rail gedeeld is bepaalt hoe de controller ze aanstuurt, en die gedeelde rail draagt ook de som van alle drie de stromen — daar komen de meeste kleurfouten vandaan.",
+    "sections": [
+      {
+        "h": "Gemeenschappelijke anode en kathode zijn niet uitwisselbaar",
+        "p": "Gemeenschappelijke anode deelt de plus: de module staat op +12 V of +24 V en de controller trekt de min van elk kanaal naar beneden om het aan te zetten. Gemeenschappelijke kathode deelt de min, en de controller voedt +V in elk kanaal. Sluit een gemeenschappelijke-kathodemodule aan op een gemeenschappelijke-anodecontroller en elk kanaal staat permanent via de uitgangstrap van de controller verbonden: het vlak brandt vol wit met de controller uit, of toont twee kanalen die niet schakelen. Dit is een inkoopbeslissing, geen veldfix — een module laat zich niet ombouwen door twee draden te wisselen."
+      },
+      {
+        "h": "De controller is gespecificeerd in stroom, niet in aantal modules",
+        "p": "Elk kanaal trekt zijn eigen stroom, en wit is alle drie tegelijk, dus de witte stroom is de som van rood, groen en blauw. Een controller van 6 A per kanaal is geen 6 A totaal: bij wit op 2 A per kanaal draagt de gedeelde rail al 6 A. Reken met de som, bij de kleur die u werkelijk toont — een warme witte mix is een andere last dan vol wit, en een vlak dat het grootste deel van zijn leven op één kleur staat, verhit de driver van dat kanaal het zwaarst. Vraag de stroom per kanaal bij het werkelijke aanstuurniveau van de module, niet bij een nominale 20 mA."
+      },
+      {
+        "h": "Spanningsval uit zich als kleur, niet als dimming",
+        "p": "Op een lange lijn draagt de gedeelde rail de som van drie stromen en verliest dus meer dan een enkelkanaalsrail. Het verre einde krijgt minder spanning, de stroom per kanaal zakt ongelijk omdat de drie kleuren verschillende doorlaatspanningen hebben, en de mix verschuift: vaak naar rood aan de staart, soms naar groen. Injecteer om de paar meter opnieuw op de gedeelde rail — en bij een gemeenschappelijke anode in de plus, niet in de uitgang van de controller. Verschuift de staart van kleur, dan lost een grotere voeding of meer modules het niet op; de rail komt volt tekort."
+      },
+      {
+        "h": "Naar wit mengen, en de rand die u op een monster niet ziet",
+        "p": "Wit uit RGB wordt door de PWM-dutycycle bepaald, dus het wit dat u op de werkbank bij één helderheid goedkeurt, kan bij een andere helderheid warmer of koeler trekken, en de drie kanalen verouderen in verschillend tempo. Is wit de hoofdkkleur van het vlak, gebruik dan RGBW of een eigen witkanaal in plaats van RGB dat te laten nabootsen. Los daarvan liggen de drie dies een paar millimeter uit elkaar binnen één lens; bij een ondiepe bak of een wijde kijkhoek projecteert elke kleur iets verschoven en toont de rand van een verlicht vlak een gekleurde rand. Diepere bakken en diffusers verbergen het; geen enkele bedrading haalt het weg."
+      }
+    ],
+    "ratings": [
+      { "text": "gedeelde plus; de controller trekt elk kanaal naar min om het aan te zetten" },
+      { "text": "gedeelde min; de controller voedt +V in elk kanaal" },
+      { "text": "wit is R+G+B tegelijk — reken de controller op de som" },
+      { "text": "hoe de mix wordt ingesteld; lage frequentie is wat camera’s als banding zien" }
+    ],
+    "faq": [
+      {
+        "q": "Werkt een gemeenschappelijke-kathodemodule op een gemeenschappelijke-anodecontroller?",
+        "a": "Nee. De kanalen staan dan permanent via de uitgangstrap van de controller verbonden: vol wit met de controller uit, of kanalen die niet schakelen. Los het bij de aankoop op — stem de gedeelde rail van de module af op het type controller, en houd één type aan over het hele vlak en de reservemodules."
+      },
+      {
+        "q": "Hoeveel modules kan één controller aansturen?",
+        "a": "Deel zijn stroom per kanaal door de stroom per kanaal van de module bij uw aanstuurniveau, en neem de kleinste van de drie uitkomsten. Controleer daarna de gedeelde rail: bij wit draagt die de som, en rail en connectoren moeten daarop zijn gespecificeerd, niet op één kanaal."
+      },
+      {
+        "q": "Waarom ziet het verre einde van mijn RGB-lijn er roder uit?",
+        "a": "De gedeelde rail draagt drie stromen en verliest dus meer volt dan een enkelkanaalsrail; aan het verre einde zakt de stroom per kleur met een verschillende hoeveelheid omdat de doorlaatspanningen verschillen, en rood houdt meestal meer stroom over. Injecteer om de paar meter op de gedeelde rail — grotere voedingen of meer modules helpen niet."
+      }
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "module-cleaning": {
+    "title": "Een verlicht vlak schoonmaken zonder het paneel mee te nemen",
+    "standfirst": "De meeste schade aan een paneel komt van de doek, niet van het vuil. Acryl en polycarbonaat zijn zacht, ze houden statische lading vast, en de oplosmiddelen in gewone glasreiniger tasten ze zo langzaam aan dat de scheur weken later verschijnt, wanneer het licht aan is en de klant kijkt.",
+    "sections": [
+      {
+        "h": "Stof is geladen, en een droge doek verplaatst het alleen",
+        "p": "Een kunststof vlak bouwt bij droog weer statische lading op en houdt stof vast zoals een scherm dat doet. Droog afvegen sleept grit over een oppervlak dat veel zachter is dan glas, dus de eerste gang maakt de meeste fijne krassen. Blaas of borstel eerst — een zachte borstel of een blower tilt los wat los zit. Dan een microvezeldoek bijna droog uitgewrongen, van boven naar beneden. Een tweede droge microvezel haalt de waterfilm eraf. Twee doeken en één emmer verslaan één doek en een spuitbus, elke keer."
+      },
+      {
+        "h": "Wat het paneel echt aantast",
+        "p": "Alcohol, aceton, ammonia en het reinigingsmiddel in gewone glasreiniger zijn de gebruikelijke verdachten. Op acryl nemen ze spanning in het materiaal weg en veroorzaken ze craquelé — een web van fijne scheurtjes dat onder kamerlicht bijna onzichtbaar is en op het moment dat de modules erachter aangaan zeer zichtbaar. Polycarbonaat wordt meer aangetast door logen en door herhaald wrijven dat zijn UV-huid afslijt, waarna het sneller vergeelt dan het zou moeten. Hogedrukwater is een apart probleem: het schoonmaakt geen afdichting, het test haar, en het wint meestal bij de wartel en bij de naad."
+      },
+      {
+        "h": "Een routine die op een onderhoudsblad past",
+        "p": "Schakel uit, laat de modules afkoelen, werk in de schaduw als het kan. Borstel of blaas van boven naar beneden. Was met neutrale zeep en water, één paneelvak per keer, en spoel voordat de zeep opdroogt. Neem het water eraf met een schone microvezel, niet met een trekker en niet met een krabber. Nooit stoom, nooit een schuurspons, nooit een doek die op de grond is gevallen. Moet de binnenkant van de bak schoon, gebruik dan een borstel en een stofzuiger in plaats van een natte doek, en doe het in het droge seizoen zodat vocht ergens heen kan."
+      },
+      {
+        "h": "Waar schoonmaken een claim wordt",
+        "p": "Krassen, craquelé, een waasplek waar iemand te hard heeft gewreven, water binnen na een wasbeurt: elk daarvan eindigt in hetzelfde gesprek, en de uitkomst hangt af van wat er is opgeschreven voordat iemand een doek oppakte. Zet de methode, de middelen, het interval en de verantwoordelijke persoon in het onderhoudsblad, en laat het bij de overdracht ondertekenen. Kustlocaties, horeca en vlakken naast bouwplaatsen vragen een korter interval dan een straat met kantoren. Een logregel van één regel — datum, wie, waarmee — kost niets en beslecht de meeste van deze discussies in de eerste minuut."
+      }
+    ],
+    "ratings": [
+      { "text": "stof is geladen — blaas of borstel voordat er een doek aan te pas komt" },
+      { "text": "alcohol, aceton, ammonia: craquelé dat pas zichtbaar wordt als het brandt" },
+      { "text": "twee microvezels, één bijna droog — nooit een krabber of spons" },
+      { "text": "interval hangt af van zout, vet en stof — opgeschreven, niet aangenomen" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik gewoon alcohol gebruiken?",
+        "a": "Op polycarbonaat wordt een snelle veeg met een beetje alcohol meestal verdragen. Op acryl is het een gok: het neemt spanning weg en het craquelé kan weken later verschijnen, wat betekent dat de schade pas komt nadat u het terrein hebt verlaten. Voor dagelijks schoonmaken doet neutrale zeep en water het werk zonder risico. Houd oplosmiddel voor het verwijderen van lijmresten, op een klein vlak, en test eerst op een afvalstuk."
+      },
+      {
+        "q": "Kan het met een hogedrukreiniger?",
+        "a": "Van een afstand, met een brede waaier en nooit gericht op een naad, een wartel of een vent, overleeft het meestal. Gericht op een afdichting wordt het een test waarvoor die afdichting nooit is gecertificeerd, en water vindt de wartel het eerst omdat daar de tolerantie tussen kabel en inzetstuk zit. Staat het vlak langs een weg of een kust en is echt wassen nodig, begroot dan de vervanging van de afdichting in plaats van te beloven dat het niet gebeurt."
+      },
+      {
+        "q": "Hoe vaak moet het schoongemaakt worden?",
+        "a": "Beoordeel op wat er neerslaat, niet op de kalender. Een vlak onder bomen verzamelt sap en stuifmeel; een vlak boven een keukenafvoer verzamelt vet dat een doffe film wordt; een kustvlak verzamelt zout dat vocht vasthoudt. Daar kan een maandelijkse spoeling kloppen, en in een schone straat in het binnenland is twee keer per jaar genoeg. Wat zwaarder telt dan het getal is dat het interval in het onderhoudsblad staat, zodat schoonmaken ophoudt iemands beslissing van de dag te zijn."
+      }
+    ]
+  },
+  "seasonal-thermal": {
+    "title": "Ontwerp voor de koudste nacht en de heetste middag",
+    "standfirst": "Temperatuur verandert twee dingen in een reclame: de weerstand van het koper en de doorlaatspanning van de modules. Beide bewegen met enkele procenten, dus geen van beide verklaart een vlak dat in januari half zo fel lijkt. Wat echt faalt zit aan de twee uiteinden — een voeding die bij min tien niet start, en een gesloten bak die in de zon zestig haalt.",
+    "sections": [
+      {
+        "h": "Twee getallen bewegen, beide een beetje",
+        "p": "De weerstand van koper stijgt ongeveer vier tienden procent per graad, dus een lijn die op twintig graden is berekend zit bij min tien ongeveer tien procent laag en bij zestig ongeveer vijftien procent hoog. De doorlaatspanning van de module daalt naarmate de junction warm wordt, en dat trekt de andere kant op: een koude module trekt iets minder stroom, een hete iets meer. Beide effecten blijven in de enkele procenten en heffen elkaar deels op, daarom wordt een val van vijf procent die bij kamertemperatuur is ontworpen in de winter geen ramp. Meet het vlak één keer aan beide uiteinden van het jaar, en u houdt op de kabel de schuld te geven van wat in werkelijkheid een vuile diffuser is of een voeding die is verouderd."
+      },
+      {
+        "h": "Wat bij min tien echt faalt",
+        "p": "Koudstart is de eerste. Elco’s verliezen capaciteit en krijgen weerstand naarmate ze afkoelen, en een voeding die voor min twintig is opgegeven kan na twee winters bij min tien flikkeren of weigeren. Vraag de starttemperatuur, niet het opslagbereik — dat zijn verschillende regels op dezelfde datasheet. Ten tweede condens: een gesloten bak ademt door haar vent, en het water dat om twaalf uur vertrekt komt om drie uur ’s nachts terug als een film aan de binnenkant van de diffuser en op de voedingprint. Ten derde de materialen: kabelmantels worden stijf, het wartelinzetstuk trekt scheef wanneer de kabel koud wordt gebogen, en acryl is brozer, dus de stoot bij montage is wat het laat barsten, niet de wind."
+      },
+      {
+        "h": "Wat bij plus vijftig echt faalt",
+        "p": "Een gesloten reclame in de zon draait ruim boven de luchttemperatuur: de modules voegen warmte toe, de bak houdt die vast, en de achterplaat staat tegen de muur. Dat is de temperatuur die de voeding werkelijk ziet, en het is de temperatuur die op geen enkele tekening staat. Een voeding die op veertig omgeving is opgegeven en wordt gemonteerd waar ze zestig haalt, wordt om meer gevraagd dan haar etiket, en haar elco’s betalen — ongeveer elke tien graden halveert het leven dat het urengetal veronderstelde. De modules betalen ook: hetere junctions betekenen lagere efficiëntie en snellere lumenafname, dus het vlak dat bij oplevering klopte is in jaar drie doffer op precies het uur dat de klant ernaar kijkt. De heetste middag is ook wanneer het verre einde van de lijn het zwakst is, omdat de koperweerstand het hoogst is precies wanneer de voeding het laagst zit."
+      },
+      {
+        "h": "Controleer de twee uiteinden, niet het gemiddelde",
+        "p": "Reken het twee keer door: één keer bij de laagste starttemperatuur die u durft te beloven, één keer bij de hoogste baktemperatuur die u kunt verdedigen. Vraag aan de koude kant het startgetal schriftelijk op en, voor alles buiten, eis een vent zodat het water een uitweg heeft. Neem aan de hete kant de derating bij de echte baktemperatuur in plaats van de datasheetomgeving, en houd de last in de onderste helft van wat overblijft. Voor de kabel is de iets hogere weerstand op een hete dag al gedekt door de tien procent marge die u hoort te hebben; is dat niet zo, dan zat de lijn bij kamertemperatuur al te krap. Meet daarna hetzelfde vlak in februari en in augustus, en schrijf beide getallen op — dat paar metingen beslecht elke discussie over of de reclame doffer werd of de klant eraan went."
+      }
+    ],
+    "ratings": [
+      { "text": "ongeveer vier tienden procent per graad — een paar procent, geen storingsmodus" },
+      { "text": "doorlaatspanning daalt naarmate de junction warm wordt — trekt de andere kant op" },
+      { "text": "starttemperatuur, niet opslagbereik — en een vent zodat water kan vertrekken" },
+      { "text": "derate bij de echte baktemperatuur, houd de last daarna in de onderste helft" }
+    ],
+    "faq": [
+      {
+        "q": "Het verre einde is donkerder in de winter — is dat de spanningsval?",
+        "a": "Meestal niet. Kou verlaagt de koperweerstand, dus de val wordt iets beter, niet slechter. Wat in de winter wel slechter wordt is al het andere: een vuile diffuser oogt donker tegen een lage grijze lucht, de voeding start mogelijk zwak, en het oog past zich bij schemer anders aan. Meet het verre en het nabije einde op dezelfde middag met een meter voordat u iets verandert — zijn beide uiteinden met hetzelfde percentage gezakt, dan zit de oorzaak stroomopwaarts, niet in de kabel."
+      },
+      {
+        "q": "De voeding zegt min twintig — is dat genoeg?",
+        "a": "Alleen als dat het startgetal is en de voeding nieuw is. Het getal op de meeste etiketten is het opslag- of bedrijfsbereik, niet de temperatuur waarop ze na twee winters betrouwbaar aanslaat, en elco’s verouderen. Voor alles wat in een onverwarmde ruimte moet werken: vraag koudstart schriftelijk op, houd de last bescheiden, en monteer de voeding waar het het minst koud is — weg van het vlak, van het metaal dat de buitenkant raakt."
+      },
+      {
+        "q": "Waarom is de reclame het dofst op de heetste middag?",
+        "a": "Omdat drie dingen samen pieken: de modules zijn het heetst en dus het minst efficiënt, het koper heeft de hoogste weerstand zodat het verre einde het meest zakt, en de voeding zit het dichtst bij haar thermische grens, waar sommige typen beginnen terug te regelen. Is de zakking zichtbaar, dan is de oplossing meestal elektrisch in plaats van optisch — een kortere laagspanningslijn, een grotere geleider, of een voeding dichter bij de last."
+      }
+    ]
+  }
+}

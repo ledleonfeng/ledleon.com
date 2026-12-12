@@ -349,3 +349,25 @@ resourcesUi.ms = { ...resourcesUi.en, ...MS_RES };
 export function rz(lang: Lang, key: string): string {
   return resourcesUi[lang]?.[key] ?? resourcesUi.en[key] ?? key;
 }
+
+/* Dutch — resources index. */
+const NL_RES: Dict = {
+  'crumbs.home': 'Home',
+  'crumbs.resources': 'Technische Q&A',
+  'res.eyebrow': 'Technische Q&A',
+  'res.title': 'Elke kopersvraag op de site, op één plek',
+  'res.lead':
+    'Vragen verzameld van de productreeksen en de toepassingspagina’s — de vragen die de specificatie vastleggen voordat er over prijs wordt gesproken. Elk antwoord linkt terug naar de pagina waar het hoort, met de tekening, de datasheet en het aanvraagformulier ernaast.',
+  'res.seriesEyebrow': 'Per reeks',
+  'res.seriesTitle': 'Vragen over het product',
+  'res.seriesLead': 'Vermogen, diepte, bundel en afdichting — de vier getallen waar een reclameklus op draait.',
+  'res.appEyebrow': 'Per toepassing',
+  'res.appTitle': 'Vragen over de montage',
+  'res.appLead': 'Wat er verandert wanneer dezelfde module in een lichtbak, een doosletter, een winkelpui of op een gevel komt.',
+  'res.view': 'Pagina openen',
+  'res.ctaTitle': 'Staat uw vraag er niet bij?',
+  'res.ctaLead': 'Stuur de tekening, de markt en de aantallen. We antwoorden met twee of drie modellen en een landed-cost-schatting binnen één werkdag.',
+  'res.ctaBtn': 'Aanvraag versturen',
+  'res.count': 'vragen',
+};
+resourcesUi.nl = { ...resourcesUi.en, ...NL_RES };

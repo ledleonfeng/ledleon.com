@@ -20,7 +20,8 @@
       "zh-TW": "美國",
       "hi": "संयुक्त राज्य अमेरिका",
       "tr": "Amerika Birleşik Devletleri",
-      "ms": "Amerika Syarikat"
+      "ms": "Amerika Syarikat",
+      "nl": "Verenigde Staten"
     },
     "currency": "USD",
     "mains": "120 V · 60 Hz · NEMA 5-15",
@@ -712,6 +713,44 @@
             "a": "Dari stok di China, tiga hingga lima hari melalui udara untuk karton kecil. Dari alat ganti dalam penghantaran pertama anda, hari yang sama — sebab itu kami menyarankan 2 hingga 3% alat ganti."
           }
         ]
+      },
+      "nl": {
+        "title": "LED-modules voor Amerikaanse reclamebedrijven — UL 8750, 120 V, 30–35 dagen",
+        "desc": "Bakken op 120 V, UL 8750-modules, UL 1310-drivers, FCC Part 15, HTS 9405.42 en 30–35 dagen naar Los Angeles of New York. Vraag de listing, niet de brochure.",
+        "h1": "Injectie-LED-modules en lichtbakbalken voor de Amerikaanse reclamebranche",
+        "lead": "Een Amerikaans reclamebedrijf koopt op twee dingen: of de module een listing heeft die de AHJ accepteert, en of de bak na een zomer in Phoenix nog steeds egaal is. Beide worden beantwoord met documenten, niet met een voorbeeldfoto.",
+        "sections": [
+          {
+            "h": "120 V komt uit de driver, niet uit de module",
+            "p": "Onze modules werken op 12 of 24 V DC; de 120 V 60 Hz-zijde is een gecertificeerde driver in de bak. UL 8750 dekt de module en UL 1310 dekt een voeding van klasse 2 — vraag beide bladen. Een module die zonder voedingsblad wordt verkocht is het onderdeel dat de keuring niet haalt."
+          },
+          {
+            "h": "Wat het douanedossier moet zeggen",
+            "p": "Reclamemodules en hun onderdelen vallen onder HTS 9405.42, en het tarief beweegt mee met Section 301 en het jaarschema, dus laat uw broker het nummer bevestigen voordat u offreert. De handelsfactuur moet de goederen beschrijven zoals de aangifte dat doet, anders blijft de container staan."
+          },
+          {
+            "h": "Vijfendertig dagen naar Los Angeles, dan binnenland",
+            "p": "Reken 30 tot 35 dagen van haven tot haven en nog 5 tot 7 dagen binnenland. Doe reserveonderdelen in de eerste container: 2 tot 3 % modules plus één driver per bak kost een fractie van een vervanging per luchtvracht in maand drie."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Heb ik UL-gecertificeerde modules nodig voor een reclame in de VS?",
+            "a": "De meeste AHJ’s willen een erkend component volgens UL 8750 en een gecertificeerde voeding voordat ze een vergunde reclame goedkeuren. Niet-gecertificeerde modules glippen in sommige jurisdicties door, maar de aansprakelijkheid blijft bij de monteur."
+          },
+          {
+            "q": "Kunt u direct 120 V-modules leveren?",
+            "a": "De modules zijn 12 of 24 V DC. Voor een bak op 120 V leveren we een gecertificeerde constante-spanningdriver op de last, zodat de installatie bij de stekker 120 V is en daarna laagspanning."
+          },
+          {
+            "q": "Welk invoerrecht betaal ik op LED-reclamemodules?",
+            "a": "HTS 9405.42 plus wat er op het moment van invoer aan Section 301 geldt. We declareren de werkelijke transactiewaarde en sturen de handelsfactuur met de HTS-regel erop."
+          },
+          {
+            "q": "Hoe snel kunt u een uitgevallen module vervangen?",
+            "a": "Uit voorraad in China drie tot vijf dagen per luchtvracht voor een kleine doos. Uit de reserve in uw eerste zending dezelfde dag — daarom pleiten we voor 2 tot 3 % reserve."
+          }
+        ]
       }
     }
   },
@@ -736,7 +775,8 @@
       "zh-TW": "英國",
       "hi": "ब्रिटेन",
       "tr": "Birleşik Krallık",
-      "ms": "United Kingdom"
+      "ms": "United Kingdom",
+      "nl": "Verenigd Koninkrijk"
     },
     "currency": "GBP",
     "mains": "230 V · 50 Hz · BS 1363",
@@ -1428,6 +1468,44 @@
             "a": "IP65 ialah tahap praktikal untuk kotak muka bercahaya; naik ke IP67 untuk kerja pesisir atau di tempat hujan dipukul angin. Bahagian yang gagal dahulu ialah kemasukan kabel, bukan kanta."
           }
         ]
+      },
+      "nl": {
+        "title": "LED-modules voor Britse reclamebouwers — CE/UKCA, 230 V, 28–32 dagen",
+        "desc": "Lichtbakken op 230 V 50 Hz voor de Britse markt: CE- of UKCA-papieren, BS EN 62031, RoHS, Felixstowe of Southampton in 28–32 dagen, EORI en invoer-btw via uw broker.",
+        "h1": "Injectie-LED-modules en lichtbakbalken voor Britse reclamebouwers",
+        "lead": "Sinds Brexit is de Britse papierkwestie niet ‘is het CE’, maar ‘welke markering gebruikt het dossier van mijn klant’. Dat, plus 230 V en een kustbestendige IP-waarde, is waar een Brits reclamebedrijf echt op beslist.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz, en een bak die aarding of dubbele isolatie nodig heeft",
+            "p": "Een metalen lichtbak op 230 V heeft ofwel een echte aarde ofwel een driver van klasse II; een metalen bak met een tweeaderige voeding en zonder aarde is de meest voorkomende Britse afkeuring op papier. Vraag de klasse van de driver voordat u de behuizing ontwerpt."
+          },
+          {
+            "h": "CE of UKCA — beslis vanuit het dossier van de klant",
+            "p": "Groot-Brittannië accepteert voor de meeste verlichtingsproducten nog CE, en UKCA is de parallelle route; Noord-Ierland gebruikt UKNI. Stuur zowel de verklaring als de testrapporten, en houd de modellenlijst op de verklaring identiek aan de factuur."
+          },
+          {
+            "h": "Felixstowe en Southampton, dan 28 tot 32 dagen",
+            "p": "Reken 28 tot 32 dagen naar Felixstowe of Southampton. Uw EORI is nodig voordat de container vaart, invoer-btw is 20 % en terugvorderbaar als u btw-plichtig bent, en het UK Global Tariff bepaalt de douaneregel onder 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Wordt CE-markering in het VK nog geaccepteerd?",
+            "a": "Voor de meeste verlichtingsproducten accepteert Groot-Brittannië nog CE, met UKCA als parallelle route; Noord-Ierland ligt weer anders. Het compliance-dossier van uw importeur beslist welke u stuurt — wij leveren beide sets."
+          },
+          {
+            "q": "Betaal ik btw op geïmporteerde LED-modules?",
+            "a": "Ja, 20 % invoer-btw aan de grens, terug te vorderen op uw btw-aangifte als u geregistreerd bent. Het invoerrecht hangt af van de UK Global Tariff-regel, normaal onder 9405 voor verlichte reclame en onderdelen."
+          },
+          {
+            "q": "Kunt u DDP naar het VK verzenden?",
+            "a": "We kunnen DDP via een expediteur offeren, maar de meeste Britse inkopers geven de voorkeur aan DAP met hun eigen EORI, zodat de btw op hun eigen aangifte valt. Beide kan; zeg het voor de boeking."
+          },
+          {
+            "q": "Welke IP-waarde heeft een buitenreclame in het VK nodig?",
+            "a": "IP65 is de praktische ondergrens voor een face-lit bak; ga naar IP67 bij kustwerk of waar regen door wind wordt gedreven. Wat het eerst bezwijkt is de kabeldoorvoer, niet de lens."
+          }
+        ]
       }
     }
   },
@@ -1452,7 +1530,8 @@
       "zh-TW": "加拿大",
       "hi": "कनाडा",
       "tr": "Kanada",
-      "ms": "Kanada"
+      "ms": "Kanada",
+      "nl": "Canada"
     },
     "currency": "CAD",
     "mains": "120 V · 60 Hz · CSA plug",
@@ -2144,6 +2223,44 @@
             "a": "Kira-kira 32 hingga 38 hari ke Vancouver ditambah 4 hingga 6 melalui kereta api, jadi 38 hingga 45 hari dari pintu ke pintu. Udara 5 hingga 7 hari jika kerja tidak boleh menunggu."
           }
         ]
+      },
+      "nl": {
+        "title": "LED-modules voor Canadese reclamebedrijven — cUL/CSA, 120 V, 32–38 dagen",
+        "desc": "Bakken op 120 V 60 Hz met cUL- of CSA C22.2 No. 250.0-componenten, ICES-003-drivers, HTS 9405.42, GST 5 %, en 32–38 dagen naar Vancouver, Prince Rupert of Montreal.",
+        "h1": "Injectie-LED-modules en lichtbakbalken voor de Canadese reclamebranche",
+        "lead": "Canada ziet er aan de muur hetzelfde uit als de VS en gedraagt zich aan de grens anders: een Canadees keurmerk, een tweetalig etiket en een langere zeeroute. Die drie beslissen meer orders dan de prijs.",
+        "sections": [
+          {
+            "h": "cUL of CSA — een listing alleen voor de VS is niet genoeg",
+            "p": "De provincie keurt tegen de Canadian Electrical Code, dus de module heeft een cUL- of CSA-merk nodig, niet alleen UL. Wij leveren het moduleblad met het cUL-dossiernummer en het CSA-certificaat van de driver als één pakket; verdeeld over twee leveranciers is waar de keuring blijft hangen."
+          },
+          {
+            "h": "Tweetalige etiketten, en een Frans dossier voor Quebec",
+            "p": "Dozen en instructies moeten Engels en Frans zijn. In Quebec vraagt de inkoper naast het etiket ook de Franse datasheet. Wij drukken beide talen op de doos en houden de modelcode identiek over de talen heen."
+          },
+          {
+            "h": "Achtendertig dagen naar Vancouver, dan per spoor",
+            "p": "Reken 32 tot 38 dagen naar Vancouver of Prince Rupert en 4 tot 6 dagen per spoor naar Toronto. GST is 5 %, HST 13 % in Ontario en 15 % in de Maritimes, en beide zijn terugvorderbaar als u geregistreerd bent."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Gaat een UL-gecertificeerde module door in Canada?",
+            "a": "Niet op zichzelf. De Canadian Electrical Code wil een cUL- of CSA-merk, dus vraag een dubbel gecertificeerd component met het cUL-dossiernummer op het blad."
+          },
+          {
+            "q": "Moeten etiketten tweetalig zijn?",
+            "a": "Voor verpakking richting consument wel: Engels en Frans. Bij handelsgoederen wil de koper meestal nog steeds beide, en kopers in Quebec vragen de Franse datasheet."
+          },
+          {
+            "q": "Welke belasting betaal ik aan de grens?",
+            "a": "GST 5 %, of HST waar die geldt (13 % Ontario, 15 % Maritimes). Beide zijn terugvorderbaar als voorbelasting als u GST-geregistreerd bent."
+          },
+          {
+            "q": "Hoe lang van Shenzhen naar Toronto van deur tot deur?",
+            "a": "Ongeveer 32 tot 38 dagen naar Vancouver plus 4 tot 6 per spoor, dus 38 tot 45 dagen van deur tot deur. Per luchtvracht 5 tot 7 dagen als een klus niet kan wachten."
+          }
+        ]
       }
     }
   },
@@ -2168,7 +2285,8 @@
       "zh-TW": "澳大利亞",
       "hi": "ऑस्ट्रेलिया",
       "tr": "Avustralya",
-      "ms": "Australia"
+      "ms": "Australia",
+      "nl": "Australië"
     },
     "currency": "AUD",
     "mains": "230 V · 50 Hz · AS/NZS 3112",
@@ -2860,6 +2978,44 @@
             "a": "Perkhidmatan langsung dari Shenzhen dan Ningbo ke Sydney dan Melbourne berjalan 16 hingga 20 hari dengan sedikit pemindahan. Eropah menambah satu pemindahan dan laluan lebih panjang, di situlah dua minggu tambahan datang."
           }
         ]
+      },
+      "nl": {
+        "title": "LED-modules voor Australische reclamebouwers — RCM, 230 V, 16–20 dagen",
+        "desc": "Lichtbakken op 230 V 50 Hz voor Australië: RCM-markering, bewijs volgens AS/NZS 60598 en 61347, ISPM 15-hout, 10 % GST en 16–20 dagen naar Sydney, Melbourne of Brisbane.",
+        "h1": "Injectie-LED-modules en lichtbakbalken voor Australische reclamebouwers",
+        "lead": "Australië is de snelste zeeroute die we varen en de strengste aan de kade: RCM voordat het landt, ISPM 15 op de pallet, en een quarantaine-inspecteur die een doos opendoet voor een houtkrul.",
+        "sections": [
+          {
+            "h": "RCM is een claim die u moet kunnen onderbouwen",
+            "p": "Het RCM-merk is zelfverklaard, maar de importeur houdt het bewijs: AS/NZS 60598 voor het armatuur, AS/NZS 61347 voor de driver, en een EMC-rapport. Wij sturen de testrapporten mee met de zending, zodat het dossier bestaat voordat een retailer of certificeerder erom vraagt."
+          },
+          {
+            "h": "ISPM 15 en een schone pallet",
+            "p": "Houten verpakking heeft de ISPM 15-stempel nodig, en DAFF rekent begassing als er grond of schors wordt gevonden. Wij verzenden op warmtebehandelde pallets en fotograferen de stempel; de kosten van één keer vasthouden zijn hoger dan een jaar conforme pallets."
+          },
+          {
+            "h": "Twintig dagen naar Sydney, en de goedkoopste route die we varen",
+            "p": "Reken 16 tot 20 dagen naar Sydney, Melbourne of Brisbane. GST is 10 % aan de grens, de douaneregel onder 9405 is meestal vrij, en het lage vrachttarief maakt een gemengde eerste order — modules, drivers, kabel — goedkoper dan drie aparte zendingen."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Heb ik RCM nodig voor LED-modules in Australië?",
+            "a": "Voor het samengestelde armatuur wel: RCM plus bewijs volgens AS/NZS 60598. De module en de driver vallen binnen die claim, dus vraag ook het AS/NZS 61347-rapport van de driver."
+          },
+          {
+            "q": "Worden mijn pallets aan de kade geweigerd?",
+            "a": "Alleen als het hout geen ISPM 15-stempel heeft of schors en grond meedraagt. Wij verzenden warmtebehandelde pallets met de stempel gefotografeerd, en dat is wat DAFF het eerst controleert."
+          },
+          {
+            "q": "Welk invoerrecht en welke belasting gelden?",
+            "a": "GST 10 % aan de grens, terugvorderbaar als u geregistreerd bent. De meeste 9405-regels komen onder het Australische tarief vrij binnen, maar bevestig de concessieregel met uw broker."
+          },
+          {
+            "q": "Waarom is Australië sneller dan Europa?",
+            "a": "Directe diensten van Shenzhen en Ningbo naar Sydney en Melbourne doen 16 tot 20 dagen met weinig overlading. Europa voegt een overlading en een langere etappe toe, en daar komen de extra twee weken vandaan."
+          }
+        ]
       }
     }
   },
@@ -2884,7 +3040,8 @@
       "zh-TW": "阿聯酋",
       "hi": "संयुक्त अरब अमीरात",
       "tr": "Birleşik Arap Emirlikleri",
-      "ms": "Emiriah Arab Bersatu"
+      "ms": "Emiriah Arab Bersatu",
+      "nl": "Verenigde Arabische Emiraten"
     },
     "currency": "AED",
     "mains": "230 V · 50 Hz · G type",
@@ -3576,6 +3733,44 @@
             "a": "Arab dan Inggeris pada karton dan label penarafan, dengan model, voltan dan kelas IP. Karton Arab sahaja atau Inggeris sahaja lebih kerap ditahan semasa pemeriksaan daripada yang dwibahasa."
           }
         ]
+      },
+      "nl": {
+        "title": "LED-modules voor VAE-reclame — ECAS, 230 V, 18–22 dagen",
+        "desc": "Reclamemodules voor de VAE: ECAS/EQM-conformiteit, G-stekker, 230 V 50 Hz, Jebel Ali in 18–22 dagen, 5 % invoerrecht en 5 % btw, plus de gemeentelijke vergunning die een lichtbak nodig heeft voordat hij omhoog gaat.",
+        "h1": "Injectie-LED-modules en lichtbakbalken voor VAE-reclameaannemers",
+        "lead": "In de Emiraten is de module zelden het probleem; het dossier is dat. Een lichtbak heeft een conformiteitscertificaat nodig om in te klaren en een gemeentelijke vergunning om te worden gemonteerd, en dat zijn niet hetzelfde document.",
+        "sections": [
+          {
+            "h": "Eerst ECAS, dan de gemeente",
+            "p": "ECAS of EQM dekt het product; de gemeentelijke vergunning dekt de montage, en elk emiraat voert die zelf. Vraag uw klant in welk emiraat de reclame komt voordat u offreert — Dubai en Abu Dhabi accepteren elkaars papieren niet."
+          },
+          {
+            "h": "230 V, 50 Hz en een G-stekker",
+            "p": "Netspanning is 230 V 50 Hz met de G-stekker, dus dezelfde driver als het VK met een ander snoer. Buitenbakken draaien in de zomer op 50 °C omgeving: derate de driver met 20 % of specificeer een unit voor 60 °C, anders vindt de eerste zomer het uit."
+          },
+          {
+            "h": "Jebel Ali in twintig dagen, en twee keer 5 %",
+            "p": "Reken 18 tot 22 dagen naar Jebel Ali of Khalifa. Het invoerrecht is 5 % onder het GCC-tarief, btw nog eens 5 %, en het Arabische etiket op de doos wordt vaker gecontroleerd dan het Engelse."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Hebben LED-modules ECAS nodig in de VAE?",
+            "a": "Producten binnen het gereguleerde verlichtingsbereik hebben ECAS- of EQM-conformiteit nodig, en het G-merk voor de GCC. Vraag het certificaatnummer en controleer of het het exacte model dekt, niet alleen de familie."
+          },
+          {
+            "q": "Dekt één gemeentelijke goedkeuring alle emiraten?",
+            "a": "Nee. Elk emiraat geeft zijn eigen reclamevergunning af, dus een bak die in Dubai is goedgekeurd heeft nog een dossier nodig in Abu Dhabi of Sharjah."
+          },
+          {
+            "q": "Hoe ga ik om met zomers van 50 °C?",
+            "a": "Derate de driver met 20 %, of specificeer een unit voor 60 °C omgeving, en houd de driver uit het heetste deel van de bak. De meeste zomerstoringen zijn thermisch in de driver, niet in de LED."
+          },
+          {
+            "q": "Welke etiketten zijn verplicht?",
+            "a": "Arabisch en Engels op de doos en het typeplaatje, met model, spanning en IP-klasse. Alleen-Arabische of alleen-Engelse dozen worden bij inspectie vaker vastgehouden dan tweetalige."
+          }
+        ]
       }
     }
   },
@@ -3600,7 +3795,8 @@
       "zh-TW": "德國",
       "hi": "जर्मनी",
       "tr": "Almanya",
-      "ms": "Jerman"
+      "ms": "Jerman",
+      "nl": "Duitsland"
     },
     "currency": "EUR",
     "mains": "230 V · 50 Hz · Schuko",
@@ -4292,6 +4488,44 @@
             "a": "Arahan dan nota keselamatan mesti dalam bahasa Jerman untuk pengguna akhir, dan karton perlu membawa nama serta alamat pengimport berserta simbol WEEE. Kami mencetak kedua-duanya atas permintaan."
           }
         ]
+      },
+      "nl": {
+        "title": "LED-modules voor Duitse reclamebouwers — CE, 230 V, 28–32 dagen",
+        "desc": "Lichtbakken op 230 V voor Duitsland: CE-verklaring, testrapporten EN 62031 en EN 61347, WEEE- en LUCID-verpakkingregistratie, TARIC 9405, 19 % btw en 28–32 dagen naar Hamburg of Bremerhaven.",
+        "h1": "Injectie-LED-modules en lichtbakbalken voor Duitse reclamebouwers",
+        "lead": "Een Duitse inkoper begint niet over de prijs. Hij vraagt de Konformitätserklärung, het EN 61347-rapport, het WEEE-nummer en de LUCID-registratie — en ontbreekt er één, dan stopt het gesprek daar.",
+        "sections": [
+          {
+            "h": "CE zonder rapport is een vel papier",
+            "p": "Stuur de conformiteitsverklaring, het EN 62031-rapport voor de module en het EN 61347-rapport voor de driver, alle drie met hetzelfde model. Een verklaring die een familie noemt terwijl de factuur een variant noemt, is de meest voorkomende reden dat een Duitse inkoper het dossier terugstuurt."
+          },
+          {
+            "h": "WEEE, LUCID en de verpakkingswet",
+            "p": "Sinds 2022 heeft de importeur een LUCID-registratie onder de Verpackungsgesetz nodig voordat de eerste doos aankomt, en een WEEE-registratie voor het elektrische product. Beide zijn de plicht van de koper, maar de zending wordt vastgehouden als de nummers ontbreken — vraag ze dus voordat u boekt."
+          },
+          {
+            "h": "Hamburg in dertig dagen, 19 % btw",
+            "p": "Reken 28 tot 32 dagen naar Hamburg of Bremerhaven, plus douaneafhandeling. TARIC 9405 geldt, btw is 19 % en terugvorderbaar, en de EORI plus een douaneagent moeten er zijn voordat het schip aankomt, niet erna."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Welke documenten heeft een Duitse reclamebouwer van ons nodig?",
+            "a": "Conformiteitsverklaring, EN 62031-rapport voor de module, EN 61347-rapport voor de driver, RoHS-verklaring en de modellenlijst die bij de factuur past. WEEE- en LUCID-nummers zijn van de importeur, maar wij drukken de vereiste symbolen."
+          },
+          {
+            "q": "Is ENEC verplicht in Duitsland?",
+            "a": "Wettelijk niet — CE is de wettelijke eis. ENEC is een vrijwillig keurmerk van derden dat Duitse inkopers soms prefereren; we kunnen modules offeren die al onder een ENEC-licentie vallen als het volume dat rechtvaardigt."
+          },
+          {
+            "q": "Hoe hoog is de invoer-btw en kan ik die terugvorderen?",
+            "a": "19 % aan de grens, volledig terug te vorderen als voorbelasting als u btw-plichtig bent in Duitsland. Het invoerrecht onder TARIC 9405 zit meestal in de lage enkele procenten en hangt af van de exacte onderverdeling."
+          },
+          {
+            "q": "Moeten de dozen Duitse tekst hebben?",
+            "a": "Instructies en veiligheidsaanwijzingen moeten in het Duits zijn voor de eindgebruiker, en de doos hoort naam en adres van de importeur plus het WEEE-symbool te dragen. Wij drukken beide op verzoek."
+          }
+        ]
       }
     }
   },
@@ -4316,7 +4550,8 @@
       "zh-TW": "沙烏地阿拉伯",
       "hi": "सऊदी अरब",
       "tr": "Suudi Arabistan",
-      "ms": "Arab Saudi"
+      "ms": "Arab Saudi",
+      "nl": "Saoedi-Arabië"
     },
     "currency": "SAR",
     "mains": "230 V · 60 Hz · type G",
@@ -5008,6 +5243,44 @@
             "a": "Pendaftaran sijil ialah tiang panjangnya, bukan pengeluaran. Peruntukkan dua hingga tiga minggu untuk PCoC sebelum kelompok, kemudian 18 hingga 22 hari di laut. Pesanan berulang melangkau langkah pertama."
           }
         ]
+      },
+      "nl": {
+        "title": "LED-modules voor Saoedische reclame — SABER, 230 V, 18–22 dagen",
+        "desc": "SABER-product- en zendingscertificaten, 230 V 60 Hz, 50 °C omgeving, Arabische etikettering en 18–22 dagen naar Jeddah of Dammam. Wat het douanedossier nodig heeft voordat de container vertrekt.",
+        "h1": "Injectie-LED-modules voor Saoedische reclameaannemers",
+        "lead": "Saoedi-Arabië is geen moeilijke markt om te betreden; het is een moeilijke markt om laat te betreden. Het certificaat wordt aangevraagd vóór productie, niet erna, en het etiket is Arabisch voordat de doos dichtgaat.",
+        "sections": [
+          {
+            "h": "SABER zijn twee certificaten, niet één",
+            "p": "Het productcertificaat (PCoC) wordt per product en per importeur geregistreerd, en het moet bestaan voordat het zendingscertificaat (SCoC) kan worden afgegeven. Goederen zonder SCoC klaren niet in. Omdat de PCoC de importeur noemt, betekent een andere distributeur opnieuw registreren — plan dat vóór de eerste order, niet tijdens."
+          },
+          {
+            "h": "60 Hz, 50 °C, en wat dat met een module doet",
+            "p": "De netfrequentie bereikt een DC-module niet, dus een ontwerp voor 50 Hz werkt op 60 Hz. De omgeving doet dat wel: een gevel in Riyad zit in juli ruim boven 50 °C in de bak, en zowel lichtopbrengst als levensduur stappen mee met de behuizingstemperatuur. Vraag de deratingcurve, geen fotopisch fluxgetal."
+          },
+          {
+            "h": "Arabische etikettering en de lokale vergunning",
+            "p": "De doos en het etiket dragen Arabisch naast Engels — productnaam, model, spanning, wattage, importeur. De reclamevergunning zelf wordt afgegeven door de gemeente of de instantie die het terrein bezit, en het is een apart dossier van SABER. Reken 18 tot 22 dagen naar Jeddah of Dammam, dan binnenland naar Riyad."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Heb ik SABER nodig voor LED-modules?",
+            "a": "Reclameverlichting en haar drivers vallen onder het elektrische productbereik dat SASO reguleert, dus ja: een PCoC voor het product en een SCoC per zending. Bevestig het exacte bereik met uw Saoedische importeur, want het platform wijst de technische regulering per productfamilie toe."
+          },
+          {
+            "q": "Verandert 60 Hz de module of de driver?",
+            "a": "De module werkt op 12 of 24 V DC, dus frequentie is voor haar irrelevant. De driver ziet de netspanning; u wilt een constante-spanningvoeding met breed ingangsbereik en 50/60 Hz-markering, en het SABER-dossier hoort die markering te tonen."
+          },
+          {
+            "q": "Kan de doos in het Engels blijven?",
+            "a": "Nee. Tweetalig Arabisch en Engels is de werkstandaard voor elektrische goederen richting consument, en de naam van de importeur moet erop. Wij drukken de doos volgens uw artwork zodra de importeur bekend is."
+          },
+          {
+            "q": "Hoe lang duurt de eerste order?",
+            "a": "De certificaatregistratie is de lange paal, niet de productie. Reken twee tot drie weken voor de PCoC vóór de run, daarna 18 tot 22 dagen op zee. Herhaalorders slaan de eerste stap over."
+          }
+        ]
       }
     }
   },
@@ -5032,7 +5305,8 @@
       "zh-TW": "墨西哥",
       "hi": "मैक्सिको",
       "tr": "Meksika",
-      "ms": "Mexico"
+      "ms": "Mexico",
+      "nl": "Mexico"
     },
     "currency": "MXN",
     "mains": "127 V · 60 Hz · type A / B",
@@ -5722,6 +5996,44 @@
           {
             "q": "Adakah DDP mungkin?",
             "a": "Hanya melalui broker kastam Mexico, dan IVA masih dibayar semasa import. Kebanyakan pesanan pertama berjalan FOB Shenzhen dengan broker pengimport; kami sebut harga kedua-duanya setelah pelabuhan diketahui."
+          }
+        ]
+      },
+      "nl": {
+        "title": "LED-modules voor Mexicaanse reclame — NOM, 127 V, 22–26 dagen",
+        "desc": "NOM-003-SCFI-veiligheid met NOM-024-SCFI-etikettering in het Spaans, 127 V 60 Hz, een Mexicaanse importeur die het certificaat houdt, en 22–26 dagen naar Manzanillo of Veracruz.",
+        "h1": "Injectie-LED-modules voor Mexicaanse reclamebedrijven",
+        "lead": "Mexico is een papiermarkt met een korte zeeroute en een lange factuur. Het certificaat wordt gehouden door de importeur, dus de importeur maakt deel uit van de specificatie.",
+        "sections": [
+          {
+            "h": "De NOM is van de importeur, niet van ons",
+            "p": "Een NOM-certificaat voor een elektrisch product wordt afgegeven aan een rechtspersoon die in Mexico is gevestigd, getest door een erkend laboratorium. Dat betekent dat uw importeur het houdt, niet de fabriek, en dat het etiket zijn naam en RFC moet dragen. Wisselt u van importeur, dan wordt het certificaat overgedragen — bouw dat in de deal in, niet erna."
+          },
+          {
+            "h": "127 V, 60 Hz, en lange lijnen in een hete bak",
+            "p": "Mexicaanse eenfase is 127 V, dus een driver voor 120 V blijft binnen tolerantie, maar controleer de markering. Vaker is de storing niet de spanning maar warmte en spanningsval op een lang vlak: op 24 V is de val over 20 m een kwart van die op 12 V, daarom horen lange bakken op 24 V gespecificeerd te worden."
+          },
+          {
+            "h": "Spaans etiket, en de zeeroute is kort",
+            "p": "Commerciële informatie volgens NOM-024 moet in het Spaans: importeur, RFC, model, spanning, wattage, instructies, garantie. Manzanillo of Veracruz is 22 tot 26 dagen vanaf Shenzhen, dan binnenland per vrachtwagen. De douaneregel is HS 9405 met T-MEC-behandeling en 16 % IVA over de CIF-waarde."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Wie vraagt het NOM-certificaat aan?",
+            "a": "De importeur, als Mexicaanse rechtspersoon, via een erkend testlaboratorium. Wij leveren monsters, het technische dossier, de schema’s en de drivercertificaten; de importeur ondertekent en houdt de NOM."
+          },
+          {
+            "q": "Maken 12/24 V-modules zich druk om 127 V?",
+            "a": "De module niet; de driver wel. Specificeer een constante-spanningvoeding met breed ingangsbereik, gemarkeerd voor 100–240 V, en controleer dat de markering op het etiket bij het NOM-dossier past."
+          },
+          {
+            "q": "Wat moet er op het Spaanse etiket staan?",
+            "a": "Naam en RFC van de importeur, land van herkomst, model, elektrische waarden, maand en jaar, instructies en garantie in het Spaans. Een etiket dat alleen in het Engels is gedrukt, blijft aan de grens of bij de retailer staan."
+          },
+          {
+            "q": "Is DDP mogelijk?",
+            "a": "Alleen via een Mexicaanse douanebroker, en de IVA wordt bij invoer nog steeds betaald. De meeste eerste orders gaan FOB Shenzhen met de broker van de importeur; we offeren beide zodra de haven bekend is."
           }
         ]
       }

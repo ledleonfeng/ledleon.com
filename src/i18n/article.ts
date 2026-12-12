@@ -207,3 +207,17 @@ const MS_ART: Record<string, string> = {
   'art.moreLead': 'Satu soalan satu nota, dijawab daripada piawaian dan lukisan, bukan daripada katalog.',
 };
 Object.assign(articleUi, { ms: { ...(articleUi.ms ?? {}), ...MS_ART } });
+
+/* Dutch — article chrome. */
+const NL_ART: Record<string, string> = {
+  'art.crumbs': 'Technische notities',
+  'art.inShort': 'In het kort',
+  'art.faq': 'Vragen die dit beantwoordt',
+  'art.related': 'Lees samen met',
+  'art.relatedLead': 'De pagina’s waar deze getallen in de specificatie staan.',
+  'art.min': 'min leestijd',
+  'art.back': 'Alle technische Q&A',
+  'art.more': 'Meer technische notities',
+  'art.moreLead': 'Eén vraag per notitie, beantwoord vanuit de norm en de tekening in plaats van vanuit een catalogus.',
+};
+Object.assign(articleUi, { nl: { ...(articleUi.nl ?? {}), ...NL_ART } });

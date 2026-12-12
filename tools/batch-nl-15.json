@@ -1,0 +1,86 @@
+{
+  "power-supply-placement": {
+    "title": "Waar de voeding staat, bepaalt hoe lang ze meegaat",
+    "standfirst": "Dezelfde voeding is op de ene plek een onderdeel voor vijf jaar en op de andere voor twee, en aan de voeding verandert niets. Plaatsing is vier beslissingen — hoe heet, hoe ver, hoe de kabel binnenkomt, hoe er onderhoud aan wordt gedaan — en de eerste twee werken elkaar tegen, daarom is het antwoord zelden ‘in de bak’.",
+    "sections": [
+      {
+        "h": "Vier vragen, in deze volgorde",
+        "p": "Eerst: hoe warm is het waar ze komt te staan, in de slechtste week van het jaar. Tweede: hoe lang is de laagspanningslijn van daar tot de laatste module, want op die lengte wordt de val berekend. Derde: hoe komt de kabel er echt in, en is er ruimte voor een wartel en een druiplus. Vierde: kan iemand er met een schroevendraaier bij zonder het vlak te verwijderen. Beantwoord ze in die volgorde en de meeste plaatsingsdiscussies verdwijnen; beantwoord ze in de volgorde waarin tekeningen meestal binnenkomen, namelijk geen, en de voeding belandt waar toevallig een gat was."
+      },
+      {
+        "h": "Binnen: korte kabel, hete lucht",
+        "p": "Binnen wint elektrisch: de laagspanningslijn is zo kort als mogelijk, dus de val is klein en het verre einde past bij het nabije. Binnen verliest op warmte. Een gesloten bak heeft geen luchtstroom, elke watt die de voeding verspilt wordt warmte in dezelfde bak die al de modulewarmte vasthoudt en op de achterplaat zon opneemt, en de temperatuur die de voeding ziet kan ruim boven de luchttemperatuur op de datasheet liggen. Twee gewoontes houden dit eerlijk: derate op de baktemperatuur in plaats van op de omgeving, en vul de bak niet — een voeding plat tegen een warme achterplaat met de klemmen omhoog wordt om een kort leven gevraagd. Is de bak zo klein dat de voeding de warmte van de modules raakt, dan hoort ze buiten."
+      },
+      {
+        "h": "Buiten: koele lucht, langere kabel",
+        "p": "De voeding naar buiten brengen koopt temperatuur en betaalt met koper. Die extra lengte gaat in dezelfde som als de oorspronkelijke lijn, dus een keuze om thermische redenen kan stil een val van vier procent in acht veranderen. Reken opnieuw met de nieuwe totale lengte, niet door er een geschatte marge bij te tellen. Geef de behuizing daarna wat de bak haar gaf: een classificatie die minstens bij de reclame past, een zonnescherm met lucht erachter in plaats van een deksel plat erop, wartels die van onderen binnenkomen met een druiplus, en bevestigingen die ook het gewicht van de kabel dragen. Een voeding aan een muur met de kabel aan de klemmen hangend is een garantieclaim met een datum erop."
+      },
+      {
+        "h": "Wat zowel de keurmeester als de monteur wil",
+        "p": "Een voeding die te isoleren, te markeren en te bereiken is. Te isoleren: een schakelaar of automaat die de laagspanningszijde doodt zonder de straat dood te leggen, en die niet achter een deur zit waar niemand de sleutel van heeft. Te markeren: een label op de behuizing dat zegt wat ze voedt, op welke spanning, en waar de groep begint. Te bereiken: genoeg speling om de voeding eruit te trekken en een meter op de klemmen te zetten zonder haar in de lucht te houden, en een bevestiging die met twee schroeven loskomt. Leg een bedradingsschema in het deksel, en houd één reservevoeding op de plank voor alles wat meer dan een uur rijden is. Niets daarvan is techniek; alles ervan is het verschil tussen een reparatie en een demontage."
+      }
+    ],
+    "ratings": [
+      { "text": "de baktemperatuur in de slechtste week, niet de datasheetomgeving" },
+      { "text": "de laagspanningslengte wordt opnieuw berekend elke keer dat de voeding verhuist" },
+      { "text": "doorvoeren van onderen, met een druiplus en een vent die werkt" },
+      { "text": "isoleren, labelen, bereikbaar met een meter — of ze wordt er uitgeknipt" }
+    ],
+    "faq": [
+      {
+        "q": "Kan de voeding in de reclamebak?",
+        "a": "Ja, als u derate op de baktemperatuur, de voeding uit de warmte van de modules houdt en monteert zodat er lucht langs kan. Nee, als de bak gesloten, klein en al vol is — een voeding van die maat in die ruimte wordt om vroegtijdig falen gevraagd, en naar buiten verplaatsen kost minder dan het tweede bezoek. De beslissing is een temperatuurmeting, geen voorkeur."
+      },
+      {
+        "q": "Kan ze op het dak?",
+        "a": "Het kan, en daken horen bij de heetste plekken waar een voeding ooit wordt gemonteerd: volle zon, geen schaduw, en een oppervlak dat warmte tot in de avond vasthoudt. Is er geen alternatief, gebruik dan een beschutte behuizing met lucht erachter en erboven, houd de last laag, en reken de laagspanningslijn en haar val op de echte lengte — een dakpositie voegt meestal tientallen meters toe. Controleer ook wie daar mag komen, want een voeding waar niemand bij kan is een voeding waar niemand onderhoud aan doet."
+      },
+      {
+        "q": "Kan ik netspanning naar buiten brengen in plaats van een lange laagspanningskabel?",
+        "a": "Vaak wel, en op afstand is dat meestal het goedkopere antwoord, omdat de val over een lange lijn op netspanning in vergelijking verwaarloosbaar is. Wat het aan koper wint, betaalt het aan verantwoordelijkheid: de kabel, haar beveiliging, haar isolatie en de behuizing moeten allemaal aan de plaatselijke regels voor netspanning buiten voldoen, en het werk is niet langer iets wat een reclame­monteur alleen kan aftekenen. Houd de voeding dicht bij de reclame, houd de netlijn kort genoeg om te inspecteren, en meng de twee spanningen nooit in één behuizing zonder scheiding en label."
+      }
+    ]
+  },
+  "lens-choice": {
+    "title": "Lenshoek, diepte en steek: de optiek van een lichtbak kiezen",
+    "standfirst": "Een lens van 15° in een bak van 40 mm maakt felle stippen; een lens van 160° in een bak van 200 mm maakt een dof paneel. De hoek is maar de helft van de beslissing — diepte en steek beslissen de rest.",
+    "sections": [
+      {
+        "h": "De hoek op de datasheet is een halfwaardegetal",
+        "p": "Bundelhoek betekent volle breedte op half maximum: de hoek tussen de twee richtingen waar de intensiteit tot 50 % van de piek is gezakt. Het zegt niets over het licht buiten die kegel, en niets over hoe gelijkmatig de binnenkant is gevuld. Twee lenzen die beide 120° heten kunnen er op dezelfde module anders uitzien, omdat de ene een vlakke top heeft en de andere een scherpe piek met lange staarten. Daarom is een hoek alleen niet tussen leveranciers te vergelijken — vraag de verdeling­scurve, of zet monsters op dezelfde diffuser en fotografeer beide."
+      },
+      {
+        "h": "Diepte bepaalt de nauwste hoek die u kunt gebruiken",
+        "p": "Een module zit achter in de bak en de diffuser is het voorvlak. Het licht moet de diepte afleggen en zijn buurman nog overlappen voordat het het acryl bereikt, anders toont het paneel losse felle stippen. Als startpunt: zet de steek ongeveer gelijk aan de bakdiepte en controleer daarna een monster. Diepe bakken — 120 mm en meer voor grote letters — verdragen lenzen van 15–30°, wat licht in de retourzijden van een doosletter brengt zonder te morsen. Ondiepe bakken, 40–60 mm, vragen 120–160°, zodat de kegel wijd genoeg is tegen de tijd dat hij de diffuser raakt."
+      },
+      {
+        "h": "Steek en hoek bewegen samen, één variabele per keer",
+        "p": "Een lens wijder maken voegt geen licht toe. Dezelfde lumens over een groter oppervlak geven een lagere meterwaarde en een vlakker paneel — nuttig in een ondiepe bak, nutteloos als de bak diep is en de wanden dichtbij. Een lens nauwer maken verhoogt de meting in het midden en het risico op een hotspot. Ziet een paneel er verkeerd uit, verander dan één van de drie — hoek, steek, diepte — en fotografeer opnieuw dezelfde witte kaart op het diffuservlak. Twee dingen tegelijk en u weet niet welke hielp."
+      },
+      {
+        "h": "Wat er op de order hoort",
+        "p": "Schrijf de lenshoek in graden, de steek in millimeters, de inwendige diepte, de kwaliteit van de diffuser en het doel: ofwel een verhouding midden-tot-rand die u eerder hebt geaccepteerd, ofwel de verlichtingssterkte op het vlak. Houd het lensartikelnummer bij het moduleartikelnummer — een lens hoort bij een specifieke houder, en houders tussen series wisselen kost meestal de afdichting. Meng geen twee hoeken in één bak: het paneel toont dan twee zones, en voor een camera is de naad duidelijk zelfs wanneer het oog het door de vingers ziet."
+      }
+    ],
+    "ratings": [
+      { "text": "volle breedte op half maximum — de 50 %-punten, niet de zichtbare rand" },
+      { "text": "steek begint ongeveer bij de diepte, daarna beslist een monster" },
+      { "text": "hoek, steek of diepte — één per keer, dezelfde witte kaart" },
+      { "text": "lens en houder reizen mee met de modulecode" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik een lens van 15° in een lichtbak van 40 mm gebruiken?",
+        "a": "Nee. Op 40 mm is de kegel niet wijd genoeg geworden om de buurman te overlappen, dus toont het paneel felle stippen achter het acryl. Gebruik op die diepte 120–160°, of vergroot de diepte."
+      },
+      {
+        "q": "Maakt een wijdere lens de reclame feller?",
+        "a": "Nee. Ze spreidt dezelfde lumens over een groter oppervlak: de meter leest lager en het paneel oogt gelijkmatiger. Helderheid komt van het aantal modules en de aanstuur­stroom, niet van de lens."
+      },
+      {
+        "q": "Zijn lenzen tussen uw series uitwisselbaar?",
+        "a": "Alleen waar de module voor die lens is ontworpen. Elke lens hoort bij een houder en een afdichting; het artikelnummer op de module zegt welke. Vraag het voordat u vervangt."
+      }
+    ]
+  }
+}

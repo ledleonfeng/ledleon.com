@@ -1,0 +1,86 @@
+{
+  "gasket-and-gland": {
+    "title": "Een afdichting werkt door samendrukking, niet door kit",
+    "standfirst": "Het pakkingmateriaal, de groef, de schroefvolgorde en de kabeldoorvoer bepalen of een behuizing vijf jaar droog blijft. Silicone rond het deksel bepaalt niets.",
+    "sections": [
+      {
+        "h": "De naad is een veer, geen voegvuller",
+        "p": "Een pakking dicht alleen zolang ze wordt samengedrukt — ongeveer een kwart van haar dikte is de gangbare regel — en ze blijft alleen dicht zolang ze kan terugduwen. Daarom tellen groefdiepte, hardheid en aandraaimoment zwaarder dan het merk. Draai in kruispatroon in twee gangen aan, houd de pakking droog en schoon tijdens de montage, en rek haar nooit in de groef: een uitgerekte pakking is dunner in de hoeken, en in de hoeken komt het water het eerst."
+      },
+      {
+        "h": "Kies het rubber voor het derde jaar, niet het eerste",
+        "p": "Silicone houdt zijn soepelheid van diepe kou tot hete behuizingen en is de veilige standaard op een reclame in de zon. EPDM is goed bestand tegen UV, ozon en water en kost minder, maar zwelt op met oliën en sommige reinigingsmiddelen. Neopreen zit ertussenin en is de keuze waar vet en oplosmiddelen in de buurt zijn. Wat het materiaal ook is, het getal dat het derde jaar beslist is de blijvende vervorming: hoeveel dikte het rubber niet terugwint na een zomer lang samengedrukt te zijn. Vraag dat op, en geef de voorkeur aan een pakking die een gesloten lus is, op de hoek gevormd, boven vier rechte stroken die aan de uiteinden zijn gelijmd."
+      },
+      {
+        "h": "Water komt binnen bij de kabeldoorvoer, niet bij het deksel",
+        "p": "De meeste natte reclames waar we naar gevraagd worden hebben een droog deksel en een natte wartel. Het inzetstuk van de wartel is op een kabelbereik gemaakt: een kabel onder dat bereik kan niet worden vastgepakt, en geen enkel aandraaien lost dat op. Zorg dat de buitendiameter klopt, draai de moer op het opgegeven moment vast, laat een druiplus onder de doorvoer, houd de doorvoer naar beneden en dicht ongebruikte doorvoeren met een gecertificeerde plug — silicone in een ongebruikt gat is geen afdichting, het is een trechter met vertraging."
+      },
+      {
+        "h": "Dicht het, en laat het dan ademen",
+        "p": "Een volledig dichte bak ademt nog steeds door haar eigen materialen, en elke opwarming duwt lucht naar buiten terwijl elke afkoeling vochtige lucht naar binnen trekt langs het zwakste punt. Een membraanvent vereffent die druk langzaam, houdt vloeibaar water buiten en snijdt condens sterk terug. Monteer het waar spatwater niet komt, in de schaduw als het kan, membraan naar beneden, en niet naast een afvoergat — een vent naast een plas is een lont. Dit is het ene onderdeel dat een dichte reclame droog maakt."
+      }
+    ],
+    "ratings": [
+      { "text": "blijft soepel van diepe kou tot hete behuizingen, kost meer" },
+      { "text": "goed tegen UV, ozon en water; zwelt op met oliën" },
+      { "text": "kruispatroon, twee gangen, op het opgegeven moment" },
+      { "text": "het onderdeel dat condens van binnenuit stopt" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik niet gewoon silicone rond het deksel spuiten?",
+        "a": "Het verbergt het probleem één seizoen. Kit hecht op de oppervlakken, niet op de samendrukking, dus de naad beweegt niet meer mee met de behuizing en scheurt in de hoeken wanneer de bak warm en koud wordt. Het maakt ook de volgende service tot een schraapklus. Een pakking en het juiste moment zijn over vijf jaar goedkoper."
+      },
+      {
+        "q": "Dicht een grotere wartel beter?",
+        "a": "Nee. De wartel moet bij de buitendiameter van de kabel binnen het opgegeven bereik passen. Te groot: het inzetstuk pakt niet en water loopt langs de mantel. Te klein: de kabel gaat er niet in en iemand forceert hem. Beide eindigen in dezelfde natte bak."
+      },
+      {
+        "q": "Waarom bolt de lens in de zomer naar buiten?",
+        "a": "De lucht binnen zet uit met de warmte en een dichte bak heeft nergens heen, dus het vlak neemt de spanning. Een vent lost dat bij de bron op en stopt ook het omgekeerde effect ’s nachts, wanneer de afkoelende bak vochtige lucht naar binnen trekt langs de zwakste naad."
+      }
+    ]
+  },
+  "cct-bin-reality": {
+    "title": "3000 K is een etiket, geen punt",
+    "standfirst": "Elke reel met het etiket 3000 K zit ergens binnen een tolerantiebox. Op een wit vlak van twee meter is die box breed genoeg om te zien — tenzij de bin is opgeschreven.",
+    "sections": [
+      {
+        "h": "Kleurtemperatuur is een lijn met een breedte",
+        "p": "Kleurtemperatuur is gedefinieerd op een curve, en een echte LED zit ernaast, niet erop. Spreiding in het fosfor tijdens de productie verschuift elke reel een beetje, en de tolerantie in de datasheet is wat dat toelaat. Twee reels kunnen beide correct 3000 K zijn en toch genoeg verschillen dat een klant de naad ziet op een groot wit vlak. Het etiket beschrijft het doel; het beschrijft niet de afstand tot het doel."
+      },
+      {
+        "h": "Bins, ellipsen, stappen — de enige woorden die helpen",
+        "p": "Rond het doelpunt tekent de industrie kleine ellipsen, en een bin is een box binnen een van die ellipsen. Een bin van drie stappen is krapper dan een van vijf; het getal is de grootte van de toegestane ellips, dus kleiner is beter en moeilijker te kopen. Twee reels uit dezelfde bin, dezelfde productiebatch en dezelfde spanningsbin passen op een vlak bij elkaar; twee reels die alleen het etiket 3000 K delen misschien niet. Vraag de bincode die op het reetetiket staat, niet de belofte in een e-mail."
+      },
+      {
+        "h": "Waar de mismatch het eerst te zien is",
+        "p": "Op het grootste ononderbroken witte vlak dat u hebt, bij de naad tussen twee reels, en ’s avonds wanneer het omgevingslicht niet meer helpt. Het is ook te zien wanneer twee modules uit verschillende batches naast elkaar zitten en de ene wat harder wordt aangestuurd dan de andere, want stroom verschuift kleur én opbrengst. Bekijk het vlak ’s nachts met de reclame aan en geen ander licht, en bekijk aangrenzende units tegelijk — één module op een werkbank zegt bijna niets."
+      },
+      {
+        "h": "Hoe u het in een order vastlegt",
+        "p": "Vier regels op de inkooporder: kleurtemperatuur, bin (drie stappen als het vlak groot is), fluxbin en spanningsbin, plus één zin dat het hele vlak uit één productiebatch komt. Bewaar een gouden monster van de goedgekeurde kleur en fotografeer het naast het reetetiket. Komt de tweede order warmer binnen dan de eerste, dan zijn die vier regels het verschil tussen een claim en een gesprek."
+      }
+    ],
+    "ratings": [
+      { "text": "het doel op de curve; zegt niets over de afstand" },
+      { "text": "de box binnen de ellips — het enige wat te koop is" },
+      { "text": "drie is krapper dan vijf; kleiner is beter en duurder" },
+      { "text": "één productiebatch voor het hele vlak, in de order vastgelegd" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik 3000 K en 4000 K in één reclame mengen?",
+        "a": "Alleen bewust, als ontwerp: een warme body met een koelere accentlijn leest als bedoeld, terwijl een willekeurige splitsing als fout leest. Is het bedoeld, behandel het dan als twee aparte specificaties en twee aparte batches, en maak er vóór productie een proef van."
+      },
+      {
+        "q": "Waarom leek de tweede order warmer?",
+        "a": "Omdat niets in de order het vastlegde: een andere fosforbatch, een andere bin, of een andere spanningsbin met hetzelfde etiket 3000 K. Het is geen defect, het is een ongespecificeerde aankoop. Los het op door bin en batch te specificeren, en door het gouden monster te bewaren dat beide partijen kunnen bekijken."
+      },
+      {
+        "q": "Verandert de voeding de kleur?",
+        "a": "Ja, een beetje. Een module boven haar nominale stroom aansturen verschuift de kleur en verkort het leven; diep PWM-dimmen kan de kleur ook licht verschuiven. Daarom moeten aangrenzende modules op één vlak zowel dezelfde bin als dezelfde voedinginstelling hebben."
+      }
+    ]
+  }
+}

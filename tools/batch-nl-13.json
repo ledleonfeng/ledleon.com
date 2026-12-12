@@ -1,0 +1,86 @@
+{
+  "batch-traceability": {
+    "title": "Het etiket is het enige handvat dat u krijgt",
+    "standfirst": "Lotcode, bin, datum, aantal. Staan ze er niet op, dan is een uitval in het derde jaar niet te herleiden tot een batch, een reel of een machine — en wordt het een discussie in plaats van een analyse.",
+    "sections": [
+      {
+        "h": "Wat er op de reel moet staan",
+        "p": "Een lot- of batchcode, een productiedatum, de bincode, het aantal en het model. Dat is het minimum om één uitgevallen module te verbinden met de reels die op dat vlak zijn gebruikt, de dag waarop ze gemaakt zijn en de machine die ze heeft gedraaid. Zonder dat kan een klacht alleen worden geformuleerd als ‘er zijn er een paar uitgevallen’, en dat is een zin waar geen technicus iets mee kan. Vraag om het codesysteem in Latijnse letters en cijfers, ook als het etiket verder in het Chinees is — een code die niemand kan overtypen is geen code."
+      },
+      {
+        "h": "Wat u bewaart, en tot wanneer",
+        "p": "Eén gouden module met plakband op haar eigen etiket, één stuk van het echte vlakmateriaal, een foto van het reetetiket, een opleverrecord met spanning, stroom en kleur gemeten aan het verre einde, en de ondertekende specificatie. Bewaar ze tot de garantie afloopt plus één jaar, in een droge la, niet op een plank in de werkplaats waar de zon komt. Het hele setje kost minder dan één vervangende module en is het enige dat twee jaar later antwoord geeft op ‘wat hebben we eigenlijk gemonteerd’."
+      },
+      {
+        "h": "Hoe een code een klacht korter maakt",
+        "p": "Met een lotcode kan de leverancier nakijken wat er nog meer uit die batch is gegaan, of de klacht zich herhaalt, en of de storing in de module zit of stroomopwaarts daarvan. Zonder code is het enige veilige antwoord alles vervangen, wat of goede voorraad weggooit of de echte oorzaak laat zitten. Een code beschermt u ook tegen het omgekeerde: een hele order afkeuren door één slechte kabelverbinding die toevallig in de eerste doos zat."
+      },
+      {
+        "h": "Maak er een gewoonte van op locatie",
+        "p": "Vier gewoontes dekken bijna alles: fotografeer het reetetiket voordat de eerste module omhoog gaat, markeer de moduleposities per lot op de tekening, bewaar het lege reetetiket in de projectmap, en schrijf de gemeten waarden op de dag van oplevering op. Geen ervan kost meer dan een minuut, en samen maken ze van een toekomstige discussie een opzoeking. Kan uw leverancier geen bruikbare code drukken, dan is dat zelf informatie over hoe een claim zal verlopen."
+      }
+    ],
+    "ratings": [
+      { "text": "de code die een uitgevallen module aan haar reels en datum koppelt" },
+      { "text": "één goedgekeurde module, met plakband op haar eigen etiket" },
+      { "text": "spanning, stroom en kleur gemeten op het afgewerkte vlak" },
+      { "text": "etiket gefotografeerd voor de eerste module omhoog gaat — één minuut" }
+    ],
+    "faq": [
+      {
+        "q": "Moet ik echt jarenlang een monster bewaren?",
+        "a": "Eén module en één stuk vlakmateriaal, in een la, kost bijna niets en beslecht ‘dit is niet wat we hebben goedgekeurd’ meteen. Zonder dat argumenteren beide partijen uit het geheugen, en het geheugen kiest altijd de kant van wie aan het woord is."
+      },
+      {
+        "q": "Het etiket is alleen in het Chinees — is dat een probleem?",
+        "a": "Niet als de code zelf Latijnse letters en cijfers is en u er een foto van hebt. Wat de traceerbaarheid breekt is een code die niet in een e-mail of spreadsheet is over te typen. Vraag het codesysteem één keer op, zet het in de spec, en fotografeer elk reetetiket in plaats van het over te schrijven."
+      },
+      {
+        "q": "Helpt dit als de reclame wordt doorverkocht?",
+        "a": "Ja. Een map met de spec, de batchcodes en de oplevergetallen is wat een garantieoverdracht of een tweede eigenaar überhaupt een claim laat doen. De meeste garanties sterven bij een verhuizing, niet bij een storing."
+      }
+    ]
+  },
+  "sign-retrofit": {
+    "title": "Een retrofit begint met een rolmaat, niet met een catalogus",
+    "standfirst": "Voordat u nieuwe modules offreert voor een oude bak, beslissen vier metingen alles: bruikbare diepte, de staat van het vlak, waar de voeding kan staan, en hoe het oude licht echt was verdeeld. Sla ze over en het nieuwe licht is doffer dan het oude of zichtbaar stippelig.",
+    "sections": [
+      {
+        "h": "Vier getallen vóór de catalogus",
+        "p": "Bruikbare diepte van achterplaat tot vlak; materiaal en leeftijd van het vlak; route en doorsnede van de bestaande kabel; en de positie van het oude voedingspunt. Diepte bepaalt hoe ver de modules van de diffuser kunnen zitten en daarmee de steek. De leeftijd van het vlak telt omdat vergeeld of beslagen acryl het extra licht opeet waarvoor u betaalt. De kabel beslist of 24 V nog aan het verre einde aankomt. Het voedingspunt beslist of de voeding überhaupt in de bak past, of een kastje ernaast met een wartel nodig heeft."
+      },
+      {
+        "h": "Het oude wattage is niet het doel",
+        "p": "Een bak rond tl-buizen is gebouwd op watts per vierkante meter, niet op licht op het vlak. Die watts zijn niet over te zetten: hetzelfde vlak op dezelfde helderheid vraagt in LED vaak minder dan de helft van het elektrisch vermogen, en daarom levert ‘hetzelfde wattage aanhouden’ een bak op die veel te fel is en een voeding die heet draait. Meet het oude vlak als het nog werkt, of neem het ‘ongeveer zo fel’ van de klant over en schrijf de factor in de offerte. Zet daarna het doel in lumen per vierkante meter en laat de steek daaruit volgen, niet andersom."
+      },
+      {
+        "h": "Diepte zet de steek, afstand zet de stippen",
+        "p": "Modules dichter bij de diffuser vragen een krappere steek om gelijkmatig te lijken; modules verder weg kunnen wijder, maar alleen als de diffuser genoeg afstand heeft om ze te mengen. In een ondiepe bak zijn de eerlijke opties een zijdelings belichte opzet, een dichtere steek, of een licht gestructureerd vlak accepteren. In een diepe bak verschuift het risico naar de andere kant: te veel spreiding, hotspots recht boven elke module en donkere hoeken. Teken één doorsnede op schaal voordat u bestelt; de meeste retrofitfouten zijn in die tekening te zien."
+      },
+      {
+        "h": "De vier onderdelen die iedereen vergeet",
+        "p": "Waar de voeding staat en hoe ze wordt gekoeld — een gesloten bak heeft geen luchtstroom, dus een voeding die voor open lucht is opgegeven moet worden gederateerd of naar buiten. Hoe de nieuwe kabel binnenkomt — het oude gat heeft geen wartel en geen afdichting, en de eerste regen vindt het. Of de achterplaat vlak en roestvrij genoeg is om op te plakken of te schroeven; een verwrongen plaat wordt een vlak met golven. En hoe de volgende persoon er onderhoud aan doet: laat een luik of een uitneembaar paneel, anders betekent de eerste uitval het hele vlak verwijderen."
+      }
+    ],
+    "ratings": [
+      { "text": "bruikbare diepte, achterplaat tot vlak — gemeten, niet geschat" },
+      { "text": "lumen per vierkante meter, schriftelijk afgesproken vóór de steek" },
+      { "text": "volgt diepte en afstand tot de diffuser, nooit het oude wattage" },
+      { "text": "positie, luchtstroom en derating beslist vóór de order" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik de oude voeding houden?",
+        "a": "Alleen als het een constante-spanningdriver is met de juiste uitgang en genoeg ruimte voor de nieuwe last, en alleen als hij niet zo oud is als de bak. Oude tl-vsa’s zijn helemaal niet te hergebruiken; oude LED-drivers meestal ook niet, omdat de nieuwe last en de oude opgave zelden passen. Reken vanaf het begin een nieuwe voeding mee — het is het goedkoopste onderdeel van de klus en de meest voorkomende oorzaak van een terugkomst."
+      },
+      {
+        "q": "Het vlak is vergeeld — moet dat vervangen worden?",
+        "a": "Meet het tegen een nieuwe plaat van dezelfde dikte, of vergelijk een schoongemaakte hoek met het midden. Is het verschil in daglicht zichtbaar, dan werken de nieuwe modules door een filter heen, en de klant beoordeelt de retrofit op het vlak, niet op de module. Het vlak vervangen is vaak wat de klus nieuw laat lijken; het laten zitten maakt zelfs een correcte montage vermoeid."
+      },
+      {
+        "q": "De klant zegt ‘hetzelfde als eerst’ — hoe komt dat in een offerte?",
+        "a": "Als een getal, of als een zin met een opgegeven factor. ‘Hetzelfde als bestaand, gemeten op een vastgelegde luxwaarde op het vlak op de dag van de opname’ of ‘anderhalf keer de bestaande helderheid’ zijn beide werkbaar. ‘Hetzelfde als eerst’ alleen is dat niet: het is bij oplevering niet te controleren en het wordt bij oplevering opnieuw onderhandeld."
+      }
+    ]
+  }
+}

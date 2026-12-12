@@ -1,0 +1,86 @@
+{
+  "ce-vs-ul": {
+    "title": "CE en UL — twee dossiers, twee vragen, geen vervanging",
+    "standfirst": "CE antwoordt op “mag dit in de EU verkocht worden”. UL antwoordt op “accepteert de Amerikaanse inspecteur het”. Andere normen, ander bewijs, andere mensen die tekenen.",
+    "sections": [
+      {
+        "h": "Een verklaring of een certificaat — het verschil is wie controleert",
+        "p": "CE is een zelfverklaring: de fabrikant schrijft de conformiteitsverklaring, houdt het technisch dossier bij en zet het merkteken. Een aangemelde instantie komt er alleen bij bepaalde richtlijnen aan te pas — voor een gewone LED-module onder LVD en EMC doet meestal niemand buiten uw eigen dossier dat. UL is certificering door een derde: een NRTL test volgens UL 8750 voor de module en UL 1310 voor de voeding, plaatst het product op de lijst en houdt u onder een follow-up service die de fabriek inspecteert."
+      },
+      {
+        "h": "Wat er feitelijk in elk dossier zit",
+        "p": "Het CE-dossier is een verklaring op briefpapier met het product, de richtlijnen en de geharmoniseerde normen — voor een module meestal EN 62031 en EN 62471 — ondertekend door iemand met bevoegdheid, plus testrapporten, een risicobeoordeling, het labelontwerp en de handleiding. Het UL-dossier is een nummer: een rapport met de geteste constructie, een vermelding in de lijst en de follow-up procedure. Een koper verifieert het UL-nummer in tien seconden in het openbare register van UL; voor een CE-verklaring bestaat geen vergelijkbaar openbaar register, en daarom is een CE-“certificaat” van een onbekende instantie ongeveer het papier waard."
+      },
+      {
+        "h": "Waarom het ene het andere nooit dekt",
+        "p": "De normen verschillen in hun aannames, niet alleen in hun nummering. EN 62031 werkt binnen een 230 V-installatie en de kruip- en luchtafstandstabellen van de LVD; UL 8750 gaat uit van een Class 2-voeding met beperkte energie en stelt andere vragen over afstanden en behuizing. Een product dat op de strengste van beide is ontworpen, slaagt meestal voor beide, maar de rapporten zijn apart en geen van beide is om te zetten. Zegt een leverancier “CE en UL is hetzelfde”, dan vertelt hij u welk dossier hij niet heeft."
+      },
+      {
+        "h": "Beide draaien: wat het kost en in welke volgorde",
+        "p": "Ontwerp één keer op de strengste thermische en afstandsgetallen en test daarna twee keer. In de praktijk betekent dat een metaalcore-print, een gedefinieerd Tc-punt, 24 V-distributie en een voeding met een echt Class 2-label — beslissingen die ook het EU-dossier helpen. Houd de twee labelontwerpen gescheiden: CE-markering op de doos van een UL-only product, of het UL-merk op CE-only voorraad, is de fout die een relatie met een distributeur beëindigt. Reken de UL follow-up als jaarlijkse kosten, niet als eenmalig bedrag."
+      }
+    ],
+    "ratings": [
+      { "text": "zelfverklaring, doorgaans EN 62031 + EN 62471, geen openbaar register" },
+      { "text": "modulnorm, getest door een NRTL, lijstvermelding met dossiersnummer" },
+      { "text": "Class 2-voeding; die combinatie zoekt een inspecteur" },
+      { "text": "fabrieksinspecties, jaarlijkse kosten, geen eenmalig tarief" }
+    ],
+    "faq": [
+      {
+        "q": "Is een CE-certificaat hetzelfde als een CE-verklaring?",
+        "a": "Nee. Het wettelijk vereiste document is de conformiteitsverklaring, opgesteld door de fabrikant. Een “certificaat” is iets wat een testhuis u als ondersteunend bewijs verkoopt, en het is zo goed als het lab erachter. Voor de meeste LED-modules onder LVD en EMC is helemaal geen aangemelde instantie nodig."
+      },
+      {
+        "q": "Accepteert UL onze CE-testrapporten?",
+        "a": "Soms als achtergrondinformatie, als het lab geaccrediteerd is en het rapport dezelfde constructie dekt. Niet als bewijs van conformiteit: UL draait zijn eigen programma en zijn eigen follow-up. Reken een nieuwe testreeks in, en beschouw overlapping als korting op engineeringtijd, niet op het certificaat."
+      },
+      {
+        "q": "Kan één voeding in beide markten verkocht worden?",
+        "a": "Ja, als ze op Class 2-grenzen is gebouwd en beide markeringen draagt — en als het UL-rapport het exacte model noemt. Units met breed bereik 100–240 V zijn normaal; wat niet normaal is, is een 230 V-only unit met CE-markering in een 120 V-project, of een US-listed unit waarvan het label de EU-normen nooit noemt."
+      }
+    ]
+  },
+  "mcpcb-vs-fr4": {
+    "title": "Aluminium of FR4 — de print bepaalt de behuizingstemperatuur",
+    "standfirst": "De die kan het niet schelen hoe de print heet; ze kan het schelen hoeveel graden er tussen haar en de lucht zitten. Dat getal wordt door de opbouw bepaald, niet door het woord “aluminium” op de offerte.",
+    "sections": [
+      {
+        "h": "Eén watt, twee printen, één meetbaar verschil",
+        "p": "Warmte verlaat een module via soldeer, koper, diëlektricum en drager, in die volgorde. Het hars-glas-diëlektricum van FR4 geleidt ongeveer 0,1 tot 0,3 W/mK; dat van een aluminiumprint doorgaans 1 tot 3 W/mK, met het metaal eronder dat zijwaarts spreidt. Bij een derde watt per module is het verschil klein. Bij één watt en meer uit het zich als een behuizingstemperatuur die tien graden of meer hoger ligt op het FR4-deel, en dat is het getal dat L70 verkort."
+      },
+      {
+        "h": "Wanneer FR4 het juiste antwoord is",
+        "p": "Onder ruwweg een halve watt per module, met ruim koper en open lucht achter het vlak, doet FR4 het werk en kost het minder. Het is ook de praktische keuze voor vormen waarin een aluminiumprint zich niet goedkoop laat frezen, en voor licht gebruik dat zes uur per nacht brandt. De fout is een FR4-ontwerp voor 12 V-strips op 0,2 W te nemen en de stroom op te schroeven omdat de LED het aankan — de die overleeft het, terwijl de print stilletjes de fosfor gaar kookt."
+      },
+      {
+        "h": "Het woord “aluminium” verbergt de variabelen",
+        "p": "Twee printen die beide als aluminium verkocht worden, kunnen verder uit elkaar liggen dan een FR4 en een aluminiumprint. Wat telt: de dikte van het diëlektricum (75 µm tegen 150 µm verandert de weg), het kopergwicht (1 oz tegen 2 oz spreidt warmte voordat ze door het diëlektricum duikt), en of het thermische pad onder elke die echt is aangesloten. Een print met dun diëlektricum en één ounce is vaak prima — maar vraag de opbouwtekening, want de offerte toont die niet."
+      },
+      {
+        "h": "Hoe u het beslecht zonder thermisch lab",
+        "p": "Laat beide monsters dertig minuten op de nominale stroom draaien in de omgeving die de reclame zal zien, en lees daarna de behuizing met een contactsonde op het gemarkeerde Tc-punt. Vergelijk dat getal met de L70-basis op de datasheet — is die bij 25 °C omgeving gemeten en staat uw bak op 45 °C, dan zijn de uren een extrapolatie, geen belofte. Tien graden stijging halveert de geprojecteerde levensduur ruwweg, en daarom is deze meting meer waard dan de naam van de print."
+      }
+    ],
+    "ratings": [
+      { "text": "FR4 hars-glas 0,1–0,3 W/mK; aluminiumprint 1–3 W/mK" },
+      { "text": "1 oz tegen 2 oz verandert het spreiden voordat de warmte door het diëlektricum duikt" },
+      { "text": "gelezen op het gemarkeerde punt, op nominale stroom, na 30 minuten" },
+      { "text": "een projectie vanaf Tc; tien graden warmer halveert haar ruwweg" }
+    ],
+    "faq": [
+      {
+        "q": "Kan een 12 V-strip op FR4?",
+        "a": "Ja, en de meeste strips met laag vermogen zijn dat. De dichtheid per meter is wat telt: 60 diodes per meter bij lage stroom is een ander thermisch geval dan 120 diodes op volle aansturing. Draait de strip gesloten in een aluminium profiel met diffuser, dan doet het profiel het spreiden sowieso."
+      },
+      {
+        "q": "Helpt een dikkere aluminiumdrager?",
+        "a": "Minder dan het diëlektricum en het koper. Dikte spreidt warmte zijwaarts over een langere afstand, wat uitmaakt op een lange smalle module en nauwelijks op 30 mm vierkant. Van 1,0 naar 1,6 mm is normaal voor stijfheid; naar 3 mm koopt u spreiding en gewicht, geen koelere die op zichzelf."
+      },
+      {
+        "q": "Kunnen FR4- en aluminiummodules in één bak?",
+        "a": "Fysiek wel, en de twee draaien bij dezelfde stroom op verschillende behuizingstemperaturen — dat betekent een verschillend verouderingstempo over jaren. Zitten ze op hetzelfde vlak, dan is de gemengde print de reden dat één kant van de bak het eerst afwijkt. Meng series en wattage gerust; meng printtypen alleen op vlakken die niemand naast elkaar zal vergelijken."
+      }
+    ]
+  }
+}

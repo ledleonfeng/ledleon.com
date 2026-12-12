@@ -1,0 +1,86 @@
+{
+  "cri-and-white": {
+    "title": "Wit zijn drie getallen, niet één",
+    "standfirst": "Kleurtemperatuur zegt warm of koel, CRI zegt hoe eerlijk kleuren eronder ogen, en de tint bepaalt of het wit schoon leest of lichtelijk ziek. Bestel alle drie, of u bestelt een verrassing.",
+    "sections": [
+      {
+        "h": "Drie getallen, drie verschillende taken",
+        "p": "Kleurtemperatuur zet het licht op de as warm-naar-koel en zegt niets over kwaliteit. CRI beschrijft hoe kleuren onder dat licht ogen in vergelijking met een referentie. Tint — de kleine groene of magenta afwijking van de zuivere curve, geschreven als Duv-waarde — is wat een wit vlak schoon, licht groen of licht roze laat lijken. Een reclame kan exact 3000 K halen, een behoorlijke CRI hebben en er toch verkeerd uitzien omdat niemand de tint heeft opgegeven."
+      },
+      {
+        "h": "Wat Ra meet, en wat het overslaat",
+        "p": "Ra middelt acht pastelkleuren tegen een referentielamp, dus het is een goed algemeen getal en een slechte beoordelaar van rood. Verzadigd rood — R9 — wordt apart gerapporteerd en is vaak laag terwijl Ra 80 leest. Daarom kunnen eten, huid en warme merkkleuren dof ogen onder een lamp met een keurige Ra. Een Ra van 90 kost meer en is de moeite waard waar de inhoud kleur heeft; op een effen wit vlak is het grotendeels onzichtbaar. De nieuwere TM-30-methode gebruikt veel meer monsters en rapporteert getrouwheid en kleurbereik apart, wat informatiever is maar lastiger te vergelijken tussen leveranciers."
+      },
+      {
+        "h": "Waar het getal de klus beslist",
+        "p": "Een effen witte lichtbak zonder bedrukte inhoud: consistentie tussen modules en de juiste CCT tellen, en een CRI boven 80 is door de diffuser zelden te zien. Een doorgelicht beeld met gezichten, eten of een merktrood: Ra 90 en een opgegeven minimum voor R9 zijn het geld waard. Een juweliers- of cosmeticabalie: tint telt zwaarder dan CRI, want een groen verschoven wit laat metaal en huid verkeerd lijken voordat iemand kleurgetrouwheid opmerkt. Bepaal in welk van de drie gevallen u zit vóór de offerte, niet na de montage."
+      },
+      {
+        "h": "Hoe u het op de order schrijft",
+        "p": "Temperatuur met haar bin, Ra met een ondergrens, R9 met een ondergrens als kleur telt, en een tintvoorkeur als neutraal of als Duv-limiet. Verifieer daarna op het echte vlak: meet bij de werkelijke stroom en temperatuur, fotografeer tegen een grijskaart, en bewaar die foto bij het batchrecord. De laatste stap beslecht de discussies, want een spectrometermeting op de afgewerkte reclame verslaat elk getal op een datasheet."
+      }
+    ],
+    "ratings": [
+      { "text": "warm of koel; zegt niets over kleureerlijkheid" },
+      { "text": "het gemiddelde van acht pastelmonsters; een algemene score" },
+      { "text": "verzadigd rood, apart gerapporteerd en vaak laag" },
+      { "text": "de tintafwijking; wat wit schoon of groen laat lijken" }
+    ],
+    "faq": [
+      {
+        "q": "Is een hogere CRI altijd beter?",
+        "a": "Niet op een effen wit vlak: u betaalt voor iets wat de diffuser verbergt. Bij gekleurde inhoud is het de moeite waard, en zelfs dan telt R9 even zwaar als het gemiddelde. Koop de CRI die de inhoud nodig heeft, niet die de brochure vooraan zet."
+      },
+      {
+        "q": "Verandert de diffuser de kleur?",
+        "a": "Enigszins. Elke witte diffuser absorbeert ongelijkmatig over het spectrum, en dikkere of meer gepigmenteerde plaat verschuift de tint meer dan de kleurtemperatuur. Daarom hoort de eindcontrole op het afgewerkte vlak, niet op een kale module op een werkbank."
+      },
+      {
+        "q": "Waarom lijkt het wit licht groen?",
+        "a": "Een positieve Duv — het licht zit boven de zuivere curve, aan de groene kant — en dat is een fosfor- en binvraag, geen defect. Schrijf neutraal of een Duv-limiet in de order, en vergelijk twee reels onder dezelfde omstandigheden voordat u een hele batch afkeurt."
+      }
+    ]
+  },
+  "ip68-conditions": {
+    "title": "IP68 is een lege regel tot de voorwaarden er staan",
+    "standfirst": "De acht heeft geen vaste diepte en geen vaste tijd — de maker levert beide. Staan die twee getallen niet in uw contract, dan hebt u een woord gekocht.",
+    "sections": [
+      {
+        "h": "Acht is het niveau dat u een vraag terugstelt",
+        "p": "Niveau vijf, zes en zeven liggen vast: een omschreven straal, of één meter gedurende dertig minuten. Niveau acht is continue onderdompeling, en de norm laat diepte en duur bewust aan de fabrikant, omdat continu bedrijf alles dekt van een fonteinfit­ting tot een havenlicht. Een kaal IP68 op een datasheet is dus geen specificatie, het is een uitnodiging om te vragen. Een bruikbare leest als een zin: twee meter, vierentwintig uur, zoet water, nieuw monster, getest volgens de onderdompelingsclausule van de indringingsnorm."
+      },
+      {
+        "h": "Wat een bruikbare IP68-regel bevat",
+        "p": "Diepte, duur, soort water, toestand van het monster, en de testclausule. Voeg temperatuur toe als de reclame in de zon of in een koude ruimte staat, want druk en uitzetting veranderen ermee. Voeg de acceptatieregel toe: geen schadelijke indringing, en de functie nog binnen tolerantie na het bad, niet alleen een droog interieur. Kan een leverancier deze vijf punten niet schriftelijk leveren, dan is het getal dat hij noemt marketing, en moet de prijs op die basis worden vergeleken."
+      },
+      {
+        "h": "Waar een IP68-reclame alsnog faalt",
+        "p": "Bij de kabeldoorvoer, bij de pakking na een paar zomers blijvende vervorming, en bij de naad waar zout is uitgekristalliseerd en de afdichting heeft opengewerkt. De onderdompelingstest gebeurt bij één temperatuur en cyclust die niet, dus een behuizing die bij kamertemperatuur slaagt kan water op en neer pompen wanneer ze in de zon warm wordt en ’s nachts afkoelt. En een IP68-behuizing is meestal dicht zonder vent, wat betekent dat de condens die een IP67-reclame ruïneert uit een IP68-bak nog minder uitwegen heeft."
+      },
+      {
+        "h": "Hoe u het in het contract zet",
+        "p": "Schrijf de regel met diepte en tijd, noem de testclausule, en voeg een first-article-onderdompeling voor het project toe plus een monster per batch bij herhaalorders. Eis reserveonderdelen: één pakking en één wartel per tien units is goedkope verzekering. Voeg een montagetekening bij met de doorvoer naar beneden en een druiplus, en benoem wat de classificatie laat vervallen — doorgeknipte aders, een extra gat, een wartel van de verkeerde maat. Dan heeft het getal een betekenis die u kunt afdwingen, in plaats van een woord dat u alleen kunt herhalen."
+      }
+    ],
+    "ratings": [
+      { "text": "diepte en duur komen van de maker, niet van de norm" },
+      { "text": "noem de onderdompelingsclausule, of het rapport is niet te controleren" },
+      { "text": "first article plus één monster per batch, niet één test ooit" },
+      { "text": "doorgeknipte aders, een extra gat of een verkeerde wartel beëindigt de classificatie" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik IP68 op tien meter opgeven?",
+        "a": "Ja, maar het ontwerp verandert: dikkere wanden, volledig gepotte elektronica, geen vent, zwaardere wartels, en een echte test op die diepte. Reken op een hogere prijs en langere levertijd, en op minder onderhoudbaarheid. Is de diepte alleen incidenteel, dan is een goed gebouwde IP67 met goede afwatering meestal de betere koop."
+      },
+      {
+        "q": "Betekent IP68 dat ik het mag ingraven?",
+        "a": "Nee. Onderdompeling in schoon water zegt niets over gronddruk, afwatering, wortels of bodemchemie. Ingraven is een ander ontwerpprobleem en vraagt een eigen specificatie, meestal een hogere beschermingsklasse plus mechanische bescherming."
+      },
+      {
+        "q": "Waarom is IP68 zoveel duurder?",
+        "a": "Omdat behuizing, potting, wartels en testen allemaal veranderen, en elke batch meestal een onderdompelingsmonster krijgt in plaats van een eenmalig certificaat. Een deel van de prijs is het ontwerp, een deel het bewijs. Vraag waarvoor u betaalt — het tweede deel is wat de claim bruikbaar maakt."
+      }
+    ]
+  }
+}

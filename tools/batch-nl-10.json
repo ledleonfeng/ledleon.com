@@ -1,0 +1,86 @@
+{
+  "ip-test-reality": {
+    "title": "IP67 is een laboratoriumuitslag, geen belofte uit het veld",
+    "standfirst": "De twee cijfers beschrijven één stoftest en één watertest op een nieuw monster. Alles wat een reclame buiten de das om doet — zon, zout, warmtecycli, een hogedrukreiniger — gebeurt nadat de test is afgelopen.",
+    "sections": [
+      {
+        "h": "Waar de cijfers het monster echt doorheen sturen",
+        "p": "Het eerste cijfer is stof: een zes betekent dat de behuizing in een stofkamer stond met een vacuüm dat lucht naar binnen trok, en dat er geen stof in kwam. Het tweede is water, en elk niveau is een andere test, geen zwaardere versie van de vorige. Een zes is een krachtige straal uit een mondstuk van twaalf en een halve millimeter op drie meter, drie minuten lang. Een zeven is onderdompeling in zoet water op één meter, dertig minuten. Beide gebeuren op een schoon, nieuw, niet-verouderd monster, in een laboratorium, één keer."
+      },
+      {
+        "h": "Zeven betekent niet dieper, het betekent kort",
+        "p": "Onderdompeling op één meter gedurende dertig minuten is de hele claim van een zeven. Een reclame in een put, een plantenbakvoet die regen vasthoudt, een fundering onder de grondwaterstand — die staan allemaal dieper en langer in water dan de test. Een acht is continue onderdompeling, maar op de diepte en duur die de maker opgeeft, dus de twee cijfers alleen zeggen bijna niets: het getal erna telt zwaarder. Schrijft een leverancier IP68 zonder voorwaarden, dan is er geen claim om te controleren."
+      },
+      {
+        "h": "De test stopt voordat het moeilijke deel begint",
+        "p": "Geen enkele IP-test brengt ultraviolet aan, geen zoutnevel, geen honderd warmtecycli. Ze veroudert de pakking niet, ze hangt de module niet aan zijn kabel, en ze zet er geen hogedrukreiniger op — een straal ver voorbij een zes en de meest voorkomende manier waarop een dichte reclame op een schoondag vol water loopt. En de storing die mensen echt zien is condens: warme vochtige lucht komt overdag binnen, koelt ’s nachts af, er ontstaat water aan de binnenkant, en de reclame ‘lekt’ zonder enige lekkage. Daarom doen een ademvent en een correct aangedraaide wartel meer voor een vlak van vijf jaar dan nog een cijfer op het etiket."
+      },
+      {
+        "h": "Wat u vraagt in plaats van het etiket",
+        "p": "Vier dingen: het testrapport, met diepte, duur, laboratorium en datum, op een monster van dezelfde constructie; het pakkingmateriaal, want silicone houdt het in zon en warmte langer uit dan EPDM; de specificatie van de wartel en het moment waarop hij is aangedraaid; en of de behuizing een ademvent heeft. Dan de montage: wartel omlaag, een druiplus in de kabel, niets opgesloten waar water blijft staan. Die vijf punten bepalen of het getal twee winters overleeft, en geen ervan staat in de twee cijfers."
+      }
+    ],
+    "ratings": [
+      { "text": "stralen: krachtige spray vanaf drie meter, drie minuten" },
+      { "text": "onderdompeling: zoet water, één meter, dertig minuten, nieuw monster" },
+      { "text": "continue onderdompeling, maar alleen op de opgegeven diepte en duur" },
+      { "text": "een ademvent vereffent de druk, zodat er minder condens binnen ontstaat" }
+    ],
+    "faq": [
+      {
+        "q": "Kan een reclame met IP67 in staand water staan?",
+        "a": "Nee. De claim is dertig minuten op één meter, in zoet water, één keer. Staand water is dieper, langer, en vaak niet zoet. Kan de montage water vasthouden, los dan de montage op voordat u een hoger cijfer koopt."
+      },
+      {
+        "q": "Mag ik een dichte reclame met de hogedrukreiniger doen?",
+        "a": "Ga ervan uit dat het binnenkomt. Een hogedrukreiniger gaat ver voorbij een zes, en de wartel en pakking zijn de zwakke punten. Was met de hand op lage druk, houd het mondstuk van de naden af, en controleer de pakking daarna."
+      },
+      {
+        "q": "Waarom besloeg een dichte reclame na twee winters?",
+        "a": "Bijna altijd condens, geen lek: vochtige lucht kwam binnen, koelde af en gaf het water terug aan de binnenkant van het vlak. De oplossing is een vent plus een ademende weg, geen extra kit. De volledige diagnose staat in de notitie over waarom een dichte reclame toch beslaat."
+      }
+    ]
+  },
+  "warranty-what-covers": {
+    "title": "Een garantie is een looptijd plus een lijst",
+    "standfirst": "Vijf jaar betekent niets tot u leest wat erin zit: uren, temperatuur, welke onderdelen, wie het transport betaalt, en wat het stilzwijgend laat vervallen.",
+    "sections": [
+      {
+        "h": "Het getal is het kortste deel van de zin",
+        "p": "Een garantie is een looptijd plus voorwaarden, en de voorwaarden doen het echte werk: een maximale bedrijfstemperatuur, een maximaal aantal uren, of de voeding binnen of buiten zit, en of de claim vervanging, credit of pro rata is. Twee leveranciers kunnen beide vijf jaar zeggen terwijl de een vijftigduizend uur bij zestig graden dekt en de ander vijfentwintigduizend bij veertig. Zet looptijd, urenplafond en temperatuur als drie aparte regels in de offerte, want zo worden ze later besproken."
+      },
+      {
+        "h": "Wat er normaal binnen valt",
+        "p": "Meestal: een doa-venster in dagen, module-uitval bij normaal gebruik, uitval van de voeding binnen dezelfde periode, en lumenbehoud als er een L-getal is opgeschreven. Lees of het verhaal een vervangend onderdeel of een credit is — dat is heel verschillend wanneer de reclame al aan de muur hangt. En lees de startdatum: die begint meestal bij verzending, niet bij montage, dus een traag project kan maanden verliezen voordat de reclame überhaupt brandt."
+      },
+      {
+        "h": "Wat er normaal buiten valt",
+        "p": "Water dat via een omhoog gerichte wartel binnenkwam, overspanning en bliksem, omgekeerde polariteit, doorgeknipte of verlengde aders, een voeding die niet bij de last past, mechanische schade bij hantering, en de arbeid en het transport van de wissel. Dat zijn geen verborgen trucs — het is de normale grens van een onderdelengarantie. Het punt dat u vóór de bestelling moet bespreken is de ader: sterft de garantie op het moment dat u de kabel doorknipt, vraag dan de connectoruitvoering, want op locatie knipt altijd iemand hem door."
+      },
+      {
+        "h": "Hoe u claimt zonder ruzie",
+        "p": "Vier dingen maken een claim snel: de batch- of lotcode van het etiket, foto’s van de storing en van het etiket op hetzelfde exemplaar, meterwaarden aan het verre einde (spanning en stroom), en een foto van de montage zoals gebouwd. Bewaar één uitgevallen exemplaar en gooi de partij niet weg — een leverancier kan niet analyseren wat is weggegooid. Diezelfde vier punten beschermen u ook wanneer de echte oorzaak de installatie is, omdat ze dat vroeg laten zien in plaats van na de discussie."
+      }
+    ],
+    "ratings": [
+      { "text": "het plafond dat de claim meestal beslist, niet de jaren" },
+      { "text": "een kort venster voor doa, geteld in dagen" },
+      { "text": "deelcredit in plaats van vervanging na het eerste jaar" },
+      { "text": "bij het doorknippen van de ader eindigt meestal de garantie" }
+    ],
+    "faq": [
+      {
+        "q": "Is vijf jaar hetzelfde als vijftigduizend uur?",
+        "a": "Alleen als de reclame vierentwintig uur per dag brandt. Bij twaalf uur per nacht is vijf jaar ongeveer tweeëntwintigduizend uur, dus een urenplafond van vijfentwintigduizend is krapper dan de kalender suggereert. Doe de vermenigvuldiging voordat u twee aanbiedingen vergelijkt."
+      },
+      {
+        "q": "Wie betaalt het transport bij een vervanging?",
+        "a": "Meestal betaalt de koper de retour en de leverancier de zending, of betaalt niemand iets en wacht het onderdeel op de volgende order. Vraag schriftelijk welke van de drie het is; bij een kleine order kan het transport meer kosten dan de module, en dat is de echte waarde van de garantie."
+      },
+      {
+        "q": "Vervalt de garantie als ik de ader doorknip?",
+        "a": "Bij de meeste gegoten en gepotte modules wel: de dichte verbinding is de garantiégrens, want aan het geknipte uiteinde komt water binnen. Heeft het project afgeknipte lengtes nodig, bestel dan de connectoruitvoering of vraag vóór productie een schriftelijke uitzondering, niet na de eerste uitval."
+      }
+    ]
+  }
+}

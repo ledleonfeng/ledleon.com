@@ -1,0 +1,44 @@
+{
+  "warranty-claim-form": {
+    "title": "Een garantieclaim is een dossier, geen klacht",
+    "standfirst": "De eerste achtenveertig uur nadat een reclame uitvalt beslissen of de claim überhaupt te beoordelen is. Zes velden, één etiketfoto en twee spanningsmetingen beslechten de meeste gevallen voordat er iets wordt verzonden.",
+    "sections": [
+      {
+        "h": "Drie feiten verdwijnen in het eerste uur",
+        "p": "Gaat een vlak donker, dan is de reflex het paneel eraf halen en een nieuwe module plaatsen. Die ene handeling vernietigt meestal de claim: het uitgevallen onderdeel gaat in de bak, de bedrading raakt verstoord, en niemand schrijft op wat de meter aanwees. De drie dingen die het eerst verdwijnen zijn de datum waarop het symptoom begon, het batch­etiket op de uitgevallen module, en de metingen die zijn gedaan terwijl de storing er nog was. Fotografeer het etiket voordat u iets aanraakt, schrijf datum en tijd op, en meet de voeding bij de uitgang van de driver en nog eens aan het verre einde van de lijn terwijl de reclame nog brandt. Tien minuten werk beslissen of het volgende gesprek over een defect gaat of over een mening."
+      },
+      {
+        "h": "Zes velden die een claim beoordeelbaar maken",
+        "p": "Eén: de modelcode en de lotcode, beide van het etiket gelezen, niet van de factuur. Twee: het aantal getroffen tegen het aantal gemonteerde, plus de montagedatum. Drie: een foto van het etiket, scherp, met de volledige code leesbaar. Vier: het symptoom met een begindatum en een patroon — elke module op de lijn, één module, of een donkere band aan één kant. Vijf: getallen, geen bijvoeglijke naamwoorden — voedingsspanning bij de driveruitgang, voedingsspanning aan het verre einde, stroom als u een tang hebt, en de omgevings- of baktemperatuur. Zes: foto’s bij dezelfde belichting, vlak aan en vlak uit, plus één close-up van de uitgevallen module. Een claim met deze zes is in één antwoord af te doen. Een claim zonder wordt een week vragen, en de lezer begint de installatie te verdenken in plaats van het onderdeel."
+      },
+      {
+        "h": "Vervanging, credit of herstel zijn drie verschillende antwoorden",
+        "p": "Een uitgevallen module binnen de termijn wordt normaal stuk voor stuk vervangen, en de transportvraag wordt beslecht door wie fout zit. Een credit past bij een batch die in kleur afwijkt maar nog bruikbaar is — het paneel blijft hangen en de korting wordt geboekt. Herstel geldt wanneer de fout in de installatie zit: een voeding zonder derating gekozen, een kabel te dun voor de lijn, een wartel die water doorlaat. De claim vroeg in één van deze drie sorteren stopt de discussie over geld voordat ze begint, want elk heeft een andere eigenaar. Vraag eerst wat de klant werkelijk wil: de meeste reclamebedrijven hebben liever dinsdag vier modules dan volgende maand een creditnota."
+      },
+      {
+        "h": "Wat een claim stil laat sneuvelen",
+        "p": "Geen etiket, omdat de module met oplosmiddel is afgeveegd en de print met het stof meeging. Doorgeknipte kabels, omdat het paneel er snel af moest. Een driver vervangen door wat er in de bus lag, wat de stroom verandert en de oorspronkelijke oorzaak verbergt. Twee batches in één lijn gemengd, zodat het patroon niet meer te lezen is. Een claim in maand dertien zonder onderhoudsrecord, op een reclame die nooit is schoongemaakt. Niets daarvan is oneerlijk; het is hoe een drukke week eruitziet. De tegenmaatregel is goedkoop: een etiketfoto bij montage, één regel per reclame in een onderhoudsblad, en de regel dat er niets wordt vervangen voordat het is gefotografeerd."
+      }
+    ],
+    "ratings": [
+      { "text": "fotografeer de lotcode voordat het paneel eraf gaat" },
+      { "text": "voeding bij de driveruitgang en aan het verre einde, reclame nog aan" },
+      { "text": "vervangen, credit of herstel — beslis dat voordat u over geld praat" },
+      { "text": "gooi het uitgevallen stuk niet weg voordat de oorzaak is vastgesteld" }
+    ],
+    "faq": [
+      {
+        "q": "Hoe lang heb ik om een claim in te dienen?",
+        "a": "De termijn loopt vanaf de factuurdatum, niet vanaf de dag dat u het opmerkte, dus dien in zodra het symptoom verschijnt — de vertraging is wat een defect op slijtage laat lijken. Late claims worden nog gelezen, maar een ontbrekend record van wanneer het begon verzwakt ze."
+      },
+      {
+        "q": "Moet ik de uitgevallen module terugsturen?",
+        "a": "Stuur haar wanneer de oorzaak betwist is. Foto’s en twee spanningsmetingen beslechten de meeste claims zonder transport; het onderdeel hoeft alleen te reizen wanneer de vraag is waarom het uitviel in plaats van of het uitviel."
+      },
+      {
+        "q": "Vervangt u een hele reel voor één uitgevallen module?",
+        "a": "Vervanging gebeurt per uitgevallen stuk, tenzij het patroon anders zegt. Clusteren de uitvallen in één lotcode of één productievenster, dan verandert het antwoord en kijken we naar de batch in plaats van naar het stuk."
+      }
+    ]
+  }
+}
