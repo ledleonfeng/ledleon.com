@@ -2515,8 +2515,9 @@ html[lang='ar'] .eyebrow {
 }
 
 /* CJK (zh/ja) does not space words. The headline keeps a real word space in the DOM
-   for correct screen-reader/SEO output; collapse it visually only where it is wrong. */
-html[lang='zh'] .hero h1,
+   for correct screen-reader/SEO output; collapse it visually only where it is wrong.
+   The attribute is BCP-47 (zh-Hans / zh-Hant), so match the prefix, not "zh". */
+html[lang^='zh'] .hero h1,
 html[lang='ja'] .hero h1 {
   word-spacing: -0.26em;
 }
@@ -2765,5 +2766,19 @@ li {
 .spec-table code,
 .m-summary code {
   overflow-wrap: anywhere;
+}
+
+/* 320 px phones: the three-letter locale code (ZHT) plus the burger came 5 px wider
+   than the header in Traditional Chinese. Tighten the trigger instead of hiding it. */
+@media (max-width: 380px) {
+  .nav-right {
+    gap: 9px;
+  }
+
+  .locale {
+    gap: 5px;
+    padding: 6px 7px;
+    font-size: 12px;
+  }
 }
 
