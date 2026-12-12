@@ -138,11 +138,12 @@ const toTopLabel = TO_TOP[lang] ?? TO_TOP.en;
       </svg>
     </a>
   <script is:inline>
-    /* Back to top: show it once the reader is near the end of the page, hide it again
-       at the top. rAF-throttled, no listeners on resize beyond one cheap reading. */
+    /* One passive scroll listener drives two quiet things: the back-to-top button and the
+       shadow under the sticky bar. Both read scrollY only, so the browser never has to
+       re-measure the document. rAF-throttled. */
     (function () {
       var btn = document.querySelector('[data-to-top]');
-      if (!btn) return;
+      var header = document.querySelector('.site-header');
       var ticking = false;
       function nearBottom() {
         var doc = document.documentElement;
@@ -151,7 +152,8 @@ const toTopLabel = TO_TOP[lang] ?? TO_TOP.en;
       }
       function paint() {
         ticking = false;
-        btn.classList.toggle('is-visible', nearBottom());
+        if (btn) btn.classList.toggle('is-visible', nearBottom());
+        if (header) header.classList.toggle('is-scrolled', window.scrollY > 8);
       }
       function onScroll() {
         if (ticking) return;

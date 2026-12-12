@@ -195,6 +195,14 @@ span[id] {
   background: rgba(7, 15, 24, 0.88);
   backdrop-filter: blur(18px) saturate(160%);
   border-bottom: 1px solid var(--line);
+  transition: box-shadow 0.25s, border-color 0.25s;
+}
+
+/* Over content the bar gets a shadow, so the page slides under it instead of meeting
+   it edge to edge. Class is toggled by one passive listener in the layout. */
+.site-header.is-scrolled {
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.38);
+  border-bottom-color: rgba(212, 175, 55, 0.18);
 }
 
 /* Blur behind a sticky bar is one of the most expensive effects on a phone GPU.
@@ -301,6 +309,7 @@ span[id] {
 
 .menu > li > a {
   display: block;
+  position: relative;
   padding: 10px 14px;
   font-size: 13.5px;
   font-weight: 500;
@@ -314,6 +323,27 @@ span[id] {
   background: rgba(255, 255, 255, 0.03);
 }
 
+/* Current section: a 2px gold rule under the label. Colour and rule together, because
+   colour alone is easy to miss on a dark bar and is the only cue for some readers. */
+.menu > li > a.is-active {
+  color: #f4f8fc;
+}
+
+.menu > li > a.is-active::after {
+  content: '';
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  bottom: 3px;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--gold);
+}
+
+.menu > li > a.is-active:hover {
+  color: var(--gold);
+}
+
 .mega {
   position: absolute;
   top: calc(100% + 12px);
@@ -323,16 +353,26 @@ span[id] {
   border: 1px solid var(--line);
   border-radius: 6px;
   padding: 24px;
-  display: none;
+  display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 6px 24px;
   box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
   list-style: none;
+  /* Fades in instead of snapping. Kept out of the hit area and out of the accessibility
+     tree until it opens, so nothing inside is focusable while it is invisible. */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  pointer-events: none;
+  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
 }
 
 .menu > li:hover .mega,
 .menu > li:focus-within .mega {
-  display: grid;
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+  pointer-events: auto;
 }
 
 .mega a {
@@ -344,6 +384,20 @@ span[id] {
 
 .mega a:hover {
   background: rgba(255, 183, 3, 0.08);
+}
+
+/* The range the reader is currently in, marked inside the flyout too. */
+.mega a.is-current {
+  background: rgba(255, 183, 3, 0.07);
+  box-shadow: inset 2px 0 0 var(--gold);
+}
+
+.mega a.is-current b {
+  color: var(--gold);
+}
+
+[dir='rtl'] .mega a.is-current {
+  box-shadow: inset -2px 0 0 var(--gold);
 }
 
 .mega b {
@@ -2049,13 +2103,55 @@ span[id] {
     left: 0;
     right: 0;
     flex-direction: column;
+    /* each row fills the panel and starts on the reading edge, instead of the
+       centred, content-width rows the desktop bar uses */
+    align-items: stretch;
     background: #0b1725;
     border-bottom: 1px solid var(--line);
     padding: 12px;
   }
 
+  .menu.open > li > a {
+    padding: 11px 12px;
+    text-align: start;
+  }
+
+  /* On a phone the flyout cannot be hovered, so the six series are shown as an indented
+     list under "Products" instead of being dropped. */
   .menu.open .mega {
-    display: none !important;
+    display: block;
+    position: static;
+    width: auto;
+    left: auto;
+    top: auto;
+    box-shadow: none;
+    border: 0;
+    border-inline-start: 1px solid var(--line);
+    border-radius: 0;
+    padding: 0;
+    margin: 2px 0 8px 16px;
+    grid-template-columns: 1fr;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    pointer-events: auto;
+    transition: none;
+  }
+
+  .menu.open .mega a {
+    padding: 8px 10px;
+  }
+
+  /* In the stacked menu a full-width underline would read as a divider, so the current
+     section is marked with a bar on the leading edge instead. */
+  .menu.open > li > a.is-active::after {
+    left: auto;
+    right: auto;
+    inset-inline-start: 0;
+    top: 10px;
+    bottom: 10px;
+    width: 2px;
+    height: auto;
   }
 
   .nav-right .btn {
@@ -2186,6 +2282,12 @@ span[id] {
 .nav-search:hover {
   border-color: var(--gold);
   color: var(--gold);
+}
+
+.nav-search.is-active {
+  border-color: var(--line-gold);
+  color: var(--gold);
+  background: rgba(212, 175, 55, 0.08);
 }
 
 .nav-search svg {
@@ -2609,5 +2711,44 @@ li {
     text-align: center;
     max-width: 100%;
   }
+}
+
+/* ---------------------------------------------------------------------------
+   Detail pass — 2026-12-12
+   Numbers that line up, buttons that feel pressed, and a spec table that reads
+   like a datasheet. Layout is untouched.
+--------------------------------------------------------------------------- */
+
+/* Datasheet figures in a proportional face drift out of column alignment
+   ("1,040 lm" next to "980 lm"). Tabular figures make the columns line up. */
+.spec-table td,
+.s-spec-row dd,
+.m-stats b,
+.m-csum b,
+.trust-cell b,
+.chip b,
+.calc-out b,
+.search-count {
+  font-variant-numeric: tabular-nums;
+}
+
+/* The gold button lifts on hover; without this it stays lifted while the finger is
+   down, which reads as a stuck button. */
+.btn-gold:active,
+.btn-ghost:active {
+  transform: translateY(0);
+}
+
+/* A product card is one target: the whole card lifts, the inner tag does not
+   underline twice. */
+.pcard a:hover,
+.ccard a:hover {
+  text-decoration: none;
+}
+
+/* Long model codes inside prose should break rather than push a table wide. */
+.spec-table code,
+.m-summary code {
+  overflow-wrap: anywhere;
 }
 

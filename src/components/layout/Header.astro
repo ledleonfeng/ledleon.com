@@ -16,6 +16,21 @@ const searchLabel = sq(lang, 'search.aria');
 
 const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
 const home = localizePath('/', lang);
+
+/* Which section the reader is in, so the bar can show it. The English pages live at
+   the root and every other language sits behind its prefix, so the prefix is stripped
+   first and the first segment decides. Every product/editorial route below a section
+   keeps that section lit, including the pages that hang off "resources". */
+const here = Astro.url.pathname;
+const bare = lang === 'en' ? here : here.startsWith(`/${lang}/`) ? here.slice(lang.length + 1) : '/';
+const first = (bare.replace(/^\/+/, '').split('/')[0] || '').toLowerCase();
+const RESOURCE_PATHS = ['resources', 'markets', 'tools', 'glossary', 'certifications', 'how-to-buy'];
+const isProducts = first === 'products';
+const isApplications = first === 'applications';
+const isResources = RESOURCE_PATHS.includes(first);
+const isSearch = first === 'search';
+/* Inside a range page, that range also stays lit in the flyout. */
+const currentSeries = isProducts ? (bare.split('/')[2] || '') : '';
 ---
 
 <header class="site-header">
@@ -30,12 +45,19 @@ const home = localizePath('/', lang);
 
     <ul class="menu" id="menu">
       <li>
-        <a href={`${home}#products`}>{t(lang, 'nav.products')} ▾</a>
+        <a
+          class:list={[{ 'is-active': isProducts }]}
+          aria-current={isProducts ? 'page' : undefined}
+          href={`${home}#products`}>{t(lang, 'nav.products')} ▾</a>
         <ul class="mega">
           {
             series.map((s) => (
               <li>
-                <a href={innerPath(`/products/${s.id}/`, lang)}>
+                <a
+                  class:list={[{ 'is-current': s.id === currentSeries }]}
+                  aria-current={s.id === currentSeries ? 'true' : undefined}
+                  href={innerPath(`/products/${s.id}/`, lang)}
+                >
                   <b>{s.data.name[lang] ?? s.data.name.en}</b>
                   <em>{s.data.tagline[lang] ?? s.data.tagline.en}</em>
                 </a>
@@ -44,16 +66,36 @@ const home = localizePath('/', lang);
           }
         </ul>
       </li>
-      <li><a href={innerPath('/applications/', lang)}>{t(lang, 'nav.applications')}</a></li>
-      <li><a href={innerPath('/resources/', lang)}>{t(lang, 'nav.resources')}</a></li>
+      <li>
+        <a
+          class:list={[{ 'is-active': isApplications }]}
+          aria-current={isApplications ? 'page' : undefined}
+          href={innerPath('/applications/', lang)}>{t(lang, 'nav.applications')}</a>
+      </li>
+      <li>
+        <a
+          class:list={[{ 'is-active': isResources }]}
+          aria-current={isResources ? 'page' : undefined}
+          href={innerPath('/resources/', lang)}>{t(lang, 'nav.resources')}</a>
+      </li>
       <li><a href={`${home}#solutions`}>{t(lang, 'nav.solutions')}</a></li>
       <li><a href={`${home}#trust`}>{t(lang, 'nav.factory')}</a></li>
       <li><a href={`${home}#about`}>{t(lang, 'nav.about')}</a></li>
-      <li class="menu-search"><a href={innerPath('/search/', lang)}>{searchLabel}</a></li>
+      <li class="menu-search">
+        <a
+          class:list={[{ 'is-active': isSearch }]}
+          aria-current={isSearch ? 'page' : undefined}
+          href={innerPath('/search/', lang)}>{searchLabel}</a>
+      </li>
     </ul>
 
     <div class="nav-right">
-      <a class="nav-search" href={innerPath('/search/', lang)} aria-label={searchLabel}>
+      <a
+        class:list={['nav-search', { 'is-active': isSearch }]}
+        href={innerPath('/search/', lang)}
+        aria-label={searchLabel}
+        aria-current={isSearch ? 'page' : undefined}
+      >
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <circle cx="11" cy="11" r="7"></circle>
           <path d="M20 20l-3.6-3.6"></path>
