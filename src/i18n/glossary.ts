@@ -250,3 +250,21 @@ const MS_DICT: Record<string, string> = {
     'Enam belas istilah pencahayaan papan tanda dalam satu halaman: modul, sudut pancaran, jarak, kecekapan, CCT, CRI, bin, IP, L70, pemacu CV/CC, susutan voltan dan kedalaman dinding — masing-masing dalam satu ayat yang boleh dipakai.',
 };
 for (const key of Object.keys(MS_DICT)) DICT[key].ms = MS_DICT[key];
+
+/* Dutch (Nederlands) — glossary page chrome. */
+const NL_GLOSS: Record<string, string> = {
+  'gl.crumb': 'Begrippenlijst',
+  'gl.title': 'Begrippenlijst voor LED-reclame — de woorden die kopers en inspecteurs gebruiken',
+  'gl.desc': 'Zestien termen die een order voor reclameverlichting beslissen: module, SMD, COB, lens, bundelhoek, steek, rendement, CCT, CRI, bin, IP, L70, CV- en CC-voedingen, spanningsval en zijkantdiepte.',
+  'gl.lead': 'Elke omschrijving is één zin die u in een offerte of een mail aan een inspecteur kunt zetten. Waar een getal van uw geometrie afhangt, zegt de omschrijving dat in plaats van een universele waarde te noemen.',
+  'gl.more': 'Lees de toelichting',
+  'gl.g1': 'Module en optiek',
+  'gl.g2': 'Licht en kleur',
+  'gl.g3': 'Afdichting en levensduur',
+  'gl.g4': 'Elektrisch en montage',
+  'gl.indexDesc': 'Zestien termen voor reclameverlichting op één pagina: module, bundelhoek, steek, rendement, CCT, CRI, bin, IP, L70, CV/CC-voedingen, spanningsval en zijkantdiepte — elk in één praktische zin.',
+};
+for (const key of Object.keys(NL_GLOSS)) {
+  const row = DICT[key];
+  if (row) row.nl = NL_GLOSS[key];
+}

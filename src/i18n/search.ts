@@ -256,3 +256,21 @@ const MS_SEARCH: Record<string, string> = {
   'search.nojs': 'Carian memerlukan JavaScript. Setiap siri juga boleh dicapai dari menu Produk.',
 };
 searchUi.ms = MS_SEARCH;
+
+const NL_SEARCH: Record<string, string> = {
+  'search.eyebrow': 'Zoeken',
+  'search.title': 'Vind een model, een serie of een toepassing',
+  'search.lead': 'De index dekt elke modelpagina, seriepagina en toepassingspagina, inclusief datasheetwaarden zoals IP-classificatie, vermogen en bundelhoek.',
+  'search.aria': 'Zoek op de site',
+  'search.placeholder': 'TH-A4514, lichtbakbalken, IP68, doosletters…',
+  'search.submit': 'Zoeken',
+  'search.loading': 'Zoeken…',
+  'search.count': '{n} resultaten voor “{q}”',
+  'search.one': '1 resultaat voor “{q}”',
+  'search.empty':
+    'Niets gevonden voor “{q}”. Probeer een modelnummer (TH-A4514), een serienaam of een toepassing zoals “doosletters”.',
+  'search.hint':
+    'Begin met een artikelnummer, een serie of het type reclame dat u bouwt. De resultaten linken direct naar de pagina met de cijfers.',
+  'search.nojs': 'Zoeken vereist JavaScript. Elke serie is ook bereikbaar via het menu Producten.',
+};
+searchUi.nl = NL_SEARCH;

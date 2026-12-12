@@ -232,3 +232,38 @@ CALC_FAQ[1].a.ms = 'Baris beban memberi saiz pemacu dengan rizab dua puluh perat
 DICT['calc.title'].ms = 'Berapa modul LED yang saya perlukan? — kalkulator jarak dan bilangan';
 DICT['calc.desc'].ms = 'Masukkan lebar, tinggi dan kedalaman kotak: dapatkan jarak, bilangan modul, bilangan rangkaian, beban dalam watt dan saiz pemacu. Titik permulaan untuk optik 160°, jarak boleh diubah.';
 
+/* Dutch (Nederlands) — module count calculator. */
+const NL_CALC: Record<string, string> = {
+  'calc.crumb': 'Gereedschap',
+  'calc.title': 'Hoeveel LED-modules heb ik nodig? — steek- en aantallenrekenaar',
+  'calc.desc': 'Vul breedte, hoogte en diepte van de bak in: u krijgt de steek, het aantal modules, het aantal strings, de last in watt en de voeding. Uitgangspunt voor 160°-optiek, steek aanpasbaar.',
+  'calc.h1': 'Steek, aantal en last — uit drie getallen',
+  'calc.lead': 'De steekregel hieronder geldt voor 160°-lenzen: begin met een steek in millimeters gelijk aan de diepte in millimeters. Nauwere optiek staat grotere afstand toe — pas de steek aan en het aantal volgt.',
+  'calc.w': 'Breedte bak (mm)',
+  'calc.h': 'Hoogte bak (mm)',
+  'calc.depth': 'Diepte (mm)',
+  'calc.watt': 'Watt per module',
+  'calc.pitch': 'Steek (mm)',
+  'calc.results': 'Resultaat',
+  'calc.rPitch': 'Gebruikte steek',
+  'calc.rModules': 'Modules',
+  'calc.rStrings': 'Strings van 30',
+  'calc.rWatts': 'Last',
+  'calc.rPsu': 'Voeding bij 80 % marge',
+  'calc.note': 'Een aantal, geen lichtontwerp. Lux op het acryl hangt af van de diffuser en het vlakmateriaal; moet het vlak een luxwaarde van de klant halen, stuur de geometrie dan en wij toetsen het aan de datasheet.',
+  'calc.cta': 'Laat het ons narekenen',
+  'calc.faqTitle': 'Twee dingen die de rekenaar niet kan weten',
+  'calc.related': 'De som achter de regel: diepte bepaalt de steek',
+  'calc.f1q': 'Waarom springt het aantal als ik de diepte wijzig?',
+  'calc.f1a': 'De steek volgt de diepte en het aantal volgt het kwadraat van de steek: diepte halveren betekent ruwweg vier keer zoveel modules voor hetzelfde vlak. Dat is de rekening die een dunne bak presenteert.',
+  'calc.f2q': 'Zitten voedingen en kabel in het resultaat?',
+  'calc.f2a': 'De voeding wel, op 80 % marge. Kabelverlies zit er niet in — daarvoor gebruikt u de spanningsval- en kabelrekentools, met dezelfde indeling als invoer.',
+};
+for (const key of Object.keys(NL_CALC)) {
+  const row = DICT[key];
+  if (row) row.nl = NL_CALC[key];
+}
+CALC_FAQ[0].q.nl = NL_CALC['calc.f1q'];
+CALC_FAQ[0].a.nl = NL_CALC['calc.f1a'];
+CALC_FAQ[1].q.nl = NL_CALC['calc.f2q'];
+CALC_FAQ[1].a.nl = NL_CALC['calc.f2a'];

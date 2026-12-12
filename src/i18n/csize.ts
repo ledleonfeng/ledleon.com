@@ -320,3 +320,52 @@ DICT['cs.cta'].ms = 'Hantar susun atur, terima senarai kabel';
 DICT['cs.title'].ms = 'Kalkulator saiz kabel — keratan terkecil untuk larian LED 12 V dan 24 V';
 DICT['cs.desc'].ms = 'Masukkan voltan bekalan, panjang satu arah, arus beban dan kejatuhan yang anda benarkan: dapatkan keratan minimum, saiz piawai pertama di atasnya dan kejatuhan sebenar pada saiz itu.';
 
+/* Dutch (Nederlands) — cable size tool. */
+const NL_CS: Record<string, string> = {
+  'tools.t4name': 'Kabeldoorsnede bij toegestane val',
+  'tools.t4desc': 'Spanning, lengte, stroom en toegestane val erin; de kleinste standaarddoorsnede die het houdt eruit.',
+  'cs.title': 'Kabelcalculator — kleinste doorsnede voor een 12 V- of 24 V-lijn',
+  'cs.desc': 'Vul voedingsspanning, eenrichtingslengte, laststroom en de toegestane val in. U krijgt de minimale koperdoorsnede, de eerstvolgende standaardmaat en de val die die maat werkelijk geeft.',
+  'cs.h1': 'De kleinste kabel die het verre einde eerlijk houdt',
+  'cs.lead': 'Bepaal eerst welke val u accepteert — 5 % is de werklimiet op constante-spanninglijnen — en laat de som daarna de doorsnede noemen. Die valt bijna nooit op een maat die u kunt kopen, dus het gereedschap rondt naar boven af.',
+  'cs.voltage': 'Voedingsspanning (V)',
+  'cs.length': 'Eenrichtingslengte (m)',
+  'cs.current': 'Laststroom (A)',
+  'cs.limit': 'Toegestane val',
+  'cs.results': 'Resultaat bij koper van 20 °C',
+  'cs.rMin': 'Minimale doorsnede',
+  'cs.rPick': 'Eerstvolgende standaardmaat',
+  'cs.rDrop': 'Val bij die maat',
+  'cs.rPct': 'Aandeel van de voeding',
+  'cs.rVerdict': 'Oordeel',
+  'cs.badgeOk': 'Op de lijst',
+  'cs.badgeWarn': 'Zwaar',
+  'cs.badgeBad': 'Ontwerp aanpassen',
+  'cs.ok': 'Een maat die u vandaag kunt bestellen, en de val blijft onder de grens.',
+  'cs.warn': 'Het werkt, maar boven 2,5 mm² gaat het koper meer kosten dan het probleem. Controleer de lijnlengte en waar de voeding staat voordat u bestelt.',
+  'cs.bad': 'Geen verstandige doorsnede houdt dit bij die spanning. Ga naar 24 V, zet de voeding dichterbij of splits het vlak — de kabel is het verkeerde einde om te repareren.',
+  'cs.note': 'Puur koper bij 20 °C, soortelijke weerstand 0,0172 Ω·mm²/m, lus twee keer geteld. Gebruikte standaardmaten: 0,5 · 0,75 · 1,0 · 1,5 · 2,5 · 4,0 · 6,0 mm². Contactweerstand, vertind koper op temperatuur en CCA komen er allemaal bij, dus behandel de uitkomst als een ondergrens.',
+  'cs.related': 'De redenering achter de getallen, met de volledige tabel: welke kabelmaat een 24 V-lijn nodig heeft',
+  'cs.cta': 'Stuur de indeling, krijg de kabellijst',
+  'cs.faqTitle': 'Drie vragen die dit oproept',
+  'cs.s1h': 'Waarom het antwoord een minimum is, geen maat',
+  'cs.s1p': 'De formule geeft de exacte doorsnede die de val zou houden, en dat getal zegt een leverancier niets. Kabel komt in stappen, dus het bruikbare antwoord is de eerste stap boven de berekening, en daarna de val die die stap echt geeft.',
+  'cs.s2h': 'Wanneer het antwoord “ontwerp aanpassen” is',
+  'cs.s2p': 'Komt het minimum boven 4 mm² uit, dan is de kabel het goedkope deel niet meer. Twee meter 12 V bij 10 A kan meer koper vragen dan de reclame waard is. Dan halveert 24 V de stroom, maakt de voeding dichterbij zetten de lengte een kwart, en halveert het vlak splitsen de stroom nog eens — allemaal goedkoper dan het koper.',
+  'cs.f1q': 'Vervangt dit de spanningsvalcalculator?',
+  'cs.f1a': 'Nee, het zijn twee richtingen van dezelfde som. Deze vraagt welke kabel uw grens houdt; die andere vraagt wat een kabel die u al heeft doet. Gebruik deze bij de offerte, de andere wanneer iemand vasthoudt aan de kabel die al op locatie ligt.',
+  'cs.f2q': 'Waarom 5 % en niet 3 %?',
+  'cs.f2a': 'Drie procent is veiliger en vraagt vaak een maat meer koper. Vijf procent is de werklimiet op constante spanning: daaronder is het verloop op een normaal vlak niet te zien, daarboven wel.',
+  'cs.f3q': 'En de retourleiding?',
+  'cs.f3a': 'Die zit er al in: de tool rekent de lus, dus heen en terug. Daarom is de lengte die u invult de eenrichtingslengte en niet de kabel die u op de rol hebt.',
+};
+for (const key of Object.keys(NL_CS)) {
+  const row = DICT[key];
+  if (row) row.nl = NL_CS[key];
+}
+CS_FAQ[0].q.nl = NL_CS['cs.f1q'];
+CS_FAQ[0].a.nl = NL_CS['cs.f1a'];
+CS_FAQ[1].q.nl = NL_CS['cs.f2q'];
+CS_FAQ[1].a.nl = NL_CS['cs.f2a'];
+CS_FAQ[2].q.nl = NL_CS['cs.f3q'];
+CS_FAQ[2].a.nl = NL_CS['cs.f3a'];

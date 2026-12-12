@@ -329,3 +329,53 @@ DICT['ps.cta'].ms = 'Hantar senarai beban, terima rancangan pemacu';
 DICT['ps.title'].ms = 'Kalkulator saiz bekalan kuasa untuk modul LED';
 DICT['ps.desc'].ms = 'Masukkan watt per modul, bilangan modul, saiz pemacu dan cara ia dipasang: dapatkan jumlah beban, kapasiti boleh guna setiap pemacu, bilangan pemacu dan sejauh mana setiap satu bekerja.';
 
+/* Dutch (Nederlands) — power supply sizing tool. */
+const NL_PS: Record<string, string> = {
+  'ps.title': 'Calculator voor voedingen bij LED-modules',
+  'ps.desc': 'Vul watt per module, aantal modules, voeding en montage in: u krijgt de totale last, de bruikbare capaciteit per voeding, het aantal voedingen en hoe zwaar elk werkt.',
+  'ps.h1': 'Hoeveel voedingen, en hoe zwaar ze werken',
+  'ps.lead': 'Een voeding die op zijn naamplaatwaarde in een gesloten kast draait, leeft kort. De derating hieronder is de gangbare in de reclamebranche: 80 % in open lucht, 65 % in een gesloten behuizing.',
+  'ps.watt': 'Watt per module',
+  'ps.count': 'Modules',
+  'ps.driver': 'Voeding (W)',
+  'ps.enclosure': 'Montage',
+  'ps.open': 'Open lucht — 80 %',
+  'ps.sealed': 'Gesloten kast — 65 %',
+  'ps.results': 'Dimensioneringsresultaat',
+  'ps.rLoad': 'Totale last',
+  'ps.rUsable': 'Bruikbaar per voeding',
+  'ps.rDrivers': 'Benodigde voedingen',
+  'ps.rPerDriver': 'Last per voeding',
+  'ps.rUtil': 'Aandeel van de geïnstalleerde capaciteit',
+  'ps.rVerdict': 'Oordeel',
+  'ps.badgeLight': 'Ruim',
+  'ps.badgeBalanced': 'In balans',
+  'ps.badgeTight': 'Krap',
+  'ps.msgLight': 'Ruim onder het plafond — een kleinere voeding, of minder ervan, kost minder en blijft koeler.',
+  'ps.msgBalanced': 'Binnen de band die de meeste monteurs nastreven: genoeg ruimte voor inschakelstroom en een hete middag, niet zoveel dat de voeding staat te niksen.',
+  'ps.msgTight': 'Dicht bij het plafond dat deze montage toestaat — de volgende warme week laat het zien als flikkering of een kortlevende voeding.',
+  'ps.note': 'Alleen stationaire rekenkunde. Inschakelstroom bij een koude start kan een veelvoud van de bedrijfsstroom zijn; daarom wordt de voeding op bedrijfslast gekozen en de automaat niet. Verliezen in kabel en connectoren komen bovenop dit getal.',
+  'ps.related': 'De regels achter 80 % en 65 %: een voeding matchen',
+  'ps.cta': 'Stuur de lastlijst, krijg het voedingsplan',
+  'ps.faqTitle': 'Drie dingen die de telling verbergt',
+  'ps.s1h': 'Waarom 65 % en niet 100 %',
+  'ps.s1p': 'Elke watt die de last opneemt, verlaat de voeding als licht én als warmte, en een gesloten kast voert die warmte alleen via het oppervlak af. Op naamplaatlast loopt de interne temperatuur boven de condensatorspec, en de elco is het eerste onderdeel dat sterft. De derating koopt elco-leven, geen veiligheidsmarge.',
+  'ps.s2h': 'Waarom de telling nooit exact is',
+  'ps.s2p': 'Voedingen komen in vaste maten en lasten in oneven getallen, dus de laatste voeding blijft altijd deels leeg. Plaats voedingen langs de lijn in plaats van in één hoek: kortere DC-lijnen betekenen minder val, en één voeding per zone betekent dat een storing een zone treft, niet de hele reclame.',
+  'ps.f1q': 'Kan één voeding van 400 W 380 W aan modules dragen?',
+  'ps.f1a': 'Op de werkbank wel. In een gesloten kast, een hele zomer, niet — dat is 95 % van de naamplaat en de elco is het eerste slachtoffer. Bij 65 % draagt dezelfde voeding 260 W, en daarom valt het aantal meestal hoger uit dan verwacht.',
+  'ps.f2q': 'Lost een grotere voeding de spanningsval op?',
+  'ps.f2a': 'Nee. De val zit in de kabel, niet in de voeding: meer vermogen verandert de weerstand van het koper niet. Kies een dikkere doorsnede of ga naar 24 V.',
+  'ps.f3q': 'Is één grote voeding goedkoper dan meerdere kleine?',
+  'ps.f3a': 'Per watt meestal wel, maar u betaalt met één storingspunt en langere DC-lijnen. Bij grote vlakken is de som van kabelverlies en stilstand vaak duurder dan het verschil in aanschaf.',
+};
+for (const key of Object.keys(NL_PS)) {
+  const row = DICT[key];
+  if (row) row.nl = NL_PS[key];
+}
+PS_FAQ[0].q.nl = NL_PS['ps.f1q'];
+PS_FAQ[0].a.nl = NL_PS['ps.f1a'];
+PS_FAQ[1].q.nl = NL_PS['ps.f2q'];
+PS_FAQ[1].a.nl = NL_PS['ps.f2a'];
+PS_FAQ[2].q.nl = NL_PS['ps.f3q'];
+PS_FAQ[2].a.nl = NL_PS['ps.f3a'];

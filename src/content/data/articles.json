@@ -26,7 +26,8 @@
       "zh-TW": "IP65 還是 IP67——第二個數字到底承諾了什麼",
       "hi": "IP65 या IP67 — दूसरा अंक असल में क्या वादा करता है",
       "tr": "IP65 mi IP67 mi — ikinci rakam gerçekte neyi vaat ediyor",
-      "ms": "IP65 atau IP67 — apa yang digit kedua sebenarnya janjikan"
+      "ms": "IP65 atau IP67 — apa yang digit kedua sebenarnya janjikan",
+      "nl": "IP65 of IP67 — wat het tweede cijfer echt belooft"
     },
     "standfirst": {
       "en": "Buyers compare the two as if one were a better version of the other. They are two different tests, and on a sign the part that fails first is usually the cable entry, not the number on the label.",
@@ -46,7 +47,8 @@
       "zh-TW": "買家把這兩個等級當成「高配與低配」來比。它們其實是兩種不同的試驗；而在招牌上先出問題的，通常是出線口，不是標籤上的那個數字。",
       "hi": "ख़रीदार इन दोनों की तुलना ऐसे करते हैं जैसे एक दूसरे का बेहतर संस्करण हो। ये दो अलग टेस्ट हैं, और साइन पर जो हिस्सा पहले फ़ेल होता है वह आमतौर पर केबल एंट्री होती है, लेबल का अंक नहीं।",
       "tr": "Alıcılar ikisini, biri diğerinin daha iyi sürümüymüş gibi karşılaştırır. Oysa bunlar iki ayrı testtir ve bir tabelada ilk bozulan parça genelde etiketteki rakam değil, kablo girişidir.",
-      "ms": "Pembeli membandingkan keduanya seolah-olah satu versi lebih baik daripada yang lain. Ia dua ujian berbeza, dan pada papan tanda bahagian yang gagal dahulu biasanya kemasukan kabel, bukan nombor pada label."
+      "ms": "Pembeli membandingkan keduanya seolah-olah satu versi lebih baik daripada yang lain. Ia dua ujian berbeza, dan pada papan tanda bahagian yang gagal dahulu biasanya kemasukan kabel, bukan nombor pada label.",
+      "nl": "Kopers vergelijken de twee alsof de één een betere versie van de ander is. Het zijn twee verschillende tests, en op een reclame geeft meestal de kabeldoorvoer als eerste op, niet het cijfer op het label."
     },
     "sections": [
       {
@@ -68,7 +70,8 @@
           "zh-TW": "第一位是防塵，6 已經是上限",
           "hi": "पहला अंक धूल का है, और 6 आख़िरी पड़ाव है",
           "tr": "İlk rakam tozla ilgilidir ve 6 işin sonudur",
-          "ms": "Digit pertama ialah tentang habuk, dan 6 ialah penghujung skala"
+          "ms": "Digit pertama ialah tentang habuk, dan 6 ialah penghujung skala",
+          "nl": "Het eerste cijfer gaat over stof, en 6 is het einde van de rit"
         },
         "p": {
           "en": "In IP65 and IP67 the first digit is identical: 6, dust-tight. There is no 7 or 8 in that position — a 6 means no dust ingress at all under the test, and that is as far as the scale goes. Everything that differs between the two ratings therefore sits in the second digit, and that digit is only about water.",
@@ -88,7 +91,8 @@
           "zh-TW": "IP65 和 IP67 的第一位完全一樣：6，塵密。這一位沒有 7 也沒有 8——6 就是在試驗條件下完全不進塵，已經是量程盡頭。所以兩個等級的差別全部落在第二位，而第二位只講水。",
           "hi": "IP65 और IP67 में पहला अंक एक ही है: 6, धूल-रोधी। उस जगह 7 या 8 नहीं होता — 6 का मतलब है कि टेस्ट में धूल बिल्कुल नहीं घुसी, और स्केल यहीं ख़त्म हो जाता है। इसलिए दोनों रेटिंग में जो कुछ फ़र्क़ है वह दूसरे अंक में है, और वह अंक सिर्फ़ पानी का है।",
           "tr": "IP65 ve IP67'de ilk rakam aynıdır: 6, toz geçirmez. O basamakta 7 ya da 8 yoktur — 6, test sırasında hiç toz girişi olmadığı anlamına gelir ve ölçek burada biter. Yani iki sınıf arasındaki bütün fark ikinci rakamdadır ve o rakam yalnızca suyla ilgilidir.",
-          "ms": "Dalam IP65 dan IP67 digit pertama sama: 6, kalis habuk. Tiada 7 atau 8 di kedudukan itu — 6 bermaksud tiada habuk masuk langsung di bawah ujian, dan itu sejauh mana skala itu pergi. Segala yang berbeza antara dua penarafan itu terletak pada digit kedua, dan digit itu hanya tentang air."
+          "ms": "Dalam IP65 dan IP67 digit pertama sama: 6, kalis habuk. Tiada 7 atau 8 di kedudukan itu — 6 bermaksud tiada habuk masuk langsung di bawah ujian, dan itu sejauh mana skala itu pergi. Segala yang berbeza antara dua penarafan itu terletak pada digit kedua, dan digit itu hanya tentang air.",
+          "nl": "Bij IP65 en IP67 is het eerste cijfer gelijk: 6, stofdicht. Er is geen 7 of 8 op die plek — een 6 betekent dat er onder de test helemaal geen stof binnenkomt, en verder gaat de schaal niet. Alles wat de twee classificaties onderscheidt zit dus in het tweede cijfer, en dat cijfer gaat alleen over water."
         }
       },
       {
@@ -110,7 +114,8 @@
           "zh-TW": "第二位是另一場試驗，不是更高的分數",
           "hi": "दूसरा अंक अलग टेस्ट है, ऊँचा स्कोर नहीं",
           "tr": "İkinci rakam daha yüksek bir puan değil, başka bir testtir",
-          "ms": "Digit kedua ialah ujian berbeza, bukan skor lebih tinggi"
+          "ms": "Digit kedua ialah ujian berbeza, bukan skor lebih tinggi",
+          "nl": "Het tweede cijfer is een andere test, geen hogere score"
         },
         "p": {
           "en": "IPX5 is a 6.3 mm nozzle at 12.5 litres per minute from 3 metres, for at least 3 minutes. IPX6 widens the nozzle to 12.5 mm and raises the flow to 100 litres per minute at 100 kPa. IPX7 stops being a jet test altogether: the enclosure goes 1 metre under water for 30 minutes. IPX8 is continuous immersion, and the depth and duration are agreed with the manufacturer rather than fixed by the standard. A seal that holds at 100 litres per minute is not automatically the seal that survives half an hour at one metre — the direction of the pressure and the duration are different.",
@@ -130,7 +135,8 @@
           "zh-TW": "IPX5 是 6.3 mm 噴嘴、12.5 L/min、距離 3 m、持續至少 3 分鐘。IPX6 把噴嘴加寬到 12.5 mm，流量提到 100 L/min、壓力 100 kPa。IPX7 乾脆不是噴水試驗了：外殼浸在 1 m 深水下 30 分鐘。IPX8 是持續浸沒，深度與時長由廠商與買方約定，標準本身不給固定值。能在 100 L/min 下扛住的密封，不等於能在 1 m 水下扛半小時——壓力方向與持續時間都不同。",
           "hi": "IPX5 यानी 6.3 मिमी नोज़ल, 3 मीटर से, 12.5 लीटर प्रति मिनट, कम से कम 3 मिनट। IPX6 नोज़ल को 12.5 मिमी कर देता है और बहाव 100 kPa पर 100 लीटर प्रति मिनट कर देता है। IPX7 जेट टेस्ट ही नहीं है: एनक्लोज़र 1 मीटर पानी के नीचे 30 मिनट। IPX8 लगातार डूबा रहना है, और गहराई व अवधि मानक से नहीं, निर्माता से तय होती है। जो सील 100 लीटर प्रति मिनट पर टिकती है, वह अपने आप 1 मीटर पर आधे घंटे नहीं टिकेगी — दबाव की दिशा और अवधि, दोनों अलग हैं।",
           "tr": "IPX5, 3 metreden dakikada 12,5 litre debiyle 6,3 mm nozul demektir; en az 3 dakika. IPX6 nozulu 12,5 mm'ye çıkarır ve debiyi 100 kPa'da dakikada 100 litreye yükseltir. IPX7 artık bir jet testi değildir: gövde 1 metre su altında 30 dakika kalır. IPX8 sürekli daldırmadır ve derinlik ile süre standart tarafından sabitlenmek yerine üreticiyle kararlaştırılır. Dakikada 100 litrede tutan bir conta, otomatik olarak bir metrede yarım saat dayanan conta değildir — basıncın yönü ve süresi farklıdır.",
-          "ms": "IPX5 ialah muncung 6.3 mm pada 12.5 liter seminit dari 3 meter, sekurang-kurangnya 3 minit. IPX6 melebarkan muncung kepada 12.5 mm dan menaikkan aliran kepada 100 liter seminit pada 100 kPa. IPX7 berhenti menjadi ujian semburan sama sekali: selongsong diletakkan 1 meter di bawah air selama 30 minit. IPX8 ialah rendaman berterusan, dan kedalaman serta tempohnya dipersetujui dengan pengeluar, bukan ditetapkan oleh piawaian. Kedap yang bertahan pada 100 liter seminit tidak dengan sendirinya kedap yang bertahan setengah jam pada satu meter — arah tekanan dan tempohnya berbeza."
+          "ms": "IPX5 ialah muncung 6.3 mm pada 12.5 liter seminit dari 3 meter, sekurang-kurangnya 3 minit. IPX6 melebarkan muncung kepada 12.5 mm dan menaikkan aliran kepada 100 liter seminit pada 100 kPa. IPX7 berhenti menjadi ujian semburan sama sekali: selongsong diletakkan 1 meter di bawah air selama 30 minit. IPX8 ialah rendaman berterusan, dan kedalaman serta tempohnya dipersetujui dengan pengeluar, bukan ditetapkan oleh piawaian. Kedap yang bertahan pada 100 liter seminit tidak dengan sendirinya kedap yang bertahan setengah jam pada satu meter — arah tekanan dan tempohnya berbeza.",
+          "nl": "IPX5 is een spuitmond van 6,3 mm met 12,5 liter per minuut vanaf 3 meter, minstens 3 minuten lang. IPX6 verbreedt de mond tot 12,5 mm en verhoogt het debiet naar 100 liter per minuut bij 100 kPa. IPX7 is helemaal geen straaltest meer: de behuizing gaat 1 meter onder water, 30 minuten. IPX8 is permanente onderdompeling, en diepte en duur worden met de fabrikant afgesproken in plaats van door de norm vastgelegd. Een afdichting die 100 liter per minuut houdt, is niet automatisch de afdichting die een half uur op één meter overleeft — de richting van de druk en de duur verschillen."
         }
       },
       {
@@ -152,7 +158,8 @@
           "zh-TW": "招牌失效，多半不是從面板開始",
           "hi": "साइन पर ख़राबी शायद ही कभी फेस से शुरू होती है",
           "tr": "Bir tabelada arıza nadiren yüzden başlar",
-          "ms": "Pada papan tanda, kegagalan jarang bermula pada muka"
+          "ms": "Pada papan tanda, kegagalan jarang bermula pada muka",
+          "nl": "Op een reclame begint het falen zelden aan de voorkant"
         },
         "p": {
           "en": "A module that passes IP67 in a laboratory still fails in the field if the cable entry is a plain gland and water runs down the cable. That is why we specify the entry, not only the rating: the injection-moulded body forms lens and housing in one shot, the cable leaves through that same moulded part, and the entry is potted rather than gasketed. On a channel letter we would rather have IP66 with a potted entry than IP67 with a rubber grommet.",
@@ -172,7 +179,8 @@
           "zh-TW": "實驗室裡過了 IP67 的模組，如果出線口只是一個普通鎖頭、水順著線往下流，現場照樣進水。所以我們把出線口寫進規格，而不只寫等級：射出成型本體一次成型出透鏡與殼體，出線走同一個成型件，出線口是灌封而不是靠膠圈壓。做立體字，我們寧要「IP66 + 灌封出線」，也不要「IP67 + 橡膠護套」。",
           "hi": "लैब में IP67 पास करने वाला मॉड्यूल फ़ील्ड में फिर भी फ़ेल होता है अगर केबल एंट्री सादा ग्लैंड है और पानी केबल के सहारे नीचे बहता है। इसीलिए हम सिर्फ़ रेटिंग नहीं, एंट्री भी तय करते हैं: इंजेक्शन-मोल्डेड बॉडी में लेंस और हाउसिंग एक ही शॉट में बनते हैं, केबल उसी मोल्डेड हिस्से से निकलती है, और एंट्री गैसकेट से नहीं, पॉटिंग से बंद होती है। चैनल लेटर पर हमें रबर ग्रोमेट वाली IP67 से पॉटेड एंट्री वाली IP66 ज़्यादा पसंद है।",
           "tr": "Laboratuvarda IP67'yi geçen bir modül, kablo girişi düz bir rakor ise ve su kablodan aşağı akıyorsa sahada yine arızalanır. Bu yüzden yalnızca sınıfı değil girişi de tanımlıyoruz: enjeksiyonla dökülen gövde lens ile housing'i tek seferde biçimlendirir, kablo aynı döküm parçadan çıkar ve giriş conta yerine dökümle kapatılır. Bir kanal harfte kauçuk bir grometli IP67 yerine dökümlü girişli IP66'yı tercih ederiz.",
-          "ms": "Modul yang lulus IP67 di makmal masih gagal di lapangan jika kemasukan kabelnya gland biasa dan air mengalir turun pada kabel. Sebab itu kami menetapkan kemasukan itu, bukan hanya penarafan: badan acuan suntikan membentuk kanta dan selongsong dalam satu tembakan, kabel keluar melalui bahagian acuan yang sama, dan kemasukannya didamarkan resin bukan digasket. Pada huruf kanal kami lebih suka IP66 dengan kemasukan berdamas daripada IP67 dengan grommet getah."
+          "ms": "Modul yang lulus IP67 di makmal masih gagal di lapangan jika kemasukan kabelnya gland biasa dan air mengalir turun pada kabel. Sebab itu kami menetapkan kemasukan itu, bukan hanya penarafan: badan acuan suntikan membentuk kanta dan selongsong dalam satu tembakan, kabel keluar melalui bahagian acuan yang sama, dan kemasukannya didamarkan resin bukan digasket. Pada huruf kanal kami lebih suka IP66 dengan kemasukan berdamas daripada IP67 dengan grommet getah.",
+          "nl": "Een module die in het laboratorium IP67 haalt, begeeft het in het veld als de kabeldoorvoer een gewone wartel is en het water langs de kabel naar binnen loopt. Daarom specificeren we de doorvoer, niet alleen de classificatie: het injectiegegoten lichaam vormt lens en behuizing in één slag, de kabel verlaat datzelfde gegoten deel en de doorvoer is volgegoten in plaats van met een pakking afgesloten. In een doosletter hebben we liever IP66 met een volgegoten doorvoer dan IP67 met een rubberen tule."
         }
       },
       {
@@ -194,7 +202,8 @@
           "zh-TW": "按水真正落在哪裡來選",
           "hi": "पानी असल में कहाँ गिरता है, उसी से चुनाव",
           "tr": "Seçimi suyun gerçekte nereye düştüğüne göre yapıyoruz",
-          "ms": "Cara kami memilih, mengikut tempat air sebenarnya mendarat"
+          "ms": "Cara kami memilih, mengikut tempat air sebenarnya mendarat",
+          "nl": "Hoe wij kiezen, naar waar het water werkelijk landt"
         },
         "p": {
           "en": "Sheltered reveals and interior detail: IP65 is enough and it is cheaper. General exterior letters under a fascia: IP66. Positions where water pools or runs across the face — low letters, sills, coastal facades: IP67 or IP68 as the datasheet states. The rule we follow is to mark the exposed sections on the drawing and let the class change there, instead of buying the highest number for the whole run.",
@@ -214,7 +223,8 @@
           "zh-TW": "有遮擋的凹槽與室內細部：IP65 夠用，也更便宜。屋簷下的普通戶外字：IP66。會積水或水從面板上淌過位置——低處的字、臺沿、海邊立面：按規格書上的 IP67 或 IP68。我們的做法是在圖紙上標出暴露段，等級就在那一段變，而不是整條線一律買最高等級。",
           "hi": "छज्जे के नीचे छिपा रिवील और अंदरूनी डिटेल: IP65 काफ़ी है और सस्ता पड़ता है। फ़ासिया के नीचे सामान्य बाहरी अक्षर: IP66। जहाँ पानी जमता है या फेस पर बहता है — नीचे लगे अक्षर, खिड़की की चौखट, समुद्र किनारे की फ़ासिया: डेटाशीट जो कहे वह IP67 या IP68। हमारा नियम है कि ड्रॉइंग पर खुले हिस्सों को चिह्नित करें और सिर्फ़ वहीं क्लास बदलें, पूरे रन के लिए सबसे ऊँचा अंक ख़रीदने के बजाय।",
           "tr": "Korumalı gizli kanallar ve iç mekân detayı: IP65 yeterlidir ve daha ucuzdur. Saçak altındaki genel dış mekân harfler: IP66. Suyun biriktiği ya da yüzey boyunca aktığı konumlar — alçak harfler, denizlikler, kıyı cepheleri: veri sayfasının belirttiği gibi IP67 veya IP68. İzlediğimiz kural, bütün hat için en yüksek rakamı satın almak yerine açık bölümleri çizimde işaretlemek ve sınıfın orada değişmesidir.",
-          "ms": "Lekuk berlindung dan perincian dalaman: IP65 memadai dan lebih murah. Huruf luar biasa di bawah fasia: IP66. Kedudukan tempat air bertakung atau mengalir melintasi muka — huruf rendah, ambang, fasad pesisir: IP67 atau IP68 seperti dinyatakan helaian data. Peraturan kami ialah menanda bahagian terdedah pada lukisan dan membiarkan kelas berubah di situ, bukan membeli nombor tertinggi untuk seluruh larian."
+          "ms": "Lekuk berlindung dan perincian dalaman: IP65 memadai dan lebih murah. Huruf luar biasa di bawah fasia: IP66. Kedudukan tempat air bertakung atau mengalir melintasi muka — huruf rendah, ambang, fasad pesisir: IP67 atau IP68 seperti dinyatakan helaian data. Peraturan kami ialah menanda bahagian terdedah pada lukisan dan membiarkan kelas berubah di situ, bukan membeli nombor tertinggi untuk seluruh larian.",
+          "nl": "Beschutte nissen en interieurdetail: IP65 volstaat en is goedkoper. Gewone buitenletters onder een luifel: IP66. Plekken waar water blijft staan of over het vlak loopt — lage letters, dorpels, gevels aan de kust: IP67 of IP68 zoals de datasheet aangeeft. Onze regel is de blootgestelde delen op de tekening te markeren en daar de klasse te laten veranderen, in plaats van voor de hele lijn het hoogste cijfer te kopen."
         }
       }
     ],
@@ -239,7 +249,8 @@
           "zh-TW": "6.3 mm 噴嘴，12.5 L/min，3 m，3 分鐘",
           "hi": "6.3 मिमी नोज़ल, 12.5 L/मिनट, 3 मीटर, 3 मिनट",
           "tr": "6,3 mm nozul, 12,5 L/dk, 3 m, 3 dk",
-          "ms": "Muncung 6.3 mm, 12.5 L/min, 3 m, 3 min"
+          "ms": "Muncung 6.3 mm, 12.5 L/min, 3 m, 3 min",
+          "nl": "Spuitmond 6,3 mm, 12,5 L/min, 3 m, 3 min"
         }
       },
       {
@@ -262,7 +273,8 @@
           "zh-TW": "12.5 mm 噴嘴，100 L/min，100 kPa",
           "hi": "12.5 मिमी नोज़ल, 100 L/मिनट, 100 kPa",
           "tr": "12,5 mm nozul, 100 L/dk, 100 kPa",
-          "ms": "Muncung 12.5 mm, 100 L/min, 100 kPa"
+          "ms": "Muncung 12.5 mm, 100 L/min, 100 kPa",
+          "nl": "Spuitmond 12,5 mm, 100 L/min, 100 kPa"
         }
       },
       {
@@ -285,7 +297,8 @@
           "zh-TW": "1 m 浸沒，30 分鐘",
           "hi": "1 मीटर डुबकी, 30 मिनट",
           "tr": "1 m daldırma, 30 dk",
-          "ms": "Rendaman 1 m, 30 min"
+          "ms": "Rendaman 1 m, 30 min",
+          "nl": "1 m onderdompeling, 30 min"
         }
       },
       {
@@ -308,7 +321,8 @@
           "zh-TW": "持續浸沒，深度與時長由約定",
           "hi": "लगातार डुबकी, गहराई और समय आपसी सहमति से",
           "tr": "sürekli daldırma, derinlik ve süre anlaşmayla",
-          "ms": "Rendaman berterusan, kedalaman dan masa mengikut persetujuan"
+          "ms": "Rendaman berterusan, kedalaman dan masa mengikut persetujuan",
+          "nl": "permanente onderdompeling, diepte en duur in overleg"
         }
       }
     ],
@@ -332,7 +346,8 @@
           "zh-TW": "IP65 能用在戶外嗎？",
           "hi": "क्या IP65 बाहर इस्तेमाल हो सकता है?",
           "tr": "IP65 dış mekânda kullanılabilir mi?",
-          "ms": "Bolehkah IP65 digunakan di luar?"
+          "ms": "Bolehkah IP65 digunakan di luar?",
+          "nl": "Kan IP65 buiten gebruikt worden?"
         },
         "a": {
           "en": "Yes, where it is sheltered: under a canopy, inside a reveal, behind a fascia. It is rated against jets, not against driven rain arriving at an angle with pressure behind it. If the letter takes weather on the face, specify 66 or higher.",
@@ -352,7 +367,8 @@
           "zh-TW": "可以，前提是有遮擋：雨棚下、凹槽裡、門楣之後。它防的是噴水，不是帶著壓力斜打過來的風雨。如果字面直接挨天氣，就往上寫到 66。",
           "hi": "हाँ, जहाँ छाया हो: शेड के नीचे, रिवील के अंदर, फ़ासिया के पीछे। यह जेट के हिसाब से रेटेड है, तिरछी आती बारिश के साथ पीछे के दबाव के हिसाब से नहीं। अगर अक्षर पर सीधा मौसम पड़ता है तो 66 या ऊपर तय करें।",
           "tr": "Evet, korunaklı olduğu yerde: bir kanopi altında, gizli bir kanalın içinde, bir cephenin arkasında. Jetlere karşı sınıflandırılmıştır; arkadan basınçla açılı gelen savrulan yağmura karşı değil. Harf yüzünden hava alıyorsa 66 ya da üzerini tanımlayın.",
-          "ms": "Boleh, di tempat berlindung: bawah kanopi, dalam lekuk, di belakang fasia. Ia dinilai terhadap semburan, bukan terhadap hujan yang datang pada sudut dengan tekanan di belakangnya. Jika huruf itu menerima cuaca pada muka, tetapkan 66 atau lebih tinggi."
+          "ms": "Boleh, di tempat berlindung: bawah kanopi, dalam lekuk, di belakang fasia. Ia dinilai terhadap semburan, bukan terhadap hujan yang datang pada sudut dengan tekanan di belakangnya. Jika huruf itu menerima cuaca pada muka, tetapkan 66 atau lebih tinggi.",
+          "nl": "Ja, waar het beschut is: onder een luifel, in een nis, achter een gevelband. De klasse geldt tegen stralen, niet tegen slagregen die onder een hoek met druk binnenkomt. Krijgt de letter weer op het vlak, specificeer dan 66 of hoger."
         }
       },
       {
@@ -374,7 +390,8 @@
           "zh-TW": "IP67 是 IP66 的升級版嗎？",
           "hi": "क्या IP67, IP66 का सीधा अपग्रेड है?",
           "tr": "IP67, IP66'nın doğrudan üst sürümü müdür?",
-          "ms": "Adakah IP67 peningkatan langsung daripada IP66?"
+          "ms": "Adakah IP67 peningkatan langsung daripada IP66?",
+          "nl": "Is IP67 een rechtstreekse upgrade van IP66?"
         },
         "a": {
           "en": "No. IP66 is a powerful-jet test and IP67 is a temporary-immersion test; passing one does not imply the other. A product can carry both, and the datasheet should list both when it does.",
@@ -394,7 +411,8 @@
           "zh-TW": "不是。IP66 是強噴水試驗，IP67 是短時浸沒試驗，過了一個不等於過了另一個。產品可以兩個都標，規格書上也應該兩個都列出來。",
           "hi": "नहीं। IP66 तेज़ जेट का टेस्ट है और IP67 अस्थायी डुबकी का; एक पास करने से दूसरा नहीं मिलता। कोई उत्पाद दोनों रख सकता है, और तब डेटाशीट में दोनों लिखे होने चाहिए।",
           "tr": "Hayır. IP66 güçlü jet testi, IP67 geçici daldırma testidir; birini geçmek diğerini geçmek anlamına gelmez. Bir ürün ikisini birlikte taşıyabilir ve taşıdığında veri sayfası ikisini de yazmalıdır.",
-          "ms": "Tidak. IP66 ialah ujian semburan kuat dan IP67 ujian rendaman sementara; lulus satu tidak bermakna lulus yang lain. Sesuatu produk boleh membawa kedua-duanya, dan helaian data patut menyenaraikan kedua-duanya jika ia berbuat demikian."
+          "ms": "Tidak. IP66 ialah ujian semburan kuat dan IP67 ujian rendaman sementara; lulus satu tidak bermakna lulus yang lain. Sesuatu produk boleh membawa kedua-duanya, dan helaian data patut menyenaraikan kedua-duanya jika ia berbuat demikian.",
+          "nl": "Nee. IP66 is een krachtige-straaltest en IP67 een test met tijdelijke onderdompeling; slagen voor de één zegt niets over de ander. Een product kan beide hebben, en dan horen beide op de datasheet te staan."
         }
       },
       {
@@ -416,7 +434,8 @@
           "zh-TW": "IP68 就是最深的嗎？",
           "hi": "क्या IP68 सबसे गहरा है?",
           "tr": "En derin olan IP68 mi?",
-          "ms": "Adakah IP68 yang paling dalam?"
+          "ms": "Adakah IP68 yang paling dalam?",
+          "nl": "Is IP68 de diepste?"
         },
         "a": {
           "en": "IPX8 is whatever depth and duration the manufacturer declares and tests to — the standard does not fix a number. Ask for the figure in metres and minutes before writing IP68 into a specification.",
@@ -436,7 +455,8 @@
           "zh-TW": "IPX8 的深度與時長是廠商自己宣告並測試的，標準並不給固定數字。把 IP68 寫進規格書之前，先問清是多少米、多少分鐘。",
           "hi": "IPX8 वही गहराई और अवधि है जो निर्माता घोषित करता है और उसी पर टेस्ट करता है — मानक कोई संख्या तय नहीं करता। स्पेक में IP68 लिखने से पहले मीटर और मिनट में संख्या मांगें।",
           "tr": "IPX8, üreticinin beyan ettiği ve test ettiği derinlik ile süredir — standart bir sayı sabitlemez. Şartnameye IP68 yazmadan önce metre ve dakika cinsinden değeri isteyin.",
-          "ms": "IPX8 ialah apa sahaja kedalaman dan tempoh yang diisytiharkan dan diuji oleh pengeluar — piawaian tidak menetapkan angka. Minta angkanya dalam meter dan minit sebelum menulis IP68 dalam spesifikasi."
+          "ms": "IPX8 ialah apa sahaja kedalaman dan tempoh yang diisytiharkan dan diuji oleh pengeluar — piawaian tidak menetapkan angka. Minta angkanya dalam meter dan minit sebelum menulis IP68 dalam spesifikasi.",
+          "nl": "IPX8 is de diepte en duur die de fabrikant opgeeft en waarop hij test — de norm legt geen getal vast. Vraag de waarde in meters en minuten voordat u IP68 in een bestek schrijft."
         }
       }
     ]
@@ -469,7 +489,8 @@
       "zh-TW": "12 V 還是 24 V——真正決定的地方在哪",
       "hi": "12 V या 24 V — फ़ैसला असल में कहाँ होता है",
       "tr": "12 V mı 24 V mu — karar aslında nerede verilir",
-      "ms": "12 V atau 24 V — di mana keputusan itu sebenarnya dibuat"
+      "ms": "12 V atau 24 V — di mana keputusan itu sebenarnya dibuat",
+      "nl": "12 V of 24 V — waar de keuze werkelijk valt"
     },
     "standfirst": {
       "en": "The two voltages light the same module to the same brightness. What changes is the current in the feed, and therefore how far a run can go before the last module goes dim.",
@@ -489,7 +510,8 @@
       "zh-TW": "兩個電壓點亮的亮度是一樣的。變的是出線上的電流，也就是一條迴路的末端在第幾顆模組開始變暗。",
       "hi": "दोनों वोल्टेज एक ही मॉड्यूल को उतनी ही चमक पर जलाते हैं। बदलता है फ़ीड का करंट, और इसीलिए यह कि रन कितनी दूर तक जा सकती है, इससे पहले कि आख़िरी मॉड्यूल धुँधला पड़े।",
       "tr": "İki gerilim aynı modülü aynı parlaklıkta yakar. Değişen, beslemedeki akımdır ve dolayısıyla bir hattın son modül sönmeden ne kadar gidebileceğidir.",
-      "ms": "Kedua-dua voltan menyalakan modul yang sama pada kecerahan yang sama. Yang berubah ialah arus dalam suapan, dan kerana itu berapa jauh satu larian boleh pergi sebelum modul terakhir menjadi malap."
+      "ms": "Kedua-dua voltan menyalakan modul yang sama pada kecerahan yang sama. Yang berubah ialah arus dalam suapan, dan kerana itu berapa jauh satu larian boleh pergi sebelum modul terakhir menjadi malap.",
+      "nl": "De twee spanningen laten dezelfde module even helder branden. Wat verandert is de stroom in de voedingslijn, en daarmee hoe ver een lijn kan lopen voordat de laatste module dof wordt."
     },
     "sections": [
       {
@@ -511,7 +533,8 @@
           "zh-TW": "同樣的瓦數，一半的電流",
           "hi": "वही वाट, आधा करंट",
           "tr": "Aynı vat, yarı akım",
-          "ms": "Watt sama, separuh arus"
+          "ms": "Watt sama, separuh arus",
+          "nl": "Zelfde watts, halve stroom"
         },
         "p": {
           "en": "Power is voltage times current, so doubling the voltage halves the current for the same wattage. A 100 W run draws about 8.3 A at 12 V and about 4.2 A at 24 V. Nothing about the light changes — the same module, driven at its rated power, produces the same flux on either voltage. What changes is what the cable has to carry and what the driver has to deliver.",
@@ -531,7 +554,8 @@
           "zh-TW": "功率等於電壓乘電流，電壓翻一倍，同樣瓦數下的電流就減半。100 W 的迴路在 12 V 下約 8.3 A，在 24 V 下約 4.2 A。光本身沒有區別——同一顆模組按額定功率驅動，兩種電壓下的光通量一樣。變的是線要扛多少電流、電源要出多少電流。",
           "hi": "पावर बराबर वोल्टेज गुणा करंट, इसलिए वोल्टेज दोगुना करने पर उसी वाट के लिए करंट आधा रह जाता है। 100 W की रन 12 V पर क़रीब 8.3 A खींचती है और 24 V पर क़रीब 4.2 A। रोशनी में कुछ नहीं बदलता — वही मॉड्यूल, अपनी रेटेड पावर पर, दोनों वोल्टेज पर वही ल्यूमेन देता है। बदलता है यह कि केबल को कितना ढोना है और ड्राइवर को कितना देना है।",
           "tr": "Güç, gerilim çarpı akımdır; yani gerilimi iki katına çıkarmak aynı vat için akımı yarıya indirir. 100 W'lık bir hat 12 V'ta yaklaşık 8,3 A, 24 V'ta yaklaşık 4,2 A çeker. Işıkta hiçbir şey değişmez — aynı modül, anma gücünde sürüldüğünde her iki gerilimde de aynı akıyı üretir. Değişen, kablonun taşımak ve sürücünün vermek zorunda olduğudur.",
-          "ms": "Kuasa ialah voltan darab arus, jadi menggandakan voltan membahagi dua arus untuk watt yang sama. Larian 100 W menarik kira-kira 8.3 A pada 12 V dan kira-kira 4.2 A pada 24 V. Tiada apa tentang cahaya berubah — modul yang sama, dipandu pada kuasa kadarnya, menghasilkan fluks yang sama pada mana-mana voltan. Yang berubah ialah apa yang kabel mesti bawa dan apa yang pemacu mesti beri."
+          "ms": "Kuasa ialah voltan darab arus, jadi menggandakan voltan membahagi dua arus untuk watt yang sama. Larian 100 W menarik kira-kira 8.3 A pada 12 V dan kira-kira 4.2 A pada 24 V. Tiada apa tentang cahaya berubah — modul yang sama, dipandu pada kuasa kadarnya, menghasilkan fluks yang sama pada mana-mana voltan. Yang berubah ialah apa yang kabel mesti bawa dan apa yang pemacu mesti beri.",
+          "nl": "Vermogen is spanning maal stroom, dus dubbele spanning halveert de stroom bij hetzelfde wattage. Een lijn van 100 W trekt ongeveer 8,3 A bij 12 V en ongeveer 4,2 A bij 24 V. Aan het licht verandert niets — dezelfde module, op zijn nominale vermogen, geeft op beide spanningen dezelfde flux. Wat verandert is wat de kabel moet dragen en wat de voeding moet leveren."
         }
       },
       {
@@ -553,7 +577,8 @@
           "zh-TW": "限制不在電源，而線上上掉的電壓",
           "hi": "सीमा ड्राइवर नहीं, केबल पर होने वाली गिरावट है",
           "tr": "Sınır sürücü değil, kablo boyunca düşümdür",
-          "ms": "Hadnya bukan pemacu, tetapi susutan sepanjang kabel"
+          "ms": "Hadnya bukan pemacu, tetapi susutan sepanjang kabel",
+          "nl": "De grens is niet de voeding, maar de val over de kabel"
         },
         "p": {
           "en": "Copper has resistance, and every metre of feed loses voltage in proportion to the current through it. A module designed for 24 V still lights at 21 V, just dimmer, and dimming at the far end of a run is the most common complaint on a finished sign. With the same cable and the same total wattage, the percentage drop at 24 V is roughly a quarter of the drop at 12 V — which is why a long facade run can be fed from one end at 24 V and cannot at 12 V. Calculate at the farthest module, not at the driver terminals, and use the current of the whole downstream load.",
@@ -573,7 +598,8 @@
           "zh-TW": "銅有電阻，每米出線都會按流過的電流損失電壓。為 24 V 設計的模組在 21 V 下照樣亮，只是暗一點；而一條迴路末端的變暗，是完工招牌上最常見的問題。同樣的線、同樣的總瓦數，24 V 下的壓降百分比大約是 12 V 的四分之一——所以長立面可以 24 V 單端供電，12 V 就不行。算的時候按最遠那顆模組算，不是按電源端子算，且要用下游全部負載的電流。",
           "hi": "तांबे में प्रतिरोध है, और फ़ीड का हर मीटर उसमें बहते करंट के अनुपात में वोल्टेज खोता है। 24 V के लिए बना मॉड्यूल 21 V पर भी जलता है, बस धुँधला, और बने हुए साइन की सबसे आम शिकायत रन के दूर वाले सिरे का धुँधलापन ही है। उसी केबल और उसी कुल वाट पर 24 V की प्रतिशत गिरावट 12 V की क़रीब चौथाई होती है — इसीलिए लंबा फ़ासियाा रन 24 V पर एक सिरे से चल सकता है और 12 V पर नहीं। गणना सबसे दूर के मॉड्यूल पर करें, ड्राइवर के टर्मिनल पर नहीं, और पूरे डाउनस्ट्रीम लोड का करंट लें।",
           "tr": "Bakırın direnci vardır ve beslemenin her metresi, üzerinden geçen akımla orantılı gerilim kaybeder. 24 V için tasarlanmış bir modül 21 V'ta da yanar, sadece daha sönük yanar; bitmiş bir tabelada en sık şikâyet, hattın uzak ucunun sönük kalmasıdır. Aynı kablo ve aynı toplam vatta 24 V'taki yüzde düşüm, 12 V'takinin kabaca dörtte biridir — uzun bir cephe hattının 24 V'ta tek uçtan beslenebilmesinin, 12 V'ta beslenememesinin nedeni budur. Sürücü klemensinde değil, en uzak modülde hesaplayın ve akım olarak hattın tamamının aşağı yöndeki yükünü kullanın.",
-          "ms": "Tembaga ada rintangan, dan setiap meter suapan kehilangan voltan berkadar dengan arus yang melaluinya. Modul yang direka untuk 24 V masih menyala pada 21 V, cuma lebih malap, dan menjadi malap di hujung jauh satu larian ialah aduan paling biasa pada papan tanda siap. Dengan kabel yang sama dan jumlah watt yang sama, peratus susutan pada 24 V kira-kira suku daripada susutan pada 12 V — sebab itu larian fasad panjang boleh disuap dari satu hujung pada 24 V dan tidak boleh pada 12 V. Kira pada modul paling jauh, bukan pada terminal pemacu, dan guna arus seluruh beban hilir."
+          "ms": "Tembaga ada rintangan, dan setiap meter suapan kehilangan voltan berkadar dengan arus yang melaluinya. Modul yang direka untuk 24 V masih menyala pada 21 V, cuma lebih malap, dan menjadi malap di hujung jauh satu larian ialah aduan paling biasa pada papan tanda siap. Dengan kabel yang sama dan jumlah watt yang sama, peratus susutan pada 24 V kira-kira suku daripada susutan pada 12 V — sebab itu larian fasad panjang boleh disuap dari satu hujung pada 24 V dan tidak boleh pada 12 V. Kira pada modul paling jauh, bukan pada terminal pemacu, dan guna arus seluruh beban hilir.",
+          "nl": "Koper heeft weerstand, en elke meter voedingslijn verliest spanning evenredig met de stroom erdoor. Een module voor 24 V brandt bij 21 V nog steeds, alleen doffer, en dofheid aan het einde van een lijn is de meest gehoorde klacht op een opgeleverde reclame. Bij dezelfde kabel en hetzelfde totale wattage is de procentuele val bij 24 V ruwweg een kwart van die bij 12 V — daarom kan een lange gevelrij op 24 V vanaf één kant worden gevoed en op 12 V niet. Reken bij de verste module, niet bij de klemmen van de voeding, en met de stroom van de hele last stroomafwaarts."
         }
       },
       {
@@ -595,7 +621,8 @@
           "zh-TW": "24 V 要付的代價",
           "hi": "24 V की क़ीमत क्या है",
           "tr": "24 V size neye mal olur",
-          "ms": "Apa yang 24 V kos kepada anda"
+          "ms": "Apa yang 24 V kos kepada anda",
+          "nl": "Wat 24 V u kost"
         },
         "p": {
           "en": "Drivers are specified per voltage and a 24 V driver will not run a 12 V string, so a site that already has 12 V drivers stays at 12 V unless the driver is replaced as well. Voltages cannot be mixed on one feed either: a 24 V module in a 12 V run stays dark, and a 12 V module in a 24 V run is overdriven. Because 24 V drivers carry the same wattage at half the current, they are often the cheaper way to reach a high total load on one power supply — but the supply still has to sit somewhere dry and within its rated ambient.",
@@ -615,7 +642,8 @@
           "zh-TW": "電源按電壓選型，24 V 電源帶不動 12 V 的迴路；現場已經有 12 V 電源的，除非連電源一起換，否則還是用 12 V。兩種電壓也不能混在一條迴路上：24 V 模組接進 12 V 迴路不亮，12 V 模組接進 24 V 迴路會被過驅。因為 24 V 電源在同樣瓦數下電流減半，想用一臺電源帶很大的總負載時，24 V 往往更省——但電源仍要有乾燥位置，且不超出它的額定環境溫度。",
           "hi": "ड्राइवर वोल्टेज के हिसाब से तय होते हैं और 24 V ड्राइवर 12 V स्ट्रिंग नहीं चलाएगा, इसलिए जिस साइट पर पहले से 12 V ड्राइवर हैं वह 12 V पर ही रहती है, जब तक ड्राइवर भी साथ न बदले। एक फ़ीड पर वोल्टेज मिलाए नहीं जा सकते: 12 V रन में 24 V मॉड्यूल अंधेरा रहता है, और 24 V रन में 12 V मॉड्यूल ओवरड्राइव हो जाता है। चूँकि 24 V ड्राइवर वही वाट आधे करंट पर देते हैं, एक ही सप्लाई पर बड़ा कुल लोड पाने का वे अक्सर सस्ता रास्ता हैं — पर सप्लाई को फिर भी सूखी जगह और अपने रेटेड एम्बिएंट के भीतर रखना ही होगा।",
           "tr": "Sürücüler gerilim başına tanımlanır ve 24 V'luk bir sürücü 12 V'luk string'i çalıştırmaz; yani hâlihazırda 12 V sürücüleri olan bir saha, sürücü de değişmedikçe 12 V'ta kalır. Gerilimler tek beslemede karıştırılamaz da: 12 V hatta bir 24 V modül karanlık kalır, 24 V hatta bir 12 V modül aşırı sürülür. 24 V sürücüler aynı vatı yarı akımla taşıdığı için, tek beslemede yüksek toplam yüke ulaşmanın genelde daha ucuz yoludur — ama besleme yine kuru bir yerde ve anma ortam sıcaklığının içinde durmak zorundadır.",
-          "ms": "Pemacu ditetapkan mengikut voltan dan pemacu 24 V tidak akan menjalankan untaian 12 V, jadi tapak yang sudah ada pemacu 12 V kekal 12 V melainkan pemacunya ditukar juga. Voltan juga tidak boleh dicampur pada satu suapan: modul 24 V dalam larian 12 V kekal gelap, dan modul 12 V dalam larian 24 V dipandu berlebihan. Kerana pemacu 24 V membawa watt yang sama pada separuh arus, ia sering jalan lebih murah untuk mencapai beban besar pada satu bekalan — tetapi bekalan itu masih perlu duduk di tempat kering dan dalam persekitaran kadarnya."
+          "ms": "Pemacu ditetapkan mengikut voltan dan pemacu 24 V tidak akan menjalankan untaian 12 V, jadi tapak yang sudah ada pemacu 12 V kekal 12 V melainkan pemacunya ditukar juga. Voltan juga tidak boleh dicampur pada satu suapan: modul 24 V dalam larian 12 V kekal gelap, dan modul 12 V dalam larian 24 V dipandu berlebihan. Kerana pemacu 24 V membawa watt yang sama pada separuh arus, ia sering jalan lebih murah untuk mencapai beban besar pada satu bekalan — tetapi bekalan itu masih perlu duduk di tempat kering dan dalam persekitaran kadarnya.",
+          "nl": "Voedingen zijn per spanning gespecificeerd en een 24 V-voeding draait geen 12 V-string, dus een locatie met bestaande 12 V-voedingen blijft op 12 V tenzij de voeding mee vervangen wordt. Spanningen mengen op één lijn kan ook niet: een 24 V-module in een 12 V-lijn blijft donker, en een 12 V-module in een 24 V-lijn wordt opgedreven. Omdat 24 V-voedingen hetzelfde wattage bij de halve stroom leveren, zijn ze vaak de goedkoopste weg naar een hoge totale last op één voeding — maar die voeding moet nog steeds droog staan en binnen haar omgevingstemperatuur blijven."
         }
       },
       {
@@ -637,7 +665,8 @@
           "zh-TW": "我們在一單活上怎麼定",
           "hi": "किसी काम पर हम कैसे तय करते हैं",
           "tr": "Bir işte nasıl karar veriyoruz",
-          "ms": "Cara kami memutuskan pada satu kerja"
+          "ms": "Cara kami memutuskan pada satu kerja",
+          "nl": "Hoe wij op een project beslissen"
         },
         "p": {
           "en": "We start from the farthest module and work back: run length, total watts, allowable drop, then the cable that keeps the drop inside it. Short runs and small boxes on an existing 12 V supply stay at 12 V. Runs longer than roughly ten metres, facades fed from one end, and any job that wants one power supply for a large load go to 24 V. On either voltage we keep the driver below its rated load rather than at the limit, and we write the calculated voltage at the last module into the drawing so nobody discovers it on site.",
@@ -657,7 +686,8 @@
           "zh-TW": "我們從最遠那顆模組往回推：迴路長度、總瓦數、允許壓降，再定能把這個壓降壓住的線徑。短迴路、小燈箱、現場已有 12 V 電源的，就用 12 V。超過大約十米的迴路、單端供電的立面、以及想用一臺電源帶大負載的活，走 24 V。兩種電壓下我們都把電源留出不跑滿的餘量，並把算出來的末端電壓寫進圖紙，免得現場才發現。",
           "hi": "हम सबसे दूर के मॉड्यूल से शुरू करके पीछे आते हैं: रन की लंबाई, कुल वाट, अनुमत गिरावट, फिर वह केबल जो गिरावट को उसी के भीतर रखे। छोटी रनें और छोटे बॉक्स, पहले से मौजूद 12 V सप्लाई पर, 12 V पर ही रहते हैं। क़रीब दस मीटर से लंबी रनें, एक सिरे से फ़ीड होने वाली फ़ासियाें, और कोई भी काम जिसमें बड़ा लोड एक ही सप्लाई पर चाहिए — 24 V पर जाते हैं। दोनों पर हम ड्राइवर को उसकी रेटेड सीमा पर नहीं, उससे नीचे रखते हैं, और ड्रॉइंग में आख़िरी मॉड्यूल पर गणना किया वोल्टेज लिख देते हैं, ताकि किसी को साइट पर पता न चले।",
           "tr": "En uzak modülden başlayıp geriye yürüyoruz: hat uzunluğu, toplam vat, izin verilen düşüm, sonra düşümü o sınırın içinde tutan kablo. Kısa hatlar ve mevcut 12 V beslemedeki küçük kutular 12 V'ta kalır. Kabaca on metreden uzun hatlar, tek uçtan beslenen cepheler ve büyük yükü tek beslemeyle toplamak isteyen her iş 24 V'a gider. Hangi gerilimde olursa olsun sürücüyü sınırda değil anma yükünün altında tutuyoruz ve son modüldeki hesaplanmış gerilimi çizime yazıyoruz; böylece kimse onu sahada keşfetmiyor.",
-          "ms": "Kami bermula dari modul paling jauh dan berjalan balik: panjang larian, jumlah watt, susutan dibenarkan, kemudian kabel yang menahan susutan itu di dalamnya. Larian pendek dan kotak kecil pada bekalan 12 V sedia ada kekal 12 V. Larian melebihi kira-kira sepuluh meter, fasad yang disuap dari satu hujung, dan apa-apa kerja yang mahu satu bekalan untuk beban besar pergi ke 24 V. Pada mana-mana voltan kami mengekalkan pemacu di bawah beban kadarnya dan tidak pada had, dan kami menulis voltan terkira pada modul terakhir ke dalam lukisan supaya tiada siapa menemukannya di tapak."
+          "ms": "Kami bermula dari modul paling jauh dan berjalan balik: panjang larian, jumlah watt, susutan dibenarkan, kemudian kabel yang menahan susutan itu di dalamnya. Larian pendek dan kotak kecil pada bekalan 12 V sedia ada kekal 12 V. Larian melebihi kira-kira sepuluh meter, fasad yang disuap dari satu hujung, dan apa-apa kerja yang mahu satu bekalan untuk beban besar pergi ke 24 V. Pada mana-mana voltan kami mengekalkan pemacu di bawah beban kadarnya dan tidak pada had, dan kami menulis voltan terkira pada modul terakhir ke dalam lukisan supaya tiada siapa menemukannya di tapak.",
+          "nl": "We beginnen bij de verste module en werken terug: lijnlengte, totaal watt, toegestane val, dan de kabel die de val binnen die grens houdt. Korte lijnen en kleine bakken op een bestaande 12 V-voeding blijven 12 V. Lijnen langer dan ongeveer tien meter, gevels die vanaf één kant worden gevoed, en elk project dat één voeding voor een grote last wil, gaan naar 24 V. Op beide spanningen houden we de voeding onder haar nominale last in plaats van op de grens, en we schrijven de berekende spanning bij de laatste module in de tekening, zodat niemand het op locatie ontdekt."
         }
       }
     ],
@@ -682,7 +712,8 @@
           "zh-TW": "每 100 W 約 8.3 A",
           "hi": "प्रति 100 W क़रीब 8.3 A",
           "tr": "100 W başına yaklaşık 8,3 A",
-          "ms": "kira-kira 8.3 A bagi setiap 100 W"
+          "ms": "kira-kira 8.3 A bagi setiap 100 W",
+          "nl": "ongeveer 8,3 A per 100 W"
         }
       },
       {
@@ -705,7 +736,8 @@
           "zh-TW": "每 100 W 約 4.2 A",
           "hi": "प्रति 100 W क़रीब 4.2 A",
           "tr": "100 W başına yaklaşık 4,2 A",
-          "ms": "kira-kira 4.2 A bagi setiap 100 W"
+          "ms": "kira-kira 4.2 A bagi setiap 100 W",
+          "nl": "ongeveer 4,2 A per 100 W"
         }
       },
       {
@@ -728,7 +760,8 @@
           "zh-TW": "同線同瓦數：24 V 的壓降百分比約為 12 V 的四分之一",
           "hi": "उसी केबल और वाट पर: 24 V में 12 V की प्रतिशत गिरावट की क़रीब चौथाई",
           "tr": "aynı kablo ve vat: 24 V, 12 V'un yüzde düşümünün yaklaşık dörtte birini kaybeder",
-          "ms": "kabel dan watt sama: 24 V kehilangan kira-kira suku peratusan 12 V"
+          "ms": "kabel dan watt sama: 24 V kehilangan kira-kira suku peratusan 12 V",
+          "nl": "zelfde kabel en watt: 24 V verliest ongeveer een kwart van het percentage van 12 V"
         }
       },
       {
@@ -751,7 +784,8 @@
           "zh-TW": "一條迴路不能混接——24 V 模組接 12 V 不亮",
           "hi": "एक फ़ीड पर मना — 12 V पर 24 V मॉड्यूल अंधेरा रहता है",
           "tr": "tek beslemede izin verilmez — 12 V hatta 24 V modül karanlık kalır",
-          "ms": "tidak dibenarkan pada satu suapan — modul 24 V pada 12 V kekal gelap"
+          "ms": "tidak dibenarkan pada satu suapan — modul 24 V pada 12 V kekal gelap",
+          "nl": "niet toegestaan op één lijn — een 24 V-module op 12 V blijft donker"
         }
       }
     ],
@@ -775,7 +809,8 @@
           "zh-TW": "12 V 和 24 V 的模組能接同一臺電源嗎？",
           "hi": "क्या एक ही ड्राइवर पर 12 V और 24 V मॉड्यूल रख सकता हूँ?",
           "tr": "12 V ve 24 V modülleri aynı sürücüye bağlayabilir miyim?",
-          "ms": "Bolehkah saya letak modul 12 V dan 24 V pada pemacu yang sama?"
+          "ms": "Bolehkah saya letak modul 12 V dan 24 V pada pemacu yang sama?",
+          "nl": "Kan ik 12 V- en 24 V-modules op dezelfde voeding zetten?"
         },
         "a": {
           "en": "No. One feed is one voltage. A 24 V module on a 12 V feed stays dark; a 12 V module on a 24 V feed runs at four times its rated power and will not survive. Split the job into two feeds.",
@@ -795,7 +830,8 @@
           "zh-TW": "不能。一條迴路只有一個電壓。24 V 模組接在 12 V 迴路上不亮；12 V 模組接在 24 V 迴路上按四倍額定功率跑，活不下來。把活拆成兩條迴路。",
           "hi": "नहीं। एक फ़ीड यानी एक वोल्टेज। 12 V फ़ीड पर 24 V मॉड्यूल अंधेरा रहता है; 24 V फ़ीड पर 12 V मॉड्यूल अपनी रेटेड पावर का चार गुना चलता है और नहीं टिकेगा। काम को दो फ़ीड में बाँटें।",
           "tr": "Hayır. Bir besleme bir gerilimdir. 12 V beslemede 24 V modül karanlık kalır; 24 V beslemede 12 V modül anma gücünün dört katında çalışır ve dayanmaz. İşi iki beslemeye bölün.",
-          "ms": "Tidak. Satu suapan satu voltan. Modul 24 V pada suapan 12 V kekal gelap; modul 12 V pada suapan 24 V berjalan pada empat kali kuasa kadarnya dan tidak akan bertahan. Pisahkan kerja kepada dua suapan."
+          "ms": "Tidak. Satu suapan satu voltan. Modul 24 V pada suapan 12 V kekal gelap; modul 12 V pada suapan 24 V berjalan pada empat kali kuasa kadarnya dan tidak akan bertahan. Pisahkan kerja kepada dua suapan.",
+          "nl": "Nee. Eén lijn is één spanning. Een 24 V-module op een 12 V-lijn blijft donker; een 12 V-module op een 24 V-lijn draait op vier keer haar nominale vermogen en overleeft dat niet. Splits het project in twee lijnen."
         }
       },
       {
@@ -817,7 +853,8 @@
           "zh-TW": "24 V 的壽命更長嗎？",
           "hi": "क्या 24 V ज़्यादा चलता है?",
           "tr": "24 V daha uzun ömürlü müdür?",
-          "ms": "Adakah 24 V bertahan lebih lama?"
+          "ms": "Adakah 24 V bertahan lebih lama?",
+          "nl": "Gaat 24 V langer mee?"
         },
         "a": {
           "en": "Not by itself. Life comes from junction temperature, and that comes from the drive current the module is designed for. What 24 V buys is less drop at the end of a run — a dimmer last module is also a cooler one, but the gain is in evenness, not in a longer life for the modules near the driver.",
@@ -837,7 +874,8 @@
           "zh-TW": "單靠電壓不會。壽命取決於結溫，而結溫取決於模組被設計的驅動電流。24 V 真正買到的是末端壓降更小——末端那顆更暗也就更涼，但收益在亮度均勻度上，不是讓靠近電源的模組活更久。",
           "hi": "अपने आप नहीं। उम्र जंक्शन तापमान से आती है, और वह उस ड्राइव करंट से जो मॉड्यूल के लिए तय है। 24 V जो देता है वह रन के सिरे पर कम गिरावट है — धुँधला आख़िरी मॉड्यूल ज़्यादा ठंडा भी होता है, पर लाभ एकरूपता में है, ड्राइवर के पास वाले मॉड्यूलों की लंबी उम्र में नहीं।",
           "tr": "Tek başına değil. Ömür jonksiyon sıcaklığından gelir, o da modülün tasarlandığı sürme akımından. 24 V'un kazandırdığı şey hattın ucunda daha az düşümdür — sönük son modül aynı zamanda daha serin olandır, ama kazanç düzgünlüktedir, sürücüye yakın modüllerin daha uzun ömründe değil.",
-          "ms": "Tidak dengan sendirinya. Hayat datang dari suhu persimpangan, dan itu datang dari arus pandu yang direka untuk modul. Yang dibeli 24 V ialah susutan lebih kecil di hujung larian — modul terakhir yang lebih malap juga lebih sejuk, tetapi keuntungannya pada kesekataan, bukan hayat lebih panjang untuk modul dekat pemacu."
+          "ms": "Tidak dengan sendirinya. Hayat datang dari suhu persimpangan, dan itu datang dari arus pandu yang direka untuk modul. Yang dibeli 24 V ialah susutan lebih kecil di hujung larian — modul terakhir yang lebih malap juga lebih sejuk, tetapi keuntungannya pada kesekataan, bukan hayat lebih panjang untuk modul dekat pemacu.",
+          "nl": "Niet op zichzelf. Levensduur komt van de junctietemperatuur, en die komt van de stroom waarvoor de module is ontworpen. Wat 24 V oplevert is minder val aan het einde van een lijn — een doffere laatste module is ook een koelere, maar de winst zit in gelijkmatigheid, niet in een langer leven van de modules bij de voeding."
         }
       },
       {
@@ -859,7 +897,8 @@
           "zh-TW": "24 V 的模組能當 12 V 用嗎？",
           "hi": "क्या 24 V मॉड्यूल 12 V पर चल सकता है?",
           "tr": "24 V modül 12 V'ta çalışır mı?",
-          "ms": "Bolehkah modul 24 V berjalan pada 12 V?"
+          "ms": "Bolehkah modul 24 V berjalan pada 12 V?",
+          "nl": "Kan een 24 V-module op 12 V draaien?"
         },
         "a": {
           "en": "No. Below its rated voltage the module either does not strike or runs at a fraction of its flux, and the driver sees a load it was not set for. Choose the voltage first, then the module.",
@@ -879,7 +918,8 @@
           "zh-TW": "不能。低於額定電壓，模組要麼點不亮，要麼只有一小部分光通量，電源看到的負載也不是它設定的那個。先定電壓，再選模組。",
           "hi": "नहीं। अपनी रेटेड वोल्टेज से नीचे मॉड्यूल या तो जलता ही नहीं या अपने ल्यूमेन के एक अंश पर चलता है, और ड्राइवर ऐसा लोड देखता है जिसके लिए वह सेट नहीं था। पहले वोल्टेज चुनें, फिर मॉड्यूल।",
           "tr": "Hayır. Anma geriliminin altında modül ya ateşlemez ya da akısının çok küçük bir bölümünde çalışır ve sürücü, ayarlanmadığı bir yükle karşılaşır. Önce gerilimi seçin, sonra modülü.",
-          "ms": "Tidak. Di bawah voltan kadarnya modul sama ada tidak menyala atau berjalan pada sebahagian kecil fluksnya, dan pemacu melihat beban yang ia tidak ditetapkan untuknya. Pilih voltan dahulu, kemudian modul."
+          "ms": "Tidak. Di bawah voltan kadarnya modul sama ada tidak menyala atau berjalan pada sebahagian kecil fluksnya, dan pemacu melihat beban yang ia tidak ditetapkan untuknya. Pilih voltan dahulu, kemudian modul.",
+          "nl": "Nee. Onder haar nominale spanning ontsteekt de module niet of loopt ze op een fractie van haar flux, en de voeding ziet een last waarop ze niet is ingesteld. Kies eerst de spanning, dan de module."
         }
       }
     ]
@@ -912,7 +952,8 @@
       "zh-TW": "射出成型還是灌封——決定密封的是透鏡，不是標籤",
       "hi": "मोल्डेड या पॉटेड — सील लेबल नहीं, लेंस तय करता है",
       "tr": "Döküm mü dolgu mu — contayı etiket değil lens belirler",
-      "ms": "Acuan atau damar — kanta, bukan label, yang menentukan kedap"
+      "ms": "Acuan atau damar — kanta, bukan label, yang menentukan kedap",
+      "nl": "Gegoten of volgegoten — de lens, niet het label, bepaalt de afdichting"
     },
     "standfirst": {
       "en": "Both routes can print IP67 on the box. They age differently, they fail differently, and only one of them lets you replace a lens without throwing the module away.",
@@ -932,7 +973,8 @@
       "zh-TW": "兩種做法都能在包裝上印 IP67。它們老化方式不同、失效方式不同，而且只有一種能讓你換透鏡而不扔整顆模組。",
       "hi": "दोनों रास्ते डिब्बे पर IP67 छाप सकते हैं। उम्र अलग तरह से बढ़ती है, ख़राबी अलग तरह से होती है, और सिर्फ़ एक ही रास्ते में लेंस बदला जा सकता है, पूरा मॉड्यूल फेंके बिना।",
       "tr": "İki yol da kolinin üzerine IP67 yazabilir. Farklı yaşlanırlar, farklı arızalanırlar ve yalnızca biri modülü çöpe atmadan lensi değiştirmenize izin verir.",
-      "ms": "Kedua-dua laluan boleh mencetak IP67 pada kotak. Ia menua secara berbeza, gagal secara berbeza, dan hanya satu daripadanya membolehkan anda menukar kanta tanpa membuang modul."
+      "ms": "Kedua-dua laluan boleh mencetak IP67 pada kotak. Ia menua secara berbeza, gagal secara berbeza, dan hanya satu daripadanya membolehkan anda menukar kanta tanpa membuang modul.",
+      "nl": "Beide routes kunnen IP67 op de doos drukken. Ze verouderen anders, ze falen anders, en slechts één ervan laat u een lens vervangen zonder de module weg te gooien."
     },
     "sections": [
       {
@@ -954,7 +996,8 @@
           "zh-TW": "同一個零件，兩條做法",
           "hi": "एक ही हिस्सा बनाने के दो तरीक़े",
           "tr": "Aynı parçayı kurmanın iki yolu",
-          "ms": "Dua cara membina bahagian yang sama"
+          "ms": "Dua cara membina bahagian yang sama",
+          "nl": "Twee manieren om hetzelfde onderdeel te maken"
         },
         "p": {
           "en": "In a moulded module the lens and the housing are one shot of optical plastic: the LED board is fixed inside, the cable exits through the same moulded body, and the only openings are closed by the mould itself. In a potted module the electronics sit in a shell and a resin — epoxy or polyurethane — is poured over them and cured, so the board, the joints and the cable entry are all buried in one block. Both are legitimate. They differ in what happens at the interfaces: plastic-to-plastic welds in one, resin-to-shell adhesion in the other.",
@@ -974,7 +1017,8 @@
           "zh-TW": "射出成型模組裡，透鏡與殼體是一次成型的同一塊光學塑膠：燈板固定在裡面，出線從同一個成型本體穿出，唯一的開口由模具本身封住。灌封模組裡，電子件裝進外殼，再灌入環氧或聚氨酯並固化，燈板、焊點、出線口一起埋在一個實心塊裡。兩種都成立。差別在介面：一種是塑膠與塑膠的熔接，另一種是樹脂與外殼的粘接。",
           "hi": "मोल्डेड मॉड्यूल में लेंस और हाउसिंग ऑप्टिकल प्लास्टिक के एक ही शॉट में बनते हैं: LED बोर्ड अंदर फ़िक्स होता है, केबल उसी मोल्डेड बॉडी से निकलती है, और जो भी छेद बचते हैं वे मोल्ड ही बंद कर देता है। पॉटेड मॉड्यूल में इलेक्ट्रॉनिक्स एक खोल में बैठता है और उस पर रेज़िन — एपॉक्सी या पॉलीयूरेथेन — डालकर क्योर किया जाता है, जिससे बोर्ड, जोड़ और केबल एंट्री सब एक ही ब्लॉक में दब जाते हैं। दोनों जायज़ तरीक़े हैं। फ़र्क़ इंटरफ़ेस पर पड़ता है: एक में प्लास्टिक-से-प्लास्टिक वेल्ड, दूसरे में रेज़िन-से-खोल चिपकाव।",
           "tr": "Döküm modülde lens ile gövde tek seferde optik plastikten çıkar: LED kartı içine sabitlenir, kablo aynı döküm gövdeden çıkar ve kalan tüm açıklıklar kalıbın kendisi tarafından kapatılır. Dolgu modülde elektronik bir kabuğa oturur ve üzerine epoksi ya da poliüretan reçine dökülüp kürlenir; kart, lehimler ve kablo girişi tek blok içinde gömülür. İkisi de meşrudur. Fark, arayüzlerde ne olduğundadır: birinde plastik-plastik kaynama, diğerinde reçine-kabuk yapışması.",
-          "ms": "Dalam modul acuan, kanta dan selongsong ialah satu tembakan plastik optik: papan LED ditetapkan di dalam, kabel keluar melalui badan acuan yang sama, dan satu-satunya bukaan ditutup oleh acuan itu sendiri. Dalam modul damar, elektronik duduk dalam cangkerang dan resin — epoksi atau poliuretana — dituang ke atasnya dan dikeraskan, jadi papan, sambungan dan kemasukan kabel semuanya tertanam dalam satu bongkah. Kedua-duanya sah. Ia berbeza pada antara muka: kimpalan plastik ke plastik pada satu, lekatan resin ke cangkerang pada yang lain."
+          "ms": "Dalam modul acuan, kanta dan selongsong ialah satu tembakan plastik optik: papan LED ditetapkan di dalam, kabel keluar melalui badan acuan yang sama, dan satu-satunya bukaan ditutup oleh acuan itu sendiri. Dalam modul damar, elektronik duduk dalam cangkerang dan resin — epoksi atau poliuretana — dituang ke atasnya dan dikeraskan, jadi papan, sambungan dan kemasukan kabel semuanya tertanam dalam satu bongkah. Kedua-duanya sah. Ia berbeza pada antara muka: kimpalan plastik ke plastik pada satu, lekatan resin ke cangkerang pada yang lain.",
+          "nl": "Bij een gegoten module zijn lens en behuizing één slag optisch kunststof: de LED-print zit binnen vast, de kabel komt door hetzelfde gegoten lichaam naar buiten, en de enige openingen worden door de matrijs zelf gesloten. Bij een volgegoten module zit de elektronica in een schaal en wordt er hars — epoxy of polyurethaan — over gegoten en uitgehard, zodat print, solderingen en kabeldoorvoer in één blok liggen. Beide zijn legitiem. Ze verschillen in wat er op de overgangen gebeurt: kunststof op kunststof in het ene geval, hechting van hars op schaal in het andere."
         }
       },
       {
@@ -996,7 +1040,8 @@
           "zh-TW": "老化之後各自變成什麼樣",
           "hi": "उम्र बढ़ने पर दोनों क्या करते हैं",
           "tr": "Yaşlandıkça her biri ne yapar",
-          "ms": "Apa yang masing-masing lakukan apabila menua"
+          "ms": "Apa yang masing-masing lakukan apabila menua",
+          "nl": "Wat elk doet terwijl het veroudert"
         },
         "p": {
           "en": "Optical plastics for lenses are chosen for clarity and UV stability; a moulded lens keeps its transmission and its beam shape because the optical surface is the mould surface, formed once and never touched again. A potting resin is a structural material first and an optical one second: under heat and UV many formulations drift toward amber, and the drift is gradual, so nobody notices until two adjacent modules no longer match. Resin also shrinks as it cures, and that shrinkage pulls on solder joints; a module that passed at the factory can open a joint after a few hundred thermal cycles. Neither failure is visible on a label.",
@@ -1016,7 +1061,8 @@
           "zh-TW": "透鏡用的光學塑膠是按透光率與抗紫外選的；射出成型透鏡的光學面就是模具面，成型一次不再被碰，所以透光率和配光形狀能守住。灌封樹脂首先是結構材料，其次才是光學材料：在熱與紫外下，很多配方會逐步偏黃，而且是漸變的，等到相鄰兩顆模組對不上色，才發現。樹脂固化還會收縮，收縮會拉著焊點；出廠合格的模組，在幾百次熱迴圈之後可能把焊點拉開。這兩種失效都不會寫在標籤上。",
           "hi": "लेंस के लिए ऑप्टिकल प्लास्टिक पारदर्शिता और UV स्थिरता के लिए चुना जाता है; मोल्डेड लेंस अपना ट्रांसमिशन और बीम आकार बनाए रखता है, क्योंकि ऑप्टिकल सतह वही मोल्ड सतह है, एक बार बनी और फिर कभी न छुई गई। पॉटिंग रेज़िन पहले ढाँचे की सामग्री है और बाद में ऑप्टिकल: गर्मी और UV में कई फ़ॉर्मुलेशन पीले की ओर सरकते हैं, और सरकाव धीरे-धीरे होता है, इसलिए तब तक किसी को पता नहीं चलता जब तक दो पास के मॉड्यूल आपस में न मिलने लगें। क्योर होते समय रेज़िन सिकुड़ती भी है, और यह सिकुड़न सोल्डर जोड़ों को खींचती है; फ़ैक्टरी में पास हुआ मॉड्यूल कुछ सौ थर्मल साइकिल के बाद जोड़ खोल सकता है। इनमें से कोई ख़राबी लेबल पर नहीं दिखती।",
           "tr": "Lens için optik plastikler berraklık ve UV dayanımı için seçilir; döküm lens geçirgenliğini ve hüzme şeklini korur, çünkü optik yüzey kalıp yüzeyidir — bir kez biçimlenir ve bir daha dokunulmaz. Dolgu reçinesi önce yapısal, sonra optik malzemedir: ısı ve UV altında birçok formülasyon sarıya kayar ve kayma yavaştır, bu yüzden iki komşu modül artık eşleşmeyene kadar kimse fark etmez. Reçine kürlenirken büzülür ve bu büzülme lehimleri çeker; fabrikada geçen bir modül birkaç yüz termal çevrimden sonra bir lehimi açabilir. Hiçbir arıza etikette görünmez.",
-          "ms": "Plastik optik untuk kanta dipilih kerana kejernihan dan kestabilan UV; kanta acuan mengekalkan transmisi dan bentuk pancarannya kerana permukaan optiknya ialah permukaan acuan, dibentuk sekali dan tidak disentuh lagi. Resin damar ialah bahan struktur dahulu dan bahan optik kemudian: di bawah haba dan UV banyak formulasi bergerak ke arah kuning, dan hanyutan itu beransur, jadi tiada siapa perasan sehingga dua modul bersebelahan tidak lagi sepadan. Resin juga mengecut apabila mengeras, dan pengecutan itu menarik sambungan pateri; modul yang lulus di kilang boleh membuka satu sambungan selepas beberapa ratus kitaran terma. Kedua-dua kegagalan tidak kelihatan pada label."
+          "ms": "Plastik optik untuk kanta dipilih kerana kejernihan dan kestabilan UV; kanta acuan mengekalkan transmisi dan bentuk pancarannya kerana permukaan optiknya ialah permukaan acuan, dibentuk sekali dan tidak disentuh lagi. Resin damar ialah bahan struktur dahulu dan bahan optik kemudian: di bawah haba dan UV banyak formulasi bergerak ke arah kuning, dan hanyutan itu beransur, jadi tiada siapa perasan sehingga dua modul bersebelahan tidak lagi sepadan. Resin juga mengecut apabila mengeras, dan pengecutan itu menarik sambungan pateri; modul yang lulus di kilang boleh membuka satu sambungan selepas beberapa ratus kitaran terma. Kedua-dua kegagalan tidak kelihatan pada label.",
+          "nl": "Optische kunststoffen voor lenzen worden gekozen op helderheid en UV-stabiliteit; een gegoten lens houdt haar transmissie en bundelvorm omdat het optische oppervlak het matrijsoppervlak is, één keer gevormd en nooit meer aangeraakt. Een giethars is eerst constructiemateriaal en pas daarna optisch: onder warmte en UV trekken veel formuleringen naar amber, en die verschuiving gaat geleidelijk, dus niemand merkt het tot twee naast elkaar liggende modules niet meer matchen. Hars krimpt bovendien bij het uitharden, en die krimp trekt aan soldeerverbindingen; een module die de fabriek haalde, kan na een paar honderd temperatuurcycli een las openen. Geen van beide storingen staat op een label."
         }
       },
       {
@@ -1038,7 +1084,8 @@
           "zh-TW": "灌封仍然勝出的地方",
           "hi": "पॉटिंग कहाँ अब भी जीतती है",
           "tr": "Dolgunun hâlâ kazandığı yer",
-          "ms": "Di mana damar masih menang"
+          "ms": "Di mana damar masih menang",
+          "nl": "Waar gieten nog wint"
         },
         "p": {
           "en": "Potting needs no steel: a shell and a filling line, so it suits small batches, odd shapes and one-off lengths where a mould would never pay back. A fully filled block is also hard to beat where the module is buried — inside a wall, under a coping, in a fountain surround — and where nothing will ever be serviced. Deep immersion is usually easier to certify on a solid block than on a thin-walled moulding, because there is no internal air volume to compress and no second seal to test. If the job is 200 pieces of an unusual footprint, potting is the honest answer.",
@@ -1058,7 +1105,8 @@
           "zh-TW": "灌封不需要模具鋼：一個外殼加一條灌膠線，所以適合小批次、異形、以及一次性的特殊長度——這些量攤不回模具費。真正被埋起來的位置，灌封的實心塊也很難被打敗：埋進牆體、壓在壓頂石下、嵌在噴泉基座裡，而且以後不會有人去維修。深水浸沒，實心塊通常比薄壁射出成型件更容易做認證，因為沒有內部空氣體積要壓縮，也沒有第二道密封要測。如果是一單 200 件、外形又古怪，老實說就該灌封。",
           "hi": "पॉटिंग को स्टील चाहिए ही नहीं — एक खोल और एक फ़िलिंग लाइन, इसलिए यह छोटे बैच, अजीब आकार और एक-दो की लंबाई में फ़िट होती है, जहाँ मोल्ड कभी लागत नहीं निकाल पाएगा। पूरी तरह भरा ब्लॉक वहाँ भी मुश्किल से हारता है जहाँ मॉड्यूल दबा हुआ है — दीवार के अंदर, कॉपिंग के नीचे, फ़व्वारे के किनारे — और जहाँ कभी सर्विस होनी ही नहीं है। गहरी डुबकी का सर्टिफ़िकेट ठोस ब्लॉक पर आमतौर पर पतली दीवार वाली मोल्डिंग से आसान होता है, क्योंकि अंदर हवा का कोई आयतन नहीं जो दबे, और टेस्ट करने को दूसरी सील नहीं। अगर काम अजीब फ़ुटप्रिंट के 200 पीस का है, तो ईमानदार जवाब पॉटिंग है।",
           "tr": "Dolgu çelik istemez: bir kabuk ve bir dolum hattı yeter, yani küçük partilere, tuhaf şekillere ve kalıbın asla kendini ödemeyeceği tek seferlik boylara uyar. Tamamen dolu blok, modülün gömüldüğü yerlerde de zor geçilir — duvarın içinde, denizlik altında, fıskiyeli havuz çevresinde — ve hiçbir zaman servis edilmeyecek konumlarda. Derin daldırma, ince cidarlı bir dökümden çok katı bir blokta belgelendirilir, çünkü sıkışacak iç hava hacmi ve test edilecek ikinci conta yoktur. İş, alışılmadık ayak izinde 200 parçaysa dolgu dürüst cevaptır.",
-          "ms": "Damar tidak perlukan acuan: cangkerang dan barisan pengisian, jadi ia sesuai untuk kelompok kecil, bentuk ganjil dan panjang sekali-sekala di mana acuan tidak akan berbalik modal. Bongkah terisi penuh juga sukar dikalahkan di tempat modul tertanam — dalam dinding, bawah coping, dalam lingkar air pancut — dan di tempat tiada apa akan diservis. Rendaman dalam biasanya lebih mudah diperakui pada bongkah pejal daripada pada acuan berdinding nipis, kerana tiada isipadu udara dalaman untuk dimampatkan dan tiada kedap kedua untuk diuji. Jika kerja itu 200 keping dengan tapak luar biasa, damar ialah jawapan yang jujur."
+          "ms": "Damar tidak perlukan acuan: cangkerang dan barisan pengisian, jadi ia sesuai untuk kelompok kecil, bentuk ganjil dan panjang sekali-sekala di mana acuan tidak akan berbalik modal. Bongkah terisi penuh juga sukar dikalahkan di tempat modul tertanam — dalam dinding, bawah coping, dalam lingkar air pancut — dan di tempat tiada apa akan diservis. Rendaman dalam biasanya lebih mudah diperakui pada bongkah pejal daripada pada acuan berdinding nipis, kerana tiada isipadu udara dalaman untuk dimampatkan dan tiada kedap kedua untuk diuji. Jika kerja itu 200 keping dengan tapak luar biasa, damar ialah jawapan yang jujur.",
+          "nl": "Gieten heeft geen matrijs nodig: een schaal en een vulstraat, dus het past bij kleine series, afwijkende vormen en eenmalige lengtes waarbij een matrijs zich nooit terugverdient. Een volledig gevuld blok is ook moeilijk te verslaan waar de module begraven ligt — in een muur, onder een deksteen, in een fonteinommanteling — en waar nooit iets onderhouden wordt. Diepe onderdompeling is op een massief blok meestal makkelijker te certificeren dan op een dunwandig gietstuk, omdat er geen interne luchtinhoud is om samen te drukken en geen tweede afdichting om te testen. Gaat het om 200 stuks van een afwijkende footprint, dan is gieten het eerlijke antwoord."
         }
       },
       {
@@ -1080,7 +1128,8 @@
           "zh-TW": "我們怎麼選，以及不做什麼承諾",
           "hi": "हम कैसे चुनते हैं, और क्या दावा नहीं करेंगे",
           "tr": "Nasıl seçiyoruz ve neyi iddia etmiyoruz",
-          "ms": "Cara kami memilih, dan apa yang kami tidak akan dakwa"
+          "ms": "Cara kami memilih, dan apa yang kami tidak akan dakwa",
+          "nl": "Hoe wij kiezen, en wat wij niet beweren"
         },
         "p": {
           "en": "We use moulded bodies for the catalogue: the tooling is amortised over volume, the lens is a real optic rather than a cover, and the cable entry is closed by the same shot that forms the housing. Potting we reserve for custom OEM work where the shape or the quantity rules out a mould. What we do not claim is that either route is universally more waterproof: a moulded module with a badly potted cable entry leaks, and a potted module with an air pocket behind the board can crack in a freeze. The seal is a process, not a material.",
@@ -1100,7 +1149,8 @@
           "zh-TW": "目錄產品我們用射出成型本體：模具費靠量攤掉，透鏡是真正的光學件而不是蓋板，出線口由成型殼體的同一次注射封住。灌封留給客製代工的活——形狀或數量不划算開模的那些。我們不做的一個承諾是「哪種做法一定更防水」：射出成型模組如果出線口灌得不好一樣進水，灌封模組如果燈板背後留了氣泡，凍一次就可能開裂。密封是一套工藝，不是一種材料。",
           "hi": "कैटलॉग के लिए हम मोल्डेड बॉडी इस्तेमाल करते हैं: टूलिंग वॉल्यूम पर बँट जाती है, लेंस ढक्कन नहीं, असली ऑप्टिक है, और केबल एंट्री उसी शॉट से बंद होती है जो हाउसिंग बनाता है। पॉटिंग हम कस्टम OEM काम के लिए रखते हैं, जहाँ आकार या मात्रा मोल्ड की गुंजाइश नहीं छोड़ती। जो दावा हम नहीं करते वह यह है कि कोई एक रास्ता हर जगह ज़्यादा वॉटरप्रूफ़ है: ख़राब पॉटिंग वाली केबल एंट्री वाला मोल्डेड मॉड्यूल चूता है, और बोर्ड के पीछे हवा की जेब वाला पॉटेड मॉड्यूल ठंड में फट सकता है। सील एक प्रक्रिया है, सामग्री नहीं।",
           "tr": "Katalogda döküm gövde kullanıyoruz: kalıp bedeli hacimle amorti edilir, lens kapak değil gerçek bir optiktir ve kablo girişi gövdeyi biçimlendiren aynı atışla kapatılır. Dolguyu, şeklin ya da miktarın kalıbı dışladığı özel OEM işlerine saklıyoruz. İddia etmediğimiz şey, iki yoldan birinin evrensel olarak daha su geçirmez olduğudur: kablo girişi kötü dökülmüş bir döküm modül sızdırır, kartın arkasında hava boşluğu kalan bir dolgu modül donmada çatlayabilir. Conta bir malzeme değil, bir süreçtir.",
-          "ms": "Kami menggunakan badan acuan untuk katalog: alat acuan dilunaskan melalui volum, kanta ialah optik sebenar bukan penutup, dan kemasukan kabel ditutup oleh tembakan yang sama yang membentuk selongsong. Damar kami simpan untuk kerja OEM tersuai di mana bentuk atau kuantiti menolak acuan. Apa yang kami tidak dakwa ialah salah satu laluan lebih kalis air secara sejagat: modul acuan dengan kemasukan kabel berdamas buruk akan bocor, dan modul damar dengan poket udara di belakang papan boleh retak dalam beku. Kedap ialah proses, bukan bahan."
+          "ms": "Kami menggunakan badan acuan untuk katalog: alat acuan dilunaskan melalui volum, kanta ialah optik sebenar bukan penutup, dan kemasukan kabel ditutup oleh tembakan yang sama yang membentuk selongsong. Damar kami simpan untuk kerja OEM tersuai di mana bentuk atau kuantiti menolak acuan. Apa yang kami tidak dakwa ialah salah satu laluan lebih kalis air secara sejagat: modul acuan dengan kemasukan kabel berdamas buruk akan bocor, dan modul damar dengan poket udara di belakang papan boleh retak dalam beku. Kedap ialah proses, bukan bahan.",
+          "nl": "Voor de catalogus gebruiken we gegoten lichamen: het gereedschap wordt over volume afgeschreven, de lens is een echte optiek in plaats van een kapje, en de kabeldoorvoer wordt gesloten door dezelfde slag die de behuizing vormt. Gieten houden we voor OEM-werk op maat, waar vorm of aantal een matrijs uitsluit. Wat we niet beweren is dat een van beide routes altijd waterdichter is: een gegoten module met een slecht volgegoten kabeldoorvoer lekt, en een volgegoten module met een luchtbel achter de print kan barsten bij vorst. De afdichting is een proces, geen materiaal."
         }
       }
     ],
@@ -1125,7 +1175,8 @@
           "zh-TW": "透鏡與殼體一次成型；光學面即模具面",
           "hi": "लेंस और हाउसिंग एक ही शॉट में; ऑप्टिकल सतह ही मोल्ड सतह है",
           "tr": "lens ve gövde tek atışta; optik yüzey kalıp yüzeyidir",
-          "ms": "kanta dan selongsong dalam satu tembakan; permukaan optik ialah permukaan acuan"
+          "ms": "kanta dan selongsong dalam satu tembakan; permukaan optik ialah permukaan acuan",
+          "nl": "lens en behuizing in één slag; optisch oppervlak is het matrijsoppervlak"
         }
       },
       {
@@ -1148,7 +1199,8 @@
           "zh-TW": "樹脂灌滿外殼；內部沒有空氣體積",
           "hi": "रेज़िन खोल भर देती है; अंदर हवा का आयतन नहीं",
           "tr": "reçine kabuğu doldurur; iç hava hacmi yok",
-          "ms": "resin mengisi cangkerang; tiada isipadu udara dalaman"
+          "ms": "resin mengisi cangkerang; tiada isipadu udara dalaman",
+          "nl": "hars vult de schaal; geen interne luchtinhoud"
         }
       },
       {
@@ -1171,7 +1223,8 @@
           "zh-TW": "模具靠量攤回；外殼不需要模具",
           "hi": "मोल्ड वॉल्यूम पर लागत निकालता है; खोल को मोल्ड की ज़रूरत नहीं",
           "tr": "kalıp hacimde kendini öder; kabuk kalıp istemez",
-          "ms": "acuan berbalik modal pada volum; cangkerang tidak memerlukannya"
+          "ms": "acuan berbalik modal pada volum; cangkerang tidak memerlukannya",
+          "nl": "een matrijs verdient zich terug bij volume; een schaal heeft er geen nodig"
         }
       },
       {
@@ -1194,7 +1247,8 @@
           "zh-TW": "射出成型透鏡可更換；灌封塊不可",
           "hi": "मोल्डेड लेंस बदला जा सकता है; पॉटेड ब्लॉक नहीं",
           "tr": "döküm lens değiştirilebilir; dolgu blok değiştirilemez",
-          "ms": "kanta acuan boleh diganti; bongkah damar tidak boleh"
+          "ms": "kanta acuan boleh diganti; bongkah damar tidak boleh",
+          "nl": "een gegoten lens is te vervangen; een volgegoten blok niet"
         }
       }
     ],
@@ -1218,7 +1272,8 @@
           "zh-TW": "灌封模組更防水嗎？",
           "hi": "क्या पॉटेड मॉड्यूल ज़्यादा वॉटरप्रूफ़ है?",
           "tr": "Dolgu modül daha mı su geçirmez?",
-          "ms": "Adakah modul damar lebih kalis air?"
+          "ms": "Adakah modul damar lebih kalis air?",
+          "nl": "Is een volgegoten module waterdichter?"
         },
         "a": {
           "en": "Not automatically. A solid block removes one failure path — water travelling inside the housing — but adds another, the adhesion line between resin and shell, plus shrinkage stress on the joints. Ask for the test the rating came from, not just the rating.",
@@ -1238,7 +1293,8 @@
           "zh-TW": "不一定。實心塊去掉了「水在殼內爬」這條失效路徑，但增加了另一條：樹脂與外殼的粘接線，以及固化收縮對焊點的應力。要問清這個等級來自哪一項試驗，而不是隻要一個數字。",
           "hi": "अपने आप नहीं। ठोस ब्लॉक एक फ़ेलियर रास्ता हटाता है — हाउसिंग के अंदर पानी की चाल — पर दूसरा जोड़ देता है: रेज़िन और खोल के बीच की चिपकाव रेखा, और जोड़ों पर सिकुड़न का तनाव। रेटिंग के साथ वह टेस्ट भी मांगें जिससे रेटिंग आई, सिर्फ़ रेटिंग नहीं।",
           "tr": "Otomatik olarak değil. Katı blok bir arıza yolunu kaldırır — gövde içinde ilerleyen su — ama bir yenisini ekler: reçine ile kabuk arasındaki yapışma hattı, artı lehimlerde büzülme gerilmesi. Sınıfın hangi testten geldiğini sorun, sadece sınıfı değil.",
-          "ms": "Tidak secara automatik. Bongkah pejal menghapuskan satu laluan kegagalan — air bergerak di dalam selongsong — tetapi menambah satu lagi, garis lekatan antara resin dan cangkerang, serta tegasan pengecutan pada sambungan. Minta ujian yang menghasilkan penarafan itu, bukan hanya penarafannya."
+          "ms": "Tidak secara automatik. Bongkah pejal menghapuskan satu laluan kegagalan — air bergerak di dalam selongsong — tetapi menambah satu lagi, garis lekatan antara resin dan cangkerang, serta tegasan pengecutan pada sambungan. Minta ujian yang menghasilkan penarafan itu, bukan hanya penarafannya.",
+          "nl": "Niet automatisch. Een massief blok haalt één faalpad weg — water dat binnen in de behuizing reist — maar voegt er een toe: de hechtingslijn tussen hars en schaal, plus krimpspanning op de verbindingen. Vraag naar de test waar de classificatie vandaan komt, niet alleen naar de classificatie."
         }
       },
       {
@@ -1260,7 +1316,8 @@
           "zh-TW": "透鏡真的會發黃嗎？",
           "hi": "क्या लेंस सच में पीला पड़ता है?",
           "tr": "Lens gerçekten sararır mı?",
-          "ms": "Adakah kanta benar-benar menguning?"
+          "ms": "Adakah kanta benar-benar menguning?",
+          "nl": "Wordt de lens echt geel?"
         },
         "a": {
           "en": "Optical grades resist it far longer than general-purpose resin, but heat and UV do move both. The practical test is a 1,000-hour heat-and-light soak on two samples side by side, measured for colour shift — not a datasheet sentence.",
@@ -1280,7 +1337,8 @@
           "zh-TW": "光學級材料比通用樹脂抗黃變久得多，但熱與紫外對兩者都有作用。實用的辦法是對比試驗：兩個樣件並排做 1000 小時熱光老化，測色漂移——不是看規格書上的一句話。",
           "hi": "ऑप्टिकल ग्रेड सामान्य रेज़िन से कहीं ज़्यादा देर तक रोकते हैं, पर गर्मी और UV दोनों को हिलाते हैं। व्यवहारिक टेस्ट है दो सैंपल साथ रखकर 1,000 घंटे की गर्मी-और-रोशनी की सोख और रंग का बदलाव नापना — डेटाशीट का एक वाक्य नहीं।",
           "tr": "Optik sınıflar buna genel amaçlı reçineden çok daha uzun dayanır, ama ısı ve UV ikisini de etkiler. Pratik test, iki numuneyi yan yana 1.000 saat ısı ve ışık altında bekletip renk kaymasını ölçmektir — veri sayfasındaki bir cümle değil.",
-          "ms": "Gred optik menahannya jauh lebih lama daripada resin tujuan umum, tetapi haba dan UV menggerakkan kedua-duanya. Ujian praktikal ialah rendaman haba dan cahaya 1,000 jam pada dua sampel bersebelahan, diukur untuk perubahan warna — bukan satu ayat helaian data."
+          "ms": "Gred optik menahannya jauh lebih lama daripada resin tujuan umum, tetapi haba dan UV menggerakkan kedua-duanya. Ujian praktikal ialah rendaman haba dan cahaya 1,000 jam pada dua sampel bersebelahan, diukur untuk perubahan warna — bukan satu ayat helaian data.",
+          "nl": "Optische kwaliteiten weerstaan dat veel langer dan algemene hars, maar warmte en UV bewegen beide. De praktische test is duizend uur warmte en licht op twee monsters naast elkaar, met meting van de kleurverschuiving — niet een zin op een datasheet."
         }
       },
       {
@@ -1302,7 +1360,8 @@
           "zh-TW": "一千件時哪種更便宜？",
           "hi": "1,000 पीस पर कौन सस्ता है?",
           "tr": "1.000 parçada hangisi daha ucuz?",
-          "ms": "Yang mana lebih murah pada 1,000 keping?"
+          "ms": "Yang mana lebih murah pada 1,000 keping?",
+          "nl": "Wat is goedkoper bij 1.000 stuks?"
         },
         "a": {
           "en": "At that volume the moulded body is usually the lower unit cost, because the tooling is spread over the run and the assembly steps disappear. Below a few hundred pieces the mould rarely pays back and potting wins. Ask for both quotations with the tooling shown as a separate line.",
@@ -1322,7 +1381,8 @@
           "zh-TW": "這個量上，射出成型本體的單件成本通常更低——模具費攤進這一批，裝配工序也少了。低於幾百件，模具基本攤不回來，灌封更划算。要報價時把模具費單列出來，兩種都報。",
           "hi": "उस वॉल्यूम पर मोल्डेड बॉडी आमतौर पर कम यूनिट कॉस्ट होती है, क्योंकि टूलिंग पूरे रन पर बँट जाती है और असेंबली के क़दम हट जाते हैं। कुछ सौ पीस से नीचे मोल्ड शायद ही लागत निकाले और पॉटिंग जीतती है। दोनों कोटेशन मांगें, टूलिंग अलग लाइन में दिखी हो।",
           "tr": "O hacimde genelde döküm gövdenin birim maliyeti daha düşüktür, çünkü kalıp bedeli seriye yayılır ve montaj adımları ortadan kalkar. Birkaç yüz parçanın altında kalıp nadiren kendini öder ve dolgu kazanır. İki teklifi de kalıp bedeli ayrı satırda olacak şekilde isteyin.",
-          "ms": "Pada volum itu badan acuan biasanya kos unit lebih rendah, kerana alat acuan tersebar sepanjang kelompok dan langkah pemasangan hilang. Di bawah beberapa ratus keping acuan jarang berbalik modal dan damar menang. Minta kedua-dua sebut harga dengan alat acuan ditunjukkan sebagai baris berasingan."
+          "ms": "Pada volum itu badan acuan biasanya kos unit lebih rendah, kerana alat acuan tersebar sepanjang kelompok dan langkah pemasangan hilang. Di bawah beberapa ratus keping acuan jarang berbalik modal dan damar menang. Minta kedua-dua sebut harga dengan alat acuan ditunjukkan sebagai baris berasingan.",
+          "nl": "Bij dat volume is het gegoten lichaam meestal de lagere stukprijs, omdat het gereedschap over de serie wordt verdeeld en de assemblage stappen verdwijnen. Onder een paar honderd stuks verdient een matrijs zich zelden terug en wint gieten. Vraag beide offertes, met het gereedschap als aparte regel."
         }
       }
     ]
@@ -1355,7 +1415,8 @@
       "zh-TW": "深度決定間距——先算燈箱，再選模組",
       "hi": "गहराई पिच तय करती है — मॉड्यूल चुनने से पहले लाइट बॉक्स का नाप",
       "tr": "Aralığı derinlik belirler — modül seçmeden önce ışıklı kutuyu boyutlandırmak",
-      "ms": "Kedalaman menetapkan jarak — menyukat kotak cahaya sebelum memilih modul"
+      "ms": "Kedalaman menetapkan jarak — menyukat kotak cahaya sebelum memilih modul",
+      "nl": "Diepte bepaalt de steek — een lichtbak dimensioneren voordat u een module kiest"
     },
     "standfirst": {
       "en": "Most dark-corner complaints are geometry, not wattage. The distance from the lens to the acrylic decides how far apart the modules can sit, and that number is set before any model is picked.",
@@ -1375,7 +1436,8 @@
       "zh-TW": "大多數「角落發暗」不是瓦數不夠，是幾何沒算。透鏡到面板的距離決定模組能隔多遠，而這個數在選型號之前就已經定了。",
       "hi": "काले कोने की ज़्यादातर शिकायतें ज्यामिति होती हैं, वाट नहीं। लेंस से ऐक्रेलिक की दूरी तय करती है कि मॉड्यूल कितने दूर-दूर बैठ सकते हैं, और वह संख्या कोई मॉडल चुनने से पहले तय हो जाती है।",
       "tr": "Koyu köşe şikâyetlerinin çoğu vat değil geometridir. Lensten akriliğe olan mesafe, modüllerin birbirinden ne kadar uzakta durabileceğini belirler ve bu sayı herhangi bir model seçilmeden önce bellidir.",
-      "ms": "Kebanyakan aduan sudut gelap ialah geometri, bukan watt. Jarak dari kanta ke akrilik menentukan berapa jauh modul boleh duduk, dan angka itu ditetapkan sebelum mana-mana model dipilih."
+      "ms": "Kebanyakan aduan sudut gelap ialah geometri, bukan watt. Jarak dari kanta ke akrilik menentukan berapa jauh modul boleh duduk, dan angka itu ditetapkan sebelum mana-mana model dipilih.",
+      "nl": "De meeste klachten over donkere hoeken zijn geometrie, niet wattage. De afstand van lens tot acryl bepaalt hoe ver de modules uit elkaar kunnen staan, en dat getal ligt vast voordat er een model gekozen is."
     },
     "sections": [
       {
@@ -1397,7 +1459,8 @@
           "zh-TW": "光從透鏡出去是個錐體，走得越遠越寬",
           "hi": "रोशनी लेंस से शंकु में निकलती है, और शंकु दूरी के साथ फैलता है",
           "tr": "Işık lensten bir koni hâlinde çıkar ve koni mesafeyle genişler",
-          "ms": "Cahaya keluar dari kanta dalam kon, dan kon melebar dengan jarak"
+          "ms": "Cahaya keluar dari kanta dalam kon, dan kon melebar dengan jarak",
+          "nl": "Licht verlaat de lens in een kegel, en die kegel wordt breder met afstand"
         },
         "p": {
           "en": "A module with a 160° optic throws a cone whose footprint grows with every millimetre between lens and acrylic. At 60 mm the circle is small; at 120 mm it is roughly twice as wide. Uniformity comes from those circles overlapping: each point on the face should be lit by at least two neighbours, not by one module directly underneath. That is why a deeper box tolerates a wider pitch, and a shallow one does not — the shallow box never gets the overlap, no matter how many watts you push into it.",
@@ -1417,7 +1480,8 @@
           "zh-TW": "160° 配光的模組，打在面板上的光斑隨透鏡到面板的距離逐毫米變大。60 mm 時圓圈很小，120 mm 時大致翻一倍寬。均勻度來自這些圓圈的重疊：面板上每一點都應該被至少兩顆鄰居照到，而不是隻被正下方那一顆照到。所以深箱能容忍更大的間距，淺箱不能——淺箱無論加多少瓦，都拿不到那層重疊。",
           "hi": "160° ऑप्टिक वाला मॉड्यूल ऐसा शंकु फेंकता है जिसका पदचिह्न लेंस और ऐक्रेलिक के बीच के हर मिलीमीटर के साथ बढ़ता है। 60 मिमी पर घेरा छोटा है; 120 मिमी पर वह क़रीब दोगुना चौड़ा। एकरूपता इन घेरों के ओवरलैप से आती है: फेस का हर बिंदु कम से कम दो पड़ोसियों से जलना चाहिए, ठीक नीचे बैठे एक मॉड्यूल से नहीं। इसीलिए गहरा बॉक्स चौड़ी पिच बर्दाश्त करता है और उथला नहीं — उथले बॉक्स को ओवरलैप मिलता ही नहीं, चाहे उसमें कितने भी वाट झोंक दें।",
           "tr": "160° optikli bir modül, ayak izi lens ile akrilik arasındaki her milimetrede büyüyen bir koni atar. 60 mm'de daire küçüktür; 120 mm'de kabaca iki katı geniştir. Düzgünlük bu dairelerin üst üste binmesinden gelir: yüzeydeki her nokta, altında tek bir modül tarafından değil, en az iki komşu tarafından aydınlatılmalıdır. Daha derin bir kutunun daha geniş aralığı kaldırmasının, sığ olanın kaldırmamasının nedeni budur — sığ kutu, içine ne kadar vat basarsanız basın, o örtüşmeyi hiç elde etmez.",
-          "ms": "Modul dengan optik 160° memancarkan kon yang tapaknya membesar dengan setiap milimeter antara kanta dan akrilik. Pada 60 mm bulatannya kecil; pada 120 mm lebarnya kira-kira dua kali. Kesekataan datang daripada bulatan-bulatan itu bertindih: setiap titik pada muka patut diterangi sekurang-kurangnya dua jiran, bukan satu modul betul-betul di bawahnya. Sebab itu kotak lebih dalam menampung jarak lebih lebar, dan yang cetek tidak — kotak cetek tidak pernah mendapat pertindihan itu, berapa pun watt yang anda pump masuk."
+          "ms": "Modul dengan optik 160° memancarkan kon yang tapaknya membesar dengan setiap milimeter antara kanta dan akrilik. Pada 60 mm bulatannya kecil; pada 120 mm lebarnya kira-kira dua kali. Kesekataan datang daripada bulatan-bulatan itu bertindih: setiap titik pada muka patut diterangi sekurang-kurangnya dua jiran, bukan satu modul betul-betul di bawahnya. Sebab itu kotak lebih dalam menampung jarak lebih lebar, dan yang cetek tidak — kotak cetek tidak pernah mendapat pertindihan itu, berapa pun watt yang anda pump masuk.",
+          "nl": "Een module met 160°-optiek werpt een kegel waarvan het voetafdruk groeit met elke millimeter tussen lens en acryl. Op 60 mm is de cirkel klein; op 120 mm is hij ruwweg twee keer zo breed. Gelijkmatigheid komt van het overlappen van die cirkels: elk punt op het vlak moet door minstens twee buren beschenen worden, niet door één module er direct onder. Daarom verdraagt een diepere bak een wijdere steek en een ondiepe niet — de ondiepe bak krijgt die overlap nooit, hoeveel watt u er ook in duwt."
         }
       },
       {
@@ -1439,7 +1503,8 @@
           "zh-TW": "我們起步用的比例",
           "hi": "हमारा शुरुआती अनुपात",
           "tr": "Kullandığımız başlangıç oranı",
-          "ms": "Nisbah titik mula yang kami pakai"
+          "ms": "Nisbah titik mula yang kami pakai",
+          "nl": "De startverhouding die wij gebruiken"
         },
         "p": {
           "en": "For a white interior and a 160° module, we start with a pitch in millimetres roughly equal to the depth in millimetres: 80 mm deep, about 80–100 mm pitch; 120 mm deep, about 110–140 mm pitch. Narrower optics change it — a 120° module needs a tighter grid for the same depth because its cone is smaller. Dark or mirrored interiors eat light and want a tighter pitch as well. Treat the ratio as a starting point for the drawing, then confirm on a mock-up: one metre of the actual profile, the actual acrylic and the actual module, photographed in a dark room, settles more arguments than any table.",
@@ -1459,7 +1524,8 @@
           "zh-TW": "白色內腔、160° 模組，我們起步按「間距毫米數≈深度毫米數」：80 mm 深，間距約 80–100 mm；120 mm 深，間距約 110–140 mm。配光變窄就要改——120° 模組同樣深度下錐體更小，網格要更密。內腔發暗或做了鏡面，也會吃光，同樣要更密。把這個比例當成畫圖起點，然後用實樣確認：一段真實型材、真實面板、真實模組，在暗房裡拍一張——比任何表格都能定案。",
           "hi": "सफ़ेद अंदरूनी सतह और 160° मॉड्यूल के लिए हम मिलीमीटर में पिच लगभग गहराई के बराबर से शुरू करते हैं: 80 मिमी गहरा, तो क़रीब 80–100 मिमी पिच; 120 मिमी गहरा, तो क़रीब 110–140 मिमी पिच। सँकरा ऑप्टिक इसे बदल देता है — 120° मॉड्यूल को उसी गहराई पर ज़्यादा क़रीबी ग्रिड चाहिए, क्योंकि उसका शंकु छोटा है। गहरे या शीशे जैसे अंदरूनी हिस्से रोशनी खा जाते हैं और उन्हें भी क़रीबी पिच चाहिए। अनुपात को ड्रॉइंग का शुरुआती बिंदु मानें, फिर मॉक-अप पर पक्का करें: असली प्रोफ़ाइल का एक मीटर, असली ऐक्रेलिक और असली मॉड्यूल, अंधेरे कमरे में खींची फ़ोटो — यह किसी भी तालिका से ज़्यादा बहस तय कर देता है।",
           "tr": "Beyaz iç yüzey ve 160° modül için, milimetre cinsinden aralığı yaklaşık olarak milimetre cinsinden derinliğe eşit başlatıyoruz: 80 mm derinlik, yaklaşık 80–100 mm aralık; 120 mm derinlik, yaklaşık 110–140 mm aralık. Daha dar optikler bunu değiştirir — 120° modül, konisi küçük olduğu için aynı derinlikte daha sık ızgara ister. Koyu ya da aynalı iç yüzeyler ışığı yer ve daha sık aralık ister. Oranı çizim için başlangıç noktası sayın, sonra maket üzerinde teyit edin: gerçek profilden bir metre, gerçek akrilik ve gerçek modül, karanlık bir odada fotoğraflanmış hâlde, herhangi bir tablodan çok daha fazla tartışmayı bitirir.",
-          "ms": "Untuk dalaman putih dan modul 160°, kami mula dengan jarak dalam milimeter kira-kira sama dengan kedalaman dalam milimeter: 80 mm dalam, jarak kira-kira 80–100 mm; 120 mm dalam, jarak kira-kira 110–140 mm. Optik lebih sempit mengubahnya — modul 120° perlukan grid lebih rapat untuk kedalaman yang sama kerana konnya lebih kecil. Dalaman gelap atau bercemin menelan cahaya dan juga mahu jarak lebih rapat. Anggap nisbah itu titik mula untuk lukisan, kemudian sahkan pada mock-up: satu meter profil sebenar, akrilik sebenar dan modul sebenar, difoto dalam bilik gelap, menyelesaikan lebih banyak perdebatan daripada mana-mana jadual."
+          "ms": "Untuk dalaman putih dan modul 160°, kami mula dengan jarak dalam milimeter kira-kira sama dengan kedalaman dalam milimeter: 80 mm dalam, jarak kira-kira 80–100 mm; 120 mm dalam, jarak kira-kira 110–140 mm. Optik lebih sempit mengubahnya — modul 120° perlukan grid lebih rapat untuk kedalaman yang sama kerana konnya lebih kecil. Dalaman gelap atau bercemin menelan cahaya dan juga mahu jarak lebih rapat. Anggap nisbah itu titik mula untuk lukisan, kemudian sahkan pada mock-up: satu meter profil sebenar, akrilik sebenar dan modul sebenar, difoto dalam bilik gelap, menyelesaikan lebih banyak perdebatan daripada mana-mana jadual.",
+          "nl": "Voor een wit interieur en een 160°-module beginnen we met een steek in millimeters die ongeveer gelijk is aan de diepte in millimeters: 80 mm diep, ongeveer 80 tot 100 mm steek; 120 mm diep, ongeveer 110 tot 140 mm steek. Nauwere optiek verandert dat — een 120°-module vraagt bij dezelfde diepte een fijner raster omdat haar kegel kleiner is. Donkere of spiegelende interieurs vreten licht en willen ook een fijnere steek. Behandel de verhouding als startpunt voor de tekening en bevestig haar daarna op een mock-up: één meter van het echte profiel, het echte acryl en de echte module, gefotografeerd in een donkere ruimte, beslecht meer discussie dan welke tabel ook."
         }
       },
       {
@@ -1481,7 +1547,8 @@
           "zh-TW": "先數模組，再算瓦數",
           "hi": "पहले मॉड्यूल की गिनती, फिर वाट",
           "tr": "Önce modül sayısı, sonra vat",
-          "ms": "Mengira modul, kemudian watt"
+          "ms": "Mengira modul, kemudian watt",
+          "nl": "Eerst modules tellen, dan watt"
         },
         "p": {
           "en": "Area divided by pitch squared gives a first count: a 3 m × 1 m face at 110 mm pitch is 27 columns by 9 rows, 243 modules. Multiply by the module's wattage and you have the load — at 0.72 W that is about 175 W for the face. Then check the two things that decide whether the drawing survives: the number of modules per power feed (the datasheet states the standard and maximum string length) and the voltage drop at the farthest module. The count is geometry; the wattage is a consequence. Doing it the other way round — picking a bright module and hoping — is how a box ends up with hotspots and a dark centre line.",
@@ -1501,7 +1568,8 @@
           "zh-TW": "面積除以間距的平方，先得一個數量：3 m × 1 m 的面板、110 mm 間距，就是 27 列 × 9 行、243 顆。乘上單顆功率就是總負載——按 0.72 W 算，這個面約 175 W。然後核對兩個決定圖紙能不能落地的東西：每條出線帶多少顆（規格書上有標準串長與最大串長），以及最遠那顆的壓降。數量是幾何，瓦數是結果。反過來做——先挑一顆亮的、然後祈禱——箱子最後就是一片熱點加一條暗中線。",
           "hi": "क्षेत्रफल को पिच के वर्ग से बाँटने पर पहली गिनती मिलती है: 110 मिमी पिच पर 3 मी × 1 मी फेस यानी 27 कॉलम बाई 9 रो, 243 मॉड्यूल। मॉड्यूल के वाट से गुणा करें और लोड मिल जाएगा — 0.72 W पर फेस के लिए क़रीब 175 W। फिर वे दो चीज़ें जाँचें जो तय करती हैं कि ड्रॉइंग टिकेगा या नहीं: प्रति पावर फ़ीड मॉड्यूल की संख्या (डेटाशीट मानक और अधिकतम स्ट्रिंग लंबाई बताती है) और सबसे दूर के मॉड्यूल पर वोल्टेज ड्रॉप। गिनती ज्यामिति है; वाट उसका नतीजा। उलटा करना — चमकीला मॉड्यूल चुनकर उम्मीद लगाना — इसी तरह बॉक्स में हॉटस्पॉट और बीच में काली लाइन आ जाती है।",
           "tr": "Alan bölü aralığın karesi ilk adedi verir: 110 mm aralıkta 3 m × 1 m bir yüz, 27 sütun ve 9 satır, yani 243 modüldür. Modülün vatıyla çarpınca yükü bulursunuz — 0,72 W ile bu yüz için yaklaşık 175 W eder. Sonra çizimin ayakta kalıp kalmayacağını belirleyen iki şeyi kontrol edin: besleme başına modül sayısı (veri sayfası standart ve azami string uzunluğunu yazar) ve en uzak modüldeki gerilim düşümü. Adet geometridir; vat onun sonucudur. Tersini yapmak — parlak bir modül seçip ummak — bir kutunun sıcak noktalar ve ortada koyu bir bantla bitmesinin yoludur.",
-          "ms": "Luas dibahagi jarak kuasa dua memberi kiraan pertama: muka 3 m × 1 m pada jarak 110 mm ialah 27 lajur kali 9 baris, 243 modul. Darab dengan watt modul dan anda ada beban — pada 0.72 W itu kira-kira 175 W untuk muka itu. Kemudian semak dua perkara yang menentukan sama ada lukisan itu bertahan: bilangan modul setiap suapan kuasa (helaian data menyatakan panjang untaian standard dan maksimum) dan susutan voltan pada modul paling jauh. Kiraan ialah geometri; watt ialah akibat. Membuatnya terbalik — memilih modul terang dan berharap — ialah cara kotak berakhir dengan titik panas dan garis tengah gelap."
+          "ms": "Luas dibahagi jarak kuasa dua memberi kiraan pertama: muka 3 m × 1 m pada jarak 110 mm ialah 27 lajur kali 9 baris, 243 modul. Darab dengan watt modul dan anda ada beban — pada 0.72 W itu kira-kira 175 W untuk muka itu. Kemudian semak dua perkara yang menentukan sama ada lukisan itu bertahan: bilangan modul setiap suapan kuasa (helaian data menyatakan panjang untaian standard dan maksimum) dan susutan voltan pada modul paling jauh. Kiraan ialah geometri; watt ialah akibat. Membuatnya terbalik — memilih modul terang dan berharap — ialah cara kotak berakhir dengan titik panas dan garis tengah gelap.",
+          "nl": "Oppervlak gedeeld door steek in het kwadraat geeft een eerste aantal: een vlak van 3 m bij 1 m op 110 mm steek is 27 kolommen bij 9 rijen, 243 modules. Vermenigvuldig met het wattage van de module en u hebt de last — bij 0,72 W is dat ongeveer 175 W voor het vlak. Controleer daarna de twee dingen die beslissen of de tekening het haalt: het aantal modules per voeding (de datasheet noemt de standaard- en de maximum stringlengte) en de spanningsval bij de verste module. Het aantal is geometrie; het wattage is een gevolg. Het omgekeerd doen — een felle module kiezen en hopen — is hoe een bak hotspots en een donkere middenlijn krijgt."
         }
       },
       {
@@ -1523,7 +1591,8 @@
           "zh-TW": "邊緣會把計算怎麼改掉",
           "hi": "किनारा गणना का क्या करता है",
           "tr": "Kenarın hesaba etkisi",
-          "ms": "Apa yang tepi lakukan pada pengiraan"
+          "ms": "Apa yang tepi lakukan pada pengiraan",
+          "nl": "Wat de rand met de berekening doet"
         },
         "p": {
           "en": "The outer row carries half the light of an inner row — there is no neighbour on the outside to overlap it — so a box that looks even in the middle goes dim along the return. We hold the first row at least half a pitch in from the return, sometimes a third of a pitch on deep boxes, and accept a slightly tighter ring of modules near the perimeter. On thin boxes the alternative is a lens with a wider spread on the edge rows. Either way the fix belongs in the drawing, not in the driver: turning up the current lifts the middle faster than the edge and makes the gradient worse.",
@@ -1543,7 +1612,8 @@
           "zh-TW": "最外一圈只拿到內圈一半的光——外側沒有鄰居來重疊——所以中間看著很勻的箱子，沿折邊會發暗。我們的做法是把第一圈退到離折邊至少半個間距，深箱有時退到三分之一間距，並在四周接受更密一圈的模組。薄箱的替代方案是邊緣幾排換用更寬的配光。無論哪種，修法都在圖紙上，不在電源上：把電流調高，中間抬得比邊緣快，梯度只會更難看。",
           "hi": "बाहरी रो को अंदरूनी रो की आधी रोशनी मिलती है — बाहर कोई पड़ोसी नहीं जो ओवरलैप करे — इसलिए जो बॉक्स बीच में एकसमान दिखता है वह रिटर्न के साथ धुँधला पड़ जाता है। हम पहली रो को रिटर्न से कम से कम आधी पिच अंदर रखते हैं, गहरे बॉक्स पर कभी-कभी एक-तिहाई पिच, और परिमिति के पास मॉड्यूलों का थोड़ा क़रीबी छल्ला स्वीकार करते हैं। पतले बॉक्स पर विकल्प यह है कि किनारे की रो पर ज़्यादा फैलाव वाला लेंस लगाएँ। दोनों हालत में इलाज ड्रॉइंग में है, ड्राइवर में नहीं: करंट बढ़ाने से बीच किनारे से तेज़ उठता है और ग्रेडिएंट और बिगड़ता है।",
           "tr": "Dış sıra, iç sıranın yarısı kadar ışık taşır — dışarıda onu örtecek komşu yoktur — bu yüzden ortada düzgün görünen bir kutu dönüş boyunca koyulaşır. İlk sırayı dönüşten en az yarım aralık içeride tutuyoruz, derin kutularda bazen üçte bir aralık, ve çevrede biraz daha sık bir modül halkasını kabul ediyoruz. İnce kutularda alternatif, kenar sıralarında daha geniş yayılımlı bir lenstir. Her iki durumda da çözüm sürücüde değil çizimde olmalıdır: akımı açmak ortayı kenardan hızlı yükseltir ve gradyanı kötüleştirir.",
-          "ms": "Baris luar membawa separuh cahaya baris dalam — tiada jiran di luar untuk bertindih — jadi kotak yang kelihatan sekata di tengah menjadi malap sepanjang dinding. Kami menahan baris pertama sekurang-kurangnya separuh jarak dari dinding, kadang-kadang satu pertiga jarak pada kotak dalam, dan menerima cincin modul lebih rapat berhampiran perimeter. Pada kotak nipis, alternatifnya kanta dengan sebaran lebih lebar pada baris tepi. Mana-mana jalan, pembaikannya terletak pada lukisan, bukan pada pemacu: menaikkan arus mengangkat tengah lebih cepat daripada tepi dan menjadikan gradien lebih buruk."
+          "ms": "Baris luar membawa separuh cahaya baris dalam — tiada jiran di luar untuk bertindih — jadi kotak yang kelihatan sekata di tengah menjadi malap sepanjang dinding. Kami menahan baris pertama sekurang-kurangnya separuh jarak dari dinding, kadang-kadang satu pertiga jarak pada kotak dalam, dan menerima cincin modul lebih rapat berhampiran perimeter. Pada kotak nipis, alternatifnya kanta dengan sebaran lebih lebar pada baris tepi. Mana-mana jalan, pembaikannya terletak pada lukisan, bukan pada pemacu: menaikkan arus mengangkat tengah lebih cepat daripada tepi dan menjadikan gradien lebih buruk.",
+          "nl": "De buitenste rij krijgt de helft van het licht van een binnenrij — er is buiten geen buur om mee te overlappen — dus een bak die in het midden egaal lijkt, wordt dof langs de zijkant. Wij houden de eerste rij minstens een halve steek van de zijkant, soms een derde steek bij diepe bakken, en accepteren een iets fijner ringetje modules langs de omtrek. Bij dunne bakken is het alternatief een lens met bredere spreiding op de randrijen. Hoe dan ook hoort de oplossing in de tekening, niet in de voeding: de stroom opvoeren tilt het midden sneller op dan de rand en maakt het verloop erger."
         }
       }
     ],
@@ -1568,7 +1638,8 @@
           "zh-TW": "深度：白色內腔、160°，間距從 80–100 mm 起",
           "hi": "गहराई: सफ़ेद अंदरूनी सतह, 160°, पिच 80–100 मिमी से शुरू",
           "tr": "derinlik: 80–100 mm aralıkla başlayın, beyaz iç yüzey, 160°",
-          "ms": "kedalaman: mula pada jarak 80–100 mm, dalaman putih, 160°"
+          "ms": "kedalaman: mula pada jarak 80–100 mm, dalaman putih, 160°",
+          "nl": "diepte: begin bij 80–100 mm steek, wit interieur, 160°"
         }
       },
       {
@@ -1591,7 +1662,8 @@
           "zh-TW": "深度：間距從 110–140 mm 起",
           "hi": "गहराई: पिच 110–140 मिमी से शुरू",
           "tr": "derinlik: 110–140 mm aralıkla başlayın",
-          "ms": "kedalaman: mula pada jarak 110–140 mm"
+          "ms": "kedalaman: mula pada jarak 110–140 mm",
+          "nl": "diepte: begin bij 110–140 mm steek"
         }
       },
       {
@@ -1614,7 +1686,8 @@
           "zh-TW": "窄配光：同樣深度下網格要更密",
           "hi": "सँकरा ऑप्टिक: उसी गहराई पर ग्रिड क़रीब करें",
           "tr": "daha dar optik: aynı derinlikte ızgarayı sıkın",
-          "ms": "optik lebih sempit: rapatkan grid pada kedalaman sama"
+          "ms": "optik lebih sempit: rapatkan grid pada kedalaman sama",
+          "nl": "nauwere optiek: fijner raster bij dezelfde diepte"
         }
       },
       {
@@ -1637,7 +1710,8 @@
           "zh-TW": "第一圈離折邊至少半個間距",
           "hi": "पहली रो रिटर्न से कम से कम आधी पिच अंदर",
           "tr": "ilk sıra dönüşten en az yarım aralık içeride",
-          "ms": "baris pertama sekurang-kurangnya separuh jarak dari dinding"
+          "ms": "baris pertama sekurang-kurangnya separuh jarak dari dinding",
+          "nl": "eerste rij minstens een halve steek van de zijkant"
         }
       }
     ],
@@ -1661,7 +1735,8 @@
           "zh-TW": "換一顆更亮的模組不行嗎？",
           "hi": "क्या ज़्यादा चमकीला मॉड्यूल न लगा लूँ?",
           "tr": "Sadece daha parlak bir modül kullansam olmaz mı?",
-          "ms": "Tidak bolehkah saya guna modul lebih terang saja?"
+          "ms": "Tidak bolehkah saya guna modul lebih terang saja?",
+          "nl": "Kan ik niet gewoon een fellere module nemen?"
         },
         "a": {
           "en": "Brightness raises the spots as well as the gaps. A tighter pitch costs modules; a brighter module costs contrast. On a shallow box the second one turns the face into a dot pattern at the same total lumens, which is why the ratio exists.",
@@ -1681,7 +1756,8 @@
           "zh-TW": "亮度是把亮點和暗處一起抬高。加密間距是花模組的錢，換更亮是花對比度的錢。淺箱上後者只是把整面變成點陣——總光通量一樣，看起來更花。比例存在的意義就在這裡。",
           "hi": "चमक दाग़ भी बढ़ाती है और खाली जगह भी। क़रीबी पिच मॉड्यूल पर खर्च कराती है; चमकीला मॉड्यूल कॉन्ट्रास्ट पर। उथले बॉक्स पर दूसरा वही कुल ल्यूमेन ऐसा देता है कि फेस बिंदुओं का पैटर्न बन जाता है — यही इस अनुपात की वजह है।",
           "tr": "Parlaklık boşlukları olduğu kadar noktaları da yükseltir. Daha sık aralık modüle, daha parlak modül kontrasta mal olur. Sığ bir kutuda ikincisi, aynı toplam lümende yüzü nokta desenine çevirir; oranın var olma nedeni budur.",
-          "ms": "Kecerahan mengangkat titik serta jurang. Jarak lebih rapat menambah kos modul; modul lebih terang menambah kos kontras. Pada kotak cetek, yang kedua menjadikan muka satu corak titik pada jumlah lumen yang sama, sebab itu nisbah itu wujud."
+          "ms": "Kecerahan mengangkat titik serta jurang. Jarak lebih rapat menambah kos modul; modul lebih terang menambah kos kontras. Pada kotak cetek, yang kedua menjadikan muka satu corak titik pada jumlah lumen yang sama, sebab itu nisbah itu wujud.",
+          "nl": "Felligheid tilt de stippen én de gaten op. Een fijnere steek kost modules; een fellere module kost contrast. Op een ondiepe bak maakt de tweede van het vlak een stippatroon bij hetzelfde totaal aantal lumen, en daarom bestaat die verhouding."
         }
       },
       {
@@ -1703,7 +1779,8 @@
           "zh-TW": "深一點的箱子要的模組更少嗎？",
           "hi": "क्या गहरे बॉक्स में कम मॉड्यूल चाहिए?",
           "tr": "Daha derin kutu daha az modül ister mi?",
-          "ms": "Adakah kotak lebih dalam perlukan modul lebih sedikit?"
+          "ms": "Adakah kotak lebih dalam perlukan modul lebih sedikit?",
+          "nl": "Heeft een diepere bak minder modules nodig?"
         },
         "a": {
           "en": "Usually yes, at the same face size: a wider pitch means fewer units. The saving in modules is partly spent on a deeper frame and longer returns, so compare the whole box, not the module count.",
@@ -1723,7 +1800,8 @@
           "zh-TW": "同樣大小的面板，通常是的：間距放大就少幾顆。但省下的模組錢有一部分花在更深的框體和更長的折邊上，所以要比整個箱子，不要只比顆數。",
           "hi": "आमतौर पर हाँ, उसी फेस पर: चौड़ी पिच यानी कम यूनिट। मॉड्यूल की बचत का कुछ हिस्सा गहरे फ़्रेम और लंबे रिटर्न में चला जाता है, इसलिए पूरे बॉक्स की तुलना करें, सिर्फ़ मॉड्यूल की गिनती नहीं।",
           "tr": "Genelde evet, aynı yüz ölçüsünde: daha geniş aralık daha az parça demektir. Modülden edilen tasarruf kısmen daha derin bir çerçeveye ve daha uzun dönüşlere gider, o yüzden modül adedini değil kutunun tamamını karşılaştırın.",
-          "ms": "Biasanya ya, pada saiz muka yang sama: jarak lebih lebar bermakna unit lebih sedikit. Penjimatan modul sebahagiannya dibelanjakan pada bingkai lebih dalam dan dinding lebih panjang, jadi bandingkan seluruh kotak, bukan bilangan modul."
+          "ms": "Biasanya ya, pada saiz muka yang sama: jarak lebih lebar bermakna unit lebih sedikit. Penjimatan modul sebahagiannya dibelanjakan pada bingkai lebih dalam dan dinding lebih panjang, jadi bandingkan seluruh kotak, bukan bilangan modul.",
+          "nl": "Meestal wel, bij hetzelfde vlak: een wijdere steek betekent minder stuks. De besparing in modules gaat deels op aan een dieper kader en langere zijkanten, dus vergelijk de hele bak, niet het aantal modules."
         }
       },
       {
@@ -1745,7 +1823,8 @@
           "zh-TW": "30° 的透鏡呢？",
           "hi": "30° लेंस के बारे में क्या?",
           "tr": "30° lens ne olacak?",
-          "ms": "Bagaimana dengan kanta 30°?"
+          "ms": "Bagaimana dengan kanta 30°?",
+          "nl": "En een lens van 30°?"
         },
         "a": {
           "en": "That is a spotlight, not a light box optic. Narrow lenses suit deep letters where the beam has to travel a long way down a tube; on a flat face they give a hard dot whatever the pitch. Match the optic to the geometry, not to the datasheet's best number.",
@@ -1765,7 +1844,8 @@
           "zh-TW": "那是射燈配光，不是燈箱配光。窄透鏡適合深腔立體字——光要沿筒壁走很長一段；放在平板面上，無論間距多密都是一顆硬點。配光要跟幾何配，不要跟規格書上最漂亮的那個數配。",
           "hi": "वह स्पॉटलाइट है, लाइट बॉक्स का ऑप्टिक नहीं। सँकरे लेंस गहरे अक्षरों के लिए हैं, जहाँ किरण को ट्यूब में लंबा सफ़र करना है; सपाट फेस पर पिच कुछ भी हो, वे सख़्त बिंदु ही देते हैं। ऑप्टिक को ज्यामिति से मिलाएँ, डेटाशीट के सबसे अच्छे अंक से नहीं।",
           "tr": "O bir spot, ışıklı kutu optiği değil. Dar lensler, hüzmenin bir boru boyunca uzun yol gitmesi gereken derin harflere uyar; düz bir yüzde aralık ne olursa olsun sert bir nokta verir. Optiği veri sayfasının en iyi rakamına değil geometriye uydurun.",
-          "ms": "Itu lampu sorot, bukan optik kotak cahaya. Kanta sempit sesuai untuk huruf dalam di mana pancaran mesti menempuh jauh ke bawah tiub; pada muka rata ia memberi titik keras apa pun jaraknya. Padankan optik dengan geometri, bukan dengan angka terbaik pada helaian data."
+          "ms": "Itu lampu sorot, bukan optik kotak cahaya. Kanta sempit sesuai untuk huruf dalam di mana pancaran mesti menempuh jauh ke bawah tiub; pada muka rata ia memberi titik keras apa pun jaraknya. Padankan optik dengan geometri, bukan dengan angka terbaik pada helaian data.",
+          "nl": "Dat is een spot, geen lichtbakoptiek. Nauwe lenzen passen bij diepe letters waar de bundel een lange buis aflegt; op een vlak vlak geven ze een harde stip, welke steek u ook kiest. Stem de optiek af op de geometrie, niet op het mooiste getal uit de datasheet."
         }
       }
     ]
@@ -1798,7 +1878,8 @@
       "zh-TW": "一個面一個檔——色一致到底是怎麼守住的",
       "hi": "एक फेस, एक बिन — रंग की एकरूपता असल में कैसे टिकती है",
       "tr": "Tek yüz, tek bölme — renk tutarlılığı gerçekte nasıl tutulur",
-      "ms": "Satu muka, satu bin — bagaimana kesekataan warna sebenarnya dikekalkan"
+      "ms": "Satu muka, satu bin — bagaimana kesekataan warna sebenarnya dikekalkan",
+      "nl": "Eén vlak, één bin — hoe kleurgelijkheid echt wordt vastgehouden"
     },
     "standfirst": {
       "en": "Two modules can both be \"3000 K\" and still read as two different whites on the same acrylic. The number on the label is a nominal centre; what decides the face is the bin, and the bin is a region, not a point.",
@@ -1818,7 +1899,8 @@
       "zh-TW": "兩顆模組都可以標「3000 K」，打在同一塊亞克力上卻是兩種白。標籤上的數字只是標稱中心；決定整個面的是「檔」，而檔是一片區域，不是一個點。",
       "hi": "दो मॉड्यूल दोनों “3000 K” हो सकते हैं और उसी ऐक्रेलिक पर दो अलग सफ़ेद जैसे दिख सकते हैं। लेबल का अंक नाममात्र केंद्र है; फेस बिन तय करता है, और बिन एक इलाक़ा है, बिंदु नहीं।",
       "tr": "İki modül de \"3000 K\" olabilir ve aynı akrilik üzerinde iki ayrı beyaz gibi okunabilir. Etiketteki sayı nominal bir merkezdir; yüzü belirleyen bölmedir ve bölme bir nokta değil, bir alandır.",
-      "ms": "Dua modul boleh sama-sama “3000 K” dan masih terbaca sebagai dua putih berbeza pada akrilik yang sama. Angka pada label ialah pusat nominal; yang menentukan muka ialah bin, dan bin ialah kawasan, bukan titik."
+      "ms": "Dua modul boleh sama-sama “3000 K” dan masih terbaca sebagai dua putih berbeza pada akrilik yang sama. Angka pada label ialah pusat nominal; yang menentukan muka ialah bin, dan bin ialah kawasan, bukan titik.",
+      "nl": "Twee modules kunnen allebei “3000 K” zijn en op hetzelfde acryl toch als twee verschillende witten lezen. Het getal op het label is een nominaal middelpunt; wat het vlak bepaalt is de bin, en een bin is een gebied, geen punt."
     },
     "sections": [
       {
@@ -1840,7 +1922,8 @@
           "zh-TW": "檔是色度圖上的一隻盒子，盒子有角",
           "hi": "बिन रंग नक़्शे पर एक डिब्बा है, और डिब्बों के कोने होते हैं",
           "tr": "Bölme, renk haritasında bir kutudur ve kutuların köşeleri vardır",
-          "ms": "Bin ialah kotak pada peta warna, dan kotak ada penjuru"
+          "ms": "Bin ialah kotak pada peta warna, dan kotak ada penjuru",
+          "nl": "Een bin is een doos op de kleurenkaart, en dozen hebben hoeken"
         },
         "p": {
           "en": "White LEDs are sorted by their chromaticity coordinates into bins: a bounded region on the CIE map, usually a quadrilateral a few steps wide and slightly taller than wide. Two modules in the same bin can sit in opposite corners of that box and still be called 3000 K — one slightly greener, one slightly pinker. Flux and forward voltage are binned the same way, which is why a reel can be colour-matched and still have a spread of brightness. The label states the bin family; only the bin code states the corner.",
@@ -1860,7 +1943,8 @@
           "zh-TW": "白光 LED 按色度座標分檔：CIE 圖上的一小塊封閉區域，通常是個四邊形，橫向幾步、縱向略高一點。同一個檔裡的兩顆模組可以分別落在這隻盒子的對角，卻都叫 3000 K——一顆偏綠、一顆偏粉。光通量與正向電壓也是同樣分檔，所以一盤料可以顏色對得上、亮度卻有分佈。標籤寫的是檔的族名，只有檔號才說明它落在哪個角。",
           "hi": "सफ़ेद LED अपने क्रोमेटिसिटी निर्देशांक से बिन में छाँटे जाते हैं: CIE नक़्शे पर एक सीमित इलाक़ा, आमतौर पर चार कोनों वाला, कुछ स्टेप चौड़ा और चौड़ाई से थोड़ा लंबा। एक ही बिन के दो मॉड्यूल उस डिब्बे के आमने-सामने के कोनों में बैठ सकते हैं और फिर भी 3000 K कहला सकते हैं — एक थोड़ा हरा, एक थोड़ा गुलाबी। ल्यूमेन और फ़ॉरवर्ड वोल्टेज भी इसी तरह बिन होते हैं, इसीलिए एक रील रंग में मिली हुई होकर भी चमक में फैली हो सकती है। लेबल बिन परिवार बताता है; कोना सिर्फ़ बिन कोड बताता है।",
           "tr": "Beyaz LED'ler kromatisite koordinatlarına göre bölmelere ayrılır: CIE haritasında birkaç adım genişliğinde, genişliğinden biraz daha yüksek bir dörtgen. Aynı bölmedeki iki modül o kutunun karşı köşelerinde oturabilir ve yine 3000 K olarak adlandırılır — biri biraz daha yeşil, biri biraz daha pembe. Akı ve ileri gerilim de aynı şekilde bölmelenir; bu yüzden bir makara renk olarak eşleşip yine de parlaklık yayılımı gösterebilir. Etiket bölme ailesini yazar; köşeyi yalnızca bölme kodu yazar.",
-          "ms": "LED putih diisih mengikut koordinat kromatisitinya ke dalam bin: kawasan bersempadan pada peta CIE, biasanya segi empat selebar beberapa langkah dan sedikit lebih tinggi daripada lebar. Dua modul dalam bin yang sama boleh duduk di penjuru bertentangan kotak itu dan masih dipanggil 3000 K — satu sedikit lebih hijau, satu sedikit lebih merah jambu. Fluks dan voltan hadapan dibin dengan cara yang sama, sebab itu satu gegelung boleh sepadan warnanya dan masih ada sebaran kecerahan. Label menyatakan keluarga bin; hanya kod bin menyatakan penjurunya."
+          "ms": "LED putih diisih mengikut koordinat kromatisitinya ke dalam bin: kawasan bersempadan pada peta CIE, biasanya segi empat selebar beberapa langkah dan sedikit lebih tinggi daripada lebar. Dua modul dalam bin yang sama boleh duduk di penjuru bertentangan kotak itu dan masih dipanggil 3000 K — satu sedikit lebih hijau, satu sedikit lebih merah jambu. Fluks dan voltan hadapan dibin dengan cara yang sama, sebab itu satu gegelung boleh sepadan warnanya dan masih ada sebaran kecerahan. Label menyatakan keluarga bin; hanya kod bin menyatakan penjurunya.",
+          "nl": "Witte LED’s worden op hun chromaticiteitscoördinaten in bins gesorteerd: een begrensd gebied op de CIE-kaart, meestal een vierhoek van een paar stappen breed en iets hoger dan breed. Twee modules in dezelfde bin kunnen in tegenoverliggende hoeken van die doos zitten en toch 3000 K heten — de ene wat groener, de andere wat roziger. Flux en doorlaatspanning worden op dezelfde manier gebind, waardoor een reel kleurgematcht kan zijn en toch spreiding in helderheid heeft. Het label noemt de binfamilie; alleen de bincode noemt de hoek."
         }
       },
       {
@@ -1882,7 +1966,8 @@
           "zh-TW": "色偏比色溫更容易被看見",
           "hi": "रंग का सरकाव रंग तापमान से ज़्यादा दिखता है",
           "tr": "Renk tonu kayması, renk sıcaklığından daha görünürdür",
-          "ms": "Hanyutan warna lebih kelihatan daripada suhu warna"
+          "ms": "Hanyutan warna lebih kelihatan daripada suhu warna",
+          "nl": "Tintdrift is zichtbaarder dan kleurtemperatuur"
         },
         "p": {
           "en": "A buyer asked to compare two panels will forgive 200 K of difference and will point at a green patch immediately. The eye is far more sensitive to distance from the blackbody locus — the green–pink axis — than to position along it. That is why two reels can both measure 4000 K and still fail side by side. On a large white face, and especially at low dimming levels where colour shift is largest, adjacent modules from different duv regions read as stains rather than as light. Ask for the duv tolerance, not only the CCT.",
@@ -1902,7 +1987,8 @@
           "zh-TW": "讓人比對兩塊面板，200 K 的色溫差他能接受，但會立刻指著一塊發綠的地方。人眼對「離黑體軌跡多遠」（綠—粉這條軸）遠比「沿軌跡走到哪」敏感。所以兩盤料都能測出 4000 K，並排還是不行。在大面積白光面上，尤其是低亮度調光時色偏最大的那一段，相鄰模組只要 duv 分割槽不同，看上去就是汙漬而不是光。要問 duv 公差，不能只問色溫。",
           "hi": "जिस ख़रीदार से दो पैनल की तुलना करने को कहा जाए, वह 200 K फ़र्क़ माफ़ कर देगा और हरे धब्बे की ओर तुरंत उँगली रखेगा। आँख ब्लैकबॉडी लोकस से दूरी — हरा–गुलाबी अक्ष — के प्रति कहीं ज़्यादा संवेदनशील है, उस पर बैठने की जगह से। इसीलिए दो रील दोनों 4000 K नाप सकती हैं और साथ रखने पर फ़ेल हो जाती हैं। बड़े सफ़ेद फेस पर, और ख़ासकर कम डिमिंग पर जहाँ रंग का सरकाव सबसे बड़ा होता है, अलग duv इलाक़ों के पास-पास के मॉड्यूल रोशनी नहीं, दाग़ जैसे पढ़े जाते हैं। सिर्फ़ CCT नहीं, duv की सहनशीलता मांगें।",
           "tr": "İki paneli karşılaştırması istenen bir alıcı 200 K farkı affeder ve hemen yeşil bir lekeyi gösterir. Göz, siyah cisim eğrisinden uzaklığa — yeşil-pembe eksenine — eğri boyunca konumdan çok daha duyarlıdır. Bu yüzden iki makara da 4000 K ölçebilir ve yine yan yana kaldığında başarısız olur. Büyük beyaz bir yüzde, özellikle renk kaymasının en büyük olduğu düşük kısma seviyelerinde, farklı duv bölgelerinden komşu modüller ışık gibi değil leke gibi okunur. Sadece CCT'yi değil duv toleransını da isteyin.",
-          "ms": "Pembeli yang diminta membandingkan dua panel akan memaafkan perbezaan 200 K dan akan terus menunjuk pada tompok hijau. Mata jauh lebih peka terhadap jarak dari lokus jasad hitam — paksi hijau ke merah jambu — daripada kedudukan sepanjangnya. Sebab itu dua gegelung boleh sama-sama mengukur 4000 K dan masih gagal bersebelahan. Pada muka putih besar, dan terutama pada aras peredupan rendah di mana anjakan warna paling besar, modul bersebelahan dari wilayah duv berbeza terbaca sebagai kesan kotoran, bukan sebagai cahaya. Minta toleransi duv, bukan hanya CCT."
+          "ms": "Pembeli yang diminta membandingkan dua panel akan memaafkan perbezaan 200 K dan akan terus menunjuk pada tompok hijau. Mata jauh lebih peka terhadap jarak dari lokus jasad hitam — paksi hijau ke merah jambu — daripada kedudukan sepanjangnya. Sebab itu dua gegelung boleh sama-sama mengukur 4000 K dan masih gagal bersebelahan. Pada muka putih besar, dan terutama pada aras peredupan rendah di mana anjakan warna paling besar, modul bersebelahan dari wilayah duv berbeza terbaca sebagai kesan kotoran, bukan sebagai cahaya. Minta toleransi duv, bukan hanya CCT.",
+          "nl": "Een koper die twee panelen vergelijkt vergeeft 200 K verschil en wijst meteen een groene plek aan. Het oog is veel gevoeliger voor afstand tot de zwarte-lichaamlocus — de groen-roze as — dan voor positie erlangs. Daarom kunnen twee reels allebei 4000 K meten en naast elkaar toch falen. Op een groot wit vlak, en zeker bij laag dimmen waar de kleurverschuiving het grootst is, lezen aangrenzende modules uit verschillende duv-gebieden als vlekken in plaats van als licht. Vraag de duv-tolerantie, niet alleen de CCT."
         }
       },
       {
@@ -1924,7 +2010,8 @@
           "zh-TW": "我們怎麼把一個面守住",
           "hi": "फेस एकसार रखने के लिए हम क्या करते हैं",
           "tr": "Yüzü düzgün tutmak için ne yapıyoruz",
-          "ms": "Apa yang kami lakukan untuk mengekalkan muka sekata"
+          "ms": "Apa yang kami lakukan untuk mengekalkan muka sekata",
+          "nl": "Wat wij doen om een vlak egaal te houden"
         },
         "p": {
           "en": "One face gets one bin, one lot where the order allows it, and we state the bin code on the packing list rather than \"3000 K\". Where a job is too large for a single lot we measure and sort: modules are grouped by measured chromaticity before they go on the panel, and the groups are kept to separate letters or separate faces rather than mixed inside one. The acrylic is part of the colour: a diffuser with a slight tint shifts the whole face, so the mock-up uses the actual sheet, not a white sample.",
@@ -1944,7 +2031,8 @@
           "zh-TW": "一個面只用一個檔、在訂單允許時只用一批，裝箱單上寫檔號而不是「3000 K」。活兒大到一批料不夠時，我們實測再分選：上板之前按實測色度分組，各組分別用在不同的字或不同的面，不混在同一個面裡。亞克力本身也是顏色的一部分：擴散板帶一點點色就會把整個面推走，所以打樣用的是實際那張板，不是白樣。",
           "hi": "एक फेस को एक बिन मिलता है, जहाँ ऑर्डर इजाज़त दे वहाँ एक लॉट, और हम “3000 K” नहीं, बिन कोड पैकिंग लिस्ट पर लिखते हैं। जहाँ काम एक लॉट से बड़ा है वहाँ हम नापकर छाँटते हैं: पैनल पर जाने से पहले मॉड्यूल नापी हुई क्रोमेटिसिटी से समूहों में बँटते हैं, और समूह अलग अक्षरों या अलग फेसों में रहते हैं, एक ही फेस के अंदर नहीं मिलाए जाते। ऐक्रेलिक रंग का हिस्सा है: हल्का-सा रंगा डिफ्यूज़र पूरा फेस घुमा देता है, इसलिए मॉक-अप में असली शीट लगती है, सफ़ेद सैंपल नहीं।",
           "tr": "Bir yüz tek bölme alır, sipariş izin verdiğinde tek lot alır ve koli listesine \"3000 K\" yerine bölme kodunu yazarız. İş tek lot için fazla büyükse ölçüp ayırırız: modüller panele gitmeden önce ölçülen kromatisiteye göre gruplanır ve gruplar tek bir harfin içinde karıştırılmak yerine ayrı harflere ya da ayrı yüzlere ayrılır. Akrilik de rengin parçasıdır: hafif tonlu bir difüzör bütün yüzü kaydırır, bu yüzden maket beyaz bir numune değil gerçek levhayı kullanır.",
-          "ms": "Satu muka mendapat satu bin, satu lot jika pesanan membenarkan, dan kami menyatakan kod bin pada senarai pembungkusan, bukan “3000 K”. Di mana kerja terlalu besar untuk satu lot kami mengukur dan mengisih: modul dikelompokkan mengikut kromatisiti terukur sebelum dipasang pada panel, dan kumpulan itu disimpan untuk huruf atau muka berasingan dan tidak dicampur dalam satu. Akrilik ialah sebahagian daripada warna: penyebar dengan sedikit warna mengubah seluruh muka, jadi mock-up menggunakan helaian sebenar, bukan sampel putih."
+          "ms": "Satu muka mendapat satu bin, satu lot jika pesanan membenarkan, dan kami menyatakan kod bin pada senarai pembungkusan, bukan “3000 K”. Di mana kerja terlalu besar untuk satu lot kami mengukur dan mengisih: modul dikelompokkan mengikut kromatisiti terukur sebelum dipasang pada panel, dan kumpulan itu disimpan untuk huruf atau muka berasingan dan tidak dicampur dalam satu. Akrilik ialah sebahagian daripada warna: penyebar dengan sedikit warna mengubah seluruh muka, jadi mock-up menggunakan helaian sebenar, bukan sampel putih.",
+          "nl": "Eén vlak krijgt één bin, één lot waar de order dat toelaat, en we vermelden de bincode op de paklijst in plaats van “3000 K”. Is een project te groot voor één lot, dan meten en sorteren we: modules worden op gemeten chromaticiteit gegroepeerd voordat ze op het paneel gaan, en de groepen blijven bij aparte letters of aparte vlakken in plaats van binnen één vlak gemengd. Het acryl hoort bij de kleur: een diffuser met een lichte tint verschuift het hele vlak, dus de mock-up gebruikt het echte blad, geen wit monster."
         }
       },
       {
@@ -1966,7 +2054,8 @@
           "zh-TW": "訂單上該寫什麼",
           "hi": "ख़रीद आदेश में क्या लिखें",
           "tr": "Satın alma siparişine ne yazmalı",
-          "ms": "Apa yang perlu ditulis dalam pesanan belian"
+          "ms": "Apa yang perlu ditulis dalam pesanan belian",
+          "nl": "Wat er in de inkooporder hoort"
         },
         "p": {
           "en": "Write the bin code, the duv tolerance, the CCT and the CRI, and add one sentence: all modules for one face from a single lot. Ask for the chromaticity range in writing, not \"warm white\". If the job is a facade with several faces that will be seen together, say so at quoting stage — it changes how we pull material, and it is far cheaper to plan than to re-shoot. And keep a few spare modules from the same lot: a replacement from next year's production will not match, no matter whose module it is.",
@@ -1986,7 +2075,8 @@
           "zh-TW": "寫檔號、duv 公差、色溫、顯指，再加一句：同一面的模組必須同一批。要書面的色度範圍，不要「暖白」兩個字。如果是一面立面、幾個面會被同時看到，報價階段就說——這會影響我們怎麼備料，提前安排遠比事後返工便宜。再留幾顆同批的備品：明年產的替換件對不上色，不管是誰家的模組。",
           "hi": "बिन कोड, duv सहनशीलता, CCT और CRI लिखें, और एक वाक्य जोड़ें: एक फेस के सारे मॉड्यूल एक ही लॉट से। क्रोमेटिसिटी की रेंज लिखित में मांगें, “वॉर्म व्हाइट” नहीं। अगर काम ऐसी फ़ासिया है जिसके कई फेस साथ दिखेंगे, तो कोटेशन के वक़्त ही बता दें — इससे तय होता है कि हम माल कैसे निकालेंगे, और योजना बनाना दोबारा शूट करने से कहीं सस्ता है। और उसी लॉट के कुछ फ़ालतू मॉड्यूल रख लें: अगले साल के उत्पादन से आया रिप्लेसमेंट मेल नहीं खाएगा, चाहे मॉड्यूल किसी का भी हो।",
           "tr": "Bölme kodunu, duv toleransını, CCT'yi ve CRI'yi yazın ve tek cümle ekleyin: bir yüzün bütün modülleri tek lottan. Kromatisite aralığını yazılı isteyin, \"sıcak beyaz\" değil. İş, birlikte görülecek birkaç yüzlü bir cepheyse bunu teklif aşamasında söyleyin — malzemenin nasıl çekileceğini değiştirir ve yeniden çekim yapmaktan çok daha ucuzdur. Aynı lottan birkaç yedek modül de saklayın: gelecek yılın üretiminden bir yedek, kimin modülü olursa olsun eşleşmez.",
-          "ms": "Tulis kod bin, toleransi duv, CCT dan CRI, dan tambah satu ayat: semua modul untuk satu muka daripada satu lot. Minta julat kromatisiti secara bertulis, bukan “putih hangat”. Jika kerja itu fasad dengan beberapa muka yang akan dilihat bersama, sebutkan pada peringkat sebut harga — ia mengubah cara kami mengambil bahan, dan jauh lebih murah dirancang daripada ditembak semula. Dan simpan beberapa modul ganti daripada lot yang sama: pengganti daripada pengeluaran tahun depan tidak akan sepadan, siapa pun pengeluar modul itu."
+          "ms": "Tulis kod bin, toleransi duv, CCT dan CRI, dan tambah satu ayat: semua modul untuk satu muka daripada satu lot. Minta julat kromatisiti secara bertulis, bukan “putih hangat”. Jika kerja itu fasad dengan beberapa muka yang akan dilihat bersama, sebutkan pada peringkat sebut harga — ia mengubah cara kami mengambil bahan, dan jauh lebih murah dirancang daripada ditembak semula. Dan simpan beberapa modul ganti daripada lot yang sama: pengganti daripada pengeluaran tahun depan tidak akan sepadan, siapa pun pengeluar modul itu.",
+          "nl": "Schrijf de bincode, de duv-tolerantie, de CCT en de CRI op, en voeg één zin toe: alle modules voor één vlak uit één lot. Vraag het chromaticiteitsbereik op papier, niet “warm wit”. Gaat het om een gevel met meerdere vlakken die samen gezien worden, zeg dat dan bij de offerte — het verandert hoe wij materiaal trekken, en het is veel goedkoper om te plannen dan om opnieuw te fotograferen. En houd een paar reservemodules uit hetzelfde lot achter: een vervanger uit de productie van volgend jaar matcht niet, van welke leverancier dan ook."
         }
       }
     ],
@@ -2011,7 +2101,8 @@
           "zh-TW": "一片封閉色域而非一個點；檔號決定它落在哪個角",
           "hi": "एक सीमित रंग इलाक़ा, एक बिंदु नहीं; कोड कोना बताता है",
           "tr": "sınırlı bir renk bölgesi, tek bir nokta değil; köşeyi kod tanımlar",
-          "ms": "kawasan warna bersempadan, bukan satu titik; kod menentukan penjuru"
+          "ms": "kawasan warna bersempadan, bukan satu titik; kod menentukan penjuru",
+          "nl": "een begrensd kleurgebied, geen punt; de code bepaalt de hoek"
         }
       },
       {
@@ -2034,7 +2125,8 @@
           "zh-TW": "在黑體軌跡上的位置——標籤上的那個數",
           "hi": "ब्लैकबॉडी लोकस पर जगह — लेबल का अंक",
           "tr": "siyah cisim eğrisi boyunca konum — etiket değeri",
-          "ms": "kedudukan sepanjang lokus jasad hitam — nilai pada label"
+          "ms": "kedudukan sepanjang lokus jasad hitam — nilai pada label",
+          "nl": "positie langs de zwarte-lichaamlocus — de labelwaarde"
         }
       },
       {
@@ -2057,7 +2149,8 @@
           "zh-TW": "離軌跡的距離，綠—粉這條軸，眼睛最先抓到",
           "hi": "लोकस से दूरी, हरा–गुलाबी अक्ष जिसे आँख पहले पकड़ती है",
           "tr": "eğriden uzaklık, gözün önce yakaladığı yeşil-pembe ekseni",
-          "ms": "jarak dari lokus, paksi hijau ke merah jambu yang mata tangkap dahulu"
+          "ms": "jarak dari lokus, paksi hijau ke merah jambu yang mata tangkap dahulu",
+          "nl": "afstand tot de locus, de groen-roze as die het oog het eerst vangt"
         }
       },
       {
@@ -2080,7 +2173,8 @@
           "zh-TW": "一個面一批料；備品必須同批",
           "hi": "एक फेस, एक लॉट; रिप्लेसमेंट भी उसी लॉट से",
           "tr": "tek yüz, tek lot; yedekler aynı lottan gelmeli",
-          "ms": "satu muka, satu lot; pengganti mesti daripada lot yang sama"
+          "ms": "satu muka, satu lot; pengganti mesti daripada lot yang sama",
+          "nl": "één vlak, één lot; vervangers moeten uit hetzelfde lot komen"
         }
       }
     ],
@@ -2104,7 +2198,8 @@
           "zh-TW": "兩個批次的料能混在一個面上嗎？",
           "hi": "क्या एक फेस पर दो बैच मिला सकता हूँ?",
           "tr": "Bir yüzde iki parti karıştırabilir miyim?",
-          "ms": "Bolehkah saya campur dua kelompok pada satu muka?"
+          "ms": "Bolehkah saya campur dua kelompok pada satu muka?",
+          "nl": "Kan ik twee batches op één vlak mengen?"
         },
         "a": {
           "en": "Not if the face will be seen as one surface. Different lots are different bins in practice even when both are labelled 3000 K. Split them by letter or by face, or measure and sort before mounting.",
@@ -2124,7 +2219,8 @@
           "zh-TW": "只要這個面會被當成一整塊看，就不能。不同批次實際就是不同檔，哪怕都寫著 3000 K。按字、按面分開用，或者上板前實測分選。",
           "hi": "नहीं, अगर वह फेस एक ही सतह की तरह दिखेगा। अलग लॉट व्यवहार में अलग बिन होते हैं, चाहे दोनों पर 3000 K लिखा हो। उन्हें अक्षर या फेस के हिसाब से बाँटें, या लगाने से पहले नापकर छाँटें।",
           "tr": "Yüz tek bir yüzey olarak görülecekse hayır. Farklı lotlar, ikisi de 3000 K etiketli olsa bile pratikte farklı bölmelerdir. Onları harfe ya da yüze göre ayırın veya monte etmeden önce ölçüp sınıflandırın.",
-          "ms": "Tidak jika muka itu akan dilihat sebagai satu permukaan. Lot berbeza ialah bin berbeza pada praktiknya walaupun kedua-duanya berlabel 3000 K. Pisahkan mengikut huruf atau muka, atau ukur dan isih sebelum memasang."
+          "ms": "Tidak jika muka itu akan dilihat sebagai satu permukaan. Lot berbeza ialah bin berbeza pada praktiknya walaupun kedua-duanya berlabel 3000 K. Pisahkan mengikut huruf atau muka, atau ukur dan isih sebelum memasang.",
+          "nl": "Niet als het vlak als één oppervlak gezien wordt. Verschillende lots zijn in de praktijk verschillende bins, ook als beide 3000 K heten. Splits ze per letter of per vlak, of meet en sorteer voordat u monteert."
         }
       },
       {
@@ -2146,7 +2242,8 @@
           "zh-TW": "高顯指能解決這個問題嗎？",
           "hi": "क्या ऊँचा CRI इसे ठीक कर देता है?",
           "tr": "Yüksek CRI bunu düzeltir mi?",
-          "ms": "Adakah CRI tinggi membaiki ini?"
+          "ms": "Adakah CRI tinggi membaiki ini?",
+          "nl": "Lost een hoge CRI dit op?"
         },
         "a": {
           "en": "No. CRI describes how a light renders other colours, not where its own white sits. A 90 CRI module can be far off the locus and still be 90 CRI. The two numbers answer different questions and both belong in the specification.",
@@ -2166,7 +2263,8 @@
           "zh-TW": "不能。顯指說的是這束光照別的顏色像不像，不是它自己的白落在哪裡。一顆 90 顯指的模組可能離軌跡很遠，仍然是 90 顯指。兩個數回答的是兩個問題，規格里都要寫。",
           "hi": "नहीं। CRI बताता है कि रोशनी दूसरे रंगों को कैसे दिखाती है, यह नहीं कि उसका अपना सफ़ेद कहाँ बैठता है। 90 CRI मॉड्यूल लोकस से काफ़ी दूर होकर भी 90 CRI रह सकता है। दोनों अंक अलग सवालों के जवाब हैं और दोनों स्पेक में होने चाहिए।",
           "tr": "Hayır. CRI bir ışığın diğer renkleri nasıl gösterdiğini anlatır, kendi beyazının nerede durduğunu değil. 90 CRI bir modül eğriden çok uzakta olabilir ve yine 90 CRI'dır. İki sayı farklı soruları yanıtlar ve ikisi de şartnamede yer almalıdır.",
-          "ms": "Tidak. CRI menerangkan bagaimana sesuatu cahaya memaparkan warna lain, bukan di mana putihnya sendiri duduk. Modul 90 CRI boleh jauh dari lokus dan masih 90 CRI. Dua angka itu menjawab soalan berbeza dan kedua-duanya perlu ada dalam spesifikasi."
+          "ms": "Tidak. CRI menerangkan bagaimana sesuatu cahaya memaparkan warna lain, bukan di mana putihnya sendiri duduk. Modul 90 CRI boleh jauh dari lokus dan masih 90 CRI. Dua angka itu menjawab soalan berbeza dan kedua-duanya perlu ada dalam spesifikasi.",
+          "nl": "Nee. CRI beschrijft hoe een licht andere kleuren weergeeft, niet waar zijn eigen wit ligt. Een module met CRI 90 kan ver van de locus liggen en toch CRI 90 zijn. De twee getallen beantwoorden verschillende vragen en horen allebei in de specificatie."
         }
       },
       {
@@ -2188,7 +2286,8 @@
           "zh-TW": "每家的 3000 K 是一樣的嗎？",
           "hi": "क्या हर सप्लायर का 3000 K एक जैसा है?",
           "tr": "3000 K her tedarikçide aynı mıdır?",
-          "ms": "Adakah 3000 K sama daripada setiap pembekal?"
+          "ms": "Adakah 3000 K sama daripada setiap pembekal?",
+          "nl": "Is 3000 K bij elke leverancier hetzelfde?"
         },
         "a": {
           "en": "No. 3000 K is a nominal point; the bin around it, and the duv tolerance allowed inside that bin, are commercial choices. Two suppliers can both be accurate and still not match each other. Compare samples side by side, on the real acrylic.",
@@ -2208,7 +2307,8 @@
           "zh-TW": "不一樣。3000 K 只是一個標稱點；圍繞它的檔、以及這個檔允許的 duv 公差，都是各家自己的商業選擇。兩家都可能沒錯，但彼此對不上。並排比樣，而且要打在真實的亞克力上比。",
           "hi": "नहीं। 3000 K एक नाममात्र बिंदु है; उसके आसपास का बिन, और उस बिन के अंदर मंज़ूर duv सहनशीलता, कारोबारी फ़ैसले हैं। दो सप्लायर दोनों सही हो सकते हैं और फिर भी आपस में न मिलें। सैंपल असली ऐक्रेलिक पर साथ रखकर तुलना करें।",
           "tr": "Hayır. 3000 K nominal bir noktadır; çevresindeki bölme ve o bölme içinde izin verilen duv toleransı ticari tercihlerdir. İki tedarikçi de doğru olabilir ve yine birbiriyle eşleşmeyebilir. Numuneleri yan yana, gerçek akrilik üzerinde karşılaştırın.",
-          "ms": "Tidak. 3000 K ialah titik nominal; bin di sekelilingnya, dan toleransi duv yang dibenarkan dalam bin itu, ialah pilihan komersial. Dua pembekal boleh sama-sama tepat dan masih tidak sepadan antara satu sama lain. Bandingkan sampel bersebelahan, pada akrilik sebenar."
+          "ms": "Tidak. 3000 K ialah titik nominal; bin di sekelilingnya, dan toleransi duv yang dibenarkan dalam bin itu, ialah pilihan komersial. Dua pembekal boleh sama-sama tepat dan masih tidak sepadan antara satu sama lain. Bandingkan sampel bersebelahan, pada akrilik sebenar.",
+          "nl": "Nee. 3000 K is een nominaal punt; de bin eromheen, en de duv-tolerantie die daarbinnen is toegestaan, zijn commerciële keuzes. Twee leveranciers kunnen allebei nauwkeurig zijn en toch niet bij elkaar passen. Vergelijk monsters naast elkaar, op het echte acryl."
         }
       }
     ]
@@ -2241,7 +2341,8 @@
       "zh-TW": "L70 是推算，質保是承諾——兩者不是同一個數",
       "hi": "L70 एक अनुमान है, वारंटी एक वादा — और दोनों एक ही संख्या नहीं",
       "tr": "L70 bir projeksiyondur, garanti bir sözdür — ve aynı sayı değildirler",
-      "ms": "L70 ialah unjuran, jaminan ialah janji — dan keduanya bukan angka yang sama"
+      "ms": "L70 ialah unjuran, jaminan ialah janji — dan keduanya bukan angka yang sama",
+      "nl": "L70 is een projectie, garantie een belofte — en het zijn niet hetzelfde getal"
     },
     "standfirst": {
       "en": "\"L70 50,000 h\" on a datasheet is not a test that ran for six years, and a five-year warranty does not promise the face will still be bright at year five. Read the two numbers separately, and ask at what case temperature the first one was claimed.",
@@ -2261,7 +2362,8 @@
       "zh-TW": "規格書上的「L70 50,000 h」不是一場跑了六年的試驗，五年質保也不承諾第五年這個面還亮。兩個數要分開讀，而且要問清第一個數是在什麼殼溫下標出來的。",
       "hi": "डेटाशीट पर “L70 50,000 h” छह साल चला कोई टेस्ट नहीं है, और पाँच साल की वारंटी यह वादा नहीं करती कि पाँचवें साल फेस अब भी चमकीला रहेगा। दोनों अंक अलग-अलग पढ़ें, और पूछें कि पहला किस केस तापमान पर कहा गया।",
       "tr": "Veri sayfasındaki \"L70 50.000 sa\" altı yıl süren bir test değildir ve beş yıllık garanti, beşinci yılda yüzün hâlâ parlak olacağını vaat etmez. İki sayıyı ayrı okuyun ve birincisinin hangi gövde sıcaklığında iddia edildiğini sorun.",
-      "ms": "“L70 50,000 j” pada helaian data bukan ujian yang berjalan enam tahun, dan jaminan lima tahun tidak menjanjikan muka itu masih terang pada tahun kelima. Baca dua angka itu secara berasingan, dan tanya pada suhu selongsong berapa angka pertama itu didakwa."
+      "ms": "“L70 50,000 j” pada helaian data bukan ujian yang berjalan enam tahun, dan jaminan lima tahun tidak menjanjikan muka itu masih terang pada tahun kelima. Baca dua angka itu secara berasingan, dan tanya pada suhu selongsong berapa angka pertama itu didakwa.",
+      "nl": "“L70 50.000 uur” op een datasheet is geen test die zes jaar liep, en vijf jaar garantie belooft niet dat het vlak in jaar vijf nog helder is. Lees de twee getallen apart, en vraag bij welke behuizingstemperatuur het eerste is opgegeven."
     },
     "sections": [
       {
@@ -2283,7 +2385,8 @@
           "zh-TW": "L70 量的是什麼，不量什麼",
           "hi": "L70 क्या नापता है, और क्या नहीं",
           "tr": "L70 neyi ölçer, neyi ölçmez",
-          "ms": "Apa yang L70 ukur, dan apa yang tidak"
+          "ms": "Apa yang L70 ukur, dan apa yang tidak",
+          "nl": "Wat L70 meet, en wat niet"
         },
         "p": {
           "en": "L70 is the point where a module is projected to have fallen to 70% of its initial light output. It describes depreciation, not failure: a module at L70 still works, it is simply dimmer than the drawing assumed. That matters on a sign because the whole face ages together, so it stays even — the loss is brightness, not uniformity. Life claims also assume a case temperature; the same module run hotter will not reach the same figure. L70 tells you when to expect a face to look tired, not when something will break.",
@@ -2303,7 +2406,8 @@
           "zh-TW": "L70 指模組被推算落到初始光通量 70% 的那個點。它講的是衰減，不是失效：走到 L70 的模組照樣能亮，只是比圖紙假設的更暗。這在招牌上意味著整面一起老，所以仍然勻——丟的是亮度，不是均勻度。壽命宣告還綁著一個殼溫；同一顆模組跑得更熱，就到不了那個數。L70 告訴你這個面什麼時候開始顯舊，不告訴你什麼時候會壞。",
           "hi": "L70 वह बिंदु है जहाँ मॉड्यूल अपनी शुरुआती रोशनी के 70% पर अनुमानित होता है। यह गिरावट बताता है, ख़राबी नहीं: L70 पर मॉड्यूल अब भी काम करता है, बस ड्रॉइंग के अनुमान से धुँधला है। साइन पर यह मायने रखता है क्योंकि पूरा फेस साथ बूढ़ा होता है, इसलिए वह एकसार रहता है — नुक़सान चमक का है, एकरूपता का नहीं। उम्र के दावे केस तापमान मान लेते हैं; वही मॉड्यूल ज़्यादा गर्म चलाया जाए तो उसी अंक तक नहीं पहुँचेगा। L70 बताता है कि फेस कब थका दिखने लगेगा, यह नहीं कि कब कुछ टूटेगा।",
           "tr": "L70, bir modülün başlangıç ışık çıkışının %70'ine düştüğünün öngörüldüğü noktadır. Bozulmayı anlatır, arızayı değil: L70'teki bir modül hâlâ çalışır, sadece çizimin varsaydığından daha sönüktür. Bu bir tabelada önemlidir, çünkü bütün yüz birlikte yaşlanır ve düzgün kalır — kayıp parlaklıktadır, düzgünlükte değil. Ömür iddiaları ayrıca bir gövde sıcaklığı varsayar; aynı modül daha sıcak çalıştırılırsa aynı değere ulaşmaz. L70, bir yüzün ne zaman yorgun görüneceğini söyler; bir şeyin ne zaman bozulacağını değil.",
-          "ms": "L70 ialah titik di mana sesuatu modul diunjurkan telah turun kepada 70% keluaran cahaya awalnya. Ia menerangkan susutan, bukan kegagalan: modul pada L70 masih berfungsi, cuma lebih malap daripada yang diandaikan lukisan. Itu penting pada papan tanda kerana seluruh muka menua bersama, jadi ia kekal sekata — kerugiannya kecerahan, bukan kesekataan. Dakwaan hayat juga mengandaikan suhu selongsong; modul yang sama dijalankan lebih panas tidak akan mencapai angka yang sama. L70 memberitahu anda bila muka patut kelihatan letih, bukan bila sesuatu akan rosak."
+          "ms": "L70 ialah titik di mana sesuatu modul diunjurkan telah turun kepada 70% keluaran cahaya awalnya. Ia menerangkan susutan, bukan kegagalan: modul pada L70 masih berfungsi, cuma lebih malap daripada yang diandaikan lukisan. Itu penting pada papan tanda kerana seluruh muka menua bersama, jadi ia kekal sekata — kerugiannya kecerahan, bukan kesekataan. Dakwaan hayat juga mengandaikan suhu selongsong; modul yang sama dijalankan lebih panas tidak akan mencapai angka yang sama. L70 memberitahu anda bila muka patut kelihatan letih, bukan bila sesuatu akan rosak.",
+          "nl": "L70 is het punt waarop een module naar verwachting op 70 % van haar beginlichtopbrengst zit. Het beschrijft veroudering, niet falen: een module op L70 werkt nog, ze is alleen doffer dan de tekening aannam. Op een reclame maakt dat uit omdat het hele vlak samen veroudert en dus egaal blijft — het verlies is helderheid, niet gelijkmatigheid. Levensduurclaims gaan ook uit van een behuizingstemperatuur; dezelfde module heter laten draaien haalt dat getal niet. L70 vertelt wanneer een vlak er vermoeid uit gaat zien, niet wanneer er iets stukgaat."
         }
       },
       {
@@ -2325,7 +2429,8 @@
           "zh-TW": "50000 小時是怎麼來的",
           "hi": "50,000 घंटे कहाँ से आते हैं",
           "tr": "50.000 saat nereden geliyor",
-          "ms": "Dari mana 50,000 jam datang"
+          "ms": "Dari mana 50,000 jam datang",
+          "nl": "Waar die 50.000 uur vandaan komen"
         },
         "p": {
           "en": "Nobody runs a six-year test before printing a datasheet. The usual route is LM-80: a sample lot is aged for a defined number of hours at several case temperatures, with flux measured at intervals. TM-21 then fits that measured curve and extrapolates — and the method bounds how far it may extrapolate, which is why a 6,000-hour dataset supports a claim in the tens of thousands, not a hundred thousand. So the number is a model output. It is only as good as the samples, the temperatures and whether the production module matches the tested one.",
@@ -2345,7 +2450,8 @@
           "zh-TW": "沒有人在印規格書之前先跑六年試驗。通常的路徑是 LM-80：取一組樣品，在幾個殼溫下老化規定的時長，中途按間隔測光通量。再由 TM-21 擬合這條實測曲線往外推——而這個方法本身規定了最多能推多遠，所以 6000 小時的資料撐出的是幾萬小時，不是十萬。也就是說，這個數是模型的輸出，它的可信度取決於樣品、溫度，以及量產件與送檢件是否一致。",
           "hi": "डेटाशीट छापने से पहले कोई छह साल का टेस्ट नहीं चलाता। सामान्य रास्ता LM-80 है: सैंपल लॉट को कई केस तापमानों पर तय घंटों तक बूढ़ा किया जाता है, बीच-बीच में ल्यूमेन नापा जाता है। फिर TM-21 उस नापी वक्र को फ़िट करके आगे बढ़ाता है — और तरीक़ा सीमा तय करता है कि कितना आगे बढ़ सकता है, इसीलिए 6,000 घंटे का डेटा दसियों हज़ार का दावा संभालता है, एक लाख का नहीं। तो संख्या एक मॉडल का नतीजा है। वह उतनी ही अच्छी है जितने सैंपल और तापमान अच्छे हैं, और यह भी मायने रखता है कि उत्पादन का मॉड्यूल टेस्ट किए मॉड्यूल से मिलता है या नहीं।",
           "tr": "Kimse veri sayfası basmadan önce altı yıllık bir test çalıştırmaz. Olağan yol LM-80'dir: bir numune lotu belirli saat boyunca birkaç gövde sıcaklığında yaşlandırılır ve akı aralıklarla ölçülür. Sonra TM-21 ölçülen eğriyi uydurup ekstrapole eder — ve yöntem, ne kadar uzağa ekstrapole edilebileceğini sınırlar; 6.000 saatlik bir veri setinin yüz bin değil, on binler mertebesinde bir iddiayı desteklemesinin nedeni budur. Yani sayı bir model çıktısıdır. Ancak numuneler, sıcaklıklar ve üretim modülünün test edilene uyması kadar iyidir.",
-          "ms": "Tiada siapa menjalankan ujian enam tahun sebelum mencetak helaian data. Laluan biasa ialah LM-80: satu lot sampel ditunaikan selama bilangan jam tertentu pada beberapa suhu selongsong, dengan fluks diukur pada selang waktu. TM-21 kemudian memadankan lengkung terukur itu dan mengekstrapolasi — dan kaedah itu mengehadkan sejauh mana ia boleh mengekstrapolasi, sebab itu set data 6,000 jam menyokong dakwaan dalam puluhan ribu, bukan seratus ribu. Jadi angka itu ialah keluaran model. Ia hanya sebaik sampel, suhu, dan sama ada modul pengeluaran sepadan dengan yang diuji."
+          "ms": "Tiada siapa menjalankan ujian enam tahun sebelum mencetak helaian data. Laluan biasa ialah LM-80: satu lot sampel ditunaikan selama bilangan jam tertentu pada beberapa suhu selongsong, dengan fluks diukur pada selang waktu. TM-21 kemudian memadankan lengkung terukur itu dan mengekstrapolasi — dan kaedah itu mengehadkan sejauh mana ia boleh mengekstrapolasi, sebab itu set data 6,000 jam menyokong dakwaan dalam puluhan ribu, bukan seratus ribu. Jadi angka itu ialah keluaran model. Ia hanya sebaik sampel, suhu, dan sama ada modul pengeluaran sepadan dengan yang diuji.",
+          "nl": "Niemand draait zes jaar test voordat er een datasheet wordt gedrukt. De gangbare route is LM-80: een monsterlot wordt een vast aantal uren op verschillende behuizingstemperaturen verouderd, met fluxmetingen tussendoor. TM-21 past die gemeten curve en extrapoleert — en de methode begrenst hoe ver ze mag extrapoleren, waardoor een dataset van 6.000 uur een claim in de tienduizenden ondersteunt, geen honderdduizend. Het getal is dus een modeluitkomst. Ze is zo goed als de monsters, de temperaturen en de vraag of de productiemodule op de geteste lijkt."
         }
       },
       {
@@ -2367,7 +2473,8 @@
           "zh-TW": "質保管的是壞，不管暗",
           "hi": "वारंटी ख़राबी कवर करती है, धुँधलापन नहीं",
           "tr": "Garanti arızayı kapsar, sönmeyi değil",
-          "ms": "Jaminan meliputi kegagalan, bukan peredupan"
+          "ms": "Jaminan meliputi kegagalan, bukan peredupan",
+          "nl": "Garantie dekt falen, geen doffer worden"
         },
         "p": {
           "en": "Warranty terms are written around failures you can point at: a module that stops working, water inside the lens, a driver that dies, a batch that will not match. Gradual loss of brightness is normally excluded, because it is a design property rather than a defect — otherwise every mature installation would be a claim. Read the exclusions before comparing two warranties: whether labour and freight are covered matters more than the number of years. A five-year warranty on the module and a two-year one on the driver is a common, honest split; a five-year warranty that only replaces the part, on your freight, is worth less than it sounds.",
@@ -2387,7 +2494,8 @@
           "zh-TW": "質保條款是圍著「指得出來」的失效寫的：模組不亮、透鏡進水、電源燒掉、一批料對不上色。亮度逐漸下降通常被排除，因為它是設計屬性而不是缺陷——不然每個老專案都會變成索賠。比兩家的質保，先看免責條款：含不含人工與運費，比寫幾年更重要。模組五年、電源兩年的拆分很常見，也誠實；而「五年只換件、運費你出」，實際價值比聽起來小得多。",
           "hi": "वारंटी की शर्तें उन ख़राबियों पर लिखी होती हैं जिन पर उँगली रखी जा सके: बंद हो गया मॉड्यूल, लेंस के अंदर पानी, मर गया ड्राइवर, ऐसा बैच जो आपस में न मिले। चमक का धीरे-धीरे कम होना आमतौर पर बाहर रखा जाता है, क्योंकि वह डिज़ाइन का गुण है, दोष नहीं — वरना हर पुरानी इंस्टॉलेशन दावा बन जाती। दो वारंटियों की तुलना से पहले बाहर रखी शर्तें पढ़ें: मज़दूरी और माल भाड़ा कवर है या नहीं, यह सालों की गिनती से ज़्यादा मायने रखता है। मॉड्यूल पर पाँच साल और ड्राइवर पर दो साल एक आम और ईमानदार बँटवारा है; पाँच साल की वह वारंटी जो सिर्फ़ पुर्ज़ा बदलती है, भाड़ा आपके खाते पर, सुनने से कम क़ीमत की है।",
           "tr": "Garanti koşulları, parmakla gösterebileceğiniz arızalar üzerine yazılır: çalışmayı durduran bir modül, lensin içine giren su, ölen bir sürücü, eşleşmeyen bir parti. Parlaklığın kademeli kaybı normalde kapsam dışıdır, çünkü bu bir kusur değil tasarım özelliğidir — aksi hâlde her olgun kurulum bir talep olurdu. İki garantiyi karşılaştırmadan önce istisnaları okuyun: işçilik ve navlunun kapsanıp kapsanmadığı, yıl sayısından daha önemlidir. Modülde beş yıl, sürücüde iki yıl garantili dürüst bir ayrımdır; yalnızca parçayı, sizin navlununuzla değiştiren beş yıllık bir garanti kulağa geldiğinden daha az değerlidir.",
-          "ms": "Terma jaminan ditulis sekitar kegagalan yang boleh anda tunjuk: modul yang berhenti berfungsi, air dalam kanta, pemacu yang mati, kelompok yang tidak sepadan. Kehilangan kecerahan beransur biasanya dikecualikan, kerana ia sifat reka bentuk dan bukan kecacatan — jika tidak setiap pemasangan matang akan menjadi tuntutan. Baca pengecualian sebelum membandingkan dua jaminan: sama ada upah dan tambang dilindungi lebih penting daripada bilangan tahun. Jaminan lima tahun pada modul dan dua tahun pada pemacu ialah pembahagian biasa yang jujur; jaminan lima tahun yang hanya mengganti bahagian, atas tambang anda, bernilai kurang daripada bunyinya."
+          "ms": "Terma jaminan ditulis sekitar kegagalan yang boleh anda tunjuk: modul yang berhenti berfungsi, air dalam kanta, pemacu yang mati, kelompok yang tidak sepadan. Kehilangan kecerahan beransur biasanya dikecualikan, kerana ia sifat reka bentuk dan bukan kecacatan — jika tidak setiap pemasangan matang akan menjadi tuntutan. Baca pengecualian sebelum membandingkan dua jaminan: sama ada upah dan tambang dilindungi lebih penting daripada bilangan tahun. Jaminan lima tahun pada modul dan dua tahun pada pemacu ialah pembahagian biasa yang jujur; jaminan lima tahun yang hanya mengganti bahagian, atas tambang anda, bernilai kurang daripada bunyinya.",
+          "nl": "Garantievoorwaarden zijn geschreven rond storingen die u kunt aanwijzen: een module die stopt, water in de lens, een voeding die sterft, een lot dat niet matcht. Geleidelijk verlies van helderheid is meestal uitgesloten, omdat het een ontwerpeigenschap is en geen defect — anders zou elke volwassen installatie een claim zijn. Lees de uitsluitingen voordat u twee garanties vergelijkt: of arbeid en vracht gedekt zijn weegt zwaarder dan het aantal jaren. Vijf jaar op de module en twee jaar op de voeding is een gangbare, eerlijke splitsing; vijf jaar die alleen het onderdeel vervangt, op uw vracht, is minder waard dan het klinkt."
         }
       },
       {
@@ -2409,7 +2517,8 @@
           "zh-TW": "真正縮短壽命的兩件事",
           "hi": "उम्र असल में घटाती दो चीज़ें",
           "tr": "Ömrü gerçekten kısaltan iki şey",
-          "ms": "Dua perkara yang sebenarnya memendekkan hayat"
+          "ms": "Dua perkara yang sebenarnya memendekkan hayat",
+          "nl": "De twee dingen die het leven echt verkorten"
         },
         "p": {
           "en": "Heat and current. Lumen maintenance is driven by junction temperature, and junction temperature follows the current you drive the module at plus the air it sits in; industry rule of thumb is that roughly every 10 °C cooler doubles the time to a given depreciation — an approximation, not a specification. A sealed box with a driver inside runs hotter than the same parts in open air, and a box with no vent on a sunlit facade hotter still. So the practical move is unglamorous: keep the driver below its rated load, give the box a way to breathe, and if a job must be sealed, put the driver outside it.",
@@ -2429,7 +2538,8 @@
           "zh-TW": "熱和電流。光衰由結溫決定，而結溫取決於你驅動它的電流，加上它所在的那口氣；業界經驗是「結溫每低約 10 °C，衰減到同一水平的時間大致翻倍」——這是估算，不是規格。把電源封在箱裡的密閉箱，比同樣零件敞著放更熱；再趕上向陽立面又沒有透氣，就更熱。所以實際的招很不花哨：電源別跑滿、箱體給條透氣路、非封不可時把電源放到箱外。",
           "hi": "गर्मी और करंट। ल्यूमेन मेंटेनेंस जंक्शन तापमान से चलता है, और जंक्शन तापमान उस करंट से जो आप मॉड्यूल में देते हैं, और उस हवा से जिसमें वह बैठा है; उद्योग का अनुमान है कि क़रीब हर 10 °C ठंडा होने पर किसी गिरावट तक का समय दोगुना हो जाता है — यह अंदाज़ा है, स्पेक नहीं। ड्राइवर समेत सीलबंद बॉक्स उन्हीं पुर्ज़ों से खुली हवा में ज़्यादा गर्म चलता है, और धूप वाली फ़ासिया पर बिना वेंट वाला बॉक्स और भी। तो व्यवहारिक क़दम बेरौनक़ है: ड्राइवर को उसकी रेटेड सीमा से नीचे रखें, बॉक्स को साँस लेने का रास्ता दें, और अगर काम सीलबंद ही होना है तो ड्राइवर बाहर रखें।",
           "tr": "Isı ve akım. Lümen korunumu jonksiyon sıcaklığıyla, jonksiyon sıcaklığı da modülü sürdüğünüz akım artı içinde durduğu havayla belirlenir; sektördeki pratik kural, kabaca her 10 °C soğuğun belirli bir bozulmaya kadar olan süreyi ikiye katladığıdır — bir yaklaşıklık, bir şartname değil. İçinde sürücü olan kapalı bir kutu, aynı parçaların açık havadakinden daha sıcak çalışır; güneş alan bir cephede havalandırmasız bir kutu daha da sıcak. O yüzden pratik hamle gösterişsizdir: sürücüyü anma yükünün altında tutun, kutuya nefes alacak bir yol verin ve iş mutlaka kapalı olacaksa sürücüyü kutunun dışına alın.",
-          "ms": "Haba dan arus. Penyelenggaraan lumen dipandu oleh suhu persimpangan, dan suhu persimpangan mengikut arus yang anda pandu pada modul serta udara di sekelilingnya; kaedah kasar industri ialah kira-kira setiap 10 °C lebih sejuk menggandakan masa ke susutan tertentu — satu penghampiran, bukan spesifikasi. Kotak tertutup dengan pemacu di dalam berjalan lebih panas daripada bahagian yang sama di udara terbuka, dan kotak tanpa pengudaraan pada fasad terkena matahari lebih panas lagi. Jadi langkah praktikalnya tidak menarik: kekalkan pemacu di bawah beban kadarnya, beri kotak jalan untuk bernafas, dan jika kerja mesti tertutup, letakkan pemacu di luarnya."
+          "ms": "Haba dan arus. Penyelenggaraan lumen dipandu oleh suhu persimpangan, dan suhu persimpangan mengikut arus yang anda pandu pada modul serta udara di sekelilingnya; kaedah kasar industri ialah kira-kira setiap 10 °C lebih sejuk menggandakan masa ke susutan tertentu — satu penghampiran, bukan spesifikasi. Kotak tertutup dengan pemacu di dalam berjalan lebih panas daripada bahagian yang sama di udara terbuka, dan kotak tanpa pengudaraan pada fasad terkena matahari lebih panas lagi. Jadi langkah praktikalnya tidak menarik: kekalkan pemacu di bawah beban kadarnya, beri kotak jalan untuk bernafas, dan jika kerja mesti tertutup, letakkan pemacu di luarnya.",
+          "nl": "Warmte en stroom. Lumenbehoud wordt gedreven door junctietemperatuur, en die volgt de stroom waarmee u de module aanstuurt plus de lucht waarin ze zit; de vuistregel is dat ruwweg elke 10 °C koeler de tijd tot een bepaalde veroudering verdubbelt — een benadering, geen specificatie. Een gesloten kast met een voeding erin wordt heter dan dezelfde delen in open lucht, en een kast zonder ontluchting op een bezonde gevel heter nog. De praktische zet is weinig glamoureus: houd de voeding onder haar nominale last, geef de kast een weg om te ademen, en moet een project toch dicht, zet de voeding erbuiten."
         }
       }
     ],
@@ -2454,7 +2564,8 @@
           "zh-TW": "初始光通的 70%——衰減閾值，不是失效點",
           "hi": "शुरुआती ल्यूमेन का 70% — गिरावट की सीमा, ख़राबी का बिंदु नहीं",
           "tr": "başlangıç akısının %70'i — bir bozulma eşiği, arıza noktası değil",
-          "ms": "70% fluks awal — ambang susutan, bukan titik kegagalan"
+          "ms": "70% fluks awal — ambang susutan, bukan titik kegagalan",
+          "nl": "70 % van de beginflux — een verouderingsdrempel, geen faalpunt"
         }
       },
       {
@@ -2477,7 +2588,8 @@
           "zh-TW": "實測那一段：規定殼溫下的老化小時數",
           "hi": "नापा हुआ हिस्सा: तय केस तापमानों पर घंटे",
           "tr": "ölçülen kısım: tanımlı gövde sıcaklıklarında saat",
-          "ms": "bahagian yang diukur: jam pada suhu selongsong tertentu"
+          "ms": "bahagian yang diukur: jam pada suhu selongsong tertentu",
+          "nl": "het gemeten deel: uren bij vastgelegde behuizingstemperaturen"
         }
       },
       {
@@ -2500,7 +2612,8 @@
           "zh-TW": "外推方法，且規定了最遠能推多遠",
           "hi": "आगे बढ़ाने का तरीक़ा, कितना दूर जा सकता है इसकी सीमा समेत",
           "tr": "ekstrapolasyon yöntemi, ne kadar uzağa gidebileceğinin sınırıyla",
-          "ms": "kaedah ekstrapolasi, dengan had sejauh mana ia boleh pergi"
+          "ms": "kaedah ekstrapolasi, dengan had sejauh mana ia boleh pergi",
+          "nl": "de extrapolatiemethode, met een grens aan hoe ver ze mag gaan"
         }
       },
       {
@@ -2523,7 +2636,8 @@
           "zh-TW": "宣告成立時的殼溫——一定要問",
           "hi": "वह केस तापमान जिस पर दावा किया गया — हमेशा पूछें",
           "tr": "iddianın yapıldığı gövde sıcaklığı — her zaman isteyin",
-          "ms": "suhu selongsong tempat dakwaan dibuat — sentiasa tanya"
+          "ms": "suhu selongsong tempat dakwaan dibuat — sentiasa tanya",
+          "nl": "de behuizingstemperatuur waarbij de claim geldt — vraag die altijd"
         }
       }
     ],
@@ -2547,7 +2661,8 @@
           "zh-TW": "50000 小時是指到點就壞嗎？",
           "hi": "क्या 50,000 h का मतलब है कि 50,000 h पर मर जाएगा?",
           "tr": "50.000 sa, 50.000 saatte ölür demek mi?",
-          "ms": "Adakah 50,000 j bermakna ia mati pada 50,000 j?"
+          "ms": "Adakah 50,000 j bermakna ia mati pada 50,000 j?",
+          "nl": "Betekent 50.000 uur dat hij na 50.000 uur stuk is?"
         },
         "a": {
           "en": "No. It means the module is projected to be at 70% of its first-day output. At 50,000 hours it is still lighting the sign, at about two-thirds of the brightness the drawing assumed. Plan the installation so that a dimmer face is acceptable, or plan a replacement.",
@@ -2567,7 +2682,8 @@
           "zh-TW": "不是。它指的是模組被推算落到出廠第一天 70% 的位置。到 50000 小時它還在亮，只是約相當於圖紙假設的三分之二亮度。要麼在設計時接受「面會變暗」，要麼把更換排進計劃。",
           "hi": "नहीं। इसका मतलब है कि मॉड्यूल पहले दिन की रोशनी के 70% पर अनुमानित है। 50,000 घंटे पर वह साइन अब भी जला रहा होगा, ड्रॉइंग के अनुमान की क़रीब दो-तिहाई चमक पर। इंस्टॉलेशन ऐसे सोचें कि धुँधला फेस मंज़ूर हो, या रिप्लेसमेंट की योजना बनाएँ।",
           "tr": "Hayır. Modülün ilk günkü çıkışının %70'inde olacağının öngörüldüğü anlamına gelir. 50.000 saatte tabelayı hâlâ aydınlatıyordur, çizimin varsaydığı parlaklığın yaklaşık üçte ikisinde. Kurulumu daha sönük bir yüzün kabul edilebilir olacağı şekilde planlayın ya da bir değişim planlayın.",
-          "ms": "Tidak. Ia bermaksud modul diunjurkan berada pada 70% keluaran hari pertamanya. Pada 50,000 jam ia masih menyalakan papan tanda, pada kira-kira dua pertiga kecerahan yang diandaikan lukisan. Rancang pemasangan supaya muka yang lebih malap boleh diterima, atau rancang penggantian."
+          "ms": "Tidak. Ia bermaksud modul diunjurkan berada pada 70% keluaran hari pertamanya. Pada 50,000 jam ia masih menyalakan papan tanda, pada kira-kira dua pertiga kecerahan yang diandaikan lukisan. Rancang pemasangan supaya muka yang lebih malap boleh diterima, atau rancang penggantian.",
+          "nl": "Nee. Het betekent dat de module naar verwachting op 70 % van haar opbrengst van de eerste dag zit. Op 50.000 uur licht ze de reclame nog, op ongeveer twee derde van de helderheid die de tekening aannam. Plan de installatie zo dat een doffer vlak aanvaardbaar is, of plan vervanging."
         }
       },
       {
@@ -2589,7 +2705,8 @@
           "zh-TW": "五年質保等於 L70 嗎？",
           "hi": "क्या पाँच साल की वारंटी L70 जैसी है?",
           "tr": "Beş yıllık garanti L70 ile aynı şey mi?",
-          "ms": "Adakah jaminan lima tahun sama dengan L70?"
+          "ms": "Adakah jaminan lima tahun sama dengan L70?",
+          "nl": "Is vijf jaar garantie hetzelfde als L70?"
         },
         "a": {
           "en": "No, and they are measured differently. The warranty covers failure within the term; L70 describes projected depreciation over tens of thousands of hours. A module can be inside warranty and already well below its original brightness, and a module out of warranty can still be running at 80%.",
@@ -2609,7 +2726,8 @@
           "zh-TW": "不是，而且量法都不一樣。質保管的是期限內壞不壞；L70 描述的是幾萬小時尺度上的推算衰減。一顆模組可以在質保期內、亮度早就掉下去；也可以在質保期外、還跑在 80%。",
           "hi": "नहीं, और दोनों अलग तरह से नापे जाते हैं। वारंटी अवधि के भीतर ख़राबी कवर करती है; L70 दसियों हज़ार घंटों की अनुमानित गिरावट बताता है। मॉड्यूल वारंटी के अंदर होकर भी अपनी मूल चमक से काफ़ी नीचे हो सकता है, और वारंटी से बाहर का मॉड्यूल अब भी 80% पर चल सकता है।",
           "tr": "Hayır ve farklı ölçülürler. Garanti süre içindeki arızayı kapsar; L70 on binlerce saatlik öngörülen bozulmayı anlatır. Bir modül garantisi içindeyken ilk parlaklığının çok altında olabilir; garantisi bitmiş bir modül hâlâ %80'de çalışıyor olabilir.",
-          "ms": "Tidak, dan keduanya diukur secara berbeza. Jaminan meliputi kegagalan dalam tempohnya; L70 menerangkan susutan yang diunjurkan sepanjang puluhan ribu jam. Modul boleh berada dalam jaminan dan sudah jauh di bawah kecerahan asalnya, dan modul di luar jaminan masih boleh berjalan pada 80%."
+          "ms": "Tidak, dan keduanya diukur secara berbeza. Jaminan meliputi kegagalan dalam tempohnya; L70 menerangkan susutan yang diunjurkan sepanjang puluhan ribu jam. Modul boleh berada dalam jaminan dan sudah jauh di bawah kecerahan asalnya, dan modul di luar jaminan masih boleh berjalan pada 80%.",
+          "nl": "Nee, en ze worden anders gemeten. De garantie dekt falen binnen de termijn; L70 beschrijft verwachte veroudering over tienduizenden uren. Een module kan binnen garantie zitten en al ver onder haar oorspronkelijke helderheid liggen, en een module buiten garantie kan nog op 80 % draaien."
         }
       },
       {
@@ -2631,7 +2749,8 @@
           "zh-TW": "箱子熱一點，代價有多大？",
           "hi": "गर्म बॉक्स मुझे कितना महंगा पड़ता है?",
           "tr": "Sıcak bir kutu bana neye mal olur?",
-          "ms": "Berapa kos kotak panas kepada saya?"
+          "ms": "Berapa kos kotak panas kepada saya?",
+          "nl": "Wat kost een hete kast mij?"
         },
         "a": {
           "en": "In projection, a lot: around every 10 °C of extra case temperature roughly halves the time to the same depreciation. In practice the cheapest fix is to keep the driver out of the sealed volume and leave a vent path, which usually costs less than one extra module per face.",
@@ -2651,7 +2770,8 @@
           "zh-TW": "按推算，代價很大：殼溫每高約 10 °C，衰減到同一水平的時間大致減半。實際最便宜的修法是把電源挪出密閉腔、留一條透氣路徑，通常比每個面多買一顆模組還便宜。",
           "hi": "अनुमान में बहुत: क़रीब हर 10 °C अतिरिक्त केस तापमान पर उसी गिरावट तक का समय लगभग आधा रह जाता है। व्यवहार में सबसे सस्ता इलाज है ड्राइवर को सीलबंद आयतन से बाहर रखना और वेंट का रास्ता छोड़ना, जो आमतौर पर प्रति फेस एक अतिरिक्त मॉड्यूल से कम पड़ता है।",
           "tr": "Projeksiyonda çok şeye: her 10 °C ek gövde sıcaklığı, aynı bozulmaya kadar olan süreyi kabaca yarıya indirir. Pratikte en ucuz çözüm sürücüyü kapalı hacmin dışında tutmak ve bir havalandırma yolu bırakmaktır; bu genelde yüz başına bir fazla modülden daha ucuza gelir.",
-          "ms": "Dalam unjuran, banyak: kira-kira setiap 10 °C suhu selongsong tambahan membahagi dua masa ke susutan yang sama. Pada praktiknya pembaikan termurah ialah meletakkan pemacu di luar isipadu tertutup dan meninggalkan laluan pengudaraan, yang biasanya lebih murah daripada satu modul tambahan setiap muka."
+          "ms": "Dalam unjuran, banyak: kira-kira setiap 10 °C suhu selongsong tambahan membahagi dua masa ke susutan yang sama. Pada praktiknya pembaikan termurah ialah meletakkan pemacu di luar isipadu tertutup dan meninggalkan laluan pengudaraan, yang biasanya lebih murah daripada satu modul tambahan setiap muka.",
+          "nl": "In projectie veel: elke 10 °C extra behuizingstemperatuur halveert ruwweg de tijd tot dezelfde veroudering. In de praktijk is de goedkoopste oplossing de voeding buiten het gesloten volume houden en een ontluchtingspad laten, wat meestal minder kost dan één extra module per vlak."
         }
       }
     ]

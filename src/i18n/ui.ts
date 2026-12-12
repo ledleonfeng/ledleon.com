@@ -1351,6 +1351,81 @@ export function t(lang: Lang, key: string): string {
    Kept in one block so the first wave stays readable and completing a language never
    means scrolling through twenty-four dictionaries. Existing entries always win.
    ------------------------------------------------------------------------------------ */
+/* Dutch base UI — navigation, hero and footer. The home-specific chips, stats and
+   CTA steps already live in HOME_EXTRA.nl above. */
+const NL_UI: Dict = {
+  'brand.sub': 'LED-MODULES VOOR RECLAME',
+  'nav.home': 'Home',
+  'nav.products': 'Producten',
+  'nav.applications': 'Toepassingen',
+  'nav.solutions': 'Oplossingen',
+  'nav.resources': 'Kennisbank',
+  'nav.factory': 'Fabriek',
+  'nav.about': 'Over ons',
+  'nav.quote': 'Offerte aanvragen',
+  'hero.eyebrow': 'Direct van de fabriek · OEM / ODM',
+  'hero.title1': 'Licht van',
+  'hero.titleAccent': 'vertrouwen',
+  'hero.title2': 'wereldwijd.',
+  'hero.lead':
+    'Injectiegegoten LED-modules voor doosletters en lichtbakken. IP65–IP68, tot 180 lm/W, L70 > 50.000 uur — gemaakt in onze eigen fabriek met negen gebouwen, geleverd aan meer dan 60 landen.',
+  'hero.cta': 'Offerte aanvragen',
+  'hero.cta2': 'Bekijk modules',
+  'hero.note1': 'UL · CE · RoHS · FCC',
+  'hero.note2': 'Antwoord binnen 24 uur',
+  'hero.note3': 'Gratis samples voor serieuze kopers',
+  'chip.efficacy': 'Lichtopbrengst',
+  'chip.protection': 'Beschermingsgraad',
+  'chip.lifetime': 'L70-levensduur',
+  'stat.buildings': 'Fabrieksgebouwen',
+  'stat.lines': 'Geautomatiseerde lijnen',
+  'stat.capacity': 'Stuks per dag',
+  'stat.countries': 'Landen bediend',
+  'products.eyebrow': 'Productmatrix',
+  'products.title': 'Eén bron voor het complete lichtplan van de reclame',
+  'products.lead':
+    'Modules, balken, strips, voedingen en lenzen — alles in eigen huis gemaakt, zodat tolerantie, kleur en levertijd onder één dak blijven.',
+  'products.more': 'Bekijk serie',
+  'app.channel-letters': 'Doosletters',
+  'app.signage': 'Doosletters',
+  'app.light-boxes': 'Lichtbakken',
+  'app.retail-signage': 'Winkelreclame',
+  'app.pylon-signs': 'Pylonreclame',
+  'app.facade-lighting': 'Gevelverlichting',
+  'app.transit-signage': 'Bewegwijzering',
+  'countries.eyebrow': 'Lokale markten',
+  'countries.title': 'Gecertificeerd voor uw markt, geprijsd in uw valuta',
+  'countries.lead': 'Elke marktpagina noemt de vereiste certificaten, invoerrechten, levertijd en echte projectreferenties.',
+  'countries.clients': 'klanten',
+  'countries.days': 'dagen',
+  'trust.eyebrow': 'De fabriek achter het merk',
+  'trust.title': 'Wij maken de lens, de kabel, de behuizing en de doos.',
+  'trust.body':
+    'Verticale integratie is hier geen slogan: lenzen, kabels, kunststofdelen, kleeflaag en verpakking worden in huis gemaakt. Daarom blijft de tolerantie krap en de prijs onder die van een handelshuis.',
+  'trust.patents': '33 PATENTEN',
+  'cta.eyebrow': 'Offerte aanvragen',
+  'cta.title': 'Drie stappen. Eén antwoord binnen 24 uur.',
+  'cta.lead':
+    'Vertel ons de toepassing en de doelmarkt — u krijgt modeladvies, MOQ en een indicatie van de landed cost.',
+  'cta.button': 'Aanvraag starten',
+  'cta.whatsapp': 'Chat via WhatsApp',
+  'cta.stepLabel': 'STAP',
+  'cta.step1h': 'Wat heeft u nodig',
+  'cta.step1p': 'Moduleserie, of “weet ik nog niet” — wij adviseren.',
+  'cta.step2h': 'Uw project',
+  'cta.step2p': 'Toepassing, aantal, doelmarkt, vereiste certificering.',
+  'cta.step3h': 'Hoe bereiken we u',
+  'cta.step3p': 'Naam, e-mail, WhatsApp. Antwoord binnen één werkdag.',
+  'footer.about':
+    'Professionele fabrikant van injectie-LED-modules, lichtbakbalken en LED-strips voor reclame. Direct van de fabriek, wereldwijde levering.',
+  'footer.slogan': 'Light of Trust Worldwide',
+  'footer.products': 'Producten',
+  'footer.resources': 'Kennisbank',
+  'footer.company': 'Bedrijf',
+  'footer.rights': 'Alle rechten voorbehouden.',
+};
+ui.nl = { ...ui.nl, ...NL_UI };
+
 const HOME_EXTRA: Partial<Record<Lang, Dict>> = {
   pt: {
     'chip.efficacy': 'Eficiência luminosa',

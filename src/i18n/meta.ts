@@ -92,3 +92,9 @@ homeMeta.ms = {
   description:
     'Modul LED suntikan untuk huruf timbul dan kotak cahaya. IP65–IP68, 180 lm/W, L70 > 50,000 jam. Sembilan bangunan kilang, 100+ barisan, UL / CE / RoHS.',
 };
+
+homeMeta.nl = {
+  title: 'LEDLEON — Injectie-LED-modules en producent van reclameverlichting',
+  description:
+    'Injectiegegoten LED-modules voor doosletters en lichtbakken. IP65–IP68, tot 180 lm/W, L70 > 50.000 uur. Negen fabrieksgebouwen, 100+ lijnen, UL / CE / RoHS.',
+};

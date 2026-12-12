@@ -523,3 +523,37 @@ const MS_SERIES: Dict = {
     'Beritahu aplikasi, pasaran dan kuantiti. Kami balas dengan dua atau tiga model, MOQ dan anggaran kos sampai dalam satu hari bekerja.',
 };
 seriesUi.ms = { ...(seriesUi.ms ?? {}), ...MS_SERIES };
+
+/* Dutch (Nederlands) — series page chrome. Written the way a Dutch sign
+   builder talks: "doosletters", "lichtbak", "voeding", "gereedschap". */
+const NL_SERIES: Dict = {
+  'crumbs.home': 'Home',
+  'crumbs.products': 'Producten',
+  'series.eyebrow': 'Productserie',
+  'series.introCta': 'Offerte aanvragen',
+  'series.overviewEyebrow': 'Overzicht',
+  'series.overviewTitle': 'Waarvoor deze reeks dient',
+  'series.hlEyebrow': 'Techniek',
+  'series.hlTitle': 'Wat het resultaat bepaalt',
+  'series.specEyebrow': 'Technische range',
+  'series.specTitle': 'Waarden over de serie',
+  'series.specNote':
+    'De cijfers beschrijven de serie als geheel. Elk model heeft zijn eigen datasheet — vraag het blad op van het model dat u voorschrijft.',
+  'series.appEyebrow': 'Toepassingen',
+  'series.appTitle': 'Waar het wordt voorgeschreven',
+  'series.faqEyebrow': 'Vragen van inkopers',
+  'series.faqTitle': 'De drie vragen die de order bepalen',
+  'series.nextEyebrow': 'Ook in de catalogus',
+  'series.nextTitle': 'Andere series',
+  'series.allProducts': '← Alle productseries',
+  'spec.power': 'Vermogen',
+  'spec.voltage': 'Spanning',
+  'spec.efficacy': 'Rendement / type',
+  'spec.beam': 'Bundel',
+  'spec.ip': 'Beschermingsgraad',
+  'spec.cct': 'Kleurtemperatuur',
+  'series.ctaTitle': 'Stuur de tekening, krijg een modellenlijst terug',
+  'series.ctaLead':
+    'Vertel ons de toepassing, de markt en de aantallen. We antwoorden binnen één werkdag met twee of drie modellen, MOQ en een schatting van de landed cost.',
+};
+seriesUi.nl = { ...(seriesUi.nl ?? {}), ...NL_SERIES };

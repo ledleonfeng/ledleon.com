@@ -401,3 +401,63 @@ DICT['vd.cta'].ms = 'Hantar susun atur, terima saiz kabel';
 DICT['vd.title'].ms = 'Kalkulator kejatuhan voltan untuk larian LED 12 V dan 24 V';
 DICT['vd.desc'].ms = 'Masukkan voltan bekalan, keratan kabel, panjang satu arah dan arus beban: dapatkan rintangan gelung, volt yang hilang, bahagian bekalan dan voltan yang tinggal di modul terakhir.';
 
+/* Dutch (Nederlands) — tools index copy carried in vdrop.ts. */
+const NL_VD: Record<string, string> = {
+  'tools.crumb': 'Gereedschap',
+  'tools.h1': 'Vier rekenaars, geen account, geen e-mailpoort',
+  'tools.lead': 'De vier sommen die de meeste reclameprojecten beslissen voordat er één module is besteld: hoeveel modules een vlak nodig heeft, wat de kabel doet met de spanning aan het einde, hoeveel voedingen de last eerlijk nodig heeft, en hoe dik de kabel moet zijn om binnen uw grens te blijven.',
+  'tools.t1name': 'Aantal modules en steek',
+  'tools.t1desc': 'Breedte, hoogte en diepte van de bak erin; steek, aantal modules, last en voeding eruit.',
+  'tools.t2name': 'Spanningsval over een lijn',
+  'tools.t2desc': 'Spanning, kabeldoorsnede, lengte en stroom erin; verloren volt en restspanning bij de laatste module eruit.',
+  'tools.open': 'Openen',
+  'tools.t3name': 'Voeding dimensioneren',
+  'tools.t3desc': 'Last en montage erin; bruikbare capaciteit per voeding, aantal voedingen en hoe zwaar elk werkt eruit.',
+  'tools.t4name': 'Kabeldoorsnede bij toegestane val',
+  'tools.t4desc': 'Spanning, lengte, stroom en toegestane val erin; de kleinste standaarddoorsnede die het houdt eruit.',
+  'tools.note': 'Alle vier rekenaars draaien in de browser. Niets wordt verzonden, niets opgeslagen en er wordt geen adres gevraagd.',
+  'vd.title': 'Spanningsvalcalculator voor 12 V- en 24 V-LED-lijnen',
+  'vd.desc': 'Vul voedingsspanning, kabeldoorsnede, eenrichtingslengte en laststroom in: u krijgt de lusweerstand, de verloren volt, het percentage en de spanning die de laatste module echt ziet.',
+  'vd.h1': 'Wat de laatste module werkelijk krijgt',
+  'vd.lead': 'Koper gehoorzaamt aan de wet van Ohm, of de tekening dat nu zegt of niet. Dit is dezelfde rekensom die een monteur met een meter maakt, maar dan voordat de kabel is getrokken.',
+  'vd.voltage': 'Voedingsspanning (V)',
+  'vd.section': 'Kabeldoorsnede (mm²)',
+  'vd.length': 'Eenrichtingslengte (m)',
+  'vd.current': 'Laststroom (A)',
+  'vd.results': 'Resultaat bij koper van 20 °C',
+  'vd.rLoop': 'Lusweerstand',
+  'vd.rDrop': 'Verloren volt',
+  'vd.rPct': 'Aandeel van de voeding',
+  'vd.rEnd': 'Spanning bij de laatste module',
+  'vd.rVerdict': 'Oordeel',
+  'vd.badgeOk': 'In orde',
+  'vd.badgeWarn': 'Zichtbaar',
+  'vd.badgeBad': 'Te veel',
+  'vd.ok': 'In orde — onder 5 % ziet het oog kop en staart niet verschillen',
+  'vd.warn': 'Zichtbaar — 5 % tot 10 % toont als een donkere staart op een groot vlak',
+  'vd.bad': 'Te veel — boven 10 % leest de laatste meter als een ander product',
+  'vd.note': 'Puur koper bij 20 °C, soortelijke weerstand 0,0172 Ω·mm²/m, lus twee keer geteld. CCA, vertind koper op temperatuur en contactweerstand van connectoren komen er allemaal bij; behandel de uitkomst als een ondergrens, niet als een plafond.',
+  'vd.related': 'De praktijkversie van deze som, met meteraflezingen: waarom één lijn aan het einde donker wordt',
+  'vd.cta': 'Stuur de indeling, krijg de kabelmaat',
+  'vd.faqTitle': 'Drie vragen die dit getal oproept',
+  'vd.s1h': 'Waarom de lijn twee keer telt',
+  'vd.s1p': 'Stroom vertrekt bij de voeding over de ene ader en komt terug over de andere, dus een lijn van tien meter is twintig meter koper in het circuit. De helft van de val die op locatie wordt genoemd, komt van één keer lengte rekenen.',
+  'vd.s2h': 'Hoe dat percentage eruitziet',
+  'vd.s2p': 'Lichtopbrengst volgt de stroom, niet de spanning, maar over een lang diffuus vlak is het oog sterk in gradiënten. Onder vijf procent leest het egaal; tien procent leest als een verloop op een vlak van twee meter; twintig procent leest als twee verschillende batches.',
+  'vd.f1q': 'Tel ik de val van elke string bij elkaar op?',
+  'vd.f1a': 'Nee. Parallelle strings delen één voeding en één val, dus reken de kabel één keer op de totale stroom. Optellen telt hetzelfde koper twee keer.',
+  'vd.f2q': 'Waarom halveert 24 V de val?',
+  'vd.f2a': 'Hetzelfde wattage bij dubbele spanning betekent de halve stroom, en val is stroom maal weerstand — dus de helft. Als aandeel van de voeding zakt het naar een kwart; daarom worden lange vlakken meestal op 24 V bedraad.',
+  'vd.f3q': 'Kan ik de voeding gewoon hoger zetten?',
+  'vd.f3a': 'Dat lost de kabel niet op, het verplaatst het probleem: de modules bij de voeding krijgen te veel en de verste te weinig, en boven de spec vervalt de garantie. Kies de doorsnede of ga naar 24 V.',
+};
+for (const key of Object.keys(NL_VD)) {
+  const row = DICT[key];
+  if (row) row.nl = NL_VD[key];
+}
+VD_FAQ[0].q.nl = NL_VD['vd.f1q'];
+VD_FAQ[0].a.nl = NL_VD['vd.f1a'];
+VD_FAQ[1].q.nl = NL_VD['vd.f2q'];
+VD_FAQ[1].a.nl = NL_VD['vd.f2a'];
+VD_FAQ[2].q.nl = NL_VD['vd.f3q'];
+VD_FAQ[2].a.nl = NL_VD['vd.f3a'];

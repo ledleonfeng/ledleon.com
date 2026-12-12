@@ -1,0 +1,86 @@
+{
+  "colour-consistency": {
+    "title": "Eén vlak, één bin — hoe kleurgelijkheid echt wordt vastgehouden",
+    "standfirst": "Twee modules kunnen allebei “3000 K” zijn en op hetzelfde acryl toch als twee verschillende witten lezen. Het getal op het label is een nominaal middelpunt; wat het vlak bepaalt is de bin, en een bin is een gebied, geen punt.",
+    "sections": [
+      {
+        "h": "Een bin is een doos op de kleurenkaart, en dozen hebben hoeken",
+        "p": "Witte LED’s worden op hun chromaticiteitscoördinaten in bins gesorteerd: een begrensd gebied op de CIE-kaart, meestal een vierhoek van een paar stappen breed en iets hoger dan breed. Twee modules in dezelfde bin kunnen in tegenoverliggende hoeken van die doos zitten en toch 3000 K heten — de ene wat groener, de andere wat roziger. Flux en doorlaatspanning worden op dezelfde manier gebind, waardoor een reel kleurgematcht kan zijn en toch spreiding in helderheid heeft. Het label noemt de binfamilie; alleen de bincode noemt de hoek."
+      },
+      {
+        "h": "Tintdrift is zichtbaarder dan kleurtemperatuur",
+        "p": "Een koper die twee panelen vergelijkt vergeeft 200 K verschil en wijst meteen een groene plek aan. Het oog is veel gevoeliger voor afstand tot de zwarte-lichaamlocus — de groen-roze as — dan voor positie erlangs. Daarom kunnen twee reels allebei 4000 K meten en naast elkaar toch falen. Op een groot wit vlak, en zeker bij laag dimmen waar de kleurverschuiving het grootst is, lezen aangrenzende modules uit verschillende duv-gebieden als vlekken in plaats van als licht. Vraag de duv-tolerantie, niet alleen de CCT."
+      },
+      {
+        "h": "Wat wij doen om een vlak egaal te houden",
+        "p": "Eén vlak krijgt één bin, één lot waar de order dat toelaat, en we vermelden de bincode op de paklijst in plaats van “3000 K”. Is een project te groot voor één lot, dan meten en sorteren we: modules worden op gemeten chromaticiteit gegroepeerd voordat ze op het paneel gaan, en de groepen blijven bij aparte letters of aparte vlakken in plaats van binnen één vlak gemengd. Het acryl hoort bij de kleur: een diffuser met een lichte tint verschuift het hele vlak, dus de mock-up gebruikt het echte blad, geen wit monster."
+      },
+      {
+        "h": "Wat er in de inkooporder hoort",
+        "p": "Schrijf de bincode, de duv-tolerantie, de CCT en de CRI op, en voeg één zin toe: alle modules voor één vlak uit één lot. Vraag het chromaticiteitsbereik op papier, niet “warm wit”. Gaat het om een gevel met meerdere vlakken die samen gezien worden, zeg dat dan bij de offerte — het verandert hoe wij materiaal trekken, en het is veel goedkoper om te plannen dan om opnieuw te fotograferen. En houd een paar reservemodules uit hetzelfde lot achter: een vervanger uit de productie van volgend jaar matcht niet, van welke leverancier dan ook."
+      }
+    ],
+    "ratings": [
+      { "text": "een begrensd kleurgebied, geen punt; de code bepaalt de hoek" },
+      { "text": "positie langs de zwarte-lichaamlocus — de labelwaarde" },
+      { "text": "afstand tot de locus, de groen-roze as die het oog het eerst vangt" },
+      { "text": "één vlak, één lot; vervangers moeten uit hetzelfde lot komen" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik twee batches op één vlak mengen?",
+        "a": "Niet als het vlak als één oppervlak gezien wordt. Verschillende lots zijn in de praktijk verschillende bins, ook als beide 3000 K heten. Splits ze per letter of per vlak, of meet en sorteer voordat u monteert."
+      },
+      {
+        "q": "Lost een hoge CRI dit op?",
+        "a": "Nee. CRI beschrijft hoe een licht andere kleuren weergeeft, niet waar zijn eigen wit ligt. Een module met CRI 90 kan ver van de locus liggen en toch CRI 90 zijn. De twee getallen beantwoorden verschillende vragen en horen allebei in de specificatie."
+      },
+      {
+        "q": "Is 3000 K bij elke leverancier hetzelfde?",
+        "a": "Nee. 3000 K is een nominaal punt; de bin eromheen, en de duv-tolerantie die daarbinnen is toegestaan, zijn commerciële keuzes. Twee leveranciers kunnen allebei nauwkeurig zijn en toch niet bij elkaar passen. Vergelijk monsters naast elkaar, op het echte acryl."
+      }
+    ]
+  },
+  "l70-and-warranty": {
+    "title": "L70 is een projectie, garantie een belofte — en het zijn niet hetzelfde getal",
+    "standfirst": "“L70 50.000 uur” op een datasheet is geen test die zes jaar liep, en vijf jaar garantie belooft niet dat het vlak in jaar vijf nog helder is. Lees de twee getallen apart, en vraag bij welke behuizingstemperatuur het eerste is opgegeven.",
+    "sections": [
+      {
+        "h": "Wat L70 meet, en wat niet",
+        "p": "L70 is het punt waarop een module naar verwachting op 70 % van haar beginlichtopbrengst zit. Het beschrijft veroudering, niet falen: een module op L70 werkt nog, ze is alleen doffer dan de tekening aannam. Op een reclame maakt dat uit omdat het hele vlak samen veroudert en dus egaal blijft — het verlies is helderheid, niet gelijkmatigheid. Levensduurclaims gaan ook uit van een behuizingstemperatuur; dezelfde module heter laten draaien haalt dat getal niet. L70 vertelt wanneer een vlak er vermoeid uit gaat zien, niet wanneer er iets stukgaat."
+      },
+      {
+        "h": "Waar die 50.000 uur vandaan komen",
+        "p": "Niemand draait zes jaar test voordat er een datasheet wordt gedrukt. De gangbare route is LM-80: een monsterlot wordt een vast aantal uren op verschillende behuizingstemperaturen verouderd, met fluxmetingen tussendoor. TM-21 past die gemeten curve en extrapoleert — en de methode begrenst hoe ver ze mag extrapoleren, waardoor een dataset van 6.000 uur een claim in de tienduizenden ondersteunt, geen honderdduizend. Het getal is dus een modeluitkomst. Ze is zo goed als de monsters, de temperaturen en de vraag of de productiemodule op de geteste lijkt."
+      },
+      {
+        "h": "Garantie dekt falen, geen doffer worden",
+        "p": "Garantievoorwaarden zijn geschreven rond storingen die u kunt aanwijzen: een module die stopt, water in de lens, een voeding die sterft, een lot dat niet matcht. Geleidelijk verlies van helderheid is meestal uitgesloten, omdat het een ontwerpeigenschap is en geen defect — anders zou elke volwassen installatie een claim zijn. Lees de uitsluitingen voordat u twee garanties vergelijkt: of arbeid en vracht gedekt zijn weegt zwaarder dan het aantal jaren. Vijf jaar op de module en twee jaar op de voeding is een gangbare, eerlijke splitsing; vijf jaar die alleen het onderdeel vervangt, op uw vracht, is minder waard dan het klinkt."
+      },
+      {
+        "h": "De twee dingen die het leven echt verkorten",
+        "p": "Warmte en stroom. Lumenbehoud wordt gedreven door junctietemperatuur, en die volgt de stroom waarmee u de module aanstuurt plus de lucht waarin ze zit; de vuistregel is dat ruwweg elke 10 °C koeler de tijd tot een bepaalde veroudering verdubbelt — een benadering, geen specificatie. Een gesloten kast met een voeding erin wordt heter dan dezelfde delen in open lucht, en een kast zonder ontluchting op een bezonde gevel heter nog. De praktische zet is weinig glamoureus: houd de voeding onder haar nominale last, geef de kast een weg om te ademen, en moet een project toch dicht, zet de voeding erbuiten."
+      }
+    ],
+    "ratings": [
+      { "text": "70 % van de beginflux — een verouderingsdrempel, geen faalpunt" },
+      { "text": "het gemeten deel: uren bij vastgelegde behuizingstemperaturen" },
+      { "text": "de extrapolatiemethode, met een grens aan hoe ver ze mag gaan" },
+      { "text": "de behuizingstemperatuur waarbij de claim geldt — vraag die altijd" }
+    ],
+    "faq": [
+      {
+        "q": "Betekent 50.000 uur dat hij na 50.000 uur stuk is?",
+        "a": "Nee. Het betekent dat de module naar verwachting op 70 % van haar opbrengst van de eerste dag zit. Op 50.000 uur licht ze de reclame nog, op ongeveer twee derde van de helderheid die de tekening aannam. Plan de installatie zo dat een doffer vlak aanvaardbaar is, of plan vervanging."
+      },
+      {
+        "q": "Is vijf jaar garantie hetzelfde als L70?",
+        "a": "Nee, en ze worden anders gemeten. De garantie dekt falen binnen de termijn; L70 beschrijft verwachte veroudering over tienduizenden uren. Een module kan binnen garantie zitten en al ver onder haar oorspronkelijke helderheid liggen, en een module buiten garantie kan nog op 80 % draaien."
+      },
+      {
+        "q": "Wat kost een hete kast mij?",
+        "a": "In projectie veel: elke 10 °C extra behuizingstemperatuur halveert ruwweg de tijd tot dezelfde veroudering. In de praktijk is de goedkoopste oplossing de voeding buiten het gesloten volume houden en een ontluchtingspad laten, wat meestal minder kost dan één extra module per vlak."
+      }
+    ]
+  }
+}

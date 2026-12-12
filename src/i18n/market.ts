@@ -483,3 +483,33 @@ const MS_MARKET: Record<string, string> = {
     'Voltan, duti dan transit ialah indikatif dan berubah mengikut jadual tarif serta pelayaran — sahkan dengan broker anda sebelum anda sebut harga kepada pelanggan.',
 };
 for (const key of Object.keys(MS_MARKET)) DICT[key].ms = MS_MARKET[key];
+
+/* Dutch (Nederlands) — market index and market pages. */
+const NL_MARKET: Record<string, string> = {
+  'mk.crumb': 'Markten',
+  'mk.eyebrow': 'Markt',
+  'mk.cta': 'Offerte aanvragen',
+  'mk.factsEyebrow': 'Plaatselijke omstandigheden',
+  'mk.buyEyebrow': 'Hoe de inkoop hier werkt',
+  'mk.faqEyebrow': 'Vragen van inkopers',
+  'mk.faqTitle': 'Wat kopers in deze markt echt vragen',
+  'mk.otherTitle': 'Andere markten',
+  'mk.allMarkets': 'Alle markten',
+  'mk.indexTitle': 'Markten waar wij naartoe verschepen',
+  'mk.indexLead': 'Acht markten, acht sets regels. Elke pagina bevat wat daar een reclameorder echt bepaalt: de netspanning en stekker, de goedkeuring die de inspecteur vraagt, de invoercode en de realistische deur-tot-deur tijd.',
+  'mk.indexDesc': 'LED-modules per markt: netspanning en stekker, certificering die de inspecteur vraagt, invoercode, invoerrecht en realistische transittijd voor de VS, het VK, Canada, Australië, de VAE, Duitsland, Saoedi-Arabië en Mexico.',
+  'mk.indexSeo': 'Exportmarkten: netspanning, certificering, invoerrecht en transit',
+  'mk.view': 'Marktpagina openen',
+  'mk.days': 'dagen tot haven',
+  'mk.factCurrency': 'Valuta',
+  'mk.factVoltage': 'Net / stekker',
+  'mk.factCerts': 'Gevraagde goedkeuring',
+  'mk.factTransit': 'Zeetransit',
+  'mk.factPorts': 'Belangrijkste havens',
+  'mk.factDuty': 'Invoercode',
+  'mk.note': 'Spanning, invoerrecht en transit zijn indicatief en veranderen met het tarief en de afvaart — bevestig ze met uw douaneagent voordat u een klant een prijs geeft.',
+};
+for (const key of Object.keys(NL_MARKET)) {
+  const row = DICT[key];
+  if (row) row.nl = NL_MARKET[key];
+}

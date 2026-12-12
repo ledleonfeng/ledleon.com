@@ -719,3 +719,118 @@ export const CERT_ISSUER = cleanDictMap(RAW_CERT_ISSUER) as Record<string, Recor
 export const CERT_USE = cleanDictMap(RAW_CERT_USE) as Record<string, Record<Lang, string>>;
 export const BUY_FAQ = cleanDictList(RAW_BUY_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
 export const CERT_FAQ = cleanDictList(RAW_CERT_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
+
+/* Dutch (Nederlands) — /how-to-buy/ and /certifications/. */
+const NL_COMMERCE: Record<string, string> = {
+  'buy.crumb': 'Hoe te kopen',
+  'buy.title': 'LED-modules kopen: eerst de geometrie, binnen een dag een offerte',
+  'buy.desc': 'Vier stappen van een doorsnedetekening naar een gepakt karton: geometrie, model en aantal, sample, daarna productie met fotoverslagen. Certificering en transport per markt.',
+  'buy.h1': 'Stuur een doorsnede, krijg een model en een aantal',
+  'buy.lead': 'Bijna elke eerste mail vraagt om een prijs zonder diepte, en dan kan het antwoord alleen een gok zijn. De vier stappen hieronder zijn de kortste weg naar een getal dat u aan uw eigen klant kunt doorgeven.',
+  'buy.stepsEyebrow': 'Bestelroute',
+  'buy.stepsTitle': 'Van tekening naar gepakt karton',
+  'buy.prepEyebrow': 'Houd dit bij de hand',
+  'buy.docsEyebrow': 'Wat er met de zending meegaat',
+  'buy.faqEyebrow': 'Voor u schrijft',
+  'buy.faqTitle': 'De drie vragen in elke eerste mail',
+  'buy.cta': 'Stuur de geometrie',
+  'cert.crumb': 'Certificeringen',
+  'cert.title': 'Certificeringen — wat wij hebben en wat met de goederen meegaat',
+  'cert.desc': 'CE, RoHS, UL 8750, FCC Part 15 en ISO 9001 — bereik, uitgever en wat het dossier werkelijk dekt. Geen keurmerk zonder document erachter.',
+  'cert.h1': 'Wat gecertificeerd is, door wie, en voor welke modellen',
+  'cert.lead': 'Een certificaat is niets waard als uw model er niet in staat. Vraag het dossier op van precies de code die u koopt, en vergelijk de code op het rapport met de code op de factuur.',
+  'cert.note': 'Certificaatnummers en de lijst met gedekte modellen gaan mee met de offerte, want een nummer zegt alleen iets naast een modelcode. Niets op deze site is een keurmerk zonder document erachter.',
+  'cert.colStd': 'Norm',
+  'cert.colScope': 'Markt',
+  'cert.colIssuer': 'Uitgegeven door',
+  'cert.colUse': 'Waar erom gevraagd wordt',
+  'cert.faqEyebrow': 'Vragen van inkopers',
+  'cert.faqTitle': 'Twee vragen die het dossier bepalen',
+};
+for (const key of Object.keys(NL_COMMERCE)) {
+  const row = DICT[key];
+  if (row) row.nl = NL_COMMERCE[key];
+}
+
+RAW_BUY_STEPS[0].t.nl = 'Stuur de geometrie';
+RAW_BUY_STEPS[0].d.nl =
+  'Bak of letter, breedte, hoogte en diepte, plus het vlakmateriaal. Een foto van de doorsnede beantwoordt meer dan een alinea beschrijving.';
+RAW_BUY_STEPS[1].t.nl = 'Krijg model, steek en aantal';
+RAW_BUY_STEPS[1].d.nl =
+  'Eén werkdag, met de serie, de steek berekend uit uw diepte, het aantal modules, de voeding en een schatting van de landed cost voor uw markt.';
+RAW_BUY_STEPS[2].t.nl = 'Laat een vlak oplichten vóór de serie';
+RAW_BUY_STEPS[2].d.nl =
+  'Eén karton tegen kostprijs plus vracht, zodat u steek en kleur beoordeelt op echt acryl in plaats van op een kleurenwaaier.';
+RAW_BUY_STEPS[3].t.nl = 'Productie met fotoverslagen';
+RAW_BUY_STEPS[3].d.nl =
+  'Foto’s bij de start, bij 70 % en bij het pakken; daarna boeking op de route die uw marktpagina beschrijft. Zeetransit wordt per haven geoffreerd, niet als één wereldwijd getal.';
+
+RAW_BUY_PREP.nl = [
+  'De toepassing — lichtbak, doosletter of striplijn — en het vlakmateriaal.',
+  'De markt, want certificering en stekker bepalen het model.',
+  'Aantal per model, en de datum waarop de reclame moet hangen.',
+];
+RAW_BUY_DOCS.nl = [
+  'Datasheet met vermogen, flux, bundel, IP en L70 van de exacte modelcode.',
+  'Testrapporten voor de normen die uw markt vraagt — CE, UL, RCM, ECAS.',
+  'Paklijst met modules per karton en de stringlengte.',
+];
+
+RAW_CERT_SCOPE.eea.nl = 'Europese Economische Ruimte';
+RAW_CERT_SCOPE.usca.nl = 'Verenigde Staten / Canada';
+RAW_CERT_SCOPE.us.nl = 'Verenigde Staten';
+RAW_CERT_SCOPE.qms.nl = 'Elke markt — kwaliteitssysteem';
+
+RAW_CERT_ISSUER.nb.nl = 'Aangemelde instantie';
+RAW_CERT_ISSUER.lab.nl = 'Testlaboratorium';
+RAW_CERT_ISSUER.ul.nl = 'UL Solutions';
+RAW_CERT_ISSUER.cb.nl = 'Certificeringsinstelling';
+
+RAW_CERT_USE.ce.nl = 'Duitsland, en elk compliance-dossier van een EU-koper';
+RAW_CERT_USE.rohs.nl = 'Elke EU-importaangifte';
+RAW_CERT_USE.ul.nl = 'Vergunningen in de VS en Canada; in Canada is cUL nodig';
+RAW_CERT_USE.fcc.nl = 'Voedingen en controllers voor de VS';
+RAW_CERT_USE.iso9001.nl = 'Leveranciersaudits en aanbestedingen';
+
+RAW_BUY_FAQ[0].q.nl = 'Wat is de minimale bestelhoeveelheid?';
+RAW_BUY_FAQ[0].a.nl =
+  'Eén karton voor een sample. Seriële aantallen worden per model en per markt geoffreerd, en het getal staat in de offerte naast de modelcode — niet op deze pagina, waar het voor de helft van de lezers verkeerd zou zijn.';
+RAW_BUY_FAQ[1].q.nl = 'Hoe lang van bestelling tot verzending?';
+RAW_BUY_FAQ[1].a.nl =
+  'Voorraadmodellen gaan in zeven tot tien dagen weg; een eigen CCT, private label of eigen karton voegt vijftien tot twintig dagen aan de productie toe. De zeetijd staat op de marktpagina van uw land.';
+RAW_BUY_FAQ[2].q.nl = 'Kan ik mijn eigen expediteur gebruiken?';
+RAW_BUY_FAQ[2].a.nl =
+  'Ja — FOB Shenzhen is de standaardofferte, en DDP is mogelijk via een expediteur als u liever één getal ziet. Zeg het vóór de boeking, niet erna.';
+
+RAW_CERT_FAQ[0].q.nl = 'Kan ik het certificaat zien voordat ik bestel?';
+RAW_CERT_FAQ[0].a.nl =
+  'Ja. Vraag het dossier op van de code die u overweegt en controleer of de code op het rapport overeenkomt met de code op de factuur — die controle is het hele punt van de vraag.';
+RAW_CERT_FAQ[1].q.nl = 'Dekt een CE-verklaring ook UL?';
+RAW_CERT_FAQ[1].a.nl =
+  'Nee. Elke markt heeft zijn eigen regeling: een CE-verklaring zegt niets over UL 8750, en een UL-dossier zegt niets over EN 62031. Wie hier “ja” op antwoordt, vertelt u welk document hij niet heeft.';
+
+/* NL_SYNC — the exports above are clean copies taken before the Dutch block ran,
+   so the Dutch values are copied onto the exported bindings here. */
+BUY_STEPS.forEach((x, i) => {
+  x.t.nl = RAW_BUY_STEPS[i].t.nl ?? x.t.en;
+  x.d.nl = RAW_BUY_STEPS[i].d.nl ?? x.d.en;
+});
+BUY_PREP.nl = RAW_BUY_PREP.nl ?? RAW_BUY_PREP.en;
+BUY_DOCS.nl = RAW_BUY_DOCS.nl ?? RAW_BUY_DOCS.en;
+for (const key of Object.keys(RAW_CERT_SCOPE)) {
+  if (RAW_CERT_SCOPE[key].nl) CERT_SCOPE[key].nl = RAW_CERT_SCOPE[key].nl as string;
+}
+for (const key of Object.keys(RAW_CERT_ISSUER)) {
+  if (RAW_CERT_ISSUER[key].nl) CERT_ISSUER[key].nl = RAW_CERT_ISSUER[key].nl as string;
+}
+for (const key of Object.keys(RAW_CERT_USE)) {
+  if (RAW_CERT_USE[key].nl) CERT_USE[key].nl = RAW_CERT_USE[key].nl as string;
+}
+BUY_FAQ.forEach((x, i) => {
+  x.q.nl = RAW_BUY_FAQ[i].q.nl ?? x.q.en;
+  x.a.nl = RAW_BUY_FAQ[i].a.nl ?? x.a.en;
+});
+CERT_FAQ.forEach((x, i) => {
+  x.q.nl = RAW_CERT_FAQ[i].q.nl ?? x.q.en;
+  x.a.nl = RAW_CERT_FAQ[i].a.nl ?? x.a.en;
+});

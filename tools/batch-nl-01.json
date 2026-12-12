@@ -1,0 +1,170 @@
+{
+  "ip65-vs-ip67": {
+    "title": "IP65 of IP67 — wat het tweede cijfer echt belooft",
+    "standfirst": "Kopers vergelijken de twee alsof de één een betere versie van de ander is. Het zijn twee verschillende tests, en op een reclame geeft meestal de kabeldoorvoer als eerste op, niet het cijfer op het label.",
+    "sections": [
+      {
+        "h": "Het eerste cijfer gaat over stof, en 6 is het einde van de rit",
+        "p": "Bij IP65 en IP67 is het eerste cijfer gelijk: 6, stofdicht. Er is geen 7 of 8 op die plek — een 6 betekent dat er onder de test helemaal geen stof binnenkomt, en verder gaat de schaal niet. Alles wat de twee classificaties onderscheidt zit dus in het tweede cijfer, en dat cijfer gaat alleen over water."
+      },
+      {
+        "h": "Het tweede cijfer is een andere test, geen hogere score",
+        "p": "IPX5 is een spuitmond van 6,3 mm met 12,5 liter per minuut vanaf 3 meter, minstens 3 minuten lang. IPX6 verbreedt de mond tot 12,5 mm en verhoogt het debiet naar 100 liter per minuut bij 100 kPa. IPX7 is helemaal geen straaltest meer: de behuizing gaat 1 meter onder water, 30 minuten. IPX8 is permanente onderdompeling, en diepte en duur worden met de fabrikant afgesproken in plaats van door de norm vastgelegd. Een afdichting die 100 liter per minuut houdt, is niet automatisch de afdichting die een half uur op één meter overleeft — de richting van de druk en de duur verschillen."
+      },
+      {
+        "h": "Op een reclame begint het falen zelden aan de voorkant",
+        "p": "Een module die in het laboratorium IP67 haalt, begeeft het in het veld als de kabeldoorvoer een gewone wartel is en het water langs de kabel naar binnen loopt. Daarom specificeren we de doorvoer, niet alleen de classificatie: het injectiegegoten lichaam vormt lens en behuizing in één slag, de kabel verlaat datzelfde gegoten deel en de doorvoer is volgegoten in plaats van met een pakking afgesloten. In een doosletter hebben we liever IP66 met een volgegoten doorvoer dan IP67 met een rubberen tule."
+      },
+      {
+        "h": "Hoe wij kiezen, naar waar het water werkelijk landt",
+        "p": "Beschutte nissen en interieurdetail: IP65 volstaat en is goedkoper. Gewone buitenletters onder een luifel: IP66. Plekken waar water blijft staan of over het vlak loopt — lage letters, dorpels, gevels aan de kust: IP67 of IP68 zoals de datasheet aangeeft. Onze regel is de blootgestelde delen op de tekening te markeren en daar de klasse te laten veranderen, in plaats van voor de hele lijn het hoogste cijfer te kopen."
+      }
+    ],
+    "ratings": [
+      { "text": "Spuitmond 6,3 mm, 12,5 L/min, 3 m, 3 min" },
+      { "text": "Spuitmond 12,5 mm, 100 L/min, 100 kPa" },
+      { "text": "1 m onderdompeling, 30 min" },
+      { "text": "permanente onderdompeling, diepte en duur in overleg" }
+    ],
+    "faq": [
+      {
+        "q": "Kan IP65 buiten gebruikt worden?",
+        "a": "Ja, waar het beschut is: onder een luifel, in een nis, achter een gevelband. De klasse geldt tegen stralen, niet tegen slagregen die onder een hoek met druk binnenkomt. Krijgt de letter weer op het vlak, specificeer dan 66 of hoger."
+      },
+      {
+        "q": "Is IP67 een rechtstreekse upgrade van IP66?",
+        "a": "Nee. IP66 is een krachtige-straaltest en IP67 een test met tijdelijke onderdompeling; slagen voor de één zegt niets over de ander. Een product kan beide hebben, en dan horen beide op de datasheet te staan."
+      },
+      {
+        "q": "Is IP68 de diepste?",
+        "a": "IPX8 is de diepte en duur die de fabrikant opgeeft en waarop hij test — de norm legt geen getal vast. Vraag de waarde in meters en minuten voordat u IP68 in een bestek schrijft."
+      }
+    ]
+  },
+  "12v-vs-24v": {
+    "title": "12 V of 24 V — waar de keuze werkelijk valt",
+    "standfirst": "De twee spanningen laten dezelfde module even helder branden. Wat verandert is de stroom in de voedingslijn, en daarmee hoe ver een lijn kan lopen voordat de laatste module dof wordt.",
+    "sections": [
+      {
+        "h": "Zelfde watts, halve stroom",
+        "p": "Vermogen is spanning maal stroom, dus dubbele spanning halveert de stroom bij hetzelfde wattage. Een lijn van 100 W trekt ongeveer 8,3 A bij 12 V en ongeveer 4,2 A bij 24 V. Aan het licht verandert niets — dezelfde module, op zijn nominale vermogen, geeft op beide spanningen dezelfde flux. Wat verandert is wat de kabel moet dragen en wat de voeding moet leveren."
+      },
+      {
+        "h": "De grens is niet de voeding, maar de val over de kabel",
+        "p": "Koper heeft weerstand, en elke meter voedingslijn verliest spanning evenredig met de stroom erdoor. Een module voor 24 V brandt bij 21 V nog steeds, alleen doffer, en dofheid aan het einde van een lijn is de meest gehoorde klacht op een opgeleverde reclame. Bij dezelfde kabel en hetzelfde totale wattage is de procentuele val bij 24 V ruwweg een kwart van die bij 12 V — daarom kan een lange gevelrij op 24 V vanaf één kant worden gevoed en op 12 V niet. Reken bij de verste module, niet bij de klemmen van de voeding, en met de stroom van de hele last stroomafwaarts."
+      },
+      {
+        "h": "Wat 24 V u kost",
+        "p": "Voedingen zijn per spanning gespecificeerd en een 24 V-voeding draait geen 12 V-string, dus een locatie met bestaande 12 V-voedingen blijft op 12 V tenzij de voeding mee vervangen wordt. Spanningen mengen op één lijn kan ook niet: een 24 V-module in een 12 V-lijn blijft donker, en een 12 V-module in een 24 V-lijn wordt opgedreven. Omdat 24 V-voedingen hetzelfde wattage bij de halve stroom leveren, zijn ze vaak de goedkoopste weg naar een hoge totale last op één voeding — maar die voeding moet nog steeds droog staan en binnen haar omgevingstemperatuur blijven."
+      },
+      {
+        "h": "Hoe wij op een project beslissen",
+        "p": "We beginnen bij de verste module en werken terug: lijnlengte, totaal watt, toegestane val, dan de kabel die de val binnen die grens houdt. Korte lijnen en kleine bakken op een bestaande 12 V-voeding blijven 12 V. Lijnen langer dan ongeveer tien meter, gevels die vanaf één kant worden gevoed, en elk project dat één voeding voor een grote last wil, gaan naar 24 V. Op beide spanningen houden we de voeding onder haar nominale last in plaats van op de grens, en we schrijven de berekende spanning bij de laatste module in de tekening, zodat niemand het op locatie ontdekt."
+      }
+    ],
+    "ratings": [
+      { "text": "ongeveer 8,3 A per 100 W" },
+      { "text": "ongeveer 4,2 A per 100 W" },
+      { "text": "zelfde kabel en watt: 24 V verliest ongeveer een kwart van het percentage van 12 V" },
+      { "text": "niet toegestaan op één lijn — een 24 V-module op 12 V blijft donker" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik 12 V- en 24 V-modules op dezelfde voeding zetten?",
+        "a": "Nee. Eén lijn is één spanning. Een 24 V-module op een 12 V-lijn blijft donker; een 12 V-module op een 24 V-lijn draait op vier keer haar nominale vermogen en overleeft dat niet. Splits het project in twee lijnen."
+      },
+      {
+        "q": "Gaat 24 V langer mee?",
+        "a": "Niet op zichzelf. Levensduur komt van de junctietemperatuur, en die komt van de stroom waarvoor de module is ontworpen. Wat 24 V oplevert is minder val aan het einde van een lijn — een doffere laatste module is ook een koelere, maar de winst zit in gelijkmatigheid, niet in een langer leven van de modules bij de voeding."
+      },
+      {
+        "q": "Kan een 24 V-module op 12 V draaien?",
+        "a": "Nee. Onder haar nominale spanning ontsteekt de module niet of loopt ze op een fractie van haar flux, en de voeding ziet een last waarop ze niet is ingesteld. Kies eerst de spanning, dan de module."
+      }
+    ]
+  },
+  "moulded-vs-potted": {
+    "title": "Gegoten of volgegoten — de lens, niet het label, bepaalt de afdichting",
+    "standfirst": "Beide routes kunnen IP67 op de doos drukken. Ze verouderen anders, ze falen anders, en slechts één ervan laat u een lens vervangen zonder de module weg te gooien.",
+    "sections": [
+      {
+        "h": "Twee manieren om hetzelfde onderdeel te maken",
+        "p": "Bij een gegoten module zijn lens en behuizing één slag optisch kunststof: de LED-print zit binnen vast, de kabel komt door hetzelfde gegoten lichaam naar buiten, en de enige openingen worden door de matrijs zelf gesloten. Bij een volgegoten module zit de elektronica in een schaal en wordt er hars — epoxy of polyurethaan — over gegoten en uitgehard, zodat print, solderingen en kabeldoorvoer in één blok liggen. Beide zijn legitiem. Ze verschillen in wat er op de overgangen gebeurt: kunststof op kunststof in het ene geval, hechting van hars op schaal in het andere."
+      },
+      {
+        "h": "Wat elk doet terwijl het veroudert",
+        "p": "Optische kunststoffen voor lenzen worden gekozen op helderheid en UV-stabiliteit; een gegoten lens houdt haar transmissie en bundelvorm omdat het optische oppervlak het matrijsoppervlak is, één keer gevormd en nooit meer aangeraakt. Een giethars is eerst constructiemateriaal en pas daarna optisch: onder warmte en UV trekken veel formuleringen naar amber, en die verschuiving gaat geleidelijk, dus niemand merkt het tot twee naast elkaar liggende modules niet meer matchen. Hars krimpt bovendien bij het uitharden, en die krimp trekt aan soldeerverbindingen; een module die de fabriek haalde, kan na een paar honderd temperatuurcycli een las openen. Geen van beide storingen staat op een label."
+      },
+      {
+        "h": "Waar gieten nog wint",
+        "p": "Gieten heeft geen matrijs nodig: een schaal en een vulstraat, dus het past bij kleine series, afwijkende vormen en eenmalige lengtes waarbij een matrijs zich nooit terugverdient. Een volledig gevuld blok is ook moeilijk te verslaan waar de module begraven ligt — in een muur, onder een deksteen, in een fonteinommanteling — en waar nooit iets onderhouden wordt. Diepe onderdompeling is op een massief blok meestal makkelijker te certificeren dan op een dunwandig gietstuk, omdat er geen interne luchtinhoud is om samen te drukken en geen tweede afdichting om te testen. Gaat het om 200 stuks van een afwijkende footprint, dan is gieten het eerlijke antwoord."
+      },
+      {
+        "h": "Hoe wij kiezen, en wat wij niet beweren",
+        "p": "Voor de catalogus gebruiken we gegoten lichamen: het gereedschap wordt over volume afgeschreven, de lens is een echte optiek in plaats van een kapje, en de kabeldoorvoer wordt gesloten door dezelfde slag die de behuizing vormt. Gieten houden we voor OEM-werk op maat, waar vorm of aantal een matrijs uitsluit. Wat we niet beweren is dat een van beide routes altijd waterdichter is: een gegoten module met een slecht volgegoten kabeldoorvoer lekt, en een volgegoten module met een luchtbel achter de print kan barsten bij vorst. De afdichting is een proces, geen materiaal."
+      }
+    ],
+    "ratings": [
+      { "text": "lens en behuizing in één slag; optisch oppervlak is het matrijsoppervlak" },
+      { "text": "hars vult de schaal; geen interne luchtinhoud" },
+      { "text": "een matrijs verdient zich terug bij volume; een schaal heeft er geen nodig" },
+      { "text": "een gegoten lens is te vervangen; een volgegoten blok niet" }
+    ],
+    "faq": [
+      {
+        "q": "Is een volgegoten module waterdichter?",
+        "a": "Niet automatisch. Een massief blok haalt één faalpad weg — water dat binnen in de behuizing reist — maar voegt er een toe: de hechtingslijn tussen hars en schaal, plus krimpspanning op de verbindingen. Vraag naar de test waar de classificatie vandaan komt, niet alleen naar de classificatie."
+      },
+      {
+        "q": "Wordt de lens echt geel?",
+        "a": "Optische kwaliteiten weerstaan dat veel langer dan algemene hars, maar warmte en UV bewegen beide. De praktische test is duizend uur warmte en licht op twee monsters naast elkaar, met meting van de kleurverschuiving — niet een zin op een datasheet."
+      },
+      {
+        "q": "Wat is goedkoper bij 1.000 stuks?",
+        "a": "Bij dat volume is het gegoten lichaam meestal de lagere stukprijs, omdat het gereedschap over de serie wordt verdeeld en de assemblage stappen verdwijnen. Onder een paar honderd stuks verdient een matrijs zich zelden terug en wint gieten. Vraag beide offertes, met het gereedschap als aparte regel."
+      }
+    ]
+  },
+  "depth-sets-pitch": {
+    "title": "Diepte bepaalt de steek — een lichtbak dimensioneren voordat u een module kiest",
+    "standfirst": "De meeste klachten over donkere hoeken zijn geometrie, niet wattage. De afstand van lens tot acryl bepaalt hoe ver de modules uit elkaar kunnen staan, en dat getal ligt vast voordat er een model gekozen is.",
+    "sections": [
+      {
+        "h": "Licht verlaat de lens in een kegel, en die kegel wordt breder met afstand",
+        "p": "Een module met 160°-optiek werpt een kegel waarvan het voetafdruk groeit met elke millimeter tussen lens en acryl. Op 60 mm is de cirkel klein; op 120 mm is hij ruwweg twee keer zo breed. Gelijkmatigheid komt van het overlappen van die cirkels: elk punt op het vlak moet door minstens twee buren beschenen worden, niet door één module er direct onder. Daarom verdraagt een diepere bak een wijdere steek en een ondiepe niet — de ondiepe bak krijgt die overlap nooit, hoeveel watt u er ook in duwt."
+      },
+      {
+        "h": "De startverhouding die wij gebruiken",
+        "p": "Voor een wit interieur en een 160°-module beginnen we met een steek in millimeters die ongeveer gelijk is aan de diepte in millimeters: 80 mm diep, ongeveer 80 tot 100 mm steek; 120 mm diep, ongeveer 110 tot 140 mm steek. Nauwere optiek verandert dat — een 120°-module vraagt bij dezelfde diepte een fijner raster omdat haar kegel kleiner is. Donkere of spiegelende interieurs vreten licht en willen ook een fijnere steek. Behandel de verhouding als startpunt voor de tekening en bevestig haar daarna op een mock-up: één meter van het echte profiel, het echte acryl en de echte module, gefotografeerd in een donkere ruimte, beslecht meer discussie dan welke tabel ook."
+      },
+      {
+        "h": "Eerst modules tellen, dan watt",
+        "p": "Oppervlak gedeeld door steek in het kwadraat geeft een eerste aantal: een vlak van 3 m bij 1 m op 110 mm steek is 27 kolommen bij 9 rijen, 243 modules. Vermenigvuldig met het wattage van de module en u hebt de last — bij 0,72 W is dat ongeveer 175 W voor het vlak. Controleer daarna de twee dingen die beslissen of de tekening het haalt: het aantal modules per voeding (de datasheet noemt de standaard- en de maximum stringlengte) en de spanningsval bij de verste module. Het aantal is geometrie; het wattage is een gevolg. Het omgekeerd doen — een felle module kiezen en hopen — is hoe een bak hotspots en een donkere middenlijn krijgt."
+      },
+      {
+        "h": "Wat de rand met de berekening doet",
+        "p": "De buitenste rij krijgt de helft van het licht van een binnenrij — er is buiten geen buur om mee te overlappen — dus een bak die in het midden egaal lijkt, wordt dof langs de zijkant. Wij houden de eerste rij minstens een halve steek van de zijkant, soms een derde steek bij diepe bakken, en accepteren een iets fijner ringetje modules langs de omtrek. Bij dunne bakken is het alternatief een lens met bredere spreiding op de randrijen. Hoe dan ook hoort de oplossing in de tekening, niet in de voeding: de stroom opvoeren tilt het midden sneller op dan de rand en maakt het verloop erger."
+      }
+    ],
+    "ratings": [
+      { "text": "diepte: begin bij 80–100 mm steek, wit interieur, 160°" },
+      { "text": "diepte: begin bij 110–140 mm steek" },
+      { "text": "nauwere optiek: fijner raster bij dezelfde diepte" },
+      { "text": "eerste rij minstens een halve steek van de zijkant" }
+    ],
+    "faq": [
+      {
+        "q": "Kan ik niet gewoon een fellere module nemen?",
+        "a": "Felligheid tilt de stippen én de gaten op. Een fijnere steek kost modules; een fellere module kost contrast. Op een ondiepe bak maakt de tweede van het vlak een stippatroon bij hetzelfde totaal aantal lumen, en daarom bestaat die verhouding."
+      },
+      {
+        "q": "Heeft een diepere bak minder modules nodig?",
+        "a": "Meestal wel, bij hetzelfde vlak: een wijdere steek betekent minder stuks. De besparing in modules gaat deels op aan een dieper kader en langere zijkanten, dus vergelijk de hele bak, niet het aantal modules."
+      },
+      {
+        "q": "En een lens van 30°?",
+        "a": "Dat is een spot, geen lichtbakoptiek. Nauwe lenzen passen bij diepe letters waar de bundel een lange buis aflegt; op een vlak vlak geven ze een harde stip, welke steek u ook kiest. Stem de optiek af op de geometrie, niet op het mooiste getal uit de datasheet."
+      }
+    ]
+  }
+}

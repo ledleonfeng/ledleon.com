@@ -1561,3 +1561,108 @@ const MS_SKU: Dict = {
   'models.view': 'Lihat model',
 };
 skuUi.ms = { ...(skuUi.ms ?? {}), ...MS_SKU };
+
+/* Dutch (Nederlands) — model card and datasheet page. Terms follow Dutch
+   sign-shop usage: "doosletter", "lichtbak", "voeding", "string". */
+const NL_SKU: Dict = {
+  'crumbs.home': 'Home',
+  'crumbs.products': 'Producten',
+  'sku.eyebrow': 'Model',
+  'sku.summary': '{power} W module · {ip} · bundel {beam} · {size}',
+  'sku.datasheet': 'Waarden uit de datasheet',
+  'sku.metaTail': 'Datasheet, tekening en offerte binnen één werkdag.',
+
+  'sku.overviewEyebrow': 'Overzicht',
+  'sku.overviewTitle': 'Wat deze module is',
+  'sku.bodyEncapsulation':
+    'Een injectiegegoten module: lens en behuizing worden in één slag gevormd, zodat de LED, de printplaat en de contacten in een gesloten lichaam met {ip} liggen. De gegoten secundaire optiek verdeelt het licht tot {beam}; dat is wat bepaalt hoe egaal een lettervlak oplicht.',
+  'sku.bodyScope':
+    'De datasheet specificeert dit model voor enkelzijdige lichtbakken en doosletters van {min} tot {max} cm diep. Diepte weegt zwaarder dan letterhoogte: een ondiepe letter vraagt een brede bundel dicht op het vlak, een diepe letter vraagt reikwijdte.',
+  'sku.bodyCascade':
+    'Modules worden in serie geschakeld op een constante spanning. De datasheet staat standaard {std} modules per string toe en {max} als maximum met voeding aan beide uiteinden — houd de indeling binnen die grens en laat de kabel aan het verre uiteinde kort.',
+  'sku.bodyNoEstimate':
+    'Deze pagina herhaalt alleen wat de datasheet vermeldt. Ontbreekt een waarde, dan blijft het veld bewust leeg in plaats van met een schatting gevuld — vraag het na en we bevestigen het tegen het testrecord van de batch.',
+
+  'sku.specEyebrow': 'Specificatie',
+  'sku.specTitle': 'Volledige datasheetwaarden',
+  'sku.specNote': 'Overgenomen uit de datasheet van het model. Een streepje betekent dat de datasheet die waarde niet vermeldt.',
+
+  'sku.colourEyebrow': 'Kleur',
+  'sku.colourTitle': 'Opties en flux per optie',
+  'sku.colourNote':
+    'Flux per module voor elke kleuroptie, zoals op de datasheet staat. Gemengde kleursets worden per project gebouwd, niet uit voorraad.',
+
+  'sku.qualityEyebrow': 'Levensduur',
+  'sku.qualityTitle': 'Gespecificeerde levensduur en omstandigheden',
+  'sku.bodyQuality':
+    'De gespecificeerde L70-levensduur is {l70} uur met {warranty} jaar garantie. Bedrijfsbereik is {optemp}; opslag {stemp}. De waarden gelden bij 25 °C omgeving, en de datasheet staat ±15 % tolerantie op de lichtsterkte toe.',
+
+  'sku.docEyebrow': 'Documenten',
+  'sku.docTitle': 'Wat er met de offerte mee kan',
+  'sku.bodyDocs':
+    'De datasheet van het model, de maattekening en de CE/RoHS-documenten die wij hebben gaan bij elke offerte mee. Testrecords per batch zijn op aanvraag beschikbaar. Certificering voor een specifieke bestemmingsmarkt bevestigen we per order en nemen we niet aan.',
+
+  'sku.relatedEyebrow': 'Zelfde serie',
+  'sku.relatedTitle': 'Andere modellen in deze reeks',
+
+  'sku.faqEyebrow': 'Voor u specificeert',
+  'sku.faqTitle': 'Drie praktische vragen',
+  'sku.faq1q': 'Hoeveel modules kan ik op één voeding zetten?',
+  'sku.faq1a':
+    'Tot {max} modules, met {std} als standaardstring. Blijf binnen dat aantal en dimensioneer de voeding met marge voor kabelverlies.',
+  'sku.faq2q': 'Past hij in een ondiepe letter?',
+  'sku.faq2a':
+    'De datasheet specificeert {min}–{max} cm diepte. Onder die range vraagt u een model met brede bundel in plaats van dit model op te drijven.',
+  'sku.faq3q': 'Kan ik het testrapport zien voordat ik bestel?',
+  'sku.faq3a':
+    'Ja. Stuur de modelcode en de bestemmingsmarkt, dan sturen we de datasheet, de tekening en de certificaten die wij voor die markt hebben.',
+
+  'sku.lbl.model': 'Model',
+  'sku.lbl.power': 'Vermogen per module',
+  'sku.lbl.flux': 'Lichtstroom',
+  'sku.lbl.efficacy': 'Rendement',
+  'sku.lbl.voltage': 'Ingangsspanning',
+  'sku.lbl.current': 'Doorlaatstroom',
+  'sku.lbl.cri': 'Kleurweergave',
+  'sku.lbl.beam': 'Bundelhoek',
+  'sku.lbl.ip': 'Beschermingsgraad',
+  'sku.lbl.size': 'Afmetingen',
+  'sku.lbl.weight': 'Gewicht',
+  'sku.lbl.l70': 'Gespecificeerde L70-levensduur',
+  'sku.lbl.warranty': 'Garantie',
+  'sku.lbl.optemp': 'Bedrijfstemperatuur',
+  'sku.lbl.stemp': 'Opslagtemperatuur',
+  'sku.lbl.colors': 'Kleuren',
+  'sku.lbl.scope': 'Diepte letter / bak',
+  'sku.lbl.cascade': 'Modules per voeding',
+  'sku.lbl.code': 'Code',
+  'sku.lbl.cct': 'Kleurtemperatuur',
+  'sku.lbl.fluxopt': 'Flux per module',
+  'sku.na': '—',
+  'sku.unit.w': 'W',
+  'sku.unit.lm': 'lm',
+  'sku.unit.lmw': 'lm/W',
+  'sku.unit.h': 'uur',
+  'sku.unit.g': 'g',
+  'sku.unit.y': 'jaar',
+  'sku.unit.cm': 'cm',
+  'sku.unit.pcs': 'st',
+
+  'hl.eff180': 'Een module uit de 180 lm/W-klasse — het hoogste rendement in deze catalogus, voor projecten waar het wattbudget de beperking is.',
+  'hl.maxPower': 'Het hoogste vermogen per module in deze catalogus, gebouwd voor diepe bakken waar minder, sterkere modules beter werken dan een dicht raster.',
+  'hl.slim': 'Slechts {mm} mm dik — voor letters waar de zijkant bijna geen ruimte achter het vlak laat.',
+  'hl.maxFlux': 'De hoogste flux per module in deze reeks, zodat een indeling minder stuks nodig heeft om de doellux te halen.',
+  'hl.ip68': 'Gespecificeerd IP68, de hoogste dichtheidsklasse hier, voor buitenletters die slagregen te verduren krijgen.',
+  'hl.plain': 'Een volumemodel: standaardafmetingen, standaardbundel en kleuropties uit voorraad over de vier witte bins.',
+
+  'sku.allModels': 'Alle modellen in deze serie',
+  'sku.backSeries': '← Terug naar de serie',
+
+  'models.eyebrow': 'Modellen',
+  'models.title': 'Elk model waarvan wij cijfers publiceren',
+  'models.note':
+    'Eén kaart per model, met alleen de waarden die de datasheet vermeldt. Open een model voor de volledige tabel, kleuropties en stringlimieten.',
+  'models.count': '{n} modellen',
+  'models.view': 'Model bekijken',
+};
+skuUi.nl = { ...(skuUi.nl ?? {}), ...NL_SKU };
