@@ -242,6 +242,26 @@ export const resourcesUi: Record<Lang, Dict> = {
     'res.ctaBtn': 'Gửi yêu cầu',
     'res.count': 'câu hỏi',
   },
+  id: {
+    'crumbs.home': 'Beranda',
+    'crumbs.resources': 'Tanya jawab teknis',
+    'res.eyebrow': 'Tanya jawab teknis',
+    'res.title': 'Semua pertanyaan pembeli di situs ini, dalam satu halaman',
+    'res.lead':
+      'Pertanyaan yang dihimpun dari halaman seri dan halaman aplikasi — pertanyaan yang menentukan spesifikasi sebelum harga dibicarakan. Setiap jawaban tertaut balik ke halaman asalnya, lengkap dengan gambar kerja, lembar data, dan formulir permintaan di sampingnya.',
+    'res.seriesEyebrow': 'Per seri',
+    'res.seriesTitle': 'Pertanyaan tentang produk',
+    'res.seriesLead': 'Daya, kedalaman, sudut sinar, dan penyekatan — empat angka yang menentukan hasil sebuah papan nama.',
+    'res.appEyebrow': 'Per aplikasi',
+    'res.appTitle': 'Pertanyaan tentang pemasangan',
+    'res.appLead': 'Apa yang berubah saat modul yang sama masuk ke light box, huruf timbul, depan toko, atau fasad.',
+    'res.view': 'Buka halaman',
+    'res.ctaTitle': 'Pertanyaan Anda belum terjawab di sini?',
+    'res.ctaLead':
+      'Kirim gambar kerja, negara tujuan, dan jumlahnya. Kami balas dalam satu hari kerja dengan dua atau tiga model dan perkiraan biaya sampai tujuan.',
+    'res.ctaBtn': 'Kirim permintaan',
+    'res.count': 'pertanyaan',
+  },
 };
 
 export function rz(lang: Lang, key: string): string {

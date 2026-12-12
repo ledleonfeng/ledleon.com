@@ -61,4 +61,9 @@ export const homeMeta: Record<Lang, { title: string; description: string }> = {
     description:
       'Mô-đun LED đúc phun cho chữ nổi và hộp đèn. IP65–IP68, tới 180 lm/W, L70 trên 50.000 giờ. Chín xưởng, hơn 100 dây chuyền, UL / CE / RoHS.',
   },
+  id: {
+    title: 'LEDLEON — Modul LED injeksi dan produsen lampu signage',
+    description:
+      'Modul LED cetak injeksi untuk huruf timbul dan light box. IP65–IP68, hingga 180 lm/W, L70 lebih dari 50.000 jam. Sembilan gedung pabrik, 100+ lini produksi, UL / CE / RoHS.',
+  },
 };

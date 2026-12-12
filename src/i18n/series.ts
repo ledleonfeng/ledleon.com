@@ -354,6 +354,36 @@ export const seriesUi: Record<Lang, Dict> = {
     'series.ctaLead':
       'Cho chúng tôi biết ứng dụng, thị trường và số lượng. Trong một ngày làm việc chúng tôi trả lời bằng hai đến ba mã hàng, MOQ và ước tính chi phí về tận nơi.',
   },
+  id: {
+    'crumbs.home': 'Beranda',
+    'crumbs.products': 'Produk',
+    'series.eyebrow': 'Seri',
+    'series.introCta': 'Minta penawaran',
+    'series.overviewEyebrow': 'Ringkasan',
+    'series.overviewTitle': 'Seri ini untuk apa',
+    'series.hlEyebrow': 'Rancangan',
+    'series.hlTitle': 'Apa yang menentukan hasil',
+    'series.specEyebrow': 'Rentang teknis',
+    'series.specTitle': 'Nilai untuk seluruh seri',
+    'series.specNote':
+      'Angka di atas mewakili seluruh seri. Setiap model punya lembar data sendiri — minta lembar data model yang akan Anda pakai.',
+    'series.appEyebrow': 'Aplikasi',
+    'series.appTitle': 'Dipakai di mana',
+    'series.faqEyebrow': 'Pertanyaan pembeli',
+    'series.faqTitle': 'Tiga pertanyaan yang menentukan pesanan',
+    'series.nextEyebrow': 'Lainnya di katalog',
+    'series.nextTitle': 'Seri lain',
+    'series.allProducts': '← Semua seri',
+    'spec.power': 'Daya',
+    'spec.voltage': 'Tegangan',
+    'spec.efficacy': 'Efisiensi / tipe',
+    'spec.beam': 'Sudut sinar',
+    'spec.ip': 'Kelas IP',
+    'spec.cct': 'Suhu warna',
+    'series.ctaTitle': 'Kirim gambar kerja, kami balas dengan daftar model',
+    'series.ctaLead':
+      'Beri tahu aplikasi, negara tujuan, dan jumlahnya. Dalam satu hari kerja kami balas dengan dua atau tiga model, MOQ, dan perkiraan biaya sampai tujuan.',
+  },
 };
 
 export function st(lang: Lang, key: string): string {

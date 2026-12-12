@@ -141,6 +141,17 @@ export const articleUi: Record<Lang, Dict> = {
     'art.more': 'Ghi chú kỹ thuật khác',
     'art.moreLead': 'Mỗi bài một câu hỏi, trả lời từ tiêu chuẩn và bản vẽ chứ không từ danh mục sản phẩm.',
   },
+  id: {
+    'art.crumbs': 'Catatan teknis',
+    'art.inShort': 'Singkatnya',
+    'art.faq': 'Pertanyaan yang dijawab di sini',
+    'art.related': 'Baca bersama',
+    'art.relatedLead': 'Halaman tempat angka-angka ini masuk ke spesifikasi.',
+    'art.min': 'menit baca',
+    'art.back': 'Semua tanya jawab teknis',
+    'art.more': 'Catatan teknis lainnya',
+    'art.moreLead': 'Satu catatan satu pertanyaan, dijawab dari standar dan gambar kerja, bukan dari katalog.',
+  },
 };
 
 export function at(lang: Lang, key: string): string {

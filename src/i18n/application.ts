@@ -317,6 +317,33 @@ export const appUi: Record<Lang, Dict> = {
       'Gửi bản vẽ, thị trường và số lượng. Trong một ngày làm việc chúng tôi trả lời bằng hai đến ba mã hàng, số mô-đun cho hình học đó và ước tính chi phí về tận nơi.',
     'ap.ctaQuote': 'Gửi yêu cầu',
   },
+  id: {
+    'ap.eyebrow': 'Aplikasi',
+    'ap.indexEyebrow': 'Aplikasi',
+    'ap.indexTitle': 'Di mana modul ini dipakai',
+    'ap.indexLead':
+      'Empat situasi mencakup sebagian besar pekerjaan: kotak yang harus terisi cahaya merata, huruf yang harus tahan cuaca, depan toko yang dinilai dari warnanya, dan fasad tempat pengikat harus tak terlihat. Setiap halaman menjelaskan apa yang menentukan hasil dan model mana yang akan kami mulai.',
+    'ap.factsTitle': 'Angka yang berlaku di seluruh lini',
+    'ap.sectionEyebrow': 'Cara menentukan spesifikasi',
+    'ap.sectionTitle': 'Apa yang menentukan hasil',
+    'ap.modelsEyebrow': 'Titik awal',
+    'ap.modelsTitle': 'Model yang kami tawarkan lebih dulu',
+    'ap.modelsNote':
+      'Setiap kartu menyebut nilai lembar data yang membuat model itu layak jadi titik awal. Ini titik awal, bukan satu-satunya pilihan — gambar kerja yang menentukan.',
+    'ap.viewModel': 'Lihat model',
+    'ap.faqEyebrow': 'Pertanyaan praktis',
+    'ap.faqTitle': 'Yang ditanyakan pembeli sebelum spesifikasi ditentukan',
+    'ap.otherEyebrow': 'Aplikasi lain',
+    'ap.otherTitle': 'Tiga situasi lainnya',
+    'ap.allApplications': '← Semua aplikasi',
+    'ap.seriesEyebrow': 'Seri produk yang dipakai di sini',
+    'ap.crumbHome': 'Beranda',
+    'ap.crumbApplications': 'Aplikasi',
+    'ap.notSureTitle': 'Belum yakin termasuk yang mana?',
+    'ap.notSureBody':
+      'Kirim gambar kerja, negara tujuan, dan jumlahnya. Kami balas dengan dua atau tiga model, jumlah modul untuk geometri tersebut, dan perkiraan biaya sampai tujuan dalam satu hari kerja.',
+    'ap.ctaQuote': 'Kirim permintaan',
+  },
 };
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */
