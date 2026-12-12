@@ -77,5 +77,10 @@ export const homeMeta: Record<Lang, { title: string; description: string }> = {
     description:
       'चैनल लेटर और लाइट बॉक्स के लिए इंजेक्शन-मोल्डेड LED मॉड्यूल। IP65–IP68, 180 lm/W तक, L70 आयु 50,000 घंटे से अधिक। नौ फैक्टरी भवन, 100 से अधिक लाइनें, UL / CE / RoHS।',
   },
+  tr: {
+    title: 'LEDLEON — Enjeksiyon LED Modülleri ve Tabela Işığı',
+    description:
+      'Kanal harf ve ışıklı kutular için enjeksiyonla kalıplanmış LED modülleri. IP65–IP68, 180 lm/W’a kadar, L70 ömrü 50.000 saatin üstünde. Dokuz fabrika binası, 100’den fazla hat, UL / CE / RoHS.',
+  },
 };
 withTW(homeMeta);
