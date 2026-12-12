@@ -229,3 +229,6 @@ CALC_FAQ[0].q.ms = 'Mengapa bilangan melonjak apabila saya ubah kedalaman?';
 CALC_FAQ[0].a.ms = 'Jarak mengikut kedalaman, dan bilangan mengikut kuasa dua jarak: separuh kedalaman bermakna kira-kira empat kali ganda modul untuk muka yang sama. Itulah aritmetik yang dibayar oleh kotak nipis.';
 CALC_FAQ[1].q.ms = 'Adakah hasilnya termasuk pemacu dan kabel?';
 CALC_FAQ[1].a.ms = 'Baris beban memberi saiz pemacu dengan rizab dua puluh peratus; kabel, penyambung dan bilangan pemacu setiap kotak dikuotasi mengikut projek, kerana panjang larian menentukan keratan kabel.';
+DICT['calc.title'].ms = 'Berapa modul LED yang saya perlukan? — kalkulator jarak dan bilangan';
+DICT['calc.desc'].ms = 'Masukkan lebar, tinggi dan kedalaman kotak: dapatkan jarak, bilangan modul, bilangan rangkaian, beban dalam watt dan saiz pemacu. Titik permulaan untuk optik 160°, jarak boleh diubah.';
+

@@ -398,3 +398,6 @@ VD_FAQ[2].q.ms = 'Bolehkah saya hanya naikkan voltan bekalan?';
 VD_FAQ[2].a.ms = 'Sedikit, jika bekalan mempunyai pelaras dan modul menerima hujung atas julatnya. Ia membeli peratus yang sama di semua tempat, termasuk pada modul pertama, dan ia memakan rizab pemacu. Kabel dan susun atur lebih murah.';
 DICT['vd.related'].ms = 'Versi lapangan bagi aritmetik ini, dengan bacaan meter: mengapa satu larian menjadi gelap di hujung jauh';
 DICT['vd.cta'].ms = 'Hantar susun atur, terima saiz kabel';
+DICT['vd.title'].ms = 'Kalkulator kejatuhan voltan untuk larian LED 12 V dan 24 V';
+DICT['vd.desc'].ms = 'Masukkan voltan bekalan, keratan kabel, panjang satu arah dan arus beban: dapatkan rintangan gelung, volt yang hilang, bahagian bekalan dan voltan yang tinggal di modul terakhir.';
+

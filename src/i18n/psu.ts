@@ -326,3 +326,6 @@ PS_FAQ[2].q.ms = 'Adakah lebih murah guna satu pemacu besar atau beberapa yang k
 PS_FAQ[2].a.ms = 'Bagi setiap watt, saiz pertengahan biasanya menang; bagi setiap pemasangan, pemacu kecil berhampiran beban menjimatkan kuprum dan menjadikan kegagalan setempat. Harga kabel dahulu sebelum memutuskan — pada muka panjang kuprum sering lebih mahal daripada pemacu tambahan.';
 DICT['ps.related'].ms = 'Peraturan di sebalik 80% dan 65%: memadankan bekalan kuasa';
 DICT['ps.cta'].ms = 'Hantar senarai beban, terima rancangan pemacu';
+DICT['ps.title'].ms = 'Kalkulator saiz bekalan kuasa untuk modul LED';
+DICT['ps.desc'].ms = 'Masukkan watt per modul, bilangan modul, saiz pemacu dan cara ia dipasang: dapatkan jumlah beban, kapasiti boleh guna setiap pemacu, bilangan pemacu dan sejauh mana setiap satu bekerja.';
+

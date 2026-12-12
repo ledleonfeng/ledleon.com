@@ -317,3 +317,6 @@ CS_FAQ[2].q.ms = 'Bagaimana dengan konduktor balik?';
 CS_FAQ[2].a.ms = 'Ia sudah ada dalam formula: gelung dikira dua kali. Yang tiada di dalamnya ialah penyambung, sambungan dan helai bertimah — semuanya menambah sedikit, sebab itu alat membundarkan ke atas dan bukan ke bawah.';
 DICT['cs.related'].ms = 'Alasan di sebalik angka ini, dengan jadual penuh: keratan kabel yang diperlukan larian 24 V';
 DICT['cs.cta'].ms = 'Hantar susun atur, terima senarai kabel';
+DICT['cs.title'].ms = 'Kalkulator saiz kabel — keratan terkecil untuk larian LED 12 V dan 24 V';
+DICT['cs.desc'].ms = 'Masukkan voltan bekalan, panjang satu arah, arus beban dan kejatuhan yang anda benarkan: dapatkan keratan minimum, saiz piawai pertama di atasnya dan kejatuhan sebenar pada saiz itu.';
+
