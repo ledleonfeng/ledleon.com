@@ -157,6 +157,20 @@ export const searchUi: Record<Lang, Record<string, string>> = {
     'search.hint': 'Partite da un codice, da una serie o dal tipo di insegna che state costruendo. I risultati portano dritti alla pagina con i numeri.',
     'search.nojs': 'La ricerca richiede JavaScript. Ogni serie resta raggiungibile dal menu Prodotti.',
   },
+  vi: {
+    'search.eyebrow': 'Tìm kiếm',
+    'search.title': 'Tìm một mã hàng, một dòng sản phẩm hoặc một ứng dụng',
+    'search.lead': 'Chỉ mục phủ toàn bộ trang mã hàng, trang dòng sản phẩm và trang ứng dụng, kể cả các giá trị trong bảng thông số như cấp bảo vệ, công suất và góc chiếu.',
+    'search.aria': 'Tìm trong trang',
+    'search.placeholder': 'TH-A4514, thanh hộp đèn, IP68, chữ nổi…',
+    'search.submit': 'Tìm',
+    'search.loading': 'Đang tìm…',
+    'search.count': '{n} kết quả cho “{q}”',
+    'search.one': '1 kết quả cho “{q}”',
+    'search.empty': 'Không có kết quả cho “{q}”. Thử mã hàng (TH-A4514), tên dòng sản phẩm, hoặc ứng dụng như “chữ nổi”.',
+    'search.hint': 'Bắt đầu bằng mã hàng, tên dòng hoặc kiểu biển bạn đang làm. Kết quả dẫn thẳng tới trang có số liệu.',
+    'search.nojs': 'Tìm kiếm cần JavaScript. Mọi dòng sản phẩm vẫn vào được từ menu Sản phẩm.',
+  },
 };
 
 export const sq = (lang: Lang, key: string): string => searchUi[lang]?.[key] ?? searchUi.en[key] ?? key;

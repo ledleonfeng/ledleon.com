@@ -324,6 +324,36 @@ export const seriesUi: Record<Lang, Dict> = {
     'series.ctaLead': 'Indicate applicazione, mercato e quantità. Rispondiamo entro un giorno lavorativo con due o tre modelli, il MOQ e una stima del costo sbarcato.',
   },
 
+  vi: {
+    'crumbs.home': 'Trang chủ',
+    'crumbs.products': 'Sản phẩm',
+    'series.eyebrow': 'Dòng sản phẩm',
+    'series.introCta': 'Yêu cầu báo giá',
+    'series.overviewEyebrow': 'Tổng quan',
+    'series.overviewTitle': 'Dòng này dùng để làm gì',
+    'series.hlEyebrow': 'Kỹ thuật',
+    'series.hlTitle': 'Điều gì quyết định kết quả',
+    'series.specEyebrow': 'Dải kỹ thuật',
+    'series.specTitle': 'Các giá trị trong cả dòng',
+    'series.specNote':
+      'Các con số mô tả cả dòng sản phẩm. Mỗi mã hàng có bảng thông số riêng — hãy yêu cầu bảng của đúng mã bạn đang chỉ định.',
+    'series.appEyebrow': 'Ứng dụng',
+    'series.appTitle': 'Dùng ở đâu',
+    'series.faqEyebrow': 'Câu hỏi của người mua',
+    'series.faqTitle': 'Ba câu hỏi quyết định đơn hàng',
+    'series.nextEyebrow': 'Còn trong danh mục',
+    'series.nextTitle': 'Dòng khác',
+    'series.allProducts': '← Tất cả dòng sản phẩm',
+    'spec.power': 'Công suất',
+    'spec.voltage': 'Điện áp',
+    'spec.efficacy': 'Hiệu suất / loại',
+    'spec.beam': 'Góc chiếu',
+    'spec.ip': 'Cấp bảo vệ',
+    'spec.cct': 'Nhiệt độ màu',
+    'series.ctaTitle': 'Gửi bản vẽ, nhận lại danh sách mã hàng',
+    'series.ctaLead':
+      'Cho chúng tôi biết ứng dụng, thị trường và số lượng. Trong một ngày làm việc chúng tôi trả lời bằng hai đến ba mã hàng, MOQ và ước tính chi phí về tận nơi.',
+  },
 };
 
 export function st(lang: Lang, key: string): string {

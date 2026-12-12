@@ -56,4 +56,9 @@ export const homeMeta: Record<Lang, { title: string; description: string }> = {
     description:
       'Moduli LED a iniezione per lettere scatolate e cassoni luminosi. IP65–IP68, fino a 180 lm/W, L70 > 50.000 h. Nove capannoni, oltre 100 linee, UL / CE / RoHS.',
   },
+  vi: {
+    title: 'LEDLEON — Mô-đun LED đúc và xưởng sản xuất chiếu sáng biển hiệu',
+    description:
+      'Mô-đun LED đúc phun cho chữ nổi và hộp đèn. IP65–IP68, tới 180 lm/W, L70 trên 50.000 giờ. Chín xưởng, hơn 100 dây chuyền, UL / CE / RoHS.',
+  },
 };

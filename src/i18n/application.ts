@@ -290,6 +290,33 @@ export const appUi: Record<Lang, Dict> = {
     'ap.ctaQuote': 'Invia richiesta',
   },
 
+  vi: {
+    'ap.eyebrow': 'Ứng dụng',
+    'ap.indexEyebrow': 'Ứng dụng',
+    'ap.indexTitle': 'Những nơi các mô-đun này được chỉ định',
+    'ap.indexLead':
+      'Bốn tình huống chiếm phần lớn công việc: một hộp đèn cần ánh sáng đều, một chữ nổi phải chịu được thời tiết, một mặt tiền cửa hàng bị đánh giá bằng màu, và một mặt dựng nơi phụ kiện phải biến mất. Mỗi trang nói rõ điều gì quyết định kết quả và chúng tôi sẽ bắt đầu từ những mã nào.',
+    'ap.factsTitle': 'Những con số đúng cho cả dải sản phẩm',
+    'ap.sectionEyebrow': 'Cách chỉ định',
+    'ap.sectionTitle': 'Điều gì quyết định kết quả',
+    'ap.modelsEyebrow': 'Điểm khởi đầu',
+    'ap.modelsTitle': 'Những mã chúng tôi báo giá trước',
+    'ap.modelsNote':
+      'Mỗi thẻ nêu giá trị trong bảng thông số khiến mã đó đáng để bắt đầu. Đây là điểm khởi đầu, không phải lựa chọn duy nhất — bản vẽ mới là thứ quyết định.',
+    'ap.viewModel': 'Xem mã hàng',
+    'ap.faqEyebrow': 'Câu hỏi thực tế',
+    'ap.faqTitle': 'Người mua hỏi gì trước khi chốt thông số',
+    'ap.otherEyebrow': 'Ứng dụng khác',
+    'ap.otherTitle': 'Ba tình huống nữa',
+    'ap.allApplications': '← Tất cả ứng dụng',
+    'ap.seriesEyebrow': 'Dòng sản phẩm dùng ở đây',
+    'ap.crumbHome': 'Trang chủ',
+    'ap.crumbApplications': 'Ứng dụng',
+    'ap.notSureTitle': 'Chưa chắc thuộc trường hợp nào?',
+    'ap.notSureBody':
+      'Gửi bản vẽ, thị trường và số lượng. Trong một ngày làm việc chúng tôi trả lời bằng hai đến ba mã hàng, số mô-đun cho hình học đó và ước tính chi phí về tận nơi.',
+    'ap.ctaQuote': 'Gửi yêu cầu',
+  },
 };
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */

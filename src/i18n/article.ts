@@ -130,6 +130,17 @@ export const articleUi: Record<Lang, Dict> = {
     'art.more': 'Mais notas técnicas',
     'art.moreLead': 'Uma nota por pergunta: a resposta vem da norma e do desenho, não do catálogo.',
   },
+  vi: {
+    'art.crumbs': 'Ghi chú kỹ thuật',
+    'art.inShort': 'Tóm lại',
+    'art.faq': 'Những câu hỏi bài này trả lời',
+    'art.related': 'Đọc kèm',
+    'art.relatedLead': 'Những trang ghi các con số này vào phần thông số.',
+    'art.min': 'phút đọc',
+    'art.back': 'Toàn bộ hỏi đáp kỹ thuật',
+    'art.more': 'Ghi chú kỹ thuật khác',
+    'art.moreLead': 'Mỗi bài một câu hỏi, trả lời từ tiêu chuẩn và bản vẽ chứ không từ danh mục sản phẩm.',
+  },
 };
 
 export function at(lang: Lang, key: string): string {

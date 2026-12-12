@@ -223,6 +223,25 @@ export const resourcesUi: Record<Lang, Dict> = {
     'res.ctaBtn': 'Enviar consulta',
     'res.count': 'perguntas',
   },
+  vi: {
+    'crumbs.home': 'Trang chủ',
+    'crumbs.resources': 'Hỏi đáp kỹ thuật',
+    'res.eyebrow': 'Hỏi đáp kỹ thuật',
+    'res.title': 'Mọi câu hỏi của người mua, gom về một chỗ',
+    'res.lead':
+      'Câu hỏi thu thập từ các trang dòng sản phẩm và trang ứng dụng — những câu quyết định thông số trước khi bàn tới giá. Mỗi câu trả lời đều dẫn về đúng trang gốc, kèm bản vẽ, bảng thông số và phiếu yêu cầu báo giá.',
+    'res.seriesEyebrow': 'Theo dòng sản phẩm',
+    'res.seriesTitle': 'Câu hỏi về sản phẩm',
+    'res.seriesLead': 'Công suất, độ sâu, góc chiếu và khả năng chống nước — bốn con số mà mọi công trình biển hiệu xoay quanh.',
+    'res.appEyebrow': 'Theo ứng dụng',
+    'res.appTitle': 'Câu hỏi về lắp đặt',
+    'res.appLead': 'Điều gì thay đổi khi cùng một mô-đun vào hộp đèn, chữ nổi, mặt tiền cửa hàng hay mặt dựng.',
+    'res.view': 'Mở trang',
+    'res.ctaTitle': 'Chưa thấy câu trả lời ở đây?',
+    'res.ctaLead': 'Gửi bản vẽ, thị trường và số lượng. Trong một ngày làm việc chúng tôi trả về hai đến ba mã hàng kèm ước tính chi phí về tận nơi.',
+    'res.ctaBtn': 'Gửi yêu cầu',
+    'res.count': 'câu hỏi',
+  },
 };
 
 export function rz(lang: Lang, key: string): string {
