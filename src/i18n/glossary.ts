@@ -149,6 +149,21 @@ const IT_DICT: Record<string, string> = {
 };
 for (const key of Object.keys(IT_DICT)) DICT[key].it = IT_DICT[key];
 
+/* Vietnamese. */
+const VI_DICT: Record<string, string> = {
+  'gl.crumb': 'Thuật ngữ',
+  'gl.title': 'Thuật ngữ chiếu sáng biển hiệu — những từ người mua và bên kiểm tra dùng',
+  'gl.desc': 'Mười sáu thuật ngữ quyết định một đơn chiếu sáng biển hiệu: mô-đun, SMD, COB, thấu kính, góc chiếu, bước, hiệu suất, nhiệt độ màu, CRI, bin, IP, L70, nguồn CV và CC, sụt áp và độ sâu hộp.',
+  'gl.lead': 'Mỗi mục là một câu bạn có thể đưa thẳng vào báo giá hoặc thư gửi bên kiểm tra. Chỗ nào con số còn phụ thuộc hình học của bạn, mục đó nói rõ thay vì đưa ra một giá trị chung.',
+  'gl.more': 'Đọc ghi chú',
+  'gl.g1': 'Mô-đun và quang học',
+  'gl.g2': 'Ánh sáng và màu',
+  'gl.g3': 'Độ kín và tuổi thọ',
+  'gl.g4': 'Điện và lắp đặt',
+  'gl.indexDesc': 'Mười sáu thuật ngữ chiếu sáng biển hiệu trên một trang, mỗi mục một câu thực dụng.',
+};
+for (const key of Object.keys(VI_DICT)) DICT[key].vi = VI_DICT[key];
+
 export function gl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }
