@@ -868,6 +868,107 @@ export const skuUi: Record<Lang, Dict> = {
     'models.view': 'Ver modelo',
   },
 
+  it: {
+    'crumbs.home': 'Home',
+    'crumbs.products': 'Prodotti',
+    'sku.eyebrow': 'Modello',
+    'sku.summary': 'Modulo {power} W · {ip} · fascio {beam} · {size}',
+    'sku.datasheet': 'Valori da scheda tecnica',
+    'sku.metaTail': 'Scheda, disegno e preventivo entro un giorno lavorativo.',
+
+    'sku.overviewEyebrow': 'Panoramica',
+    'sku.overviewTitle': 'Che cos’è questo modulo',
+    'sku.bodyEncapsulation':
+      'Un modulo a iniezione: lente e involucro nascono in un solo colpo, quindi LED, scheda e contatti stanno dentro un corpo sigillato {ip}. L’ottica secondaria stampata distribuisce la luce a {beam}, ed è questa la parte che decide quanto uniforme si accende il fronte di una lettera.',
+    'sku.bodyScope':
+      'La scheda dichiara questo modello per cassoni a una faccia e lettere scatolate da {min} a {max} cm di profondità. La profondità conta più dell’altezza della lettera: una lettera bassa vuole fascio largo vicino al fronte, una profonda vuole portata.',
+    'sku.bodyCascade':
+      'I moduli si cablano in serie su alimentazione in tensione costante. La scheda consente {std} moduli per serie come standard e {max} come massimo con alimentazione alle due estremità — progettate il layout dentro quel limite e tenete corto il tratto di cavo all’estremità.',
+    'sku.bodyNoEstimate':
+      'Questa pagina ripete solo ciò che dichiara la scheda. Dove un valore manca, il campo resta vuoto di proposito invece di essere riempito con una stima — chiedete e lo confermiamo sul verbale di prova del lotto.',
+
+    'sku.specEyebrow': 'Specifica',
+    'sku.specTitle': 'Tutti i valori di scheda',
+    'sku.specNote': 'Copiati dalla scheda del modello. Un trattino significa che la scheda non dichiara quel valore.',
+
+    'sku.colourEyebrow': 'Colore',
+    'sku.colourTitle': 'Opzioni e flusso per opzione',
+    'sku.colourNote':
+      'Flusso per modulo per ogni opzione di colore, come indicato in scheda. I set misti si costruiscono sul progetto, non da stock.',
+
+    'sku.qualityEyebrow': 'Durata',
+    'sku.qualityTitle': 'Vita dichiarata e condizioni',
+    'sku.bodyQuality':
+      'La vita L70 dichiarata è {l70} ore con {warranty} anni di garanzia. L’intervallo di esercizio è {optemp}; lo stoccaggio {stemp}. I valori sono riferiti a 25 °C di ambiente, e la scheda ammette ±15 % di tolleranza sull’intensità luminosa.',
+
+    'sku.docEyebrow': 'Documenti',
+    'sku.docTitle': 'Cosa possiamo inviare con il preventivo',
+    'sku.bodyDocs':
+      'La scheda del modello, il disegno quotato e i documenti CE/RoHS in nostro possesso partono con ogni preventivo. I verbali di prova di lotto sono disponibili su richiesta. La certificazione per uno specifico mercato di destinazione si conferma per ordine, non si presume.',
+
+    'sku.relatedEyebrow': 'Stessa serie',
+    'sku.relatedTitle': 'Altri modelli di questo intervallo',
+
+    'sku.faqEyebrow': 'Prima di specificare',
+    'sku.faqTitle': 'Tre domande pratiche',
+    'sku.faq1q': 'Quanti moduli posso mettere su una sola alimentazione?',
+    'sku.faq1a':
+      'Fino a {max} moduli, con {std} come serie standard. Restate dentro quel numero e dimensionate l’alimentatore con margine per la perdita nel cavo.',
+    'sku.faq2q': 'Va bene per una lettera bassa?',
+    'sku.faq2a':
+      'La scheda lo dichiara per {min}–{max} cm di profondità. Sotto quell’intervallo, chiedete un modello a fascio largo invece di sovraccaricare questo.',
+    'sku.faq3q': 'Posso vedere il rapporto di prova prima di ordinare?',
+    'sku.faq3a':
+      'Sì. Mandate codice modello e mercato di destinazione e vi rimandiamo scheda, disegno e certificati che possediamo per quel mercato.',
+
+    'sku.lbl.model': 'Modello',
+    'sku.lbl.power': 'Potenza per modulo',
+    'sku.lbl.flux': 'Flusso luminoso',
+    'sku.lbl.efficacy': 'Efficienza',
+    'sku.lbl.voltage': 'Tensione di ingresso',
+    'sku.lbl.current': 'Corrente diretta',
+    'sku.lbl.cri': 'Resa cromatica',
+    'sku.lbl.beam': 'Angolo di fascio',
+    'sku.lbl.ip': 'Grado di protezione',
+    'sku.lbl.size': 'Dimensioni',
+    'sku.lbl.weight': 'Peso',
+    'sku.lbl.l70': 'Vita L70 dichiarata',
+    'sku.lbl.warranty': 'Garanzia',
+    'sku.lbl.optemp': 'Temperatura di esercizio',
+    'sku.lbl.stemp': 'Temperatura di stoccaggio',
+    'sku.lbl.colors': 'Colori',
+    'sku.lbl.scope': 'Profondità lettera / cassone',
+    'sku.lbl.cascade': 'Moduli per alimentazione',
+    'sku.lbl.code': 'Codice',
+    'sku.lbl.cct': 'Temperatura di colore',
+    'sku.lbl.fluxopt': 'Flusso per modulo',
+    'sku.na': '—',
+    'sku.unit.w': 'W',
+    'sku.unit.lm': 'lm',
+    'sku.unit.lmw': 'lm/W',
+    'sku.unit.h': 'h',
+    'sku.unit.g': 'g',
+    'sku.unit.y': 'anni',
+    'sku.unit.cm': 'cm',
+    'sku.unit.pcs': 'pz',
+
+    'hl.eff180': 'Un modulo di classe 180 lm/W — l’efficienza più alta di questo catalogo, per progetti dove il budget di watt è il vincolo.',
+    'hl.maxPower': 'La potenza per modulo più alta del catalogo, pensata per cassoni profondi dove pochi moduli forti battono una griglia fitta.',
+    'hl.slim': 'Solo {mm} mm di spessore — per lettere dove il ritorno lascia quasi nessuno spazio dietro il fronte.',
+    'hl.maxFlux': 'Il flusso per modulo più alto di questo intervallo, così un layout richiede meno pezzi per raggiungere i lux richiesti.',
+    'hl.ip68': 'Dichiarato IP68, la classe di tenuta più alta qui, per lettere esterne che prendono pioggia battente.',
+    'hl.plain': 'Un modello di volume: dimensioni standard, fascio standard e colori a stock sui quattro bin di bianco.',
+
+    'sku.allModels': 'Tutti i modelli di questa serie',
+    'sku.backSeries': '← Torna alla serie',
+
+    'models.eyebrow': 'Modelli',
+    'models.title': 'Tutti i modelli con dati pubblicati',
+    'models.note':
+      'Una scheda per modello, ognuna con i soli valori dichiarati nella sua scheda tecnica. Aprite un modello per la tabella completa, le opzioni di colore e i limiti di serie.',
+    'models.count': '{n} modelli',
+    'models.view': 'Vedi modello',
+  },
 };
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */

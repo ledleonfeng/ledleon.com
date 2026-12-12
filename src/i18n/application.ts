@@ -262,6 +262,34 @@ export const appUi: Record<Lang, Dict> = {
     'ap.ctaQuote': 'Enviar consulta',
   },
 
+  it: {
+    'ap.eyebrow': 'Applicazione',
+    'ap.indexEyebrow': 'Applicazioni',
+    'ap.indexTitle': 'Dove vengono specificati questi moduli',
+    'ap.indexLead':
+      'Quattro situazioni coprono la maggior parte del lavoro: un cassone da riempire di luce uniforme, una lettera che deve reggere il tempo, una vetrina giudicata sul colore e una facciata dove il fissaggio deve sparire. Ogni pagina dice cosa decide il risultato e da quali modelli partiremmo.',
+    'ap.factsTitle': 'Numeri validi su tutta la gamma',
+    'ap.sectionEyebrow': 'Come si specifica',
+    'ap.sectionTitle': 'Cosa decide il risultato',
+    'ap.modelsEyebrow': 'Punti di partenza',
+    'ap.modelsTitle': 'Modelli che quoteremmo per primi',
+    'ap.modelsNote':
+      'Ogni scheda cita il valore di catalogo che rende il modello un buon punto di partenza. È un inizio, non l’unica opzione — decide il disegno.',
+    'ap.viewModel': 'Vedi modello',
+    'ap.faqEyebrow': 'Domande pratiche',
+    'ap.faqTitle': 'Cosa chiede chi compra prima di specificare',
+    'ap.otherEyebrow': 'Altre applicazioni',
+    'ap.otherTitle': 'Altre tre situazioni',
+    'ap.allApplications': '← Tutte le applicazioni',
+    'ap.seriesEyebrow': 'Gamme usate qui',
+    'ap.crumbHome': 'Home',
+    'ap.crumbApplications': 'Applicazioni',
+    'ap.notSureTitle': 'Non sapete quale si applica?',
+    'ap.notSureBody':
+      'Mandate disegno, mercato e quantità. Rispondiamo con due o tre modelli, il numero di moduli per quella geometria e una stima del costo sbarcato entro un giorno lavorativo.',
+    'ap.ctaQuote': 'Invia richiesta',
+  },
+
 };
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */
