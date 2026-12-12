@@ -5,6 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import SeriesPage from '../../components/pages/SeriesPage.astro';
 import { SITE } from '../../lib/seo';
 import { SERIES_TAIL } from '../../i18n/seoTitles';
+import { seriesSpecSentence } from '../../lib/seriesMeta';
 import { readyLangs, type Lang } from '../../i18n/routes';
 
 export const getStaticPaths = (async () => {
@@ -26,9 +27,9 @@ const { entry, all, models } = Astro.props;
 const lang: Lang = 'en';
 const d = entry.data;
 const title = `${d.name.en}: ${SERIES_TAIL[entry.id].en} — LEDLEON`;
-const description = models.length
-  ? `${d.tagline.en} ${models.length} models, every datasheet value on the model pages — quote within one business day.`
-  : `${d.tagline.en} Wattage, CCT and label to order — quote within one business day.`;
+const description = [d.tagline.en, seriesSpecSentence(lang, entry.id, d.specs as Record<string, string>, d.tagline[lang] ?? d.tagline.en)]
+  .filter(Boolean)
+  .join(' ');
 ---
 
 <BaseLayout
