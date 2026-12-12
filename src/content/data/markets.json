@@ -12,7 +12,8 @@
       "de": "USA",
       "fr": "États-Unis",
       "ja": "アメリカ",
-      "ko": "미국"
+      "ko": "미국",
+      "pt": "Estados Unidos"
     },
     "currency": "USD",
     "mains": "120 V · 60 Hz · NEMA 5-15",
@@ -378,7 +379,8 @@
       "de": "Vereinigtes Königreich",
       "fr": "Royaume-Uni",
       "ja": "イギリス",
-      "ko": "영국"
+      "ko": "영국",
+      "pt": "Reino Unido"
     },
     "currency": "GBP",
     "mains": "230 V · 50 Hz · BS 1363",
@@ -744,7 +746,8 @@
       "de": "Kanada",
       "fr": "Canada",
       "ja": "カナダ",
-      "ko": "캐나다"
+      "ko": "캐나다",
+      "pt": "Canadá"
     },
     "currency": "CAD",
     "mains": "120 V · 60 Hz · CSA plug",
@@ -1110,7 +1113,8 @@
       "de": "Australien",
       "fr": "Australie",
       "ja": "オーストラリア",
-      "ko": "호주"
+      "ko": "호주",
+      "pt": "Austrália"
     },
     "currency": "AUD",
     "mains": "230 V · 50 Hz · AS/NZS 3112",
@@ -1476,7 +1480,8 @@
       "de": "Ver. Arab. Emirate",
       "fr": "Émirats arabes unis",
       "ja": "アラブ首長国連邦",
-      "ko": "아랍에미리트"
+      "ko": "아랍에미리트",
+      "pt": "Emirados Árabes Unidos"
     },
     "currency": "AED",
     "mains": "230 V · 50 Hz · G type",
@@ -1842,7 +1847,8 @@
       "de": "Deutschland",
       "fr": "Allemagne",
       "ja": "ドイツ",
-      "ko": "독일"
+      "ko": "독일",
+      "pt": "Alemanha"
     },
     "currency": "EUR",
     "mains": "230 V · 50 Hz · Schuko",
@@ -2208,7 +2214,8 @@
       "de": "Saudi-Arabien",
       "fr": "Arabie saoudite",
       "ja": "サウジアラビア",
-      "ko": "사우디아라비아"
+      "ko": "사우디아라비아",
+      "pt": "Arábia Saudita"
     },
     "currency": "SAR",
     "mains": "230 V · 60 Hz · type G",
@@ -2574,7 +2581,8 @@
       "de": "Mexiko",
       "fr": "Mexique",
       "ja": "メキシコ",
-      "ko": "멕시코"
+      "ko": "멕시코",
+      "pt": "México"
     },
     "currency": "MXN",
     "mains": "127 V · 60 Hz · type A / B",

@@ -127,6 +127,22 @@ export const searchUi: Record<Lang, Record<string, string>> = {
     'search.hint': '모델명, 시리즈, 또는 제작할 사인 종류로 시작하세요. 결과는 수치가 있는 페이지로 바로 연결됩니다.',
     'search.nojs': '검색에는 JavaScript가 필요합니다. 각 시리즈는 제품 메뉴에서도 열 수 있습니다.',
   },
+  /* Portuguese (pt-BR). */
+  pt: {
+    'search.eyebrow': 'Busca',
+    'search.title': 'Encontre um modelo, uma série ou uma aplicação',
+    'search.lead': 'O índice cobre todas as páginas de modelo, de série e de aplicação, inclusive valores de ficha técnica como grau de proteção, potência e ângulo de feixe.',
+    'search.aria': 'Buscar no site',
+    'search.placeholder': 'TH-A4514, barras para caixa de luz, IP68, letras caixa…',
+    'search.submit': 'Buscar',
+    'search.loading': 'Buscando…',
+    'search.count': '{n} resultados para “{q}”',
+    'search.one': '1 resultado para “{q}”',
+    'search.empty': 'Nada corresponde a “{q}”. Tente um código de modelo (TH-A4514), o nome de uma série ou uma aplicação como “letras caixa”.',
+    'search.hint': 'Comece pelo código do modelo, pela série ou pelo tipo de letreiro que você vai montar. Os resultados levam direto à página com os números.',
+    'search.nojs': 'A busca precisa de JavaScript. Cada série também está no menu Produtos.',
+  },
+
 };
 
 export const sq = (lang: Lang, key: string): string => searchUi[lang]?.[key] ?? searchUi.en[key] ?? key;

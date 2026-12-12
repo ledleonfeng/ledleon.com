@@ -117,8 +117,8 @@ const DICT: Record<string, Record<Lang, string>> = {
     ko: '우리가 출하하는 시장',
   },
   'mk.indexLead': {
-    en: 'Six markets, six sets of rules. Each page carries what actually decides a sign order there: the mains voltage and plug, the listing the inspector will ask for, the import code, and the realistic door-to-door time.',
-    zh: '六个市场，六套规则。每页只放真正决定当地招牌订单的东西：市电电压和插头、验收要看的那张认证、进口编码，以及实际的门到门时间。',
+    en: 'Eight markets, eight sets of rules. Each page carries what actually decides a sign order there: the mains voltage and plug, the listing the inspector will ask for, the import code, and the realistic door-to-door time.',
+    zh: '八个市场，八套规则。每页只放真正决定当地招牌订单的东西：市电电压和插头、验收要看的那张认证、进口编码，以及实际的门到门时间。',
     ar: 'ستة أسواق وست مجموعات من القواعد. كل صفحة تحمل ما يقرر طلب اللافتة هناك فعلًا: جهد الشبكة والقابس، والشهادة التي سيطلبها المفتش، ورمز الاستيراد، والزمن الواقعي من الباب إلى الباب.',
     es: 'Seis mercados, seis juegos de reglas. Cada página lleva lo que de verdad decide un pedido de rótulo allí: la tensión de red y el enchufe, la certificación que pedirá el inspector, el código de importación y el plazo real de puerta a puerta.',
     ru: 'Шесть рынков — шесть наборов правил. На каждой странице только то, что реально решает заказ на вывеску: напряжение сети и вилка, сертификат, который спросит инспектор, код импорта и реальный срок «от двери до двери».',
@@ -128,8 +128,8 @@ const DICT: Record<string, Record<Lang, string>> = {
     ko: '여섯 시장, 여섯 가지 규칙. 각 페이지에는 현지 사인 주문을 실제로 결정하는 것만 담았습니다. 전원 전압과 플러그, 검사에서 요구하는 인증, 수입 코드, 그리고 현실적인 도어 투 도어 기간입니다.',
   },
   'mk.indexDesc': {
-    en: 'LED module supply by market: mains voltage and plug, certification the inspector asks for, import code, duty and realistic transit for the US, UK, Canada, Australia, the UAE and Germany.',
-    zh: '按市场看 LED 模组供应：美国、英国、加拿大、澳大利亚、阿联酋、德国的市电与插头、验收认证、进口编码、关税与实际运输时间。',
+    en: 'LED module supply by market: mains voltage and plug, certification the inspector asks for, import code, duty and realistic transit for the US, UK, Canada, Australia, the UAE, Germany, Saudi Arabia and Mexico.',
+    zh: '按市场看 LED 模组供应：美国、英国、加拿大、澳大利亚、阿联酋、德国、沙特、墨西哥的市电与插头、验收认证、进口编码、关税与实际运输时间。',
     ar: 'توريد وحدات LED حسب السوق: جهد الشبكة والقابس، والشهادة التي يطلبها المفتش، ورمز الاستيراد، والرسوم، والزمن الواقعي للولايات المتحدة وبريطانيا وكندا وأستراليا والإمارات وألمانيا.',
     es: 'Suministro de módulos LED por mercado: tensión y enchufe, certificación que pide el inspector, código de importación, aranceles y plazos reales para EE. UU., Reino Unido, Canadá, Australia, EAU y Alemania.',
     ru: 'Поставка LED-модулей по рынкам: напряжение и вилка, сертификат для инспектора, код импорта, пошлина и реальные сроки для США, Великобритании, Канады, Австралии, ОАЭ и Германии.',
@@ -238,6 +238,34 @@ const DICT: Record<string, Record<Lang, string>> = {
     ko: '전압·관세·운송 기간은 참고치이며 관세율표와 선복에 따라 달라집니다. 고객에게 견적을 내기 전에 포워더와 확인하십시오.',
   },
 };
+
+
+/* Portuguese (pt-BR). Assigned at load because the table above is keyed by
+   string and the language blocks are inline. */
+const PT_DICT: Record<string, string> = {
+  'mk.crumb': 'Mercados',
+  'mk.eyebrow': 'Mercado',
+  'mk.cta': 'Pedir orçamento',
+  'mk.factsEyebrow': 'Condições locais',
+  'mk.buyEyebrow': 'Como se compra aqui',
+  'mk.faqEyebrow': 'Perguntas de compradores',
+  'mk.faqTitle': 'O que os compradores deste mercado realmente perguntam',
+  'mk.otherTitle': 'Outros mercados',
+  'mk.allMarkets': 'Todos os mercados',
+  'mk.indexTitle': 'Mercados para onde enviamos',
+  'mk.indexLead': 'Oito mercados, oito conjuntos de regras. Cada página traz o que realmente decide um pedido de letreiro ali: a tensão da rede e o plugue, a certificação que o inspetor vai pedir, o código de importação e o prazo real de porta a porta.',
+  'mk.indexDesc': 'Fornecimento de módulos LED por mercado: tensão e plugue, certificação exigida na inspeção, código de importação, imposto de importação e prazo real para EUA, Reino Unido, Canadá, Austrália, Emirados Árabes Unidos, Alemanha, Arábia Saudita e México.',
+  'mk.view': 'Abrir a página do mercado',
+  'mk.days': 'dias até o porto',
+  'mk.factCurrency': 'Moeda',
+  'mk.factVoltage': 'Rede / plugue',
+  'mk.factCerts': 'Certificação pedida',
+  'mk.factTransit': 'Trânsito marítimo',
+  'mk.factPorts': 'Portos principais',
+  'mk.factDuty': 'Código de importação',
+  'mk.note': 'Tensão, imposto e trânsito são indicativos e mudam com a tarifa e a escala — confirme com o seu despachante antes de cotar para um cliente.',
+};
+for (const key of Object.keys(PT_DICT)) DICT[key].pt = PT_DICT[key];
 
 export function mk(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;

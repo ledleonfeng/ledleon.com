@@ -117,6 +117,19 @@ const DICT: Record<string, Record<Lang, string>> = {
   },
 };
 
+
+/* Portuguese (pt-BR). Assigned at load because the table above is keyed by
+   string and the language blocks are inline. */
+const PT_DICT: Record<string, string> = {
+  'gl.crumb': 'Glossário',
+  'gl.title': 'Glossário de iluminação para letreiros — as palavras que compradores e inspetores usam',
+  'gl.desc': 'Dezesseis termos que decidem um pedido de iluminação de letreiro: módulo, SMD, COB, lente, ângulo de feixe, passo, eficiência, temperatura de cor, IRC, bin, IP, L70, fontes CV e CC, queda de tensão e profundidade da aba.',
+  'gl.lead': 'Cada verbete é uma frase que você pode colocar em um orçamento ou em um e-mail para um inspetor. Onde um número depende da sua geometria, o verbete diz isso em vez de citar um valor universal.',
+  'gl.more': 'Ler a nota',
+  'gl.indexDesc': 'Dezesseis termos de iluminação para letreiros em uma página, cada um em uma frase prática.',
+};
+for (const key of Object.keys(PT_DICT)) DICT[key].pt = PT_DICT[key];
+
 export function gl(lang: Lang, key: string): string {
   return DICT[key]?.[lang] ?? DICT[key]?.en ?? key;
 }

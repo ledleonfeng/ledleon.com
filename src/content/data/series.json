@@ -11,7 +11,8 @@
       "ru": "Литьевые LED-модули",
       "fr": "Modules LED injectés",
       "ja": "射出成型 LED モジュール",
-      "ko": "사출 LED 모듈"
+      "ko": "사출 LED 모듈",
+      "pt": "Módulos LED injetados"
     },
     "tagline": {
       "en": "Seven series from 0.36 W to 4 W. Full encapsulation, 160°+ beam, IP65–IP68.",
@@ -22,7 +23,8 @@
       "ru": "Семь серий от 0,36 до 4 Вт. Полная герметизация, угол 160°+, IP65–IP68.",
       "fr": "Sept séries de 0,36 W à 4 W. Encapsulation totale, faisceau 160°+, IP65–IP68.",
       "ja": "0.36 W〜4 W の 7 シリーズ。完全封止、160°+ 配光、IP65–IP68。",
-      "ko": "0.36 W~4 W 7개 시리즈. 완전 몰딩, 160°+ 배광, IP65–IP68."
+      "ko": "0.36 W~4 W 7개 시리즈. 완전 몰딩, 160°+ 배광, IP65–IP68.",
+      "pt": "Sete séries de 0,36 W a 4 W. Encapsulamento total, feixe 160°+, IP65–IP68."
     },
     "featured": "TH-A4514",
     "applications": [
@@ -38,7 +40,8 @@
       "ru": "Семь литых серий от 0,36 до 4 Вт — именно тот диапазон, из которого строят объёмные буквы и световые короба. Каждый модуль выходит из формы полностью залитым: линза, плата и выход кабеля — одна герметичная деталь, а не три склеенные.",
       "fr": "Sept séries injectées de 0,36 à 4 W — la gamme avec laquelle on construit réellement lettres découpées et caissons lumineux. Chaque module sort du moule entièrement encapsulé : lentille, carte et sortie de câble forment une pièce scellée, pas trois pièces collées.",
       "ja": "0.36〜4 W の射出成型 7 シリーズ。チャンネルレターとライトボックスを実際に組むのはこの範囲です。モジュールは金型から出た時点で完全封止されており、レンズ・基板・ケーブル出口が 1 つの密封部品で、3 つを貼り合わせたものではありません。",
-      "ko": "0.36~4 W 사출 7개 시리즈. 채널 레터와 라이트박스를 실제로 만드는 구간입니다. 모듈은 금형에서 나올 때 완전 밀봉되며, 렌즈·기판·케이블 출구가 하나의 밀봉 부품이고 세 개를 붙인 것이 아닙니다."
+      "ko": "0.36~4 W 사출 7개 시리즈. 채널 레터와 라이트박스를 실제로 만드는 구간입니다. 모듈은 금형에서 나올 때 완전 밀봉되며, 렌즈·기판·케이블 출구가 하나의 밀봉 부품이고 세 개를 붙인 것이 아닙니다.",
+      "pt": "Sete séries injetadas de 0,36 W a 4 W — a faixa que de fato monta letras caixa e caixas de luz. Todo módulo sai do molde totalmente encapsulado: lente, placa e saída de cabo são uma peça selada, não três coladas."
     },
     "overview": {
       "en": "The matrix is built on SMD 2835 chips at 12 V or 24 V constant voltage, with beam angles from 160° upward and 3000 K, 4000 K and 6500 K as standard colours at CRI 80. Because we mould the lens and pot the housing in the same building, a colour shift between batches is caught at the mould rather than on your assembly line. IP65 to IP68 covers everything from an indoor light box to a pylon sign standing in monsoon rain.",
@@ -49,7 +52,8 @@
       "ru": "Матрица построена на чипах SMD 2835 при постоянном напряжении 12 или 24 В, углы луча от 160°, а 3000 K, 4000 K и 6500 K — стандартные цвета при CRI 80. Линзу мы формуем, а корпус заливаем в одном цехе, поэтому цветовой сдвиг между партиями ловится на форме, а не на вашей сборочной линии. IP65–IP68 закрывает всё: от внутреннего короба до пилона под тропическим ливнем.",
       "fr": "La matrice repose sur des puces SMD 2835 en 12 ou 24 V à tension constante, avec des angles de faisceau à partir de 160° et 3000 K, 4000 K, 6500 K comme couleurs standard à CRI 80. Parce que nous moulons la lentille et encapsulons le boîtier dans la même usine, une dérive de couleur entre lots se voit au moule, pas sur votre ligne d’assemblage. De IP65 à IP68, cela couvre du caisson intérieur au pylône sous pluie de mousson.",
       "ja": "基板は SMD 2835 チップ、12 V または 24 V の定電圧、配光は 160° 以上、3000 K・4000 K・6500 K を CRI 80 の標準色としています。レンズ成形と筐体の封止を同じ工場で行うため、ロット間の色ずれはお客様の組立ラインではなく金型の段階で捕まえられます。IP65〜IP68 で、屋内ライトボックスからモンスーンの雨に立つ柱看板まで対応します。",
-      "ko": "기판은 SMD 2835 칩, 12 V 또는 24 V 정전압, 배광은 160° 이상, 3000 K·4000 K·6500 K를 CRI 80 표준 색상으로 씁니다. 렌즈 성형과 하우징 포팅을 같은 공장에서 하므로 로트 간 색 편차를 고객의 조립 라인이 아니라 금형 단계에서 잡습니다. IP65~IP68로 실내 라이트박스부터 몬순 폭우 속 입간판까지 커버합니다."
+      "ko": "기판은 SMD 2835 칩, 12 V 또는 24 V 정전압, 배광은 160° 이상, 3000 K·4000 K·6500 K를 CRI 80 표준 색상으로 씁니다. 렌즈 성형과 하우징 포팅을 같은 공장에서 하므로 로트 간 색 편차를 고객의 조립 라인이 아니라 금형 단계에서 잡습니다. IP65~IP68로 실내 라이트박스부터 몬순 폭우 속 입간판까지 커버합니다.",
+      "pt": "A matriz é feita em chips SMD 2835 em 12 V ou 24 V de tensão constante, com ângulos de feixe a partir de 160° e 3000 K, 4000 K e 6500 K como cores padrão em IRC 80. Como moldamos a lente e enchemos a carcaça no mesmo galpão, um desvio de cor entre lotes é pego no molde e não na sua linha de montagem. De IP65 a IP68 cobre tudo, da caixa de luz interna ao letreiro de torre em chuva de monção."
     },
     "highlights": [
       {
@@ -62,7 +66,8 @@
           "ru": "Полная заливка",
           "fr": "Encapsulation totale",
           "ja": "完全封止",
-          "ko": "완전 밀봉"
+          "ko": "완전 밀봉",
+          "pt": "Encapsulamento total"
         },
         "text": {
           "en": "Lens, PCB and cable exit potted as one part. No capillary path for water, no adhesive line to fail after two summers.",
@@ -73,7 +78,8 @@
           "ru": "Линза, плата и выход кабеля залиты одной деталью. Нет капиллярного пути для воды и нет клеевого шва, который сдаст через два лета.",
           "fr": "Lentille, carte et sortie de câble encapsulées en une pièce. Aucun chemin capillaire pour l’eau, aucune ligne de colle qui lâche après deux étés.",
           "ja": "レンズ・基板・ケーブル出口を 1 つの部品として封止。水の毛細管経路も、2 回目の夏を越えられない接着線もありません。",
-          "ko": "렌즈·기판·케이블 출구를 한 부품으로 포팅했습니다. 모세관 물길도, 두 번째 여름을 못 넘기는 접착선도 없습니다."
+          "ko": "렌즈·기판·케이블 출구를 한 부품으로 포팅했습니다. 모세관 물길도, 두 번째 여름을 못 넘기는 접착선도 없습니다.",
+          "pt": "Lente, placa e saída de cabo envasadas em uma peça. Sem caminho capilar para a água, sem linha de adesivo para falhar depois de dois verões."
         }
       },
       {
@@ -86,7 +92,8 @@
           "ru": "Луч 160°+ без горячего пятна",
           "fr": "Faisceau 160°+ sans point chaud",
           "ja": "160°+ 配光、ホットスポットなし",
-          "ko": "160°+ 배광, 핫스팟 없음"
+          "ko": "160°+ 배광, 핫스팟 없음",
+          "pt": "Feixe 160°+, sem ponto quente"
         },
         "text": {
           "en": "The moulded lens spreads light across the letter face instead of projecting a bright circle onto it.",
@@ -97,7 +104,8 @@
           "ru": "Формованная линза распределяет свет по всей лицевой панели буквы, а не проецирует на неё яркий кружок.",
           "fr": "La lentille moulée répartit la lumière sur toute la face de la lettre au lieu d’y projeter un disque brillant.",
           "ja": "成形レンズが光を文字面全体に広げます。明るい円を投影するのではありません。",
-          "ko": "성형 렌즈가 글자 면 전체에 빛을 퍼뜨립니다. 밝은 원을 투영하지 않습니다."
+          "ko": "성형 렌즈가 글자 면 전체에 빛을 퍼뜨립니다. 밝은 원을 투영하지 않습니다.",
+          "pt": "A lente moldada espalha a luz pela face da letra em vez de projetar um círculo brilhante sobre ela."
         }
       },
       {
@@ -110,7 +118,8 @@
           "ru": "Цвет стабилен от партии к партии",
           "fr": "Couleur stable d’un lot à l’autre",
           "ja": "ロット間の色が安定",
-          "ko": "로트 간 색상 유지"
+          "ko": "로트 간 색상 유지",
+          "pt": "Cor mantida lote a lote"
         },
         "text": {
           "en": "Bins are selected against a fixed reference, so a re-order in March matches the sign you shipped in November.",
@@ -121,7 +130,8 @@
           "ru": "Бины отбираются по фиксированному эталону, поэтому дозаказ в марте совпадёт с вывеской, отгруженной в ноябре.",
           "fr": "Les bins sont sélectionnés sur une référence fixe : une réassort en mars correspond à l’enseigne livrée en novembre.",
           "ja": "ビンは固定基準で選別するため、3 月の追加発注が前年 11 月出荷の看板と色が合います。",
-          "ko": "빈은 고정 기준으로 선별하므로 3월 추가 주문이 지난해 11월 출고한 간판과 색이 일치합니다."
+          "ko": "빈은 고정 기준으로 선별하므로 3월 추가 주문이 지난해 11월 출고한 간판과 색이 일치합니다.",
+          "pt": "Os bins são selecionados contra uma referência fixa, então um pedido de março bate com o letreiro que você embarcou em novembro."
         }
       },
       {
@@ -134,7 +144,8 @@
           "ru": "L70 > 50 000 ч",
           "fr": "L70 > 50 000 h",
           "ja": "L70 > 50,000 時間",
-          "ko": "L70 > 50,000시간"
+          "ko": "L70 > 50,000시간",
+          "pt": "L70 > 50.000 h"
         },
         "text": {
           "en": "Rated to 50,000 hours at 70 % lumen maintenance, with a three-year warranty behind it.",
@@ -145,7 +156,8 @@
           "ru": "Номинально 50 000 часов при сохранении 70 % светового потока, за этим стоит гарантия три года.",
           "fr": "Donné pour 50 000 heures à 70 % du flux lumineux, avec trois ans de garantie derrière.",
           "ja": "光束維持率 70 % で 50,000 時間、3 年の保証が付きます。",
-          "ko": "광속 유지율 70 %에서 50,000시간 정격, 3년 보증이 따릅니다."
+          "ko": "광속 유지율 70 %에서 50,000시간 정격, 3년 보증이 따릅니다.",
+          "pt": "Nominal de 50.000 horas com 70 % de manutenção de fluxo, com três anos de garantia por trás."
         }
       }
     ],
@@ -168,7 +180,8 @@
           "ru": "Какая серия подойдёт для буквы глубиной 60 мм?",
           "fr": "Quelle série convient à une lettre de 60 mm de profondeur ?",
           "ja": "奥行 60 mm のチャンネルレターにはどのシリーズが合いますか。",
-          "ko": "깊이 60 mm 채널 레터에는 어떤 시리즈가 맞나요?"
+          "ko": "깊이 60 mm 채널 레터에는 어떤 시리즈가 맞나요?",
+          "pt": "Qual série serve para uma letra caixa de 60 mm de profundidade?"
         },
         "a": {
           "en": "Depth is set by the beam, not the wattage. Tell us the letter depth and face material and we will return two or three models to test in that cavity.",
@@ -179,7 +192,8 @@
           "ru": "Глубину задаёт луч, а не мощность. Сообщите глубину буквы и материал лицевой панели — вернём две-три модели для проверки в этой полости.",
           "fr": "La profondeur est fixée par le faisceau, pas par la puissance. Indiquez la profondeur et le matériau de la face : nous renvoyons deux ou trois modèles à tester dans cette cavité.",
           "ja": "奥行を決めるのは配光で、ワット数ではありません。文字の奥行と前面材をお知らせいただければ、その空洞で試せる型番を 2〜3 点ご提案します。",
-          "ko": "깊이는 배광이 결정하며 와트 수가 아닙니다. 글자 깊이와 전면 재질을 알려주시면 그 공간에서 시험할 모델 2~3개를 제안합니다."
+          "ko": "깊이는 배광이 결정하며 와트 수가 아닙니다. 글자 깊이와 전면 재질을 알려주시면 그 공간에서 시험할 모델 2~3개를 제안합니다.",
+          "pt": "A profundidade é definida pelo feixe, não pela potência. Diga a profundidade da letra e o material da face e devolvemos dois ou três modelos para testar nessa cavidade."
         }
       },
       {
@@ -192,7 +206,8 @@
           "ru": "Можно ли смешивать 12 В и 24 В на одной вывеске?",
           "fr": "Peut-on mélanger 12 V et 24 V sur une même enseigne ?",
           "ja": "同じ看板で 12 V と 24 V を混在できますか。",
-          "ko": "같은 간판에 12 V와 24 V를 섞을 수 있나요?"
+          "ko": "같은 간판에 12 V와 24 V를 섞을 수 있나요?",
+          "pt": "Posso misturar 12 V e 24 V no mesmo letreiro?"
         },
         "a": {
           "en": "Not on the same driver circuit. 24 V halves the current for the same wattage, which is why long runs and large letters are usually specified at 24 V.",
@@ -203,7 +218,8 @@
           "ru": "Не на одной цепи питания. При той же мощности 24 В вдвое снижает ток, поэтому длинные линии и крупные буквы обычно проектируют на 24 В.",
           "fr": "Pas sur le même circuit d’alimentation. À puissance égale, le 24 V divise le courant par deux : c’est pourquoi les longues lignes et les grandes lettres se spécifient en 24 V.",
           "ja": "同じ電源回路では不可です。同じワット数なら 24 V は電流が半分になるため、長い配線や大きな文字は通常 24 V で設計します。",
-          "ko": "같은 전원 회로에서는 안 됩니다. 같은 와트에서 24 V는 전류가 절반이라 긴 배선과 큰 글자는 보통 24 V로 설계합니다."
+          "ko": "같은 전원 회로에서는 안 됩니다. 같은 와트에서 24 V는 전류가 절반이라 긴 배선과 큰 글자는 보통 24 V로 설계합니다.",
+          "pt": "Não no mesmo circuito de fonte. 24 V reduz o corrente pela metade para a mesma potência, e é por isso que trechos longos e letras grandes costumam ser especificados em 24 V."
         }
       },
       {
@@ -216,7 +232,8 @@
           "ru": "Каков минимальный заказ?",
           "fr": "Quel est le minimum de commande ?",
           "ja": "最小ロットはどのくらいですか。",
-          "ko": "최소 주문 수량은 얼마인가요?"
+          "ko": "최소 주문 수량은 얼마인가요?",
+          "pt": "Qual é o pedido mínimo?"
         },
         "a": {
           "en": "Standard modules start at 1,000 pcs per model. Mixed-model orders are counted together, and small quantities can be quoted from stock.",
@@ -227,7 +244,8 @@
           "ru": "Стандартные модули — от 1 000 шт. на модель. В смешанных заказах количество суммируется, небольшие партии можно предложить со склада.",
           "fr": "Les modules standard démarrent à 1 000 pièces par modèle. Les commandes mixtes sont cumulées, et les petites quantités peuvent être chiffrées sur stock.",
           "ja": "標準モデルは 1 型番 1,000 個からです。混在注文は合算し、小口は在庫からのご案内も可能です。",
-          "ko": "표준 모델은 모델당 1,000개부터입니다. 혼합 주문은 합산하며 소량은 재고 기준으로 견적 가능합니다."
+          "ko": "표준 모델은 모델당 1,000개부터입니다. 혼합 주문은 합산하며 소량은 재고 기준으로 견적 가능합니다.",
+          "pt": "Módulos padrão partem de 1.000 peças por modelo. Pedidos de modelos mistos são somados, e quantidades pequenas podem ser cotadas de estoque."
         }
       }
     ]
@@ -244,7 +262,8 @@
       "ru": "Линейки для световых коробов",
       "fr": "Barres pour caissons lumineux",
       "ja": "灯箱用バー",
-      "ko": "라이트박스 바"
+      "ko": "라이트박스 바",
+      "pt": "Barras para caixa de luz"
     },
     "tagline": {
       "en": "Diffused secondary optics, 178° output, DC24V constant voltage.",
@@ -255,7 +274,8 @@
       "ru": "Диффузная вторичная оптика, угол 178°, постоянное напряжение DC24V.",
       "fr": "Optique secondaire diffusante, sortie 178°, tension constante DC24V.",
       "ja": "拡散二次光学系、178° 配光、DC24V 定電圧。",
-      "ko": "확산 2차 광학, 178° 배광, DC24V 정전압."
+      "ko": "확산 2차 광학, 178° 배광, DC24V 정전압.",
+      "pt": "Óptica secundária difusa, saída de 178°, DC24V em tensão constante."
     },
     "applications": [
       "light-boxes"
@@ -269,7 +289,8 @@
       "ru": "Линейки для световых коробов, где лицевая панель стоит близко к источнику и точечный модуль печатает на акриле собственную тень. Рассеивающая вторичная оптика и выход 178° распределяют свет, а не направляют его.",
       "fr": "Des barres pour caissons lumineux où la face est proche de la source et où un module ponctuel imprime son ombre sur l’acrylique. Optique secondaire diffusante et sortie à 178° étalent la lumière au lieu de la diriger.",
       "ja": "面材が光源に近いライトボックス用バーです。点光源のモジュールだとアクリルに影が写ります。拡散二次光学と 178° 出力で、光を当てるのではなく広げます。",
-      "ko": "면재가 광원에 가까운 라이트박스용 바입니다. 점광원 모듈은 아크릴에 그림자를 남깁니다. 확산 2차 광학과 178° 출력으로 빛을 조사하지 않고 넓게 폅니다."
+      "ko": "면재가 광원에 가까운 라이트박스용 바입니다. 점광원 모듈은 아크릴에 그림자를 남깁니다. 확산 2차 광학과 178° 출력으로 빛을 조사하지 않고 넓게 폅니다.",
+      "pt": "Barras para caixas de luz em que a face fica perto da fonte e um módulo pontual imprimiria a própria sombra no acrílico. A óptica secundária difusa e a saída de 178° espalham a luz em vez de apontá-la."
     },
     "overview": {
       "en": "Two families: TH-BG-T1 for single-sided boxes, TH-BG-T4 for double-sided boxes that must read the same on both faces. DC24V constant voltage means a long run can share one supply instead of carrying a driver per bar. The diffuser and the housing come from our own moulds, which is why the fall-off at the frame edge stays soft rather than banded.",
@@ -280,7 +301,8 @@
       "ru": "Две семьи: TH-BG-T1 для односторонних коробов, TH-BG-T4 для двусторонних, где обе стороны должны читаться одинаково. Постоянное напряжение DC24V позволяет длинной линии питаться от одного блока, а не тащить драйвер на каждую линейку. Диффузор и корпус — из наших пресс-форм, поэтому спад у рамки остаётся мягким, без полос.",
       "fr": "Deux familles : TH-BG-T1 pour les caissons simple face, TH-BG-T4 pour les caissons double face qui doivent se lire à l’identique des deux côtés. Le DC24V à tension constante permet à une longue ligne de partager une seule alimentation au lieu d’un driver par barre. Diffuseur et boîtier sortent de nos moules, d’où une décroissance douce au bord du cadre, sans bandes.",
       "ja": "2 ファミリー。TH-BG-T1 は片面ボックス、TH-BG-T4 は両面が同じに見える必要がある両面ボックス用です。DC24V 定電圧により、長い列を 1 台の電源で賄え、バーごとにドライバを付ける必要がありません。拡散板と筐体は自社金型製のため、枠際の減衰が縞にならず滑らかに落ちます。",
-      "ko": "두 계열: TH-BG-T1은 단면 박스, TH-BG-T4는 양면이 같게 보여야 하는 양면 박스용입니다. DC24V 정전압이라 긴 열이 전원 하나를 공유하고 바마다 드라이버를 달지 않아도 됩니다. 확산판과 하우징은 자사 금형이라 프레임 가장자리의 감쇠가 줄무늬 없이 부드럽게 떨어집니다."
+      "ko": "두 계열: TH-BG-T1은 단면 박스, TH-BG-T4는 양면이 같게 보여야 하는 양면 박스용입니다. DC24V 정전압이라 긴 열이 전원 하나를 공유하고 바마다 드라이버를 달지 않아도 됩니다. 확산판과 하우징은 자사 금형이라 프레임 가장자리의 감쇠가 줄무늬 없이 부드럽게 떨어집니다.",
+      "pt": "Duas famílias: TH-BG-T1 para caixas de uma face, TH-BG-T4 para caixas de duas faces que precisam ler igual dos dois lados. DC24V em tensão constante permite que um trecho longo compartilhe uma fonte em vez de carregar um driver por barra. O difusor e a carcaça saem dos nossos moldes, e é por isso que a queda na borda do quadro continua suave, sem faixas."
     },
     "highlights": [
       {
@@ -293,7 +315,8 @@
           "ru": "Выход 178°",
           "fr": "Sortie à 178°",
           "ja": "178° 出力",
-          "ko": "178° 출력"
+          "ko": "178° 출력",
+          "pt": "Saída de 178°"
         },
         "text": {
           "en": "Light reaches the frame edge without a bright band across the middle of the face.",
@@ -304,7 +327,8 @@
           "ru": "Свет доходит до рамки, не оставляя яркой полосы посередине панели.",
           "fr": "La lumière atteint le bord du cadre sans bande brillante au milieu de la face.",
           "ja": "面材中央に明るい帯を作らず、枠際まで光が届きます。",
-          "ko": "면재 중앙에 밝은 띠 없이 프레임 가장자리까지 빛이 닿습니다."
+          "ko": "면재 중앙에 밝은 띠 없이 프레임 가장자리까지 빛이 닿습니다.",
+          "pt": "A luz chega à borda do quadro sem uma faixa brilhante no meio da face."
         }
       },
       {
@@ -317,7 +341,8 @@
           "ru": "Ровно и в неглубоком коробе",
           "fr": "Uniforme même en caisson peu profond",
           "ja": "浅いボックスでも均一",
-          "ko": "얕은 박스에서도 균일"
+          "ko": "얕은 박스에서도 균일",
+          "pt": "Uniforme em caixas rasas"
         },
         "text": {
           "en": "Diffused secondary optics keep the face uniform at depths where bare modules would show.",
@@ -328,7 +353,8 @@
           "ru": "Рассеивающая вторичная оптика держит панель ровной на тех глубинах, где голые модули были бы видны.",
           "fr": "L’optique secondaire diffusante garde la face uniforme aux profondeurs où des modules nus se verraient.",
           "ja": "素のモジュールなら見えてしまう深さでも、拡散二次光学が面を均一に保ちます。",
-          "ko": "민자 모듈이 보일 깊이에서도 확산 2차 광학이 면을 균일하게 유지합니다."
+          "ko": "민자 모듈이 보일 깊이에서도 확산 2차 광학이 면을 균일하게 유지합니다.",
+          "pt": "A óptica secundária difusa mantém a face uniforme em profundidades onde módulos nus apareceriam."
         }
       },
       {
@@ -341,7 +367,8 @@
           "ru": "Один блок на линию",
           "fr": "Une alimentation par ligne",
           "ja": "1 列に 1 電源",
-          "ko": "한 열에 전원 하나"
+          "ko": "한 열에 전원 하나",
+          "pt": "Uma fonte por trecho"
         },
         "text": {
           "en": "DC24V constant voltage lets a long bar run share a single supply, cutting driver count and junction boxes.",
@@ -352,7 +379,8 @@
           "ru": "Постоянное напряжение DC24V позволяет длинной линии обойтись одним блоком, сокращая число драйверов и клеммных коробок.",
           "fr": "Le DC24V à tension constante permet à une longue ligne de partager une alimentation, réduisant le nombre de drivers et de boîtes de jonction.",
           "ja": "DC24V 定電圧により長い列が 1 台の電源を共有でき、ドライバ数と分電盤が減ります。",
-          "ko": "DC24V 정전압으로 긴 열이 전원 하나를 공유해 드라이버와 정션박스 수가 줄어듭니다."
+          "ko": "DC24V 정전압으로 긴 열이 전원 하나를 공유해 드라이버와 정션박스 수가 줄어듭니다.",
+          "pt": "DC24V em tensão constante deixa um trecho longo compartilhar uma única fonte, reduzindo drivers e caixas de passagem."
         }
       },
       {
@@ -365,7 +393,8 @@
           "ru": "Собственные пресс-формы",
           "fr": "Moules maison",
           "ja": "自社金型",
-          "ko": "자사 금형"
+          "ko": "자사 금형",
+          "pt": "Moldado em casa"
         },
         "text": {
           "en": "Diffuser and housing come from our own moulds, so optical performance does not drift between production lots.",
@@ -376,7 +405,8 @@
           "ru": "Диффузор и корпус — с наших форм, поэтому оптические характеристики не уплывают от партии к партии.",
           "fr": "Diffuseur et boîtier viennent de nos moules : la performance optique ne dérive pas d’un lot à l’autre.",
           "ja": "拡散板と筐体は自社金型製で、生産ロット間で光学性能がばらつきません。",
-          "ko": "확산판과 하우징이 자사 금형이라 생산 로트 간 광학 성능이 흔들리지 않습니다."
+          "ko": "확산판과 하우징이 자사 금형이라 생산 로트 간 광학 성능이 흔들리지 않습니다.",
+          "pt": "Difusor e carcaça vêm dos nossos moldes, então o desempenho óptico não deriva entre lotes."
         }
       }
     ],
@@ -396,7 +426,8 @@
           "ru": "Можно ли поставить их вместо модулей в существующий короб?",
           "fr": "Peuvent-elles remplacer des modules dans un caisson existant ?",
           "ja": "既存ボックスのモジュール代替になりますか。",
-          "ko": "기존 박스의 모듈을 대체할 수 있나요?"
+          "ko": "기존 박스의 모듈을 대체할 수 있나요?",
+          "pt": "Essas barras substituem módulos em uma caixa existente?"
         },
         "a": {
           "en": "Usually yes, if the box runs on 24 V. Send the internal depth and the face material — bar spacing changes with both.",
@@ -407,7 +438,8 @@
           "ru": "Обычно да, если короб на 24 В. Пришлите внутреннюю глубину и материал панели — шаг линеек зависит от обоих.",
           "fr": "En général oui, si le caisson fonctionne en 24 V. Envoyez la profondeur intérieure et le matériau de face : l’entraxe des barres dépend des deux.",
           "ja": "多くは可能ですが、ボックスが 24 V 駆動であることが条件です。内側の奥行と前面材をお送りください。バー間隔は両方で変わります。",
-          "ko": "대부분 가능하며 박스가 24 V로 동작해야 합니다. 내부 깊이와 전면 재질을 보내주십시오. 바 간격이 둘 다에 따라 달라집니다."
+          "ko": "대부분 가능하며 박스가 24 V로 동작해야 합니다. 내부 깊이와 전면 재질을 보내주십시오. 바 간격이 둘 다에 따라 달라집니다.",
+          "pt": "Geralmente sim, se a caixa for 24 V. Envie a profundidade interna e o material da face — o passo entre barras muda com os dois."
         }
       },
       {
@@ -420,7 +452,8 @@
           "ru": "Односторонний или двусторонний?",
           "fr": "Simple face ou double face ?",
           "ja": "片面ですか、両面ですか。",
-          "ko": "단면인가요, 양면인가요?"
+          "ko": "단면인가요, 양면인가요?",
+          "pt": "Uma face ou duas faces?"
         },
         "a": {
           "en": "T1 for single-face boxes, T4 where both faces must match. Mixing them in one box leaves one face visibly brighter.",
@@ -431,7 +464,8 @@
           "ru": "T1 — для односторонних коробов, T4 — где обе стороны должны совпадать. Смешав их в одном коробе, получите заметно более яркую сторону.",
           "fr": "T1 pour les caissons simple face, T4 là où les deux faces doivent correspondre. Les mélanger dans un même caisson laisse une face visiblement plus lumineuse.",
           "ja": "片面ボックスは T1、両面を揃えるなら T4 です。1 つのボックスで混ぜると片側が明らかに明るくなります。",
-          "ko": "단면 박스는 T1, 양면이 같아야 하면 T4입니다. 한 박스에 섞으면 한쪽이 눈에 띄게 밝아집니다."
+          "ko": "단면 박스는 T1, 양면이 같아야 하면 T4입니다. 한 박스에 섞으면 한쪽이 눈에 띄게 밝아집니다.",
+          "pt": "T1 para caixas de uma face, T4 onde as duas precisam combinar. Misturar as duas na mesma caixa deixa uma face visivelmente mais clara."
         }
       },
       {
@@ -444,7 +478,8 @@
           "ru": "Блок питания тоже ваш?",
           "fr": "Fournissez-vous aussi l’alimentation ?",
           "ja": "電源も供給されますか。",
-          "ko": "전원도 공급하나요?"
+          "ko": "전원도 공급하나요?",
+          "pt": "Vocês fornecem o driver?"
         },
         "a": {
           "en": "Yes. 24 V rainproof and waterproof supplies are in the same catalogue, so the bar run and the driver are sized together before shipping.",
@@ -455,7 +490,8 @@
           "ru": "Да. Блоки 24 В брызгозащищённые и герметичные — в том же каталоге, поэтому линейки и драйвер считаются вместе до отгрузки.",
           "fr": "Oui. Les alimentations 24 V antiprojection et étanches sont au même catalogue : barres et driver sont dimensionnés ensemble avant expédition.",
           "ja": "はい。24 V の防雨・防水電源を同じカタログに揃えており、出荷前にバーとドライバをまとめて計算します。",
-          "ko": "네. 24 V 방우·방수 전원이 같은 카탈로그에 있어 출하 전에 바와 드라이버를 함께 산정합니다."
+          "ko": "네. 24 V 방우·방수 전원이 같은 카탈로그에 있어 출하 전에 바와 드라이버를 함께 산정합니다.",
+          "pt": "Sim. Fontes 24 V à prova de chuva e à prova de água estão no mesmo catálogo, então o trecho de barras e o driver são dimensionados juntos antes do embarque."
         }
       }
     ]
@@ -472,7 +508,8 @@
       "ru": "LED-ленты и неон",
       "fr": "Rubans LED et néon",
       "ja": "LED テープ・ネオン",
-      "ko": "LED 스트립·네온"
+      "ko": "LED 스트립·네온",
+      "pt": "Fitas LED e néon"
     },
     "tagline": {
       "en": "Single colour, RGB, COB dot-free and flexible neon. IP20 to IP67.",
@@ -483,7 +520,8 @@
       "ru": "Один цвет, RGB, COB без точек и гибкий неон. От IP20 до IP67.",
       "fr": "Monochrome, RGB, COB sans points et néon flexible. De IP20 à IP67.",
       "ja": "単色・RGB・COB ドットレス・フレキシブルネオン。IP20〜IP67。",
-      "ko": "단색, RGB, COB 무점광, 플렉시블 네온. IP20~IP67."
+      "ko": "단색, RGB, COB 무점광, 플렉시블 네온. IP20~IP67.",
+      "pt": "Cor única, RGB, COB sem pontos e néon flexível. IP20 a IP67."
     },
     "applications": [
       "facade-lighting",
@@ -498,7 +536,8 @@
       "ru": "Одноцветные, RGB, COB без точек и гибкий неон, IP20–IP67. Там, где свет сам является видимым элементом: ниши, кромки, контуры и буквы с открытой трубкой.",
       "fr": "Monochrome, RGB, COB sans points et néon flexible, IP20 à IP67. Pour les cas où la lumière est elle-même l’élément visible : corniches, arêtes, contours et lettres à tube apparent.",
       "ja": "単色・RGB・ドットレス COB・フレキシブルネオン、IP20〜IP67。光そのものが見える場所、つまりコーブ、エッジ、輪郭、チューブ露出の文字に使います。",
-      "ko": "단색·RGB·도트 없는 COB·플렉시블 네온, IP20~IP67. 빛 자체가 보이는 곳, 즉 코브·엣지·윤곽·노출 튜브 글자에 씁니다."
+      "ko": "단색·RGB·도트 없는 COB·플렉시블 네온, IP20~IP67. 빛 자체가 보이는 곳, 즉 코브·엣지·윤곽·노출 튜브 글자에 씁니다.",
+      "pt": "Cor única, RGB, COB sem pontos e néon flexível, IP20 a IP67. Especificado quando a própria luz é o elemento visível: sancas, bordas, contornos e letras feitas com tubo aparente."
     },
     "overview": {
       "en": "The range splits by what the eye sees. Standard strips go inside a box where they are never looked at directly. COB is for continuous lines that must show no dots at close range. Flexible neon is where the light is the sign, outdoors, and has to survive cleaning and weather. Cut marks, adhesive backing and connectors share the same pitch as the strip, so a run can be extended on site without soldering.",
@@ -509,7 +548,8 @@
       "ru": "Диапазон делится по тому, что видит глаз. Стандартные ленты идут внутрь короба, куда не смотрят напрямую. COB — для непрерывных линий, где вблизи не должно быть точек. Гибкий неон — там, где свет и есть вывеска, на улице, и должен переживать мойку и погоду. Метки резки, клеевой слой и коннекторы с одним шагом, поэтому линию можно нарастить на объекте без пайки.",
       "fr": "La gamme se divise selon ce que l’œil voit. Les bandeaux standard vont dans un caisson qu’on ne regarde pas. Le COB sert aux lignes continues qui ne doivent montrer aucun point de près. Le néon flexible, c’est quand la lumière est l’enseigne, dehors, et doit résister au nettoyage et au climat. Repères de coupe, adhésif et connecteurs partagent le même pas : une ligne se prolonge sur site sans fer à souder.",
       "ja": "目に何が見えるかで分かれます。標準テープは直接見ないボックス内部用。COB は近距離でドットを見せてはいけない連続ライン用。フレキシブルネオンは光そのものが看板で、屋外で、洗浄や天候に耐える必要がある場合用です。カットマーク・粘着・コネクタが同じピッチなので、現場ではんだ付けなしで延長できます。",
-      "ko": "눈에 무엇이 보이는지로 나뉩니다. 표준 스트립은 직접 보지 않는 박스 안에 들어갑니다. COB는 근거리에서 도트가 보이면 안 되는 연속 라인용입니다. 플렉시블 네온은 빛이 곧 간판이고 옥외에서 세척과 날씨를 견뎌야 하는 경우입니다. 절단 마크·접착·커넥터가 같은 피치라 현장에서 납땜 없이 연장할 수 있습니다."
+      "ko": "눈에 무엇이 보이는지로 나뉩니다. 표준 스트립은 직접 보지 않는 박스 안에 들어갑니다. COB는 근거리에서 도트가 보이면 안 되는 연속 라인용입니다. 플렉시블 네온은 빛이 곧 간판이고 옥외에서 세척과 날씨를 견뎌야 하는 경우입니다. 절단 마크·접착·커넥터가 같은 피치라 현장에서 납땜 없이 연장할 수 있습니다.",
+      "pt": "A faixa se divide pelo que o olho vê. Fitas padrão vão dentro da caixa, onde nunca são olhadas de frente. COB é para linhas contínuas que não podem mostrar pontos de perto. Néon flexível é onde a luz é o letreiro, ao ar livre, e precisa sobreviver a limpeza e clima. Marcas de corte, fita adesiva e conectores compartilham o mesmo passo da fita, então um trecho pode ser estendido em obra sem solda."
     },
     "highlights": [
       {
@@ -522,7 +562,8 @@
           "ru": "COB без точек",
           "fr": "COB sans points",
           "ja": "ドットレス COB",
-          "ko": "도트 없는 COB"
+          "ko": "도트 없는 COB",
+          "pt": "COB sem pontos"
         },
         "text": {
           "en": "A continuous phosphor layer instead of discrete chips — no dots at close viewing distance.",
@@ -533,7 +574,8 @@
           "ru": "Непрерывный люминофорный слой вместо отдельных чипов — точек вблизи не видно.",
           "fr": "Une couche fluorescente continue au lieu de puces discrètes : aucun point à courte distance.",
           "ja": "個別チップではなく連続した蛍光層。近距離でもドットが見えません。",
-          "ko": "개별 칩 대신 연속 형광층. 근거리에서도 도트가 보이지 않습니다."
+          "ko": "개별 칩 대신 연속 형광층. 근거리에서도 도트가 보이지 않습니다.",
+          "pt": "Uma camada contínua de fósforo em vez de chips discretos — sem pontos a curta distância."
         }
       },
       {
@@ -546,7 +588,8 @@
           "ru": "IP20–IP67",
           "fr": "IP20 à IP67",
           "ja": "IP20〜IP67",
-          "ko": "IP20~IP67"
+          "ko": "IP20~IP67",
+          "pt": "IP20 a IP67"
         },
         "text": {
           "en": "Indoor coves and outdoor neon from one supplier, so colour matches across a project instead of across three vendors.",
@@ -557,7 +600,8 @@
           "ru": "От внутренних ниш до уличного неона у одного поставщика: цвет совпадает в рамках проекта, а не между тремя вендорами.",
           "fr": "Des corniches intérieures au néon extérieur chez un seul fournisseur : la couleur s’accorde sur tout le projet, pas entre trois fournisseurs.",
           "ja": "屋内コーブから屋外ネオンまで 1 社供給なので、3 社間で合わせるのではなく案件全体で色が揃います。",
-          "ko": "실내 코브부터 옥외 네온까지 한 공급사라 3개 업체 간이 아니라 프로젝트 전체에서 색이 맞습니다."
+          "ko": "실내 코브부터 옥외 네온까지 한 공급사라 3개 업체 간이 아니라 프로젝트 전체에서 색이 맞습니다.",
+          "pt": "Sancas internas e néon externo de um só fornecedor, então a cor combina no projeto inteiro e não entre três vendedores."
         }
       },
       {
@@ -570,7 +614,8 @@
           "ru": "Резка и соединение на месте",
           "fr": "Couper et raccorder sur site",
           "ja": "現場でカット接続",
-          "ko": "현장 절단·연결"
+          "ko": "현장 절단·연결",
+          "pt": "Cortar e conectar em obra"
         },
         "text": {
           "en": "Cut marks and connectors share one pitch, so installers extend runs without a soldering iron.",
@@ -581,7 +626,8 @@
           "ru": "Метки резки и коннекторы с одним шагом: монтажник наращивает линию без паяльника.",
           "fr": "Repères de coupe et connecteurs au même pas : le poseur prolonge sans fer à souder.",
           "ja": "カットマークとコネクタが同じピッチなので、施工者ははんだごてなしで延長できます。",
-          "ko": "절단 마크와 커넥터가 같은 피치라 시공자가 인두 없이 연장합니다."
+          "ko": "절단 마크와 커넥터가 같은 피치라 시공자가 인두 없이 연장합니다.",
+          "pt": "Marcas de corte e conectores usam o mesmo passo, então o instalador estende trechos sem ferro de solda."
         }
       },
       {
@@ -594,7 +640,8 @@
           "ru": "RGB и одноцветные",
           "fr": "RGB et monochrome",
           "ja": "RGB と単色",
-          "ko": "RGB와 단색"
+          "ko": "RGB와 단색",
+          "pt": "RGB e cor única"
         },
         "text": {
           "en": "Both built on the same PCB width, so a mixed scheme uses one profile and one clip set.",
@@ -605,7 +652,8 @@
           "ru": "Оба на одной ширине платы: смешанная схема обходится одним профилем и одним комплектом клипс.",
           "fr": "Les deux sur la même largeur de carte : un schéma mixte utilise un seul profil et un seul jeu de clips.",
           "ja": "どちらも同じ基板幅なので、混在プランでもプロファイル 1 種、クリップ 1 組で済みます。",
-          "ko": "둘 다 같은 기판 폭이라 혼합 구성도 프로파일 하나, 클립 한 세트로 됩니다."
+          "ko": "둘 다 같은 기판 폭이라 혼합 구성도 프로파일 하나, 클립 한 세트로 됩니다.",
+          "pt": "Os dois na mesma largura de placa, então um esquema misto usa um perfil e um conjunto de clipes."
         }
       }
     ],
@@ -625,7 +673,8 @@
           "ru": "COB или стандартная лента для ниши?",
           "fr": "COB ou bandeau standard pour une corniche ?",
           "ja": "コーブには COB と標準テープのどちらですか。",
-          "ko": "코브에는 COB와 표준 스트립 중 무엇인가요?"
+          "ko": "코브에는 COB와 표준 스트립 중 무엇인가요?",
+          "pt": "COB ou fita padrão para uma sanca?"
         },
         "a": {
           "en": "If the cove is deep enough that you only see reflected light, standard strip is the cheaper choice. If the strip face is visible, use COB — dots are the first thing a client notices.",
@@ -636,7 +685,8 @@
           "ru": "Если видно только отражённый свет и ниша достаточно глубока, стандартная лента дешевле. Если сама лента на виду — берите COB: точки клиент замечает первыми.",
           "fr": "Si la corniche est assez profonde pour qu’on ne voie que la lumière réfléchie, le bandeau standard coûte moins cher. Si la face du bandeau est visible, prenez du COB : les points sont la première chose que le client remarque.",
           "ja": "反射光しか見えず、奥行きが十分なら標準テープが安価です。テープ面が見えるなら COB を。お客様が最初に気づくのはドットです。",
-          "ko": "반사광만 보이고 깊이가 충분하면 표준 스트립이 저렴합니다. 스트립 면이 보이면 COB를 쓰십시오. 고객이 가장 먼저 알아채는 것이 도트입니다."
+          "ko": "반사광만 보이고 깊이가 충분하면 표준 스트립이 저렴합니다. 스트립 면이 보이면 COB를 쓰십시오. 고객이 가장 먼저 알아채는 것이 도트입니다.",
+          "pt": "Se a sanca é funda o bastante para você ver só luz refletida, a fita padrão é a opção mais barata. Se a face da fita fica visível, use COB — pontos são a primeira coisa que o cliente nota."
         }
       },
       {
@@ -649,7 +699,8 @@
           "ru": "Гибкий неон можно гнуть на объекте?",
           "fr": "Le néon flexible se plie-t-il sur site ?",
           "ja": "フレキシブルネオンは現場で曲げられますか。",
-          "ko": "플렉시블 네온을 현장에서 구부릴 수 있나요?"
+          "ko": "플렉시블 네온을 현장에서 구부릴 수 있나요?",
+          "pt": "O néon flexível pode ser curvado em obra?"
         },
         "a": {
           "en": "It bends in one plane down to the radius on the datasheet. Tight corners are better made with a moulded corner piece than forced.",
@@ -660,7 +711,8 @@
           "ru": "Гнётся в одной плоскости до радиуса из паспорта. Крутые углы лучше делать формованным уголком, а не силой.",
           "fr": "Il se plie dans un seul plan jusqu’au rayon indiqué sur la fiche. Les angles serrés se font avec une pièce d’angle moulée plutôt qu’en forçant.",
           "ja": "1 平面内でデータシートの半径まで曲げられます。タイトなコーナーは無理に曲げず、成形コーナー部品で作ってください。",
-          "ko": "한 평면에서 데이터시트 반경까지 구부러집니다. 급한 모서리는 억지로 굽히지 말고 성형 코너 부품으로 만드십시오."
+          "ko": "한 평면에서 데이터시트 반경까지 구부러집니다. 급한 모서리는 억지로 굽히지 말고 성형 코너 부품으로 만드십시오.",
+          "pt": "Ele curva em um plano até o raio da ficha técnica. Cantos fechados saem melhor com uma peça de canto moldada do que forçando a curva."
         }
       },
       {
@@ -673,7 +725,8 @@
           "ru": "IP67 — это погружение?",
           "fr": "IP67 est-il immergeable ?",
           "ja": "IP67 は水没できますか。",
-          "ko": "IP67은 침수 가능한가요?"
+          "ko": "IP67은 침수 가능한가요?",
+          "pt": "IP67 é submersível?"
         },
         "a": {
           "en": "IP67 survives temporary immersion. For permanent underwater use, specify IP68 and tell us the depth so the seal is chosen for it.",
@@ -684,7 +737,8 @@
           "ru": "IP67 выдерживает временное погружение. Для постоянной работы под водой указывайте IP68 и сообщите глубину — уплотнение подберут под неё.",
           "fr": "L’IP67 supporte une immersion temporaire. Pour un usage sous eau permanent, spécifiez IP68 et indiquez la profondeur : le joint est choisi en conséquence.",
           "ja": "IP67 は一時的な水没に耐えます。常時水中なら IP68 を指定し、水深をお知らせください。水深に合わせてシールを選びます。",
-          "ko": "IP67은 일시적 침수를 견딥니다. 상시 수중이면 IP68을 지정하고 수심을 알려주십시오. 수심에 맞춰 실링을 고릅니다."
+          "ko": "IP67은 일시적 침수를 견딥니다. 상시 수중이면 IP68을 지정하고 수심을 알려주십시오. 수심에 맞춰 실링을 고릅니다.",
+          "pt": "IP67 sobrevive a imersão temporária. Para uso permanente debaixo da água, especifique IP68 e diga a profundidade para a vedação ser escolhida para ela."
         }
       }
     ]
@@ -701,7 +755,8 @@
       "ru": "Блоки питания",
       "fr": "Alimentations",
       "ja": "電源",
-      "ko": "전원장치"
+      "ko": "전원장치",
+      "pt": "Fontes de alimentação"
     },
     "tagline": {
       "en": "Waterproof, rainproof and box-type drivers. 12V/24V, 300–400 W.",
@@ -712,7 +767,8 @@
       "ru": "Влагозащищённые, дождезащищённые и корпусные драйверы. 12/24 В, 300–400 Вт.",
       "fr": "Alimentations étanches, sous auvent et en boîtier. 12V/24V, 300–400 W.",
       "ja": "防水・防雨・ボックス型ドライバー。12V/24V、300–400 W。",
-      "ko": "방수·방우·박스형 드라이버. 12V/24V, 300~400 W."
+      "ko": "방수·방우·박스형 드라이버. 12V/24V, 300~400 W.",
+      "pt": "Drivers à prova de água, à prova de chuva e em caixa. 12V/24V, 300–400 W."
     },
     "applications": [
       "channel-letters",
@@ -727,7 +783,8 @@
       "ru": "Герметичные, брызгозащищённые и корпусные драйверы на 12 и 24 В, от 300 до 400 Вт. Поставляются как часть той же системы, что и модули, поэтому нагрузку считают до отгрузки, а не после отказа.",
       "fr": "Drivers étanches, antiprojection et en coffret, en 12 V et 24 V, de 300 à 400 W. Fournis comme partie du même système que les modules : la charge est calculée avant expédition, pas après une panne.",
       "ja": "防水・防雨・ボックス型ドライバ、12 V と 24 V、300〜400 W。モジュールと同じシステムとして供給するため、故障後にではなく出荷前に負荷を計算します。",
-      "ko": "방수·방우·박스형 드라이버, 12 V와 24 V, 300~400 W. 모듈과 같은 시스템으로 공급하므로 고장 후가 아니라 출하 전에 부하를 계산합니다."
+      "ko": "방수·방우·박스형 드라이버, 12 V와 24 V, 300~400 W. 모듈과 같은 시스템으로 공급하므로 고장 후가 아니라 출하 전에 부하를 계산합니다.",
+      "pt": "Drivers à prova de água, à prova de chuva e em caixa, em 12 V e 24 V, de 300 W a 400 W. Fornecidos como parte do mesmo sistema dos módulos, então a carga é calculada antes de o pedido sair, e não depois de uma falha."
     },
     "overview": {
       "en": "Three housings for three installation realities: fully potted for exterior signs where rain hits the housing directly, rainproof for sheltered canopies, and ventilated box type for plant rooms where heat has somewhere to go. Output is constant voltage. Because the driver and the module come from one supplier, a warranty claim cannot be passed between two companies.",
@@ -738,7 +795,8 @@
       "ru": "Три корпуса под три реальности монтажа: полностью залитый — для уличных вывесок, где дождь бьёт прямо по корпусу; брызгозащищённый — под навесом; вентилируемый корпусной — для щитовых, где теплу есть куда уйти. Выход — стабилизированное напряжение. Драйвер и модуль от одного поставщика, поэтому гарантийный случай не перекидывается между двумя компаниями.",
       "fr": "Trois boîtiers pour trois réalités d’installation : entièrement encapsulé pour les enseignes extérieures où la pluie frappe le boîtier, antiprojection sous auvent, et coffret ventilé pour les locaux techniques où la chaleur peut s’évacuer. Sortie à tension constante. Driver et module venant du même fournisseur, aucun litige de garantie ne se renvoie entre deux sociétés.",
       "ja": "3 つの筐体は 3 つの設置状況に対応します。完全封止は雨が筐体に直接当たる屋外看板用、防雨型は庇の下、通気ボックス型は熱の逃げ場がある電源室用です。出力は定電圧。ドライバとモジュールが同じ供給元なので、保証の押し付け合いが起きません。",
-      "ko": "세 가지 하우징은 세 가지 설치 환경에 대응합니다. 완전 포팅은 비가 하우징에 직접 맞는 옥외 간판용, 방우형은 캐노피 아래, 통풍 박스형은 열이 빠져나갈 곳이 있는 전기실용입니다. 출력은 정전압. 드라이버와 모듈이 같은 공급사라 보증 책임을 두 회사가 떠넘길 수 없습니다."
+      "ko": "세 가지 하우징은 세 가지 설치 환경에 대응합니다. 완전 포팅은 비가 하우징에 직접 맞는 옥외 간판용, 방우형은 캐노피 아래, 통풍 박스형은 열이 빠져나갈 곳이 있는 전기실용입니다. 출력은 정전압. 드라이버와 모듈이 같은 공급사라 보증 책임을 두 회사가 떠넘길 수 없습니다.",
+      "pt": "Três carcaças para três realidades de instalação: totalmente envasada para letreiros externos onde a chuva bate direto na carcaça, à prova de chuva para marquises abrigadas e caixa ventilada para casas de máquinas onde o calor tem para onde ir. A saída é em tensão constante. Como o driver e o módulo vêm de um só fornecedor, uma garantia não fica sendo passada entre duas empresas."
     },
     "highlights": [
       {
@@ -751,7 +809,8 @@
           "ru": "300–400 Вт",
           "fr": "300–400 W",
           "ja": "300〜400 W",
-          "ko": "300~400 W"
+          "ko": "300~400 W",
+          "pt": "300–400 W"
         },
         "text": {
           "en": "One supply carries a full sign face, reducing driver count and the junction boxes that go with them.",
@@ -762,7 +821,8 @@
           "ru": "Один блок тянет всю лицевую часть вывески, сокращая число драйверов и клеммных коробок.",
           "fr": "Une alimentation porte une face d’enseigne entière, réduisant le nombre de drivers et de boîtes de jonction.",
           "ja": "1 台で看板の片面をまかなえ、ドライバ数と付随する分電盤が減ります。",
-          "ko": "전원 하나로 간판 면 하나를 감당해 드라이버와 정션박스 수가 줄어듭니다."
+          "ko": "전원 하나로 간판 면 하나를 감당해 드라이버와 정션박스 수가 줄어듭니다.",
+          "pt": "Uma fonte carrega uma face inteira de letreiro, reduzindo o número de drivers e as caixas de passagem que vêm com eles."
         }
       },
       {
@@ -775,7 +835,8 @@
           "ru": "12 В и 24 В",
           "fr": "12 V et 24 V",
           "ja": "12 V と 24 V",
-          "ko": "12 V와 24 V"
+          "ko": "12 V와 24 V",
+          "pt": "12 V e 24 V"
         },
         "text": {
           "en": "Match the module voltage exactly. 24 V halves the current for the same wattage on long runs.",
@@ -786,7 +847,8 @@
           "ru": "Строго под напряжение модуля. На длинных линиях 24 В при той же мощности дают вдвое меньший ток.",
           "fr": "À faire correspondre exactement à la tension du module. Sur de longues lignes, le 24 V divise le courant par deux à puissance égale.",
           "ja": "モジュールの電圧と正確に合わせてください。長い配線では同じワット数で 24 V の電流が半分になります。",
-          "ko": "모듈 전압과 정확히 맞추십시오. 긴 배선에서 같은 와트면 24 V 전류가 절반입니다."
+          "ko": "모듈 전압과 정확히 맞추십시오. 긴 배선에서 같은 와트면 24 V 전류가 절반입니다.",
+          "pt": "Case exatamente com a tensão do módulo. 24 V reduz o corrente pela metade para a mesma potência em trechos longos."
         }
       },
       {
@@ -799,7 +861,8 @@
           "ru": "Три корпуса",
           "fr": "Trois boîtiers",
           "ja": "3 つの筐体",
-          "ko": "세 가지 하우징"
+          "ko": "세 가지 하우징",
+          "pt": "Três carcaças"
         },
         "text": {
           "en": "Potted, rainproof and box type for exterior, canopy and plant-room installation.",
@@ -810,7 +873,8 @@
           "ru": "Залитый, брызгозащищённый и корпусной — для улицы, под навесом и в щитовой.",
           "fr": "Encapsulé, antiprojection et coffret, pour l’extérieur, sous auvent et en local technique.",
           "ja": "封止型・防雨型・ボックス型で、屋外・庇下・電源室にそれぞれ対応します。",
-          "ko": "포팅·방우·박스형으로 옥외, 캐노피 아래, 전기실에 각각 대응합니다."
+          "ko": "포팅·방우·박스형으로 옥외, 캐노피 아래, 전기실에 각각 대응합니다.",
+          "pt": "Envasada, à prova de chuva e em caixa para instalação externa, sob marquise e em casa de máquinas."
         }
       },
       {
@@ -823,7 +887,8 @@
           "ru": "Подобрано под нагрузку",
           "fr": "Dimensionné sur la charge",
           "ja": "負荷に合わせた選定",
-          "ko": "부하에 맞춘 선정"
+          "ko": "부하에 맞춘 선정",
+          "pt": "Dimensionada para a carga"
         },
         "text": {
           "en": "We size the driver against the actual module count and leave headroom for inrush at switch-on.",
@@ -834,7 +899,8 @@
           "ru": "Считаем драйвер по фактическому числу модулей и оставляем запас на пусковой ток.",
           "fr": "Nous dimensionnons le driver sur le nombre réel de modules et gardons une marge pour l’appel de courant à l’allumage.",
           "ja": "実際のモジュール数でドライバを選定し、点灯時の突入電流分の余裕を残します。",
-          "ko": "실제 모듈 수로 드라이버를 산정하고 점등 시 돌입전류 여유를 둡니다."
+          "ko": "실제 모듈 수로 드라이버를 산정하고 점등 시 돌입전류 여유를 둡니다.",
+          "pt": "Dimensionamos o driver pela contagem real de módulos e deixamos folga para a corrente de partida."
         }
       }
     ],
@@ -854,7 +920,8 @@
           "ru": "Какой запас оставлять?",
           "fr": "Quelle marge prévoir ?",
           "ja": "余裕はどのくらい見ますか。",
-          "ko": "여유를 얼마나 두어야 하나요?"
+          "ko": "여유를 얼마나 두어야 하나요?",
+          "pt": "Quanta folga devo deixar?"
         },
         "a": {
           "en": "Plan for about 20 % above the connected load. Drivers dislike running at 100 % in a closed box, and inrush on switch-on is higher than the steady figure.",
@@ -865,7 +932,8 @@
           "ru": "Планируйте около 20 % сверх подключённой нагрузки. Драйверы плохо переносят работу на 100 % в закрытом корпусе, а пусковой ток выше рабочего.",
           "fr": "Prévoyez environ 20 % au-dessus de la charge raccordée. Les drivers supportent mal 100 % en coffret fermé, et l’appel de courant au démarrage dépasse le régime établi.",
           "ja": "接続負荷の 20 % 程度上を見てください。密閉ボックス内での 100 % 運転はドライバに厳しく、点灯時の突入電流は定常値より大きくなります。",
-          "ko": "연결 부하의 약 20 % 위로 잡으십시오. 밀폐 박스에서 100 % 운전은 드라이버에 부담이고 점등 돌입전류가 정상값보다 큽니다."
+          "ko": "연결 부하의 약 20 % 위로 잡으십시오. 밀폐 박스에서 100 % 운전은 드라이버에 부담이고 점등 돌입전류가 정상값보다 큽니다.",
+          "pt": "Planeje cerca de 20 % acima da carga conectada. Drivers não gostam de rodar a 100 % em caixa fechada, e a corrente de partida é maior que o valor em regime."
         }
       },
       {
@@ -878,7 +946,8 @@
           "ru": "Герметичный или брызгозащищённый?",
           "fr": "Étanche ou antiprojection ?",
           "ja": "防水と防雨のどちらですか。",
-          "ko": "방수인가요, 방우인가요?"
+          "ko": "방수인가요, 방우인가요?",
+          "pt": "À prova de água ou à prova de chuva?"
         },
         "a": {
           "en": "Waterproof where rain can hit the housing directly. Rainproof only under a canopy — the difference is the gasket and the potted output.",
@@ -889,7 +958,8 @@
           "ru": "Герметичный — там, где дождь попадает прямо на корпус; брызгозащищённый — только под навесом. Разница в уплотнении и залитом выходе.",
           "fr": "Étanche là où la pluie frappe directement le boîtier ; antiprojection seulement sous auvent. La différence tient au joint et à la sortie encapsulée.",
           "ja": "雨が筐体に直接当たるなら防水、庇の下なら防雨です。差はガスケットと封止された出力部にあります。",
-          "ko": "비가 하우징에 직접 맞으면 방수, 캐노피 아래면 방우입니다. 차이는 개스킷과 포팅된 출력부입니다."
+          "ko": "비가 하우징에 직접 맞으면 방수, 캐노피 아래면 방우입니다. 차이는 개스킷과 포팅된 출력부입니다.",
+          "pt": "À prova de água onde a chuva pode bater direto na carcaça. À prova de chuva só sob marquise — a diferença está na junta e na saída envasada."
         }
       },
       {
@@ -902,7 +972,8 @@
           "ru": "Можно ли блок 220 В использовать в сети 110 В?",
           "fr": "Un modèle 220 V peut-il servir sur un marché en 110 V ?",
           "ja": "220 V 仕様を 110 V の市場で使えますか。",
-          "ko": "220 V 제품을 110 V 시장에 쓸 수 있나요?"
+          "ko": "220 V 제품을 110 V 시장에 쓸 수 있나요?",
+          "pt": "Posso usar uma unidade 220 V em um mercado 110 V?"
         },
         "a": {
           "en": "No. Input voltage is fixed at order time and cannot be converted in the field, so state the destination market when you request the quotation.",
@@ -913,7 +984,8 @@
           "ru": "Нет. Входное напряжение фиксируется при заказе и в поле не переделывается — указывайте рынок назначения в запросе.",
           "fr": "Non. La tension d’entrée est fixée à la commande et ne se convertit pas sur site : précisez le marché de destination dans la demande.",
           "ja": "いいえ。入力電圧は受注時に固定され、現場での変更はできません。お見積り依頼時に仕向地をお知らせください。",
-          "ko": "아니요. 입력 전압은 주문 시 고정되며 현장에서 변경할 수 없습니다. 견적 요청 시 목적 시장을 알려주십시오."
+          "ko": "아니요. 입력 전압은 주문 시 고정되며 현장에서 변경할 수 없습니다. 견적 요청 시 목적 시장을 알려주십시오.",
+          "pt": "Não. A tensão de entrada é fixada no pedido e não pode ser convertida em campo, então informe o mercado de destino ao pedir o orçamento."
         }
       }
     ]
@@ -930,7 +1002,8 @@
       "ru": "Линзы и аксессуары",
       "fr": "Lentilles et accessoires",
       "ja": "レンズ・付属品",
-      "ko": "렌즈·액세서리"
+      "ko": "렌즈·액세서리",
+      "pt": "Lentes e acessórios"
     },
     "tagline": {
       "en": "Optical lenses moulded in-house, plus harnesses, adhesive backing and mounting kits.",
@@ -941,7 +1014,8 @@
       "ru": "Оптические линзы собственного производства, жгуты, клейкая основа и крепёж.",
       "fr": "Lentilles optiques moulées en interne, faisceaux, adhésif et kits de fixation.",
       "ja": "自社成型の光学レンズ、ハーネス、粘着シート、取付キット。",
-      "ko": "자체 성형 광학 렌즈와 배선 하네스, 접착면, 설치 키트."
+      "ko": "자체 성형 광학 렌즈와 배선 하네스, 접착면, 설치 키트.",
+      "pt": "Lentes ópticas moldadas em casa, mais chicotes, adesivo e kits de fixação."
     },
     "applications": [
       "channel-letters"
@@ -955,7 +1029,8 @@
       "ru": "Оптические линзы собственного производства, а также жгуты, клеевой слой и монтажные комплекты. Именно эти детали решают, читается модуль как комплектующее или как готовый светильник.",
       "fr": "Lentilles optiques moulées en interne, plus faisceaux, adhésif et kits de montage. Ce sont ces pièces qui décident si un module se lit comme un composant ou comme un luminaire fini.",
       "ja": "自社成形の光学レンズに、ハーネス、粘着、取付キットを加えたものです。モジュールが部品に見えるか完成照明に見えるかは、これらの部品で決まります。",
-      "ko": "자사 성형 광학 렌즈와 하네스, 접착, 장착 키트입니다. 모듈이 부품으로 보이는지 완성 조명으로 보이는지를 이 부품들이 결정합니다."
+      "ko": "자사 성형 광학 렌즈와 하네스, 접착, 장착 키트입니다. 모듈이 부품으로 보이는지 완성 조명으로 보이는지를 이 부품들이 결정합니다.",
+      "pt": "Lentes ópticas moldadas em casa, mais chicotes, adesivo de dupla face e kits de fixação. São as peças que decidem se um módulo lê como componente ou como luminária pronta."
     },
     "overview": {
       "en": "A lens is designed around the chip, not around a catalogue number: beam angle, uniformity and the cut-off at the edge of a letter face are all set by the profile. Because the mould is ours, a custom angle is a tooling decision rather than a sourcing project. Harnesses, connectors, double-sided backing and clip sets come from the same building, so a kit arrives complete and nobody stops the line for a missing bracket.",
@@ -966,7 +1041,8 @@
       "ru": "Линза проектируется под чип, а не под каталожный номер: угол луча, равномерность и срез на краю лицевой панели задаёт профиль. Форма наша, поэтому смена угла — решение по оснастке, а не закупочный проект. Жгуты, разъёмы, двусторонний скотч и клипсы — из того же цеха, поэтому комплект приходит полным и линия не встаёт из-за одного кронштейна.",
       "fr": "Une lentille se conçoit autour de la puce, pas autour d’une référence de catalogue : angle de faisceau, uniformité et coupure au bord de la face sont fixés par le profil. Le moule étant le nôtre, changer d’angle est une décision d’outillage, pas un projet d’achat. Faisceaux, connecteurs, adhésif double face et clips viennent du même site : le kit arrive complet et personne n’arrête la ligne pour un support manquant.",
       "ja": "レンズはカタログ番号ではなくチップを中心に設計します。配光角、均一性、文字面の端での減衰はすべてプロファイルで決まります。金型が自社なので、角度変更は調達案件ではなく型の判断です。ハーネス、コネクタ、両面粘着、クリップも同じ工場から出るため、キットは揃った状態で届き、金具 1 つの欠品でラインが止まることはありません。",
-      "ko": "렌즈는 카탈로그 번호가 아니라 칩을 기준으로 설계합니다. 배광 각도, 균일도, 글자 면 가장자리의 컷오프가 모두 프로파일로 정해집니다. 금형이 자사 것이므로 각도 변경은 조달 프로젝트가 아니라 금형 결정입니다. 하네스·커넥터·양면 접착·클립도 같은 건물에서 나오므로 키트가 완전한 상태로 도착하고 브래킷 하나 때문에 라인이 멈추지 않습니다."
+      "ko": "렌즈는 카탈로그 번호가 아니라 칩을 기준으로 설계합니다. 배광 각도, 균일도, 글자 면 가장자리의 컷오프가 모두 프로파일로 정해집니다. 금형이 자사 것이므로 각도 변경은 조달 프로젝트가 아니라 금형 결정입니다. 하네스·커넥터·양면 접착·클립도 같은 건물에서 나오므로 키트가 완전한 상태로 도착하고 브래킷 하나 때문에 라인이 멈추지 않습니다.",
+      "pt": "Uma lente é desenhada em torno do chip, não de um número de catálogo: ângulo de feixe, uniformidade e o corte na borda da face da letra são definidos pelo perfil. Como o molde é nosso, um ângulo sob medida é uma decisão de ferramental, não um projeto de compra. Chicotes, conectores, adesivo dupla face e conjuntos de clipes saem do mesmo galpão, então o kit chega completo e ninguém para a linha por falta de um suporte."
     },
     "highlights": [
       {
@@ -979,7 +1055,8 @@
           "ru": "Свои пресс-формы",
           "fr": "Moules maison",
           "ja": "自社金型",
-          "ko": "자사 금형"
+          "ko": "자사 금형",
+          "pt": "Moldes próprios"
         },
         "text": {
           "en": "A beam angle change is a mould change here, not a supplier negotiation.",
@@ -990,7 +1067,8 @@
           "ru": "Изменить угол луча здесь — значит изменить форму, а не договориться с поставщиком.",
           "fr": "Changer d’angle de faisceau, ici, c’est changer de moule, pas négocier avec un fournisseur.",
           "ja": "ここでは配光角の変更は金型の変更であり、仕入先との交渉ではありません。",
-          "ko": "여기서 배광 각도 변경은 금형 변경이며 공급사 협상이 아닙니다."
+          "ko": "여기서 배광 각도 변경은 금형 변경이며 공급사 협상이 아닙니다.",
+          "pt": "Mudar o ângulo de feixe aqui é mudar o molde, não negociar com fornecedor."
         }
       },
       {
@@ -1003,7 +1081,8 @@
           "ru": "Комплект целиком",
           "fr": "Kit complet",
           "ja": "キット完備",
-          "ko": "완전한 키트"
+          "ko": "완전한 키트",
+          "pt": "Kit completo"
         },
         "text": {
           "en": "Lens, harness, backing and clips ship together — no missing part on the assembly line.",
@@ -1014,7 +1093,8 @@
           "ru": "Линза, жгут, скотч и клипсы едут вместе — на сборке ничего не пропадает.",
           "fr": "Lentille, faisceau, adhésif et clips partent ensemble — aucune pièce manquante sur la ligne.",
           "ja": "レンズ、ハーネス、粘着、クリップをまとめて出荷。組立ラインで欠品が出ません。",
-          "ko": "렌즈·하네스·접착·클립을 함께 출하합니다. 조립 라인에서 결품이 없습니다."
+          "ko": "렌즈·하네스·접착·클립을 함께 출하합니다. 조립 라인에서 결품이 없습니다.",
+          "pt": "Lente, chicote, adesivo e clipes embarcam juntos — nenhuma peça faltando na linha."
         }
       },
       {
@@ -1027,7 +1107,8 @@
           "ru": "Равномерность у края",
           "fr": "Uniformité au bord",
           "ja": "端部の均一性",
-          "ko": "가장자리 균일도"
+          "ko": "가장자리 균일도",
+          "pt": "Uniformidade na borda"
         },
         "text": {
           "en": "Profiles tuned for letter faces, where the fall-off at the return is what the eye catches first.",
@@ -1038,7 +1119,8 @@
           "ru": "Профили настроены под лицевые панели букв: именно спад у отбортовки глаз замечает первым.",
           "fr": "Des profils réglés pour les faces de lettres : c’est la décroissance au retour que l’œil attrape en premier.",
           "ja": "文字面向けに調整したプロファイル。目が最初に捉えるのは戻り部分の減衰です。",
-          "ko": "글자 면에 맞춘 프로파일. 눈이 가장 먼저 잡는 것은 되돌림부의 감쇠입니다."
+          "ko": "글자 면에 맞춘 프로파일. 눈이 가장 먼저 잡는 것은 되돌림부의 감쇠입니다.",
+          "pt": "Perfis ajustados para faces de letra, onde a queda na aba é o que o olho percebe primeiro."
         }
       },
       {
@@ -1051,7 +1133,8 @@
           "ru": "Индивидуальный угол",
           "fr": "Angle sur mesure",
           "ja": "カスタム角度",
-          "ko": "맞춤 각도"
+          "ko": "맞춤 각도",
+          "pt": "Ângulo sob medida"
         },
         "text": {
           "en": "From a drawing to a sample without leaving the factory.",
@@ -1062,7 +1145,8 @@
           "ru": "От чертежа до образца, не выходя за ворота завода.",
           "fr": "Du plan à l’échantillon sans quitter l’usine.",
           "ja": "図面から試作まで工場内で完結します。",
-          "ko": "도면에서 샘플까지 공장 밖으로 나가지 않습니다."
+          "ko": "도면에서 샘플까지 공장 밖으로 나가지 않습니다.",
+          "pt": "Do desenho à amostra sem sair da fábrica."
         }
       }
     ],
@@ -1082,7 +1166,8 @@
           "ru": "Можете подобрать линзу под наш модуль?",
           "fr": "Pouvez-vous adapter une lentille à notre module existant ?",
           "ja": "既存モジュールに合わせたレンズは可能ですか。",
-          "ko": "기존 모듈에 맞는 렌즈를 만들 수 있나요?"
+          "ko": "기존 모듈에 맞는 렌즈를 만들 수 있나요?",
+          "pt": "Vocês adaptam uma lente ao nosso módulo atual?"
         },
         "a": {
           "en": "Send the module footprint and the chip position. If an existing mould is close we adjust the profile; if not, we quote a new tool.",
@@ -1093,7 +1178,8 @@
           "ru": "Пришлите посадочные размеры модуля и положение чипа. Если есть близкая форма — правим профиль, если нет — считаем новую оснастку.",
           "fr": "Envoyez l’encombrement du module et la position de la puce. Si un moule proche existe, nous ajustons le profil ; sinon, nous chiffrons un nouvel outillage.",
           "ja": "モジュールの外形とチップ位置をお送りください。近い金型があればプロファイルを調整し、なければ新規型をお見積りします。",
-          "ko": "모듈 외형과 칩 위치를 보내주십시오. 비슷한 금형이 있으면 프로파일을 조정하고, 없으면 신규 금형을 견적합니다."
+          "ko": "모듈 외형과 칩 위치를 보내주십시오. 비슷한 금형이 있으면 프로파일을 조정하고, 없으면 신규 금형을 견적합니다.",
+          "pt": "Envie o footprint do módulo e a posição do chip. Se um molde existente estiver próximo, ajustamos o perfil; se não, cotamos ferramental novo."
         }
       },
       {
@@ -1106,7 +1192,8 @@
           "ru": "Линзы продаются отдельно?",
           "fr": "Vendez-vous les lentilles seules ?",
           "ja": "レンズのみの購入はできますか。",
-          "ko": "렌즈만 구매할 수 있나요?"
+          "ko": "렌즈만 구매할 수 있나요?",
+          "pt": "Vocês vendem lentes separadas?"
         },
         "a": {
           "en": "Yes, as spares or to customers who assemble elsewhere. A minimum quantity applies because they are moulded in runs.",
@@ -1117,7 +1204,8 @@
           "ru": "Да, как запчасть или для клиентов, собирающих сами. Есть минимальная партия, потому что линзы льют сериями.",
           "fr": "Oui, en pièce de rechange ou pour des clients qui assemblent eux-mêmes. Un minimum s’applique, car elles sont moulées par séries.",
           "ja": "はい。補修部品として、または自社組立のお客様向けに販売します。ロット成形のため最小数量があります。",
-          "ko": "네. 예비품 또는 자체 조립 고객에게 판매합니다. 로트 성형이라 최소 수량이 있습니다."
+          "ko": "네. 예비품 또는 자체 조립 고객에게 판매합니다. 로트 성형이라 최소 수량이 있습니다.",
+          "pt": "Sim, como reposição ou para clientes que montam em outro lugar. Há quantidade mínima porque são moldadas em batelada."
         }
       },
       {
@@ -1130,7 +1218,8 @@
           "ru": "Сколько занимает новая линза?",
           "fr": "Combien de temps pour une nouvelle lentille ?",
           "ja": "新しいレンズはどのくらいかかりますか。",
-          "ko": "새 렌즈는 얼마나 걸리나요?"
+          "ko": "새 렌즈는 얼마나 걸리나요?",
+          "pt": "Quanto tempo leva uma lente nova?"
         },
         "a": {
           "en": "A new mould is quoted with its own sample schedule — it runs longer than a production order and is priced as tooling, separately from the parts.",
@@ -1141,7 +1230,8 @@
           "ru": "Новая форма считается со своим графиком образцов — дольше серийного заказа и отдельной строкой как оснастка, не как детали.",
           "fr": "Un nouveau moule est chiffré avec son propre calendrier d’échantillons : plus long qu’une commande de série, et facturé comme outillage, séparément des pièces.",
           "ja": "新規金型は独自の試作日程で見積ります。量産注文より長く、部品代とは別に型費として計上します。",
-          "ko": "신규 금형은 별도 샘플 일정으로 견적합니다. 양산 주문보다 길고 부품 가격과 별도로 금형비로 계산합니다."
+          "ko": "신규 금형은 별도 샘플 일정으로 견적합니다. 양산 주문보다 길고 부품 가격과 별도로 금형비로 계산합니다.",
+          "pt": "Um molde novo é cotado com o seu próprio cronograma de amostra — roda mais devagar que um pedido de produção e é cobrado como ferramental, separado das peças."
         }
       }
     ]
@@ -1158,7 +1248,8 @@
       "ru": "OEM / ODM под заказ",
       "fr": "OEM / ODM sur mesure",
       "ja": "OEM / ODM 受託",
-      "ko": "OEM / ODM 맞춤"
+      "ko": "OEM / ODM 맞춤",
+      "pt": "OEM / ODM sob medida"
     },
     "tagline": {
       "en": "Private label silkscreen, custom CCT and wattage, bespoke packaging.",
@@ -1169,7 +1260,8 @@
       "ru": "Своя маркировка, индивидуальная CCT и мощность, собственная упаковка.",
       "fr": "Marquage en marque blanche, CCT et puissance sur mesure, emballage dédié.",
       "ja": "プライベートブランド印刷、CCT・ワット数カスタム、専用梱包。",
-      "ko": "자체 브랜드 인쇄, 맞춤 CCT·와트, 전용 포장."
+      "ko": "자체 브랜드 인쇄, 맞춤 CCT·와트, 전용 포장.",
+      "pt": "Serigrafia de marca própria, CCT e potência sob medida, embalagem dedicada."
     },
     "applications": [
       "channel-letters",
@@ -1184,7 +1276,8 @@
       "ru": "Своя шелкография, индивидуальная цветовая температура и мощность, собственная упаковка. Для дистрибьюторов и вывесочных компаний, которым нужно, чтобы продукт нёс их имя, а не наше.",
       "fr": "Sérigraphie en marque propre, température de couleur et puissance sur mesure, packaging dédié. Pour les distributeurs et enseignistes qui veulent un produit à leur nom, pas au nôtre.",
       "ja": "プライベートブランドのシルク印刷、色温度・ワット数のカスタム、専用包装。製品に当社ではなく自社名を載せたい代理店・看板会社向けです。",
-      "ko": "자사 브랜드 실크 인쇄, 맞춤 색온도와 와트, 전용 포장. 제품에 저희가 아닌 자기 이름을 실어야 하는 유통사와 간판 회사용입니다."
+      "ko": "자사 브랜드 실크 인쇄, 맞춤 색온도와 와트, 전용 포장. 제품에 저희가 아닌 자기 이름을 실어야 하는 유통사와 간판 회사용입니다.",
+      "pt": "Serigrafia de marca própria, CCT e potência sob medida, embalagem dedicada. Para distribuidores e empresas de letreiros que precisam que o produto leve o nome deles, não o nosso."
     },
     "overview": {
       "en": "OEM work starts with the drawing, not the catalogue: a housing, a chip, an angle and a label. Tooling is quoted separately from production, so the cost of a custom part is visible instead of buried in the unit price. Packaging, manuals and barcodes are produced to your artwork, and a pre-production sample is approved before the run starts. Your brand appears on the part; ours does not.",
@@ -1195,7 +1288,8 @@
       "ru": "OEM начинается с чертежа, а не с каталога: корпус, чип, угол, этикетка. Оснастка считается отдельно от производства, поэтому стоимость индивидуальной детали видна, а не спрятана в цене за штуку. Упаковка, инструкции и штрихкоды делаются по вашим файлам, а предсерийный образец утверждается до запуска. На изделии ваш бренд, нашего нет.",
       "fr": "L’OEM part du plan, pas du catalogue : un boîtier, une puce, un angle, une étiquette. L’outillage est chiffré séparément de la production, donc le coût d’une pièce sur mesure reste visible au lieu d’être noyé dans le prix unitaire. Packaging, notices et codes-barres sont produits selon vos fichiers, et un échantillon de pré-série est validé avant le lancement. Votre marque figure sur la pièce, pas la nôtre.",
       "ja": "OEM はカタログではなく図面から始まります。筐体、チップ、角度、ラベル。金型費は量産と分けて見積るため、カスタム部品のコストが単価に埋もれず見えます。包装・説明書・バーコードは貴社データどおりに製作し、量産前に産前サンプルを承認します。製品に載るのは貴社ブランドで、当社の名前は出ません。",
-      "ko": "OEM은 카탈로그가 아니라 도면에서 시작합니다. 하우징, 칩, 각도, 라벨. 금형비는 양산과 분리해 견적하므로 맞춤 부품 원가가 단가에 묻히지 않고 보입니다. 포장·설명서·바코드는 귀사 자료대로 제작하고 양산 전에 사전 샘플을 승인합니다. 제품에는 귀사 브랜드가 들어가고 저희 이름은 나오지 않습니다."
+      "ko": "OEM은 카탈로그가 아니라 도면에서 시작합니다. 하우징, 칩, 각도, 라벨. 금형비는 양산과 분리해 견적하므로 맞춤 부품 원가가 단가에 묻히지 않고 보입니다. 포장·설명서·바코드는 귀사 자료대로 제작하고 양산 전에 사전 샘플을 승인합니다. 제품에는 귀사 브랜드가 들어가고 저희 이름은 나오지 않습니다.",
+      "pt": "O trabalho OEM começa pelo desenho, não pelo catálogo: uma carcaça, um chip, um ângulo e um rótulo. O ferramental é cotado separado da produção, então o custo de uma peça sob medida fica visível em vez de enterrado no preço unitário. Embalagem, manuais e códigos de barras são produzidos com a sua arte, e uma amostra pré-produção é aprovada antes de a série começar. A sua marca aparece na peça; a nossa, não."
     },
     "highlights": [
       {
@@ -1208,7 +1302,8 @@
           "ru": "Ваше имя на изделии",
           "fr": "Votre nom sur la pièce",
           "ja": "製品に貴社名",
-          "ko": "제품에 귀사 이름"
+          "ko": "제품에 귀사 이름",
+          "pt": "Seu nome na peça"
         },
         "text": {
           "en": "Silkscreen, label and packaging carry your brand. Ours does not appear anywhere on the product.",
@@ -1219,7 +1314,8 @@
           "ru": "Шелкография, этикетка и упаковка несут ваш бренд. Наш не появляется нигде на изделии.",
           "fr": "Sérigraphie, étiquette et packaging portent votre marque. La nôtre n’apparaît nulle part sur le produit.",
           "ja": "シルク印刷・ラベル・包装に貴社ブランドを載せます。当社名は製品のどこにも出ません。",
-          "ko": "실크 인쇄·라벨·포장에 귀사 브랜드를 넣습니다. 저희 이름은 제품 어디에도 나오지 않습니다."
+          "ko": "실크 인쇄·라벨·포장에 귀사 브랜드를 넣습니다. 저희 이름은 제품 어디에도 나오지 않습니다.",
+          "pt": "Serigrafia, rótulo e embalagem levam a sua marca. A nossa não aparece em lugar nenhum do produto."
         }
       },
       {
@@ -1232,7 +1328,8 @@
           "ru": "Своя цветовая температура и мощность",
           "fr": "Température et puissance sur mesure",
           "ja": "色温度とワット数のカスタム",
-          "ko": "맞춤 색온도와 와트"
+          "ko": "맞춤 색온도와 와트",
+          "pt": "CCT e potência sob medida"
         },
         "text": {
           "en": "A specific Kelvin or a specific wattage, built to the drawing rather than to the nearest catalogue item.",
@@ -1243,7 +1340,8 @@
           "ru": "Заданный кельвин или заданная мощность — по чертежу, а не по ближайшей каталожной позиции.",
           "fr": "Un kelvin précis ou une puissance précise, fabriqués selon le plan et non selon l’article de catalogue le plus proche.",
           "ja": "指定のケルビンやワット数を、カタログ上の近い品ではなく図面どおりに作ります。",
-          "ko": "지정 켈빈이나 지정 와트를 카탈로그의 가장 가까운 품목이 아니라 도면대로 만듭니다."
+          "ko": "지정 켈빈이나 지정 와트를 카탈로그의 가장 가까운 품목이 아니라 도면대로 만듭니다.",
+          "pt": "Um Kelvin específico ou uma potência específica, feito pelo desenho e não pelo item mais próximo do catálogo."
         }
       },
       {
@@ -1256,7 +1354,8 @@
           "ru": "Оснастка отдельной строкой",
           "fr": "Outillage chiffré à part",
           "ja": "型費を明示",
-          "ko": "금형비 공개"
+          "ko": "금형비 공개",
+          "pt": "Ferramental cotado aberto"
         },
         "text": {
           "en": "Mould cost is its own line, so the unit price stays comparable with the standard part.",
@@ -1267,7 +1366,8 @@
           "ru": "Стоимость формы — отдельная строка, поэтому цена за штуку остаётся сопоставимой со стандартной деталью.",
           "fr": "Le coût du moule est une ligne à part, le prix unitaire reste comparable à celui de la pièce standard.",
           "ja": "金型費は独立した行なので、単価は標準品と比較できます。",
-          "ko": "금형비는 별도 항목이라 단가는 표준품과 비교할 수 있습니다."
+          "ko": "금형비는 별도 항목이라 단가는 표준품과 비교할 수 있습니다.",
+          "pt": "O custo do molde é uma linha própria, então o preço unitário continua comparável ao da peça padrão."
         }
       },
       {
@@ -1280,7 +1380,8 @@
           "ru": "Образец до серии",
           "fr": "Échantillon avant série",
           "ja": "量産前のサンプル",
-          "ko": "양산 전 샘플"
+          "ko": "양산 전 샘플",
+          "pt": "Amostra antes da série"
         },
         "text": {
           "en": "A pre-production sample is approved in writing before mass production starts.",
@@ -1291,7 +1392,8 @@
           "ru": "Предсерийный образец утверждается письменно до запуска массового производства.",
           "fr": "Un échantillon de pré-série est approuvé par écrit avant le lancement de la production.",
           "ja": "産前サンプルを書面で承認してから量産に入ります。",
-          "ko": "사전 샘플을 서면 승인한 뒤 양산을 시작합니다."
+          "ko": "사전 샘플을 서면 승인한 뒤 양산을 시작합니다.",
+          "pt": "Uma amostra pré-produção é aprovada por escrito antes de a produção em massa começar."
         }
       }
     ],
@@ -1312,7 +1414,8 @@
           "ru": "Каков минимум для private label?",
           "fr": "Quel minimum pour la marque propre ?",
           "ja": "プライベートブランドの最小数量は。",
-          "ko": "자사 브랜드 최소 수량은?"
+          "ko": "자사 브랜드 최소 수량은?",
+          "pt": "Qual é o mínimo para marca própria?"
         },
         "a": {
           "en": "Silkscreen on a standard module starts at the standard MOQ. A new housing or a new lens is a tooling project with its own minimum.",
@@ -1323,7 +1426,8 @@
           "ru": "Шелкография на стандартном модуле — от стандартного MOQ. Новый корпус или линза — проект оснастки со своим минимумом.",
           "fr": "La sérigraphie sur un module standard démarre au MOQ standard. Un nouveau boîtier ou une nouvelle lentille est un projet d’outillage avec son propre minimum.",
           "ja": "標準モジュールへの印刷は標準 MOQ からです。新しい筐体やレンズは金型案件で、独自の最小数量があります。",
-          "ko": "표준 모듈 인쇄는 표준 MOQ부터입니다. 새 하우징이나 렌즈는 금형 프로젝트로 별도 최소 수량이 있습니다."
+          "ko": "표준 모듈 인쇄는 표준 MOQ부터입니다. 새 하우징이나 렌즈는 금형 프로젝트로 별도 최소 수량이 있습니다.",
+          "pt": "Serigrafia em módulo padrão parte do MOQ padrão. Uma carcaça nova ou uma lente nova é um projeto de ferramental com mínimo próprio."
         }
       },
       {
@@ -1336,7 +1440,8 @@
           "ru": "Подписываете NDA?",
           "fr": "Signez-vous un NDA ?",
           "ja": "NDA は締結しますか。",
-          "ko": "NDA를 체결하나요?"
+          "ko": "NDA를 체결하나요?",
+          "pt": "Vocês assinam NDA?"
         },
         "a": {
           "en": "Yes, before any drawings are exchanged. Your artwork and drawings are not shown to other customers.",
@@ -1347,7 +1452,8 @@
           "ru": "Да, до обмена любыми чертежами. Ваши файлы и чертежи не показываем другим клиентам.",
           "fr": "Oui, avant tout échange de plans. Vos fichiers et plans ne sont pas montrés à d’autres clients.",
           "ja": "はい、図面のやり取りの前に締結します。貴社のデータや図面を他の顧客に見せることはありません。",
-          "ko": "네, 도면 교환 전에 체결합니다. 귀사 자료와 도면을 다른 고객에게 보여주지 않습니다."
+          "ko": "네, 도면 교환 전에 체결합니다. 귀사 자료와 도면을 다른 고객에게 보여주지 않습니다.",
+          "pt": "Sim, antes de qualquer desenho ser trocado. A sua arte e os seus desenhos não são mostrados a outros clientes."
         }
       },
       {
@@ -1360,7 +1466,8 @@
           "ru": "Кому принадлежит форма?",
           "fr": "À qui appartient le moule ?",
           "ja": "金型の所有権は。",
-          "ko": "금형 소유권은 누구에게 있나요?"
+          "ko": "금형 소유권은 누구에게 있나요?",
+          "pt": "De quem é o molde?"
         },
         "a": {
           "en": "Agreed at quotation. Tooling can be customer-owned, in which case it is never used for another buyer.",
@@ -1371,7 +1478,8 @@
           "ru": "Обговаривается при расчёте. Форма может принадлежать заказчику — тогда мы не используем её для других покупателей.",
           "fr": "Cela se convient au devis. Le moule peut appartenir au client : il n’est alors jamais utilisé pour un autre acheteur.",
           "ja": "お見積り時に取り決めます。顧客所有とすることもでき、その場合は他の購入者には使いません。",
-          "ko": "견적 시 합의합니다. 고객 소유로 할 수 있으며 그 경우 다른 구매자에게 사용하지 않습니다."
+          "ko": "견적 시 합의합니다. 고객 소유로 할 수 있으며 그 경우 다른 구매자에게 사용하지 않습니다.",
+          "pt": "Combinado no orçamento. O ferramental pode ser do cliente, e nesse caso nunca é usado para outro comprador."
         }
       }
     ]
