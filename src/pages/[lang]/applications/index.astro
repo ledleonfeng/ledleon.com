@@ -4,7 +4,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ApplicationIndexPage from '../../../components/pages/ApplicationIndexPage.astro';
 import { ap } from '../../../i18n/application';
-import { LANGS, type Lang } from '../../../i18n/routes';
+import { LANGS, type Lang, readyLangs } from '../../../i18n/routes';
 import { HUB_SEO } from '../../../i18n/seoTitles';
 
 export const getStaticPaths = (async () => {
@@ -27,7 +27,7 @@ const { all, products, lang } = Astro.props;
   title={`${HUB_SEO.applications[lang].title} — LEDLEON`}
   description={HUB_SEO.applications[lang].desc}
   path="/applications/"
-  langs={[...LANGS]}
+  langs={readyLangs('site')}
 >
   <ApplicationIndexPage lang={lang} all={all} products={products} />
 </BaseLayout>

@@ -672,6 +672,15 @@ export const ui: Record<Lang, Dict> = {
     'footer.company': 'Empresa',
     'footer.rights': 'Todos os direitos reservados.',
     'notice.preview': 'Este idioma ainda está em tradução — o texto abaixo aparece em inglês até a revisão final.',
+    'app.channel-letters': 'Letras caixa',
+    'app.facade-lighting': 'Iluminação de fachada',
+    'app.light-boxes': 'Caixas de luz',
+    'app.pylon-signs': 'Letreiros totem',
+    'app.retail-signage': 'Comunicação visual de varejo',
+    'app.transit-signage': 'Sinalização de transporte',
+    'footer.slogan': 'Light of Trust Worldwide',
+    'hero.note1': 'UL · CE · RoHS · FCC',
+
   },
   it: {
     'brand.sub': 'MODULI LED',

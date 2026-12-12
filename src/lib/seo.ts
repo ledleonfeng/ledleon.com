@@ -1,25 +1,23 @@
-import { LANGS, LANG_META, localizePath, hreflangOf, isIndexed, type Lang } from '../i18n/routes';
+import { LANGS, LANG_META, localizePath, hreflangOf, type Lang } from '../i18n/routes';
 
 export const SITE = 'https://ledleon.com';
 
 export type Alternate = { hreflang: string; href: string };
 
 /**
- * Builds a complete hreflang cluster for a logical page.
+ * Builds an hreflang cluster for a logical page.
  *
- * Only languages whose content is actually translated take part: a preview language
- * renders English fallback and is `noindex`, so pointing an alternate at it would tell
- * Google to index a duplicate. A preview page therefore gets an empty cluster and a
- * canonical aimed at the English original.
+ * `available` is the list of languages the caller knows the page is translated into —
+ * each page family passes its own list (see READY in routes.ts). No filtering happens
+ * here: pointing an alternate at an untranslated page would ask Google to index a
+ * duplicate of the English one.
  */
 export function buildAlternates(path: string, available: Lang[] = [...LANGS]): Alternate[] {
-  const list: Alternate[] = available
-    .filter(isIndexed)
-    .map((lang) => ({
-      hreflang: hreflangOf(lang),
-      href: `${SITE}${localizePath(path, lang)}`,
-    }));
-  if (list.length === 0) return [];
+  if (available.length === 0) return [];
+  const list: Alternate[] = available.map((lang) => ({
+    hreflang: hreflangOf(lang),
+    href: `${SITE}${localizePath(path, lang)}`,
+  }));
   list.push({ hreflang: 'x-default', href: `${SITE}${localizePath(path, 'en')}` });
   return list;
 }

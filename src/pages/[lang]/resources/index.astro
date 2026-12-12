@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ResourcesPage from '../../../components/pages/ResourcesPage.astro';
-import { LANGS, localizePath, type Lang } from '../../../i18n/routes';
+import { LANGS, localizePath, type Lang, readyLangs } from '../../../i18n/routes';
 import { rz } from '../../../i18n/resources';
 import { SITE } from '../../../lib/seo';
 
@@ -30,7 +30,7 @@ const breadcrumb = {
   title={title}
   description={rz(lang, 'res.lead')}
   path="/resources/"
-  langs={[...LANGS]}
+  langs={readyLangs('notes')}
   schemaExtra={[breadcrumb]}
 >
   <ResourcesPage lang={lang} />

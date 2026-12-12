@@ -18,18 +18,34 @@ const HREFLANG = {
   id: 'id', hi: 'hi', ms: 'ms', ro: 'ro', he: 'he', el: 'el',
   zh: 'zh-Hans', 'zh-TW': 'zh-Hant',
 };
-/* Languages with real translated content. The other eleven are routing-complete
-   previews: reachable, switchable, but noindex and out of the sitemap until their
-   translation wave lands. Never list a preview language here. */
-const INDEXED = ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'];
+/* Which languages are fully translated, per page family. Mirrors READY in
+   src/i18n/routes.ts — the two must be edited together, and `tools/audit-build.py`
+   fails the build if a page shows up in the sitemap for a language that is not in
+   the matching list here.
+
+   The families ship on separate waves because their dictionaries are separate: the
+   homepage is 56 strings, the product family (hub, series, 20 model pages) is 120,
+   the remaining pages about 200, and a technical note is 1,000+ words of prose.
+   Holding every page back until the slowest one is finished would keep working
+   product pages out of the index for weeks. */
+const READY = {
+  home: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
+  products: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
+  site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
+  notes: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
+};
 
 /** @param {string} page absolute URL of a built page */
 const keep = (page) => {
   const path = new URL(page).pathname;
   if (path.includes('/search/')) return false;
-  const first = path.split('/').filter(Boolean)[0] || '';
-  if (LOCALES.includes(first) && !INDEXED.includes(first)) return false;
-  return true;
+  const parts = path.split('/').filter(Boolean);
+  const first = parts[0] || '';
+  const lang = LOCALES.includes(first) ? first : 'en';
+  const rest = LOCALES.includes(first) ? parts.slice(1) : parts;
+  const kind =
+    rest.length === 0 ? 'home' : rest[0] === 'products' ? 'products' : rest[0] === 'resources' ? 'notes' : 'site';
+  return READY[kind].includes(lang);
 };
 
 // https://astro.build/config

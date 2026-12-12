@@ -195,6 +195,23 @@ const RAW_HUB_SEO: Record<
   },
 };
 
+/* Portuguese (pt-BR) — product family wave. Assigned rather than inlined so the
+   tables above stay one row per family and one column per language. */
+const PT_SERIES_TAIL: Record<string, string> = {
+  'led-modules': '12/24 V, feixe 160°, 0,36–4 W',
+  'light-box-bars': 'DC24V, óptica difusa 170°',
+  'led-strips': 'COB, RGB e néon, IP20–IP67',
+  'power-supplies': 'encapsuladas e em caixa, 12/24 V',
+  'lenses-accessories': 'ângulos de feixe, clipes e juntas',
+  'custom-oem': 'sua CCT, carcaça e etiqueta',
+};
+for (const k of Object.keys(PT_SERIES_TAIL)) RAW_SERIES_TAIL[k].pt = PT_SERIES_TAIL[k];
+
+RAW_HUB_SEO.products.pt = {
+  title: 'Produtos LED para letreiros: módulos, barras, fitas e fontes',
+  desc: 'Seis séries em uma fábrica: módulos LED injetados 12/24 V, barras para caixa de luz, fitas e néon, fontes à prova de água, lentes e OEM sob medida.',
+};
+
 /* Filled at module load so a preview language reads the English tail instead of
    rendering "undefined — LEDLEON" into a <title>. Translations land per language wave.
    Both maps are keyed by series/hub first and language second, hence cleanDictMap. */

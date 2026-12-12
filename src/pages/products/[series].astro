@@ -5,7 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import SeriesPage from '../../components/pages/SeriesPage.astro';
 import { SITE } from '../../lib/seo';
 import { SERIES_TAIL } from '../../i18n/seoTitles';
-import type { Lang } from '../../i18n/routes';
+import { readyLangs, type Lang } from '../../i18n/routes';
 
 export const getStaticPaths = (async () => {
   const series = await getCollection('series');
@@ -31,6 +31,7 @@ const description = `${d.tagline.en} ${models.length} models, every datasheet va
 
 <BaseLayout
   lang={lang}
+  langs={readyLangs('products')}
   title={title}
   description={description}
   path={`/products/${entry.id}/`}

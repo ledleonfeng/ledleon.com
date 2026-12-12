@@ -265,6 +265,36 @@ export const seriesUi: Record<Lang, Dict> = {
     'series.ctaTitle': '도면을 보내면 모델 리스트로 회신합니다',
     'series.ctaLead': '용도와 시장, 수량을 알려주십시오. 영업일 1일 내에 모델 2~3개와 MOQ, 도착 원가 추정을 회신합니다.',
   },
+  /* Portuguese (pt-BR) — product family wave. */
+  pt: {
+    'crumbs.home': 'Início',
+    'crumbs.products': 'Produtos',
+    'series.eyebrow': 'Série',
+    'series.introCta': 'Pedir orçamento',
+    'series.overviewEyebrow': 'Visão geral',
+    'series.overviewTitle': 'O que esta série resolve',
+    'series.hlEyebrow': 'Destaques',
+    'series.hlTitle': 'O que define esta série',
+    'series.specEyebrow': 'Especificações',
+    'series.specTitle': 'A faixa em uma tabela',
+    'series.specNote': 'Valores da ficha técnica, por modelo. Um traço significa que a ficha não declara aquele valor.',
+    'series.appEyebrow': 'Aplicações',
+    'series.appTitle': 'Onde ela é especificada',
+    'series.faqEyebrow': 'Perguntas práticas',
+    'series.faqTitle': 'O que perguntam antes de fechar',
+    'series.nextEyebrow': 'Próximo',
+    'series.nextTitle': 'Siga pela linha',
+    'series.allProducts': '← Todos os produtos',
+    'spec.power': 'Potência',
+    'spec.voltage': 'Tensão',
+    'spec.efficacy': 'Eficiência / tipo',
+    'spec.beam': 'Feixe',
+    'spec.ip': 'Grau de proteção',
+    'spec.cct': 'Temperatura de cor',
+    'series.ctaTitle': 'Envie o desenho, devolvemos uma lista de modelos',
+    'series.ctaLead': 'Informe a aplicação, o mercado e a quantidade. Respondemos em um dia útil com dois ou três modelos, o MOQ e uma estimativa de custo posto.',
+  },
+
 };
 
 export function st(lang: Lang, key: string): string {

@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import HowToBuyPage from '../../../components/pages/HowToBuyPage.astro';
-import { LANGS, type Lang } from '../../../i18n/routes';
+import { LANGS, type Lang, readyLangs } from '../../../i18n/routes';
 import { cm } from '../../../i18n/commerce';
 
 /** English lives at /how-to-buy/; every other registered language is prefixed. */
@@ -14,6 +14,7 @@ const { lang } = Astro.params as { lang: Lang };
 
 <BaseLayout
   lang={lang}
+  langs={readyLangs('site')}
   title={`${cm(lang, 'buy.title')} — LEDLEON`}
   description={cm(lang, 'buy.desc')}
   path="/how-to-buy/"

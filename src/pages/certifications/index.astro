@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CertificationsPage from '../../components/pages/CertificationsPage.astro';
-import type { Lang } from '../../i18n/routes';
+import { readyLangs, type Lang } from '../../i18n/routes';
 import { cm } from '../../i18n/commerce';
 
 const lang: Lang = 'en';
@@ -9,6 +9,7 @@ const lang: Lang = 'en';
 
 <BaseLayout
   lang={lang}
+  langs={readyLangs('site')}
   title={`${cm(lang, 'cert.title')} — LEDLEON`}
   description={cm(lang, 'cert.desc')}
   path="/certifications/"

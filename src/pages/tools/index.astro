@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ToolsIndexPage from '../../components/pages/ToolsIndexPage.astro';
-import type { Lang } from '../../i18n/routes';
+import { readyLangs, type Lang } from '../../i18n/routes';
 import { vd } from '../../i18n/vdrop';
 import { HUB_SEO } from '../../i18n/seoTitles';
 
@@ -10,6 +10,7 @@ const lang: Lang = 'en';
 
 <BaseLayout
   lang={lang}
+  langs={readyLangs('site')}
   title={`${HUB_SEO.tools[lang].title} — LEDLEON`}
   description={HUB_SEO.tools[lang].desc}
   path="/tools/"

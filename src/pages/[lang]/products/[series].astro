@@ -3,7 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SeriesPage from '../../../components/pages/SeriesPage.astro';
-import { LANGS, type Lang } from '../../../i18n/routes';
+import { LANGS, type Lang, readyLangs } from '../../../i18n/routes';
 import { SERIES_TAIL } from '../../../i18n/seoTitles';
 
 export const getStaticPaths = (async () => {
@@ -47,7 +47,7 @@ const metaTail: Partial<Record<Lang, string>> = {
   title={`${name}: ${SERIES_TAIL[entry.id][lang]} — LEDLEON`}
   description={`${tagline} ${metaTail[lang] ?? metaTail.en}`}
   path={`/products/${entry.id}/`}
-  langs={[...LANGS]}
+  langs={readyLangs('products')}
 >
   <SeriesPage lang={lang} entry={entry} all={all} models={models} />
 </BaseLayout>

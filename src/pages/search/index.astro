@@ -1,13 +1,14 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SearchPage from '../../components/pages/SearchPage.astro';
-import type { Lang } from '../../i18n/routes';
+import { readyLangs, type Lang } from '../../i18n/routes';
 
 const lang: Lang = 'en';
 ---
 
 <BaseLayout
   lang={lang}
+  langs={readyLangs('site')}
   title="Search models, series and applications — LEDLEON"
   description="Search the LEDLEON index: model numbers, series pages, application pages and datasheet values such as IP rating, power and beam angle."
   path="/search/"

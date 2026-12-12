@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import PowerSupplyPage from '../../../../components/pages/PowerSupplyPage.astro';
-import { LANGS, type Lang } from '../../../../i18n/routes';
+import { LANGS, type Lang, readyLangs } from '../../../../i18n/routes';
 import { ps } from '../../../../i18n/psu';
 
 export const getStaticPaths = (() =>
@@ -13,6 +13,7 @@ const { lang } = Astro.params as { lang: Lang };
 
 <BaseLayout
   lang={lang}
+  langs={readyLangs('site')}
   title={`${ps(lang, 'ps.title')} — LEDLEON`}
   description={ps(lang, 'ps.desc')}
   path="/tools/power-supply/"

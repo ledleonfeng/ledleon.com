@@ -45,8 +45,44 @@ export type Lang = (typeof LANGS)[number];
 /** Languages written right-to-left. Everything else is LTR. */
 export const RTL_LANGS: readonly Lang[] = ['ar', 'he'];
 
-/** Languages that ship fully translated content: indexed, sitemap, every hreflang cluster. */
-export const INDEXED_LANGS: Lang[] = ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'];
+/**
+ * Page families that are translated as a block.
+ *
+ * `site` is everything a buyer can act on: home, product hub, series, model pages,
+ * applications, markets, glossary, how-to-buy, certifications, tools, search.
+ * `notes` is the long-form layer: the technical notes under /resources/.
+ * They ship separately because a note is 1,000+ words and a model page is 300.
+ */
+export type PageKind = 'home' | 'products' | 'site' | 'notes';
+
+/**
+ * Which languages are fully translated per page family. Each family ships on its own,
+ * because the dictionaries behind them are separate: the homepage is 56 strings, the
+ * product family is 120 (series chrome + model datasheet labels), the remaining pages
+ * are about 200, and a technical note is 1,000+ words of prose.
+ *
+ * A language missing from a family renders that family with English fallback, `noindex`
+ * and a canonical aimed at the English page — see BaseLayout, which derives all three
+ * from whether the page's `langs` list contains the page language. Every addition here
+ * must be mirrored in the READY table in astro.config.mjs so the sitemap agrees.
+ */
+export const READY: Record<PageKind, Lang[]> = {
+  home: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
+  products: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
+  site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
+  notes: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko'],
+};
+
+export function readyLangs(kind: PageKind): Lang[] {
+  return READY[kind];
+}
+
+export function isReady(kind: PageKind, lang: Lang): boolean {
+  return READY[kind].includes(lang);
+}
+
+/** Languages with the product family translated — the set the product sitemap uses. */
+export const INDEXED_LANGS: Lang[] = READY.products;
 
 export function isIndexed(lang: Lang): boolean {
   return INDEXED_LANGS.includes(lang);

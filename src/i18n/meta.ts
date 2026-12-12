@@ -46,4 +46,9 @@ export const homeMeta: Record<Lang, { title: string; description: string }> = {
     description:
       '채널 레터와 라이트박스용 사출 LED 모듈. IP65–IP68, 최대 180 lm/W, L70 수명 50,000시간 이상. 공장 9개 동, 100개 이상 라인, UL / CE / RoHS.',
   },
+  pt: {
+    title: 'LEDLEON — Módulos LED injetados e iluminação para letreiros',
+    description:
+      'Módulos LED injetados para letras caixa e caixas de luz. IP65–IP68, até 180 lm/W, L70 > 50.000 h. Nove galpões, mais de 100 linhas, UL / CE / RoHS.',
+  },
 };

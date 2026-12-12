@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import CableSizePage from '../../../components/pages/CableSizePage.astro';
-import type { Lang } from '../../../i18n/routes';
+import { readyLangs, type Lang } from '../../../i18n/routes';
 import { cs } from '../../../i18n/csize';
 
 const lang: Lang = 'en';
@@ -9,6 +9,7 @@ const lang: Lang = 'en';
 
 <BaseLayout
   lang={lang}
+  langs={readyLangs('site')}
   title={`${cs(lang, 'cs.title')} — LEDLEON`}
   description={cs(lang, 'cs.desc')}
   path="/tools/cable-size/"

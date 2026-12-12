@@ -1,7 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { localizePath, type Lang } from '../i18n/routes';
+import { localizePath, type Lang, readyLangs } from '../i18n/routes';
 
 const lang: Lang = 'en';
 const home = localizePath('/', lang);
@@ -17,6 +17,7 @@ const series = (await getCollection('series'))
 
 <BaseLayout
   lang={lang}
+  langs={readyLangs('site')}
   title="Page not found — LEDLEON"
   description="That address is not on this site. Product ranges and the enquiry form are one click away."
   path="/404/"

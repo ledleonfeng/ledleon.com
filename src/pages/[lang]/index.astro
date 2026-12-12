@@ -3,7 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import HomePage from '../../components/pages/HomePage.astro';
 import { homeMeta } from '../../i18n/meta';
-import { LANGS, type Lang } from '../../i18n/routes';
+import { LANGS, type Lang, readyLangs } from '../../i18n/routes';
 
 /** Every registered language except English (which lives at "/"). */
 export const getStaticPaths = (() =>
@@ -13,6 +13,6 @@ const { lang } = Astro.params as { lang: Lang };
 const meta = homeMeta[lang] ?? homeMeta.en;
 ---
 
-<BaseLayout lang={lang} title={meta.title} description={meta.description} path="/" langs={[...LANGS]}>
+<BaseLayout lang={lang} title={meta.title} description={meta.description} path="/" langs={readyLangs('home')}>
   <HomePage lang={lang} />
 </BaseLayout>

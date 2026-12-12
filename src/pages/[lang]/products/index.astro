@@ -2,7 +2,7 @@
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ProductIndexPage from '../../../components/pages/ProductIndexPage.astro';
-import { LANGS, type Lang } from '../../../i18n/routes';
+import { LANGS, type Lang, readyLangs } from '../../../i18n/routes';
 import { t } from '../../../i18n/ui';
 import { HUB_SEO } from '../../../i18n/seoTitles';
 
@@ -18,7 +18,7 @@ const title = `${HUB_SEO.products[lang].title} | LEDLEON`;
   title={title}
   description={HUB_SEO.products[lang].desc}
   path="/products/"
-  langs={[...LANGS]}
+  langs={readyLangs('products')}
 >
   <ProductIndexPage lang={lang} />
 </BaseLayout>

@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ResourcesPage from '../../components/pages/ResourcesPage.astro';
-import { LANGS } from '../../i18n/routes';
+import { LANGS, readyLangs } from '../../i18n/routes';
 
 const title = 'Technical Q&A — LED modules, light box bars and power supplies | LEDLEON';
 const description =
@@ -17,6 +17,6 @@ const faqSchema = {
 };
 ---
 
-<BaseLayout lang="en" title={title} description={description} path="/resources/" langs={[...LANGS]} schemaExtra={[faqSchema]}>
+<BaseLayout lang="en" title={title} description={description} path="/resources/" langs={readyLangs('notes')} schemaExtra={[faqSchema]}>
   <ResourcesPage lang="en" />
 </BaseLayout>

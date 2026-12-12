@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { canonical, buildAlternates, organizationSchema, websiteSchema, type Alternate } from '../lib/seo';
-import { dirOf, isIndexed, LANGS, LANG_META, type Lang } from '../i18n/routes';
+import { dirOf, LANGS, LANG_META, type Lang } from '../i18n/routes';
 import { t } from '../i18n/ui';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
@@ -33,18 +33,18 @@ const {
   schemaExtra = [] as Record<string, unknown>[],
 } = Astro.props;
 
-/* A language that is not translated yet keeps its route (so the switcher never lands on a
-   404) but must not enter the index as duplicate English. It is marked noindex and its
-   canonical points at the English original, which is also what the reader can act on. */
-const preview = !isIndexed(lang);
-const canonicalUrl = canonical(path, preview ? 'en' : lang);
-const alternateList = preview ? [] : alternates ?? buildAlternates(path, langs);
+/* A page exists for every language (24 routes, no 404s), but a page family is only
+   translated into some of them. When the page's language is missing from its `langs`
+   list the page is English fallback: noindex, canonical at the English original, no
+   alternates, and a one-line notice so the reader knows why. */
+const live = (langs ?? [...LANGS]).includes(lang);
+const canonicalUrl = canonical(path, live ? lang : 'en');
+const alternateList = live ? alternates ?? buildAlternates(path, langs) : [];
 const schema = [organizationSchema(), websiteSchema(lang), ...schemaExtra];
-/* og:locale:alternate takes OG locale ids (de_DE), not hreflang codes (de).
-   Only the languages this page actually ships translated are advertised. */
-const shipped = (langs ?? [...LANGS]).filter(isIndexed);
+/* og:locale:alternate takes OG locale ids (de_DE), not hreflang codes (de). */
+const shipped = langs ?? [...LANGS];
 const alternateLocales = shipped.filter((l) => l !== lang).map((l) => LANG_META[l].ogLocale);
-const robots = noindex || preview;
+const robots = noindex || !live;
 ---
 
 <!doctype html>
@@ -85,7 +85,7 @@ const robots = noindex || preview;
     ))}
   </head>
   <body>
-    {preview && <div class="lang-preview" role="note">{t(lang, 'notice.preview')}</div>}
+    {!live && <div class="lang-preview" role="note">{t(lang, 'notice.preview')}</div>}
     <Header lang={lang} langs={[...LANGS]} />
     <main data-pagefind-body data-pagefind-ignore={robots ? '' : undefined}>
       <slot />

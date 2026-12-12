@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import PowerSupplyPage from '../../../components/pages/PowerSupplyPage.astro';
-import type { Lang } from '../../../i18n/routes';
+import { readyLangs, type Lang } from '../../../i18n/routes';
 import { ps } from '../../../i18n/psu';
 
 const lang: Lang = 'en';
@@ -9,6 +9,7 @@ const lang: Lang = 'en';
 
 <BaseLayout
   lang={lang}
+  langs={readyLangs('site')}
   title={`${ps(lang, 'ps.title')} — LEDLEON`}
   description={ps(lang, 'ps.desc')}
   path="/tools/power-supply/"

@@ -3,7 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ArticlePage from '../../components/pages/ArticlePage.astro';
-import { LANGS, localizePath } from '../../i18n/routes';
+import { LANGS, localizePath, readyLangs } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 
 export const getStaticPaths = (async () => {
@@ -24,7 +24,7 @@ const { article } = Astro.props;
   title={`${article.title.en} — LEDLEON`}
   description={article.standfirst.en}
   path={`/resources/${article.id}/`}
-  langs={[...LANGS]}
+  langs={readyLangs('notes')}
   schemaExtra={[
     {
       '@context': 'https://schema.org',
