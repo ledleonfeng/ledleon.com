@@ -112,7 +112,7 @@
           "vi": "IPX5 là vòi phun 6,3 mm, lưu lượng 12,5 lít mỗi phút, phun từ khoảng cách 3 m, tối thiểu 3 phút. IPX6 mở rộng vòi lên 12,5 mm và tăng lưu lượng lên 100 lít mỗi phút ở 100 kPa. IPX7 không còn là thử phun nữa: vỏ được nhúng ở độ sâu 1 m trong 30 phút. IPX8 là nhúng liên tục, độ sâu và thời gian do nhà sản xuất thoả thuận chứ tiêu chuẩn không ấn định con số. Một mối kín chịu được 100 lít mỗi phút không đương nhiên là mối kín sống sót nửa giờ ở độ sâu một mét — hướng áp lực và thời gian tác động đều khác.",
           "id": "IPX5 adalah nozel 6,3 mm pada 12,5 liter per menit dari jarak 3 meter, sedikitnya 3 menit. IPX6 melebarkan nozel ke 12,5 mm dan menaikkan aliran ke 100 liter per menit pada 100 kPa. IPX7 sama sekali bukan uji semprotan: selubung dimasukkan 1 meter ke dalam air selama 30 menit. IPX8 adalah rendam terus-menerus, dan kedalaman serta durasinya disepakati dengan produsen, bukan ditetapkan standar. Seal yang tahan pada 100 liter per menit belum tentu seal yang bertahan setengah jam di kedalaman satu meter — arah tekanan dan durasinya berbeda.",
           "th": "IPX5 คือหัวฉีด 6.3 มม. อัตรา 12.5 ลิตรต่อนาที จากระยะ 3 เมตร อย่างน้อย 3 นาที IPX6 ขยายหัวฉีดเป็น 12.5 มม. และเพิ่มอัตราเป็น 100 ลิตรต่อนาทีที่ 100 kPa ส่วน IPX7 ไม่ใช่การทดสอบฉีดอีกต่อไป: ตัวเรือนจุ่มลงในน้ำลึก 1 เมตรนาน 30 นาที IPX8 คือการจุ่มต่อเนื่อง โดยความลึกและระยะเวลาตกลงกับผู้ผลิต ไม่ได้ตรึงไว้ในมาตรฐาน ซีลที่ทน 100 ลิตรต่อนาทีไม่ได้แปลว่าจะทนครึ่งชั่วโมงที่ความลึกหนึ่งเมตร เพราะทิศทางของแรงดันและระยะเวลาต่างกัน",
-          "zh-TW": "IPX5 是 6.3 mm 噴嘴、12.5 L/min、距離 3 m、持續至少 3 分鐘。IPX6 把噴嘴加寬到 12.5 mm，流量提到 100 L/min、壓力 100 kPa。IPX7 乾脆不是噴水試驗了：外殼浸在 1 m 深水下 30 分鐘。IPX8 是持續浸沒，深度與時長由廠家與買方約定，標準本身不給固定值。能在 100 L/min 下扛住的密封，不等於能在 1 m 水下扛半小時——壓力方向與持續時間都不同。"
+          "zh-TW": "IPX5 是 6.3 mm 噴嘴、12.5 L/min、距離 3 m、持續至少 3 分鐘。IPX6 把噴嘴加寬到 12.5 mm，流量提到 100 L/min、壓力 100 kPa。IPX7 乾脆不是噴水試驗了：外殼浸在 1 m 深水下 30 分鐘。IPX8 是持續浸沒，深度與時長由廠商與買方約定，標準本身不給固定值。能在 100 L/min 下扛住的密封，不等於能在 1 m 水下扛半小時——壓力方向與持續時間都不同。"
         }
       },
       {
@@ -376,7 +376,7 @@
           "vi": "IPX8 là độ sâu và thời gian do nhà sản xuất công bố và tự thử theo — tiêu chuẩn không ấn định con số. Hãy hỏi rõ số mét và số phút trước khi ghi IP68 vào bản đặc tả.",
           "id": "IPX8 adalah kedalaman dan durasi apa pun yang dinyatakan dan diuji produsen — standarnya tidak menetapkan angka. Mintalah angka dalam meter dan menit sebelum menulis IP68 ke dalam spesifikasi.",
           "th": "IPX8 คือความลึกและระยะเวลาที่ผู้ผลิตประกาศและทดสอบเอง มาตรฐานไม่ได้กำหนดตัวเลข ตระกูลนี้ให้ขอค่าเป็นเมตรและนาทีก่อนเขียน IP68 ลงในข้อกำหนด",
-          "zh-TW": "IPX8 的深度與時長是廠家自己宣告並測試的，標準並不給固定數字。把 IP68 寫進規格書之前，先問清是多少米、多少分鐘。"
+          "zh-TW": "IPX8 的深度與時長是廠商自己宣告並測試的，標準並不給固定數字。把 IP68 寫進規格書之前，先問清是多少米、多少分鐘。"
         }
       }
     ]
@@ -950,7 +950,7 @@
           "vi": "Chúng tôi dùng thân đúc cho danh mục sản phẩm: chi phí khuôn được phân bổ theo sản lượng, thấu kính là quang học thật chứ không phải tấm che, và chỗ ra dây được đóng kín bằng chính lần ép tạo vỏ. Rót keo để dành cho hàng OEM theo yêu cầu, nơi hình dạng hoặc số lượng loại bỏ phương án khuôn. Điều chúng tôi không tuyên bố là cách nào chống nước tốt hơn một cách phổ quát: mô-đun đúc có chỗ ra dây rót kém vẫn rò, và mô-đun rót keo có túi khí sau bo mạch có thể nứt khi đóng băng. Mối kín là một quy trình, không phải một vật liệu.",
           "id": "Kami memakai bodi cetakan untuk katalog: biaya cetakan diamortisasi atas volume, lensanya optik sungguhan bukan penutup, dan masuknya kabel ditutup oleh tembakan yang sama yang membentuk rumahnya. Potting kami sisakan untuk pekerjaan OEM khusus yang bentuk atau jumlahnya meniadakan cetakan. Yang tidak kami klaim adalah bahwa salah satu cara secara universal lebih tahan air: modul cetakan dengan masuk kabel yang dipotong buruk tetap bocor, dan modul potting dengan kantong udara di belakang papan bisa pecah saat beku. Seal adalah proses, bukan material.",
           "th": "เราใช้ตัวเรือนขึ้นรูปสำหรับสินค้าแคตตาล็อก: ค่าแม่พิมพ์กระจายตามปริมาณ เลนส์เป็นทัศนศาสตร์จริงไม่ใช่ฝาปิด และจุดเข้าสายถูกปิดด้วยช็อตเดียวกับที่ขึ้นรูปตัวเรือน ส่วนการหล่อเราซึ่งไว้สำหรับงาน OEM ที่รูปทรงหรือจำนวนตัดความเป็นไปได้ของแม่พิมพ์ สิ่งที่เราไม่กล่าวอ้างคือวิธีใดวิธีหนึ่งกันน้ำได้ดีกว่าเสมอ: โมดูลขึ้นรูปที่จุดเข้าสายหล่อไม่ดีก็รั่ว และโมดูลหล่อที่มีโพรงอากาศหลังแผ่นวงจรก็แตกได้เมื่อแข็งตัว ซีลคือกระบวนการ ไม่ใช่วัสดุ",
-          "zh-TW": "目錄產品我們用射出成型本體：模具費靠量攤掉，透鏡是真正的光學件而不是蓋板，出線口由成型殼體的同一次注射封住。灌封留給定製代工的活——形狀或數量不划算開模的那些。我們不做的一個承諾是「哪種做法一定更防水」：射出成型模組如果出線口灌得不好一樣進水，灌封模組如果燈板背後留了氣泡，凍一次就可能開裂。密封是一套工藝，不是一種材料。"
+          "zh-TW": "目錄產品我們用射出成型本體：模具費靠量攤掉，透鏡是真正的光學件而不是蓋板，出線口由成型殼體的同一次注射封住。灌封留給客製代工的活——形狀或數量不划算開模的那些。我們不做的一個承諾是「哪種做法一定更防水」：射出成型模組如果出線口灌得不好一樣進水，灌封模組如果燈板背後留了氣泡，凍一次就可能開裂。密封是一套工藝，不是一種材料。"
         }
       }
     ],
@@ -4511,7 +4511,7 @@
           "vi": "Được, và phần lớn dây công suất thấp đều chạy. Mật độ mỗi mét mới là điều quan trọng: 60 diode một mét ở dòng thấp là bài toán nhiệt khác với 120 diode chạy hết công suất. Nếu dây nằm kín trong thanh nhôm có tấm khuếch tán thì chính thanh nhôm đang tản nhiệt.",
           "id": "Bisa, dan sebagian besar strip daya rendah begitu. Kepadatan per meter yang penting: 60 dioda per meter pada arus rendah adalah kasus termal berbeda dari 120 dioda pada gerak penuh. Bila strip berjalan tersegel di dalam profil aluminium dengan diffuser, profilnya yang menyebarkan panas.",
           "th": "ได้ และแถบกำลังต่ำส่วนใหญ่ใช้ ความหนาแน่นต่อเมตรคือสิ่งที่สำคัญ: 60 ดวงต่อเมตรที่กระแสต่ำเป็นกรณีความร้อนคนละแบบกับ 120 ดวงที่ขับเต็ม ถ้าแถบอยู่ในโปรไฟล์อะลูมิเนียมปิดสนิทพร้อมแผ่นกระจายแสง โปรไฟล์เป็นตัวกระจายความร้อนอยู่แล้ว",
-          "zh-TW": "能，多數低功率燈帶本來就是。關鍵在每米密度：每米 60 顆低電流，和每米 120 顆滿驅，是兩種熱工況。如果燈帶封在帶擴散罩的鋁型材裡，橫向鋪開本來就是型材在做。"
+          "zh-TW": "能，多數低功率燈帶本來就是。關鍵在每米密度：每米 60 顆低電流，和每米 120 顆滿驅，是兩種熱工況。如果燈帶封在帶擴散罩的鋁擠型裡，橫向鋪開本來就是型材在做。"
         }
       },
       {
@@ -4611,7 +4611,7 @@
       "vi": "CCT theo yêu cầu — “đúng 3800 K” thực sự tốn những gì",
       "id": "CCT khusus — berapa biaya sebenarnya dari “tepat 3800 K”",
       "th": "CCT ตามสั่ง — 3800 K เป๊ะ ๆ ต้นทุนคืออะไรจริง",
-      "zh-TW": "定製色溫——「就要 3800 K」到底貴在哪"
+      "zh-TW": "客製色溫——「就要 3800 K」到底貴在哪"
     },
     "standfirst": {
       "en": "A standard bin is picked from a shelf; a custom CCT is a production run of phosphor. Between those two words sit a sample, a lead time, a minimum and a colour that only holds if you keep buying it.",
@@ -4628,7 +4628,7 @@
       "vi": "Bin tiêu chuẩn lấy từ kệ; CCT theo yêu cầu là một mẻ sản xuất huỳnh quang. Giữa hai chữ đó là một mẫu duyệt, một thời gian giao, một mức tối thiểu và một màu chỉ giữ được nếu bạn tiếp tục mua.",
       "id": "Bin standar diambil dari rak; CCT khusus adalah produksi fosfor. Di antara dua kata itu ada sampel, lead time, minimum, dan warna yang hanya bertahan bila Anda terus membelinya.",
       "th": "bin มาตรฐานหยิบจากชั้นวาง ส่วน CCT ตามสั่งคือการผลิตรอบฟอสเฟอร์ ระหว่างสองคำนี้มีตัวอย่าง ระยะเวลาส่งมอบ ยอดขั้นต่ำ และสีที่คงอยู่ได้ก็ต่อเมื่อคุณยังซื้อต่อเนื่อง",
-      "zh-TW": "標準色溫是從貨架上挑一檔；定製色溫是為一支熒光膠開一次產。這兩個詞之間隔著打樣、交期、起訂量，以及一個「只有你持續下單才守得住」的顏色。"
+      "zh-TW": "標準色溫是從貨架上挑一檔；客製色溫是為一支熒光膠開一次產。這兩個詞之間隔著打樣、交期、起訂量，以及一個「只有你持續下單才守得住」的顏色。"
     },
     "sections": [
       {
@@ -4700,7 +4700,7 @@
           "vi": "Mẻ theo yêu cầu bắt đầu bằng mẫu huỳnh quang bạn duyệt trên đúng mặt mica thực tế, không phải trên tấm giấy trắng. Sau đó là chính mẻ chạy: mức tối thiểu theo cỡ lô của model đó, nên được báo theo từng model chứ không phải một con số bạn lập kế hoạch được, và thời gian giao tăng thêm phần lấy mẫu và thử lại. Điều không thay đổi là vật lý — cùng chip, cùng dòng thì cùng quang thông, bất kể nhãn CCT ghi gì.",
           "id": "Produksi khusus dimulai dari sampel fosfor yang Anda setujui di muka akrilik sungguhan, bukan di kertas putih. Lalu produksinya: minimumnya mengikuti ukuran batch model itu, jadi dikutip per model alih-alih sebagai angka yang bisa Anda rencanakan, dan lead time bertambah karena sampling dan uji ulang. Yang tidak berubah adalah fisikanya — die yang sama pada arus yang sama memberi fluks yang sama, apa pun label CCT-nya.",
           "th": "งานตามสั่งเริ่มจากตัวอย่างฟอสเฟอร์ที่คุณอนุมัติบนหน้าอะคริลิกจริง ไม่ใช่บนการ์ดขาว จากนั้นคือรอบผลิต: ยอดขั้นต่ำตามขนาดล็อตของรุ่นนั้น จึงเสนอเป็นรายรุ่น ไม่ใช่ตัวเลขที่คุณวางแผนล่วงหน้าได้ และระยะเวลาส่งมอบยาวขึ้นจากการทำตัวอย่างและการทดสอบซ้ำ สิ่งที่ไม่เปลี่ยนคือฟิสิกส์ ชิปเดียวกันที่กระแสเดียวกันให้ฟลักซ์เท่ากัน ไม่ว่าฉลาก CCT จะเขียนอะไร",
-          "zh-TW": "定製從一支熒光膠的樣開始，而且要在真亞克力面板上確認，不是在白卡紙上。然後是那一批：起訂量跟著這個型號的批次走，所以只能按型號報，不是一個你能拿去排計劃的數字；交期會因為打樣和複測往後延。不變的只有物理——同一顆燈珠、同一電流，光通就那麼多，色溫標籤寫什麼都不改變它。"
+          "zh-TW": "客製從一支熒光膠的樣開始，而且要在真亞克力面板上確認，不是在白卡紙上。然後是那一批：起訂量跟著這個型號的批次走，所以只能按型號報，不是一個你能拿去排計劃的數字；交期會因為打樣和複測往後延。不變的只有物理——同一顆燈珠、同一電流，光通就那麼多，色溫標籤寫什麼都不改變它。"
         }
       },
       {
@@ -4736,7 +4736,7 @@
           "vi": "Giữa hai lần pha cùng một CCT danh định thường có một bậc nhìn thấy được, và giữa hai năm sản xuất lại có thêm một bậc nữa. Vì thế CCT theo yêu cầu là một quan hệ, không phải một đơn đặt hàng: phải có người giữ mẻ huỳnh quang đó, bin đó, hồ sơ thử đó. Nếu bạn định mua một lần rồi ba năm sau đặt lại, hãy chọn bin tiêu chuẩn và giữ hàng dự phòng — bạn sẽ có một màu khớp được thay vì một màu phải tái tạo.",
           "id": "Antara dua campuran CCT nominal yang sama biasanya ada undakan yang terlihat, dan antara dua tahun produksi ada undakan lagi. CCT khusus karena itu adalah hubungan, bukan pesanan pembelian: seseorang harus menyimpan beban fosfor itu, bin itu, catatan uji itu. Bila Anda berencana membeli sekali lalu memesan ulang tiga tahun kemudian, ambil bin standar dan simpan cadangan — Anda akan punya warna yang bisa dicocokkan daripada warna yang harus diciptakan ulang.",
           "th": "ระหว่างการผสมสองครั้งของ CCT ชื่อเดียวกันมักมีขั้นที่มองเห็นได้ และระหว่างการผลิตสองปีก็มีอีกขั้นหนึ่ง CCT ตามสั่งจึงเป็นความสัมพันธ์ ไม่ใช่ใบสั่งซื้อ ต้องมีคนรักษาโหลดฟอสเฟอร์นั้น bin นั้น และบันทึกการทดสอบนั้นไว้ ถ้าวางแผนซื้อครั้งเดียวแล้วสั่งซ้ำอีกสามปี ให้เลือก bin มาตรฐานและเก็บของสำรองแทน คุณจะได้สีที่จับคู่ได้ ไม่ใช่สีที่ต้องสร้างใหม่",
-          "zh-TW": "同一標稱色溫的兩次混檔之間，通常有一眼能看出的臺階；隔兩年的兩批之間，還有一級。所以定製色溫其實是一段關係，不是一張訂單：得有人一直留著那支配方、那個檔、那份測試記錄。如果你打算只買一次、三年後再補，那就選標準檔、多備庫存——你要的是一個配得上的顏色，而不是一個得重新做出來的顏色。"
+          "zh-TW": "同一標稱色溫的兩次混檔之間，通常有一眼能看出的臺階；隔兩年的兩批之間，還有一級。所以客製色溫其實是一段關係，不是一張訂單：得有人一直留著那支配方、那個檔、那份測試記錄。如果你打算只買一次、三年後再補，那就選標準檔、多備庫存——你要的是一個配得上的顏色，而不是一個得重新做出來的顏色。"
         }
       },
       {
@@ -4947,7 +4947,7 @@
           "vi": "Công trình đặt riêng nên giữ bao nhiêu dự phòng?",
           "id": "Berapa cadangan yang harus disimpan pekerjaan khusus?",
           "th": "งานตามสั่งควรเก็บสำรองเท่าไร",
-          "zh-TW": "定製單要備多少庫存？"
+          "zh-TW": "客製單要備多少庫存？"
         },
         "a": {
           "en": "Enough to replace the worst single face plus a few, kept in the same carton with the date and the bin written on it. On a shopfront that is often 5 to 10%; on a facade with many small runs, count the strings, not the percentage. The spare is what turns a custom colour from a one-off into something you can maintain.",
@@ -4964,7 +4964,7 @@
           "vi": "Đủ thay mặt hộp hỏng nặng nhất cộng thêm vài chiếc, để trong cùng thùng, ghi ngày và mã bin lên đó. Với mặt tiền cửa hàng thường là 5 đến 10%; với mặt tiền có nhiều dãy nhỏ, hãy đếm số dãy chứ đừng tính phần trăm. Hàng dự phòng là thứ biến một màu đặt riêng thành thứ bạn bảo trì được.",
           "id": "Cukup untuk mengganti satu muka terburuk plus beberapa, disimpan di karton yang sama dengan tanggal dan bin tertulis. Pada depan toko itu sering 5 sampai 10 %; pada fasad dengan banyak jalur kecil, hitung rangkaiannya, bukan persentasenya. Cadangan itulah yang mengubah warna khusus dari sekali jadi menjadi sesuatu yang bisa dirawat.",
           "th": "พอเปลี่ยนหน้าที่แย่ที่สุดหนึ่งหน้าและเหลืออีกเล็กน้อย เก็บในกล่องเดียวกันพร้อมเขียนวันที่และ bin ไว้ บนหน้าร้านมักเป็น 5 ถึง 10 % บนหน้าอาคารที่มีแนวเล็ก ๆ หลายแนว ให้นับเป็นสาย ไม่ใช่เป็นเปอร์เซ็นต์ ของสำรองคือสิ่งที่ทำให้สีตามสั่งกลายเป็นสิ่งที่ดูแลได้ ไม่ใช่ของใช้ครั้งเดียว",
-          "zh-TW": "夠換掉最壞的一張面、再多幾顆，裝在同一只箱子裡，箱上寫清日期和檔號。店招通常 5% 到 10%；一面有很多小段的外牆，按串數算，不按比例算。正是這點備貨，把「一次性的定製色」變成「能維護的顏色」。"
+          "zh-TW": "夠換掉最壞的一張面、再多幾顆，裝在同一只箱子裡，箱上寫清日期和檔號。店招通常 5% 到 10%；一面有很多小段的外牆，按串數算，不按比例算。正是這點備貨，把「一次性的客製色」變成「能維護的顏色」。"
         }
       }
     ]
@@ -7756,7 +7756,7 @@
           "vi": "Nhúng ở độ sâu 1 m trong 30 phút là toàn bộ tuyên bố của số 7. Một biển trong hố, bồn cây giữ nước mưa, chân móng dưới mực nước ngầm — tất cả đều nằm trong nước sâu hơn và lâu hơn phép thử. Số 8 là nhúng liên tục, nhưng ở độ sâu và thời gian do nhà sản xuất công bố, nên chỉ hai chữ số thì gần như không nói gì: con số đi sau chúng quan trọng hơn. Khi nhà cung cấp ghi IP68 mà không kèm điều kiện, thì không có tuyên bố nào để kiểm.",
           "id": "Rendam satu meter selama tiga puluh menit adalah seluruh klaim dari angka tujuh. Papan di dalam lubang, dasar planter yang menampung hujan, pondasi di bawah muka air tanah — semuanya duduk di air lebih dalam dan lebih lama daripada ujinya. Delapan adalah rendam terus-menerus, tetapi pada kedalaman dan durasi yang dinyatakan pembuatnya, jadi dua digit itu sendiri hampir tidak memberi tahu apa pun: angka sesudahnya lebih penting. Bila pemasok menulis IP68 tanpa syarat, tidak ada klaim yang bisa diperiksa.",
           "th": "การจุ่มที่หนึ่งเมตรสามสิบนาทีคือคำกล่าวอ้างทั้งหมดของเลขเจ็ด ป้ายในหลุม ฐานกระถางที่กักน้ำ ฐานรากที่อยู่ใต้ระดับน้ำ ทั้งหมดอยู่ในน้ำที่ลึกกว่าและนานกว่าการทดสอบ เลขแปดคือการจุ่มต่อเนื่อง แต่ที่ความลึกและระยะเวลาที่ผู้ผลิตระบุ สองหลักจึงบอกแทบไม่ได้อะไร ตัวเลขที่ตามหลังสำคัญกว่า เมื่อผู้ผลิตเขียน IP68 โดยไม่มีเงื่อนไข ก็ไม่มีคำกล่าวอ้างให้ตรวจ",
-          "zh-TW": "7 的全部主張就是：一米深、三十分鐘。裝在坑裡的燈箱、積雨的底座、地下水位以下的基座，泡得比這更深、更久。8 是持續浸水，但深度和時長由廠家自己宣告，所以光看兩個數字幾乎什麼也說明不了——後面的條件比數字更重要。供應商只寫 IP68 不寫條件，就等於沒有可核的主張。"
+          "zh-TW": "7 的全部主張就是：一米深、三十分鐘。裝在坑裡的燈箱、積雨的底座、地下水位以下的基座，泡得比這更深、更久。8 是持續浸水，但深度和時長由廠商自己宣告，所以光看兩個數字幾乎什麼也說明不了——後面的條件比數字更重要。供應商只寫 IP68 不寫條件，就等於沒有可核的主張。"
         }
       },
       {
@@ -7890,7 +7890,7 @@
           "vi": "nhúng liên tục, nhưng chỉ ở độ sâu và thời gian nhà sản xuất công bố",
           "id": "rendam terus-menerus, tetapi hanya pada kedalaman dan waktu yang dinyatakan pembuatnya",
           "th": "จุ่มต่อเนื่อง แต่เฉพาะที่ความลึกและเวลาที่ผู้ผลิตระบุ",
-          "zh-TW": "持續浸水，但只在廠家宣告的深度與時長內"
+          "zh-TW": "持續浸水，但只在廠商宣告的深度與時長內"
         }
       },
       {
@@ -8556,7 +8556,7 @@
           "vi": "Phần lớn biển bị ướt mà chúng tôi được hỏi đều có nắp khô và đầu xuyên ướt. Ruột kín của đầu xuyên được chọn theo một dải đường kính dây: dây nhỏ hơn dải đó thì không kẹp được, và siết thêm bao nhiêu cũng không cứu. Hãy chọn đúng đường kính ngoài, siết đai theo lực nhà sản xuất, để một vòng dây chảy ngược bên dưới chỗ luồn, giữ chỗ luồn hướng xuống, và bịt các lỗ không dùng bằng nút bịt có chứng nhận — silicone trong một lỗ trống không phải mối kín, mà là cái phễu có độ trễ.",
           "id": "Sebagian besar papan basah yang ditanyakan kepada kami punya tutup kering dan gland basah. Insert penyegel gland dirating untuk rentang diameter kabel: kabel di bawah rentang itu tidak bisa dicekam, dan berapa pun dikencangkan tidak akan memperbaikinya. Pastikan diameter luarnya benar, kencangkan mur ke torsi pembuatnya, sisakan drip loop di bawah lubang masuk, hadapkan lubang masuk ke bawah, dan tutup lubang yang tak terpakai dengan plug bersertifikat — silikon di lubang kosong bukan seal, itu corong dengan penundaan.",
           "th": "ป้ายเปียกที่เราถูกถามถึงส่วนใหญ่มีฝาแห้งแต่ gland เปียก ยางอุดของ gland ถูกกำหนดตามช่วงขนาดสาย สายที่เล็กกว่าช่วงนั้นถูกจับไม่ได้ และขันเพิ่มเท่าไรก็ไม่แก้ ให้ได้ขนาดเส้นผ่านศูนย์กลางนอกให้ถูก ขันน็อตตามแรงบิดของผู้ผลิต เว้น drip loop ใต้จุดเข้า ให้จุดเข้าหันลง และอุดจุดที่ไม่ใช้ด้วยจุกที่ได้รับการรับรอง เพราะซิลิโคนในรูที่ไม่ใช้ไม่ใช่ซีล แต่เป็นกรวยที่หน่วงเวลา",
-          "zh-TW": "被問到的進水燈箱，多數是蓋子乾的、接頭溼的。接頭的密封芯是按電纜外徑範圍做的：比這個範圍細的電纜夾不住，擰多緊都沒用。外徑要對、螺母按廠家扭矩擰、進線口下方留滴水彎、口朝下、不用的孔用認證堵頭堵上——往空孔裡打矽膠不是密封，是一個有延遲的漏斗。"
+          "zh-TW": "被問到的進水燈箱，多數是蓋子乾的、接頭溼的。接頭的密封芯是按電纜外徑範圍做的：比這個範圍細的電纜夾不住，擰多緊都沒用。外徑要對、螺母按廠商扭矩擰、進線口下方留滴水彎、口朝下、不用的孔用認證堵頭堵上——往空孔裡打矽膠不是密封，是一個有延遲的漏斗。"
         }
       },
       {
@@ -8654,7 +8654,7 @@
           "vi": "siết chéo, hai lượt, đúng lực nhà sản xuất",
           "id": "pola silang, dua tahap, sesuai angka pembuatnya",
           "th": "รูปแบบกากบาท สองรอบ ตามค่าของผู้ผลิต",
-          "zh-TW": "對角順序、分兩遍、擰到廠家數值"
+          "zh-TW": "對角順序、分兩遍、擰到廠商數值"
         }
       },
       {
@@ -9248,7 +9248,7 @@
           "vi": "Nhiệt độ màu đặt ánh sáng trên trục ấm–lạnh và không nói gì về chất lượng. CRI mô tả màu trông thế nào dưới ánh sáng đó so với nguồn chuẩn. Sắc phụ — độ lệch nhỏ về phía lục hoặc hồng so với đường cong thuần, ghi bằng giá trị Duv — chính là thứ làm mặt trắng trông sạch, hơi xanh lá, hoặc hơi hồng. Một cái biển có thể đúng 3000 K, CRI khá, mà vẫn trông sai vì không ai chỉ định sắc phụ.",
           "id": "Suhu warna menaruh cahaya pada sumbu hangat-dingin dan tidak mengatakan apa pun tentang mutunya. CRI menggambarkan bagaimana warna tampak di bawah cahaya itu dibandingkan dengan acuan. Tint — simpangan kecil ke hijau atau magenta dari kurva murni, ditulis sebagai nilai Duv — adalah yang membuat muka putih tampak bersih, sedikit hijau, atau sedikit merah muda. Sebuah papan bisa tepat 3000 K, CRI-nya lumayan, dan tetap tampak salah karena tidak ada yang menentukan tint-nya.",
           "th": "อุณหภูมิสีวางแสงบนแกนอุ่นถึงเย็นและไม่บอกอะไรเรื่องคุณภาพ CRI อธิบายว่าสีอื่นดูอย่างไรใต้แสงนั้นเทียบกับค่าอ้างอิง ส่วน tint คือการเลื่อนเล็ก ๆ ไปทางเขียวหรือม่วงแดงจากเส้นบริสุทธิ์ เขียนเป็นค่า Duv และเป็นสิ่งที่ทำให้หน้าขาวดูสะอาด ออกเขียว หรือออกชมพู ป้ายหนึ่งถึง 3000 K พอดี มี CRI ที่ใช้ได้ และยังดูผิดได้ เพราะไม่มีใครระบุ tint",
-          "zh-TW": "色溫只把光放在冷暖這條軸上，不說明質量。顯色指數說的是在這光下顏色相比參照看起來如何。色偏——偏離純正曲線的那點綠或洋紅，寫成 Duv——才決定白麵看起來乾淨、發綠還是發粉。一塊燈箱可以色溫精準落在 3000K、顯色也還過得去，卻仍然看著不對，因為沒人指定色偏。"
+          "zh-TW": "色溫只把光放在冷暖這條軸上，不說明品質。顯色指數說的是在這光下顏色相比參照看起來如何。色偏——偏離純正曲線的那點綠或洋紅，寫成 Duv——才決定白麵看起來乾淨、發綠還是發粉。一塊燈箱可以色溫精準落在 3000K、顯色也還過得去，卻仍然看著不對，因為沒人指定色偏。"
         }
       },
       {
@@ -9594,7 +9594,7 @@
       "vi": "Số 8 không có độ sâu cố định và không có thời gian cố định — nhà sản xuất cung cấp cả hai. Nếu hai con số đó không nằm trong hợp đồng, bạn đã mua một chữ.",
       "id": "Angka delapan tidak punya kedalaman tetap dan tidak punya waktu tetap — pembuatnya yang menyediakan keduanya. Kecuali kedua angka itu ada di kontrak Anda, Anda membeli sebuah kata.",
       "th": "เลขแปดไม่ได้กำหนดความลึกและเวลาไว้ ผู้ผลิตเป็นผู้ให้ทั้งสองค่า ถ้าสองตัวเลขนั้นไม่อยู่ในสัญญา คุณซื้อมาแค่คำหนึ่งคำ",
-      "zh-TW": "這個 8 沒有固定深度、沒有固定時長，兩個數都由廠家給。這兩個數不寫進合約，你買到的就是一個詞。"
+      "zh-TW": "這個 8 沒有固定深度、沒有固定時長，兩個數都由廠商給。這兩個數不寫進合約，你買到的就是一個詞。"
     },
     "sections": [
       {
@@ -9630,7 +9630,7 @@
           "vi": "Mức năm, sáu, bảy đều cố định: một tia phun xác định, hoặc một mét trong ba mươi phút. Mức tám là nhúng liên tục, và tiêu chuẩn cố ý để độ sâu cùng thời gian cho nhà sản xuất, vì làm việc liên tục bao từ một chi tiết trong đài phun nước đến đèn cảng. Nên một IP68 trần trên bản thông số không phải bản đặc tả, mà là một lời mời hỏi. Một dòng dùng được đọc như một câu: hai mét, hai mươi bốn giờ, nước ngọt, mẫu mới, thử theo điều khoản nhúng của tiêu chuẩn cấp bảo vệ.",
           "id": "Tingkat lima, enam, dan tujuh sudah tetap: semprotan tertentu, atau satu meter selama tiga puluh menit. Tingkat delapan adalah rendam terus-menerus, dan standarnya sengaja menyerahkan kedalaman serta durasinya kepada produsen, karena pemakaian terus-menerus mencakup segala hal dari fitting air mancur sampai lampu dermaga. Jadi IP68 telanjang di lembar data bukan spesifikasi, melainkan undangan untuk bertanya. Yang bisa dipakai berbunyi seperti kalimat: dua meter, dua puluh empat jam, air tawar, sampel baru, diuji menurut klausul rendam pada standar masuknya benda asing.",
           "th": "ระดับห้า หก และเจ็ดถูกกำหนดตายตัว: การฉีดที่ระบุ หรือหนึ่งเมตรสามสิบนาที ส่วนระดับแปดคือการจุ่มต่อเนื่อง และมาตรฐานตั้งใจปล่อยความลึกกับระยะเวลาให้ผู้ผลิตกำหนด เพราะการใช้งานต่อเนื่องครอบตั้งแต่ข้อต่อน้ำพุถึงโคมท่าเรือ IP68 ลอย ๆ บนเอกสารข้อมูลจึงไม่ใช่สเปก แต่เป็นคำเชิญให้ถาม ค่าที่ใช้ได้อ่านเป็นประโยค: สองเมตร ยี่สิบสี่ชั่วโมง น้ำจืด ตัวอย่างใหม่ ทดสอบตามข้อการจุ่มของมาตรฐานการป้องกันการเข้า",
-          "zh-TW": "五級、六級、七級都是固定的：規定的噴流，或一米三十分鐘。八級是持續浸水，而標準特意把深度和時長留給廠家，因為「持續」可以是從噴泉燈具到港口燈的一切。所以資料表上光禿禿一個 IP68 不是規格，是一個讓你提問的邀請。能用的寫法像一句話：兩米、二十四小時、清水、新樣品、按防護等級標準的浸水條款測試。"
+          "zh-TW": "五級、六級、七級都是固定的：規定的噴流，或一米三十分鐘。八級是持續浸水，而標準特意把深度和時長留給廠商，因為「持續」可以是從噴泉燈具到港口燈的一切。所以資料表上光禿禿一個 IP68 不是規格，是一個讓你提問的邀請。能用的寫法像一句話：兩米、二十四小時、清水、新樣品、按防護等級標準的浸水條款測試。"
         }
       },
       {
@@ -9760,7 +9760,7 @@
           "vi": "độ sâu và thời gian do nhà sản xuất cung cấp, không do tiêu chuẩn",
           "id": "kedalaman dan durasi disediakan pembuatnya, bukan oleh standarnya",
           "th": "ความลึกและระยะเวลาผู้ผลิตเป็นผู้ให้ ไม่ใช่มาตรฐาน",
-          "zh-TW": "深度和時長由廠家給，不由標準給"
+          "zh-TW": "深度和時長由廠商給，不由標準給"
         }
       },
       {
@@ -10622,7 +10622,7 @@
           "vi": "Chỉ khi nó là nguồn ổn áp đúng điện áp ra và đủ dư tải cho tải mới, và chỉ khi nó không cùng tuổi với cái hộp. Ballast huỳnh quang cũ không dùng lại được; nguồn LED cũ thường cũng không, vì tải mới và định mức cũ hiếm khi khớp. Hãy tính nguồn mới ngay từ đầu — đó là chi tiết rẻ nhất của công việc và là nguyên nhân gọi lại phổ biến nhất.",
           "id": "Hanya bila itu driver tegangan konstan dengan keluaran benar dan margin cukup untuk beban baru, dan hanya bila umurnya bukan umur kotaknya. Ballast fluoresen lama tidak bisa dipakai ulang sama sekali; driver LED lama biasanya juga tidak, karena beban baru dan rating lama jarang cocok. Perhitungkan driver baru sejak awal — itu bagian termurah dari pekerjaan ini dan penyebab panggilan-balik paling umum.",
           "th": "ได้เฉพาะเมื่อเป็นดราฟเวอร์แรงดันคงที่ที่ขาออกถูกและมีส่วนเผื่อพอสำหรับโหลดใหม่ และเฉพาะเมื่อมันไม่อายุเท่ากล่อง บัลลาสต์ฟลูออเรสเซนต์เดิมใช้ซ้ำไม่ได้เลย ส่วนดราฟเวอร์ LED เดิมมักใช้ไม่ได้เช่นกัน เพราะโหลดใหม่กับพิกัดเดิมแทบไม่ตรงกัน ให้คิดดราฟเวอร์ใหม่เข้าไปตั้งแต่ต้น มันเป็นชิ้นที่ถูกที่สุดของงานและเป็นสาเหตุที่ต้องกลับไปซ่อมบ่อยที่สุด",
-          "zh-TW": "只有當它是恆壓電源、輸出對得上、餘量夠新負載用，而且年頭不跟箱體一樣老，才留。舊電感鎮流器完全不能再用；舊 LED 電源通常也不行，因為新負載和舊標稱很少對得上。一開始就把新電源算進報價：它是整個活裡最便宜的件，也是最常見的返工原因。"
+          "zh-TW": "只有當它是恆壓電源、輸出對得上、餘量夠新負載用，而且年頭不跟箱體一樣老，才留。舊電感安定器完全不能再用；舊 LED 電源通常也不行，因為新負載和舊標稱很少對得上。一開始就把新電源算進報價：它是整個活裡最便宜的件，也是最常見的返工原因。"
         }
       },
       {

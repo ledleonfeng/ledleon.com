@@ -204,3 +204,20 @@ export const searchUi: Record<Lang, Record<string, string>> = {
 withTW(searchUi);
 
 export const sq = (lang: Lang, key: string): string => searchUi[lang]?.[key] ?? searchUi.en[key] ?? key;
+
+/* Hindi wave — search page and header placeholder. */
+const HI_SEARCH: Record<string, string> = {
+  'search.eyebrow': 'खोज',
+  'search.title': 'मॉडल, सीरीज़ या उपयोग खोजें',
+  'search.lead': 'इंडेक्स में हर मॉडल पेज, सीरीज़ पेज और एप्लिकेशन पेज है, साथ में IP रेटिंग, पावर और बीम एंगल जैसे डेटाशीट मान भी।',
+  'search.aria': 'साइट में खोजें',
+  'search.placeholder': 'TH-A4514, लाइट बॉक्स बार, IP68, चैनल लेटर…',
+  'search.submit': 'खोजें',
+  'search.loading': 'खोजा जा रहा है…',
+  'search.count': '“{q}” के लिए {n} नतीजे',
+  'search.one': '“{q}” के लिए 1 नतीजा',
+  'search.empty': '“{q}” से कुछ नहीं मिला। मॉडल नंबर (TH-A4514), सीरीज़ का नाम, या “channel letters” जैसा उपयोग आज़माएं।',
+  'search.hint': 'पार्ट नंबर, सीरीज़ या जिस तरह का साइन बना रहे हैं उससे शुरू करें। नतीजे सीधे आंकड़ों वाले पेज पर ले जाते हैं।',
+  'search.nojs': 'खोज के लिए JavaScript चाहिए। हर सीरीज़ उत्पाद मेन्यू से भी खुलती है।',
+};
+searchUi.hi = { ...(searchUi.hi ?? {}), ...HI_SEARCH };

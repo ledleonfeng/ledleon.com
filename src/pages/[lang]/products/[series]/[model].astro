@@ -39,11 +39,15 @@ const d = entry.data;
 const s = d.specs;
 
 const power = s.powerW === null || s.powerW === undefined ? null : String(Number(s.powerW.toFixed(1)));
+const seriesName = seriesEntry.data.name[lang] ?? seriesEntry.data.name.en;
+/* The series name carries the local search term ("LED 注塑模组", "LED इंजेक्शन मॉड्यूल"),
+   so it takes the slot the dimensions used to occupy — the figures are still in the first
+   paragraph and the spec table, and the keyword is worth more in the title than 49*14*7.2 mm. */
 const parts = [
+  seriesName,
   power ? `${power} W` : null,
   s.ip.join('/'),
   s.beamDeg,
-  s.dimensionsMm,
 ].filter(Boolean);
 const title = `${d.model} — ${parts.join(' · ')} | LEDLEON`;
 const description = sktDescription();

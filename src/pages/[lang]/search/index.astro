@@ -47,8 +47,40 @@ const copy: Record<string, { title: string; description: string }> = {
     title: '모델·시리즈·적용 분야 검색 — LEDLEON',
     description: 'LEDLEON 색인을 검색합니다. 모델 코드, 시리즈 페이지, 적용 페이지, 보호 등급·전력·배광각 같은 데이터시트 값.',
   },
+  pt: {
+    title: 'Buscar modelos, séries e aplicações — LEDLEON',
+    description: 'Pesquise no índice da LEDLEON: códigos de modelo, páginas de série, páginas de aplicação e valores de ficha técnica como grau de proteção, potência e ângulo de feixe.',
+  },
+  it: {
+    title: 'Cerca modelli, serie e applicazioni — LEDLEON',
+    description: "Cerca nell'indice LEDLEON: codici modello, pagine di serie, pagine di applicazione e valori di scheda tecnica come grado di protezione, potenza e angolo del fascio.",
+  },
+  vi: {
+    title: 'Tìm mã hàng, dòng sản phẩm và ứng dụng — LEDLEON',
+    description: 'Tra cứu toàn bộ LEDLEON: mã hàng, trang dòng sản phẩm, trang ứng dụng và các thông số trong datasheet như cấp bảo vệ, công suất, góc chiếu.',
+  },
+  id: {
+    title: 'Cari model, seri, dan aplikasi — LEDLEON',
+    description: 'Telusuri indeks LEDLEON: kode model, halaman seri, halaman aplikasi, dan nilai datasheet seperti peringkat IP, daya, serta sudut sinar.',
+  },
+  th: {
+    title: 'ค้นหารุ่น ซีรีส์ และการใช้งาน — LEDLEON',
+    description: 'ค้นหาในดัชนี LEDLEON ครอบคลุมรหัสรุ่น หน้าซีรีส์ หน้าการใช้งาน และค่าในเอกสารข้อมูล เช่น ระดับการป้องกัน กำลังไฟ และมุมลำแสง',
+  },
+  'zh-TW': {
+    title: '搜尋型號、系列與場景 — LEDLEON',
+    description: '檢索 LEDLEON 全站：型號代碼、產品線頁、場景頁，以及防護等級、功率、配光角這類規格書數值。',
+  },
+  hi: {
+    title: 'मॉडल, सीरीज़ और उपयोग खोजें — LEDLEON',
+    description: 'LEDLEON के पूरे इंडेक्स में खोजें: मॉडल कोड, सीरीज़ पेज, एप्लिकेशन पेज, और IP रेटिंग, पावर व बीम एंगल जैसे डेटाशीट मान।',
+  },
+  en: {
+    title: 'Search models, series and applications — LEDLEON',
+    description: 'Search the LEDLEON index: model codes, series pages, application pages and datasheet values such as IP rating, power and beam angle.',
+  },
 };
-const c = copy[lang] ?? copy.de;
+const c = copy[lang] ?? copy.en;
 ---
 
 <BaseLayout lang={lang} title={c.title} description={c.description} path="/search/" noindex langs={readyLangs('site')}>

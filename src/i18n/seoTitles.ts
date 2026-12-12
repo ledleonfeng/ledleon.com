@@ -77,6 +77,18 @@ const RAW_SERIES_TAIL: Record<string, Partial<Record<Lang, string>>> = {
 };
 withTW(RAW_SERIES_TAIL);
 
+/* Hindi wave — the qualifier after the colon carries voltage, beam and form factor,
+   the same shape as the other fourteen languages. */
+const HI_SERIES_TAIL: Record<string, string> = {
+  'led-modules': '12/24 V, 160° बीम, 0.36–4 W',
+  'light-box-bars': 'DC24V, 170° डिफ्यूज़ ऑप्टिक्स',
+  'led-strips': 'COB, RGB और नियॉन, IP20–IP67',
+  'power-supplies': 'सील्ड और बॉक्स टाइप, 12/24 V',
+  'lenses-accessories': 'बीम एंगल, क्लिप और गैसकेट',
+  'custom-oem': 'आपका CCT, हाउसिंग और लेबल',
+};
+for (const k of Object.keys(HI_SERIES_TAIL)) RAW_SERIES_TAIL[k].hi = HI_SERIES_TAIL[k];
+
 const RAW_HUB_SEO: Record<
   'applications' | 'tools' | 'products',
   Partial<Record<Lang, { title: string; desc: string }>>
@@ -197,6 +209,24 @@ const RAW_HUB_SEO: Record<
   },
 };
 withTW(RAW_HUB_SEO);
+
+const HI_HUB_SEO: Record<string, { title: string; desc: string }> = {
+  products: {
+    title: 'LED साइनेज उत्पाद: मॉड्यूल, बार, स्ट्रिप और ड्राइवर',
+    desc: 'एक ही फैक्टरी से छह सीरीज़: 12/24 V इंजेक्शन LED मॉड्यूल, लाइट बॉक्स बार, स्ट्रिप और नियॉन, वॉटरप्रूफ ड्राइवर, लेंस और कस्टम OEM।',
+  },
+  applications: {
+    title: 'लाइट बॉक्स, चैनल लेटर और दुकान के साइन के लिए LED मॉड्यूल',
+    desc: 'चार एप्लिकेशन गाइड: लाइट बॉक्स, चैनल लेटर, रिटेल साइनेज और आर्किटेक्चरल लाइटिंग में कौन-सा मॉड्यूल, कितनी पिच और कितनी गहराई — हर चुनाव के पीछे का आंकड़ा लिखा है।',
+  },
+  tools: {
+    title: 'LED कैलकुलेटर: मॉड्यूल संख्या, वोल्टेज ड्रॉप, ड्राइवर, केबल',
+    desc: 'चार कैलकुलेटर, बिना साइन-अप और बिना ईमेल: एक साइन में कितने मॉड्यूल लगेंगे, लाइन पर वोल्टेज ड्रॉप कितना होगा, डिरेटिंग के साथ ड्राइवर कितना बड़ा चाहिए, और 5% के अंदर रहने वाला सबसे पतला केबल।',
+  },
+};
+for (const k of Object.keys(HI_HUB_SEO)) {
+  (RAW_HUB_SEO as Record<string, Partial<Record<Lang, { title: string; desc: string }>>>)[k].hi = HI_HUB_SEO[k];
+}
 
 /* Portuguese (pt-BR) — product family wave. Assigned rather than inlined so the
    tables above stay one row per family and one column per language. */

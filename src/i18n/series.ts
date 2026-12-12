@@ -421,3 +421,38 @@ withTW(seriesUi);
 export function st(lang: Lang, key: string): string {
   return seriesUi[lang]?.[key] ?? seriesUi.en[key] ?? key;
 }
+
+
+/* Hindi wave — same convention as the Portuguese and Thai overlays above: a flat
+   object appended to the language map, missing keys keep falling back to English. */
+const HI_SERIES: Record<string, string> = {
+  'crumbs.home': 'होम',
+  'crumbs.products': 'उत्पाद',
+  'series.eyebrow': 'उत्पाद सीरीज़',
+  'series.introCta': 'कोटेशन मांगें',
+  'series.overviewEyebrow': 'परिचय',
+  'series.overviewTitle': 'यह रेंज किसके लिए है',
+  'series.hlEyebrow': 'इंजीनियरिंग',
+  'series.hlTitle': 'नतीजा क्या तय करता है',
+  'series.specEyebrow': 'तकनीकी रेंज',
+  'series.specTitle': 'पूरी सीरीज़ के आंकड़े',
+  'series.specNote':
+    'आंकड़े पूरी सीरीज़ का ब्यौरा देते हैं। हर मॉडल की अपनी डेटाशीट है — जिस मॉडल को आप लिख रहे हैं, उसकी शीट मांगें।',
+  'series.appEyebrow': 'उपयोग',
+  'series.appTitle': 'कहाँ इस्तेमाल होता है',
+  'series.faqEyebrow': 'खरीदार के सवाल',
+  'series.faqTitle': 'तीन सवाल जो ऑर्डर तय करते हैं',
+  'series.nextEyebrow': 'कैटलॉग में और भी',
+  'series.nextTitle': 'दूसरी सीरीज़',
+  'series.allProducts': '← सभी उत्पाद सीरीज़',
+  'spec.power': 'पावर',
+  'spec.voltage': 'वोल्टेज',
+  'spec.efficacy': 'एफिकेसी / टाइप',
+  'spec.beam': 'बीम',
+  'spec.ip': 'IP रेटिंग',
+  'spec.cct': 'कलर टेम्परेचर',
+  'series.ctaTitle': 'ड्रॉइंग भेजें, मॉडल की सूची लौटकर पाएं',
+  'series.ctaLead':
+    'उपयोग, बाज़ार और मात्रा बताएं। एक कार्यदिवस में दो-तीन मॉडल, MOQ और लैंडेड कॉस्ट का अनुमान भेज देंगे।',
+};
+seriesUi.hi = { ...(seriesUi.hi ?? {}), ...HI_SERIES };

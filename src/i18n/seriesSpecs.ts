@@ -113,6 +113,21 @@ const SPECS: Record<string, Record<string, Record<string, string>>> = {
 };
 withTW(SPECS);
 
+/* Seven free-text spec values, not figures — the same seven the Italian and Japanese
+   waves localised. */
+const HI_SPEC: Record<string, Record<string, string>> = {
+  'light-box-bars': { efficacy: 'डिफ्यूज़ सेकंडरी ऑप्टिक्स' },
+  'led-strips': { efficacy: 'सिंगल कलर / RGB / COB', beam: 'फ्लेक्सिबल नियॉन: 360° या साइड-बेंड' },
+  'power-supplies': { ip: 'पॉटेड / रेनप्रूफ / बॉक्स टाइप' },
+  'custom-oem': { power: 'ड्रॉइंग के अनुसार', cct: 'मांग पर कस्टम केल्विन', ip: 'हाउसिंग के अनुसार' },
+};
+for (const series of Object.keys(HI_SPEC)) {
+  for (const field of Object.keys(HI_SPEC[series])) {
+    const row = SPECS[series]?.[field];
+    if (row) row.hi = HI_SPEC[series][field];
+  }
+}
+
 const VI_SPECS: Record<string, Record<string, string>> = {
   'light-box-bars': { efficacy: 'quang học khuếch tán bậc hai' },
   'led-strips': { efficacy: 'một màu / RGB / COB', beam: 'neon dẻo: 360° hoặc uốn ngang' },

@@ -559,3 +559,45 @@ withTW(rfqUi);
 export function rt(lang: Lang, key: string): string {
   return rfqUi[lang]?.[key] ?? rfqUi.en[key] ?? key;
 }
+
+/* Hindi wave — the enquiry form sits on every page, so it gates the home and product families. */
+const HI_RFQ: Record<string, string> = {
+  'rfq.title': 'बताएं आप क्या बना रहे हैं',
+  'rfq.name': 'नाम',
+  'rfq.company': 'कंपनी',
+  'rfq.email': 'ईमेल',
+  'rfq.whatsapp': 'WhatsApp',
+  'rfq.country': 'बाज़ार / देश',
+  'rfq.product': 'प्रोडक्ट लाइन',
+  'rfq.quantity': 'मात्रा (पीस)',
+  'rfq.message': 'उपयोग, साइज़, समय-सीमा',
+  'rfq.ph.name': 'आपका नाम',
+  'rfq.ph.company': 'साइन कंपनी, डिस्ट्रीब्यूटर…',
+  'rfq.ph.email': 'you@company.com',
+  'rfq.ph.whatsapp': '+91 …',
+  'rfq.ph.country': 'India',
+  'rfq.ph.quantity': '2000',
+  'rfq.ph.message': 'चैनल लेटर 800 मिमी, 60 मिमी गहरा, 24 V, 3000 K चाहिए…',
+  'rfq.select.none': 'अभी तय नहीं — सलाह दें',
+  'rfq.submit': 'पूछताछ भेजें',
+  'rfq.sending': 'भेजा जा रहा है…',
+  'rfq.note': 'एक कार्यदिवस में एक जवाब। कोई न्यूज़लेटर नहीं, आपकी जानकारी किसी और को नहीं।',
+  'rfq.or': 'सीधे लिखना बेहतर लगे?',
+  'rfq.required': 'ज़रूरी',
+  'rfq.ok.title': 'पूछताछ मिल गई',
+  'rfq.ok.body': 'Leon एक कार्यदिवस में जवाब देते हैं, आमतौर पर दो-तीन मॉडल और लैंडेड कॉस्ट के अनुमान के साथ।',
+  'rfq.ok.again': 'एक और पूछताछ भेजें',
+  'rfq.err.title': 'भेजा नहीं जा सका',
+  'rfq.err.body': 'कुछ नहीं खोया — नीचे ईमेल या WhatsApp इस्तेमाल करें, हम तुरंत उठा लेंगे।',
+  'err.name_required': 'कृपया अपना नाम लिखें।',
+  'err.name_too_long': 'यह नाम बहुत लंबा है।',
+  'err.email_invalid': 'यह ईमेल अधूरा लगता है।',
+  'err.contact_required': 'ईमेल या WhatsApp नंबर जोड़ें।',
+  'err.phone_invalid': 'सिर्फ़ अंक, स्पेस, + ( ) - चलेंगे।',
+  'err.quantity_invalid': 'सिर्फ़ संख्याएं, जैसे 2000।',
+  'err.company_too_long': 'कंपनी का नाम बहुत लंबा है।',
+  'err.rate_limited': 'बहुत ज़्यादा कोशिशें। ईमेल या WhatsApp इस्तेमाल करें।',
+  'err.captcha_failed': 'सत्यापन नहीं हुआ। ईमेल या WhatsApp इस्तेमाल करें।',
+  'err.generic': 'नेटवर्क गड़बड़ी। ईमेल या WhatsApp इस्तेमाल करें।',
+};
+rfqUi.hi = { ...(rfqUi.hi ?? {}), ...HI_RFQ };
