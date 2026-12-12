@@ -14,7 +14,8 @@
       "ja": "アメリカ",
       "ko": "미국",
       "pt": "Estados Unidos",
-      "it": "Stati Uniti"
+      "it": "Stati Uniti",
+      "vi": "Hoa Kỳ"
     },
     "currency": "USD",
     "mains": "120 V · 60 Hz · NEMA 5-15",
@@ -440,6 +441,44 @@
             "a": "Dal magazzino in Cina, tre-cinque giorni via aerea per un cartone piccolo. Dalle scorte della prima spedizione, lo stesso giorno: per questo insistiamo sul 2–3% di scorta."
           }
         ]
+      },
+      "vi": {
+        "title": "Mô-đun LED cho xưởng biển hiệu Hoa Kỳ — UL 8750, 120 V, 30–35 ngày",
+        "desc": "Hộp đèn 120 V, mô-đun UL 8750, nguồn UL 1310, FCC Part 15, HTS 9405.42 và 30–35 ngày tới Los Angeles hoặc New York. Hãy hỏi giấy chứng nhận, không phải brochure.",
+        "h1": "Mô-đun LED đúc và thanh hộp đèn cho ngành biển hiệu Hoa Kỳ",
+        "lead": "Xưởng biển hiệu ở Mỹ mua dựa trên hai điều: mô-đun có chứng nhận mà AHJ chấp nhận hay không, và hộp đèn còn đều màu sau một mùa hè Phoenix hay không. Cả hai đều được trả lời bằng hồ sơ, không phải bằng ảnh mẫu.",
+        "sections": [
+          {
+            "h": "120 V đến từ nguồn, không từ mô-đun",
+            "p": "Mô-đun của chúng tôi chạy 12 hoặc 24 V DC; phía 120 V 60 Hz là một nguồn đã có chứng nhận nằm trong hộp. UL 8750 phủ mô-đun và UL 1310 phủ nguồn Class 2 — hãy yêu cầu cả hai tờ. Một mô-đun bán kèm nguồn không có giấy chính là phần sẽ trượt kiểm định."
+          },
+          {
+            "h": "Hồ sơ hải quan phải nói gì",
+            "p": "Mô-đun biển hiệu và linh kiện nằm dưới HTS 9405.42, thuế suất thay đổi theo Section 301 và biểu thuế hằng năm, nên hãy để đại lý hải quan xác nhận con số trước khi báo giá. Hóa đơn thương mại phải mô tả hàng đúng như tờ khai, nếu không container sẽ nằm bãi."
+          },
+          {
+            "h": "Ba mươi lăm ngày tới Los Angeles, rồi đi nội địa",
+            "p": "Tính 30 đến 35 ngày cảng-cảng và thêm 5 đến 7 ngày nội địa. Đưa phụ tùng vào container đầu: 2 đến 3% mô-đun cộng một nguồn mỗi hộp chỉ tốn một phần nhỏ so với một lô hàng bay thay thế vào tháng thứ ba."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Tôi có cần mô-đun có UL cho biển hiệu ở Mỹ không?",
+            "a": "Phần lớn AHJ muốn một linh kiện được công nhận theo UL 8750 và một nguồn đã liệt kê trước khi duyệt biển có phép. Mô-đun không liệt kê có thể lọt ở một số khu vực, nhưng trách nhiệm vẫn nằm ở đơn vị lắp đặt."
+          },
+          {
+            "q": "Có cấp trực tiếp mô-đun 120 V không?",
+            "a": "Mô-đun là 12 hoặc 24 V DC. Với hộp 120 V, chúng tôi gửi kèm nguồn ổn áp đã liệt kê, tính theo tải, nên cụm hoàn chỉnh là 120 V ở phích và điện áp thấp phía sau."
+          },
+          {
+            "q": "Tôi phải trả thuế bao nhiêu cho mô-đun LED biển hiệu?",
+            "a": "HTS 9405.42 cộng với biện pháp Section 301 đang hiệu lực tại thời điểm nhập. Chúng tôi khai đúng giá trị giao dịch và gửi hóa đơn thương mại có dòng HTS."
+          },
+          {
+            "q": "Thay một mô-đun hỏng nhanh đến đâu?",
+            "a": "Từ kho ở Trung Quốc, ba đến năm ngày bằng đường bay cho một thùng nhỏ. Từ phụ tùng trong lô đầu của bạn, trong cùng ngày — đó là lý do chúng tôi đề nghị 2 đến 3% phụ tùng."
+          }
+        ]
       }
     }
   },
@@ -458,7 +497,8 @@
       "ja": "イギリス",
       "ko": "영국",
       "pt": "Reino Unido",
-      "it": "Regno Unito"
+      "it": "Regno Unito",
+      "vi": "Vương quốc Anh"
     },
     "currency": "GBP",
     "mains": "230 V · 50 Hz · BS 1363",
@@ -884,6 +924,44 @@
             "a": "IP65 è il minimo pratico per un cassone illuminato in faccia; salite a IP67 sulle coste o dove la pioggia arriva spinta dal vento. Il pezzo che cede per primo è l'ingresso cavo, non la lente."
           }
         ]
+      },
+      "vi": {
+        "title": "Mô-đun LED cho xưởng biển hiệu Anh — CE/UKCA, 230 V, 28–32 ngày",
+        "desc": "Hộp đèn 230 V 50 Hz cho thị trường Anh: hồ sơ CE hoặc UKCA, BS EN 62031, RoHS, Felixstowe hoặc Southampton trong 28–32 ngày, EORI và VAT nhập khẩu do đại lý hải quan của bạn xử lý.",
+        "h1": "Mô-đun LED đúc và thanh hộp đèn cho xưởng biển hiệu Anh",
+        "lead": "Từ sau Brexit, câu hỏi hồ sơ ở Anh không còn là “có CE không” mà là “hồ sơ của khách tôi dùng dấu nào”. Điều đó, cộng 230 V và cấp bảo vệ cho khí hậu ven biển, là những gì xưởng biển hiệu Anh thực sự quyết định.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz, và hộp cần nối đất hoặc cách ly kép",
+            "p": "Hộp đèn kim loại chạy 230 V cần nối đất đúng hoặc nguồn Class II; hộp kim loại với dây hai lõi không nối đất là lỗi hồ sơ phổ biến nhất ở Anh. Hỏi cấp của nguồn trước khi thiết kế vỏ."
+          },
+          {
+            "h": "CE hay UKCA — quyết theo hồ sơ của khách",
+            "p": "Great Britain vẫn chấp nhận dấu CE cho phần lớn sản phẩm chiếu sáng, UKCA là đường song song; Bắc Ireland dùng UKNI. Gửi cả tờ khai hợp quy và biên bản thử nghiệm, và giữ danh sách mã hàng trên tờ khai trùng với hóa đơn."
+          },
+          {
+            "h": "Felixstowe và Southampton, 28 đến 32 ngày",
+            "p": "Tính 28 đến 32 ngày tới Felixstowe hoặc Southampton. Cần EORI trước khi tàu chạy, VAT nhập khẩu 20% và được khấu trừ nếu bạn đã đăng ký VAT, còn Biểu thuế Toàn cầu Anh quyết định dòng thuế dưới 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Dấu CE còn được chấp nhận ở Anh không?",
+            "a": "Với phần lớn sản phẩm chiếu sáng, Great Britain vẫn chấp nhận dấu CE, UKCA là đường song song; Bắc Ireland lại khác. Hồ sơ hợp quy của nhà nhập khẩu quyết định gửi bộ nào — chúng tôi cấp được cả hai."
+          },
+          {
+            "q": "Tôi có phải trả VAT cho mô-đun nhập khẩu không?",
+            "a": "Có, VAT nhập khẩu 20% ở cửa khẩu, được khấu trừ trong tờ khai VAT nếu bạn đã đăng ký. Thuế phụ thuộc dòng Biểu thuế Toàn cầu Anh, thường dưới 9405 cho biển chiếu sáng và linh kiện."
+          },
+          {
+            "q": "Có gửi DDP tới Anh được không?",
+            "a": "Chúng tôi báo DDP qua đơn vị vận tải được, nhưng phần lớn khách Anh thích DAP với EORI của họ để VAT vào tờ khai của chính họ. Cách nào cũng được; hãy nói trước khi đặt chỗ."
+          },
+          {
+            "q": "Biển ngoài trời ở Anh cần cấp IP nào?",
+            "a": "IP65 là mức tối thiểu thực dụng cho hộp sáng mặt; lên IP67 ở công trình ven biển hoặc nơi mưa bị gió thổi. Chi tiết hỏng trước là chỗ vào cáp, không phải thấu kính."
+          }
+        ]
       }
     }
   },
@@ -902,7 +980,8 @@
       "ja": "カナダ",
       "ko": "캐나다",
       "pt": "Canadá",
-      "it": "Canada"
+      "it": "Canada",
+      "vi": "Canada"
     },
     "currency": "CAD",
     "mains": "120 V · 60 Hz · CSA plug",
@@ -1328,6 +1407,44 @@
             "a": "Circa 32–38 giorni fino a Vancouver più 4–6 di ferrovia, quindi 38–45 giorni porta a porta. Via aerea 5–7 giorni se il cantiere non può aspettare."
           }
         ]
+      },
+      "vi": {
+        "title": "Mô-đun LED cho xưởng biển hiệu Canada — cUL/CSA, 120 V, 32–38 ngày",
+        "desc": "Hộp đèn 120 V 60 Hz với linh kiện cUL hoặc CSA C22.2 No. 250.0, nguồn ICES-003, HTS 9405.42, GST 5%, và 32–38 ngày tới Vancouver, Prince Rupert hoặc Montreal.",
+        "h1": "Mô-đun LED đúc và thanh hộp đèn cho ngành biển hiệu Canada",
+        "lead": "Canada trông giống Mỹ trên tường nhưng hành xử khác ở cửa khẩu: một dấu chứng nhận Canada, một nhãn song ngữ, và chặng biển dài hơn. Ba điều đó quyết định nhiều đơn hơn là giá.",
+        "sections": [
+          {
+            "h": "cUL hoặc CSA — chứng nhận chỉ cho Mỹ là không đủ",
+            "p": "Tỉnh kiểm tra theo Bộ luật Điện Canada, nên mô-đun cần dấu cUL hoặc CSA, không chỉ UL. Chúng tôi cấp bộ gồm tờ mô-đun có số hồ sơ cUL và chứng nhận CSA của nguồn trong một gói; tách qua hai nhà cung cấp là chỗ kiểm định bị dừng."
+          },
+          {
+            "h": "Nhãn song ngữ, và hồ sơ tiếng Pháp nếu bán ở Quebec",
+            "p": "Thùng và hướng dẫn cần tiếng Anh và tiếng Pháp. Ở Quebec, khách thường yêu cầu cả bản thông số tiếng Pháp bên cạnh nhãn. Chúng tôi in cả hai ngôn ngữ trên thùng, và giữ mã hàng giống nhau giữa các ngôn ngữ."
+          },
+          {
+            "h": "Ba mươi tám ngày tới Vancouver, rồi đường sắt",
+            "p": "Tính 32 đến 38 ngày tới Vancouver hoặc Prince Rupert và 4 đến 6 ngày đường sắt tới Toronto. GST là 5%, HST là 13% ở Ontario và 15% ở các tỉnh Hàng hải, cả hai được hoàn nếu bạn đã đăng ký."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Mô-đun có UL có qua được ở Canada không?",
+            "a": "Không nếu chỉ có UL. Bộ luật Điện Canada yêu cầu dấu cUL hoặc CSA, nên hãy yêu cầu linh kiện liệt kê kép có số hồ sơ cUL trên tờ."
+          },
+          {
+            "q": "Nhãn có bắt buộc song ngữ không?",
+            "a": "Với bao bì hướng tới người tiêu dùng, có: tiếng Anh và tiếng Pháp. Với hàng thương mại, người mua thường vẫn muốn cả hai, và khách Quebec yêu cầu bản thông số tiếng Pháp."
+          },
+          {
+            "q": "Tôi phải trả thuế gì ở cửa khẩu?",
+            "a": "GST 5%, hoặc HST nơi áp dụng (13% Ontario, 15% các tỉnh Hàng hải). Cả hai đều được khấu trừ đầu vào nếu bạn đăng ký GST."
+          },
+          {
+            "q": "Từ Thâm Quyến tới Toronto mất bao lâu, door to door?",
+            "a": "Khoảng 32 đến 38 ngày tới Vancouver cộng 4 đến 6 ngày đường sắt, tức 38 đến 45 ngày door to door. Đường bay là 5 đến 7 ngày nếu công trình không chờ được."
+          }
+        ]
       }
     }
   },
@@ -1346,7 +1463,8 @@
       "ja": "オーストラリア",
       "ko": "호주",
       "pt": "Austrália",
-      "it": "Australia"
+      "it": "Australia",
+      "vi": "Úc"
     },
     "currency": "AUD",
     "mains": "230 V · 50 Hz · AS/NZS 3112",
@@ -1772,6 +1890,44 @@
             "a": "I servizi diretti da Shenzhen e Ningbo verso Sydney e Melbourne fanno 16–20 giorni con pochi trasbordi. L'Europa aggiunge un trasbordo e una tratta più lunga: è lì che nascono le due settimane in più."
           }
         ]
+      },
+      "vi": {
+        "title": "Mô-đun LED cho xưởng biển hiệu Úc — RCM, 230 V, 16–20 ngày",
+        "desc": "Hộp đèn 230 V 50 Hz cho Úc: dấu RCM, bằng chứng AS/NZS 60598 và 61347, gỗ ISPM 15, GST 10% và 16–20 ngày tới Sydney, Melbourne hoặc Brisbane.",
+        "h1": "Mô-đun LED đúc và thanh hộp đèn cho xưởng biển hiệu Úc",
+        "lead": "Úc là tuyến biển nhanh nhất chúng tôi chạy và khắt khe nhất ở cầu cảng: RCM trước khi hàng tới, ISPM 15 trên pallet, và một kiểm dịch viên sẵn sàng mở thùng vì một mẩu dăm gỗ.",
+        "sections": [
+          {
+            "h": "RCM là một cam kết bạn phải chứng minh được",
+            "p": "Dấu RCM do nhà nhập khẩu tự khai, nhưng bằng chứng nằm ở nhà nhập khẩu: AS/NZS 60598 cho bộ đèn, AS/NZS 61347 cho nguồn, và một báo cáo EMC. Chúng tôi gửi biên bản thử nghiệm kèm lô hàng để hồ sơ có sẵn trước khi nhà bán lẻ hay tổ chức chứng nhận hỏi."
+          },
+          {
+            "h": "ISPM 15 và pallet sạch",
+            "p": "Bao bì gỗ cần dấu ISPM 15, và DAFF sẽ tính phí xông hơi nếu phát hiện đất hoặc vỏ cây. Chúng tôi gửi trên pallet đã xử lý nhiệt và chụp ảnh dấu; chi phí một lần giữ hàng còn hơn một năm pallet đúng chuẩn."
+          },
+          {
+            "h": "Hai mươi ngày tới Sydney, tuyến rẻ nhất chúng tôi chạy",
+            "p": "Tính 16 đến 20 ngày tới Sydney, Melbourne hoặc Brisbane. GST 10% ở cửa khẩu, thuế dưới 9405 thường bằng không, và cước thấp khiến một đơn đầu trộn hàng — mô-đun, nguồn, cáp — rẻ hơn ba lô riêng."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Mô-đun LED ở Úc có cần RCM không?",
+            "a": "Với bộ đèn đã lắp ráp, có: RCM cộng bằng chứng AS/NZS 60598. Mô-đun và nguồn nằm trong cam kết đó, nên hãy yêu cầu thêm biên bản AS/NZS 61347 của nguồn."
+          },
+          {
+            "q": "Pallet của tôi có bị từ chối ở cầu cảng không?",
+            "a": "Chỉ khi gỗ thiếu dấu ISPM 15 hoặc còn vỏ cây, đất. Chúng tôi gửi pallet đã xử lý nhiệt kèm ảnh dấu — đó là thứ DAFF kiểm tra trước."
+          },
+          {
+            "q": "Thuế và phí áp dụng thế nào?",
+            "a": "GST 10% ở cửa khẩu, được hoàn nếu bạn đã đăng ký. Phần lớn dòng 9405 vào miễn thuế theo Biểu thuế Úc, nhưng hãy xác nhận mã ưu đãi với đại lý hải quan."
+          },
+          {
+            "q": "Vì sao Úc nhanh hơn châu Âu?",
+            "a": "Tuyến trực tiếp từ Thâm Quyến và Ninh Ba tới Sydney, Melbourne chạy 16 đến 20 ngày, ít chuyển tải. Châu Âu thêm một lần chuyển tải và chặng dài hơn — đó là hai tuần chênh lệch."
+          }
+        ]
       }
     }
   },
@@ -1790,7 +1946,8 @@
       "ja": "アラブ首長国連邦",
       "ko": "아랍에미리트",
       "pt": "Emirados Árabes Unidos",
-      "it": "Emirati Arabi Uniti"
+      "it": "Emirati Arabi Uniti",
+      "vi": "Các Tiểu vương quốc Ả Rập Thống nhất"
     },
     "currency": "AED",
     "mains": "230 V · 50 Hz · G type",
@@ -2216,6 +2373,44 @@
             "a": "Arabo e inglese sul cartone e sulla targhetta, con modello, tensione e classe IP. I cartoni solo arabo o solo inglese finiscono fermati in ispezione più spesso di quelli bilingui."
           }
         ]
+      },
+      "vi": {
+        "title": "Mô-đun LED cho biển hiệu UAE — ECAS, 230 V, 18–22 ngày",
+        "desc": "Mô-đun biển hiệu cho UAE: hợp quy ECAS/EQM, dấu G, 230 V 50 Hz, Jebel Ali trong 18–22 ngày, thuế 5% và VAT 5%, kèm giấy phép chính quyền địa phương mà hộp đèn cần trước khi lên tường.",
+        "h1": "Mô-đun LED đúc và thanh hộp đèn cho nhà thầu biển hiệu UAE",
+        "lead": "Ở các Tiểu vương quốc, mô-đun hiếm khi là vấn đề; hồ sơ mới là. Một hộp đèn cần chứng nhận hợp quy để thông quan và giấy phép của chính quyền địa phương để được lắp, và đó là hai loại giấy khác nhau.",
+        "sections": [
+          {
+            "h": "ECAS trước, chính quyền địa phương sau",
+            "p": "ECAS hoặc EQM phủ sản phẩm; giấy phép của chính quyền địa phương phủ việc lắp đặt, và mỗi tiểu vương quốc có quy trình riêng. Hỏi khách biển đi vào tiểu vương quốc nào trước khi báo giá — Dubai và Abu Dhabi không chấp nhận hồ sơ của nhau."
+          },
+          {
+            "h": "230 V, 50 Hz và phích G",
+            "p": "Điện lưới là 230 V 50 Hz với phích G, nên dùng cùng nguồn như ở Anh nhưng khác dây. Hộp ngoài trời chạy ở 50 °C vào mùa hè: giảm tải nguồn 20% hoặc chọn loại định mức 60 °C, nếu không mùa hè đầu tiên sẽ tìm ra."
+          },
+          {
+            "h": "Jebel Ali trong hai mươi ngày, và 5% hai lần",
+            "p": "Tính 18 đến 22 ngày tới Jebel Ali hoặc Khalifa. Thuế 5% theo biểu thuế GCC, VAT thêm 5%, và nhãn tiếng Ả Rập trên thùng được kiểm tra thường xuyên hơn nhãn tiếng Anh."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Mô-đun LED ở UAE có cần ECAS không?",
+            "a": "Sản phẩm trong phạm vi chiếu sáng được quản lý cần hợp quy ECAS hoặc EQM, và dấu G cho GCC. Hỏi số chứng nhận và kiểm tra nó phủ đúng mã hàng, không chỉ cả dòng."
+          },
+          {
+            "q": "Một giấy phép có phủ mọi tiểu vương quốc không?",
+            "a": "Không. Mỗi tiểu vương quốc cấp giấy phép biển hiệu riêng, nên hộp đã duyệt ở Dubai vẫn cần hồ sơ ở Abu Dhabi hoặc Sharjah."
+          },
+          {
+            "q": "Làm sao xử lý mùa hè 50 °C?",
+            "a": "Giảm tải nguồn 20%, hoặc chọn loại định mức 60 °C, và giữ nguồn tránh vùng nóng nhất trong hộp. Phần lớn lỗi mùa hè là nhiệt của nguồn, không phải LED."
+          },
+          {
+            "q": "Cần nhãn gì?",
+            "a": "Tiếng Ả Rập và tiếng Anh trên thùng và nhãn định mức, kèm mã hàng, điện áp, cấp IP. Thùng chỉ một ngôn ngữ bị giữ khi kiểm tra thường xuyên hơn thùng song ngữ."
+          }
+        ]
       }
     }
   },
@@ -2234,7 +2429,8 @@
       "ja": "ドイツ",
       "ko": "독일",
       "pt": "Alemanha",
-      "it": "Germania"
+      "it": "Germania",
+      "vi": "Đức"
     },
     "currency": "EUR",
     "mains": "230 V · 50 Hz · Schuko",
@@ -2660,6 +2856,44 @@
             "a": "Istruzioni e avvertenze di sicurezza devono essere in tedesco per l'utente finale, e il cartone deve riportare nome e indirizzo dell'importatore più il simbolo WEEE. Li stampiamo su richiesta."
           }
         ]
+      },
+      "vi": {
+        "title": "Mô-đun LED cho xưởng biển hiệu Đức — CE, 230 V, 28–32 ngày",
+        "desc": "Hộp đèn 230 V cho Đức: tờ khai CE, biên bản EN 62031 và EN 61347, đăng ký WEEE và bao bì LUCID, TARIC 9405, VAT 19% và 28–32 ngày tới Hamburg hoặc Bremerhaven.",
+        "h1": "Mô-đun LED đúc và thanh hộp đèn cho xưởng biển hiệu Đức",
+        "lead": "Khách Đức không tranh giá trước. Anh ta hỏi Konformitätserklärung, biên bản EN 61347, số WEEE và đăng ký LUCID — thiếu một tờ là cuộc trao đổi dừng ở đó.",
+        "sections": [
+          {
+            "h": "CE mà không có biên bản chỉ là tờ giấy",
+            "p": "Gửi tờ khai hợp quy, biên bản EN 62031 cho mô-đun và EN 61347 cho nguồn, tất cả ghi cùng một mã hàng. Một tờ khai ghi cả dòng sản phẩm trong khi hóa đơn ghi một biến thể là lý do phổ biến nhất khiến khách Đức trả hồ sơ lại."
+          },
+          {
+            "h": "WEEE, LUCID và luật bao bì",
+            "p": "Từ 2022, nhà nhập khẩu cần đăng ký LUCID theo Verpackungsgesetz trước khi thùng đầu tiên tới, và đăng ký WEEE cho sản phẩm điện. Cả hai là nghĩa vụ của người mua, nhưng lô hàng bị giữ nếu thiếu số — nên hỏi trước khi đặt chỗ."
+          },
+          {
+            "h": "Hamburg trong ba mươi ngày, VAT 19%",
+            "p": "Tính 28 đến 32 ngày tới Hamburg hoặc Bremerhaven, cộng thông quan. Áp TARIC 9405, VAT 19% và được hoàn, còn EORI cùng đại lý hải quan phải có trước khi tàu tới, không phải sau."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Xưởng biển hiệu Đức cần những hồ sơ gì từ chúng tôi?",
+            "a": "Tờ khai hợp quy, biên bản EN 62031 cho mô-đun, EN 61347 cho nguồn, tuyên bố RoHS và danh sách mã hàng khớp hóa đơn. Số WEEE và LUCID thuộc nhà nhập khẩu, nhưng chúng tôi in các ký hiệu bắt buộc."
+          },
+          {
+            "q": "Ở Đức có bắt buộc ENEC không?",
+            "a": "Không theo luật — CE là yêu cầu pháp lý. ENEC là dấu bên thứ ba tự nguyện mà khách Đức đôi khi thích; chúng tôi báo được mô-đun đã có giấy phép ENEC nếu sản lượng đủ."
+          },
+          {
+            "q": "VAT nhập khẩu bao nhiêu và có được hoàn không?",
+            "a": "19% ở cửa khẩu, hoàn toàn bộ như Vorsteuer nếu bạn đăng ký VAT ở Đức. Thuế theo TARIC 9405 thường ở mức một chữ số thấp và tùy phân nhóm cụ thể."
+          },
+          {
+            "q": "Thùng có cần chữ Đức không?",
+            "a": "Hướng dẫn và ghi chú an toàn phải bằng tiếng Đức cho người dùng cuối, và thùng nên có tên, địa chỉ nhà nhập khẩu cùng ký hiệu WEEE. Chúng tôi in cả hai theo yêu cầu."
+          }
+        ]
       }
     }
   },
@@ -2678,7 +2912,8 @@
       "ja": "サウジアラビア",
       "ko": "사우디아라비아",
       "pt": "Arábia Saudita",
-      "it": "Arabia Saudita"
+      "it": "Arabia Saudita",
+      "vi": "Ả Rập Xê Út"
     },
     "currency": "SAR",
     "mains": "230 V · 60 Hz · type G",
@@ -3104,6 +3339,44 @@
             "a": "Il collo di bottiglia è la registrazione del certificato, non la produzione. Calcolate due-tre settimane per il PCoC prima della produzione, poi 18–22 giorni di mare. Gli ordini successivi saltano il primo passaggio."
           }
         ]
+      },
+      "vi": {
+        "title": "Mô-đun LED cho biển hiệu Ả Rập Xê Út — SABER, 230 V, 18–22 ngày",
+        "desc": "Chứng nhận sản phẩm và lô hàng SABER, 230 V 60 Hz, môi trường 50 °C, nhãn tiếng Ả Rập và 18–22 ngày tới Jeddah hoặc Dammam. Hồ sơ hải quan cần gì trước khi container rời xưởng.",
+        "h1": "Mô-đun LED đúc cho nhà thầu biển hiệu Ả Rập Xê Út",
+        "lead": "Ả Rập Xê Út không khó vào; khó là vào muộn. Chứng nhận phải xin trước khi sản xuất, và nhãn phải là tiếng Ả Rập trước khi thùng được dán.",
+        "sections": [
+          {
+            "h": "SABER là hai chứng nhận, không phải một",
+            "p": "Chứng nhận sản phẩm (PCoC) đăng ký theo sản phẩm và theo nhà nhập khẩu, và phải có trước khi cấp chứng nhận lô hàng (SCoC). Hàng không có SCoC không thông quan. Vì PCoC ghi tên nhà nhập khẩu, đổi nhà phân phối là phải đăng ký lại — tính trước đơn đầu tiên, không phải trong lúc làm."
+          },
+          {
+            "h": "60 Hz, 50 °C, và điều đó làm gì với mô-đun",
+            "p": "Tần số lưới không tới mô-đun DC, nên thiết kế 50 Hz chạy được ở 60 Hz. Nhiệt độ môi trường thì có: mặt dựng ở Riyadh tháng Bảy cao hơn 50 °C bên trong hộp, và cả quang thông lẫn tuổi thọ đều giảm theo nhiệt độ vỏ. Hãy hỏi đường cong giảm tải, không phải một con số quang thông."
+          },
+          {
+            "h": "Nhãn tiếng Ả Rập và giấy phép địa phương",
+            "p": "Thùng và nhãn mang tiếng Ả Rập song song tiếng Anh — tên sản phẩm, mã hàng, điện áp, công suất, nhà nhập khẩu. Giấy phép biển hiệu do chính quyền địa phương hoặc đơn vị sở hữu công trình cấp, và là hồ sơ riêng với SABER. Tính 18 đến 22 ngày tới Jeddah hoặc Dammam, rồi nội địa tới Riyadh."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Mô-đun LED có cần SABER không?",
+            "a": "Chiếu sáng biển hiệu và nguồn của nó thuộc phạm vi sản phẩm điện do SASO quản lý, nên có: PCoC cho sản phẩm và SCoC cho từng lô. Xác nhận phạm vi với nhà nhập khẩu Ả Rập Xê Út, vì nền tảng gán quy chuẩn theo dòng sản phẩm."
+          },
+          {
+            "q": "60 Hz có làm đổi mô-đun hay nguồn không?",
+            "a": "Mô-đun chạy 12 hoặc 24 V DC nên tần số không liên quan. Nguồn là thứ tiếp xúc lưới; hãy chọn nguồn ổn áp đầu vào rộng ghi 50/60 Hz, và hồ sơ SABER nên thể hiện ghi nhãn đó."
+          },
+          {
+            "q": "Thùng có thể chỉ tiếng Anh không?",
+            "a": "Không. Song ngữ Ả Rập và Anh là chuẩn thực tế cho hàng điện hướng người tiêu dùng, và phải có tên nhà nhập khẩu. Chúng tôi in thùng theo file của bạn khi đã có tên nhà nhập khẩu."
+          },
+          {
+            "q": "Đơn đầu tiên mất bao lâu?",
+            "a": "Đăng ký chứng nhận là khâu dài nhất, không phải sản xuất. Tính hai đến ba tuần cho PCoC trước khi chạy lô, rồi 18 đến 22 ngày đi biển. Đơn lặp lại bỏ qua bước đầu."
+          }
+        ]
       }
     }
   },
@@ -3122,7 +3395,8 @@
       "ja": "メキシコ",
       "ko": "멕시코",
       "pt": "México",
-      "it": "Messico"
+      "it": "Messico",
+      "vi": "Mexico"
     },
     "currency": "MXN",
     "mains": "127 V · 60 Hz · type A / B",
@@ -3546,6 +3820,44 @@
           {
             "q": "È possibile il DDP?",
             "a": "Solo tramite uno spedizioniere doganale messicano, e l'IVA si paga comunque all'importazione. I primi ordini vanno di norma FOB Shenzhen con lo spedizioniere dell'importatore; quotiamo entrambe una volta nota la porta."
+          }
+        ]
+      },
+      "vi": {
+        "title": "Mô-đun LED cho biển hiệu Mexico — NOM, 127 V, 22–26 ngày",
+        "desc": "An toàn NOM-003-SCFI với nhãn tiếng Tây Ban Nha NOM-024-SCFI, 127 V 60 Hz, nhà nhập khẩu Mexico giữ chứng nhận, và 22–26 ngày tới Manzanillo hoặc Veracruz.",
+        "h1": "Mô-đun LED đúc cho xưởng biển hiệu Mexico",
+        "lead": "Mexico là thị trường hồ sơ với chặng biển ngắn và hóa đơn rất dài. Chứng nhận do nhà nhập khẩu giữ, nên nhà nhập khẩu là một phần của bản chỉ định.",
+        "sections": [
+          {
+            "h": "NOM thuộc về nhà nhập khẩu, không thuộc về chúng tôi",
+            "p": "Chứng nhận NOM cho sản phẩm điện được cấp cho một pháp nhân có trụ sở tại Mexico, thử nghiệm bởi phòng lab được công nhận. Nghĩa là nhà nhập khẩu của bạn giữ nó, không phải xưởng, và nhãn phải mang tên họ cùng RFC. Đổi nhà nhập khẩu thì chứng nhận phải chuyển nhượng — đưa điều đó vào thỏa thuận ngay từ đầu."
+          },
+          {
+            "h": "127 V, 60 Hz, và đoạn dài trong hộp nóng",
+            "p": "Điện một pha Mexico là 127 V, nên nguồn 120 V chạy trong dung sai, nhưng hãy kiểm tra nhãn. Thường lỗi không phải điện áp mà là nhiệt và sụt áp trên mặt dài: ở 24 V, sụt áp trên 20 m chỉ còn một phần tư so với 12 V, nên hộp dài nên chỉ định 24 V."
+          },
+          {
+            "h": "Nhãn tiếng Tây Ban Nha, và chặng biển ngắn",
+            "p": "Thông tin thương mại theo NOM-024 phải bằng tiếng Tây Ban Nha: nhà nhập khẩu, RFC, mã hàng, điện áp, công suất, hướng dẫn, bảo hành. Manzanillo hoặc Veracruz cách Thâm Quyến 22 đến 26 ngày, rồi nội địa bằng xe tải. Dòng thuế là HS 9405 với ưu đãi T-MEC và IVA 16% trên giá CIF."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Ai xin chứng nhận NOM?",
+            "a": "Nhà nhập khẩu, với tư cách pháp nhân Mexico, thông qua phòng lab được công nhận. Chúng tôi cấp mẫu, hồ sơ kỹ thuật, sơ đồ và chứng nhận nguồn; nhà nhập khẩu ký và giữ NOM."
+          },
+          {
+            "q": "Mô-đun 12/24 V có quan tâm 127 V không?",
+            "a": "Mô-đun thì không; nguồn thì có. Chỉ định nguồn ổn áp đầu vào rộng ghi 100–240 V, và kiểm tra nhãn khớp với hồ sơ NOM."
+          },
+          {
+            "q": "Nhãn tiếng Tây Ban Nha phải có gì?",
+            "a": "Tên và RFC nhà nhập khẩu, xuất xứ, mã hàng, thông số điện, tháng và năm, hướng dẫn và bảo hành bằng tiếng Tây Ban Nha. Nhãn chỉ tiếng Anh sẽ bị giữ ở cửa khẩu hoặc ở nhà bán lẻ."
+          },
+          {
+            "q": "Có làm DDP được không?",
+            "a": "Chỉ qua đại lý hải quan Mexico, và IVA vẫn phải trả khi nhập. Phần lớn đơn đầu đi FOB Thâm Quyến với đại lý của nhà nhập khẩu; chúng tôi báo cả hai khi biết cảng."
           }
         ]
       }
