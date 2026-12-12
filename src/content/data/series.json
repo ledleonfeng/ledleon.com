@@ -14,7 +14,8 @@
       "ko": "사출 LED 모듈",
       "pt": "Módulos LED injetados",
       "it": "Moduli LED a iniezione",
-      "vi": "Mô-đun LED đúc"
+      "vi": "Mô-đun LED đúc",
+      "id": "Modul LED Injeksi"
     },
     "tagline": {
       "en": "Seven series from 0.36 W to 4 W. Full encapsulation, 160°+ beam, IP65–IP68.",
@@ -28,7 +29,8 @@
       "ko": "0.36 W~4 W 7개 시리즈. 완전 몰딩, 160°+ 배광, IP65–IP68.",
       "pt": "Sete séries de 0,36 W a 4 W. Encapsulamento total, feixe 160°+, IP65–IP68.",
       "it": "Sette serie da 0,36 W a 4 W. Incapsulamento totale, fascio 160°+, IP65–IP68.",
-      "vi": "Bảy dòng từ 0,36 W đến 4 W. Đúc kín toàn phần, góc chiếu 160° trở lên, IP65–IP68."
+      "vi": "Bảy dòng từ 0,36 W đến 4 W. Đúc kín toàn phần, góc chiếu 160° trở lên, IP65–IP68.",
+      "id": "Tujuh seri dari 0,36 W sampai 4 W. Tercetak penuh, sudut 160° ke atas, IP65–IP68."
     },
     "featured": "TH-A4514",
     "applications": [
@@ -301,7 +303,8 @@
       "ko": "라이트박스 바",
       "pt": "Barras para caixa de luz",
       "it": "Barre per cassoni luminosi",
-      "vi": "Thanh hộp đèn"
+      "vi": "Thanh hộp đèn",
+      "id": "Bar Light Box"
     },
     "tagline": {
       "en": "Diffused secondary optics, 178° output, DC24V constant voltage.",
@@ -315,7 +318,8 @@
       "ko": "확산 2차 광학, 178° 배광, DC24V 정전압.",
       "pt": "Óptica secundária difusa, saída de 178°, DC24V em tensão constante.",
       "it": "Ottica secondaria diffusa, emissione 178°, DC24V in tensione costante.",
-      "vi": "Quang học khuếch tán bậc hai, đầu ra 178°, DC24V ổn áp."
+      "vi": "Quang học khuếch tán bậc hai, đầu ra 178°, DC24V ổn áp.",
+      "id": "Optik sekunder berdiffuser, keluaran 178°, tegangan konstan DC24V."
     },
     "applications": [
       "light-boxes"
@@ -583,7 +587,8 @@
       "ko": "LED 스트립·네온",
       "pt": "Fitas LED e néon",
       "it": "Strisce LED e neon",
-      "vi": "Dải LED và neon"
+      "vi": "Dải LED và neon",
+      "id": "Strip LED & Neon"
     },
     "tagline": {
       "en": "Single colour, RGB, COB dot-free and flexible neon. IP20 to IP67.",
@@ -597,7 +602,8 @@
       "ko": "단색, RGB, COB 무점광, 플렉시블 네온. IP20~IP67.",
       "pt": "Cor única, RGB, COB sem pontos e néon flexível. IP20 a IP67.",
       "it": "Tinta unica, RGB, COB senza punti e neon flessibile. IP20–IP67.",
-      "vi": "Một màu, RGB, COB không điểm sáng và neon dẻo. IP20 đến IP67."
+      "vi": "Một màu, RGB, COB không điểm sáng và neon dẻo. IP20 đến IP67.",
+      "id": "Satu warna, RGB, COB tanpa titik, dan neon fleksibel. IP20 sampai IP67."
     },
     "applications": [
       "facade-lighting",
@@ -866,7 +872,8 @@
       "ko": "전원장치",
       "pt": "Fontes de alimentação",
       "it": "Alimentatori",
-      "vi": "Nguồn điện"
+      "vi": "Nguồn điện",
+      "id": "Catu Daya"
     },
     "tagline": {
       "en": "Waterproof, rainproof and box-type drivers. 12V/24V, 300–400 W.",
@@ -880,7 +887,8 @@
       "ko": "방수·방우·박스형 드라이버. 12V/24V, 300~400 W.",
       "pt": "Fontes à prova de água, à prova de chuva e em caixa. 12V/24V, 300–400 W.",
       "it": "Alimentatori stagni, antipioggia e in custodia. 12V/24V, 300–400 W.",
-      "vi": "Nguồn chống nước, chống mưa và dạng hộp. 12V/24V, 300–400 W."
+      "vi": "Nguồn chống nước, chống mưa và dạng hộp. 12V/24V, 300–400 W.",
+      "id": "Catu daya tahan air, tahan hujan, dan tipe kotak. 12V/24V, 300–400 W."
     },
     "applications": [
       "channel-letters",
@@ -1149,7 +1157,8 @@
       "ko": "렌즈·액세서리",
       "pt": "Lentes e acessórios",
       "it": "Lenti e accessori",
-      "vi": "Thấu kính và phụ kiện"
+      "vi": "Thấu kính và phụ kiện",
+      "id": "Lensa & Aksesori"
     },
     "tagline": {
       "en": "Optical lenses moulded in-house, plus harnesses, adhesive backing and mounting kits.",
@@ -1163,7 +1172,8 @@
       "ko": "자체 성형 광학 렌즈와 배선 하네스, 접착면, 설치 키트.",
       "pt": "Lentes ópticas moldadas em casa, mais chicotes, adesivo e kits de fixação.",
       "it": "Lenti ottiche stampate in casa, più cablaggi, adesivo e kit di montaggio.",
-      "vi": "Thấu kính quang học đúc tại xưởng, kèm dây, keo dán và bộ lắp."
+      "vi": "Thấu kính quang học đúc tại xưởng, kèm dây, keo dán và bộ lắp.",
+      "id": "Lensa optik dicetak sendiri, plus harness, perekat punggung, dan kit pemasangan."
     },
     "applications": [
       "channel-letters"
@@ -1431,7 +1441,8 @@
       "ko": "OEM / ODM 맞춤",
       "pt": "OEM / ODM sob medida",
       "it": "OEM / ODM su misura",
-      "vi": "OEM / ODM theo yêu cầu"
+      "vi": "OEM / ODM theo yêu cầu",
+      "id": "OEM / ODM Khusus"
     },
     "tagline": {
       "en": "Private label silkscreen, custom CCT and wattage, bespoke packaging.",
@@ -1445,7 +1456,8 @@
       "ko": "자체 브랜드 인쇄, 맞춤 CCT·와트, 전용 포장.",
       "pt": "Serigrafia de marca própria, CCT e potência sob medida, embalagem dedicada.",
       "it": "Serigrafia private label, CCT e potenza su misura, imballo dedicato.",
-      "vi": "In lụa nhãn riêng, nhiệt độ màu và công suất theo yêu cầu, bao bì riêng."
+      "vi": "In lụa nhãn riêng, nhiệt độ màu và công suất theo yêu cầu, bao bì riêng.",
+      "id": "Sablon label sendiri, CCT dan watt sesuai pesanan, kemasan khusus."
     },
     "applications": [
       "channel-letters",
