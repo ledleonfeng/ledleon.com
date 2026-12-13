@@ -1525,6 +1525,46 @@ span[id] {
   min-width: 0;
 }
 
+/* Model hero: the photo and the stat strip share one column so a model with no photo yet keeps
+   the numbers in exactly the place they have always been. */
+.m-hero-media {
+  display: grid;
+  gap: 18px;
+  align-content: end;
+}
+
+.m-photo {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #10131a;
+}
+
+.m-photo > img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.m-photo-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--line);
+}
+
+.m-photo-row img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #10131a;
+}
+
 .m-hero .hero-cta {
   display: flex;
   flex-wrap: wrap;
@@ -2479,6 +2519,15 @@ html[lang='ar'] .eyebrow {
 /* Mirror the micro-interactions that carry a direction. */
 [dir='rtl'] .pcard .tag i {
   transform: translateX(6px);
+}
+
+/* "Back" arrows are a glyph inside the label, not part of the sentence, so they cannot be
+   swapped in the string tables the way the arrow-prefixed labels are (i18n/dir.ts). Mirroring
+   the glyph itself leaves the label text untouched. */
+[dir='rtl'] .art-back a > [aria-hidden='true'],
+[dir='rtl'] .ask-back a > [aria-hidden='true'] {
+  display: inline-block;
+  transform: scaleX(-1);
 }
 
 [dir='rtl'] .pcard:hover .tag i {

@@ -1,4 +1,5 @@
 import { withTW } from './tw';
+import { flipArrows } from './dir';
 import type { Lang } from './routes';
 
 type Dict = Record<string, string>;
@@ -426,7 +427,7 @@ withTW(appUi);
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */
 export function ap(lang: Lang, key: string): string {
-  return appUi[lang]?.[key] ?? appUi.en[key] ?? key;
+  return flipArrows(appUi[lang]?.[key] ?? appUi.en[key] ?? key, lang);
 }
 
 /* Malay application pages. Four situations, four different failure modes — the copy

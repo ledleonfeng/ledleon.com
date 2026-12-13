@@ -36,6 +36,10 @@ const productIds = new Set(seriesAll.map((s) => s.id));
 const resolvedSeries = resolveFamilies(article.series, productIds);
 const seriesIds = resolvedSeries.length ? resolvedSeries : ['led-modules'];
 
+/* Same anchor the topic index publishes for this note's questions (`q-<note>-<n>`), so a reader
+   can jump from the note into the index at exactly this question, and the two pages agree. */
+const askAnchor = (i: number) => `${localizePath('/resources/questions/', lang)}#q-${article.id}-${i + 1}`;
+
 const related = seriesIds
   .map((id) => seriesAll.find((s) => s.id === id))
   .filter((s): s is NonNullable<typeof s> => Boolean(s))
@@ -205,9 +209,14 @@ const breadcrumbSchema = {
       <h2>{at(lang, 'art.faq')}</h2>
       <div class="faq art-faq">
         {
-          article.faq.map((f) => (
+          article.faq.map((f, i) => (
             <details>
-              <summary>{pick(f.q)}</summary>
+              <summary>
+                <span>{pick(f.q)}</span>
+                <a class="art-faq-hash mono" href={askAnchor(i)} aria-label={pick(f.q)}>
+                  #
+                </a>
+              </summary>
               <p>{pick(f.a)}</p>
             </details>
           ))
@@ -291,6 +300,27 @@ const breadcrumbSchema = {
 <style>
   .art-hero {
     position: relative;
+  }
+  /* FAQ rows now hold three children (question, permalink, the '+' marker), so the question has
+     to claim the free space the flex container used to give it on its own. */
+  .art-faq summary > span {
+    flex: 1 1 auto;
+  }
+  .art-faq-hash {
+    flex: 0 0 auto;
+    font-size: 12px;
+    line-height: 1;
+    color: var(--muted);
+    text-decoration: none;
+    /* Faint enough to sit behind the question, visible enough that a phone reader — who never
+       gets a hover state — can still see the row is linkable. */
+    opacity: 0.42;
+    transition: opacity 0.16s ease, color 0.16s ease;
+  }
+  .art-faq details:hover .art-faq-hash,
+  .art-faq-hash:focus-visible {
+    opacity: 1;
+    color: var(--gold);
   }
   /* A single hairline under the hero, brightest at the text edge and fading out — it gives the
      long-form pages the same floor line the product pages have without adding a box. */

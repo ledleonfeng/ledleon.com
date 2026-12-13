@@ -1,4 +1,5 @@
 import { withTW } from './tw';
+import { flipArrows } from './dir';
 import type { Lang } from './routes';
 
 type Dict = Record<string, string>;
@@ -1346,7 +1347,7 @@ withTW(skuUi);
 
 /** Translate a key; unknown keys fall back to English, then to the key itself. */
 export function sk(lang: Lang, key: string): string {
-  return skuUi[lang]?.[key] ?? skuUi.en[key] ?? key;
+  return flipArrows(skuUi[lang]?.[key] ?? skuUi.en[key] ?? key, lang);
 }
 
 /** Translate and fill {placeholders}. */

@@ -245,6 +245,14 @@ const productLd: Record<string, unknown> = {
     .map(([name, value]) => ({ '@type': 'PropertyValue', name, value })),
 };
 
+/* Photos are shot per model and dropped into frontmatter; the gallery renders itself as soon as
+   `images` is non-empty, so nothing here has to be revisited when the files arrive. */
+const photos = (d.images ?? []).map((img) => ({
+  src: img.src,
+  alt: img.alt?.[lang] ?? img.alt?.en ?? `${d.model} — ${seriesName}`,
+}));
+if (photos.length) productLd.image = photos.map((p) => (p.src.startsWith('http') ? p.src : `${SITE}${p.src}`));
+
 const faqLd = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -281,18 +289,41 @@ const faqLd = {
         </div>
       </div>
 
-      {
-        stats.length > 0 && (
-          <ul class="m-stats">
-            {stats.map((x) => (
-              <li>
-                <span>{x.label}</span>
-                <b set:html={iso(x.value)} />
-              </li>
-            ))}
-          </ul>
-        )
-      }
+      <div class="m-hero-media">
+        {
+          photos.length > 0 && (
+            <figure class="m-photo">
+              <img
+                src={photos[0].src}
+                alt={photos[0].alt}
+                width="880"
+                height="660"
+                loading="eager"
+                decoding="async"
+              />
+              {photos.length > 1 && (
+                <div class="m-photo-row">
+                  {photos.slice(1, 4).map((p) => (
+                    <img src={p.src} alt={p.alt} width="280" height="210" loading="lazy" decoding="async" />
+                  ))}
+                </div>
+              )}
+            </figure>
+          )
+        }
+        {
+          stats.length > 0 && (
+            <ul class="m-stats">
+              {stats.map((x) => (
+                <li>
+                  <span>{x.label}</span>
+                  <b set:html={iso(x.value)} />
+                </li>
+              ))}
+            </ul>
+          )
+        }
+      </div>
     </div>
   </div>
 </section>
