@@ -1,5 +1,6 @@
 import { withTW } from './tw';
 import type { Lang } from './routes';
+import { MK_INDEX_COPY } from './marketIndex';
 
 /**
  * Strings for the market pages (/markets/, /markets/<slug>/).
@@ -640,3 +641,14 @@ const EL_MK: Record<string, string> = {
   "mk.note": "Τάση, δασμός και χρόνος είναι ενδεικτικά και αλλάζουν με το τιμολόγιο και το δρομολόγιο — επιβεβαιώστε με τον εκτελωνιστή σας πριν δώσετε τιμή σε πελάτη.",
 };
 Object.keys(EL_MK).forEach((k) => { ((DICT[k] ?? {}) as Record<string, string>).el = EL_MK[k]; });
+
+
+/* The index lead and description come from marketIndex.ts, which replaced copy that
+   still announced "six markets" or "eight markets" and named only the first few. */
+(['lead', 'desc'] as const).forEach((kind) => {
+  const key = kind === 'lead' ? 'mk.indexLead' : 'mk.indexDesc';
+  DICT[key] = DICT[key] ?? ({} as Record<Lang, string>);
+  Object.entries(MK_INDEX_COPY[kind]).forEach(([lg, text]) => {
+    DICT[key][lg as Lang] = text;
+  });
+});

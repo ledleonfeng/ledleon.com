@@ -111,7 +111,9 @@ const currentSeries = isProducts ? (bare.split('/')[2] || '') : '';
         aria-label={t(lang, 'nav.menu')}
         aria-expanded="false"
         aria-controls="menu"
-      >☰</button>
+      >
+        <span class="burger-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+      </button>
     </div>
   </div>
 </header>

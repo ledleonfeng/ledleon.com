@@ -1,5 +1,6 @@
 ---
 import { mk } from '../../i18n/market';
+import { locMarketValue } from '../../i18n/marketTerms';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import { marketCopy, type Market } from '../../lib/markets';
@@ -22,18 +23,13 @@ const home = localizePath('/', lang);
 const index = localizePath('/markets/', lang);
 const selfPath = localizePath(`/markets/${market.slug}/`, lang);
 
-const crumbs = [
-  { name: mk(lang, 'mk.crumb'), url: index, isHome: true },
-  { name: name, url: selfPath },
-];
-
 const facts = [
   { label: mk(lang, 'mk.factCurrency'), value: market.currency, ltr: true },
-  { label: mk(lang, 'mk.factVoltage'), value: market.mains, ltr: true },
-  { label: mk(lang, 'mk.factCerts'), value: market.certs, ltr: true },
+  { label: mk(lang, 'mk.factVoltage'), value: locMarketValue(market.mains, lang), ltr: true },
+  { label: mk(lang, 'mk.factCerts'), value: locMarketValue(market.certs, lang), ltr: true },
   { label: mk(lang, 'mk.factTransit'), value: `${market.transit} ${mk(lang, 'mk.days')}`, ltr: true },
-  { label: mk(lang, 'mk.factPorts'), value: market.ports, ltr: false },
-  { label: mk(lang, 'mk.factDuty'), value: market.duty, ltr: true },
+  { label: mk(lang, 'mk.factPorts'), value: locMarketValue(market.ports, lang), ltr: false },
+  { label: mk(lang, 'mk.factDuty'), value: locMarketValue(market.duty, lang), ltr: true },
 ];
 
 const others = all.filter((m) => m.slug !== market.slug);

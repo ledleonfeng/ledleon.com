@@ -1,5 +1,6 @@
 ---
 import { mk } from '../../i18n/market';
+import { locMarketValue } from '../../i18n/marketTerms';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import { marketCopy, MARKETS, type Market } from '../../lib/markets';
@@ -44,7 +45,7 @@ const listLd = {
   })),
 };
 
-const rows = (m: Market) => [m.mains, m.certs, `${m.transit} ${mk(lang, 'mk.days')}`];
+const rows = (m: Market) => [locMarketValue(m.mains, lang), locMarketValue(m.certs, lang), `${m.transit} ${mk(lang, 'mk.days')}`];
 const marketCards = cards;
 ---
 
@@ -106,7 +107,7 @@ const marketCards = cards;
       flex-wrap: wrap;
       align-items: center;
       gap: 10px 28px;
-      padding: 22px 24px;
+      padding: 18px 22px;
     }
 
     .mkt-grid > .mkt-card:last-child:nth-child(odd) .mkt-card-rows {
@@ -128,7 +129,7 @@ const marketCards = cards;
       flex-wrap: wrap;
       align-items: center;
       gap: 10px 34px;
-      padding: 22px 26px;
+      padding: 18px 22px;
     }
 
     .mkt-grid > .mkt-card:last-child:nth-child(4n + 1) .mkt-card-rows {
