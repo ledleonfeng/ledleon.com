@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import litImg from '../../assets/products/modules-lit.jpg';
 import { t } from '../../i18n/ui';
+import { imgAlt } from '../../i18n/alt';
 import { getCollection } from 'astro:content';
 import type { Lang } from '../../i18n/routes';
 
@@ -27,7 +28,7 @@ const certs = await getCollection('certifications');
     <div>
       <Image
         src={litImg}
-        alt="LEDLEON LED modules lit in a production batch"
+        alt={imgAlt(lang, 'lit')}
         widths={[600, 1100]}
         sizes="(max-width: 1080px) 90vw, 560px"
         format="avif"

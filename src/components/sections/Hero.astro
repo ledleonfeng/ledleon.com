@@ -2,6 +2,7 @@
 import { Image } from 'astro:assets';
 import heroImg from '../../assets/products/modules-hero.jpg';
 import { t } from '../../i18n/ui';
+import { imgAlt } from '../../i18n/alt';
 import { localizePath, type Lang } from '../../i18n/routes';
 
 interface Props {
@@ -35,7 +36,7 @@ const home = localizePath('/', lang);
       <div class="hero-frame">
         <Image
           src={heroImg}
-          alt="LEDLEON injection LED modules with SMD 2835 chips and optical lenses"
+          alt={imgAlt(lang, 'hero')}
           widths={[500, 900]}
           sizes="(max-width: 860px) 90vw, 500px"
           format="avif"
