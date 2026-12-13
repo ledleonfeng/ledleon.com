@@ -307,8 +307,8 @@
      "pl": "dysza 6,3 mm, 12,5 l/min, 3 m, 3 min",
      "cs": "tryska 6,3 mm, 12,5 l/min, 3 m, 3 min",
      "ro": "Duză 6,3 mm, 12,5 L/min, 3 m, 3 min",
-     "he": "דירוג IP",
-     "el": "X6"
+     "he": "פיית 6.3 מ״מ, 12.5 ליטר/דקה, ממרחק 3 מ׳, במשך 3 דקות",
+     "el": "Ακροφύσιο 6,3 mm, 12,5 L/min, από 3 m, για 3 λεπτά"
     }
    },
    {
@@ -339,8 +339,8 @@
      "pl": "dysza 12,5 mm, 100 l/min, 100 kPa",
      "cs": "tryska 12,5 mm, 100 l/min, 100 kPa",
      "ro": "Duză 12,5 mm, 100 L/min, 100 kPa",
-     "he": "אטימות לאבק",
-     "el": "X7"
+     "he": "פיית 12.5 מ״מ, 100 ליטר/דקה, 100 kPa",
+     "el": "Ακροφύσιο 12,5 mm, 100 L/min, 100 kPa"
     }
    },
    {
@@ -371,8 +371,8 @@
      "pl": "zanurzenie 1 m, 30 min",
      "cs": "ponoření 1 m, 30 min",
      "ro": "Imersie la 1 m, 30 min",
-     "he": "התזה",
-     "el": "X8"
+     "he": "טבילה בעומק 1 מ׳, 30 דקות",
+     "el": "Βύθιση 1 m, 30 λεπτά"
     }
    },
    {
@@ -403,8 +403,8 @@
      "pl": "zanurzenie ciągłe, głębokość i czas według ustaleń",
      "cs": "trvalé ponoření, hloubka a doba dohodou",
      "ro": "Imersie continuă, adâncime și durată prin convenție",
-     "he": "טבילה",
-     "el": "Είσοδος"
+     "he": "טבילה מתמשכת, עומק וזמן לפי סיכום",
+     "el": "Συνεχής βύθιση, βάθος και χρόνος κατά συμφωνία"
     }
    }
   ],
@@ -882,8 +882,8 @@
      "pl": "około 8,3 A na 100 W",
      "cs": "přibližně 8,3 A na 100 W",
      "ro": "cam 8,3 A la 100 W",
-     "he": "12V",
-     "el": "12V"
+     "he": "כ-8.3 A לכל 100 W",
+     "el": "περίπου 8,3 A ανά 100 W"
     }
    },
    {
@@ -914,8 +914,8 @@
      "pl": "około 4,2 A na 100 W",
      "cs": "přibližně 4,2 A na 100 W",
      "ro": "cam 4,2 A la 100 W",
-     "he": "24V",
-     "el": "24V"
+     "he": "כ-4.2 A לכל 100 W",
+     "el": "περίπου 4,2 A ανά 100 W"
     }
    },
    {
@@ -946,8 +946,8 @@
      "pl": "ten sam kabel i moc: 24 V traci około ćwiartki procenta, który traci 12 V",
      "cs": "stejný kabel i watty: 24 V ztratí zhruba čtvrtinu procenta proti 12 V",
      "ro": "același cablu și aceeași putere: 24 V pierde cam un sfert din procentul de la 12 V",
-     "he": "נפילה",
-     "el": "I/2"
+     "he": "אותו כבל ואותם ואטים: ב-24 V המפל הוא כרבע מהאחוז שנופל ב-12 V",
+     "el": "ίδιο καλώδιο και ίδια watt: στα 24 V η πτώση είναι περίπου το ένα τέταρτο του ποσοστού των 12 V"
     }
    },
    {
@@ -978,8 +978,8 @@
      "pl": "niedozwolone na jednym zasilaniu — moduł 24 V na 12 V zostanie ciemny",
      "cs": "na jednom vedení nepřípustné — 24V modul na 12 V zůstane tmavý",
      "ro": "interzis pe o alimentare — un modul de 24 V la 12 V rămâne stins",
-     "he": "ערבוב",
-     "el": "R×I"
+     "he": "אסור על אותה הזנה — מודול 24 V על 12 V נשאר כבוי",
+     "el": "δεν επιτρέπεται στην ίδια γραμμή — μοντούλ 24 V σε 12 V μένει σβηστό"
     }
    }
   ],
@@ -1457,8 +1457,8 @@
      "pl": "soczewka i obudowa w jednym strzale; powierzchnia optyczna to powierzchnia formy",
      "cs": "optika a korpus v jednom cyklu; optická plocha je plochou formy",
      "ro": "lentilă și carcasă dintr-o bucată; suprafața optică este suprafața matriței",
-     "he": "יצוק",
-     "el": "Χυτό"
+     "he": "עדשה ובית ביציקה אחת; המשטח האופטי הוא משטח התבנית",
+     "el": "φακός και σώμα σε ένα χτύπημα· η οπτική επιφάνεια είναι η επιφάνεια του καλουπιού"
     }
    },
    {
@@ -1489,8 +1489,8 @@
      "pl": "żywica wypełnia skorupę; brak wewnętrznej objętości powietrza",
      "cs": "pryskyřice vyplní skořepinu; uvnitř není vzduch",
      "ro": "rășina umple carcasa; fără volum de aer interior",
-     "he": "מוטבע",
-     "el": "Εμποτισμένο"
+     "he": "שרף ממלא את המעטפת; אין נפח אוויר בפנים",
+     "el": "η ρητίνη γεμίζει το κέλυφος· κανένας εσωτερικός όγκος αέρα"
     }
    },
    {
@@ -1521,8 +1521,8 @@
      "pl": "forma zwraca się przy wolumenie; skorupa jej nie potrzebuje",
      "cs": "forma se vrací objemem; skořepina formu nepotřebuje",
      "ro": "o matriță se amortizează la volum; o carcasă nu are nevoie de ea",
-     "he": "כלים",
-     "el": "Κύκλος"
+     "he": "תבנית מחזירה את ההשקעה בכמויות; מעטפת לא צריכה תבנית",
+     "el": "το καλούπι αποσβένεται σε μεγάλες ποσότητες· το κέλυφος δεν το χρειάζεται"
     }
    },
    {
@@ -1553,8 +1553,8 @@
      "pl": "soczewkę formowaną można wymienić; bloku zalanego nie",
      "cs": "lisovanou optiku lze vyměnit; zalitý blok ne",
      "ro": "o lentilă turnată se poate înlocui; un bloc capsulat nu",
-     "he": "תחזוקה",
-     "el": "Κόλλα"
+     "he": "עדשה יצוקה ניתנת להחלפה; גוש יצוק בשרף לא",
+     "el": "ο φακός του έγχυτου αντικαθίσταται· το γεμισμένο με ρητίνη μπλοκ όχι"
     }
    }
   ],
@@ -2032,8 +2032,8 @@
      "pl": "głębokość: start od rozstawu 80–100 mm, białe wnętrze, 160°",
      "cs": "hloubka: začněte roztečí 80–100 mm, bílý vnitřek, 160°",
      "ro": "adâncime: pornește la pas 80–100 mm, interior alb, 160°",
-     "he": "80 מ״מ",
-     "el": "Βήμα"
+     "he": "עומק: להתחיל במרווח 80–100 מ״מ, פנים לבן, 160°",
+     "el": "βάθος: ξεκινάτε με βήμα 80–100 mm, λευκό εσωτερικό, 160°"
     }
    },
    {
@@ -2064,8 +2064,8 @@
      "pl": "głębokość: start od rozstawu 110–140 mm",
      "cs": "hloubka: začněte roztečí 110–140 mm",
      "ro": "adâncime: pornește la pas 110–140 mm",
-     "he": "120 מ״מ",
-     "el": "Βάθος"
+     "he": "עומק: להתחיל במרווח 110–140 מ״מ",
+     "el": "βάθος: ξεκινάτε με βήμα 110–140 mm"
     }
    },
    {
@@ -2096,8 +2096,8 @@
      "pl": "węższa optyka: zagęść siatkę przy tej samej głębokości",
      "cs": "užší optika: při stejné hloubce zúžit síť",
      "ro": "optică mai îngustă: strânge grila la aceeași adâncime",
-     "he": "120°",
-     "el": "160°"
+     "he": "אופטיקה צרה יותר: לצופף את הרשת באותו עומק",
+     "el": "στενότερη δέσμη: πυκνώνετε το πλέγμα στο ίδιο βάθος"
     }
    },
    {
@@ -2128,8 +2128,8 @@
      "pl": "pierwszy rząd co najmniej pół rozstawu od ścianki",
      "cs": "první řada nejméně půl rozteče od bočnice",
      "ro": "primul rând la cel puțin jumătate de pas de retur",
-     "he": "קצה",
-     "el": "Πλήθος"
+     "he": "השורה הראשונה לפחות חצי מרווח פנימה מהדופן",
+     "el": "η πρώτη σειρά τουλάχιστον μισό βήμα μέσα από την επιστροφή"
     }
    }
   ],
@@ -2607,8 +2607,8 @@
      "pl": "ograniczony obszar barwy, nie punkt; kod określa róg",
      "cs": "ohraničená barevná oblast, ne bod; kód určuje roh",
      "ro": "o regiune delimitată de culoare, nu un punct; codul definește colțul",
-     "he": "bin",
-     "el": "CCT"
+     "he": "אזור צבע תחום, לא נקודה בודדת; הקוד מגדיר את הפינה",
+     "el": "περιορισμένη περιοχή χρώματος, όχι ένα σημείο· ο κωδικός ορίζει τη γωνία"
     }
    },
    {
@@ -2639,8 +2639,8 @@
      "pl": "położenie wzdłuż krzywej ciała doskonale czarnego — wartość z etykiety",
      "cs": "poloha po čáře černého tělesa — hodnota z etikety",
      "ro": "poziția de-a lungul curbei corpului negru — valoarea de pe etichetă",
-     "he": "CCT",
-     "el": "bin"
+     "he": "מיקום על עקומת הגוף השחור — הערך שעל התווית",
+     "el": "θέση πάνω στην καμπύλη του μέλανος σώματος — η τιμή της ετικέτας"
     }
    },
    {
@@ -2671,8 +2671,8 @@
      "pl": "odległość od krzywej, oś zielono-różowa, którą oko łapie pierwsze",
      "cs": "vzdálenost od čáry, osa zelená–růžová, které si oko všimne první",
      "ro": "distanța față de curbă, axa verde–roz pe care ochiul o prinde prima",
-     "he": "duv",
-     "el": "3-step"
+     "he": "מרחק מהעקומה, ציר הירוק–ורוד שהעין קולטת ראשון",
+     "el": "απόσταση από την καμπύλη, ο άξονας πράσινο–ροζ που πιάνει πρώτο το μάτι"
     }
    },
    {
@@ -2703,8 +2703,8 @@
      "pl": "jedno lico, jedna partia; zamienniki muszą pochodzić z tej samej",
      "cs": "jedno čelo, jedna dávka; náhrady musí ze stejné dávky",
      "ro": "o față, un lot; înlocuirile trebuie să vină din același lot",
-     "he": "אצווה",
-     "el": "Παρτίδα"
+     "he": "פאנל אחד, אצווה אחת; ההחלפות חייבות לבוא מאותה אצווה",
+     "el": "μία όψη, μία παρτίδα· οι αντικαταστάσεις από την ίδια παρτίδα"
     }
    }
   ],
@@ -3182,8 +3182,8 @@
      "pl": "70 % strumienia początkowego — próg spadku, nie punkt awarii",
      "cs": "70 % počátečního toku — mez poklesu, ne bod poruchy",
      "ro": "70 % din fluxul inițial — un prag de depreciere, nu un punct de defectare",
-     "he": "L70",
-     "el": "L70"
+     "he": "70% מהשטף ההתחלתי — סף דעיכה, לא נקודת כשל",
+     "el": "70% της αρχικής φωτεινής ροής — όριο υποβάθμισης, όχι σημείο αστοχίας"
     }
    },
    {
@@ -3214,8 +3214,8 @@
      "pl": "część zmierzona: godziny w określonych temperaturach obudowy",
      "cs": "naměřená část: hodiny při definovaných teplotách pouzdra",
      "ro": "partea măsurată: ore la temperaturi definite ale carcasei",
-     "he": "LM-80",
-     "el": "Tc"
+     "he": "החלק הנמדד: שעות בטמפרטורות מעטפת מוגדרות",
+     "el": "το μετρημένο μέρος: ώρες σε καθορισμένες θερμοκρασίες περιβλήματος"
     }
    },
    {
@@ -3246,8 +3246,8 @@
      "pl": "metoda ekstrapolacji z limitem, jak daleko może pójść",
      "cs": "metoda extrapolace s limitem, jak daleko smí",
      "ro": "metoda de extrapolare, cu o limită a cât de departe poate merge",
-     "he": "TM-21",
-     "el": "Εγγύηση"
+     "he": "שיטת האקסטרפולציה, עם תקרה לכמה רחוק מותר להרחיק",
+     "el": "η μέθοδος παρεκβολής, με όριο στο πόσο μακριά επιτρέπεται"
     }
    },
    {
@@ -3278,8 +3278,8 @@
      "pl": "temperatura obudowy, przy której złożono deklarację — zawsze o nią pytaj",
      "cs": "teplota pouzdra, při které je tvrzení učiněno — vždy si ji vyžádejte",
      "ro": "temperatura carcasei la care este făcută afirmația — cere-o mereu",
-     "he": "Ts",
-     "el": "Αρχείο"
+     "he": "טמפרטורת המעטפת שבה ניתנת ההצהרה — תמיד לבקש אותה",
+     "el": "η θερμοκρασία περιβλήματος στην οποία δίνεται η δήλωση — ζητάτε τη πάντα"
     }
    }
   ],
@@ -3757,8 +3757,8 @@
      "pl": "stałe wolty, prąd ustala odbiór — dla modułów i taśm z rezystorami",
      "cs": "pevné volty, ampéry určuje zátěž — pro moduly a pásky s odpory",
      "ro": "volți fixați, sarcina dă amperii — pentru module și benzi cu rezistențe pe placă",
-     "he": "CV",
-     "el": "80%"
+     "he": "מתח קבוע, העומס קובע את הזרם — למודולים ופסים עם נגדים מובנים",
+     "el": "σταθερή τάση, το φορτίο ορίζει τα αμπέρ — για μοντούλ και ταινίες με ενσωματωμένες αντιστάσεις"
     }
    },
    {
@@ -3789,8 +3789,8 @@
      "pl": "stałe ampery, wolty pływają — gołe łańcuchy i COB",
      "cs": "pevné ampéry, volty plavou — holé řetězy a COB",
      "ro": "amperi fixați, volții plutesc — lanțuri goale și COB",
-     "he": "CC",
-     "el": "65%"
+     "he": "זרם קבוע, המתח צף — לשרשרות חשופות ול-COB",
+     "el": "σταθερά αμπέρ, η τάση κυμαίνεται — για γυμνές σειρές και COB"
     }
    },
    {
@@ -3821,8 +3821,8 @@
      "pl": "zamknięty kaseton lub gorący klimat: planuj 60–70 % tabliczki, nie 80 %",
      "cs": "uzavřená skříň nebo horké klima: počítejte 60–70 % jmenovité hodnoty, ne 80 %",
      "ro": "casetă etanșă sau climat cald: planifică 60–70 % din plăcuță, nu 80 %",
-     "he": "CX",
-     "el": "Tc"
+     "he": "תיבה אטומה או אקלים חם: לתכנן 60–70% מהנתון הנקוב, לא 80%",
+     "el": "κλειστό κουτί ή ζεστό κλίμα: υπολογίστε 60–70% της πινακίδας, όχι 80%"
     }
    },
    {
@@ -3853,8 +3853,8 @@
      "pl": "prąd rozruchowy to milisekundy kilkukrotności prądu pracy — wybija bezpieczniki, nie przewody",
      "cs": "náběh jsou milisekundy několikanásobku proudu — vyhazuje jističe, ne vodiče",
      "ro": "milisecunde de câteva ori curentul de regim — declanșează disjunctoare, nu arde cabluri",
-     "he": "INR",
-     "el": "Διαστασιολόγηση"
+     "he": "זרם ההלם הוא אלפיות שנייה של כמה מונים מהזרם השוטף — מפיל מפסק, לא כבל",
+     "el": "το ρεύμα εκκίνησης είναι χιλιοστά του δευτερολέπτου με πολλαπλάσιο ρεύμα — ρίχνει αυτόματο, όχι καλώδιο"
     }
    }
   ],
@@ -4332,8 +4332,8 @@
      "pl": "wspólny plus; kontroler ściąga każdy kanał do masy, żeby go włączyć",
      "cs": "společný kladný pól; ovladač stahuje každý kanál, aby ho zapnul",
      "ro": "pozitiv comun; controllerul coboară fiecare canal ca să îl aprindă",
-     "he": "CA",
-     "el": "CV"
+     "he": "פלוס משותף; הבקר מוריד כל ערוץ למינוס כדי להדליק",
+     "el": "κοινό θετικό· ο ελεγκτής τραβά κάθε κανάλι στη γη για να ανάψει"
     }
    },
    {
@@ -4364,8 +4364,8 @@
      "pl": "wspólny minus; kontroler podaje +V na każdy kanał",
      "cs": "společný záporný pól; ovladač přivádí +V do každého kanálu",
      "ro": "negativ comun; controllerul bagă +V în fiecare canal",
-     "he": "CC",
-     "el": "Κοινή"
+     "he": "מינוס משותף; הבקר מזין +V לכל ערוץ",
+     "el": "κοινό αρνητικό· ο ελεγκτής δίνει +V σε κάθε κανάλι"
     }
    },
    {
@@ -4396,8 +4396,8 @@
      "pl": "biel to R+G+B naraz — kontroler dobieraj według sumy",
      "cs": "bílá je R+G+B naráz — ovladač dimenzujte na součet",
      "ro": "albul este R+G+B deodată — dimensionează controllerul pe sumă",
-     "he": "ΣI",
-     "el": "Πτώση"
+     "he": "לבן הוא R+G+B בבת אחת — לבחור בקר לפי הסכום",
+     "el": "το λευκό είναι R+G+B μαζί — διαστασιολογήστε τον ελεγκτή με το άθροισμα"
     }
    },
    {
@@ -4428,8 +4428,8 @@
      "pl": "sposób ustawiania mieszanki; niska częstotliwość to pasy w kamerze",
      "cs": "jak se mix nastavuje; nízká frekvence je to, co kamery vidí jako pruhy",
      "ro": "cum se fixează amestecul; frecvența joasă este ce prinde camera ca benzi",
-     "he": "PWM",
-     "el": "Ζώνη"
+     "he": "איך נקבע המיזוג; תדר נמוך הוא מה שהמצלמה קולטת כרצועות",
+     "el": "πώς ρυθμίζεται το μείγμα· η χαμηλή συχνότητα είναι αυτό που πιάνει η κάμερα ως ρίγες"
     }
    }
   ],
@@ -4905,8 +4905,8 @@
      "pl": "jedno centrum optyczne na pakiet, soczewka zwykle 160°, punkt wymienny",
      "cs": "jedno optické centrum na pouzdro, optika typicky 160°, opravitelný bod",
      "ro": "un centru optic pe pachet, lentilă de 160° tipic, punct înlocuibil",
-     "he": "SMD 2835",
-     "el": "COB"
+     "he": "מרכז אופטי אחד לכל מארז, עדשה 160° בדרך כלל, נקודה ניתנת להחלפה",
+     "el": "ένα οπτικό κέντρο ανά πακέτο, φακός 160° συνήθως, σημείο που αντικαθίσταται"
     }
    },
    {
@@ -4937,8 +4937,8 @@
      "pl": "jeden ciągły emiter, równe lico przy 30–50 mm głębokości, pada segmentem",
      "cs": "jeden souvislý zářič, rovné čelo při hloubce 30–50 mm, selhává po segmentu",
      "ro": "un emitent continuu, față uniformă la 30–50 mm adâncime, cedează pe segment",
-     "he": "פס COB",
-     "el": "SMD"
+     "he": "פולט רציף אחד, פאנל אחיד בעומק 30–50 מ״מ, כשל לפי מקטע",
+     "el": "ένας συνεχής πομπός, ομοιόμορφη όψη σε βάθος 30–50 mm, αστοχεί κατά τμήμα"
     }
    },
    {
@@ -4969,8 +4969,8 @@
      "pl": "mierzone na korpusie modułu w kasetonie, nie przy 25 °C otoczenia",
      "cs": "měřeno na těle modulu ve skříni, ne při okolí 25 °C",
      "ro": "măsurat pe corpul modulului în casetă, nu la 25 °C ambient",
-     "he": "Tc",
-     "el": "Κουκκίδα"
+     "he": "נמדד בגוף המודול בתוך התיבה, לא בסביבה של 25 °C",
+     "el": "μετριέται στο σώμα του μοντούλ μέσα στο κουτί, όχι σε περιβάλλον 25 °C"
     }
    },
    {
@@ -5001,8 +5001,8 @@
      "pl": "projekcja 50 000 h, ważna tylko przy Tc, dla której ją policzono",
      "cs": "projekce 50 000 h, platná jen při Tc, pro kterou byla udělána",
      "ro": "proiecție de 50 000 h, valabilă doar la Tc pentru care a fost proiectată",
-     "he": "L70",
-     "el": "Θερμότητα"
+     "he": "תחזית 50,000 ש׳, תקפה רק ב-Tc שעבורה חושבה",
+     "el": "πρόβλεψη 50.000 h, έγκυρη μόνο στη Tc για την οποία έγινε"
     }
    }
   ],
@@ -5479,8 +5479,8 @@
      "pl": "3–6 diod, własna soczewka, rozstaw zwykle 100–130 mm, serwis punktowy",
      "cs": "tři až šest diod, jedno optické centrum, volná pozice",
      "ro": "3–6 diode, lentilă proprie, pas tipic 100–130 mm, service pe punct",
-     "he": "מודול",
-     "el": "Μπάρα"
+     "he": "3–6 דיודות, עדשה משלו, מרווח 100–130 מ״מ בדרך כלל, תיקון נקודתי",
+     "el": "3–6 δίοδοι, δικός του φακός, βήμα 100–130 mm συνήθως, σέρβις κατά σημείο"
     }
    },
    {
@@ -5511,8 +5511,8 @@
      "pl": "20–40 emiterów na metr, stały rozstaw, potrzebuje 60–80 mm do lica",
      "cs": "20–40 zářičů na metr, jedno optické centrum na linii",
      "ro": "20–40 emitenți pe metru, spațiere fixă, cere 60–80 mm până la față",
-     "he": "פס",
-     "el": "Μοντούλ"
+     "he": "20–40 פולטים למטר, מרווח קבוע, דורש 60–80 מ״מ עד הפאנל",
+     "el": "20–40 πομποί ανά μέτρο, σταθερή απόσταση, θέλει 60–80 mm μέχρι την όψη"
     }
    },
    {
@@ -5543,8 +5543,8 @@
      "pl": "30 w łańcuchu, 90 przy zasilaniu z obu końców na 0,5 mm²",
      "cs": "30 modulů standardně, 90 při napájení z obou stran",
      "ro": "30 pe lanț, 90 cu alimentare la ambele capete la 0,5 mm²",
-     "he": "מקטע",
-     "el": "Βάθος"
+     "he": "30 לשרשרת, 90 בהזנה משני הקצוות ב-0.5 מ״מ²",
+     "el": "30 ανά σειρά, 90 με τροφοδοσία από τα δύο άκρα σε 0,5 mm²"
     }
    },
    {
@@ -5575,8 +5575,8 @@
      "pl": "24 V traci około 3 % na 1,2 m; powyżej dwóch listew zasilaj z obu końców",
      "cs": "lišta 1,2 m na 24 V ztratí po délce zhruba 3 %",
      "ro": "24 V pierde cam 3 % pe 1,2 m; alimentează la ambele capete peste două bare",
-     "he": "נפילה",
-     "el": "Συνδέσεις"
+     "he": "ב-24 V נפסדים כ-3% על 1.2 מ׳; מעל שני פסים להזין משני הקצוות",
+     "el": "στα 24 V χάνετε περίπου 3% σε 1,2 m· τροφοδοτείτε από τα δύο άκρα πάνω από δύο μπάρες"
     }
    }
   ],
@@ -6053,8 +6053,8 @@
      "pl": "deklaracja własna, zwykle EN 62031 + EN 62471, brak publicznego rejestru",
      "cs": "sebeProhlášení výrobce, technická složka, žádný veřejný registr",
      "ro": "autodeclarație, EN 62031 + EN 62471 tipic, fără registru public",
-     "he": "CE",
-     "el": "CE"
+     "he": "הצהרה עצמית, בדרך כלל EN 62031 + EN 62471, בלי מרשם ציבורי",
+     "el": "αυτοδήλωση, συνήθως EN 62031 + EN 62471, χωρίς δημόσιο μητρώο"
     }
    },
    {
@@ -6085,8 +6085,8 @@
      "pl": "norma modułu, badanie w NRTL, wpis na listę z numerem pliku",
      "cs": "modul, testováno třetí stranou, veřejný zápis",
      "ro": "standard de modul, testat de un NRTL, înregistrare cu număr de dosar",
-     "he": "UL 8750",
-     "el": "UL 8750"
+     "he": "תקן מודולים, נבדק ב-NRTL, רישום עם מספר תיק",
+     "el": "πρότυπο μοντούλ, δοκιμασμένο από NRTL, καταχώριση με αριθμό φακέλου"
     }
    },
    {
@@ -6117,8 +6117,8 @@
      "pl": "zasilacz klasy 2; to zestawienie sprawdza inspektor",
      "cs": "zdroj třídy 2, samostatná zpráva",
      "ro": "sursă de clasă 2; perechea este ce caută un inspector",
-     "he": "UL 1310",
-     "el": "EN 62031"
+     "he": "ספק Class 2; הצירוף הוא מה שהבודק מחפש",
+     "el": "τροφοδοτικό Class 2· ο συνδυασμός είναι αυτό που ψάχνει ο επιθεωρητής"
     }
    },
    {
@@ -6149,8 +6149,8 @@
      "pl": "kontrole fabryki, koszt roczny, nie jednorazowa opłata",
      "cs": "pravidelný dozor ve výrobě, roční náklad",
      "ro": "inspecții de fabrică, un cost anual, nu o taxă unică",
-     "he": "מעקב",
-     "el": "Φάκελος"
+     "he": "ביקורות מפעל, עלות שנתית, לא תשלום חד-פעמי",
+     "el": "επιθεωρήσεις εργοστασίου, ετήσιο κόστος, όχι εφάπαξ"
     }
    }
   ],
@@ -6626,8 +6626,8 @@
      "pl": "FR4 żywica-szkło 0,1–0,3 W/mK; podłoże aluminiowe 1–3 W/mK",
      "cs": "FR4 0,1–0,3 W/mK; hliníková deska 1–3 W/mK",
      "ro": "rășină-sticlă FR4 0,1–0,3 W/mK; suport aluminiu 1–3 W/mK",
-     "he": "דיאלקטרי",
-     "el": "MCPCB"
+     "he": "FR4 שרף-זכוכית 0.1–0.3 W/mK; עם בסיס אלומיניום 1–3 W/mK",
+     "el": "FR4 ρητίνη-γυαλί 0,1–0,3 W/mK· με βάση αλουμινίου 1–3 W/mK"
     }
    },
    {
@@ -6658,8 +6658,8 @@
      "pl": "1 oz kontra 2 oz zmienia rozkładanie, zanim ciepło przejdzie przez dielektryk",
      "cs": "1 oz proti 2 oz: rozvod tepla před průchodem dielektrikem",
      "ro": "1 oz față de 2 oz schimbă împrăștierea înainte caldura să treacă prin dielectric",
-     "he": "נחושת",
-     "el": "FR4"
+     "he": "1 oz מול 2 oz משנה את הפיזור לפני שהחום עובר פנימה",
+     "el": "1 oz έναντι 2 oz αλλάζει τη διασπορά πριν η θερμότητα περάσει μέσα"
     }
    },
    {
@@ -6690,8 +6690,8 @@
      "pl": "odczyt w oznaczonym punkcie, przy prądzie znamionowym, po 30 minutach",
      "cs": "odečet na označeném bodě za provozu, ne při okolí 25 °C",
      "ro": "citit în punctul marcat, la curent nominal, după 30 de minute",
-     "he": "Tc",
-     "el": "Rth"
+     "he": "נקרא בנקודה המסומנת, בזרם נקוב, אחרי 30 דקות",
+     "el": "μετριέται στο σημασμένο σημείο, στο ονομαστικό ρεύμα, μετά από 30 λεπτά"
     }
    },
    {
@@ -6721,8 +6721,8 @@
      "nl": "een projectie vanaf Tc; tien graden warmer halveert haar ruwweg",
      "cs": "platí jen při Tc, pro kterou byla projekce udělaná",
      "ro": "o proiecție din Tc; zece grade mai cald cam înjumătățește cifra",
-     "he": "L70",
-     "el": "Ένωση",
+     "he": "תחזית מתוך Tc; עשר מעלות נוספות בערך מחצות אותה",
+     "el": "πρόβλεψη από τη Tc· δέκα βαθμοί παραπάνω τη μειώνουν περίπου στο μισό",
      "pl": "projekcja z Tc; dziesięć stopni cieplej skraca ją mniej więcej o połowę"
     }
    }
@@ -7199,8 +7199,8 @@
      "pl": "bin z półki: 2800–3200, 4000–4500, 6000–6500, powyżej 10 000 K",
      "cs": "bin z regálu: 2800–3200, 4000–4500, 6000–6500 K",
      "ro": "2800–3200 / 4000–4500 / 6000–6500 / peste 10 000 K, de pe raft",
-     "he": "תקני",
-     "el": "CCT"
+     "he": "2800–3200 / 4000–4500 / 6000–6500 / מעל 10000 K, מהמדף",
+     "el": "2800–3200 / 4000–4500 / 6000–6500 / πάνω από 10000 K, από στοκ"
     }
    },
    {
@@ -7231,8 +7231,8 @@
      "pl": "dwa wsady luminoforu zmieszane między binami, szerszy rozrzut MacAdama",
      "cs": "dvě dávky luminoforu, širší rozptyl MacAdam",
      "ro": "două încărcături de luminofor între binuri; MacAdam mai larg, de obicei vizibil lângă un bin pur",
-     "he": "תערובת",
-     "el": "Φωσφόρος"
+     "he": "שני מטעני זרחן בין בנים; מקאדם רחב יותר, בדרך כלל נראה ליד בין טהור",
+     "el": "δύο φορτία φωσφόρου μεταξύ bins· ευρύτερο MacAdam, συνήθως ορατό δίπλα σε καθαρό bin"
     }
    },
    {
@@ -7263,8 +7263,8 @@
      "pl": "własny luminofor: próbka, minimum na model, dłuższy termin",
      "cs": "nová dávka: vzorek, minimum, delší dodací doba",
      "ro": "un lot real de producție: aprobarea mostrei, minim pe model, termen mai lung",
-     "he": "הרצה",
-     "el": "Παρτίδα"
+     "he": "אצוות ייצור אמיתית: אישור דגם, מינימום לדגם, זמן אספקה ארוך",
+     "el": "πραγματική παρτίδα παραγωγής: έγκριση δείγματος, ελάχιστη ποσότητα ανά μοντέλο, μεγαλύτερος χρόνος"
     }
    },
    {
@@ -7295,8 +7295,8 @@
      "pl": "kolor trzyma się, dopóki ktoś trzyma ten bin otwarty",
      "cs": "akrylát posune CCT o stovky kelvinů — schvalujte přes něj",
      "ro": "acrilatul opal mută CCT-ul livrat cu sute de kelvin; măsoară aprins, nu gol",
-     "he": "פנים",
-     "el": "Δείγμα"
+     "he": "אקריל אופל מזיז את ה-CCT במאות קלווין; למדוד דלוק, לא חשוף",
+     "el": "το οπάλ ακρυλικό μετακινεί τη CCT κατά εκατοντάδες kelvin· μετράτε αναμμένο, όχι γυμνό"
     }
    }
   ],
@@ -7773,8 +7773,8 @@
      "pl": "około 0,07 Ω na metr w obie strony; 0,14 V straty na metr przy 2 A",
      "cs": "0,035 Ω/m na vodič, 0,07 Ω/m smyčka",
      "ro": "cam 0,07 Ω pe metru dus-întors; 0,14 V pierduți pe metru la 2 A",
-     "he": "0.5 מ״מ²",
-     "el": "Γωνία"
+     "he": "כ-0.07 Ω למטר הלוך ושוב; 0.14 V אובדן למטר ב-2 A",
+     "el": "περίπου 0,07 Ω ανά μέτρο μετ' επιστροφής· 0,14 V απώλεια ανά μέτρο στα 2 A"
     }
    },
    {
@@ -7805,8 +7805,8 @@
      "pl": "1,4 V straty przy 2 A — 12 % z 12 V, 6 % z 24 V",
      "cs": "při 2 A ztráta 1,4 V — 12 % u 12 V, 6 % u 24 V",
      "ro": "1,4 V pierduți la 2 A — 12 % din 12 V, 6 % din 24 V",
-     "he": "10 מ׳",
-     "el": "Βήμα"
+     "he": "1.4 V אובדן ב-2 A — 12% מ-12 V, 6% מ-24 V",
+     "el": "1,4 V απώλεια στα 2 A — 12% των 12 V, 6% των 24 V"
     }
    },
    {
@@ -7837,8 +7837,8 @@
      "pl": "o połowę mniejszy prąd w każdej drodze, spadek do ćwiartki",
      "cs": "půlí proud v cestě, úbytek na čtvrtinu",
      "ro": "înjumătățește curentul pe cale, taie căderea la un sfert",
-     "he": "שני קצוות",
-     "el": "Οπτικό"
+     "he": "חצי זרם לכל נתיב, המפל יורד לרבע",
+     "el": "μισό ρεύμα ανά διαδρομή, η πτώση πέφτει στο ένα τέταρτο"
     }
    },
    {
@@ -7869,8 +7869,8 @@
      "pl": "ta sama moc, ćwierć prądu, ćwierć spadku",
      "cs": "při stejném příkonu čtvrtinový procentní úbytek",
      "ro": "aceeași putere, un sfert din curent, un sfert din cădere",
-     "he": "24V",
-     "el": "Δοκιμή"
+     "he": "אותם ואטים, רבע מהזרם, רבע מהמפל",
+     "el": "ίδια watt, το ένα τέταρτο του ρεύματος, το ένα τέταρτο της πτώσης"
     }
    }
   ],
@@ -8347,8 +8347,8 @@
      "pl": "dwa razy sieć, z filtrowania zasilacza; drobne równe migotanie, zwykle niewidoczne",
      "cs": "dvojnásobek sítě, filtrace zdroje — vidět hlavně na kameře",
      "ro": "dublul rețelei, din netezirea sursei; undă fină și uniformă, de obicei invizibilă",
-     "he": "100/120Hz",
-     "el": "Τάση"
+     "he": "כפול מהרשת, מהחלקת ספק הכוח; הבהוב עדין ואחיד, בדרך כלל בלתי נראה",
+     "el": "διπλάσιο της γραμμής, από το φίλτρο του τροφοδοτικού· λεπτό ομοιόμορφο τρεμόπαιγμα, συνήθως αόρατο"
     }
    },
    {
@@ -8379,8 +8379,8 @@
      "pl": "od kilkuset Hz do kilku kHz, ze ściemniacza; pasy w wideo, stroboskop na wirujących częściach",
      "cs": "stovky Hz až kHz, pruhy ve videu, stroboskop",
      "ro": "sute de herți până la câțiva kHz, din variator; benzi în video, stroboscop pe piese rotative",
-     "he": "PWM",
-     "el": "Επαφή"
+     "he": "ממאות הרץ ועד כמה קילוהרץ, מהעמעם; פסים בווידאו, סטרובוסקופ בחלקים מסתובבים",
+     "el": "εκατοντάδες Hz έως λίγα kHz, από τον ροοστάτη· ρίγες σε βίντεο, στροβοσκοπικό σε περιστρεφόμενα"
     }
    },
    {
@@ -8411,8 +8411,8 @@
      "pl": "trzymaj 60–80 % znamion; niektóre zasilacze pulsują znacznie poniżej",
      "cs": "zdroj hluboko pod zátěží může pulzovat",
      "ro": "ține 60–80 % din nominal; unele surse pulsează mult sub el",
-     "he": "עומס",
-     "el": "Σήμα"
+     "he": "להחזיק 60–80% מהנקוב; יש ספקים שפועמים הרבה מתחת",
+     "el": "κρατάτε 60–80% της ονομαστικής· μερικά τροφοδοτικά παλμώνουν πολύ χαμηλότερα"
     }
    },
    {
@@ -8443,8 +8443,8 @@
      "pl": "jeden powrót na kolor; wspólna linia pozwala jednemu kanałowi modulować drugi",
      "cs": "sdílená zpětná větev moduluje kanály navzájem",
      "ro": "un retur pe culoare; o bară comună lasă un canal să moduleze altul",
-     "he": "מסילות",
-     "el": "Θόρυβος"
+     "he": "החזרה אחת לכל צבע; מסילה משותפת מאפשרת לערוץ אחד לאפנן אחר",
+     "el": "μία επιστροφή ανά χρώμα· κοινή γραμμή επιτρέπει σε ένα κανάλι να διαμορφώνει άλλο"
     }
    }
   ],
@@ -8921,8 +8921,8 @@
      "pl": "moduł chroniony przed pyłem i krótkim zanurzeniem; nic nie mówi o kasetonie",
      "cs": "modul: prach a krátkodobé ponoření, ne kryt",
      "ro": "modul protejat la praf și imersie temporară; nu spune nimic despre casetă",
-     "he": "IP67",
-     "el": "Σφράγιση"
+     "he": "מודול מוגן מאבק ומטבילה זמנית; לא אומר דבר על התיבה",
+     "el": "μοντούλ προστατευμένο από σκόνη και προσωρινή βύθιση· δεν λέει τίποτα για το κουτί"
     }
    },
    {
@@ -8953,8 +8953,8 @@
      "pl": "moduł chroniony przed strumieniem wody; obudowa to nadal osobne pytanie",
      "cs": "kryté osazení a interiér",
      "ro": "modul protejat la jeturi de apă; carcasa rămâne o întrebare separată",
-     "he": "IP65",
-     "el": "Αεραγωγός"
+     "he": "מודול מוגן מסילוני מים; המעטפת היא עדיין שאלה נפרדת",
+     "el": "μοντούλ προστατευμένο από πίδακες νερού· το περίβλημα παραμένει ξεχωριστό ζήτημα"
     }
    },
    {
@@ -8985,8 +8985,8 @@
      "pl": "membrana ePTFE przepuszcza parę i powietrze, blokuje krople; ciśnienie wyrównuje się bez wody",
      "cs": "ePTFE vyrovná tlak, kapky nepustí",
      "ro": "membrana ePTFE lasă vaporii și aerul, oprește picăturile; presiunea se egalizează fără apă",
-     "he": "אוורור",
-     "el": "Συμπύκνωση"
+     "he": "ממברנת ePTFE מעבירה אדים ואוויר, עוצרת טיפות; הלחץ מתאזן בלי מים",
+     "el": "μεμβράνη ePTFE περνά ατμό και αέρα, σταματά σταγόνες· η πίεση εξισορροπείται χωρίς νερό"
     }
    },
    {
@@ -9017,8 +9017,8 @@
      "pl": "3–4 mm w najniższym punkcie z siatką; jedyne wyjście dla wody, która weszła",
      "cs": "odtok 3–4 mm se sítkem v nejnižším místě",
      "ro": "3–4 mm în punctul cel mai jos, cu sită; singura ieșire pentru apa intrată",
-     "he": "ניקוז",
-     "el": "Είσοδος"
+     "he": "3–4 מ״מ בנקודה הנמוכה עם רשת; היציאה היחידה למים שנכנסו",
+     "el": "3–4 mm στο χαμηλότερο σημείο με πλέγμα· η μόνη έξοδος για το νερό που μπήκε"
     }
    }
   ],
@@ -9495,8 +9495,8 @@
      "pl": "mierzone na diodzie przy podanym prądzie; nie to, co wychodzi z lica",
      "cs": "měřeno na LED, ne na čele",
      "ro": "măsurat la LED, la un curent declarat; nu este ce iese din față",
-     "he": "lm/W",
-     "el": "cd/m²"
+     "he": "נמדד ב-LED בזרם מוצהר; לא מה שיוצא מהפאנל",
+     "el": "μετριέται στο LED σε δηλωμένο ρεύμα· όχι αυτό που βγαίνει από την όψη"
     }
    },
    {
@@ -9527,8 +9527,8 @@
      "pl": "przepuszcza 40–55 % światła; barwiony lub fakturowany mniej",
      "cs": "propustí obvykle 40–55 % toku",
      "ro": "40–55 % din lumină trece; colorat sau texturat, mai puțin",
-     "he": "אופל",
-     "el": "Διαχύτης"
+     "he": "40–55% מהאור עובר; צבעוני או עם מרקם פחות",
+     "el": "περνά 40–55% του φωτός· χρωματιστό ή με υφή λιγότερο"
     }
    },
    {
@@ -9559,8 +9559,8 @@
      "pl": "jaskrawość oświetlonego lica; jedyna liczba, która porównuje dwa szyldy",
      "cs": "jas na osvíceném čele, ne na modulu",
      "ro": "luminanța pe fața aprinsă; singura cifră care compară două reclame",
-     "he": "cd/m²",
-     "el": "Απόσταση"
+     "he": "בהיקות על הפאנל הדלוק; המספר היחיד שמשווה שני שלטים",
+     "el": "λαμπρότητα στην αναμμένη όψη· ο μόνος αριθμός που συγκρίνει δύο πινακίδες"
     }
    },
    {
@@ -9591,8 +9591,8 @@
      "pl": "ustala rozstaw i nakładanie; płaski kaseton potrzebuje więcej modułów dla tej samej równości",
      "cs": "hloubka mění rozteč, ne deklarovaný tok",
      "ro": "dă pasul și suprapunerea; o casetă subțire cere mai multe module pentru aceeași uniformitate",
-     "he": "עומק",
-     "el": "Ομοιομορφία"
+     "he": "קובע את המרווח ואת החפיפה; תיבה רדודה צריכה יותר מודולים לאותה אחידות",
+     "el": "καθορίζει το βήμα και την επικάλυψη· ρηχό κουτί θέλει περισσότερα μοντούλ για την ίδια ομοιομορφία"
     }
    }
   ],
@@ -10069,8 +10069,8 @@
      "pl": "pasuje do zacisku, nie na odcinek 10 m: 8,6 % przy 3 A",
      "cs": "3 A, 10 m: 2,06 V, 8,6 %",
      "ro": "intră în bornă, nu duce 10 m: 8,6 % la 3 A",
-     "he": "0.5 מ״מ²",
-     "el": "mm²"
+     "he": "מתאים להדק, לא לריצה של 10 מ׳: 8.6% ב-3 A",
+     "el": "χωρά στον ακροδέκτη, όχι για διαδρομή 10 m: 8,6% στα 3 A"
     }
    },
    {
@@ -10101,8 +10101,8 @@
      "pl": "zwykłe domyślne: dobre do około 10 m przy 3 A, 5,7 %",
      "cs": "1,38 V, 5,7 %",
      "ro": "standardul obișnuit: în regulă până la circa 10 m la 3 A, 5,7 %",
-     "he": "0.75 מ״מ²",
-     "el": "Πτώση"
+     "he": "ברירת המחדל המקובלת: בסדר עד כ-10 מ׳ ב-3 A, 5.7%",
+     "el": "το συνηθισμένο προεπιλεγμένο: εντάξει έως περίπου 10 m στα 3 A, 5,7%"
     }
    },
    {
@@ -10133,8 +10133,8 @@
      "pl": "bezpieczna magistrala dla kasetonów 24 V: 2,9 % przy 3 A",
      "cs": "0,69 V, 2,9 %",
      "ro": "trunchiul sigur pentru casete de 24 V: 2,9 % la 3 A",
-     "he": "1.5 מ״מ²",
-     "el": "5%"
+     "he": "הקו הבטוח לתיבות אור 24 V: 2.9% ב-3 A",
+     "el": "ο ασφαλής κορμός για φωτεινό κουτί 24 V: 2,9% στα 3 A"
     }
    },
    {
@@ -10165,8 +10165,8 @@
      "pl": "roboczy limit spadku dla odcinków stałonapięciowych; 10 % tylko świeci",
      "cs": "pracovní limit úbytku pro vedení s konstantním napětím",
      "ro": "limita de lucru a căderii pentru trasee în tensiune constantă; 10 % doar luminează",
-     "he": "5%",
-     "el": "Μήκος"
+     "he": "גבול מפל לעבודה במתח קבוע; 10% רק לתאורה",
+     "el": "όριο πτώσης για γραμμές σταθερής τάσης· 10% μόνο για φώτα"
     }
    }
   ],
@@ -10643,8 +10643,8 @@
      "pl": "użyteczna część etykiety przy zasilaczu na wolnym powietrzu",
      "cs": "faktor pro zdroj na volném vzduchu",
      "ro": "partea utilizabilă din etichetă cu sursa în aer liber",
-     "he": "0.8",
-     "el": "Pout"
+     "he": "חלק שמיש מהנתון כשהספק באוויר פתוח",
+     "el": "αξιοποιήσιμο ποσοστό της πινακίδας με το τροφοδοτικό σε ανοιχτό αέρα"
     }
    },
    {
@@ -10675,8 +10675,8 @@
      "pl": "ten sam zasilacz w zamkniętej obudowie",
      "cs": "faktor v uzavřeném krytu",
      "ro": "aceeași sursă într-o carcasă etanșă",
-     "he": "0.65",
-     "el": "Tamb"
+     "he": "אותו ספק בתוך מעטפת אטומה",
+     "el": "ίδιο τροφοδοτικό μέσα σε σφραγισμένο περίβλημα"
     }
    },
    {
@@ -10707,8 +10707,8 @@
      "pl": "każde 10 °C chłodniej mniej więcej o połowę zmniejsza starzenie kondensatorów",
      "cs": "vnitřek skříně 15–20 °C nad venkovní teplotou",
      "ro": "fiecare 10 °C mai rece cam înjumătățește îmbătrânirea condensatoarelor",
-     "he": "ΔT",
-     "el": "Καμπύλη"
+     "he": "כל 10 °C קרירים יותר בערך מחצים את הזדקנות הקבל",
+     "el": "κάθε 10 °C πιο δροσερά μειώνουν περίπου στο μισό τη γήρανση του πυκνωτή"
     }
    },
    {
@@ -10739,8 +10739,8 @@
      "pl": "pasmo obciążenia wobec zdolności po obniżeniu, nie wobec etykiety",
      "cs": "zátěž 50–70 % odlehčené kapacity",
      "ro": "banda de sarcină raportată la capacitatea deratată, nu la etichetă",
-     "he": "מרווח",
-     "el": "80%"
+     "he": "מרווח עומס מול הקיבולת המופחתת, לא מול התווית",
+     "el": "περιθώριο φορτίου έναντι της μειωμένης ικανότητας, όχι της πινακίδας"
     }
    }
   ],
@@ -11217,8 +11217,8 @@
      "pl": "akryl: trzyma kolor na zewnątrz, kosztuje więcej niż PS",
      "cs": "drží barvu, vhodný ven; lité rovnoměrnější",
      "ro": "acrilat: își ține culoarea afară, costă mai mult decât PS",
-     "he": "PMMA",
-     "el": "UV"
+     "he": "אקריל: שומר על הצבע בחוץ, עולה יותר מ-PS",
+     "el": "ακρυλικό: κρατά το χρώμα του έξω, κοστίζει περισσότερο από PS"
     }
    },
    {
@@ -11249,8 +11249,8 @@
      "pl": "polistyren: tańszy, żółknie szybciej pod UV i ciepłem",
      "cs": "levnější, žloutne dřív, v zimě křehne",
      "ro": "polistiren: mai ieftin, îngălbenește mai repede sub UV și căldură",
-     "he": "PS",
-     "el": "Διαπερατότητα"
+     "he": "פוליסטירן: זול יותר, מצהיב מוקדם יותר תחת UV וחום",
+     "el": "πολυστυρένιο: φθηνότερο, κιτρινίζει νωρίτερα σε UV και θερμότητα"
     }
    },
    {
@@ -11281,8 +11281,8 @@
      "pl": "arkusz lany: optycznie równiejszy, odporny na rozpuszczalniki i środki czyszczące",
      "cs": "lité: opticky rovnoměrnější, odolné čisticím prostředkům",
      "ro": "foaie turnată: optic mai uniformă, rezistă la solvenți și agenți de curățare",
-     "he": "יצוק",
-     "el": "Διάχυση"
+     "he": "יריעת יציקה: אחידה יותר אופטית, עומדת בממסים ובחומרי ניקוי",
+     "el": "χυτό φύλλο: πιο ομοιόμορφο οπτικά, αντέχει διαλύτες και καθαριστικά"
     }
    },
    {
@@ -11313,8 +11313,8 @@
      "pl": "liczba, która decyduje, czy moduły prześwitują",
      "cs": "zákal: skrývá moduly, ale ubírá propustnost",
      "ro": "cifra care decide dacă modulele se văd prin față",
-     "he": "ערפול",
-     "el": "Κιτρίνισμα"
+     "he": "המספר שקובע אם המודולים נראים מבעד",
+     "el": "ο αριθμός που κρίνει αν φαίνονται τα μοντούλ από πίσω"
     }
    }
   ],
@@ -11791,8 +11791,8 @@
      "pl": "strumień: silny natrysk z trzech metrów, trzy minuty",
      "cs": "silný paprsek: tryska 12,5 mm, 100 l/min",
      "ro": "jeturi: pulverizare puternică de la trei metri, trei minute",
-     "he": "X6",
-     "el": "IPX5"
+     "he": "סילונים: ריסוס חזק משלושה מטרים, שלוש דקות",
+     "el": "πίδακες: δυνατός ψεκασμός από τρία μέτρα, τρία λεπτά"
     }
    },
    {
@@ -11823,8 +11823,8 @@
      "pl": "zanurzenie: woda słodka, metr, trzydzieści minut, nowa próbka",
      "cs": "ponoření 1 m, 30 min, sladká voda",
      "ro": "imersie: apă dulce, un metru, treizeci de minute, mostră nouă",
-     "he": "X7",
-     "el": "IPX7"
+     "he": "טבילה: מים מתוקים, מטר אחד, שלושים דקות, דגם חדש",
+     "el": "βύθιση: γλυκό νερό, ένα μέτρο, τριάντα λεπτά, νέο δείγμα"
     }
    },
    {
@@ -11855,8 +11855,8 @@
      "pl": "zanurzenie ciągłe, ale tylko na głębokości i przez czas podany przez producenta",
      "cs": "trvalé ponoření podle podmínek výrobce",
      "ro": "imersie continuă, dar doar la adâncimea și durata declarate de producător",
-     "he": "X8",
-     "el": "Δείγμα"
+     "he": "טבילה מתמשכת, אבל רק בעומק ובזמן שהיצרן מצהיר",
+     "el": "συνεχής βύθιση, αλλά μόνο στο βάθος και τον χρόνο που δηλώνει ο κατασκευαστής"
     }
    },
    {
@@ -11887,8 +11887,8 @@
      "pl": "wyrównuje ciśnienie, więc kondensacja tworzy się rzadziej",
      "cs": "ePTFE: tlak se vyrovná, kapky neprojdou",
      "ro": "o membrană respirabilă egalizează presiunea, deci condensează mai puțin în interior",
-     "he": "אוורור",
-     "el": "Σφράγιση"
+     "he": "נשם מאזן לחץ, כך שנוצרת פחות עיבוי בפנים",
+     "el": "μια βαλβίδα εξαερισμού εξισορροπεί την πίεση, ώστε να σχηματίζεται λιγότερη συμπύκνωση μέσα"
     }
    }
   ],
@@ -12365,8 +12365,8 @@
      "pl": "limit, który zwykle rozstrzyga roszczenie, nie lata",
      "cs": "strop hodin se počítá ze skutečného provozu, ne z kalendáře",
      "ro": "plafonul care decide de obicei reclamația, nu anii",
-     "he": "שעות",
-     "el": "Διάρκεια"
+     "he": "התקרה שבדרך כלל מכריעה את התביעה, לא השנים",
+     "el": "το όριο που συνήθως κρίνει την αξίωση, όχι τα χρόνια"
     }
    },
    {
@@ -12397,8 +12397,8 @@
      "pl": "krótkie okno na uszkodzenie przy dostawie, liczone w dniach",
      "cs": "okno pro mrtvý kus po dodání, obvykle ve dnech",
      "ro": "o fereastră scurtă pentru defect din livrare, numărată în zile",
-     "he": "DOA",
-     "el": "Έναρξη"
+     "he": "חלון קצר לתקול-בהגעה, נמדד בימים",
+     "el": "μικρό παράθυρο για νεκρό κατά την άφιξη, σε ημέρες"
     }
    },
    {
@@ -12429,8 +12429,8 @@
      "pl": "częściowe uznanie zamiast wymiany po pierwszym roku",
      "cs": "poměrné plnění: čím starší díl, tím menší hodnota",
      "ro": "credit parțial în loc de înlocuire după primul an",
-     "he": "יחסי",
-     "el": "Κάλυψη"
+     "he": "זיכוי חלקי במקום החלפה אחרי השנה הראשונה",
+     "el": "μερική πίστωση αντί αντικατάστασης μετά τον πρώτο χρόνο"
     }
    },
    {
@@ -12461,8 +12461,8 @@
      "pl": "przecięcie przewodu to miejsce, w którym większość gwarancji naprawdę się kończy",
      "cs": "přestřižený vývod obvykle ruší záruku",
      "ro": "tăierea cablului este locul unde se termină de fapt majoritatea garanțiilor",
-     "he": "גיד",
-     "el": "Εξαίρεση"
+     "he": "קיצור המוליך הוא המקום שבו רוב האחריות נגמרת",
+     "el": "το κόψιμο του καλωδίου είναι εκεί που τελειώνουν οι περισσότερες εγγυήσεις"
     }
    }
   ],
@@ -12939,8 +12939,8 @@
      "pl": "zostaje elastyczny od głębokiego mrozu po gorące obudowy, kosztuje więcej",
      "cs": "pružnost od mrazu po horký kryt, výchozí pro slunce",
      "ro": "rămâne flexibil de la frig adânc la carcase fierbinți, costă mai mult",
-     "he": "25%",
-     "el": "EPDM"
+     "he": "נשאר גמיש מקור עמוק ועד בתים חמים, עולה יותר",
+     "el": "μένει εύκαμπτο από βαθύ κρύο έως ζεστά περιβλήματα, κοστίζει περισσότερο"
     }
    },
    {
@@ -12971,8 +12971,8 @@
      "pl": "dobry wobec UV, ozonu i wody; pęcznieje od olejów",
      "cs": "UV a voda dobře, bobtná v olejích",
      "ro": "bun la UV, ozon și apă; se umflă cu uleiuri",
-     "he": "סיליקון",
-     "el": "Ροπή"
+     "he": "טוב נגד UV, אוזון ומים; מתנפח עם שמנים",
+     "el": "καλό σε UV, όζον και νερό· διογκώνεται με λάδια"
     }
    },
    {
@@ -13003,8 +13003,8 @@
      "pl": "na krzyż, dwa przejścia, do wartości producenta",
      "cs": "křížem, dva průchody, na moment výrobce",
      "ro": "în cruce, două treceri, la cifra producătorului",
-     "he": "EPDM",
-     "el": "Στυπιοθλίπτης"
+     "he": "בתבנית צולבת, שני מעברים, לפי נתון היצרן",
+     "el": "σταυρωτά, δύο περάσματα, στην τιμή του κατασκευαστή"
     }
    },
    {
@@ -13035,8 +13035,8 @@
      "pl": "część, która zatrzymuje kondensację od środka",
      "cs": "membránový: vyrovná tlak, kondenzaci srazí",
      "ro": "piesa care oprește condensul din interior",
-     "he": "גלנד",
-     "el": "Λούπα"
+     "he": "החלק שמונע עיבוי מבפנים",
+     "el": "το εξάρτημα που σταματά τη συμπύκνωση από μέσα"
     }
    }
   ],
@@ -13513,8 +13513,8 @@
      "pl": "cel na krzywej; nic nie mówi o odległości",
      "cs": "poloha na křivce, ne kvalita světla",
      "ro": "ținta pe curbă; nu spune nimic despre distanță",
-     "he": "CCT",
-     "el": "CCT"
+     "he": "היעד על העקומה; לא אומר דבר על המרחק",
+     "el": "ο στόχος πάνω στην καμπύλη· δεν λέει τίποτα για την απόσταση"
     }
    },
    {
@@ -13545,8 +13545,8 @@
      "pl": "prostokąt narysowany w elipsie — jedyna rzecz do kupienia",
      "cs": "obdélník v toleranční elipse, kód na cívce",
      "ro": "caseta desenată în elipsă — singurul lucru cumpărabil",
-     "he": "bin",
-     "el": "MacAdam"
+     "he": "הקופסה שבתוך האליפסה — הדבר היחיד שאפשר לקנות",
+     "el": "το κουτί μέσα στην έλλειψη — το μόνο αγοράσιμο"
     }
    },
    {
@@ -13577,8 +13577,8 @@
      "pl": "trzykrokowy jest ciaśniejszy niż pięciokrokowy; mniejszy lepszy i droższy",
      "cs": "velikost elipsy: 3 kroky těsnější než 5",
      "ro": "trei este mai strâns decât cinci; mai mic este mai bun și mai scump",
-     "he": "3-step",
-     "el": "bin"
+     "he": "שלוש הדוק יותר מחמש; קטן יותר טוב ויקר יותר",
+     "el": "το τρία είναι στενότερο από το πέντε· μικρότερο είναι καλύτερο και ακριβότερο"
     }
    },
    {
@@ -13609,8 +13609,8 @@
      "pl": "jedna partia produkcyjna na całe lico, zapisana w zamówieniu",
      "cs": "jedno čelo, jedna výrobní dávka",
      "ro": "o singură serie de producție pentru toată fața, scrisă în comandă",
-     "he": "אצווה",
-     "el": "Παρτίδα"
+     "he": "אצוות ייצור אחת לכל הפאנל, כתובה בהזמנה",
+     "el": "μία παρτίδα παραγωγής για όλη την όψη, γραμμένη στην παραγγελία"
     }
    }
   ],
@@ -14087,8 +14087,8 @@
      "pl": "ciepłe lub chłodne; nic nie mówi o uczciwości koloru",
      "cs": "teplá–studená osa, o kvalitě neříká nic",
      "ro": "cald sau rece; nu spune nimic despre onestitatea culorii",
-     "he": "Ra",
-     "el": "CRI"
+     "he": "חם או קר; לא אומר דבר על נאמנות הצבע",
+     "el": "θερμό ή ψυχρό· δεν λέει τίποτα για την πιστότητα χρώματος"
     }
    },
    {
@@ -14119,8 +14119,8 @@
      "pl": "średnia z ośmiu pastelowych próbek; ocena ogólna",
      "cs": "průměr osmi pastelových vzorků, špatný soudce červené",
      "ro": "media a opt mostre pastelate; un punctaj general",
-     "he": "R9",
-     "el": "Duv"
+     "he": "הממוצע של שמונה דגמי פסטל; ציון כללי",
+     "el": "ο μέσος όρος οκτώ παστέλ δειγμάτων· γενική βαθμολογία"
     }
    },
    {
@@ -14151,8 +14151,8 @@
      "pl": "czerwień nasycona, podawana osobno i często niska",
      "cs": "sytá červená, uvádí se zvlášť, často nízká",
      "ro": "roșu saturat, raportat separat și adesea mic",
-     "he": "Duv",
-     "el": "R9"
+     "he": "אדום רווי, מדווח לבד ולעתים קרובות נמוך",
+     "el": "κορεσμένο κόκκινο, αναφέρεται χωριστά και συχνά χαμηλό"
     }
    },
    {
@@ -14183,8 +14183,8 @@
      "pl": "przesunięcie odcienia; to ono czyni biel czystą albo zieloną",
      "cs": "posun od čisté křivky: zelená nebo růžová",
      "ro": "decalajul de tentă; ce face albul să pară curat sau verde",
-     "he": "גוון",
-     "el": "CCT"
+     "he": "היסט הגוון; מה שעושה לבן לנקי או ירוק",
+     "el": "η απόκλιση απόχρωσης· αυτό που κάνει το λευκό καθαρό ή πράσινο"
     }
    }
   ],
@@ -14661,8 +14661,8 @@
      "pl": "głębokość i czas podaje producent, nie norma",
      "cs": "hloubka, doba, druh vody, stav vzorku",
      "ro": "adâncimea și durata sunt date de producător, nu de standard",
-     "he": "X8",
-     "el": "IPX8"
+     "he": "עומק ומשך ניתנים על ידי היצרן, לא על ידי התקן",
+     "el": "βάθος και διάρκεια δίνονται από τον κατασκευαστή, όχι από το πρότυπο"
     }
    },
    {
@@ -14693,8 +14693,8 @@
      "pl": "wskaż klauzulę badania zanurzenia, inaczej raportu nie da się sprawdzić",
      "cs": "článek zkoušky ponořením v normě krytí",
      "ro": "numește clauza de imersie, altfel raportul nu poate fi verificat",
-     "he": "עומק",
-     "el": "Βάθος"
+     "he": "לציין את סעיף מבחן הטבילה, אחרת אי אפשר לבדוק את הדוח",
+     "el": "αναφέρετε τη ρήτρα δοκιμής βύθισης, αλλιώς η έκθεση δεν ελέγχεται"
     }
    },
    {
@@ -14725,8 +14725,8 @@
      "pl": "pierwsza sztuka plus próbka z każdej partii, nie jedno badanie na zawsze",
      "cs": "ponoření vzorku z dávky, ne jen jednorázový certifikát",
      "ro": "prima piesă plus o mostră pe lot, nu un singur test vreodată",
-     "he": "זמן",
-     "el": "Χρόνος"
+     "he": "פריט ראשון ועוד דגם לכל אצווה, לא מבחן אחד לתמיד",
+     "el": "πρώτο τεμάχιο συν ένα δείγμα ανά παρτίδα, όχι μία δοκιμή για πάντα"
     }
    },
    {
@@ -14757,8 +14757,8 @@
      "pl": "cięte przewody, dodatkowy otwór albo zła dławnica kończą klasę",
      "cs": "přestřižený vývod nebo přidaný otvor krytí ruší",
      "ro": "cabluri tăiate, o gaură în plus sau o glandă greșită încheie gradul",
-     "he": "השריה",
-     "el": "Σφράγιση"
+     "he": "מוליכים חתוכים, חור נוסף או אטם שגוי מבטלים את הדירוג",
+     "el": "κομμένα καλώδια, μια επιπλέον τρύπα ή λάθος στυπιοθλίπτης ακυρώνουν την κλάση"
     }
    }
   ],
@@ -15235,8 +15235,8 @@
      "pl": "kod, który łączy wadliwy moduł z jego szpulami i datą",
      "cs": "kód šarže: jediná vazba na cívky a den výroby",
      "ro": "codul care leagă un modul defect de rolele și data lui",
-     "he": "אצווה",
-     "el": "Lot"
+     "he": "הקוד שמקשר מודול כשל לכריכות ולתאריך",
+     "el": "ο κωδικός που συνδέει ένα χαλασμένο μοντούλ με τα καρούλια και την ημερομηνία"
     }
    },
    {
@@ -15267,8 +15267,8 @@
      "pl": "jeden zatwierdzony moduł przyklejony do własnej etykiety",
      "cs": "zlatý modul a čtverec materiálu čela v zásuvce",
      "ro": "un modul aprobat, lipit de propria etichetă",
-     "he": "תאריך",
-     "el": "Ημερομηνία"
+     "he": "מודול מאושר אחד, מודבק לתווית שלו",
+     "el": "ένα εγκεκριμένο μοντούλ, κολλημένο στην ετικέτα του"
     }
    },
    {
@@ -15299,8 +15299,8 @@
      "pl": "napięcie, prąd i kolor zmierzone na gotowym licu",
      "cs": "protokol s napětím, proudem a barvou na vzdáleném konci",
      "ro": "tensiune, curent și culoare măsurate pe fața terminată",
-     "he": "דירוג",
-     "el": "Κωδικός"
+     "he": "מתח, זרם וצבע נמדדים על הפאנל המוגמר",
+     "el": "τάση, ρεύμα και χρώμα μετρημένα στην τελειωμένη όψη"
     }
    },
    {
@@ -15331,8 +15331,8 @@
      "pl": "etykieta sfotografowana przed pierwszym modułem — minuta",
      "cs": "etiketa cívky vyfotit, ne přepisovat",
      "ro": "eticheta fotografiată înainte de primul modul — un minut",
-     "he": "דוגמה",
-     "el": "Αρχείο"
+     "he": "צילום התווית לפני שהמודול הראשון עולה — דקה אחת",
+     "el": "φωτογραφία της ετικέτας πριν μπει το πρώτο μοντούλ — ένα λεπτό"
     }
    }
   ],
@@ -15809,8 +15809,8 @@
      "pl": "użyteczna, od tyłu do lica — zmierzona, nie zgadywana",
      "cs": "použitelná hloubka: určuje rozteč i úhel",
      "ro": "adâncime utilizabilă, de la placa din spate la față — măsurată, nu estimată",
-     "he": "עומק",
-     "el": "Κουτί"
+     "he": "עומק שמיש, מלוח הגב עד הפאנל — נמדד, לא מנוחש",
+     "el": "χρησιμοποιήσιμο βάθος, από την πλάκα μέχρι την όψη — μετρημένο, όχι εκτιμώμενο"
     }
    },
    {
@@ -15841,8 +15841,8 @@
      "pl": "lumeny na metr kwadratowy, uzgodnione na piśmie przed rozstawem",
      "cs": "cíl v lm/m², ne ve wattech staré skříně",
      "ro": "lumeni pe metru pătrat, convinși în scris înainte de pas",
-     "he": "פנים",
-     "el": "Ακρυλικό"
+     "he": "לומן למ״ר, מסוכם בכתב לפני המרווח",
+     "el": "lumen ανά τετραγωνικό μέτρο, συμφωνημένα γραπτώς πριν το βήμα"
     }
    },
    {
@@ -15873,8 +15873,8 @@
      "pl": "wynika z głębokości i odległości dyfuzora, nigdy ze starej mocy",
      "cs": "rozteč ≈ hloubka jako výchozí bod",
      "ro": "decurge din adâncime și distanța la difuzor, niciodată din wații vechi",
-     "he": "מרווח",
-     "el": "Καλωδίωση"
+     "he": "נגזר מהעומק וממרחק הדיפיוזר, לא מהוואט הישן",
+     "el": "ακολουθεί το βάθος και την απόσταση του διαχύτη, ποτέ τα παλιά watt"
     }
    },
    {
@@ -15905,8 +15905,8 @@
      "pl": "miejsce, przepływ powietrza i obniżenie ustalone przed zamówieniem",
      "cs": "zdroj: umístění, odlehčení, přístup",
      "ro": "poziție, aerisire și derating decise înainte de comandă",
-     "he": "ספק",
-     "el": "Φλάντζα"
+     "he": "מיקום, זרימת אוויר והפחתה נקבעים לפני ההזמנה",
+     "el": "θέση, ροή αέρα και μείωση ισχύος αποφασίζονται πριν την παραγγελία"
     }
    }
   ],
@@ -16383,8 +16383,8 @@
      "pl": "kurz jest naładowany — zdmuchnij lub omieć, zanim dotknie go ściereczka",
      "cs": "prach drží nábojem: nejdřív foukat, pak mýt",
      "ro": "praful este încărcat — suflă sau periază înainte ca vreo cârpă să îl atingă",
-     "he": "מים",
-     "el": "Νερό"
+     "he": "האבק טעון — לנשוף או להבריש לפני שמטלית נוגעת",
+     "el": "η σκόνη είναι φορτισμένη — φυσήξτε ή βουρτσίστε πριν την αγγίξει πανί"
     }
    },
    {
@@ -16415,8 +16415,8 @@
      "pl": "alkohol, aceton, amoniak: srebrzenie widoczne tylko pod światłem",
      "cs": "alkohol a amoniak na akrylátu: crazing za týdny",
      "ro": "alcool, acetonă, amoniac: craquelare care se vede doar aprins",
-     "he": "סבון",
-     "el": "Σαπούνι"
+     "he": "אלכוהול, אצטון, אמוניה: סדקים זעירים שנראים רק כשדלוק",
+     "el": "αλκοόλη, ακετόνη, αμμωνία: μικρορωγμές που φαίνονται μόνο αναμμένο"
     }
    },
    {
@@ -16447,8 +16447,8 @@
      "pl": "dwie mikrofibry, jedna prawie sucha — nigdy skrobak ani zmywak",
      "cs": "dvě mikrovlákna a neutrální mýdlo, ne stěrka",
      "ro": "două microfibre, una aproape uscată — niciodată raclă sau burete abraziv",
-     "he": "מגב",
-     "el": "Πίεση"
+     "he": "שתי מטליות מיקרופייבר, אחת כמעט יבשה — לא מגרד ולא פד",
+     "el": "δύο microfibre, το ένα σχεδόν στεγνό — ποτέ ξύστρα ή σφουγγάρι"
     }
    },
    {
@@ -16479,8 +16479,8 @@
      "pl": "interwał zależy od soli, tłuszczu i kurzu — zapisany, nie zakładany",
      "cs": "interval podle toho, co na čelo sedá",
      "ro": "intervalul depinde de sare, grăsime și praf — scris, nu presupus",
-     "he": "crazing",
-     "el": "Συχνότητα"
+     "he": "המרווח תלוי במלח, שומן ואבק — כתוב, לא משוער",
+     "el": "το διάστημα εξαρτάται από αλάτι, λίπος και σκόνη — γραπτό, όχι υποθετικό"
     }
    }
   ],
@@ -16957,8 +16957,8 @@
      "pl": "około czterech dziesiątych procenta na stopień — kilka procent, nie tryb awarii",
      "cs": "+0,4 %/K: horký den zvyšuje úbytek",
      "ro": "cam patru zecimi de procent pe grad — câteva procente, nu un mod de defectare",
-     "he": "−10°C",
-     "el": "Τsol"
+     "he": "כארבעה עשיריות האחוז למעלה — כמה אחוזים, לא כשל",
+     "el": "περίπου τέσσερα δέκατα τοις εκατό ανά βαθμό — λίγα τοις εκατό, όχι αστοχία"
     }
    },
    {
@@ -16989,8 +16989,8 @@
      "pl": "napięcie przewodzenia spada, gdy złącze się nagrzewa — ciągnie w drugą stronę",
      "cs": "propustné napětí klesá s teplem: horký modul bere víc proudu",
      "ro": "tensiunea directă scade când joncțiunea se încălzește — trage în sens invers",
-     "he": "+60°C",
-     "el": "Tc"
+     "he": "מתח קדמי יורד כשהצומת מתחמם — מושך לכיוון ההפוך",
+     "el": "η ορθή τάση πέφτει όσο θερμαίνεται η ένωση — τραβά αντίθετα"
     }
    },
    {
@@ -17021,8 +17021,8 @@
      "pl": "temperatura rozruchu, nie zakres przechowywania — i odpowietrznik, by woda wyszła",
      "cs": "rozhoduje teplota startu, ne rozsah skladování",
      "ro": "temperatura de pornire, nu intervalul de depozitare — și o ventilație ca apa să iasă",
-     "he": "הפחתה",
-     "el": "Καμπύλη"
+     "he": "טמפרטורת הפעלה, לא טווח אחסון — ונשם כדי שהמים ייצאו",
+     "el": "θερμοκρασία εκκίνησης, όχι εύρος αποθήκευσης — και εξαερισμός για να φεύγει το νερό"
     }
    },
    {
@@ -17053,8 +17053,8 @@
      "pl": "obniżaj według realnej temperatury kasetonu, potem trzymaj obciążenie w dolnej połowie",
      "cs": "teplota skříně na slunci, ne okolí z datového listu",
      "ro": "deratează la temperatura reală a casetei, apoi ține sarcina în jumătatea de jos",
-     "he": "התנעה",
-     "el": "Σκίαση"
+     "he": "להפחית לפי טמפרטורת התיבה האמיתית, ואז להחזיק את העומס בחצי התחתון",
+     "el": "μειώστε στην πραγματική θερμοκρασία κουτιού και κρατήστε το φορτίο στο κάτω μισό"
     }
    }
   ],
@@ -17531,8 +17531,8 @@
      "pl": "temperatura kasetonu w najgorszym tygodniu, nie otoczenie z karty",
      "cs": "okolí v nejhorším týdnu, ne průměr roku",
      "ro": "temperatura casetei în cea mai rea săptămână, nu ambientul din fișă",
-     "he": "מקום",
-     "el": "5%"
+     "he": "טמפרטורת התיבה בשבוע הגרוע, לא הסביבה שבדף הנתונים",
+     "el": "η θερμοκρασία του κουτιού την χειρότερη εβδομάδα, όχι το ambient του datasheet"
     }
    },
    {
@@ -17563,8 +17563,8 @@
      "pl": "długość niskiego napięcia przeliczana za każdym razem, gdy zasilacz się przesuwa",
      "cs": "délka nízkonapěťového vedení určuje úbytek",
      "ro": "lungimea de joasă tensiune se recalculează de fiecare dată când se mută sursa",
-     "he": "חום",
-     "el": "Διατομή"
+     "he": "אורך המתח הנמוך מחושב מחדש בכל הזזת ספק",
+     "el": "το μήκος χαμηλής τάσης υπολογίζεται ξανά κάθε φορά που μετακινείται το τροφοδοτικό"
     }
    },
    {
@@ -17595,8 +17595,8 @@
      "pl": "wejścia od dołu, z pętlą okapową i działającym odpowietrznikiem",
      "cs": "vstup zespodu, smyčka, krytí jako reklama",
      "ro": "intrări de jos, cu buclă de picurare și o ventilație care funcționează",
-     "he": "נפילה",
-     "el": "Πρόσβαση"
+     "he": "כניסות מלמטה, עם לולאת טפטוף ונשם שעובד",
+     "el": "είσοδοι από κάτω, με θηλιά σταξίματος και εξαερισμό που δουλεύει"
     }
    },
    {
@@ -17627,8 +17627,8 @@
      "pl": "odciąć, oznaczyć, dosięgnąć miernikiem — albo zostanie wycięty",
      "cs": "vypnout, označit, dosáhnout — jinak z opravy je demontáž",
      "ro": "izolează, marchează, ajunge cu multimetrul — sau va fi tăiată din circuit",
-     "he": "גישה",
-     "el": "Θέση"
+     "he": "לנתק, לתייג, להגיע עם מד — אחרת זה ייחתך",
+     "el": "απομονώστε, σημάνετε, φτάστε με όργανο — αλλιώς θα βγει εκτός"
     }
    }
   ],
@@ -18105,8 +18105,8 @@
      "pl": "Pełna szerokość w połowie maksimum — punkty 50 %, nie widoczna krawędź.",
      "cs": "plná šířka v polovině maxima, ne hranice svazku",
      "ro": "lățime totală la jumătate de maxim — punctele de 50 %, nu marginea vizibilă",
-     "he": "15°",
-     "el": "160°"
+     "he": "רוחב מלא בחצי מקסימום — נקודות ה-50%, לא הקצה הנראה.",
+     "el": "Πλήρες πλάτος στο μισό μέγιστο — τα σημεία 50%, όχι το ορατό άκρο."
     }
    },
    {
@@ -18137,8 +18137,8 @@
      "pl": "Rozstaw startuje od około głębokości, potem decyduje próbka.",
      "cs": "hloubka určuje nejužší použitelný úhel",
      "ro": "pasul pornește aproximativ de la adâncime, apoi o mostră decide",
-     "he": "60°",
-     "el": "120°"
+     "he": "המרווח מתחיל בערך כמו העומק, ואז דגם מכריע.",
+     "el": "Το βήμα ξεκινά περίπου στο βάθος και μετά αποφασίζει το δείγμα."
     }
    },
    {
@@ -18169,8 +18169,8 @@
      "pl": "Kąt, rozstaw albo głębokość — po jednej, ta sama biała karta.",
      "cs": "měňte úhel, rozteč nebo hloubku po jedné",
      "ro": "unghi, pas sau adâncime — câte unul o dată, același carton alb",
-     "he": "160°",
-     "el": "Βήμα"
+     "he": "זווית, מרווח או עומק — אחד בכל פעם, אותה כרטיסייה לבנה.",
+     "el": "Γωνία, βήμα ή βάθος — ένα κάθε φορά, ίδια λευκή κάρτα."
     }
    },
    {
@@ -18201,8 +18201,8 @@
      "pl": "Soczewka i uchwyt idą razem z kodem modułu.",
      "cs": "optika patří ke konkrétnímu držáku a těsnění",
      "ro": "lentila și suportul călătoresc împreună cu codul modulului",
-     "he": "מרווח",
-     "el": "Διαχύτης"
+     "he": "עדשה ומחזיק נוסעים עם קוד המודול.",
+     "el": "Φακός και βάση συνοδεύουν τον κωδικό του μοντούλ."
     }
    }
   ],
@@ -18679,8 +18679,8 @@
      "pl": "Sfotografuj kod partii, zanim panel zejdzie.",
      "cs": "etiketa dřív než cokoli jiného",
      "ro": "fotografiază codul de lot înainte ca panoul să coboare",
-     "he": "48h",
-     "el": "Lot"
+     "he": "לצלם את קוד האצווה לפני שהפאנל יורד.",
+     "el": "Φωτογραφήστε τον κωδικό παρτίδας πριν κατέβει το πάνελ."
     }
    },
    {
@@ -18711,8 +18711,8 @@
      "pl": "Zasilanie na wyjściu zasilacza i na dalekim końcu, przy włączonym szyldzie.",
      "cs": "zdroj i vzdálený konec, pod zátěží",
      "ro": "alimentarea la ieșirea sursei și la capătul îndepărtat, cu reclama aprinsă",
-     "he": "אצווה",
-     "el": "Τάση"
+     "he": "מתח ביציאת הספק ובקצה הרחוק, כשהשלט דלוק.",
+     "el": "Τάση στην έξοδο του τροφοδοτικού και στο μακρινό άκρο, με την πινακίδα αναμμένη."
     }
    },
    {
@@ -18754,8 +18754,8 @@
      "pl": "Wymiana, uznanie czy poprawka — zdecyduj przed rozmową o pieniądzach.",
      "cs": "šest polí = jedna odpověď",
      "ro": "înlocuire, credit sau refacere — decide înainte să discuți bani",
-     "he": "קריאות",
-     "el": "Φωτό"
+     "he": "החלפה, זיכוי או תיקון — להחליט לפני שמדברים על כסף.",
+     "el": "Αντικατάσταση, πίστωση ή επισκευή — αποφασίστε πριν συζητήσετε χρήματα."
     }
    },
    {
@@ -18797,8 +18797,8 @@
      "pl": "Nie wyrzucaj wadliwej sztuki, dopóki przyczyna nie jest uzgodniona.",
      "cs": "vadný kus nevyhazovat",
      "ro": "nu arunca piesa defectă până nu se convine cauza",
-     "he": "תיעוד",
-     "el": "Χρόνος"
+     "he": "לא לזרוק את הפריט הכשל עד שמוסכמת הסיבה.",
+     "el": "Μην πετάξετε το χαλασμένο τεμάχιο πριν συμφωνηθεί η αιτία."
     }
    }
   ],
@@ -19297,8 +19297,8 @@
      "pl": "próby strumienia z dyszy — woda pod ciśnieniem, nie zanurzenie",
      "cs": "zkoušky tryskou — voda pod tlakem, ne ponoření",
      "ro": "teste de jet prin duză — apă sub presiune, nu imersie",
-     "he": "מבחני התזה מהזרבובית — מים בלחץ, לא טבילה",
-     "el": "δοκιμές εκτόξευσης από ακροφύσιο — νερό υπό πίεση, όχι βύθιση"
+     "he": "מבחני סילון מפייה — מים בלחץ, לא טבילה",
+     "el": "δοκιμές πίδακα από ακροφύσιο — νερό υπό πίεση, όχι βύθιση"
     }
    },
    {
@@ -19351,8 +19351,8 @@
      "pl": "próby zanurzenia — głębokość i czas podaje producent, nie kod",
      "cs": "zkoušky ponořením — hloubku a dobu udává výrobce, ne kód",
      "ro": "teste de imersie — adâncimea și durata le declară producătorul, nu codul",
-     "he": "מבחני טבילה — העומק והמשך נקבעים בידי היצרן, לא בידי הקוד",
-     "el": "δοκιμές βύθισης — βάθος και διάρκεια τα δηλώνει ο κατασκευαστής, όχι ο κωδικός"
+     "he": "מבחני טבילה — עומק וזמן מוצהרים על ידי היצרן, לא על ידי הקוד",
+     "el": "δοκιμές βύθισης — βάθος και χρόνος δηλώνονται από τον κατασκευαστή, όχι από τον κωδικό"
     }
    },
    {
@@ -19405,7 +19405,7 @@
      "pl": "granica pracy przy 24 V; ten sam przewód przy 12 V traci dwa razy większy procent",
      "cs": "pracovní hranice u 24 V; stejný vodič u 12 V ztrácí dvojnásobný podíl",
      "ro": "limita de lucru la 24 V; același cablu la 12 V pierde dublul procentului",
-     "he": "גבול העבודה ב-24 V; אותו כבל ב-12 V מאבד כפל אחוזים",
+     "he": "גבול עבודה ב-24 V; אותו כבל ב-12 V מפסיד כפליים באחוזים",
      "el": "όριο εργασίας στα 24 V· το ίδιο καλώδιο στα 12 V χάνει διπλάσιο ποσοστό"
     }
    }
@@ -19905,8 +19905,8 @@
      "pl": "różnica między wyjściem zasilacza a ostatnim modułem przy 24 V; powyżej 10% przewijać",
      "cs": "rozdíl mezi výstupem zdroje a posledním modulem při 24 V; nad 10 % přetahat kabeláž",
      "ro": "diferența între ieșirea driverului și ultimul modul la 24 V; peste 10% recablare",
-     "he": "הפרש בין יציאת הדרייבר למודול האחרון ב-24 V; מעל 10% מחייב חיווט מחדש",
-     "el": "διαφορά εξόδου τροφοδοτικού και τελευταίου μοντέλου στα 24 V· πάνω από 10% νέα καλωδίωση"
+     "he": "הפרש בין יציאת הספק למודול האחרון ב-24 V; מעל 10% זה חיווט מחדש",
+     "el": "διαφορά μεταξύ εξόδου τροφοδοτικού και τελευταίου μοντούλ στα 24 V· πάνω από 10% σημαίνει επανακαλωδίωση"
     }
    },
    {
@@ -19959,8 +19959,8 @@
      "pl": "najwyższa przez najniższą luminancja na białej powierzchni wygląda równo; 1,3–1,6 to gradient",
      "cs": "nejvyšší děleno nejnižším na bílé ploše vypadá rovnoměrně; 1,3–1,6 ukazuje přechod",
      "ro": "maxim împărțit la minim pe față albă pare uniform; 1,3–1,6 arată gradient",
-     "he": "גבוה חלקי נמוך על חזית לבנה נראה אחיד; 1.3–1.6 נראה כמעבר",
-     "el": "μέγιστη προς ελάχιστη λαμπρότητα σε λευκή όψη φαίνεται ομοιόμορφη· 1,3–1,6 δείχνει διαβάθμιση"
+     "he": "יחס הבהיקות הגבוהה לנמוכה על פאנל חלק נקרא אחיד; 1.3–1.6 מראה גרדיאנט",
+     "el": "η αναλογία μέγιστης προς ελάχιστη λαμπρότητα σε επίπεδη όψη δείχνει ομοιόμορφη· 1,3–1,6 δείχνει κλίση"
     }
    },
    {
@@ -20013,8 +20013,8 @@
      "pl": "obudowa modułu po dwóch godzinach przy 25 °C otoczenia; wyżej derating jest błędny",
      "cs": "pouzdro modulu po dvou hodinách při 25 °C okolí; výš je derating špatně",
      "ro": "carcasa modulului după două ore la 25 °C ambient; peste, deratingul e greșit",
-     "he": "מארז המודול אחרי שעתיים בסביבה של 25 °C; מעל זה הדירייטינג שגוי",
-     "el": "περίβλημα μοντέλου μετά από δύο ώρες σε περιβάλλον 25 °C· πάνω από αυτό το derating είναι λάθος"
+     "he": "מעטפת מודול אחרי שעתיים בסביבה של 25 °C; מעל זה ההפחתה שגויה",
+     "el": "περίβλημα μοντούλ μετά από δύο ώρες σε περιβάλλον 25 °C· πάνω από αυτό η μείωση ισχύος είναι λάθος"
     }
    }
   ],
@@ -20513,8 +20513,8 @@
      "pl": "tolerancja podziałki na białej powierzchni; mierzy się od linii środkowej, nie moduł od modułu",
      "cs": "tolerance rozteče na bílé ploše; měří se od středové čáry, ne modul od modulu",
      "ro": "toleranța pasului pe suprafață albă; se măsoară de la linia mediană, nu modul cu modul",
-     "he": "סבילות מרווח על משטח לבן; מודדים מקו אמצע, לא מודול למודול",
-     "el": "ανοχή βήματος σε λευκή επιφάνεια· μετράς από κεντρική γραμμή, όχι module με module"
+     "he": "סובלנות מרווח לאורך שורה על פאנל לבן; למדוד מקו מרכז אחד, לא מודול למודול",
+     "el": "ανοχή βήματος κατά μήκος σειράς σε λευκή όψη· μετράτε από έναν άξονα, όχι μοντούλ με μοντούλ"
     }
    },
    {
@@ -20567,8 +20567,8 @@
      "pl": "ściśnięcia uszczelki; drugie użycie cieknie w trzecim roku, nie w pierwszym",
      "cs": "komprese těsnění; druhé použití teče ve třetím roce, ne v prvním",
      "ro": "compresiunile unei garnituri; a doua folosire curge în al treilea an, nu în primul",
-     "he": "לחיצות של אטם; שימוש שני דולף בשנה השלישית, לא בראשונה",
-     "el": "συμπιέσεις μιας φλάντζας· η δεύτερη χρήση στάζει τον τρίτο χρόνο, όχι τον πρώτο"
+     "he": "לחיצות שאטם מקבל; שימוש שני דולף בשנה השלישית, לא בראשונה",
+     "el": "συμπιέσεις που δέχεται ένας στυπιοθλίπτης· δεύτερη χρήση διαρρέει στον τρίτο χρόνο, όχι στον πρώτο"
     }
    },
    {
@@ -20621,8 +20621,8 @@
      "pl": "czas ustabilizowania przed pomiarem napięcia; zimna powierzchnia czyta wysoko i ukrywa spadek",
      "cs": "ustálení před měřením napětí; studená plocha čte vysoko a skrývá úbytek",
      "ro": "stabilizare înainte de citirea tensiunii; o față rece citește sus și ascunde căderea",
-     "he": "התייצבות לפני קריאת מתח; משטח קר קורא גבוה ומסתיר את הנפילה",
-     "el": "σταθεροποίηση πριν τη μέτρηση τάσης· κρύα επιφάνεια διαβάζει ψηλά και κρύβει την πτώση"
+     "he": "זמן התייצבות לפני קריאת מתח; פאנל קר קורא גבוה ומסתיר את המפל",
+     "el": "χρόνος σταθεροποίησης πριν τη μέτρηση τάσης· κρύα όψη δείχνει ψηλότερα και κρύβει την πτώση"
     }
    }
   ],
@@ -21121,8 +21121,8 @@
      "pl": "udział części zamiennych wart wysyłki przy dużej powierzchni; powyżej rozmowa przechodzi od reklamacji do partii",
      "cs": "podíl náhrad, který se u velké plochy vyplatí poslat; výš se z reklamace stává otázka dávky",
      "ro": "ponderea pieselor care merită trimise cu o față mare; peste ea discuția trece de la reclamație la lot",
-     "he": "שיעור החלפים ששווה לשלוח עם משטח גדול; מעל זה השיחה עוברת מתביעה לאצווה",
-     "el": "ποσοστό ανταλλακτικών που αξίζει να σταλεί με μεγάλη επιφάνεια· πάνω από αυτό η συζήτηση περνά από την απαίτηση στην παρτίδα"
+     "he": "חלפים ששווה לשלוח עם פאנל גדול; מעל זה השיחה עוברת מתביעה לאצווה",
+     "el": "ανταλλακτικά που αξίζει να στέλνονται με μεγάλη όψη· πάνω από αυτό η συζήτηση γίνεται παρτίδα"
     }
    },
    {
@@ -21175,8 +21175,8 @@
      "pl": "typowy termin na reklamację po dostawie; potem obie strony zgadują przyczynę",
      "cs": "obvyklá lhůta pro reklamaci po dodání; potom obě strany hádají příčinu",
      "ro": "termen obișnuit pentru reclamație după livrare; după el ambele părți ghicesc cauza",
-     "he": "החלון המקובל לתביעה לאחר אספקה; אחריו שני הצדדים מנחשים את הסיבה",
-     "el": "συνήθης προθεσμία απαίτησης μετά την παράδοση· μετά και οι δύο πλευρές μαντεύουν την αιτία"
+     "he": "חלון טיפוסי לתביעה אחרי אספקה; אחריו שני הצדדים מנחשים את הסיבה",
+     "el": "τυπικό παράθυρο για αξίωση μετά την παράδοση· μετά, και οι δύο πλευρές μαντεύουν την αιτία"
     }
    },
    {
@@ -21229,8 +21229,8 @@
      "pl": "na przesyłkę; numeracja na moduł przestaje być prowadzona po trzeciej reklamacji",
      "cs": "na zásilku; číslování po modulech se po třetí reklamaci přestane vést",
      "ro": "pe expediere; numerotarea pe modul nu mai e ținută la a treia reclamație",
-     "he": "לכל משלוח; מספור לפי מודול מפסיק להיות מתוחזק בתביעה השלישית",
-     "el": "ανά αποστολή· η αρίθμηση ανά module δεν τηρείται στην τρίτη απαίτηση"
+     "he": "למשלוח; מספרים לפי מודול מפסיקים להתעדכן בתביעה השלישית",
+     "el": "ανά αποστολή· οι αριθμοί ανά μοντούλ σταματούν να τηρούνται στην τρίτη αξίωση"
     }
    }
   ],
@@ -21729,8 +21729,8 @@
      "pl": "temperatura rdzenia dla ISPM 15, utrzymywana 30 minut; stempel musi być czytelny na czterech bokach",
      "cs": "teplota jádra pro ISPM 15, udržovaná 30 minut; razítko musí být čitelné na čtyřech stranách",
      "ro": "temperatura în miez pentru ISPM 15, menținută 30 de minute; ștampila trebuie lizibilă pe patru fețe",
-     "he": "טמפרטורת ליבה ל-ISPM 15, מוחזקת 30 דקות; החותמת חייבת להיות קריאה בארבעה צדדים",
-     "el": "θερμοκρασία πυρήνα για ISPM 15, διατηρείται 30 λεπτά· η σφραγίδα πρέπει να διαβάζεται σε τέσσερις πλευρές"
+     "he": "טמפרטורת ליבה לטיפול חום ISPM 15, מוחזקת 30 דקות; החותמת חייבת להיות קריאה בארבעה צדדים",
+     "el": "θερμοκρασία πυρήνα για θερμική επεξεργασία ISPM 15, διατηρούμενη 30 λεπτά· η σφραγίδα ευανάγνωστη σε τέσσερις πλευρές"
     }
    },
    {
@@ -21783,8 +21783,8 @@
      "pl": "osuszacz na sześć tygodni, liczony od wewnętrznej objętości powietrza, nie od liczby kartonów",
      "cs": "vysoušedlo na šest týdnů, počítané z vnitřního objemu vzduchu, ne z počtu krabic",
      "ro": "silicagel pentru șase săptămâni, calculat pe volumul interior de aer, nu pe numărul de cutii",
-     "he": "סופח לחות לשישה שבועות, מחושב לפי נפח אוויר פנימי, לא לפי מספר קרטונים",
-     "el": "ξηραντικό για έξι εβδομάδες, υπολογισμένο στον εσωτερικό όγκο αέρα, όχι στον αριθμό κιβωτίων"
+     "he": "חומר ייבוש להפלגה של שישה שבועות, מחושב לפי נפח האוויר הפנימי, לא לפי מספר קרטונים",
+     "el": "αφυγραντικό για ταξίδι έξι εβδομάδων, υπολογισμένο στον εσωτερικό όγκο αέρα, όχι στα κιβώτια"
     }
    },
    {
@@ -21837,8 +21837,8 @@
      "pl": "wymiar palety przyjmowany w większości Europy i Azji; europaleta 1 200 × 800 lepiej wchodzi do kontenera 20-stopowego",
      "cs": "rozměr palety přijímaný ve většině Evropy a Asie; europaleta 1 200 × 800 se lépe vejde do 20stopého kontejneru",
      "ro": "dimensiunea de palet acceptată în cea mai mare parte a Europei și Asiei; europaletul 1 200 × 800 intră mai bine în containerul de 20 de picioare",
-     "he": "מידת משטח מקובלת ברוב אירופה ואסיה; המשטח האירופי 1 200 × 800 נכנס טוב יותר למכולה של 20 רגל",
-     "el": "διάσταση παλέτας που γίνεται δεκτή σε Ευρώπη και Ασία· η ευρωπαλέτα 1 200 × 800 μπαίνει ευκολότερα σε κοντέινερ 20 ποδών"
+     "he": "תבנית משטח מקובלת ברוב אירופה ואסיה; היורו 1,200 × 800 נערם טוב יותר בקונטיינר 20 רגל",
+     "el": "αποτύπωμα παλέτας αποδεκτό σε Ευρώπη και Ασία· η Euro 1.200 × 800 στοιβάζεται καλύτερα σε 20άρι"
     }
    }
   ],
@@ -22337,8 +22337,8 @@
      "pl": "pozycja HS dla opraw LED w większości taryf; moduły zgłaszane jako części idą pod innym kodem",
      "cs": "položka HS pro LED svítidla ve většině sazebníků; moduly deklarované jako díly jdou pod jinou položkou",
      "ro": "poziția HS pentru corpurile LED în majoritatea tarifelor; modulele declarate ca piese merg pe altă poziție",
-     "he": "קוד HS לגופי LED ברוב התעריפים; מודולים בהצהרה כרכיב הולכים בקוד אחר",
-     "el": "η γραμμή HS για φωτιστικά LED στα περισσότερα δασμολόγια· τα module ως εξαρτήματα πάνε σε άλλη γραμμή"
+     "he": "שורת HS לגופי תאורה LED ברוב המכסים; מודולים כחלקים מקבלים שורה אחרת",
+     "el": "η γραμμή HS για φωτιστικά LED στα περισσότερα δασμολόγια· τα μοντούλ ως εξαρτήματα παίρνουν άλλη γραμμή"
     }
    },
    {
@@ -22391,8 +22391,8 @@
      "pl": "typowy czas wolny w porcie przeznaczenia; liczy się od przybycia, nie od warunków płatności",
      "cs": "obvyklá volná doba v přístavu určení; počítá se od příjezdu, ne od platebních podmínek",
      "ro": "timp liber obișnuit în portul de destinație; ceasul pornește la sosire, nu la termenul de plată",
-     "he": "זמן חופשי מקובל בנמל היעד; הספירה מתחילה בהגעה, לא בתנאי התשלום",
-     "el": "συνήθης ελεύθερος χρόνος στο λιμάνι προορισμού· το ρολόι ξεκινά με την άφιξη, όχι με τους όρους πληρωμής"
+     "he": "זמן חנייה חינם טיפוסי ביעד לפני דמי עיכוב; השעון מתחיל בהגעה, לא בתנאי התשלום",
+     "el": "τυπικός ελεύθερος χρόνος στον προορισμό πριν τις χρεώσεις αναμονής· το ρολόι ξεκινά στην άφιξη, όχι στους όρους πληρωμής"
     }
    },
    {
@@ -22445,8 +22445,8 @@
      "pl": "jeden kod HS na wiersz faktury; wiersz mieszany agent musi rozdzielić albo zgadnąć",
      "cs": "jeden kód HS na řádek faktury; smíšený řádek musí deklarant rozdělit nebo odhadnout",
      "ro": "un cod HS pe rând de factură; un rând amestecat este un rând pe care comisionarul trebuie să-l împartă sau să-l ghicească",
-     "he": "קוד HS אחד לכל שורת חשבונית; שורה מעורבת היא שורה שהעמלן חייב לפצל או לנחש",
-     "el": "ένας κωδικός HS ανά γραμμή τιμολογίου· μικτή γραμμή είναι αυτή που ο εκτελωνιστής πρέπει να χωρίσει ή να μαντέψει"
+     "he": "קוד HS אחד לכל שורת חשבונית; שורה מעורבת היא שורה שהעמיל חייב לפצל או לנחש",
+     "el": "ένας κωδικός HS ανά γραμμή τιμολογίου· μικτή γραμμή είναι γραμμή που ο εκτελωνιστής πρέπει να σπάσει ή να μαντέψει"
     }
    }
   ],
@@ -22945,8 +22945,8 @@
      "pl": "zachowane wzorce na zatwierdzenie — po jednym u każdej strony i jeden przy oprzyrządowaniu; jedyne odniesienie, które przeżywa zmiany personelu",
      "cs": "uložené vzorky na schválení — jeden na každé straně, jeden u přípravku; jediná reference, která přežije změny personálu",
      "ro": "eșantioane păstrate pe aprobare — una pe parte, una lângă scule; singura referință care supraviețuiește schimbării personalului",
-     "he": "דגמים שמורים לכל אישור — אחת לכל צד ואחת עם הכלים; ההפניה היחידה ששורדת חילופי עובדים",
-     "el": "δείγματα που φυλάγονται ανά έγκριση — ένα σε κάθε πλευρά και ένα με τα εργαλεία· η μόνη αναφορά που επιβιώνει από αλλαγές προσωπικού"
+     "he": "דגמים נשמרים לכל אישור — אחד לכל צד, אחד עם התבנית; ההתייחסות היחידה ששורדת חילופי עובדים",
+     "el": "δείγματα που κρατιούνται ανά έγκριση — ένα σε κάθε πλευρά, ένα με το καλούπι· η μόνη αναφορά που επιβιώνει από αλλαγές προσωπικού"
     }
    },
    {
@@ -22999,8 +22999,8 @@
      "pl": "odległość, z której ocenia się i fotografuje powierzchnię; bez niej każda wartość luksów jest nieporównywalna",
      "cs": "vzdálenost, ze které se plocha hodnotí a fotí; bez ní je každá hodnota luxů nesrovnatelná",
      "ro": "distanța la care se evaluează și se fotografiază fața; fără ea, orice cifră de lux este incomparabilă",
-     "he": "המרחק שבו מעריכים ומצלמים את הפנים; בלי לציין אותו כל נתון לוקס אינו בר השוואה",
-     "el": "η απόσταση στην οποία κρίνεται και φωτογραφίζεται μια όψη· χωρίς αυτή κάθε τιμή lux είναι ασύγκριτη"
+     "he": "המרחק שבו פאנל נשפט ומצולם; מרחק לא מוצהר הופך כל נתון לוקס לבלתי ניתן להשוואה",
+     "el": "η απόσταση στην οποία κρίνεται και φωτογραφίζεται μια όψη· χωρίς δηλωμένη απόσταση κάθε μέτρηση lux είναι ασύγκριτη"
     }
    },
    {
@@ -23053,8 +23053,8 @@
      "pl": "jedna zmiana, jeden nowy arkusz; inny bin lub soczewka pod tym samym numerem modelu to nadal nowa część",
      "cs": "jedna změna, jeden nový list; jiný bin nebo čočka pod stejným číslem modelu je pořád nový díl",
      "ro": "o schimbare, o fișă nouă; alt bin sau altă lentilă sub același număr de model rămâne piesă nouă",
-     "he": "שינוי אחד, טופס חדש; בן או עדשה אחרים תחת אותו מספר דגם הם עדיין חלק חדש",
-     "el": "μία αλλαγή, ένα νέο φύλλο· άλλο bin ή φακός κάτω από τον ίδιο κωδικό παραμένει νέο εξάρτημα"
+     "he": "שינוי אחד, גיליון אישור חדש; בין או עדשה חדשים תחת אותו מק״ט הם עדיין חלק חדש",
+     "el": "μία αλλαγή, ένα νέο φύλλο έγκρισης· νέο bin ή φακός με τον ίδιο κωδικό μοντέλου είναι νέο εξάρτημα"
     }
    }
   ],
@@ -23553,8 +23553,8 @@
      "pl": "minimum dla logo rastrowego w docelowym rozmiarze; wektor jest lepszy, a niezamieniona czcionka zostanie podmieniona w drukarce",
      "cs": "minimum pro rastrové logo v konečné velikosti; vektor je lepší a nepřevedený font se v tiskárně nahradí",
      "ro": "minim pentru un logo raster la dimensiunea finală; vectorul e mai bun, iar un font neconvertit va fi înlocuit la imprimantă",
-     "he": "המינימום ללוגו רסטר בגודל סופי; וקטור עדיף, ופונט שלא הומר יוחלף במדפסת",
-     "el": "ελάχιστο για ράστερ λογότυπο στο τελικό μέγεθος· το vector είναι καλύτερο και γραμματοσειρά που δεν έγινε καμπύλες θα αντικατασταθεί στο εκτυπωτή"
+     "he": "מינימום ללוגו רסטר מוצב בגודל סופי; וקטור עדיף ופונט שלא הומר יוחלף במדפסת",
+     "el": "ελάχιστο για τοποθετημένο raster λογότυπο στο τελικό μέγεθος· το vector είναι καλύτερο και γραμματοσειρά που δεν μετατράπηκε θα αντικατασταθεί στον εκτυπωτή"
     }
    },
    {
@@ -23607,8 +23607,8 @@
      "pl": "odstęp od każdego zgięcia, cięcia i klapki klejowej; mniej i znak się zniekształca albo zostaje przecięty",
      "cs": "volný prostor od každého ohybu, řezu nebo klopny; méně a značka se zdeformuje nebo prořízne",
      "ro": "spațiu liber față de orice pliu, tăietură sau clapetă; mai puțin și marca se deformează sau se taie",
-     "he": "רווח פנוי מכל קיפול, חיתוך או לשונית הדבקה; פחות מזה הסימן מתעוות או נחתך",
-     "el": "ελεύθερος χώρος από κάθε δίπλωμα, κόψιμο ή γλωττίδα· λιγότερο και το σήμα παραμορφώνεται ή κόβεται"
+     "he": "מרווח נקי מכל קיפול, חיתוך או לשונית הדבקה; פחות והסימן מתעוות או נחתך",
+     "el": "ελεύθερος χώρος από δίπλωμα, κόψιμο ή πτερύγιο κόλλας· λιγότερο και το σήμα παραμορφώνεται ή κόβεται"
     }
    },
    {
@@ -23661,8 +23661,8 @@
      "pl": "jedno przezbrojenie na projekt, nie na model — drugi model z tym samym znakiem nie powinien płacić dwa razy",
      "cs": "jedno seřízení na návrh, ne na model — druhý model se stejnou značkou nemá platit dvakrát",
      "ro": "un reglaj pe grafică, nu pe model — al doilea model cu aceeași marcă nu ar trebui să plătească de două ori",
-     "he": "כיוונון אחד לכל עיצוב ולא לכל דגם — הדגם השני עם אותו סימן לא צריך לשלם פעמיים",
-     "el": "ένα στήσιμο ανά σχέδιο, όχι ανά μοντέλο — το δεύτερο μοντέλο με το ίδιο σήμα δεν πρέπει να πληρώσει δύο φορές"
+     "he": "דמי הקמה אחד לכל גרפיקה, לא לכל דגם — הדגם השני עם אותו סימן לא אמור לשלם פעמיים",
+     "el": "ένα κόστος προετοιμασίας ανά σχέδιο, όχι ανά μοντέλο — το δεύτερο μοντέλο με το ίδιο σήμα δεν πληρώνει ξανά"
     }
    }
   ],
@@ -24161,8 +24161,8 @@
      "pl": "ilość na szpuli na model to zwykle prawdziwy próg; złamanie go oznacza złomowanie reszty",
      "cs": "množství na cívce na model bývá skutečné dno; rozbití znamená sešrotovat zbytek",
      "ro": "cantitatea pe rolă pe model este de obicei pragul real; spargerea ei înseamnă casarea restului",
-     "he": "כמות הסליל לדגם היא בדרך כלל הרצפה האמיתית; שבירתה משמעה גריטת השאר",
-     "el": "η ποσότητα ανά καρούλι είναι συνήθως το πραγματικό δάπεδο· το σπάσιμό της σημαίνει σκραπάρισμα του υπολοίπου"
+     "he": "כמות הכריכה של ה-LED לכל דגם היא בדרך כלל הרצפה האמיתית; לשבור אותה זה לגרוט את השאר",
+     "el": "η ποσότητα καρουλιού LED ανά μοντέλο είναι συνήθως το πραγματικό κατώτατο· σπάζοντάς το, το υπόλοιπο πάει για πέταμα"
     }
    },
    {
@@ -24215,8 +24215,8 @@
      "pl": "mniej więcej metr sześcienny ładunku na 167 kg drogą morską; 20-stopowy kontener kończy wagę, zanim skończy objętość",
      "cs": "zhruba metr krychlový nákladu na 167 kg po moři; dvacetistopý kontejner dojde dech na hmotnosti dřív než na objemu",
      "ro": "aproximativ un metru cub de marfă la 167 kg pe mare; un container de 20 de picioare rămâne fără greutate înainte de volum",
-     "he": "כמטר מעוקב מטען לכל 167 ק\"ג בים; קונטיינר 20 רגל נגמר במשקל לפני שנגמר בנפח",
-     "el": "περίπου ένα κυβικό φορτίου ανά 167 κιλά στη θάλασσα· το 20 ποδών τελειώνει από βάρος πριν από όγκο"
+     "he": "כמטר מעוקב מטען בים; קונטיינר 20 רגל נגמר במשקל לפני שנגמר במקום",
+     "el": "περίπου ένα κυβικό μέτρο φορτίου στη θάλασσα· το 20άρι τελειώνει από βάρος πριν από χώρο"
     }
    },
    {
@@ -24269,8 +24269,8 @@
      "pl": "mieszaj modele na jednej palecie, by osiągnąć sensowną wartość; mieszanie specyfikacji mnoży przezbrojenia",
      "cs": "míchejte modely na jedné paletě k rozumné hodnotě; míchání specifikací násobí seřízení",
      "ro": "amestecă modele pe un palet pentru o valoare sensibilă; amestecul de specificații multiplică reglajele",
-     "he": "ערבבו דגמים על משטח אחד לערך הגיוני; ערבוב מפרטים מכפיל את הכיוונון",
-     "el": "ανακάτεψε μοντέλα σε μία παλέτα για λογική αξία· το ανακάτεμα προδιαγραφών πολλαπλασιάζει το στήσιμο"
+     "he": "לערבב דגמים על משטח אחד כדי להגיע לערך הגיוני; ערבוב מפרטים מכפיל הקמות",
+     "el": "ανακατέψτε μοντέλα σε μία παλέτα για λογική αξία· η ανάμειξη προδιαγραφών πολλαπλασιάζει την προετοιμασία"
     }
    }
   ],
@@ -24769,8 +24769,8 @@
      "pl": "typowy tranzyt morski na głównych trasach; dodaj tydzień odprawy i tydzień dostawy krajowej przed datą dźwigu",
      "cs": "typická námořní přeprava na hlavních trasách; přidejte týden cel a týden vnitrostátní dopravy před datem jeřábu",
      "ro": "tranzit maritim tipic pe rutele principale; adaugă o săptămână de vamă și una internă înainte de data macaralei",
-     "he": "מעבר ימי אופייני בקווים הראשיים; הוסיפו שבוע מכס ושבוע משלוח פנימי לפני תאריך המנוף",
-     "el": "τυπική θαλάσσια διαδρομή στις κύριες γραμμές· πρόσθεσε μία εβδομάδα τελωνείο και μία εσωτερικά πριν την ημερομηνία του γερανού"
+     "he": "זמן שיט טיפוסי בקווים הראשיים; להוסיף שבוע לשחרור ושבוע ביבשה לפני תאריך המנוף",
+     "el": "τυπικός θαλάσσιος χρόνος στις κύριες γραμμές· προσθέστε μία εβδομάδα εκτελωνισμό και μία στην ενδοχώρα πριν την ημερομηνία του γερανού"
     }
    },
    {
@@ -24823,8 +24823,8 @@
      "pl": "zamknięcie przed odpłynięciem, nie data odpłynięcia; spóźnisz się i czekasz tydzień na następny statek",
      "cs": "uzávěrka před vyplutím, ne datum vyplutí; když ji propásnete, čekáte týden na další loď",
      "ro": "închiderea înainte de plecare, nu data plecării; dacă o ratezi, aștepți o săptămână următoarea navă",
-     "he": "סגירת מטען לפני ההפלגה, לא תאריך ההפלגה; אם פספסתם ממתינים שבוע לאונייה הבאה",
-     "el": "κλείσιμο πριν τον απόπλου, όχι η ημερομηνία απόπλου· αν το χάσεις περιμένεις μια εβδομάδα το επόμενο πλοίο"
+     "he": "סגירה לפני הפלגה, לא תאריך ההפלגה; לפספס וזה שבוע עד האונייה הבאה",
+     "el": "όριο φόρτωσης πριν τον απόπλου, όχι η ημερομηνία απόπλου· αν το χάσετε περιμένετε μια εβδομάδα για το επόμενο πλοίο"
     }
    },
    {
@@ -24877,8 +24877,8 @@
      "pl": "jeden nazwany właściciel na kamień milowy; data bez nazwiska to życzenie",
      "cs": "jeden jmenovaný vlastník na milník; datum bez jména je přání",
      "ro": "un responsabil numit pentru fiecare reper; o dată fără nume este o dorință",
-     "he": "בעל אחד בשם לכל אבן דרך; תאריך בלי שם הוא משאלה",
-     "el": "ένας ονομαστικός υπεύθυνος ανά ορόσημο· ημερομηνία χωρίς όνομα είναι ευχή"
+     "he": "אחראי בשם לכל אבן דרך; תאריך בלי שם הוא משאלה",
+     "el": "ένας επώνυμος υπεύθυνος ανά ορόσημο· ημερομηνία χωρίς όνομα είναι ευχή"
     }
    }
   ],
@@ -25377,8 +25377,8 @@
      "pl": "tolerancja warta utrzymania na rzędzie modułów; powyżej tego podziałka wygląda nierówno o zmierzchu, nawet przy poprawnym luksie",
      "cs": "tolerance, kterou má smysl držet na řadě modulů; za ní je rozteč za soumraku nerovná, i když jsou luxy správné",
      "ro": "toleranță care merită ținută pe un rând de module; dincolo de ea pasul pare inegal în amurg, chiar dacă luxul este corect",
-     "he": "סבילות שכדאי להחזיק לאורך שורת מודולים; מעבר לכך המרווח נראה לא אחיד בדמדומים גם כשהלקס נכון",
-     "el": "ανοχή που αξίζει να κρατηθεί κατά μήκος μιας σειράς modules· πέραν αυτής το βήμα φαίνεται άνισο το σούρουπο ακόμη και με σωστά lux"
+     "he": "סובלנות שכדאי להחזיק לאורך שורת מודולים; מעבר לזה המרווח נראה לא אחיד בדמדומים",
+     "el": "ανοχή που αξίζει να κρατήσετε κατά μήκος σειράς μοντούλ· πέρα από αυτή το βήμα φαίνεται άνισο στο σούρουπο"
     }
    },
    {
@@ -25431,8 +25431,8 @@
      "pl": "jeden narożnik odniesienia dla wszystkich wymiarów; mierzenie łańcuchowe od poprzedniego wymiaru kumuluje błąd na całej płycie",
      "cs": "jeden referenční roh pro všechny rozměry; řetězení od předchozího měření kumuluje chybu po celém čele",
      "ro": "un colț de referință pentru toate cotele; înlănțuirea de la măsurătoarea anterioară acumulează eroare pe toată fața",
-     "he": "פינת ייחוס אחת לכל המידות; מדידה בשרשרת מהמידה הקודמת מצטברת לשגיאה על כל החזית",
-     "el": "μία γωνία αναφοράς για όλες τις διαστάσεις· η αλυσιδωτή μέτρηση από την προηγούμενη συσσωρεύει σφάλμα σε όλη την όψη"
+     "he": "פינה ייחוס אחת לכל מידה; שרשור מהמדידה האחרונה צובר שגיאה על פני הפאנל",
+     "el": "μία γωνία αναφοράς για κάθε διάσταση· η αλυσίδωση από την τελευταία μέτρηση συσσωρεύει σφάλμα"
     }
    },
    {
@@ -25485,8 +25485,8 @@
      "pl": "jedna do oferty, druga na ponowny pomiar przed produkcją; przy drugiej łapie się drogie niespodzianki",
      "cs": "jedna na nabídku, druhá na přeměření před výrobou; při druhé se chytají drahá překvapení",
      "ro": "una pentru ofertă, una pentru remăsurare înainte de fabricație; la a doua se prind surprizele scumpe",
-     "he": "אחד להצעה ואחד למדידה חוזרת לפני הייצור; בשני תופסים את ההפתעות היקרות",
-     "el": "μία για την προσφορά και μία για επαναμέτρηση πριν την κατασκευή· στη δεύτερη πιάνονται οι ακριβές εκπλήξεις"
+     "he": "ביקור אחד להצעה, אחד למדידה מחדש לפני ייצור; בשני נתפסות ההפתעות היקרות",
+     "el": "μία για προσφορά, μία για επαναμέτρηση πριν την κατασκευή· στη δεύτερη πιάνονται οι ακριβές εκπλήξεις"
     }
    }
   ],
@@ -25985,8 +25985,8 @@
      "pl": "modułów zapasowych na projekt, minimum dwa, z tej samej partii; poniżej tego pierwsza awaria staje się różnicą koloru albo nowym zamówieniem",
      "cs": "náhradních modulů na projekt, minimálně dva, ze stejné šarže; pod tím se první porucha změní v barevný rozdíl nebo novou objednávku",
      "ro": "module de rezervă pe proiect, minim două, din același lot; sub asta prima defecțiune devine diferență de culoare sau comandă nouă",
-     "he": "מודולים חלופיים לפרויקט, לפחות שניים, מאותה אצווה; מתחת לזה הכשל הראשון הופך להבדל צבע או להזמנה חוזרת",
-     "el": "εφεδρικά modules ανά έργο, τουλάχιστον δύο, ίδιας παρτίδας· κάτω από αυτό η πρώτη βλάβη γίνεται χρωματική διαφορά ή νέα παραγγελία"
+     "he": "מודולי חלף לכל פרויקט, לפחות שניים, מאותה אצווה; פחות מזה והכשל הראשון הופך לאי-התאמת צבע",
+     "el": "εφεδρικά μοντούλ ανά έργο, τουλάχιστον δύο, από την ίδια παρτίδα· λιγότερα και η πρώτη αστοχία γίνεται χρωματική αναντιστοιχία"
     }
    },
    {
@@ -26039,8 +26039,8 @@
      "pl": "zapas musi pochodzić z partii produkcyjnej szyldu; inny bin widać o zmierzchu nawet przy tej samej CCT",
      "cs": "náhrady musí být z výrobní šarže nápisu; jiný bin je za soumraku vidět i při stejné CCT",
      "ro": "rezervele trebuie să vină din lotul de producție al firmei; alt bin se vede în amurg chiar la aceeași CCT",
-     "he": "החילוף חייב לבוא מאצוות הייצור של השלט; בין אחר נראה בדמדומים גם באותה CCT",
-     "el": "τα ανταλλακτικά πρέπει να είναι από την παραγωγική παρτίδα της πινακίδας· άλλο bin φαίνεται το σούρουπο ακόμη και με ίδια CCT"
+     "he": "חלפים חייבים לבוא מאצוות הייצור של השלט; בין אחר נראה בדמדומים גם באותו CCT",
+     "el": "τα εφεδρικά από την παρτίδα παραγωγής της πινακίδας· άλλο bin φαίνεται στο σούρουπο ακόμη και με ίδια CCT"
     }
    },
    {
@@ -26093,8 +26093,8 @@
      "pl": "etykieta musi dotrwać do pierwszej wizyty; napisz dwa razy, na worku i na karcie w środku",
      "cs": "popis musí vydržet do první návštěvy; pište dvakrát, na sáček a na kartu uvnitř",
      "ro": "eticheta trebuie să reziste până la prima intervenție; scrieți de două ori, pe pungă și pe cartonașul dinăuntru",
-     "he": "התווית צריכה להחזיק עד הביקור הראשון; כתבו פעמיים, על השקית ועל כרטיס בפנים",
-     "el": "η ετικέτα πρέπει να αντέξει ως την πρώτη επίσκεψη· γράψτε τη δύο φορές, στη σακούλα και σε κάρτα μέσα"
+     "he": "התווית צריכה לשרוד עד קריאת השירות הראשונה; לכתוב פעמיים, על השקית ועל כרטיס בפנים",
+     "el": "η ετικέτα πρέπει να αντέξει μέχρι την πρώτη επίσκεψη σέρβις· γράψτε τη δύο φορές, στη σακούλα και σε κάρτα μέσα"
     }
    }
   ],

@@ -622,6 +622,17 @@ const EL_PS: Record<string, string> = {
 };
 Object.keys(EL_PS).forEach((k) => { ((DICT[k] ?? {}) as Record<string, string>).el = EL_PS[k]; });
 
+/* tools.crumb for the power-supply page: other tool pages read it from vdrop.ts, this one from here */
+{
+  const crumb = (DICT['tools.crumb'] ?? {}) as Record<string, string>;
+  crumb.he = 'מחשבונים';
+  crumb.el = 'Εργαλεία';
+  crumb.nl = 'Gereedschap';
+  crumb.cs = 'Nástroje';
+  crumb.id = 'Alat';
+  DICT['tools.crumb'] = crumb as Record<Lang, string>;
+}
+
 /* EL_FAQ_PS_FAQ */
 PS_FAQ[0].q.el = "Μπορεί ένα τροφοδοτικό 400 W να σηκώσει 380 W μοντούλ;";
 PS_FAQ[0].a.el = "Στον πάγκο, ναι. Σε σφραγισμένο κουτί μέσα στο καλοκαίρι, όχι — αυτό είναι 95% της πινακίδας και ο ηλεκτρολυτικός θα είναι το πρώτο θύμα. Στο 65% το ίδιο τροφοδοτικό σηκώνει 260 W, γι’ αυτό ο αριθμός συνήθως εκπλήσσει προς τα πάνω.";
