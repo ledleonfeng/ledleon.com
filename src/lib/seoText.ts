@@ -32,7 +32,8 @@ export function metaTitle(input: string, max = 62): string {
     if (i >= 25) cuts.push(i);
   }
   // A clause boundary reads better than a word cut when no dash or colon fits:
-  // "…: primero la geometría" instead of "…, cotización".
+  // "…: primero la geometría" instead of "…, cotización". It is also the better cut
+  // when the dash version would throw away the qualifier that still fits in budget.
   for (const sep of [', ', '، ']) {
     const i = s.lastIndexOf(sep, max);
     if (i >= 35) cuts.push(i);

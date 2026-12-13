@@ -53,8 +53,15 @@ const shipped = langs ?? [...LANGS];
 const alternateLocales = shipped.filter((l) => l !== lang).map((l) => LANG_META[l].ogLocale);
 const robots = noindex || !live;
 /* <title> and the meta description are trimmed to what a search result shows; the H1 and
-   the body keep the full sentence. */
-const headTitle = metaTitle(title.includes('LEDLEON') ? title : `${title} — LEDLEON`);
+   the body keep the full sentence. The brand is added after the trim and only when the
+   trimmed title still fits with it, so a qualifier is never traded for the brand; when the
+   title already carries an em dash the brand takes a middle dot instead of a second dash. */
+const brandTail = (t: string) => {
+  if (t.includes('LEDLEON')) return t;
+  const sep = / [—–] /.test(t) ? ' · ' : ' — ';
+  return t.length + sep.length + 'LEDLEON'.length <= 62 ? t + sep + 'LEDLEON' : t;
+};
+const headTitle = brandTail(metaTitle(title.includes('LEDLEON') ? title : `${title} — LEDLEON`));
 const headDescription = metaDescription(description);
 
 /* Back-to-top: the label is spoken by screen readers only, so it is short and in the
