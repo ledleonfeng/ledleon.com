@@ -8557,5 +8557,956 @@
     ]
    }
   }
+ },
+ {
+  "id": "br",
+  "order": 10,
+  "slug": "brazil",
+  "name": {
+   "en": "Brazil",
+   "zh": "巴西",
+   "zh-TW": "巴西",
+   "ar": "البرازيل",
+   "es": "Brasil",
+   "ru": "Бразилия",
+   "de": "Brasilien",
+   "fr": "Brésil",
+   "it": "Brasile",
+   "ja": "ブラジル",
+   "ko": "브라질",
+   "pt": "Brasil",
+   "vi": "Brazil",
+   "id": "Brasil",
+   "th": "บราซิล",
+   "hi": "ब्राज़ील",
+   "tr": "Brezilya",
+   "ms": "Brazil",
+   "nl": "Brazilië",
+   "pl": "Brazylia",
+   "cs": "Brasília",
+   "ro": "Brazilia",
+   "he": "ברזיל",
+   "el": "Βραζιλία"
+  },
+  "currency": "BRL",
+  "mains": "127/220 V · 60 Hz · N type",
+  "certs": "Inmetro 231/2026 · Portaria 62/2022 for street · NBR IEC 61347-2-13",
+  "transit": "32–42",
+  "ports": "Santos · Navegantes · Paranaguá",
+  "duty": "NCM 9405.42.00 · II 16.2% + IPI 9.75% · ICMS-ST",
+  "copy": {
+   "en": {
+    "title": "LED Modules for Brazilian Sign Makers — Inmetro Path, 127/220 V",
+    "desc": "Inmetro 231/2026 certifies the luminaire, not the bare module; 127/220 V 60 Hz, Santos in 32–42 days, NCM 9405.42.00 with ICMS-ST at the border.",
+    "h1": "Injection LED modules and light box bars for the Brazilian sign trade",
+    "lead": "A Brazilian sign shop buys on price until the first inspection, then on the invoice. The module is a component; the box it goes into is the luminaire, and that is what Inmetro registers. Customs also reads the NCM line before it reads your catalogue.",
+    "sections": [
+     {
+      "h": "The module is a component, the sign box is the luminaire",
+      "p": "Portaria Inmetro 231/2026 consolidates certification for LED lamps and luminaires: products already certified can be registered from 5 May 2026, and from 5 May 2030 every lamp and luminaire sold in Brazil must comply and carry the ENCE label. A bare 12 or 24 V module is a component and is not registered. Two openings matter to a sign maker: luminaires built to order for a specific professional project and never offered for sale must meet the Annex I technical requirements but need no certification or registration, and street lighting luminaires on poles stay under Portaria 62/2022, which asks IP66 on the LED, optic and driver compartments. Colour temperature must also sit inside 1 800–6 500 K per ANSI C78.377 — a 7 500 K white cannot be sold here."
+     },
+     {
+      "h": "127 V, 220 V and 60 Hz: one driver covers all three",
+      "p": "Brazil runs 127 V and 220 V at 60 Hz, often inside the same city, and sockets follow NBR 14136 type N. A driver rated 100–240 V and 50/60 Hz covers both voltages with a single SKU; a 50 Hz build run at 60 Hz will sit hotter than its design. At 127 V the current doubles against 220 V for the same wattage, so ribbon feed, connector rating and the number of injection points follow the lowest voltage on site, not the highest."
+     },
+     {
+      "h": "Custo Brasil: II, IPI, PIS/COFINS and ICMS-ST",
+      "p": "LED luminaires sit at NCM 9405.42.00: import duty 16.2%, IPI 9.75%, PIS and COFINS-Importação 11.75% combined, plus ICMS with substituição tributária in most states, collected at the border against a CEST code. ICMS paid on entry is recoverable when the importer holds state registration; the rest is not. The IBS/CBS reform is in transition, so ask the broker for the current cClassTrib before you quote. Declare 9405.42.00 with the datasheet attached — a wrong NCM line costs more than the freight."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Do LED modules need Inmetro certification to enter Brazil?",
+      "a": "Not as modules. Portaria 231/2026 covers lamps and luminaires, and registration is what carries the ENCE label. Luminaires made to order for a specific professional project are exempt from certification but must still meet the Annex I technical requirements, and from 5 May 2030 every lamp and luminaire must comply."
+     },
+     {
+      "q": "Should I order 127 V or 220 V for Brazil?",
+      "a": "Neither exclusively: specify a 100–240 V, 50/60 Hz driver and one SKU covers the country. Size the ribbon feed and connectors at 127 V, where current is double, and keep the driver isolated Class 2 for type N socket installations."
+     },
+     {
+      "q": "How long to Santos?",
+      "a": "32 to 42 days port to port on direct services, then five to ten days of customs before the road leg. Budget six weeks door to door and you will rarely be late."
+     },
+     {
+      "q": "Are the Brazilian taxes a real cost?",
+      "a": "Duty, IPI and PIS/COFINS are. ICMS on import is recoverable if you hold state registration, and ICMS-ST is already inside the resale price. Ask for the landed cost with the CEST code stated, not a single percentage."
+     }
+    ]
+   },
+   "zh": {
+    "title": "巴西标识加工厂的 LED 模组：Inmetro 路径、127/220 V",
+    "desc": "Inmetro 231/2026 认证针对灯具本体，不针对裸模组；127/220 V 60 Hz，到桑托斯 32–42 天，NCM 9405.42.00，边境代扣 ICMS-ST。",
+    "h1": "面向巴西标识行业的注塑 LED 模组与灯箱灯条",
+    "lead": "巴西标识厂在第一批货进厂检查前先看价格，之后看发票。模组是部件，装上箱子才是灯具，Inmetro 注册的正是那个箱子。海关也是先看 NCM 编码，再看你的产品册。",
+    "sections": [
+     {
+      "h": "模组是部件，灯箱才是灯具",
+      "p": "Inmetro 第 231/2026 号法令统一了 LED 灯与灯具的认证规则：已获证产品可从 2026 年 5 月 5 日起申请注册；到 2030 年 5 月 5 日，所有在巴西销售的灯与灯具必须合规并贴 ENCE 能效标。裸 12/24 V 模组是部件，不注册。对标识厂有两条口子：为特定专业项目定制、不对外陈列销售 的灯具须满足附件一的技术要求，但免于认证与注册；装在灯杆上的道路照明灯具仍归 Inmetro 62/2022 管，该法规要求 LED、光学件与驱动腔体达到 IP66。色温也必须在 ANSI C78.377 的 1 800–6 500 K 区间内，7 500 K 的白光在巴西不能卖。"
+     },
+     {
+      "h": "127 V、220 V 与 60 Hz：一颗驱动全吃",
+      "p": "巴西同时有 127 V 与 220 V，频率 60 Hz，同一座城市里两种电压都可能出现，插座按 NBR 14136 的 N 型。选 100–240 V、50/60 Hz 的驱动，一个料号覆盖全国；按 50 Hz 设计的驱动跑到 60 Hz 会比设计温度更热。同功率下 127 V 的电流是 220 V 的两倍，所以灯条供电、端子额定和注电点数量要按现场最低电压算，不能按最高电压算。"
+     },
+     {
+      "h": "巴西成本：II、IPI、PIS/COFINS 与 ICMS-ST",
+      "p": "LED 灯具归 NCM 9405.42.00：进口税 16.2%、IPI 9.75%、PIS 与 COFINS-Importação 合计 11.75%，多数州还有 ICMS 的替代征税（ST），在边境按 CEST 编码预扣。进口环节缴的 ICMS 在进口商有州登记时可抵扣，其余不可。IBS/CBS 税改正在过渡期，报价前让报关行给出当期 cClassTrib。按 9405.42.00 申报并附规格书——NCM 报错一行，代价比运费高。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "LED 模组进巴西需要 Inmetro 认证吗？",
+      "a": "模组本身不需要。231/2026 管的是灯与灯具，注册才带 ENCE 标。为特定专业项目定制、不对外销售的灯具免认证，但仍须满足附件一的技术要求；2030 年 5 月 5 日起所有灯与灯具必须合规。"
+     },
+     {
+      "q": "发巴西该订 127 V 还是 220 V？",
+      "a": "不要二选一：指定 100–240 V、50/60 Hz 的驱动，一个料号覆盖全境。灯条供电与端子按 127 V 算，那里电流翻倍；配 N 型插座安装时驱动保持隔离 Class 2。"
+     },
+     {
+      "q": "到桑托斯要多久？",
+      "a": "直航港到港 32–42 天，清关再 5–10 天，然后陆运。按门到门六周做计划，基本不会误期。"
+     },
+     {
+      "q": "巴西这些税算真成本吗？",
+      "a": "进口税、IPI、PIS/COFINS 算。进口环节 ICMS 在有州登记时可抵扣，ICMS-ST 已经含在转售价里。要落地成本时让对方写清 CEST 编码，不要只给一个百分比。"
+     }
+    ]
+   },
+   "zh-TW": {
+    "title": "巴西標識加工廠的 LED 模組：Inmetro 路徑、127/220 V",
+    "desc": "Inmetro 231/2026 認證針對燈具本體，不針對裸模組；127/220 V 60 Hz，到桑托斯 32–42 天，NCM 9405.42.00，邊境代扣 ICMS-ST。",
+    "h1": "面向巴西標識業的射出 LED 模組與燈箱燈條",
+    "lead": "巴西標識廠在第一批貨進廠檢查前先看價格，之後看發票。模組是零件，裝上箱體才是燈具，Inmetro 註冊的正是那個箱子。海關也是先看 NCM 編碼，再看你的產品型錄。",
+    "sections": [
+     {
+      "h": "模組是零件，燈箱才是燈具",
+      "p": "Inmetro 第 231/2026 號法令統一了 LED 燈與燈具的認證規則：已取得認證的產品自 2026 年 5 月 5 日起可申請註冊；2030 年 5 月 5 日起，所有在巴西販售的燈與燈具都必須合規並貼上 ENCE 能效標。裸 12/24 V 模組是零件，不註冊。對標識廠有兩條路：為特定專業專案訂製、不對外陳列販售的燈具須符合附件一技術要求，但免認證與註冊；裝在燈桿上的道路照明燈具仍歸 Inmetro 62/2022 管，該法規要求 LED、光學件與驅動腔體達 IP66。色溫也必須落在 ANSI C78.377 的 1 800–6 500 K 之間，7 500 K 白光在巴西不能賣。"
+     },
+     {
+      "h": "127 V、220 V 與 60 Hz：一顆驅動全吃",
+      "p": "巴西同時有 127 V 與 220 V，頻率 60 Hz，同一座城市兩種電壓都可能出現，插座依 NBR 14136 的 N 型。選 100–240 V、50/60 Hz 的驅動，一個料號覆蓋全國；以 50 Hz 設計的驅動跑 60 Hz 會比設計溫度更熱。同功率下 127 V 電流是 220 V 的兩倍，燈條供電、端子額定與注電點數量要按現場最低電壓算。"
+     },
+     {
+      "h": "巴西成本：II、IPI、PIS/COFINS 與 ICMS-ST",
+      "p": "LED 燈具歸 NCM 9405.42.00：進口稅 16.2%、IPI 9.75%、PIS 與 COFINS-Importação 合計 11.75%，多數州另有 ICMS 替代徵稅（ST），在邊境依 CEST 編碼預扣。進口環節繳的 ICMS 於進口商有州登記時可扣抵，其餘不可。IBS/CBS 稅改仍在過渡，報價前請報關行提供當期 cClassTrib。按 9405.42.00 申報並附規格書——NCM 錯一行，代價比運費高。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "LED 模組進巴西需要 Inmetro 認證嗎？",
+      "a": "模組本身不需要。231/2026 管的是燈與燈具，註冊才帶 ENCE 標。為特定專業專案訂製、不對外販售的燈具免認證，但仍須符合附件一技術要求；2030 年 5 月 5 日起全面強制。"
+     },
+     {
+      "q": "發巴西該訂 127 V 還是 220 V？",
+      "a": "不要二選一：指定 100–240 V、50/60 Hz 驅動，一個料號覆蓋全境。燈條供電與端子按 127 V 算，那裡電流翻倍；配 N 型插座安裝時驅動保持隔離 Class 2。"
+     },
+     {
+      "q": "到桑托斯要多久？",
+      "a": "直航港到港 32–42 天，清關再 5–10 天，之後陸運。按門到門六週規劃，大多不會延誤。"
+     },
+     {
+      "q": "巴西這些稅算真成本嗎？",
+      "a": "進口稅、IPI、PIS/COFINS 算。進口環節 ICMS 在有州登記時可扣抵，ICMS-ST 已含在轉售價內。要落地成本時請對方寫明 CEST 編碼。"
+     }
+    ]
+   },
+   "ar": {
+    "title": "موديولات LED لمصانع اللافتات في البرازيل: مسار Inmetro و127/220 فولت",
+    "desc": "قرار Inmetro 231/2026 يشترط اعتماد وحدة الإضاءة لا الموديول المجرد؛ 127/220 فولت 60 هرتز، 32–42 يومًا إلى سانتوس، NCM 9405.42.00 مع ICMS-ST.",
+    "h1": "موديولات LED مصبوبة وشرائح صناديق إضاءة لقطاع اللافتات في البرازيل",
+    "lead": "مصنع اللافتات البرازيلي يشتري بالسعر حتى أول تفتيش، ثم بالفاتورة. الموديول مكوّن، والصندوق الذي يدخله هو وحدة الإضاءة، وهذا ما يسجّله Inmetro. والجمارك تقرأ بند NCM قبل أن تقرأ كتالوجك.",
+    "sections": [
+     {
+      "h": "الموديول مكوّن، وصندوق اللافتة هو وحدة الإضاءة",
+      "p": "قرار Inmetro رقم 231/2026 يجمع اعتماد المصابيح ووحدات الإضاءة LED: من يمكنه التسجيل من 5 مايو 2026، ومن 5 مايو 2030 يجب أن يستوفي كل مصباح ووحدة إضاءة يُباع في البرازيل الشروط ويحمل ملصق ENCE. الموديول العاري 12 أو 24 فولت مكوّن ولا يُسجَّل. وهناك ثغرتان تهمّان صانع اللافتات: وحدات الإضاءة المصنوعة حسب الطلب لمشروع مهني محدد وغير المعروضة للبيع يجب أن تستوفي المتطلبات الفنية في الملحق الأول لكنها معفاة من الاعتماد والتسجيل؛ ووحدات إضاءة الطرق المثبتة على الأعمدة تبقى تحت القرار 62/2022 الذي يطلب IP66 لحجيرات LED والبصريات والمشغّل. كذلك يجب أن تقع حرارة اللون بين 1800 و6500 كلفن وفق ANSI C78.377، والأبيض 7500 كلفن لا يُباع هنا."
+     },
+     {
+      "h": "127 فولت و220 فولت و60 هرتز: مشغّل واحد يكفي",
+      "p": "تعمل البرازيل على 127 و220 فولت بتردد 60 هرتز، وكثيرًا ما يتعايش الجهدان في المدينة نفسها، والمقابس وفق NBR 14136 من النوع N. مشغّل بمدى 100–240 فولت و50/60 هرتز يغطي البلد برمز واحد؛ والمشغّل المصمم لـ50 هرتز سيسخن فوق تصميمه عند 60 هرتز. عند 127 فولت يتضاعف التيار مقارنة بـ220 للقدرة نفسها، لذا يُحسب تغذية الشريط وتصنيف الأطراف وعدد نقاط الحقن على أدنى جهد في الموقع لا على أعلاه."
+     },
+     {
+      "h": "كلفة البرازيل: II وIPI وPIS/COFINS وICMS-ST",
+      "p": "وحدات الإضاءة LED تحت NCM 9405.42.00: رسم استيراد 16.2%، وIPI 9.75%، وPIS وCOFINS-Importação بمجموع 11.75%، مع ICMS بنظام الاستبدال الضريبي في معظم الولايات يُحصَّل عند الحدود برمز CEST. والـICMS المدفوع عند الاستيراد قابل للخصم إذا كان المستورد مسجّلًا في الولاية، وما عداه ليس كذلك. وإصلاح IBS/CBS في مرحلة انتقالية، فاطلب من المخلّص رمز cClassTrib الساري قبل التسعير. صرّح بـ9405.42.00 وأرفق ورقة البيانات — خطأ بند واحد يكلّف أكثر من الشحن."
+     }
+    ],
+    "faq": [
+     {
+      "q": "هل تحتاج موديولات LED إلى اعتماد Inmetro لدخول البرازيل؟",
+      "a": "ليس كموديول. القرار 231/2026 يشمل المصابيح ووحدات الإضاءة، والتسجيل هو ما يحمل ملصق ENCE. وحدات الإضاءة المصنوعة حسب الطلب لمشروع مهني معيّن معفاة من الاعتماد لكنها ملزمة بالمتطلبات الفنية في الملحق الأول، ومن 5 مايو 2030 يصبح الاستيفاء إلزاميًا للجميع."
+     },
+     {
+      "q": "أطلب 127 فولت أم 220 فولت للبرازيل؟",
+      "a": "لا أحدهما حصرًا: حدّد مشغّلًا 100–240 فولت و50/60 هرتز ليغطي رمز واحد البلد. واحسب تغذية الشريط والأطراف على 127 فولت حيث يتضاعف التيار، وأبقِ المشغّل معزولًا Class 2 لتركيبات مقبس النوع N."
+     },
+     {
+      "q": "كم يستغرق الوصول إلى سانتوس؟",
+      "a": "من 32 إلى 42 يومًا من ميناء إلى ميناء على الخدمات المباشرة، ثم خمسة إلى عشرة أيام تخليص قبل النقل البري. احسب ستة أسابيع من الباب إلى الباب ولن تتأخر غالبًا."
+     },
+     {
+      "q": "هل ضرائب البرازيل كلفة حقيقية؟",
+      "a": "رسم الاستيراد وIPI وPIS/COFINS كذلك. أما ICMS عند الاستيراد فيُسترد إذا كان لديك تسجيل ولاية، وICMS-ST مضمن أصلًا في سعر إعادة البيع. اطلب الكلفة الواصلة مع ذكر رمز CEST لا نسبة واحدة."
+     }
+    ]
+   },
+   "es": {
+    "title": "Módulos LED para cartelería brasileña: ruta Inmetro, 127/220 V",
+    "desc": "La Inmetro 231/2026 certifica la luminaria, no el módulo desnudo; 127/220 V 60 Hz, Santos en 32–42 días, NCM 9405.42.00 con ICMS-ST en frontera.",
+    "h1": "Módulos LED inyectados y barras para cajas de luz del sector de cartelería en Brasil",
+    "lead": "El taller brasileño compra por precio hasta la primera inspección y después por factura. El módulo es un componente; la caja donde entra es la luminaria, y eso es lo que registra el Inmetro. La aduana también lee el código NCM antes que tu catálogo.",
+    "sections": [
+     {
+      "h": "El módulo es un componente, la caja es la luminaria",
+      "p": "La Portaria Inmetro 231/2026 consolida la certificación de lámparas y luminarias LED: lo ya certificado puede registrarse desde el 5 de mayo de 2026, y desde el 5 de mayo de 2030 toda lámpara y luminaria vendida en Brasil debe cumplir y llevar la etiqueta ENCE. Un módulo desnudo de 12 o 24 V es un componente y no se registra. Hay dos rendijas que importan al cartelista: las luminarias hechas a medida para un proyecto profesional concreto y que no se ofrecen en venta deben cumplir los requisitos técnicos del Anexo I pero no requieren certificación ni registro; y las luminarias de alumbrado público sobre poste siguen bajo la Portaria 62/2022, que exige IP66 en los alojamientos de LED, óptica y driver. La temperatura de color debe quedar entre 1 800 y 6 500 K según ANSI C78.377: un blanco de 7 500 K no se puede vender aquí."
+     },
+     {
+      "h": "127 V, 220 V y 60 Hz: un driver cubre los tres",
+      "p": "Brasil trabaja a 127 V y 220 V con 60 Hz, a menudo en la misma ciudad, y las tomas siguen la NBR 14136 tipo N. Un driver de 100–240 V y 50/60 Hz cubre ambos voltajes con un solo SKU; uno diseñado para 50 Hz trabajará más caliente de lo previsto a 60 Hz. A 127 V la corriente se duplica frente a 220 V para la misma potencia, así que la alimentación de la tira, el rating de los conectores y el número de puntos de inyección se calculan con el voltaje más bajo de la obra, no con el más alto."
+     },
+     {
+      "h": "Costo Brasil: II, IPI, PIS/COFINS e ICMS-ST",
+      "p": "Las luminarias LED están en NCM 9405.42.00: arancel de importación 16,2%, IPI 9,75%, PIS y COFINS-Importação 11,75% en conjunto, más ICMS con sustitución tributaria en la mayoría de los estados, cobrado en frontera contra un código CEST. El ICMS pagado en la importación se recupera si el importador tiene inscripción estatal; el resto no. La reforma IBS/CBS está en transición, así que pide al despachante el cClassTrib vigente antes de cotizar. Declara 9405.42.00 con la ficha técnica adjunta: una línea NCM equivocada cuesta más que el flete."
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿Los módulos LED necesitan certificación Inmetro para entrar a Brasil?",
+      "a": "Como módulos no. La 231/2026 cubre lámparas y luminarias, y el registro es lo que lleva la etiqueta ENCE. Las luminarias a medida para un proyecto profesional están exentas de certificación pero deben cumplir el Anexo I, y desde el 5 de mayo de 2030 el cumplimiento es obligatorio para todos."
+     },
+     {
+      "q": "¿Pido 127 V o 220 V para Brasil?",
+      "a": "Ninguno en exclusiva: especifica driver de 100–240 V y 50/60 Hz y un SKU cubre el país. Dimensiona la alimentación y los conectores a 127 V, donde la corriente se duplica, y mantén el driver aislado Clase 2 para instalaciones con toma tipo N."
+     },
+     {
+      "q": "¿Cuánto tarda a Santos?",
+      "a": "De 32 a 42 días puerto a puerto en servicios directos, más cinco a diez días de aduana antes del tramo terrestre. Presupuesta seis semanas puerta a puerta y rara vez te retrasarás."
+     },
+     {
+      "q": "¿Los impuestos brasileños son costo real?",
+      "a": "El arancel, el IPI y el PIS/COFINS sí. El ICMS de importación se recupera con inscripción estatal, y el ICMS-ST ya va dentro del precio de reventa. Pide el costo puesto con el código CEST indicado, no un porcentaje suelto."
+     }
+    ]
+   },
+   "ru": {
+    "title": "LED-модули для бразильских производителей вывесок: путь Inmetro, 127/220 В",
+    "desc": "Inmetro 231/2026 сертифицирует светильник, а не голый модуль; 127/220 В 60 Гц, Сантос за 32–42 дня, NCM 9405.42.00 с ICMS-ST на границе.",
+    "h1": "Литой LED-модуль и бары для световых коробов для бразильского рынка вывесок",
+    "lead": "Бразильская мастерская покупает по цене до первой проверки, а после — по счёту. Модуль — это компонент; короб, в который он ставится, — светильник, и именно его регистрирует Inmetro. Таможня тоже сначала читает строку NCM, а потом ваш каталог.",
+    "sections": [
+     {
+      "h": "Модуль — компонент, короб вывески — светильник",
+      "p": "Portaria Inmetro 231/2026 объединяет сертификацию LED-ламп и светильников: уже сертифицированные изделия можно регистрировать с 5 мая 2026 года, а с 5 мая 2030 года каждая лампа и светильник, продаваемые в Бразилии, должны соответствовать требованиям и нести маркировку ENCE. Голый модуль 12 или 24 В — компонент и не регистрируется. Для производителя вывесок важны две лазейки: светильники, изготовленные под конкретный профессиональный проект и не предлагаемые к продаже, должны отвечать техническим требованиям Приложения I, но не требуют сертификации и регистрации; уличные светильники на опорах остаются под Portaria 62/2022, которая требует IP66 для отсеков LED, оптики и драйвера. Цветовая температура должна быть в диапазоне 1 800–6 500 K по ANSI C78.377: белый 7 500 K здесь продавать нельзя."
+     },
+     {
+      "h": "127 В, 220 В и 60 Гц: один драйвер закрывает всё",
+      "p": "В Бразилии 127 В и 220 В при 60 Гц, часто в одном городе, а розетки — тип N по NBR 14136. Драйвер 100–240 В и 50/60 Гц закрывает обе сети одним артикулом; собранный под 50 Гц при 60 Гц будет греться сильнее расчётного. При 127 В ток вдвое выше, чем при 220 В той же мощности, поэтому питание ленты, номинал разъёмов и число точек подключения считают по низшему напряжению на объекте, а не по высшему."
+     },
+     {
+      "h": "Custo Brasil: II, IPI, PIS/COFINS и ICMS-ST",
+      "p": "LED-светильники проходят по NCM 9405.42.00: импортная пошлина 16,2%, IPI 9,75%, PIS и COFINS-Importação суммарно 11,75%, плюс ICMS с заменой налогового обязательства в большинстве штатов, взимаемый на границе по коду CEST. ICMS, уплаченный при ввозе, возмещается при наличии регистрации в штате, остальное — нет. Реформа IBS/CBS в переходной фазе, поэтому до расчёта цены запросите у брокера актуальный cClassTrib. Заявляйте 9405.42.00 с приложенным даташитом: неверная строка NCM стоит дороже фрахта."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Нужна ли LED-модулям сертификация Inmetro для ввоза в Бразилию?",
+      "a": "Как модулям — нет. 231/2026 охватывает лампы и светильники, а маркировку ENCE несёт регистрация. Светильники под конкретный профессиональный проект освобождены от сертификации, но обязаны отвечать Приложению I, а с 5 мая 2030 года соответствие обязательно для всех."
+     },
+     {
+      "q": "Что заказывать для Бразилии: 127 В или 220 В?",
+      "a": "Не выбирайте одно: укажите драйвер 100–240 В, 50/60 Гц, и один артикул покроет страну. Питание ленты и разъёмы считайте по 127 В, где ток удваивается, а драйвер держите изолированным Class 2 под розетку типа N."
+     },
+     {
+      "q": "Сколько идёт до Сантоса?",
+      "a": "32–42 дня порт-порт на прямых сервисах, затем 5–10 дней таможни и автодоставка. Планируйте шесть недель от двери до двери — и почти не опоздаете."
+     },
+     {
+      "q": "Бразильские налоги — это реальная стоимость?",
+      "a": "Пошлина, IPI и PIS/COFINS — да. ICMS при импорте возмещается при регистрации в штате, а ICMS-ST уже заложен в цену перепродажи. Просите стоимость до склада с указанием кода CEST, а не одну ставку."
+     }
+    ]
+   },
+   "de": {
+    "title": "LED-Module für brasilianische Schilderbetriebe: Inmetro, 127/220 V",
+    "desc": "Inmetro 231/2026 zertifiziert die Leuchte, nicht das nackte Modul; 127/220 V 60 Hz, Santos in 32–42 Tagen, NCM 9405.42.00 mit ICMS-ST.",
+    "h1": "Spritzguss-LED-Module und Lichtkastenleisten für den brasilianischen Werbemarkt",
+    "lead": "Der brasilianische Schilderbetrieb kauft über den Preis bis zur ersten Prüfung und danach über die Rechnung. Das Modul ist ein Bauteil, der Kasten, in den es kommt, ist die Leuchte, und genau die registriert Inmetro. Der Zoll liest außerdem die NCM-Position, bevor er Ihren Katalog liest.",
+    "sections": [
+     {
+      "h": "Das Modul ist Bauteil, der Leuchtkasten ist die Leuchte",
+      "p": "Die Portaria Inmetro 231/2026 bündelt die Zertifizierung von LED-Lampen und -Leuchten: bereits zertifizierte Produkte können ab 5. Mai 2026 registriert werden, und ab 5. Mai 2030 muss jede in Brasilien verkaufte Lampe und Leuchte die Anforderungen erfüllen und die ENCE-Kennzeichnung tragen. Ein nacktes 12- oder 24-V-Modul ist Bauteil und wird nicht registriert. Zwei Öffnungen sind für Schilderhersteller wichtig: Leuchten, die auftragsbezogen für ein konkretes gewerbliches Projekt gebaut und nicht zum Verkauf angeboten werden, müssen die technischen Anforderungen des Anhangs I erfüllen, brauchen aber keine Zertifizierung und keine Registrierung; Straßenleuchten auf Masten bleiben unter der Portaria 62/2022, die IP66 für die Kammern von LED, Optik und Betriebsgerät verlangt. Die Farbtemperatur muss zudem nach ANSI C78.377 zwischen 1 800 und 6 500 K liegen — ein Weiß mit 7 500 K ist hier nicht verkäuflich."
+     },
+     {
+      "h": "127 V, 220 V und 60 Hz: ein Betriebsgerät deckt alles",
+      "p": "Brasilien arbeitet mit 127 V und 220 V bei 60 Hz, oft in derselben Stadt, und Steckdosen nach NBR 14136 Typ N. Ein Betriebsgerät mit 100–240 V und 50/60 Hz deckt beide Netze mit einer Artikelnummer ab; eine für 50 Hz ausgelegte Baugruppe läuft bei 60 Hz heißer als berechnet. Bei 127 V verdoppelt sich der Strom gegenüber 220 V bei gleicher Leistung, also richten sich Bandversorgung, Steckerbelastbarkeit und Zahl der Einspeisepunkte nach der niedrigsten Spannung auf der Baustelle, nicht nach der höchsten."
+     },
+     {
+      "h": "Custo Brasil: II, IPI, PIS/COFINS und ICMS-ST",
+      "p": "LED-Leuchten stehen unter NCM 9405.42.00: Einfuhrzoll 16,2 %, IPI 9,75 %, PIS und COFINS-Importação zusammen 11,75 %, dazu ICMS mit Steuerersatz in den meisten Bundesstaaten, an der Grenze über einen CEST-Code erhoben. ICMS aus der Einfuhr ist bei bundesstaatlicher Registrierung des Importeurs anrechenbar, der Rest nicht. Die IBS/CBS-Reform befindet sich im Übergang, lassen Sie sich vom Spediteur den aktuellen cClassTrib geben, bevor Sie kalkulieren. Deklarieren Sie 9405.42.00 mit Datenblatt — eine falsche NCM-Zeile kostet mehr als die Fracht."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Brauchen LED-Module eine Inmetro-Zertifizierung für Brasilien?",
+      "a": "Als Module nein. Die 231/2026 betrifft Lampen und Leuchten, und erst die Registrierung trägt das ENCE-Zeichen. Auftragsbezogene Leuchten für ein konkretes gewerbliches Projekt sind von der Zertifizierung befreit, müssen aber Anhang I erfüllen; ab 5. Mai 2030 gilt die Pflicht für alle."
+     },
+     {
+      "q": "127 V oder 220 V für Brasilien bestellen?",
+      "a": "Keines exklusiv: ein Betriebsgerät 100–240 V, 50/60 Hz deckt das Land mit einer Nummer ab. Bandversorgung und Stecker auf 127 V auslegen, wo der Strom doppelt so hoch ist, und das Betriebsgerät isoliert in Class 2 halten für Typ-N-Installationen."
+     },
+     {
+      "q": "Wie lange bis Santos?",
+      "a": "32 bis 42 Tage von Hafen zu Hafen auf Direktdiensten, dann fünf bis zehn Tage Zoll vor der Straßenetappe. Kalkulieren Sie sechs Wochen Tür zu Tür, dann sind Sie selten zu spät."
+     },
+     {
+      "q": "Sind die brasilianischen Steuern echte Kosten?",
+      "a": "Zoll, IPI und PIS/COFINS ja. ICMS aus der Einfuhr ist mit bundesstaatlicher Registrierung anrechenbar, und ICMS-ST steckt bereits im Wiederverkaufspreis. Fragen Sie nach Landed Cost mit genanntem CEST-Code, nicht nach einem einzelnen Satz."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Modules LED pour enseignistes brésiliens : Inmetro, 127/220 V",
+    "desc": "L'Inmetro 231/2026 certifie le luminaire, pas le module nu ; 127/220 V 60 Hz, Santos en 32–42 jours, NCM 9405.42.00 avec ICMS-ST.",
+    "h1": "Modules LED injectés et barres pour caissons lumineux du marché brésilien de l'enseigne",
+    "lead": "L'enseigniste brésilien achète au prix jusqu'au premier contrôle, puis à la facture. Le module est un composant ; le caisson dans lequel il entre est le luminaire, et c'est lui que l'Inmetro enregistre. La douane lit aussi la ligne NCM avant de lire votre catalogue.",
+    "sections": [
+     {
+      "h": "Le module est un composant, le caisson est le luminaire",
+      "p": "La Portaria Inmetro 231/2026 consolide la certification des lampes et luminaires LED : les produits déjà certifiés peuvent être enregistrés à partir du 5 mai 2026, et à compter du 5 mai 2030 toute lampe et tout luminaire vendu au Brésil doit être conforme et porter l'étiquette ENCE. Un module nu de 12 ou 24 V est un composant et n'est pas enregistré. Deux ouvertures intéressent l'enseigniste : les luminaires réalisés sur commande pour un projet professionnel précis et non proposés à la vente doivent respecter les exigences techniques de l'annexe I mais sont dispensés de certification et d'enregistrement ; et les luminaires d'éclairage public sur mât restent sous la Portaria 62/2022, qui impose IP66 aux compartiments LED, optique et driver. La température de couleur doit rester entre 1 800 et 6 500 K selon l'ANSI C78.377 : un blanc à 7 500 K n'est pas commercialisable ici."
+     },
+     {
+      "h": "127 V, 220 V et 60 Hz : un seul driver pour les trois",
+      "p": "Le Brésil fonctionne en 127 V et 220 V à 60 Hz, souvent dans la même ville, avec des prises type N selon la NBR 14136. Un driver 100–240 V et 50/60 Hz couvre les deux tensions avec une seule référence ; une électronique prévue pour 50 Hz chauffera au-delà de son calcul à 60 Hz. En 127 V, le courant double par rapport à 220 V à puissance égale : l'alimentation du ruban, le calibre des connecteurs et le nombre de points d'injection se dimensionnent sur la tension la plus basse du chantier, pas la plus haute."
+     },
+     {
+      "h": "Custo Brasil : II, IPI, PIS/COFINS et ICMS-ST",
+      "p": "Les luminaires LED relèvent du NCM 9405.42.00 : droit d'importation 16,2 %, IPI 9,75 %, PIS et COFINS-Importação 11,75 % au total, plus l'ICMS avec substitution fiscale dans la plupart des États, perçu en frontière sur un code CEST. L'ICMS payé à l'importation est récupérable si l'importateur possède une inscription d'État ; le reste ne l'est pas. La réforme IBS/CBS est en transition : demandez au transitaire le cClassTrib en vigueur avant de chiffrer. Déclarez 9405.42.00 avec la fiche technique jointe — une ligne NCM erronée coûte plus cher que le fret."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Les modules LED ont-ils besoin de la certification Inmetro pour entrer au Brésil ?",
+      "a": "En tant que modules, non. La 231/2026 vise lampes et luminaires, et c'est l'enregistrement qui porte le label ENCE. Les luminaires sur commande pour un projet professionnel précis sont dispensés de certification mais doivent respecter l'annexe I, et à partir du 5 mai 2030 la conformité devient obligatoire pour tous."
+     },
+     {
+      "q": "Commander en 127 V ou en 220 V pour le Brésil ?",
+      "a": "Aucun des deux exclusivement : spécifiez un driver 100–240 V, 50/60 Hz et une référence couvre le pays. Dimensionnez alimentation et connecteurs en 127 V, où le courant double, et gardez le driver isolé Classe 2 pour les installations sur prise type N."
+     },
+     {
+      "q": "Combien de temps jusqu'à Santos ?",
+      "a": "32 à 42 jours de port à port sur les services directs, puis cinq à dix jours de dédouanement avant le tronçon routier. Prévoyez six semaines de porte à porte et vous serez rarement en retard."
+     },
+     {
+      "q": "Les taxes brésiliennes sont-elles un coût réel ?",
+      "a": "Le droit d'importation, l'IPI et le PIS/COFINS oui. L'ICMS à l'importation est récupérable avec une inscription d'État, et l'ICMS-ST est déjà inclus dans le prix de revente. Demandez le coût rendu avec le code CEST indiqué, pas un pourcentage isolé."
+     }
+    ]
+   },
+   "it": {
+    "title": "Moduli LED per insegne in Brasile: percorso Inmetro, 127/220 V",
+    "desc": "La Inmetro 231/2026 certifica l'apparecchio, non il modulo nudo; 127/220 V 60 Hz, Santos in 32–42 giorni, NCM 9405.42.00 con ICMS-ST.",
+    "h1": "Moduli LED iniettati e barre per casse luminose del mercato insegne brasiliano",
+    "lead": "L'insegna brasiliana compra sul prezzo fino al primo controllo, poi sulla fattura. Il modulo è un componente; la cassa in cui entra è l'apparecchio, ed è quella che Inmetro registra. La dogana legge anche la riga NCM prima del tuo catalogo.",
+    "sections": [
+     {
+      "h": "Il modulo è un componente, la cassa è l'apparecchio",
+      "p": "La Portaria Inmetro 231/2026 consolida la certificazione di lampade e apparecchi LED: i prodotti già certificati possono essere registrati dal 5 maggio 2026, e dal 5 maggio 2030 ogni lampada e apparecchio venduto in Brasile deve essere conforme e portare l'etichetta ENCE. Un modulo nudo da 12 o 24 V è un componente e non si registra. Due aperture interessano chi fa insegne: gli apparecchi realizzati su ordinazione per uno specifico progetto professionale e non offerti in vendita devono rispettare i requisiti tecnici dell'Allegato I ma non richiedono certificazione né registrazione; e gli apparecchi di illuminazione pubblica su palo restano sotto la Portaria 62/2022, che chiede IP66 nei vani di LED, ottica e driver. La temperatura di colore deve stare tra 1 800 e 6 500 K secondo ANSI C78.377: un bianco a 7 500 K qui non si può vendere."
+     },
+     {
+      "h": "127 V, 220 V e 60 Hz: un solo driver li copre",
+      "p": "Il Brasile lavora a 127 V e 220 V con 60 Hz, spesso nella stessa città, e prese tipo N secondo NBR 14136. Un driver 100–240 V e 50/60 Hz copre entrambe le tensioni con un solo codice; un progetto pensato per 50 Hz scalderà più del previsto a 60 Hz. A 127 V la corrente raddoppia rispetto a 220 V a parità di potenza, quindi alimentazione della striscia, portata dei connettori e numero dei punti di iniezione si dimensionano sulla tensione più bassa in cantiere, non sulla più alta."
+     },
+     {
+      "h": "Custo Brasil: II, IPI, PIS/COFINS e ICMS-ST",
+      "p": "Gli apparecchi LED stanno nella NCM 9405.42.00: dazio all'importazione 16,2%, IPI 9,75%, PIS e COFINS-Importação per 11,75% complessivi, più ICMS con sostituzione tributaria nella maggior parte degli stati, riscosso in frontiera su un codice CEST. L'ICMS pagato all'importazione è recuperabile se l'importatore ha iscrizione statale; il resto no. La riforma IBS/CBS è in transizione: chiedete allo spedizioniere il cClassTrib vigente prima di quotare. Dichiarate 9405.42.00 con la scheda tecnica allegata — una riga NCM sbagliata costa più del nolo."
+     }
+    ],
+    "faq": [
+     {
+      "q": "I moduli LED hanno bisogno della certificazione Inmetro per entrare in Brasile?",
+      "a": "Come moduli no. La 231/2026 riguarda lampade e apparecchi, ed è la registrazione che porta il marchio ENCE. Gli apparecchi su ordinazione per uno specifico progetto professionale sono esenti da certificazione ma devono rispettare l'Allegato I, e dal 5 maggio 2030 la conformità diventa obbligatoria per tutti."
+     },
+     {
+      "q": "Ordinare 127 V o 220 V per il Brasile?",
+      "a": "Nessuno in esclusiva: specificate un driver 100–240 V, 50/60 Hz e un codice copre il paese. Dimensionate alimentazione e connettori a 127 V, dove la corrente raddoppia, e tenete il driver isolato Classe 2 per installazioni su presa tipo N."
+     },
+     {
+      "q": "Quanto tempo per Santos?",
+      "a": "Da 32 a 42 giorni porto a porto sui servizi diretti, poi cinque-dieci giorni di dogana prima della tratta stradale. Prevedete sei settimane porta a porta e raramente sarete in ritardo."
+     },
+     {
+      "q": "Le tasse brasiliane sono un costo reale?",
+      "a": "Dazio, IPI e PIS/COFINS sì. L'ICMS all'importazione è recuperabile con iscrizione statale, e l'ICMS-ST è già dentro il prezzo di rivendita. Chiedete il costo sbarcato con il codice CEST indicato, non una percentuale isolata."
+     }
+    ]
+   },
+   "ja": {
+    "title": "ブラジルの看板製作向けLEDモジュール：Inmetroの道筋、127/220V",
+    "desc": "Inmetro 231/2026の対象は灯具であって裸のモジュールではありません。127/220V 60Hz、サントスまで32〜42日、NCM 9405.42.00、ICMS-STは国境で徴収。",
+    "h1": "ブラジルの看板業界向け 射出成型LEDモジュールとライトボックスバー",
+    "lead": "ブラジルの看板工場は最初の検査までは価格で選び、その後は請求書で選びます。モジュールは部品で、それを入れる箱が灯具であり、Inmetroが登録するのは箱の側です。税関もカタログより先にNCMの行を読みます。",
+    "sections": [
+     {
+      "h": "モジュールは部品、看板の箱が灯具",
+      "p": "Inmetro 231/2026はLEDランプと灯具の認証を一本化しました。既に認証を持つ製品は2026年5月5日から登録を申請でき、2030年5月5日以降はブラジルで販売するすべてのランプと灯具が要件を満たしENCEラベルを付ける必要があります。裸の12/24Vモジュールは部品で、登録の対象外です。看板製作に効く抜け道が二つあります。特定の業務プロジェクト向けに受注製作し、販売用に陳列しない灯具は、別紙Iの技術要件は満たす必要があるものの認証も登録も不要です。またポール設置の道路照明灯具はPortaria 62/2022のまま管轄され、LED・光学系・ドライバの収容部にIP66を求めます。色温度もANSI C78.377の1 800〜6 500Kに収める必要があり、7 500Kの白色はここでは販売できません。"
+     },
+     {
+      "h": "127V・220V・60Hz：電源は一つで足りる",
+      "p": "ブラジルは127Vと220Vが60Hzで併存し、同じ都市に両方あることも珍しくありません。コンセントはNBR 14136のN型です。100〜240V・50/60Hzの電源なら1品番で全国をカバーできます。50Hz向けに設計した基板を60Hzで使うと、設計より高温になります。同じワット数なら127Vでは電流が220Vの倍になるため、テープへの給電、コネクタの定格、注入点の数は、現場の高い電圧ではなく低い電圧を基準に決めます。"
+     },
+     {
+      "h": "ブラジルコスト：II、IPI、PIS/COFINS、ICMS-ST",
+      "p": "LED灯具はNCM 9405.42.00に属し、輸入税16.2%、IPI 9.75%、PISとCOFINS-Importaçãoが合計11.75%、さらに多くの州でICMSの納税義務代替（ST）がCESTコードに基づき国境で徴収されます。輸入時に払うICMSは州登録があれば控除でき、それ以外は控除できません。IBS/CBS改革は移行期間中なので、見積もり前に通関業者から最新のcClassTribを取ってください。9405.42.00で申告し、データシートを添付すること。NCMの1行の誤りは運賃より高くつきます。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "LEDモジュールのブラジル輸入にInmetro認証は必要ですか？",
+      "a": "モジュールとしては不要です。231/2026はランプと灯具が対象で、ENCEラベルを担うのは登録です。特定の業務プロジェクト向けの受注製作灯具は認証こそ免除されますが別紙Iの技術要件を満たす必要があり、2030年5月5日以降は全製品で適合が義務になります。"
+     },
+     {
+      "q": "ブラジル向けは127Vと220Vのどちらで発注しますか？",
+      "a": "どちらか一方に決める必要はありません。100〜240V・50/60Hzの電源を指定すれば1品番で全国をカバーできます。電流が倍になる127Vを基準に給電とコネクタを設計し、N型コンセント設置に備えて電源は絶縁Class 2を保ってください。"
+     },
+     {
+      "q": "サントスまで何日ですか？",
+      "a": "直行サービスで港から港まで32〜42日、その後に通関で5〜10日、そして陸送です。ドアツードアで6週間を見込めば滅多に遅れません。"
+     },
+     {
+      "q": "ブラジルの税金は実質コストですか？",
+      "a": "輸入税、IPI、PIS/COFINSは実質コストです。輸入時のICMSは州登録があれば回収でき、ICMS-STは再販価格に既に含まれています。見積もりは単一の税率ではなく、CESTコードを明記した着荷原価で取ってください。"
+     }
+    ]
+   },
+   "ko": {
+    "title": "브라질 간판 제작사를 위한 LED 모듈: Inmetro 경로, 127/220V",
+    "desc": "Inmetro 231/2026은 완성 등기구를 인증하고 모듈 단품은 대상이 아닙니다. 127/220V 60Hz, 산투스까지 32~42일, NCM 9405.42.00, ICMS-ST는 국경에서 부과.",
+    "h1": "브라질 간판 업계를 위한 사출 LED 모듈과 라이트박스 바",
+    "lead": "브라질 간판 공장은 첫 검수 전까지는 가격으로, 그 뒤로는 세금계산서로 삽니다. 모듈은 부품이고, 그 모듈이 들어가는 박스가 등기구이며, Inmetro가 등록하는 것은 박스 쪽입니다. 세관도 카탈로그보다 NCM 줄을 먼저 읽습니다.",
+    "sections": [
+     {
+      "h": "모듈은 부품, 간판 박스는 등기구",
+      "p": "Inmetro 231/2026은 LED 램프와 등기구 인증을 하나로 정리했습니다. 이미 인증을 받은 제품은 2026년 5월 5일부터 등록을 신청할 수 있고, 2030년 5월 5일부터는 브라질에서 판매되는 모든 램프와 등기구가 요건을 충족하고 ENCE 라벨을 부착해야 합니다. 12/24V 모듈 단품은 부품이라 등록 대상이 아닙니다. 간판 제작사에 유효한 두 가지 예외가 있습니다. 특정 전문 프로젝트용으로 주문 제작되어 판매용으로 진열되지 않는 등기구는 부속서 I의 기술 요건은 충족해야 하지만 인증과 등록은 면제됩니다. 그리고 전주에 설치하는 도로 조명 등기구는 Portaria 62/2022의 적용을 받아 LED, 광학계, 드라이버 수납부에 IP66을 요구합니다. 색온도도 ANSI C78.377에 따라 1 800~6 500K 안에 있어야 하며, 7 500K 백색은 여기서 팔 수 없습니다."
+     },
+     {
+      "h": "127V, 220V, 60Hz: 드라이버 하나면 충분",
+      "p": "브라질은 127V와 220V가 60Hz로 함께 쓰이고, 같은 도시에 두 전압이 공존하기도 합니다. 콘센트는 NBR 14136의 N형입니다. 100~240V, 50/60Hz 드라이버면 하나의 품번으로 전국을 커버합니다. 50Hz 기준으로 설계한 기판을 60Hz에서 돌리면 설계보다 뜨거워집니다. 같은 와트수에서 127V는 220V보다 전류가 두 배이므로, 테이프 급전과 커넥터 정격, 급전점 개수는 현장의 높은 전압이 아니라 낮은 전압을 기준으로 정합니다."
+     },
+     {
+      "h": "브라질 비용: II, IPI, PIS/COFINS, ICMS-ST",
+      "p": "LED 등기구는 NCM 9405.42.00에 속하며 수입세 16.2%, IPI 9.75%, PIS와 COFINS-Importação 합계 11.75%, 여기에 대부분 주에서 ICMS 대체과세(ST)가 CEST 코드로 국경에서 징수됩니다. 수입 시 낸 ICMS는 주 등록이 있으면 환급되지만 나머지는 그렇지 않습니다. IBS/CBS 개편이 전환기이므로 견적 전에 관세사에게 현행 cClassTrib를 확인하십시오. 9405.42.00으로 신고하고 데이터시트를 첨부하십시오. NCM 한 줄이 틀리면 운임보다 비쌉니다."
+     }
+    ],
+    "faq": [
+     {
+      "q": "LED 모듈을 브라질로 들일 때 Inmetro 인증이 필요한가요?",
+      "a": "모듈 자체로는 필요 없습니다. 231/2026은 램프와 등기구를 다루고, ENCE 표시를 담당하는 것은 등록입니다. 특정 전문 프로젝트용 주문 제작 등기구는 인증이 면제되지만 부속서 I 요건은 지켜야 하며, 2030년 5월 5일부터는 전 제품이 의무입니다."
+     },
+     {
+      "q": "브라질용으로 127V와 220V 중 무엇을 주문해야 하나요?",
+      "a": "하나만 고를 필요가 없습니다. 100~240V, 50/60Hz 드라이버를 지정하면 한 품번으로 전국을 커버합니다. 전류가 두 배가 되는 127V 기준으로 급전과 커넥터를 설계하고, N형 콘센트 시공을 위해 드라이버는 절연 Class 2를 유지하십시오."
+     },
+     {
+      "q": "산투스까지 얼마나 걸리나요?",
+      "a": "직항 서비스 기준 항구에서 항구까지 32~42일, 이후 통관 5~10일, 그다음 육송입니다. 도어 투 도어 6주로 잡으면 거의 늦지 않습니다."
+     },
+     {
+      "q": "브라질 세금은 실제 비용인가요?",
+      "a": "수입세, IPI, PIS/COFINS는 실제 비용입니다. 수입 ICMS는 주 등록이 있으면 회수되고, ICMS-ST는 이미 재판매 가격에 포함되어 있습니다. 견적은 단일 세율이 아니라 CEST 코드를 명시한 도착 원가로 받으십시오."
+     }
+    ]
+   },
+   "pt": {
+    "title": "Módulos LED para fachadas e letreiros no Brasil: Inmetro, 127/220 V",
+    "desc": "A Portaria Inmetro 231/2026 certifica a luminária, não o módulo solto; 127/220 V 60 Hz, Santos em 32–42 dias, NCM 9405.42.00 com ICMS-ST.",
+    "h1": "Módulos LED injetados e barras para caixas de luz do mercado de comunicação visual",
+    "lead": "A empresa de comunicação visual compra por preço até a primeira inspeção e depois por nota fiscal. O módulo é componente; a caixa onde ele entra é a luminária, e é essa que o Inmetro registra. A Receita também lê o NCM antes de ler o seu catálogo.",
+    "sections": [
+     {
+      "h": "O módulo é componente, a caixa de luz é a luminária",
+      "p": "A Portaria Inmetro 231/2026 consolidou a certificação de lâmpadas e luminárias LED: quem já tem certificado pode pedir o registro a partir de 5 de maio de 2026, e a partir de 5 de maio de 2030 toda lâmpada e luminária vendida no Brasil precisa atender ao regulamento e levar a ENCE. Módulo de 12 ou 24 V é componente e não se registra. Duas brechas interessam a quem faz letreiro: luminárias feitas sob encomenda para projeto profissional específico, que não vão para prateleira, precisam cumprir os requisitos técnicos do Anexo I mas não exigem certificação nem registro; e luminária de iluminação pública em poste continua na Portaria 62/2022, que pede IP66 nos alojamentos de LED, óptica e driver. A temperatura de cor também precisa ficar entre 1 800 K e 6 500 K conforme a ANSI C78.377 — branco de 7 500 K não pode ser vendido aqui."
+     },
+     {
+      "h": "127 V, 220 V e 60 Hz: um driver resolve os três",
+      "p": "O Brasil tem 127 V e 220 V a 60 Hz, muitas vezes na mesma cidade, e tomada tipo N pela NBR 14136. Um driver de 100–240 V e 50/60 Hz cobre as duas tensões com um único SKU; um projeto feito para 50 Hz vai trabalhar mais quente do que foi calculado rodando a 60 Hz. Em 127 V a corrente dobra em relação a 220 V para a mesma potência, então alimentação da fita, corrente dos conectores e quantidade de pontos de injeção são dimensionados pela tensão mais baixa da obra, não pela mais alta."
+     },
+     {
+      "h": "Custo Brasil: II, IPI, PIS/COFINS e ICMS-ST",
+      "p": "Luminária LED está no NCM 9405.42.00: imposto de importação de 16,2%, IPI de 9,75%, PIS e COFINS-Importação somando 11,75%, mais ICMS com substituição tributária na maioria dos estados, recolhido na fronteira contra um código CEST. O ICMS pago na entrada é recuperável quando o importador tem inscrição estadual; o resto não é. A reforma do IBS/CBS está em transição, então peça ao despachante o cClassTrib vigente antes de fechar preço. Declare 9405.42.00 com o datasheet anexo: um NCM errado custa mais caro que o frete."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Módulo LED precisa de certificação Inmetro para entrar no Brasil?",
+      "a": "Como módulo, não. A 231/2026 trata de lâmpadas e luminárias, e é o registro que carrega o selo ENCE. Luminária sob encomenda para projeto profissional específico dispensa certificação, mas precisa cumprir o Anexo I, e a partir de 5 de maio de 2030 o atendimento é obrigatório para todos."
+     },
+     {
+      "q": "Peço 127 V ou 220 V para o Brasil?",
+      "a": "Nenhum dos dois com exclusividade: especifique driver de 100–240 V e 50/60 Hz e um SKU cobre o país. Dimensione alimentação e conectores em 127 V, onde a corrente dobra, e mantenha o driver isolado Classe 2 para instalação em tomada tipo N."
+     },
+     {
+      "q": "Quanto tempo até Santos?",
+      "a": "De 32 a 42 dias porto a porto nos serviços diretos, mais cinco a dez dias de desembaraço antes do trecho rodoviário. Programe seis semanas porta a porta e dificilmente vai atrasar."
+     },
+     {
+      "q": "Os impostos brasileiros são custo real?",
+      "a": "II, IPI e PIS/COFINS são. O ICMS da importação é recuperável com inscrição estadual, e o ICMS-ST já vem embutido no preço de revenda. Peça o custo posto com o código CEST informado, não uma alíquota solta."
+     }
+    ]
+   },
+   "vi": {
+    "title": "Module LED cho xưởng biển hiệu Brazil: đường Inmetro, 127/220 V",
+    "desc": "Inmetro 231/2026 chứng nhận bộ đèn, không chứng nhận module trần; 127/220 V 60 Hz, 32–42 ngày tới Santos, NCM 9405.42.00, ICMS-ST tại cửa khẩu.",
+    "h1": "Module LED đúc và thanh hộp đèn cho ngành biển hiệu Brazil",
+    "lead": "Xưởng biển hiệu Brazil mua theo giá cho tới lần kiểm tra đầu tiên, sau đó mua theo hóa đơn. Module là linh kiện; chiếc hộp lắp nó mới là bộ đèn, và Inmetro đăng ký đúng chiếc hộp đó. Hải quan cũng đọc dòng NCM trước khi đọc catalogue của bạn.",
+    "sections": [
+     {
+      "h": "Module là linh kiện, hộp biển hiệu là bộ đèn",
+      "p": "Portaria Inmetro 231/2026 gộp chung quy định chứng nhận đèn và bộ đèn LED: sản phẩm đã có chứng nhận được đăng ký từ ngày 5/5/2026, và từ 5/5/2030 mọi đèn, bộ đèn bán tại Brazil phải đạt yêu cầu và mang nhãn ENCE. Module trần 12 hoặc 24 V là linh kiện, không đăng ký. Có hai cửa hữu ích cho xưởng biển hiệu: bộ đèn làm theo đơn cho một dự án chuyên môn cụ thể, không bày bán, phải đạt yêu cầu kỹ thuật ở Phụ lục I nhưng được miễn chứng nhận và đăng ký; và bộ đèn chiếu sáng công cộng gắn cột vẫn thuộc Portaria 62/2022, quy định này đòi IP66 cho khoang LED, quang học và driver. Nhiệt độ màu cũng phải nằm trong 1 800–6 500 K theo ANSI C78.377 — trắng 7 500 K không bán được ở đây."
+     },
+     {
+      "h": "127 V, 220 V và 60 Hz: một driver phủ cả ba",
+      "p": "Brazil dùng song song 127 V và 220 V ở tần số 60 Hz, có khi trong cùng một thành phố, ổ cắm theo NBR 14136 loại N. Driver 100–240 V, 50/60 Hz phủ cả hai điện áp bằng một mã hàng; bo mạch thiết kế cho 50 Hz chạy ở 60 Hz sẽ nóng hơn tính toán. Ở 127 V, dòng gấp đôi so với 220 V cùng công suất, nên cấp nguồn cho dây LED, định mức đầu nối và số điểm cấp điện phải tính theo điện áp thấp nhất tại công trình, không phải cao nhất."
+     },
+     {
+      "h": "Chi phí Brazil: II, IPI, PIS/COFINS và ICMS-ST",
+      "p": "Bộ đèn LED thuộc NCM 9405.42.00: thuế nhập khẩu 16,2%, IPI 9,75%, PIS và COFINS-Importação cộng lại 11,75%, thêm ICMS thu theo cơ chế thay thế nghĩa vụ thuế ở phần lớn các bang, thu tại cửa khẩu theo mã CEST. ICMS nộp khi nhập khẩu được khấu trừ nếu nhà nhập khẩu có đăng ký cấp bang; phần còn lại thì không. Cải cách IBS/CBS đang trong giai đoạn chuyển tiếp, nên hỏi đại lý hải quan mã cClassTrib hiện hành trước khi báo giá. Khai 9405.42.00 kèm datasheet — sai một dòng NCM tốn hơn tiền cước."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Module LED có cần chứng nhận Inmetro để vào Brazil không?",
+      "a": "Bản thân module thì không. 231/2026 áp cho đèn và bộ đèn, và chính việc đăng ký mới mang nhãn ENCE. Bộ đèn làm theo đơn cho một dự án chuyên môn được miễn chứng nhận nhưng phải đạt Phụ lục I, và từ 5/5/2030 mọi sản phẩm đều bắt buộc."
+     },
+     {
+      "q": "Nên đặt 127 V hay 220 V cho Brazil?",
+      "a": "Không chọn một: chỉ định driver 100–240 V, 50/60 Hz để một mã hàng phủ cả nước. Tính cấp nguồn và đầu nối theo 127 V vì dòng ở đó gấp đôi, và giữ driver cách ly Class 2 cho công trình dùng ổ cắm loại N."
+     },
+     {
+      "q": "Tới Santos mất bao lâu?",
+      "a": "32 đến 42 ngày cảng tới cảng với tuyến thẳng, sau đó 5–10 ngày thông quan rồi mới đi đường bộ. Lên kế hoạch 6 tuần cửa tới cửa thì hiếm khi trễ."
+     },
+     {
+      "q": "Thuế Brazil có phải chi phí thật không?",
+      "a": "Thuế nhập khẩu, IPI và PIS/COFINS thì có. ICMS khi nhập khẩu thu hồi được nếu có đăng ký cấp bang, còn ICMS-ST đã nằm trong giá bán lại. Hãy yêu cầu giá tới kho có ghi mã CEST, đừng nhận một con số phần trăm."
+     }
+    ]
+   },
+   "id": {
+    "title": "Modul LED untuk Perajin Signage Brasil: Jalur Inmetro, 127/220 V",
+    "desc": "Inmetro 231/2026 mensertifikasi luminaire, bukan modul telanjang; 127/220 V 60 Hz, Santos 32–42 hari, NCM 9405.42.00 dengan ICMS-ST.",
+    "h1": "Modul LED cetak injeksi dan bar light box untuk industri signage Brasil",
+    "lead": "Bengkel signage Brasil membeli berdasarkan harga sampai inspeksi pertama, lalu berdasarkan faktur. Modul adalah komponen; kotak tempat ia dipasang adalah luminaire, dan itulah yang didaftarkan Inmetro. Bea cukai juga membaca baris NCM sebelum membaca katalog Anda.",
+    "sections": [
+     {
+      "h": "Modul itu komponen, kotak sign itu luminaire",
+      "p": "Portaria Inmetro 231/2026 menyatukan sertifikasi lampu dan luminaire LED: produk yang sudah bersertifikat dapat didaftarkan sejak 5 Mei 2026, dan sejak 5 Mei 2030 setiap lampu dan luminaire yang dijual di Brasil wajib memenuhi persyaratan serta memakai label ENCE. Modul telanjang 12 atau 24 V adalah komponen dan tidak didaftarkan. Dua celah berguna bagi pembuat sign: luminaire yang dibuat sesuai pesanan untuk proyek profesional tertentu dan tidak dipajang untuk dijual wajib memenuhi persyaratan teknis Lampiran I tetapi bebas sertifikasi dan pendaftaran; dan luminaire penerangan jalan yang dipasang di tiang tetap di bawah Portaria 62/2022 yang menuntut IP66 pada ruang LED, optik, dan driver. Suhu warna juga harus berada di 1 800–6 500 K menurut ANSI C78.377: putih 7 500 K tidak boleh dijual di sini."
+     },
+     {
+      "h": "127 V, 220 V, dan 60 Hz: satu driver mencakup semuanya",
+      "p": "Brasil memakai 127 V dan 220 V pada 60 Hz, kadang dalam kota yang sama, dengan soket tipe N sesuai NBR 14136. Driver 100–240 V dan 50/60 Hz mencakup kedua tegangan dengan satu SKU; rangkaian yang dirancang untuk 50 Hz akan lebih panas dari perhitungan saat berjalan di 60 Hz. Pada 127 V arusnya dua kali lipat dibanding 220 V untuk daya yang sama, jadi suplai pita, rating konektor, dan jumlah titik injeksi dihitung dari tegangan terendah di lokasi, bukan yang tertinggi."
+     },
+     {
+      "h": "Biaya Brasil: II, IPI, PIS/COFINS, dan ICMS-ST",
+      "p": "Luminaire LED berada di NCM 9405.42.00: bea masuk 16,2%, IPI 9,75%, PIS dan COFINS-Importação total 11,75%, ditambah ICMS dengan substitusi pajak di sebagian besar negara bagian, dipungut di perbatasan lewat kode CEST. ICMS yang dibayar saat impor dapat dikreditkan bila importir punya registrasi negara bagian; sisanya tidak. Reformasi IBS/CBS masih transisi, jadi minta broker memberi cClassTrib yang berlaku sebelum menghitung harga. Deklarasikan 9405.42.00 dengan datasheet terlampir: satu baris NCM yang salah lebih mahal daripada ongkos kapal."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Apakah modul LED perlu sertifikasi Inmetro untuk masuk Brasil?",
+      "a": "Sebagai modul tidak. 231/2026 mengatur lampu dan luminaire, dan pendaftaran itulah yang membawa label ENCE. Luminaire pesanan khusus untuk proyek profesional bebas sertifikasi tetapi wajib memenuhi Lampiran I, dan sejak 5 Mei 2030 kewajiban itu berlaku untuk semua."
+     },
+     {
+      "q": "Pesan 127 V atau 220 V untuk Brasil?",
+      "a": "Jangan pilih salah satu: tentukan driver 100–240 V, 50/60 Hz agar satu SKU mencakup seluruh negeri. Hitung suplai dan konektor pada 127 V karena arusnya dua kali lipat, dan pertahankan driver terisolasi Class 2 untuk instalasi soket tipe N."
+     },
+     {
+      "q": "Berapa lama ke Santos?",
+      "a": "32 sampai 42 hari dari pelabuhan ke pelabuhan pada layanan langsung, lalu lima sampai sepuluh hari kepabeanan sebelum angkutan darat. Rencanakan enam pekan dari pintu ke pintu dan jarang terlambat."
+     },
+     {
+      "q": "Apakah pajak Brasil biaya nyata?",
+      "a": "Bea masuk, IPI, dan PIS/COFINS iya. ICMS impor dapat dikreditkan bila ada registrasi negara bagian, dan ICMS-ST sudah termasuk dalam harga jual kembali. Mintalah landed cost dengan kode CEST tercantum, bukan satu persentase."
+     }
+    ]
+   },
+   "th": {
+    "title": "โมดูล LED สำหรับโรงงานป้ายบราซิล: เส้นทาง Inmetro, 127/220 V",
+    "desc": "Inmetro 231/2026 รับรองโคมไฟ ไม่ใช่โมดูลเปล่า 127/220 V 60 Hz ถึงซานโตส 32–42 วัน NCM 9405.42.00 พร้อม ICMS-ST ที่ชายแดน",
+    "h1": "โมดูล LED ฉีดขึ้นรูปและบาร์กล่องไฟสำหรับอุตสาหกรรมป้ายบราซิล",
+    "lead": "โรงงานป้ายบราซิลเลือกจากราคาจนถึงการตรวจครั้งแรก หลังจากนั้นเลือกจากใบกำกับภาษี โมดูลเป็นชิ้นส่วน กล่องที่ใส่โมดูลคือโคมไฟ และนั่นคือสิ่งที่ Inmetro ขึ้นทะเบียน ศุลกากรก็อ่านบรรทัด NCM ก่อนอ่านแคตตาล็อกของคุณ",
+    "sections": [
+     {
+      "h": "โมดูลคือชิ้นส่วน กล่องป้ายคือโคมไฟ",
+      "p": "Portaria Inmetro 231/2026 รวมระเบียบการรับรองหลอดและโคมไฟ LED ไว้ด้วยกัน ผลิตภัณฑ์ที่ได้รับการรับรองแล้วสามารถขึ้นทะเบียนได้ตั้งแต่วันที่ 5 พฤษภาคม 2026 และตั้งแต่วันที่ 5 พฤษภาคม 2030 หลอดและโคมไฟทุกชิ้นที่ขายในบราซิลต้องเป็นไปตามข้อกำหนดและติดฉลาก ENCE โมดูลเปล่า 12 หรือ 24 V เป็นชิ้นส่วน ไม่ต้องขึ้นทะเบียน มีช่องทางสองข้อที่โรงงานป้ายใช้ได้ โคมไฟที่ผลิตตามสั่งสำหรับโครงการวิชาชีพเฉพาะและไม่วางขาย ต้องเป็นไปตามข้อกำหนดเทคนิคในภาคผนวก I แต่ได้รับการยกเว้นการรับรองและการขึ้นทะเบียน และโคมไฟส่องสว่างถนนที่ติดตั้งบนเสายังอยู่ภายใต้ Portaria 62/2022 ซึ่งกำหนด IP66 สำหรับช่อง LED ชุดเลนส์ และไดรเวอร์ อุณหภูมิสียังต้องอยู่ในช่วง 1 800–6 500 K ตาม ANSI C78.377 สีขาว 7 500 K ขายในบราซิลไม่ได้"
+     },
+     {
+      "h": "127 V 220 V และ 60 Hz: ไดรเวอร์ตัวเดียวครอบคลุม",
+      "p": "บราซิลใช้ทั้ง 127 V และ 220 V ที่ 60 Hz บางครั้งอยู่ในเมืองเดียวกัน และเต้ารับเป็นแบบ N ตาม NBR 14136 ไดรเวอร์ 100–240 V 50/60 Hz ครอบคลุมทั้งสองแรงดันด้วยรหัสเดียว บอร์ดที่ออกแบบสำหรับ 50 Hz เมื่อรันที่ 60 Hz จะร้อนกว่าที่คำนวณไว้ ที่ 127 V กระแสเป็นสองเท่าของ 220 V ในกำลังไฟเดียวกัน ดังนั้นการจ่ายไฟให้เทป พิกัดคอนเนกเตอร์ และจำนวนจุดป้อนไฟ ต้องคิดจากแรงดันต่ำสุดที่หน้างาน ไม่ใช่สูงสุด"
+     },
+     {
+      "h": "ต้นทุนบราซิล: II, IPI, PIS/COFINS และ ICMS-ST",
+      "p": "โคมไฟ LED อยู่ภายใต้ NCM 9405.42.00: ภาษีนำเข้า 16.2% IPI 9.75% PIS กับ COFINS-Importação รวม 11.75% และ ICMS แบบทดแทนภาษีในหลายรัฐ เก็บที่ชายแดนตามรหัส CEST ICMS ที่จ่ายตอนนำเข้าขอคืนได้หากผู้นำเข้ามีทะเบียนระดับรัฐ ส่วนที่เหลือขอคืนไม่ได้ การปฏิรูป IBS/CBS ยังอยู่ในช่วงเปลี่ยนผ่าน จึงขอให้ตัวแทนออกของยืนยันรหัส cClassTrib ปัจจุบันก่อนเสนอราคา สำแดงเป็น 9405.42.00 พร้อมแนบดาต้าชีต NCM ผิดหนึ่งบรรทัดแพงกว่าค่าขนส่ง"
+     }
+    ],
+    "faq": [
+     {
+      "q": "โมดูล LED ต้องมีใบรับรอง Inmetro เพื่อเข้าบราซิลไหม",
+      "a": "ในฐานะโมดูลไม่ต้อง 231/2026 ครอบคลุมหลอดและโคมไฟ และการขึ้นทะเบียนคือสิ่งที่นำฉลาก ENCE โคมไฟที่ผลิตตามสั่งสำหรับโครงการวิชาชีพเฉพาะได้รับการยกเว้นการรับรองแต่ต้องผ่านภาคผนวก I และตั้งแต่วันที่ 5 พฤษภาคม 2030 ทุกผลิตภัณฑ์ต้องปฏิบัติตาม"
+     },
+     {
+      "q": "ควรสั่ง 127 V หรือ 220 V สำหรับบราซิล",
+      "a": "ไม่ต้องเลือกอย่างใดอย่างหนึ่ง ระบุไดรเวอร์ 100–240 V 50/60 Hz แล้วรหัสเดียวครอบคลุมทั้งประเทศ ออกแบบการจ่ายไฟและคอนเนกเตอร์ที่ 127 V เพราะกระแสเป็นสองเท่า และคงไดรเวอร์แบบแยก Class 2 สำหรับงานติดตั้งเต้ารับแบบ N"
+     },
+     {
+      "q": "ถึงซานโตสนานเท่าไร",
+      "a": "32 ถึง 42 วันจากท่าถึงท่าบนเรือตรง จากนั้นพิธีการศุลกากร 5–10 วันก่อนขนส่งทางถนน วางแผนหกสัปดาห์แบบประตูถึงประตูแทบจะไม่ล่าช้า"
+     },
+     {
+      "q": "ภาษีบราซิลเป็นต้นทุนจริงหรือไม่",
+      "a": "ภาษีนำเข้า IPI และ PIS/COFINS เป็นต้นทุนจริง ICMS ตอนนำเข้าขอคืนได้หากมีทะเบียนระดับรัฐ และ ICMS-ST รวมอยู่ในราคาขายต่อแล้ว ขอต้นทุนถึงคลังโดยระบุรหัส CEST อย่ารับเพียงอัตราเดียว"
+     }
+    ]
+   },
+   "hi": {
+    "title": "ब्राज़ीली साइन निर्माताओं के लिए LED मॉड्यूल: Inmetro मार्ग, 127/220 V",
+    "desc": "Inmetro 231/2026 ल्यूमिनेयर प्रमाणित करता है, नंगा मॉड्यूल नहीं; 127/220 V 60 Hz, सांतोस 32–42 दिन, NCM 9405.42.00, सीमा पर ICMS-ST।",
+    "h1": "ब्राज़ीली साइन उद्योग के लिए इंजेक्शन LED मॉड्यूल और लाइट बॉक्स बार",
+    "lead": "ब्राज़ीली साइन कारखाना पहले निरीक्षण तक दाम देखता है, उसके बाद बीजक देखता है। मॉड्यूल पुर्ज़ा है; जिस बॉक्स में वह बैठता है वह ल्यूमिनेयर है, और Inmetro उसी को पंजीकृत करता है। सीमा शुल्क भी आपके कैटलॉग से पहले NCM पंक्ति पढ़ता है।",
+    "sections": [
+     {
+      "h": "मॉड्यूल पुर्ज़ा है, साइन बॉक्स ल्यूमिनेयर",
+      "p": "Portaria Inmetro 231/2026 LED लैंप और ल्यूमिनेयर की प्रमाणन प्रक्रिया को एक करता है: पहले से प्रमाणित उत्पाद 5 मई 2026 से पंजीकरण के लिए आवेदन कर सकते हैं, और 5 मई 2030 से ब्राज़ील में बिकने वाले हर लैंप और ल्यूमिनेयर को मानक पूरा करना और ENCE चिह्न लगाना होगा। नंगा 12 या 24 V मॉड्यूल पुर्ज़ा है और पंजीकृत नहीं होता। साइन निर्माता के लिए दो रास्ते उपयोगी हैं: किसी विशेष पेशेवर परियोजना के लिए ऑर्डर पर बने और बिक्री के लिए प्रदर्शित न किए जाने वाले ल्यूमिनेयर को अनुलग्नक I की तकनीकी शर्तें पूरी करनी होती हैं, पर प्रमाणन और पंजीकरण से छूट है; और खंभे पर लगने वाले सड़क प्रकाश ल्यूमिनेयर Portaria 62/2022 के अंतर्गत रहते हैं, जो LED, प्रकाशिकी और ड्राइवर के खानों के लिए IP66 मांगता है। रंग तापमान भी ANSI C78.377 के अनुसार 1 800–6 500 K के भीतर होना चाहिए — 7 500 K सफ़ेद यहाँ नहीं बिक सकता।"
+     },
+     {
+      "h": "127 V, 220 V और 60 Hz: एक ड्राइवर तीनों के लिए",
+      "p": "ब्राज़ील में 127 V और 220 V दोनों 60 Hz पर चलते हैं, अक्सर एक ही शहर में, और सॉकेट NBR 14136 का टाइप N होता है। 100–240 V और 50/60 Hz का ड्राइवर एक ही कोड से दोनों वोल्टेज कवर करता है; 50 Hz के लिए बना बोर्ड 60 Hz पर गणना से ज़्यादा गर्म रहेगा। 127 V पर समान वाट पर करंट 220 V से दोगुना होता है, इसलिए टेप की आपूर्ति, कनेक्टर की रेटिंग और फ़ीड बिंदुओं की संख्या साइट के सबसे कम वोल्टेज से तय होती है, सबसे ऊँचे से नहीं।"
+     },
+     {
+      "h": "ब्राज़ील की लागत: II, IPI, PIS/COFINS और ICMS-ST",
+      "p": "LED ल्यूमिनेयर NCM 9405.42.00 में हैं: आयात शुल्क 16.2%, IPI 9.75%, PIS और COFINS-Importação मिलाकर 11.75%, साथ में अधिकांश राज्यों में ICMS की प्रतिस्थापन-कर व्यवस्था, जो सीमा पर CEST कोड के आधार पर वसूली जाती है। आयात पर दिया ICMS तब वसूली योग्य है जब आयातक के पास राज्य पंजीकरण हो; बाकी नहीं। IBS/CBS सुधार संक्रमण में है, इसलिए दाम तय करने से पहले ब्रोकर से वर्तमान cClassTrib लें। 9405.42.00 घोषित करें और डेटाशीट संलग्न रखें — एक ग़लत NCM पंक्ति माल भाड़े से महंगी पड़ती है।"
+     }
+    ],
+    "faq": [
+     {
+      "q": "क्या LED मॉड्यूल को ब्राज़ील में लाने के लिए Inmetro प्रमाणन चाहिए?",
+      "a": "मॉड्यूल के रूप में नहीं। 231/2026 लैंप और ल्यूमिनेयर पर लागू है, और ENCE चिह्न पंजीकरण से मिलता है। विशेष पेशेवर परियोजना के लिए ऑर्डर पर बने ल्यूमिनेयर प्रमाणन से मुक्त हैं पर अनुलग्नक I का पालन ज़रूरी है, और 5 मई 2030 से सभी के लिए अनुपालन अनिवार्य है।"
+     },
+     {
+      "q": "ब्राज़ील के लिए 127 V मँगाऊँ या 220 V?",
+      "a": "किसी एक को न चुनें: 100–240 V, 50/60 Hz ड्राइवर तय करें और एक कोड पूरे देश को कवर करेगा। आपूर्ति और कनेक्टर 127 V पर तय करें जहाँ करंट दोगुना है, और टाइप N सॉकेट वाले काम के लिए ड्राइवर को पृथक Class 2 रखें।"
+     },
+     {
+      "q": "सांतोस तक कितना समय?",
+      "a": "सीधी सेवा में बंदरगाह से बंदरगाह 32 से 42 दिन, फिर सड़क मार्ग से पहले 5–10 दिन सीमा शुल्क। दरवाज़े से दरवाज़े छह सप्ताह मानकर चलें तो देर कम ही होगी।"
+     },
+     {
+      "q": "क्या ब्राज़ील के कर असली लागत हैं?",
+      "a": "आयात शुल्क, IPI और PIS/COFINS हाँ। आयात का ICMS राज्य पंजीकरण होने पर वसूली योग्य है, और ICMS-ST पहले से पुनर्विक्रय मूल्य में शामिल है। CEST कोड लिखा हुआ लैंडेड कॉस्ट माँगें, केवल एक प्रतिशत नहीं।"
+     }
+    ]
+   },
+   "tr": {
+    "title": "Brezilya Tabela Üreticileri için LED Modüller: Inmetro Yolu, 127/220 V",
+    "desc": "Inmetro 231/2026 armatürü sertifikalandırır, çıplak modülü değil; 127/220 V 60 Hz, Santos'a 32–42 gün, NCM 9405.42.00 ve sınırda ICMS-ST.",
+    "h1": "Brezilya tabela sektörü için enjeksiyon LED modüller ve light box barları",
+    "lead": "Brezilyalı tabela atölyesi ilk denetime kadar fiyata, sonrasında faturaya bakar. Modül bileşendir; içine girdiği kutu armatürdür ve Inmetro tam o kutuyu tescil eder. Gümrük de kataloğunuzdan önce NCM satırını okur.",
+    "sections": [
+     {
+      "h": "Modül parçadır, tabela kutusu armatürdür",
+      "p": "Portaria Inmetro 231/2026, LED lamba ve armatür sertifikasyonunu tek metinde toplar: hâlihazırda sertifikalı ürünler 5 Mayıs 2026'dan itibaren tescil edilebilir ve 5 Mayıs 2030'dan itibaren Brezilya'da satılan her lamba ve armatür gereklilikleri karşılamak ve ENCE etiketini taşımak zorundadır. Çıplak 12 veya 24 V modül bileşendir ve tescil edilmez. Tabelacı için iki kapı önemli: belirli bir profesyonel proje için sipariş üzerine üretilen ve satışa sunulmayan armatürler Ek I'in teknik gerekliliklerini karşılamak zorunda ama sertifikasyon ve tescilden muaftır; direk üstü yol aydınlatma armatürleri ise Portaria 62/2022 kapsamında kalır ve bu metin LED, optik ve sürücü bölmelerinde IP66 ister. Renk sıcaklığı da ANSI C78.377 uyarınca 1 800–6 500 K aralığında olmalı; 7 500 K beyaz burada satılamaz."
+     },
+     {
+      "h": "127 V, 220 V ve 60 Hz: tek sürücü üçünü de kapsar",
+      "p": "Brezilya'da 127 V ve 220 V 60 Hz'de birlikte kullanılır, çoğu zaman aynı şehirde, prizler NBR 14136 tip N'dir. 100–240 V ve 50/60 Hz bir sürücü tek kodla iki gerilimi de kapsar; 50 Hz için tasarlanmış bir kart 60 Hz'de hesabından daha sıcak çalışır. Aynı güçte 127 V'ta akım 220 V'a göre iki katıdır, bu yüzden şerit beslemesi, konektör akımı ve besleme noktası sayısı sahadaki en düşük gerilime göre belirlenir, en yükseğe göre değil."
+     },
+     {
+      "h": "Brezilya maliyeti: II, IPI, PIS/COFINS ve ICMS-ST",
+      "p": "LED armatürler NCM 9405.42.00 altında: ithalat vergisi %16,2, IPI %9,75, PIS ve COFINS-Importação toplam %11,75, ayrıca çoğu eyalette ICMS vergi ikamesi, sınırda CEST kodu karşılığı tahsil edilir. İthalatta ödenen ICMS, ithalatçının eyalet kaydı varsa indirilebilir; geri kalanı değildir. IBS/CBS reformu geçiş döneminde, bu yüzden fiyat vermeden önce gümrük müşavirinden güncel cClassTrib kodunu isteyin. 9405.42.00 olarak beyan edin ve veri sayfasını ekleyin — yanlış bir NCM satırı navlundan pahalıya gelir."
+     }
+    ],
+    "faq": [
+     {
+      "q": "LED modüller Brezilya'ya girmek için Inmetro sertifikası ister mi?",
+      "a": "Modül olarak hayır. 231/2026 lamba ve armatürleri kapsar, ENCE işaretini tescil taşır. Belirli bir profesyonel proje için sipariş üzerine üretilen armatürler sertifikasyondan muaftır ama Ek I'e uymak zorundadır ve 5 Mayıs 2030'dan itibaren uyum herkes için zorunludur."
+     },
+     {
+      "q": "Brezilya için 127 V mı 220 V mı sipariş etmeliyim?",
+      "a": "Tek birini seçmeyin: 100–240 V, 50/60 Hz sürücü belirtin, tek kod ülkeyi kapsar. Akımın iki katına çıktığı 127 V'a göre besleme ve konektör hesaplayın; tip N prizli işler için sürücüyü izole Class 2 tutun."
+     },
+     {
+      "q": "Santos'a ne kadar sürer?",
+      "a": "Doğrudan servislerde limandan limana 32–42 gün, ardından karayolundan önce 5–10 gün gümrük. Kapıdan kapıya altı hafta planlayın, nadiren gecikirsiniz."
+     },
+     {
+      "q": "Brezilya vergileri gerçek maliyet mi?",
+      "a": "İthalat vergisi, IPI ve PIS/COFINS evet. İthalat ICMS'i eyalet kaydı varsa indirilebilir, ICMS-ST ise satış fiyatının içindedir. Tek bir yüzde değil, CEST kodu yazılı landed maliyet isteyin."
+     }
+    ]
+   },
+   "ms": {
+    "title": "Modul LED untuk Pengeluar Papan Tanda Brazil: Laluan Inmetro, 127/220 V",
+    "desc": "Inmetro 231/2026 mensijilkan luminaire, bukan modul kosong; 127/220 V 60 Hz, Santos 32–42 hari, NCM 9405.42.00 dengan ICMS-ST.",
+    "h1": "Modul LED suntikan dan bar kotak cahaya untuk industri papan tanda Brazil",
+    "lead": "Bengkel papan tanda Brazil membeli atas dasar harga sehingga pemeriksaan pertama, selepas itu atas dasar invois. Modul ialah komponen; kotak tempat ia masuk ialah luminaire, dan itulah yang didaftarkan Inmetro. Kastam juga membaca baris NCM sebelum membaca katalog anda.",
+    "sections": [
+     {
+      "h": "Modul ialah komponen, kotak papan tanda ialah luminaire",
+      "p": "Portaria Inmetro 231/2026 menyatukan pensijilan lampu dan luminaire LED: produk yang sudah bersijil boleh didaftarkan mulai 5 Mei 2026, dan mulai 5 Mei 2030 setiap lampu dan luminaire yang dijual di Brazil mesti mematuhi syarat dan membawa label ENCE. Modul kosong 12 atau 24 V ialah komponen dan tidak didaftarkan. Dua ruang berguna kepada pembuat papan tanda: luminaire yang dibuat atas pesanan untuk projek profesional tertentu dan tidak dipamerkan untuk dijual mesti memenuhi syarat teknikal Lampiran I tetapi dikecualikan daripada pensijilan dan pendaftaran; dan luminaire lampu jalan yang dipasang pada tiang kekal di bawah Portaria 62/2022 yang menuntut IP66 pada ruang LED, optik dan pemacu. Suhu warna juga mesti berada dalam 1 800–6 500 K menurut ANSI C78.377: putih 7 500 K tidak boleh dijual di sini."
+     },
+     {
+      "h": "127 V, 220 V dan 60 Hz: satu pemacu mencukupi",
+      "p": "Brazil menggunakan 127 V dan 220 V pada 60 Hz, kadang-kadang dalam bandar yang sama, dan soket jenis N mengikut NBR 14136. Pemacu 100–240 V dan 50/60 Hz meliputi kedua-dua voltan dengan satu kod; papan yang direka untuk 50 Hz akan lebih panas daripada kiraan apabila berjalan pada 60 Hz. Pada 127 V arus dua kali ganda berbanding 220 V bagi kuasa yang sama, jadi bekalan pita, kadaran penyambung dan bilangan titik suntikan dikira pada voltan terendah di tapak, bukan tertinggi."
+     },
+     {
+      "h": "Kos Brazil: II, IPI, PIS/COFINS dan ICMS-ST",
+      "p": "Luminaire LED berada di bawah NCM 9405.42.00: duti import 16.2%, IPI 9.75%, PIS dan COFINS-Importação berjumlah 11.75%, serta ICMS dengan penggantian cukai di kebanyakan negeri, dipungut di sempadan melalui kod CEST. ICMS yang dibayar semasa import boleh dikreditkan jika pengimport mempunyai pendaftaran negeri; selebihnya tidak. Reformasi IBS/CBS masih dalam peralihan, jadi minta broker memberikan cClassTrib semasa sebelum mengira harga. Nyatakan 9405.42.00 dengan lembaran data dilampirkan: satu baris NCM yang salah lebih mahal daripada tambang."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Adakah modul LED perlu pensijilan Inmetro untuk masuk ke Brazil?",
+      "a": "Sebagai modul tidak. 231/2026 meliputi lampu dan luminaire, dan pendaftaran itulah yang membawa label ENCE. Luminaire pesanan khas untuk projek profesional dikecualikan daripada pensijilan tetapi mesti mematuhi Lampiran I, dan mulai 5 Mei 2030 pematuhan menjadi wajib untuk semua."
+     },
+     {
+      "q": "Pesan 127 V atau 220 V untuk Brazil?",
+      "a": "Jangan pilih salah satu: tetapkan pemacu 100–240 V, 50/60 Hz supaya satu kod meliputi seluruh negara. Kira bekalan dan penyambung pada 127 V kerana arus dua kali ganda, dan kekalkan pemacu terasing Class 2 untuk pemasangan soket jenis N."
+     },
+     {
+      "q": "Berapa lama ke Santos?",
+      "a": "32 hingga 42 hari dari pelabuhan ke pelabuhan pada perkhidmatan langsung, kemudian lima hingga sepuluh hari kastam sebelum jalan darat. Rancang enam minggu dari pintu ke pintu dan jarang lewat."
+     },
+     {
+      "q": "Adakah cukai Brazil kos sebenar?",
+      "a": "Duti import, IPI dan PIS/COFINS ya. ICMS import boleh dikreditkan jika ada pendaftaran negeri, dan ICMS-ST sudah termasuk dalam harga jual semula. Minta kos sehingga gudang dengan kod CEST dinyatakan, bukan satu peratus."
+     }
+    ]
+   },
+   "nl": {
+    "title": "LED-modules voor Braziliaanse reclamebedrijven: Inmetro, 127/220 V",
+    "desc": "Inmetro 231/2026 certificeert de armatuur, niet de kale module; 127/220 V 60 Hz, Santos in 32–42 dagen, NCM 9405.42.00 met ICMS-ST.",
+    "h1": "Spuitgegoten LED-modules en lichtbakbalken voor de Braziliaanse signmarkt",
+    "lead": "Een Braziliaans reclamebedrijf koopt op prijs tot de eerste inspectie en daarna op factuur. De module is een onderdeel; de bak waarin hij gaat is de armatuur, en die registreert Inmetro. De douane leest bovendien de NCM-regel voordat zij uw catalogus leest.",
+    "sections": [
+     {
+      "h": "De module is een onderdeel, de lichtbak is de armatuur",
+      "p": "Portaria Inmetro 231/2026 bundelt de certificering van LED-lampen en -armaturen: al gecertificeerde producten kunnen vanaf 5 mei 2026 worden geregistreerd, en vanaf 5 mei 2030 moet elke lamp en armatuur die in Brazilië wordt verkocht voldoen en het ENCE-label dragen. Een kale module van 12 of 24 V is een onderdeel en wordt niet geregistreerd. Twee openingen zijn voor de schildermaker belangrijk: armaturen die op bestelling voor een concreet professioneel project worden gebouwd en niet te koop worden aangeboden, moeten aan de technische eisen van bijlage I voldoen maar zijn vrijgesteld van certificering en registratie; en straatverlichtingsarmaturen op masten vallen onder Portaria 62/2022, die IP66 eist voor de compartimenten van LED, optiek en driver. De kleurtemperatuur moet bovendien volgens ANSI C78.377 tussen 1 800 en 6 500 K liggen — een wit van 7 500 K is hier niet verkoopbaar."
+     },
+     {
+      "h": "127 V, 220 V en 60 Hz: één driver dekt alles",
+      "p": "Brazilië werkt met 127 V en 220 V bij 60 Hz, vaak in dezelfde stad, en contactdozen type N volgens NBR 14136. Een driver van 100–240 V en 50/60 Hz dekt beide netten met één artikelnummer; een op 50 Hz ontworpen schakeling wordt bij 60 Hz warmer dan berekend. Bij 127 V verdubbelt de stroom ten opzichte van 220 V bij gelijk vermogen, dus bandvoeding, stekerrating en het aantal injectiepunten worden bepaald door de laagste spanning op de bouwplaats, niet de hoogste."
+     },
+     {
+      "h": "Custo Brasil: II, IPI, PIS/COFINS en ICMS-ST",
+      "p": "LED-armaturen staan onder NCM 9405.42.00: invoerrecht 16,2%, IPI 9,75%, PIS en COFINS-Importação samen 11,75%, plus ICMS met belastingvervanging in de meeste staten, aan de grens geïnd op een CEST-code. ICMS bij invoer is verrekenbaar als de importeur een staatsregistratie heeft; de rest niet. De IBS/CBS-hervorming zit in de overgang, dus vraag de expediteur om de geldende cClassTrib voordat u prijs maakt. Declareer 9405.42.00 met het datablad bijgevoegd — één verkeerde NCM-regel kost meer dan de vracht."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Hebben LED-modules Inmetro-certificering nodig voor Brazilië?",
+      "a": "Als module niet. De 231/2026 gaat over lampen en armaturen, en de registratie draagt het ENCE-merk. Armaturen op bestelling voor een concreet professioneel project zijn vrijgesteld van certificering maar moeten aan bijlage I voldoen, en vanaf 5 mei 2030 geldt de verplichting voor iedereen."
+     },
+     {
+      "q": "127 V of 220 V bestellen voor Brazilië?",
+      "a": "Geen van beide exclusief: specificeer een driver van 100–240 V, 50/60 Hz en één artikelnummer dekt het land. Dimensioneer voeding en stekers op 127 V, waar de stroom dubbel is, en houd de driver geïsoleerd klasse 2 voor installaties met type N-contactdoos."
+     },
+     {
+      "q": "Hoe lang naar Santos?",
+      "a": "32 tot 42 dagen van haven tot haven op directe diensten, daarna vijf tot tien dagen douane voor het wegtransport. Reken zes weken van deur tot deur en u bent zelden te laat."
+     },
+     {
+      "q": "Zijn de Braziliaanse belastingen echte kosten?",
+      "a": "Invoerrecht, IPI en PIS/COFINS wel. ICMS bij invoer is verrekenbaar met staatsregistratie, en ICMS-ST zit al in de wederverkoopprijs. Vraag landed cost met de CEST-code erbij, niet één percentage."
+     }
+    ]
+   },
+   "pl": {
+    "title": "Moduły LED dla brazylijskich producentów reklam: ścieżka Inmetro, 127/220 V",
+    "desc": "Inmetro 231/2026 certyfikuje oprawę, nie sam moduł; 127/220 V 60 Hz, Santos w 32–42 dni, NCM 9405.42.00 z ICMS-ST na granicy.",
+    "h1": "Moduły LED formowane wtryskowo i belki do kasetonów dla brazylijskiego rynku reklamowego",
+    "lead": "Brazylijska firma reklamowa kupuje po cenie do pierwszego odbioru, a potem po fakturze. Moduł jest podzespołem; kaseta, do której wchodzi, jest oprawą i to ją rejestruje Inmetro. Cło też czyta linię NCM, zanim przeczyta katalog.",
+    "sections": [
+     {
+      "h": "Moduł to część, kaseta to oprawa",
+      "p": "Portaria Inmetro 231/2026 porządkuje certyfikację lamp i opraw LED: produkty już certyfikowane można rejestrować od 5 maja 2026, a od 5 maja 2030 każda lampa i oprawa sprzedawana w Brazylii musi spełniać wymagania i nosić znak ENCE. Goły moduł 12 lub 24 V jest podzespołem i nie podlega rejestracji. Dwa wyjścia są dla producenta reklam istotne: oprawy wykonane na zamówienie do konkretnego projektu zawodowego i nieoferowane w sprzedaży muszą spełniać wymagania techniczne załącznika I, ale są zwolnione z certyfikacji i rejestracji; oprawy oświetlenia ulicznego na słupach pozostają pod Portaria 62/2022, która wymaga IP66 dla komór LED, optyki i zasilacza. Temperatura barwowa musi też mieścić się w 1 800–6 500 K według ANSI C78.377 — biel 7 500 K nie jest tu dopuszczona do sprzedaży."
+     },
+     {
+      "h": "127 V, 220 V i 60 Hz: jeden zasilacz obsłuży wszystko",
+      "p": "W Brazylii działają 127 V i 220 V przy 60 Hz, często w tym samym mieście, a gniazda są typu N według NBR 14136. Zasilacz 100–240 V i 50/60 Hz obsługuje oba napięcia jednym indeksem; układ projektowany na 50 Hz przy 60 Hz będzie cieplejszy niż zakładano. Przy 127 V prąd jest dwukrotnie większy niż przy 220 V dla tej samej mocy, więc zasilanie taśmy, prąd znamionowy złączy i liczba punktów zasilania wynikają z najniższego napięcia na budowie, nie z najwyższego."
+     },
+     {
+      "h": "Custo Brasil: II, IPI, PIS/COFINS i ICMS-ST",
+      "p": "Oprawy LED są w NCM 9405.42.00: cło importowe 16,2%, IPI 9,75%, PIS i COFINS-Importação łącznie 11,75%, do tego ICMS z zastępstwem podatkowym w większości stanów, pobierany na granicy według kodu CEST. ICMS zapłacony przy imporcie podlega odliczeniu, jeśli importer ma rejestrację stanową; reszta nie. Reforma IBS/CBS jest w okresie przejściowym, więc przed wyceną poproś brokera o aktualny cClassTrib. Deklaruj 9405.42.00 z kartą katalogową w załączniku — błędna linia NCM kosztuje więcej niż fracht."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Czy moduły LED potrzebują certyfikacji Inmetro, by wejść do Brazylii?",
+      "a": "Jako moduły nie. 231/2026 dotyczy lamp i opraw, a znak ENCE niesie rejestracja. Oprawy na zamówienie do konkretnego projektu zawodowego są zwolnione z certyfikacji, ale muszą spełniać załącznik I, a od 5 maja 2030 zgodność jest obowiązkowa dla wszystkich."
+     },
+     {
+      "q": "Zamawiać 127 V czy 220 V do Brazylii?",
+      "a": "Nie wybieraj jednego: wskaż zasilacz 100–240 V, 50/60 Hz, a jeden indeks pokryje kraj. Zasilanie i złącza licz na 127 V, gdzie prąd jest dwukrotny, a zasilacz trzymaj izolowany w klasie 2 pod gniazda typu N."
+     },
+     {
+      "q": "Ile płynie do Santos?",
+      "a": "32–42 dni od portu do portu na serwisach bezpośrednich, potem 5–10 dni odprawy i transport drogowy. Planuj sześć tygodni od drzwi do drzwi, a rzadko się spóźnisz."
+     },
+     {
+      "q": "Czy brazylijskie podatki to realny koszt?",
+      "a": "Cło, IPI oraz PIS/COFINS tak. ICMS przy imporcie odlicza się przy rejestracji stanowej, a ICMS-ST jest już w cenie odsprzedaży. Proś o koszt dostarczenia z podanym kodem CEST, nie o jeden procent."
+     }
+    ]
+   },
+   "cs": {
+    "title": "LED moduly pro brazilské výrobce reklam: cesta Inmetro, 127/220 V",
+    "desc": "Inmetro 231/2026 certifikuje svítidlo, ne holý modul; 127/220 V 60 Hz, Santos za 32–42 dní, NCM 9405.42.00 s ICMS-ST na hranici.",
+    "h1": "Vstřikované LED moduly a lišty do světelných boxů pro brazilský trh reklamy",
+    "lead": "Brazilská reklamka nakupuje podle ceny do první kontroly a potom podle faktury. Modul je díl; box, do kterého se vkládá, je svítidlo, a právě ten Inmetro registruje. Celní správa také čte řádek NCM dřív než váš katalog.",
+    "sections": [
+     {
+      "h": "Modul je díl, box je svítidlo",
+      "p": "Portaria Inmetro 231/2026 sjednocuje certifikaci LED lamp a svítidel: již certifikované výrobky lze registrovat od 5. května 2026 a od 5. května 2030 musí každá lampa a svítidlo prodávané v Brazílii splňovat požadavky a nést značku ENCE. Holý modul 12 nebo 24 V je díl a neregistruje se. Pro výrobce reklam jsou důležité dvě výjimky: svítidla vyrobená na zakázku pro konkrétní profesní projekt a nenabízená k prodeji musí splnit technické požadavky přílohy I, ale certifikace ani registrace se nevyžaduje; svítidla pouličního osvětlení na sloupech zůstávají pod Portaria 62/2022, která žádá IP66 pro prostory LED, optiky a předřadníku. Teplota chromatičnosti musí být podle ANSI C78.377 v rozmezí 1 800–6 500 K — bílá 7 500 K se tu prodávat nesmí."
+     },
+     {
+      "h": "127 V, 220 V a 60 Hz: jeden zdroj pokryje vše",
+      "p": "Brazílie používá 127 V i 220 V při 60 Hz, často ve stejném městě, a zásuvky typu N podle NBR 14136. Zdroj 100–240 V a 50/60 Hz pokryje obě sítě jedním kódem; deska navržená pro 50 Hz bude při 60 Hz teplejší, než odpovídá výpočtu. Při 127 V je proud dvakrát vyšší než při 220 V při stejném výkonu, takže napájení pásku, zatížení konektorů a počet napájecích bodů se určují podle nejnižšího napětí na stavbě, ne nejvyššího."
+     },
+     {
+      "h": "Custo Brasil: II, IPI, PIS/COFINS a ICMS-ST",
+      "p": "LED svítidla spadají pod NCM 9405.42.00: dovozní clo 16,2 %, IPI 9,75 %, PIS a COFINS-Importação celkem 11,75 %, k tomu ICMS s daňovou náhradou ve většině států, vybíraný na hranici podle kódu CEST. ICMS zaplacená při dovozu je odčitatelná, pokud má dovozce státní registraci; zbytek ne. Reforma IBS/CBS je v přechodu, proto si před kalkulací vyžádejte od deklaranta aktuální cClassTrib. Deklarujte 9405.42.00 s datovým listem — chybný řádek NCM stojí víc než přepravné."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Potřebují LED moduly pro vstup do Brazílie certifikaci Inmetro?",
+      "a": "Jako moduly ne. 231/2026 se týká lamp a svítidel a značku ENCE nese registrace. Svítidla na zakázku pro konkrétní profesní projekt jsou z certifikace vyňata, ale musí splnit přílohu I, a od 5. května 2030 je shoda povinná pro všechny."
+     },
+     {
+      "q": "Objednat pro Brazílii 127 V, nebo 220 V?",
+      "a": "Ani jedno výhradně: určete zdroj 100–240 V, 50/60 Hz a jeden kód pokryje celou zemi. Napájení a konektory počítejte na 127 V, kde je proud dvojnásobný, a zdroj držte izolovaný ve třídě 2 pro instalace se zásuvkou typu N."
+     },
+     {
+      "q": "Jak dlouho do Santos?",
+      "a": "32 až 42 dní z přístavu do přístavu na přímých linkách, pak 5–10 dní celního řízení a silniční doprava. Počítejte šest týdnů ode dveří ke dveřím a málokdy se zpozdíte."
+     },
+     {
+      "q": "Jsou brazilské daně skutečný náklad?",
+      "a": "Clo, IPI a PIS/COFINS ano. ICMS při dovozu je odčitatelná při státní registraci a ICMS-ST je už v ceně dalšího prodeje. Žádejte náklad do místa určení s uvedeným kódem CEST, ne jedno procento."
+     }
+    ]
+   },
+   "ro": {
+    "title": "Module LED pentru producătorii brazilieni de reclame: ruta Inmetro, 127/220 V",
+    "desc": "Inmetro 231/2026 certifică corpul de iluminat, nu modulul gol; 127/220 V 60 Hz, Santos în 32–42 zile, NCM 9405.42.00 cu ICMS-ST.",
+    "h1": "Module LED injectate și bare pentru casete luminoase pentru piața braziliană de reclame",
+    "lead": "Atelierul brazilian de reclame cumpără după preț până la primul control și apoi după factură. Modulul este o componentă; caseta în care intră este corpul de iluminat, iar pe aceea o înregistrează Inmetro. Vama citește și linia NCM înainte de catalogul tău.",
+    "sections": [
+     {
+      "h": "Modulul este piesă, caseta este corpul de iluminat",
+      "p": "Portaria Inmetro 231/2026 unifică certificarea lămpilor și corpurilor LED: produsele deja certificate pot fi înregistrate din 5 mai 2026, iar din 5 mai 2030 fiecare lampă și corp vândut în Brazilia trebuie să respecte cerințele și să poarte eticheta ENCE. Un modul gol de 12 sau 24 V este componentă și nu se înregistrează. Două deschideri contează pentru producătorul de reclame: corpurile făcute la comandă pentru un proiect profesional anume și neexpuse spre vânzare trebuie să îndeplinească cerințele tehnice din anexa I, dar sunt scutite de certificare și înregistrare; iar corpurile de iluminat public pe stâlp rămân sub Portaria 62/2022, care cere IP66 la compartimentele de LED, optică și driver. Temperatura de culoare trebuie să fie între 1 800 și 6 500 K conform ANSI C78.377 — un alb de 7 500 K nu se poate vinde aici."
+     },
+     {
+      "h": "127 V, 220 V și 60 Hz: un singur driver le acoperă",
+      "p": "Brazilia funcționează la 127 V și 220 V la 60 Hz, adesea în același oraș, iar prizele sunt tip N conform NBR 14136. Un driver de 100–240 V și 50/60 Hz acoperă ambele tensiuni cu un singur cod; un modul gândit pentru 50 Hz va lucra mai cald decât calculul la 60 Hz. La 127 V curentul se dublează față de 220 V la aceeași putere, așa că alimentarea benzii, curentul conectorilor și numărul punctelor de injecție se dimensionează după tensiunea cea mai mică din șantier, nu după cea mai mare."
+     },
+     {
+      "h": "Custo Brasil: II, IPI, PIS/COFINS și ICMS-ST",
+      "p": "Corpurile LED stau la NCM 9405.42.00: taxă de import 16,2%, IPI 9,75%, PIS și COFINS-Importação împreună 11,75%, plus ICMS cu substituție fiscală în majoritatea statelor, colectat la frontieră pe un cod CEST. ICMS plătit la import este recuperabil dacă importatorul are înregistrare în stat; restul nu. Reforma IBS/CBS este în tranziție, așa că cere brokerului cClassTrib valabil înainte de a cotiza. Declară 9405.42.00 cu fișa tehnică atașată — o linie NCM greșită costă mai mult decât transportul."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Modulele LED au nevoie de certificare Inmetro pentru a intra în Brazilia?",
+      "a": "Ca module, nu. 231/2026 acoperă lămpi și corpuri de iluminat, iar eticheta ENCE vine cu înregistrarea. Corpurile făcute la comandă pentru un proiect profesional sunt scutite de certificare, dar trebuie să respecte anexa I, iar din 5 mai 2030 conformarea este obligatorie pentru toți."
+     },
+     {
+      "q": "Comand 127 V sau 220 V pentru Brazilia?",
+      "a": "Niciuna exclusiv: specifică un driver de 100–240 V, 50/60 Hz și un cod acoperă toată țara. Dimensionează alimentarea și conectorii la 127 V, unde curentul se dublează, și ține driverul izolat Clasa 2 pentru instalații cu priză tip N."
+     },
+     {
+      "q": "Cât durează până la Santos?",
+      "a": "32 până la 42 de zile port-port pe servicii directe, apoi cinci până la zece zile de vamă înainte de transportul rutier. Planifică șase săptămâni ușă la ușă și rar vei întârzia."
+     },
+     {
+      "q": "Taxele braziliene sunt un cost real?",
+      "a": "Taxa de import, IPI și PIS/COFINS da. ICMS la import este recuperabil cu înregistrare în stat, iar ICMS-ST este deja inclus în prețul de revânzare. Cere costul la destinație cu codul CEST menționat, nu un singur procent."
+     }
+    ]
+   },
+   "he": {
+    "title": "מודולי LED ליצרני שלטים בברזיל: מסלול Inmetro, 127/220V",
+    "desc": "Inmetro 231/2026 מאשר גוף תאורה ולא מודול חשוף; 127/220V 60Hz, סנטוס ב-32–42 ימים, NCM 9405.42.00 עם ICMS-ST בגבול.",
+    "h1": "מודולי LED ביציקת הזרקה ומוטות לתיבות תאורה לשוק השלטים בברזיל",
+    "lead": "בית מלאכה ברזילאי לשלטים קונה לפי מחיר עד הבדיקה הראשונה, ואחריה לפי חשבונית. המודול הוא רכיב; התיבה שאליה הוא נכנס היא גוף התאורה, ואותה Inmetro רושם. גם המכס קורא את שורת ה-NCM לפני הקטלוג שלך.",
+    "sections": [
+     {
+      "h": "המודול הוא רכיב, תיבת השלט היא גוף התאורה",
+      "p": "צו Inmetro 231/2026 מאחד את אישור המנורות וגופי התאורה LED: מוצרים שכבר אושרו יכולים להירשם מ-5 במאי 2026, ומ-5 במאי 2030 כל מנורה וגוף תאורה הנמכרים בברזיל חייבים לעמוד בדרישות ולשאת תווית ENCE. מודול חשוף של 12 או 24 וולט הוא רכיב ואינו נרשם. שני פתחים חשובים ליצרן שלטים: גופי תאורה שנבנים לפי הזמנה לפרויקט מקצועי מוגדר ואינם מוצעים למכירה חייבים לעמוד בדרישות הטכניות בנספח I אך פטורים מאישור ורישום; וגופי תאורה לתאורת רחוב על עמודים נשארים תחת Portaria 62/2022, הדורש IP66 בתאי LED, אופטיקה ודרייבר. טמפרטורת הצבע חייבת להיות בין 1 800 ל-6 500 K לפי ANSI C78.377 — לבן 7 500 K אינו ניתן למכירה כאן."
+     },
+     {
+      "h": "127V, 220V ו-60Hz: דרייבר אחד מכסה הכול",
+      "p": "ברזיל פועלת ב-127V וב-220V בתדר 60Hz, לעיתים באותה עיר, והשקעים מסוג N לפי NBR 14136. דרייבר בטווח 100–240V ו-50/60Hz מכסה את שתי הרשתות בקטלוג אחד; מעגל שתוכנן ל-50Hz יעבוד חם מהחישוב ב-60Hz. ב-127V הזרם כפול מאשר ב-220V באותה הספק, ולכן הזנת הפס, דירוג המחברים ומספר נקודות ההזנה נקבעים לפי המתח הנמוך באתר ולא לפי הגבוה."
+     },
+     {
+      "h": "עלות ברזיל: II, IPI, PIS/COFINS ו-ICMS-ST",
+      "p": "גופי תאורה LED נמצאים תחת NCM 9405.42.00: מכס יבוא 16.2%, IPI 9.75%, PIS ו-COFINS-Importação ביחד 11.75%, ועוד ICMS בתחליף מס ברוב המדינות, נגבה בגבול לפי קוד CEST. ICMS ששולם ביבוא ניתן לניכוי אם ליבואן יש רישום במדינה; השאר לא. רפורמת IBS/CBS בתקופת מעבר, ולכן בקש מהעמלן את קוד cClassTrib העדכני לפני תמחור. הצהר 9405.42.00 עם גיליון הנתונים — שורת NCM שגויה עולה יותר מההובלה."
+     }
+    ],
+    "faq": [
+     {
+      "q": "האם מודולי LED זקוקים לאישור Inmetro כדי להיכנס לברזיל?",
+      "a": "כמודולים לא. 231/2026 עוסק במנורות ובגופי תאורה, והרישום הוא שנושא את תווית ENCE. גופי תאורה בהזמנה לפרויקט מקצועי פטורים מאישור אך חייבים בנספח I, ומ-5 במאי 2030 העמידה בדרישות חובה לכולם."
+     },
+     {
+      "q": "להזמין 127V או 220V לברזיל?",
+      "a": "לא אחד מהם בלבד: הגדר דרייבר 100–240V ו-50/60Hz וקוד אחד מכסה את המדינה. חשב הזנה ומחברים לפי 127V, שם הזרם כפול, והשאר את הדרייבר מבודד Class 2 להתקנות בשקע מסוג N."
+     },
+     {
+      "q": "כמה זמן לסנטוס?",
+      "a": "32 עד 42 ימים מנמל לנמל בשירות ישיר, ואחר כך חמישה עד עשרה ימים של מכס לפני הקטע היבשתי. תכנן שישה שבועות מדלת לדלת וכמעט לא תאחר."
+     },
+     {
+      "q": "האם המסים הברזילאיים הם עלות אמיתית?",
+      "a": "מכס, IPI ו-PIS/COFINS כן. ICMS ביבוא ניתן לניכוי עם רישום במדינה, ו-ICMS-ST כבר כלול במחיר המכירה החוזרת. בקש עלות עד היעד עם קוד CEST, לא אחוז בודד."
+     }
+    ]
+   },
+   "el": {
+    "title": "Μονάδες LED για βραζιλιάνικα εργαστήρια πινακίδων: διαδρομή Inmetro, 127/220 V",
+    "desc": "Το Inmetro 231/2026 πιστοποιεί το φωτιστικό, όχι τη γυμνή μονάδα· 127/220 V 60 Hz, Σάντος σε 32–42 ημέρες, NCM 9405.42.00 με ICMS-ST.",
+    "h1": "Μονάδες LED από έγχυση και μπάρες για φωτεινά κουτιά στη βραζιλιάνικη αγορά πινακίδων",
+    "lead": "Το βραζιλιάνικο εργαστήριο πινακίδων αγοράζει με κριτήριο την τιμή μέχρι τον πρώτο έλεγχο και μετά με κριτήριο το τιμολόγιο. Η μονάδα είναι εξάρτημα· το κουτί στο οποίο μπαίνει είναι το φωτιστικό, και αυτό καταχωρίζει το Inmetro. Και το τελωνείο διαβάζει τη γραμμή NCM πριν από τον κατάλογό σας.",
+    "sections": [
+     {
+      "h": "Η μονάδα είναι εξάρτημα, το κουτί είναι το φωτιστικό",
+      "p": "Η Portaria Inmetro 231/2026 ενοποιεί την πιστοποίηση λαμπτήρων και φωτιστικών LED: όσα είναι ήδη πιστοποιημένα μπορούν να καταχωριστούν από τις 5 Μαΐου 2026, και από τις 5 Μαΐου 2030 κάθε λαμπτήρας και φωτιστικό που πωλείται στη Βραζιλία πρέπει να συμμορφώνεται και να φέρει την ένδειξη ENCE. Μια γυμνή μονάδα 12 ή 24 V είναι εξάρτημα και δεν καταχωρίζεται. Δύο παράθυρα μετρούν στον κατασκευαστή πινακίδων: φωτιστικά που κατασκευάζονται κατά παραγγελία για συγκεκριμένο επαγγελματικό έργο και δεν προσφέρονται προς πώληση πρέπει να πληρούν τις τεχνικές απαιτήσεις του Παραρτήματος I αλλά απαλλάσσονται από πιστοποίηση και καταχώριση· και φωτιστικά οδοφωτισμού σε ιστούς παραμένουν υπό την Portaria 62/2022, που ζητά IP66 στα διαμερίσματα LED, οπτικής και οδηγού. Η θερμοκρασία χρώματος πρέπει επίσης να είναι 1 800–6 500 K κατά ANSI C78.377 — λευκό 7 500 K δεν πωλείται εδώ."
+     },
+     {
+      "h": "127 V, 220 V και 60 Hz: ένας οδηγός καλύπτει και τα τρία",
+      "p": "Η Βραζιλία λειτουργεί στα 127 V και 220 V στα 60 Hz, συχνά στην ίδια πόλη, και οι πρίζες είναι τύπου N κατά NBR 14136. Οδηγός 100–240 V και 50/60 Hz καλύπτει και τα δύο δίκτυα με έναν κωδικό· κύκλωμα σχεδιασμένο για 50 Hz θα δουλέψει θερμότερα από τον υπολογισμό στα 60 Hz. Στα 127 V το ρεύμα διπλασιάζεται σε σχέση με τα 220 V για την ίδια ισχύ, άρα τροφοδοσία ταινίας, ονομαστικό ρεύμα βυσμάτων και αριθμός σημείων τροφοδοσίας υπολογίζονται με τη χαμηλότερη τάση του έργου, όχι την υψηλότερη."
+     },
+     {
+      "h": "Κόστος Βραζιλίας: II, IPI, PIS/COFINS και ICMS-ST",
+      "p": "Τα φωτιστικά LED βρίσκονται στη NCM 9405.42.00: δασμός εισαγωγής 16,2%, IPI 9,75%, PIS και COFINS-Importação συνολικά 11,75%, συν ICMS με υποκατάσταση φόρου στις περισσότερες πολιτείες, που εισπράττεται στα σύνορα βάσει κωδικού CEST. Το ICMS της εισαγωγής εκπίπτει αν ο εισαγωγέας έχει πολιτειακή εγγραφή· τα υπόλοιπα όχι. Η μεταρρύθμιση IBS/CBS είναι σε μεταβατική φάση, ζητήστε από τον εκτελωνιστή τον ισχύοντα cClassTrib πριν κοστολογήσετε. Δηλώστε 9405.42.00 με το φύλλο δεδομένων συνημμένο — μια λάθος γραμμή NCM κοστίζει περισσότερο από το ναύλο."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Χρειάζονται οι μονάδες LED πιστοποίηση Inmetro για να μπουν στη Βραζιλία;",
+      "a": "Ως μονάδες όχι. Η 231/2026 αφορά λαμπτήρες και φωτιστικά, και η καταχώριση φέρει την ένδειξη ENCE. Φωτιστικά κατά παραγγελία για συγκεκριμένο επαγγελματικό έργο απαλλάσσονται από πιστοποίηση αλλά τηρούν το Παράρτημα I, και από τις 5 Μαΐου 2030 η συμμόρφωση είναι υποχρεωτική για όλους."
+     },
+     {
+      "q": "Να παραγγείλω 127 V ή 220 V για τη Βραζιλία;",
+      "a": "Κανένα αποκλειστικά: ορίστε οδηγό 100–240 V, 50/60 Hz και ένας κωδικός καλύπτει τη χώρα. Υπολογίστε τροφοδοσία και βύσματα στα 127 V όπου το ρεύμα διπλασιάζεται, και κρατήστε τον οδηγό απομονωμένο Class 2 για εγκαταστάσεις σε πρίζα τύπου N."
+     },
+     {
+      "q": "Πόσο διαρκεί μέχρι το Σάντος;",
+      "a": "32 έως 42 ημέρες από λιμάνι σε λιμάνι σε απευθείας γραμμές, έπειτα πέντε έως δέκα ημέρες τελωνείο πριν από το οδικό σκέλος. Σχεδιάστε έξι εβδομάδες από πόρτα σε πόρτα και σπάνια θα αργήσετε."
+     },
+     {
+      "q": "Είναι οι βραζιλιάνικοι φόροι πραγματικό κόστος;",
+      "a": "Ο δασμός, το IPI και το PIS/COFINS ναι. Το ICMS εισαγωγής εκπίπτει με πολιτειακή εγγραφή, και το ICMS-ST περιλαμβάνεται ήδη στην τιμή μεταπώλησης. Ζητήστε κόστος μέχρι αποθήκης με τον κωδικό CEST δηλωμένο, όχι ένα ποσοστό."
+     }
+    ]
+   }
+  }
  }
 ]
