@@ -59,12 +59,19 @@ const robots = noindex || !live;
    the body keep the full sentence. The brand is added after the trim and only when the
    trimmed title still fits with it, so a qualifier is never traded for the brand; when the
    title already carries an em dash the brand takes a middle dot instead of a second dash. */
-const brandTail = (t: string) => {
-  if (t.includes('LEDLEON')) return t;
-  const sep = / [—–] /.test(t) ? ' · ' : ' — ';
-  return t.length + sep.length + 'LEDLEON'.length <= 62 ? t + sep + 'LEDLEON' : t;
-};
-const headTitle = brandTail(metaTitle(title.includes('LEDLEON') ? title : `${title} — LEDLEON`));
+/* A search result shows about 60 characters. The brand goes on only when it fits without
+   touching the page phrase: cutting "…din Australia" down to "…din" to make room for the
+   brand produced two markets sharing one title, which is worse than a title without the
+   brand. When the whole thing does not fit, the phrase alone is trimmed on a boundary. */
+const TITLE_MAX = 60;
+const headTitle = (() => {
+  const raw = title.trim();
+  if (raw === '') return 'LEDLEON';
+  if (raw.includes('LEDLEON')) return metaTitle(raw, TITLE_MAX);
+  const sep = / [—–] /.test(raw) ? ' · ' : ' — ';
+  const withBrand = `${raw}${sep}LEDLEON`;
+  return withBrand.length <= TITLE_MAX ? withBrand : metaTitle(raw, TITLE_MAX);
+})();
 const headDescription = metaDescription(description);
 
 /* Back-to-top: the label is spoken by screen readers only, so it is short and in the

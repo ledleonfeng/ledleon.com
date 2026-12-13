@@ -6,6 +6,8 @@ import { localizePath, innerPath, type Lang } from '../../i18n/routes';
 import { sceneIdForTag } from '../../lib/scene';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
+import NoteLinks from '../sections/NoteLinks.astro';
+import { SERIES_NOTES } from '../../lib/notes';
 
 interface Props {
   lang: Lang;
@@ -108,6 +110,30 @@ const efficacy = n(s.efficacyLmW) ? `${n(s.efficacyLmW)} ${sk(lang, 'sku.unit.lm
 const beam = s.beamDeg ?? null;
 const size = dim(s.dimensionsMm);
 const ip = d.specs.ip.length ? d.specs.ip.join(' / ') : null;
+
+/* Which notes this particular model should send a reader to. Until now the link only ran one way:
+   a note pointed at the model, the model pointed at nothing but its siblings and the tools.
+   The picks follow the datasheet rather than the calendar — a 4 W IP68 module and a 0.36 W IP65
+   module rarely have the same next question — and fall back to the series list so a new model
+   without an obvious hook still gets three sensible reads. */
+const notePicks: string[] = [];
+const pushNote = (id: string) => {
+  if (!notePicks.includes(id)) notePicks.push(id);
+};
+const colorCodes = (d.colors ?? []).join(' ');
+if (s.ip.some((v) => v.includes('68'))) pushNote('ip68-conditions');
+else if (s.ip.some((v) => v.includes('67') || v.includes('65'))) pushNote('ip65-vs-ip67');
+/* Single-colour options (R/G/B/Y as separate modules) are not an RGB run — only a model that
+   actually ships a combined RGB package gets the wiring note. */
+if (/RGB/i.test(colorCodes)) pushNote('rgb-wiring');
+if ((s.powerW ?? 0) >= 1) pushNote('driver-derating');
+if (s.voltage.some((v) => v.includes('24'))) pushNote('12v-vs-24v');
+if (d.series === 'light-box-bars') pushNote('face-brightness');
+if (d.series === 'led-modules') pushNote('module-vs-bar');
+if (s.beamDeg && parseFloat(s.beamDeg) >= 170) pushNote('lens-choice');
+if (d.series === 'power-supplies') pushNote('power-supply-matching');
+for (const id of SERIES_NOTES[d.series] ?? []) pushNote(id);
+const skuNotes = notePicks.slice(0, 3);
 
 const vars = {
   power: power ?? na,
@@ -472,6 +498,8 @@ const faqLd = {
     </section>
   )
 }
+
+<NoteLinks lang={lang} ids={skuNotes} />
 
 <CTABand lang={lang} defaultSeries={d.series} />
 

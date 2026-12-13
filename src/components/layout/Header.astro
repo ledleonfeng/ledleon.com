@@ -90,11 +90,13 @@ const currentSeries = isProducts ? (bare.split('/')[2] || '') : '';
     </ul>
 
     <div class="nav-right">
+      {/* The icon repeats the menu entry above, so it keeps the visual `is-active` state but not
+          `aria-current`: two "current page" markers for one destination make a screen reader
+          announce the site as being on the same page twice. */}
       <a
         class:list={['nav-search', { 'is-active': isSearch }]}
         href={innerPath('/search/', lang)}
         aria-label={searchLabel}
-        aria-current={isSearch ? 'page' : undefined}
       >
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <circle cx="11" cy="11" r="7"></circle>

@@ -107,4 +107,24 @@ const rows = ids
   .note-rows a:focus-visible .note-t {
     color: var(--gold);
   }
+
+  /* At 390 px the eyebrow and the "all notes" link each wrap to two lines and end up
+     fighting for the same row; the link drops under the label instead. */
+  @media (max-width: 560px) {
+    .note-head {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 6px;
+      padding-bottom: 12px;
+    }
+    .note-all {
+      font-size: 11.5px;
+    }
+    .note-rows a {
+      gap: 10px;
+    }
+    .note-t {
+      font-size: 14.5px;
+    }
+  }
 </style>

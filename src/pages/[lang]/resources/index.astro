@@ -2,9 +2,8 @@
 import type { GetStaticPaths } from 'astro';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ResourcesPage from '../../../components/pages/ResourcesPage.astro';
-import { LANGS, localizePath, type Lang, readyLangs } from '../../../i18n/routes';
+import { LANGS, type Lang, readyLangs } from '../../../i18n/routes';
 import { rz } from '../../../i18n/resources';
-import { SITE } from '../../../lib/seo';
 
 export const getStaticPaths = (() =>
   LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
@@ -15,14 +14,6 @@ interface Props {
 const { lang } = Astro.props;
 
 const title = `${rz(lang, 'res.title')} — LEDLEON`;
-const breadcrumb = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: rz(lang, 'crumbs.home'), item: `${SITE}${localizePath('/', lang)}` },
-    { '@type': 'ListItem', position: 2, name: rz(lang, 'crumbs.resources'), item: `${SITE}${localizePath('/resources/', lang)}` },
-  ],
-};
 ---
 
 <BaseLayout
@@ -31,7 +22,6 @@ const breadcrumb = {
   description={rz(lang, 'res.lead')}
   path="/resources/"
   langs={readyLangs('notes')}
-  schemaExtra={[breadcrumb]}
 >
   <ResourcesPage lang={lang} />
 </BaseLayout>

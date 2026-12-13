@@ -461,6 +461,19 @@ span[id] {
   font-size: 16px;
 }
 
+/* The button is 40×38 so it fits beside the locale code even at 320 px, but a thumb needs
+   44 px. The extra ring is an invisible hit-area overlay, not a bigger box, so nothing in
+   the header moves. */
+.burger {
+  position: relative;
+}
+
+.burger::after {
+  content: '';
+  position: absolute;
+  inset: -4px -3px;
+}
+
 /* ---------- hero ---------- */
 .hero {
   position: relative;

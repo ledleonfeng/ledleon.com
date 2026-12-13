@@ -3,10 +3,7 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import ArticlePage from '../../../components/pages/ArticlePage.astro';
-import { LANGS, localizePath, type Lang, readyLangs } from '../../../i18n/routes';
-import { at } from '../../../i18n/article';
-import { t } from '../../../i18n/ui';
-import { SITE } from '../../../lib/seo';
+import { LANGS, type Lang, readyLangs } from '../../../i18n/routes';
 
 export const getStaticPaths = (async () => {
   const list = await getCollection('articles');
@@ -26,21 +23,6 @@ const { lang, article } = Astro.props;
 
 const title = article.title[lang] ?? article.title.en;
 const description = article.standfirst[lang] ?? article.standfirst.en;
-
-const breadcrumb = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: t(lang, 'nav.home'), item: `${SITE}${localizePath('/', lang)}` },
-    { '@type': 'ListItem', position: 2, name: at(lang, 'art.crumbs'), item: `${SITE}${localizePath('/resources/', lang)}` },
-    {
-      '@type': 'ListItem',
-      position: 3,
-      name: title,
-      item: `${SITE}${localizePath(`/resources/${article.id}/`, lang)}`,
-    },
-  ],
-};
 ---
 
 <BaseLayout
@@ -49,7 +31,6 @@ const breadcrumb = {
   description={description}
   path={`/resources/${article.id}/`}
   langs={readyLangs('notes')}
-  schemaExtra={[breadcrumb]}
 >
   <ArticlePage lang={lang} article={article} />
 </BaseLayout>

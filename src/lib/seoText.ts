@@ -12,7 +12,10 @@
  * are shortened, and never below a length that keeps the keyword phrase whole.
  */
 
-const CJK = /[\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uac00-\ud7af]/;
+/* Scripts written without spaces between words. Thai is in here for the same reason as the
+   Han/Kana/Hangul ranges: a space-based word cut finds no space and returns the string
+   unchanged, so the title ran one character past its budget. */
+const CJK = /[\u0e00-\u0e7f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uac00-\ud7af]/;
 const SEPARATORS = [' — ', ' – ', ' | ', ': ', ' · ', ' — ', '، '];
 
 function tidy(s: string): string {

@@ -6,16 +6,6 @@ import { asksUi } from '../../../i18n/asks';
 
 const title = `${asksUi.en['ask.title']} — LEDLEON`;
 const description = asksUi.en['ask.lead'];
-
-const breadcrumb = {
-  '@context': 'https://schema.org',
-  '@type': 'BreadcrumbList',
-  itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://ledleon.com/' },
-    { '@type': 'ListItem', position: 2, name: 'Technical Q&A', item: 'https://ledleon.com/resources/' },
-    { '@type': 'ListItem', position: 3, name: asksUi.en['ask.title'], item: 'https://ledleon.com/resources/questions/' },
-  ],
-};
 ---
 
 <BaseLayout
@@ -24,7 +14,6 @@ const breadcrumb = {
   description={description}
   path="/resources/questions/"
   langs={readyLangs('notes')}
-  schemaExtra={[breadcrumb]}
 >
   <AskPage lang="en" />
 </BaseLayout>
