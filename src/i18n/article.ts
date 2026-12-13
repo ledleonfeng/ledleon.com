@@ -236,3 +236,18 @@ const PL_ART: Dict = {
 };
 
 Object.assign(articleUi, { pl: { ...(articleUi.pl ?? {}), ...PL_ART } });
+
+/* CS_WAVE */
+const CS_ART: Record<string, string> = {
+  "art.crumbs": "Technické poznámky",
+  "art.inShort": "Stručně",
+  "art.faq": "Na co to odpovídá",
+  "art.related": "Souvisí s",
+  "art.relatedLead": "Stránky, kde se tyto hodnoty specifikují.",
+  "art.min": "min čtení",
+  "art.back": "Všechny technické dotazy",
+  "art.more": "Další technické poznámky",
+  "art.moreLead": "Jedna otázka na poznámku, odpovězená z normy a z výkresu, ne z katalogu.",
+};
+Object.assign(articleUi, { cs: { ...(articleUi.cs ?? {}), ...CS_ART } });
+

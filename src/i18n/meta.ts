@@ -106,3 +106,9 @@ const PL_HOME_META = {
 };
 
 homeMeta.pl = PL_HOME_META;
+
+homeMeta.cs = {
+  title: "LEDLEON — vstřikované LED moduly a osvětlení reklamy",
+  description:
+    "Vstřikované LED moduly pro prostorová písma a světelné skříně. IP65–IP68, až 180 lm/W, L70 nad 50 000 h. Devět výrobních hal, více než 100 linek, UL / CE / RoHS.",
+};

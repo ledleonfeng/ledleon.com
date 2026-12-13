@@ -303,3 +303,30 @@ CALC_FAQ[0].q.pl = PL_CALC['calc.faq1q'];
 CALC_FAQ[0].a.pl = PL_CALC['calc.faq1a'];
 CALC_FAQ[1].q.pl = PL_CALC['calc.faq2q'];
 CALC_FAQ[1].a.pl = PL_CALC['calc.faq2a'];
+
+/* CS_WAVE */
+((DICT['calc.crumb'] ?? {}) as Record<string, string>).cs = 'Nástroje';
+((DICT['calc.title'] ?? {}) as Record<string, string>).cs = 'Kolik LED modulů potřebuji? — kalkulačka rozteče a počtu';
+((DICT['calc.desc'] ?? {}) as Record<string, string>).cs = 'Zadejte šířku, výšku a hloubku skříně: dostanete rozteč, počet modulů, počet větví, zátěž ve wattech a velikost zdroje. Výchozí bod pro optiku 160°, rozteč lze upravit.';
+((DICT['calc.h1'] ?? {}) as Record<string, string>).cs = 'Rozteč, počet a zátěž — ze tří čísel';
+((DICT['calc.lead'] ?? {}) as Record<string, string>).cs = 'Pravidlo níže platí pro optiku 160°: začněte roztečí v milimetrech rovnou hloubce skříně v milimetrech. Užší optika dovolí větší odstup — upravte rozteč a počet se přepočítá.';
+((DICT['calc.w'] ?? {}) as Record<string, string>).cs = 'Šířka skříně (mm)';
+((DICT['calc.h'] ?? {}) as Record<string, string>).cs = 'Výška skříně (mm)';
+((DICT['calc.depth'] ?? {}) as Record<string, string>).cs = 'Hloubka (mm)';
+((DICT['calc.watt'] ?? {}) as Record<string, string>).cs = 'Watty na modul';
+((DICT['calc.pitch'] ?? {}) as Record<string, string>).cs = 'Rozteč (mm)';
+((DICT['calc.results'] ?? {}) as Record<string, string>).cs = 'Výsledek';
+((DICT['calc.rPitch'] ?? {}) as Record<string, string>).cs = 'Použitá rozteč';
+((DICT['calc.rModules'] ?? {}) as Record<string, string>).cs = 'Moduly';
+((DICT['calc.rStrings'] ?? {}) as Record<string, string>).cs = 'Větve po 30';
+((DICT['calc.rWatts'] ?? {}) as Record<string, string>).cs = 'Zátěž';
+((DICT['calc.rPsu'] ?? {}) as Record<string, string>).cs = 'Zdroj s 80 % rezervou';
+((DICT['calc.note'] ?? {}) as Record<string, string>).cs = 'Počet, ne světelný návrh. Luxy na akrylátu závisí na difuzoru a materiálu čela; pokud musí čelo splnit klientem danou hodnotu luxů, pošlete geometrii a zkontrolujeme ji proti datovému listu.';
+((DICT['calc.cta'] ?? {}) as Record<string, string>).cs = 'Projděte to s námi';
+((DICT['calc.faqTitle'] ?? {}) as Record<string, string>).cs = 'Dvě věci, které kalkulačka nemůže vědět';
+((DICT['calc.related'] ?? {}) as Record<string, string>).cs = 'Aritmetika za pravidlem: hloubka určuje rozteč';
+CALC_FAQ[0].q.cs = 'Proč počet skočí, když změním hloubku?';
+CALC_FAQ[0].a.cs = 'Rozteč sleduje hloubku a počet sleduje druhou mocninu rozteče: při poloviční hloubce vyjde na stejné čelo zhruba čtyřnásobek modulů. To je aritmetika, kterou tenká skříň trestá.';
+CALC_FAQ[1].q.cs = 'Je ve výsledku zdroj i kabel?';
+CALC_FAQ[1].a.cs = 'Řádek zátěže vám dá velikost zdroje s 20 % rezervou; kabel, konektory a počet zdrojů na skříň se cení podle projektu, protože průřez určuje délka vedení.';
+/* CS_SAFE */

@@ -768,3 +768,45 @@ const PL_RFQ: Dict = {
 };
 rfqUi.pl = { ...(rfqUi.pl ?? {}), ...PL_RFQ };
 
+/* CS_WAVE */
+const CS_RFQ: Record<string, string> = {
+  "rfq.title": "Řekněte nám, co stavíte",
+  "rfq.name": "Jméno",
+  "rfq.company": "Společnost",
+  "rfq.email": "E-mail",
+  "rfq.whatsapp": "WhatsApp",
+  "rfq.country": "Trh / země",
+  "rfq.product": "Produktová řada",
+  "rfq.quantity": "Množství (ks)",
+  "rfq.message": "Aplikace, rozměr, termín",
+  "rfq.ph.name": "Vaše jméno",
+  "rfq.ph.company": "Reklamní firma, distributor…",
+  "rfq.ph.email": "vy@firma.cz",
+  "rfq.ph.whatsapp": "+420 …",
+  "rfq.ph.country": "Česko",
+  "rfq.ph.quantity": "2000",
+  "rfq.ph.message": "Prostorová písma 800 mm, hloubka 60 mm, 24 V, potřebuji 3 000 K…",
+  "rfq.select.none": "Ještě nevím — poraďte mi",
+  "rfq.submit": "Odeslat poptávku",
+  "rfq.sending": "Odesílám…",
+  "rfq.note": "Jedna odpověď do jednoho pracovního dne. Žádný newsletter, žádné předávání vašich údajů.",
+  "rfq.or": "Raději píšete přímo?",
+  "rfq.required": "povinné",
+  "rfq.ok.title": "Poptávka přijata",
+  "rfq.ok.body": "Leon odpovídá do jednoho pracovního dne, obvykle se dvěma až třemi modely a odhadem ceny včetně dopravy.",
+  "rfq.ok.again": "Poslat další poptávku",
+  "rfq.err.title": "Nepodařilo se odeslat",
+  "rfq.err.body": "Nic se neztratilo — použijte e-mail nebo WhatsApp níže, hned to převezmeme.",
+  "err.name_required": "Doplňte prosím jméno.",
+  "err.name_too_long": "To jméno je příliš dlouhé.",
+  "err.email_invalid": "Tento e-mail vypadá neúplně.",
+  "err.contact_required": "Doplňte e-mail nebo číslo WhatsApp.",
+  "err.phone_invalid": "Pouze číslice, mezery, + ( ) -.",
+  "err.quantity_invalid": "Pouze čísla, např. 2000.",
+  "err.company_too_long": "Název společnosti je příliš dlouhý.",
+  "err.rate_limited": "Příliš mnoho pokusů. Použijte prosím e-mail nebo WhatsApp.",
+  "err.captcha_failed": "Ověření selhalo. Použijte prosím e-mail nebo WhatsApp.",
+  "err.generic": "Chyba sítě. Použijte prosím e-mail nebo WhatsApp.",
+};
+rfqUi.cs = { ...(rfqUi.cs ?? {}), ...CS_RFQ };
+

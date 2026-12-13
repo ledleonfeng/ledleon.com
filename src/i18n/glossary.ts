@@ -287,3 +287,22 @@ for (const key of Object.keys(PL_GLOSSARY)) {
   const row = DICT[key];
   if (row) row.pl = PL_GLOSSARY[key];
 }
+
+/* CS_GLOSS */
+const CS_GLOSS: Record<string, string> = {
+  "gl.crumb": "Slovník pojmů",
+  "gl.title": "Slovník LED reklamy — slova, která používají odběratelé i inspektoři",
+  "gl.desc": "Šestnáct pojmů, které rozhodují objednávku osvětlení reklamy: modul, SMD, COB, optika, vyzařovací úhel, rozteč, účinnost, CCT, CRI, bin, IP, L70, zdroje CV a CC, úbytek napětí, hloubka korpusu.",
+  "gl.lead": "Každé heslo je jedna věta, kterou můžete vložit do nabídky nebo do e-mailu inspektorovi. Kde číslo závisí na vaší geometrii, heslo to řekne, místo aby uvedlo univerzální hodnotu.",
+  "gl.more": "Přečíst poznámku",
+  "gl.g1": "Modul a optika",
+  "gl.g2": "Světlo a barva",
+  "gl.g3": "Těsnost a životnost",
+  "gl.g4": "Elektro a montáž",
+  "gl.indexDesc": "Šestnáct pojmů osvětlení reklamy na jedné stránce: modul, vyzařovací úhel, rozteč, účinnost, CCT, CRI, bin, IP, L70, zdroje CV/CC, úbytek napětí a hloubka korpusu — každý v jedné praktické větě.",
+};
+for (const key of Object.keys(CS_GLOSS)) {
+  const row = DICT[key];
+  if (row) row.cs = CS_GLOSS[key];
+}
+/* CS_SAFE */

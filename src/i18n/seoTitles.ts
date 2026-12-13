@@ -444,6 +444,17 @@ RAW_HUB_SEO.tools.nl = {
   desc: 'Vier calculators, zonder registratie en zonder e-mail: hoeveel modules een reclame nodig heeft, de spanningsval over een lijn, de voeding met derating, en de kleinste kabel die 5 % houdt.',
 };
 
+/* CS_WAVE */
+RAW_SERIES_TAIL["led-modules"].cs = "12/24 V, úhel 160°, 0,36–4 W";
+RAW_SERIES_TAIL["light-box-bars"].cs = "DC 24 V, difuzní optika 170°";
+RAW_SERIES_TAIL["led-strips"].cs = "COB, RGB a neon, IP20–IP67";
+RAW_SERIES_TAIL["power-supplies"].cs = "zalisované i v krabici, 12/24 V";
+RAW_SERIES_TAIL["lenses-accessories"].cs = "vyzařovací úhly, klipy a těsnění";
+RAW_SERIES_TAIL["custom-oem"].cs = "vaše CCT, korpus a etiketa";
+RAW_HUB_SEO.products.cs = { title: "LED produkty pro reklamu: moduly, lišty, pásky a zdroje", desc: "Šest řad z jedné výroby: vstřikované LED moduly 12/24 V, lišty do světelných skříní, pásky a neon, vodotěsné zdroje, optika a zakázkové OEM série." };
+RAW_HUB_SEO.applications.cs = { title: "LED moduly do světelných skříní, prostorových písem a výloh", desc: "Čtyři průvodce aplikacemi: který modul, jaká rozteč a hloubka pro světelné skříně, prostorová písma, výlohy a architektonické osvětlení — s čísly za každou volbou." };
+RAW_HUB_SEO.tools.cs = { title: "LED kalkulačky: počet modulů, úbytek napětí, zdroj, kabel", desc: "Čtyři kalkulačky bez registrace a bez e-mailu: kolik modulů reklama potřebuje, jaký úbytek vznikne na vedení, dimenzování zdroje s rezervou a nejmenší kabel, který udrží 5 %." };
+
 export const SERIES_TAIL: Record<string, Record<Lang, string>> = cleanDictMap(RAW_SERIES_TAIL);
 export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> =
   cleanDictMap(RAW_HUB_SEO) as Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>>;

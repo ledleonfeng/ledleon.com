@@ -589,3 +589,34 @@ const PL_SERIES: Dict = {
 };
 seriesUi.pl = { ...(seriesUi.pl ?? {}), ...PL_SERIES };
 
+/* CS_WAVE */
+const CS_SERIES: Record<string, string> = {
+  "crumbs.home": "Domů",
+  "crumbs.products": "Produkty",
+  "series.eyebrow": "Produktová řada",
+  "series.introCta": "Chci nabídku",
+  "series.overviewEyebrow": "Přehled",
+  "series.overviewTitle": "K čemu tato řada je",
+  "series.hlEyebrow": "Technické řešení",
+  "series.hlTitle": "Co rozhoduje o výsledku",
+  "series.specEyebrow": "Technický rozsah",
+  "series.specTitle": "Hodnoty napříč řadou",
+  "series.specNote": "Údaje popisují celou řadu. Každý model má vlastní datový list — vyžádejte si list modelu, který specifikujete.",
+  "series.appEyebrow": "Aplikace",
+  "series.appTitle": "Kde se používá",
+  "series.faqEyebrow": "Dotazy odběratelů",
+  "series.faqTitle": "Tři otázky, které rozhodnou objednávku",
+  "series.nextEyebrow": "Také v katalogu",
+  "series.nextTitle": "Další řady",
+  "series.allProducts": "← Všechny produktové řady",
+  "spec.power": "Příkon",
+  "spec.voltage": "Napětí",
+  "spec.efficacy": "Účinnost / typ",
+  "spec.beam": "Vyzařovací úhel",
+  "spec.ip": "Krytí",
+  "spec.cct": "Teplota chromatičnosti",
+  "series.ctaTitle": "Pošlete výkres, vrátíme seznam modelů",
+  "series.ctaLead": "Napište aplikaci, trh a množství. Odpovídáme dvěma až třemi modely, MOQ a odhadem ceny včetně dopravy do jednoho pracovního dne.",
+};
+seriesUi.cs = { ...(seriesUi.cs ?? {}), ...CS_SERIES };
+

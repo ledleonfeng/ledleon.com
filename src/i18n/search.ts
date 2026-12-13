@@ -292,3 +292,20 @@ const PL_SEARCH: Dict = {
 };
 searchUi.pl = { ...(searchUi.pl ?? {}), ...PL_SEARCH };
 
+/* CS_WAVE */
+const CS_SEARCH: Record<string, string> = {
+  "search.eyebrow": "Hledání",
+  "search.title": "Najděte model, řadu nebo aplikaci",
+  "search.lead": "Index pokrývá všechny stránky modelů, řad i aplikací, včetně hodnot z datových listů, jako je krytí IP, příkon a vyzařovací úhel.",
+  "search.aria": "Hledat na webu",
+  "search.placeholder": "TH-A4514, lišty do světelných skříní, IP68, prostorová písma…",
+  "search.submit": "Hledat",
+  "search.loading": "Hledám…",
+  "search.count": "{n} výsledků pro „{q}“",
+  "search.one": "1 výsledek pro „{q}“",
+  "search.empty": "Nic neodpovídá „{q}“. Zkuste označení modelu (TH-A4514), název řady nebo aplikaci, například „prostorová písma“.",
+  "search.hint": "Začněte kódem modelu, řadou nebo typem reklamy, kterou stavíte. Výsledky vedou přímo na stránku s údaji.",
+  "search.nojs": "Hledání potřebuje JavaScript. Každá řada je dostupná i z menu Produkty.",
+};
+searchUi.cs = { ...(searchUi.cs ?? {}), ...CS_SEARCH };
+

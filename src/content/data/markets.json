@@ -22,7 +22,8 @@
       "tr": "Amerika Birleşik Devletleri",
       "ms": "Amerika Syarikat",
       "nl": "Verenigde Staten",
-      "pl": "Stany Zjednoczone"
+      "pl": "Stany Zjednoczone",
+      "cs": "Spojené státy"
     },
     "currency": "USD",
     "mains": "120 V · 60 Hz · NEMA 5-15",
@@ -790,6 +791,44 @@
             "a": "Z magazynu w Chinach 3–5 dni lotniczo dla małego kartonu. Z zapasu w pierwszej dostawie — tego samego dnia, i dlatego namawiamy na 2–3 % zapasu."
           }
         ]
+      },
+      "cs": {
+        "title": "LED moduly pro americké reklamní firmy — UL 8750, 120 V, 30–35 dní",
+        "desc": "Skříně na 120 V, moduly UL 8750, zdroje UL 1310, FCC Part 15, HTS 9405.42 a 30–35 dní do Los Angeles nebo New Yorku. Ptejte se po certifikátu, ne po brožuře.",
+        "h1": "Vstřikované LED moduly a lišty do světelných skříní pro americký trh",
+        "lead": "Americká reklamní firma nakupuje podle dvou věcí: zda modul nese certifikát, který inspektor přijme, a zda skříň bude ještě po arizonském létě rovnoměrná. Na obojí odpovídají dokumenty, ne fotka vzorku.",
+        "sections": [
+          {
+            "h": "120 V vzniká ve zdroji, ne v modulu",
+            "p": "Naše moduly jedou na 12 nebo 24 V DC; strana 120 V / 60 Hz je certifikovaný zdroj ve skříni. UL 8750 kryje modul a UL 1310 zdroj třídy 2 — vyžádejte oba listy. Modul prodaný bez listu ke zdroji je ten díl, který u inspekce propadne."
+          },
+          {
+            "h": "Co musí říct celní dokumentace",
+            "p": "Moduly pro reklamu a jejich díly spadají pod HTS 9405.42, sazba se hýbe se sekcí 301 a ročním sazebníkem, proto si číslo nechte potvrdit deklarantem, než dáte nabídku. Faktura musí popisovat zboží stejně jako celní prohlášení, jinak kontejner stojí."
+          },
+          {
+            "h": "Třicet pět dní do Los Angeles, pak vnitrozemí",
+            "p": "Počítejte 30 až 35 dní přístav–přístav a dalších 5 až 7 ve vnitrozemí. Do prvního kontejneru dejte náhradní díly: 2 až 3 % modulů a jeden zdroj na skříň stojí zlomek ceny letecké náhrady ve třetím měsíci."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Potřebuji v USA moduly s UL pro reklamu?",
+            "a": "Většina inspektorů chce u povolené reklamy komponent uznaný podle UL 8750 a certifikovaný zdroj. Neschválené moduly někde proklouznou, ale odpovědnost zůstává na montážníkovi."
+          },
+          {
+            "q": "Můžete dodat rovnou moduly na 120 V?",
+            "a": "Moduly jsou na 12 nebo 24 V DC. Pro skříň na 120 V posíláme certifikovaný zdroj konstantního napětí dimenzovaný na zátěž, takže sestava má v zásuvce 120 V a za zdrojem malé napětí."
+          },
+          {
+            "q": "Jaké clo zaplatím za LED moduly pro reklamu?",
+            "a": "HTS 9405.42 plus to, co v době vstupu platí ze sekce 301. Celní hodnotu deklarujeme skutečnou a fakturu posíláme s uvedeným řádkem HTS."
+          },
+          {
+            "q": "Jak rychle vyměníte vadný modul?",
+            "a": "Ze skladu v Číně tři až pět dní letecky u malého kartonu. Z náhrad ve vaší první zásilce hned — a proto trváme na 2 až 3 % náhrad."
+          }
+        ]
       }
     }
   },
@@ -816,7 +855,8 @@
       "tr": "Birleşik Krallık",
       "ms": "United Kingdom",
       "nl": "Verenigd Koninkrijk",
-      "pl": "Wielka Brytania"
+      "pl": "Wielka Brytania",
+      "cs": "Velká Británie"
     },
     "currency": "GBP",
     "mains": "230 V · 50 Hz · BS 1363",
@@ -1584,6 +1624,44 @@
             "a": "IP65 to praktyczne minimum dla kasetonu świecącego od lica; na wybrzeżu albo przy deszczu pędzonym przez wiatr idź w IP67. Pierwsze zawodzi przejście kablowe, nie soczewka."
           }
         ]
+      },
+      "cs": {
+        "title": "LED moduly pro britské výrobce reklamy — CE/UKCA, 230 V, 28–32 dní",
+        "desc": "Světelné skříně 230 V / 50 Hz pro britský trh: dokumentace CE nebo UKCA, BS EN 62031, RoHS, Felixstowe nebo Southampton za 28–32 dní, EORI a dovozní DPH u vašeho deklaranta.",
+        "h1": "Vstřikované LED moduly a lišty do světelných skříní pro britské výrobce reklamy",
+        "lead": "Po brexitu už britská otázka nezní „má to CE“, ale „které označení používá složka mého zákazníka“. To, plus 230 V a krytí pro přímořské podmínky, je to, podle čeho britská firma skutečně rozhoduje.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz a skříň, která potřebuje uzemnění nebo dvojitou izolaci",
+            "p": "Kovová skříň na 230 V potřebuje buď pořádné uzemnění, nebo zdroj třídy II; kovová skříň s dvoužilovým přívodem a bez země je nejčastější britská chyba v dokumentaci. Před návrhem korpusu si vyžádejte třídu zdroje."
+          },
+          {
+            "h": "CE, nebo UKCA — rozhodněte podle složky zákazníka",
+            "p": "Velká Británie u většiny osvětlovacích výrobků stále přijímá označení CE a UKCA je paralelní cesta; Severní Irsko používá UKNI. Posílejte prohlášení i protokoly a držte seznam modelů na prohlášení totožný s fakturou."
+          },
+          {
+            "h": "Felixstowe a Southampton, pak 28 až 32 dní",
+            "p": "Počítejte 28 až 32 dní do Felixstowe nebo Southamptonu. EORI potřebujete dřív, než kontejner vypluje, dovozní DPH je 20 % a vratná, jste-li plátcem, a o celním řádku pod 9405 rozhoduje britský globální sazebník."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Uznává Británie ještě označení CE?",
+            "a": "U většiny osvětlovacích výrobků Velká Británie CE nadále přijímá, UKCA je paralelní cesta; Severní Irsko je zase jiné. Rozhoduje složka shody vašeho dovozce — dodáme kteroukoli sadu."
+          },
+          {
+            "q": "Platím DPH z dovezených LED modulů?",
+            "a": "Ano, 20 % dovozní DPH na hranici, vratné v přiznání, jste-li plátcem. Clo závisí na řádku britského globálního sazebníku, obvykle pod 9405 u osvětlených reklam a jejich dílů."
+          },
+          {
+            "q": "Můžete dovézt DDP do Británie?",
+            "a": "DDP umíme nabídnout přes speditéra, ale většina britských odběratelů dává přednost DAP s vlastním EORI, aby DPH šla do jejich přiznání. Funguje obojí; řekněte to před bookingem."
+          },
+          {
+            "q": "Jaké krytí potřebuje venkovní reklama v Británii?",
+            "a": "IP65 je praktické minimum pro skříň s osvětleným čelem; u přímořských zakázek nebo deště hnaného větrem jděte na IP67. První selhává průchodka kabelu, ne optika."
+          }
+        ]
       }
     }
   },
@@ -1610,7 +1688,8 @@
       "tr": "Kanada",
       "ms": "Kanada",
       "nl": "Canada",
-      "pl": "Kanada"
+      "pl": "Kanada",
+      "cs": "Kanada"
     },
     "currency": "CAD",
     "mains": "120 V · 60 Hz · CSA plug",
@@ -2378,6 +2457,44 @@
             "a": "Około 32–38 dni do Vancouver plus 4–6 dni koleją, czyli 38–45 dni door to door. Lotniczo 5–7 dni, jeśli robota nie może czekać."
           }
         ]
+      },
+      "cs": {
+        "title": "LED moduly pro kanadské reklamní firmy — cUL/CSA, 120 V, 32–38 dní",
+        "desc": "Skříně 120 V / 60 Hz s komponenty cUL nebo CSA C22.2 No. 250.0, zdroje ICES-003, HTS 9405.42, GST 5 % a 32–38 dní do Vancouveru, Prince Rupertu nebo Montrealu.",
+        "h1": "Vstřikované LED moduly a lišty do světelných skříní pro kanadský trh",
+        "lead": "Kanada vypadá na zdi jako USA a na hranici se chová jinak: kanadská certifikační značka, dvojjazyčný štítek a delší námořní úsek. Ty tři věci rozhodují o víc zakázkách než cena.",
+        "sections": [
+          {
+            "h": "cUL nebo CSA — americká certifikace nestačí",
+            "p": "Provincie kontroluje podle kanadského elektrotechnického předpisu, takže modul potřebuje značku cUL nebo CSA, ne jen UL. List modulu s číslem cUL a certifikát zdroje CSA dodáváme jako jeden balík; rozdělení mezi dva dodavatele je místo, kde se inspekce zasekne."
+          },
+          {
+            "h": "Dvojjazyčné štítky a francouzská dokumentace pro Quebec",
+            "p": "Kartony a návody potřebují angličtinu i francouzštinu. V Quebeku odběratel vedle štítku chce i francouzský datový list. Tiskneme oba jazyky na karton a kód modelu držíme ve všech jazycích stejný."
+          },
+          {
+            "h": "Třicet osm dní do Vancouveru, pak po železnici",
+            "p": "Počítejte 32 až 38 dní do Vancouveru nebo Prince Rupertu a 4 až 6 dní vlakem do Toronta. GST je 5 %, HST 13 % v Ontariu a 15 % v přímořských provinciích, a obojí je vratné, jste-li plátcem."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Projde modul s UL v Kanadě?",
+            "a": "Sám ne. Kanadský předpis chce značku cUL nebo CSA, proto žádejte komponent s dvojí certifikací a číslem cUL na listu."
+          },
+          {
+            "q": "Musí být štítky dvojjazyčné?",
+            "a": "U spotřebitelských obalů ano: anglicky i francouzsky. U zboží pro firmy odběratel obvykle chce obojí také a quebecký odběratel si vyžádá francouzský datový list."
+          },
+          {
+            "q": "Jakou daň platím na hranici?",
+            "a": "GST 5 %, nebo HST tam, kde platí (13 % Ontario, 15 % přímořské provincie). Obě jsou vratné jako odpočet, jste-li registrováni k GST."
+          },
+          {
+            "q": "Jak dlouho trvá cesta ze Šen-čenu do Toronta?",
+            "a": "Zhruba 32 až 38 dní do Vancouveru plus 4 až 6 vlakem, tedy 38 až 45 dní od dveří ke dveřím. Letecky 5 až 7 dní, pokud zakázka nemůže čekat."
+          }
+        ]
       }
     }
   },
@@ -2404,7 +2521,8 @@
       "tr": "Avustralya",
       "ms": "Australia",
       "nl": "Australië",
-      "pl": "Australia"
+      "pl": "Australia",
+      "cs": "Austrálie"
     },
     "currency": "AUD",
     "mains": "230 V · 50 Hz · AS/NZS 3112",
@@ -3172,6 +3290,44 @@
             "a": "Bezpośrednie serwisy z Shenzhen i Ningbo do Sydney i Melbourne trwają 16–20 dni przy niewielu przeładunkach. Europa dodaje przeładunek i dłuższy odcinek — stąd te dodatkowe dwa tygodnie."
           }
         ]
+      },
+      "cs": {
+        "title": "LED moduly pro australské výrobce reklamy — RCM, 230 V, 16–20 dní",
+        "desc": "Skříně 230 V / 50 Hz pro Austrálii: značka RCM, podklady AS/NZS 60598 a 61347, dřevo ISPM 15, GST 10 % a 16–20 dní do Sydney, Melbourne nebo Brisbane.",
+        "h1": "Vstřikované LED moduly a lišty do světelných skříní pro australské výrobce reklamy",
+        "lead": "Austrálie je nejrychlejší námořní linka, kterou jezdíme, a nejpřísnější přístav: RCM ještě před vyložením, ISPM 15 na paletě a karanténní inspektor, který kvůli hoblině otevře karton.",
+        "sections": [
+          {
+            "h": "RCM je tvrzení, které musíte umět doložit",
+            "p": "Značku RCM deklaruje dovozce sám, ale důkazy drží on: AS/NZS 60598 pro svítidlo, AS/NZS 61347 pro zdroj a zprávu EMC. Protokoly posíláme se zásilkou, aby složka existovala dřív, než se ozve prodejce nebo certifikační orgán."
+          },
+          {
+            "h": "ISPM 15 a čistá paleta",
+            "p": "Dřevěný obal potřebuje razítko ISPM 15 a DAFF naúčtuje fumigaci, najde-li zeminu nebo kůru. Vozíme na tepelně ošetřených paletách a razítko fotíme; cena jednoho zadržení je vyšší než rok vyhovujících palet."
+          },
+          {
+            "h": "Dvacet dní do Sydney, a nejlevnější linka, kterou jezdíme",
+            "p": "Počítejte 16 až 20 dní do Sydney, Melbourne nebo Brisbane. GST je 10 % na hranici, clo pod 9405 bývá nulové a nízký fracht dělá ze smíšené první objednávky — moduly, zdroje, kabel — levnější variantu než tři samostatné zásilky."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Potřebuji v Austrálii RCM pro LED moduly?",
+            "a": "Pro sestavené svítidlo ano: RCM plus podklady AS/NZS 60598. Modul a zdroj do toho tvrzení patří, proto si vyžádejte i zprávu AS/NZS 61347 ke zdroji."
+          },
+          {
+            "q": "Odmítnou mi palety v přístavu?",
+            "a": "Jen když dřevu chybí razítko ISPM 15 nebo nese kůru a zeminu. Vozíme tepelně ošetřené palety s vyfoceným razítkem, a to DAFF kontroluje první."
+          },
+          {
+            "q": "Jaké clo a daň platí?",
+            "a": "GST 10 % na hranici, vratná, jste-li registrováni. Většina řádků 9405 vstupuje bez cla podle australského sazebníku, ale zvýhodněnou položku si potvrďte s deklarantem."
+          },
+          {
+            "q": "Proč je Austrálie rychlejší než Evropa?",
+            "a": "Přímé spoje ze Šen-čenu a Ningbo do Sydney a Melbourne jedou 16 až 20 dní s málo překládkami. Evropa přidává překládku a delší úsek, a z toho jsou ty dva týdny navíc."
+          }
+        ]
       }
     }
   },
@@ -3198,7 +3354,8 @@
       "tr": "Birleşik Arap Emirlikleri",
       "ms": "Emiriah Arab Bersatu",
       "nl": "Verenigde Arabische Emiraten",
-      "pl": "Zjednoczone Emiraty Arabskie"
+      "pl": "Zjednoczone Emiraty Arabskie",
+      "cs": "Spojené arabské emiráty"
     },
     "currency": "AED",
     "mains": "230 V · 50 Hz · G type",
@@ -3966,6 +4123,44 @@
             "a": "Arabski i angielski na kartonie oraz na tabliczce znamionowej, z modelem, napięciem i klasą IP. Kartony tylko arabskie albo tylko angielskie częściej zatrzymują się na kontroli."
           }
         ]
+      },
+      "cs": {
+        "title": "LED moduly pro reklamu v SAE — ECAS, 230 V, 18–22 dní",
+        "desc": "Moduly pro SAE: shoda ECAS/EQM, značka G, 230 V / 50 Hz, Džabal Alí za 18–22 dní, clo 5 % a DPH 5 %, plus povolení obce, které světelná skříň potřebuje před instalací.",
+        "h1": "Vstřikované LED moduly a lišty do světelných skříní pro dodavatele reklamy v SAE",
+        "lead": "V Emirátech bývá problém málokdy modul; problém bývá dokumentace. Světelná skříň potřebuje certifikát shody k proclení a povolení obce k instalaci, a to nejsou tytéž dokumenty.",
+        "sections": [
+          {
+            "h": "Nejdřív ECAS, potom obec",
+            "p": "ECAS nebo EQM kryje výrobek, povolení obce kryje instalaci a každý emirát má vlastní. Před nabídkou se zeptejte klienta, do kterého emirátu reklama jde — Dubaj a Abú Zabí si navzájem dokumenty neuznávají."
+          },
+          {
+            "h": "230 V, 50 Hz a zástrčka typu G",
+            "p": "Síť je 230 V / 50 Hz se zástrčkou G, takže stejný zdroj jako pro Británii, jen jiný kabel. Venkovní skříně v létě jedou při 50 °C okolí: snižte zatížení zdroje o 20 %, nebo specifikujte jednotku na 60 °C, jinak to první léto najde."
+          },
+          {
+            "h": "Džabal Alí za dvacet dní a 5 % dvakrát",
+            "p": "Počítejte 18 až 22 dní do Džabal Alí nebo Chalífa. Clo je 5 % podle sazebníku GCC, DPH dalších 5 % a arabský štítek na kartonu se kontroluje častěji než anglický."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Potřebují LED moduly v SAE ECAS?",
+            "a": "Výrobky v regulované oblasti osvětlení potřebují shodu ECAS nebo EQM a pro GCC značku G. Vyžádejte si číslo certifikátu a ověřte, že kryje přesný model, ne jen řadu."
+          },
+          {
+            "q": "Stačí jedno povolení obce pro všechny emiráty?",
+            "a": "Ne. Povolení k reklamě vydává každý emirát sám, takže skříň schválená v Dubaji potřebuje složku i v Abú Zabí nebo Šardži."
+          },
+          {
+            "q": "Jak řešit léta s 50 °C?",
+            "a": "Snižte zatížení zdroje o 20 %, nebo specifikujte jednotku na 60 °C okolí, a zdroj držte mimo nejteplejší část skříně. Většina letních poruch je teplo zdroje, ne LED."
+          },
+          {
+            "q": "Jaké štítky jsou povinné?",
+            "a": "Arabština a angličtina na kartonu i na typovém štítku, s modelem, napětím a třídou IP. Kartony jen arabské nebo jen anglické se při kontrole zadržují častěji než dvojjazyčné."
+          }
+        ]
       }
     }
   },
@@ -3992,7 +4187,8 @@
       "tr": "Almanya",
       "ms": "Jerman",
       "nl": "Duitsland",
-      "pl": "Niemcy"
+      "pl": "Niemcy",
+      "cs": "Německo"
     },
     "currency": "EUR",
     "mains": "230 V · 50 Hz · Schuko",
@@ -4760,6 +4956,44 @@
             "a": "Instrukcje i uwagi bezpieczeństwa muszą być po niemiecku dla końcowego użytkownika, a karton powinien mieć nazwę i adres importera oraz symbol WEEE. Drukujemy oba na życzenie."
           }
         ]
+      },
+      "cs": {
+        "title": "LED moduly pro německé výrobce reklamy — CE, 230 V, 28–32 dní",
+        "desc": "Skříně 230 V pro Německo: prohlášení CE, protokoly EN 62031 a EN 61347, registrace WEEE a LUCID, TARIC 9405, DPH 19 % a 28–32 dní do Hamburku nebo Bremerhavenu.",
+        "h1": "Vstřikované LED moduly a lišty do světelných skříní pro německé výrobce reklamy",
+        "lead": "Německý odběratel se nebude nejdřív hádat o cenu. Zeptá se na Konformitätserklärung, protokol EN 61347, číslo WEEE a registraci LUCID — a chybí-li jedno, rozhovor tam skončí.",
+        "sections": [
+          {
+            "h": "CE bez protokolu je kus papíru",
+            "p": "Pošlete prohlášení o shodě, protokol EN 62031 k modulu a protokol EN 61347 ke zdroji, všechny se stejným modelem. Prohlášení, které uvádí řadu, zatímco faktura uvádí variantu, je nejčastější důvod, proč německý odběratel složku vrátí."
+          },
+          {
+            "h": "WEEE, LUCID a obalový zákon",
+            "p": "Od roku 2022 potřebuje dovozce registraci LUCID podle obalového zákona dřív, než dorazí první karton, a registraci WEEE pro elektrický výrobek. Obojí je povinnost odběratele, ale zásilka se zadrží, když čísla chybí — vyžádejte si je před bookingem."
+          },
+          {
+            "h": "Hamburk za třicet dní, DPH 19 %",
+            "p": "Počítejte 28 až 32 dní do Hamburku nebo Bremerhavenu plus celní odbavení. Platí TARIC 9405, DPH je 19 % a vratná, a EORI i celní zástupce musí být hotoví dřív, než loď připluje."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Které dokumenty potřebuje německý výrobce reklamy od nás?",
+            "a": "Prohlášení o shodě, protokol EN 62031 k modulu, protokol EN 61347 ke zdroji, prohlášení RoHS a seznam modelů shodný s fakturou. Čísla WEEE a LUCID patří dovozci, my ale tiskneme požadované symboly."
+          },
+          {
+            "q": "Je v Německu povinné ENEC?",
+            "a": "Zákonně ne — povinné je CE. ENEC je dobrovolná značka třetí strany, kterou němečtí odběratelé někdy preferují; moduly už pokryté licencí ENEC umíme nabídnout, pokud to objem ospravedlní."
+          },
+          {
+            "q": "Kolik je dovozní DPH a mohu si ji odečíst?",
+            "a": "19 % na hranici, plně odčitatelná jako Vorsteuer, jste-li plátcem v Německu. Clo podle TARIC 9405 bývá v nízkých jednotkách procent a závisí na přesné podpoložce."
+          },
+          {
+            "q": "Musí být na kartonu němčina?",
+            "a": "Návod a bezpečnostní pokyny musí být pro koncového uživatele v němčině a karton má nést jméno a adresu dovozce plus symbol WEEE. Obojí tiskneme na vyžádání."
+          }
+        ]
       }
     }
   },
@@ -4786,7 +5020,8 @@
       "tr": "Suudi Arabistan",
       "ms": "Arab Saudi",
       "nl": "Saoedi-Arabië",
-      "pl": "Arabia Saudyjska"
+      "pl": "Arabia Saudyjska",
+      "cs": "Saúdská Arábie"
     },
     "currency": "SAR",
     "mains": "230 V · 60 Hz · type G",
@@ -5554,6 +5789,44 @@
             "a": "Najdłużej trwa rejestracja certyfikatu, nie produkcja. Załóż dwa–trzy tygodnie na PCoC przed serią, potem 18–22 dni morzem. Kolejne zamówienia pomijają pierwszy krok."
           }
         ]
+      },
+      "cs": {
+        "title": "LED moduly pro reklamu v Saúdské Arábii — SABER, 230 V, 18–22 dní",
+        "desc": "Certifikáty SABER k výrobku i zásilce, 230 V / 60 Hz, okolí 50 °C, arabské označení a 18–22 dní do Džiddy nebo Dammámu. Co musí mít celní složka, než kontejner vypluje.",
+        "h1": "Vstřikované LED moduly pro saúdské dodavatele reklamy",
+        "lead": "Saúdská Arábie není těžký trh na vstup, je to těžký trh na pozdní vstup. O certifikát se žádá před výrobou, ne po ní, a štítek je arabský dřív, než se karton zavře.",
+        "sections": [
+          {
+            "h": "SABER jsou dva certifikáty, ne jeden",
+            "p": "Certifikát výrobku (PCoC) se registruje na výrobek a na dovozce a musí existovat dřív, než lze vydat certifikát zásilky (SCoC). Zboží bez SCoC se neproclí. Protože PCoC uvádí dovozce, změna distributora znamená novou registraci — naplánujte to před první objednávkou, ne během ní."
+          },
+          {
+            "h": "60 Hz, 50 °C a co to dělá s modulem",
+            "p": "Kmitočet sítě se do stejnosměrného modulu nedostane, takže konstrukce na 50 Hz funguje i na 60 Hz. Okolí ano: fasáda v Rijádu v červenci má ve skříni výrazně přes 50 °C a tok i životnost s teplotou pouzdra klesají. Žádejte deratační křivku, ne jeden údaj o světelném toku."
+          },
+          {
+            "h": "Arabské označení a místní povolení",
+            "p": "Karton i štítek nesou arabštinu vedle angličtiny — název výrobku, model, napětí, příkon, dovozce. Povolení k reklamě vydává obec nebo úřad, který lokalitu vlastní, a je to jiná složka než SABER. Počítejte 18 až 22 dní do Džiddy nebo Dammámu, pak do vnitrozemí do Rijádu."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Potřebuji pro LED moduly SABER?",
+            "a": "Osvětlení reklam a jeho zdroje spadají do rozsahu elektrických výrobků, který SASO reguluje, takže ano: PCoC k výrobku a SCoC k zásilce. Přesný rozsah si potvrďte se saúdským dovozcem, protože platforma přiřazuje technický předpis podle rodiny výrobků."
+          },
+          {
+            "q": "Změní 60 Hz modul nebo zdroj?",
+            "a": "Modul jede na 12 nebo 24 V DC, takže kmitočet je mu jedno. Síť vidí zdroj; chcete širokorozsahový zdroj konstantního napětí označený 50/60 Hz a totéž označení má být ve složce SABER."
+          },
+          {
+            "q": "Může karton zůstat anglický?",
+            "a": "Ne. Dvojjazyčná arabština a angličtina je pracovní standard u elektrického zboží pro koncové uživatele a jméno dovozce tam musí být. Karton tiskneme podle vašich podkladů, jakmile je dovozce znám."
+          },
+          {
+            "q": "Jak dlouho trvá první objednávka?",
+            "a": "Nejdéle trvá registrace certifikátu, ne výroba. Na PCoC dejte dva až tři týdny před sérií, pak 18 až 22 dní na moři. Opakované objednávky první krok přeskakují."
+          }
+        ]
       }
     }
   },
@@ -5580,7 +5853,8 @@
       "tr": "Meksika",
       "ms": "Mexico",
       "nl": "Mexico",
-      "pl": "Meksyk"
+      "pl": "Meksyk",
+      "cs": "Mexiko"
     },
     "currency": "MXN",
     "mains": "127 V · 60 Hz · type A / B",
@@ -6346,6 +6620,44 @@
           {
             "q": "Czy DDP jest możliwe?",
             "a": "Tylko przez meksykańskiego brokera celnego, a IVA i tak jest płacony przy imporcie. Większość pierwszych zamówień idzie FOB Shenzhen z brokerem importera; wyceniamy oba warianty, gdy znamy port."
+          }
+        ]
+      },
+      "cs": {
+        "title": "LED moduly pro mexickou reklamu — NOM, 127 V, 22–26 dní",
+        "desc": "Bezpečnost NOM-003-SCFI se španělským označením NOM-024-SCFI, 127 V / 60 Hz, mexický dovozce, který drží certifikát, a 22–26 dní do Manzanilla nebo Veracruzu.",
+        "h1": "Vstřikované LED moduly pro mexické reklamní firmy",
+        "lead": "Mexiko je trh dokumentace s krátkým námořním úsekem a velmi dlouhou fakturou. Certifikát drží dovozce, takže dovozce je součástí specifikace.",
+        "sections": [
+          {
+            "h": "NOM patří dovozci, ne nám",
+            "p": "Certifikát NOM pro elektrický výrobek se vydává právnické osobě se sídlem v Mexiku a zkouší ho schválená laboratoř. Drží ho tedy váš dovozce, ne výrobce, a štítek musí nést jeho jméno a RFC. Změníte-li dovozce, certifikát se převádí — zabudujte to do obchodu, ne do dohry."
+          },
+          {
+            "h": "127 V, 60 Hz a dlouhá vedení v horké skříni",
+            "p": "Mexická jednofázová síť je 127 V, takže zdroj na 120 V jede v toleranci, ale označení si zkontrolujte. Častěji než napětí selhává teplo a úbytek na dlouhém čele: při 24 V je úbytek na 20 m čtvrtinový proti 12 V, a proto se dlouhé skříně mají specifikovat na 24 V."
+          },
+          {
+            "h": "Španělský štítek a krátký námořní úsek",
+            "p": "Obchodní informace podle NOM-024 musí být španělsky: dovozce, RFC, model, napětí, příkon, návod, záruka. Manzanillo nebo Veracruz je ze Šen-čenu 22 až 26 dní, pak kamionem do vnitrozemí. Celní řádek je HS 9405 s režimem T-MEC a 16 % IVA z hodnoty CIF."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Kdo žádá o certifikát NOM?",
+            "a": "Dovozce jako mexická právnická osoba přes schválenou zkušebnu. My dodáme vzorky, technickou složku, schémata a certifikáty zdroje; dovozce podepisuje a drží NOM."
+          },
+          {
+            "q": "Zajímá moduly 12/24 V napětí 127 V?",
+            "a": "Modul ne, zdroj ano. Specifikujte širokorozsahový zdroj konstantního napětí označený 100–240 V a zkontrolujte, že označení na štítku sedí se složkou NOM."
+          },
+          {
+            "q": "Co musí být na španělském štítku?",
+            "a": "Jméno dovozce a RFC, země původu, model, elektrické parametry, měsíc a rok, návod a záruka ve španělštině. Štítek jen v angličtině se zasekne na hranici nebo u prodejce."
+          },
+          {
+            "q": "Je možné DDP?",
+            "a": "Jen přes mexického celního zástupce a IVA se z dovozu platí stejně. Většina prvních objednávek jde FOB Šen-čen přes zástupce dovozce; obojí naceníme, jakmile je znám přístav."
           }
         ]
       }

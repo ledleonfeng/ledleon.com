@@ -393,3 +393,25 @@ const PL_RES: Dict = {
 };
 
 resourcesUi.pl = { ...(resourcesUi.pl ?? {}), ...PL_RES };
+
+/* CS_WAVE */
+const CS_RES: Record<string, string> = {
+  "crumbs.home": "Domů",
+  "crumbs.resources": "Technické dotazy",
+  "res.eyebrow": "Technické dotazy",
+  "res.title": "Všechny dotazy odběratelů na jednom místě",
+  "res.lead": "Otázky sebrané ze stránek řad a aplikací — ty, které rozhodnou specifikaci dřív, než se mluví o ceně. Každá odpověď vede zpět na stránku, kam patří, s výkresem, datovým listem a formulářem poptávky po ruce.",
+  "res.seriesEyebrow": "Podle řady",
+  "res.seriesTitle": "Dotazy k produktu",
+  "res.seriesLead": "Příkon, hloubka, úhel a těsnění — čtyři čísla, na kterých zakázka na reklamu stojí.",
+  "res.appEyebrow": "Podle aplikace",
+  "res.appTitle": "Dotazy k instalaci",
+  "res.appLead": "Co se změní, když stejný modul jde do světelné skříně, prostorového písmene, výlohy nebo na fasádu.",
+  "res.view": "Otevřít stránku",
+  "res.ctaTitle": "Nenašli jste odpověď?",
+  "res.ctaLead": "Pošlete výkres, trh a množství. Do jednoho pracovního dne odpovíme dvěma až třemi modely a odhadem ceny včetně dopravy.",
+  "res.ctaBtn": "Odeslat poptávku",
+  "res.count": "dotazů",
+};
+resourcesUi.cs = { ...(resourcesUi.cs ?? {}), ...CS_RES };
+

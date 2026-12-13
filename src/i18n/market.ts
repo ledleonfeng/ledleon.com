@@ -537,3 +537,28 @@ DICT['mk.factTransit'].pl = 'Transport morski';
 DICT['mk.factPorts'].pl = 'Główne porty';
 DICT['mk.factDuty'].pl = 'Kod importowy';
 DICT['mk.note'].pl = 'Napięcie, cło i czas transportu są orientacyjne i zmieniają się wraz z taryfą i rejsem — potwierdź u swojego spedytora, zanim wycenisz klienta.';
+
+/* CS_WAVE */
+((DICT['mk.crumb'] ?? {}) as Record<string, string>).cs = 'Trhy';
+((DICT['mk.eyebrow'] ?? {}) as Record<string, string>).cs = 'Trh';
+((DICT['mk.cta'] ?? {}) as Record<string, string>).cs = 'Chci nabídku';
+((DICT['mk.factsEyebrow'] ?? {}) as Record<string, string>).cs = 'Místní podmínky';
+((DICT['mk.buyEyebrow'] ?? {}) as Record<string, string>).cs = 'Jak se tu nakupuje';
+((DICT['mk.faqEyebrow'] ?? {}) as Record<string, string>).cs = 'Dotazy odběratelů';
+((DICT['mk.faqTitle'] ?? {}) as Record<string, string>).cs = 'Na co se odběratelé na tomto trhu skutečně ptají';
+((DICT['mk.otherTitle'] ?? {}) as Record<string, string>).cs = 'Další trhy';
+((DICT['mk.allMarkets'] ?? {}) as Record<string, string>).cs = 'Všechny trhy';
+((DICT['mk.indexTitle'] ?? {}) as Record<string, string>).cs = 'Trhy, kam dodáváme';
+((DICT['mk.indexLead'] ?? {}) as Record<string, string>).cs = 'Osm trhů, osm sad pravidel. Každá stránka nese to, co tam skutečně rozhoduje o zakázce na reklamu: síťové napětí a zástrčku, doklad, který bude chtít inspektor, celní kód a reálnou dobu od dveří ke dveřím.';
+((DICT['mk.indexDesc'] ?? {}) as Record<string, string>).cs = 'Dodávky LED modulů podle trhu: síťové napětí a zástrčka, certifikace požadovaná inspektorem, celní kód, clo a reálná přeprava pro USA, Velkou Británii, Kanadu, Austrálii, SAE, Německo, Saúdskou Arábii a Mexiko.';
+((DICT['mk.indexSeo'] ?? {}) as Record<string, string>).cs = 'Exportní trhy: síť, certifikace, clo a přeprava';
+((DICT['mk.view'] ?? {}) as Record<string, string>).cs = 'Otevřít stránku trhu';
+((DICT['mk.days'] ?? {}) as Record<string, string>).cs = 'dní do přístavu';
+((DICT['mk.factCurrency'] ?? {}) as Record<string, string>).cs = 'Měna';
+((DICT['mk.factVoltage'] ?? {}) as Record<string, string>).cs = 'Síť / zástrčka';
+((DICT['mk.factCerts'] ?? {}) as Record<string, string>).cs = 'Požadovaný doklad';
+((DICT['mk.factTransit'] ?? {}) as Record<string, string>).cs = 'Námořní přeprava';
+((DICT['mk.factPorts'] ?? {}) as Record<string, string>).cs = 'Hlavní přístavy';
+((DICT['mk.factDuty'] ?? {}) as Record<string, string>).cs = 'Celní kód';
+((DICT['mk.note'] ?? {}) as Record<string, string>).cs = 'Napětí, clo i doba přepravy jsou orientační a mění se s celním sazebníkem i s plavbou — před nabídkou klientovi si je potvrďte u svého deklaranta.';
+/* CS_SAFE */

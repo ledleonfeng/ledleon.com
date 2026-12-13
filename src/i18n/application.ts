@@ -516,3 +516,31 @@ const PL_AP: Dict = {
   "ap.ctaQuote": "Wyślij zapytanie",
 };
 appUi.pl = { ...(appUi.pl ?? {}), ...PL_AP };
+
+/* CS_WAVE */
+const CS_AP: Record<string, string> = {
+  "ap.eyebrow": "Aplikace",
+  "ap.indexEyebrow": "Aplikace",
+  "ap.indexTitle": "Kde se tyto moduly používají",
+  "ap.indexLead": "Čtyři situace pokrývají většinu práce: skříň, kterou je třeba zaplnit rovnoměrným světlem, písmeno, které musí odolat počasí, výloha, u níž se hodnotí barva, a fasáda, kde musí upevnění zmizet. Každá stránka říká, co rozhoduje o výsledku a od kterých modelů bychom začali.",
+  "ap.factsTitle": "Údaje platné pro celou řadu",
+  "ap.sectionEyebrow": "Jak se to navrhuje",
+  "ap.sectionTitle": "Co rozhoduje o výsledku",
+  "ap.modelsEyebrow": "Výchozí body",
+  "ap.modelsTitle": "Modely, které bychom nabídli první",
+  "ap.modelsNote": "Každá karta uvádí hodnotu z datového listu, díky níž má smysl modelu dát přednost. Je to výchozí bod, ne jediná možnost — rozhoduje výkres.",
+  "ap.viewModel": "Zobrazit model",
+  "ap.faqEyebrow": "Praktické otázky",
+  "ap.faqTitle": "Na co se odběratelé ptají před specifikací",
+  "ap.otherEyebrow": "Další aplikace",
+  "ap.otherTitle": "Tři další situace",
+  "ap.allApplications": "← Všechny aplikace",
+  "ap.seriesEyebrow": "Použité produktové řady",
+  "ap.crumbHome": "Domů",
+  "ap.crumbApplications": "Aplikace",
+  "ap.notSureTitle": "Nevíte, která platí?",
+  "ap.notSureBody": "Pošlete výkres, trh a množství. Do jednoho pracovního dne odpovídáme dvěma až třemi modely, počtem modulů pro danou geometrii a odhadem ceny včetně dopravy.",
+  "ap.ctaQuote": "Odeslat poptávku",
+};
+appUi.cs = { ...(appUi.cs ?? {}), ...CS_AP };
+
