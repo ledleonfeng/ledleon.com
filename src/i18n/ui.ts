@@ -217,7 +217,7 @@ export const ui: Record<Lang, Dict> = {
     'footer.rights': 'جميع الحقوق محفوظة.',
   },
   es: {
-    'brand.sub': 'LED SIGN MODULES',
+    'brand.sub': 'MÓDULOS LED PARA RÓTULOS',
     'nav.home': 'Inicio',
     'nav.products': 'Productos',
     'nav.applications': 'Aplicaciones',
@@ -361,7 +361,7 @@ export const ui: Record<Lang, Dict> = {
     'footer.rights': 'Все права защищены.',
   },
   de: {
-    'brand.sub': 'LED SIGN MODULES',
+    'brand.sub': 'LED-MODULE FÜR WERBESCHILDER',
     'nav.home': 'Start',
     'nav.products': 'Produkte',
     'nav.applications': 'Anwendungen',
@@ -935,7 +935,7 @@ export const ui: Record<Lang, Dict> = {
     'footer.slogan': 'Light of Trust Worldwide',
   },
   el: {
-    'brand.sub': 'ΜΟΝΤΕΛ LED',
+    'brand.sub': 'ΜΟΝΤΟΥΛ LED ΕΠΙΣΗΜΑΝΣΗΣ',
     'nav.home': 'Αρχική',
     'nav.products': 'Προϊόντα',
     'nav.applications': 'Εφαρμογές',

@@ -254,6 +254,21 @@ const MS_CALC: Record<string, string> = {
   'calc.note': 'Ini kiraan bilangan, bukan reka bentuk pencahayaan. Lux pada akrilik juga bergantung pada penyebar dan bahan muka; jika muka mesti mencapai angka lux yang ditetapkan pelanggan, hantar geometrinya dan kami semak dengan helaian data.',
   'calc.faqTitle': 'Dua perkara yang kalkulator tidak boleh tahu',
   'calc.related': 'Aritmetik di sebalik peraturan: kedalaman menentukan jarak',
+  'calc.crumb': 'Alat',
+  'calc.title': 'Berapa banyak modul LED yang saya perlukan? — kalkulator jarak dan bilangan',
+  'calc.desc': 'Masukkan lebar, tinggi dan kedalaman kotak: dapatkan jarak, bilangan modul, bilangan rentetan, beban dalam watt dan saiz pemacu. Titik mula untuk optik 160°, jarak boleh diubah.',
+  'calc.w': 'Lebar kotak (mm)',
+  'calc.h': 'Tinggi kotak (mm)',
+  'calc.depth': 'Kedalaman (mm)',
+  'calc.watt': 'Watt setiap modul',
+  'calc.pitch': 'Jarak (mm)',
+  'calc.results': 'Keputusan',
+  'calc.rPitch': 'Jarak digunakan',
+  'calc.rModules': 'Modul',
+  'calc.rStrings': 'Rentetan 30',
+  'calc.rWatts': 'Beban',
+  'calc.rPsu': 'Pemacu pada ruang 80%',
+  'calc.cta': 'Semak dengan kami',
 };
 for (const key of Object.keys(MS_CALC)) { const row = DICT[key]; if (row) row.ms = MS_CALC[key]; }
 CALC_FAQ[0].q.ms = 'Mengapa bilangan melonjak apabila saya ubah kedalaman?';
