@@ -25,7 +25,8 @@
       "pl": "Kasetony",
       "cs": "Světelné skříně",
       "ro": "Casete luminoase",
-      "he": "תיבות אור"
+      "he": "תיבות אור",
+      "el": "Κουτιά φωτός"
     },
     "tagline": {
       "en": "Single- and double-sided boxes, from a 6 cm return to a full shopfront fascia.",
@@ -50,7 +51,8 @@
       "pl": "Kasetony jednostronne i dwustronne, od 6 cm głębokości po całą witrynę sklepową.",
       "cs": "Jednostranné i oboustranné skříně, od 6 cm bočnice po celou fasádu prodejny.",
       "ro": "Casete cu o față și cu două fețe, de la un retur de 6 cm până la o fațadă completă de magazin.",
-      "he": "תיבות חד־צדדיות ודו־צדדיות, מעומק דופן של 6 ס״מ ועד חזית חנות שלמה."
+      "he": "תיבות חד־צדדיות ודו־צדדיות, מעומק דופן של 6 ס״מ ועד חזית חנות שלמה.",
+      "el": "Μονόπλευρα και δίπλευρα κουτιά, από επιστροφή 6 cm έως ολόκληρη πρόσοψη καταστήματος."
     },
     "seoTitle": {
       "en": "LED modules for light boxes and channel letters",
@@ -75,7 +77,8 @@
       "pl": "Moduły LED do kasetonów i liter przestrzennych",
       "cs": "LED moduly do světelných skříní a prostorových písmen",
       "ro": "Module LED pentru casete luminoase și litere volumetrice",
-      "he": "מודולי LED לתיבות אור ולאותיות תלת־ממד"
+      "he": "מודולי LED לתיבות אור ולאותיות תלת־ממד",
+      "el": "Μοντούλ LED για κουτιά φωτός και φωτεινά γράμματα"
     },
     "intro": {
       "en": "A light box is a brightness budget. The face decides how much light escapes, the module pitch decides whether you read it as dots or as an even field — and the two are decided together, before anything is ordered.",
@@ -100,7 +103,8 @@
       "pl": "Kaseton to budżet jasności. Lico decyduje, ile światła wydostaje się na zewnątrz, a rozstaw modułów — czy widzisz kropki, czy równe pole. Te dwie rzeczy ustala się razem, zanim cokolwiek zostanie zamówione.",
       "cs": "Světelná skříň je rozpočet na jas. Čelo rozhoduje o tom, kolik světla unikne, rozteč modulů o tom, zda to přečtete jako tečky, nebo jako rovnoměrnou plochu — a obojí se rozhoduje společně, před objednávkou.",
       "ro": "O casetă luminoasă este un buget de luminozitate. Fața decide câtă lumină iese, pasul modulelor decide dacă o citești ca puncte sau ca un câmp uniform — iar cele două se decid împreună, înainte de orice comandă.",
-      "he": "תיבת אור היא תקציב בהירות. הפנים קובעים כמה אור יוצא, ומרווח המודולים קובע אם רואים נקודות או שדה אחיד — ושני אלה נקבעים יחד, לפני שמזמינים משהו."
+      "he": "תיבת אור היא תקציב בהירות. הפנים קובעים כמה אור יוצא, ומרווח המודולים קובע אם רואים נקודות או שדה אחיד — ושני אלה נקבעים יחד, לפני שמזמינים משהו.",
+      "el": "Ένα κουτί φωτός είναι προϋπολογισμός φωτεινότητας. Η επιφάνεια κρίνει πόσο φως βγαίνει, το βήμα των μοντούλ κρίνει αν διαβάζεται ως κουκκίδες ή ως ομοιόμορφο πεδίο — και τα δύο αποφασίζονται μαζί, πριν παραγγελθεί οτιδήποτε."
     },
     "facts": [
       {
@@ -126,7 +130,8 @@
           "nl": "Bakdiepte",
           "pl": "Głębokość",
           "ro": "Adâncimea casetei",
-          "he": "עומק תיבה"
+          "he": "עומק תיבה",
+          "el": "Βάθος κουτιού"
         },
         "value": "6–16 cm"
       },
@@ -153,7 +158,8 @@
           "nl": "Bundel",
           "pl": "Wiązka",
           "ro": "Unghi",
-          "he": "אלומה"
+          "he": "אלומה",
+          "el": "Δέσμη"
         },
         "value": "160°–178°"
       },
@@ -180,7 +186,8 @@
           "nl": "Bescherming",
           "pl": "Szczelność",
           "ro": "Etanșare",
-          "he": "אטימות"
+          "he": "אטימות",
+          "el": "Στεγάνωση"
         },
         "value": "IP66–IP68"
       },
@@ -207,7 +214,8 @@
           "nl": "Rendement",
           "pl": "Skuteczność",
           "ro": "Eficacitate",
-          "he": "יעילות"
+          "he": "יעילות",
+          "el": "Απόδοση"
         },
         "value": "90–180 lm/W"
       }
@@ -237,7 +245,8 @@
           "pl": "Głębokość ustala rozstaw, nie moc",
           "cs": "Rozteč určuje hloubka, ne příkon",
           "ro": "Adâncimea dă pasul, nu puterea",
-          "he": "העומק קובע את המרווח, לא את ההספק"
+          "he": "העומק קובע את המרווח, לא את ההספק",
+          "el": "Το βάθος ορίζει το βήμα, όχι τα βατ"
         },
         "body": {
           "en": "In a shallow box the face sits close to the module, so a wide optic puts light on the acrylic before it has room to spread and the pitch has to close up. At 16 cm the same module lights a wider circle and the count per square metre drops. Sizing by depth first, wattage second, is what keeps a face even instead of banded.",
@@ -262,7 +271,8 @@
           "pl": "W płytkim kasetonie lico leży blisko modułu, więc szeroka optyka kładzie światło na akryl, zanim zdąży się rozproszyć, i rozstaw musi się zagęścić. Przy 16 cm ten sam moduł oświetla większe koło i liczba sztuk na metr kwadratowy spada. Dobór od głębokości, a moc dopiero potem — to trzyma lice równym, a nie pasiastym.",
           "cs": "V mělké skříni leží čelo blízko modulu, takže široká optika dopadne na akrylát dřív, než se stihne rozptýlit, a rozteč se musí zúžit. Při 16 cm stejný modul osvítí větší kruh a počet na metr čtvereční klesne. Nejprve podle hloubky, potom podle příkonu — to drží čelo rovnoměrné, ne pásové.",
           "ro": "Într-o casetă subțire fața stă aproape de modul, așa că o optică largă pune lumina pe acrilat înainte să aibă loc să se împrăștie, iar pasul trebuie strâns. La 16 cm același modul luminează un cerc mai mare și numărul pe metru pătrat scade. Dimensionarea după adâncime, apoi după putere, este ce ține fața uniformă în loc de dungi.",
-          "he": "בתיבה רדודה הפנים צמודים למודול, כך שאופטיקה רחבה שמה אור על האקריליק לפני שהיה לו מקום להתפשט והמרווח חייב להתהדק. ב־16 ס״מ אותו מודול מאיר עיגול רחב יותר ומספר המודולים למ״ר יורד. תכנון לפי עומק קודם והספק אחר כך הוא מה ששומר על פנים אחיד ולא מדורג."
+          "he": "בתיבה רדודה הפנים צמודים למודול, כך שאופטיקה רחבה שמה אור על האקריליק לפני שהיה לו מקום להתפשט והמרווח חייב להתהדק. ב־16 ס״מ אותו מודול מאיר עיגול רחב יותר ומספר המודולים למ״ר יורד. תכנון לפי עומק קודם והספק אחר כך הוא מה ששומר על פנים אחיד ולא מדורג.",
+          "el": "Σε ρηχό κουτί η επιφάνεια κάθεται κοντά στο μοντούλ, άρα ένα φαρδύ οπτικό ρίχνει φως στο ακρυλικό πριν προλάβει να απλωθεί και το βήμα πρέπει να πυκνώσει. Στα 16 cm το ίδιο μοντούλ φωτίζει μεγαλύτερο κύκλο και το πλήθος ανά τετραγωνικό πέφτει. Διαστασιολόγηση πρώτα με βάθος και μετά με βατ είναι αυτό που κρατά την επιφάνεια ομοιόμορφη αντί για ζώνες."
         }
       },
       {
@@ -289,7 +299,8 @@
           "pl": "Jeden zasilacz na odcinek — i licz łańcuch",
           "cs": "Jeden zdroj na vedení — a počítejte větev",
           "ro": "O sursă pe traseu — și numără lanțul",
-          "he": "ספק אחד לקו — וספרו את המקטע"
+          "he": "ספק אחד לקו — וספרו את המקטע",
+          "el": "Ένα τροφοδοτικό ανά γραμμή — και μέτρησε τη σειρά"
         },
         "body": {
           "en": "The modules run on a constant-voltage DC12/24V feed in strings. The datasheets give 30 modules as the standard string and 90 as the maximum with a double-ended feed. Designing inside the standard figure keeps the far end of the box as bright as the near end; pushing to the maximum is where the last section visibly dims against the first.",
@@ -314,7 +325,8 @@
           "pl": "Moduły pracują na linii stałonapięciowej DC12/24 V w łańcuchach. Karty podają 30 modułów jako standardowy łańcuch i 90 jako maksimum przy zasilaniu z obu końców. Projektowanie w granicach standardu trzyma dalszy koniec kasetonu równie jasny jak bliższy; dopiero przy maksimum ostatni odcinek wyraźnie ciemnieje.",
           "cs": "Moduly jedou na vedení s konstantním napětím DC 12/24 V ve větvích. Datové listy uvádějí 30 modulů jako standardní větev a 90 jako maximum při napájení z obou stran. Návrh uvnitř standardu drží vzdálený konec skříně stejně jasný jako blízký; tlačení na maximum je místo, kde poslední úsek viditelně ztmavne proti prvnímu.",
           "ro": "Modulele merg pe o alimentare DC12/24V în tensiune constantă, în lanțuri. Fișele tehnice dau 30 de module ca lanț standard și 90 ca maxim cu alimentare la ambele capete. Proiectat în cifra standard, capătul îndepărtat al casetei rămâne la fel de luminos ca cel apropiat; împins la maxim, ultima secțiune se vede mai stinsă decât prima.",
-          "he": "המודולים עובדים בהזנת מתח קבוע DC12/24V במקטעים. הגיליונות נותנים 30 מודולים כמקטע תקני ו־90 כמקסימום בהזנה דו־כיוונית. תכנון בתוך המספר התקני שומר על הקצה הרחוק של התיבה בהיר כמו הקרוב; דחיפה למקסימום היא המקום שבו המקטע האחרון נראה כהה לעומת הראשון."
+          "he": "המודולים עובדים בהזנת מתח קבוע DC12/24V במקטעים. הגיליונות נותנים 30 מודולים כמקטע תקני ו־90 כמקסימום בהזנה דו־כיוונית. תכנון בתוך המספר התקני שומר על הקצה הרחוק של התיבה בהיר כמו הקרוב; דחיפה למקסימום היא המקום שבו המקטע האחרון נראה כהה לעומת הראשון.",
+          "el": "Τα μοντούλ τρέχουν σε γραμμές σταθερής τάσης DC12/24V. Τα φύλλα δεδομένων δίνουν 30 μοντούλ ως στάνταρ γραμμή και 90 ως μέγιστο με τροφοδοσία από τα δύο άκρα. Ο σχεδιασμός μέσα στο στάνταρ κρατά το μακρινό άκρο του κουτιού τόσο φωτεινό όσο το κοντινό· το πίεσμα στο μέγιστο είναι εκεί όπου το τελευταίο τμήμα σκοτεινιάζει ορατά σε σχέση με το πρώτο."
         }
       },
       {
@@ -341,7 +353,8 @@
           "pl": "Z czego wyceniamy, a co liczymy",
           "cs": "Z čeho citujeme a co dopočítáme",
           "ro": "Din ce cotăm și ce calculăm",
-          "he": "ממה אנחנו מתמחרים ומה אנחנו מחשבים"
+          "he": "ממה אנחנו מתמחרים ומה אנחנו מחשבים",
+          "el": "Από τι κοστολογούμε και τι υπολογίζουμε"
         },
         "body": {
           "en": "Every box starts from the module datasheet: power per module, flux, beam, IP and the L70 figure in hours. What the datasheet does not state — the lux on your acrylic, the exact count for your face — depends on diffuser transmission and box geometry. We calculate that per drawing instead of printing a number that would be wrong for the next project.",
@@ -366,7 +379,8 @@
           "pl": "Każdy kaseton startuje z karty modułu: moc na moduł, strumień, wiązka, IP i L70 w godzinach. Czego karta nie podaje — luksów na Twoim akrylu i dokładnej liczby sztuk na Twoje lico — zależy od przepuszczalności dyfuzora i geometrii kasetonu. To liczymy z rysunku, zamiast drukować liczbę, która przy następnym projekcie będzie błędna.",
           "cs": "Každá skříň začíná datovým listem modulu: příkon, tok, úhel, IP a L70 v hodinách. Co datový list neuvádí — luxy na vašem akrylátu, přesný počet pro vaše čelo — závisí na propustnosti difuzoru a geometrii skříně. To počítáme podle výkresu, místo abychom vytiskli číslo, které bude u dalšího projektu špatné.",
           "ro": "Fiecare casetă pornește de la fișa modulului: putere pe modul, flux, unghi, IP și cifra L70 în ore. Ce nu spune fișa — luxii de pe acrilatul tău, numărul exact pentru fața ta — depinde de transmisia difuzorului și de geometria casetei. Calculăm asta pe desen, în loc să tipărim o cifră care ar fi greșită pentru proiectul următor.",
-          "he": "כל תיבה מתחילה מגיליון המודול: הספק למודול, שטף, אלומה, IP ונתון L70 בשעות. מה שהגיליון לא מציין — הלוקס על האקריליק שלכם, הכמות המדויקת לפני השטח — תלוי בהעברת המפזר ובגאומטריית התיבה. אנחנו מחשבים את זה לפי שרטוט במקום להדפיס מספר שיהיה שגוי בפרויקט הבא."
+          "he": "כל תיבה מתחילה מגיליון המודול: הספק למודול, שטף, אלומה, IP ונתון L70 בשעות. מה שהגיליון לא מציין — הלוקס על האקריליק שלכם, הכמות המדויקת לפני השטח — תלוי בהעברת המפזר ובגאומטריית התיבה. אנחנו מחשבים את זה לפי שרטוט במקום להדפיס מספר שיהיה שגוי בפרויקט הבא.",
+          "el": "Κάθε κουτί ξεκινά από το φύλλο δεδομένων του μοντούλ: ισχύς ανά μοντούλ, φωτεινή ροή, δέσμη, IP και το L70 σε ώρες. Ό,τι δεν δηλώνει το φύλλο — τα lux στο ακρυλικό σας, το ακριβές πλήθος για την επιφάνειά σας — εξαρτάται από τη διαπερατότητα του διαχύτη και τη γεωμετρία του κουτιού. Το υπολογίζουμε ανά σχέδιο αντί να τυπώσουμε ένα νούμερο που θα ήταν λάθος στο επόμενο έργο."
         }
       },
       {
@@ -393,7 +407,8 @@
           "pl": "Dwa lica, jedno źródło światła",
           "cs": "Dvě plochy, jeden zdroj světla",
           "ro": "Două fețe, o singură sursă de lumină",
-          "he": "שני פנים, מקור אור אחד"
+          "he": "שני פנים, מקור אור אחד",
+          "el": "Δύο όψεις, μία πηγή φωτός"
         },
         "body": {
           "en": "A double-sided box is not a single-sided box lit twice. The same modules feed two faces, so each face receives roughly half the flux unless the count doubles, and the two faces are usually different materials — one clear acrylic, one frosted. Calculate each face on its own transmission, then decide whether one run serves both or two runs are cheaper than the extra modules. What you must not do is take a single-face layout, put a second face on it and expect the photograph from the first job.",
@@ -418,7 +433,8 @@
           "pl": "Kaseton dwustronny to nie kaseton jednostronny oświetlony dwa razy. Ten sam zestaw modułów zasila dwa lica, więc każde dostaje mniej więcej połowę strumienia, jeśli liczba sztuk się nie podwoi, a lica zwykle są z różnych materiałów — jedno z akrylu klarownego, drugie z mlecznego. Policz każde lico według jego przepuszczalności, potem zdecyduj, czy jeden odcinek obsłuży oba, czy dwa odcinki są tańsze niż dodatkowe moduły. Nie wolno wziąć układu jednostronnego, dołożyć drugie lico i liczyć na zdjęcie z poprzedniej realizacji.",
           "cs": "Oboustranná skříň není jednostranná osvícená dvakrát. Stejné moduly napájejí dvě plochy, takže každá dostane zhruba polovinu toku, pokud se počet nezdvojnásobí, a obě plochy bývají z jiného materiálu — jedna čirý akrylát, druhá matný. Počítejte každou plochu podle její propustnosti a pak rozhodněte, zda jedna větev obslouží obě, nebo jsou dvě větve levnější než moduly navíc. Co nesmíte udělat, je vzít rozvržení pro jednu plochu, přidat druhou a čekat fotografii z prvního projektu.",
           "ro": "O casetă cu două fețe nu este o casetă cu o față luminată de două ori. Aceleași module alimentează două fețe, deci fiecare primește cam jumătate din flux dacă numărul nu se dublează, iar cele două fețe sunt de obicei materiale diferite — un acrilat clar, unul mat. Calculează fiecare față pe transmisia ei, apoi decide dacă un traseu le servește pe amândouă sau două trasee sunt mai ieftine decât modulele în plus. Ce nu trebuie făcut este să iei un montaj pe o față, să adaugi o a doua și să te aștepți la fotografia din primul proiect.",
-          "he": "תיבה דו־צדדית אינה תיבה חד־צדדית שמוארת פעמיים. אותם מודולים מזינים שני פנים, כך שכל פנים מקבל בערך חצי מהשטף אלא אם הכמות מוכפלת, ושני הפנים הם בדרך כלל חומרים שונים — אקריליק שקוף מול מט. חשבו כל פנים לפי ההעברה שלו, ואז החליטו אם קו אחד משרת את שניהם או ששני קווים זולים יותר מהמודולים הנוספים. מה שאסור לעשות הוא לקחת פריסה של פנים אחד, להוסיף פנים שני ולצפות לתצלום מהעבודה הראשונה."
+          "he": "תיבה דו־צדדית אינה תיבה חד־צדדית שמוארת פעמיים. אותם מודולים מזינים שני פנים, כך שכל פנים מקבל בערך חצי מהשטף אלא אם הכמות מוכפלת, ושני הפנים הם בדרך כלל חומרים שונים — אקריליק שקוף מול מט. חשבו כל פנים לפי ההעברה שלו, ואז החליטו אם קו אחד משרת את שניהם או ששני קווים זולים יותר מהמודולים הנוספים. מה שאסור לעשות הוא לקחת פריסה של פנים אחד, להוסיף פנים שני ולצפות לתצלום מהעבודה הראשונה.",
+          "el": "Ένα δίπλευρο κουτί δεν είναι μονόπλευρο κουτί φωτισμένο δύο φορές. Τα ίδια μοντούλ τροφοδοτούν δύο όψεις, άρα κάθε όψη παίρνει περίπου τη μισή ροή εκτός αν διπλασιαστεί το πλήθος, και οι δύο όψεις είναι συνήθως διαφορετικά υλικά — η μία καθαρό ακρυλικό, η άλλη θαμπό. Υπολογίστε κάθε όψη με τη δική της διαπερατότητα και μετά αποφασίστε αν μία γραμμή εξυπηρετεί και τις δύο ή αν δύο γραμμές είναι φθηνότερες από τα επιπλέον μοντούλ. Αυτό που δεν κάνετε είναι να πάρετε διάταξη μίας όψης, να προσθέσετε δεύτερη όψη και να περιμένετε τη φωτογραφία της πρώτης δουλειάς."
         }
       }
     ],
@@ -448,7 +464,8 @@
           "pl": "Wąska optyka 60×15° do kasetonów, w których za licem jest więcej głębokości niż przy licu.",
           "cs": "Úzká optika 60×15° pro skříně, kde je za čelem větší hloubka než vzdálenost k čelu.",
           "ro": "O optică îngustă 60×15° pentru casete cu mai multă adâncime în spatele feței decât distanța până la ea.",
-          "he": "אופטיקה צרה 60×15° לתיבות שבהן יש יותר עומק מאחורי הפנים מאשר מרחק פנים."
+          "he": "אופטיקה צרה 60×15° לתיבות שבהן יש יותר עומק מאחורי הפנים מאשר מרחק פנים.",
+          "el": "Στενό οπτικό 60×15° για κουτιά με περισσότερο βάθος πίσω από την επιφάνεια από την απόσταση της επιφάνειας."
         }
       },
       {
@@ -476,7 +493,8 @@
           "pl": "3 W i 260 lm na listwę — najwyższy strumień w serii listew, do dużych witryn, gdzie liczba elementów musi pozostać niska.",
           "cs": "3 W a 260 lm na lištu — nejvyšší tok v řadě lišt, pro velké fasády, kde musí zůstat nízký počet kusů.",
           "ro": "3 W și 260 lm pe bară — cel mai mare flux din gama de bare, pentru fațade mari unde numărul de piese trebuie ținut mic.",
-          "he": "3W ו־260lm לפס — השטף הגבוה בטווח הפסים, לחזיתות גדולות שבהן מספר החלקים חייב להישאר נמוך."
+          "he": "3W ו־260lm לפס — השטף הגבוה בטווח הפסים, לחזיתות גדולות שבהן מספר החלקים חייב להישאר נמוך.",
+          "el": "3 W και 260 lm ανά μπάρα — η υψηλότερη ροή στη σειρά μπαρών, για μεγάλες προσόψεις όπου το πλήθος τεμαχίων πρέπει να μείνει χαμηλό."
         }
       },
       {
@@ -504,7 +522,8 @@
           "pl": "220–250 lm przy 3 W i wiązce 50×20° — środek serii i zwykły punkt wyjścia dla kasetonu sklepowego.",
           "cs": "220–250 lm při 3 W s úhlem 50×20° — střed řady a obvyklý výchozí bod pro skříň na prodejně.",
           "ro": "220–250 lm la 3 W cu un unghi 50×20° — mijlocul gamei și punctul obișnuit de plecare pentru caseta unei vitrine.",
-          "he": "220–250lm ב־3W עם אלומה 50×20° — אמצע הטווח ונקודת הפתיחה הרגילה לתיבת חזית חנות."
+          "he": "220–250lm ב־3W עם אלומה 50×20° — אמצע הטווח ונקודת הפתיחה הרגילה לתיבת חזית חנות.",
+          "el": "220–250 lm στα 3 W με δέσμη 50×20° — η μέση της σειράς και το συνηθισμένο σημείο εκκίνησης για κουτί βιτρίνας."
         }
       }
     ],
@@ -533,7 +552,8 @@
           "pl": "Ile modułów potrzebuje lico 2 × 1 m?",
           "cs": "Kolik modulů potřebuje čelo 2 × 1 m?",
           "ro": "Câte module cere o față de 2 × 1 m?",
-          "he": "כמה מודולים דרושים לפני שטח של 2×1 מ׳?"
+          "he": "כמה מודולים דרושים לפני שטח של 2×1 מ׳?",
+          "el": "Πόσα μοντούλ χρειάζεται επιφάνεια 2 × 1 m;"
         },
         "a": {
           "en": "It depends on the depth and the acrylic. Send the drawing and the diffuser type; we return a layout with count, pitch and supply sizing rather than a figure that ignores your geometry.",
@@ -558,7 +578,8 @@
           "pl": "To zależy od głębokości i akrylu. Wyślij rysunek i typ dyfuzora; zwracamy układ z liczbą, rozstawem i doborem zasilacza, a nie liczbę, która pomija Twoją geometrię.",
           "cs": "Záleží na hloubce a na akrylátu. Pošlete výkres a typ difuzoru; vrátíme rozvržení s počtem, roztečí a dimenzováním zdroje, ne číslo, které ignoruje vaši geometrii.",
           "ro": "Depinde de adâncime și de acrilat. Trimite desenul și tipul de difuzor; returnăm un montaj cu număr, pas și dimensionarea sursei, nu o cifră care ignoră geometria ta.",
-          "he": "זה תלוי בעומק ובאקריליק. שלחו את השרטוט ואת סוג המפזר; נחזיר פריסה עם כמות, מרווח ותכנון ספק, ולא מספר שמתעלם מהגאומטריה שלכם."
+          "he": "זה תלוי בעומק ובאקריליק. שלחו את השרטוט ואת סוג המפזר; נחזיר פריסה עם כמות, מרווח ותכנון ספק, ולא מספר שמתעלם מהגאומטריה שלכם.",
+          "el": "Εξαρτάται από το βάθος και το ακρυλικό. Στείλτε το σχέδιο και τον τύπο διαχύτη· επιστρέφουμε διάταξη με πλήθος, βήμα και διαστασιολόγηση τροφοδοτικού, όχι ένα νούμερο που αγνοεί τη γεωμετρία σας."
         }
       },
       {
@@ -585,7 +606,8 @@
           "pl": "Czy jeden zasilacz obsłuży cały kaseton?",
           "cs": "Uživí jeden zdroj celou skříň?",
           "ro": "Poate o sursă alimenta o casetă întreagă?",
-          "he": "האם ספק אחד יכול להזין תיבה שלמה?"
+          "he": "האם ספק אחד יכול להזין תיבה שלמה?",
+          "el": "Μπορεί ένα τροφοδοτικό να καλύψει όλο το κουτί;"
         },
         "a": {
           "en": "Up to the string limit on the datasheet — 30 modules standard, 90 maximum with a double-ended feed. Larger faces are split into parallel strings, and the supply is sized with headroom for cable loss.",
@@ -610,7 +632,8 @@
           "pl": "Do limitu łańcucha z karty — 30 modułów standardowo, 90 maksymalnie przy zasilaniu z obu końców. Większe lica dzieli się na równoległe łańcuchy, a zasilacz dobiera się z zapasem na straty w kablu.",
           "cs": "Až do limitu větve z datového listu — 30 modulů standardně, 90 maximum při napájení z obou stran. Větší čela se dělí na paralelní větve a zdroj se dimenzuje s rezervou na ztrátu v kabelu.",
           "ro": "Până la limita de lanț din fișă — 30 de module standard, 90 maxim cu alimentare la ambele capete. Fețele mai mari se împart în lanțuri paralele, iar sursa se dimensionează cu rezervă pentru pierderile pe cablu.",
-          "he": "עד מגבלת המקטע בגיליון — 30 מודולים תקני, 90 מקסימום בהזנה דו־כיוונית. פנים גדולים מפוצלים למקטעים מקבילים, והספק נבחר עם מרווח להפסדי כבל."
+          "he": "עד מגבלת המקטע בגיליון — 30 מודולים תקני, 90 מקסימום בהזנה דו־כיוונית. פנים גדולים מפוצלים למקטעים מקבילים, והספק נבחר עם מרווח להפסדי כבל.",
+          "el": "Μέχρι το όριο γραμμής του φύλλου δεδομένων — 30 μοντούλ στάνταρ, 90 μέγιστο με τροφοδοσία από τα δύο άκρα. Μεγαλύτερες επιφάνειες χωρίζονται σε παράλληλες γραμμές, και το τροφοδοτικό διαστασιολογείται με περιθώριο για απώλειες καλωδίου."
         }
       },
       {
@@ -637,7 +660,8 @@
           "pl": "Czy narożniki będą ciemniejsze od środka?",
           "cs": "Nebudou rohy tmavší než střed?",
           "ro": "Colțurile vor arăta mai închis decât centrul?",
-          "he": "האם הפינות ייראו כהות מהמרכז?"
+          "he": "האם הפינות ייראו כהות מהמרכז?",
+          "el": "Οι γωνίες θα φαίνονται πιο σκούρες από το κέντρο;"
         },
         "a": {
           "en": "Edge falloff is a function of pitch and return depth. On shallow boxes we specify a wider beam so the corners are lit by the same modules as the centre, instead of adding a second row that shows as a line.",
@@ -662,7 +686,8 @@
           "pl": "Spadek na krawędzi zależy od rozstawu i głębokości. W płaskich kasetonach dobieramy szerszą wiązkę, żeby narożniki oświetlał ten sam moduł co środek, zamiast dokładać drugi rząd, który widać jako linię.",
           "cs": "Pokles u hran závisí na rozteči a hloubce korpusu. U mělkých skříní specifikujeme širší úhel, aby rohy osvětlily stejné moduly jako střed, místo přidání druhé řady, která se projeví jako čára.",
           "ro": "Căderea spre margine depinde de pas și de adâncimea returului. Pe casetele subțiri specificăm un unghi mai larg, ca colțurile să fie luminate de aceleași module ca centrul, în loc să adăugăm un al doilea rând care se vede ca o linie.",
-          "he": "ירידת אור בקצה היא פונקציה של מרווח ועומק דופן. בתיבות רדודות אנחנו מפרטים אלומה רחבה יותר כך שהפינות מוארות על ידי אותם מודולים כמו המרכז, במקום להוסיף שורה שנייה שתיראה כקו."
+          "he": "ירידת אור בקצה היא פונקציה של מרווח ועומק דופן. בתיבות רדודות אנחנו מפרטים אלומה רחבה יותר כך שהפינות מוארות על ידי אותם מודולים כמו המרכז, במקום להוסיף שורה שנייה שתיראה כקו.",
+          "el": "Η πτώση στο άκρο είναι συνάρτηση βήματος και βάθους επιστροφής. Σε ρηχά κουτιά προδιαγράφουμε φαρδύτερη δέσμη ώστε οι γωνίες να φωτίζονται από τα ίδια μοντούλ με το κέντρο, αντί να προσθέτουμε δεύτερη σειρά που φαίνεται ως γραμμή."
         }
       }
     ],
@@ -697,7 +722,8 @@
       "pl": "Litery przestrzenne",
       "cs": "Prostorová písmena",
       "ro": "Litere volumetrice",
-      "he": "אותיות תלת־ממד"
+      "he": "אותיות תלת־ממד",
+      "el": "Φωτεινά γράμματα"
     },
     "tagline": {
       "en": "Front-lit, back-lit and halo letters, from a 3 cm return to a 16 cm cabinet.",
@@ -722,7 +748,8 @@
       "pl": "Litery podświetlane od przodu, od tyłu i halo, od 3 cm głębokości po kaseton 16 cm.",
       "cs": "Čelně svítící, zadně svítící i halo písmena, od 3 cm bočnice po 16 cm korpus.",
       "ro": "Litere cu față luminată, cu spate luminat și halo, de la un retur de 3 cm până la un corp de 16 cm.",
-      "he": "אותיות מוארות פנים, מוארות גב והילה, מעומק דופן של 3 ס״מ ועד ארונית 16 ס״מ."
+      "he": "אותיות מוארות פנים, מוארות גב והילה, מעומק דופן של 3 ס״מ ועד ארונית 16 ס״מ.",
+      "el": "Μπροστινά, πίσω και halo γράμματα, από επιστροφή 3 cm έως κουτί 16 cm."
     },
     "seoTitle": {
       "en": "LED modules for channel letters and sign faces",
@@ -747,7 +774,8 @@
       "pl": "Moduły LED do liter przestrzennych i lic szyldów",
       "cs": "LED moduly do prostorových písmen a čel reklam",
       "ro": "Module LED pentru litere volumetrice și fețe de reclamă",
-      "he": "מודולי LED לאותיות תלת־ממד ולפני שלט"
+      "he": "מודולי LED לאותיות תלת־ממד ולפני שלט",
+      "el": "Μοντούλ LED για φωτεινά γράμματα και επιφάνειες πινακίδων"
     },
     "intro": {
       "en": "A channel letter is a small box with a difficult shape. The return depth decides the optic, the sealing decides the warranty, and the wiring decides whether the installer finishes on the first visit.",
@@ -772,7 +800,8 @@
       "pl": "Litera przestrzenna to mały kaseton o trudnym kształcie. Głębokość wyznacza optykę, szczelność wyznacza gwarancję, a okablowanie decyduje, czy monter skończy w pierwszej wizycie.",
       "cs": "Prostorové písmeno je malá skříň se složitým tvarem. Hloubka bočnice určuje optiku, těsnění určuje záruku a zapojení určuje, zda montážník skončí na první návštěvu.",
       "ro": "O literă volumetrică este o casetă mică cu o formă dificilă. Adâncimea returului decide optica, etanșarea decide garanția, iar cablajul decide dacă montatorul termină din prima vizită.",
-      "he": "אות תלת־ממד היא תיבה קטנה עם צורה קשה. עומק הדופן קובע את האופטיקה, האטימה קובעת את האחריות, והחיווט קובע אם המתקין מסיים בביקור הראשון."
+      "he": "אות תלת־ממד היא תיבה קטנה עם צורה קשה. עומק הדופן קובע את האופטיקה, האטימה קובעת את האחריות, והחיווט קובע אם המתקין מסיים בביקור הראשון.",
+      "el": "Ένα φωτεινό γράμμα είναι μικρό κουτί με δύσκολο σχήμα. Το βάθος επιστροφής κρίνει το οπτικό, η στεγάνωση κρίνει την εγγύηση, και η καλωδίωση κρίνει αν ο εγκαταστάτης τελειώσει στην πρώτη επίσκεψη."
     },
     "facts": [
       {
@@ -798,7 +827,8 @@
           "nl": "Retourdiepte",
           "pl": "Głębokość",
           "ro": "Adâncimea returului",
-          "he": "עומק דופן"
+          "he": "עומק דופן",
+          "el": "Βάθος επιστροφής"
         },
         "value": "3–16 cm"
       },
@@ -825,7 +855,8 @@
           "nl": "Bundel",
           "pl": "Wiązka",
           "ro": "Unghi",
-          "he": "אלומה"
+          "he": "אלומה",
+          "el": "Δέσμη"
         },
         "value": "160°–178°"
       },
@@ -852,7 +883,8 @@
           "nl": "Bescherming",
           "pl": "Szczelność",
           "ro": "Etanșare",
-          "he": "אטימות"
+          "he": "אטימות",
+          "el": "Στεγάνωση"
         },
         "value": "IP66–IP68"
       },
@@ -879,7 +911,8 @@
           "nl": "Levensduur",
           "pl": "Trwałość",
           "ro": "Durată nominală",
-          "he": "אורך חיים מדורג"
+          "he": "אורך חיים מדורג",
+          "el": "Ονομαστική ζωή"
         },
         "value": "L70 50,000 h"
       }
@@ -909,7 +942,8 @@
           "pl": "Głębokość to pierwsza liczba",
           "cs": "Hloubka bočnice je první číslo",
           "ro": "Adâncimea returului este primul număr",
-          "he": "עומק הדופן הוא המספר הראשון"
+          "he": "עומק הדופן הוא המספר הראשון",
+          "el": "Το βάθος επιστροφής είναι το πρώτο νούμερο"
         },
         "body": {
           "en": "Before wattage matters, the return depth decides everything. A 3 cm return leaves no room for spread, so the module sits close to the face and needs a wide, soft output. At 16 cm the same module becomes a point source: without a narrower optic the face burns in the middle and dies towards the stroke ends.",
@@ -934,7 +968,8 @@
           "pl": "Zanim moc zacznie mieć znaczenie, wszystko rozstrzyga głębokość. Przy 3 cm nie ma miejsca na rozproszenie, więc moduł siedzi blisko lica i potrzebuje szerokiego, miękkiego wyjścia. Przy 16 cm ten sam moduł staje się źródłem punktowym: bez węższej optyki lico wypala się w środku i gaśnie przy końcach kreski.",
           "cs": "Dřív než začne záležet na příkonu, rozhoduje hloubka bočnice. Třícentimetrová bočnice nenechá místo na rozptyl, takže modul leží blízko čela a potřebuje široký, měkký výstup. Při 16 cm se z téhož modulu stane bodový zdroj: bez užší optiky se čelo vypálí uprostřed a dohasíná ke koncům tahu.",
           "ro": "Înainte să conteze puterea, adâncimea returului decide tot. Un retur de 3 cm nu lasă loc de împrăștiere, așa că modulul stă aproape de față și are nevoie de o ieșire largă și moale. La 16 cm același modul devine o sursă punctuală: fără o optică mai îngustă, fața arde în mijloc și moare spre capetele barei.",
-          "he": "לפני שההספק נכנס לתמונה, עומק הדופן קובע הכול. דופן של 3 ס״מ לא משאירה מקום להתפשטות, כך שהמודול יושב קרוב לפני השטח וצריך פיזור רחב ורך. ב־16 ס״מ אותו מודול הופך למקור נקודתי: בלי אופטיקה צרה יותר הפנים נשרפים במרכז ומתים לכיוון קצות הקו."
+          "he": "לפני שההספק נכנס לתמונה, עומק הדופן קובע הכול. דופן של 3 ס״מ לא משאירה מקום להתפשטות, כך שהמודול יושב קרוב לפני השטח וצריך פיזור רחב ורך. ב־16 ס״מ אותו מודול הופך למקור נקודתי: בלי אופטיקה צרה יותר הפנים נשרפים במרכז ומתים לכיוון קצות הקו.",
+          "el": "Πριν μετρήσει η ισχύς, το βάθος επιστροφής κρίνει τα πάντα. Επιστροφή 3 cm δεν αφήνει χώρο για απλωθεί το φως, άρα το μοντούλ κάθεται κοντά στην επιφάνεια και θέλει φαρδιά, απαλή έξοδο. Στα 16 cm το ίδιο μοντούλ γίνεται σημειακή πηγή: χωρίς στενότερο οπτικό η επιφάνεια καίγεται στη μέση και σβήνει προς τα άκρα της γραμμής."
         }
       },
       {
@@ -961,7 +996,8 @@
           "pl": "Litery zewnętrzne to problem szczelności",
           "cs": "Venkovní písmeno je problém těsnění",
           "ro": "Literele exterioare sunt o problemă de etanșare",
-          "he": "אותיות חוץ הן בעיית אטימה"
+          "he": "אותיות חוץ הן בעיית אטימה",
+          "el": "Τα εξωτερικά γράμματα είναι πρόβλημα στεγάνωσης"
         },
         "body": {
           "en": "An exterior letter takes driven rain, freeze-thaw and summer heat. Our published modules are rated IP66 to IP68 with an operating range of −10 °C to +50 °C, and the injection-moulded body forms lens and housing in one shot rather than gluing a lens onto a carrier. The seal is what fails first in the field, so it is what we quote on.",
@@ -986,7 +1022,8 @@
           "pl": "Litera na zewnątrz znosi deszcz pędzony wiatrem, zamarzanie i odwilż oraz letni upał. Publikowane moduły mają IP66–IP68 i zakres pracy −10 °C do +50 °C, a korpus wtryskowy formuje soczewkę i obudowę w jednym strzale, zamiast kleić soczewkę do nośnika. W terenie pierwsza zawodzi uszczelka — i na nią dajemy gwarancję.",
           "cs": "Venkovní písmeno snáší šikmý déšť, mráz i letní horko. Naše publikované moduly mají krytí IP66 až IP68 s provozním rozsahem −10 °C až +50 °C a vstřikované tělo tvoří optiku i korpus v jednom cyklu, místo lepení optiky na nosič. V terénu selhává první těsnění, a proto na něj dáváme nabídku.",
           "ro": "O literă exterioară ia ploaie bătută de vânt, îngheț-dezgheț și căldura verii. Modulele noastre publicate sunt nominal IP66 până la IP68, cu interval de lucru −10 °C…+50 °C, iar corpul turnat prin injecție formează lentila și carcasa dintr-o singură bucată, în loc să lipească o lentilă pe un suport. Etanșarea este ce cedează prima pe teren, deci pe ea cotăm.",
-          "he": "אות חוץ סופגת גשם מונע, מחזורי קפאון־הפשרה וחום קיץ. המודולים שלנו מדורגים IP66 עד IP68 בטווח עבודה של ‎−10°C עד ‎+50°C, והגוף היצוק יוצר עדשה ובית ביציקה אחת במקום הדבקת עדשה על נשא. האטימה היא מה שנכשל ראשון בשטח, ולכן היא מה שאנחנו מתמחרים."
+          "he": "אות חוץ סופגת גשם מונע, מחזורי קפאון־הפשרה וחום קיץ. המודולים שלנו מדורגים IP66 עד IP68 בטווח עבודה של ‎−10°C עד ‎+50°C, והגוף היצוק יוצר עדשה ובית ביציקה אחת במקום הדבקת עדשה על נשא. האטימה היא מה שנכשל ראשון בשטח, ולכן היא מה שאנחנו מתמחרים.",
+          "el": "Ένα εξωτερικό γράμμα δέχεται οδηγημένη βροχή, παγώνα-ξεπάγωμα και καλοκαιρινή ζέστη. Τα δημοσιευμένα μοντούλ μας βαθμολογούνται IP66 έως IP68 με εύρος λειτουργίας −10 °C έως +50 °C, και το χυτό σώμα σχηματίζει φακό και περίβλημα σε ένα χτύπημα αντί να κολλά φακό σε φορέα. Η στεγάνωση είναι το πρώτο που υποχωρεί στο πεδίο, γι’ αυτό είναι και αυτό που κοστολογούμε."
         }
       },
       {
@@ -1013,7 +1050,8 @@
           "pl": "Okablowanie w wąskiej głębokości",
           "cs": "Zapojení v úzké bočnici",
           "ro": "Cablaj într-un retur îngust",
-          "he": "חיווט בתוך דופן צרה"
+          "he": "חיווט בתוך דופן צרה",
+          "el": "Καλωδίωση μέσα σε στενή επιστροφή"
         },
         "body": {
           "en": "Letters are wired through the return, and the cable has to bend without pulling on the connector. Run the string along the stroke, stay inside the standard 30-module string, and put the entry point where an installer can reach it after the face is fitted. Send the letter drawing and we return a count per stroke, not per sign.",
@@ -1038,7 +1076,8 @@
           "pl": "Litery prowadzi się przewodem przez ściankę boczną, a kabel musi się zgiąć, nie ciągnąc złącza. Prowadź łańcuch wzdłuż kreski, trzymaj się standardowych 30 modułów i wyprowadź punkt wejścia tam, gdzie monter sięgnie po założeniu lica. Wyślij rysunek litery — zwracamy liczbę na kreskę, nie na szyld.",
           "cs": "Písmena se zapojují bočnicí a kabel se musí ohnout, aniž by tahal za konektor. Veďte větev podél tahu, zůstaňte uvnitř standardních 30 modulů a vstup umístěte tam, kam se montážník dostane i po nasazení čela. Pošlete výkres písmene a vrátíme počet na tah, ne na celou reklamu.",
           "ro": "Literele se cablează prin retur, iar cablul trebuie să se îndoaie fără să tragă de conector. Du lanțul de-a lungul barei, ține-te în limita standard de 30 de module și pune punctul de intrare acolo unde montatorul ajunge după ce fața este montată. Trimite desenul literei și returnăm un număr pe bară, nu pe reclamă.",
-          "he": "אותיות מחווטות דרך הדופן, והכבל חייב להתכופף בלי למשוך את המחבר. הובילו את המקטע לאורך הקו, הישארו בתוך מקטע 30 המודולים התקני, ומקמו את נקודת הכניסה במקום שהמתקין יכול להגיע אליו אחרי הרכבת הפנים. שלחו את שרטוט האות ונחזיר כמות לכל קו, לא לכל שלט."
+          "he": "אותיות מחווטות דרך הדופן, והכבל חייב להתכופף בלי למשוך את המחבר. הובילו את המקטע לאורך הקו, הישארו בתוך מקטע 30 המודולים התקני, ומקמו את נקודת הכניסה במקום שהמתקין יכול להגיע אליו אחרי הרכבת הפנים. שלחו את שרטוט האות ונחזיר כמות לכל קו, לא לכל שלט.",
+          "el": "Τα γράμματα καλωδιώνονται μέσα από την επιστροφή, και το καλώδιο πρέπει να λυγίζει χωρίς να τραβά τον σύνδεσμο. Τρέξτε τη γραμμή κατά μήκος της πινελιάς, μείνετε μέσα στη στάνταρ γραμμή των 30 μοντούλ και βάλτε το σημείο εισόδου εκεί όπου ο εγκαταστάτης φτάνει αφού τοποθετηθεί η επιφάνεια. Στείλτε το σχέδιο του γράμματος και επιστρέφουμε πλήθος ανά πινελιά, όχι ανά πινακίδα."
         }
       },
       {
@@ -1065,7 +1104,8 @@
           "pl": "Litery halo: odstawienie jest optyką",
           "cs": "Halo písmena: optikou je odstup",
           "ro": "Litere halo: distanța este optica",
-          "he": "אותיות הילה: המרחק הוא האופטיקה"
+          "he": "אותיות הילה: המרחק הוא האופטיקה",
+          "el": "Γράμματα halo: η απόσταση είναι το οπτικό"
         },
         "body": {
           "en": "In a halo letter the light never touches the face; it leaves the back, hits the wall and comes back as a glow. That makes the standoff the optic: 60 to 80 mm gives a soft ring around the letter, 120 mm spreads it into a wash that loses the letter’s edge, and under 40 mm the wall reads as a hard bright band. Quote the wall material too — dark render swallows the glow, polished stone throws it back as a stripe. A sample on the real wall settles more than a photometric file.",
@@ -1090,7 +1130,8 @@
           "pl": "W literze halo światło nigdy nie dotyka lica; wychodzi tyłem, uderza w ścianę i wraca jako poświata. Optyką jest więc odstawienie: 60–80 mm daje miękką obwódkę wokół litery, 120 mm rozlewa się w plamę gubiącą krawędź, a poniżej 40 mm ściana czyta się jako twardy jasny pas. Podaj też materiał ściany — ciemny tynk połyka poświatę, polerowany kamień odbija ją jako smugę. Próbka na prawdziwej ścianie rozstrzyga więcej niż plik fotometryczny.",
           "cs": "U halo písmene se světlo čela nikdy nedotkne; vychází zezadu, dopadá na stěnu a vrací se jako záře. Tím je optikou odstup: 60 až 80 mm dá měkký prstenec kolem písmene, 120 mm ho rozplyne ve stěru, který ztratí hranu písmene, a pod 40 mm stěna působí jako tvrdý světlý pás. Uveďte i materiál stěny — tmavá omítka zář pohlcuje, leštěný kámen ji vrací jako pruh. Vzorek na skutečné stěně rozhodne víc než fotometrický soubor.",
           "ro": "Într-o literă halo lumina nu atinge niciodată fața; pleacă din spate, lovește peretele și se întoarce ca o lumină difuză. Asta face din distanța la perete optică: 60–80 mm dă un inel moale în jurul literei, 120 mm îl împrăștie într-o spălare care pierde muchia literei, iar sub 40 mm peretele se citește ca o bandă tare luminoasă. Spune-ne și materialul peretelui — tencuiala închisă înghite lumina, piatra lustruită o aruncă înapoi ca o dungă. O mostră pe peretele real lămurește mai mult decât un fișier fotometric.",
-          "he": "באות הילה האור לא נוגע בפנים; הוא יוצא מהגב, פוגע בקיר וחוזר כזוהר. זה הופך את המרחק לאופטיקה: 60 עד 80 מ״מ נותן טבעת רכה סביב האות, 120 מ״מ מפזר אותה לשטיפה שמאבדת את הקצה, ומתחת ל־40 מ״מ הקיר נראה כפס בהיר קשה. תמחרו גם את חומר הקיר — טיח כהה בולע את הזוהר, אבן מלוטשת מחזירה אותו כפס. דוגמה על הקיר האמיתי מכריעה יותר מקובץ פוטומטרי."
+          "he": "באות הילה האור לא נוגע בפנים; הוא יוצא מהגב, פוגע בקיר וחוזר כזוהר. זה הופך את המרחק לאופטיקה: 60 עד 80 מ״מ נותן טבעת רכה סביב האות, 120 מ״מ מפזר אותה לשטיפה שמאבדת את הקצה, ומתחת ל־40 מ״מ הקיר נראה כפס בהיר קשה. תמחרו גם את חומר הקיר — טיח כהה בולע את הזוהר, אבן מלוטשת מחזירה אותו כפס. דוגמה על הקיר האמיתי מכריעה יותר מקובץ פוטומטרי.",
+          "el": "Σε γράμμα halo το φως δεν αγγίζει ποτέ την επιφάνεια· φεύγει από το πίσω μέρος, χτυπά τον τοίχο και γυρίζει ως λάμψη. Αυτό κάνει την απόσταση το οπτικό: 60 έως 80 mm δίνουν απαλό δακτύλιο γύρω από το γράμμα, 120 mm το απλώνουν σε πλύση που χάνει το περίγραμμα, και κάτω από 40 mm ο τοίχος διαβάζεται ως σκληρή φωτεινή λωρίδα. Δώστε και το υλικό του τοίχου — το σκούρο επίχρισμα καταπίνει τη λάμψη, η γυαλισμένη πέτρα τη γυρίζει ως λωρίδα. Δείγμα στον πραγματικό τοίχο κρίνει περισσότερα από ένα φωτομετρικό αρχείο."
         }
       }
     ],
@@ -1120,7 +1161,8 @@
           "pl": "1,2 W i 100–110 lm przy 160° w korpusie 49 mm — moduł wolumenowy do liter o normalnej głębokości.",
           "cs": "1,2 W a 100–110 lm při 160° v těle 49 mm — objemový modul pro písmena s běžnou bočnicí.",
           "ro": "1,2 W și 100–110 lm la 160° într-un corp de 49 mm — modulul de volum pentru litere cu retur normal.",
-          "he": "1.2W ו־100–110lm ב־160° בגוף 49 מ״מ — מודול הנפח לאותיות עם דופן רגילה."
+          "he": "1.2W ו־100–110lm ב־160° בגוף 49 מ״מ — מודול הנפח לאותיות עם דופן רגילה.",
+          "el": "1,2 W και 100–110 lm στις 160° σε σώμα 49 mm — το μοντούλ όγκου για γράμματα με κανονική επιστροφή."
         }
       },
       {
@@ -1148,7 +1190,8 @@
           "pl": "Ta sama klasa 1,2 W w korpusie 69 mm, więc długa kreska potrzebuje mniej sztuk, by pozostać ciągła.",
           "cs": "Stejná třída 1,2 W v těle 69 mm, takže dlouhý tah potřebuje méně kusů, aby zůstal souvislý.",
           "ro": "Aceeași clasă de 1,2 W într-un corp de 69 mm, ca o bară lungă să ceară mai puține piese ca să rămână continuă.",
-          "he": "אותה דרגת 1.2W בגוף 69 מ״מ, כך שקו ארוך צריך פחות חלקים כדי להישאר רציף."
+          "he": "אותה דרגת 1.2W בגוף 69 מ״מ, כך שקו ארוך צריך פחות חלקים כדי להישאר רציף.",
+          "el": "Η ίδια κλάση 1,2 W σε σώμα 69 mm, ώστε μια μακριά πινελιά να χρειάζεται λιγότερα τεμάχια για να μείνει συνεχής."
         }
       },
       {
@@ -1176,7 +1219,8 @@
           "pl": "6 W i 510–550 lm na moduł do głębokich kasetonów, gdzie gęsta siatka oznaczałaby więcej części niż wymaga robota.",
           "cs": "6 W a 510–550 lm na modul pro hluboké korpusy, kde by hustá síť znamenala víc dílů, než zakázka potřebuje.",
           "ro": "6 W și 510–550 lm pe modul pentru corpuri adânci, unde o grilă deasă ar însemna mai multe piese decât cere lucrarea.",
-          "he": "6W ו־510–550lm למודול לארוניות עמוקות שבהן רשת צפופה פירושה יותר חלקים ממה שהעבודה דורשת."
+          "he": "6W ו־510–550lm למודול לארוניות עמוקות שבהן רשת צפופה פירושה יותר חלקים ממה שהעבודה דורשת.",
+          "el": "6 W και 510–550 lm ανά μοντούλ για βαθιά κουτιά όπου πυκνό πλέγμα θα σήμαινε περισσότερα μέρη από όσα χρειάζεται η δουλειά."
         }
       },
       {
@@ -1204,7 +1248,8 @@
           "pl": "Klasa IP68 w korpusie 29 × 9 mm — do liter narażonych na elewacji.",
           "cs": "Krytí IP68 v těle 29 × 9 mm — pro písmena vystavená počasí na odkryté fasádě.",
           "ro": "Nominal IP68 într-un corp de 29 × 9 mm — pentru literele care iau vremea pe o fațadă expusă.",
-          "he": "מדורג IP68 בגוף 29×9 מ״מ — לאותיות שסופגות מזג אוויר על חזית חשופה."
+          "he": "מדורג IP68 בגוף 29×9 מ״מ — לאותיות שסופגות מזג אוויר על חזית חשופה.",
+          "el": "Βαθμός IP68 σε σώμα 29 × 9 mm — για γράμματα που δέχονται καιρό σε εκτεθειμένη πρόσοψη."
         }
       }
     ],
@@ -1233,7 +1278,8 @@
           "pl": "Od przodu, od tyłu czy halo?",
           "cs": "Čelně, zadně, nebo halo?",
           "ro": "Cu față luminată, cu spate luminat sau halo?",
-          "he": "מואר פנים, מואר גב או הילה?"
+          "he": "מואר פנים, מואר גב או הילה?",
+          "el": "Μπροστινά, πίσω ή halo;"
         },
         "a": {
           "en": "Front-lit letters need the module close to the face and a wide beam; halo letters need the light thrown backwards onto the wall, which is a different optic and a different count. Decide the effect first — the module follows from it.",
@@ -1258,7 +1304,8 @@
           "pl": "Litery podświetlane od przodu potrzebują modułu blisko lica i szerokiej wiązki; halo wymaga wyrzucenia światła na ścianę, czyli innej optyki i innej liczby sztuk. Najpierw zdecyduj efekt — moduł wynika z niego.",
           "cs": "Čelně svítící písmena potřebují modul blízko čela a široký úhel; halo písmena házejí světlo dozadu na stěnu, což je jiná optika i jiný počet. Nejdřív rozhodněte efekt — modul z něj vyplyne.",
           "ro": "Literele cu față luminată cer modulul aproape de față și un unghi larg; literele halo cer lumina aruncată înapoi pe perete, ceea ce înseamnă altă optică și alt număr. Decide întâi efectul — modulul decurge din el.",
-          "he": "אותיות מוארות פנים צריכות את המודול קרוב לפני השטח ואלומה רחבה; אותיות הילה צריכות שהאור ייזרק אחורה על הקיר, וזו אופטיקה אחרת וכמות אחרת. החליטו קודם על האפקט — המודול נגזר ממנו."
+          "he": "אותיות מוארות פנים צריכות את המודול קרוב לפני השטח ואלומה רחבה; אותיות הילה צריכות שהאור ייזרק אחורה על הקיר, וזו אופטיקה אחרת וכמות אחרת. החליטו קודם על האפקט — המודול נגזר ממנו.",
+          "el": "Τα μπροστινά γράμματα θέλουν το μοντούλ κοντά στην επιφάνεια και φαρδιά δέσμη· τα halo θέλουν το φως ριγμένο πίσω στον τοίχο, που είναι άλλο οπτικό και άλλο πλήθος. Αποφασίστε πρώτα το αποτέλεσμα — το μοντούλ ακολουθεί."
         }
       },
       {
@@ -1285,7 +1332,8 @@
           "pl": "Jak uniknąć plam na płytkiej literze?",
           "cs": "Jak se vyhnout horkým skvrnám v mělkém písmeni?",
           "ro": "Cum evit punctele fierbinți pe o literă subțire?",
-          "he": "איך נמנעים מנקודות חמות באות רדודה?"
+          "he": "איך נמנעים מנקודות חמות באות רדודה?",
+          "el": "Πώς αποφεύγω καυτά σημεία σε ρηχό γράμμα;"
         },
         "a": {
           "en": "Do not solve it with fewer modules. A wider optic and a slightly closer pitch spreads the light before it reaches the acrylic; reducing the count is what produces the visible bright spot over each module.",
@@ -1310,7 +1358,8 @@
           "pl": "Nie rozwiązuj tego mniejszą liczbą modułów. Szersza optyka i nieco gęstszy rozstaw rozkładają światło, zanim dotrze do akrylu; zmniejszenie liczby sztuk właśnie tworzy widoczną jasną plamę nad każdym modułem.",
           "cs": "Neřešte to menším počtem modulů. Širší optika a o něco hustší rozteč rozptýlí světlo dřív, než dojde na akrylát; snížení počtu je právě to, co udělá viditelnou světlou skvrnu nad každým modulem.",
           "ro": "Nu le rezolvi cu mai puține module. O optică mai largă și un pas ceva mai strâns împrăștie lumina înainte să atingă acrilatul; scăderea numărului este ce produce punctul luminos deasupra fiecărui modul.",
-          "he": "לא פותרים את זה בפחות מודולים. אופטיקה רחבה יותר ומרווח קצת יותר צמוד מפזרים את האור לפני שהוא מגיע לאקריליק; הקטנת הכמות היא מה שיוצר את הכתם הבהיר מעל כל מודול."
+          "he": "לא פותרים את זה בפחות מודולים. אופטיקה רחבה יותר ומרווח קצת יותר צמוד מפזרים את האור לפני שהוא מגיע לאקריליק; הקטנת הכמות היא מה שיוצר את הכתם הבהיר מעל כל מודול.",
+          "el": "Όχι με λιγότερα μοντούλ. Φαρδύτερο οπτικό και ελαφρώς πυκνότερο βήμα απλώνουν το φως πριν φτάσει στο ακρυλικό· η μείωση του πλήθους είναι αυτή που δημιουργεί τη φωτεινή κηλίδα πάνω από κάθε μοντούλ."
         }
       },
       {
@@ -1337,7 +1386,8 @@
           "pl": "Czy to działa na 12 V i 24 V?",
           "cs": "Můžou jet na 12 V i 24 V?",
           "ro": "Merg acestea la 12 V și 24 V?",
-          "he": "האם אלה עובדים ב־12V וב־24V?"
+          "he": "האם אלה עובדים ב־12V וב־24V?",
+          "el": "Τρέχουν και στα 12 V και στα 24 V;"
         },
         "a": {
           "en": "The published models list DC12/24V on the datasheet. Choose one voltage per sign and size the supply for it; mixing the two on one string is a common cause of failures that look like module faults.",
@@ -1362,7 +1412,8 @@
           "pl": "Publikowane modele mają w karcie DC12/24 V. Wybierz jedno napięcie na szyld i dobierz do niego zasilacz; mieszanie obu na jednym łańcuchu to częsta przyczyna awarii, które wyglądają jak usterka modułu.",
           "cs": "Publikované modely uvádějí v datovém listu DC 12/24 V. Zvolte pro jednu reklamu jedno napětí a podle něj dimenzujte zdroj; míchání obojího na jedné větvi je častá příčina poruch, které vypadají jako vada modulu.",
           "ro": "Modelele publicate au DC12/24V în fișă. Alege o singură tensiune pe reclamă și dimensionează sursa pentru ea; amestecarea celor două pe un lanț este o cauză frecventă de defectări care par defecte de modul.",
-          "he": "הדגמים שלנו מפרטים DC12/24V בגיליון. בחרו מתח אחד לכל שלט ותכננו את הספק בהתאם; ערבוב של השניים על מקטע אחד הוא סיבה נפוצה לתקלות שנראות כמו תקלת מודול."
+          "he": "הדגמים שלנו מפרטים DC12/24V בגיליון. בחרו מתח אחד לכל שלט ותכננו את הספק בהתאם; ערבוב של השניים על מקטע אחד הוא סיבה נפוצה לתקלות שנראות כמו תקלת מודול.",
+          "el": "Τα δημοσιευμένα μοντέλα αναφέρουν DC12/24V στο φύλλο δεδομένων. Διαλέξτε μία τάση ανά πινακίδα και διαστασιολογήστε το τροφοδοτικό γι’ αυτήν· η ανάμειξη των δύο στην ίδια γραμμή είναι συνηθισμένη αιτία βλαβών που μοιάζουν με σφάλμα μοντούλ."
         }
       }
     ],
@@ -1396,7 +1447,8 @@
       "pl": "Szyldy sklepowe",
       "cs": "Reklama v prodejnách",
       "ro": "Reclamă pentru retail",
-      "he": "שילוט קמעונאי"
+      "he": "שילוט קמעונאי",
+      "el": "Επιγραφές λιανικής"
     },
     "tagline": {
       "en": "Shopfront boxes, shelf headers and counter signs, where colour consistency is the visible specification.",
@@ -1421,7 +1473,8 @@
       "pl": "Kasetony witryn, listwy półkowe i szyldy przy ladzie, gdzie powtarzalność barwy jest widoczną specyfikacją.",
       "cs": "Skříně na fasádách, regálové lišty a pulty, kde je viditelnou specifikací stálost barvy.",
       "ro": "Casete de vitrină, fronturi de raft și reclame de tejghea, unde consistența culorii este specificația vizibilă.",
-      "he": "תיבות חזית חנות, כותרות מדף ושלטי דלפק, שבהם אחידות הצבע היא המפרט הנראה."
+      "he": "תיבות חזית חנות, כותרות מדף ושלטי דלפק, שבהם אחידות הצבע היא המפרט הנראה.",
+      "el": "Κουτιά βιτρίνας, κεφαλίδες ραφιών και πινακίδες πάγκου, όπου η συνέπεια χρώματος είναι η ορατή προδιαγραφή."
     },
     "seoTitle": {
       "en": "LED modules for retail signage and shop fronts",
@@ -1446,7 +1499,8 @@
       "pl": "Moduły LED do szyldów sklepowych i witryn",
       "cs": "LED moduly pro reklamu v prodejnách a na fasádách",
       "ro": "Module LED pentru reclama din retail și vitrine",
-      "he": "מודולי LED לשילוט קמעונאי ולחזיתות חנויות"
+      "he": "מודולי LED לשילוט קמעונאי ולחזיתות חנויות",
+      "el": "Μοντούλ LED για επιγραφές λιανικής και βιτρίνες"
     },
     "intro": {
       "en": "A retail sign is judged next to other retail signs. The failure a customer notices is not brightness — it is two panels of the same shop reading slightly different whites.",
@@ -1471,7 +1525,8 @@
       "pl": "Szyld sklepowy ocenia się obok innych szyldów. Wadą, którą klient zauważy, nie jest jasność — to dwie tablice tego samego sklepu czytające się jako nieco inna biel.",
       "cs": "Reklama v prodejně se posuzuje vedle jiných reklam. Zákazník si nevšimne jasu — všimne si, že dva panely téhož obchodu čtou mírně jinou bílou.",
       "ro": "O reclamă de retail este judecată alături de alte reclame de retail. Defectul pe care îl observă clientul nu este luminozitatea — ci două panouri ale aceluiași magazin care arată alburi ușor diferite.",
-      "he": "שלט קמעונאי נשפט לצד שלטים קמעונאיים אחרים. הכשל שהלקוח מבחין בו אינו בהירות — אלא שני פאנלים של אותה חנות שנראים בלבן מעט שונה."
+      "he": "שלט קמעונאי נשפט לצד שלטים קמעונאיים אחרים. הכשל שהלקוח מבחין בו אינו בהירות — אלא שני פאנלים של אותה חנות שנראים בלבן מעט שונה.",
+      "el": "Μια επιγραφή λιανικής κρίνεται δίπλα σε άλλες επιγραφές λιανικής. Η αποτυχία που προσέχει ο πελάτης δεν είναι η φωτεινότητα — είναι δύο πάνελ του ίδιου καταστήματος που διαβάζονται ελαφρώς διαφορετικά λευκά."
     },
     "facts": [
       {
@@ -1497,7 +1552,8 @@
           "nl": "Witbins",
           "pl": "Biele",
           "ro": "Binuri de alb",
-          "he": "דירוגי לבן"
+          "he": "דירוגי לבן",
+          "el": "Κατηγορίες λευκού"
         },
         "value": "2800–10000 K"
       },
@@ -1524,7 +1580,8 @@
           "nl": "Kleurweergave",
           "pl": "Odwzorowanie barw",
           "ro": "Redarea culorilor",
-          "he": "העברת צבע"
+          "he": "העברת צבע",
+          "el": "Απόδοση χρώματος"
         },
         "value": "Ra > 80"
       },
@@ -1551,7 +1608,8 @@
           "nl": "Kleinste module",
           "pl": "Najmniejszy moduł",
           "ro": "Cel mai mic modul",
-          "he": "המודול הקטן"
+          "he": "המודול הקטן",
+          "el": "Μικρότερο μοντούλ"
         },
         "value": "0.36 W"
       },
@@ -1578,7 +1636,8 @@
           "nl": "Rendement",
           "pl": "Skuteczność",
           "ro": "Eficacitate",
-          "he": "יעילות"
+          "he": "יעילות",
+          "el": "Απόδοση"
         },
         "value": "≤ 180 lm/W"
       }
@@ -1608,7 +1667,8 @@
           "pl": "Powtarzalność barwy to specyfikacja",
           "cs": "Stálost barvy je specifikace",
           "ro": "Consistența culorii este specificația",
-          "he": "אחידות צבע היא המפרט"
+          "he": "אחידות צבע היא המפרט",
+          "el": "Η συνέπεια χρώματος είναι η προδιαγραφή"
         },
         "body": {
           "en": "Our whites are binned WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K and CW above 10000 K, with CRI above 80 on the published models. A project is quoted from one bin rather than from whatever is on the shelf, because two shades of white in one shopfront is the defect nobody photographs and everybody notices.",
@@ -1633,7 +1693,8 @@
           "pl": "Biele binujemy: WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K, CW powyżej 10 000 K, z CRI powyżej 80 w publikowanych modelach. Projekt wycenia się z jednego binu, a nie z tego, co leży na półce, bo dwa odcienie bieli w jednej witrynie to defekt, którego nikt nie fotografuje, a wszyscy widzą.",
           "cs": "Naše bílé se třídí na WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K a CW nad 10 000 K, s CRI nad 80 u publikovaných modelů. Projekt se cení z jednoho binu, ne z toho, co je na regálu, protože dva odstíny bílé na jedné fasádě je vada, kterou nikdo nevyfotí a každý si všimne.",
           "ro": "Albele noastre sunt în binuri WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K și CW peste 10 000 K, cu CRI peste 80 la modelele publicate. Un proiect se cotează dintr-un singur bin, nu din ce este pe raft, pentru că două nuanțe de alb într-o vitrină sunt defectul pe care nimeni nu îl fotografiază și toți îl observă.",
-          "he": "הלבנים שלנו מדורגים WW 2800–3200K, NW 4000–4500K, PW 6000–6500K ו־CW מעל 10000K, עם CRI מעל 80 בדגמים המפורסמים. פרויקט מתומחר מדירוג אחד ולא ממה שיש על המדף, כי שני גווני לבן בחזית אחת הם הפגם שאיש לא מצלם וכולם מבחינים בו."
+          "he": "הלבנים שלנו מדורגים WW 2800–3200K, NW 4000–4500K, PW 6000–6500K ו־CW מעל 10000K, עם CRI מעל 80 בדגמים המפורסמים. פרויקט מתומחר מדירוג אחד ולא ממה שיש על המדף, כי שני גווני לבן בחזית אחת הם הפגם שאיש לא מצלם וכולם מבחינים בו.",
+          "el": "Τα λευκά μας χωρίζονται σε WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K και CW πάνω από 10000 K, με CRI πάνω από 80 στα δημοσιευμένα μοντέλα. Ένα έργο κοστολογείται από μία κατηγορία και όχι από ό,τι υπάρχει στο ράφι, γιατί δύο αποχρώσεις λευκού στην ίδια βιτρίνα είναι το ελάττωμα που κανείς δεν φωτογραφίζει και όλοι προσέχουν."
         }
       },
       {
@@ -1660,7 +1721,8 @@
           "pl": "Niska moc trzyma ciepło poza kasetonem",
           "cs": "Nízký příkon drží teplo ze skříně",
           "ro": "Puterea mică ține căldura afară din casetă",
-          "he": "הספק נמוך מוציא את החום מהתיבה"
+          "he": "הספק נמוך מוציא את החום מהתיבה",
+          "el": "Η χαμηλή ισχύς κρατά τη θερμότητα έξω από το κουτί"
         },
         "body": {
           "en": "A 0.36 W module at 180 lm/W does the visual work of a 0.6 W part and puts less heat behind the acrylic. In a sealed shopfront box that heat is what ages the diffuser over years, so efficiency is a lifetime decision rather than only an electricity one.",
@@ -1685,7 +1747,8 @@
           "pl": "Moduł 0,36 W przy 180 lm/W robi tę samą robotę wizualną co element 0,6 W i zostawia mniej ciepła za akrylem. W zamkniętym kasetonie witryny to ciepło postarza dyfuzor przez lata, więc skuteczność jest decyzją o trwałości, nie tylko o rachunku za prąd.",
           "cs": "Modul 0,36 W při 180 lm/W udělá vizuální práci dílu 0,6 W a nechá za akrylátem méně tepla. V uzavřené skříni na fasádě je to právě to teplo, co roky stárne difuzor, takže účinnost je rozhodnutí o životnosti, ne jen o spotřebě.",
           "ro": "Un modul de 0,36 W la 180 lm/W face munca vizuală a unei piese de 0,6 W și pune mai puțină căldură în spatele acrilatului. Într-o casetă etanșă de vitrină acea căldură este ce îmbătrânește difuzorul de-a lungul anilor, așa că eficiența este o decizie de durată de viață, nu doar una de curent electric.",
-          "he": "מודול 0.36W ב־180lm/W עושה את העבודה החזותית של רכיב 0.6W ומכניס פחות חום מאחורי האקריליק. בתיבת חזית אטומה החום הזה הוא מה שמזקין את המפזר לאורך שנים, ולכן היעילות היא החלטת אורך חיים ולא רק החלטת חשמל."
+          "he": "מודול 0.36W ב־180lm/W עושה את העבודה החזותית של רכיב 0.6W ומכניס פחות חום מאחורי האקריליק. בתיבת חזית אטומה החום הזה הוא מה שמזקין את המפזר לאורך שנים, ולכן היעילות היא החלטת אורך חיים ולא רק החלטת חשמל.",
+          "el": "Μοντούλ 0,36 W στα 180 lm/W κάνει τη visual δουλειά εξαρτήματος 0,6 W και βάζει λιγότερη θερμότητα πίσω από το ακρυλικό. Σε σφραγισμένο κουτί βιτρίνας αυτή η θερμότητα είναι που γερνά τον διαχύτη με τα χρόνια, άρα η απόδοση είναι απόφαση ζωής και όχι μόνο ρεύματος."
         }
       },
       {
@@ -1712,7 +1775,8 @@
           "pl": "Rozstaw pod odległość czytania",
           "cs": "Rozteč podle vzdálenosti čtení",
           "ro": "Pas pentru distanța de la care se citește",
-          "he": "מרווח לפי מרחק הקריאה"
+          "he": "מרווח לפי מרחק הקריאה",
+          "el": "Βήμα για την απόσταση από την οποία διαβάζεται"
         },
         "body": {
           "en": "A fascia read from across a street can carry a wider pitch than a counter header read at arm's length. We size retail layouts by viewing distance and box depth together, which is why the same module appears at different counts on two jobs that look identical in a photograph.",
@@ -1737,7 +1801,8 @@
           "pl": "Witryna czytana z drugiej strony ulicy zniesie szerszy rozstaw niż listwa przy ladzie czytana z wyciągniętej ręki. Układy sklepowe liczymy z odległości patrzenia i głębokości kasetonu razem — dlatego ten sam moduł występuje w różnej liczbie na dwóch realizacjach, które na zdjęciu wyglądają identycznie.",
           "cs": "Fasáda čtená přes ulici snese širší rozteč než pultová lišta čtená na délku paže. Rozvržení pro prodejny dimenzujeme podle vzdálenosti pohledu i hloubky skříně současně, a proto se stejný modul objeví v jiném počtu na dvou zakázkách, které na fotografii vypadají stejně.",
           "ro": "O fațadă citită de peste stradă suportă un pas mai larg decât un front de tejghea citit de la un braț. Dimensionăm montajele de retail după distanța de vizualizare și adâncimea casetei împreună, de aceea același modul apare cu numere diferite pe două lucrări care arată identic într-o fotografie.",
-          "he": "חזית שנקראת מהצד השני של הרחוב סובלת מרווח רחב יותר מכותרת דלפק שנקראת ממרחק יד. אנחנו מתכננים פריסות קמעונאיות לפי מרחק צפייה ועומק תיבה יחד, ולכן אותו מודול מופיע בכמויות שונות בשתי עבודות שנראות זהות בתצלום."
+          "he": "חזית שנקראת מהצד השני של הרחוב סובלת מרווח רחב יותר מכותרת דלפק שנקראת ממרחק יד. אנחנו מתכננים פריסות קמעונאיות לפי מרחק צפייה ועומק תיבה יחד, ולכן אותו מודול מופיע בכמויות שונות בשתי עבודות שנראות זהות בתצלום.",
+          "el": "Μια πρόσοψη που διαβάζεται από την άλλη πλευρά του δρόμου σηκώνει μεγαλύτερο βήμα από μια κεφαλίδα πάγκου που διαβάζεται στο μήκος του χεριού. Διαστασιολογούμε διατάξεις λιανικής με την απόσταση θέασης και το βάθος κουτιού μαζί, γι’ αυτό το ίδιο μοντούλ εμφανίζεται με άλλο πλήθος σε δύο δουλειές που στη φωτογραφία μοιάζουν ίδιες."
         }
       },
       {
@@ -1764,7 +1829,8 @@
           "pl": "Wymiana jednej tablicy po trzech latach",
           "cs": "Výměna jednoho panelu po třech letech",
           "ro": "Înlocuirea unui panou trei ani mai târziu",
-          "he": "החלפת פאנל אחד אחרי שלוש שנים"
+          "he": "החלפת פאנל אחד אחרי שלוש שנים",
+          "el": "Αντικατάσταση ενός πάνελ τρία χρόνια μετά"
         },
         "body": {
           "en": "The test of a retail lighting plan is a replacement, not a first installation. Three years on, the shop needs one panel redone and the original bin is gone. Two defences: order 5 to 10% spare of the same bin with the job and label the carton with the date, and accept that a new batch is a new colour unless the supplier keeps the bin open. A “close enough” white next to an aged panel is more visible than two panels that were never neighbours.",
@@ -1789,7 +1855,8 @@
           "pl": "Testem planu oświetlenia sklepowego jest wymiana, nie pierwszy montaż. Po trzech latach sklep potrzebuje jednej tablicy od nowa, a oryginalnego binu już nie ma. Dwie obrony: zamów 5–10 % zapasu z tego samego binu razem z robotą i opisz karton datą, oraz przyjmij, że nowa partia to nowy kolor, jeśli dostawca nie trzyma binu otwartego. Biel „prawie taka sama” obok postarzałej tablicy widać bardziej niż dwie tablice, które nigdy nie były sąsiadami.",
           "cs": "Zkouškou plánu osvětlení v prodejně je výměna, ne první instalace. Po třech letech potřebuje obchod předělat jeden panel a původní bin už není. Dvě obrany: objednejte 5 až 10 % náhrad ze stejného binu s zakázkou a karton označte datem, a smiřte se s tím, že nová dávka je nová barva, dokud dodavatel bin drží otevřený. „Skoro stejná“ bílá vedle zestárlého panelu je vidět víc než dva panely, které nikdy nesousedily.",
           "ro": "Testul unui plan de iluminat pentru retail este o înlocuire, nu prima instalare. După trei ani magazinul are nevoie de un panou refăcut, iar binul original nu mai există. Două apărări: comandă 5–10 % rezervă din același bin odată cu lucrarea și etichetează cartonul cu data, și acceptă că un lot nou este o culoare nouă dacă furnizorul nu ține binul deschis. Un alb „aproape la fel“ lângă un panou îmbătrânit se vede mai tare decât două panouri care nu au fost niciodată vecine.",
-          "he": "המבחן של תוכנית תאורה קמעונאית הוא ההחלפה, לא ההתקנה הראשונה. אחרי שלוש שנים החנות צריכה פאנל אחד מחדש והדירוג המקורי כבר לא קיים. שתי הגנות: הזמינו 5 עד 10% עודפים מאותו דירוג עם העבודה וסמנו את הקרטון בתאריך, וקבלו שאצווה חדשה היא צבע חדש אלא אם הספק שומר על הדירוג פתוח. לבן „קרוב מספיק” לצד פאנל מזדקן נראה יותר משני פאנלים שלא היו שכנים מעולם."
+          "he": "המבחן של תוכנית תאורה קמעונאית הוא ההחלפה, לא ההתקנה הראשונה. אחרי שלוש שנים החנות צריכה פאנל אחד מחדש והדירוג המקורי כבר לא קיים. שתי הגנות: הזמינו 5 עד 10% עודפים מאותו דירוג עם העבודה וסמנו את הקרטון בתאריך, וקבלו שאצווה חדשה היא צבע חדש אלא אם הספק שומר על הדירוג פתוח. לבן „קרוב מספיק” לצד פאנל מזדקן נראה יותר משני פאנלים שלא היו שכנים מעולם.",
+          "el": "Το τεστ ενός φωτιστικού σχεδίου λιανικής είναι η αντικατάσταση, όχι η πρώτη εγκατάσταση. Τρία χρόνια μετά, το κατάστημα χρειάζεται ένα πάνελ και η αρχική κατηγορία δεν υπάρχει. Δύο άμυνες: παραγγείλτε 5 έως 10% εφεδρικό της ίδιας κατηγορίας με τη δουλειά και γράψτε την ημερομηνία στο κιβώτιο, και δεχτείτε ότι νέα παρτίδα είναι νέο χρώμα εκτός αν ο προμηθευτής κρατήσει την κατηγορία ανοιχτή. Ένα «αρκετά κοντά» λευκό δίπλα σε παλιό πάνελ φαίνεται περισσότερο από δύο πάνελ που δεν ήταν ποτέ γείτονες."
         }
       }
     ],
@@ -1819,7 +1886,8 @@
           "pl": "0,36 W przy 180 lm/W w korpusie 20 mm — efektywny punkt wyjścia do gęstego układu witryny.",
           "cs": "0,36 W při 180 lm/W v těle 20 mm — účinný výchozí bod pro husté rozvržení fasády.",
           "ro": "0,36 W la 180 lm/W într-un corp de 20 mm — punctul de plecare eficient pentru un montaj des de vitrină.",
-          "he": "0.36W ב־180lm/W בגוף 20 מ״מ — נקודת הפתיחה היעילה לפריסת חזית צפופה."
+          "he": "0.36W ב־180lm/W בגוף 20 מ״מ — נקודת הפתיחה היעילה לפריסת חזית צפופה.",
+          "el": "0,36 W στα 180 lm/W σε σώμα 20 mm — το αποδοτικό σημείο εκκίνησης για πυκνή διάταξη βιτρίνας."
         }
       },
       {
@@ -1847,7 +1915,8 @@
           "pl": "0,72 W i 130 lm przy rozsywie 175° do płaskich kasetonów, w których światło trzeba dopchnąć do krawędzi.",
           "cs": "0,72 W a 130 lm s rozptylem 175°, pro mělké skříně, kde je třeba dotlačit světlo do rohů.",
           "ro": "0,72 W și 130 lm cu o deschidere de 175°, pentru casete subțiri care trebuie să împingă lumina spre margini.",
-          "he": "0.72W ו־130lm בפיזור 175°, לתיבות רדודות שצריכות אור דחוף לקצוות."
+          "he": "0.72W ו־130lm בפיזור 175°, לתיבות רדודות שצריכות אור דחוף לקצוות.",
+          "el": "0,72 W και 130 lm με απλωσιά 175°, για ρηχά κουτιά που θέλουν φως σπρωγμένο στα άκρα."
         }
       },
       {
@@ -1875,7 +1944,8 @@
           "pl": "1,44 W i 260 lm, gdy kaseton jest głębszy i rozstaw może się znów otworzyć.",
           "cs": "1,44 W a 260 lm, když je skříň hlubší a rozteč se může zase otevřít.",
           "ro": "1,44 W și 260 lm când caseta este mai adâncă și pasul poate fi deschis din nou.",
-          "he": "1.44W ו־260lm כשהתיבה עמוקה יותר והמרווח יכול שוב להיפתח."
+          "he": "1.44W ו־260lm כשהתיבה עמוקה יותר והמרווח יכול שוב להיפתח.",
+          "el": "1,44 W και 260 lm όταν το κουτί είναι βαθύτερο και το βήμα μπορεί να ανοίξει ξανά."
         }
       },
       {
@@ -1903,7 +1973,8 @@
           "pl": "Moduł 28 mm przy 0,6 W do wąskich głębokości, gdzie dłuższy korpus nie ułoży się płasko.",
           "cs": "Modul 28 mm při 0,6 W pro úzké bočnice, kde delší tělo nebude ležet naplocho.",
           "ro": "Un modul de 28 mm la 0,6 W pentru retururi înguste, unde un corp mai lung nu stă plat.",
-          "he": "מודול 28 מ״מ ב־0.6W לדפנות צרות שבהן גוף ארוך לא יושב שטוח."
+          "he": "מודול 28 מ״מ ב־0.6W לדפנות צרות שבהן גוף ארוך לא יושב שטוח.",
+          "el": "Μοντούλ 28 mm στα 0,6 W για στενές επιστροφές όπου μακρύτερο σώμα δεν κάθεται επίπεδα."
         }
       }
     ],
@@ -1932,7 +2003,8 @@
           "pl": "Czy można mieszać dwie partie w jednej witrynie?",
           "cs": "Mohou se v jedné prodejně smíchat dvě dávky?",
           "ro": "Se pot amesteca două loturi într-o vitrină?",
-          "he": "אפשר לערבב שתי אצוות בחזית אחת?"
+          "he": "אפשר לערבב שתי אצוות בחזית אחת?",
+          "el": "Μπορούν δύο παρτίδες να αναμειχθούν στην ίδια βιτρίνα;"
         },
         "a": {
           "en": "Only from the same bin and the same production run. Where a second delivery is unavoidable, we quote the bins together and flag the joint, so the difference — if any — falls where a mullion already breaks the face.",
@@ -1957,7 +2029,8 @@
           "pl": "Tylko z tego samego binu i tej samej serii produkcyjnej. Gdy druga dostawa jest nieunikniona, wyceniamy biny razem i oznaczamy styk, żeby różnica — jeśli jakaś będzie — wypadła tam, gdzie słupek już przerywa lico.",
           "cs": "Jen ze stejného binu a stejné výrobní série. Kde se druhé dodávce nevyhnete, citujeme biny společně a spoj označíme, aby případný rozdíl padl tam, kde čelo už přerušuje sloupek.",
           "ro": "Doar din același bin și din aceeași serie de producție. Unde o a doua livrare este inevitabilă, cotăm binurile împreună și semnalăm îmbinarea, ca diferența — dacă există — să cadă acolo unde un montant oricum rupe fața.",
-          "he": "רק מאותו דירוג ומאותה הרצת ייצור. כשמשלוח שני בלתי נמנע, אנחנו מתמחרים את הדירוגים יחד ומסמנים את החיבור, כך שההבדל — אם יש — נופל במקום שבו עמוד כבר שובר את הפנים."
+          "he": "רק מאותו דירוג ומאותה הרצת ייצור. כשמשלוח שני בלתי נמנע, אנחנו מתמחרים את הדירוגים יחד ומסמנים את החיבור, כך שההבדל — אם יש — נופל במקום שבו עמוד כבר שובר את הפנים.",
+          "el": "Μόνο από την ίδια κατηγορία και την ίδια παραγωγή. Όπου μια δεύτερη παράδοση είναι αναπόφευκτη, κοστολογούμε τις κατηγορίες μαζί και σημειώνουμε την ένωση, ώστε η διαφορά — αν υπάρξει — να πέσει εκεί όπου ένα χώρισμα σπάει ήδη την επιφάνεια."
         }
       },
       {
@@ -1984,7 +2057,8 @@
           "pl": "Jakie CRI zwykle chcą marki sklepowe?",
           "cs": "Jaké CRI obvykle chtějí obchodní značky?",
           "ro": "Ce CRI cer de obicei brandurile de retail?",
-          "he": "איזה CRI מותגי קמעונאות מבקשים בדרך כלל?"
+          "he": "איזה CRI מותגי קמעונאות מבקשים בדרך כלל?",
+          "el": "Τι CRI ζητούν συνήθως τα brands λιανικής;"
         },
         "a": {
           "en": "Above 80 is what the published models carry. When a brand asks for more, we say so per model instead of implying it — the datasheet figure is the only one we will put in a quotation.",
@@ -2009,7 +2083,8 @@
           "pl": "Powyżej 80 mają publikowane modele. Gdy marka prosi o więcej, mówimy to per model, zamiast sugerować — liczba z karty to jedyna, którą wpiszemy do oferty.",
           "cs": "Nad 80 mají publikované modely. Když značka chce víc, řekneme to u konkrétního modelu, místo abychom to naznačovali — údaj z datového listu je jediný, který dáme do nabídky.",
           "ro": "Peste 80 este ce poartă modelele publicate. Când un brand cere mai mult, spunem asta pe model, în loc să sugerăm — cifra din fișă este singura pe care o punem într-o ofertă.",
-          "he": "מעל 80 זה מה שהדגמים המפורסמים נושאים. כמותג מבקש יותר, אנחנו אומרים זאת לפי דגם ולא רומזים לזה — נתון הגיליון הוא היחיד שנכניס להצעת מחיר."
+          "he": "מעל 80 זה מה שהדגמים המפורסמים נושאים. כמותג מבקש יותר, אנחנו אומרים זאת לפי דגם ולא רומזים לזה — נתון הגיליון הוא היחיד שנכניס להצעת מחיר.",
+          "el": "Πάνω από 80 είναι αυτό που φέρουν τα δημοσιευμένα μοντέλα. Όταν ένα brand ζητά περισσότερο, το λέμε ανά μοντέλο αντί να το υπονοήσουμε — το νούμερο του φύλλου δεδομένων είναι το μόνο που βάζουμε σε προσφορά."
         }
       },
       {
@@ -2036,7 +2111,8 @@
           "pl": "Czy dostarczacie akryl na lico?",
           "cs": "Dodáváte i akrylátové čelo?",
           "ro": "Furnizați și masca de acrilat?",
-          "he": "אתם מספקים את פני האקריליק?"
+          "he": "אתם מספקים את פני האקריליק?",
+          "el": "Παρέχετε το ακρυλικό της επιφάνειας;"
         },
         "a": {
           "en": "No. The face is normally sourced locally to avoid freight damage, and we size the layout to the transmission figure the fabricator gives us. That is also why the module count is quoted per drawing rather than per square metre.",
@@ -2061,7 +2137,8 @@
           "pl": "Nie. Lico zwykle kupuje się lokalnie, żeby uniknąć uszkodzeń w transporcie, a układ liczymy według przepuszczalności podanej przez zakład. Dlatego liczbę modułów podajemy z rysunku, a nie z metra kwadratowego.",
           "cs": "Ne. Čelo se obvykle pořizuje lokálně, aby se nepoškodilo přepravou, a rozvržení dimenzujeme podle propustnosti, kterou nám výrobce čela sdělí. I proto se počet modulů cení podle výkresu, ne na metr čtvereční.",
           "ro": "Nu. Fața se achiziționează de obicei local, ca să se evite deteriorarea la transport, iar noi dimensionăm montajul după transmisia pe care ne-o dă fabricantul. De aceea numărul de module se cotează pe desen, nu pe metru pătrat.",
-          "he": "לא. הפנים נרכשים בדרך כלל מקומית כדי למנוע נזק הובלה, ואנחנו מתאימים את הפריסה לנתון ההעברה שהמפעל נותן לנו. זו גם הסיבה שהכמות מתומחרת לפי שרטוט ולא לפי מ״ר."
+          "he": "לא. הפנים נרכשים בדרך כלל מקומית כדי למנוע נזק הובלה, ואנחנו מתאימים את הפריסה לנתון ההעברה שהמפעל נותן לנו. זו גם הסיבה שהכמות מתומחרת לפי שרטוט ולא לפי מ״ר.",
+          "el": "Όχι. Η επιφάνεια προμηθεύεται συνήθως τοπικά για να αποφευχθεί ζημιά μεταφοράς, και διαστασιολογούμε τη διάταξη με τη διαπερατότητα που μας δίνει ο κατασκευαστής. Γι’ αυτό και το πλήθος μοντούλ δίνεται ανά σχέδιο και όχι ανά τετραγωνικό μέτρο."
         }
       }
     ],
@@ -2096,7 +2173,8 @@
       "pl": "Architektura",
       "cs": "Architektura",
       "ro": "Arhitectură",
-      "he": "אדריכלות"
+      "he": "אדריכלות",
+      "el": "Αρχιτεκτονική"
     },
     "tagline": {
       "en": "Exterior letters, facade signs and recessed runs where the fixing has to disappear.",
@@ -2121,7 +2199,8 @@
       "pl": "Litery zewnętrzne, szyldy elewacyjne i odcinki wnękowe, gdzie mocowanie musi zniknąć.",
       "cs": "Venkovní písmena, fasádní nápisy a zapuštěná vedení, kde musí upevnění zmizet.",
       "ro": "Litere exterioare, reclame de fațadă și trasee în nișă, unde fixarea trebuie să dispară.",
-      "he": "אותיות חוץ, שלטי חזית וקווים שקועים שבהם החיבור חייב להיעלם."
+      "he": "אותיות חוץ, שלטי חזית וקווים שקועים שבהם החיבור חייב להיעלם.",
+      "el": "Εξωτερικά γράμματα, πινακίδες προσόψεων και εσοχές όπου η στήριξη πρέπει να εξαφανιστεί."
     },
     "seoTitle": {
       "en": "LED modules for facade letters and linear lighting",
@@ -2146,7 +2225,8 @@
       "pl": "Moduły LED do liter elewacyjnych i oświetlenia liniowego",
       "cs": "LED moduly pro fasádní písmena a lineární osvětlení",
       "ro": "Module LED pentru litere de fațadă și iluminat liniar",
-      "he": "מודולי LED לאותיות חזית ולתאורה קווית"
+      "he": "מודולי LED לאותיות חזית ולתאורה קווית",
+      "el": "Μοντούλ LED για γράμματα προσόψεων και γραμμικό φωτισμό"
     },
     "intro": {
       "en": "On a facade the module is never the object; the light is. That changes the brief: the housing has to sit inside a reveal, the cable has to run without a visible clip, and the beam has to be chosen so the surface is what the eye reads.",
@@ -2171,7 +2251,8 @@
       "pl": "Na elewacji moduł nigdy nie jest obiektem; światło jest. To zmienia brief: obudowa musi wejść we wnękę, kabel musi biec bez widocznego klipsa, a wiązkę trzeba dobrać tak, by oko czytało powierzchnię.",
       "cs": "Na fasádě není objektem modul, ale světlo. To mění zadání: korpus musí sedět v nice, kabel musí vést bez viditelné spony a úhel musí být zvolený tak, aby oko četlo plochu.",
       "ro": "Pe o fațadă modulul nu este niciodată obiectul; lumina este. Asta schimbă tema: carcasa trebuie să intre într-o nișă, cablul trebuie să alerge fără o clemă vizibilă, iar fasciculul trebuie ales astfel încât ochiul să citească suprafața.",
-      "he": "על חזית המודול הוא אף פעם לא האובייקט; האור הוא האובייקט. זה משנה את הבריף: הבית חייב לשבת בתוך שקע, הכבל חייב לרוץ בלי קליפס נראה, והאלומה חייבת להיבחר כך שהמשטח הוא מה שהעין קוראת."
+      "he": "על חזית המודול הוא אף פעם לא האובייקט; האור הוא האובייקט. זה משנה את הבריף: הבית חייב לשבת בתוך שקע, הכבל חייב לרוץ בלי קליפס נראה, והאלומה חייבת להיבחר כך שהמשטח הוא מה שהעין קוראת.",
+      "el": "Σε μια πρόσοψη το μοντούλ δεν είναι ποτέ το αντικείμενο· το φως είναι. Αυτό αλλάζει την ανάθεση: το περίβλημα πρέπει να κάθεται μέσα σε εσοχή, το καλώδιο να τρέχει χωρίς ορατό κλιπ, και η δέσμη να επιλέγεται ώστε η επιφάνεια να είναι αυτό που διαβάζει το μάτι."
     },
     "facts": [
       {
@@ -2197,7 +2278,8 @@
           "nl": "Bescherming",
           "pl": "Szczelność",
           "ro": "Etanșare",
-          "he": "אטימות"
+          "he": "אטימות",
+          "el": "Στεγάνωση"
         },
         "value": "IP66–IP68"
       },
@@ -2224,7 +2306,8 @@
           "nl": "Bedrijfsbereik",
           "pl": "Zakres pracy",
           "ro": "Interval de lucru",
-          "he": "טווח עבודה"
+          "he": "טווח עבודה",
+          "el": "Εύρος λειτουργίας"
         },
         "value": "−10…+50 °C"
       },
@@ -2251,7 +2334,8 @@
           "nl": "Levensduur",
           "pl": "Trwałość",
           "ro": "Durată nominală",
-          "he": "אורך חיים מדורג"
+          "he": "אורך חיים מדורג",
+          "el": "Ονομαστική ζωή"
         },
         "value": "L70 50,000 h"
       },
@@ -2278,7 +2362,8 @@
           "nl": "Diepteruimte",
           "pl": "Głębokość",
           "ro": "Adâncime disponibilă",
-          "he": "מעטפת עומק"
+          "he": "מעטפת עומק",
+          "el": "Εύρος βάθους"
         },
         "value": "3–16 cm"
       }
@@ -2308,7 +2393,8 @@
           "pl": "Mocowanie jest problemem projektowym",
           "cs": "Upevnění je designový problém",
           "ro": "Fixarea este problema de proiect",
-          "he": "החיבור הוא בעיית התכנון"
+          "he": "החיבור הוא בעיית התכנון",
+          "el": "Η στερέωση είναι το σχεδιαστικό πρόβλημα"
         },
         "body": {
           "en": "An architectural sign is read at distance and in passing, so any bracket, clip or cable that catches light becomes the subject. Our part in that is the housing depth and the beam: a shallow body fits a narrow reveal, and a tighter optic keeps the light on the surface instead of washing the frame around it.",
@@ -2333,7 +2419,8 @@
           "pl": "Szyld architektoniczny czyta się z dystansu i w ruchu, więc każdy uchwyt, klips czy przewód łapiący światło staje się tematem. Nasza część to głębokość korpusu i wiązka: płaski korpus wchodzi w wąską wnękę, a ciaśniejsza optyka trzyma światło na powierzchni, zamiast zalewać ramę wokół.",
           "cs": "Architektonický nápis se čte z dálky a za chůze, takže každý držák, spona nebo kabel, který chytí světlo, se stane námětem. Náš díl práce je hloubka korpusu a úhel: mělké tělo vejde do úzké niky a užší optika drží světlo na ploše, místo aby omývala rám kolem ní.",
           "ro": "O reclamă arhitecturală se citește la distanță și în trecere, așa că orice consolă, clemă sau cablu care prinde lumina devine subiectul. Partea noastră în asta este adâncimea carcasei și fasciculul: un corp subțire intră într-o nișă îngustă, iar o optică mai strânsă ține lumina pe suprafață în loc să spele rama din jur.",
-          "he": "שלט אדריכלי נקרא ממרחק ובחלוף, ולכן כל תושבת, קליפס או כבל שתופס אור הופך לנושא. החלק שלנו בזה הוא עומק הבית והאלומה: גוף רדוד נכנס לשקע צר, ואופטיקה צמודה יותר שומרת את האור על המשטח במקום לשטוף את המסגרת סביבו."
+          "he": "שלט אדריכלי נקרא ממרחק ובחלוף, ולכן כל תושבת, קליפס או כבל שתופס אור הופך לנושא. החלק שלנו בזה הוא עומק הבית והאלומה: גוף רדוד נכנס לשקע צר, ואופטיקה צמודה יותר שומרת את האור על המשטח במקום לשטוף את המסגרת סביבו.",
+          "el": "Μια αρχιτεκτονική πινακίδα διαβάζεται από απόσταση και εν κινήσει, άρα κάθε βραχίονας, κλιπ ή καλώδιο που πιάνει φως γίνεται το θέμα. Το δικό μας κομμάτι εκεί είναι το βάθος περιβλήματος και η δέσμη: ρηχό σώμα χωρά σε στενή εσοχή, και στενότερο οπτικό κρατά το φως στην επιφάνεια αντί να πλένει το πλαίσιο γύρω της."
         }
       },
       {
@@ -2360,7 +2447,8 @@
           "pl": "Pogoda to harmonogram, nie wypadek",
           "cs": "Počasí je rozvrh, ne událost",
           "ro": "Vremea este un calendar, nu un incident",
-          "he": "מזג האוויר הוא לוח זמנים, לא תקרית"
+          "he": "מזג האוויר הוא לוח זמנים, לא תקרית",
+          "el": "Ο καιρός είναι πρόγραμμα, όχι περιστατικό"
         },
         "body": {
           "en": "Exterior work is specified against the worst week of the year: driven rain, freeze-thaw at −10 °C, a housing that expands in summer sun. IP66 to IP68, an operating range of −10 °C to +50 °C and an L70 rating of 50,000 hours are the figures we can put on a specification sheet. Anything beyond that is a test we would have to run first, and we will say so.",
@@ -2385,7 +2473,8 @@
           "pl": "Prace zewnętrzne specyfikuje się pod najgorszy tydzień roku: deszcz pędzony wiatrem, zamarzanie przy −10 °C, obudowę rozszerzającą się w letnim słońcu. IP66–IP68, zakres −10 °C do +50 °C i L70 na 50 000 h to liczby, które możemy wpisać do specyfikacji. Wszystko ponad to jest badaniem, które musielibyśmy najpierw wykonać — i tak powiemy.",
           "cs": "Venkovní práce se specifikuje proti nejhoršímu týdnu roku: šikmý déšť, mráz při −10 °C, korpus roztahující se na letním slunci. IP66 až IP68, provozní rozsah −10 °C až +50 °C a L70 na 50 000 hodin jsou údaje, které můžeme dát do specifikace. Cokoli nad to je zkouška, kterou bychom museli nejdřív provést, a řekneme to.",
           "ro": "Lucrările exterioare se specifică față de cea mai rea săptămână a anului: ploaie bătută de vânt, îngheț-dezgheț la −10 °C, o carcasă care se dilată la soarele verii. IP66 până la IP68, un interval de lucru −10 °C…+50 °C și o durată nominală L70 de 50 000 de ore sunt cifrele pe care le putem pune pe o fișă de specificație. Orice peste asta este un test pe care ar trebui să îl facem întâi, și o spunem.",
-          "he": "עבודות חוץ מפורטות מול השבוע הגרוע בשנה: גשם מונע, קפאון־הפשרה ב־‎−10°C, בית שמתרחב בשמש הקיץ. IP66 עד IP68, טווח עבודה ‎−10°C עד ‎+50°C ודירוג L70 של 50,000 שעות הם הנתונים שאפשר לשים על גיליון מפרט. כל דבר מעבר לזה הוא מבחן שנצטרך להריץ קודם, ואנחנו נגיד זאת."
+          "he": "עבודות חוץ מפורטות מול השבוע הגרוע בשנה: גשם מונע, קפאון־הפשרה ב־‎−10°C, בית שמתרחב בשמש הקיץ. IP66 עד IP68, טווח עבודה ‎−10°C עד ‎+50°C ודירוג L70 של 50,000 שעות הם הנתונים שאפשר לשים על גיליון מפרט. כל דבר מעבר לזה הוא מבחן שנצטרך להריץ קודם, ואנחנו נגיד זאת.",
+          "el": "Η εξωτερική δουλειά προδιαγράφεται με βάση τη χειρότερη εβδομάδα του χρόνου: οδηγημένη βροχή, παγώνα-ξεπάγωμα στους −10 °C, περίβλημα που διαστέλλεται στον καλοκαιρινό ήλιο. IP66 έως IP68, εύρος λειτουργίας −10 °C έως +50 °C και ονομαστική L70 50.000 ώρες είναι τα νούμερα που μπορούμε να βάλουμε σε φύλλο προδιαγραφής. Οτιδήποτε πέρα από αυτό είναι δοκιμή που θα έπρεπε να τρέξουμε πρώτα, και θα το πούμε."
         }
       },
       {
@@ -2412,7 +2501,8 @@
           "pl": "Długie odcinki chcą planu, nie szpuli",
           "cs": "Dlouhá vedení chtějí plán, ne cívku",
           "ro": "Traseele lungi cer un plan, nu o rolă",
-          "he": "קווים ארוכים רוצים תוכנית, לא גליל"
+          "he": "קווים ארוכים רוצים תוכנית, לא גליל",
+          "el": "Οι μακριές γραμμές θέλουν σχέδιο, όχι καρούλι"
         },
         "body": {
           "en": "A facade run is a series of strings, not one cable. Put the joints where a maintenance lift can reach them, keep each string inside the datasheet limit — 30 modules standard, 90 with a double-ended feed — and the installation stops depending on one joint nobody can get to after the cladding closes.",
@@ -2437,7 +2527,8 @@
           "pl": "Odcinek elewacyjny to szereg łańcuchów, nie jeden kabel. Stawy wyprowadź tam, gdzie sięgnie podnośnik serwisowy, trzymaj każdy łańcuch w limicie z karty — 30 modułów standardowo, 90 przy zasilaniu z obu końców — a montaż przestanie zależeć od jednego styku, do którego po zamknięciu okładziny nikt nie dojdzie.",
           "cs": "Fasádní vedení je řada větví, ne jeden kabel. Spoje dávejte tam, kam dosáhne údržbová plošina, každou větev držte v limitu datového listu — 30 modulů standardně, 90 při napájení z obou stran — a instalace přestane záviset na jednom spoji, ke kterému se po zavření obkladu nikdo nedostane.",
           "ro": "Un traseu de fațadă este o serie de lanțuri, nu un cablu. Pune îmbinările acolo unde ajunge o nacelă de mentenanță, ține fiecare lanț în limita din fișă — 30 de module standard, 90 cu alimentare la ambele capete — și montajul nu mai depinde de o singură îmbinare la care nu ajunge nimeni după ce se închide placarea.",
-          "he": "קו חזית הוא סדרה של מקטעים ולא כבל אחד. הניחו את החיבורים במקום שמעלון תחזוקה מגיע אליו, שמרו כל מקטע בתוך מגבלת הגיליון — 30 מודולים תקני, 90 בהזנה דו־כיוונית — וההתקנה מפסיקה להיות תלויה בחיבור אחד שאיש לא יכול להגיע אליו אחרי שהחיפוי נסגר."
+          "he": "קו חזית הוא סדרה של מקטעים ולא כבל אחד. הניחו את החיבורים במקום שמעלון תחזוקה מגיע אליו, שמרו כל מקטע בתוך מגבלת הגיליון — 30 מודולים תקני, 90 בהזנה דו־כיוונית — וההתקנה מפסיקה להיות תלויה בחיבור אחד שאיש לא יכול להגיע אליו אחרי שהחיפוי נסגר.",
+          "el": "Μια γραμμή πρόσοψης είναι σειρά γραμμών, όχι ένα καλώδιο. Βάλτε τις ενώσεις εκεί όπου φτάνει ανυψωτικό συντήρησης, κρατήστε κάθε γραμμή μέσα στο όριο του φύλλου δεδομένων — 30 μοντούλ στάνταρ, 90 με τροφοδοσία από τα δύο άκρα — και η εγκατάσταση παύει να εξαρτάται από μία ένωση που κανείς δεν φτάνει αφού κλείσει η επένδυση."
         }
       },
       {
@@ -2464,7 +2555,8 @@
           "pl": "Wnęka i zalanie: celowanie, nie moc",
           "cs": "Kapsa a stěr: mířit, ne svítit",
           "ro": "Nișă și spălare: direcționare, nu putere",
-          "he": "גומחה ושטיפה: כיוון, לא תפוקה"
+          "he": "גומחה ושטיפה: כיוון, לא תפוקה",
+          "el": "Γωνία και πλύση: σκόπευση, όχι έξοδος"
         },
         "body": {
           "en": "A cove is aimed, not lit. The lip hides the source and the wall carries the light, so what matters is where the beam lands: 150 to 250 mm below the lip for a soft gradient, further down if the wall is glossy and shows every scallop. Put the run far enough back that the eye at street level never sees the diode, and check the wall at night — a wash that looks even at noon can show every 100 mm step after dark.",
@@ -2489,7 +2581,8 @@
           "pl": "Wnękę się celuje, nie oświetla. Warga kryje źródło, a światło niesie ściana, więc liczy się to, gdzie trafia wiązka: 150–250 mm pod wargą dla miękkiego gradientu, niżej, jeśli ściana jest błyszcząca i pokazuje każdy łuk. Odsuń odcinek tak, by oko z poziomu ulicy nie widziało diody, i sprawdź ścianę nocą — zalanie, które w południe wygląda równo, po ciemku potrafi pokazać każdy stopień co 100 mm.",
           "cs": "Kapsa se mílí, ne osvětluje. Hrana zdroj schová a světlo nese stěna, takže rozhoduje, kam svazek dopadne: 150 až 250 mm pod hranou pro měkký přechod, níž, je-li stěna lesklá a ukazuje každé zvlnění. Veďte vedení dost hluboko, aby oko z ulice diodu nikdy nevidělo, a stěnu zkontrolujte v noci — stěr, který je v poledne rovný, může po setmění ukázat každý stý milimetr.",
           "ro": "O nișă se direcționează, nu se luminează. Buza ascunde sursa și peretele poartă lumina, așa că important este unde ajunge fasciculul: 150–250 mm sub buză pentru un gradient moale, mai jos dacă peretele este lucios și arată fiecare val. Așază traseul destul de retras încât ochiul de la nivelul străzii să nu vadă niciodată dioda și verifică peretele noaptea — o spălare care arată uniformă la amiază poate arăta fiecare treaptă de 100 mm după lăsarea întunericului.",
-          "he": "גומחה מכוונים ולא מאירים. השפה מסתירה את המקור והקיר נושא את האור, ולכן מה שקובע הוא היכן האלומה נוחתת: 150 עד 250 מ״מ מתחת לשפה לגרדיאנט רך, נמוך יותר אם הקיר מבריק ומראה כל גל. הציבו את הקו רחוק מספיק לאחור כך שהעין בגובה הרחוב לא תראה את הדיודה, ובדקו את הקיר בלילה — שטיפה שנראית אחידה בצהריים יכולה להראות כל מדרגה של 100 מ״מ אחרי החשיכה."
+          "he": "גומחה מכוונים ולא מאירים. השפה מסתירה את המקור והקיר נושא את האור, ולכן מה שקובע הוא היכן האלומה נוחתת: 150 עד 250 מ״מ מתחת לשפה לגרדיאנט רך, נמוך יותר אם הקיר מבריק ומראה כל גל. הציבו את הקו רחוק מספיק לאחור כך שהעין בגובה הרחוב לא תראה את הדיודה, ובדקו את הקיר בלילה — שטיפה שנראית אחידה בצהריים יכולה להראות כל מדרגה של 100 מ״מ אחרי החשיכה.",
+          "el": "Μια γωνία σκοπεύεται, δεν φωτίζεται. Το χείλος κρύβει την πηγή και ο τοίχος κουβαλά το φως, άρα μετρά πού προσγειώνεται η δέσμη: 150 έως 250 mm κάτω από το χείλος για απαλή κλίση, πιο κάτω αν ο τοίχος είναι γυαλιστερός και δείχνει κάθε κυματισμό. Βάλτε τη γραμμή αρκετά πίσω ώστε το μάτι στο επίπεδο του δρόμου να μη βλέπει ποτέ τη δίοδο, και ελέγξτε τον τοίχο νύχτα — μια πλύση που φαίνεται ομοιόμορφη το μεσημέρι μπορεί να δείχνει κάθε βήμα 100 mm μετά το σκοτάδι."
         }
       }
     ],
@@ -2519,7 +2612,8 @@
           "pl": "IP68 w korpusie 29 × 9 mm — na miejsca, w które deszcz trafia bezpośrednio w lico.",
           "cs": "IP68 v těle 29 × 9 mm — pro místa, kde déšť dopadá přímo na čelo.",
           "ro": "IP68 într-un corp de 29 × 9 mm — pentru pozițiile care iau ploaia direct pe față.",
-          "he": "IP68 בגוף 29×9 מ״מ — למקומות שסופגים גשם ישירות על הפנים."
+          "he": "IP68 בגוף 29×9 מ״מ — למקומות שסופגים גשם ישירות על הפנים.",
+          "el": "IP68 σε σώμα 29 × 9 mm — για θέσεις που δέχονται βροχή απευθείας στην επιφάνεια."
         }
       },
       {
@@ -2547,7 +2641,8 @@
           "pl": "6 W i 510–550 lm na moduł, gdy oświetlana powierzchnia leży daleko od płaszczyzny mocowania.",
           "cs": "6 W a 510–550 lm na modul, když osvětlovaná plocha leží daleko od roviny upevnění.",
           "ro": "6 W și 510–550 lm pe modul când suprafața luminată stă departe de planul de fixare.",
-          "he": "6W ו־510–550lm למודול כשהמשטח המואר רחוק ממישור החיבור."
+          "he": "6W ו־510–550lm למודול כשהמשטח המואר רחוק ממישור החיבור.",
+          "el": "6 W και 510–550 lm ανά μοντούλ όταν η φωτιζόμενη επιφάνεια κάθεται μακριά από το επίπεδο στήριξης."
         }
       },
       {
@@ -2575,7 +2670,8 @@
           "pl": "Optyka 60×15°, która sięga w głąb wnęki, zamiast zalewać ramę.",
           "cs": "Optika 60×15°, která dosáhne do hluboké niky, místo aby omývala rám.",
           "ro": "O optică 60×15° care ajunge într-o nișă adâncă în loc să spele rama.",
-          "he": "אופטיקה 60×15° שמגיעה לשקע עמוק במקום לשטוף את המסגרת."
+          "he": "אופטיקה 60×15° שמגיעה לשקע עמוק במקום לשטוף את המסגרת.",
+          "el": "Οπτικό 60×15° που φτάνει σε βαθιά εσοχή αντί να πλένει το πλαίσιο."
         }
       },
       {
@@ -2603,7 +2699,8 @@
           "pl": "IP66 z rozsyłem 160° do osłoniętych wnęk i detalu architektury wnętrz.",
           "cs": "IP66 s rozptylem 160° pro kryté niky a interiérový architektonický detail.",
           "ro": "IP66 cu o deschidere de 160° pentru nișe adăpostite și detaliu arhitectural interior.",
-          "he": "IP66 עם פיזור 160° לשקעים מוגנים ולפרט אדריכלי פנימי."
+          "he": "IP66 עם פיזור 160° לשקעים מוגנים ולפרט אדריכלי פנימי.",
+          "el": "IP66 με απλωσιά 160° για προστατευμένες εσοχές και εσωτερική αρχιτεκτονική λεπτομέρεια."
         }
       }
     ],
@@ -2632,7 +2729,8 @@
           "pl": "Czy IP68 jest potrzebne na całym odcinku?",
           "cs": "Je IP68 potřeba na celém vedení?",
           "ro": "Este nevoie de IP68 pe tot traseul?",
-          "he": "האם נדרש IP68 לכל הקו?"
+          "he": "האם נדרש IP68 לכל הקו?",
+          "el": "Χρειάζεται IP68 σε όλη τη γραμμή;"
         },
         "a": {
           "en": "Only where water actually lands. Specifying the whole run at the highest class costs money for no benefit in sheltered positions — we mark the exposed sections on the drawing and let the class change there.",
@@ -2657,7 +2755,8 @@
           "pl": "Tylko tam, gdzie woda naprawdę trafia. Specyfikowanie całego odcinka najwyższą klasą to koszt bez korzyści w miejscach osłoniętych — zaznaczamy odcinki eksponowane na rysunku i tam klasa się zmienia.",
           "cs": "Jen tam, kde voda skutečně dopadá. Specifikovat celé vedení v nejvyšší třídě stojí peníze bez užitku v krytých polohách — exponovaná místa označíme ve výkresu a třída se tam změní.",
           "ro": "Doar acolo unde ajunge apa. Specificarea întregului traseu la cea mai înaltă clasă costă bani fără folos în pozițiile adăpostite — marcăm pe desen secțiunile expuse și lăsăm clasa să se schimbe acolo.",
-          "he": "רק במקום שבו מים באמת נוחתים. פירוט הקו כולו בדרגה הגבוהה עולה כסף בלי תועלת במקומות מוגנים — אנחנו מסמנים את הקטעים החשופים על השרטוט ונותנים לדרגה להשתנות שם."
+          "he": "רק במקום שבו מים באמת נוחתים. פירוט הקו כולו בדרגה הגבוהה עולה כסף בלי תועלת במקומות מוגנים — אנחנו מסמנים את הקטעים החשופים על השרטוט ונותנים לדרגה להשתנות שם.",
+          "el": "Μόνο εκεί όπου πέφτει πραγματικά νερό. Η προδιαγραφή όλης της γραμμής στην υψηλότερη κλάση κοστίζει χωρίς όφελος σε προστατευμένες θέσεις — σημειώνουμε τα εκτεθειμένα τμήματα στο σχέδιο και αφήνουμε την κλάση να αλλάξει εκεί."
         }
       },
       {
@@ -2684,7 +2783,8 @@
           "pl": "A słone powietrze na wybrzeżu?",
           "cs": "Co slaný vzduch na pobřeží?",
           "ro": "Ce facem cu aerul sărat de litoral?",
-          "he": "מה עם אוויר מלוח בחוף?"
+          "he": "מה עם אוויר מלוח בחוף?",
+          "el": "Τι γίνεται με αλμυρό αέρα σε παράκτια έργα;"
         },
         "a": {
           "en": "Salt mist is a test, not a rating, and we will not imply it from an IP figure. If a project is coastal, say so at enquiry stage — the answer is a material and sealing decision, not a different datasheet value.",
@@ -2709,7 +2809,8 @@
           "pl": "Mgła solna to badanie, nie klasa, i nie będziemy jej sugerować z liczby IP. Jeśli projekt jest nadmorski, powiedz to na etapie zapytania — odpowiedzią jest decyzja o materiale i uszczelnieniu, a nie inna wartość z karty.",
           "cs": "Solná mlha je zkouška, ne krytí, a nebudeme ji naznačovat z čísla IP. Jde-li o pobřežní projekt, řekněte to už v poptávce — odpovědí je rozhodnutí o materiálu a těsnění, ne jiná hodnota v datovém listu.",
           "ro": "Ceața sărată este un test, nu o clasă, și nu o sugerăm pornind de la o cifră IP. Dacă un proiect este pe litoral, spune-ne din faza de cerere — răspunsul este o decizie de material și etanșare, nu altă valoare în fișă.",
-          "he": "ערפל מלח הוא מבחן ולא דירוג, ואנחנו לא נשתמע אותו מנתון IP. אם הפרויקט על החוף, אמרו את זה בשלב הבירור — התשובה היא החלטת חומר ואטימה, לא ערך אחר בגיליון."
+          "he": "ערפל מלח הוא מבחן ולא דירוג, ואנחנו לא נשתמע אותו מנתון IP. אם הפרויקט על החוף, אמרו את זה בשלב הבירור — התשובה היא החלטת חומר ואטימה, לא ערך אחר בגיליון.",
+          "el": "Η αλμυρή ομίχλη είναι δοκιμή, όχι βαθμός, και δεν θα το υπονοήσουμε από ένα νούμερο IP. Αν ένα έργο είναι παράκτιο, πείτε το στο αίτημα — η απάντηση είναι απόφαση υλικού και στεγάνωσης, όχι άλλη τιμή φύλλου δεδομένων."
         }
       },
       {
@@ -2736,7 +2837,8 @@
           "pl": "Czy udostępniacie pliki fotometryczne?",
           "cs": "Poskytujete fotometrické soubory?",
           "ro": "Furnizați fișiere fotometrice?",
-          "he": "אתם מספקים קבצים פוטומטריים?"
+          "he": "אתם מספקים קבצים פוטומטריים?",
+          "el": "Παρέχετε φωτομετρικά αρχεία;"
         },
         "a": {
           "en": "For the models where they exist, yes — ask per model code before specifying. The datasheet beam angle is always available; an IES file is a separate document and we will confirm which models have one rather than assume it.",
@@ -2761,7 +2863,8 @@
           "pl": "Dla modeli, które je mają — tak, pytaj per kod modelu przed specyfikacją. Kąt z karty jest zawsze dostępny; plik IES to osobny dokument i potwierdzamy, które modele go mają, zamiast zakładać.",
           "cs": "U modelů, kde existují, ano — ptejte se podle kódu modelu ještě před specifikací. Úhel z datového listu je k dispozici vždy; soubor IES je samostatný dokument a potvrdíme, které modely ho mají, místo abychom to předpokládali.",
           "ro": "Pentru modelele la care există, da — cere pe cod de model înainte de specificare. Unghiul din fișă este mereu disponibil; un fișier IES este un document separat și confirmăm care modele îl au, în loc să presupunem.",
-          "he": "לדגמים שבהם הם קיימים, כן — בקשו לפי קוד דגם לפני הפירוט. זווית האלומה תמיד זמינה בגיליון; קובץ IES הוא מסמך נפרד ונאשר אילו דגמים כוללים אותו במקום להניח."
+          "he": "לדגמים שבהם הם קיימים, כן — בקשו לפי קוד דגם לפני הפירוט. זווית האלומה תמיד זמינה בגיליון; קובץ IES הוא מסמך נפרד ונאשר אילו דגמים כוללים אותו במקום להניח.",
+          "el": "Για τα μοντέλα όπου υπάρχουν, ναι — ρωτήστε ανά κωδικό πριν προδιαγράψετε. Η γωνία δέσμης του φύλλου είναι πάντα διαθέσιμη· ένα αρχείο IES είναι ξεχωριστό έγγραφο και θα επιβεβαιώσουμε ποια μοντέλα το έχουν αντί να το υποθέσουμε."
         }
       }
     ],

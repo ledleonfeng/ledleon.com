@@ -477,6 +477,17 @@ RAW_HUB_SEO.products.he = { title: "מודולי LED לשילוט: מודולי�
 RAW_HUB_SEO.applications.he = { title: "מודולי LED לתיבות אור, אותיות נפח וחלונות ראווה", desc: "ארבעה מדריכים לפי יישום: איזה מודול, איזה מרווח ואיזה עומק לתיבת אור, לאותיות נפח, לחלון ראווה ולצורכי תאורה אדריכלית — עם המספרים שמאחורי כל בחירה." };
 RAW_HUB_SEO.tools.he = { title: "מחשבוני LED: מספר מודולים, נפילת מתח, ספק וכבל", desc: "ארבעה מחשבונים בלי חשבון ובלי דוא״ל: כמה מודולים דורש שלט, איזו נפילה נוצרת לאורך הקו, בחירת ספק עם מרווח, והחתך הקטן שמחזיק 5%." };
 
+/* EL_WAVE_SEO */
+RAW_SERIES_TAIL["led-modules"].el = "12/24 V, δέσμη 160°, 0,36–4 W";
+RAW_SERIES_TAIL["light-box-bars"].el = "DC24V, οπτικά διάχυσης 170°";
+RAW_SERIES_TAIL["led-strips"].el = "COB, RGB και νέον, IP20–IP67";
+RAW_SERIES_TAIL["power-supplies"].el = "χυτά και σε κουτί, 12/24 V";
+RAW_SERIES_TAIL["lenses-accessories"].el = "γωνίες, κλιπ και στεγανώσεις";
+RAW_SERIES_TAIL["custom-oem"].el = "CCT, περίβλημα και δική σας ετικέτα";
+RAW_HUB_SEO.products.el = { title: "Μοντούλ LED για πινακίδες: μοντούλ, μπάρες, ταινίες και τροφοδοτικά", desc: "Έξι σειρές από μία παραγωγή: χυτά μοντούλ LED στα 12/24 V, μπάρες για φωτεινά κουτιά, ταινίες και νέον, στεγανά τροφοδοτικά, οπτικά και σειρές OEM κατά παραγγελία." };
+RAW_HUB_SEO.applications.el = { title: "Μοντούλ LED για φωτεινά κουτιά, ανάγλυφα γράμματα και βιτρίνες", desc: "Τέσσερις οδηγοί ανά εφαρμογή: ποιο μοντούλ, ποιο βήμα και ποιο βάθος για φωτεινό κουτί, για ανάγλυφα γράμματα, για βιτρίνα και για αρχιτεκτονικό φωτισμό — με τα νούμερα πίσω από κάθε επιλογή." };
+RAW_HUB_SEO.tools.el = { title: "Υπολογιστές LED: πλήθος μοντούλ, πτώση τάσης, τροφοδοτικό, καλώδιο", desc: "Τέσσερις υπολογιστές χωρίς λογαριασμό και χωρίς email: πόσα μοντούλ χρειάζεται μια πινακίδα, πόση πτώση δημιουργείται στη γραμμή, διαστασιολόγηση τροφοδοτικού με περιθώριο και η μικρότερη διατομή που κρατά το 5%." };
+
 export const SERIES_TAIL: Record<string, Record<Lang, string>> = cleanDictMap(RAW_SERIES_TAIL);
 export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> =
   cleanDictMap(RAW_HUB_SEO) as Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>>;

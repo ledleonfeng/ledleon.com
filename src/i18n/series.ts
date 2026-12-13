@@ -681,3 +681,34 @@ const HE_SERIES: Record<string, string> = {
   "series.ctaLead": "ספרו לנו את היישום, השוק והכמות. נחזור עם שניים־שלושה דגמים, כמות מינימום והערכת מחיר עד ליעד בתוך יום עסקים אחד.",
 };
 seriesUi.he = { ...(seriesUi.he ?? {}), ...HE_SERIES };
+
+/* EL_WAVE_SERIES */
+const EL_SERIES: Record<string, string> = {
+  "crumbs.home": "Αρχική",
+  "crumbs.products": "Προϊόντα",
+  "series.eyebrow": "Σειρά προϊόντων",
+  "series.introCta": "Αίτημα προσφοράς",
+  "series.overviewEyebrow": "Επισκόπηση",
+  "series.overviewTitle": "Σε τι χρησιμεύει αυτή η σειρά",
+  "series.hlEyebrow": "Μηχανική",
+  "series.hlTitle": "Τι κρίνει το αποτέλεσμα",
+  "series.specEyebrow": "Τεχνικό εύρος",
+  "series.specTitle": "Τιμές σε όλη τη σειρά",
+  "series.specNote": "Τα νούμερα περιγράφουν τη σειρά στο σύνολό της. Κάθε μοντέλο έχει δικό του φύλλο δεδομένων — ζητήστε το φύλλο του μοντέλου που προδιαγράφετε.",
+  "series.appEyebrow": "Εφαρμογές",
+  "series.appTitle": "Πού προδιαγράφεται",
+  "series.faqEyebrow": "Ερωτήσεις αγοραστών",
+  "series.faqTitle": "Οι τρεις ερωτήσεις που κρίνουν την παραγγελία",
+  "series.nextEyebrow": "Επίσης στον κατάλογο",
+  "series.nextTitle": "Άλλες σειρές",
+  "series.allProducts": "← Όλες οι σειρές προϊόντων",
+  "spec.power": "Ισχύς",
+  "spec.voltage": "Τάση",
+  "spec.efficacy": "Απόδοση / τύπος",
+  "spec.beam": "Δέσμη",
+  "spec.ip": "Στεγανότητα",
+  "spec.cct": "Θερμοκρασία χρώματος",
+  "series.ctaTitle": "Στείλτε το σχέδιο, πάρτε λίστα μοντέλων",
+  "series.ctaLead": "Πείτε μας την εφαρμογή, την αγορά και την ποσότητα. Απαντάμε με δύο ή τρία μοντέλα, ελάχιστη ποσότητα και εκτίμηση κόστους μέχρι τον προορισμό εντός μίας εργάσιμης ημέρας.",
+};
+seriesUi.el = { ...(seriesUi.el ?? {}), ...EL_SERIES };

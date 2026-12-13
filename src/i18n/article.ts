@@ -277,3 +277,17 @@ const HE_ART: Record<string, string> = {
   "art.moreLead": "שאלה אחת לכל הערה, נענית מהתקן ומהשרטוט ולא מקטלוג.",
 };
 articleUi.he = { ...(articleUi.he ?? {}), ...HE_ART };
+
+/* EL_ARTICLE */
+const EL_ART: Record<string, string> = {
+  "art.crumbs": "Τεχνικές σημειώσεις",
+  "art.inShort": "Με λίγα λόγια",
+  "art.faq": "Τι απαντά αυτό",
+  "art.related": "Πάει μαζί με",
+  "art.relatedLead": "Οι σελίδες όπου προδιαγράφονται αυτά τα νούμερα.",
+  "art.min": "λεπτά ανάγνωσης",
+  "art.back": "Όλες οι τεχνικές ερωτήσεις",
+  "art.more": "Περισσότερες τεχνικές σημειώσεις",
+  "art.moreLead": "Μία ερώτηση ανά σημείωση, απαντημένη από το πρότυπο και το σχέδιο, όχι από κατάλογο.",
+};
+articleUi.el = { ...(articleUi.el ?? {}), ...EL_ART };

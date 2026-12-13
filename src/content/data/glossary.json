@@ -26,7 +26,8 @@
       "pl": "Moduł LED",
       "cs": "LED modul",
       "ro": "Modul LED",
-      "he": "מודול LED"
+      "he": "מודול LED",
+      "el": "Μοντούλ LED"
     },
     "def": {
       "en": "A sealed unit carrying the LEDs, their lens and the terminals, made to be screwed into a light box or a channel letter. Its job is to keep the light even and the water out, not to be replaced often.",
@@ -50,7 +51,8 @@
       "pl": "Zamknięta jednostka z diodami, soczewką i zaciskami, przeznaczona do przykręcenia w kasetonie lub literze przestrzennej. Jej zadaniem jest utrzymać równy strumień i nie wpuścić wody — nie wymiana co sezon.",
       "cs": "Utěsněný celek s LED, jejich optikou a svorkami, určený k přišroubování do světelné skříně nebo prostorového písmene. Jeho úkolem je držet světlo rovnoměrné a vodu venku, ne se často měnit.",
       "ro": "O unitate etanșă care conține LED-urile, lentila lor și bornele, făcută să fie înșurubată într-o casetă luminoasă sau într-o literă volumetrică. Rolul lui este să țină lumina uniformă și apa afară, nu să fie înlocuit des.",
-      "he": "יחידה אטומה שנושאת את ה־LED, את העדשה ואת מגעי החיבור, ונועדה להיות מוברגת לתיבת אור או לאות תלת־ממד. תפקידה לשמור על אור אחיד ועל מים בחוץ, לא להיות מוחלפת לעיתים קרובות."
+      "he": "יחידה אטומה שנושאת את ה־LED, את העדשה ואת מגעי החיבור, ונועדה להיות מוברגת לתיבת אור או לאות תלת־ממד. תפקידה לשמור על אור אחיד ועל מים בחוץ, לא להיות מוחלפת לעיתים קרובות.",
+      "el": "Μια σφραγισμένη μονάδα που φέρει τα LED, τον φακό τους και τους ακροδέκτες, φτιαγμένη να βιδώνεται σε κουτί φωτός ή φωτεινό γράμμα. Η δουλειά της είναι να κρατά το φως ομοιόμορφο και το νερό έξω, όχι να αντικαθίσταται συχνά."
     }
   },
   {
@@ -80,7 +82,8 @@
       "pl": "Dioda SMD",
       "cs": "SMD LED",
       "ro": "LED SMD",
-      "he": "LED מסוג SMD"
+      "he": "LED מסוג SMD",
+      "el": "SMD LED"
     },
     "def": {
       "en": "Surface-mount device: the chip is soldered onto the board face instead of being wired through it. SMD parts spread light wide and even, which is why most signage modules use them.",
@@ -104,7 +107,8 @@
       "pl": "Element montowany powierzchniowo: chip jest przylutowany do lica płytki, a nie przewleczony przez nią. Elementy SMD rozkładają światło szeroko i równo, dlatego większość modułów do szyldów ich używa.",
       "cs": "Součástka pro povrchovou montáž: čip se pájí na plochu desky, místo aby jí procházel drátem. SMD díly rozvádějí světlo široce a rovnoměrně, a proto je používá většina modulů pro reklamu.",
       "ro": "Surface-mount device: cipul este lipit pe fața plăcii, în loc să fie legat prin ea. Piesele SMD împrăștie lumina larg și uniform, de aceea majoritatea modulelor pentru reclamă le folosesc.",
-      "he": "רכיב להרכבה משטחית: השבב מולחם על פני הכרטיס במקום להיות מחובר דרכו. חלקי SMD מפזרים אור רחב ואחיד, ולכן רוב מודולי השילוט משתמשים בהם."
+      "he": "רכיב להרכבה משטחית: השבב מולחם על פני הכרטיס במקום להיות מחובר דרכו. חלקי SMD מפזרים אור רחב ואחיד, ולכן רוב מודולי השילוט משתמשים בהם.",
+      "el": "Surface-mount device: το τσιπ κολλάει στην επιφάνεια της πλακέτας αντί να περνά μέσα από αυτή. Τα SMD μέρη απλώνουν το φως φαρδιά και ομοιόμορφα, γι’ αυτό τα περισσότερα μοντούλ επιγραφών τα χρησιμοποιούν."
     }
   },
   {
@@ -134,7 +138,8 @@
       "pl": "COB",
       "cs": "COB",
       "ro": "COB",
-      "he": "COB"
+      "he": "COB",
+      "el": "COB"
     },
     "def": {
       "en": "Chip-on-board: many small dies bonded directly to the board under one phosphor layer, so the light leaves from a single soft disc. It removes the dot pattern but concentrates heat in a small area.",
@@ -158,7 +163,8 @@
       "pl": "Chip-on-board: wiele małych struktur klejonych bezpośrednio do płytki pod jedną warstwą luminoforu, więc światło wychodzi z jednego miękkiego krążka. Znosi efekt kropek, ale skupia ciepło na małej powierzchni.",
       "cs": "Chip-on-board: mnoho malých čipů spojených přímo s deskou pod jednou vrstvou luminoforu, takže světlo vychází z jednoho měkkého terče. Odstraňuje tečkování, ale soustředí teplo na malou plochu.",
       "ro": "Chip-on-board: mai multe cipuri mici lipite direct pe placă sub un singur strat de luminofor, așa că lumina pleacă dintr-un disc moale. Elimină modelul punctat, dar concentrează căldura pe o suprafață mică.",
-      "he": "שבב על כרטיס: דיודות קטנות רבות מודבקות ישירות לכרטיס תחת שכבת זרחן אחת, כך שהאור יוצא מדיסקה רכה אחת. זה מסיר את תבנית הנקודות אבל מרכז חום בשטח קטן."
+      "he": "שבב על כרטיס: דיודות קטנות רבות מודבקות ישירות לכרטיס תחת שכבת זרחן אחת, כך שהאור יוצא מדיסקה רכה אחת. זה מסיר את תבנית הנקודות אבל מרכז חום בשטח קטן.",
+      "el": "Chip-on-board: πολλά μικρά die κολλημένα απευθείας στην πλακέτα κάτω από μία στρώση φωσφόρου, ώστε το φως να βγαίνει από έναν απαλό δίσκο. Αφαιρεί το μοτίβο κουκκίδων αλλά συγκεντρώνει θερμότητα σε μικρή περιοχή."
     }
   },
   {
@@ -188,7 +194,8 @@
       "pl": "Soczewka",
       "cs": "Optika",
       "ro": "Lentilă",
-      "he": "עדשה"
+      "he": "עדשה",
+      "el": "Φακός"
     },
     "def": {
       "en": "The moulded optical part over the LED that shapes the beam and closes the module. A lens is a design decision, not a cover — its angle sets the pitch you can use.",
@@ -212,7 +219,8 @@
       "pl": "Formowana część optyczna nad diodą, która kształtuje wiązkę i zamyka moduł. Soczewka to decyzja projektowa, nie osłonka — jej kąt wyznacza dopuszczalny rozstaw.",
       "cs": "Lisovaný optický díl nad LED, který tvaruje svazek a uzavírá modul. Optika je konstrukční rozhodnutí, ne krytka — její úhel určuje rozteč, kterou můžete použít.",
       "ro": "Piesa optică turnată peste LED care modelează fasciculul și închide modulul. O lentilă este o decizie de proiect, nu un capac — unghiul ei dă pasul pe care îl poți folosi.",
-      "he": "החלק האופטי היצוק מעל ה־LED שמעצב את האלומה וסוגר את המודול. עדשה היא החלטת תכנון ולא כיסוי — הזווית שלה קובעת את המרווח שאפשר להשתמש בו."
+      "he": "החלק האופטי היצוק מעל ה־LED שמעצב את האלומה וסוגר את המודול. עדשה היא החלטת תכנון ולא כיסוי — הזווית שלה קובעת את המרווח שאפשר להשתמש בו.",
+      "el": "Το χυτό οπτικό εξάρτημα πάνω από το LED που διαμορφώνει τη δέσμη και κλείνει το μοντούλ. Ο φακός είναι απόφαση σχεδιασμού, όχι κάλυμμα — η γωνία του ορίζει το βήμα που μπορείτε να χρησιμοποιήσετε."
     }
   },
   {
@@ -242,7 +250,8 @@
       "pl": "Kąt świecenia",
       "cs": "Vyzařovací úhel",
       "ro": "Unghi de emisie",
-      "he": "זווית אלומה"
+      "he": "זווית אלומה",
+      "el": "Γωνία δέσμης"
     },
     "def": {
       "en": "The angle at which intensity falls to half its peak. A 160° module suits a shallow box, a 60° module throws further and needs fewer, more widely spaced modules.",
@@ -266,7 +275,8 @@
       "pl": "Kąt, przy którym natężenie spada do połowy wartości szczytowej. Moduł 160° pasuje do płytkiego kasetonu, 60° sięga dalej i pozwala użyć mniej modułów w większym rozstawie.",
       "cs": "Úhel, při němž intenzita klesne na polovinu maxima. Modul 160° se hodí do mělké skříně, modul 60° dosáhne dál a potřebuje méně modulů s větší roztečí.",
       "ro": "Unghiul la care intensitatea scade la jumătate din valoarea de vârf. Un modul de 160° se potrivește unei casete subțiri; unul de 60° aruncă mai departe și cere mai puține module, mai bine spațiate.",
-      "he": "הזווית שבה העוצמה יורדת לחצי משיאה. מודול של 160° מתאים לתיבה רדודה, ומודול של 60° מגיע רחוק יותר ודורש פחות מודולים במרווח גדול יותר."
+      "he": "הזווית שבה העוצמה יורדת לחצי משיאה. מודול של 160° מתאים לתיבה רדודה, ומודול של 60° מגיע רחוק יותר ודורש פחות מודולים במרווח גדול יותר.",
+      "el": "Η γωνία στην οποία η ένταση πέφτει στο μισό της κορυφής. Μοντούλ 160° ταιριάζει σε ρηχό κουτί· μοντούλ 60° ρίχνει πιο μακριά και θέλει λιγότερα, πιο αραιά μοντούλ."
     }
   },
   {
@@ -296,7 +306,8 @@
       "pl": "Rozstaw modułów",
       "cs": "Rozteč modulů",
       "ro": "Pas între module",
-      "he": "מרווח מודולים"
+      "he": "מרווח מודולים",
+      "el": "Βήμα μοντούλ"
     },
     "def": {
       "en": "The centre-to-centre distance between modules on a run. Depth and beam angle set it; as a starting point, pitch in millimetres equals box depth in millimetres for 160° optics.",
@@ -320,7 +331,8 @@
       "pl": "Odległość między osiami modułów na odcinku. Ustala ją głębokość i kąt świecenia; punkt wyjścia dla optyki 160°: rozstaw w milimetrach równa się głębokości kasetonu w milimetrach.",
       "cs": "Vzdálenost středů modulů na vedení. Určuje ji hloubka a úhel; jako výchozí bod platí pro optiku 160°, že rozteč v milimetrech se rovná hloubce skříně v milimetrech.",
       "ro": "Distanța de la centrul unui modul la centrul următorului pe un traseu. O dau adâncimea și unghiul; ca punct de plecare, pasul în milimetri egal cu adâncimea casetei în milimetri, pentru optică de 160°.",
-      "he": "המרחק ממרכז למרכז בין מודולים לאורך קו. העומק וזווית האלומה קובעים אותו; כנקודת פתיחה, המרווח במילימטרים שווה לעומק התיבה במילימטרים באופטיקה של 160°."
+      "he": "המרחק ממרכז למרכז בין מודולים לאורך קו. העומק וזווית האלומה קובעים אותו; כנקודת פתיחה, המרווח במילימטרים שווה לעומק התיבה במילימטרים באופטיקה של 160°.",
+      "el": "Η απόσταση κέντρου-κέντρου μεταξύ μοντούλ σε μια γραμμή. Βάθος και γωνία δέσμης το ορίζουν· ως σημείο εκκίνησης, βήμα σε χιλιοστά ίσο με το βάθος του κουτιού σε χιλιοστά για οπτικά 160°."
     }
   },
   {
@@ -350,7 +362,8 @@
       "pl": "Skuteczność świetlna",
       "cs": "Světelná účinnost",
       "ro": "Eficacitate luminoasă",
-      "he": "יעילות אורית"
+      "he": "יעילות אורית",
+      "el": "Φωτεινή απόδοση"
     },
     "def": {
       "en": "Lumens of output per watt drawn, in lm/W. The modules published here run 90 to 180 lm/W; what matters at the box is lumens after the lens and the diffuser.",
@@ -374,7 +387,8 @@
       "pl": "Lumeny na wat pobrany, w lm/W. Publikowane tu moduły mają 90–180 lm/W; w kasetonie liczy się strumień po soczewce i dyfuzorze.",
       "cs": "Lumeny výstupu na watt příkonu, v lm/W. Zde uvedené moduly mají 90 až 180 lm/W; ve skříni rozhodují lumeny po optice a difuzoru.",
       "ro": "Lumeni de flux pe watt consumat, în lm/W. Modulele publicate aici merg de la 90 la 180 lm/W; ce contează la casetă sunt lumenii după lentilă și difuzor.",
-      "he": "לומן תפוקה לכל ואט נצרך, ב־lm/W. המודולים כאן נעים בין 90 ל־180 lm/W; מה שקובע בתיבה הוא הלומן אחרי העדשה והמפזר."
+      "he": "לומן תפוקה לכל ואט נצרך, ב־lm/W. המודולים כאן נעים בין 90 ל־180 lm/W; מה שקובע בתיבה הוא הלומן אחרי העדשה והמפזר.",
+      "el": "Αυλοί φωτεινής ροής ανά βατ κατανάλωσης, σε lm/W. Τα μοντούλ εδώ τρέχουν από 90 έως 180 lm/W· αυτό που μετρά στο κουτί είναι οι αυλοί μετά τον φακό και τον διαχύτη."
     }
   },
   {
@@ -404,7 +418,8 @@
       "pl": "Temperatura barwowa (CCT)",
       "cs": "Teplota chromatičnosti (CCT)",
       "ro": "Temperatura de culoare (CCT)",
-      "he": "טמפרטורת צבע (CCT)"
+      "he": "טמפרטורת צבע (CCT)",
+      "el": "Θερμοκρασία χρώματος (CCT)"
     },
     "def": {
       "en": "The warm-to-cool axis of white light, in kelvin. Whites here are binned WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K and CW above 10000 K.",
@@ -428,7 +443,8 @@
       "pl": "Oś ciepłe–zimne białe w kelwinach. Biele tutaj są binowane: WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K, CW powyżej 10 000 K.",
       "cs": "Osa bílé od teplé po studenou, v kelvinech. Bílé se zde třídí na WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K a CW nad 10 000 K.",
       "ro": "Axa cald–rece a luminii albe, în kelvin. Albele de aici sunt în binuri WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K și CW peste 10 000 K.",
-      "he": "הציר בין חם לקר של האור הלבן, בקלווין. הלבנים כאן מדורגים WW 2800–3200K, NW 4000–4500K, PW 6000–6500K ו־CW מעל 10000K."
+      "he": "הציר בין חם לקר של האור הלבן, בקלווין. הלבנים כאן מדורגים WW 2800–3200K, NW 4000–4500K, PW 6000–6500K ו־CW מעל 10000K.",
+      "el": "Ο άξονας θερμού-ψυχρού του λευκού φωτός, σε kelvin. Τα λευκά εδώ χωρίζονται σε WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K και CW πάνω από 10000 K."
     }
   },
   {
@@ -458,7 +474,8 @@
       "pl": "Odwzorowanie barw (CRI)",
       "cs": "Podání barev (CRI)",
       "ro": "Redarea culorilor (CRI)",
-      "he": "העברת צבע (CRI)"
+      "he": "העברת צבע (CRI)",
+      "el": "Απόδοση χρώματος (CRI)"
     },
     "def": {
       "en": "A number for how faithfully a white light shows colours against a reference. Above 80 is the practical floor for retail signage, where the brand colour is the product.",
@@ -482,7 +499,8 @@
       "pl": "Liczba mówiąca, jak wiernie białe światło pokazuje kolory względem wzorca. Powyżej 80 to praktyczne minimum dla szyldu sklepowego, gdzie kolor marki jest produktem.",
       "cs": "Číslo, jak věrně bílé světlo ukazuje barvy proti referenci. Nad 80 je praktické minimum pro reklamu v prodejnách, kde je barva značky produktem.",
       "ro": "Un număr pentru cât de fidel arată o lumină albă culorile față de o referință. Peste 80 este pragul practic pentru reclama din retail, unde culoarea brandului este produsul.",
-      "he": "מספר שמבטא באיזו נאמנות אור לבן מציג צבעים מול אמת מידה. מעל 80 הוא הרצפה המעשית לשילוט קמעונאי, שבו צבע המותג הוא המוצר."
+      "he": "מספר שמבטא באיזו נאמנות אור לבן מציג צבעים מול אמת מידה. מעל 80 הוא הרצפה המעשית לשילוט קמעונאי, שבו צבע המותג הוא המוצר.",
+      "el": "Ένα νούμερο για το πόσο πιστά δείχνει ένα λευκό φως τα χρώματα σε σχέση με αναφορά. Πάνω από 80 είναι το πρακτικό κατώφλι για επιγραφές λιανικής, όπου το χρώμα του brand είναι το προϊόν."
     }
   },
   {
@@ -512,7 +530,8 @@
       "pl": "Bin barwowy",
       "cs": "Barevný bin",
       "ro": "Bin de culoare",
-      "he": "דירוג צבע (bin)"
+      "he": "דירוג צבע (bin)",
+      "el": "Κατηγορία χρώματος (bin)"
     },
     "def": {
       "en": "A narrow box in colour space that a production batch is sorted into, often drawn as a MacAdam ellipse. Same CCT is not same colour: a face built from one bin and repaired from another shows the repair.",
@@ -536,7 +555,8 @@
       "pl": "Wąski prostokąt w przestrzeni barw, do którego sortuje się partię produkcyjną, często jako elipsa MacAdama. Ta sama CCT to nie ten sam kolor: lice zbudowane z jednego binu i naprawione z innego pokaże naprawę.",
       "cs": "Úzký obdélník v barevném prostoru, do kterého se výrobní dávka třídí, často kreslený jako MacAdamova elipsa. Stejná CCT není stejná barva: čelo z jednoho binu a oprava z druhého tu opravu ukáže.",
       "ro": "O casetă îngustă în spațiul de culoare în care se sortează un lot de producție, desenată adesea ca elipsă MacAdam. Aceeași CCT nu înseamnă aceeași culoare: o față făcută dintr-un bin și reparată din altul arată reparația.",
-      "he": "תיבה צרה במרחב הצבע שאליה ממוינת אצוות ייצור, לרוב כאליפסת MacAdam. אותה טמפרטורת צבע אינה אותו צבע: פנים שנבנה מדירוג אחד ותוקן מאחר יציג את התיקון."
+      "he": "תיבה צרה במרחב הצבע שאליה ממוינת אצוות ייצור, לרוב כאליפסת MacAdam. אותה טמפרטורת צבע אינה אותו צבע: פנים שנבנה מדירוג אחד ותוקן מאחר יציג את התיקון.",
+      "el": "Ένα στενό κουτί στον χρωματικό χώρο όπου ταξινομείται μια παρτίδα παραγωγής, συχνά σχεδιασμένο ως έλλειψη MacAdam. Ίδια CCT δεν σημαίνει ίδιο χρώμα: μια επιφάνεια από ένα bin και επισκευασμένη από άλλο δείχνει την επισκευή."
     }
   },
   {
@@ -566,7 +586,8 @@
       "pl": "Klasa IP",
       "cs": "Krytí IP",
       "ro": "Grad de protecție IP",
-      "he": "דרגת IP"
+      "he": "דרגת IP",
+      "el": "Βαθμός IP"
     },
     "def": {
       "en": "Two digits: solids first, water second. IP65 is dust-tight plus jet-resistant, IP67 adds short immersion, and passing the jet test does not imply passing immersion.",
@@ -590,7 +611,8 @@
       "pl": "Dwie cyfry: najpierw ciała stałe, potem woda. IP65 to pyłoszczelność i odporność na strumień, IP67 dodaje krótkie zanurzenie, a zdanie testu strumienia nie oznacza zdania zanurzenia.",
       "cs": "Dvě číslice: nejdřív pevné částice, pak voda. IP65 je prachotěsné a odolné tryskající vodě, IP67 přidává krátkodobé ponoření, a projít zkouškou tryskání neznamená projít ponořením.",
       "ro": "Două cifre: întâi solidele, apoi apa. IP65 este etanș la praf și rezistent la jet, IP67 adaugă imersie scurtă, iar trecerea probei cu jet nu implică trecerea probei de imersie.",
-      "he": "שתי ספרות: מוצקים קודם, מים אחר כך. IP65 אטום לאבק ועמיד בהתזה, IP67 מוסיף טבילה קצרה, ומעבר במבחן התזה אינו מעיד על מעבר במבחן הטבילה."
+      "he": "שתי ספרות: מוצקים קודם, מים אחר כך. IP65 אטום לאבק ועמיד בהתזה, IP67 מוסיף טבילה קצרה, ומעבר במבחן התזה אינו מעיד על מעבר במבחן הטבילה.",
+      "el": "Δύο ψηφία: πρώτα στερεά, μετά νερό. IP65 είναι στεγανό σε σκόνη και ανθεκτικό σε πίδακα, IP67 προσθέτει σύντομη βύθιση, και το πέρασμα του πίδακα δεν συνεπάγεται πέρασμα βύθισης."
     }
   },
   {
@@ -620,7 +642,8 @@
       "pl": "L70",
       "cs": "L70",
       "ro": "L70",
-      "he": "L70"
+      "he": "L70",
+      "el": "L70"
     },
     "def": {
       "en": "The hours until output falls to 70% of its initial value, projected from LM-80 data rather than measured live. Rated 50,000 h here, and it depends on case temperature.",
@@ -644,7 +667,8 @@
       "pl": "Liczba godzin do spadku strumienia do 70 % wartości początkowej, szacowana z danych LM-80, a nie mierzona na żywo. Tu katalogowo 50 000 h i zależy od temperatury obudowy.",
       "cs": "Hodiny, než výstup klesne na 70 % počáteční hodnoty, odvozené z dat LM-80, ne měřené za provozu. Zde jmenovitě 50 000 h, a závisí na teplotě pouzdra.",
       "ro": "Orele până când fluxul scade la 70 % din valoarea inițială, proiectate din date LM-80, nu măsurate în timp real. Aici nominal 50 000 h, iar cifra depinde de temperatura carcasei.",
-      "he": "מספר השעות עד שהתפוקה יורדת ל־70% מערכה ההתחלתי, לפי השלכה מנתוני LM-80 ולא ממדידה חיה. מדורג כאן ל־50,000 שעות, והוא תלוי בטמפרטורת המארז."
+      "he": "מספר השעות עד שהתפוקה יורדת ל־70% מערכה ההתחלתי, לפי השלכה מנתוני LM-80 ולא ממדידה חיה. מדורג כאן ל־50,000 שעות, והוא תלוי בטמפרטורת המארז.",
+      "el": "Οι ώρες έως ότου η έξοδος πέσει στο 70% της αρχικής, υπολογισμένες από δεδομένα LM-80 και όχι μετρημένες ζωντανά. Εδώ ονομαστικά 50.000 h, και εξαρτάται από τη θερμοκρασία περιβλήματος."
     }
   },
   {
@@ -674,7 +698,8 @@
       "pl": "Zasilacz stałonapięciowy",
       "cs": "Zdroj s konstantním napětím (CV)",
       "ro": "Sursă în tensiune constantă",
-      "he": "ספק מתח קבוע"
+      "he": "ספק מתח קבוע",
+      "el": "Τροφοδοτικό σταθερής τάσης"
     },
     "def": {
       "en": "A supply holding a fixed output voltage, usually 12 or 24 V, with the load deciding the current. Most signage modules are constant-voltage loads and need the supply sized to total wattage plus headroom.",
@@ -698,7 +723,8 @@
       "pl": "Zasilacz trzymający stałe napięcie wyjściowe, zwykle 12 lub 24 V, a prąd ustala obciążenie. Większość modułów do szyldów to odbiory stałonapięciowe i wymaga zasilacza dobranego do sumy watów z zapasem.",
       "cs": "Zdroj držící pevné výstupní napětí, obvykle 12 nebo 24 V, přičemž proud určuje zátěž. Většina modulů pro reklamu jsou zátěže na konstantní napětí a potřebují zdroj dimenzovaný na celkový příkon plus rezervu.",
       "ro": "O sursă care ține o tensiune de ieșire fixă, de obicei 12 sau 24 V, iar sarcina decide curentul. Majoritatea modulelor pentru reclamă sunt sarcini în tensiune constantă și cer o sursă dimensionată pe puterea totală plus rezervă.",
-      "he": "ספק שמחזיק מתח מוצא קבוע, בדרך כלל 12V או 24V, והעומס קובע את הזרם. רוב מודולי השילוט הם עומסי מתח קבוע וצריכים ספק במידה של ההספק הכולל ועוד מרווח."
+      "he": "ספק שמחזיק מתח מוצא קבוע, בדרך כלל 12V או 24V, והעומס קובע את הזרם. רוב מודולי השילוט הם עומסי מתח קבוע וצריכים ספק במידה של ההספק הכולל ועוד מרווח.",
+      "el": "Τροφοδοτικό που κρατά σταθερή τάση εξόδου, συνήθως 12 ή 24 V, με το φορτίο να ορίζει το ρεύμα. Τα περισσότερα μοντούλ επιγραφών είναι φορτία σταθερής τάσης και θέλουν τροφοδοτικό διαστασιολογημένο στη συνολική ισχύ συν περιθώριο."
     }
   },
   {
@@ -728,7 +754,8 @@
       "pl": "Zasilacz stałoprądowy",
       "cs": "Zdroj s konstantním proudem (CC)",
       "ro": "Sursă în curent constant",
-      "he": "ספק זרם קבוע"
+      "he": "ספק זרם קבוע",
+      "el": "Τροφοδοτικό σταθερού ρεύματος"
     },
     "def": {
       "en": "A supply holding a fixed current and letting the voltage float within a range. It suits bare strings without per-module resistors, and a CC and a CV part cannot share one rail.",
@@ -752,7 +779,8 @@
       "pl": "Zasilacz trzymający stały prąd i pozwalający napięciu pływać w zakresie. Pasuje do gołych łańcuchów bez rezystorów, a części CC i CV nie mogą dzielić jednej linii.",
       "cs": "Zdroj držící pevný proud a nechávající napětí plavat v rozsahu. Hodí se k holým řetězům bez odporu u každého modulu, a CC a CV díl nemohou sdílet jednu větev.",
       "ro": "O sursă care ține un curent fix și lasă tensiunea să plutească într-un interval. Se potrivește lanțurilor goale, fără rezistențe pe modul, iar o piesă CC și una CV nu pot împărți același traseu.",
-      "he": "ספק שמחזיק זרם קבוע ומניח למתח לנוע בתוך טווח. הוא מתאים למקטעים חשופים בלי נגד לכל מודול, וספק CC וספק CV לא יכולים לחלוק מסילה אחת."
+      "he": "ספק שמחזיק זרם קבוע ומניח למתח לנוע בתוך טווח. הוא מתאים למקטעים חשופים בלי נגד לכל מודול, וספק CC וספק CV לא יכולים לחלוק מסילה אחת.",
+      "el": "Τροφοδοτικό που κρατά σταθερό ρεύμα και αφήνει την τάση να κυμαίνεται μέσα σε εύρος. Ταιριάζει σε γυμνές σειρές χωρίς αντιστάσεις ανά μοντούλ, και ένα CC και ένα CV δεν μοιράζονται την ίδια γραμμή."
     }
   },
   {
@@ -782,7 +810,8 @@
       "pl": "Spadek napięcia",
       "cs": "Úbytek napětí",
       "ro": "Cădere de tensiune",
-      "he": "נפילת מתח"
+      "he": "נפילת מתח",
+      "el": "Πτώση τάσης"
     },
     "def": {
       "en": "The loss along a cable, proportional to current and length. At the same watts, doubling the voltage quarters the percentage drop — which is why 24 V runs reach further than 12 V.",
@@ -806,7 +835,8 @@
       "pl": "Strata wzdłuż przewodu, proporcjonalna do prądu i długości. Przy tych samych watach podwojenie napięcia zmniejsza spadek procentowy czterokrotnie — dlatego odcinki 24 V sięgają dalej niż 12 V.",
       "cs": "Ztráta na kabelu, úměrná proudu a délce. Při stejných wattech dvojnásobné napětí zmenší procentní úbytek na čtvrtinu — proto vedení na 24 V dosáhne dál než na 12 V.",
       "ro": "Pierderea de-a lungul unui cablu, proporțională cu curentul și lungimea. La aceeași putere, dublarea tensiunii sfertulește căderea procentuală — de aceea traseele de 24 V ajung mai departe decât cele de 12 V.",
-      "he": "ההפסד לאורך כבל, ביחס ישר לזרם ולאורך. באותם וואטים, הכפלת המתח מרבעת את אחוז הנפילה — ולכן קווי 24V מגיעים רחוק יותר מ־12V."
+      "he": "ההפסד לאורך כבל, ביחס ישר לזרם ולאורך. באותם וואטים, הכפלת המתח מרבעת את אחוז הנפילה — ולכן קווי 24V מגיעים רחוק יותר מ־12V.",
+      "el": "Η απώλεια κατά μήκος ενός καλωδίου, ανάλογη με ρεύμα και μήκος. Στα ίδια βατ, ο διπλασιασμός της τάσης τετραπλασιάζει προς τα κάτω το ποσοστό πτώσης — γι’ αυτό οι γραμμές 24 V φτάνουν πιο μακριά από τις 12 V."
     }
   },
   {
@@ -836,7 +866,8 @@
       "pl": "Głębokość kasetonu",
       "cs": "Hloubka korpusu",
       "ro": "Adâncimea literei",
-      "he": "עומק דופן"
+      "he": "עומק דופן",
+      "el": "Βάθος γράμματος"
     },
     "def": {
       "en": "The depth of a channel letter’s side wall, measuring face to back. It decides how far the modules sit from the acrylic, and therefore which pitch and beam angle read as even.",
@@ -860,7 +891,8 @@
       "pl": "Głębokość ścianki bocznej litery, mierzona od lica do tyłu. Decyduje, jak daleko od akrylu siedzą moduły, a więc który rozstaw i kąt świecenia czyta się jako równy.",
       "cs": "Hloubka boční stěny prostorového písmene, měřená od čela k zadní stěně. Určuje, jak daleko jsou moduly od akrylátu, a tím, která rozteč a úhel budou působit rovnoměrně.",
       "ro": "Adâncimea peretelui lateral al literei volumetrice, de la față la spate. Ea decide cât de departe stau modulele de acrilat și, prin asta, ce pas și ce unghi se citesc uniform.",
-      "he": "עומק דופן הצד של אות תלת־ממד, מהפנים אל הגב. הוא קובע כמה רחוק יושבים המודולים מהאקריליק, ולכן איזה מרווח וזווית אלומה ייראו אחידים."
+      "he": "עומק דופן הצד של אות תלת־ממד, מהפנים אל הגב. הוא קובע כמה רחוק יושבים המודולים מהאקריליק, ולכן איזה מרווח וזווית אלומה ייראו אחידים.",
+      "el": "Το βάθος του πλαϊνού τοιχώματος ενός φωτεινού γράμματος, από την επιφάνεια έως το πίσω μέρος. Ορίζει πόσο μακριά από το ακρυλικό κάθονται τα μοντούλ, και άρα ποιο βήμα και ποια γωνία διαβάζονται ομοιόμορφα."
     }
   }
 ]
