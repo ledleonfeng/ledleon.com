@@ -62,7 +62,7 @@ const filled = groups.filter((g) => g.rows.length > 0);
 const total = filled.reduce((n, g) => n + g.rows.length, 0);
 
 const crumbs = [
-  { name: t(lang, 'nav.home'), url: localizePath('/', lang) },
+  { name: 'LEDLEON', url: localizePath('/', lang) },
   { name: rz(lang, 'crumbs.resources'), url: localizePath('/resources/', lang) },
   { name: ask(lang, 'ask.title'), url: localizePath('/resources/questions/', lang) },
 ];

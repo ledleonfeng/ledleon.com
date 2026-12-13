@@ -42,7 +42,7 @@ const breadcrumbLd = {
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `${SITE}${home}` },
     { '@type': 'ListItem', position: 2, name: ps(lang, 'tools.crumb'), item: `${SITE}${toolsHome}` },
-    { '@type': 'ListItem', position: 3, name: ps(lang, 'ps.h1'), item: `${SITE}${selfPath}` },
+    { '@type': 'ListItem', position: 3, name: vd(lang, 'tools.t3name'), item: `${SITE}${selfPath}` },
   ],
 };
 ---
@@ -54,7 +54,7 @@ const breadcrumbLd = {
       <span class="sep">/</span>
       <a href={toolsHome}>{ps(lang, 'tools.crumb')}</a>
       <span class="sep">/</span>
-      <span aria-current="page">{ps(lang, 'ps.h1')}</span>
+      <span aria-current="page">{vd(lang, 'tools.t3name')}</span>
     </nav>
 
     <h1 style="max-width:26ch">{ps(lang, 'ps.h1')}</h1>

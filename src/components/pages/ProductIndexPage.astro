@@ -18,7 +18,7 @@ const selfPath = localizePath('/products/', lang);
 const hubName = t(lang, 'nav.products');
 
 const crumbs = [
-  { name: t(lang, 'nav.home'), url: localizePath('/', lang) },
+  { name: 'LEDLEON', url: localizePath('/', lang) },
   { name: hubName, url: selfPath },
 ];
 
@@ -51,6 +51,18 @@ const schemaLd = [
 
 <section class="s-hero s-hero-index">
   <div class="wrap">
+    {/* Every other hub ends its trail with a current step; this page carried the schema
+        but no visible trail, so the structured data promised a crumb visitors never saw. */}
+    <nav class="crumbs" aria-label="Breadcrumb">
+      {
+        crumbs.map((c, i) => (
+          <>
+            {i > 0 && <span class="sep">/</span>}
+            {i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.url}>{c.name}</a>}
+          </>
+        ))
+      }
+    </nav>
     <span class="eyebrow">{st(lang, 'series.eyebrow')}</span>
     <h1>{t(lang, 'nav.products')}</h1>
     <p class="s-tagline">{t(lang, 'products.lead')}</p>

@@ -965,6 +965,31 @@ span[id] {
   color: #c6d3e1;
 }
 
+/* Article pages repeat their headline as the closing crumb. On a phone that used to stack
+   four lines of small caps above the H1 and pushed the title off screen. Below the single
+   column breakpoint the trail stays on one line and the tail ellipses instead; the full
+   text stays in the DOM, so screen readers still announce the page title. */
+@media (max-width: 860px) {
+  .crumbs {
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    overflow: hidden;
+    gap: 7px;
+  }
+
+  .crumbs > * {
+    flex: 0 0 auto;
+  }
+
+  .crumbs > span[aria-current='page'] {
+    display: block;
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
 .s-hero-grid {
   display: grid;
   grid-template-columns: 1.12fr 0.88fr;
@@ -2292,6 +2317,18 @@ span[id] {
     display: inline-flex;
     align-items: center;
     min-height: 38px;
+  }
+
+  /* The column headings double as links on phones. At 11 px they measured 14 px tall —
+     under the 24 px minimum a thumb can reliably hit, and the gold text made them look
+     like plain labels rather than the way into that section. */
+  .fcol h2 a,
+  .fcol h4 a,
+  .fcol h5 a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    margin-block-end: -8px;
   }
 
   .crumbs {

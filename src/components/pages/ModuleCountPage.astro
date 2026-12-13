@@ -12,6 +12,9 @@ interface Props {
 const { lang } = Astro.props;
 const home = localizePath('/', lang);
 const selfPath = localizePath('/tools/module-count/', lang);
+/* The trail needs the tools hub as its own step. This page used to end the breadcrumb at
+   "Tools", which made the last crumb point at a page the reader was not on. */
+const toolsHome = localizePath('/tools/', lang);
 
 const faqLd = {
   '@context': 'https://schema.org',
@@ -40,7 +43,8 @@ const breadcrumbLd = {
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `${SITE}${home}` },
-    { '@type': 'ListItem', position: 2, name: cl(lang, 'calc.crumb'), item: `${SITE}${selfPath}` },
+    { '@type': 'ListItem', position: 2, name: cl(lang, 'calc.crumb'), item: `${SITE}${toolsHome}` },
+    { '@type': 'ListItem', position: 3, name: vd(lang, 'tools.t1name'), item: `${SITE}${selfPath}` },
   ],
 };
 ---
@@ -50,7 +54,9 @@ const breadcrumbLd = {
     <nav class="crumbs" aria-label="Breadcrumb">
       <a href={home}>LEDLEON</a>
       <span class="sep">/</span>
-      <span aria-current="page">{cl(lang, 'calc.crumb')}</span>
+      <a href={toolsHome}>{cl(lang, 'calc.crumb')}</a>
+      <span class="sep">/</span>
+      <span aria-current="page">{vd(lang, 'tools.t1name')}</span>
     </nav>
 
     <h1 style="max-width:26ch">{cl(lang, 'calc.h1')}</h1>

@@ -98,7 +98,7 @@ const dateText = new Intl.DateTimeFormat(
 ).format(new Date(article.date));
 
 const crumbs = [
-  { name: t(lang, 'nav.home'), url: home },
+  { name: 'LEDLEON', url: home },
   { name: at(lang, 'art.crumbs'), url: resHref },
   { name: shortTitle, url: localizePath(`/resources/${article.id}/`, lang) },
 ];

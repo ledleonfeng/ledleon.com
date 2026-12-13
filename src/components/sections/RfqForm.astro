@@ -39,31 +39,31 @@ const errMap = Object.fromEntries(errKeys.map((k) => [k, rt(lang, `err.${k}`)]))
     <div class="field" data-field="name">
       <label for="rfq-name">{rt(lang, 'rfq.name')} <i>*</i></label>
       <input id="rfq-name" name="name" type="text" autocomplete="name" maxlength="120" required placeholder={rt(lang, 'rfq.ph.name')} />
-      <small class="err" data-err></small>
+      <small class="err" data-err role="alert"></small>
     </div>
 
     <div class="field" data-field="company">
       <label for="rfq-company">{rt(lang, 'rfq.company')}</label>
       <input id="rfq-company" name="company" type="text" autocomplete="organization" maxlength="120" placeholder={rt(lang, 'rfq.ph.company')} />
-      <small class="err" data-err></small>
+      <small class="err" data-err role="alert"></small>
     </div>
 
     <div class="field" data-field="email">
       <label for="rfq-email">{rt(lang, 'rfq.email')}</label>
       <input id="rfq-email" name="email" type="email" autocomplete="email" maxlength="160" inputmode="email" placeholder={rt(lang, 'rfq.ph.email')} />
-      <small class="err" data-err></small>
+      <small class="err" data-err role="alert"></small>
     </div>
 
     <div class="field" data-field="whatsapp">
       <label for="rfq-whatsapp">{rt(lang, 'rfq.whatsapp')}</label>
       <input id="rfq-whatsapp" name="whatsapp" type="tel" autocomplete="tel" maxlength="40" placeholder={rt(lang, 'rfq.ph.whatsapp')} />
-      <small class="err" data-err></small>
+      <small class="err" data-err role="alert"></small>
     </div>
 
     <div class="field" data-field="country">
       <label for="rfq-country">{rt(lang, 'rfq.country')}</label>
       <input id="rfq-country" name="country" type="text" autocomplete="country-name" maxlength="60" placeholder={rt(lang, 'rfq.ph.country')} />
-      <small class="err" data-err></small>
+      <small class="err" data-err role="alert"></small>
     </div>
 
     <div class="field" data-field="product">
@@ -78,19 +78,19 @@ const errMap = Object.fromEntries(errKeys.map((k) => [k, rt(lang, `err.${k}`)]))
           ))
         }
       </select>
-      <small class="err" data-err></small>
+      <small class="err" data-err role="alert"></small>
     </div>
 
     <div class="field field-wide" data-field="quantity">
       <label for="rfq-quantity">{rt(lang, 'rfq.quantity')}</label>
       <input id="rfq-quantity" name="quantity" type="text" inputmode="numeric" maxlength="40" placeholder={rt(lang, 'rfq.ph.quantity')} />
-      <small class="err" data-err></small>
+      <small class="err" data-err role="alert"></small>
     </div>
 
     <div class="field field-full" data-field="message">
       <label for="rfq-message">{rt(lang, 'rfq.message')}</label>
       <textarea id="rfq-message" name="message" rows="4" maxlength="3000" placeholder={rt(lang, 'rfq.ph.message')}></textarea>
-      <small class="err" data-err></small>
+      <small class="err" data-err role="alert"></small>
     </div>
   </div>
 
@@ -157,6 +157,12 @@ const errMap = Object.fromEntries(errKeys.map((k) => [k, rt(lang, `err.${k}`)]))
         f.classList.remove('invalid');
         const e = f.querySelector('[data-err]');
         if (e) e.textContent = '';
+        /* The message is gone, so the field must stop claiming to be described by it —
+           otherwise a reader keeps announcing a hint that is no longer on screen. */
+        f.querySelectorAll('input, textarea, select').forEach((el) => {
+          el.removeAttribute('aria-invalid');
+          el.removeAttribute('aria-describedby');
+        });
       });
     };
 
@@ -165,7 +171,18 @@ const errMap = Object.fromEntries(errKeys.map((k) => [k, rt(lang, `err.${k}`)]))
       if (!box) return;
       box.classList.add('invalid');
       const e = box.querySelector('[data-err]');
-      if (e) e.textContent = msg;
+      if (e) {
+        e.textContent = msg;
+        /* Tie the message to the control it belongs to. Without this a screen reader
+           announces "invalid" with no reason, and the red line beside the box is the only
+           explanation — which is exactly what a blind visitor cannot see. */
+        const ctl = box.querySelector<HTMLElement>('input, textarea, select');
+        if (ctl) {
+          if (!e.id) e.id = `rfq-err-${field}`;
+          ctl.setAttribute('aria-invalid', 'true');
+          ctl.setAttribute('aria-describedby', e.id);
+        }
+      }
     };
 
     const showPanel = (el: HTMLElement | null) => {
