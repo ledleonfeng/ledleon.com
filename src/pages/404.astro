@@ -1,27 +1,29 @@
 ---
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { localizePath, type Lang, readyLangs } from '../i18n/routes';
+import { localizePath, LANGS, LANG_META, dirOf, type Lang, readyLangs } from '../i18n/routes';
 import { t } from '../i18n/ui';
 import { sq } from '../i18n/search';
 import { nf } from '../i18n/notFound';
 
-/* Cloudflare serves one file for a missing URL whatever language the visitor was reading, so the
-   page is built in English and re-labelled in the browser from the first path segment. The labels
-   themselves are the ones already used everywhere else on the site — only the heading and the
-   explanation are new copy (see i18n/notFound.ts). */
+/* Cloudflare serves one file for a missing URL, whatever language the visitor was reading, so the
+   page is written in English and re-labelled in the browser from the first path segment.
+
+   It runs without the site header and footer on purpose. Those two are built once, in English, and
+   swapping eighteen nav labels plus a footer sitemap in the browser would be a second, drifting copy
+   of the site chrome. A short bar — brand, the language the visitor probably wanted, contact — plus
+   the language strip at the foot does the same job with no half-translated edges. */
 const lang: Lang = 'en';
 const langs = readyLangs('site');
 const home = localizePath('/', lang);
 const products = localizePath('/products/', lang);
 
-const series = (await getCollection('series'))
-  .sort((a, b) => a.data.order - b.data.order)
-  .map((s) => ({
-    id: s.id,
-    href: `${products}${s.id}/`,
-    label: s.data.name[lang] ?? s.data.name.en,
-  }));
+const seriesAll = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const series = seriesAll.map((s) => ({
+  id: s.id,
+  href: `${products}${s.id}/`,
+  label: s.data.name[lang] ?? s.data.name.en,
+}));
 
 const payload = Object.fromEntries(
   langs.map((l) => [
@@ -33,11 +35,15 @@ const payload = Object.fromEntries(
       productsHref: localizePath('/products/', l),
       quote: t(l, 'nav.quote'),
       quoteHref: `${localizePath('/', l)}#rfq`,
+      home: localizePath('/', l),
       ph: sq(l, 'search.placeholder'),
       submit: sq(l, 'search.submit'),
       aria: sq(l, 'search.aria'),
       search: localizePath('/search/', l),
-      dir: l === 'ar' || l === 'he' ? 'rtl' : 'ltr',
+      dir: dirOf(l),
+      /* Series names are content, not chrome: they are written per language in the collection, so
+         the list under the error message reads in the visitor's language too. */
+      series: Object.fromEntries(seriesAll.map((s) => [s.id, s.data.name[l] ?? s.data.name.en])),
     },
   ]),
 );
@@ -52,7 +58,16 @@ const payload = Object.fromEntries(
   noindex
   omitCanonical
   alternates={[]}
+  bare
 >
+  <header class="nf-bar">
+    <a class="brand nf-brand" href={home} data-nf="home">
+      <span class="brand-mark"><span>L</span></span>
+      <span class="brand-txt"><b>LEDLEON</b><small>LED SIGN MODULES</small></span>
+    </a>
+    <a class="nf-mail mono" href="mailto:leon@ledleon.com">leon@ledleon.com</a>
+  </header>
+
   <section class="s-hero nf">
     <div class="wrap nf-wrap">
       <span class="eyebrow">404</span>
@@ -67,14 +82,7 @@ const payload = Object.fromEntries(
       </div>
       <form class="search-form nf-search" action="/search/" method="get" role="search" data-nf="form">
         <label class="sr-only" for="nf-q" data-nf="aria">Search models, series and applications</label>
-        <input
-          id="nf-q"
-          name="q"
-          type="search"
-          placeholder="Model code, e.g. TH-A4514"
-          autocomplete="off"
-          data-nf="ph"
-        />
+        <input id="nf-q" name="q" type="search" placeholder="Model code, e.g. TH-A4514" autocomplete="off" data-nf="ph" />
         <button class="btn btn-gold" type="submit" data-nf="submit">Search</button>
       </form>
       <ul class="nf-list">
@@ -82,6 +90,23 @@ const payload = Object.fromEntries(
       </ul>
     </div>
   </section>
+
+  <footer class="nf-foot">
+    <div class="wrap nf-foot-in">
+      <ul class="nf-langs">
+        {
+          langs.map((l) => (
+            <li>
+              <a href={localizePath('/', l)} lang={l} hreflang={LANG_META[l].hreflang} dir={dirOf(l)} data-lang={l}>
+                {LANG_META[l].native}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+      <p class="nf-rights mono">© {new Date().getFullYear()} LEDLEON</p>
+    </div>
+  </footer>
 
   <script is:inline type="application/json" id="nf-data" set:html={JSON.stringify(payload)} />
   <script is:inline>
@@ -95,7 +120,7 @@ const payload = Object.fromEntries(
 
       const root = document.documentElement;
       root.lang = lang;
-      if (d.dir === 'rtl') root.dir = 'rtl';
+      root.dir = d.dir;
       document.title = d.h1 + ' — LEDLEON';
 
       const set = (key, text) => {
@@ -108,6 +133,9 @@ const payload = Object.fromEntries(
       set('aria', d.aria);
       set('submit', d.submit);
 
+      document.querySelectorAll('[data-nf="home"]').forEach((a) => {
+        a.href = d.home;
+      });
       document.querySelectorAll('[data-nf="products"]').forEach((a) => {
         a.textContent = d.products + ' →';
         a.href = d.productsHref;
@@ -122,8 +150,97 @@ const payload = Object.fromEntries(
         i.setAttribute('placeholder', d.ph);
       });
       document.querySelectorAll('[data-s]').forEach((a) => {
-        a.href = d.productsHref + a.getAttribute('data-s') + '/';
+        const id = a.getAttribute('data-s');
+        a.href = d.productsHref + id + '/';
+        if (d.series && d.series[id]) a.textContent = d.series[id];
+      });
+      document.querySelectorAll('[data-lang]').forEach((a) => {
+        if (a.getAttribute('data-lang') === lang) a.setAttribute('aria-current', 'true');
       });
     })();
   </script>
 </BaseLayout>
+
+<style>
+  /* No site header on this page, so the bar sits in the normal flow and the hero starts under it. */
+  .nf-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  }
+  .nf-bar,
+  .nf-foot-in {
+    width: min(1240px, calc(100% - 48px));
+    margin-inline: auto;
+  }
+  .nf-brand {
+    text-decoration: none;
+  }
+  .nf-mail {
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .nf-mail:hover {
+    color: var(--gold);
+  }
+  .nf {
+    padding-top: 96px;
+    padding-bottom: 96px;
+  }
+  .nf-wrap {
+    max-width: 720px;
+    /* `.wrap` alone leaves the text flush against the glass on a phone; the bar and the language
+       strip already sit on a 24px inset, so the message matches them. */
+    padding-inline: 24px;
+  }
+  .nf-foot {
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    padding: 24px 0 32px;
+  }
+  .nf-foot-in {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px 28px;
+  }
+  .nf-langs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .nf-langs a {
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .nf-langs a:hover,
+  .nf-langs a[aria-current] {
+    color: var(--gold);
+  }
+  .nf-rights {
+    margin: 0;
+    font-size: 11px;
+    color: var(--muted);
+  }
+  @media (max-width: 860px) {
+    .nf {
+      padding-top: 64px;
+      padding-bottom: 64px;
+    }
+    .nf-wrap {
+      padding-inline: 20px;
+    }
+    .nf-bar,
+    .nf-foot-in {
+      width: calc(100% - 40px);
+    }
+  }
+</style>
