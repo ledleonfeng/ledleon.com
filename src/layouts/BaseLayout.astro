@@ -1,8 +1,9 @@
 ---
 import '../styles/global.css';
-import { canonical, buildAlternates, organizationSchema, websiteSchema, type Alternate } from '../lib/seo';
+import { canonical, buildAlternates, organizationSchema, websiteSchema, SITE, type Alternate } from '../lib/seo';
 import { metaTitle, metaDescription } from '../lib/seoText';
-import { dirOf, LANGS, LANG_META, type Lang } from '../i18n/routes';
+import { dirOf, LANGS, LANG_META, localizePath, type Lang } from '../i18n/routes';
+import { at } from '../i18n/article';
 import { t } from '../i18n/ui';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
@@ -183,6 +184,14 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png" />
     <link rel="manifest" href="/site.webmanifest" />
+    {/* Autodiscovery: one feed per language, so a reader app offered the de page
+        subscribes to German rather than to the English original. */}
+    <link
+      rel="alternate"
+      type="application/rss+xml"
+      title={`LEDLEON — ${at(lang, 'art.crumbs')}`}
+      href={`${SITE}${localizePath('/feed.xml', lang)}`}
+    />
     <meta name="apple-mobile-web-app-title" content="LEDLEON" />
     {preload && (
       <link
