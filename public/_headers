@@ -30,12 +30,12 @@
 
 # Feeds and the sitemap keep their URLs while their contents change, so an hour in
 # front of the origin is the most a subscriber should be served stale.
+# Pages merges every matching rule, so Cache-Control is stated once, in the wildcard:
+# repeating it on the feed patterns emitted the header twice.
 /feed.xml
   Content-Type: application/rss+xml; charset=utf-8
-  Cache-Control: public, max-age=3600
 /*/feed.xml
   Content-Type: application/rss+xml; charset=utf-8
-  Cache-Control: public, max-age=3600
 /*.xml
   Cache-Control: public, max-age=3600
 
