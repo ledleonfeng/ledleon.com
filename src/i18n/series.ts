@@ -557,3 +557,35 @@ const NL_SERIES: Dict = {
     'Vertel ons de toepassing, de markt en de aantallen. We antwoorden binnen één werkdag met twee of drie modellen, MOQ en een schatting van de landed cost.',
 };
 seriesUi.nl = { ...(seriesUi.nl ?? {}), ...NL_SERIES };
+
+/* PL_WAVE */
+const PL_SERIES: Dict = {
+  'crumbs.home': 'Start',
+  'crumbs.products': 'Produkty',
+  'series.eyebrow': 'Seria produktów',
+  'series.introCta': 'Poproś o wycenę',
+  'series.overviewEyebrow': 'Przegląd',
+  'series.overviewTitle': 'Do czego służy ta grupa',
+  'series.hlEyebrow': 'Konstrukcja',
+  'series.hlTitle': 'Co decyduje o efekcie',
+  'series.specEyebrow': 'Zakres techniczny',
+  'series.specTitle': 'Wartości w całej serii',
+  'series.specNote': 'Dane opisują serię jako całość. Każdy model ma własną kartę katalogową — poproś o kartę modelu, który wybierasz.',
+  'series.appEyebrow': 'Zastosowania',
+  'series.appTitle': 'Gdzie się go stosuje',
+  'series.faqEyebrow': 'Pytania kupujących',
+  'series.faqTitle': 'Trzy pytania, które rozstrzygają zamówienie',
+  'series.nextEyebrow': 'Także w katalogu',
+  'series.nextTitle': 'Inne serie',
+  'series.allProducts': '← Wszystkie serie produktów',
+  'spec.power': 'Moc',
+  'spec.voltage': 'Napięcie',
+  'spec.efficacy': 'Skuteczność / typ',
+  'spec.beam': 'Wiązka',
+  'spec.ip': 'Szczelność (IP)',
+  'spec.cct': 'Temperatura barwowa',
+  'series.ctaTitle': 'Wyślij rysunek, odeślij listę modeli',
+  'series.ctaLead': 'Podaj zastosowanie, rynek i ilość. W ciągu jednego dnia roboczego odpowiadamy dwoma lub trzema modelami, MOQ i szacunkiem kosztu z dostawą.',
+};
+seriesUi.pl = { ...(seriesUi.pl ?? {}), ...PL_SERIES };
+

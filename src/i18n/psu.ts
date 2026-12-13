@@ -379,3 +379,55 @@ PS_FAQ[1].q.nl = NL_PS['ps.f2q'];
 PS_FAQ[1].a.nl = NL_PS['ps.f2a'];
 PS_FAQ[2].q.nl = NL_PS['ps.f3q'];
 PS_FAQ[2].a.nl = NL_PS['ps.f3a'];
+
+/* PL_WAVE */
+const PL_PS: Record<string, string> = {
+  'tools.crumb': 'Narzędzia',
+  'ps.title': 'Kalkulator doboru zasilacza do modułów LED',
+  'ps.desc': 'Podaj moc na moduł, liczbę modułów, moc zasilacza i sposób montażu: dostajesz obciążenie całkowite, użyteczną moc jednego zasilacza, liczbę sztuk i stopień obciążenia każdego.',
+  'ps.h1': 'Ile zasilaczy i jak mocno pracują',
+  'ps.lead': 'Zasilacz pracujący na tabliczce znamionowej w zamkniętej skrzynce żyje krótko. Poniższe zmniejszenie obciążenia to praktyka większości producentów szyldów: 80 % na otwartej przestrzeni, 65 % w zamkniętej obudowie.',
+  'ps.watt': 'Moc na moduł (W)',
+  'ps.count': 'Liczba modułów',
+  'ps.driver': 'Moc zasilacza (W)',
+  'ps.enclosure': 'Montaż',
+  'ps.open': 'Otwarta przestrzeń — 80 %',
+  'ps.sealed': 'Zamknięta skrzynka — 65 %',
+  'ps.results': 'Wynik doboru',
+  'ps.rLoad': 'Obciążenie całkowite',
+  'ps.rUsable': 'Użyteczne na zasilacz',
+  'ps.rDrivers': 'Potrzebne zasilacze',
+  'ps.rPerDriver': 'Obciążenie na zasilacz',
+  'ps.rUtil': 'Wykorzystanie zainstalowanej mocy',
+  'ps.rVerdict': 'Ocena',
+  'ps.badgeLight': 'Lekko',
+  'ps.badgeBalanced': 'W równowadze',
+  'ps.badgeTight': 'Ciasno',
+  'ps.msgLight': 'Znacznie poniżej sufitu — mniejszy zasilacz albo mniej sztuk kosztowałoby mniej i grzało się słabiej.',
+  'ps.msgBalanced': 'W przedziale, do którego dąży większość instalatorów: dość zapasu na prąd załączenia i gorące popołudnie, ale nie tyle, by zasilacz chodził na jałowo.',
+  'ps.msgTight': 'Blisko sufitu, jaki dopuszcza ten montaż — pierwszy upalny tydzień pokaże to migotaniem albo krótkim życiem zasilacza.',
+  'ps.note': 'Tylko rachunek stanu ustalonego. Prąd załączenia na zimno bywa kilkakrotnie wyższy od roboczego, dlatego zasilacz dobiera się na prąd pracy, a bezpiecznika nie; straty na kablu i złączach dochodzą do powyższej liczby.',
+  'ps.related': 'Skąd biorą się 80 % i 65 %: dopasowanie zasilacza',
+  'ps.cta': 'Wyślij listę obciążeń, dostaniesz plan zasilaczy',
+  'ps.faqTitle': 'Trzy rzeczy, które ukrywa liczba sztuk',
+  'ps.s1h': 'Dlaczego 65 %, a nie 100 %',
+  'ps.s1p': 'Każdy wat pobrany przez obciążenie wychodzi z zasilacza jako ciepło obok światła, a zamknięta skrzynka odprowadza je tylko powierzchnią. Przy mocy nominalnej temperatura w środku przekracza klasę kondensatora, a elektrolit umiera pierwszy. Zmniejszenie obciążenia kupuje życie kondensatora, nie margines bezpieczeństwa.',
+  'ps.s2h': 'Dlaczego liczba nigdy nie jest dokładna',
+  'ps.s2p': 'Zasilacze mają stałe moce, a obciążenia wychodzą w dziwnych liczbach, więc ostatni zasilacz zawsze jest częściowo pusty. Rozstaw zasilacze wzdłuż linii, a nie w jednym kącie: krótsze odcinki DC to mniejszy spadek, a jeden zasilacz na strefę oznacza, że awaria gasi strefę, a nie cały szyld.',
+  'ps.f1q': 'Czy jeden zasilacz 400 W uciągnie 380 W modułów?',
+  'ps.f1a': 'Na stole tak. W zamkniętej skrzynce przez całe lato nie — to 95 % tabliczki, a pierwszy padnie elektrolit. Przy 65 % ten sam zasilacz niesie 260 W i dlatego liczba sztuk zwykle wychodzi wyższa, niż się wydaje.',
+  'ps.f2q': 'Czy większy zasilacz naprawia spadek napięcia?',
+  'ps.f2a': 'Nie. Spadek bierze się z prądu i przekroju kabla, nie z mocy zasilacza. Większy zasilacz daje zapas mocy, ale na końcu linii napięcie nadal spada tyle samo.',
+  'ps.f3q': 'Taniej jest jeden duży zasilacz czy kilka małych?',
+  'ps.f3a': 'Mechanicznie zwykle taniej wychodzi kilka mniejszych: krótsze odcinki DC, mniejszy spadek i awaria gasi jedną strefę, a nie cały szyld. Jeden duży wygrywa tylko przy bardzo ciasnej skrzynce i krótkich przewodach.',
+};
+for (const key of Object.keys(PL_PS)) {
+  const row = DICT[key];
+  if (row) row.pl = PL_PS[key];
+}
+PS_FAQ[0].q.pl = PL_PS['ps.f1q'];
+PS_FAQ[0].a.pl = PL_PS['ps.f1a'];
+PS_FAQ[1].q.pl = PL_PS['ps.f2q'];
+PS_FAQ[1].a.pl = PL_PS['ps.f2a'];
+PS_FAQ[2].q.pl = PL_PS['ps.f3q'];
+PS_FAQ[2].a.pl = PL_PS['ps.f3a'];

@@ -21,7 +21,8 @@
       "hi": "LED इंजेक्शन मॉड्यूल",
       "tr": "Enjeksiyon LED Modülleri",
       "ms": "Modul LED Suntikan",
-      "nl": "LED-injectiemodules"
+      "nl": "LED-injectiemodules",
+      "pl": "Moduły LED wtryskowe"
     },
     "tagline": {
       "en": "Seven series from 0.36 W to 4 W. Full encapsulation, 160°+ beam, IP65–IP68.",
@@ -42,7 +43,8 @@
       "hi": "0.36–4 W · 160°+ बीम · IP65–IP68",
       "tr": "0,36 W ile 4 W arası yedi seri. Tam döküm gövde, 160°+ hüzme, IP65–IP68.",
       "ms": "Tujuh siri dari 0.36 W hingga 4 W. Enkapsulasi penuh, pancaran 160°+, IP65–IP68.",
-      "nl": "Zeven series van 0,36 W tot 4 W. Volledig volgegoten, bundel vanaf 160°, IP65–IP68."
+      "nl": "Zeven series van 0,36 W tot 4 W. Volledig volgegoten, bundel vanaf 160°, IP65–IP68.",
+      "pl": "Siedem serii od 0,36 W do 4 W. Pełne zalanie, wiązka 160°+, IP65–IP68."
     },
     "featured": "TH-A4514",
     "applications": [
@@ -68,7 +70,8 @@
       "hi": "0.36 W से 4 W तक सात इंजेक्शन-मोल्डेड सीरीज़ — यही रेंज असल में चैनल लेटर और लाइट बॉक्स बनाती है। हर मॉड्यूल मोल्ड से पूरी तरह सीलबंद निकलता है: लेंस, PCB और केबल एग्ज़िट एक ही सीलबंद हिस्सा हैं, तीन अलग-अलग चिपकाए हुए नहीं।",
       "tr": "0,36 W ile 4 W arası yedi enjeksiyon serisi — kanal harf ve ışıklı kutu işini gerçekten kuran aralık. Her modül kalıptan tam dökümlü çıkar: lens, PCB ve kablo çıkışı üç ayrı yapıştırılmış parça değil, tek sızdırmaz parçadır.",
       "ms": "Tujuh siri acuan suntikan dari 0.36 W hingga 4 W — julat yang benar-benar membina huruf timbul dan kotak cahaya. Setiap modul keluar dari acuan dalam keadaan tertutup sepenuhnya: kanta, PCB dan keluar kabel menjadi satu bahagian termeterai, bukan tiga keping yang dilekatkan.",
-      "nl": "Zeven injectiegegoten series van 0,36 W tot 4 W — precies het bereik waaruit doosletters en lichtbakken echt worden gebouwd. Elke module komt volgegoten uit de matrijs: lens, printplaat en kabeluitgang zijn één gesloten deel, niet drie gelijmde."
+      "nl": "Zeven injectiegegoten series van 0,36 W tot 4 W — precies het bereik waaruit doosletters en lichtbakken echt worden gebouwd. Elke module komt volgegoten uit de matrijs: lens, printplaat en kabeluitgang zijn één gesloten deel, niet drie gelijmde.",
+      "pl": "Siedem serii formowanych wtryskowo, od 0,36 W do 4 W — zakres, który realnie buduje litery przestrzenne i kasetony. Każdy moduł wychodzi z formy w pełni zalany: soczewka, płytka i wyjście przewodu to jedna uszczelniona część, a nie trzy klejone."
     },
     "overview": {
       "en": "The matrix is built on SMD 2835 chips at 12 V or 24 V constant voltage, with beam angles from 160° upward and 3000 K, 4000 K and 6500 K as standard colours at CRI 80. Because we mould the lens and pot the housing in the same building, a colour shift between batches is caught at the mould rather than on your assembly line. IP65 to IP68 covers everything from an indoor light box to a pylon sign standing in monsoon rain.",
@@ -89,7 +92,8 @@
       "hi": "यह मैट्रिक्स SMD 2835 चिप पर 12 V या 24 V कॉन्स्टेंट वोल्टेज के साथ बना है, बीम एंगल 160° से ऊपर और मानक रंग 3000 K, 4000 K और 6500 K, CRI 80 पर। लेंस हम खुद मोल्ड करते हैं और हाउसिंग उसी इमारत में पॉट होती है, इसलिए बैचों के बीच रंग का फ़र्क आपकी असेंबली लाइन पर नहीं, मोल्ड पर ही पकड़ा जाता है। IP65 से IP68 तक इनडोर लाइट बॉक्स से लेकर मानसून की बारिश में खड़े पाइलन साइन तक सब कवर है।",
       "tr": "Matris, 12 V veya 24 V sabit gerilimde SMD 2835 çipler üzerine kuruludur; hüzme açıları 160°'den başlar, standart renkler 3000 K, 4000 K ve 6500 K, CRI 80'dir. Lensi kalıplayıp gövdeyi aynı binada dökümlediğimiz için partiler arası renk kayması sizin montaj hattınızda değil, kalıpta yakalanır. IP65–IP68, iç mekân ışıklı kutudan muson yağmurunda duran pilon tabelaya kadar her işi kapsar.",
       "ms": "Matriks ini dibina atas cip SMD 2835 pada 12 V atau 24 V voltan tetap, dengan sudut pancaran dari 160° ke atas dan 3000 K, 4000 K serta 6500 K sebagai warna piawai pada CRI 80. Kerana kanta diawalkan dan selongsong disaluti dalam bangunan yang sama, anjakan warna antara kelompok ditangkap di acuan, bukan di barisan pemasangan anda. IP65 hingga IP68 meliputi segalanya, dari kotak cahaya dalam bangunan hingga papan pilon yang berdiri dalam hujan monsun.",
-      "nl": "De matrix is gebouwd op SMD 2835-chips op 12 V of 24 V constante spanning, met bundelhoeken vanaf 160° en 3000 K, 4000 K en 6500 K als standaardkleuren bij CRI 80. Omdat we lens en behuizing in hetzelfde gebouw gieten en vullen, wordt kleurverschil tussen batches bij de matrijs gevonden en niet op uw montagelijn. IP65 tot IP68 dekt alles, van een lichtbak binnen tot een pylon die in de moessonregen staat."
+      "nl": "De matrix is gebouwd op SMD 2835-chips op 12 V of 24 V constante spanning, met bundelhoeken vanaf 160° en 3000 K, 4000 K en 6500 K als standaardkleuren bij CRI 80. Omdat we lens en behuizing in hetzelfde gebouw gieten en vullen, wordt kleurverschil tussen batches bij de matrijs gevonden en niet op uw montagelijn. IP65 tot IP68 dekt alles, van een lichtbak binnen tot een pylon die in de moessonregen staat.",
+      "pl": "Matryca opiera się na chipach SMD 2835 przy stałym napięciu 12 V lub 24 V, z kątami świecenia od 160° i barwami 3000 K, 4000 K oraz 6500 K jako standardem przy CRI 80. Ponieważ soczewkę formujemy, a obudowę zalewamy w tej samej fabryce, przesunięcie barwy między partiami łapiemy na formie, a nie na Twojej linii montażowej. IP65 do IP68 pokrywa wszystko: od kasetonu wewnątrz po pylon stojący w monsunowym deszczu."
     },
     "highlights": [
       {
@@ -112,7 +116,8 @@
           "hi": "पूरी एनकैप्सुलेशन",
           "tr": "Tam döküm",
           "ms": "Enkapsulasi penuh",
-          "nl": "Volledig volgegoten"
+          "nl": "Volledig volgegoten",
+          "pl": "Pełne zalanie"
         },
         "text": {
           "en": "Lens, PCB and cable exit potted as one part. No capillary path for water, no adhesive line to fail after two summers.",
@@ -133,7 +138,8 @@
           "hi": "लेंस, PCB और केबल एग्ज़िट एक ही हिस्से के रूप में पॉट होते हैं। पानी के लिए कोई केशिका रास्ता नहीं, दो गर्मियों बाद टूटने वाली कोई गोंद की लाइन नहीं।",
           "tr": "Lens, PCB ve kablo çıkışı tek parça olarak dökülür. Suyun kılcal yol bulacağı boşluk, iki yaz sonra kopacak yapıştırma hattı yoktur.",
           "ms": "Kanta, PCB dan keluar kabel disaluti sebagai satu bahagian. Tiada laluan kapilari untuk air, tiada garis pelekat yang gagal selepas dua musim panas.",
-          "nl": "Lens, printplaat en kabeluitgang als één deel gevuld. Geen capillaire weg voor water, geen lijmnaad die na twee zomers bezwijkt."
+          "nl": "Lens, printplaat en kabeluitgang als één deel gevuld. Geen capillaire weg voor water, geen lijmnaad die na twee zomers bezwijkt.",
+          "pl": "Soczewka, płytka i wyjście przewodu zalane jako jedna część. Ani kapilarnej drogi dla wody, ani linii kleju, która puści po dwóch sezonach."
         }
       },
       {
@@ -156,7 +162,8 @@
           "hi": "160°+ बीम, कोई हॉट स्पॉट नहीं",
           "tr": "160°+ hüzme, sıcak nokta yok",
           "ms": "Pancaran 160°+, tanpa titik panas",
-          "nl": "Bundel vanaf 160°, geen hotspot"
+          "nl": "Bundel vanaf 160°, geen hotspot",
+          "pl": "Wiązka 160°+, bez hotspotu"
         },
         "text": {
           "en": "The moulded lens spreads light across the letter face instead of projecting a bright circle onto it.",
@@ -177,7 +184,8 @@
           "hi": "मोल्डेड लेंस रोशनी को अक्षर के चेहरे पर फैलाता है, उस पर चमकीला गोला नहीं डालता।",
           "tr": "Kalıplanmış lens ışığı harf yüzeyine yayar; yüzeye parlak bir daire basmaz.",
           "ms": "Kanta acuan menyebarkan cahaya ke seluruh muka huruf, bukan memancarkan bulatan terang ke atasnya.",
-          "nl": "De gegoten lens verdeelt het licht over het lettervlak in plaats van er een felle cirkel op te projecteren."
+          "nl": "De gegoten lens verdeelt het licht over het lettervlak in plaats van er een felle cirkel op te projecteren.",
+          "pl": "Formowana soczewka rozkłada światło po licu litery, zamiast rzucać na nie jasny okrąg."
         }
       },
       {
@@ -200,7 +208,8 @@
           "hi": "बैच-दर-बैच रंग एक जैसा",
           "tr": "Partiden partiye sabit renk",
           "ms": "Warna kekal antara kelompok",
-          "nl": "Kleur vast van batch tot batch"
+          "nl": "Kleur vast van batch tot batch",
+          "pl": "Barwa trzymana partia po partii"
         },
         "text": {
           "en": "Bins are selected against a fixed reference, so a re-order in March matches the sign you shipped in November.",
@@ -221,7 +230,8 @@
           "hi": "बिन एक तय रेफ़रेंस पर चुने जाते हैं, इसलिए मार्च में दिया गया री-ऑर्डर नवंबर में भेजे गए साइन से मेल खाता है।",
           "tr": "Binler sabit bir referansa göre seçilir; martta verdiğiniz tekrar sipariş kasımda gönderdiğiniz tabelayla eşleşir.",
           "ms": "Bin dipilih terhadap rujukan tetap, jadi pesanan semula pada Mac sepadan dengan papan tanda yang anda hantar pada November.",
-          "nl": "Bins worden tegen een vaste referentie geselecteerd, zodat een herbestelling in maart past bij de reclame die u in november leverde."
+          "nl": "Bins worden tegen een vaste referentie geselecteerd, zodat een herbestelling in maart past bij de reclame die u in november leverde.",
+          "pl": "Biny dobierane do stałego wzorca, więc zamówienie z marca pasuje do znaku wysłanego w listopadzie."
         }
       },
       {
@@ -244,7 +254,8 @@
           "hi": "L70 > 50,000 घंटे",
           "tr": "L70 > 50.000 saat",
           "ms": "L70 > 50,000 jam",
-          "nl": "L70 > 50.000 uur"
+          "nl": "L70 > 50.000 uur",
+          "pl": "L70 > 50 000 h"
         },
         "text": {
           "en": "Rated to 50,000 hours at 70 % lumen maintenance, with a three-year warranty behind it.",
@@ -265,7 +276,8 @@
           "hi": "70 % ल्यूमेन मेंटेनेंस पर 50,000 घंटे रेटेड, और उसके पीछे तीन साल की वारंटी।",
           "tr": "%70 ışık akısı korunumuyla 50.000 saate göre derecelendirilmiştir; arkasında üç yıl garanti vardır.",
           "ms": "Dinilai pada 50,000 jam dengan 70 % penyelenggaraan lumen, disokong waranti tiga tahun.",
-          "nl": "Gespecificeerd op 50.000 uur bij 70 % lumenbehoud, met drie jaar garantie erachter."
+          "nl": "Gespecificeerd op 50.000 uur bij 70 % lumenbehoud, met drie jaar garantie erachter.",
+          "pl": "Katalogowo 50 000 godzin przy utrzymaniu 70 % strumienia, z trzyletnią gwarancją."
         }
       }
     ],
@@ -298,7 +310,8 @@
           "hi": "60 मिमी गहरे चैनल लेटर में कौन-सी सीरीज़ फिट होगी?",
           "tr": "60 mm derinliğindeki kanal harfe hangi seri uyar?",
           "ms": "Siri mana yang sesuai untuk huruf timbul sedalam 60 mm?",
-          "nl": "Welke serie past in een doosletter van 60 mm diep?"
+          "nl": "Welke serie past in een doosletter van 60 mm diep?",
+          "pl": "Która seria pasuje do litery o głębokości 60 mm?"
         },
         "a": {
           "en": "Depth is set by the beam, not the wattage. Tell us the letter depth and face material and we will return two or three models to test in that cavity.",
@@ -319,7 +332,8 @@
           "hi": "गहराई बीम तय करता है, वाट नहीं। अक्षर की गहराई और चेहरे की सामग्री बताएं — हम दो-तीन मॉडल देंगे जिन्हें उसी कैविटी में टेस्ट किया जा सके।",
           "tr": "Derinliği vat değil hüzme belirler. Harf derinliğini ve yüzey malzemesini söyleyin; o boşlukta denemeniz için iki üç model gönderelim.",
           "ms": "Kedalaman ditentukan oleh pancaran, bukan watt. Beritahu kedalaman huruf dan bahan muka, kami pulangkan dua atau tiga model untuk diuji dalam rongga itu.",
-          "nl": "De diepte wordt bepaald door de bundel, niet door het wattage. Geef ons de letterdiepte en het vlakmateriaal, dan sturen we twee of drie modellen om in die holte te testen."
+          "nl": "De diepte wordt bepaald door de bundel, niet door het wattage. Geef ons de letterdiepte en het vlakmateriaal, dan sturen we twee of drie modellen om in die holte te testen.",
+          "pl": "Głębokość wyznacza wiązka, nie moc. Podaj głębokość litery i materiał lica, a wrócimy z dwoma lub trzema modelami do testu w tej wnęce."
         }
       },
       {
@@ -342,7 +356,8 @@
           "hi": "एक ही साइन पर 12 V और 24 V मिला सकते हैं?",
           "tr": "Bir tabelada 12 V ile 24 V'u karıştırabilir miyim?",
           "ms": "Bolehkah saya campur 12 V dan 24 V pada satu papan tanda?",
-          "nl": "Kan ik 12 V en 24 V op één reclame combineren?"
+          "nl": "Kan ik 12 V en 24 V op één reclame combineren?",
+          "pl": "Czy mogę mieszać 12 V i 24 V w jednym znaku?"
         },
         "a": {
           "en": "Not on the same driver circuit. 24 V halves the current for the same wattage, which is why long runs and large letters are usually specified at 24 V.",
@@ -363,7 +378,8 @@
           "hi": "एक ही ड्राइवर सर्किट पर नहीं। 24 V उसी वाट पर करंट आधा कर देता है, इसलिए लंबी लाइनें और बड़े अक्षर आमतौर पर 24 V पर तय किए जाते हैं।",
           "tr": "Aynı sürücü devresinde olmaz. 24 V, aynı vat için akımı yarıya indirir; uzun hatlar ve büyük harfler bu yüzden genelde 24 V ile tanımlanır.",
           "ms": "Tidak pada litar pemacu yang sama. 24 V memotong separuh arus untuk watt yang sama, sebab itu larian panjang dan huruf besar biasanya ditetapkan pada 24 V.",
-          "nl": "Niet op hetzelfde drivercircuit. 24 V halveert de stroom bij hetzelfde vermogen; daarom worden lange lijnen en grote letters meestal op 24 V gespecificeerd."
+          "nl": "Niet op hetzelfde drivercircuit. 24 V halveert de stroom bij hetzelfde vermogen; daarom worden lange lijnen en grote letters meestal op 24 V gespecificeerd.",
+          "pl": "Nie na tym samym obwodzie zasilacza. 24 V zmniejsza prąd o połowę przy tej samej mocy, dlatego długie odcinki i duże litery projektuje się zwykle na 24 V."
         }
       },
       {
@@ -386,7 +402,8 @@
           "hi": "न्यूनतम ऑर्डर कितना है?",
           "tr": "Minimum sipariş nedir?",
           "ms": "Apakah kuantiti minimum pesanan?",
-          "nl": "Wat is de minimale afname?"
+          "nl": "Wat is de minimale afname?",
+          "pl": "Jakie jest minimum zamówienia?"
         },
         "a": {
           "en": "Standard modules start at 1,000 pcs per model. Mixed-model orders are counted together, and small quantities can be quoted from stock.",
@@ -407,7 +424,8 @@
           "hi": "मानक मॉड्यूल 1,000 पीस प्रति मॉडल से शुरू होते हैं। मिक्स-मॉडल ऑर्डर एक साथ गिने जाते हैं, और छोटी मात्रा स्टॉक से कोट हो सकती है।",
           "tr": "Standart modüller model başına 1.000 adetten başlar. Karma model siparişler birlikte sayılır, küçük miktarlar stoktan teklif edilebilir.",
           "ms": "Modul piawai bermula pada 1,000 keping setiap model. Pesanan campur model dikira bersama, dan kuantiti kecil boleh disebut harga dari stok.",
-          "nl": "Standaardmodules beginnen bij 1.000 stuks per model. Orders met gemengde modellen tellen samen, en kleine aantallen kunnen uit voorraad worden geoffreerd."
+          "nl": "Standaardmodules beginnen bij 1.000 stuks per model. Orders met gemengde modellen tellen samen, en kleine aantallen kunnen uit voorraad worden geoffreerd.",
+          "pl": "Standardowe moduły startują od 1000 szt. na model. Zamówienia mieszane liczymy razem, a małe ilości możemy wycenić z magazynu."
         }
       }
     ]
@@ -434,7 +452,8 @@
       "hi": "लाइट बॉक्स बार",
       "tr": "Işıklı Kutu Barları",
       "ms": "Bar Kotak Cahaya",
-      "nl": "Lichtbakbalken"
+      "nl": "Lichtbakbalken",
+      "pl": "Listwy do kasetonów"
     },
     "tagline": {
       "en": "Diffused secondary optics, 178° output, DC24V constant voltage.",
@@ -455,7 +474,8 @@
       "hi": "DC24V · 178° डिफ्यूज़ आउटपुट",
       "tr": "Difüz ikincil optik, 178° çıkış, DC24V sabit gerilim.",
       "ms": "Optik sekunder tersebar, keluaran 178°, DC24V voltan tetap.",
-      "nl": "Diffuse secundaire optiek, 178° uitstraling, DC24V constante spanning."
+      "nl": "Diffuse secundaire optiek, 178° uitstraling, DC24V constante spanning.",
+      "pl": "Rozpraszająca optyka wtórna, wyjście 178°, stałe napięcie DC24V."
     },
     "applications": [
       "light-boxes"
@@ -479,7 +499,8 @@
       "hi": "उन लाइट बॉक्स के लिए बार जहाँ चेहरा रोशनी के स्रोत के बहुत करीब होता है और पॉइंट मॉड्यूल अपनी परछाईं ऐक्रिलिक पर छाप देता है। डिफ्यूज़ सेकंडरी ऑप्टिक्स और 178° आउटपुट रोशनी को निशाना बनाने के बजाय फैलाते हैं।",
       "tr": "Yüzeyin ışık kaynağına çok yakın durduğu ve nokta modülün akrilik üzerine kendi gölgesini basacağı ışıklı kutular için barlar. Difüz ikincil optik ve 178° çıkış, ışığı hedeflemek yerine yayar.",
       "ms": "Bar untuk kotak cahaya di mana muka berada dekat dengan sumber cahaya dan modul titik akan mencetak bayangnya sendiri pada akrilik. Optik sekunder tersebar dan keluaran 178° menyebarkan cahaya, bukan menghalakannya.",
-      "nl": "Balken voor lichtbakken waarvan het vlak dicht bij de lichtbron zit en een puntmodule zijn eigen schaduw op het acryl zou drukken. Diffuse secundaire optiek en 178° uitstraling verdelen het licht in plaats van het te richten."
+      "nl": "Balken voor lichtbakken waarvan het vlak dicht bij de lichtbron zit en een puntmodule zijn eigen schaduw op het acryl zou drukken. Diffuse secundaire optiek en 178° uitstraling verdelen het licht in plaats van het te richten.",
+      "pl": "Listwy do kasetonów, w których lico leży blisko źródła światła, a moduł punktowy odbiłby na akrylu własny cień. Rozpraszająca optyka wtórna i wyjście 178° rozkładają światło, zamiast je kierować."
     },
     "overview": {
       "en": "Two families: TH-BG-T1 for single-sided boxes, TH-BG-T4 for double-sided boxes that must read the same on both faces. DC24V constant voltage means a long run can share one supply instead of carrying a driver per bar. The diffuser and the housing come from our own moulds, which is why the fall-off at the frame edge stays soft rather than banded.",
@@ -500,7 +521,8 @@
       "hi": "दो फ़ैमिली: सिंगल-साइडेड बॉक्स के लिए TH-BG-T1, और डबल-साइडेड बॉक्स के लिए TH-BG-T4 जिनके दोनों चेहरों पर एक जैसा पढ़ा जाना चाहिए। DC24V कॉन्स्टेंट वोल्टेज का मतलब है कि लंबी लाइन एक ही सप्लाई साझा कर सकती है, हर बार के लिए अलग ड्राइवर ढोने की ज़रूरत नहीं। डिफ्यूज़र और हाउसिंग हमारे अपने मोल्ड से आते हैं, इसीलिए फ्रेम के किनारे पर फ़ॉल-ऑफ नरम रहता है, पट्टीदार नहीं।",
       "tr": "İki aile: tek yüzlü kutular için TH-BG-T1, iki yüzü de aynı okunması gereken çift yüzlü kutular için TH-BG-T4. DC24V sabit gerilim, uzun bir hattın bar başına sürücü taşımak yerine tek beslemeyi paylaşmasını sağlar. Difüzör ve gövde kendi kalıplarımızdan çıkar; çerçeve kenarındaki düşüş bu yüzden bantlanmaz, yumuşak kalır.",
       "ms": "Dua keluarga: TH-BG-T1 untuk kotak satu muka, TH-BG-T4 untuk kotak dua muka yang perlu dibaca sama pada kedua-dua belah. DC24V voltan tetap bermakna satu larian panjang boleh berkongsi satu bekalan, bukan membawa pemacu pada setiap bar. Penyebar dan selongsong datang dari acuan kami sendiri, sebab itu susutan di tepi bingkai kekal lembut dan tidak berjalur.",
-      "nl": "Twee families: TH-BG-T1 voor enkelzijdige bakken, TH-BG-T4 voor dubbelzijdige bakken die aan beide zijden gelijk moeten lezen. DC24V constante spanning betekent dat een lange lijn één voeding kan delen in plaats van per balk een driver te dragen. Diffuser en behuizing komen uit eigen matrijzen; daarom blijft de afval bij de rand zacht in plaats van gebandeerd."
+      "nl": "Twee families: TH-BG-T1 voor enkelzijdige bakken, TH-BG-T4 voor dubbelzijdige bakken die aan beide zijden gelijk moeten lezen. DC24V constante spanning betekent dat een lange lijn één voeding kan delen in plaats van per balk een driver te dragen. Diffuser en behuizing komen uit eigen matrijzen; daarom blijft de afval bij de rand zacht in plaats van gebandeerd.",
+      "pl": "Dwie rodziny: TH-BG-T1 do kasetonów jednostronnych, TH-BG-T4 do dwustronnych, które muszą czytać się tak samo po obu stronach. Stałe napięcie DC24V pozwala jednemu zasilaczowi obsłużyć długi odcinek, zamiast wozić driver na każdą listwę. Dyfuzor i obudowa pochodzą z naszych form, dlatego spadek przy krawędzi ramy pozostaje miękki, a nie pasem."
     },
     "highlights": [
       {
@@ -523,7 +545,8 @@
           "hi": "178° आउटपुट",
           "tr": "178° çıkış",
           "ms": "Keluaran 178°",
-          "nl": "178° uitstraling"
+          "nl": "178° uitstraling",
+          "pl": "Wyjście 178°"
         },
         "text": {
           "en": "Light reaches the frame edge without a bright band across the middle of the face.",
@@ -544,7 +567,8 @@
           "hi": "रोशनी फ्रेम के किनारे तक पहुंचती है, चेहरे के बीच में चमकीली पट्टी बने बिना।",
           "tr": "Işık, yüzeyin ortasında parlak bir bant oluşturmadan çerçeve kenarına ulaşır.",
           "ms": "Cahaya sampai ke tepi bingkai tanpa jalur terang melintang di tengah muka.",
-          "nl": "Het licht haalt de rand van het kader zonder felle band over het midden van het vlak."
+          "nl": "Het licht haalt de rand van het kader zonder felle band over het midden van het vlak.",
+          "pl": "Światło dochodzi do krawędzi ramy bez jasnego pasa przez środek lica."
         }
       },
       {
@@ -567,7 +591,8 @@
           "hi": "उथले बॉक्स पर भी एकरस",
           "tr": "Sığ kutularda da homojen",
           "ms": "Sekata pada kotak cetek",
-          "nl": "Egaal in ondiepe bakken"
+          "nl": "Egaal in ondiepe bakken",
+          "pl": "Równo w płytkich kasetonach"
         },
         "text": {
           "en": "Diffused secondary optics keep the face uniform at depths where bare modules would show.",
@@ -588,7 +613,8 @@
           "hi": "डिफ्यूज़ सेकंडरी ऑप्टिक्स उन गहराइयों पर भी चेहरा एक जैसा रखते हैं जहाँ खुले मॉड्यूल दिखने लगते हैं।",
           "tr": "Difüz ikincil optik, çıplak modülün iz bırakacağı derinliklerde yüzeyi düzgün tutar.",
           "ms": "Optik sekunder tersebar memastikan muka sekata pada kedalaman yang akan menampakkan modul kosong.",
-          "nl": "Diffuse secundaire optiek houdt het vlak egaal op dieptes waar kale modules zichtbaar zouden worden."
+          "nl": "Diffuse secundaire optiek houdt het vlak egaal op dieptes waar kale modules zichtbaar zouden worden.",
+          "pl": "Rozpraszająca optyka wtórna utrzymuje lico jednolite na głębokościach, na których gołe moduły byłyby widoczne."
         }
       },
       {
@@ -611,7 +637,8 @@
           "hi": "एक लाइन, एक सप्लाई",
           "tr": "Hat başına tek besleme",
           "ms": "Satu bekalan setiap larian",
-          "nl": "Eén voeding per lijn"
+          "nl": "Eén voeding per lijn",
+          "pl": "Jeden zasilacz na odcinek"
         },
         "text": {
           "en": "DC24V constant voltage lets a long bar run share a single supply, cutting driver count and junction boxes.",
@@ -632,7 +659,8 @@
           "hi": "DC24V कॉन्स्टेंट वोल्टेज से लंबी बार लाइन एक ही सप्लाई साझा करती है, ड्राइवर और जंक्शन बॉक्स की संख्या घटती है।",
           "tr": "DC24V sabit gerilim, uzun bar hattının tek beslemeyi paylaşmasını sağlar; sürücü ve buat sayısı düşer.",
           "ms": "DC24V voltan tetap membolehkan larian bar panjang berkongsi satu bekalan, mengurangkan bilangan pemacu dan kotak simpang.",
-          "nl": "DC24V constante spanning laat een lange balklijn één voeding delen, wat het aantal drivers en lasdozen verlaagt."
+          "nl": "DC24V constante spanning laat een lange balklijn één voeding delen, wat het aantal drivers en lasdozen verlaagt.",
+          "pl": "Stałe napięcie DC24V pozwala obsłużyć długi odcinek listew z jednego zasilacza, co zmniejsza liczbę driverów i puszek."
         }
       },
       {
@@ -655,7 +683,8 @@
           "hi": "अपने मोल्ड में ढला",
           "tr": "Kendi kalıbımızda üretim",
           "ms": "Diawalkan sendiri",
-          "nl": "In eigen huis gegoten"
+          "nl": "In eigen huis gegoten",
+          "pl": "Formowane u nas"
         },
         "text": {
           "en": "Diffuser and housing come from our own moulds, so optical performance does not drift between production lots.",
@@ -676,7 +705,8 @@
           "hi": "डिफ्यूज़र और हाउसिंग हमारे मोल्ड से बनते हैं, इसलिए प्रोडक्शन लॉट के बीच ऑप्टिकल परफ़ॉर्मेंस नहीं बहकती।",
           "tr": "Difüzör ve gövde kendi kalıplarımızdan çıkar, optik performans partiler arasında kaymaz.",
           "ms": "Penyebar dan selongsong datang dari acuan kami, jadi prestasi optik tidak terpesong antara lot pengeluaran.",
-          "nl": "Diffuser en behuizing komen uit eigen matrijzen, zodat de optische prestatie niet wegdrijft tussen productiepartijen."
+          "nl": "Diffuser en behuizing komen uit eigen matrijzen, zodat de optische prestatie niet wegdrijft tussen productiepartijen.",
+          "pl": "Dyfuzor i obudowa z własnych form, więc parametry optyczne nie dryfują między partiami."
         }
       }
     ],
@@ -706,7 +736,8 @@
           "hi": "क्या ये मौजूदा बॉक्स में मॉड्यूल की जगह ले सकते हैं?",
           "tr": "Mevcut bir kutuda modüllerin yerine geçer mi?",
           "ms": "Bolehkah bar ini menggantikan modul dalam kotak sedia ada?",
-          "nl": "Kunnen deze balken modules in een bestaande bak vervangen?"
+          "nl": "Kunnen deze balken modules in een bestaande bak vervangen?",
+          "pl": "Czy zastąpią moduły w istniejącym kasetonie?"
         },
         "a": {
           "en": "Usually yes, if the box runs on 24 V. Send the internal depth and the face material — bar spacing changes with both.",
@@ -727,7 +758,8 @@
           "hi": "आमतौर पर हाँ, अगर बॉक्स 24 V पर चलता है। अंदर की गहराई और चेहरे की सामग्री भेजें — बार की दूरी दोनों पर बदलती है।",
           "tr": "Genelde geçer, kutu 24 V ile çalışıyorsa. İç derinliği ve yüzey malzemesini gönderin — bar aralığı ikisine göre değişir.",
           "ms": "Biasanya boleh, jika kotak berjalan pada 24 V. Hantar kedalaman dalam dan bahan muka — jarak bar berubah mengikut kedua-duanya.",
-          "nl": "Meestal wel, als de bak op 24 V draait. Stuur de inwendige diepte en het vlakmateriaal; de balkafstand verandert met beide."
+          "nl": "Meestal wel, als de bak op 24 V draait. Stuur de inwendige diepte en het vlakmateriaal; de balkafstand verandert met beide.",
+          "pl": "Zwykle tak, jeśli kaseton pracuje na 24 V. Podaj głębokość wewnętrzną i materiał lica — rozstaw listew zmienia się wraz z oboma."
         }
       },
       {
@@ -750,7 +782,8 @@
           "hi": "सिंगल-साइडेड या डबल-साइडेड?",
           "tr": "Tek yüzlü mü, çift yüzlü mü?",
           "ms": "Satu muka atau dua muka?",
-          "nl": "Enkelzijdig of dubbelzijdig?"
+          "nl": "Enkelzijdig of dubbelzijdig?",
+          "pl": "Jednostronne czy dwustronne?"
         },
         "a": {
           "en": "T1 for single-face boxes, T4 where both faces must match. Mixing them in one box leaves one face visibly brighter.",
@@ -771,7 +804,8 @@
           "hi": "एक चेहरे वाले बॉक्स के लिए T1, दोनों चेहरे मिलाने हों तो T4। एक ही बॉक्स में दोनों मिलाने से एक चेहरा साफ़ दिखाई देने लगता है।",
           "tr": "Tek yüzlü kutular için T1, iki yüzü de eşleşmesi gerekenler için T4. Aynı kutuda karıştırmak bir yüzü gözle görülür şekilde parlak bırakır.",
           "ms": "T1 untuk kotak satu muka, T4 apabila kedua-dua muka perlu sepadan. Mencampur keduanya dalam satu kotak membuatkan satu muka jelas lebih terang.",
-          "nl": "T1 voor enkelzijdige bakken, T4 waar beide vlakken moeten kloppen. Ze in één bak mengen laat één vlak zichtbaar helderder."
+          "nl": "T1 voor enkelzijdige bakken, T4 waar beide vlakken moeten kloppen. Ze in één bak mengen laat één vlak zichtbaar helderder.",
+          "pl": "T1 do kasetonów jednolicowych, T4 tam, gdzie oba lica muszą być identyczne. Wymieszanie ich w jednym kasetonie zostawia jedno lico wyraźnie jaśniejsze."
         }
       },
       {
@@ -794,7 +828,8 @@
           "hi": "ड्राइवर भी आप देते हैं?",
           "tr": "Sürücüyü siz mi veriyorsunuz?",
           "ms": "Adakah anda membekalkan pemacu?",
-          "nl": "Leveren jullie de voeding?"
+          "nl": "Leveren jullie de voeding?",
+          "pl": "Czy dostarczacie zasilacz?"
         },
         "a": {
           "en": "Yes. 24 V rainproof and waterproof supplies are in the same catalogue, so the bar run and the driver are sized together before shipping.",
@@ -815,7 +850,8 @@
           "hi": "हाँ। 24 V रेनप्रूफ और वॉटरप्रूफ सप्लाई उसी कैटलॉग में हैं, इसलिए बार लाइन और ड्राइवर साथ में तय होकर शिप होते हैं।",
           "tr": "Evet. 24 V yağmura ve suya dayanıklı beslemeler aynı katalogda; bar hattı ve sürücü sevkiyattan önce birlikte boyutlandırılır.",
           "ms": "Ya. Bekalan kalis hujan dan kalis air 24 V ada dalam katalog yang sama, jadi larian bar dan pemacu disaizkan bersama sebelum dihantar.",
-          "nl": "Ja. 24 V spatwaterdichte en waterdichte voedingen zitten in dezelfde catalogus, zodat balklijn en driver samen worden berekend voordat er wordt verzonden."
+          "nl": "Ja. 24 V spatwaterdichte en waterdichte voedingen zitten in dezelfde catalogus, zodat balklijn en driver samen worden berekend voordat er wordt verzonden.",
+          "pl": "Tak. Zasilacze 24 V bryzgoodporne i wodoodporne są w tym samym katalogu, więc odcinek i zasilacz dobieramy razem przed wysyłką."
         }
       }
     ]
@@ -842,7 +878,8 @@
       "hi": "LED स्ट्रिप और नियॉन",
       "tr": "LED Şerit ve Neon",
       "ms": "Jalur & Neon LED",
-      "nl": "LED-strips & neon"
+      "nl": "LED-strips & neon",
+      "pl": "Taśmy LED i neon"
     },
     "tagline": {
       "en": "Single colour, RGB, COB dot-free and flexible neon. IP20 to IP67.",
@@ -863,7 +900,8 @@
       "hi": "COB · RGB · नियॉन · IP20–IP67",
       "tr": "Tek renk, RGB, noktasız COB ve esnek neon. IP20–IP67.",
       "ms": "Satu warna, RGB, COB tanpa titik dan neon fleksibel. IP20 hingga IP67.",
-      "nl": "Eén kleur, RGB, COB zonder puntjes en flexibele neon. IP20 tot IP67."
+      "nl": "Eén kleur, RGB, COB zonder puntjes en flexibele neon. IP20 tot IP67.",
+      "pl": "Jednobarwne, RGB, COB bez kropek i neon giętki. IP20 do IP67."
     },
     "applications": [
       "facade-lighting",
@@ -888,7 +926,8 @@
       "hi": "सिंगल कलर, RGB, COB डॉट-फ़्री और फ्लेक्सिबल नियॉन, IP20 से IP67 तक। जब रोशनी ही दिखने वाला तत्व हो — कोव, किनारे, आउटलाइन और खुली ट्यूब से बने अक्षर — तब यही चुना जाता है।",
       "tr": "Tek renk, RGB, noktasız COB ve esnek neon; IP20'den IP67'ye. Işığın kendisi görünen eleman olduğunda tanımlanır: kornişler, kenarlar, konturlar ve açık tüple kurulan harfler.",
       "ms": "Satu warna, RGB, COB tanpa titik dan neon fleksibel, IP20 hingga IP67. Dipilih apabila cahaya itu sendiri menjadi elemen yang dilihat: lurah siling, tepi, garis luar dan huruf yang dibina dengan tiub terdedah.",
-      "nl": "Eén kleur, RGB, COB zonder puntjes en flexibele neon, IP20 tot IP67. Gespecificeerd waar het licht zelf zichtbaar is: nissen, randen, contouren en letters met een zichtbare buis."
+      "nl": "Eén kleur, RGB, COB zonder puntjes en flexibele neon, IP20 tot IP67. Gespecificeerd waar het licht zelf zichtbaar is: nissen, randen, contouren en letters met een zichtbare buis.",
+      "pl": "Jednobarwne, RGB, COB bez kropek i neon giętki, IP20 do IP67. Wybierane wtedy, gdy światło jest widocznym elementem: wnęki, krawędzie, obrysy i litery z odkrytą rurą."
     },
     "overview": {
       "en": "The range splits by what the eye sees. Standard strips go inside a box where they are never looked at directly. COB is for continuous lines that must show no dots at close range. Flexible neon is where the light is the sign, outdoors, and has to survive cleaning and weather. Cut marks, adhesive backing and connectors share the same pitch as the strip, so a run can be extended on site without soldering.",
@@ -909,7 +948,8 @@
       "hi": "यह रेंज इस बात से बंटती है कि आँख क्या देखती है। मानक स्ट्रिप बॉक्स के अंदर जाती हैं जहाँ उन्हें सीधे नहीं देखा जाता। COB उन लगातार लाइनों के लिए है जिनमें पास से देखने पर कोई डॉट नहीं दिखना चाहिए। फ्लेक्सिबल नियॉन वहाँ है जहाँ रोशनी ही साइन है, बाहर, और सफ़ाई व मौसम दोनों झेलनी है। कट मार्क, चिपकाने वाली बैकिंग और कनेक्टर स्ट्रिप की उसी पिच पर हैं, इसलिए साइट पर बिना सोल्डरिंग लाइन बढ़ाई जा सकती है।",
       "tr": "Aralık, gözün ne gördüğüne göre ayrılır. Standart şeritler doğrudan bakılmayan kutu içlerine gider. COB, yakın mesafede nokta göstermemesi gereken kesintisiz hatlar içindir. Esnek neon, ışığın tabelanın kendisi olduğu dış mekân işleri içindir ve temizliği de havayı da görmesi gerekir. Kesim işaretleri, yapışkan sırt ve konnektörler şeritle aynı aralıktadır; hat sahada lehim yapılmadan uzatılabilir.",
       "ms": "Julat ini terbahagi mengikut apa yang dilihat mata. Jalur piawai masuk ke dalam kotak dan tidak pernah dilihat terus. COB untuk garisan berterusan yang tidak boleh menampakkan titik pada jarak dekat. Neon fleksibel pula apabila cahaya itu adalah papan tandanya, di luar bangunan, dan perlu tahan dicuci serta cuaca. Tanda potong, lapisan pelekat dan penyambung berkongsi pic yang sama dengan jalur, jadi larian boleh dipanjangkan di tapak tanpa pematerian.",
-      "nl": "Het bereik splitst zich naar wat het oog ziet. Standaardstrips gaan in een bak waar nooit direct naar gekeken wordt. COB is voor doorgaande lijnen die van dichtbij geen puntjes mogen tonen. Flexibele neon is waar het licht de reclame is, buiten, en tegen reiniging en weer bestand moet zijn. Knippunten, kleeflaag en connectoren delen dezelfde steek als de strip, zodat een lijn op locatie kan worden verlengd zonder soldeerbout."
+      "nl": "Het bereik splitst zich naar wat het oog ziet. Standaardstrips gaan in een bak waar nooit direct naar gekeken wordt. COB is voor doorgaande lijnen die van dichtbij geen puntjes mogen tonen. Flexibele neon is waar het licht de reclame is, buiten, en tegen reiniging en weer bestand moet zijn. Knippunten, kleeflaag en connectoren delen dezelfde steek als de strip, zodat een lijn op locatie kan worden verlengd zonder soldeerbout.",
+      "pl": "Zakres dzieli się według tego, co widzi oko. Taśmy standardowe idą do wnętrza kasetonu, gdzie nikt nie patrzy na nie wprost. COB jest do linii ciągłych, które z bliska nie mogą pokazywać kropek. Neon giętki to przypadek, w którym światło jest znakiem, na zewnątrz, i musi przetrwać mycie oraz pogodę. Znaczniki cięcia, klej i złącza mają ten sam podział, więc odcinek można przedłużyć na budowie bez lutowania."
     },
     "highlights": [
       {
@@ -932,7 +972,8 @@
           "hi": "डॉट-फ़्री COB",
           "tr": "Noktasız COB",
           "ms": "COB tanpa titik",
-          "nl": "COB zonder puntjes"
+          "nl": "COB zonder puntjes",
+          "pl": "COB bez kropek"
         },
         "text": {
           "en": "A continuous phosphor layer instead of discrete chips — no dots at close viewing distance.",
@@ -953,7 +994,8 @@
           "hi": "अलग-अलग चिप के बजाय लगातार फ़ॉस्फ़र परत — पास से देखने पर कोई डॉट नहीं।",
           "tr": "Ayrı çipler yerine kesintisiz fosfor katmanı — yakından bakıldığında nokta yok.",
           "ms": "Lapisan fosfor berterusan menggantikan cip berasingan — tiada titik walaupun dilihat dekat.",
-          "nl": "Een doorlopende fosforlaag in plaats van losse chips: geen puntjes op korte kijkafstand."
+          "nl": "Een doorlopende fosforlaag in plaats van losse chips: geen puntjes op korte kijkafstand.",
+          "pl": "Ciągła warstwa luminoforu zamiast pojedynczych chipów — żadnych kropek z bliska."
         }
       },
       {
@@ -976,7 +1018,8 @@
           "hi": "IP20 से IP67",
           "tr": "IP20–IP67",
           "ms": "IP20 hingga IP67",
-          "nl": "IP20 tot IP67"
+          "nl": "IP20 tot IP67",
+          "pl": "IP20 do IP67"
         },
         "text": {
           "en": "Indoor coves and outdoor neon from one supplier, so colour matches across a project instead of across three vendors.",
@@ -997,7 +1040,8 @@
           "hi": "इनडोर कोव और आउटडोर नियॉन एक ही सप्लायर से, इसलिए रंग पूरे प्रोजेक्ट में मिलता है, तीन विक्रेताओं के बीच नहीं।",
           "tr": "İç mekân kornişleri ve dış mekân neonu tek tedarikçiden; renk, üç ayrı satıcı arasında değil proje içinde eşleşir.",
           "ms": "Lurah dalam bangunan dan neon luar dari satu pembekal, jadi warna sepadan merentas projek, bukan merentas tiga vendor.",
-          "nl": "Binnennissen en buitenneon bij één leverancier, zodat kleur binnen een project klopt en niet tussen drie leveranciers."
+          "nl": "Binnennissen en buitenneon bij één leverancier, zodat kleur binnen een project klopt en niet tussen drie leveranciers.",
+          "pl": "Wnęki wewnętrzne i neon zewnętrzny od jednego dostawcy, więc barwa zgadza się w całym projekcie, a nie między trzema dostawcami."
         }
       },
       {
@@ -1020,7 +1064,8 @@
           "hi": "साइट पर काटें और जोड़ें",
           "tr": "Sahada kes ve bağla",
           "ms": "Potong dan sambung di tapak",
-          "nl": "Knippen en verbinden op locatie"
+          "nl": "Knippen en verbinden op locatie",
+          "pl": "Cięcie i łączenie na budowie"
         },
         "text": {
           "en": "Cut marks and connectors share one pitch, so installers extend runs without a soldering iron.",
@@ -1041,7 +1086,8 @@
           "hi": "कट मार्क और कनेक्टर एक ही पिच पर, इसलिए इंस्टॉलर बिना सोल्डिंग आयरन लाइन बढ़ा देते हैं।",
           "tr": "Kesim işaretleri ve konnektörler aynı aralıkta; montajcı hattı havyasız uzatır.",
           "ms": "Tanda potong dan penyambung berkongsi satu pic, jadi pemasang boleh memanjangkan larian tanpa besi pemateri.",
-          "nl": "Knippunten en connectoren delen één steek, zodat monteurs lijnen verlengen zonder soldeerbout."
+          "nl": "Knippunten en connectoren delen één steek, zodat monteurs lijnen verlengen zonder soldeerbout.",
+          "pl": "Znaczniki cięcia i złącza w jednym podziale, więc monter przedłuża odcinek bez lutownicy."
         }
       },
       {
@@ -1064,7 +1110,8 @@
           "hi": "RGB और सिंगल कलर",
           "tr": "RGB ve tek renk",
           "ms": "RGB dan satu warna",
-          "nl": "RGB en één kleur"
+          "nl": "RGB en één kleur",
+          "pl": "RGB i jednobarwne"
         },
         "text": {
           "en": "Both built on the same PCB width, so a mixed scheme uses one profile and one clip set.",
@@ -1085,7 +1132,8 @@
           "hi": "दोनों एक ही PCB चौड़ाई पर, इसलिए मिक्स स्कीम में एक ही प्रोफ़ाइल और एक ही क्लिप सेट चलता है।",
           "tr": "İkisi de aynı PCB genişliğinde; karma bir düzen tek profil ve tek klips setiyle kurulur.",
           "ms": "Kedua-duanya dibina atas lebar PCB yang sama, jadi skema campuran menggunakan satu profil dan satu set klip.",
-          "nl": "Beide op dezelfde printbreedte, zodat een gemengd schema één profiel en één clipset gebruikt."
+          "nl": "Beide op dezelfde printbreedte, zodat een gemengd schema één profiel en één clipset gebruikt.",
+          "pl": "Oba na tej samej szerokości płytki, więc mieszany układ używa jednego profilu i jednego zestawu klipsów."
         }
       }
     ],
@@ -1115,7 +1163,8 @@
           "hi": "कोव के लिए COB या मानक स्ट्रिप?",
           "tr": "Korniş için COB mu, standart şerit mi?",
           "ms": "COB atau jalur piawai untuk lurah siling?",
-          "nl": "COB of standaardstrip voor een nis?"
+          "nl": "COB of standaardstrip voor een nis?",
+          "pl": "COB czy taśma standardowa do wnęki?"
         },
         "a": {
           "en": "If the cove is deep enough that you only see reflected light, standard strip is the cheaper choice. If the strip face is visible, use COB — dots are the first thing a client notices.",
@@ -1136,7 +1185,8 @@
           "hi": "अगर कोव इतना गहरा है कि सिर्फ़ परावर्तित रोशनी दिखती है, तो मानक स्ट्रिप सस्ता विकल्प है। अगर स्ट्रिप का चेहरा दिखता है तो COB लें — डॉट सबसे पहले क्लाइंट की नज़र में आते हैं।",
           "tr": "Korniş yalnızca yansıyan ışığı görecek kadar derinse standart şerit daha ucuzdur. Şerit yüzü görünüyorsa COB kullanın — müşterinin ilk fark ettiği şey noktalardır.",
           "ms": "Jika lurah cukup dalam sehingga anda hanya nampak cahaya pantulan, jalur piawai lebih murah. Jika muka jalur kelihatan, guna COB — titik ialah perkara pertama yang pelanggan perasan.",
-          "nl": "Is de nis zo diep dat u alleen gereflecteerd licht ziet, dan is standaardstrip de goedkopere keuze. Is het stripoppervlak zichtbaar, neem COB — puntjes zijn het eerste dat een klant opvalt."
+          "nl": "Is de nis zo diep dat u alleen gereflecteerd licht ziet, dan is standaardstrip de goedkopere keuze. Is het stripoppervlak zichtbaar, neem COB — puntjes zijn het eerste dat een klant opvalt.",
+          "pl": "Jeśli wnęka jest dość głęboka i widzisz tylko odbite światło, taśma standardowa jest tańszym wyborem. Jeśli lico taśmy jest widoczne, użyj COB — kropki klient zauważa pierwsze."
         }
       },
       {
@@ -1159,7 +1209,8 @@
           "hi": "फ्लेक्सिबल नियॉन साइट पर मोड़ा जा सकता है?",
           "tr": "Esnek neon sahada bükülebilir mi?",
           "ms": "Bolehkah neon fleksibel dibengkokkan di tapak?",
-          "nl": "Kan flexibele neon op locatie worden gebogen?"
+          "nl": "Kan flexibele neon op locatie worden gebogen?",
+          "pl": "Czy neon giętki można zginać na budowie?"
         },
         "a": {
           "en": "It bends in one plane down to the radius on the datasheet. Tight corners are better made with a moulded corner piece than forced.",
@@ -1180,7 +1231,8 @@
           "hi": "यह एक ही तल में डेटाशीट के रेडियस तक मुड़ता है। तीखे कोने फ़ोर्स करने के बजाय मोल्डेड कॉर्नर पीस से बनाना बेहतर है।",
           "tr": "Veri sayfasındaki yarıçapa kadar tek düzlemde bükülür. Sıkı köşeleri zorlamak yerine kalıplanmış köşe parçasıyla yapmak daha iyidir.",
           "ms": "Ia boleh dibengkokkan dalam satu satah hingga jejari pada helaian data. Sudut tajam lebih baik dibuat dengan kepingan sudut acuan daripada dipaksa.",
-          "nl": "Hij buigt in één vlak tot de radius uit de datasheet. Krappe hoeken kunt u beter met een gegoten hoekstuk maken dan forceren."
+          "nl": "Hij buigt in één vlak tot de radius uit de datasheet. Krappe hoeken kunt u beter met een gegoten hoekstuk maken dan forceren.",
+          "pl": "Gnie się w jednej płaszczyźnie do promienia podanego w karcie. Ciasne narożniki lepiej zrobić formowanym narożnikiem niż na siłę."
         }
       },
       {
@@ -1203,7 +1255,8 @@
           "hi": "IP67 पानी में डूब सकता है?",
           "tr": "IP67 suya batırılabilir mi?",
           "ms": "Adakah IP67 boleh ditenggelami?",
-          "nl": "Is IP67 onderwater te gebruiken?"
+          "nl": "Is IP67 onderwater te gebruiken?",
+          "pl": "Czy IP67 oznacza zanurzenie?"
         },
         "a": {
           "en": "IP67 survives temporary immersion. For permanent underwater use, specify IP68 and tell us the depth so the seal is chosen for it.",
@@ -1224,7 +1277,8 @@
           "hi": "IP67 अस्थायी डुबकी झेल लेता है। पक्के पानी के नीचे इस्तेमाल के लिए IP68 लिखें और गहराई बताएं ताकि सील उसी हिसाब से चुनी जाए।",
           "tr": "IP67 geçici daldırmaya dayanır. Kalıcı su altı kullanımı için IP68 tanımlayın ve derinliği söyleyin; conta ona göre seçilir.",
           "ms": "IP67 tahan rendaman sementara. Untuk kegunaan kekal di bawah air, tetapkan IP68 dan beritahu kedalaman supaya kedap dipilih untuknya.",
-          "nl": "IP67 doorstaat tijdelijke onderdompeling. Voor permanent onderwatergebruik specificeren we IP68 en geeft u de diepte door, zodat de afdichting daarop wordt gekozen."
+          "nl": "IP67 doorstaat tijdelijke onderdompeling. Voor permanent onderwatergebruik specificeren we IP68 en geeft u de diepte door, zodat de afdichting daarop wordt gekozen.",
+          "pl": "IP67 wytrzymuje zanurzenie chwilowe. Do stałej pracy pod wodą wybierz IP68 i podaj głębokość, żeby uszczelnienie było dobrane do niej."
         }
       }
     ]
@@ -1251,7 +1305,8 @@
       "hi": "पावर सप्लाई",
       "tr": "LED Sürücüler",
       "ms": "Bekalan Kuasa",
-      "nl": "Voedingen"
+      "nl": "Voedingen",
+      "pl": "Zasilacze"
     },
     "tagline": {
       "en": "Waterproof, rainproof and box-type drivers. 12V/24V, 300–400 W.",
@@ -1272,7 +1327,8 @@
       "hi": "12/24 V · 300–400 W · तीन हाउसिंग",
       "tr": "Su geçirmez, yağmura dayanıklı ve kutu tipi sürücüler. 12V/24V, 300–400 W.",
       "ms": "Pemacu kalis air, kalis hujan dan jenis kotak. 12V/24V, 300–400 W.",
-      "nl": "Waterdichte, spatwaterdichte en kastuitvoeringen. 12V/24V, 300–400 W."
+      "nl": "Waterdichte, spatwaterdichte en kastuitvoeringen. 12V/24V, 300–400 W.",
+      "pl": "Wodoodporne, bryzgoodporne i w obudowie. 12 V/24 V, 300–400 W."
     },
     "applications": [
       "channel-letters",
@@ -1297,7 +1353,8 @@
       "hi": "12 V और 24 V पर वॉटरप्रूफ, रेनप्रूफ और बॉक्स-टाइप ड्राइवर, 300 W से 400 W। मॉड्यूल के साथ उसी सिस्टम के हिस्से के रूप में दिए जाते हैं, इसलिए लोड ऑर्डर शिप होने से पहले गिना जाता है, किसी फेलियर के बाद नहीं।",
       "tr": "12 V ve 24 V'ta su geçirmez, yağmura dayanıklı ve kutu tipi sürücüler; 300 W ile 400 W arası. Modüllerle aynı sistemin parçası olarak verilir; yük, arıza sonrasında değil sipariş çıkmadan hesaplanır.",
       "ms": "Pemacu kalis air, kalis hujan dan jenis kotak pada 12 V dan 24 V, 300 W hingga 400 W. Dibekalkan sebagai sebahagian daripada sistem yang sama dengan modul, jadi beban dikira sebelum pesanan dihantar, bukan selepas berlaku kegagalan.",
-      "nl": "Waterdichte, spatwaterdichte en kastuitvoeringen op 12 V en 24 V, 300 W tot 400 W. Geleverd als deel van hetzelfde systeem als de modules, zodat de belasting wordt berekend voordat de order vertrekt en niet na een uitval."
+      "nl": "Waterdichte, spatwaterdichte en kastuitvoeringen op 12 V en 24 V, 300 W tot 400 W. Geleverd als deel van hetzelfde systeem als de modules, zodat de belasting wordt berekend voordat de order vertrekt en niet na een uitval.",
+      "pl": "Zasilacze wodoodporne, bryzgoodporne i w obudowie, 12 V i 24 V, od 300 W do 400 W. Dostarczane jako część tego samego systemu co moduły, więc obciążenie liczymy przed wysyłką, a nie po awarii."
     },
     "overview": {
       "en": "Three housings for three installation realities: fully potted for exterior signs where rain hits the housing directly, rainproof for sheltered canopies, and ventilated box type for plant rooms where heat has somewhere to go. Output is constant voltage. Because the driver and the module come from one supplier, a warranty claim cannot be passed between two companies.",
@@ -1318,7 +1375,8 @@
       "hi": "तीन हाउसिंग, तीन इंस्टॉलेशन हकीकतों के लिए: बाहरी साइन के लिए पूरी तरह पॉटेड जहाँ बारिश सीधे हाउसिंग पर पड़ती है, छज्जों के नीचे के लिए रेनप्रूफ, और प्लांट रूम के लिए हवादार बॉक्स टाइप जहाँ गर्मी को जाने की जगह मिलती है। आउटपुट कॉन्स्टेंट वोल्टेज है। चूंकि ड्राइवर और मॉड्यूल एक ही सप्लायर से आते हैं, वारंटी क्लेम दो कंपनियों के बीच नहीं घूमता।",
       "tr": "Üç gövde, üç montaj gerçeği: yağmurun doğrudan gövdeye vurduğu dış tabelalar için tam döküm, saçak altı için yağmura dayanıklı, ısının gidecek yeri olan teknik odalar için havalandırmalı kutu tipi. Çıkış sabit gerilimdir. Sürücü ile modül tek tedarikçiden geldiği için garanti talebi iki şirket arasında dolaşmaz.",
       "ms": "Tiga selongsong untuk tiga realiti pemasangan: disaluti sepenuhnya untuk papan tanda luar yang terkena hujan terus, kalis hujan untuk kanopi berlindung, dan jenis kotak berventilasi untuk bilik utiliti yang ada tempat haba keluar. Output ialah voltan tetap. Kerana pemacu dan modul datang dari satu pembekal, tuntutan waranti tidak boleh dilempar antara dua syarikat.",
-      "nl": "Drie behuizingen voor drie installatierealiteiten: volledig volgegoten voor buitenreclame waar regen de behuizing direct raakt, spatwaterdicht onder een luifel, en geventileerde kastuitvoering voor technische ruimtes waar warmte weg kan. De uitgang is constante spanning. Omdat driver en module bij één leverancier vandaan komen, kan een garantieclaim niet tussen twee bedrijven heen en weer worden geschoven."
+      "nl": "Drie behuizingen voor drie installatierealiteiten: volledig volgegoten voor buitenreclame waar regen de behuizing direct raakt, spatwaterdicht onder een luifel, en geventileerde kastuitvoering voor technische ruimtes waar warmte weg kan. De uitgang is constante spanning. Omdat driver en module bij één leverancier vandaan komen, kan een garantieclaim niet tussen twee bedrijven heen en weer worden geschoven.",
+      "pl": "Trzy obudowy dla trzech realiów montażu: w pełni zalana do znaków zewnętrznych, gdzie deszcz pada wprost na obudowę; bryzgoodporna pod zadaszeniem; i wentylowana skrzynkowa do pomieszczeń technicznych, gdzie ciepło ma gdzie ujść. Wyjście jest stałonapięciowe. Ponieważ driver i moduł pochodzą od jednego dostawcy, roszczenie gwarancyjne nie jest przerzucane między dwiema firmami."
     },
     "highlights": [
       {
@@ -1341,7 +1399,8 @@
           "hi": "300–400 W",
           "tr": "300–400 W",
           "ms": "300–400 W",
-          "nl": "300–400 W"
+          "nl": "300–400 W",
+          "pl": "300–400 W"
         },
         "text": {
           "en": "One supply carries a full sign face, reducing driver count and the junction boxes that go with them.",
@@ -1362,7 +1421,8 @@
           "hi": "एक सप्लाई पूरा साइन चेहरा संभालती है, ड्राइवर और उनके जंक्शन बॉक्स की संख्या घटती है।",
           "tr": "Tek besleme tam bir tabela yüzünü taşır; sürücü ve beraberindeki buat sayısı azalır.",
           "ms": "Satu bekalan menampung satu muka papan tanda penuh, mengurangkan bilangan pemacu dan kotak simpangnya.",
-          "nl": "Eén voeding draagt een compleet reclamevlak, wat het aantal drivers en bijbehorende lasdozen verlaagt."
+          "nl": "Eén voeding draagt een compleet reclamevlak, wat het aantal drivers en bijbehorende lasdozen verlaagt.",
+          "pl": "Jeden zasilacz obsługuje całe lico znaku, co zmniejsza liczbę driverów i towarzyszących im puszek."
         }
       },
       {
@@ -1385,7 +1445,8 @@
           "hi": "12 V और 24 V",
           "tr": "12 V ve 24 V",
           "ms": "12 V dan 24 V",
-          "nl": "12 V en 24 V"
+          "nl": "12 V en 24 V",
+          "pl": "12 V i 24 V"
         },
         "text": {
           "en": "Match the module voltage exactly. 24 V halves the current for the same wattage on long runs.",
@@ -1406,7 +1467,8 @@
           "hi": "मॉड्यूल के वोल्टेज से ठीक मिलाएं। लंबी लाइन पर उसी वाट के लिए 24 V करंट आधा कर देता है।",
           "tr": "Modül gerilimiyle tam eşleşin. 24 V, uzun hatlarda aynı vat için akımı yarıya indirir.",
           "ms": "Padankan voltan modul dengan tepat. 24 V memotong separuh arus untuk watt yang sama pada larian panjang.",
-          "nl": "Kies exact de module-spanning. 24 V halveert de stroom bij hetzelfde vermogen op lange lijnen."
+          "nl": "Kies exact de module-spanning. 24 V halveert de stroom bij hetzelfde vermogen op lange lijnen.",
+          "pl": "Napięcie dopasowane dokładnie do modułu. 24 V zmniejsza prąd o połowę przy tej samej mocy na długich odcinkach."
         }
       },
       {
@@ -1429,7 +1491,8 @@
           "hi": "तीन हाउसिंग",
           "tr": "Üç gövde",
           "ms": "Tiga selongsong",
-          "nl": "Drie behuizingen"
+          "nl": "Drie behuizingen",
+          "pl": "Trzy obudowy"
         },
         "text": {
           "en": "Potted, rainproof and box type for exterior, canopy and plant-room installation.",
@@ -1450,7 +1513,8 @@
           "hi": "बाहरी, छज्जे और प्लांट रूम इंस्टॉलेशन के लिए पॉटेड, रेनप्रूफ और बॉक्स टाइप।",
           "tr": "Dış mekân, saçak altı ve teknik oda montajı için döküm, yağmura dayanıklı ve kutu tipi.",
           "ms": "Disaluti, kalis hujan dan jenis kotak untuk pemasangan luar, kanopi dan bilik utiliti.",
-          "nl": "Volgegoten, spatwaterdicht en kastuitvoering voor montage buiten, onder een luifel of in een technische ruimte."
+          "nl": "Volgegoten, spatwaterdicht en kastuitvoering voor montage buiten, onder een luifel of in een technische ruimte.",
+          "pl": "Zalana, bryzgoodporna i skrzynkowa — do montażu zewnętrznego, pod zadaszeniem i w pomieszczeniu technicznym."
         }
       },
       {
@@ -1473,7 +1537,8 @@
           "hi": "लोड के हिसाब से साइज़",
           "tr": "Yüke göre boyutlandırma",
           "ms": "Saiz mengikut beban",
-          "nl": "Berekend op de belasting"
+          "nl": "Berekend op de belasting",
+          "pl": "Dobierany do obciążenia"
         },
         "text": {
           "en": "We size the driver against the actual module count and leave headroom for inrush at switch-on.",
@@ -1494,7 +1559,8 @@
           "hi": "हम ड्राइवर को असली मॉड्यूल संख्या पर तय करते हैं और स्विच-ऑन के इनरश के लिए जगह छोड़ते हैं।",
           "tr": "Sürücüyü gerçek modül sayısına göre boyutlandırır, açılıştaki ani akıma pay bırakırız.",
           "ms": "Kami saizkan pemacu mengikut bilangan modul sebenar dan tinggalkan ruang untuk arus masuk semasa dihidupkan.",
-          "nl": "Wij dimensioneren de driver op het werkelijke aantal modules en houden ruimte voor inschakelstroom."
+          "nl": "Wij dimensioneren de driver op het werkelijke aantal modules en houden ruimte voor inschakelstroom.",
+          "pl": "Zasilacz dobieramy do faktycznej liczby modułów i zostawiamy zapas na prąd załączenia."
         }
       }
     ],
@@ -1524,7 +1590,8 @@
           "hi": "कितनी हेडरूम छोड़नी चाहिए?",
           "tr": "Ne kadar pay bırakmalıyım?",
           "ms": "Berapa banyak ruang lebih yang perlu saya tinggalkan?",
-          "nl": "Hoeveel marge moet ik aanhouden?"
+          "nl": "Hoeveel marge moet ik aanhouden?",
+          "pl": "Ile zapasu zostawić?"
         },
         "a": {
           "en": "Plan for about 20 % above the connected load. Drivers dislike running at 100 % in a closed box, and inrush on switch-on is higher than the steady figure.",
@@ -1545,7 +1612,8 @@
           "hi": "जुड़े लोड से लगभग 20 % ऊपर की योजना बनाएं। बंद बॉक्स में ड्राइवर 100 % पर चलना पसंद नहीं करते, और स्विच-ऑन का इनरश स्थिर आंकड़े से ऊंचा होता है।",
           "tr": "Bağlı yükün yaklaşık %20 üzerini planlayın. Sürücüler kapalı kutuda %100'de çalışmayı sevmez ve açılıştaki ani akım sürekli değerden yüksektir.",
           "ms": "Rancang kira-kira 20 % melebihi beban bersambung. Pemacu tidak suka berjalan pada 100 % dalam kotak tertutup, dan arus masuk semasa dihidupkan lebih tinggi daripada angka mantap.",
-          "nl": "Reken op ongeveer 20 % boven de aangesloten belasting. Drivers draaien niet graag op 100 % in een gesloten kast, en de inschakelstroom ligt hoger dan de stationaire waarde."
+          "nl": "Reken op ongeveer 20 % boven de aangesloten belasting. Drivers draaien niet graag op 100 % in een gesloten kast, en de inschakelstroom ligt hoger dan de stationaire waarde.",
+          "pl": "Planuj około 20 % powyżej podłączonego obciążenia. Zasilacze nie lubią pracy na 100 % w zamkniętej skrzynce, a prąd załączenia jest wyższy od wartości ustalonej."
         }
       },
       {
@@ -1568,7 +1636,8 @@
           "hi": "वॉटरप्रूफ या रेनप्रूफ?",
           "tr": "Su geçirmez mi, yağmura dayanıklı mı?",
           "ms": "Kalis air atau kalis hujan?",
-          "nl": "Waterdicht of spatwaterdicht?"
+          "nl": "Waterdicht of spatwaterdicht?",
+          "pl": "Wodoodporny czy bryzgoodporny?"
         },
         "a": {
           "en": "Waterproof where rain can hit the housing directly. Rainproof only under a canopy — the difference is the gasket and the potted output.",
@@ -1589,7 +1658,8 @@
           "hi": "जहाँ बारिश सीधे हाउसिंग पर पड़े वहाँ वॉटरप्रूफ। छज्जे के नीचे रेनप्रूफ — फ़र्क गैसकेट और पॉटेड आउटपुट का है।",
           "tr": "Yağmur doğrudan gövdeye vurabiliyorsa su geçirmez. Yağmura dayanıklı yalnızca saçak altında — fark contada ve dökümlü çıkıştadır.",
           "ms": "Kalis air apabila hujan boleh terkena selongsong terus. Kalis hujan hanya di bawah kanopi — bezanya pada gasket dan output yang disaluti.",
-          "nl": "Waterdicht waar regen de behuizing direct kan raken. Spatwaterdicht alleen onder een luifel — het verschil zit in de pakking en de volgegoten uitgang."
+          "nl": "Waterdicht waar regen de behuizing direct kan raken. Spatwaterdicht alleen onder een luifel — het verschil zit in de pakking en de volgegoten uitgang.",
+          "pl": "Wodoodporny tam, gdzie deszcz może padać wprost na obudowę. Bryzgoodporny tylko pod zadaszeniem — różnica jest w uszczelce i zalanych wyjściach."
         }
       },
       {
@@ -1612,7 +1682,8 @@
           "hi": "110 V बाज़ार में 220 V यूनिट चला सकते हैं?",
           "tr": "220 V üniteyi 110 V'luk pazarda kullanabilir miyim?",
           "ms": "Bolehkah saya guna unit 220 V di pasaran 110 V?",
-          "nl": "Kan ik een 220 V-unit in een 110 V-markt gebruiken?"
+          "nl": "Kan ik een 220 V-unit in een 110 V-markt gebruiken?",
+          "pl": "Czy mogę użyć wersji 220 V na rynku 110 V?"
         },
         "a": {
           "en": "No. Input voltage is fixed at order time and cannot be converted in the field, so state the destination market when you request the quotation.",
@@ -1633,7 +1704,8 @@
           "hi": "नहीं। इनपुट वोल्टेज ऑर्डर के समय तय होता है और फ़ील्ड में बदला नहीं जा सकता, इसलिए कोटेशन मांगते समय गंतव्य बाज़ार बताएं।",
           "tr": "Hayır. Giriş gerilimi sipariş anında sabitlenir ve sahada dönüştürülemez; teklif isterken hedef pazarı yazın.",
           "ms": "Tidak. Voltan masukan ditetapkan semasa pesanan dan tidak boleh ditukar di tapak, jadi nyatakan pasaran destinasi semasa meminta sebut harga.",
-          "nl": "Nee. De ingangsspanning staat bij bestelling vast en is in het veld niet om te bouwen; noem daarom de bestemmingsmarkt bij de offerteaanvraag."
+          "nl": "Nee. De ingangsspanning staat bij bestelling vast en is in het veld niet om te bouwen; noem daarom de bestemmingsmarkt bij de offerteaanvraag.",
+          "pl": "Nie. Napięcie wejściowe ustalamy przy zamówieniu i nie da się go zmienić w terenie, więc podaj rynek docelowy, prosząc o wycenę."
         }
       }
     ]
@@ -1660,7 +1732,8 @@
       "hi": "लेंस और एक्सेसरीज़",
       "tr": "Lens ve Aksesuarlar",
       "ms": "Kanta & Aksesori",
-      "nl": "Lenzen & toebehoren"
+      "nl": "Lenzen & toebehoren",
+      "pl": "Soczewki i akcesoria"
     },
     "tagline": {
       "en": "Optical lenses moulded in-house, plus harnesses, adhesive backing and mounting kits.",
@@ -1681,7 +1754,8 @@
       "hi": "अपने मोल्ड के लेंस · हार्नेस · क्लिप",
       "tr": "Kendi üretimimiz optik lensler; ayrıca kablo demetleri, yapışkan sırt ve montaj setleri.",
       "ms": "Kanta optik diawalkan sendiri, serta berkas wayar, lapisan pelekat dan kit pemasangan.",
-      "nl": "Optische lenzen in eigen huis gegoten, plus kabelbomen, kleeflaag en montagesets."
+      "nl": "Optische lenzen in eigen huis gegoten, plus kabelbomen, kleeflaag en montagesets.",
+      "pl": "Soczewki optyczne formowane u nas, plus wiązki przewodów, klej dwustronny i zestawy montażowe."
     },
     "applications": [
       "channel-letters"
@@ -1705,7 +1779,8 @@
       "hi": "अंदर ही मोल्ड किए गए ऑप्टिकल लेंस, साथ में हार्नेस, चिपकाने वाली बैकिंग और माउंटिंग किट। यही वे हिस्से हैं जो तय करते हैं कि मॉड्यूल एक कंपोनेंट दिखे या तैयार लाइट।",
       "tr": "Kendi üretimimiz optik lensler; ayrıca kablo demetleri, yapışkan sırt ve montaj setleri. Bir modülün parça mı yoksa bitmiş ışık mı olduğunu bu parçalar belirler.",
       "ms": "Kanta optik diawalkan sendiri, serta berkas wayar, lapisan pelekat dan kit pemasangan. Inilah bahagian yang menentukan sama ada modul kelihatan sebagai komponen atau sebagai lampu siap.",
-      "nl": "Optische lenzen in eigen huis gegoten, plus kabelbomen, kleeflaag en montagesets. Dit zijn de onderdelen die bepalen of een module als component of als afgewerkt licht leest."
+      "nl": "Optische lenzen in eigen huis gegoten, plus kabelbomen, kleeflaag en montagesets. Dit zijn de onderdelen die bepalen of een module als component of als afgewerkt licht leest.",
+      "pl": "Soczewki optyczne formowane u nas, plus wiązki przewodów, klej dwustronny i zestawy montażowe. To te części, które decydują, czy moduł czyta się jako podzespół, czy jako gotowe światło."
     },
     "overview": {
       "en": "A lens is designed around the chip, not around a catalogue number: beam angle, uniformity and the cut-off at the edge of a letter face are all set by the profile. Because the mould is ours, a custom angle is a tooling decision rather than a sourcing project. Harnesses, connectors, double-sided backing and clip sets come from the same building, so a kit arrives complete and nobody stops the line for a missing bracket.",
@@ -1726,7 +1801,8 @@
       "hi": "लेंस चिप के इर्द-गिर्द डिज़ाइन होता है, कैटलॉग नंबर के इर्द-गिर्द नहीं: बीम एंगल, एकरसता और अक्षर के चेहरे के किनारे पर कट-ऑफ सब प्रोफ़ाइल तय करती है। मोल्ड हमारा है, इसलिए कस्टम एंगल सोर्सिंग प्रोजेक्ट नहीं, टूलिंग का फ़ैसला है। हार्नेस, कनेक्टर, डबल-साइडेड बैकिंग और क्लिप सेट उसी इमारत से आते हैं, इसलिए किट पूरी पहुंचती है और किसी ब्रैकेट की कमी से लाइन नहीं रुकती।",
       "tr": "Lens, katalog numarasına değil çipe göre tasarlanır: hüzme açısı, homojenlik ve harf yüzeyinin kenarındaki kesilme profille belirlenir. Kalıp bizim olduğu için özel açı bir tedarik projesi değil, kalıp kararıdır. Kablo demetleri, konnektörler, çift taraflı sırt ve klips setleri aynı binadan çıkar; set eksiksiz gelir ve kimse eksik braket yüzünden hattı durdurmaz.",
       "ms": "Kanta direka mengelilingi cip, bukan nombor katalog: sudut pancaran, kesekataan dan potongan di tepi muka huruf semuanya ditentukan oleh profil. Kerana acuan itu milik kami, sudut tersuai ialah keputusan perkakasan, bukan projek mendapatkan pembekal. Berkas wayar, penyambung, lapisan dua belah dan set klip datang dari bangunan yang sama, jadi kit tiba lengkap dan tiada siapa menghentikan barisan kerana pendakap hilang.",
-      "nl": "Een lens wordt rond de chip ontworpen, niet rond een catalogusnummer: bundelhoek, gelijkmatigheid en de afval aan de rand van een lettervlak worden alle door het profiel bepaald. Omdat de matrijs van ons is, is een afwijkende hoek een gereedschapsbeslissing en geen inkooptraject. Kabelbomen, connectoren, dubbelzijdige kleeflaag en clipsets komen uit hetzelfde gebouw, zodat een set compleet aankomt en niemand de lijn stopt voor een ontbrekend beugeltje."
+      "nl": "Een lens wordt rond de chip ontworpen, niet rond een catalogusnummer: bundelhoek, gelijkmatigheid en de afval aan de rand van een lettervlak worden alle door het profiel bepaald. Omdat de matrijs van ons is, is een afwijkende hoek een gereedschapsbeslissing en geen inkooptraject. Kabelbomen, connectoren, dubbelzijdige kleeflaag en clipsets komen uit hetzelfde gebouw, zodat een set compleet aankomt en niemand de lijn stopt voor een ontbrekend beugeltje.",
+      "pl": "Soczewkę projektuje się pod chip, a nie pod numer katalogowy: kąt świecenia, równomierność i odcięcie na krawędzi lica litery wynikają z profilu. Ponieważ forma jest nasza, nietypowy kąt to decyzja oprzyrządowania, a nie projekt zakupowy. Wiązki, złącza, klej dwustronny i zestawy klipsów wychodzą z tego samego budynku, więc zestaw przychodzi kompletny i nikt nie zatrzymuje linii z powodu brakującego wspornika."
     },
     "highlights": [
       {
@@ -1749,7 +1825,8 @@
           "hi": "अपने मोल्ड",
           "tr": "Kendi kalıplarımız",
           "ms": "Acuan sendiri",
-          "nl": "Eigen matrijzen"
+          "nl": "Eigen matrijzen",
+          "pl": "Własne formy"
         },
         "text": {
           "en": "A beam angle change is a mould change here, not a supplier negotiation.",
@@ -1770,7 +1847,8 @@
           "hi": "यहाँ बीम एंगल बदलना मोल्ड बदलना है, सप्लायर से मोल-भाव नहीं।",
           "tr": "Burada hüzme açısını değiştirmek kalıbı değiştirmektir, tedarikçiyle pazarlık değil.",
           "ms": "Perubahan sudut pancaran di sini ialah perubahan acuan, bukan rundingan dengan pembekal.",
-          "nl": "Een andere bundelhoek is hier een matrijsaanpassing, geen onderhandeling met een leverancier."
+          "nl": "Een andere bundelhoek is hier een matrijsaanpassing, geen onderhandeling met een leverancier.",
+          "pl": "Zmiana kąta świecenia to u nas zmiana formy, a nie negocjacja z dostawcą."
         }
       },
       {
@@ -1793,7 +1871,8 @@
           "hi": "पूरी किट",
           "tr": "Eksiksiz set",
           "ms": "Kit lengkap",
-          "nl": "Complete set"
+          "nl": "Complete set",
+          "pl": "Kompletny zestaw"
         },
         "text": {
           "en": "Lens, harness, backing and clips ship together — no missing part on the assembly line.",
@@ -1814,7 +1893,8 @@
           "hi": "लेंस, हार्नेस, बैकिंग और क्लिप साथ जाते हैं — असेंबली लाइन पर कोई हिस्सा गायब नहीं।",
           "tr": "Lens, kablo demeti, sırt ve klipsler birlikte gider — montaj hattında eksik parça kalmaz.",
           "ms": "Kanta, berkas wayar, lapisan pelekat dan klip dihantar bersama — tiada bahagian hilang di barisan pemasangan.",
-          "nl": "Lens, kabelboom, kleeflaag en clips gaan samen op transport — geen ontbrekend onderdeel op de montagelijn."
+          "nl": "Lens, kabelboom, kleeflaag en clips gaan samen op transport — geen ontbrekend onderdeel op de montagelijn.",
+          "pl": "Soczewka, wiązka, klej i klipsy idą razem — żadnej brakującej części na linii montażowej."
         }
       },
       {
@@ -1837,7 +1917,8 @@
           "hi": "किनारे पर एकरसता",
           "tr": "Kenarda homojenlik",
           "ms": "Sekata di tepi",
-          "nl": "Gelijkmatig aan de rand"
+          "nl": "Gelijkmatig aan de rand",
+          "pl": "Równomierność przy krawędzi"
         },
         "text": {
           "en": "Profiles tuned for letter faces, where the fall-off at the return is what the eye catches first.",
@@ -1858,7 +1939,8 @@
           "hi": "प्रोफ़ाइल अक्षर के चेहरे के लिए ट्यून किए गए हैं, जहाँ रिटर्न पर फ़ॉल-ऑफ सबसे पहले आँख में आता है।",
           "tr": "Harf yüzeyleri için ayarlanmış profiller; gözün ilk yakaladığı şey dönüşteki düşüştür.",
           "ms": "Profil ditala untuk muka huruf, di mana susutan pada dinding tepi ialah perkara pertama yang ditangkap mata.",
-          "nl": "Profielen afgestemd op lettervlakken, waar de afval bij de zijkant is wat het oog het eerst ziet."
+          "nl": "Profielen afgestemd op lettervlakken, waar de afval bij de zijkant is wat het oog het eerst ziet.",
+          "pl": "Profile strojone pod lica liter, gdzie spadek przy powrocie oko łapie najpierw."
         }
       },
       {
@@ -1881,7 +1963,8 @@
           "hi": "कस्टम एंगल",
           "tr": "Özel açı",
           "ms": "Sudut tersuai",
-          "nl": "Hoek op maat"
+          "nl": "Hoek op maat",
+          "pl": "Nietypowy kąt"
         },
         "text": {
           "en": "From a drawing to a sample without leaving the factory.",
@@ -1902,7 +1985,8 @@
           "hi": "ड्रॉइंग से सैंपल तक, फैक्टरी छोड़ने की ज़रूरत नहीं।",
           "tr": "Çizimden numuneye, fabrikadan çıkmadan.",
           "ms": "Dari lukisan hingga sampel tanpa keluar dari kilang.",
-          "nl": "Van tekening naar sample zonder de fabriek te verlaten."
+          "nl": "Van tekening naar sample zonder de fabriek te verlaten.",
+          "pl": "Od rysunku do próbki bez wychodzenia z fabryki."
         }
       }
     ],
@@ -1932,7 +2016,8 @@
           "hi": "क्या आप हमारे मौजूदा मॉड्यूल के लिए लेंस मिला सकते हैं?",
           "tr": "Lensi mevcut modülümüze uydurabilir misiniz?",
           "ms": "Bolehkah anda padankan kanta dengan modul sedia ada kami?",
-          "nl": "Kunnen jullie een lens op onze bestaande module afstemmen?"
+          "nl": "Kunnen jullie een lens op onze bestaande module afstemmen?",
+          "pl": "Czy dopasujecie soczewkę do naszego modułu?"
         },
         "a": {
           "en": "Send the module footprint and the chip position. If an existing mould is close we adjust the profile; if not, we quote a new tool.",
@@ -1953,7 +2038,8 @@
           "hi": "मॉड्यूल का फ़ुटप्रिंट और चिप की स्थिति भेजें। कोई मौजूदा मोल्ड करीब हो तो प्रोफ़ाइल समायोजित कर देते हैं, वरना नए टूल का कोट देते हैं।",
           "tr": "Modülün yerleşim ölçüsünü ve çip konumunu gönderin. Yakın bir kalıp varsa profili ayarlarız; yoksa yeni kalıp teklif ederiz.",
           "ms": "Hantar tapak modul dan kedudukan cip. Jika acuan sedia ada hampir, kami laraskan profil; jika tidak, kami sebut harga acuan baharu.",
-          "nl": "Stuur de footprint van de module en de positie van de chip. Ligt een bestaande matrijs dichtbij, dan passen we het profiel aan; zo niet, dan offreren we een nieuwe matrijs."
+          "nl": "Stuur de footprint van de module en de positie van de chip. Ligt een bestaande matrijs dichtbij, dan passen we het profiel aan; zo niet, dan offreren we een nieuwe matrijs.",
+          "pl": "Prześlij obrys modułu i położenie chipa. Jeśli istniejąca forma jest blisko, korygujemy profil; jeśli nie, wyceniamy nową formę."
         }
       },
       {
@@ -1976,7 +2062,8 @@
           "hi": "लेंस अलग से बेचते हैं?",
           "tr": "Lensleri tek başına satıyor musunuz?",
           "ms": "Adakah anda menjual kanta sahaja?",
-          "nl": "Verkopen jullie lenzen los?"
+          "nl": "Verkopen jullie lenzen los?",
+          "pl": "Czy sprzedajecie soczewki osobno?"
         },
         "a": {
           "en": "Yes, as spares or to customers who assemble elsewhere. A minimum quantity applies because they are moulded in runs.",
@@ -1997,7 +2084,8 @@
           "hi": "हाँ, स्पेयर के रूप में या उन ग्राहकों को जो कहीं और असेंबल करते हैं। न्यूनतम मात्रा लागू होती है क्योंकि ये रन में मोल्ड होते हैं।",
           "tr": "Evet, yedek olarak ya da montajı kendi yapan müşterilere. Partiler hâlinde kalıplandığı için minimum miktar uygulanır.",
           "ms": "Ya, sebagai alat ganti atau kepada pelanggan yang memasang di tempat lain. Kuantiti minimum dikenakan kerana ia diawalkan dalam kelompok.",
-          "nl": "Ja, als reserveonderdeel of aan klanten die elders assembleren. Er geldt een minimumaantal omdat ze in series worden gegoten."
+          "nl": "Ja, als reserveonderdeel of aan klanten die elders assembleren. Er geldt een minimumaantal omdat ze in series worden gegoten.",
+          "pl": "Tak, jako części zamienne lub klientom, którzy montują gdzie indziej. Obowiązuje minimum, bo formujemy je seriami."
         }
       },
       {
@@ -2020,7 +2108,8 @@
           "hi": "नए लेंस में कितना समय लगता है?",
           "tr": "Yeni lens ne kadar sürer?",
           "ms": "Berapa lama kanta baharu diambil?",
-          "nl": "Hoe lang duurt een nieuwe lens?"
+          "nl": "Hoe lang duurt een nieuwe lens?",
+          "pl": "Ile trwa nowa soczewka?"
         },
         "a": {
           "en": "A new mould is quoted with its own sample schedule — it runs longer than a production order and is priced as tooling, separately from the parts.",
@@ -2041,7 +2130,8 @@
           "hi": "नया मोल्ड अपने सैंपल शेड्यूल के साथ कोट होता है — यह प्रोडक्शन ऑर्डर से लंबा चलता है और टूलिंग के रूप में, पार्ट्स से अलग कीमत पर।",
           "tr": "Yeni kalıp kendi numune takvimiyle teklif edilir — üretim siparişinden uzun sürer ve parçalardan ayrı olarak kalıp bedeliyle fiyatlanır.",
           "ms": "Acuan baharu disebut harga dengan jadual sampelnya sendiri — ia lebih lama daripada pesanan pengeluaran dan dikira sebagai perkakasan, berasingan daripada bahagian.",
-          "nl": "Een nieuwe matrijs wordt met eigen sampleplanning geoffreerd — dat duurt langer dan een productieorder en wordt als gereedschap geprijsd, los van de onderdelen."
+          "nl": "Een nieuwe matrijs wordt met eigen sampleplanning geoffreerd — dat duurt langer dan een productieorder en wordt als gereedschap geprijsd, los van de onderdelen.",
+          "pl": "Nowa forma ma własny harmonogram próbek — trwa dłużej niż zamówienie produkcyjne i jest wyceniana jako oprzyrządowanie, osobno od części."
         }
       }
     ]
@@ -2068,7 +2158,8 @@
       "hi": "कस्टम OEM / ODM",
       "tr": "Özel OEM / ODM",
       "ms": "OEM / ODM Tersuai",
-      "nl": "OEM / ODM op maat"
+      "nl": "OEM / ODM op maat",
+      "pl": "OEM / ODM na zamówienie"
     },
     "tagline": {
       "en": "Private label silkscreen, custom CCT and wattage, bespoke packaging.",
@@ -2089,7 +2180,8 @@
       "hi": "आपका लेबल · आपका CCT · आपकी पैकेजिंग",
       "tr": "Markanıza özel serigrafi, özel CCT ve vat, size özel ambalaj.",
       "ms": "Cetakan label sendiri, CCT dan watt tersuai, pembungkusan mengikut permintaan.",
-      "nl": "Zeefdruk onder eigen merk, eigen CCT en wattage, verpakking op maat."
+      "nl": "Zeefdruk onder eigen merk, eigen CCT en wattage, verpakking op maat.",
+      "pl": "Nadruk private label, barwa i moc na zamówienie, opakowanie dedykowane."
     },
     "applications": [
       "channel-letters",
@@ -2114,7 +2206,8 @@
       "hi": "प्राइवेट-लेबल सिल्कस्क्रीन, कस्टम CCT और वाट, अपनी पैकेजिंग। उन डिस्ट्रीब्यूटर और साइन कंपनियों के लिए जिन्हें प्रोडक्ट पर अपना नाम चाहिए, हमारा नहीं।",
       "tr": "Markanıza özel serigrafi, özel CCT ve vat, size özel ambalaj. Ürünün bizim değil kendi adını taşıması gereken distribütörler ve tabela firmaları için.",
       "ms": "Cetakan label sendiri, CCT dan watt tersuai, pembungkusan mengikut permintaan. Untuk pengedar dan syarikat papan tanda yang mahu produk membawa nama mereka, bukan nama kami.",
-      "nl": "Zeefdruk onder eigen merk, eigen CCT en wattage, verpakking op maat. Voor distributeurs en reclamebedrijven die willen dat het product hun naam draagt, niet de onze."
+      "nl": "Zeefdruk onder eigen merk, eigen CCT en wattage, verpakking op maat. Voor distributeurs en reclamebedrijven die willen dat het product hun naam draagt, niet de onze.",
+      "pl": "Nadruk private label, barwa i moc na zamówienie, opakowanie dedykowane. Dla dystrybutorów i firm reklamowych, które potrzebują, by produkt nosił ich nazwę, a nie naszą."
     },
     "overview": {
       "en": "OEM work starts with the drawing, not the catalogue: a housing, a chip, an angle and a label. Tooling is quoted separately from production, so the cost of a custom part is visible instead of buried in the unit price. Packaging, manuals and barcodes are produced to your artwork, and a pre-production sample is approved before the run starts. Your brand appears on the part; ours does not.",
@@ -2135,7 +2228,8 @@
       "hi": "OEM काम कैटलॉग से नहीं, ड्रॉइंग से शुरू होता है: हाउसिंग, चिप, एंगल और लेबल। टूलिंग प्रोडक्शन से अलग कोट होती है, इसलिए कस्टम पार्ट की लागत यूनिट प्राइस में छिपने के बजाय दिखती है। पैकेजिंग, मैनुअल और बारकोड आपकी आर्टवर्क पर बनते हैं, और रन शुरू होने से पहले प्री-प्रोडक्शन सैंपल अप्रूव होता है। पार्ट पर आपका ब्रांड आता है, हमारा नहीं।",
       "tr": "OEM işi katalogla değil çizimle başlar: bir gövde, bir çip, bir açı ve bir etiket. Kalıp bedeli üretimden ayrı teklif edilir; özel parçanın maliyeti birim fiyatın içine gömülmek yerine görünür olur. Ambalaj, kılavuz ve barkodlar sizin artwork'ünüze göre üretilir; seri başlamadan önce üretim öncesi numune yazılı olarak onaylanır. Parçada sizin markanız görünür, bizimki görünmez.",
       "ms": "Kerja OEM bermula dengan lukisan, bukan katalog: selongsong, cip, sudut dan label. Perkakasan disebut harga berasingan daripada pengeluaran, jadi kos bahagian tersuai kelihatan dan tidak tertimbus dalam harga seunit. Pembungkusan, manual dan kod bar dihasilkan mengikut seni anda, dan sampel pra-pengeluaran diluluskan sebelum kelompok bermula. Jenama anda muncul pada bahagian itu; jenama kami tidak.",
-      "nl": "OEM-werk begint bij de tekening, niet bij de catalogus: een behuizing, een chip, een hoek en een label. Gereedschap wordt apart van productie geoffreerd, zodat de kosten van een maatdeel zichtbaar zijn in plaats van verstopt in de stukprijs. Verpakking, handleidingen en barcodes worden volgens uw artwork gemaakt, en een pre-productiesample wordt goedgekeurd voordat de serie start. Uw merk staat op het onderdeel; het onze niet."
+      "nl": "OEM-werk begint bij de tekening, niet bij de catalogus: een behuizing, een chip, een hoek en een label. Gereedschap wordt apart van productie geoffreerd, zodat de kosten van een maatdeel zichtbaar zijn in plaats van verstopt in de stukprijs. Verpakking, handleidingen en barcodes worden volgens uw artwork gemaakt, en een pre-productiesample wordt goedgekeurd voordat de serie start. Uw merk staat op het onderdeel; het onze niet.",
+      "pl": "Praca OEM zaczyna się od rysunku, nie od katalogu: obudowa, chip, kąt i etykieta. Oprzyrządowanie wyceniamy osobno od produkcji, więc koszt nietypowej części jest widoczny, a nie schowany w cenie jednostkowej. Opakowania, instrukcje i kody kreskowe powstają według Twojej grafiki, a próbka przedprodukcyjna jest zatwierdzana przed startem serii. Twoja marka jest na części; naszej nie ma."
     },
     "highlights": [
       {
@@ -2158,7 +2252,8 @@
           "hi": "पार्ट पर आपका नाम",
           "tr": "Parçada sizin adınız",
           "ms": "Nama anda pada bahagian itu",
-          "nl": "Uw naam op het onderdeel"
+          "nl": "Uw naam op het onderdeel",
+          "pl": "Twoja nazwa na części"
         },
         "text": {
           "en": "Silkscreen, label and packaging carry your brand. Ours does not appear anywhere on the product.",
@@ -2179,7 +2274,8 @@
           "hi": "सिल्कस्क्रीन, लेबल और पैकेजिंग आपका ब्रांड उठाते हैं। हमारा नाम प्रोडक्ट पर कहीं नहीं आता।",
           "tr": "Serigrafi, etiket ve ambalaj sizin markanızı taşır. Bizimki ürünün hiçbir yerinde görünmez.",
           "ms": "Cetakan, label dan pembungkusan membawa jenama anda. Jenama kami tidak muncul di mana-mana pada produk.",
-          "nl": "Zeefdruk, label en verpakking dragen uw merk. Het onze staat nergens op het product."
+          "nl": "Zeefdruk, label en verpakking dragen uw merk. Het onze staat nergens op het product.",
+          "pl": "Nadruk, etykieta i opakowanie noszą Twoją markę. Nasza nie pojawia się nigdzie na produkcie."
         }
       },
       {
@@ -2202,7 +2298,8 @@
           "hi": "कस्टम CCT और वाट",
           "tr": "Özel CCT ve vat",
           "ms": "CCT dan watt tersuai",
-          "nl": "CCT en wattage op maat"
+          "nl": "CCT en wattage op maat",
+          "pl": "Barwa i moc na zamówienie"
         },
         "text": {
           "en": "A specific Kelvin or a specific wattage, built to the drawing rather than to the nearest catalogue item.",
@@ -2223,7 +2320,8 @@
           "hi": "कोई खास केल्विन या खास वाट — ड्रॉइंग के हिसाब से, कैटलॉग के सबसे नज़दीकी आइटम के हिसाब से नहीं।",
           "tr": "Belirli bir Kelvin ya da belirli bir vat; katalogdaki en yakın kaleme değil çizime göre üretilir.",
           "ms": "Kelvin tertentu atau watt tertentu, dibina mengikut lukisan dan bukan mengikut item katalog yang paling hampir.",
-          "nl": "Een specifieke Kelvin of een specifiek wattage, gebouwd naar tekening in plaats van naar het dichtstbijzijnde catalogusartikel."
+          "nl": "Een specifieke Kelvin of een specifiek wattage, gebouwd naar tekening in plaats van naar het dichtstbijzijnde catalogusartikel.",
+          "pl": "Konkretna barwa w kelwinach lub konkretna moc, zbudowane według rysunku, a nie pod najbliższą pozycję katalogową."
         }
       },
       {
@@ -2246,7 +2344,8 @@
           "hi": "टूलिंग की खुली कीमत",
           "tr": "Açık kalıp bedeli",
           "ms": "Perkakasan disebut secara terbuka",
-          "nl": "Gereedschap open geoffreerd"
+          "nl": "Gereedschap open geoffreerd",
+          "pl": "Oprzyrządowanie jawnie wycenione"
         },
         "text": {
           "en": "Mould cost is its own line, so the unit price stays comparable with the standard part.",
@@ -2267,7 +2366,8 @@
           "hi": "मोल्ड की लागत अपनी अलग लाइन में, इसलिए यूनिट प्राइस मानक पार्ट से तुलनीय रहता है।",
           "tr": "Kalıp maliyeti ayrı bir satırdır; birim fiyat standart parçayla karşılaştırılabilir kalır.",
           "ms": "Kos acuan ialah baris tersendiri, jadi harga seunit kekal setanding dengan bahagian piawai.",
-          "nl": "Matrijskosten staan op een eigen regel, zodat de stukprijs vergelijkbaar blijft met het standaarddeel."
+          "nl": "Matrijskosten staan op een eigen regel, zodat de stukprijs vergelijkbaar blijft met het standaarddeel.",
+          "pl": "Koszt formy to osobna pozycja, więc cena jednostkowa pozostaje porównywalna z częścią standardową."
         }
       },
       {
@@ -2290,7 +2390,8 @@
           "hi": "रन से पहले सैंपल",
           "tr": "Seriden önce numune",
           "ms": "Sampel sebelum kelompok",
-          "nl": "Sample voor de serie"
+          "nl": "Sample voor de serie",
+          "pl": "Próbka przed serią"
         },
         "text": {
           "en": "A pre-production sample is approved in writing before mass production starts.",
@@ -2311,7 +2412,8 @@
           "hi": "मास प्रोडक्शन शुरू होने से पहले प्री-प्रोडक्शन सैंपल लिखित में अप्रूव होता है।",
           "tr": "Seri üretim başlamadan önce üretim öncesi numune yazılı olarak onaylanır.",
           "ms": "Sampel pra-pengeluaran diluluskan secara bertulis sebelum pengeluaran besar-besaran bermula.",
-          "nl": "Een pre-productiesample wordt schriftelijk goedgekeurd voordat massaproductie start."
+          "nl": "Een pre-productiesample wordt schriftelijk goedgekeurd voordat massaproductie start.",
+          "pl": "Próbka przedprodukcyjna jest zatwierdzana na piśmie przed startem produkcji."
         }
       }
     ],
@@ -2342,7 +2444,8 @@
           "hi": "प्राइवेट लेबल की न्यूनतम मात्रा?",
           "tr": "Özel marka için minimum nedir?",
           "ms": "Apakah minimum untuk label sendiri?",
-          "nl": "Wat is het minimum voor private label?"
+          "nl": "Wat is het minimum voor private label?",
+          "pl": "Jakie jest minimum dla private label?"
         },
         "a": {
           "en": "Silkscreen on a standard module starts at the standard MOQ. A new housing or a new lens is a tooling project with its own minimum.",
@@ -2363,7 +2466,8 @@
           "hi": "मानक मॉड्यूल पर सिल्कस्क्रीन मानक MOQ से शुरू होती है। नई हाउसिंग या नया लेंस टूलिंग प्रोजेक्ट है, उसका अपना न्यूनतम है।",
           "tr": "Standart modülde serigrafi standart MOQ'dan başlar. Yeni gövde veya yeni lens, kendi minimumu olan bir kalıp projesidir.",
           "ms": "Cetakan pada modul piawai bermula pada MOQ piawai. Selongsong atau kanta baharu ialah projek perkakasan dengan minimum tersendiri.",
-          "nl": "Zeefdruk op een standaardmodule begint bij de standaard-MOQ. Een nieuwe behuizing of lens is een gereedschapsproject met een eigen minimum."
+          "nl": "Zeefdruk op een standaardmodule begint bij de standaard-MOQ. Een nieuwe behuizing of lens is een gereedschapsproject met een eigen minimum.",
+          "pl": "Nadruk na module standardowym startuje od standardowego MOQ. Nowa obudowa lub nowa soczewka to projekt oprzyrządowania z własnym minimum."
         }
       },
       {
@@ -2386,7 +2490,8 @@
           "hi": "क्या आप NDA साइन करते हैं?",
           "tr": "NDA imzalıyor musunuz?",
           "ms": "Adakah anda menandatangani NDA?",
-          "nl": "Tekenen jullie een NDA?"
+          "nl": "Tekenen jullie een NDA?",
+          "pl": "Czy podpisujecie NDA?"
         },
         "a": {
           "en": "Yes, before any drawings are exchanged. Your artwork and drawings are not shown to other customers.",
@@ -2407,7 +2512,8 @@
           "hi": "हाँ, कोई भी ड्रॉइंग साझा होने से पहले। आपकी आर्टवर्क और ड्रॉइंग दूसरे ग्राहकों को नहीं दिखाई जातीं।",
           "tr": "Evet, herhangi bir çizim paylaşılmadan önce. Artwork'ünüz ve çizimleriniz başka müşterilere gösterilmez.",
           "ms": "Ya, sebelum apa-apa lukisan ditukar. Seni dan lukisan anda tidak ditunjukkan kepada pelanggan lain.",
-          "nl": "Ja, voordat er tekeningen worden uitgewisseld. Uw artwork en tekeningen worden niet aan andere klanten getoond."
+          "nl": "Ja, voordat er tekeningen worden uitgewisseld. Uw artwork en tekeningen worden niet aan andere klanten getoond.",
+          "pl": "Tak, przed wymianą jakichkolwiek rysunków. Twoja grafika i rysunki nie są pokazywane innym klientom."
         }
       },
       {
@@ -2430,7 +2536,8 @@
           "hi": "मोल्ड का मालिक कौन होता है?",
           "tr": "Kalıbın sahibi kim?",
           "ms": "Siapa pemilik acuan?",
-          "nl": "Wie is eigenaar van de matrijs?"
+          "nl": "Wie is eigenaar van de matrijs?",
+          "pl": "Do kogo należy forma?"
         },
         "a": {
           "en": "Agreed at quotation. Tooling can be customer-owned, in which case it is never used for another buyer.",
@@ -2451,7 +2558,8 @@
           "hi": "कोटेशन के समय तय होता है। टूलिंग ग्राहक की हो सकती है, उस सूरत में इसे किसी दूसरे खरीदार के लिए इस्तेमाल नहीं किया जाता।",
           "tr": "Teklifte kararlaştırılır. Kalıp müşteriye ait olabilir; bu durumda başka bir alıcı için asla kullanılmaz.",
           "ms": "Dipersetujui semasa sebut harga. Perkakasan boleh dimiliki pelanggan, dan dalam kes itu ia tidak pernah digunakan untuk pembeli lain.",
-          "nl": "Dat wordt bij de offerte afgesproken. Gereedschap kan eigendom van de klant zijn; in dat geval wordt het nooit voor een andere koper gebruikt."
+          "nl": "Dat wordt bij de offerte afgesproken. Gereedschap kan eigendom van de klant zijn; in dat geval wordt het nooit voor een andere koper gebruikt.",
+          "pl": "Ustalamy to przy wycenie. Oprzyrządowanie może należeć do klienta — wtedy nigdy nie jest użyte dla innego odbiorcy."
         }
       }
     ]

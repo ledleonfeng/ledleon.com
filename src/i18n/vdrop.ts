@@ -461,3 +461,64 @@ VD_FAQ[1].q.nl = NL_VD['vd.f2q'];
 VD_FAQ[1].a.nl = NL_VD['vd.f2a'];
 VD_FAQ[2].q.nl = NL_VD['vd.f3q'];
 VD_FAQ[2].a.nl = NL_VD['vd.f3a'];
+
+/* PL_WAVE */
+const PL_VD: Record<string, string> = {
+  'tools.crumb': 'Narzędzia',
+  'tools.h1': 'Cztery kalkulatory, bez rejestracji i bez bramki mailowej',
+  'tools.lead': 'Cztery rachunki, które rozstrzygają większość projektów szyldu, zanim zamówisz pierwszy moduł: ile modułów potrzebuje lico, co kabel robi z napięciem na końcu, ile zasilaczy naprawdę wymaga obciążenie i jak gruby musi być kabel, by utrzymać Twój limit spadku.',
+  'tools.t1name': 'Liczba modułów i rozstaw',
+  'tools.t1desc': 'Wpisz szerokość, wysokość i głębokość kasetonu — dostajesz rozstaw, liczbę modułów, obciążenie i moc zasilacza.',
+  'tools.t2name': 'Spadek napięcia na odcinku',
+  'tools.t2desc': 'Wpisz napięcie, przekrój kabla, długość i prąd — dostajesz utracone wolty i napięcie, które zostaje na ostatnim module.',
+  'tools.open': 'Otwórz',
+  'tools.t3name': 'Dobór zasilacza',
+  'tools.t3desc': 'Wpisz obciążenie i sposób montażu — dostajesz użyteczną moc jednego zasilacza, liczbę sztuk i stopień obciążenia każdego.',
+  'tools.t4name': 'Przekrój kabla przy założonym spadku',
+  'tools.t4desc': 'Wpisz napięcie, długość, prąd i dopuszczalny spadek — dostajesz najmniejszy standardowy przekrój, który to utrzyma.',
+  'tools.note': 'Wszystkie cztery narzędzia działają w przeglądarce. Nic nie jest wysyłane, nic nie jest zapisywane i nie pytamy o adres.',
+  'vd.title': 'Kalkulator spadku napięcia dla linii LED 12 V i 24 V',
+  'vd.desc': 'Podaj napięcie zasilania, przekrój kabla, długość w jedną stronę i prąd obciążenia: dostajesz rezystancję pętli, utracone wolty, udział procentowy i napięcie, które faktycznie widzi ostatni moduł.',
+  'vd.h1': 'Co faktycznie dostaje ostatni moduł',
+  'vd.lead': 'Miedź podlega prawu Ohma niezależnie od tego, co mówi rysunek. To ten sam rachunek, który elektryk robi miernikiem na budowie — tylko wykonany przed przeciągnięciem kabla.',
+  'vd.voltage': 'Napięcie zasilania (V)',
+  'vd.section': 'Przekrój kabla (mm²)',
+  'vd.length': 'Długość w jedną stronę (m)',
+  'vd.current': 'Prąd obciążenia (A)',
+  'vd.results': 'Wynik dla miedzi w 20 °C',
+  'vd.rLoop': 'Rezystancja pętli',
+  'vd.rDrop': 'Utracone wolty',
+  'vd.rPct': 'Udział napięcia zasilania',
+  'vd.rEnd': 'Napięcie na ostatnim module',
+  'vd.rVerdict': 'Ocena',
+  'vd.badgeOk': 'W porządku',
+  'vd.badgeWarn': 'Widoczne',
+  'vd.badgeBad': 'Za dużo',
+  'vd.ok': 'W porządku — poniżej 5 % oko nie odróżni początku od końca',
+  'vd.warn': 'Widoczne — 5 do 10 % pokazuje się jako ciemny koniec na dużym licu',
+  'vd.bad': 'Za dużo — powyżej 10 % ostatni metr czyta się jak inny produkt',
+  'vd.note': 'Czysta miedź w 20 °C, rezystywność 0,0172 Ω·mm²/m, pętla liczona podwójnie. CCA, kabel cynowany w podwyższonej temperaturze i rezystancja styku złączy dodają do tej liczby — traktuj wynik jako dolne ograniczenie, nie górne.',
+  'vd.related': 'Terenowa wersja tego rachunku, z odczytami miernika: dlaczego jeden odcinek gaśnie na końcu',
+  'vd.cta': 'Wyślij układ, dostaniesz przekrój kabla',
+  'vd.faqTitle': 'Trzy pytania, które nasuwa ta liczba',
+  'vd.s1h': 'Dlaczego odcinek liczy się dwa razy',
+  'vd.s1p': 'Prąd wychodzi z zasilacza jednym przewodem i wraca drugim, więc dziesięciometrowy odcinek to dwadzieścia metrów miedzi w obwodzie. Połowa błędnych spadków z budowy bierze się z policzenia długości tylko raz.',
+  'vd.s2h': 'Jak wygląda ten procent',
+  'vd.s2p': 'Strumień idzie za prądem, nie za napięciem, ale na długim rozproszonym licu oko dobrze łapie gradienty. Poniżej pięciu procent czyta się jako równo; dziesięć procent to gradient na dwumetrowym licu; dwadzieścia procent to dwa różne batche.',
+  'vd.f1q': 'Czy sumować spadek każdego łańcucha?',
+  'vd.f1a': 'Nie. Równoległe łańcuchy dzielą to samo zasilanie i ten sam spadek, więc przekrój liczy się raz, dla prądu całkowitego. Dodawanie ich liczy tę samą miedź dwa razy.',
+  'vd.f2q': 'Dlaczego 24 V zmniejsza spadek o połowę?',
+  'vd.f2a': 'Ta sama moc przy dwukrotnie wyższym napięciu to połowa prądu, a spadek to prąd razy rezystancja — więc połowa. Jako udział napięcia spada do jednej czwartej, dlatego długie lica prowadzi się zwykle na 24 V.',
+  'vd.f3q': 'Czy mogę po prostu podkręcić napięcie zasilacza?',
+  'vd.f3a': 'To nie naprawia kabla, tylko przenosi problem: moduły blisko zasilacza dostają za dużo, a najdalsze za mało, a powyżej specyfikacji gwarancja przestaje obowiązywać. Wybierz przekrój albo przejdź na 24 V.',
+};
+for (const key of Object.keys(PL_VD)) {
+  const row = DICT[key];
+  if (row) row.pl = PL_VD[key];
+}
+VD_FAQ[0].q.pl = PL_VD['vd.f1q'];
+VD_FAQ[0].a.pl = PL_VD['vd.f1a'];
+VD_FAQ[1].q.pl = PL_VD['vd.f2q'];
+VD_FAQ[1].a.pl = PL_VD['vd.f2a'];
+VD_FAQ[2].q.pl = PL_VD['vd.f3q'];
+VD_FAQ[2].a.pl = PL_VD['vd.f3a'];

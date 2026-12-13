@@ -725,3 +725,46 @@ const NL_RFQ: Dict = {
   'err.generic': 'Netwerkfout. Gebruik e-mail of WhatsApp.',
 };
 rfqUi.nl = { ...(rfqUi.nl ?? {}), ...NL_RFQ };
+
+/* PL_WAVE */
+const PL_RFQ: Dict = {
+  'rfq.title': 'Napisz, co budujesz',
+  'rfq.name': 'Imię i nazwisko',
+  'rfq.company': 'Firma',
+  'rfq.email': 'E-mail',
+  'rfq.whatsapp': 'WhatsApp',
+  'rfq.country': 'Rynek / kraj',
+  'rfq.product': 'Linia produktów',
+  'rfq.quantity': 'Ilość (szt.)',
+  'rfq.message': 'Zastosowanie, wymiary, termin',
+  'rfq.ph.name': 'Twoje imię',
+  'rfq.ph.company': 'Firma reklamowa, dystrybutor…',
+  'rfq.ph.email': 'ty@firma.pl',
+  'rfq.ph.whatsapp': '+48 …',
+  'rfq.ph.country': 'Polska',
+  'rfq.ph.quantity': '2000',
+  'rfq.ph.message': 'Litery 800 mm, głębokość 60 mm, 24 V, barwa 3000 K…',
+  'rfq.select.none': 'Jeszcze nie wiem — doradźcie',
+  'rfq.submit': 'Wyślij zapytanie',
+  'rfq.sending': 'Wysyłanie…',
+  'rfq.note': 'Jedna odpowiedź w ciągu jednego dnia roboczego. Bez newslettera i bez odsprzedaży Twoich danych.',
+  'rfq.or': 'Wolisz napisać bezpośrednio?',
+  'rfq.required': 'wymagane',
+  'rfq.ok.title': 'Zapytanie przyjęte',
+  'rfq.ok.body': 'Leon odpowiada w ciągu jednego dnia roboczego, zwykle z dwoma lub trzema modelami i szacunkiem kosztu z dostawą.',
+  'rfq.ok.again': 'Wyślij kolejne zapytanie',
+  'rfq.err.title': 'Nie udało się wysłać',
+  'rfq.err.body': 'Nic nie ginie — użyj e-maila lub WhatsApp poniżej, odbierzemy od razu.',
+  'err.name_required': 'Dodaj imię.',
+  'err.name_too_long': 'To imię jest za długie.',
+  'err.email_invalid': 'Ten e-mail wygląda na niepełny.',
+  'err.contact_required': 'Dodaj e-mail lub numer WhatsApp.',
+  'err.phone_invalid': 'Tylko cyfry, spacje, + ( ) -.',
+  'err.quantity_invalid': 'Tylko liczby, np. 2000.',
+  'err.company_too_long': 'Ta nazwa firmy jest za długa.',
+  'err.rate_limited': 'Zbyt wiele prób. Użyj e-maila lub WhatsApp.',
+  'err.captcha_failed': 'Weryfikacja nie powiodła się. Użyj e-maila lub WhatsApp.',
+  'err.generic': 'Błąd sieci. Użyj e-maila lub WhatsApp.',
+};
+rfqUi.pl = { ...(rfqUi.pl ?? {}), ...PL_RFQ };
+

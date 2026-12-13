@@ -274,3 +274,21 @@ const NL_SEARCH: Record<string, string> = {
   'search.nojs': 'Zoeken vereist JavaScript. Elke serie is ook bereikbaar via het menu Producten.',
 };
 searchUi.nl = NL_SEARCH;
+
+/* PL_WAVE */
+const PL_SEARCH: Dict = {
+  'search.eyebrow': 'Szukaj',
+  'search.title': 'Znajdź model, serię lub zastosowanie',
+  'search.lead': 'Indeks obejmuje wszystkie strony modeli, serii i zastosowań, wraz z danymi z kart katalogowych, takimi jak szczelność IP, moc i kąt świecenia.',
+  'search.aria': 'Szukaj w serwisie',
+  'search.placeholder': 'TH-A4514, listwy do kasetonów, IP68, litery przestrzenne…',
+  'search.submit': 'Szukaj',
+  'search.loading': 'Szukam…',
+  'search.count': '{n} wyników dla „{q}”',
+  'search.one': '1 wynik dla „{q}”',
+  'search.empty': 'Brak wyników dla „{q}”. Spróbuj numeru modelu (TH-A4514), nazwy serii albo zastosowania, np. „litery przestrzenne”.',
+  'search.hint': 'Zacznij od numeru katalogowego, serii albo typu szyldu, który budujesz. Wyniki prowadzą prosto na stronę z danymi.',
+  'search.nojs': 'Wyszukiwanie wymaga JavaScriptu. Każdą serię znajdziesz też w menu Produkty.',
+};
+searchUi.pl = { ...(searchUi.pl ?? {}), ...PL_SEARCH };
+
