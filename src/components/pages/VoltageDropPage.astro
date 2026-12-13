@@ -3,6 +3,7 @@ import { VD_FAQ, vd } from '../../i18n/vdrop';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
+import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
   lang: Lang;
@@ -48,7 +49,7 @@ const breadcrumbLd = {
 
 <section class="s-hero">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
       <a href={home}>LEDLEON</a>
       <span class="sep">/</span>
       <a href={toolsHome}>{vd(lang, 'tools.crumb')}</a>

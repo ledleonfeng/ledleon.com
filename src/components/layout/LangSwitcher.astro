@@ -1,5 +1,6 @@
 ---
 import { localizePath, LANGS, LANG_META, isIndexed, type Lang } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
 
 interface Props {
   lang: Lang;
@@ -27,12 +28,12 @@ const hrefFor = (l: Lang) => localizePath(safeInner, l);
 ---
 
 <details class="lang-switch">
-  <summary class="locale" aria-label={LANG_META[lang].english}>
+  <summary class="locale" aria-label={`${t(lang, 'a11y.langSwitch')}: ${LANG_META[lang].native}`}>
     <span class="mono">{LANG_META[lang].code}</span>
     <span aria-hidden="true" style="opacity:.5">▾</span>
   </summary>
   <div class="lang-panel">
-    <p class="lang-panel-head">{LANG_META[lang].english} · 24</p>
+    <p class="lang-panel-head">{t(lang, 'a11y.langSwitch')} · 24</p>
     <ul class="lang-list">
       {
         available.map((l) => (

@@ -5,6 +5,7 @@ import { st } from '../../i18n/series';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
+import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
   lang: Lang;
@@ -53,7 +54,7 @@ const schemaLd = [
   <div class="wrap">
     {/* Every other hub ends its trail with a current step; this page carried the schema
         but no visible trail, so the structured data promised a crumb visitors never saw. */}
-    <nav class="crumbs" aria-label="Breadcrumb">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
       {
         crumbs.map((c, i) => (
           <>

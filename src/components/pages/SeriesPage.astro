@@ -13,6 +13,7 @@ import { resolveFamilies } from '../../lib/tags';
 import { SERIES_NOTES } from '../../lib/notes';
 import CTABand from '../sections/CTABand.astro';
 import NoteLinks from '../sections/NoteLinks.astro';
+import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
   lang: Lang;
@@ -132,7 +133,7 @@ const collectionLd = {
 
 <section class="s-hero">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
       {
         crumbs.map((c, i) => (
           <>

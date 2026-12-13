@@ -8,6 +8,7 @@ import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
 import NoteLinks from '../sections/NoteLinks.astro';
 import { SERIES_NOTES } from '../../lib/notes';
+import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
   lang: Lang;
@@ -292,7 +293,7 @@ const faqLd = {
 
 <section class="s-hero m-hero">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
       {
         crumbs.map((c, i) => (
           <>

@@ -7,6 +7,7 @@ import { rz } from '../../i18n/resources';
 import { t } from '../../i18n/ui';
 import { SITE } from '../../lib/seo';
 import { resolveFamilies } from '../../lib/tags';
+import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
   lang: Lang;
@@ -145,7 +146,7 @@ const breadcrumbSchema = {
 <article class="art">
   <header class="s-hero art-hero">
     <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb">
+      <nav class="crumbs" aria-label={crumbLabel(lang)}>
         {
           crumbs.map((c, i) => (
             <>

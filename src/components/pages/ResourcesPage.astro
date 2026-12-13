@@ -6,6 +6,7 @@ import { at } from '../../i18n/article';
 import { ask } from '../../i18n/asks';
 import { t } from '../../i18n/ui';
 import { SITE } from '../../lib/seo';
+import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
   lang: Lang;
@@ -97,7 +98,7 @@ const jumps = [
 
 <section class="s-hero s-hero-index rq-hero">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
       {
         crumbs.map((c, i) => (
           <>

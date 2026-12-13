@@ -4,6 +4,7 @@ import { ap } from '../../i18n/application';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
+import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
   lang: Lang;
@@ -130,7 +131,7 @@ const faqLd = d.faq.length
 
 <section class="s-hero">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
       {
         crumbs.map((c, i) => (
           <>

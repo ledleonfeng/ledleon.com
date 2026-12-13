@@ -4,6 +4,7 @@ import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import { GROUPS, TERMS, termsOf } from '../../lib/glossary';
 import CTABand from '../sections/CTABand.astro';
+import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
   lang: Lang;
@@ -44,7 +45,7 @@ const setLd = {
 
 <section class="s-hero gl-hero">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
       <a href={home}>LEDLEON</a>
       <span class="sep">/</span>
       <span aria-current="page">{gl(lang, 'gl.crumb')}</span>

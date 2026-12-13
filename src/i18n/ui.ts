@@ -2015,6 +2015,40 @@ for (const lang of Object.keys(A11Y) as Lang[]) {
   ui[lang]['nav.menu'] = pair[1];
 }
 
+/* The language picker was announced as just "English" — a language name where the control
+   is an action, and in English on every page. Each entry now reads "<action>: <language>".
+   zh-TW is written out rather than generated, because these are UI verbs, not content. */
+const LANG_SWITCH: Partial<Record<Lang, string>> = {
+  en: 'Change language',
+  zh: '切换语言',
+  'zh-TW': '切換語言',
+  ar: 'تغيير اللغة',
+  es: 'Cambiar idioma',
+  pt: 'Mudar de idioma',
+  fr: 'Changer de langue',
+  de: 'Sprache ändern',
+  ru: 'Сменить язык',
+  it: 'Cambia lingua',
+  ja: '言語を変更',
+  ko: '언어 변경',
+  vi: 'Đổi ngôn ngữ',
+  th: 'เปลี่ยนภาษา',
+  pl: 'Zmień język',
+  nl: 'Taal wijzigen',
+  tr: 'Dili değiştir',
+  cs: 'Změnit jazyk',
+  id: 'Ubah bahasa',
+  hi: 'भाषा बदलें',
+  ms: 'Tukar bahasa',
+  ro: 'Schimbă limba',
+  he: 'שנה שפה',
+  el: 'Αλλαγή γλώσσας',
+};
+
+for (const lang of LANGS) {
+  ui[lang]['a11y.langSwitch'] = LANG_SWITCH[lang] ?? 'Change language';
+}
+
 /* PL_WAVE */
 const PL_UI: Dict = {
   'brand.sub': 'MODUŁY LED DO SZYLDÓW',

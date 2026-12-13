@@ -2,6 +2,7 @@
 import { LEGAL, LEGAL_FOOT } from '../../i18n/legal';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { cm } from '../../i18n/commerce';
+import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
   lang: Lang;
@@ -16,7 +17,7 @@ const self = localizePath(`/${kind}/`, lang);
 
 <section class="s-hero legal-hero">
   <div class="wrap">
-    <nav class="crumbs" aria-label="Breadcrumb">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
       <a href={home}>LEDLEON</a>
       <span class="sep">/</span>
       <span aria-current="page">{block.crumb}</span>
