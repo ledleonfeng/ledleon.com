@@ -7606,5 +7606,956 @@
     ]
    }
   }
+ },
+ {
+  "id": "in",
+  "order": 9,
+  "slug": "india",
+  "name": {
+   "en": "India",
+   "zh": "印度",
+   "zh-TW": "印度",
+   "ar": "الهند",
+   "es": "India",
+   "ru": "Индия",
+   "de": "Indien",
+   "fr": "Inde",
+   "it": "India",
+   "ja": "インド",
+   "ko": "인도",
+   "pt": "Índia",
+   "vi": "Ấn Độ",
+   "id": "India",
+   "th": "อินเดีย",
+   "hi": "भारत",
+   "tr": "Hindistan",
+   "ms": "India",
+   "nl": "India",
+   "pl": "Indie",
+   "cs": "Indie",
+   "ro": "India",
+   "he": "הודו",
+   "el": "Ινδία"
+  },
+  "currency": "INR",
+  "mains": "230 V · 50 Hz · D/M type",
+  "certs": "BIS CRS · IS 10322 (Part 5) · IS 16102 for lamps",
+  "transit": "18–25",
+  "ports": "Nhava Sheva · Mundra · Chennai",
+  "duty": "HS 9405 42 00 · BCD 20% + AIDC 5% · IGST 18% creditable",
+  "copy": {
+   "en": {
+    "title": "LED Modules for Indian Sign Makers — BIS Path, 230 V, 18–25 Days",
+    "desc": "IS 10322 Part 5 and BIS registration apply to the luminaire, not the bare module; 230 V 50 Hz, 18–25 days to Nhava Sheva, HS 9405 42 00 with IGST creditable.",
+    "h1": "Injection LED modules and light box bars for the Indian sign trade",
+    "lead": "Indian sign shops buy on price until the first inspection, then on paperwork. The module is a component; the box it goes into is the luminaire, and that is where BIS registration is asked for. Knowing which side of that line you are on decides whether a container clears without a week of letters.",
+    "sections": [
+     {
+      "h": "The module is a part, the sign box is the luminaire",
+      "p": "Compulsory Registration under MeitY covers luminaires to IS 10322 Part 5 — recessed, road and street, flood, hand lamps, lighting chains, emergency — plus self-ballasted lamps to IS 16102. A bare 12 or 24 V module is a component and is not registered as a luminaire; the box assembled in India is. If your customer sells finished boxes, the mark sits on the box and our module has to sit inside a registered build. Settle which category the box lands in before the order, not at the port."
+     },
+     {
+      "h": "230 V, 50 Hz: the driver carries the load",
+      "p": "Our modules run at 12 or 24 V DC. On a 230 V 50 Hz supply the driver inside the box is the part that meets the safety requirement, and a constant-voltage Class 2 supply is easier to document than a bare mains module. Two things to fix early: the driver's input range has to ride Indian voltage swing, and earthing has to match Type D or M practice on site."
+     },
+     {
+      "h": "Duty, IGST and the classification argument",
+      "p": "LED luminaires sit under HS 9405 42 00 at 20% BCD plus 5% AIDC, with IGST at 18% claimable as input credit when you are GST-registered — so the duty is a cash-flow question more than a cost. Classification is where disputes start: there is case law on whether an imported LED module is a part or a luminaire, so file the code the goods actually are, keep the datasheet in the entry file, and have the broker confirm the line before the container sails."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Do LED modules need BIS certification to enter India?",
+      "a": "Not as modules. Registration applies to the luminaire categories listed under IS 10322 Part 5 and to self-ballasted lamps under IS 16102. A 12 or 24 V module is a component; the finished box carries the mark. If your buyer assembles in India, the registration is theirs to hold."
+     },
+     {
+      "q": "Which voltage should I order for India?",
+      "a": "12 or 24 V DC modules with a 230 V 50 Hz driver in the box. 24 V halves the current on long runs, and the driver is the part that has to survive voltage swing and local earthing."
+     },
+     {
+      "q": "How long to Nhava Sheva?",
+      "a": "18 to 25 days port to port, then inland by road. Add a week if the broker wants a classification opinion first — cheaper than a hold."
+     },
+     {
+      "q": "Is IGST a real cost?",
+      "a": "For a GST-registered importer it is creditable, so it is working capital rather than landed cost. BCD and AIDC are not creditable. Price the box with that in mind."
+     }
+    ]
+   },
+   "zh": {
+    "title": "印度标识加工厂的 LED 模组：BIS 路径、230 V、18–25 天",
+    "desc": "IS 10322 第 5 部分与 BIS 注册针对灯具本体，不是裸模组；230 V 50 Hz，到那瓦舍瓦 18–25 天，HS 9405 42 00，IGST 可抵扣。",
+    "h1": "面向印度标识行业的注塑 LED 模组与灯箱灯条",
+    "lead": "印度标识厂在第一批货进厂检查前先看价格，之后看文件。模组是部件，装上箱子才是灯具，BIS 注册正是针对那个箱子。分不清这条线，货到港就要多写一个星期的说明信。",
+    "sections": [
+     {
+      "h": "模组是部件，灯箱才是灯具",
+      "p": "印度电子与信息技术部（MeitY）的强制注册覆盖 IS 10322 第 5 部分下的灯具——嵌入式、道路与街道、投光、手提、灯串、应急——以及 IS 16102 下的自镇流灯。裸 12/24 V 模组属部件，不按灯具注册；在印度组装的箱体才是。如果客户卖成品灯箱，认证标在箱上，我们的模组必须装进已注册的结构里。箱体归哪一类，要在下单前定，不要等靠港。"
+     },
+     {
+      "h": "230 V、50 Hz：承担要求的是驱动电源",
+      "p": "我们的模组跑 12 或 24 V DC。在 230 V 50 Hz 供电里，箱内驱动才是满足安全要求的那一环，恒压 Class 2 电源比直接接市电的模组更好出文件。两件事要早定：驱动输入范围要能吃住印度电网波动；接地要符合现场 D 型或 M 型插座的施工习惯。"
+     },
+     {
+      "h": "关税、IGST 与归类争议",
+      "p": "LED 灯具归 HS 9405 42 00，BCD 20% 加 AIDC 5%，IGST 18% 在具备 GST 登记时可作进项抵扣——所以关税更像现金流问题，不是纯成本。争议出在归类：进口 LED 模组算部件还是灯具，已有判例。按货物真实属性申报，把规格书放进报关文件，开船前让报关行确认税号。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "LED 模组进印度需要 BIS 认证吗？",
+      "a": "模组本身不需要。注册针对 IS 10322 第 5 部分列明的灯具类别，以及 IS 16102 的自镇流灯。12/24 V 模组是部件，成品灯箱才带标。若买方在印度组装，注册由他们持有。"
+     },
+     {
+      "q": "发往印度该选什么电压？",
+      "a": "12 或 24 V DC 模组，箱内配 230 V 50 Hz 驱动。长距离走线 24 V 电流减半，驱动要能吃住电压波动和当地接地做法。"
+     },
+     {
+      "q": "到那瓦舍瓦要多久？",
+      "a": "港到港 18–25 天，之后再陆运进内陆。若报关行要先出归类意见，多加一周，比压港便宜。"
+     },
+     {
+      "q": "IGST 算真成本吗？",
+      "a": "对已办 GST 登记的进口商可抵扣，属占用资金而非落地成本；BCD 与 AIDC 不可抵扣。报价时按这个口径算。"
+     }
+    ]
+   },
+   "zh-TW": {
+    "title": "印度標識加工廠的 LED 模組：BIS 路徑、230 V、18–25 天",
+    "desc": "IS 10322 第 5 部分與 BIS 註冊針對燈具本體，不是裸模組；230 V 50 Hz，到那瓦舍瓦 18–25 天，HS 9405 42 00，IGST 可扣抵。",
+    "h1": "面向印度標識業的射出 LED 模組與燈箱燈條",
+    "lead": "印度標識廠在第一批貨進廠檢查前先看價格，之後看文件。模組是零件，裝上箱體才是燈具，BIS 註冊正是針對那個箱子。分不清這條線，貨到港就得多寫一星期的說明信。",
+    "sections": [
+     {
+      "h": "模組是零件，燈箱才是燈具",
+      "p": "印度電子與資訊技術部（MeitY）的強制註冊涵蓋 IS 10322 第 5 部分下的燈具——嵌入式、道路與街道、投光、手提、燈串、應急——以及 IS 16102 的自鎮流燈。裸 12/24 V 模組屬零件，不按燈具註冊；在印度組裝的箱體才是。若客戶賣成品燈箱，認證標在箱上，我們的模組必須裝進已註冊的結構。箱體歸哪一類，要在下單前定，不要等靠港。"
+     },
+     {
+      "h": "230 V、50 Hz：承擔要求的是驅動電源",
+      "p": "我們的模組跑 12 或 24 V DC。在 230 V 50 Hz 供電裡，箱內驅動才是符合安全要求的那一環，恆壓 Class 2 電源比直接接市電的模組更好出文件。兩件事要早定：驅動輸入範圍要能吃住印度電網波動；接地要符合現場 D 型或 M 型插座的施工習慣。"
+     },
+     {
+      "h": "關稅、IGST 與歸類爭議",
+      "p": "LED 燈具歸 HS 9405 42 00，BCD 20% 加 AIDC 5%，IGST 18% 在具備 GST 登記時可作進項扣抵——所以關稅更像現金流問題，不是單純成本。爭議出在歸類：進口 LED 模組算零件還是燈具，已有判例。按貨物真實屬性申報，把規格書放進報關文件，開船前讓報關行確認稅號。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "LED 模組進印度需要 BIS 認證嗎？",
+      "a": "模組本身不需要。註冊針對 IS 10322 第 5 部分列明的燈具類別，以及 IS 16102 的自鎮流燈。12/24 V 模組是零件，成品燈箱才帶標。若買方在印度組裝，註冊由他們持有。"
+     },
+     {
+      "q": "發往印度該選什麼電壓？",
+      "a": "12 或 24 V DC 模組，箱內配 230 V 50 Hz 驅動。長距離走線 24 V 電流減半，驅動要能吃住電壓波動與當地接地做法。"
+     },
+     {
+      "q": "到那瓦舍瓦要多久？",
+      "a": "港到港 18–25 天，之後再陸運進內陸。若報關行要先出歸類意見，多加一週，比壓港便宜。"
+     },
+     {
+      "q": "IGST 算真成本嗎？",
+      "a": "對已辦 GST 登記的進口商可扣抵，屬占用資金而非落地成本；BCD 與 AIDC 不可扣抵。報價時按這個口徑算。"
+     }
+    ]
+   },
+   "ar": {
+    "title": "وحدات LED لمصانع اللافتات في الهند: مسار BIS، 230 فولت، 18–25 يومًا",
+    "desc": "تسجيل BIS وIS 10322 الجزء 5 يخصان وحدة الإضاءة لا الموديول المجرد؛ 230 فولت 50 هرتز، 18–25 يومًا إلى نافا شيفا، وIGST قابلة للخصم.",
+    "h1": "وحدات LED مصبوبة وشرائح صناديق إضاءة لقطاع اللافتات في الهند",
+    "lead": "مصانع اللافتات في الهند تشتري بالسعر حتى أول تفتيش، ثم بالورق. الموديول مكوّن، والصندوق الذي يدخل فيه هو وحدة الإضاءة، وعلى الصندوق يُطلب تسجيل BIS. من لا يفرّق بين الاثنين يدفع أسبوعًا من الخطابات في الميناء.",
+    "sections": [
+     {
+      "h": "الموديول مكوّن، وصندوق اللافتة هو وحدة الإضاءة",
+      "p": "التسجيل الإلزامي لدى وزارة الإلكترونيات وتقنية المعلومات يغطي وحدات الإضاءة وفق IS 10322 الجزء 5 — المدمجة، وحدات الطرق والشوارع، والكاشفات، والمصابيح اليدوية، وسلاسل الإضاءة، والإضاءة الاحتياطية — إضافة إلى المصابيح ذاتية التغذية وفق IS 16102. الموديول المجرد 12 أو 24 فولت مكوّن ولا يُسجَّل كوحدة إضاءة؛ الصندوق المجمَّع في الهند هو ما يُسجَّل. إذا كان عميلك يبيع صناديق جاهزة فالعلامة على الصندوق، وموديولنا يجب أن يدخل في بناء مسجَّل. احسم الفئة قبل الطلب لا في الميناء."
+     },
+     {
+      "h": "230 فولت و50 هرتز: المُشغّل هو الذي يحمل الالتزام",
+      "p": "موديولاتنا تعمل على 12 أو 24 فولت تيارًا مستمرًا. على تغذية 230 فولت 50 هرتز، المُشغّل داخل الصندوق هو الجزء الذي يستوفي شرط السلامة، ومصدر جهد ثابت من الفئة 2 أسهل في التوثيق من موديول مباشر على الشبكة. ثبّت أمرين مبكرًا: أن يتحمل نطاق دخل المُشغّل تقلبات الجهد الهندية، وأن تتوافق التأريضات مع عُرف المقابس من النوع D أو M في الموقع."
+     },
+     {
+      "h": "الرسوم وIGST وخلاف التصنيف",
+      "p": "وحدات إضاءة LED تقع تحت 9405 42 00 برسم أساسي 20% ورسوم AIDC 5%، وIGST بنسبة 18% قابلة للخصم كضريبة مدخلات إذا كنت مسجلًا في GST — أي أن الرسم مسألة سيولة أكثر من كونه تكلفة. الخلاف يبدأ عند التصنيف: هناك سوابق قضائية حول ما إذا كان موديول LED المستورد مكوّنًا أم وحدة إضاءة. صنّف البضاعة كما هي فعلًا، واحتفظ بصحيفة البيانات في ملف الإدخال، واطلب من المخلّص تثبيت البند قبل إبحار الحاوية."
+     }
+    ],
+    "faq": [
+     {
+      "q": "هل تحتاج وحدات LED شهادة BIS لدخول الهند؟",
+      "a": "ليس كموديولات. التسجيل يخص فئات وحدات الإضاءة المذكورة في IS 10322 الجزء 5 والمصابيح ذاتية التغذية في IS 16102. موديول 12 أو 24 فولت مكوّن، والصندوق الجاهز هو الذي يحمل العلامة. إذا كان المشتري يجمّع في الهند فالتسجيل باسمه."
+     },
+     {
+      "q": "أي جهد أطلب للهند؟",
+      "a": "موديولات 12 أو 24 فولت مستمر مع مُشغّل 230 فولت 50 هرتز داخل الصندوق. الـ24 فولت يقلّل التيار إلى النصف في المسارات الطويلة، والمُشغّل هو ما يجب أن يتحمل تقلب الجهد والتأريض المحلي."
+     },
+     {
+      "q": "كم تستغرق الشحنة إلى نافا شيفا؟",
+      "a": "من 18 إلى 25 يومًا من ميناء إلى ميناء، ثم نقل بري إلى الداخل. أضف أسبوعًا إذا طلب المخلّص رأيًا في التصنيف — أرخص من تعليق الحاوية."
+     },
+     {
+      "q": "هل IGST تكلفة حقيقية؟",
+      "a": "للمستورد المسجل في GST هي قابلة للخصم، أي رأس مال عامل لا تكلفة وصول. أما الرسم الأساسي وAIDC فغير قابلين للخصم. سعّر الصندوق على هذا الأساس."
+     }
+    ]
+   },
+   "es": {
+    "title": "Módulos LED para rótulos en India: ruta BIS, 230 V, 18–25 días",
+    "desc": "La IS 10322 Parte 5 y el registro BIS aplican a la luminaria, no al módulo desnudo; 230 V 50 Hz, 18–25 días a Nhava Sheva, HS 9405 42 00 con IGST deducible.",
+    "h1": "Módulos LED inyectados y barras para cajas de luz para el sector de rótulos en India",
+    "lead": "El taller de rótulos indio compra por precio hasta la primera inspección y después por papeles. El módulo es un componente; la caja en la que va es la luminaria, y ahí es donde se pide el registro BIS. Quien no distingue esa línea paga una semana de cartas en el puerto.",
+    "sections": [
+     {
+      "h": "El módulo es una pieza, la caja es la luminaria",
+      "p": "El registro obligatorio del Ministerio de Electrónica cubre luminarias según IS 10322 Parte 5 — empotradas, viarias y de calle, proyectores, lámparas de mano, cadenas de luz y emergencia — además de lámparas autobalastadas según IS 16102. Un módulo desnudo de 12 o 24 V es un componente y no se registra como luminaria; la caja montada en India sí. Si su cliente vende cajas acabadas, la marca va en la caja y nuestro módulo tiene que ir dentro de un conjunto registrado. Aclare la categoría antes del pedido, no en el puerto."
+     },
+     {
+      "h": "230 V, 50 Hz: el driver es quien asume el requisito",
+      "p": "Nuestros módulos trabajan a 12 o 24 V CC. Con suministro de 230 V 50 Hz, el driver dentro de la caja es la pieza que cumple el requisito de seguridad, y una fuente de tensión constante Clase 2 se documenta mejor que un módulo directo a red. Dos cosas a cerrar pronto: que el rango de entrada del driver aguante la variación de tensión india y que la puesta a tierra encaje con la práctica de tomas tipo D o M en obra."
+     },
+     {
+      "h": "Arancel, IGST y la discusión de clasificación",
+      "p": "Las luminarias LED van en HS 9405 42 00 con 20% de BCD más 5% de AIDC, e IGST del 18% deducible como crédito fiscal si está registrado en GST: el arancel es más un tema de caja que un costo. La disputa empieza en la clasificación: hay jurisprudencia sobre si un módulo LED importado es pieza o luminaria. Declare lo que la mercancía es, guarde la ficha técnica en el expediente y haga que el agente confirme la partida antes de que zarpe el contenedor."
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿Los módulos LED necesitan certificación BIS para entrar en India?",
+      "a": "No como módulos. El registro cubre las categorías de luminaria de IS 10322 Parte 5 y las lámparas autobalastadas de IS 16102. Un módulo de 12 o 24 V es un componente; la caja acabada lleva la marca. Si su comprador monta en India, el registro es suyo."
+     },
+     {
+      "q": "¿Qué tensión conviene pedir para India?",
+      "a": "Módulos de 12 o 24 V CC con driver de 230 V 50 Hz en la caja. A 24 V la corriente se reduce a la mitad en tiradas largas, y el driver es lo que debe aguantar la variación de tensión y la puesta a tierra local."
+     },
+     {
+      "q": "¿Cuánto tarda a Nhava Sheva?",
+      "a": "De 18 a 25 días puerto a puerto y luego transporte terrestre al interior. Sume una semana si el agente quiere antes un criterio de clasificación: sale más barato que una retención."
+     },
+     {
+      "q": "¿El IGST es un costo real?",
+      "a": "Para un importador registrado en GST es deducible, así que es capital de trabajo y no costo de llegada. El BCD y el AIDC no se deducen. Cotice la caja con ese criterio."
+     }
+    ]
+   },
+   "ru": {
+    "title": "LED-модули для индийских производств вывесок: путь BIS, 230 В, 18–25 дней",
+    "desc": "IS 10322 часть 5 и регистрация BIS относятся к светильнику, а не к голому модулю; 230 В 50 Гц, 18–25 дней до Нава-Шева, код 9405 42 00, IGST к возмещению.",
+    "h1": "Литые LED-модули и планки для лайтбоксов для индийского рынка вывесок",
+    "lead": "Индийская мастерская вывесок покупает по цене до первой проверки и по документам после неё. Модуль — комплектующее, а короб, в который он ставится, — светильник, и именно на короб спрашивают регистрацию BIS. Кто не различает эту границу, платит неделей переписки в порту.",
+    "sections": [
+     {
+      "h": "Модуль — деталь, короб вывески — светильник",
+      "p": "Обязательная регистрация по линии Министерства электроники охватывает светильники по IS 10322 часть 5 — встраиваемые, дорожные и уличные, прожекторы, ручные, световые гирлянды, аварийные — плюс лампы со встроенным ПРА по IS 16102. Голый модуль 12 или 24 В — комплектующее и как светильник не регистрируется; регистрируется короб, собранный в Индии. Если ваш клиент продаёт готовые короба, знак стоит на коробе, а наш модуль должен находиться внутри зарегистрированной конструкции. Определите категорию до заказа, а не в порту."
+     },
+     {
+      "h": "230 В, 50 Гц: требование несёт драйвер",
+      "p": "Наши модули работают на 12 или 24 В постоянного тока. При питании 230 В 50 Гц требование безопасности выполняет драйвер внутри короба, и стабилизированный источник класса 2 оформить проще, чем модуль напрямую от сети. Две вещи фиксируйте заранее: диапазон входа драйвера должен выдерживать индийские колебания напряжения, а заземление — соответствовать местной практике розеток типа D или M."
+     },
+     {
+      "h": "Пошлина, IGST и спор о классификации",
+      "p": "Светильники LED идут по 9405 42 00: базовая пошлина 20% плюс AIDC 5%, IGST 18% возмещается как входной налог при регистрации GST — то есть пошлина это вопрос оборотных средств, а не себестоимости. Спор начинается на классификации: есть судебная практика о том, является ли ввезённый LED-модуль деталью или светильником. Заявляйте товар тем, чем он является, держите паспорт в деле, и пусть брокер подтвердит код до отхода контейнера."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Нужна ли LED-модулям сертификация BIS для ввоза в Индию?",
+      "a": "Как модулям — нет. Регистрация касается категорий светильников из IS 10322 часть 5 и ламп со встроенным ПРА по IS 16102. Модуль 12 или 24 В — комплектующее, знак несёт готовый короб. Если покупатель собирает в Индии, регистрация его."
+     },
+     {
+      "q": "Какое напряжение заказывать для Индии?",
+      "a": "Модули 12 или 24 В постоянного тока с драйвером 230 В 50 Гц в коробе. На 24 В ток вдвое меньше на длинных участках, а драйвер должен выдерживать колебания напряжения и местное заземление."
+     },
+     {
+      "q": "Сколько идёт до Нава-Шева?",
+      "a": "18–25 дней порт-порт, затем автотранспортом вглубь страны. Добавьте неделю, если брокеру нужно предварительное заключение по классификации: дешевле, чем простой."
+     },
+     {
+      "q": "IGST — это реальная затрата?",
+      "a": "Для импортёра с регистрацией GST он возмещается, то есть это оборотный капитал, а не стоимость доставки. Базовая пошлина и AIDC не возмещаются. Считайте цену короба с этим."
+     }
+    ]
+   },
+   "de": {
+    "title": "LED-Module für indische Schilderbetriebe: BIS-Weg, 230 V, 18–25 Tage",
+    "desc": "IS 10322 Teil 5 und die BIS-Registrierung gelten für die Leuchte, nicht fürs Modul; 230 V 50 Hz, HS 9405 42 00, IGST anrechenbar, 18–25 Tage.",
+    "h1": "Spritzguss-LED-Module und Lichtkastenleisten für das indische Schilderhandwerk",
+    "lead": "Indische Schilderbetriebe kaufen über den Preis, bis die erste Prüfung kommt — danach über die Papiere. Das Modul ist ein Bauteil, der Kasten, in den es kommt, ist die Leuchte, und genau dort wird die BIS-Registrierung verlangt. Wer diese Grenze nicht kennt, zahlt im Hafen eine Woche Briefwechsel.",
+    "sections": [
+     {
+      "h": "Das Modul ist ein Teil, der Leuchtkasten ist die Leuchte",
+      "p": "Die Registrierungspflicht über das Elektronikministerium erfasst Leuchten nach IS 10322 Teil 5 — Einbau-, Straßen- und Wegleuchten, Fluter, Handleuchten, Lichtketten, Notleuchten — sowie Lampen mit eingebautem Vorschaltgerät nach IS 16102. Ein nacktes 12- oder 24-V-Modul ist ein Bauteil und wird nicht als Leuchte registriert; registriert wird der in Indien gefertigte Kasten. Verkauft Ihr Kunde fertige Kästen, sitzt die Kennzeichnung am Kasten, und unser Modul muss in einem registrierten Aufbau stecken. Klären Sie die Kategorie vor der Bestellung, nicht im Hafen."
+     },
+     {
+      "h": "230 V, 50 Hz: das Netzteil trägt die Anforderung",
+      "p": "Unsere Module laufen mit 12 oder 24 V DC. Bei 230 V 50 Hz ist das Netzteil im Kasten das Teil, das die Sicherheitsanforderung erfüllt, und ein Konstantspannungsnetzteil der Klasse 2 lässt sich leichter belegen als ein Modul direkt am Netz. Zwei Punkte früh festzurren: Der Eingangsbereich des Netzteils muss indische Spannungsschwankungen abkönnen, und die Erdung muss zur Praxis mit Typ-D- oder Typ-M-Dosen auf der Baustelle passen."
+     },
+     {
+      "h": "Zoll, IGST und der Streit um die Einreihung",
+      "p": "LED-Leuchten stehen unter HS 9405 42 00 mit 20 % BCD plus 5 % AIDC; die IGST von 18 % ist bei GST-Registrierung als Vorsteuer abziehbar — die Abgabe ist also eine Frage des Cashflows, nicht der Kosten. Der Streit beginnt bei der Einreihung: Es gibt Rechtsprechung dazu, ob ein eingeführtes LED-Modul Teil oder Leuchte ist. Deklarieren Sie, was die Ware tatsächlich ist, legen Sie das Datenblatt in die Anmeldung, und lassen Sie den Spediteur die Position bestätigen, bevor der Container ablegt."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Brauchen LED-Module für Indien eine BIS-Zertifizierung?",
+      "a": "Als Module nicht. Die Registrierung betrifft die Leuchtenkategorien nach IS 10322 Teil 5 und Lampen mit eingebautem Vorschaltgerät nach IS 16102. Ein 12- oder 24-V-Modul ist ein Bauteil; die Kennzeichnung trägt der fertige Kasten. Montiert der Käufer in Indien, liegt die Registrierung bei ihm."
+     },
+     {
+      "q": "Welche Spannung sollte ich für Indien bestellen?",
+      "a": "12- oder 24-V-DC-Module mit 230-V-50-Hz-Netzteil im Kasten. Auf 24 V halbiert sich der Strom auf langen Strecken, und das Netzteil muss Spannungsschwankungen und die örtliche Erdung aushalten."
+     },
+     {
+      "q": "Wie lange dauert es nach Nhava Sheva?",
+      "a": "18 bis 25 Tage von Hafen zu Hafen, danach Landtransport ins Binnenland. Rechnen Sie eine Woche mehr, wenn der Spediteur vorab eine Einreihungsauskunft möchte: billiger als eine stehengebliebene Sendung."
+     },
+     {
+      "q": "Ist die IGST echte Kosten?",
+      "a": "Für einen GST-registrierten Importeur ist sie anrechenbar, also Working Capital statt Landed Cost. BCD und AIDC sind nicht anrechenbar. Kalkulieren Sie den Kasten entsprechend."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Modules LED pour enseignistes indiens : voie BIS, 230 V, 18–25 jours",
+    "desc": "L'IS 10322 partie 5 et l'enregistrement BIS visent le luminaire, pas le module nu ; 230 V 50 Hz, HS 9405 42 00, IGST récupérable, 18–25 jours.",
+    "h1": "Modules LED injectés et barres pour caissons lumineux pour la signalétique indienne",
+    "lead": "L'enseigniste indien achète au prix jusqu'au premier contrôle, puis sur documents. Le module est un composant ; le caisson dans lequel il entre est le luminaire, et c'est là que l'enregistrement BIS est demandé. Qui ne fait pas la différence paie une semaine de courriers au port.",
+    "sections": [
+     {
+      "h": "Le module est une pièce, le caisson est le luminaire",
+      "p": "L'enregistrement obligatoire du ministère de l'Électronique couvre les luminaires selon l'IS 10322 partie 5 — encastrés, routiers et de voirie, projecteurs, lampes portatives, chaînes lumineuses, sécurité — ainsi que les lampes à ballast intégré selon l'IS 16102. Un module nu de 12 ou 24 V est un composant et n'est pas enregistré comme luminaire ; le caisson assemblé en Inde l'est. Si votre client vend des caissons finis, le marquage est sur le caisson et notre module doit être dans un ensemble enregistré. Tranchez la catégorie avant la commande, pas au port."
+     },
+     {
+      "h": "230 V, 50 Hz : c'est l'alimentation qui porte l'exigence",
+      "p": "Nos modules fonctionnent en 12 ou 24 V continu. Sur une alimentation 230 V 50 Hz, c'est le driver dans le caisson qui satisfait l'exigence de sécurité, et une alimentation à tension constante classe 2 se documente plus facilement qu'un module directement au réseau. Deux points à verrouiller tôt : la plage d'entrée du driver doit encaisser les variations de tension indiennes, et la mise à la terre doit correspondre aux pratiques de prises type D ou M sur site."
+     },
+     {
+      "h": "Douane, IGST et le débat de classement",
+      "p": "Les luminaires LED relèvent du HS 9405 42 00 avec 20 % de BCD plus 5 % d'AIDC ; l'IGST à 18 % est récupérable en amont si vous êtes enregistré à la GST — la taxe est donc une question de trésorerie plus que de coût. Le contentieux naît du classement : la jurisprudence existe sur la question de savoir si un module LED importé est une pièce ou un luminaire. Déclarez ce que la marchandise est réellement, gardez la fiche technique dans le dossier et faites confirmer la position par le transitaire avant que le conteneur appareille."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Les modules LED ont-ils besoin d'une certification BIS pour entrer en Inde ?",
+      "a": "Pas en tant que modules. L'enregistrement vise les catégories de luminaires de l'IS 10322 partie 5 et les lampes à ballast intégré de l'IS 16102. Un module 12 ou 24 V est un composant ; le caisson fini porte le marquage. Si l'acheteur assemble en Inde, l'enregistrement lui revient."
+     },
+     {
+      "q": "Quelle tension commander pour l'Inde ?",
+      "a": "Des modules 12 ou 24 V continu avec un driver 230 V 50 Hz dans le caisson. En 24 V, le courant est divisé par deux sur les longues lignes, et le driver est la pièce qui doit tenir les variations de tension et la mise à la terre locale."
+     },
+     {
+      "q": "Quel délai jusqu'à Nhava Sheva ?",
+      "a": "18 à 25 jours de port à port, puis transport routier vers l'intérieur. Ajoutez une semaine si le transitaire veut d'abord un avis de classement : c'est moins cher qu'une immobilisation."
+     },
+     {
+      "q": "L'IGST est-elle un vrai coût ?",
+      "a": "Pour un importateur enregistré à la GST, elle est récupérable : c'est de la trésorerie, pas du coût rendu. Le BCD et l'AIDC ne le sont pas. Chiffrez le caisson avec cela en tête."
+     }
+    ]
+   },
+   "it": {
+    "title": "Moduli LED per insegne in India: percorso BIS, 230 V, 18–25 giorni",
+    "desc": "La IS 10322 parte 5 e la registrazione BIS riguardano l'apparecchio, non il modulo nudo; 230 V 50 Hz, HS 9405 42 00, IGST detraibile, 18–25 giorni.",
+    "h1": "Moduli LED stampati a iniezione e barre per casse luminose per il settore insegne indiano",
+    "lead": "L'insegna indiana compra sul prezzo fino al primo controllo, poi sulle carte. Il modulo è un componente; la cassa in cui entra è l'apparecchio, ed è lì che viene chiesta la registrazione BIS. Chi non distingue questa linea paga una settimana di lettere in porto.",
+    "sections": [
+     {
+      "h": "Il modulo è un pezzo, la cassa è l'apparecchio",
+      "p": "La registrazione obbligatoria del Ministero dell'Elettronica copre gli apparecchi secondo IS 10322 parte 5 — a incasso, stradali e viari, proiettori, lampade a mano, catene luminose, emergenza — più le lampade con alimentatore incorporato secondo IS 16102. Un modulo nudo da 12 o 24 V è un componente e non si registra come apparecchio; si registra la cassa assemblata in India. Se il cliente vende casse finite, il marchio sta sulla cassa e il nostro modulo deve stare dentro un insieme registrato. Decidete la categoria prima dell'ordine, non in porto."
+     },
+     {
+      "h": "230 V, 50 Hz: l'alimentatore porta il requisito",
+      "p": "I nostri moduli lavorano a 12 o 24 V CC. Con alimentazione 230 V 50 Hz è l'alimentatore dentro la cassa il pezzo che soddisfa il requisito di sicurezza, e un alimentatore a tensione costante Classe 2 si documenta più facilmente di un modulo direttamente in rete. Due cose da fissare presto: la gamma d'ingresso dell'alimentatore deve reggere le oscillazioni di tensione indiane, e la messa a terra deve corrispondere alla pratica con prese tipo D o M in cantiere."
+     },
+     {
+      "h": "Dazio, IGST e la questione di classificazione",
+      "p": "Gli apparecchi LED stanno sotto HS 9405 42 00 con BCD 20% più AIDC 5%; l'IGST al 18% è detraibile come credito d'imposta se siete registrati GST — quindi il dazio è una questione di cassa più che un costo. Il contenzioso nasce dalla classificazione: esiste giurisprudenza su se un modulo LED importato sia pezzo o apparecchio. Dichiarate ciò che la merce è davvero, tenete la scheda tecnica nella pratica e fate confermare la voce allo spedizioniere prima che la nave parta."
+     }
+    ],
+    "faq": [
+     {
+      "q": "I moduli LED hanno bisogno di certificazione BIS per entrare in India?",
+      "a": "Non come moduli. La registrazione riguarda le categorie di apparecchi della IS 10322 parte 5 e le lampade con alimentatore incorporato della IS 16102. Un modulo 12 o 24 V è un componente; il marchio sta sulla cassa finita. Se l'acquirente assembla in India, la registrazione è sua."
+     },
+     {
+      "q": "Che tensione conviene ordinare per l'India?",
+      "a": "Moduli 12 o 24 V CC con alimentatore 230 V 50 Hz nella cassa. A 24 V la corrente si dimezza sulle tratte lunghe, e l'alimentatore è ciò che deve reggere oscillazioni di tensione e messa a terra locale."
+     },
+     {
+      "q": "Quanto tempo fino a Nhava Sheva?",
+      "a": "Da 18 a 25 giorni porto a porto, poi trasporto stradale verso l'interno. Aggiungete una settimana se lo spedizioniere vuole prima un parere di classificazione: costa meno di una sosta."
+     },
+     {
+      "q": "L'IGST è un costo reale?",
+      "a": "Per un importatore registrato GST è detraibile, quindi è capitale circolante e non costo di arrivo. BCD e AIDC non lo sono. Prezzate la cassa di conseguenza."
+     }
+    ]
+   },
+   "ja": {
+    "title": "インドの看板製作向けLEDモジュール：BISの道筋、230V、18〜25日",
+    "desc": "IS 10322 Part 5とBIS登録の対象は灯具であって裸のモジュールではありません。230V 50Hz、ナバシェバまで18〜25日、HS 9405 42 00、IGSTは控除可。",
+    "h1": "インドの看板業界向け 射出成型LEDモジュールとライトボックスバー",
+    "lead": "インドの看板工場は最初の立ち会い検査までは価格で選び、その後は書類で選びます。モジュールは部品で、それを入れる箱が灯具であり、BIS登録が求められるのは箱の側です。この線を分けられないと、港で一週間分の説明書類を書くことになります。",
+    "sections": [
+     {
+      "h": "モジュールは部品、看板の箱が灯具",
+      "p": "電子情報技術省の強制登録は、IS 10322 Part 5の灯具——埋込型、道路・街路用、投光器、ハンドランプ、ライトチェーン、非常用——と、IS 16102の自己安定器内蔵ランプを対象にします。裸の12/24Vモジュールは部品であり灯具として登録されません。登録されるのはインドで組まれる箱です。客先が完成箱を販売するなら標識は箱に付き、当社のモジュールは登録済みの構成の中に入っていなければなりません。どの区分に入るかは発注前に決めてください。港で決める話ではありません。"
+     },
+     {
+      "h": "230V・50Hz：要求を負うのは電源",
+      "p": "当社のモジュールは12Vまたは24Vの直流で動きます。230V 50Hzの供給では、箱の中の電源が安全要求を満たす部分であり、定電圧のクラス2電源は、商用電源直結のモジュールより書類で説明しやすいものです。早めに固めるべきは二点。電源の入力範囲がインドの電圧変動に耐えること、そしてアースが現場のD型・M型コンセントの慣行に合うことです。"
+     },
+     {
+      "h": "関税、IGST、そして分類の争点",
+      "p": "LED灯具はHS 9405 42 00に属し、BCD 20%にAIDC 5%、IGST 18%はGST登録があれば仕入税額として控除できます。つまり関税は原価というより資金繰りの問題です。争いになるのは分類です。輸入したLEDモジュールが部品か灯具かをめぐる判断例が既にあります。実態どおりに申告し、データシートを通関書類に入れ、船が出る前に通関業者にHS番号を確認させてください。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "LEDモジュールのインド輸入にBIS認証は必要ですか？",
+      "a": "モジュールとしては不要です。登録の対象はIS 10322 Part 5に列挙された灯具区分と、IS 16102の自己安定器内蔵ランプです。12/24Vモジュールは部品で、標識は完成した箱に付きます。買い手がインドで組む場合、登録は買い手が持ちます。"
+     },
+     {
+      "q": "インド向けは何ボルトで発注すべきですか？",
+      "a": "12Vまたは24Vの直流モジュールに、箱内230V 50Hz電源を組み合わせます。長い配線では24Vで電流が半分になり、電源は電圧変動と現地のアース慣行に耐える必要があります。"
+     },
+     {
+      "q": "ナバシェバまでは何日ですか？",
+      "a": "港から港まで18〜25日、その後に内陸へ陸送です。通関業者が先に分類見解を求める場合は一週間追加で見てください。留め置きより安く済みます。"
+     },
+     {
+      "q": "IGSTは実質コストですか？",
+      "a": "GST登録のある輸入者には控除できるため、着荷原価ではなく運転資金です。BCDとAIDCは控除できません。その前提で箱の価格を組んでください。"
+     }
+    ]
+   },
+   "ko": {
+    "title": "인도 간판 제작사를 위한 LED 모듈: BIS 경로, 230V, 18~25일",
+    "desc": "IS 10322 Part 5와 BIS 등록은 완성 등기구에 적용되고 모듈 단품에는 적용되지 않습니다. 230V 50Hz, 나바셰바까지 18~25일, HS 9405 42 00, IGST 공제 가능.",
+    "h1": "인도 간판 업계를 위한 사출 LED 모듈과 라이트박스 바",
+    "lead": "인도 간판 공장은 첫 검수 전까지는 가격으로, 그 뒤로는 서류로 삽니다. 모듈은 부품이고, 그 모듈이 들어가는 박스가 등기구이며, BIS 등록은 박스 쪽에 요구됩니다. 이 경계를 구분하지 못하면 항구에서 일주일치 설명서를 쓰게 됩니다.",
+    "sections": [
+     {
+      "h": "모듈은 부품, 간판 박스는 등기구",
+      "p": "인도 전자정보기술부의 강제 등록은 IS 10322 Part 5의 등기구 — 매립형, 도로·가로등, 투광기, 휴대등, 라이트 체인, 비상용 — 와 IS 16102의 자체 안정기 내장 램프를 대상으로 합니다. 12/24V 모듈은 부품이라 등기구로 등록되지 않습니다. 등록 대상은 인도에서 조립되는 박스입니다. 고객이 완성 박스를 판다면 표시는 박스에 붙고, 우리 모듈은 등록된 구조 안에 들어가야 합니다. 어느 분류에 속하는지는 발주 전에 정하고, 항구에서 정할 일이 아닙니다."
+     },
+     {
+      "h": "230V 50Hz: 요구사항을 지는 것은 드라이버",
+      "p": "우리 모듈은 12V 또는 24V 직류로 동작합니다. 230V 50Hz 공급에서는 박스 안 드라이버가 안전 요구를 충족하는 부분이고, 정전압 클래스 2 전원은 상용 전원 직결 모듈보다 서류로 설명하기 쉽습니다. 두 가지를 일찍 확정하십시오. 드라이버 입력 범위가 인도의 전압 변동을 견뎌야 하고, 접지는 현장의 D형 또는 M형 콘센트 관행과 맞아야 합니다."
+     },
+     {
+      "h": "관세, IGST, 그리고 분류 논쟁",
+      "p": "LED 등기구는 HS 9405 42 00에 속해 BCD 20%에 AIDC 5%, IGST 18%는 GST 등록 시 매입세액 공제가 됩니다. 즉 관세는 원가보다 자금 운용 문제입니다. 분쟁은 분류에서 시작됩니다. 수입 LED 모듈이 부품인지 등기구인지에 대한 판례가 이미 있습니다. 물건의 실체대로 신고하고, 데이터시트를 통관 서류에 넣고, 선박 출항 전에 관세사가 호수를 확인하게 하십시오."
+     }
+    ],
+    "faq": [
+     {
+      "q": "LED 모듈을 인도로 들일 때 BIS 인증이 필요한가요?",
+      "a": "모듈 자체로는 필요 없습니다. 등록은 IS 10322 Part 5에 열거된 등기구 분류와 IS 16102의 자체 안정기 내장 램프에 적용됩니다. 12/24V 모듈은 부품이고, 표시는 완성 박스에 붙습니다. 구매자가 인도에서 조립한다면 등록은 구매자 몫입니다."
+     },
+     {
+      "q": "인도용으로는 어떤 전압을 주문해야 하나요?",
+      "a": "12V 또는 24V 직류 모듈에 박스 내 230V 50Hz 드라이버를 조합합니다. 긴 배선에서는 24V가 전류를 절반으로 줄이며, 드라이버가 전압 변동과 현지 접지를 견뎌야 합니다."
+     },
+     {
+      "q": "나바셰바까지 얼마나 걸리나요?",
+      "a": "항구에서 항구까지 18~25일, 이후 내륙 육송입니다. 관세사가 사전 분류 의견을 원하면 일주일을 더 잡으십시오. 억류보다 쌉니다."
+     },
+     {
+      "q": "IGST는 실제 비용인가요?",
+      "a": "GST 등록 수입자에게는 공제되므로 운전자본이지 도착 원가가 아닙니다. BCD와 AIDC는 공제되지 않습니다. 박스 가격은 그 전제로 계산하십시오."
+     }
+    ]
+   },
+   "pt": {
+    "title": "Módulos LED para sinalização na Índia: caminho BIS, 230 V, 18–25 dias",
+    "desc": "A IS 10322 Parte 5 e o registro BIS valem para a luminária, não para o módulo nu; 230 V 50 Hz, 18–25 dias até Nhava Sheva, HS 9405 42 00 com IGST creditável.",
+    "h1": "Módulos LED injetados e barras para caixas de luz para o setor de sinalização indiano",
+    "lead": "A empresa de sinalização indiana compra por preço até a primeira inspeção e depois por papelada. O módulo é um componente; a caixa em que ele entra é a luminária, e é aí que o registro BIS é exigido. Quem não separa essa linha paga uma semana de cartas no porto.",
+    "sections": [
+     {
+      "h": "O módulo é peça, a caixa é a luminária",
+      "p": "O registro obrigatório do Ministério da Eletrônica cobre luminárias conforme a IS 10322 Parte 5 — embutidas, viárias e de rua, projetores, lanternas, cortinas de luz e emergência — além de lâmpadas com reator integrado conforme a IS 16102. Um módulo nu de 12 ou 24 V é componente e não é registrado como luminária; a caixa montada na Índia é. Se o seu cliente vende caixas prontas, a marca fica na caixa e o nosso módulo precisa estar dentro de um conjunto registrado. Defina a categoria antes do pedido, não no porto."
+     },
+     {
+      "h": "230 V, 50 Hz: o driver é quem carrega a exigência",
+      "p": "Nossos módulos trabalham em 12 ou 24 V CC. Com alimentação de 230 V 50 Hz, o driver dentro da caixa é a peça que atende ao requisito de segurança, e uma fonte de tensão constante Classe 2 se documenta melhor do que um módulo direto na rede. Duas coisas para fechar cedo: a faixa de entrada do driver tem de aguentar a oscilação de tensão indiana, e o aterramento tem de casar com a prática de tomadas tipo D ou M na obra."
+     },
+     {
+      "h": "Imposto, IGST e a discussão de classificação",
+      "p": "Luminárias LED ficam no HS 9405 42 00 com 20% de BCD mais 5% de AIDC, e o IGST de 18% é creditável como imposto de entrada se você tem registro de GST — ou seja, o imposto é questão de caixa, não de custo. A disputa começa na classificação: há jurisprudência sobre se um módulo LED importado é peça ou luminária. Declare o que a mercadoria é de fato, guarde a ficha técnica no processo e faça o despachante confirmar a posição antes de o contêiner zarpar."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Módulos LED precisam de certificação BIS para entrar na Índia?",
+      "a": "Não como módulos. O registro cobre as categorias de luminária da IS 10322 Parte 5 e as lâmpadas com reator integrado da IS 16102. Um módulo de 12 ou 24 V é componente; a marca vai na caixa pronta. Se o comprador monta na Índia, o registro é dele."
+     },
+     {
+      "q": "Qual tensão pedir para a Índia?",
+      "a": "Módulos de 12 ou 24 V CC com driver de 230 V 50 Hz na caixa. Em 24 V a corrente cai pela metade em trechos longos, e o driver é o que precisa aguentar oscilação de tensão e o aterramento local."
+     },
+     {
+      "q": "Quanto tempo até Nhava Sheva?",
+      "a": "De 18 a 25 dias porto a porto, depois transporte rodoviário para o interior. Some uma semana se o despachante quiser antes um parecer de classificação: sai mais barato que uma retenção."
+     },
+     {
+      "q": "O IGST é custo real?",
+      "a": "Para importador com registro de GST é creditável, então é capital de giro e não custo desembarcado. BCD e AIDC não são. Precifique a caixa com isso em conta."
+     }
+    ]
+   },
+   "vi": {
+    "title": "Module LED cho xưởng biển hiệu Ấn Độ: đường BIS, 230 V, 18–25 ngày",
+    "desc": "IS 10322 Phần 5 và đăng ký BIS áp cho bộ đèn hoàn chỉnh, không áp cho module trần; 230 V 50 Hz, 18–25 ngày tới Nhava Sheva, HS 9405 42 00, IGST được khấu trừ.",
+    "h1": "Module LED đúc và thanh hộp đèn cho ngành biển hiệu Ấn Độ",
+    "lead": "Xưởng biển hiệu Ấn Độ mua theo giá cho tới lần kiểm tra đầu tiên, sau đó mua theo giấy tờ. Module là linh kiện; chiếc hộp lắp nó mới là bộ đèn, và đăng ký BIS được hỏi ở chính chiếc hộp đó. Không phân định được ranh giới này thì mất một tuần viết giải trình ở cảng.",
+    "sections": [
+     {
+      "h": "Module là linh kiện, hộp biển hiệu là bộ đèn",
+      "p": "Đăng ký bắt buộc của Bộ Điện tử Ấn Độ áp cho bộ đèn theo IS 10322 Phần 5 — âm trần, chiếu đường và phố, pha, đèn cầm tay, dây đèn, đèn sự cố — cùng đèn tự ballast theo IS 16102. Module trần 12 hoặc 24 V là linh kiện, không đăng ký như bộ đèn; hộp lắp tại Ấn Độ mới đăng ký. Nếu khách bán hộp thành phẩm thì nhãn nằm trên hộp, và module của chúng tôi phải nằm trong kết cấu đã đăng ký. Chốt phân loại trước khi đặt hàng, đừng để tới cảng."
+     },
+     {
+      "h": "230 V, 50 Hz: bộ nguồn mới là bên chịu yêu cầu",
+      "p": "Module của chúng tôi chạy 12 hoặc 24 V DC. Với nguồn 230 V 50 Hz, bộ nguồn trong hộp là bộ phận đáp ứng yêu cầu an toàn, và nguồn ổn áp Class 2 dễ chứng minh hơn module đấu thẳng lưới. Hai việc cần chốt sớm: dải đầu vào của nguồn phải chịu được dao động điện áp tại Ấn Độ, và tiếp địa phải khớp cách làm ổ cắm loại D hoặc M tại công trình."
+     },
+     {
+      "h": "Thuế, IGST và tranh cãi phân loại",
+      "p": "Bộ đèn LED thuộc HS 9405 42 00, thuế cơ bản 20% cộng AIDC 5%, IGST 18% được khấu trừ như thuế đầu vào nếu bạn có đăng ký GST — nên đây là chuyện dòng tiền hơn là chi phí. Tranh chấp nằm ở phân loại: đã có án lệ về việc module LED nhập khẩu là linh kiện hay bộ đèn. Khai đúng bản chất hàng, để datasheet trong hồ sơ và yêu cầu đại lý hải quan xác nhận mã trước khi tàu rời bến."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Module LED có cần chứng nhận BIS để vào Ấn Độ không?",
+      "a": "Bản thân module thì không. Đăng ký áp cho các nhóm bộ đèn nêu trong IS 10322 Phần 5 và đèn tự ballast theo IS 16102. Module 12/24 V là linh kiện; hộp thành phẩm mới mang nhãn. Nếu người mua lắp ráp tại Ấn Độ thì đăng ký thuộc về họ."
+     },
+     {
+      "q": "Nên đặt điện áp nào cho Ấn Độ?",
+      "a": "Module 12 hoặc 24 V DC kèm nguồn 230 V 50 Hz trong hộp. Đi 24 V thì dòng giảm một nửa trên tuyến dài, và bộ nguồn là thứ phải chịu dao động điện áp cùng cách tiếp địa địa phương."
+     },
+     {
+      "q": "Tới Nhava Sheva mất bao lâu?",
+      "a": "18 đến 25 ngày cảng tới cảng, sau đó đường bộ vào nội địa. Cộng thêm một tuần nếu đại lý muốn có ý kiến phân loại trước — rẻ hơn bị giữ hàng."
+     },
+     {
+      "q": "IGST có phải chi phí thật không?",
+      "a": "Với nhà nhập khẩu có GST thì được khấu trừ, tức là vốn lưu động chứ không phải giá thành tới kho. BCD và AIDC thì không. Định giá hộp theo cách đó."
+     }
+    ]
+   },
+   "id": {
+    "title": "Modul LED untuk Perajin Signage India: Jalur BIS, 230 V, 18–25 Hari",
+    "desc": "IS 10322 Bagian 5 dan registrasi BIS berlaku untuk luminaire, bukan modul telanjang; 230 V 50 Hz, 18–25 hari ke Nhava Sheva, IGST dapat dikreditkan.",
+    "h1": "Modul LED cetak injeksi dan bar light box untuk industri signage India",
+    "lead": "Bengkel signage India membeli berdasarkan harga sampai inspeksi pertama, lalu berdasarkan dokumen. Modul adalah komponen; kotak tempat ia dipasang adalah luminaire, dan di situlah registrasi BIS diminta. Yang tidak bisa membedakan batas ini akan kehilangan sepekan untuk surat-menyurat di pelabuhan.",
+    "sections": [
+     {
+      "h": "Modul itu komponen, kotak sign itu luminaire",
+      "p": "Registrasi wajib dari Kementerian Elektronika mencakup luminaire menurut IS 10322 Bagian 5 — tanam, jalan dan penerangan jalan, sorot, lampu genggam, rangkaian lampu, darurat — plus lampu berballast sendiri menurut IS 16102. Modul telanjang 12 atau 24 V adalah komponen dan tidak diregistrasi sebagai luminaire; kotak yang dirakit di India-lah yang diregistrasi. Jika pelanggan menjual kotak jadi, tanda ada di kotak dan modul kami harus berada di dalam rakitan yang sudah terdaftar. Tetapkan kategorinya sebelum pesanan, bukan di pelabuhan."
+     },
+     {
+      "h": "230 V, 50 Hz: driver yang memikul persyaratan",
+      "p": "Modul kami bekerja pada 12 atau 24 V DC. Pada suplai 230 V 50 Hz, driver di dalam kotak adalah bagian yang memenuhi persyaratan keselamatan, dan catu daya tegangan konstan Kelas 2 lebih mudah didokumentasikan daripada modul yang langsung ke jaringan. Dua hal perlu dikunci awal: rentang masukan driver harus menahan fluktuasi tegangan India, dan pembumian harus cocok dengan praktik stopkontak tipe D atau M di lokasi."
+     },
+     {
+      "h": "Bea masuk, IGST, dan perdebatan klasifikasi",
+      "p": "Luminaire LED berada di HS 9405 42 00 dengan BCD 20% plus AIDC 5%, dan IGST 18% dapat dikreditkan sebagai pajak masukan bila Anda terdaftar GST — jadi ini soal arus kas, bukan biaya. Perdebatan muncul di klasifikasi: sudah ada putusan pengadilan soal apakah modul LED impor itu komponen atau luminaire. Deklarasikan sesuai barangnya, simpan datasheet dalam berkas pemberitahuan, dan minta broker memastikan posnya sebelum kontainer berlayar."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Apakah modul LED perlu sertifikasi BIS untuk masuk India?",
+      "a": "Tidak sebagai modul. Registrasi berlaku untuk kategori luminaire dalam IS 10322 Bagian 5 dan lampu berballast sendiri dalam IS 16102. Modul 12 atau 24 V adalah komponen; tanda ada pada kotak jadi. Jika pembeli merakit di India, registrasinya milik mereka."
+     },
+     {
+      "q": "Tegangan mana yang sebaiknya dipesan untuk India?",
+      "a": "Modul 12 atau 24 V DC dengan driver 230 V 50 Hz di dalam kotak. Pada 24 V arusnya separuh untuk jalur panjang, dan driver-lah yang harus menahan fluktuasi tegangan serta pembumian setempat."
+     },
+     {
+      "q": "Berapa lama ke Nhava Sheva?",
+      "a": "18 sampai 25 hari dari pelabuhan ke pelabuhan, lalu angkutan darat ke pedalaman. Tambah sepekan bila broker ingin pendapat klasifikasi lebih dulu: lebih murah daripada tertahan."
+     },
+     {
+      "q": "Apakah IGST biaya nyata?",
+      "a": "Bagi importir terdaftar GST, IGST dapat dikreditkan, jadi ini modal kerja bukan biaya sampai gudang. BCD dan AIDC tidak dapat dikreditkan. Hitung harga kotak dengan dasar itu."
+     }
+    ]
+   },
+   "th": {
+    "title": "โมดูล LED สำหรับโรงงานป้ายอินเดีย: เส้นทาง BIS, 230 V, 18–25 วัน",
+    "desc": "IS 10322 Part 5 และการขึ้นทะเบียน BIS ใช้กับโคมไฟสำเร็จรูป ไม่ใช่โมดูลเปล่า 230 V 50 Hz ถึงนาวาเชวา 18–25 วัน HS 9405 42 00 เครดิต IGST ได้",
+    "h1": "โมดูล LED ฉีดขึ้นรูปและบาร์กล่องไฟสำหรับอุตสาหกรรมป้ายอินเดีย",
+    "lead": "โรงงานป้ายอินเดียเลือกจากราคาจนถึงการตรวจครั้งแรก หลังจากนั้นเลือกจากเอกสาร โมดูลเป็นชิ้นส่วน กล่องที่ใส่โมดูลคือโคมไฟ และการขึ้นทะเบียน BIS ถูกเรียกที่กล่องนั้น ผู้ที่แยกเส้นนี้ไม่ออกจะเสียเวลาหนึ่งสัปดาห์เขียนชี้แจงที่ท่าเรือ",
+    "sections": [
+     {
+      "h": "โมดูลคือชิ้นส่วน กล่องป้ายคือโคมไฟ",
+      "p": "การขึ้นทะเบียนภาคบังคับของกระทรวงอิเล็กทรอนิกส์ครอบคลุมโคมไฟตาม IS 10322 Part 5 — ฝังเพดาน ถนนและทางหลวง สปอตไลต์ ไฟฉายถือ ไฟเส้น ไฟฉุกเฉิน — รวมถึงหลอดที่มีบัลลาสต์ในตัวตาม IS 16102 โมดูลเปล่า 12 หรือ 24 V เป็นชิ้นส่วน ไม่ได้ขึ้นทะเบียนเป็นโคมไฟ กล่องที่ประกอบในอินเดียต่างหากที่ขึ้นทะเบียน หากลูกค้าขายกล่องสำเร็จรูป เครื่องหมายอยู่ที่กล่อง และโมดูลของเราต้องอยู่ในโครงที่ขึ้นทะเบียนแล้ว ต้องตัดสินหมวดหมู่ก่อนสั่งของ ไม่ใช่ที่ท่าเรือ"
+     },
+     {
+      "h": "230 V 50 Hz: ตัวที่แบกข้อกำหนดคือไดรเวอร์",
+      "p": "โมดูลของเราทำงานที่ 12 หรือ 24 V DC เมื่อใช้ไฟ 230 V 50 Hz ไดรเวอร์ในกล่องคือชิ้นที่ตอบข้อกำหนดความปลอดภัย และแหล่งจ่ายแรงดันคงที่คลาส 2 ทำเอกสารง่ายกว่าโมดูลที่ต่อไฟบ้านตรง ๆ สองเรื่องต้องล็อกแต่เนิ่น ๆ คือ ช่วงอินพุตของไดรเวอร์ต้องรับแรงดันที่แกว่งในอินเดียได้ และการต่อสายดินต้องเข้ากับวิธีติดตั้งปลั๊กชนิด D หรือ M หน้างาน"
+     },
+     {
+      "h": "ภาษี IGST และข้อถกเถียงเรื่องพิกัด",
+      "p": "โคมไฟ LED อยู่ภายใต้ HS 9405 42 00 อัตราพื้นฐาน 20% บวก AIDC 5% และ IGST 18% เครดิตภาษีซื้อได้หากจดทะเบียน GST ดังนั้นเรื่องนี้คือกระแสเงินสดมากกว่าต้นทุน ข้อพิพาทเริ่มที่พิกัด มีคำพิพากษาแล้วว่าโมดูล LED ที่นำเข้าถือเป็นชิ้นส่วนหรือโคมไฟ ต้องสำแดงตามสภาพจริง เก็บดาต้าชีตไว้ในแฟ้มนำเข้า และให้ตัวแทนออกของยืนยันพิกัดก่อนเรือออก"
+     }
+    ],
+    "faq": [
+     {
+      "q": "โมดูล LED ต้องมีใบรับรอง BIS เพื่อเข้าอินเดียไหม",
+      "a": "ในฐานะโมดูลไม่ต้อง การขึ้นทะเบียนใช้กับหมวดโคมไฟตาม IS 10322 Part 5 และหลอดมีบัลลาสต์ในตัวตาม IS 16102 โมดูล 12/24 V เป็นชิ้นส่วน เครื่องหมายอยู่ที่กล่องสำเร็จรูป หากผู้ซื้อประกอบในอินเดีย การขึ้นทะเบียนเป็นของผู้ซื้อ"
+     },
+     {
+      "q": "ควรสั่งแรงดันเท่าไรสำหรับอินเดีย",
+      "a": "โมดูล 12 หรือ 24 V DC พร้อมไดรเวอร์ 230 V 50 Hz ในกล่อง 24 V ลดกระแสลงครึ่งหนึ่งในระยะไกล และไดรเวอร์คือชิ้นที่ต้องทนแรงดันแกว่งกับการต่อดิน ในพื้นที่"
+     },
+     {
+      "q": "ถึงนาวาเชวานานเท่าไร",
+      "a": "18 ถึง 25 วันจากท่าถึงท่า แล้วขนส่งทางถนนเข้าภายใน เพิ่มอีกหนึ่งสัปดาห์หากตัวแทนต้องการความเห็นเรื่องพิกัดก่อน ซึ่งถูกกว่าการถูกกักตู้"
+     },
+     {
+      "q": "IGST เป็นต้นทุนจริงหรือไม่",
+      "a": "สำหรับผู้นำเข้าที่จดทะเบียน GST เครดิตได้ จึงเป็นเงินทุนหมุนเวียนไม่ใช่ต้นทุนถึงมือ BCD และ AIDC เครดิตไม่ได้ ตั้งราคากล่องโดยคำนึงถึงข้อนี้"
+     }
+    ]
+   },
+   "hi": {
+    "title": "भारतीय साइन कारखानों के लिए LED मॉड्यूल: BIS रास्ता, 230 V, 18–25 दिन",
+    "desc": "IS 10322 भाग 5 और BIS पंजीकरण ल्यूमिनेयर पर लागू हैं, नंगे मॉड्यूल पर नहीं; 230 V 50 Hz, न्हावा शेवा तक 18–25 दिन, HS 9405 42 00, IGST क्रेडिट योग्य।",
+    "h1": "भारतीय साइन उद्योग के लिए इंजेक्शन LED मॉड्यूल और लाइट बॉक्स बार",
+    "lead": "भारतीय साइन कारखाना पहले निरीक्षण तक दाम देखता है, उसके बाद कागज़ देखता है। मॉड्यूल पुर्ज़ा है; जिस बॉक्स में वह बैठता है वह ल्यूमिनेयर है, और BIS पंजीकरण उसी बॉक्स पर माँगा जाता है। यह रेखा न समझने वाला बंदरगाह पर एक हफ़्ते की चिट्ठी लिखता है।",
+    "sections": [
+     {
+      "h": "मॉड्यूल पुर्ज़ा है, साइन बॉक्स ल्यूमिनेयर",
+      "p": "इलेक्ट्रॉनिक्स मंत्रालय का अनिवार्य पंजीकरण IS 10322 भाग 5 के ल्यूमिनेयरों पर लागू है — रिसेस्ड, सड़क व स्ट्रीट, फ्लड, हैंड लैंप, लाइटिंग चेन, इमरजेंसी — और IS 16102 के स्व-बैलास्ट लैंप पर। नंगा 12 या 24 V मॉड्यूल पुर्ज़ा है और ल्यूमिनेयर के रूप में पंजीकृत नहीं होता; भारत में जुड़ा बॉक्स पंजीकृत होता है। अगर ग्राहक तैयार बॉक्स बेचता है तो निशान बॉक्स पर रहता है और हमारा मॉड्यूल पंजीकृत ढाँचे के भीतर होना चाहिए। श्रेणी ऑर्डर से पहले तय करें, बंदरगाह पर नहीं।"
+     },
+     {
+      "h": "230 V, 50 Hz: ज़िम्मा ड्राइवर का है",
+      "p": "हमारे मॉड्यूल 12 या 24 V DC पर चलते हैं। 230 V 50 Hz आपूर्ति में बॉक्स के भीतर का ड्राइवर ही सुरक्षा शर्त पूरी करता है, और क्लास 2 का स्थिर-वोल्टेज स्रोत सीधे मेन्स वाले मॉड्यूल से ज़्यादा आसानी से दस्तावेज़ होता है। दो बातें जल्दी तय करें: ड्राइवर की इनपुट रेंज भारतीय वोल्टेज उतार-चढ़ाव सह ले, और अर्थिंग साइट पर टाइप D या M सॉकेट की आदत से मेल खाए।"
+     },
+     {
+      "h": "शुल्क, IGST और वर्गीकरण का विवाद",
+      "p": "LED ल्यूमिनेयर HS 9405 42 00 में हैं, BCD 20% और AIDC 5%, तथा IGST 18% GST पंजीकरण होने पर इनपुट क्रेडिट के रूप में वसूली योग्य है — यानी यह लागत से ज़्यादा नकदी प्रवाह का मामला है। विवाद वर्गीकरण से शुरू होता है: आयातित LED मॉड्यूल पुर्ज़ा है या ल्यूमिनेयर, इस पर न्यायिक फैसले मौजूद हैं। जो माल वास्तव में है वही घोषित करें, डेटाशीट प्रविष्टि फ़ाइल में रखें, और कंटेनर रवाना होने से पहले ब्रोकर से पंक्ति पुष्ट कराएँ।"
+     }
+    ],
+    "faq": [
+     {
+      "q": "क्या LED मॉड्यूल को भारत में लाने के लिए BIS प्रमाणन चाहिए?",
+      "a": "मॉड्यूल के रूप में नहीं। पंजीकरण IS 10322 भाग 5 में सूचीबद्ध ल्यूमिनेयर श्रेणियों और IS 16102 के स्व-बैलास्ट लैंप पर लागू है। 12 या 24 V मॉड्यूल पुर्ज़ा है; निशान तैयार बॉक्स पर लगता है। खरीदार भारत में जोड़ता है तो पंजीकरण उसका।"
+     },
+     {
+      "q": "भारत के लिए कौन-सा वोल्टेज मँगाऊँ?",
+      "a": "12 या 24 V DC मॉड्यूल, बॉक्स में 230 V 50 Hz ड्राइवर के साथ। लंबी लाइन में 24 V पर करंट आधा रह जाता है, और ड्राइवर ही वह हिस्सा है जिसे वोल्टेज के उतार-चढ़ाव और स्थानीय अर्थिंग सहनी है।"
+     },
+     {
+      "q": "न्हावा शेवा तक कितना समय?",
+      "a": "बंदरगाह से बंदरगाह 18 से 25 दिन, फिर सड़क मार्ग से भीतर। ब्रोकर को पहले वर्गीकरण राय चाहिए तो एक सप्ताह जोड़ें — रुके कंटेनर से सस्ता पड़ता है।"
+     },
+     {
+      "q": "क्या IGST सचमुच लागत है?",
+      "a": "GST पंजीकृत आयातक के लिए यह क्रेडिट योग्य है, यानी कार्यशील पूँजी, लैंडेड कॉस्ट नहीं। BCD और AIDC क्रेडिट योग्य नहीं। बॉक्स का दाम इसी हिसाब से बाँधें।"
+     }
+    ]
+   },
+   "tr": {
+    "title": "Hindistan Tabela Üreticileri için LED Modüller: BIS Yolu, 230 V, 18–25 Gün",
+    "desc": "IS 10322 Bölüm 5 ve BIS kaydı armatür için geçerli, çıplak modül için değil; 230 V 50 Hz, Nhava Sheva'ya 18–25 gün, HS 9405 42 00, IGST indirilebilir.",
+    "h1": "Hindistan tabela sektörü için enjeksiyon LED modüller ve light box barları",
+    "lead": "Hindistan'daki tabela atölyesi ilk denetime kadar fiyata, sonrasında evraka bakar. Modül bir bileşendir; içine girdiği kutu armatürdür ve BIS kaydı tam o kutuda istenir. Bu çizgiyi ayıramayan, limanda bir hafta yazışma öder.",
+    "sections": [
+     {
+      "h": "Modül parçadır, tabela kutusu armatürdür",
+      "p": "Elektronik Bakanlığı'nın zorunlu kaydı IS 10322 Bölüm 5 kapsamındaki armatürleri — gömme, yol ve cadde, projektör, el lambası, ışık zinciri, acil — ve IS 16102 kapsamındaki kendinden balastlı lambaları kapsar. Çıplak 12 veya 24 V modül bileşendir ve armatür olarak kaydedilmez; Hindistan'da monte edilen kutu kaydedilir. Müşteriniz bitmiş kutu satıyorsa işaret kutudadır ve bizim modülümüz kayıtlı bir yapının içinde olmak zorundadır. Kategoriyi siparişten önce netleştirin, limanda değil."
+     },
+     {
+      "h": "230 V, 50 Hz: yükü sürücü taşır",
+      "p": "Modüllerimiz 12 veya 24 V DC ile çalışır. 230 V 50 Hz beslemede güvenlik şartını kutunun içindeki sürücü karşılar ve Class 2 sabit gerilim kaynağı, doğrudan şebekeye bağlı modülden daha kolay belgelenir. İki şeyi erken sabitleyin: sürücünün giriş aralığı Hindistan'daki gerilim dalgalanmasını kaldırmalı ve topraklama sahada tip D veya M priz uygulamasına uymalı."
+     },
+     {
+      "h": "Vergi, IGST ve sınıflandırma tartışması",
+      "p": "LED armatürler HS 9405 42 00 altında: %20 BCD artı %5 AIDC, IGST %18 ise GST kaydınız varsa girdi vergisi olarak indirilebilir — yani bu bir maliyet değil nakit akışı meselesi. Tartışma sınıflandırmada başlar: ithal LED modülün parça mı armatür mü olduğuna dair içtihat var. Malı gerçekte ne ise öyle beyan edin, veri sayfasını beyanname dosyasında tutun ve konteyner kalkmadan gümrük müşavirine satırı teyit ettirin."
+     }
+    ],
+    "faq": [
+     {
+      "q": "LED modüller Hindistan'a girmek için BIS sertifikası ister mi?",
+      "a": "Modül olarak hayır. Kayıt, IS 10322 Bölüm 5'te sayılan armatür kategorileri ve IS 16102 kapsamındaki kendinden balastlı lambalar için geçerli. 12 veya 24 V modül bileşendir; işareti bitmiş kutu taşır. Alıcı Hindistan'da monte ediyorsa kayıt ona aittir."
+     },
+     {
+      "q": "Hindistan için hangi gerilimi sipariş etmeliyim?",
+      "a": "Kutu içinde 230 V 50 Hz sürücüyle 12 veya 24 V DC modüller. Uzun hatlarda 24 V akımı yarıya indirir ve sürücü, gerilim dalgalanmasını ve yerel topraklamayı göğüsleyen parçadır."
+     },
+     {
+      "q": "Nhava Sheva'ya ne kadar sürer?",
+      "a": "Limandan limana 18–25 gün, ardından karayoluyla iç bölgeye. Müşavir önce sınıflandırma görüşü isterse bir hafta ekleyin: bekletilmiş konteynerden ucuza gelir."
+     },
+     {
+      "q": "IGST gerçek bir maliyet mi?",
+      "a": "GST kayıtlı ithalatçı için indirilebilir, yani işletme sermayesidir, landed maliyet değil. BCD ve AIDC indirilemez. Kutunun fiyatını buna göre kurun."
+     }
+    ]
+   },
+   "ms": {
+    "title": "Modul LED untuk Pengeluar Papan Tanda India: Laluan BIS, 230 V, 18–25 Hari",
+    "desc": "IS 10322 Bahagian 5 dan pendaftaran BIS terpakai pada luminaire, bukan modul kosong; 230 V 50 Hz, 18–25 hari ke Nhava Sheva, IGST boleh dikreditkan.",
+    "h1": "Modul LED suntikan dan bar kotak cahaya untuk industri papan tanda India",
+    "lead": "Bengkel papan tanda India membeli atas dasar harga sehingga pemeriksaan pertama, selepas itu atas dasar dokumen. Modul ialah komponen; kotak tempat ia masuk ialah luminaire, dan di situlah pendaftaran BIS diminta. Sesiapa yang tidak membezakan garis ini akan berhabis seminggu menulis surat di pelabuhan.",
+    "sections": [
+     {
+      "h": "Modul ialah komponen, kotak papan tanda ialah luminaire",
+      "p": "Pendaftaran wajib Kementerian Elektronik merangkumi luminaire menurut IS 10322 Bahagian 5 — taman, jalan dan jalan raya, lampu limpah, lampu tangan, rantai lampu, kecemasan — serta lampu berbalast sendiri menurut IS 16102. Modul kosong 12 atau 24 V ialah komponen dan tidak didaftarkan sebagai luminaire; kotak yang dipasang di India itulah yang didaftarkan. Jika pelanggan menjual kotak siap, tanda ada pada kotak dan modul kami mesti berada dalam binaan yang berdaftar. Tetapkan kategorinya sebelum pesanan, bukan di pelabuhan."
+     },
+     {
+      "h": "230 V, 50 Hz: pemacu yang memikul syarat",
+      "p": "Modul kami beroperasi pada 12 atau 24 V DC. Pada bekalan 230 V 50 Hz, pemacu di dalam kotak ialah bahagian yang memenuhi syarat keselamatan, dan bekalan voltan malar Kelas 2 lebih mudah didokumenkan daripada modul yang terus ke sesalur. Dua perkara perlu dikunci awal: julat masukan pemacu mesti menahan turun naik voltan di India, dan pembumian mesti sepadan dengan amalan soket jenis D atau M di tapak."
+     },
+     {
+      "h": "Duti, IGST dan pertikaian klasifikasi",
+      "p": "Luminaire LED berada di bawah HS 9405 42 00 dengan BCD 20% tambah AIDC 5%, dan IGST 18% boleh dikreditkan sebagai cukai masukan jika anda berdaftar GST — jadi ini soal aliran tunai, bukan kos. Pertikaian bermula pada klasifikasi: sudah ada keputusan mahkamah sama ada modul LED import itu komponen atau luminaire. Deklarasikan mengikut barang sebenar, simpan lembaran data dalam fail kemasukan, dan minta broker mengesahkan baris sebelum kontena belayar."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Adakah modul LED perlu pensijilan BIS untuk masuk ke India?",
+      "a": "Sebagai modul, tidak. Pendaftaran terpakai pada kategori luminaire dalam IS 10322 Bahagian 5 dan lampu berbalast sendiri dalam IS 16102. Modul 12 atau 24 V ialah komponen; kotak siap yang membawa tanda. Jika pembeli memasang di India, pendaftaran milik mereka."
+     },
+     {
+      "q": "Voltan mana patut saya pesan untuk India?",
+      "a": "Modul 12 atau 24 V DC dengan pemacu 230 V 50 Hz di dalam kotak. Pada 24 V arus menjadi separuh bagi larian panjang, dan pemacu ialah bahagian yang mesti menahan turun naik voltan serta pembumian tempatan."
+     },
+     {
+      "q": "Berapa lama ke Nhava Sheva?",
+      "a": "18 hingga 25 hari dari pelabuhan ke pelabuhan, kemudian jalan darat ke pedalaman. Tambah seminggu jika broker mahu pendapat klasifikasi dahulu: lebih murah daripada ditahan."
+     },
+     {
+      "q": "Adakah IGST kos sebenar?",
+      "a": "Bagi pengimport berdaftar GST ia boleh dikreditkan, jadi ia modal kerja bukan kos sehingga gudang. BCD dan AIDC tidak boleh dikreditkan. Hargakan kotak dengan asas itu."
+     }
+    ]
+   },
+   "nl": {
+    "title": "LED-modules voor Indiase reclamebedrijven: BIS-route, 230 V, 18–25 dagen",
+    "desc": "IS 10322 deel 5 en BIS-registratie gelden voor de armatuur, niet voor de kale module; 230 V 50 Hz, 18–25 dagen naar Nhava Sheva, IGST verrekenbaar.",
+    "h1": "Spuitgegoten LED-modules en lichtbakbalken voor de Indiase signmarkt",
+    "lead": "Een Indiaas reclamebedrijf koopt op prijs tot de eerste inspectie en daarna op papier. De module is een onderdeel; de bak waarin hij gaat is de armatuur, en daar wordt de BIS-registratie gevraagd. Wie die grens niet kent, betaalt in de haven een week aan correspondentie.",
+    "sections": [
+     {
+      "h": "De module is een onderdeel, de lichtbak is de armatuur",
+      "p": "Verplichte registratie via het ministerie van Elektronica geldt voor armaturen volgens IS 10322 deel 5 — inbouw, weg- en straatverlichting, schijnwerpers, handlampen, lichtkettingen, noodverlichting — en voor lampen met ingebouwde voorschakelapparatuur volgens IS 16102. Een kale module van 12 of 24 V is een onderdeel en wordt niet als armatuur geregistreerd; de in India gebouwde bak wordt dat wel. Verkoopt uw klant kant-en-klare bakken, dan staat de markering op de bak en moet onze module in een geregistreerde constructie zitten. Bepaal de categorie vóór de order, niet in de haven."
+     },
+     {
+      "h": "230 V, 50 Hz: de driver draagt de eis",
+      "p": "Onze modules werken op 12 of 24 V DC. Bij 230 V 50 Hz is de driver in de bak het onderdeel dat aan de veiligheidseis voldoet, en een constante-spanningsvoeding klasse 2 is eenvoudiger te documenteren dan een module direct aan het net. Twee dingen vroeg vastzetten: het ingangsbereik van de driver moet Indiase spanningsschommeling aankunnen, en de aarding moet passen bij de praktijk met type D- of M-stopcontacten op locatie."
+     },
+     {
+      "h": "Invoerrecht, IGST en het classificatiegeschil",
+      "p": "LED-armaturen vallen onder HS 9405 42 00 met 20% BCD plus 5% AIDC; de IGST van 18% is verrekenbaar als voorbelasting bij GST-registratie — het recht is dus vooral een cashflowvraag, geen kostprijs. Het geschil begint bij de classificatie: er is jurisprudentie over de vraag of een ingevoerde LED-module onderdeel of armatuur is. Declareer wat de goederen werkelijk zijn, houd het datablad in het dossier en laat de expeditieur de post bevestigen voordat de container vertrekt."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Hebben LED-modules BIS-certificering nodig voor India?",
+      "a": "Als module niet. De registratie geldt voor de armatuurcategorieën van IS 10322 deel 5 en voor lampen met ingebouwde voorschakelapparatuur volgens IS 16102. Een module van 12 of 24 V is een onderdeel; de markering zit op de afgewerkte bak. Monteert de koper in India, dan houdt hij de registratie."
+     },
+     {
+      "q": "Welke spanning kan ik het beste bestellen voor India?",
+      "a": "Modules van 12 of 24 V DC met een 230 V 50 Hz driver in de bak. Op 24 V halveert de stroom op lange leidingen, en de driver is wat spanningsschommeling en de plaatselijke aarding moet doorstaan."
+     },
+     {
+      "q": "Hoe lang duurt het naar Nhava Sheva?",
+      "a": "18 tot 25 dagen van haven tot haven, daarna over de weg het binnenland in. Reken een week extra als de expeditieur eerst een classificatieadvies wil: goedkoper dan een vastgehouden container."
+     },
+     {
+      "q": "Is IGST een echte kostenpost?",
+      "a": "Voor een GST-geregistreerde importeur is het verrekenbaar, dus werkkapitaal in plaats van landed cost. BCD en AIDC zijn dat niet. Prijs de bak daarop."
+     }
+    ]
+   },
+   "pl": {
+    "title": "Moduły LED dla polskich i indyjskich producentów reklam: ścieżka BIS, 230 V, 18–25 dni",
+    "desc": "IS 10322 część 5 i rejestracja BIS dotyczą oprawy, nie samego modułu; 230 V 50 Hz, 18–25 dni do Nhava Sheva, HS 9405 42 00, IGST do odliczenia.",
+    "h1": "Moduły LED formowane wtryskowo i belki do kasetonów dla indyjskiego rynku reklamowego",
+    "lead": "Indyjska firma reklamowa kupuje po cenie do pierwszego odbioru, a potem po dokumentach. Moduł jest podzespołem; kaseta, do której wchodzi, jest oprawą i to na niej wymagana jest rejestracja BIS. Kto nie rozróżnia tej granicy, płaci w porcie tydzień korespondencji.",
+    "sections": [
+     {
+      "h": "Moduł to część, kaseta to oprawa",
+      "p": "Obowiązkowa rejestracja resortu elektroniki obejmuje oprawy według IS 10322 część 5 — wpuszczane, drogowe i uliczne, naświetlacze, lampy ręczne, łańcuchy świetlne, awaryjne — oraz lampy z własnym statecznikiem według IS 16102. Goły moduł 12 lub 24 V jest podzespołem i nie jest rejestrowany jako oprawa; rejestrowana jest kaseta złożona w Indiach. Jeśli klient sprzedaje gotowe kasety, oznaczenie jest na kasecie, a nasz moduł musi siedzieć w zarejestrowanej konstrukcji. Ustal kategorię przed zamówieniem, nie w porcie."
+     },
+     {
+      "h": "230 V, 50 Hz: wymóg dźwiga zasilacz",
+      "p": "Nasze moduły pracują przy 12 lub 24 V DC. Przy zasilaniu 230 V 50 Hz to zasilacz w kasecie spełnia wymóg bezpieczeństwa, a źródło stałonapięciowe klasy 2 łatwiej udokumentować niż moduł wprost z sieci. Dwie rzeczy do ustalenia wcześnie: zakres wejściowy zasilacza musi znosić indyjskie wahania napięcia, a uziemienie musi pasować do praktyki gniazd typu D lub M na budowie."
+     },
+     {
+      "h": "Cło, IGST i spór o klasyfikację",
+      "p": "Oprawy LED są w HS 9405 42 00: 20% BCD plus 5% AIDC, a IGST 18% podlega odliczeniu jako podatek naliczony przy rejestracji GST — czyli to kwestia płynności, nie kosztu. Spór zaczyna się przy klasyfikacji: istnieje orzecznictwo, czy importowany moduł LED jest częścią, czy oprawą. Deklaruj towarem, którym jest w istocie, trzymaj kartę katalogową w zgłoszeniu i każ brokerowi potwierdzić pozycję, zanim kontener odpłynie."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Czy moduły LED potrzebują certyfikacji BIS, by wejść do Indii?",
+      "a": "Jako moduły nie. Rejestracja dotyczy kategorii opraw z IS 10322 część 5 oraz lamp z własnym statecznikiem według IS 16102. Moduł 12 lub 24 V to podzespół; oznaczenie nosi gotowa kaseta. Jeśli kupujący montuje w Indiach, rejestracja należy do niego."
+     },
+     {
+      "q": "Jakie napięcie zamawiać do Indii?",
+      "a": "Moduły 12 lub 24 V DC z zasilaczem 230 V 50 Hz w kasecie. Przy 24 V prąd na długich odcinkach spada o połowę, a zasilacz musi znosić wahania napięcia i lokalne uziemienie."
+     },
+     {
+      "q": "Ile płynie do Nhava Sheva?",
+      "a": "18–25 dni od portu do portu, potem transport drogowy w głąb kraju. Dodaj tydzień, jeśli broker chce najpierw opinię klasyfikacyjną — taniej niż zatrzymany kontener."
+     },
+     {
+      "q": "Czy IGST to realny koszt?",
+      "a": "Dla importera z rejestracją GST jest odliczalny, więc to kapitał obrotowy, nie koszt dostawy. BCD i AIDC nie są odliczalne. Tak licz cenę kasety."
+     }
+    ]
+   },
+   "cs": {
+    "title": "LED moduly pro indické výrobce reklam: cesta BIS, 230 V, 18–25 dní",
+    "desc": "IS 10322 část 5 a registrace BIS platí pro svítidlo, ne pro holý modul; 230 V 50 Hz, 18–25 dní do Nhava Sheva, HS 9405 42 00, IGST odčitatelná.",
+    "h1": "Vstřikované LED moduly a lišty do světelných boxů pro indický trh reklamy",
+    "lead": "Indická reklamka nakupuje podle ceny do první kontroly a potom podle papírů. Modul je díl; box, do kterého se vkládá, je svítidlo, a právě na boxu se registrace BIS požaduje. Kdo tu hranici nerozliší, zaplatí v přístavu týden korespondence.",
+    "sections": [
+     {
+      "h": "Modul je díl, box je svítidlo",
+      "p": "Povinná registrace ministerstva elektroniky pokrývá svítidla podle IS 10322 část 5 — vestavná, silniční a pouliční, reflektory, ruční, světelné řetězy, nouzová — a dále lampy s vlastním předřadníkem podle IS 16102. Holý modul 12 nebo 24 V je díl a jako svítidlo se neregistruje; registruje se box sestavený v Indii. Prodává-li váš zákazník hotové boxy, značka je na boxu a náš modul musí být v registrované konstrukci. Rozhodněte kategorii před objednávkou, ne v přístavu."
+     },
+     {
+      "h": "230 V, 50 Hz: požadavek nese zdroj",
+      "p": "Naše moduly pracují na 12 nebo 24 V DC. Při napájení 230 V 50 Hz plní bezpečnostní požadavek zdroj uvnitř boxu a zdroj konstantního napětí třídy 2 se dokládá snáz než modul přímo ze sítě. Dvě věci je třeba sladit brzy: vstupní rozsah zdroje musí vydržet indické kolísání napětí a uzemnění musí odpovídat místní praxi zásuvek typu D nebo M."
+     },
+     {
+      "h": "Clo, IGST a spor o klasifikaci",
+      "p": "LED svítidla spadají pod HS 9405 42 00: 20 % BCD plus 5 % AIDC, IGST 18 % je při registraci GST odčitatelná jako daň na vstupu — jde tedy spíš o cash flow než o náklad. Spor začíná u klasifikace: existuje judikatura, zda je dovážený LED modul díl, nebo svítidlo. Deklarujte, co zboží skutečně je, mějte datový list ve spisu a nechte deklaranta potvrdit položku, než kontejner vypluje."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Potřebují LED moduly pro vstup do Indie certifikaci BIS?",
+      "a": "Jako moduly ne. Registrace se týká kategorií svítidel z IS 10322 část 5 a lamp s vlastním předřadníkem podle IS 16102. Modul 12 nebo 24 V je díl; značku nese hotový box. Pokud kupující montuje v Indii, registrace je jeho."
+     },
+     {
+      "q": "Jaké napětí objednat pro Indii?",
+      "a": "Moduly 12 nebo 24 V DC se zdrojem 230 V 50 Hz v boxu. Na 24 V se proud na dlouhých trasách půlí a zdroj musí vydržet kolísání napětí i místní uzemnění."
+     },
+     {
+      "q": "Jak dlouho do Nhava Sheva?",
+      "a": "18 až 25 dní z přístavu do přístavu, pak po silnici do vnitrozemí. Přidejte týden, pokud deklarant chce nejdřív stanovisko ke klasifikaci — levnější než zdržení."
+     },
+     {
+      "q": "Je IGST skutečný náklad?",
+      "a": "Pro dovozce registrovaného k GST je odčitatelná, tedy pracovní kapitál, ne landed cost. BCD a AIDC odčitatelné nejsou. Podle toho box naceněte."
+     }
+    ]
+   },
+   "ro": {
+    "title": "Module LED pentru producătorii indieni de reclame: ruta BIS, 230 V, 18–25 zile",
+    "desc": "IS 10322 partea 5 și înregistrarea BIS se aplică lămpii, nu modulului gol; 230 V 50 Hz, 18–25 zile până la Nhava Sheva, HS 9405 42 00, IGST deductibil.",
+    "h1": "Module LED injectate și bare pentru casete luminoase pentru piața indiană de reclame",
+    "lead": "Atelierul indian de reclame cumpără după preț până la primul control, apoi după hârtii. Modulul este o componentă; caseta în care intră este corpul de iluminat, iar acolo se cere înregistrarea BIS. Cine nu face diferența plătește în port o săptămână de corespondență.",
+    "sections": [
+     {
+      "h": "Modulul este piesă, caseta este corpul de iluminat",
+      "p": "Înregistrarea obligatorie a ministerului electronicii acoperă corpurile de iluminat conform IS 10322 partea 5 — încastrate, rutiere și stradale, proiectoare, lămpi de mână, ghirlande luminoase, de urgență — plus lămpile cu balast integrat conform IS 16102. Un modul gol de 12 sau 24 V este componentă și nu se înregistrează ca lampă; caseta asamblată în India se înregistrează. Dacă clientul vinde casete finite, marcajul stă pe casetă, iar modulul nostru trebuie să stea într-o construcție înregistrată. Stabiliți categoria înainte de comandă, nu în port."
+     },
+     {
+      "h": "230 V, 50 Hz: driverul duce cerința",
+      "p": "Modulele noastre funcționează la 12 sau 24 V DC. La alimentare 230 V 50 Hz, driverul din casetă este piesa care îndeplinește cerința de siguranță, iar o sursă de tensiune constantă clasa 2 se documentează mai ușor decât un modul direct la rețea. Două lucruri de fixat devreme: intervalul de intrare al driverului trebuie să suporte variațiile de tensiune din India, iar împământarea să corespundă practicii prizelor tip D sau M de pe șantier."
+     },
+     {
+      "h": "Taxe, IGST și disputa de clasificare",
+      "p": "Corpurile LED stau la HS 9405 42 00 cu 20% BCD plus 5% AIDC, iar IGST de 18% este deductibil ca taxă pe intrări dacă aveți înregistrare GST — deci este o chestiune de cash flow, nu de cost. Disputa începe la clasificare: există jurisprudență privind modulul LED importat ca piesă sau ca lampă. Declarați ce este marfa de fapt, păstrați fișa tehnică în dosar și cereți brokerului să confirme poziția înainte ca containerul să plece."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Modulele LED au nevoie de certificare BIS pentru a intra în India?",
+      "a": "Ca module, nu. Înregistrarea vizează categoriile de corpuri din IS 10322 partea 5 și lămpile cu balast integrat din IS 16102. Un modul de 12 sau 24 V este componentă; marcajul îl poartă caseta finită. Dacă cumpărătorul asamblează în India, înregistrarea este a lui."
+     },
+     {
+      "q": "Ce tensiune să comand pentru India?",
+      "a": "Module de 12 sau 24 V DC cu driver de 230 V 50 Hz în casetă. La 24 V curentul se înjumătățește pe trasee lungi, iar driverul este cel care trebuie să reziste variațiilor de tensiune și împământării locale."
+     },
+     {
+      "q": "Cât durează până la Nhava Sheva?",
+      "a": "18 până la 25 de zile port-port, apoi transport rutier spre interior. Adăugați o săptămână dacă brokerul vrea întâi o opinie de clasificare: mai ieftin decât o reținere."
+     },
+     {
+      "q": "IGST este un cost real?",
+      "a": "Pentru un importator cu GST este deductibil, deci capital de lucru, nu cost la destinație. BCD și AIDC nu sunt deductibile. Calculați caseta pe această bază."
+     }
+    ]
+   },
+   "he": {
+    "title": "מודולי LED ליצרני שלטים בהודו: מסלול BIS, 230V, 18–25 ימים",
+    "desc": "IS 10322 חלק 5 ורישום BIS חלים על גוף התאורה ולא על המודול החשוף; 230V 50Hz, 18–25 ימים לנאווה שבא, HS 9405 42 00, IGST לניכוי.",
+    "h1": "מודולי LED ביציקת הזרקה ומוטות לתיבות תאורה לשוק השלטים בהודו",
+    "lead": "בית מלאכה הודי לשלטים קונה לפי מחיר עד הבדיקה הראשונה, ואחריה לפי מסמכים. המודול הוא רכיב; התיבה שאליה הוא נכנס היא גוף התאורה, ושם נדרש רישום BIS. מי שאינו מבחין בקו הזה משלם בנמל שבוע של מכתבים.",
+    "sections": [
+     {
+      "h": "המודול הוא חלק, תיבת השלט היא גוף התאורה",
+      "p": "רישום החובה של משרד האלקטרוניקה חל על גופי תאורה לפי IS 10322 חלק 5 — שקועים, כביש ורחוב, פנסי הצפה, מנורות יד, שרשראות אור, חירום — וכן על מנורות עם שנק מקורי לפי IS 16102. מודול חשוף של 12 או 24 וולט הוא רכיב ואינו נרשם כגוף תאורה; התיבה שנבנית בהודו היא הנרשמת. אם הלקוח מוכר תיבות מוגמרות, הסימון נמצא על התיבה והמודול שלנו חייב לשבת במבנה רשום. הכריעו את הקטגוריה לפני ההזמנה, לא בנמל."
+     },
+     {
+      "h": "230V ו-50Hz: הספק הוא שנושא בדרישה",
+      "p": "המודולים שלנו עובדים ב-12 או 24 וולט DC. בהזנה של 230V 50Hz, הספק שבתוך התיבה הוא החלק שממלא את דרישת הבטיחות, וספק מתח קבוע Class 2 קל יותר לתיעוד ממודול שמחובר ישירות לרשת. שני דברים לקבע מוקדם: טווח הכניסה של הספק חייב לשאת את תנודות המתח בהודו, וההארקה חייבת להתאים לנהוג בשקעי טיפוס D או M באתר."
+     },
+     {
+      "h": "מכס, IGST והמחלוקת על הסיווג",
+      "p": "גופי תאורה LED נמצאים תחת HS 9405 42 00: מכס בסיס 20% ועוד AIDC 5%, ו-IGST של 18% ניתן לניכוי כמס תשומות אם יש רישום GST — כלומר זה עניין של תזרים ולא של עלות. המחלוקת מתחילה בסיווג: יש פסיקה בשאלה אם מודול LED מיובא הוא חלק או גוף תאורה. הצהירו מה הטובין באמת, שמרו את גיליון הנתונים בתיק היבוא, ובקשו מהעמלן לאשר את הסעיף לפני שהמכולה מפליגה."
+     }
+    ],
+    "faq": [
+     {
+      "q": "האם מודולי LED זקוקים לתעודת BIS כדי להיכנס להודו?",
+      "a": "כמודולים לא. הרישום חל על קטגוריות גופי התאורה ב-IS 10322 חלק 5 ועל מנורות עם שנק מקורי לפי IS 16102. מודול 12 או 24 וולט הוא רכיב; הסימון נמצא על התיבה המוגמרת. אם הקונה מרכיב בהודו, הרישום שלו."
+     },
+     {
+      "q": "איזה מתח להזמין להודו?",
+      "a": "מודולים של 12 או 24 וולט DC עם ספק 230V 50Hz בתיבה. ב-24 וולט הזרם נחצה בקווים ארוכים, והספק הוא זה שחייב לשאת תנודות מתח והארקה מקומית."
+     },
+     {
+      "q": "כמה זמן לנאווה שבא?",
+      "a": "18 עד 25 ימים מנמל לנמל, ואחר כך הובלה בכביש לפנים הארץ. הוסיפו שבוע אם העמלן רוצה קודם חוות דעת על הסיווג: זול יותר מעיכוב מכולה."
+     },
+     {
+      "q": "האם IGST הוא עלות אמיתית?",
+      "a": "ליבואן עם רישום GST הוא ניתן לניכוי, כלומר הון חוזר ולא עלות עד הבית. מכס הבסיס ו-AIDC אינם ניתנים לניכוי. תמחרו את התיבה בהתאם."
+     }
+    ]
+   },
+   "el": {
+    "title": "Μονάδες LED για ινδικά εργαστήρια πινακίδων: διαδρομή BIS, 230 V, 18–25 ημέρες",
+    "desc": "Το IS 10322 μέρος 5 και η καταχώριση BIS αφορούν το φωτιστικό, όχι τη γυμνή μονάδα· 230 V 50 Hz, 18–25 ημέρες στη Nhava Sheva, HS 9405 42 00, IGST εκπίπτει.",
+    "h1": "Μονάδες LED από έγχυση και μπάρες για φωτεινά κουτιά για την ινδική αγορά πινακίδων",
+    "lead": "Το ινδικό εργαστήριο πινακίδων αγοράζει με κριτήριο την τιμή μέχρι τον πρώτο έλεγχο και μετά με κριτήριο τα χαρτιά. Η μονάδα είναι εξάρτημα· το κουτί στο οποίο μπαίνει είναι το φωτιστικό, και εκεί ζητείται η καταχώριση BIS. Όποιος δεν ξεχωρίζει αυτή τη γραμμή πληρώνει στο λιμάνι μια εβδομάδα αλληλογραφίας.",
+    "sections": [
+     {
+      "h": "Η μονάδα είναι εξάρτημα, το κουτί είναι το φωτιστικό",
+      "p": "Η υποχρεωτική καταχώριση του υπουργείου ηλεκτρονικής καλύπτει φωτιστικά κατά IS 10322 μέρος 5 — χωνευτά, οδικά και δρόμου, προβολείς, φορητά, αλυσίδες φωτισμού, ασφαλείας — καθώς και λαμπτήρες με ενσωματωμένο ballast κατά IS 16102. Μια γυμνή μονάδα 12 ή 24 V είναι εξάρτημα και δεν καταχωρίζεται ως φωτιστικό· καταχωρίζεται το κουτί που συναρμολογείται στην Ινδία. Αν ο πελάτης σας πουλά έτοιμα κουτιά, η σήμανση είναι στο κουτί και η μονάδα μας πρέπει να βρίσκεται μέσα σε καταχωρισμένη κατασκευή. Καθορίστε την κατηγορία πριν από την παραγγελία, όχι στο λιμάνι."
+     },
+     {
+      "h": "230 V, 50 Hz: το τροφοδοτικό σηκώνει την απαίτηση",
+      "p": "Οι μονάδες μας λειτουργούν στα 12 ή 24 V DC. Με τροφοδοσία 230 V 50 Hz, το τροφοδοτικό μέσα στο κουτί είναι το μέρος που καλύπτει την απαίτηση ασφαλείας, και ένα σταθερής τάσης τροφοδοτικό κλάσης 2 τεκμηριώνεται ευκολότερα από μια μονάδα απευθείας στο δίκτυο. Δύο πράγματα να κλειδώσουν νωρίς: το εύρος εισόδου του τροφοδοτικού πρέπει να αντέχει τις ινδικές διακυμάνσεις τάσης, και η γείωση να ταιριάζει με την πρακτική πριζών τύπου D ή M στο έργο."
+     },
+     {
+      "h": "Δασμός, IGST και η διαφωνία ταξινόμησης",
+      "p": "Τα φωτιστικά LED βρίσκονται στη HS 9405 42 00 με 20% BCD και 5% AIDC, ενώ το IGST 18% εκπίπτει ως φόρος εισροών αν έχετε καταχώριση GST — άρα είναι ζήτημα ρευστότητας περισσότερο παρά κόστους. Η διαφωνία ξεκινά στην ταξινόμηση: υπάρχει νομολογία για το αν μια εισαγόμενη μονάδα LED είναι εξάρτημα ή φωτιστικό. Δηλώστε τι πραγματικά είναι το εμπόρευμα, κρατήστε το φύλλο δεδομένων στον φάκελο εισαγωγής και ζητήστε από τον εκτελωνιστή να επιβεβαιώσει τη θέση πριν αποπλεύσει το container."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Χρειάζονται οι μονάδες LED πιστοποίηση BIS για να μπουν στην Ινδία;",
+      "a": "Ως μονάδες όχι. Η καταχώριση αφορά τις κατηγορίες φωτιστικών του IS 10322 μέρος 5 και τους λαμπτήρες με ενσωματωμένο ballast του IS 16102. Μια μονάδα 12 ή 24 V είναι εξάρτημα· τη σήμανση τη φέρει το έτοιμο κουτί. Αν ο αγοραστής συναρμολογεί στην Ινδία, η καταχώριση είναι δική του."
+     },
+     {
+      "q": "Τι τάση να παραγγείλω για την Ινδία;",
+      "a": "Μονάδες 12 ή 24 V DC με τροφοδοτικό 230 V 50 Hz μέσα στο κουτί. Στα 24 V το ρεύμα μειώνεται στο μισό στις μεγάλες διαδρομές, και το τροφοδοτικό είναι αυτό που πρέπει να αντέχει διακυμάνσεις τάσης και την τοπική γείωση."
+     },
+     {
+      "q": "Πόσο διαρκεί μέχρι τη Nhava Sheva;",
+      "a": "18 έως 25 ημέρες από λιμάνι σε λιμάνι, έπειτα οδικώς στην ενδοχώρα. Προσθέστε μια εβδομάδα αν ο εκτελωνιστής θέλει πρώτα γνώμη ταξινόμησης: φθηνότερα από μια κράτηση."
+     },
+     {
+      "q": "Είναι το IGST πραγματικό κόστος;",
+      "a": "Για εισαγωγέα με καταχώριση GST εκπίπτει, άρα είναι κεφάλαιο κίνησης και όχι κόστος άφιξης. Το BCD και το AIDC δεν εκπίπτουν. Τιμολογήστε το κουτί με αυτή τη βάση."
+     }
+    ]
+   }
+  }
  }
 ]
