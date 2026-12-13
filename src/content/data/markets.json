@@ -9508,5 +9508,956 @@
     ]
    }
   }
+ },
+ {
+  "id": "vn",
+  "order": 11,
+  "slug": "vietnam",
+  "name": {
+   "en": "Vietnam",
+   "zh": "越南",
+   "zh-TW": "越南",
+   "ar": "فيتنام",
+   "es": "Vietnam",
+   "ru": "Вьетнам",
+   "de": "Vietnam",
+   "fr": "Viêt Nam",
+   "it": "Vietnam",
+   "ja": "ベトナム",
+   "ko": "베트남",
+   "pt": "Vietnã",
+   "vi": "Việt Nam",
+   "id": "Vietnam",
+   "th": "เวียดนาม",
+   "tr": "Vietnam",
+   "nl": "Vietnam",
+   "pl": "Wietnam",
+   "cs": "Vietnam",
+   "ro": "Vietnam",
+   "he": "וייטנאם",
+   "el": "Βιετνάμ",
+   "ms": "Vietnam",
+   "hi": "वियतनाम"
+  },
+  "currency": "VND",
+  "mains": "220 V · 50 Hz · Type A/C",
+  "certs": "QCVN 19:2025 · CR mark · energy label",
+  "transit": "8–14",
+  "ports": "Hải Phòng · Cát Lái",
+  "duty": "HS 9405 · VAT 10%",
+  "copy": {
+   "en": {
+    "title": "LED Modules for Vietnamese Sign Shops — QCVN 19, 220 V, 8–14 Days",
+    "desc": "220 V light boxes for Vietnam: QCVN 19:2025 conformance, CR-mark paperwork, Form E at zero duty, HS 9405, 10% VAT and 8–14 days to Hải Phòng or Cát Lái.",
+    "h1": "Injection LED modules and light box bars for Vietnamese sign makers",
+    "lead": "Since June 2026 the QCVN 19 file decides whether a container clears, and the light box that leaves your workshop is the product the importer registers. We supply the module reports; the registration stays with you.",
+    "sections": [
+     {
+      "h": "The QCVN 19:2025 file is the new gate",
+      "p": "QCVN 19:2025/BKHCN replaced the 2019 edition; most LED lighting came under it on 1 June 2026, and goods under HS 9405.11.99 have until 1 January 2027. The importer needs the CR mark, an energy-efficiency declaration to the Ministry of Industry and Trade and a PQIR registration — ask for the reports before the ship sails, not after it berths."
+     },
+     {
+      "h": "Form E, HS 9405 and 10% VAT",
+      "p": "Modules and their parts sit under HS 9405.41 and 9405.42. With a Form E certificate of origin the ACFTA rate is usually zero; without it the MFN rate is around 5%. VAT is 10% and reclaimable on a proper invoice. The invoice has to name the model exactly the way the customs entry does."
+     },
+     {
+      "h": "Eight to fourteen days, so order smaller and more often",
+      "p": "Sea freight from South China to Hải Phòng runs 8–14 days; by truck through Lạng Sơn it is 3–5 days door to door when the border is moving. A short cycle rewards two or three deliveries a season over one container, and 220 V at 50 Hz means the driver is the part you specify locally, not the module."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Do the modules themselves need a CR mark?",
+      "a": "The module is a component; what gets registered under QCVN 19:2025 is the luminaire or light box, and the importer holds that file. We hand over the module test reports, the RoHS declaration and a model list, so the code in your file matches the code on the invoice."
+     },
+     {
+      "q": "How long does Hải Phòng take?",
+      "a": "Eight to fourteen days port to port, plus two to four days of clearance and inland delivery. By truck through Lạng Sơn it is three to five days door to door while the border queue is short."
+     },
+     {
+      "q": "Can Form E remove the duty?",
+      "a": "For most lines under HS 9405, yes: ACFTA gives zero with a valid Form E. Without it you pay the MFN rate, around 5%. The 10% VAT is charged either way and reclaimed later."
+     },
+     {
+      "q": "What changes for a coastal climate?",
+      "a": "Humidity above 80% and salt air decide the sealing: fully potted modules, IP66 or IP67, silicone gaskets, stainless screws. We quote the driver at 220 V instead of shipping a 120 V unit with a converter."
+     }
+    ]
+   },
+   "zh": {
+    "title": "越南招牌厂用 LED 模组 — QCVN 19、220 V、8–14 天",
+    "desc": "面向越南的 220 V 灯箱方案：QCVN 19:2025 合规文件、CR 标志、Form E 零关税、HS 9405、10% 增值税，海运 8–14 天到海防或吉莱港。",
+    "h1": "注塑 LED 模组与灯箱灯条，供越南招牌与灯箱厂",
+    "lead": "2026 年 6 月起，决定货柜能不能清关的是 QCVN 19 那份文件；而你车间做出去的灯箱，才是进口方要去登记的产品。模组的测试报告我们出，登记归你。",
+    "sections": [
+     {
+      "h": "QCVN 19:2025 是新的那道门槛",
+      "p": "QCVN 19:2025/BKHCN 已取代 2019 版，多数 LED 照明产品自 2026 年 6 月 1 日起适用，HS 9405.11.99 项下的货物宽限到 2027 年 1 月 1 日。进口方要备齐 CR 标志、向工贸部提交能效符合性声明、并完成 PQIR 质量检验登记——这些要在开船前问清楚，不是到港后补。"
+     },
+     {
+      "h": "Form E、HS 9405 与 10% 增值税",
+      "p": "模组及其零件归在 HS 9405.41 与 9405.42。持 Form E 原产地证，中国—东盟自贸协定税率通常为零；没有 Form E 就按最惠国约 5% 缴。增值税 10%，取得合规发票可抵扣。发票上的型号写法必须和报关单一致，差一个字母都会被退单。"
+     },
+     {
+      "h": "8 到 14 天，所以宁可小批量多批次",
+      "p": "华南到海防海运 8–14 天；走友谊关陆运，口岸不堵时 3–5 天门到门。周期短，一个旺季分两三次发货往往比压一个整柜更稳。另外当地是 220 V/50 Hz，要按当地规格定驱动电源，而不是把 120 V 整机加个转换头。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "模组本身需要 CR 标志吗？",
+      "a": "模组是零部件，按 QCVN 19:2025 做登记的是整灯或灯箱，登记主体是进口方。我们提供模组的测试报告、RoHS 声明和型号清单，保证你那份文件上的型号与发票完全一致。"
+     },
+     {
+      "q": "到海防要多久？",
+      "a": "港到港 8–14 天，清关加内陆派送再 2–4 天。走友谊关陆运，口岸顺畅时门到门 3–5 天。旺季前建议留两周缓冲。"
+     },
+     {
+      "q": "Form E 能免掉关税吗？",
+      "a": "HS 9405 项下多数税目可以：持有效 Form E 按自贸协定零关税。没有 Form E 就按最惠国约 5% 缴；10% 增值税两种情形都要先缴，之后抵扣。"
+     },
+     {
+      "q": "沿海气候要改什么？",
+      "a": "湿度长期 80% 以上、空气带盐，密封是关键：全灌封模组、IP66 或 IP67、硅胶密封圈、不锈钢螺钉。电源按 220 V 单独报价，不建议发 120 V 整机再加转换器。"
+     }
+    ]
+   },
+   "zh-TW": {
+    "title": "越南招牌廠用 LED 模組 — QCVN 19、220 V、8–14 天",
+    "desc": "面向越南的 220 V 燈箱方案：QCVN 19:2025 合規文件、CR 標誌、Form E 零關稅、HS 9405、10% 營業稅，海運 8–14 天到海防或吉萊港。",
+    "h1": "射出成型 LED 模組與燈箱燈條，供越南招牌與燈箱廠",
+    "lead": "2026 年 6 月起，決定貨櫃能不能通關的是 QCVN 19 那份文件；而你廠裡做出來的燈箱，才是進口方要去登記的產品。模組的測試報告我們出，登記歸你。",
+    "sections": [
+     {
+      "h": "QCVN 19:2025 是新的那道門檻",
+      "p": "QCVN 19:2025/BKHCN 已取代 2019 版，多數 LED 照明產品自 2026 年 6 月 1 日起適用，HS 9405.11.99 項下的貨物寬限到 2027 年 1 月 1 日。進口方要備齊 CR 標誌、向工貿部提交能效符合性聲明、並完成 PQIR 品質檢驗登記——這些要在開船前問清楚，不是到港後補。"
+     },
+     {
+      "h": "Form E、HS 9405 與 10% 營業稅",
+      "p": "模組及其零件歸在 HS 9405.41 與 9405.42。持 Form E 原產地證明，中國—東協自貿協定稅率通常是零；沒有 Form E 就按最惠國約 5% 繳。營業稅 10%，取得合規發票可扣抵。發票上的型號寫法必須和報關單一致，差一個字母都會被退單。"
+     },
+     {
+      "h": "8 到 14 天，所以寧可小批量多批次",
+      "p": "華南到海防海運 8–14 天；走友誼關陸運，口岸不塞時 3–5 天門到門。週期短，一個旺季分兩三次出貨往往比壓一個整櫃更穩。另外當地是 220 V/50 Hz，要按當地規格定驅動電源，而不是把 120 V 整機加個轉接頭。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "模組本身需要 CR 標誌嗎？",
+      "a": "模組是零組件，按 QCVN 19:2025 做登記的是整燈或燈箱，登記主體是進口方。我們提供模組的測試報告、RoHS 聲明和型號清單，保證你那份文件上的型號與發票完全一致。"
+     },
+     {
+      "q": "到海防要多久？",
+      "a": "港到港 8–14 天，通關加內陸配送再 2–4 天。走友誼關陸運，口岸順暢時門到門 3–5 天。旺季前建議留兩週緩衝。"
+     },
+     {
+      "q": "Form E 能免掉關稅嗎？",
+      "a": "HS 9405 項下多數稅目可以：持有效 Form E 按自貿協定零關稅。沒有 Form E 就按最惠國約 5% 繳；10% 營業稅兩種情形都要先繳，之後扣抵。"
+     },
+     {
+      "q": "沿海氣候要改什麼？",
+      "a": "濕度長期 80% 以上、空氣帶鹽，密封是關鍵：全灌封模組、IP66 或 IP67、矽膠密封圈、不鏽鋼螺絲。電源按 220 V 單獨報價，不建議發 120 V 整機再加轉換器。"
+     }
+    ]
+   },
+   "ar": {
+    "title": "وحدات LED لمصانع اللوحات في فيتنام — QCVN 19، 220 فولت، 8–14 يومًا",
+    "desc": "صناديق إضاءة 220 فولت لفيتنام: مطابقة QCVN 19:2025، أوراق علامة CR، شهادة Form E بدون رسوم، HS 9405، ضريبة 10% ومدة 8–14 يومًا إلى هاي فونغ أو كات لاي.",
+    "h1": "وحدات LED بالحقن وقضبان صناديق الإضاءة لمصنّعي اللوحات في فيتنام",
+    "lead": "منذ حزيران 2026 أصبح ملف QCVN 19 هو ما يحدد إفراج الحاوية، وصندوق الإضاءة الذي يخرج من ورشتك هو المنتج الذي يسجّله المستورد. نحن نسلّم تقارير الوحدة، والتسجيل يبقى عليك.",
+    "sections": [
+     {
+      "h": "ملف QCVN 19:2025 هو البوابة الجديدة",
+      "p": "حلّ QCVN 19:2025/BKHCN محل إصدار 2019؛ ودخلت معظم منتجات إضاءة LED ضمنه في 1 حزيران 2026، أما البضائع تحت البند 9405.11.99 فلها مهلة إلى 1 كانون الثاني 2027. يحتاج المستورد علامة CR وإقرار كفاءة الطاقة أمام وزارة الصناعة والتجارة وتسجيل PQIR — اطلب التقارير قبل إبحار السفينة لا بعد رسوّها."
+     },
+     {
+      "h": "Form E وHS 9405 وضريبة 10%",
+      "p": "تقع الوحدات وأجزاؤها تحت البندين 9405.41 و9405.42. وبشهادة منشأ Form E تكون نسبة اتفاقية التجارة الحرة بين آسيان والصين صفرًا عادةً؛ وبدونها تُطبَّق نسبة الدولة الأولى بالرعاية نحو 5%. ضريبة القيمة المضافة 10% وقابلة للاسترداد بفاتورة صحيحة. ويجب أن يذكر اسم الطراز في الفاتورة كما هو في البيان الجمركي حرفًا بحرف."
+     },
+     {
+      "h": "ثمانية إلى أربعة عشر يومًا، فاطلب كميات أصغر ومرات أكثر",
+      "p": "الشحن البحري من جنوب الصين إلى هاي فونغ يستغرق 8–14 يومًا؛ وبالشاحنة عبر لانغ سون 3–5 أيام من الباب إلى الباب عندما يكون المعبر سالكًا. الدورة القصيرة تجعل تسليمين أو ثلاثة في الموسم أفضل من حاوية واحدة، وجهد 220 فولت بتردد 50 هرتز يعني أن المشغّل هو ما تحدده محليًا لا الوحدة."
+     }
+    ],
+    "faq": [
+     {
+      "q": "هل تحتاج الوحدات نفسها علامة CR؟",
+      "a": "الوحدة مكوّن؛ والذي يُسجَّل بموجب QCVN 19:2025 هو وحدة الإضاءة أو صندوق الإضاءة، والملف باسم المستورد. نسلّمك تقارير اختبار الوحدة وإقرار RoHS وقائمة الطرازات، ليكون الرمز في ملفك مطابقًا للفاتورة."
+     },
+     {
+      "q": "كم تستغرق الرحلة إلى هاي فونغ؟",
+      "a": "من ميناء إلى ميناء 8–14 يومًا، يضاف إليها يومان إلى أربعة أيام للتخليص والتسليم الداخلي. وبالشاحنة عبر لانغ سون 3–5 أيام من الباب إلى الباب حين لا يكون المعبر مزدحمًا."
+     },
+     {
+      "q": "هل تلغي Form E الرسوم؟",
+      "a": "لمعظم بنود HS 9405 نعم: اتفاقية آسيان–الصين تمنح صفرًا بشهادة Form E سارية. وبدونها تُدفع نسبة الدولة الأولى بالرعاية نحو 5%. وضريبة 10% تُحتسب في الحالتين ثم تُسترد."
+     },
+     {
+      "q": "ما الذي يتغيّر في مناخ ساحلي؟",
+      "a": "الرطوبة فوق 80% والهواء المالح يحكمان الإحكام: وحدات مغلّفة كليًا، IP66 أو IP67، حلقات سيليكون، وبراغي ستانلس. ونسعّر المشغّل على 220 فولت بدل شحن وحدة 120 فولت مع محوّل."
+     }
+    ]
+   },
+   "es": {
+    "title": "Módulos LED para rótulos en Vietnam — QCVN 19, 220 V, 8–14 días",
+    "desc": "Cajas de luz a 220 V para Vietnam: conformidad QCVN 19:2025, trámite de la marca CR, Form E sin arancel, HS 9405, IVA del 10% y 8–14 días a Hải Phòng o Cát Lái.",
+    "h1": "Módulos LED inyectados y barras para cajas de luz, para rótulos en Vietnam",
+    "lead": "Desde junio de 2026 el expediente QCVN 19 decide si un contenedor despacha, y la caja de luz que sale de tu taller es el producto que registra el importador. Nosotros entregamos los informes del módulo; el registro queda de tu lado.",
+    "sections": [
+     {
+      "h": "El expediente QCVN 19:2025 es la nueva puerta",
+      "p": "La QCVN 19:2025/BKHCN sustituyó a la edición de 2019; la mayor parte de la iluminación LED quedó sujeta desde el 1 de junio de 2026, y los productos del código 9405.11.99 tienen hasta el 1 de enero de 2027. El importador necesita la marca CR, la declaración de eficiencia energética ante el Ministerio de Industria y Comercio y el registro PQIR: pide los informes antes de que zarpe el barco, no cuando atraque."
+     },
+     {
+      "h": "Form E, HS 9405 e IVA del 10%",
+      "p": "Los módulos y sus partes se clasifican en 9405.41 y 9405.42. Con un certificado de origen Form E el tipo del tratado ACFTA suele ser cero; sin él se paga el tipo NMF, en torno al 5%. El IVA es del 10% y se recupera con factura en regla. La factura debe nombrar el modelo igual que la declaración aduanera, letra por letra."
+     },
+     {
+      "h": "Ocho a catorce días: mejor pedidos pequeños y frecuentes",
+      "p": "El flete marítimo del sur de China a Hải Phòng tarda 8–14 días; por camión vía Lạng Sơn son 3–5 días puerta a puerta cuando la frontera fluye. Un ciclo corto premia dos o tres entregas por temporada antes que un contenedor completo, y 220 V a 50 Hz significa que el driver es la pieza que se especifica en destino, no el módulo."
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿Los módulos necesitan marca CR?",
+      "a": "El módulo es un componente; lo que se registra bajo QCVN 19:2025 es la luminaria o la caja de luz, y el expediente lo tiene el importador. Entregamos los informes del módulo, la declaración RoHS y una lista de modelos, para que el código de tu expediente coincida con la factura."
+     },
+     {
+      "q": "¿Cuánto tarda Hải Phòng?",
+      "a": "De puerto a puerto, 8–14 días, más dos a cuatro días de despacho y reparto interior. Por camión vía Lạng Sơn, tres a cinco días puerta a puerta cuando no hay cola en la frontera."
+     },
+     {
+      "q": "¿El Form E elimina el arancel?",
+      "a": "En la mayoría de partidas del HS 9405 sí: el ACFTA aplica cero con un Form E válido. Sin él se paga el tipo NMF, cerca del 5%. El IVA del 10% se cobra en ambos casos y se recupera después."
+     },
+     {
+      "q": "¿Qué cambia en un clima costero?",
+      "a": "La humedad por encima del 80% y la sal en el aire mandan en el sellado: módulos totalmente encapsulados, IP66 o IP67, juntas de silicona y tornillos inoxidables. Cotizamos el driver a 220 V en lugar de enviar un equipo de 120 V con convertidor."
+     }
+    ]
+   },
+   "ru": {
+    "title": "LED-модули для вывесок Вьетнама — QCVN 19, 220 В, 8–14 дней",
+    "desc": "Световые короба на 220 В для Вьетнама: соответствие QCVN 19:2025, документы на знак CR, Form E без пошлины, HS 9405, НДС 10% и 8–14 дней до Хайфона или Катлая.",
+    "h1": "Литые LED-модули и планки для световых коробов — для производителей вывесок во Вьетнаме",
+    "lead": "С июня 2026 года судьбу контейнера решает dossier по QCVN 19, а короб, который выходит из вашего цеха, — это и есть изделие, которое регистрирует импортёр. Протоколы на модуль даём мы, регистрация остаётся за вами.",
+    "sections": [
+     {
+      "h": "QCVN 19:2025 — новые ворота",
+      "p": "QCVN 19:2025/BKHCN заменил редакцию 2019 года: большая часть светотехники перешла под него с 1 июня 2026 года, а товары по коду 9405.11.99 — с 1 января 2027 года. Импортёру нужны знак CR, декларация энергоэффективности в Министерство промышленности и торговли и регистрация PQIR. Запрашивайте протоколы до отхода судна, а не после швартовки."
+     },
+     {
+      "h": "Form E, HS 9405 и НДС 10%",
+      "p": "Модули и их части классифицируются по 9405.41 и 9405.42. С сертификатом происхождения Form E ставка по соглашению ACEAH—Китай обычно нулевая; без него действует ставка РНБ около 5%. НДС 10% возвращается при корректном счёте. Модель в счёте должна совпадать с декларацией буква в букву."
+     },
+     {
+      "h": "Восемь–четырнадцать дней: лучше мельче и чаще",
+      "p": "Море из Южного Китая до Хайфона — 8–14 дней; автотранспортом через Лангшон 3–5 дней «от двери до двери», если граница не стоит. Короткий цикл выгоднее двух-трёх поставок за сезон, чем один полный контейнер, а 220 В / 50 Гц означают, что драйвер подбирается на месте, а не модуль."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Нужен ли знак CR самому модулю?",
+      "a": "Модуль — комплектующее; по QCVN 19:2025 регистрируется светильник или короб, и dossier держит импортёр. Мы передаём протоколы модуля, декларацию RoHS и список моделей, чтобы код в вашем dossier совпадал со счётом."
+     },
+     {
+      "q": "Сколько идти до Хайфона?",
+      "a": "От порта до порта 8–14 дней, плюс два–четыре дня на оформление и доставку вглубь страны. Автотранспортом через Лангшон — 3–5 дней «от двери до двери», когда на границе нет очереди."
+     },
+     {
+      "q": "Снимает ли Form E пошлину?",
+      "a": "Для большинства позиций HS 9405 да: по ACEAH—Китай с действующим Form E ставка ноль. Без него платится РНБ, около 5%. НДС 10% начисляется в обоих случаях и затем возвращается."
+     },
+     {
+      "q": "Что менять для приморского климата?",
+      "a": "Влажность выше 80% и морской воздух решают герметизацию: полностью залитые модули, IP66 или IP67, силиконовые прокладки, нержавеющий крепёж. Драйвер мы считаем на 220 В, а не отправляем блок на 120 В с преобразователем."
+     }
+    ]
+   },
+   "de": {
+    "title": "LED-Module für vietnamesische Schilderhersteller — QCVN 19, 220 V, 8–14 Tage",
+    "desc": "220-V-Leuchtkästen für Vietnam: Konformität nach QCVN 19:2025, Unterlagen für das CR-Zeichen, Form E ohne Zoll, HS 9405, 10% USt. und 8–14 Tage nach Hải Phòng oder Cát Lái.",
+    "h1": "Spritzgegossene LED-Module und Leuchtkastenleisten für vietnamesische Schilderhersteller",
+    "lead": "Seit Juni 2026 entscheidet die QCVN-19-Akte, ob ein Container freigegeben wird, und der Leuchtkasten aus Ihrer Werkstatt ist das Produkt, das der Importeur registriert. Die Modulberichte liefern wir, die Registrierung bleibt bei Ihnen.",
+    "sections": [
+     {
+      "h": "Die Akte QCVN 19:2025 ist das neue Tor",
+      "p": "QCVN 19:2025/BKHCN ersetzt die Ausgabe von 2019; der größte Teil der LED-Beleuchtung fällt seit 1. Juni 2026 darunter, Waren der Position 9405.11.99 erst ab 1. Januar 2027. Der Importeur braucht das CR-Zeichen, eine Energieeffizienzerklärung beim Industrieministerium und eine PQIR-Registrierung — fragen Sie die Berichte ab, bevor das Schiff ablegt, nicht wenn es festmacht."
+     },
+     {
+      "h": "Form E, HS 9405 und 10% USt.",
+      "p": "Module und ihre Teile liegen unter 9405.41 und 9405.42. Mit Form E-Ursprungsnachweis ist der ACFTA-Satz in der Regel null; ohne ihn gilt der MFN-Satz von rund 5%. Die USt. beträgt 10% und ist mit ordentlicher Rechnung erstattbar. Die Rechnung muss das Modell genauso nennen wie die Zollanmeldung — Buchstabe für Buchstabe."
+     },
+     {
+      "h": "Acht bis vierzehn Tage: lieber kleiner und öfter",
+      "p": "Seefracht von Südchina nach Hải Phòng dauert 8–14 Tage; per Lkw über Lạng Sơn sind es 3–5 Tage Tür zu Tür, solange die Grenze läuft. Kurze Zyklen sprechen für zwei bis drei Lieferungen pro Saison statt eines vollen Containers, und 220 V bei 50 Hz heißt: Das Netzteil wird vor Ort festgelegt, nicht das Modul."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Braucht das Modul selbst ein CR-Zeichen?",
+      "a": "Das Modul ist ein Bauteil; nach QCVN 19:2025 wird die Leuchte oder der Leuchtkasten registriert, und die Akte hält der Importeur. Wir liefern Modulberichte, RoHS-Erklärung und Modellliste, damit der Code in Ihrer Akte zur Rechnung passt."
+     },
+     {
+      "q": "Wie lange dauert Hải Phòng?",
+      "a": "Acht bis vierzehn Tage Hafen zu Hafen, dazu zwei bis vier Tage Verzollung und Inlandszustellung. Per Lkw über Lạng Sơn drei bis fünf Tage Tür zu Tür, wenn an der Grenze keine Schlange steht."
+     },
+     {
+      "q": "Nimmt Form E den Zoll weg?",
+      "a": "Für die meisten Positionen unter HS 9405 ja: ACFTA gibt null mit gültigem Form E. Ohne Form E zahlen Sie den MFN-Satz von etwa 5%. Die 10% USt. fallen in beiden Fällen an und werden später erstattet."
+     },
+     {
+      "q": "Was ändert sich im Küstenklima?",
+      "a": "Über 80% Luftfeuchte und Salz entscheiden über die Abdichtung: vollvergossene Module, IP66 oder IP67, Silikondichtungen, Edelstahlschrauben. Das Netzteil kalkulieren wir auf 220 V, statt ein 120-V-Gerät mit Konverter zu schicken."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Modules LED pour enseignistes au Vietnam — QCVN 19, 220 V, 8–14 jours",
+    "desc": "Caissons lumineux 220 V pour le Vietnam : conformité QCVN 19:2025, dossier de la marque CR, Form E en franchise, HS 9405, TVA 10% et 8–14 jours vers Hải Phòng ou Cát Lái.",
+    "h1": "Modules LED injectés et barres pour caissons lumineux, pour les enseignistes vietnamiens",
+    "lead": "Depuis juin 2026, c’est le dossier QCVN 19 qui décide si un conteneur passe, et le caisson qui sort de votre atelier est le produit que l’importateur enregistre. Nous fournissons les rapports du module, l’enregistrement reste chez vous.",
+    "sections": [
+     {
+      "h": "Le dossier QCVN 19:2025 est la nouvelle porte",
+      "p": "La QCVN 19:2025/BKHCN remplace l’édition 2019 ; l’essentiel de l’éclairage LED y est soumis depuis le 1er juin 2026, et les marchandises du code 9405.11.99 ont jusqu’au 1er janvier 2027. L’importateur doit réunir la marque CR, la déclaration d’efficacité énergétique auprès du ministère de l’Industrie et du Commerce et l’enregistrement PQIR : demandez les rapports avant que le navire appareille, pas à quai."
+     },
+     {
+      "h": "Form E, HS 9405 et TVA à 10%",
+      "p": "Les modules et leurs pièces relèvent des positions 9405.41 et 9405.42. Avec un certificat d’origine Form E, le taux ACFTA est généralement nul ; sans lui, c’est le taux NPF, environ 5%. La TVA est de 10% et récupérable sur facture en règle. La facture doit nommer le modèle exactement comme la déclaration en douane, lettre pour lettre."
+     },
+     {
+      "h": "Huit à quatorze jours : mieux vaut plus petit et plus souvent",
+      "p": "Le maritime du sud de la Chine à Hải Phòng prend 8 à 14 jours ; par camion via Lạng Sơn, comptez 3 à 5 jours porte à porte quand la frontière circule. Un cycle court récompense deux ou trois livraisons par saison plutôt qu’un conteneur complet, et le 220 V à 50 Hz signifie que le driver se choisit sur place, pas le module."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Le module lui-même doit-il porter la marque CR ?",
+      "a": "Le module est un composant ; ce qui s’enregistre au titre de la QCVN 19:2025, c’est le luminaire ou le caisson, et le dossier est tenu par l’importateur. Nous remettons les rapports du module, la déclaration RoHS et la liste des modèles, pour que le code de votre dossier corresponde à la facture."
+     },
+     {
+      "q": "Combien de temps jusqu’à Hải Phòng ?",
+      "a": "De port à port, 8 à 14 jours, plus deux à quatre jours de dédouanement et de livraison intérieure. Par camion via Lạng Sơn, trois à cinq jours porte à porte quand il n’y a pas d’attente à la frontière."
+     },
+     {
+      "q": "Le Form E supprime-t-il les droits ?",
+      "a": "Pour la plupart des lignes du HS 9405, oui : l’ACFTA donne zéro avec un Form E valide. Sans lui, vous payez le taux NPF, autour de 5%. La TVA de 10% s’applique dans les deux cas et se récupère ensuite."
+     },
+     {
+      "q": "Que change un climat côtier ?",
+      "a": "Une humidité au-dessus de 80% et l’air salin décident de l’étanchéité : modules entièrement coulés, IP66 ou IP67, joints silicone, vis inox. Nous chiffrons le driver en 220 V plutôt que d’expédier un bloc 120 V avec un convertisseur."
+     }
+    ]
+   },
+   "it": {
+    "title": "Moduli LED per insegne in Vietnam — QCVN 19, 220 V, 8–14 giorni",
+    "desc": "Casse luminose a 220 V per il Vietnam: conformità QCVN 19:2025, pratiche per il marchio CR, Form E in esenzione, HS 9405, IVA 10% e 8–14 giorni a Hải Phòng o Cát Lái.",
+    "h1": "Moduli LED a iniezione e barre per casse luminose, per gli insegnisti vietnamiti",
+    "lead": "Da giugno 2026 è il fascicolo QCVN 19 a decidere se un container passa, e la cassa luminosa che esce dalla tua officina è il prodotto che l’importatore registra. I rapporti del modulo li forniamo noi, la registrazione resta a te.",
+    "sections": [
+     {
+      "h": "Il fascicolo QCVN 19:2025 è la nuova porta",
+      "p": "La QCVN 19:2025/BKHCN sostituisce l’edizione 2019: gran parte dell’illuminazione LED vi rientra dal 1° giugno 2026, mentre le merci del codice 9405.11.99 hanno tempo fino al 1° gennaio 2027. L’importatore deve avere il marchio CR, la dichiarazione di efficienza energetica al Ministero dell’Industria e del Commercio e la registrazione PQIR: chiedi i rapporti prima che la nave salpi, non quando attracca."
+     },
+     {
+      "h": "Form E, HS 9405 e IVA al 10%",
+      "p": "I moduli e le loro parti rientrano nelle voci 9405.41 e 9405.42. Con un certificato di origine Form E l’aliquota ACFTA è di norma zero; senza, si paga l’aliquota NPF, intorno al 5%. L’IVA è al 10% e si recupera con fattura regolare. La fattura deve indicare il modello esattamente come la dichiarazione doganale, lettera per lettera."
+     },
+     {
+      "h": "Otto-quattordici giorni: meglio più piccolo e più spesso",
+      "p": "Il marittimo dal sud della Cina a Hải Phòng richiede 8–14 giorni; su gomma via Lạng Sơn sono 3–5 giorni porta a porta quando la frontiera scorre. Un ciclo breve premia due o tre consegne a stagione invece di un container pieno, e il 220 V a 50 Hz significa che l’alimentatore si sceglie in loco, non il modulo."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Il modulo deve avere il marchio CR?",
+      "a": "Il modulo è un componente; ai sensi della QCVN 19:2025 si registra l’apparecchio o la cassa luminosa, e il fascicolo è dell’importatore. Consegniamo i rapporti del modulo, la dichiarazione RoHS e la lista dei modelli, così il codice nel tuo fascicolo coincide con la fattura."
+     },
+     {
+      "q": "Quanto ci vuole per Hải Phòng?",
+      "a": "Da porto a porto 8–14 giorni, più due o quattro giorni di sdoganamento e consegna interna. Su gomma via Lạng Sơn, tre-cinque giorni porta a porta quando non c’è coda alla frontiera."
+     },
+     {
+      "q": "Il Form E elimina il dazio?",
+      "a": "Per la maggior parte delle voci HS 9405 sì: l’ACFTA applica zero con un Form E valido. Senza, si paga l’aliquota NPF, circa 5%. L’IVA al 10% si versa in entrambi i casi e poi si recupera."
+     },
+     {
+      "q": "Cosa cambia in clima costiero?",
+      "a": "Umidità oltre l’80% e aria salmastra decidono la tenuta: moduli completamente incapsulati, IP66 o IP67, guarnizioni in silicone, viti inox. L’alimentatore lo quotiamo a 220 V invece di spedire un blocco a 120 V con convertitore."
+     }
+    ]
+   },
+   "ja": {
+    "title": "ベトナムの看板工場向け LED モジュール — QCVN 19、220 V、8〜14 日",
+    "desc": "ベトナム向け 220 V 灯箱：QCVN 19:2025 適合、CR マークの書類、Form E で関税ゼロ、HS 9405、付加価値税 10%、ハイフォン／カットライまで 8〜14 日。",
+    "h1": "ベトナムの看板・灯箱メーカー向け 射出成型 LED モジュールと灯箱バー",
+    "lead": "2026 年 6 月以降、コンテナが通関できるかを決めるのは QCVN 19 の書類です。そして、あなたの工場から出る灯箱こそが輸入者が登録する製品です。モジュールの試験報告書は当方が出し、登録はそちらに残ります。",
+    "sections": [
+     {
+      "h": "QCVN 19:2025 が新しい関門",
+      "p": "QCVN 19:2025/BKHCN は 2019 年版を置き換えました。大半の LED 照明は 2026 年 6 月 1 日から対象、HS 9405.11.99 の品目は 2027 年 1 月 1 日まで猶予があります。輸入者には CR マーク、商工省への省エネ適合宣言、PQIR の品質検査登録が必要です。船が出る前に報告書を揃えてください。入港後に探しても間に合いません。"
+     },
+     {
+      "h": "Form E、HS 9405、付加価値税 10%",
+      "p": "モジュールとその部品は HS 9405.41／9405.42 に分類されます。Form E（原産地証明）があれば ACFTA 税率は通常ゼロ、なければ最恵国税率で 5% 前後です。付加価値税は 10% で、適正な請求書があれば控除できます。請求書の型番は通関申告と一字一句揃えてください。"
+     },
+     {
+      "h": "8〜14 日だから、少量を何度も",
+      "p": "中国南部からハイフォンまでは海上 8〜14 日、ランノン経由のトラックなら国境が空いていれば戸口から 3〜5 日です。サイクルが短いので、1 本のコンテナを抱えるより、季節ごとに 2〜3 回に分けたほうが安定します。220 V／50 Hz ということは、電源は現地仕様で選ぶべきで、120 V の機器に変換器を足す話ではありません。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "モジュール自体に CR マークは要りますか？",
+      "a": "モジュールは部品です。QCVN 19:2025 で登録されるのは灯具または灯箱で、書類を持つのは輸入者です。当方はモジュールの試験報告書、RoHS 宣言、型番リストを渡しますので、書類の型番と請求書が一致します。"
+     },
+     {
+      "q": "ハイフォンまでどのくらい？",
+      "a": "港から港まで 8〜14 日、通関と内陸配送に 2〜4 日。ランノン経由のトラックなら、国境の渋滞がなければ戸口から戸口まで 3〜5 日です。"
+     },
+     {
+      "q": "Form E で関税はなくなりますか？",
+      "a": "HS 9405 のほとんどの品目でゼロになります。有効な Form E があれば ACFTA 税率が適用されます。なければ最恵国税率の約 5%。付加価値税 10% はどちらでも発生し、後で控除されます。"
+     },
+     {
+      "q": "海沿いの気候では何を変えますか？",
+      "a": "湿度 80% 超と塩分が密封を決めます。完全封止のモジュール、IP66 か IP67、シリコンガスケット、ステンレスねじ。電源は 220 V で見積もり、120 V の機器に変換器を付けて送ることはしません。"
+     }
+    ]
+   },
+   "ko": {
+    "title": "베트남 간판 업체용 LED 모듈 — QCVN 19, 220 V, 8~14일",
+    "desc": "베트남용 220 V 라이트박스: QCVN 19:2025 적합, CR 마크 서류, Form E 무관세, HS 9405, 부가세 10%, 하이퐁·깟라이까지 8~14일.",
+    "h1": "베트남 간판·라이트박스 제조사를 위한 사출 LED 모듈과 라이트박스 바",
+    "lead": "2026년 6월부터 컨테이너 통관 여부를 가르는 것은 QCVN 19 서류입니다. 그리고 작업장에서 나가는 라이트박스가 바로 수입자가 등록하는 제품입니다. 모듈 시험 성적서는 저희가 드리고, 등록은 수입자 쪽에 남습니다.",
+    "sections": [
+     {
+      "h": "QCVN 19:2025가 새로운 관문",
+      "p": "QCVN 19:2025/BKHCN이 2019년판을 대체했습니다. 대부분의 LED 조명이 2026년 6월 1일부터 적용되고, HS 9405.11.99 품목은 2027년 1월 1일까지 유예됩니다. 수입자는 CR 마크, 산업통상부 에너지효율 적합 선언, PQIR 품질검사 등록을 갖춰야 합니다. 배가 출항하기 전에 성적서를 요청하세요. 입항 후에는 늦습니다."
+     },
+     {
+      "h": "Form E, HS 9405, 부가세 10%",
+      "p": "모듈과 부품은 HS 9405.41·9405.42에 분류됩니다. Form E 원산지증명이 있으면 ACFTA 세율이 보통 0%, 없으면 최혜국 세율로 5% 안팎입니다. 부가세는 10%이며 적법한 세금계산서로 환급받습니다. 송장의 모델명은 통관 신고서와 한 글자도 다르면 안 됩니다."
+     },
+     {
+      "h": "8~14일이니 소량으로 자주",
+      "p": "중국 남부에서 하이퐁까지 해상 8~14일, 라인선 국경을 넘는 트럭은 국경이 밀리지 않으면 도어투도어 3~5일입니다. 주기가 짧으니 컨테이너 한 대를 쌓아두기보다 시즌에 두세 번 나눠 보내는 편이 안정적입니다. 220 V·50 Hz라는 것은 전원장치를 현지 규격으로 정해야 한다는 뜻이고, 120 V 제품에 변환기를 붙이는 방식이 아닙니다."
+     }
+    ],
+    "faq": [
+     {
+      "q": "모듈 자체에 CR 마크가 필요한가요?",
+      "a": "모듈은 부품입니다. QCVN 19:2025로 등록되는 것은 등기구나 라이트박스이고 서류 보관 주체는 수입자입니다. 저희는 모듈 시험 성적서, RoHS 선언, 모델 목록을 드려 서류상 모델명이 송장과 일치하게 합니다."
+     },
+     {
+      "q": "하이퐁까지 얼마나 걸리나요?",
+      "a": "항구에서 항구까지 8~14일, 통관과 내륙 배송에 2~4일이 더 걸립니다. 라인선 경유 트럭은 국경 대기가 없으면 도어투도어 3~5일입니다."
+     },
+     {
+      "q": "Form E로 관세가 없어지나요?",
+      "a": "HS 9405 대부분 품목은 그렇습니다. 유효한 Form E가 있으면 ACFTA 세율 0%입니다. 없으면 최혜국 세율 약 5%를 냅니다. 부가세 10%는 어느 경우든 부과되고 나중에 환급됩니다."
+     },
+     {
+      "q": "해안 기후에서는 무엇을 바꾸나요?",
+      "a": "습도 80% 이상과 염분이 밀봉을 결정합니다. 완전 몰딩 모듈, IP66 또는 IP67, 실리콘 개스킷, 스테인리스 나사를 씁니다. 전원장치는 220 V로 견적하며 120 V 제품에 변환기를 붙여 보내지 않습니다."
+     }
+    ]
+   },
+   "pt": {
+    "title": "Módulos LED para letreiros no Vietnã — QCVN 19, 220 V, 8–14 dias",
+    "desc": "Caixas de luz em 220 V para o Vietnã: conformidade QCVN 19:2025, documentação da marca CR, Form E sem imposto, HS 9405, IVA de 10% e 8–14 dias até Hải Phòng ou Cát Lái.",
+    "h1": "Módulos LED injetados e barras para caixas de luz, para fabricantes de letreiros no Vietnã",
+    "lead": "Desde junho de 2026 é o dossiê QCVN 19 que decide se um contêiner é liberado, e a caixa de luz que sai da sua oficina é o produto que o importador registra. Os laudos do módulo nós entregamos; o registro fica com você.",
+    "sections": [
+     {
+      "h": "O dossiê QCVN 19:2025 é o novo portão",
+      "p": "A QCVN 19:2025/BKHCN substituiu a edição de 2019; a maior parte da iluminação LED passou a ser abrangida em 1º de junho de 2026, e os produtos do código 9405.11.99 têm até 1º de janeiro de 2027. O importador precisa da marca CR, da declaração de eficiência energética no Ministério da Indústria e Comércio e do registro PQIR — peça os laudos antes de o navio zarpar, não quando ele atracar."
+     },
+     {
+      "h": "Form E, HS 9405 e IVA de 10%",
+      "p": "Os módulos e suas peças ficam nas posições 9405.41 e 9405.42. Com certificado de origem Form E a alíquota do ACFTA costuma ser zero; sem ele, aplica-se a alíquota NMF, em torno de 5%. O IVA é de 10% e é recuperável com nota fiscal regular. A nota precisa nomear o modelo exatamente como a declaração aduaneira, letra por letra."
+     },
+     {
+      "h": "Oito a quatorze dias: peça menor e mais vezes",
+      "p": "O marítimo do sul da China a Hải Phòng leva 8 a 14 dias; por caminhão via Lạng Sơn são 3 a 5 dias porta a porta quando a fronteira anda. Ciclo curto favorece duas ou três entregas por temporada em vez de um contêiner cheio, e 220 V a 50 Hz significa que o driver é a peça especificada no destino, não o módulo."
+     }
+    ],
+    "faq": [
+     {
+      "q": "O módulo em si precisa da marca CR?",
+      "a": "O módulo é componente; o que se registra sob a QCVN 19:2025 é a luminária ou a caixa de luz, e o dossiê é do importador. Entregamos os laudos do módulo, a declaração RoHS e a lista de modelos, para o código do seu dossiê bater com a nota fiscal."
+     },
+     {
+      "q": "Quanto tempo até Hải Phòng?",
+      "a": "De porto a porto, 8 a 14 dias, mais dois a quatro dias de desembaraço e entrega no interior. Por caminhão via Lạng Sơn, três a cinco dias porta a porta quando não há fila na fronteira."
+     },
+     {
+      "q": "O Form E elimina o imposto de importação?",
+      "a": "Para a maioria das posições do HS 9405, sim: o ACFTA dá zero com Form E válido. Sem ele, paga-se a alíquota NMF, perto de 5%. O IVA de 10% incide nos dois casos e é recuperado depois."
+     },
+     {
+      "q": "O que muda em clima litorâneo?",
+      "a": "Umidade acima de 80% e ar salgado mandam na vedação: módulos totalmente encapsulados, IP66 ou IP67, gaxetas de silicone, parafusos inox. Cotamos o driver em 220 V em vez de embarcar um conjunto de 120 V com conversor."
+     }
+    ]
+   },
+   "vi": {
+    "title": "Module LED cho xưởng biển hiệu Việt Nam — QCVN 19, 220 V, 8–14 ngày",
+    "desc": "Hộp đèn 220 V cho thị trường Việt Nam: hợp quy QCVN 19:2025, hồ sơ dấu CR, Form E thuế 0%, HS 9405, VAT 10% và 8–14 ngày tới Hải Phòng hoặc Cát Lái.",
+    "h1": "Module LED đúc và thanh hộp đèn cho xưởng biển hiệu Việt Nam",
+    "lead": "Từ tháng 6/2026, hồ sơ QCVN 19 là thứ quyết định container có thông quan hay không, còn chiếc hộp đèn xuất xưởng của bạn mới là sản phẩm mà nhà nhập khẩu đăng ký. Báo cáo thử nghiệm module do chúng tôi cấp, phần đăng ký thuộc về bạn.",
+    "sections": [
+     {
+      "h": "QCVN 19:2025 là cửa mới",
+      "p": "QCVN 19:2025/BKHCN thay thế bản 2019; phần lớn đèn LED thuộc diện áp dụng từ 1/6/2026, riêng hàng thuộc mã HS 9405.11.99 được lùi tới 1/1/2027. Nhà nhập khẩu cần dấu CR, bản công bố hiệu suất năng lượng gửi Bộ Công Thương và đăng ký PQIR. Hãy yêu cầu báo cáo trước khi tàu chạy, đừng đợi tàu cập cảng."
+     },
+     {
+      "h": "Form E, HS 9405 và VAT 10%",
+      "p": "Module và linh kiện thuộc nhóm 9405.41 và 9405.42. Có Form E thì thuế ACFTA thường bằng 0; không có thì áp mức MFN khoảng 5%. VAT 10% được khấu trừ nếu hóa đơn hợp lệ. Tên model trên hóa đơn phải trùng với tờ khai hải quan, sai một chữ là bị trả hồ sơ."
+     },
+     {
+      "h": "8 đến 14 ngày, nên đặt lô nhỏ và nhiều lần",
+      "p": "Đường biển từ Nam Trung Quốc tới Hải Phòng mất 8–14 ngày; đi đường bộ qua Lạng Sơn là 3–5 ngày cửa tới cửa khi cửa khẩu thông. Chu kỳ ngắn nên chia hai ba chuyến mỗi mùa sẽ ổn hơn dồn một container, và 220 V/50 Hz nghĩa là bộ nguồn được chọn theo tiêu chuẩn tại chỗ, không phải gắn thêm bộ chuyển cho máy 120 V."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Bản thân module có cần dấu CR không?",
+      "a": "Module là linh kiện; đối tượng đăng ký theo QCVN 19:2025 là bộ đèn hoặc hộp đèn, và hồ sơ do nhà nhập khẩu giữ. Chúng tôi cấp báo cáo thử nghiệm module, bản công bố RoHS và danh sách model để mã trong hồ sơ khớp với hóa đơn."
+     },
+     {
+      "q": "Tới Hải Phòng mất bao lâu?",
+      "a": "Cảng tới cảng 8–14 ngày, thêm 2–4 ngày thông quan và giao nội địa. Đi đường bộ qua Lạng Sơn, 3–5 ngày cửa tới cửa khi cửa khẩu không ùn."
+     },
+     {
+      "q": "Form E có xóa được thuế nhập khẩu?",
+      "a": "Phần lớn mã HS 9405 thì có: ACFTA cho mức 0% khi Form E còn hiệu lực. Không có Form E thì chịu mức MFN khoảng 5%. VAT 10% vẫn phải nộp cả hai trường hợp rồi khấu trừ sau."
+     },
+     {
+      "q": "Khí hậu ven biển thì phải đổi gì?",
+      "a": "Độ ẩm trên 80% và hơi muối quyết định khả năng kín: module đúc kín hoàn toàn, IP66 hoặc IP67, gioăng silicone, vít inox. Chúng tôi báo giá bộ nguồn 220 V thay vì gửi bộ 120 V kèm bộ chuyển."
+     }
+    ]
+   },
+   "id": {
+    "title": "Modul LED untuk percetakan reklame Vietnam — QCVN 19, 220 V, 8–14 hari",
+    "desc": "Light box 220 V untuk Vietnam: kesesuaian QCVN 19:2025, berkas tanda CR, Form E bea masuk nol, HS 9405, PPN 10%, dan 8–14 hari ke Hải Phòng atau Cát Lái.",
+    "h1": "Modul LED injeksi dan bar light box untuk pembuat reklame di Vietnam",
+    "lead": "Sejak Juni 2026 berkas QCVN 19 yang menentukan sebuah kontainer boleh keluar, dan light box yang keluar dari bengkel Anda adalah produk yang didaftarkan importir. Laporan modul kami sediakan; pendaftarannya tetap di tangan Anda.",
+    "sections": [
+     {
+      "h": "Berkas QCVN 19:2025 adalah gerbang baru",
+      "p": "QCVN 19:2025/BKHCN menggantikan edisi 2019; sebagian besar lampu LED masuk cakupannya sejak 1 Juni 2026, sedangkan barang berkode HS 9405.11.99 diberi tenggat sampai 1 Januari 2027. Importir perlu tanda CR, deklarasi efisiensi energi ke Kementerian Perindustrian dan Perdagangan, serta pendaftaran PQIR — mintalah laporannya sebelum kapal berangkat, bukan setelah bersandar."
+     },
+     {
+      "h": "Form E, HS 9405, dan PPN 10%",
+      "p": "Modul dan komponennya masuk pos 9405.41 dan 9405.42. Dengan Form E tarif ACFTA umumnya nol; tanpa Form E berlaku tarif MFN sekitar 5%. PPN 10% dapat dikreditkan dengan faktur yang benar. Nama model di faktur harus sama persis dengan pemberitahuan pabean, salah satu huruf saja berkas dikembalikan."
+     },
+     {
+      "h": "Delapan sampai empat belas hari, jadi pesan lebih kecil dan lebih sering",
+      "p": "Laut dari Tiongkok Selatan ke Hải Phòng 8–14 hari; lewat truk melalui Lạng Sơn 3–5 hari pintu ke pintu bila perbatasan lancar. Siklus pendek membuat dua sampai tiga pengiriman per musim lebih aman daripada menumpuk satu kontainer, dan 220 V/50 Hz berarti driver dipilih sesuai standar setempat, bukan unit 120 V ditambah konverter."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Apakah modulnya sendiri perlu tanda CR?",
+      "a": "Modul adalah komponen; yang didaftarkan menurut QCVN 19:2025 adalah luminer atau light box, dan berkasnya dipegang importir. Kami menyerahkan laporan uji modul, deklarasi RoHS, dan daftar model supaya kode di berkas Anda cocok dengan faktur."
+     },
+     {
+      "q": "Berapa lama ke Hải Phòng?",
+      "a": "Pelabuhan ke pelabuhan 8–14 hari, ditambah dua sampai empat hari untuk kepabeanan dan pengiriman darat. Lewat truk via Lạng Sơn tiga sampai lima hari pintu ke pintu bila tidak ada antrean di perbatasan."
+     },
+     {
+      "q": "Apakah Form E menghapus bea masuk?",
+      "a": "Untuk sebagian besar pos HS 9405 ya: ACFTA memberi nol dengan Form E yang sah. Tanpa Form E dikenakan tarif MFN sekitar 5%. PPN 10% tetap dikenakan pada kedua kasus lalu dikreditkan."
+     },
+     {
+      "q": "Apa yang berubah untuk iklim pesisir?",
+      "a": "Kelembapan di atas 80% dan udara bergaram menentukan penyekatan: modul terisi penuh, IP66 atau IP67, paking silikon, sekrup stainless. Driver kami hitung pada 220 V, bukan mengirim unit 120 V dengan konverter."
+     }
+    ]
+   },
+   "th": {
+    "title": "โมดูล LED สำหรับโรงป้ายเวียดนาม — QCVN 19, 220 V, 8–14 วัน",
+    "desc": "กล่องไฟ 220 V สำหรับเวียดนาม: การรับรอง QCVN 19:2025 เอกสารเครื่องหมาย CR, Form E ยกเว้นภาษี, HS 9405, VAT 10% และ 8–14 วันถึงไฮฟองหรือก๊าดลาย",
+    "h1": "โมดูล LED ฉีด และบาร์กล่องไฟ สำหรับผู้ผลิตป้ายในเวียดนาม",
+    "lead": "ตั้งแต่เดือนมิถุนายน 2026 เอกสาร QCVN 19 คือสิ่งที่ตัดสินว่าตู้คอนเทนเนอร์จะผ่านพิธีการได้หรือไม่ และกล่องไฟที่ออกจากโรงงานคุณคือสินค้าที่ผู้นำเข้าต้องขึ้นทะเบียน เราให้รายงานทดสอบของโมดูล ส่วนการขึ้นทะเบียนเป็นของคุณ",
+    "sections": [
+     {
+      "h": "QCVN 19:2025 คือประตูบานใหม่",
+      "p": "QCVN 19:2025/BKHCN แทนฉบับปี 2019 โดยโคมไฟ LED ส่วนใหญ่บังคับใช้ตั้งแต่ 1 มิถุนายน 2026 ส่วนสินค้ารหัส HS 9405.11.99 มีเวลาถึง 1 มกราคม 2027 ผู้นำเข้าต้องมีเครื่องหมาย CR คำประกาศประสิทธิภาพพลังงานต่อกระทรวงอุตสาหกรรมและการค้า และการขึ้นทะเบียน PQIR — ขอเอกสารก่อนเรือออก ไม่ใช่รอเรือเทียบท่า"
+     },
+     {
+      "h": "Form E, HS 9405 และ VAT 10%",
+      "p": "โมดูลและชิ้นส่วนอยู่ภายใต้พิกัด 9405.41 และ 9405.42 หากมี Form E อัตราตามความตกลง ACFTA มักเป็นศูนย์ หากไม่มีจะเสียอัตรา MFN ประมาณ 5% ภาษีมูลค่าเพิ่ม 10% ขอคืนได้เมื่อมีใบกำกับที่ถูกต้อง ชื่อรุ่นในใบกำกับต้องตรงกับใบขนสินค้าแม้แต่ตัวอักษรเดียว"
+     },
+     {
+      "h": "แปดถึงสิบสี่วัน จึงสั่งล็อตเล็กลงแต่บ่อยขึ้น",
+      "p": "การขนส่งทางทะเลจากจีนใต้ถึงไฮฟองใช้ 8–14 วัน ทางรถผ่านด่านลางเซิน 3–5 วันจากประตูถึงประตูเมื่อด่านไม่ติดขัด รอบสั้นจึงคุ้มกว่าที่จะแบ่งส่งสองสามครั้งต่อฤดูกาลแทนการกองตู้เดียว และ 220 V/50 Hz หมายความว่าต้องเลือกไดรเวอร์ตามมาตรฐานท้องถิ่น ไม่ใช่ส่งเครื่อง 120 V แล้วต่อตัวแปลง"
+     }
+    ],
+    "faq": [
+     {
+      "q": "ตัวโมดูลต้องมีเครื่องหมาย CR ไหม",
+      "a": "โมดูลเป็นชิ้นส่วน สิ่งที่ขึ้นทะเบียนตาม QCVN 19:2025 คือโคมหรือกล่องไฟ และเอกสารอยู่กับผู้นำเข้า เราส่งรายงานทดสอบโมดูล คำประกาศ RoHS และรายการรุ่น เพื่อให้รหัสในเอกสารตรงกับใบกำกับ"
+     },
+     {
+      "q": "ถึงไฮฟองใช้เวลานานแค่ไหน",
+      "a": "จากท่าเรือถึงท่าเรือ 8–14 วัน บวกพิธีการและการขนส่งภายในอีก 2–4 วัน ทางรถผ่านลางเซิน 3–5 วันจากประตูถึงประตูเมื่อด่านไม่แน่น"
+     },
+     {
+      "q": "Form E ยกเลิกภาษีนำเข้าได้ไหม",
+      "a": "พิกัด HS 9405 ส่วนใหญ่ได้: ACFTA ให้อัตราศูนย์เมื่อมี Form E ที่ใช้ได้ หากไม่มีจะเสียอัตรา MFN ประมาณ 5% ส่วน VAT 10% ต้องจ่ายทั้งสองกรณีแล้วขอคืนภายหลัง"
+     },
+     {
+      "q": "ภูมิอากาศชายฝั่งต้องปรับอะไร",
+      "a": "ความชื้นเกิน 80% และไอเค็มเป็นตัวกำหนดการซีล: โมดูล encapsulated เต็มรูปแบบ IP66 หรือ IP67 ปะเก็นซิลิโคน สกรูสแตนเลส เราตีราคาไดรเวอร์ที่ 220 V แทนการส่งเครื่อง 120 V พร้อมตัวแปลง"
+     }
+    ]
+   },
+   "tr": {
+    "title": "Vietnam tabela atölyeleri için LED modüller — QCVN 19, 220 V, 8–14 gün",
+    "desc": "Vietnam için 220 V ışıklı kutu: QCVN 19:2025 uygunluğu, CR işareti evrakı, Form E ile sıfır gümrük, HS 9405, %10 KDV ve Hải Phòng ya da Cát Lái'ye 8–14 gün.",
+    "h1": "Vietnam tabela ve ışıklı kutu üreticileri için enjeksiyon LED modüller ve kutu barları",
+    "lead": "Haziran 2026'dan beri bir konteynerin gümrükten geçip geçmeyeceğini QCVN 19 dosyası belirliyor; atölyenizden çıkan ışıklı kutu ise ithalatçının tescil ettirdiği ürün. Modül raporlarını biz veriyoruz, tescil sizde kalıyor.",
+    "sections": [
+     {
+      "h": "QCVN 19:2025 yeni kapı",
+      "p": "QCVN 19:2025/BKHCN, 2019 sürümünün yerini aldı; LED aydınlatmanın büyük kısmı 1 Haziran 2026'dan itibaren kapsamda, HS 9405.11.99 altındaki ürünler için süre 1 Ocak 2027'ye kadar uzatıldı. İthalatçının CR işareti, Sanayi ve Ticaret Bakanlığı'na enerji verimliliği beyanı ve PQIR kaydı olmalı — raporları gemi kalkmadan isteyin, yanaştıktan sonra değil."
+     },
+     {
+      "h": "Form E, HS 9405 ve %10 KDV",
+      "p": "Modüller ve parçaları 9405.41 ile 9405.42 pozisyonlarında. Form E menşe belgesiyle ACFTA oranı genellikle sıfır; belge yoksa MFN oranı yaklaşık %5. KDV %10 ve düzgün faturayla indirilebiliyor. Faturadaki model adı gümrük beyannamesiyle harfi harfine aynı olmalı."
+     },
+     {
+      "h": "Sekiz–on dört gün, o yüzden küçük ve sık sipariş",
+      "p": "Güney Çin'den Hải Phòng'a deniz yolu 8–14 gün; Lạng Sơn üzerinden kamyonla sınır akıcıysa kapıdan kapıya 3–5 gün. Kısa döngü, tek konteyner yerine sezonda iki üç sevkiyatı ödüllendiriyor ve 220 V / 50 Hz, yerinde belirlenen parçanın modül değil sürücü olduğu anlamına geliyor."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Modülün kendisinde CR işareti gerekli mi?",
+      "a": "Modül bir bileşen; QCVN 19:2025 kapsamında tescil edilen armatür ya da ışıklı kutu ve dosya ithalatçıda. Modül test raporlarını, RoHS beyanını ve model listesini veriyoruz; böylece dosyanızdaki kod faturayla eşleşiyor."
+     },
+     {
+      "q": "Hải Phòng'a ne kadar sürüyor?",
+      "a": "Limandan limana 8–14 gün, üstüne iki–dört gün gümrükleme ve iç nakliye. Lạng Sơn üzerinden kamyonla, sınırda kuyruk yoksa kapıdan kapıya üç–beş gün."
+     },
+     {
+      "q": "Form E gümrüğü kaldırıyor mu?",
+      "a": "HS 9405 altındaki çoğu pozisyonda evet: geçerli Form E ile ACFTA sıfır uygular. Yoksa MFN oranı, yaklaşık %5 ödenir. %10 KDV her iki durumda alınır ve sonra indirilir."
+     },
+     {
+      "q": "Kıyı ikliminde ne değişiyor?",
+      "a": "Yüzde 80 üzeri nem ve tuzlu hava sızdırmazlığı belirliyor: tamamen dolgulu modüller, IP66 veya IP67, silikon conta, paslanmaz vida. Sürücüyü 220 V üzerinden fiyatlıyoruz; 120 V üniteyi konvertörle göndermiyoruz."
+     }
+    ]
+   },
+   "nl": {
+    "title": "LED-modules voor Vietnamese schilderijenmakers — QCVN 19, 220 V, 8–14 dagen",
+    "desc": "220 V lichtbakken voor Vietnam: QCVN 19:2025-conformiteit, papieren voor het CR-keurmerk, Form E zonder invoerrecht, HS 9405, 10% btw en 8–14 dagen naar Hải Phòng of Cát Lái.",
+    "h1": "Injectiegegoten LED-modules en lichtbakbalken voor schildermakers in Vietnam",
+    "lead": "Sinds juni 2026 bepaalt het QCVN 19-dossier of een container vrijkomt, en de lichtbak die uw werkplaats verlaat is het product dat de importeur registreert. Wij leveren de modulrapporten, de registratie blijft bij u.",
+    "sections": [
+     {
+      "h": "Het QCVN 19:2025-dossier is de nieuwe poort",
+      "p": "QCVN 19:2025/BKHCN verving de editie van 2019; het grootste deel van de LED-verlichting valt er sinds 1 juni 2026 onder, goederen onder HS 9405.11.99 pas vanaf 1 januari 2027. De importeur heeft het CR-keurmerk nodig, een energie-efficiëntieverklaring bij het ministerie van Industrie en Handel en een PQIR-registratie — vraag de rapporten voordat het schip vertrekt, niet wanneer het aanmeert."
+     },
+     {
+      "h": "Form E, HS 9405 en 10% btw",
+      "p": "Modules en hun onderdelen vallen onder 9405.41 en 9405.42. Met een Form E-oorsprongscertificaat is het ACFTA-tarief meestal nul; zonder zit u op het MFN-tarief van ongeveer 5%. De btw is 10% en terug te vorderen met een correcte factuur. De factuur moet het model precies zo noemen als de douaneaangifte, letter voor letter."
+     },
+     {
+      "h": "Acht tot veertien dagen: kleiner en vaker bestellen",
+      "p": "Zeevracht van Zuid-China naar Hải Phòng duurt 8–14 dagen; per vrachtwagen via Lạng Sơn is het 3–5 dagen van deur tot deur zolang de grens doorloopt. Een korte cyclus beloont twee of drie leveringen per seizoen boven één volle container, en 220 V bij 50 Hz betekent dat de driver lokaal wordt bepaald, niet de module."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Moet de module zelf een CR-keurmerk hebben?",
+      "a": "De module is een onderdeel; wat onder QCVN 19:2025 wordt geregistreerd is de armatuur of de lichtbak, en dat dossier houdt de importeur. Wij leveren de testrapporten van de module, de RoHS-verklaring en een modellijst, zodat de code in uw dossier bij de factuur past."
+     },
+     {
+      "q": "Hoe lang duurt Hải Phòng?",
+      "a": "Van haven tot haven 8–14 dagen, plus twee tot vier dagen klaring en binnenlandse levering. Per vrachtwagen via Lạng Sơn drie tot vijf dagen van deur tot deur als er geen rij bij de grens staat."
+     },
+     {
+      "q": "Haalt Form E het invoerrecht weg?",
+      "a": "Voor de meeste posten onder HS 9405 wel: ACFTA geeft nul met een geldig Form E. Zonder Form E betaalt u het MFN-tarief, rond 5%. De btw van 10% geldt in beide gevallen en wordt later teruggevorderd."
+     },
+     {
+      "q": "Wat verandert er in een kustklimaat?",
+      "a": "Luchtvochtigheid boven 80% en zout in de lucht bepalen de afdichting: volledig volgegoten modules, IP66 of IP67, siliconen pakkingen, RVS-schroeven. Wij calculeren de driver op 220 V in plaats van een 120 V-unit met omvormer te sturen."
+     }
+    ]
+   },
+   "pl": {
+    "title": "Moduły LED dla wytwórni szyldów w Wietnamie — QCVN 19, 220 V, 8–14 dni",
+    "desc": "Skrzynie świetlne 220 V do Wietnamu: zgodność z QCVN 19:2025, dokumentacja znaku CR, Form E bez cła, HS 9405, VAT 10% i 8–14 dni do Hải Phòng lub Cát Lái.",
+    "h1": "Moduły LED formowane wtryskowo i listwy do skrzyń świetlnych dla wytwórni szyldów w Wietnamie",
+    "lead": "Od czerwca 2026 o tym, czy kontener się odprawi, decyduje teczka QCVN 19, a skrzynia świetlna, która wychodzi z Twojego zakładu, jest produktem, który rejestruje importer. Raporty modułu dajemy my, rejestracja zostaje po Twojej stronie.",
+    "sections": [
+     {
+      "h": "Teczka QCVN 19:2025 to nowa brama",
+      "p": "QCVN 19:2025/BKHCN zastąpił wydanie z 2019 roku; większość oświetlenia LED objęto nim od 1 czerwca 2026, a towary o kodzie HS 9405.11.99 mają czas do 1 stycznia 2027. Importer potrzebuje znaku CR, deklaracji efektywności energetycznej w Ministerstwie Przemysłu i Handlu oraz rejestracji PQIR — proś o raporty, zanim statek odpłynie, nie po zacumowaniu."
+     },
+     {
+      "h": "Form E, HS 9405 i VAT 10%",
+      "p": "Moduły i ich części mieszczą się w pozycjach 9405.41 i 9405.42. Z certyfikatem pochodzenia Form E stawka ACFTA jest zwykle zerowa; bez niego obowiązuje stawka MFN około 5%. VAT wynosi 10% i podlega odliczeniu przy prawidłowej fakturze. Faktura musi nazywać model dokładnie tak jak zgłoszenie celne, litera w literę."
+     },
+     {
+      "h": "Osiem do czternastu dni, więc zamawiaj mniej i częściej",
+      "p": "Fraht morski z południowych Chin do Hải Phòng to 8–14 dni; ciężarówką przez Lạng Sơn 3–5 dni od drzwi do drzwi, gdy granica się nie korkuje. Krótki cykl premiuje dwie–trzy dostawy w sezonie zamiast jednego pełnego kontenera, a 220 V przy 50 Hz znaczy, że zasilacz dobiera się na miejscu, nie moduł."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Czy sam moduł potrzebuje znaku CR?",
+      "a": "Moduł jest podzespołem; w ramach QCVN 19:2025 rejestruje się oprawę lub skrzynię świetlną, a teczkę trzyma importer. Przekazujemy raporty modułu, deklarację RoHS i listę modeli, żeby kod w Twojej teczce zgadzał się z fakturą."
+     },
+     {
+      "q": "Ile trwa droga do Hải Phòng?",
+      "a": "Z portu do portu 8–14 dni, plus dwa do czterech dni odprawy i dostawy w głąb kraju. Ciężarówką przez Lạng Sơn trzy do pięciu dni od drzwi do drzwi, gdy na granicy nie ma kolejki."
+     },
+     {
+      "q": "Czy Form E znosi cło?",
+      "a": "Dla większości pozycji HS 9405 tak: ACFTA daje zero przy ważnym Form E. Bez niego płaci się stawkę MFN, około 5%. VAT 10% nalicza się w obu przypadkach i później odlicza."
+     },
+     {
+      "q": "Co zmienia klimat nadmorski?",
+      "a": "Wilgotność powyżej 80% i słone powietrze decydują o uszczelnieniu: moduły w pełni zalane, IP66 lub IP67, uszczelki silikonowe, wkręty nierdzewne. Zasilacz wyceniamy na 220 V, zamiast wysyłać zestaw 120 V z przetwornicą."
+     }
+    ]
+   },
+   "cs": {
+    "title": "LED moduly pro vietnamské výrobce nápisů — QCVN 19, 220 V, 8–14 dní",
+    "desc": "Světelné boxy na 220 V pro Vietnam: shoda s QCVN 19:2025, podklady ke značce CR, Form E bez cla, HS 9405, DPH 10 % a 8–14 dní do Hải Phòngu nebo Cát Lái.",
+    "h1": "Vstřikované LED moduly a lišty do světelných boxů pro výrobce nápisů ve Vietnamu",
+    "lead": "Od června 2026 rozhoduje o propuštění kontejneru dokumentace QCVN 19 a světelný box, který vyjde z vaší dílny, je produkt, který registruje dovozce. Protokoly k modulu dodáme my, registrace zůstává na vás.",
+    "sections": [
+     {
+      "h": "Dokumentace QCVN 19:2025 je nová brána",
+      "p": "QCVN 19:2025/BKHCN nahradila vydání z roku 2019; většina LED osvětlení spadá pod ni od 1. června 2026, zboží pod kódem HS 9405.11.99 až od 1. ledna 2027. Dovozce potřebuje značku CR, prohlášení o energetické účinnosti u ministerstva průmyslu a obchodu a registraci PQIR — žádejte protokoly před vyplutím lodi, ne po přistání."
+     },
+     {
+      "h": "Form E, HS 9405 a DPH 10 %",
+      "p": "Moduly a jejich díly patří do položek 9405.41 a 9405.42. S certifikátem původu Form E je sazba ACFTA zpravidla nulová; bez něj platí sazba MFN kolem 5 %. DPH je 10 % a při správné faktuře je odpočitatelná. Faktura musí označit model přesně jako celní prohlášení, písmeno po písmenu."
+     },
+     {
+      "h": "Osm až čtrnáct dní, proto menší a častější objednávky",
+      "p": "Námořní doprava z jižní Číny do Hải Phòngu trvá 8–14 dní; kamionem přes Lạng Sơn 3–5 dní ode dveří ke dveřím, když hranice plyne. Krátký cyklus zvýhodňuje dvě až tři dodávky za sezónu před jedním plným kontejnerem a 220 V při 50 Hz znamená, že zdroj se určuje na místě, ne modul."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Potřebuje samotný modul značku CR?",
+      "a": "Modul je komponenta; podle QCVN 19:2025 se registruje svítidlo nebo světelný box a dokumentaci drží dovozce. Předáváme protokoly modulu, prohlášení RoHS a seznam modelů, aby kód ve vaší dokumentaci seděl s fakturou."
+     },
+     {
+      "q": "Jak dlouho trvá cesta do Hải Phòngu?",
+      "a": "Z přístavu do přístavu 8–14 dní, plus dva až čtyři dny celního řízení a vnitrozemské dopravy. Kamionem přes Lạng Sơn tři až pět dní ode dveří ke dveřím, když na hranici nestojí fronta."
+     },
+     {
+      "q": "Odstraní Form E clo?",
+      "a": "U většiny položek HS 9405 ano: ACFTA dává nulu s platným Form E. Bez něj se platí sazba MFN, zhruba 5 %. DPH 10 % se účtuje v obou případech a později se odečte."
+     },
+     {
+      "q": "Co změnit pro přímořské klima?",
+      "a": "Vlhkost nad 80 % a slaný vzduch rozhodují o těsnění: plně zalité moduly, IP66 nebo IP67, silikonová těsnění, nerezové šrouby. Zdroj počítáme na 220 V, místo abychom posílali jednotku 120 V s měničem."
+     }
+    ]
+   },
+   "ro": {
+    "title": "Module LED pentru ateliere de reclame din Vietnam — QCVN 19, 220 V, 8–14 zile",
+    "desc": "Casete luminoase la 220 V pentru Vietnam: conformitate QCVN 19:2025, documentația mărcii CR, Form E fără taxă vamală, HS 9405, TVA 10% și 8–14 zile până la Hải Phòng sau Cát Lái.",
+    "h1": "Module LED injectate și bare pentru casete luminoase, pentru producătorii de reclame din Vietnam",
+    "lead": "Din iunie 2026 dosarul QCVN 19 decide dacă un container se vămuiește, iar caseta luminoasă care iese din atelierul dumneavoastră este produsul pe care importatorul îl înregistrează. Rapoartele modulului le livrăm noi, înregistrarea rămâne la dumneavoastră.",
+    "sections": [
+     {
+      "h": "Dosarul QCVN 19:2025 este noua poartă",
+      "p": "QCVN 19:2025/BKHCN a înlocuit ediția din 2019; cea mai mare parte a iluminatului LED intră sub incidență din 1 iunie 2026, iar mărfurile cu codul HS 9405.11.99 au termen până la 1 ianuarie 2027. Importatorul are nevoie de marca CR, de declarația de eficiență energetică la Ministerul Industriei și Comerțului și de înregistrarea PQIR — cereți rapoartele înainte de plecarea navei, nu după acostare."
+     },
+     {
+      "h": "Form E, HS 9405 și TVA 10%",
+      "p": "Modulele și piesele lor se încadrează la 9405.41 și 9405.42. Cu certificat de origine Form E, cota ACFTA este de obicei zero; fără el se aplică cota NPF, în jur de 5%. TVA este 10% și se recuperează cu factură corectă. Factura trebuie să numească modelul exact ca declarația vamală, literă cu literă."
+     },
+     {
+      "h": "Opt până la paisprezece zile, deci comandați mai mic și mai des",
+      "p": "Transportul maritim din sudul Chinei până la Hải Phòng durează 8–14 zile; cu camionul prin Lạng Sơn sunt 3–5 zile ușă în ușă când vama curge. Ciclul scurt favorizează două-trei livrări pe sezon în locul unui container plin, iar 220 V la 50 Hz înseamnă că driverul se stabilește local, nu modulul."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Modulul în sine are nevoie de marca CR?",
+      "a": "Modulul este componentă; conform QCVN 19:2025 se înregistrează corpul de iluminat sau caseta, iar dosarul îl ține importatorul. Predăm rapoartele modulului, declarația RoHS și lista de modele, ca să corespundă codul din dosar cu factura."
+     },
+     {
+      "q": "Cât durează până la Hải Phòng?",
+      "a": "Opt până la paisprezece zile port la port, plus două-patru zile de vămuire și livrare internă. Cu camionul prin Lạng Sơn, trei-cinci zile ușă în ușă când nu e coadă la frontieră."
+     },
+     {
+      "q": "Form E elimină taxa vamală?",
+      "a": "Pentru majoritatea pozițiilor din HS 9405, da: ACFTA acordă zero cu un Form E valabil. Fără el se plătește cota NPF, în jur de 5%. TVA de 10% se aplică în ambele cazuri și se recuperează ulterior."
+     },
+     {
+      "q": "Ce se schimbă într-un climat de coastă?",
+      "a": "Umiditatea peste 80% și aerul sărat decid etanșarea: module complet capsulate, IP66 sau IP67, garnituri de silicon, șuruburi inox. Driverul îl cotăm la 220 V, în loc să trimitem un ansamblu de 120 V cu convertizor."
+     }
+    ]
+   },
+   "he": {
+    "title": "מודולי LED למפעלי שלטים בווייטנאם — QCVN 19, 220V, 8–14 ימים",
+    "desc": "תיבות אור ב-220V לווייטנאם: תאימות QCVN 19:2025, תיק סימן CR, Form E ללא מכס, HS 9405, מע\"מ 10% ו-8–14 ימים להַייפונג או לקאט לאי.",
+    "h1": "מודולי LED מוזרקים ופסי תיבות אור ליצרני שלטים בווייטנאם",
+    "lead": "מאז יוני 2026 תיק QCVN 19 הוא שקובע אם מכולה תשוחרר, ותיבת האור שיוצאת מהסדנה שלכם היא המוצר שהיבואן רושם. את דוחות המודול אנחנו מספקים, הרישום נשאר אצלכם.",
+    "sections": [
+     {
+      "h": "תיק QCVN 19:2025 הוא השער החדש",
+      "p": "QCVN 19:2025/BKHCN החליף את מהדורת 2019; רוב תאורת ה-LED נכנסה תחתיו ב-1 ביוני 2026, וסחורה במיקוד HS 9405.11.99 קיבלה ארכה עד 1 בינואר 2027. היבואן צריך את סימן CR, הצהרת יעילות אנרגטית למשרד התעשייה והמסחר ורישום PQIR — בקשו את הדוחות לפני שהאונייה מפליגה, לא אחרי שהיא עוגנת."
+     },
+     {
+      "h": "Form E, HS 9405 ומע\"מ 10%",
+      "p": "המודולים וחלקיהם מסווגים ב-9405.41 ו-9405.42. עם תעודת מקור Form E שיעור ACFTA הוא בדרך כלל אפס; בלעדיה חל שיעור המדינה המועדפת, כ-5%. המע\"מ הוא 10% וניתן לניכוי בחשבונית תקינה. החשבונית חייבת לנקוב בדגם בדיוק כמו בהצהרת המכס, אות באות."
+     },
+     {
+      "h": "שמונה עד ארבעה עשר יום, אז עדיף הזמנות קטנות ותכופות",
+      "p": "הובלה ימית מדרום סין להַייפונג אורכת 8–14 יום; במשאית דרך לאנג סון 3–5 ימים מדלת לדלת כשהגבול זורם. מחזור קצר מעדיף שתיים-שלוש אספקות בעונה על פני מכולה מלאה, ו-220V ב-50 הרץ אומר שהדרייבר נקבע מקומית, לא המודול."
+     }
+    ],
+    "faq": [
+     {
+      "q": "האם המודול עצמו צריך סימן CR?",
+      "a": "המודול הוא רכיב; לפי QCVN 19:2025 נרשם גוף התאורה או תיבת האור, והתיק נמצא אצל היבואן. אנחנו מוסרים את דוחות המודול, הצהרת RoHS ורשימת דגמים, כדי שהקוד בתיק שלכם יתאים לחשבונית."
+     },
+     {
+      "q": "כמה זמן עד הַייפונג?",
+      "a": "מנמל לנמל 8–14 יום, ועוד שניים עד ארבעה ימים לשחרור ולהובלה פנימית. במשאית דרך לאנג סון שלושה עד חמישה ימים מדלת לדלת כשאין תור בגבול."
+     },
+     {
+      "q": "האם Form E מבטל את המכס?",
+      "a": "ברוב המיקודים תחת HS 9405 כן: ACFTA נותן אפס עם Form E תקף. בלעדיו משלמים שיעור המדינה המועדפת, כ-5%. המע\"מ של 10% נגבה בשני המקרים ומנוכה לאחר מכן."
+     },
+     {
+      "q": "מה משתנה באקלים חופי?",
+      "a": "לחות מעל 80% ואוויר מלוח קובעים את האיטום: מודולים אטומים לגמרי, IP66 או IP67, אטמי סיליקון, ברגי נירוסטה. את הדרייבר אנחנו מתמחרים ב-220V ולא שולחים יחידת 120V עם ממיר."
+     }
+    ]
+   },
+   "el": {
+    "title": "Μονάδες LED για βιοτεχνίες πινακίδων στο Βιετνάμ — QCVN 19, 220 V, 8–14 ημέρες",
+    "desc": "Φωτεινά κουτιά 220 V για το Βιετνάμ: συμμόρφωση QCVN 19:2025, φάκελος σήματος CR, Form E χωρίς δασμό, HS 9405, ΦΠΑ 10% και 8–14 ημέρες έως Χάι Φονγκ ή Κατ Λάι.",
+    "h1": "Μονάδες LED έγχυσης και μπάρες φωτεινών κουτιών για κατασκευαστές πινακίδων στο Βιετνάμ",
+    "lead": "Από τον Ιούνιο 2026 ο φάκελος QCVN 19 κρίνει αν ένα κοντέινερ εκτελωνιστεί, και το φωτεινό κουτί που βγαίνει από το εργαστήριό σας είναι το προϊόν που καταχωρεί ο εισαγωγέας. Τις εκθέσεις της μονάδας τις δίνουμε εμείς, η καταχώριση μένει σε εσάς.",
+    "sections": [
+     {
+      "h": "Ο φάκελος QCVN 19:2025 είναι η νέα πύλη",
+      "p": "Το QCVN 19:2025/BKHCN αντικατέστησε την έκδοση του 2019· το μεγαλύτερο μέρος του φωτισμού LED υπάγεται από 1 Ιουνίου 2026, ενώ τα εμπορεύματα με κωδικό HS 9405.11.99 έως 1 Ιανουαρίου 2027. Ο εισαγωγέας χρειάζεται το σήμα CR, δήλωση ενεργειακής απόδοσης στο υπουργείο Βιομηχανίας και Εμπορίου και καταχώριση PQIR — ζητήστε τις εκθέσεις πριν αποπλεύσει το πλοίο, όχι όταν αγκυροβολήσει."
+     },
+     {
+      "h": "Form E, HS 9405 και ΦΠΑ 10%",
+      "p": "Οι μονάδες και τα μέρη τους εμπίπτουν στις θέσεις 9405.41 και 9405.42. Με πιστοποιητικό καταγωγής Form E ο συντελεστής ACFTA είναι συνήθως μηδενικός· χωρίς αυτό ισχύει ο συντελεστής MFN, περίπου 5%. Ο ΦΠΑ είναι 10% και εκπίπτει με σωστό τιμολόγιο. Το τιμολόγιο πρέπει να αναφέρει το μοντέλο ακριβώς όπως η τελωνειακή διασάφηση, γράμμα προς γράμμα."
+     },
+     {
+      "h": "Οκτώ με δεκατέσσερις ημέρες, άρα μικρότερες και συχνότερες παραγγελίες",
+      "p": "Η θαλάσσια μεταφορά από τη νότια Κίνα στο Χάι Φονγκ διαρκεί 8–14 ημέρες· με φορτηγό μέσω Λανγκ Σον 3–5 ημέρες πόρτα σε πόρτα όταν τα σύνορα κινούνται. Ο σύντομος κύκλος ευνοεί δύο-τρεις παραδόσεις ανά σεζόν αντί για ένα γεμάτο κοντέινερ, και τα 220 V στα 50 Hz σημαίνουν ότι το τροφοδοτικό καθορίζεται τοπικά, όχι η μονάδα."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Χρειάζεται η ίδια η μονάδα σήμα CR;",
+      "a": "Η μονάδα είναι εξάρτημα· κατά το QCVN 19:2025 καταχωρείται το φωτιστικό ή το φωτεινό κουτί και τον φάκελο τον κρατά ο εισαγωγέας. Παραδίδουμε τις εκθέσεις της μονάδας, τη δήλωση RoHS και τον κατάλογο μοντέλων, ώστε ο κωδικός στον φάκελό σας να ταιριάζει με το τιμολόγιο."
+     },
+     {
+      "q": "Πόσο διαρκεί έως το Χάι Φονγκ;",
+      "a": "Από λιμάνι σε λιμάνι 8–14 ημέρες, συν δύο έως τέσσερις ημέρες εκτελωνισμού και εσωτερικής παράδοσης. Με φορτηγό μέσω Λανγκ Σον τρεις έως πέντε ημέρες πόρτα σε πόρτα όταν δεν υπάρχει ουρά στα σύνορα."
+     },
+     {
+      "q": "Καταργεί το Form E τον δασμό;",
+      "a": "Για τις περισσότερες θέσεις του HS 9405 ναι: η ACFTA δίνει μηδέν με έγκυρο Form E. Χωρίς αυτό πληρώνετε τον συντελεστή MFN, περίπου 5%. Ο ΦΠΑ 10% επιβάλλεται και στις δύο περιπτώσεις και εκπίπτει αργότερα."
+     },
+     {
+      "q": "Τι αλλάζει σε παράκτιο κλίμα;",
+      "a": "Η υγρασία πάνω από 80% και ο αλμυρός αέρας καθορίζουν τη στεγάνωση: πλήρως εγκιβωτισμένες μονάδες, IP66 ή IP67, παρεμβύσματα σιλικόνης, βίδες inox. Το τροφοδοτικό το κοστολογούμε στα 220 V αντί να στέλνουμε μονάδα 120 V με μετατροπέα."
+     }
+    ]
+   },
+   "ms": {
+    "title": "Modul LED untuk kilang papan tanda Vietnam — QCVN 19, 220 V, 8–14 hari",
+    "desc": "Kotak cahaya 220 V untuk Vietnam: pematuhan QCVN 19:2025, dokumen tanda CR, Form E tanpa duti, HS 9405, VAT 10% dan 8–14 hari ke Hải Phòng atau Cát Lái.",
+    "h1": "Modul LED suntikan dan bar kotak cahaya untuk pembuat papan tanda di Vietnam",
+    "lead": "Sejak Jun 2026, fail QCVN 19 yang menentukan sama ada kontena dilepaskan, dan kotak cahaya yang keluar dari kilang anda ialah produk yang didaftarkan oleh pengimport. Laporan modul kami sediakan; pendaftaran kekal di tangan anda.",
+    "sections": [
+     {
+      "h": "Fail QCVN 19:2025 ialah pintu baharu",
+      "p": "QCVN 19:2025/BKHCN menggantikan edisi 2019; sebahagian besar lampu LED tertakluk mulai 1 Jun 2026, manakala barangan kod HS 9405.11.99 diberi tempoh hingga 1 Januari 2027. Pengimport perlu tanda CR, pengisytiharan kecekapan tenaga kepada Kementerian Perindustrian dan Perdagangan, serta pendaftaran PQIR — minta laporan sebelum kapal belayar, bukan selepas ia berlabuh."
+     },
+     {
+      "h": "Form E, HS 9405 dan VAT 10%",
+      "p": "Modul dan komponennya berada di bawah 9405.41 dan 9405.42. Dengan Form E, kadar ACFTA biasanya sifar; tanpanya kadar MFN sekitar 5% dikenakan. VAT 10% boleh dituntut dengan invois yang betul. Nama model pada invois mesti sama dengan pengisytiharan kastam, huruf demi huruf."
+     },
+     {
+      "h": "Lapan hingga empat belas hari, jadi pesan lebih kecil dan lebih kerap",
+      "p": "Penghantaran laut dari selatan China ke Hải Phòng mengambil 8–14 hari; melalui trak di Lạng Sơn 3–5 hari dari pintu ke pintu apabila sempadan lancar. Kitaran pendek menjadikan dua atau tiga penghantaran semusim lebih selamat daripada satu kontena penuh, dan 220 V pada 50 Hz bermakna pemacu dipilih mengikut piawaian tempatan, bukan unit 120 V dengan penukar."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Adakah modul itu sendiri perlu tanda CR?",
+      "a": "Modul ialah komponen; yang didaftarkan di bawah QCVN 19:2025 ialah luminaire atau kotak cahaya, dan fail dipegang oleh pengimport. Kami serahkan laporan ujian modul, pengisytiharan RoHS dan senarai model supaya kod dalam fail anda sepadan dengan invois."
+     },
+     {
+      "q": "Berapa lama ke Hải Phòng?",
+      "a": "Dari pelabuhan ke pelabuhan 8–14 hari, tambah dua hingga empat hari pelepasan kastam dan penghantaran dalam negara. Melalui trak di Lạng Sơn tiga hingga lima hari dari pintu ke pintu jika tiada barisan di sempadan."
+     },
+     {
+      "q": "Bolehkah Form E menghapuskan duti?",
+      "a": "Bagi kebanyakan kod HS 9405, ya: ACFTA memberi sifar dengan Form E yang sah. Tanpanya anda membayar kadar MFN, sekitar 5%. VAT 10% dikenakan dalam kedua-dua kes dan dituntut kemudian."
+     },
+     {
+      "q": "Apa berubah dalam iklim pesisir?",
+      "a": "Kelembapan melebihi 80% dan udara masin menentukan pengedapan: modul terisi sepenuhnya, IP66 atau IP67, gasket silikon, skru keluli tahan karat. Kami sebut harga pemacu pada 220 V dan bukan menghantar unit 120 V dengan penukar."
+     }
+    ]
+   },
+   "hi": {
+    "title": "वियतनाम के साइन निर्माताओं के लिए LED मॉड्यूल — QCVN 19, 220 V, 8–14 दिन",
+    "desc": "वियतनाम के लिए 220 V लाइट बॉक्स: QCVN 19:2025 अनुरूपता, CR चिह्न के दस्तावेज़, Form E पर शून्य सीमा शुल्क, HS 9405, 10% VAT और है फोंग या काॅट लाई तक 8–14 दिन।",
+    "h1": "वियतनाम के साइन और लाइट बॉक्स निर्माताओं के लिए इंजेक्शन LED मॉड्यूल और बार",
+    "lead": "जून 2026 से QCVN 19 की फ़ाइल तय करती है कि कंटेनर क्लियर होगा या नहीं, और आपकी वर्कशॉप से निकलने वाला लाइट बॉक्स ही वह उत्पाद है जिसे आयातक पंजीकृत करता है। मॉड्यूल की रिपोर्ट हम देते हैं, पंजीकरण आपके पास रहता है।",
+    "sections": [
+     {
+      "h": "QCVN 19:2025 नया द्वार है",
+      "p": "QCVN 19:2025/BKHCN ने 2019 संस्करण की जगह ली; ज़्यादातर LED लाइटिंग 1 जून 2026 से इसके दायरे में आ गई, और HS 9405.11.99 कोड का माल 1 जनवरी 2027 तक की छूट पर है। आयातक के पास CR चिह्न, उद्योग एवं व्यापार मंत्रालय को ऊर्जा दक्षता घोषणा और PQIR पंजीकरण होना चाहिए — रिपोर्ट जहाज़ छूटने से पहले माँगें, किनारे लगने के बाद नहीं।"
+     },
+     {
+      "h": "Form E, HS 9405 और 10% VAT",
+      "p": "मॉड्यूल और उसके पुर्ज़े 9405.41 और 9405.42 में आते हैं। Form E उत्पत्ति प्रमाण के साथ ACFTA दर आमतौर पर शून्य होती है; उसके बिना MFN दर लगभग 5% लगती है। VAT 10% है और सही चालान पर वापस मिलता है। चालान में मॉडल का नाम सीमा शुल्क घोषणा जैसा ही, अक्षर-दर-अक्षर होना चाहिए।"
+     },
+     {
+      "h": "आठ से चौदह दिन, इसलिए छोटे और बार-बार ऑर्डर",
+      "p": "दक्षिणी चीन से है फोंग तक समुद्री मार्ग 8–14 दिन है; लांग सोन से ट्रक द्वारा सीमा खुली रहने पर डोर-टू-डोर 3–5 दिन। छोटा चक्र एक भरे कंटेनर की जगह सीज़न में दो-तीन खेप को फ़ायदेमंद बनाता है, और 220 V पर 50 Hz का मतलब है कि ड्राइवर स्थानीय मानक पर तय होता है, मॉड्यूल नहीं।"
+     }
+    ],
+    "faq": [
+     {
+      "q": "क्या मॉड्यूल पर ही CR चिह्न चाहिए?",
+      "a": "मॉड्यूल एक पुर्ज़ा है; QCVN 19:2025 के तहत ल्यूमिनेयर या लाइट बॉक्स पंजीकृत होता है और फ़ाइल आयातक के पास रहती है। हम मॉड्यूल की परीक्षण रिपोर्ट, RoHS घोषणा और मॉडल सूची देते हैं, ताकि आपकी फ़ाइल का कोड चालान से मेल खाए।"
+     },
+     {
+      "q": "है फोंग तक कितना समय लगता है?",
+      "a": "बंदरगाह से बंदरगाह 8–14 दिन, साथ में क्लियरेंस और अंतर्देशीय डिलीवरी के दो से चार दिन। लांग सोन से ट्रक द्वारा सीमा पर कतार न हो तो डोर-टू-डोर तीन से पाँच दिन।"
+     },
+     {
+      "q": "क्या Form E सीमा शुल्क हटा देता है?",
+      "a": "HS 9405 के ज़्यादातर शीर्षकों पर हाँ: वैध Form E के साथ ACFTA शून्य देता है। इसके बिना MFN दर लगभग 5% देनी पड़ती है। 10% VAT दोनों स्थितियों में लगता है और बाद में वापस मिलता है।"
+     },
+     {
+      "q": "तटीय जलवायु में क्या बदलता है?",
+      "a": "80% से ऊपर नमी और नमकीन हवा सीलिंग तय करती है: पूरी तरह भरे मॉड्यूल, IP66 या IP67, सिलिकॉन गैसकेट, स्टेनलेस स्क्रू। हम ड्राइवर का दाम 220 V पर देते हैं, 120 V यूनिट में कन्वर्टर लगाकर नहीं भेजते।"
+     }
+    ]
+   }
+  }
  }
 ]

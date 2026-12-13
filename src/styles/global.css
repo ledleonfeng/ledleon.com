@@ -748,9 +748,16 @@ span[id] {
 /* ---------- country grid ---------- */
 .cgrid {
   display: grid;
-  /* eight markets: four per row on desktop, so the last row is never orphaned */
+  /* Four across by default; CountryGrid switches to data-cols="3" when that keeps
+     the last row full, and spans the leftover tracks on the final card. */
   grid-template-columns: repeat(4, 1fr);
   gap: 14px;
+}
+
+@media (min-width: 1100px) {
+  .cgrid[data-cols='3'] {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
 
 .ccard {

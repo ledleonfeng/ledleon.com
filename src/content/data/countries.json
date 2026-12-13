@@ -307,5 +307,47 @@
     "transit": "22–26",
     "duty": "HS 9405 · T-MEC · 16% IVA",
     "trustedClients": 0
+  },
+  {
+    "id": "vn",
+    "order": 11,
+    "lang": "vi",
+    "name": {
+      "en": "Vietnam",
+      "zh": "越南",
+      "zh-TW": "越南",
+      "ar": "فيتنام",
+      "es": "Vietnam",
+      "ru": "Вьетнам",
+      "de": "Vietnam",
+      "fr": "Viêt Nam",
+      "it": "Vietnam",
+      "ja": "ベトナム",
+      "ko": "베트남",
+      "pt": "Vietnã",
+      "vi": "Việt Nam",
+      "id": "Vietnam",
+      "th": "เวียดนาม",
+      "tr": "Vietnam",
+      "nl": "Vietnam",
+      "pl": "Wietnam",
+      "cs": "Vietnam",
+      "ro": "Vietnam",
+      "he": "וייטנאם",
+      "el": "Βιετνάμ",
+      "ms": "Vietnam",
+      "hi": "वियतनाम"
+    },
+    "currency": "VND",
+    "voltage": "220 V · 50 Hz",
+    "certs": [
+      "QCVN 19",
+      "CR",
+      "Energy label"
+    ],
+    "transit": "8–14",
+    "duty": "HS 9405 · VAT 10%",
+    "trustedClients": 0,
+    "featured": true
   }
 ]

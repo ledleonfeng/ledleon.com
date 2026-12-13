@@ -19,6 +19,14 @@ const hrefFor = (id: string) => {
   const m = MARKETS.find((x) => x.id === id);
   return m ? localizePath(`/markets/${m.slug}/`, lang) : `${home}#rfq`;
 };
+
+/* Four across is the default; when the count divides by three but not by four
+   (nine markets today) three across keeps every row full. Whatever is left over
+   is absorbed by the last card so the block never ends with a lone stub. */
+const n = countries.length;
+const cols = n % 4 === 0 ? 4 : n % 3 === 0 ? 3 : 4;
+const rem = n % cols;
+const lastSpan = rem === 0 ? 0 : cols - rem + 1;
 ---
 
 <section class="sec" id="countries" style="padding-top:0">
@@ -31,10 +39,14 @@ const hrefFor = (id: string) => {
       <p>{t(lang, 'countries.lead')}</p>
     </div>
 
-    <div class="cgrid">
+    <div class="cgrid" data-cols={cols}>
       {
-        countries.map((c) => (
-          <a class="ccard" href={hrefFor(c.data.id)}>
+        countries.map((c, i) => (
+          <a
+            class="ccard"
+            href={hrefFor(c.data.id)}
+            style={lastSpan && i === n - 1 ? `grid-column: span ${lastSpan}` : undefined}
+          >
             <span class="code">{c.data.id.toUpperCase()}</span>
             <span class="nm">{c.data.name[lang] ?? c.data.name.en}</span>
             <span class="meta">
