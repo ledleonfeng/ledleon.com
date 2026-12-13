@@ -85,23 +85,12 @@ const marketCards = cards;
 <style>
   .mkt-grid {
     display: grid;
-    /* Four tracks from 1100px up, two in between, one on a phone. The grid draws its
-       hairlines as a 1px gap over the line colour, so a short last row would show the
-       gap colour as a grey cell — the rules below let that row's last card take the
-       remaining tracks instead. Eleven markets: 4n+3 leaves one track, odd leaves one. */
+    /* Four tracks from 1100px up, two in between, one on a phone. Cards carry their own
+       border so the count never matters: a short last row leaves whitespace instead of
+       exposing a divider colour as a grey cell when the list grows past a multiple of four. */
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1px;
-    background: var(--line);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    overflow: hidden;
+    gap: 14px;
     margin: 40px 0 0;
-  }
-
-  @media (min-width: 1100px) {
-    .mkt-grid > .mkt-card:last-child:nth-child(4n + 3) {
-      grid-column: span 2;
-    }
   }
 
   @media (max-width: 1099px) {
@@ -109,8 +98,48 @@ const marketCards = cards;
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
+    /* Thirteen markets leave one card on its own in the last row; it becomes a
+       full-width strip instead of a lone tile. */
     .mkt-grid > .mkt-card:last-child:nth-child(odd) {
-      grid-column: span 2;
+      grid-column: 1 / -1;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 28px;
+      padding: 22px 24px;
+    }
+
+    .mkt-grid > .mkt-card:last-child:nth-child(odd) .mkt-card-rows {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 6px 18px;
+    }
+
+    .mkt-grid > .mkt-card:last-child:nth-child(odd) .mkt-card-go {
+      margin: 0 0 0 auto;
+      padding: 0;
+    }
+  }
+
+  @media (min-width: 1100px) {
+    .mkt-grid > .mkt-card:last-child:nth-child(4n + 1) {
+      grid-column: 1 / -1;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 34px;
+      padding: 22px 26px;
+    }
+
+    .mkt-grid > .mkt-card:last-child:nth-child(4n + 1) .mkt-card-rows {
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 6px 22px;
+    }
+
+    .mkt-grid > .mkt-card:last-child:nth-child(4n + 1) .mkt-card-go {
+      margin: 0 0 0 auto;
+      padding: 0;
     }
   }
 
@@ -124,11 +153,15 @@ const marketCards = cards;
     flex-direction: column;
     gap: 12px;
     background: var(--navy-800);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
     padding: 26px 22px 22px;
-    transition: background 0.22s;
+    transition: background 0.22s, border-color 0.22s, transform 0.22s;
   }
   .mkt-card:hover {
     background: #0f2135;
+    border-color: var(--line-gold);
+    transform: translateY(-3px);
   }
   .mkt-card-name {
     font-size: 20px;

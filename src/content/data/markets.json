@@ -10459,5 +10459,1907 @@
     ]
    }
   }
+ },
+ {
+  "id": "id",
+  "order": 12,
+  "slug": "indonesia",
+  "name": {
+   "en": "Indonesia",
+   "zh": "印尼",
+   "zh-TW": "印尼",
+   "ar": "إندونيسيا",
+   "es": "Indonesia",
+   "ru": "Индонезия",
+   "de": "Indonesien",
+   "fr": "Indonésie",
+   "it": "Indonesia",
+   "ja": "インドネシア",
+   "ko": "인도네시아",
+   "pt": "Indonésia",
+   "vi": "Indonesia",
+   "id": "Indonesia",
+   "th": "อินโดนีเซีย",
+   "tr": "Endonezya",
+   "nl": "Indonesië",
+   "pl": "Indonezja",
+   "cs": "Indonésie",
+   "ro": "Indonezia",
+   "he": "אינדונזיה",
+   "el": "Ινδονησία",
+   "ms": "Indonesia",
+   "hi": "इंडोनेशिया"
+  },
+  "currency": "IDR",
+  "mains": "230 V · 50 Hz · Type C/F",
+  "certs": "SNI IEC 60598 · NPB · SNI mark",
+  "transit": "10–16",
+  "ports": "Tanjung Priok · Tanjung Perak",
+  "duty": "HS 9405 · VAT 11% eff.",
+  "copy": {
+   "en": {
+    "title": "LED Modules for Indonesian Sign Shops — SNI, 230 V, 10–16 Days",
+    "desc": "230 V light boxes for Indonesia: SNI IEC 60598 conformance, NPB registration, Form E under ACFTA, HS 9405, 11% effective VAT and 10–16 days to Tanjung Priok or Tanjung Perak.",
+    "h1": "Injection LED modules and light box bars for Indonesian sign makers",
+    "lead": "A luminaire that lands without its SNI mark and NPB number does not leave the port. Which module goes inside is your call; the paperwork around it decides the clearing.",
+    "sections": [
+     {
+      "h": "SNI and NPB, checked before the container moves",
+      "p": "Luminaires under 9405.41 and 9405.42 sit on the mandatory SNI list against SNI IEC 60598-1, and since 1 October 2026 that list runs to 324 categories with LED lighting components inside it. The importer holds the SNI certificate, the NPB registration number and the Indonesian-language label; our part is the test report and the model data the registration is built on."
+     },
+     {
+      "h": "Duty, 11% effective VAT and Form E",
+      "p": "The MFN rate on 9405.41 is around 10%. Statutory VAT is 12% but is charged on an 11/12 base, so the burden lands near 11% and a PKP-registered importer can credit it. A Form E certificate of origin under ACFTA can take the duty to zero on the same lines. Ask your broker for the landed figure against your own HS code before you quote a client."
+     },
+     {
+      "h": "Ten to sixteen days to Tanjung Priok or Tanjung Perak",
+      "p": "Sea freight from South China to Jakarta runs 10–16 days including clearance, a few days less to Surabaya. Indonesian rules want the SNI mark on the package as well as the product, so print the label in the factory rather than at the warehouse. 230 V at 50 Hz with type C/F plugs means the driver stays a local purchase."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Is a 12 V module a luminaire under SNI?",
+      "a": "A module sold as a component is judged by how it is declared; once it is built into a light box that a shop plugs into the mains, the box is the luminaire and the importer's SNI file covers it. Declare the module as a part and keep the model list with the test reports."
+     },
+     {
+      "q": "How long does an NPB registration take?",
+      "a": "Budget six to ten weeks for a first registration: sample testing, a factory audit where the scheme asks for one, then the NPB number. Certificates run five years with annual surveillance, and a change of factory or model name has to be reported within fourteen days."
+     },
+     {
+      "q": "Can one SNI certificate cover several models?",
+      "a": "Usually yes when the models share construction, driver type and rating family — the certificate lists them. A new driver or a different optical assembly normally means a new series entry, so group your range before you test."
+     },
+     {
+      "q": "Which port for a first container?",
+      "a": "Tanjung Priok for Jakarta and the west, Tanjung Perak for East Java and Bali. A first container is easier through Priok: more forwarders, more sailings, and the same Lartas checks either way."
+     }
+    ]
+   },
+   "zh": {
+    "title": "印尼招牌工厂用 LED 模组 — SNI、230 V、10–16 天",
+    "desc": "面向印尼的 230 V 灯箱：SNI IEC 60598 符合性、NPB 登记、ACFTA 原产地证 Form E、HS 9405、实际 11% 增值税，丹戎不碌或丹戎霹雳 10–16 天。",
+    "h1": "印尼招牌与灯箱工厂用注塑 LED 模组与灯箱条",
+    "lead": "灯具到港时若没有 SNI 标志和 NPB 编号，货就出不了关。里面用哪家的模组由你定，围绕它的单证才决定能不能清关。",
+    "sections": [
+     {
+      "h": "SNI 与 NPB：柜子动之前先查清楚",
+      "p": "9405.41 与 9405.42 项下的灯具在 SNI 强制清单内，依据 SNI IEC 60598-1；2026 年 10 月 1 日起清单扩至 324 类，LED 灯具配件已在其中。SNI 证书、NPB 登记号和印尼语标签由进口方持有；我们提供检测报告和登记所依据的型号数据。"
+     },
+     {
+      "h": "关税、实际 11% 增值税与 Form E",
+      "p": "9405.41 的最惠国税率为 10% 左右。增值税法定 12%，但按 11/12 的计税基础征收，实际税负约 11%，注册为 PKP 的进口方可抵扣。持 ACFTA 原产地证 Form E，同一税号常可零关税。报价前请让报关行按你自己的税号算出到岸成本。"
+     },
+     {
+      "h": "到丹戎不碌或丹戎霹雳 10–16 天",
+      "p": "华南到雅加达海运含清关 10–16 天，到泗水少几天。印尼法规要求产品和包装上都带 SNI 标志，标签在工厂贴，不要等仓库补。230 V／50 Hz 配 C/F 型插头，电源在当地采购更稳。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "12 V 模组算 SNI 管辖的灯具吗？",
+      "a": "单独作为零部件销售的模组，按申报方式判定；一旦装进店铺插市电的灯箱，灯箱就是灯具，进口方的 SNI 案卷覆盖它。按零部件申报，并把型号清单与检测报告放在一起。"
+     },
+     {
+      "q": "NPB 登记要多久？",
+      "a": "首次登记按 6–10 周预算：送样检测、方案要求的工厂审核，然后发 NPB 号。证书有效期五年，每年监督审核；换厂或改型号名须在十四天内报备。"
+     },
+     {
+      "q": "一张 SNI 证书能覆盖多个型号吗？",
+      "a": "结构、电源类型和功率系列相同的型号通常可以，证书上会列明型号。换电源或改光学组件一般要另立系列，所以送检前先把产品线归好。"
+     },
+     {
+      "q": "首批货走哪个港？",
+      "a": "雅加达及西部走丹戎不碌，东爪哇和巴厘走丹戎霹雳。第一条柜走不碌更省事：货代多、船期密，两边的 Lartas 查验是一样的。"
+     }
+    ]
+   },
+   "zh-TW": {
+    "title": "印尼招牌工廠用 LED 模組 — SNI、230 V、10–16 天",
+    "desc": "面向印尼的 230 V 燈箱：SNI IEC 60598 符合性、NPB 登記、ACFTA 原產地證明 Form E、HS 9405、實質 11% 加值稅，丹戎不碌或丹戎霹靂 10–16 天。",
+    "h1": "印尼招牌與燈箱工廠用射出成型 LED 模組與燈箱條",
+    "lead": "燈具到港時若沒有 SNI 標誌和 NPB 編號，貨就出不了關。裡面用哪家模組由你決定，圍繞它的文件才決定能不能清關。",
+    "sections": [
+     {
+      "h": "SNI 與 NPB：櫃子動之前先查清楚",
+      "p": "9405.41 與 9405.42 項下的燈具在 SNI 強制清單內，依據 SNI IEC 60598-1；2026 年 10 月 1 日起清單擴增至 324 類，LED 燈具配件已在其中。SNI 證書、NPB 登記號與印尼語標籤由進口方持有；我們提供檢測報告與登記所依據的型號資料。"
+     },
+     {
+      "h": "關稅、實質 11% 加值稅與 Form E",
+      "p": "9405.41 的最惠國稅率約 10%。加值稅法定 12%，但按 11/12 的計稅基礎課徵，實質負擔約 11%，註冊為 PKP 的進口方可扣抵。持 ACFTA 原產地證明 Form E，同一稅號常可零關稅。報價前請讓報關行依你自己的稅號算出到岸成本。"
+     },
+     {
+      "h": "到丹戎不碌或丹戎霹靂 10–16 天",
+      "p": "華南到雅加達海運含清關 10–16 天，到泗水少幾天。印尼法規要求產品與包裝都帶 SNI 標誌，標籤在工廠貼，不要等倉庫補。230 V／50 Hz 配 C/F 型插頭，電源在當地採購較穩。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "12 V 模組算 SNI 管轄的燈具嗎？",
+      "a": "單獨作為零組件銷售的模組，依申報方式判定；一旦裝進店家插市電的燈箱，燈箱本身就是燈具，進口方的 SNI 案卷涵蓋它。按零組件申報，並把型號清單與檢測報告放在一起。"
+     },
+     {
+      "q": "NPB 登記要多久？",
+      "a": "首次登記按 6–10 週估算：送樣檢測、方案要求的工廠稽核，然後核發 NPB 號。證書有效五年，每年監督稽核；換廠或改型號名須在十四天內報備。"
+     },
+     {
+      "q": "一張 SNI 證書能涵蓋多個型號嗎？",
+      "a": "結構、電源類型與功率系列相同的型號通常可以，證書上會列明型號。換電源或改光學組件一般要另立系列，所以送檢前先把產品線歸好。"
+     },
+     {
+      "q": "第一批貨走哪個港？",
+      "a": "雅加達及西部走丹戎不碌，東爪哇與峇里走丹戎霹靂。第一個櫃走不碌較省事：貨代多、船期密，兩邊的 Lartas 查驗是一樣的。"
+     }
+    ]
+   },
+   "ar": {
+    "title": "وحدات LED لأصحاب اللافتات في إندونيسيا — SNI، 230 فولت، 10–16 يومًا",
+    "desc": "صناديق إضاءة 230 فولت لإندونيسيا: مطابقة SNI IEC 60598، وتسجيل NPB، وشهادة المنشأ Form E ضمن ACFTA، وHS 9405، وضريبة قيمة مضافة فعلية 11%، و10–16 يومًا إلى تانجونغ بريوك أو تانجونغ بيراك.",
+    "h1": "وحدات LED بالحقن وقضبان صناديق الإضاءة لمصانع اللافتات في إندونيسيا",
+    "lead": "الوحدة المضيئة التي تصل بلا علامة SNI وبلا رقم NPB لا تخرج من الميناء. اختيار الوحدة الداخلية قرارك، أما الأوراق المحيطة بها فهي التي تحدد التخليص.",
+    "sections": [
+     {
+      "h": "SNI وNPB: يُفحصان قبل أن يتحرك الحاوية",
+      "p": "وحدات الإضاءة تحت 9405.41 و9405.42 مدرجة في قائمة SNI الإلزامية وفق SNI IEC 60598-1، ومنذ 1 أكتوبر 2026 توسّعت القائمة إلى 324 فئة دخلت ضمنها مكونات إضاءة LED. شهادة SNI ورقم تسجيل NPB والملصق باللغة الإندونيسية تبقى على المستورد؛ ودورنا هو تقرير الاختبار وبيانات الطراز التي يُبنى عليها التسجيل."
+     },
+     {
+      "h": "الرسوم، وضريبة 11% الفعلية، وشهادة Form E",
+      "p": "سعر الدولة الأولى بالرعاية على 9405.41 نحو 10%. الضريبة القانونية 12% لكنها تُحتسب على أساس 11/12 فيستقر العبء قرب 11% ويستطيع المستورد المسجّل بصفة PKP خصمها. وشهادة المنشأ Form E ضمن ACFTA قد تُصفّر الرسم على البنود نفسها. اطلب من مخلّصك حساب الكلفة حتى الميناء على رمزك الجمركي قبل أن تسعّر لعميل."
+     },
+     {
+      "h": "من عشرة إلى ستة عشر يومًا إلى تانجونغ بريوك أو تانجونغ بيراك",
+      "p": "الشحن البحري من جنوب الصين إلى جاكرتا يستغرق 10–16 يومًا شاملة التخليص، وأقل بأيام إلى سورابايا. الأنظمة الإندونيسية تطلب علامة SNI على العبوة كما على المنتج، فاطبع الملصق في المصنع لا في المخزن. وجهد 230 فولت بتردد 50 هرتز مع قابس من النوع C/F يعني أن المشغّل يبقى شراءً محليًا."
+     }
+    ],
+    "faq": [
+     {
+      "q": "هل وحدة 12 فولت وحدة إضاءة خاضعة لـ SNI؟",
+      "a": "الوحدة التي تُباع كمكوّن يُحكم عليها بحسب طريقة الإقرار عنها؛ وبمجرد تركيبها في صندوق إضاءة يوصله المتجر بالشبكة يصبح الصندوق هو وحدة الإضاءة ويغطيه ملف SNI الخاص بالمستورد. أقرّ بالوحدة كمكوّن واحفظ قائمة الطُرز مع تقارير الاختبار."
+     },
+     {
+      "q": "كم يستغرق تسجيل NPB؟",
+      "a": "احسب ستة إلى عشرة أسابيع للتسجيل الأول: اختبار العينات، وتدقيق المصنع حيث يشترطه البرنامج، ثم رقم NPB. الشهادة صالحة خمس سنوات مع مراقبة سنوية، وأي تغيير في المصنع أو اسم الطراز يجب الإبلاغ عنه خلال أربعة عشر يومًا."
+     },
+     {
+      "q": "هل تغطي شهادة SNI واحدة عدة طُرز؟",
+      "a": "غالبًا نعم عندما تتشارك الطُرز البناء ونوع المشغّل وفئة القدرة، وتُدرج في الشهادة. المشغّل الجديد أو تجميعة بصرية مختلفة يعني عادة بندًا جديدًا في السلسلة، فجمّع تشكيلتك قبل الاختبار."
+     },
+     {
+      "q": "أي ميناء للحاوية الأولى؟",
+      "a": "تانجونغ بريوك لجاكرتا والغرب، وتانجونغ بيراك لجاوة الشرقية وبالي. الحاوية الأولى أسهل عبر بريوك: وكلاء أكثر ورحلات أكثر، وفحوص Lartas نفسها في الحالتين."
+     }
+    ]
+   },
+   "es": {
+    "title": "Módulos LED para rotulistas de Indonesia — SNI, 230 V, 10–16 días",
+    "desc": "Cajas de luz de 230 V para Indonesia: conformidad SNI IEC 60598, registro NPB, Form E de ACFTA, HS 9405, IVA efectivo del 11% y 10–16 días a Tanjung Priok o Tanjung Perak.",
+    "h1": "Módulos LED inyectados y barras para cajas de luz de rotulistas indonesios",
+    "lead": "Una luminaria que llega sin la marca SNI y sin el número NPB no sale del puerto. Qué módulo va dentro es decisión suya; el papeleo alrededor es lo que decide el despacho.",
+    "sections": [
+     {
+      "h": "SNI y NPB, comprobados antes de mover el contenedor",
+      "p": "Las luminarias de 9405.41 y 9405.42 están en la lista SNI obligatoria según SNI IEC 60598-1, y desde el 1 de octubre de 2026 esa lista alcanza 324 categorías, con los componentes de iluminación LED dentro. El importador es quien tiene el certificado SNI, el número NPB y la etiqueta en indonesio; lo nuestro es el informe de ensayo y los datos de modelo sobre los que se construye el registro."
+     },
+     {
+      "h": "Arancel, IVA efectivo del 11% y Form E",
+      "p": "El tipo NMF de 9405.41 ronda el 10%. El IVA legal es del 12%, pero se calcula sobre una base de 11/12, así que la carga queda cerca del 11% y un importador registrado como PKP puede deducirla. Un certificado de origen Form E de ACFTA puede llevar el arancel a cero en esas mismas partidas. Pida a su agente la cifra puesta en puerto con su propio código HS antes de cotizar a un cliente."
+     },
+     {
+      "h": "Diez a dieciséis días a Tanjung Priok o Tanjung Perak",
+      "p": "El flete marítimo del sur de China a Yakarta tarda 10–16 días con despacho incluido, algo menos a Surabaya. La norma indonesia exige la marca SNI en el embalaje además del producto, así que imprima la etiqueta en fábrica y no en el almacén. 230 V a 50 Hz con enchufe tipo C/F significa que el driver sigue siendo compra local."
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿Un módulo de 12 V es una luminaria a efectos de SNI?",
+      "a": "Un módulo vendido como componente se juzga por cómo se declara; en cuanto se monta en una caja de luz que la tienda enchufa a la red, la caja es la luminaria y el expediente SNI del importador la cubre. Declare el módulo como pieza y guarde la lista de modelos junto a los informes."
+     },
+     {
+      "q": "¿Cuánto tarda un registro NPB?",
+      "a": "Cuente de seis a diez semanas para el primer registro: ensayo de muestras, auditoría de fábrica cuando el esquema la exige y luego el número NPB. El certificado dura cinco años con vigilancia anual, y un cambio de fábrica o de nombre de modelo debe comunicarse en catorce días."
+     },
+     {
+      "q": "¿Un certificado SNI cubre varios modelos?",
+      "a": "Normalmente sí cuando comparten construcción, tipo de driver y familia de potencia: el certificado los enumera. Un driver nuevo o un conjunto óptico distinto suele exigir otra entrada de serie, así que agrupe la gama antes de ensayar."
+     },
+     {
+      "q": "¿Qué puerto para el primer contenedor?",
+      "a": "Tanjung Priok para Yakarta y el oeste, Tanjung Perak para Java Oriental y Bali. El primero es más fácil por Priok: más transitarios, más salidas y los mismos controles Lartas en ambos."
+     }
+    ]
+   },
+   "ru": {
+    "title": "LED-модули для вывесочных цехов Индонезии — SNI, 230 В, 10–16 дней",
+    "desc": "Световые короба на 230 В для Индонезии: соответствие SNI IEC 60598, регистрация NPB, сертификат Form E по ACFTA, HS 9405, фактический НДС 11% и 10–16 дней до Танджунг-Приок или Танджунг-Перак.",
+    "h1": "Литьевые LED-модули и планки для световых коробов для индонезийских производителей вывесок",
+    "lead": "Светильник, пришедший без знака SNI и номера NPB, из порта не выйдет. Какой модуль стоит внутри — ваш выбор; бумаги вокруг него решают выпуск.",
+    "sections": [
+     {
+      "h": "SNI и NPB проверяют до того, как контейнер сдвинется",
+      "p": "Светильники по товарным позициям 9405.41 и 9405.42 входят в обязательный перечень SNI по стандарту SNI IEC 60598-1, а с 1 октября 2026 года перечень вырос до 324 категорий, и компоненты LED-освещения в него попали. Сертификат SNI, номер регистрации NPB и этикетку на индонезийском держит импортёр; наша часть — протокол испытаний и данные модели, на которых строится регистрация."
+     },
+     {
+      "h": "Пошлина, фактический НДС 11% и Form E",
+      "p": "Ставка РНБ по 9405.41 около 10%. Законный НДС — 12%, но начисляется на базу 11/12, поэтому нагрузка выходит около 11% и импортёр с регистрацией PKP может её зачесть. Сертификат происхождения Form E по ACFTA нередко обнуляет пошлину по тем же позициям. Прежде чем называть цену клиенту, попросите брокера посчитать стоимость до склада по вашему коду HS."
+     },
+     {
+      "h": "От десяти до шестнадцати дней до Танджунг-Приок или Танджунг-Перак",
+      "p": "Море из Южного Китая в Джакарту — 10–16 дней с таможней, до Сурабаи на несколько дней меньше. Индонезийские правила требуют знак SNI и на товаре, и на упаковке, поэтому этикетку печатают на заводе, а не на складе. 230 В при 50 Гц и вилка типа C/F означают, что драйвер остаётся местной закупкой."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Считается ли модуль на 12 В светильником по SNI?",
+      "a": "Модуль, продаваемый как компонент, оценивают по способу декларирования; как только он встроен в короб, который магазин включает в сеть, светильником становится короб, и его покрывает дело SNI импортёра. Декларируйте модуль как деталь и держите перечень моделей вместе с протоколами."
+     },
+     {
+      "q": "Сколько занимает регистрация NPB?",
+      "a": "На первую регистрацию закладывайте шесть–десять недель: испытания образцов, аудит завода там, где он предусмотрен схемой, затем номер NPB. Сертификат действует пять лет с ежегодным надзором, а смену завода или названия модели нужно заявить в течение четырнадцати дней."
+     },
+     {
+      "q": "Покрывает ли один сертификат SNI несколько моделей?",
+      "a": "Обычно да, если модели совпадают по конструкции, типу драйвера и ряду мощности — их перечисляют в сертификате. Новый драйвер или другая оптическая сборка обычно требуют новой позиции в серии, поэтому сгруппируйте ассортимент до испытаний."
+     },
+     {
+      "q": "Какой порт выбрать для первого контейнера?",
+      "a": "Танджунг-Приок для Джакарты и запада, Танджунг-Перак для Восточной Явы и Бали. Первый контейнер проще через Приок: больше экспедиторов, больше рейсов, а проверки Lartas одинаковы в обоих случаях."
+     }
+    ]
+   },
+   "de": {
+    "title": "LED-Module für indonesische Schilderhersteller — SNI, 230 V, 10–16 Tage",
+    "desc": "230-V-Leuchtkästen für Indonesien: Konformität nach SNI IEC 60598, NPB-Registrierung, Form E im ACFTA-Rahmen, HS 9405, effektiv 11% USt. und 10–16 Tage nach Tanjung Priok oder Tanjung Perak.",
+    "h1": "Spritzgegossene LED-Module und Leuchtkastenleisten für indonesische Schilderhersteller",
+    "lead": "Eine Leuchte, die ohne SNI-Zeichen und ohne NPB-Nummer ankommt, verlässt den Hafen nicht. Welches Modul innen sitzt, entscheiden Sie; die Papiere darum herum entscheiden die Freigabe.",
+    "sections": [
+     {
+      "h": "SNI und NPB prüfen, bevor der Container läuft",
+      "p": "Leuchten der Positionen 9405.41 und 9405.42 stehen mit SNI IEC 60598-1 auf der Pflichtliste — seit dem 1. Oktober 2026 mit 324 Kategorien, und LED-Beleuchtungskomponenten sind darunter. SNI-Zertifikat, NPB-Registriernummer und das indonesische Etikett hält der Importeur; unsere Seite sind der Prüfbericht und die Modelldaten, auf denen die Registrierung aufbaut."
+     },
+     {
+      "h": "Zoll, effektiv 11% USt. und Form E",
+      "p": "Der MFN-Satz auf 9405.41 liegt bei rund 10%. Die gesetzliche USt. beträgt 12%, wird aber auf eine Basis von 11/12 erhoben, sodass die Last bei etwa 11% bleibt und ein als PKP registrierter Importeur sie verrechnen kann. Ein Form E-Ursprungsnachweis im ACFTA-Rahmen kann den Zoll auf denselben Positionen auf null bringen. Lassen Sie sich vom Spediteur den Landed Cost auf Ihren eigenen HS-Code rechnen, bevor Sie ein Angebot abgeben."
+     },
+     {
+      "h": "Zehn bis sechzehn Tage nach Tanjung Priok oder Tanjung Perak",
+      "p": "Seefracht von Südchina nach Jakarta dauert 10–16 Tage inklusive Verzollung, nach Surabaya einige Tage weniger. Indonesische Regeln verlangen das SNI-Zeichen auch auf der Verpackung, also das Etikett in der Fabrik drucken und nicht im Lager. 230 V bei 50 Hz mit Typ C/F heißt: Das Netzteil bleibt eine lokale Beschaffung."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Ist ein 12-V-Modul eine Leuchte im Sinne der SNI?",
+      "a": "Ein als Bauteil verkauftes Modul wird nach seiner Deklaration beurteilt; sobald es in einem Leuchtkasten steckt, den der Laden ans Netz anschließt, ist der Kasten die Leuchte, und die SNI-Akte des Importeurs deckt ihn. Deklarieren Sie das Modul als Teil und halten Sie die Modellliste zu den Prüfberichten."
+     },
+     {
+      "q": "Wie lange dauert eine NPB-Registrierung?",
+      "a": "Für die erste Registrierung sechs bis zehn Wochen einplanen: Musterprüfung, Werksaudit, wo das Verfahren es verlangt, dann die NPB-Nummer. Zertifikate laufen fünf Jahre mit jährlicher Überwachung; Wechsel von Werk oder Modellnamen sind binnen vierzehn Tagen zu melden."
+     },
+     {
+      "q": "Deckt ein SNI-Zertifikat mehrere Modelle?",
+      "a": "Meist ja, wenn Konstruktion, Treibertyp und Leistungsfamilie gleich sind — sie werden im Zertifikat aufgeführt. Ein neuer Treiber oder eine andere optische Baugruppe bedeutet in der Regel einen neuen Serieneintrag, also die Reihe vor der Prüfung bündeln."
+     },
+     {
+      "q": "Welcher Hafen für den ersten Container?",
+      "a": "Tanjung Priok für Jakarta und den Westen, Tanjung Perak für Ostjava und Bali. Der erste Container läuft über Priok leichter: mehr Spediteure, mehr Abfahrten, und die Lartas-Prüfungen sind in beiden Fällen dieselben."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Modules LED pour enseignistes indonésiens — SNI, 230 V, 10–16 jours",
+    "desc": "Caissons lumineux 230 V pour l'Indonésie : conformité SNI IEC 60598, enregistrement NPB, Form E ACFTA, HS 9405, TVA effective de 11 % et 10–16 jours vers Tanjung Priok ou Tanjung Perak.",
+    "h1": "Modules LED injectés et barres de caissons lumineux pour enseignistes indonésiens",
+    "lead": "Un luminaire qui arrive sans la marque SNI ni le numéro NPB ne sort pas du port. Le module à l'intérieur, c'est votre choix ; les papiers autour décident du dédouanement.",
+    "sections": [
+     {
+      "h": "SNI et NPB, vérifiés avant que le conteneur bouge",
+      "p": "Les luminaires des positions 9405.41 et 9405.42 figurent sur la liste SNI obligatoire au titre de la SNI IEC 60598-1, et depuis le 1er octobre 2026 cette liste compte 324 catégories, composants d'éclairage LED compris. Le certificat SNI, le numéro NPB et l'étiquette en indonésien restent à l'importateur ; notre part, c'est le rapport d'essai et les données de modèle sur lesquelles l'enregistrement se construit."
+     },
+     {
+      "h": "Droits, TVA effective de 11 % et Form E",
+      "p": "Le taux NPF sur 9405.41 tourne autour de 10 %. La TVA légale est de 12 %, mais assise sur 11/12, ce qui ramène la charge près de 11 %, récupérable par un importateur enregistré PKP. Un certificat d'origine Form E au titre de l'ACFTA peut ramener le droit à zéro sur ces mêmes lignes. Demandez à votre transitaire le coût rendu sur votre propre code SH avant de chiffrer pour un client."
+     },
+     {
+      "h": "Dix à seize jours vers Tanjung Priok ou Tanjung Perak",
+      "p": "Le fret maritime du sud de la Chine vers Jakarta prend 10–16 jours dédouanement inclus, quelques jours de moins vers Surabaya. La réglementation indonésienne exige la marque SNI sur l'emballage autant que sur le produit : imprimez l'étiquette à l'usine, pas à l'entrepôt. 230 V à 50 Hz avec prise type C/F signifie que le driver reste un achat local."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Un module 12 V est-il un luminaire au sens SNI ?",
+      "a": "Un module vendu comme composant s'apprécie selon sa déclaration ; dès qu'il est monté dans un caisson que la boutique branche au secteur, le caisson est le luminaire et le dossier SNI de l'importateur le couvre. Déclarez le module comme pièce et gardez la liste des modèles avec les rapports."
+     },
+     {
+      "q": "Combien de temps pour un enregistrement NPB ?",
+      "a": "Comptez six à dix semaines pour un premier enregistrement : essais sur échantillons, audit d'usine lorsque le schéma l'exige, puis le numéro NPB. Le certificat vaut cinq ans avec surveillance annuelle, et un changement d'usine ou de nom de modèle se déclare sous quatorze jours."
+     },
+     {
+      "q": "Un certificat SNI couvre-t-il plusieurs modèles ?",
+      "a": "En général oui si les modèles partagent construction, type de driver et famille de puissance — ils sont listés. Un nouveau driver ou un assemblage optique différent impose en principe une nouvelle entrée de série : regroupez la gamme avant les essais."
+     },
+     {
+      "q": "Quel port pour un premier conteneur ?",
+      "a": "Tanjung Priok pour Jakarta et l'ouest, Tanjung Perak pour Java-Est et Bali. Le premier conteneur passe plus facilement par Priok : plus de transitaires, plus de départs, et les mêmes contrôles Lartas dans les deux cas."
+     }
+    ]
+   },
+   "it": {
+    "title": "Moduli LED per insegne in Indonesia — SNI, 230 V, 10–16 giorni",
+    "desc": "Cassonetti luminosi a 230 V per l'Indonesia: conformità SNI IEC 60598, registrazione NPB, Form E ACFTA, HS 9405, IVA effettiva 11% e 10–16 giorni per Tanjung Priok o Tanjung Perak.",
+    "h1": "Moduli LED a iniezione e barre per cassonetti luminosi per gli insegne dell'Indonesia",
+    "lead": "Un apparecchio che arriva senza marchio SNI e senza numero NPB non esce dal porto. Quale modulo stia dentro è una scelta vostra; le carte intorno decidono lo sdoganamento.",
+    "sections": [
+     {
+      "h": "SNI e NPB, controllati prima che il container si muova",
+      "p": "Gli apparecchi delle voci 9405.41 e 9405.42 sono nella lista SNI obbligatoria secondo la SNI IEC 60598-1, e dal 1° ottobre 2026 la lista arriva a 324 categorie, componenti per illuminazione LED compresi. Certificato SNI, numero NPB ed etichetta in indonesiano restano all'importatore; la nostra parte sono il rapporto di prova e i dati di modello su cui si costruisce la registrazione."
+     },
+     {
+      "h": "Dazio, IVA effettiva 11% e Form E",
+      "p": "L'aliquota NPF sulla 9405.41 è intorno al 10%. L'IVA di legge è 12% ma si applica su base 11/12, così il carico resta vicino all'11% e un importatore registrato PKP la porta in detrazione. Un certificato di origine Form E in ambito ACFTA può azzerare il dazio sulle stesse voci. Fate calcolare allo spedizioniere il costo franco destino sul vostro codice SA prima di quotare un cliente."
+     },
+     {
+      "h": "Da dieci a sedici giorni per Tanjung Priok o Tanjung Perak",
+      "p": "Il nolo marittimo dalla Cina meridionale a Giacarta richiede 10–16 giorni sdoganamento compreso, qualcuno in meno per Surabaya. Le norme indonesiane vogliono il marchio SNI anche sull'imballo, quindi l'etichetta si stampa in fabbrica e non in magazzino. 230 V a 50 Hz con spina tipo C/F significa che l'alimentatore resta un acquisto locale."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Un modulo a 12 V è un apparecchio ai fini SNI?",
+      "a": "Un modulo venduto come componente si valuta in base a come viene dichiarato; appena entra in un cassonetto che il negozio collega alla rete, il cassonetto è l'apparecchio e il fascicolo SNI dell'importatore lo copre. Dichiarate il modulo come parte e tenete l'elenco dei modelli con i rapporti di prova."
+     },
+     {
+      "q": "Quanto dura una registrazione NPB?",
+      "a": "Per la prima registrazione mettete in conto da sei a dieci settimane: prove sui campioni, audit di fabbrica dove lo schema lo richiede, poi il numero NPB. Il certificato vale cinque anni con sorveglianza annuale, e un cambio di fabbrica o di nome modello va comunicato entro quattordici giorni."
+     },
+     {
+      "q": "Un certificato SNI copre più modelli?",
+      "a": "Di solito sì quando condividono costruzione, tipo di alimentatore e famiglia di potenza: il certificato li elenca. Un alimentatore nuovo o un gruppo ottico diverso comportano in genere una nuova voce di serie, quindi raggruppate la gamma prima delle prove."
+     },
+     {
+      "q": "Quale porto per il primo container?",
+      "a": "Tanjung Priok per Giacarta e l'ovest, Tanjung Perak per Giava Est e Bali. Il primo container è più semplice via Priok: più spedizionieri, più partenze, e i controlli Lartas sono gli stessi in entrambi i casi."
+     }
+    ]
+   },
+   "ja": {
+    "title": "インドネシアの看板工場向け LED モジュール — SNI、230 V、10〜16 日",
+    "desc": "インドネシア向け 230 V 灯箱：SNI IEC 60598 適合、NPB 登録、ACFTA の Form E、HS 9405、実質付加価値税 11%、タンジュンプリオク／タンジュンペラまで 10〜16 日。",
+    "h1": "インドネシアの看板・灯箱メーカー向け 射出成型 LED モジュールと灯箱バー",
+    "lead": "SNI マークと NPB 番号のない照明器具は、港から出られません。中に入れるモジュールはお選びいただけますが、その周りの書類が通関を決めます。",
+    "sections": [
+     {
+      "h": "SNI と NPB は、コンテナが動く前に確認する",
+      "p": "9405.41 と 9405.42 の照明器具は SNI IEC 60598-1 に基づく強制 SNI リストに入っており、2026 年 10 月 1 日からリストは 324 分類に広がって LED 照明部品も含まれました。SNI 証明書、NPB 登録番号、インドネシア語ラベルは輸入者が持ちます。当方が出すのは試験報告書と、登録の土台になる型番データです。"
+     },
+     {
+      "h": "関税、実質 11% の付加価値税、Form E",
+      "p": "9405.41 の最恵国税率は 10% 前後です。付加価値税は法定 12% ですが 11/12 の課税標準で計算するため負担は 11% 前後に収まり、PKP 登録の輸入者は控除できます。ACFTA の原産地証明 Form E があれば同じ品目で関税がゼロになることがあります。見積もりを出す前に、自社の HS コードで保税業者に着荷コストを出してもらってください。"
+     },
+     {
+      "h": "タンジュンプリオク／タンジュンペラまで 10〜16 日",
+      "p": "中国南部からジャカルタまでは通関込みで 10〜16 日、スラバヤまでは数日短くなります。インドネシアの規則は製品だけでなく梱包にも SNI マークを求めるので、ラベルは倉庫ではなく工場で貼ってください。230 V／50 Hz、C/F タイプのプラグということは、電源は現地調達のままにするのが正解です。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "12 V モジュールは SNI の対象になる照明器具ですか？",
+      "a": "部品として売るモジュールは申告のしかたで判断されます。店がコンセントに差す灯箱に組み込んだ時点で、灯箱が照明器具となり、輸入者の SNI 書類がそれを覆います。モジュールは部品として申告し、型番リストを試験報告書と一緒に保管してください。"
+     },
+     {
+      "q": "NPB 登録にはどれくらいかかりますか？",
+      "a": "初回は 6〜10 週間を見てください。サンプル試験、制度が求める工場監査、その後に NPB 番号です。証明書は 5 年有効で毎年監督審査があり、工場や型番名称の変更は 14 日以内の届け出が必要です。"
+     },
+     {
+      "q": "1 つの SNI 証明書で複数型番をカバーできますか？",
+      "a": "構造・電源方式・出力系列が共通なら通常は可能で、証明書に型番が列記されます。電源を変える、光学構成を変える場合は系列の追加になるので、試験前にラインナップを整理しておいてください。"
+     },
+     {
+      "q": "最初のコンテナはどの港がよいですか？",
+      "a": "ジャカルタと西部はタンジュンプリオク、東ジャワとバリはタンジュンペラです。最初の 1 本はプリオクが楽です。フォワーダーが多く便も密で、Lartas の検査はどちらでも同じです。"
+     }
+    ]
+   },
+   "ko": {
+    "title": "인도네시아 간판 공장용 LED 모듈 — SNI, 230 V, 10–16일",
+    "desc": "인도네시아용 230 V 라이트박스: SNI IEC 60598 적합, NPB 등록, ACFTA Form E, HS 9405, 실질 부가세 11%, 탄중프리옥/탄중페락 10–16일.",
+    "h1": "인도네시아 간판·라이트박스 제작사를 위한 사출 LED 모듈과 라이트박스 바",
+    "lead": "SNI 마크와 NPB 번호 없이 도착한 조명기구는 항구를 빠져나오지 못합니다. 안에 들어갈 모듈은 선택이지만, 그 둘레의 서류가 통관을 결정합니다.",
+    "sections": [
+     {
+      "h": "SNI와 NPB는 컨테이너가 움직이기 전에 확인",
+      "p": "9405.41과 9405.42 조명기구는 SNI IEC 60598-1에 따른 강제 SNI 목록에 있고, 2026년 10월 1일부터 목록이 324개 분류로 늘면서 LED 조명 부품도 포함됐습니다. SNI 인증서, NPB 등록번호, 인도네시아어 라벨은 수입자가 보유합니다. 저희 몫은 시험 성적서와 등록의 근거가 되는 모델 데이터입니다."
+     },
+     {
+      "h": "관세, 실질 부가세 11%, Form E",
+      "p": "9405.41의 최혜국 세율은 10% 안팎입니다. 부가세는 법정 12%지만 11/12 과세표준으로 계산해 실질 부담이 11% 근처로 내려가고, PKP 등록 수입자는 이를 공제받습니다. ACFTA 원산지증명 Form E가 있으면 같은 품목의 관세가 0이 되는 경우가 많습니다. 견적을 내기 전에 자사 HS 코드로 통관사에 도착 원가를 계산해 달라고 하세요."
+     },
+     {
+      "h": "탄중프리옥·탄중페락까지 10–16일",
+      "p": "중국 남부에서 자카르타까지 해상 운송은 통관 포함 10–16일, 수라바야는 며칠 짧습니다. 인도네시아 규정은 제품과 포장 모두에 SNI 마크를 요구하니 라벨은 창고가 아니라 공장에서 붙이세요. 230 V/50 Hz에 C/F형 플러그라는 것은 드라이버를 현지 조달로 두는 편이 낫다는 뜻입니다."
+     }
+    ],
+    "faq": [
+     {
+      "q": "12 V 모듈도 SNI 대상 조명기구인가요?",
+      "a": "부품으로 판매하는 모듈은 신고 방식으로 판단합니다. 매장이 콘센트에 꽂는 라이트박스에 들어가는 순간 박스가 조명기구가 되고 수입자의 SNI 서류가 그것을 포함합니다. 모듈은 부품으로 신고하고 모델 목록을 시험 성적서와 함께 보관하세요."
+     },
+     {
+      "q": "NPB 등록은 얼마나 걸리나요?",
+      "a": "첫 등록은 6–10주로 잡으세요. 샘플 시험, 제도가 요구하는 공장 심사, 그다음 NPB 번호입니다. 인증서는 5년 유효하며 매년 감독 심사가 있고, 공장이나 모델명 변경은 14일 안에 신고해야 합니다."
+     },
+     {
+      "q": "SNI 인증서 하나로 여러 모델을 커버할 수 있나요?",
+      "a": "구조, 드라이버 형식, 출력 계열이 같으면 보통 가능하며 인증서에 모델이 열거됩니다. 드라이버를 바꾸거나 광학 구성이 달라지면 보통 시리즈를 새로 넣어야 하니 시험 전에 제품군을 정리하세요."
+     },
+     {
+      "q": "첫 컨테이너는 어느 항구가 좋나요?",
+      "a": "자카르타와 서부는 탄중프리옥, 동자바와 발리는 탄중페락입니다. 첫 컨테이너는 프리옥이 수월합니다. 포워더가 많고 선편이 잦으며, Lartas 검사는 양쪽이 같습니다."
+     }
+    ]
+   },
+   "pt": {
+    "title": "Módulos LED para fábricas de letreiros na Indonésia — SNI, 230 V, 10–16 dias",
+    "desc": "Caixas de luz de 230 V para a Indonésia: conformidade SNI IEC 60598, registro NPB, Form E do ACFTA, HS 9405, IVA efetivo de 11% e 10–16 dias para Tanjung Priok ou Tanjung Perak.",
+    "h1": "Módulos LED injetados e barras para caixas de luz de fabricantes de letreiros na Indonésia",
+    "lead": "Uma luminária que chega sem a marca SNI e sem o número NPB não sai do porto. Qual módulo vai dentro é decisão sua; a papelada em volta é que define o desembaraço.",
+    "sections": [
+     {
+      "h": "SNI e NPB, conferidos antes de o contêiner sair",
+      "p": "As luminárias das posições 9405.41 e 9405.42 estão na lista SNI obrigatória segundo a SNI IEC 60598-1, e desde 1º de outubro de 2026 a lista chega a 324 categorias, com componentes de iluminação LED incluídos. O certificado SNI, o número NPB e o rótulo em indonésio ficam com o importador; nossa parte é o relatório de ensaio e os dados de modelo sobre os quais o registro é construído."
+     },
+     {
+      "h": "Imposto, IVA efetivo de 11% e Form E",
+      "p": "A alíquota NMF sobre 9405.41 fica em torno de 10%. O IVA legal é de 12%, mas incide sobre base de 11/12, então a carga fica perto de 11% e o importador registrado como PKP a compensa. Um certificado de origem Form E no âmbito do ACFTA pode zerar o imposto nas mesmas posições. Peça ao despachante o custo posto no destino com o seu próprio código HS antes de cotar a um cliente."
+     },
+     {
+      "h": "De dez a dezesseis dias para Tanjung Priok ou Tanjung Perak",
+      "p": "O frete marítimo do sul da China a Jacarta leva 10–16 dias com desembaraço, alguns dias menos para Surabaya. As regras indonésias exigem a marca SNI também na embalagem, então imprima o rótulo na fábrica, não no armazém. 230 V a 50 Hz com plugue tipo C/F significa que o driver continua sendo compra local."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Um módulo de 12 V é luminária para a SNI?",
+      "a": "Um módulo vendido como componente é julgado pela forma como é declarado; ao ser montado numa caixa de luz que a loja liga na tomada, a caixa é a luminária e o processo SNI do importador a cobre. Declare o módulo como peça e guarde a lista de modelos junto dos relatórios."
+     },
+     {
+      "q": "Quanto tempo leva um registro NPB?",
+      "a": "Para o primeiro registro, conte de seis a dez semanas: ensaio de amostras, auditoria de fábrica quando o regime exige e depois o número NPB. O certificado vale cinco anos com vigilância anual, e mudança de fábrica ou de nome de modelo deve ser comunicada em quatorze dias."
+     },
+     {
+      "q": "Um certificado SNI cobre vários modelos?",
+      "a": "Normalmente sim quando compartilham construção, tipo de driver e família de potência — eles são listados no certificado. Um driver novo ou conjunto óptico diferente costuma exigir nova entrada de série, então agrupe a linha antes dos ensaios."
+     },
+     {
+      "q": "Qual porto para o primeiro contêiner?",
+      "a": "Tanjung Priok para Jacarta e o oeste, Tanjung Perak para Java Oriental e Bali. O primeiro contêiner é mais fácil por Priok: mais agentes, mais escalas, e as mesmas verificações Lartas nos dois casos."
+     }
+    ]
+   },
+   "vi": {
+    "title": "Module LED cho xưởng biển hiệu Indonesia — SNI, 230 V, 10–16 ngày",
+    "desc": "Hộp đèn 230 V cho Indonesia: phù hợp SNI IEC 60598, đăng ký NPB, Form E theo ACFTA, HS 9405, thuế GTGT thực tế 11% và 10–16 ngày đến Tanjung Priok hoặc Tanjung Perak.",
+    "h1": "Module LED đúc và thanh hộp đèn cho xưởng biển hiệu Indonesia",
+    "lead": "Một bộ đèn cập cảng mà thiếu dấu SNI và số NPB thì không ra khỏi cảng. Module bên trong là lựa chọn của bạn; bộ hồ sơ quanh nó mới quyết định việc thông quan.",
+    "sections": [
+     {
+      "h": "SNI và NPB, kiểm trước khi container rời bãi",
+      "p": "Đèn thuộc nhóm 9405.41 và 9405.42 nằm trong danh mục SNI bắt buộc theo SNI IEC 60598-1, và từ ngày 1/10/2026 danh mục mở rộng lên 324 nhóm, có cả linh kiện chiếu sáng LED. Chứng nhận SNI, số đăng ký NPB và nhãn tiếng Indonesia do nhà nhập khẩu giữ; phần của chúng tôi là báo cáo thử nghiệm và dữ liệu model để làm cơ sở đăng ký."
+     },
+     {
+      "h": "Thuế, GTGT thực tế 11% và Form E",
+      "p": "Thuế suất MFN cho 9405.41 khoảng 10%. Thuế GTGT danh nghĩa 12% nhưng tính trên cơ sở 11/12 nên gánh nặng thực tế quanh 11% và nhà nhập khẩu đã đăng ký PKP được khấu trừ. Giấy chứng nhận xuất xứ Form E theo ACFTA thường đưa thuế về 0 cho cùng nhóm hàng. Trước khi báo giá cho khách, hãy để đại lý hải quan tính chi phí đến kho theo mã HS của bạn."
+     },
+     {
+      "h": "Mười đến mười sáu ngày đến Tanjung Priok hoặc Tanjung Perak",
+      "p": "Đường biển từ miền Nam Trung Quốc đến Jakarta mất 10–16 ngày gồm thông quan, đến Surabaya nhanh hơn vài ngày. Quy định Indonesia yêu cầu dấu SNI cả trên sản phẩm lẫn bao bì, nên in nhãn tại xưởng chứ đừng để kho dán. 230 V, 50 Hz với phích cắm loại C/F nghĩa là bộ nguồn nên mua tại chỗ."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Module 12 V có thuộc diện đèn phải làm SNI không?",
+      "a": "Module bán như linh kiện được xét theo cách khai báo; khi đã lắp vào hộp đèn mà cửa hàng cắm điện lưới thì hộp đèn chính là bộ đèn và hồ sơ SNI của nhà nhập khẩu bao trùm nó. Hãy khai module là linh kiện và giữ danh sách model kèm báo cáo thử nghiệm."
+     },
+     {
+      "q": "Đăng ký NPB mất bao lâu?",
+      "a": "Lần đầu nên tính 6–10 tuần: thử mẫu, đánh giá nhà máy nếu chương trình yêu cầu, rồi cấp số NPB. Chứng nhận có giá trị năm năm kèm giám sát hằng năm; đổi nhà máy hoặc đổi tên model phải báo trong mười bốn ngày."
+     },
+     {
+      "q": "Một chứng nhận SNI phủ được nhiều model không?",
+      "a": "Thường được nếu các model cùng kết cấu, cùng loại driver và cùng dải công suất — chúng được liệt kê trong chứng nhận. Đổi driver hoặc đổi cụm quang học thường phải thêm dòng mới, nên hãy gom dải sản phẩm trước khi thử."
+     },
+     {
+      "q": "Container đầu tiên nên đi cảng nào?",
+      "a": "Tanjung Priok cho Jakarta và miền tây, Tanjung Perak cho Đông Java và Bali. Container đầu đi Priok dễ hơn: nhiều forwarder, nhiều chuyến, và kiểm tra Lartas ở đâu cũng như nhau."
+     }
+    ]
+   },
+   "id": {
+    "title": "Modul LED untuk Produsen Reklame Indonesia — SNI, 230 V, 10–16 Hari",
+    "desc": "Light box 230 V untuk Indonesia: kesesuaian SNI IEC 60598, pendaftaran NPB, Form E skema ACFTA, HS 9405, PPN efektif 11%, dan 10–16 hari ke Tanjung Priok atau Tanjung Perak.",
+    "h1": "Modul LED injeksi dan bar light box untuk pembuat reklame di Indonesia",
+    "lead": "Luminer yang tiba tanpa tanda SNI dan tanpa nomor NPB tidak akan keluar dari pelabuhan. Modul di dalamnya urusan Anda; berkas di sekelilingnya yang menentukan pengeluaran barang.",
+    "sections": [
+     {
+      "h": "SNI dan NPB, diperiksa sebelum kontainer bergerak",
+      "p": "Luminer pos 9405.41 dan 9405.42 masuk daftar SNI wajib menurut SNI IEC 60598-1, dan sejak 1 Oktober 2026 daftar itu mencapai 324 kategori dengan komponen penerangan LED di dalamnya. Sertifikat SNI, nomor pendaftaran NPB dan label berbahasa Indonesia dipegang importir; bagian kami adalah laporan uji dan data model yang menjadi dasar pendaftaran."
+     },
+     {
+      "h": "Bea masuk, PPN efektif 11% dan Form E",
+      "p": "Tarif MFN untuk 9405.41 sekitar 10%. PPN menurut undang-undang 12% tetapi dihitung dari dasar 11/12, sehingga bebannya berada di kisaran 11% dan dapat dikreditkan oleh importir terdaftar PKP. Surat keterangan asal Form E dalam skema ACFTA sering menurunkan bea menjadi nol untuk pos yang sama. Minta forwarder menghitung landed cost dengan kode HS Anda sendiri sebelum memberi harga ke klien."
+     },
+     {
+      "h": "Sepuluh sampai enam belas hari ke Tanjung Priok atau Tanjung Perak",
+      "p": "Pengapalan dari Tiongkok selatan ke Jakarta 10–16 hari termasuk pengeluaran barang, ke Surabaya beberapa hari lebih cepat. Aturan Indonesia meminta tanda SNI pada kemasan juga, jadi cetak label di pabrik, bukan di gudang. 230 V pada 50 Hz dengan colokan tipe C/F berarti driver tetap dibeli lokal."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Apakah modul 12 V termasuk luminer yang wajib SNI?",
+      "a": "Modul yang dijual sebagai komponen dinilai dari cara dideklarasikan; begitu dipasang pada light box yang dicolok toko ke listrik, light box itulah luminernya dan berkas SNI importir mencakupnya. Deklarasikan modul sebagai komponen dan simpan daftar model bersama laporan uji."
+     },
+     {
+      "q": "Berapa lama pendaftaran NPB?",
+      "a": "Untuk pendaftaran pertama siapkan enam sampai sepuluh minggu: uji sampel, audit pabrik bila skema meminta, lalu nomor NPB. Sertifikat berlaku lima tahun dengan pengawasan tahunan, dan perubahan pabrik atau nama model harus dilaporkan dalam empat belas hari."
+     },
+     {
+      "q": "Bisakah satu sertifikat SNI mencakup beberapa model?",
+      "a": "Umumnya bisa bila konstruksi, jenis driver dan keluarga daya sama — model dicantumkan di sertifikat. Driver baru atau susunan optik berbeda biasanya berarti entri seri baru, jadi kelompokkan varian sebelum diuji."
+     },
+     {
+      "q": "Pelabuhan mana untuk kontainer pertama?",
+      "a": "Tanjung Priok untuk Jakarta dan wilayah barat, Tanjung Perak untuk Jawa Timur dan Bali. Kontainer pertama lebih mudah lewat Priok: forwarder lebih banyak, jadwal lebih rapat, dan pemeriksaan Lartas sama di keduanya."
+     }
+    ]
+   },
+   "th": {
+    "title": "โมดูล LED สำหรับโรงป้ายอินโดนีเซีย — SNI, 230 V, 10–16 วัน",
+    "desc": "กล่องไฟ 230 V สำหรับอินโดนีเซีย: ตามมาตรฐาน SNI IEC 60598, ขึ้นทะเบียน NPB, Form E ในกรอบ ACFTA, HS 9405, ภาษีมูลค่าเพิ่มที่จ่ายจริง 11% และ 10–16 วันถึงทันจุงปรีอกหรือทันจุงเปรัก",
+    "h1": "โมดูล LED ฉีดและบาร์กล่องไฟสำหรับโรงป้ายในอินโดนีเซีย",
+    "lead": "โคมไฟที่มาถึงโดยไม่มีเครื่องหมาย SNI และไม่มีเลข NPB ออกจากท่าไม่ได้ โมดูลข้างในเป็นทางเลือกของคุณ แต่เอกสารรอบ ๆ คือสิ่งที่ตัดสินการผ่านพิธีการ",
+    "sections": [
+     {
+      "h": "SNI กับ NPB ต้องเช็กก่อนตู้ขยับ",
+      "p": "โคมไฟพิกัด 9405.41 และ 9405.42 อยู่ในบัญชี SNI บังคับตาม SNI IEC 60598-1 และตั้งแต่วันที่ 1 ตุลาคม 2026 บัญชีขยายเป็น 324 หมวด โดยมีชิ้นส่วนไฟ LED รวมอยู่ด้วย ใบรับรอง SNI เลขทะเบียน NPB และฉลากภาษาอินโดนีเซียเป็นของผู้นำเข้า ส่วนของเราคือรายงานทดสอบและข้อมูลรุ่นที่ใช้เป็นฐานในการขึ้นทะเบียน"
+     },
+     {
+      "h": "ภาษีนำเข้า PPN ที่จ่ายจริง 11% และ Form E",
+      "p": "อัตรา MFN ของ 9405.41 อยู่ราว 10% ภาษีมูลค่าเพิ่มตามกฎหมาย 12% แต่คำนวณบนฐาน 11/12 ภาระจริงจึงอยู่ราว 11% และผู้นำเข้าที่จดทะเบียน PKP ขอคืนได้ หนังสือรับรองถิ่นกำเนิด Form E ในกรอบ ACFTA มักทำให้ภาษีนำเข้าเป็นศูนย์ในพิกัดเดียวกัน ก่อนเสนอราคาลูกค้า ควรให้ตัวแทนออกของคำนวณต้นทุนถึงท่าโดยใช้พิกัด HS ของคุณเอง"
+     },
+     {
+      "h": "สิบถึงสิบหกวันถึงทันจุงปรีอกหรือทันจุงเปรัก",
+      "p": "ค่าขนส่งทางเรือจากจีนตอนใต้ถึงจาการ์ตาใช้ 10–16 วันรวมพิธีการ ถึงสุราบายาเร็วขึ้นเล็กน้อย กฎอินโดนีเซียกำหนดให้มีเครื่องหมาย SNI ทั้งบนสินค้าและบนบรรจุภัณฑ์ จึงควรพิมพ์ฉลากที่โรงงาน ไม่ใช่ที่คลัง ระบบ 230 V 50 Hz ปลั๊กชนิด C/F หมายความว่าตัวจ่ายไฟควรซื้อในประเทศ"
+     }
+    ],
+    "faq": [
+     {
+      "q": "โมดูล 12 V นับเป็นโคมไฟที่ต้องทำ SNI ไหม",
+      "a": "โมดูลที่ขายเป็นชิ้นส่วนตัดสินจากวิธีสำแดงสินค้า เมื่อประกอบเข้าสู่กล่องไฟที่ร้านเสียบปลั๊กไฟบ้าน กล่องไฟนั้นคือโคมไฟและแฟ้ม SNI ของผู้นำเข้าครอบคลุมถึง สำแดงโมดูลเป็นชิ้นส่วนและเก็บรายการรุ่นไว้คู่กับรายงานทดสอบ"
+     },
+     {
+      "q": "ขึ้นทะเบียน NPB ใช้เวลานานเท่าไร",
+      "a": "งานขึ้นทะเบียนครั้งแรกเผื่อไว้ 6–10 สัปดาห์: ทดสอบตัวอย่าง ตรวจโรงงานหากโครงการกำหนด แล้วจึงได้เลข NPB ใบรับรองมีอายุ 5 ปีพร้อมการตรวจติดตามทุกปี และการเปลี่ยนโรงงานหรือชื่อรุ่นต้องแจ้งภายในสิบสี่วัน"
+     },
+     {
+      "q": "ใบรับรอง SNI ใบเดียวครอบหลายรุ่นได้ไหม",
+      "a": "โดยปกติได้เมื่อโครงสร้าง ชนิดไดรเวอร์ และกลุ่มกำลังไฟเดียวกัน เพราะใบรับรองจะระบุรุ่นไว้ ไดรเวอร์ใหม่หรือชุดเลนส์ที่ต่างออกไปมักต้องเพิ่มรายการซีรีส์ใหม่ จึงควรจัดกลุ่มสินค้าก่อนส่งทดสอบ"
+     },
+     {
+      "q": "ตู้แรกควรเข้าท่าไหน",
+      "a": "ทันจุงปรีอกสำหรับจาการ์ตาและภาคตะวันตก ทันจุงเปรักสำหรับชวาตะวันออกและบาหลี ตู้แรกผ่านปรีอกง่ายกว่า: ตัวแทนออกของมากกว่า เที่ยวเรือถี่กว่า และการตรวจ Lartas เหมือนกันทั้งสองท่า"
+     }
+    ]
+   },
+   "tr": {
+    "title": "Endonezya tabela atölyeleri için LED modüller — SNI, 230 V, 10–16 gün",
+    "desc": "Endonezya için 230 V ışıklı kutu: SNI IEC 60598 uygunluğu, NPB kaydı, ACFTA kapsamında Form E, HS 9405, efektif %11 KDV ve Tanjung Priok veya Tanjung Perak'a 10–16 gün.",
+    "h1": "Endonezyalı tabela üreticileri için enjeksiyon LED modüller ve ışıklı kutu barları",
+    "lead": "SNI işareti ve NPB numarası olmadan gelen bir armatür limandan çıkmaz. İçine hangi modülün gireceği sizin kararınız; etrafındaki evrak gümrükten çıkışı belirliyor.",
+    "sections": [
+     {
+      "h": "SNI ve NPB, konteyner hareket etmeden kontrol edilir",
+      "p": "9405.41 ve 9405.42 pozisyonlarındaki armatürler SNI IEC 60598-1 dayanaklı zorunlu SNI listesinde ve 1 Ekim 2026'dan itibaren liste 324 kategoriye çıktı; LED aydınlatma bileşenleri de içinde. SNI sertifikası, NPB kayıt numarası ve Endonezce etiket ithalatçıda kalır; bizim tarafımız test raporu ve kaydın üzerine kurulduğu model verileridir."
+     },
+     {
+      "h": "Gümrük, efektif %11 KDV ve Form E",
+      "p": "9405.41 için MFN oranı %10 civarında. Kanuni KDV %12 ama 11/12 matrah üzerinden alındığı için yük %11 dolayında kalır ve PKP kayıtlı ithalatçı bunu indirebilir. ACFTA kapsamında Form E menşe belgesi aynı satırlarda gümrüğü sıfıra indirebilir. Müşteriye fiyat vermeden önce kendi HS kodunuzla acentenizden varış maliyetini isteyin."
+     },
+     {
+      "h": "Tanjung Priok veya Tanjung Perak'a on ile on altı gün",
+      "p": "Güney Çin'den Jakarta'ya deniz taşıması gümrükleme dahil 10–16 gün, Surabaya'ya birkaç gün kısa. Endonezya kuralları SNI işaretini ürünün yanı sıra ambalajda da istiyor; etiketi depoda değil fabrikada bastırın. 230 V 50 Hz ve C/F tip fiş, sürücünün yerel alım olarak kalması gerektiği anlamına gelir."
+     }
+    ],
+    "faq": [
+     {
+      "q": "12 V modül SNI kapsamında armatür sayılır mı?",
+      "a": "Bileşen olarak satılan modül beyan şekline göre değerlendirilir; dükkânın prize taktığı bir ışıklı kutuya monte edildiğinde armatür artık kutudur ve ithalatçının SNI dosyası onu kapsar. Modülü parça olarak beyan edin ve model listesini test raporlarıyla birlikte saklayın."
+     },
+     {
+      "q": "NPB kaydı ne kadar sürer?",
+      "a": "İlk kayıt için altı ile on hafta ayırın: numune testi, şemanın istediği yerde fabrika denetimi, ardından NPB numarası. Sertifika beş yıl geçerli ve yıllık gözetim var; fabrika veya model adı değişikliği on dört gün içinde bildirilmeli."
+     },
+     {
+      "q": "Bir SNI sertifikası birkaç modeli kapsar mı?",
+      "a": "Yapı, sürücü tipi ve güç ailesi aynıysa genellikle evet, modeller sertifikada listelenir. Yeni sürücü veya farklı optik düzen genelde yeni bir seri kaydı gerektirir; testten önce ürün grubunu toparlayın."
+     },
+     {
+      "q": "İlk konteyner için hangi liman?",
+      "a": "Jakarta ve batı için Tanjung Priok, Doğu Java ve Bali için Tanjung Perak. İlk konteyner Priok'tan daha kolay: daha çok forwarder, daha sık sefer ve Lartas kontrolleri ikisinde de aynı."
+     }
+    ]
+   },
+   "nl": {
+    "title": "LED-modules voor Indonesische schilderijenmakers — SNI, 230 V, 10–16 dagen",
+    "desc": "Lichtbakken op 230 V voor Indonesië: conformiteit met SNI IEC 60598, NPB-registratie, Form E onder ACFTA, HS 9405, effectief 11% btw en 10–16 dagen naar Tanjung Priok of Tanjung Perak.",
+    "h1": "Injectie-LED-modules en lichtbakprofielen voor Indonesische schildermakers",
+    "lead": "Een armatuur die aankomt zonder SNI-merk en zonder NPB-nummer komt de haven niet uit. Welke module erin gaat is uw keuze; het papierwerk eromheen beslist over de vrijgave.",
+    "sections": [
+     {
+      "h": "SNI en NPB, gecontroleerd voordat de container beweegt",
+      "p": "Armaturen onder 9405.41 en 9405.42 staan op de verplichte SNI-lijst volgens SNI IEC 60598-1, en sinds 1 oktober 2026 telt die lijst 324 categorieën, met LED-verlichtingscomponenten erin. Het SNI-certificaat, het NPB-registratienummer en het Indonesische etiket blijven bij de importeur; ons deel is het testrapport en de modelgegevens waarop de registratie is gebouwd."
+     },
+     {
+      "h": "Invoerrecht, effectief 11% btw en Form E",
+      "p": "Het MFN-tarief op 9405.41 ligt rond 10%. De wettelijke btw is 12%, maar wordt geheven over een grondslag van 11/12, zodat de last op ongeveer 11% uitkomt en een als PKP geregistreerde importeur die kan verrekenen. Een Form E-oorsprongsbewijs onder ACFTA kan het recht op dezelfde posten op nul brengen. Vraag uw agent om de landed cost op uw eigen HS-code voordat u een klant een prijs geeft."
+     },
+     {
+      "h": "Tien tot zestien dagen naar Tanjung Priok of Tanjung Perak",
+      "p": "Zeefracht van Zuid-China naar Jakarta duurt 10–16 dagen inclusief douane, naar Surabaya een paar dagen korter. Indonesische regels eisen het SNI-merk ook op de verpakking, dus druk het etiket in de fabriek en niet in het magazijn. 230 V bij 50 Hz met stekker type C/F betekent dat de driver een lokale aankoop blijft."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Is een module van 12 V een armatuur volgens de SNI?",
+      "a": "Een module die als component wordt verkocht, wordt beoordeeld op de manier waarop hij is aangegeven; zodra hij in een lichtbak zit die de winkel op het net aansluit, is de bak het armatuur en dekt het SNI-dossier van de importeur hem. Geef de module als onderdeel aan en bewaar de modellenlijst bij de testrapporten."
+     },
+     {
+      "q": "Hoe lang duurt een NPB-registratie?",
+      "a": "Reken op zes tot tien weken voor een eerste registratie: monstertest, fabrieksaudit waar het schema die vraagt, daarna het NPB-nummer. Certificaten lopen vijf jaar met jaarlijks toezicht, en een wijziging van fabriek of modelnaam moet binnen veertien dagen worden gemeld."
+     },
+     {
+      "q": "Dekt één SNI-certificaat meerdere modellen?",
+      "a": "Meestal wel als de modellen dezelfde constructie, hetzelfde drivertype en dezelfde vermogensreeks hebben — ze worden in het certificaat vermeld. Een nieuwe driver of een andere optische opbouw betekent doorgaans een nieuwe seriepost, dus bundel uw gamma vóór het testen."
+     },
+     {
+      "q": "Welke haven voor een eerste container?",
+      "a": "Tanjung Priok voor Jakarta en het westen, Tanjung Perak voor Oost-Java en Bali. De eerste container gaat makkelijker via Priok: meer expediteurs, meer afvaarten, en dezelfde Lartas-controles in beide gevallen."
+     }
+    ]
+   },
+   "pl": {
+    "title": "Moduły LED dla wytwórni szyldów w Indonezji — SNI, 230 V, 10–16 dni",
+    "desc": "Skrzynki świetlne 230 V dla Indonezji: zgodność z SNI IEC 60598, rejestracja NPB, Form E w ramach ACFTA, HS 9405, efektywny VAT 11% i 10–16 dni do Tanjung Priok lub Tanjung Perak.",
+    "h1": "Wtryskowe moduły LED i listwy do skrzynek świetlnych dla indonezyjskich producentów szyldów",
+    "lead": "Oprawa, która przypłynie bez znaku SNI i numeru NPB, nie opuści portu. Jaki moduł znajdzie się w środku — to Państwa wybór; papiery wokół niego decydują o odprawie.",
+    "sections": [
+     {
+      "h": "SNI i NPB sprawdzane, zanim kontener ruszy",
+      "p": "Oprawy z pozycji 9405.41 i 9405.42 są na obowiązkowej liście SNI według SNI IEC 60598-1, a od 1 października 2026 lista liczy 324 kategorie, wraz z komponentami oświetlenia LED. Certyfikat SNI, numer rejestracyjny NPB i etykieta w języku indonezyjskim pozostają po stronie importera; nasza część to raport z badań i dane modelu, na których buduje się rejestrację."
+     },
+     {
+      "h": "Cło, efektywny VAT 11% i Form E",
+      "p": "Stawka MFN na 9405.41 wynosi około 10%. Ustawowy VAT to 12%, ale nalicza się od podstawy 11/12, więc obciążenie osiada w okolicach 11% i importer z rejestracją PKP może je odliczyć. Świadectwo pochodzenia Form E w ramach ACFTA potrafi wyzerować cło na tych samych pozycjach. Przed wyceną dla klienta poproście agenta o koszt do miejsca przeznaczenia na własnym kodzie HS."
+     },
+     {
+      "h": "Od dziesięciu do szesnastu dni do Tanjung Priok lub Tanjung Perak",
+      "p": "Fraht morski z południowych Chin do Dżakarty to 10–16 dni z odprawą, do Surabai kilka dni krócej. Indonezyjskie przepisy wymagają znaku SNI także na opakowaniu, więc etykietę drukuje się w fabryce, a nie w magazynie. 230 V przy 50 Hz i wtyk typu C/F oznaczają, że zasilacz pozostaje zakupem lokalnym."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Czy moduł 12 V jest oprawą w rozumieniu SNI?",
+      "a": "Moduł sprzedawany jako komponent ocenia się według sposobu deklarowania; gdy trafi do skrzynki, którą sklep włącza do sieci, oprawą jest skrzynka i obejmuje ją dossier SNI importera. Deklarujcie moduł jako część i trzymajcie listę modeli razem z raportami z badań."
+     },
+     {
+      "q": "Ile trwa rejestracja NPB?",
+      "a": "Na pierwszą rejestrację zaplanujcie sześć do dziesięciu tygodni: badanie próbek, audyt fabryki, jeśli schemat go wymaga, potem numer NPB. Certyfikat obowiązuje pięć lat z corocznym nadzorem, a zmianę fabryki lub nazwy modelu trzeba zgłosić w ciągu czternastu dni."
+     },
+     {
+      "q": "Czy jeden certyfikat SNI obejmuje kilka modeli?",
+      "a": "Zwykle tak, gdy modele mają tę samą konstrukcję, typ zasilacza i rodzinę mocową — są wtedy wymienione w certyfikacie. Nowy zasilacz lub inny zespół optyczny oznacza zazwyczaj nową pozycję serii, więc pogrupujcie asortyment przed badaniami."
+     },
+     {
+      "q": "Który port na pierwszy kontener?",
+      "a": "Tanjung Priok dla Dżakarty i zachodu, Tanjung Perak dla Jawy Wschodniej i Bali. Pierwszy kontener łatwiej przez Priok: więcej spedytorów, więcej rejsów, a kontrole Lartas są takie same w obu portach."
+     }
+    ]
+   },
+   "cs": {
+    "title": "LED moduly pro indonéské výrobce nápisů — SNI, 230 V, 10–16 dní",
+    "desc": "Světelné boxy na 230 V pro Indonésii: shoda se SNI IEC 60598, registrace NPB, Form E v rámci ACFTA, HS 9405, efektivní DPH 11 % a 10–16 dní do Tanjung Priok nebo Tanjung Perak.",
+    "h1": "Vstřikované LED moduly a lišty do světelných boxů pro indonéské výrobce nápisů",
+    "lead": "Svítidlo, které dorazí bez značky SNI a bez čísla NPB, z přístavu nevyjede. Který modul je uvnitř, je vaše volba; papíry kolem něj rozhodují o celním odbavení.",
+    "sections": [
+     {
+      "h": "SNI a NPB se kontrolují dřív, než se kontejner pohne",
+      "p": "Svítidla položek 9405.41 a 9405.42 jsou na povinném seznamu SNI podle SNI IEC 60598-1 a od 1. října 2026 má seznam 324 kategorií, včetně komponent LED osvětlení. Certifikát SNI, registrační číslo NPB a etiketu v indonéštině drží dovozce; naše část je zkušební protokol a údaje modelu, na kterých registrace stojí."
+     },
+     {
+      "h": "Clo, efektivní DPH 11 % a Form E",
+      "p": "Sazba MFN na 9405.41 je kolem 10 %. Zákonná DPH je 12 %, ale počítá se ze základu 11/12, takže zátěž zůstává kolem 11 % a dovozce registrovaný jako PKP si ji odečte. Osvědčení o původu Form E v rámci ACFTA může clo u stejných položek vynulovat. Než dáte klientovi cenu, nechte si od deklaranta spočítat náklad do místa určení na váš vlastní kód HS."
+     },
+     {
+      "h": "Deset až šestnáct dní do Tanjung Priok nebo Tanjung Perak",
+      "p": "Námořní přeprava z jižní Číny do Jakarty trvá 10–16 dní včetně odbavení, do Surabaye o pár dní méně. Indonéská pravidla chtějí značku SNI i na obalu, takže etiketu tiskněte v továrně, ne ve skladu. 230 V při 50 Hz a zástrčka typu C/F znamenají, že driver zůstává místním nákupem."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Je modul 12 V svítidlem podle SNI?",
+      "a": "Modul prodávaný jako komponent se posuzuje podle toho, jak je deklarován; jakmile je zabudován do boxu, který obchod zapojí do sítě, je svítidlem box a pokrývá ho spis SNI dovozce. Deklarujte modul jako díl a seznam modelů uchovávejte u zkušebních protokolů."
+     },
+     {
+      "q": "Jak dlouho trvá registrace NPB?",
+      "a": "Na první registraci počítejte šest až deset týdnů: zkoušky vzorků, audit továrny, kde ho schéma vyžaduje, pak číslo NPB. Certifikát platí pět let s každoročním dohledem a změnu továrny nebo názvu modelu je nutné oznámit do čtrnácti dnů."
+     },
+     {
+      "q": "Pokrývá jeden certifikát SNI více modelů?",
+      "a": "Většinou ano, když modely sdílejí konstrukci, typ driveru a výkonovou řadu — jsou v certifikátu vyjmenovány. Nový driver nebo jiná optická sestava obvykle znamená novou položku série, proto sortiment seskupte před zkouškami."
+     },
+     {
+      "q": "Který přístav pro první kontejner?",
+      "a": "Tanjung Priok pro Jakartu a západ, Tanjung Perak pro východní Jávu a Bali. První kontejner je snazší přes Priok: více zasilatelů, více plaveb a kontroly Lartas jsou v obou případech stejné."
+     }
+    ]
+   },
+   "ro": {
+    "title": "Module LED pentru atelierele de firmă din Indonezia — SNI, 230 V, 10–16 zile",
+    "desc": "Casetele de lumină la 230 V pentru Indonezia: conformitate SNI IEC 60598, înregistrare NPB, Form E în cadrul ACFTA, HS 9405, TVA efectiv 11% și 10–16 zile până la Tanjung Priok sau Tanjung Perak.",
+    "h1": "Module LED injectate și bare pentru casete de lumină pentru producătorii indonezieni de firmă",
+    "lead": "Un corp de iluminat care sosește fără marca SNI și fără numărul NPB nu iese din port. Ce modul stă înăuntru este alegerea dumneavoastră; actele din jur decid vămuirea.",
+    "sections": [
+     {
+      "h": "SNI și NPB, verificate înainte să se miște containerul",
+      "p": "Corpurile de iluminat de la 9405.41 și 9405.42 sunt pe lista SNI obligatorie conform SNI IEC 60598-1, iar din 1 octombrie 2026 lista are 324 de categorii, cu componentele de iluminat LED incluse. Certificatul SNI, numărul de înregistrare NPB și eticheta în indoneziană rămân la importator; partea noastră este raportul de încercare și datele de model pe care se construiește înregistrarea."
+     },
+     {
+      "h": "Taxa vamală, TVA efectiv 11% și Form E",
+      "p": "Cota MFN la 9405.41 este în jur de 10%. TVA legală este 12%, dar se calculează pe o bază de 11/12, astfel încât sarcina rămâne aproape de 11% și un importator înregistrat PKP o deduce. Un certificat de origine Form E în cadrul ACFTA poate aduce taxa la zero pe aceleași poziții. Cereți agentului vamal costul până la destinație pe propriul cod HS înainte să dați un preț clientului."
+     },
+     {
+      "h": "Zece până la șaisprezece zile până la Tanjung Priok sau Tanjung Perak",
+      "p": "Transportul maritim din sudul Chinei la Jakarta durează 10–16 zile cu vămuire, cu câteva zile mai puțin la Surabaya. Regulile indoneziene cer marca SNI și pe ambalaj, așa că eticheta se tipărește în fabrică, nu în depozit. 230 V la 50 Hz cu ștecher tip C/F înseamnă că driverul rămâne o achiziție locală."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Un modul de 12 V este corp de iluminat în sensul SNI?",
+      "a": "Un modul vândut ca componentă se judecă după modul de declarare; odată montat într-o casetă pe care magazinul o branșează la rețea, caseta este corpul de iluminat și dosarul SNI al importatorului o acoperă. Declarați modulul ca piesă și păstrați lista de modele lângă rapoartele de încercare."
+     },
+     {
+      "q": "Cât durează o înregistrare NPB?",
+      "a": "Pentru prima înregistrare socotiți șase până la zece săptămâni: încercări pe eșantioane, audit de fabrică acolo unde schema îl cere, apoi numărul NPB. Certificatul este valabil cinci ani cu supraveghere anuală, iar schimbarea fabricii sau a numelui modelului se raportează în paisprezece zile."
+     },
+     {
+      "q": "Un certificat SNI acoperă mai multe modele?",
+      "a": "De obicei da, când modelele împart construcția, tipul de driver și familia de putere — sunt enumerate în certificat. Un driver nou sau un ansamblu optic diferit înseamnă de regulă o poziție nouă de serie, așa că grupați gama înainte de încercări."
+     },
+     {
+      "q": "Ce port pentru primul container?",
+      "a": "Tanjung Priok pentru Jakarta și vest, Tanjung Perak pentru Java de Est și Bali. Primul container este mai simplu prin Priok: mai mulți expeditori, mai multe curse, iar controalele Lartas sunt aceleași în ambele."
+     }
+    ]
+   },
+   "he": {
+    "title": "מודולי LED לבתי מלאכה לשלטים באינדונזיה — SNI, 230V, 10–16 ימים",
+    "desc": "תיבות אור 230V לאינדונזיה: עמידה ב-SNI IEC 60598, רישום NPB, Form E במסגרת ACFTA, HS 9405, מע\"מ אפקטיבי 11% ו-10–16 ימים לטנג'ונג פריאוק או טנג'ונג פראק.",
+    "h1": "מודולי LED מוזרקים ופסים לתיבות אור ליצרני שלטים באינדונזיה",
+    "lead": "גוף תאורה שמגיע בלי סימן SNI ובלי מספר NPB לא יוצא מהנמל. איזה מודול ייכנס פנימה הוא ההחלטה שלכם; המסמכים סביבו קובעים את השחרור.",
+    "sections": [
+     {
+      "h": "SNI ו-NPB נבדקים לפני שהמכולה זזה",
+      "p": "גופי תאורה במיקומים 9405.41 ו-9405.42 נמצאים ברשימת SNI המחייבת לפי SNI IEC 60598-1, ומאז 1 באוקטובר 2026 הרשימה מונה 324 קטגוריות, כולל רכיבי תאורת LED. תעודת SNI, מספר הרישום NPB והתווית באינדונזית נשארים אצל היבואן; החלק שלנו הוא דוח הבדיקה ונתוני הדגם שעליהם נבנה הרישום."
+     },
+     {
+      "h": "מכס, מע\"מ אפקטיבי 11% ו-Form E",
+      "p": "שיעור MFN על 9405.41 הוא כעשרה אחוזים. המע\"מ החוקי הוא 12% אך נגבה על בסיס 11/12, כך שהנטל נשאר סביב 11% ויבואן הרשום כ-PKP יכול לקזז אותו. תעודת מקור Form E במסגרת ACFTA יכולה לאפס את המכס על אותם סעיפים. בקשו מהעמיל לחשב עלות עד היעד לפי קוד HS שלכם לפני שאתם מתמחרים ללקוח."
+     },
+     {
+      "h": "עשרה עד שישה עשר ימים לטנג'ונג פריאוק או טנג'ונג פראק",
+      "p": "הובלה ימית מדרום סין לג'קרטה נמשכת 10–16 ימים כולל שחרור, לסורביה כמה ימים פחות. הכללים האינדונזיים דורשים את סימן SNI גם על האריזה, ולכן הדפיסו את התווית במפעל ולא במחסן. 230V בתדר 50Hz עם תקע מסוג C/F פירושם שהדרייבר נשאר רכישה מקומית."
+     }
+    ],
+    "faq": [
+     {
+      "q": "האם מודול 12V נחשב גוף תאורה לפי SNI?",
+      "a": "מודול הנמכר כרכיב נבחן לפי אופן ההצהרה עליו; ברגע שהוא מותקן בתיבת אור שהחנות מחברת לרשת, התיבה היא גוף התאורה ותיק ה-SNI של היבואן מכסה אותה. הצהירו על המודול כרכיב ושמרו את רשימת הדגמים יחד עם דוחות הבדיקה."
+     },
+     {
+      "q": "כמה זמן לוקח רישום NPB?",
+      "a": "לרישום ראשון הקצו שישה עד עשרה שבועות: בדיקת דגימות, ביקורת מפעל היכן שהתכנית דורשת, ואז מספר NPB. התעודה תקפה לחמש שנים עם פיקוח שנתי, ושינוי מפעל או שם דגם חייב דיווח בתוך ארבעה עשר יום."
+     },
+     {
+      "q": "האם תעודת SNI אחת מכסה כמה דגמים?",
+      "a": "בדרך כלל כן כאשר הדגמים חולקים מבנה, סוג דרייבר ומשפחת הספק — הם מפורטים בתעודה. דרייבר חדש או מכלול אופטי שונה מחייבים בדרך כלל רשומת סדרה חדשה, לכן קבצו את הטווח לפני הבדיקות."
+     },
+     {
+      "q": "לאיזה נמל לשלוח מכולה ראשונה?",
+      "a": "טנג'ונג פריאוק לג'קרטה ולמערב, טנג'ונג פראק למזרח ג'אווה ובאלי. מכולה ראשונה קלה יותר דרך פריאוק: יותר עמילים, יותר הפלגות, ובדיקות Lartas זהות בשניהם."
+     }
+    ]
+   },
+   "el": {
+    "title": "Μονάδες LED για βιοτεχνίες πινακίδων στην Ινδονησία — SNI, 230 V, 10–16 ημέρες",
+    "desc": "Φωτεινά κουτιά 230 V για την Ινδονησία: συμμόρφωση SNI IEC 60598, καταχώριση NPB, Form E στο πλαίσιο ACFTA, HS 9405, πραγματικός ΦΠΑ 11% και 10–16 ημέρες έως Tanjung Priok ή Tanjung Perak.",
+    "h1": "Μονάδες LED με έγχυση και ράβδοι φωτεινών κουτιών για κατασκευαστές πινακίδων στην Ινδονησία",
+    "lead": "Ένα φωτιστικό που φτάνει χωρίς το σήμα SNI και χωρίς αριθμό NPB δεν φεύγει από το λιμάνι. Ποια μονάδα μπαίνει μέσα είναι δική σας απόφαση· τα χαρτιά γύρω της κρίνουν τον εκτελωνισμό.",
+    "sections": [
+     {
+      "h": "SNI και NPB, ελεγμένα πριν κουνηθεί το κοντέινερ",
+      "p": "Τα φωτιστικά στις θέσεις 9405.41 και 9405.42 βρίσκονται στη υποχρεωτική λίστα SNI βάσει SNI IEC 60598-1, και από την 1η Οκτωβρίου 2026 η λίστα φτάνει τις 324 κατηγορίες, με τα εξαρτήματα φωτισμού LED μέσα. Το πιστοποιητικό SNI, ο αριθμός καταχώρισης NPB και η ετικέτα στα ινδονησιακά μένουν στον εισαγωγέα· το δικό μας μέρος είναι η έκθεση δοκιμών και τα δεδομένα μοντέλου πάνω στα οποία χτίζεται η καταχώριση."
+     },
+     {
+      "h": "Δασμός, πραγματικός ΦΠΑ 11% και Form E",
+      "p": "Ο συντελεστής MFN στη θέση 9405.41 είναι περίπου 10%. Ο νόμιμος ΦΠΑ είναι 12% αλλά υπολογίζεται σε βάση 11/12, ώστε η επιβάρυνση να μένει κοντά στο 11% και να εκπίπτει από εισαγωγέα εγγεγραμμένο ως PKP. Πιστοποιητικό καταγωγής Form E στο πλαίσιο ACFTA μπορεί να μηδενίσει τον δασμό στις ίδιες θέσεις. Ζητήστε από τον εκτελωνιστή το κόστος μέχρι τον προορισμό με τον δικό σας κωδικό HS πριν δώσετε τιμή σε πελάτη."
+     },
+     {
+      "h": "Δέκα έως δεκαέξι ημέρες έως Tanjung Priok ή Tanjung Perak",
+      "p": "Η θαλάσσια μεταφορά από τη νότια Κίνα στη Τζακάρτα διαρκεί 10–16 ημέρες μαζί με τον εκτελωνισμό, λίγες μέρες λιγότερο για το Σουραμπάγια. Οι ινδονησιακοί κανόνες απαιτούν το σήμα SNI και στη συσκευασία, οπότε τυπώστε την ετικέτα στο εργοστάσιο και όχι στην αποθήκη. 230 V στα 50 Hz με βύσμα τύπου C/F σημαίνει ότι το τροφοδοτικό παραμένει τοπική αγορά."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Είναι μια μονάδα 12 V φωτιστικό κατά SNI;",
+      "a": "Μια μονάδα που πωλείται ως εξάρτημα κρίνεται από τον τρόπο δήλωσης· μόλις μπει σε φωτεινό κουτί που το κατάστημα συνδέει στο δίκτυο, το κουτί είναι το φωτιστικό και ο φάκελος SNI του εισαγωγέα το καλύπτει. Δηλώστε τη μονάδα ως εξάρτημα και κρατήστε τη λίστα μοντέλων μαζί με τις εκθέσεις δοκιμών."
+     },
+     {
+      "q": "Πόσο διαρκεί μια καταχώριση NPB;",
+      "a": "Για πρώτη καταχώριση υπολογίστε έξι έως δέκα εβδομάδες: δοκιμές δειγμάτων, επιθεώρηση εργοστασίου όπου το απαιτεί το σχήμα, και μετά ο αριθμός NPB. Το πιστοποιητικό ισχύει πέντε χρόνια με ετήσια εποπτεία, και αλλαγή εργοστασίου ή ονόματος μοντέλου δηλώνεται εντός δεκατεσσάρων ημερών."
+     },
+     {
+      "q": "Καλύπτει ένα πιστοποιητικό SNI πολλά μοντέλα;",
+      "a": "Συνήθως ναι όταν μοιράζονται κατασκευή, τύπο τροφοδοτικού και οικογένεια ισχύος — αναγράφονται στο πιστοποιητικό. Νέο τροφοδοτικό ή διαφορετικό οπτικό σύνολο σημαίνει συνήθως νέα εγγραφή σειράς, οπότε ομαδοποιήστε τη γκάμα πριν τις δοκιμές."
+     },
+     {
+      "q": "Ποιο λιμάνι για το πρώτο κοντέινερ;",
+      "a": "Tanjung Priok για την Τζακάρτα και τη δύση, Tanjung Perak για την ανατολική Ιάβα και το Μπαλί. Το πρώτο κοντέινερ είναι ευκολότερο μέσω Priok: περισσότεροι διαμεταφορείς, πιο συχνά δρομολόγια, και οι έλεγχοι Lartas ίδιοι και στις δύο περιπτώσεις."
+     }
+    ]
+   },
+   "ms": {
+    "title": "Modul LED untuk Kilang Papan Tanda Indonesia — SNI, 230 V, 10–16 Hari",
+    "desc": "Kotak cahaya 230 V untuk Indonesia: pematuhan SNI IEC 60598, pendaftaran NPB, Form E di bawah ACFTA, HS 9405, cukai nilai tambah berkesan 11% dan 10–16 hari ke Tanjung Priok atau Tanjung Perak.",
+    "h1": "Modul LED suntikan dan bar kotak cahaya untuk pembuat papan tanda Indonesia",
+    "lead": "Luminair yang tiba tanpa tanda SNI dan tanpa nombor NPB tidak akan keluar dari pelabuhan. Modul di dalamnya keputusan anda; dokumen di sekelilingnya yang menentukan pelepasan kastam.",
+    "sections": [
+     {
+      "h": "SNI dan NPB diperiksa sebelum kontena bergerak",
+      "p": "Luminair di bawah 9405.41 dan 9405.42 tersenarai dalam senarai wajib SNI menurut SNI IEC 60598-1, dan sejak 1 Oktober 2026 senarai itu mencapai 324 kategori dengan komponen pencahayaan LED di dalamnya. Sijil SNI, nombor pendaftaran NPB dan label bahasa Indonesia dipegang oleh pengimport; bahagian kami ialah laporan ujian dan data model yang menjadi asas pendaftaran."
+     },
+     {
+      "h": "Duti, cukai berkesan 11% dan Form E",
+      "p": "Kadar MFN bagi 9405.41 sekitar 10%. Cukai nilai tambah berkanun 12% tetapi dikenakan atas asas 11/12, jadi beban kekal hampir 11% dan pengimport berdaftar PKP boleh menuntutnya. Sijil asal Form E di bawah ACFTA selalunya menjadikan duti sifar pada kod yang sama. Minta ejen kastam mengira kos sehingga destinasi dengan kod HS anda sendiri sebelum memberi harga kepada pelanggan."
+     },
+     {
+      "h": "Sepuluh hingga enam belas hari ke Tanjung Priok atau Tanjung Perak",
+      "p": "Penghantaran laut dari selatan China ke Jakarta mengambil 10–16 hari termasuk pelepasan kastam, beberapa hari lebih singkat ke Surabaya. Peraturan Indonesia memerlukan tanda SNI pada bungkusan juga, jadi cetak label di kilang, bukan di gudang. 230 V pada 50 Hz dengan palam jenis C/F bermakna pemacu kekal sebagai pembelian tempatan."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Adakah modul 12 V dikira luminair di bawah SNI?",
+      "a": "Modul yang dijual sebagai komponen dinilai mengikut cara ia diisytiharkan; apabila dipasang dalam kotak cahaya yang dipasang kedai ke bekalan utama, kotak itulah luminair dan fail SNI pengimport meliputinya. Isytiharkan modul sebagai komponen dan simpan senarai model bersama laporan ujian."
+     },
+     {
+      "q": "Berapa lama pendaftaran NPB?",
+      "a": "Untuk pendaftaran pertama, sediakan enam hingga sepuluh minggu: ujian sampel, audit kilang jika skema memerlukannya, kemudian nombor NPB. Sijil sah lima tahun dengan pengawasan tahunan, dan pertukaran kilang atau nama model mesti dilaporkan dalam empat belas hari."
+     },
+     {
+      "q": "Bolehkah satu sijil SNI meliputi beberapa model?",
+      "a": "Biasanya boleh apabila model berkongsi pembinaan, jenis pemacu dan keluarga kadaran — ia disenaraikan dalam sijil. Pemacu baharu atau susunan optik berbeza biasanya bermakna entri siri baharu, jadi kumpulkan julat sebelum ujian."
+     },
+     {
+      "q": "Pelabuhan mana untuk kontena pertama?",
+      "a": "Tanjung Priok untuk Jakarta dan barat, Tanjung Perak untuk Jawa Timur dan Bali. Kontena pertama lebih mudah melalui Priok: lebih banyak ejen, lebih kerap pelayaran, dan pemeriksaan Lartas sama di kedua-duanya."
+     }
+    ]
+   },
+   "hi": {
+    "title": "इंडोनेशिया के साइन शॉप के लिए LED मॉड्यूल — SNI, 230 V, 10–16 दिन",
+    "desc": "इंडोनेशिया के लिए 230 V लाइट बॉक्स: SNI IEC 60598 अनुरूपता, NPB पंजीकरण, ACFTA के तहत Form E, HS 9405, प्रभावी 11% वैट और तंजुंग प्रियोक या तंजुंग पेराक तक 10–16 दिन।",
+    "h1": "इंडोनेशियाई साइन निर्माताओं के लिए इंजेक्शन LED मॉड्यूल और लाइट बॉक्स बार",
+    "lead": "जो ल्यूमिनेयर SNI चिह्न और NPB नंबर के बिना पहुँचता है, वह बंदरगाह से बाहर नहीं जाता। अंदर कौन सा मॉड्यूल जाएगा यह आपका फैसला है; उसके आसपास के कागज़ क्लीयरेंस तय करते हैं।",
+    "sections": [
+     {
+      "h": "SNI और NPB, कंटेनर हिलने से पहले जाँचें",
+      "p": "9405.41 और 9405.42 के ल्यूमिनेयर SNI IEC 60598-1 के आधार पर अनिवार्य SNI सूची में हैं, और 1 अक्टूबर 2026 से यह सूची 324 श्रेणियों तक पहुँच गई है जिसमें LED लाइटिंग कंपोनेंट भी शामिल हैं। SNI प्रमाणपत्र, NPB पंजीकरण संख्या और इंडोनेशियाई लेबल आयातक के पास रहते हैं; हमारा हिस्सा टेस्ट रिपोर्ट और मॉडल डेटा है जिस पर पंजीकरण बनता है।"
+     },
+     {
+      "h": "सीमा शुल्क, प्रभावी 11% वैट और Form E",
+      "p": "9405.41 पर MFN दर लगभग 10% है। वैट कानूनी रूप से 12% है पर 11/12 के आधार पर लगता है, इसलिए भार लगभग 11% रहता है और PKP पंजीकृत आयातक इसे समायोजित कर सकता है। ACFTA के तहत Form E मूल प्रमाणपत्र उन्हीं शीर्षकों पर शुल्क शून्य कर सकता है। ग्राहक को दाम बताने से पहले अपने HS कोड पर कस्टम एजेंट से लैंडेड कॉस्ट निकलवाएँ।"
+     },
+     {
+      "h": "तंजुंग प्रियोक या तंजुंग पेराक तक दस से सोलह दिन",
+      "p": "दक्षिण चीन से जकार्ता तक समुद्री माल ढुलाई क्लीयरेंस सहित 10–16 दिन लेती है, सुराबाया तक कुछ दिन कम। इंडोनेशियाई नियम पैकेजिंग पर भी SNI चिह्न मांगते हैं, इसलिए लेबल फैक्टरी में छपवाएँ, गोदाम में नहीं। 230 V पर 50 Hz और C/F प्रकार का प्लग का अर्थ है कि ड्राइवर स्थानीय खरीद ही रहेगा।"
+     }
+    ],
+    "faq": [
+     {
+      "q": "क्या 12 V मॉड्यूल SNI के अंतर्गत ल्यूमिनेयर है?",
+      "a": "कंपोनेंट के रूप में बिकने वाला मॉड्यूल इस बात से तय होता है कि उसे कैसे घोषित किया गया है; जैसे ही वह ऐसे लाइट बॉक्स में लगता है जिसे दुकान मेन्स से जोड़ती है, बॉक्स ही ल्यूमिनेयर है और आयातक की SNI फ़ाइल उसे कवर करती है। मॉड्यूल को पुर्ज़ा घोषित करें और मॉडल सूची टेस्ट रिपोर्ट के साथ रखें।"
+     },
+     {
+      "q": "NPB पंजीकरण में कितना समय लगता है?",
+      "a": "पहले पंजीकरण के लिए छह से दस सप्ताह रखें: नमूना परीक्षण, जहाँ योजना मांगे वहाँ फैक्टरी ऑडिट, फिर NPB नंबर। प्रमाणपत्र पाँच वर्ष के लिए वैध है और हर साल निगरानी होती है; फैक्टरी या मॉडल नाम बदलने की सूचना चौदह दिनों में देनी होती है।"
+     },
+     {
+      "q": "क्या एक SNI प्रमाणपत्र कई मॉडल कवर कर सकता है?",
+      "a": "सामान्यतः हाँ, जब मॉडलों की बनावट, ड्राइवर प्रकार और पॉवर श्रेणी एक हो — वे प्रमाणपत्र में सूचीबद्ध होते हैं। नया ड्राइवर या अलग ऑप्टिकल असेंबली आमतौर पर नई सीरीज़ प्रविष्टि मांगती है, इसलिए परीक्षण से पहले रेंज को समूहबद्ध करें।"
+     },
+     {
+      "q": "पहले कंटेनर के लिए कौन सा बंदरगाह?",
+      "a": "जकार्ता और पश्चिम के लिए तंजुंग प्रियोक, पूर्वी जावा और बाली के लिए तंजुंग पेराक। पहला कंटेनर प्रियोक से आसान है: अधिक फ्रेट फॉरवर्डर, अधिक सेलिंग, और Lartas जाँच दोनों जगह एक जैसी है।"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "th",
+  "order": 13,
+  "slug": "thailand",
+  "name": {
+   "en": "Thailand",
+   "zh": "泰国",
+   "zh-TW": "泰國",
+   "ar": "تايلاند",
+   "es": "Tailandia",
+   "ru": "Таиланд",
+   "de": "Thailand",
+   "fr": "Thaïlande",
+   "it": "Thailandia",
+   "ja": "タイ",
+   "ko": "태국",
+   "pt": "Tailândia",
+   "vi": "Thái Lan",
+   "id": "Thailand",
+   "th": "ไทย",
+   "tr": "Tayland",
+   "nl": "Thailand",
+   "pl": "Tajlandia",
+   "cs": "Thajsko",
+   "ro": "Thailanda",
+   "he": "תאילנד",
+   "el": "Ταϊλάνδη",
+   "ms": "Thailand",
+   "hi": "थाईलैंड"
+  },
+  "currency": "THB",
+  "mains": "230 V · 50 Hz · Type A/B/C",
+  "certs": "TIS 2136 · TIS 2558 · TISI licence",
+  "transit": "7–12",
+  "ports": "Laem Chabang · Klong Toey",
+  "duty": "HS 9405 · VAT 7%",
+  "copy": {
+   "en": {
+    "title": "LED Modules for Thai Sign Shops — TIS 2136, 230 V, 7–12 Days",
+    "desc": "230 V light boxes for Thailand: TIS 2136-2557 and TIS 2558-2557 licensing, Thai-language label, HS 9405, 7% VAT and 7–12 days to Laem Chabang or Klong Toey.",
+    "h1": "Injection LED modules and light box bars for Thai sign makers",
+    "lead": "A mains-connected luminaire needs a TISI licence before it can be sold in Thailand, and the licence is held by a Thai entity. We supply the module and the reports; the licence holder sits on your side of the table.",
+    "sections": [
+     {
+      "h": "TIS 2136 and TIS 2558, and who holds the licence",
+      "p": "LED luminaires running at 220–240 V fall under TIS 2136-2557 for safety and TIS 2558-2557 for EMC; bulbs and tubes carry their own numbers. The licence follows a type test and a factory audit, is held by a Thai importer, and is kept alive by annual surveillance — three to six months is a realistic first run, so start before the first order rather than with it."
+     },
+     {
+      "h": "Duty, 7% VAT and the Thai label",
+      "p": "Modules and their parts sit under HS 9405.41 and 9405.42. A Form E certificate of origin under ACFTA usually takes the duty to zero; without it the MFN rate applies and the gap is worth one call to your broker. VAT is 7% and creditable on a proper tax invoice. The label has to be in Thai with the importer's name, the model, the voltage and the wattage."
+     },
+     {
+      "h": "Seven to twelve days, and a monsoon-proof housing",
+      "p": "Sea freight from South China to Laem Chabang runs 7–12 days including clearance; Klong Toey is a day or two slower but better for deliveries inside Bangkok. Heat and humidity through the rainy season decide the sealing: IP65 minimum outdoors, silicone gaskets, stainless screws. 230 V at 50 Hz keeps the driver a local purchase."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Does a 12 V module need a TISI licence?",
+      "a": "The licence attaches to the finished luminaire that connects to the mains. A module sold as a component to a sign shop is outside that scope, but the box that shop builds and sells in Thailand is inside it — decide early which side of the line your product sits on."
+     },
+     {
+      "q": "Can a CE report be reused for TIS?",
+      "a": "As evidence, yes: TIS 2136 follows IEC 60598-1 closely, so an IEC-based test report shortens the type test. It does not replace the licence — the factory audit and the Thai holder's application remain separate steps."
+     },
+     {
+      "q": "How long does the first licence take?",
+      "a": "Plan on three to six months: sample testing, factory audit, then the licence and the import permit. Once it is held, a new model in the same family is added far faster than the first one."
+     },
+     {
+      "q": "Which port for a first container?",
+      "a": "Laem Chabang for volume and the eastern seaboard; Klong Toey if the consignee is inside Bangkok and the order is small. Both need the same TISI import permit attached to the entry."
+     }
+    ]
+   },
+   "zh": {
+    "title": "泰国招牌工厂用 LED 模组 — TIS 2136、230 V、7–12 天",
+    "desc": "面向泰国的 230 V 灯箱：TIS 2136-2557 与 TIS 2558-2557 许可、泰语标签、HS 9405、7% 增值税，林查班或孔提 7–12 天。",
+    "h1": "泰国招牌与灯箱工厂用注塑 LED 模组与灯箱条",
+    "lead": "接市电的灯具在泰国销售前必须取得 TISI 许可，而许可证由泰国主体持有。我们提供模组和检测报告，持证方在你这一侧。",
+    "sections": [
+     {
+      "h": "TIS 2136 与 TIS 2558，以及谁持证",
+      "p": "220–240 V 的 LED 灯具按 TIS 2136-2557 审安全、按 TIS 2558-2557 审电磁兼容；球泡和灯管另有标准号。许可证要通过型式试验和工厂审核，由泰国进口方持有，靠年度监督维持——首次走完按 3–6 个月算，所以要在第一单之前启动，而不是跟着订单走。"
+     },
+     {
+      "h": "关税、7% 增值税与泰语标签",
+      "p": "模组及其零件归入 HS 9405.41 与 9405.42。持 ACFTA 原产地证 Form E，关税通常为零；没有则按最惠国税率，差额值得给报关行打一个电话。增值税 7%，取得合规税务发票即可抵扣。标签必须用泰语，写明进口商名称、型号、电压和功率。"
+     },
+     {
+      "h": "七到十二天，以及扛得住雨季的壳体",
+      "p": "华南到林查班海运含清关 7–12 天；孔提慢一两天，但送曼谷市区更顺。雨季的高温高湿决定密封等级：户外至少 IP65、硅胶密封圈、不锈钢螺钉。230 V／50 Hz 意味着电源在当地采购。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "12 V 模组需要 TISI 许可吗？",
+      "a": "许可绑定的是接市电的成品灯具。作为零部件卖给招牌厂的模组不在范围内，但招牌厂做好并在泰国销售的灯箱在范围内——尽早判断你的产品落在线的哪一侧。"
+     },
+     {
+      "q": "CE 报告能用于 TIS 吗？",
+      "a": "作为证据可以：TIS 2136 与 IEC 60598-1 高度一致，基于 IEC 的检测报告能缩短型式试验。但它不能替代许可——工厂审核和泰国持证方的申请仍是独立步骤。"
+     },
+     {
+      "q": "首次许可要多久？",
+      "a": "按 3–6 个月准备：送样检测、工厂审核，然后发证和进口许可。拿到之后，同系列新增型号比第一件快得多。"
+     },
+     {
+      "q": "首批货走哪个港？",
+      "a": "走量或东部沿海走林查班；收货人在曼谷市区、订单不大则走孔提。两边都要在报关时附上同一份 TISI 进口许可。"
+     }
+    ]
+   },
+   "zh-TW": {
+    "title": "泰國招牌工廠用 LED 模組 — TIS 2136、230 V、7–12 天",
+    "desc": "面向泰國的 230 V 燈箱：TIS 2136-2557 與 TIS 2558-2557 許可、泰語標籤、HS 9405、7% 加值稅，林查班或孔提 7–12 天。",
+    "h1": "泰國招牌與燈箱工廠用射出成型 LED 模組與燈箱條",
+    "lead": "接市電的燈具在泰國銷售前必須取得 TISI 許可，而許可證由泰國主體持有。我們提供模組與檢測報告，持證方在你這一側。",
+    "sections": [
+     {
+      "h": "TIS 2136 與 TIS 2558，以及誰持證",
+      "p": "220–240 V 的 LED 燈具依 TIS 2136-2557 審安全、依 TIS 2558-2557 審電磁相容；燈泡與燈管另有標準號。許可證須通過型式試驗與工廠稽核，由泰國進口方持有，並靠年度監督維持——首次走完按 3–6 個月估算，所以要在第一單之前啟動，而不是跟著訂單走。"
+     },
+     {
+      "h": "關稅、7% 加值稅與泰語標籤",
+      "p": "模組及其零件歸入 HS 9405.41 與 9405.42。持 ACFTA 原產地證明 Form E，關稅通常為零；沒有則依最惠國稅率，差額值得打一通電話給報關行。加值稅 7%，取得合規稅務發票即可扣抵。標籤必須用泰語，載明進口商名稱、型號、電壓與功率。"
+     },
+     {
+      "h": "七到十二天，以及撐得過雨季的殼體",
+      "p": "華南到林查班海運含清關 7–12 天；孔提慢一兩天，但送曼谷市區更順。雨季的高溫高濕決定密封等級：戶外至少 IP65、矽膠密封圈、不鏽鋼螺絲。230 V／50 Hz 意味著電源在當地採購。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "12 V 模組需要 TISI 許可嗎？",
+      "a": "許可綁定的是接市電的成品燈具。作為零組件賣給招牌廠的模組不在範圍內，但招牌廠做好並在泰國銷售的燈箱在範圍內——儘早判斷產品落在線的哪一側。"
+     },
+     {
+      "q": "CE 報告能用於 TIS 嗎？",
+      "a": "作為證據可以：TIS 2136 與 IEC 60598-1 高度一致，基於 IEC 的檢測報告能縮短型式試驗。但它不能取代許可——工廠稽核與泰國持證方的申請仍是獨立步驟。"
+     },
+     {
+      "q": "首次許可要多久？",
+      "a": "按 3–6 個月準備：送樣檢測、工廠稽核，然後發證與進口許可。拿到之後，同系列新增型號比第一件快得多。"
+     },
+     {
+      "q": "首批貨走哪個港？",
+      "a": "走量或東部沿海走林查班；收貨人在曼谷市區、訂單不大則走孔提。兩邊都要在報關時附上同一份 TISI 進口許可。"
+     }
+    ]
+   },
+   "ar": {
+    "title": "وحدات LED لأصحاب اللافتات في تايلاند — TIS 2136، 230 فولت، 7–12 يومًا",
+    "desc": "صناديق إضاءة 230 فولت لتايلاند: ترخيص TIS 2136-2557 وTIS 2558-2557، وملصق باللغة التايلاندية، وHS 9405، وضريبة قيمة مضافة 7%، و7–12 يومًا إلى ليم تشابانغ أو كلونغ توي.",
+    "h1": "وحدات LED بالحقن وقضبان صناديق الإضاءة لمصانع اللافتات في تايلاند",
+    "lead": "وحدة الإضاءة الموصولة بالشبكة تحتاج ترخيص TISI قبل بيعها في تايلاند، والترخيص باسم كيان تايلاندي. نحن نورّد الوحدة والتقارير، وصاحب الترخيص في جهتكم.",
+    "sections": [
+     {
+      "h": "TIS 2136 وTIS 2558، ومن يحمل الترخيص",
+      "p": "وحدات إضاءة LED العاملة على 220–240 فولت تخضع لـ TIS 2136-2557 للسلامة وTIS 2558-2557 للتوافق الكهرومغناطيسي، وللمصابيح والأنابيب أرقامها الخاصة. يُمنح الترخيص بعد اختبار الطراز وتدقيق المصنع، ويحمله مستورد تايلاندي، ويبقى ساريًا بالمراقبة السنوية — احسب ثلاث إلى ستة أشهر للمرة الأولى، فابدأ قبل الطلب الأول لا معه."
+     },
+     {
+      "h": "الرسوم وضريبة 7% والملصق التايلاندي",
+      "p": "الوحدات وأجزاؤها تحت 9405.41 و9405.42. ومع شهادة المنشأ Form E ضمن ACFTA يصبح الرسم صفرًا عادة؛ وبدونها يُطبّق سعر الدولة الأولى بالرعاية، والفرق يستحق مكالمة واحدة لمخلّصكم. الضريبة 7% وقابلة للخصم بفاتورة ضريبية سليمة. ويجب أن يكون الملصق بالتايلاندية مع اسم المستورد والطراز والجهد والقدرة."
+     },
+     {
+      "h": "سبعة إلى اثني عشر يومًا، وهيكل يصمد في الموسم المطير",
+      "p": "الشحن البحري من جنوب الصين إلى ليم تشابانغ يستغرق 7–12 يومًا شاملة التخليص؛ وكلونغ توي أبطأ بيوم أو يومين لكنه أفضل للتسليم داخل بانكوك. الحرارة والرطوبة في موسم الأمطار تحدد الإحكام: IP65 على الأقل في الخارج، وحشوات سيليكون، وبراغي ستانلس. و230 فولت بتردد 50 هرتز تُبقي المشغّل شراءً محليًا."
+     }
+    ],
+    "faq": [
+     {
+      "q": "هل تحتاج وحدة 12 فولت ترخيص TISI؟",
+      "a": "الترخيص يتعلق بوحدة الإضاءة النهائية الموصولة بالشبكة. الوحدة التي تُباع كمكوّن لورشة لافتات خارج هذا النطاق، أما الصندوق الذي تصنعه الورشة وتبيعه في تايلاند فداخل النطاق — حدّد مبكرًا أي جانب من الخط يقع منتجك."
+     },
+     {
+      "q": "هل يمكن إعادة استخدام تقرير CE لـ TIS؟",
+      "a": "كدليل نعم: TIS 2136 قريب من IEC 60598-1، فتقرير مبني على IEC يقصّر اختبار الطراز. لكنه لا يغني عن الترخيص؛ فتدقيق المصنع وطلب صاحب الترخيص التايلاندي خطوتان مستقلتان."
+     },
+     {
+      "q": "كم يستغرق الترخيص الأول؟",
+      "a": "احسب ثلاثة إلى ستة أشهر: اختبار العينات، تدقيق المصنع، ثم الترخيص وتصريح الاستيراد. وبعد الحصول عليه يُضاف طراز جديد من العائلة نفسها أسرع بكثير من الأول."
+     },
+     {
+      "q": "أي ميناء للحاوية الأولى؟",
+      "a": "ليم تشابانغ للكميات والساحل الشرقي؛ وكلونغ توي إذا كان المرسل إليه داخل بانكوك والطلب صغيرًا. وكلاهما يحتاج تصريح الاستيراد نفسه من TISI مرفقًا بالبيان."
+     }
+    ]
+   },
+   "es": {
+    "title": "Módulos LED para rotulistas de Tailandia — TIS 2136, 230 V, 7–12 días",
+    "desc": "Cajas de luz de 230 V para Tailandia: licencia TIS 2136-2557 y TIS 2558-2557, etiqueta en tailandés, HS 9405, IVA del 7% y 7–12 días a Laem Chabang o Klong Toey.",
+    "h1": "Módulos LED inyectados y barras para cajas de luz de rotulistas tailandeses",
+    "lead": "Una luminaria conectada a la red necesita licencia TISI antes de venderse en Tailandia, y la licencia la ostenta una entidad tailandesa. Nosotros ponemos el módulo y los informes; el titular queda de su lado de la mesa.",
+    "sections": [
+     {
+      "h": "TIS 2136 y TIS 2558, y quién ostenta la licencia",
+      "p": "Las luminarias LED de 220–240 V entran en TIS 2136-2557 para seguridad y TIS 2558-2557 para compatibilidad electromagnética; bombillas y tubos tienen sus propios números. La licencia llega tras un ensayo de tipo y una auditoría de fábrica, la ostenta un importador tailandés y se mantiene con vigilancia anual: de tres a seis meses es un plazo realista para la primera, así que conviene empezar antes del primer pedido y no con él."
+     },
+     {
+      "h": "Arancel, IVA del 7% y etiqueta en tailandés",
+      "p": "Los módulos y sus piezas se clasifican en HS 9405.41 y 9405.42. Con un certificado de origen Form E de ACFTA el arancel suele quedar en cero; sin él se aplica el tipo NMF y la diferencia merece una llamada a su agente. El IVA es del 7% y se deduce con factura fiscal en regla. La etiqueta debe ir en tailandés con el nombre del importador, el modelo, la tensión y la potencia."
+     },
+     {
+      "h": "Siete a doce días, y una carcasa a prueba de monzón",
+      "p": "El flete marítimo del sur de China a Laem Chabang tarda 7–12 días con despacho; Klong Toey es uno o dos días más lento pero mejor para entregas dentro de Bangkok. El calor y la humedad del monzón deciden el sellado: IP65 mínimo en exterior, juntas de silicona, tornillos inoxidables. 230 V a 50 Hz mantiene el driver como compra local."
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿Un módulo de 12 V necesita licencia TISI?",
+      "a": "La licencia se adhiere a la luminaria terminada que se conecta a la red. Un módulo vendido como componente a un taller de rótulos queda fuera de ese ámbito, pero la caja que ese taller fabrica y vende en Tailandia queda dentro: decida pronto en qué lado de la línea está su producto."
+     },
+     {
+      "q": "¿Se puede reutilizar un informe CE para TIS?",
+      "a": "Como evidencia, sí: TIS 2136 sigue de cerca la IEC 60598-1, así que un informe basado en IEC acorta el ensayo de tipo. No sustituye la licencia: la auditoría de fábrica y la solicitud del titular tailandés son pasos aparte."
+     },
+     {
+      "q": "¿Cuánto tarda la primera licencia?",
+      "a": "Cuente de tres a seis meses: ensayo de muestras, auditoría de fábrica, luego la licencia y el permiso de importación. Una vez obtenida, un modelo nuevo de la misma familia se añade mucho más rápido que el primero."
+     },
+     {
+      "q": "¿Qué puerto para el primer contenedor?",
+      "a": "Laem Chabang para volumen y la costa este; Klong Toey si el consignatario está en Bangkok y el pedido es pequeño. Ambos exigen el mismo permiso de importación TISI adjunto al despacho."
+     }
+    ]
+   },
+   "ru": {
+    "title": "LED-модули для вывесочных цехов Таиланда — TIS 2136, 230 В, 7–12 дней",
+    "desc": "Световые короба на 230 В для Таиланда: лицензия TIS 2136-2557 и TIS 2558-2557, этикетка на тайском, HS 9405, НДС 7% и 7–12 дней до Лэм Чабанг или Клонг Той.",
+    "h1": "Литьевые LED-модули и планки для световых коробов для тайских производителей вывесок",
+    "lead": "Светильник, подключаемый к сети, нельзя продавать в Таиланде без лицензии TISI, а держит её тайское юридическое лицо. Мы поставляем модуль и протоколы; держатель лицензии — на вашей стороне.",
+    "sections": [
+     {
+      "h": "TIS 2136 и TIS 2558, и кто держит лицензию",
+      "p": "Светодиодные светильники на 220–240 В подпадают под TIS 2136-2557 по безопасности и TIS 2558-2557 по ЭМС; у ламп и трубок свои номера. Лицензию выдают после типовых испытаний и аудита завода, держит её тайский импортёр, а продлевают ежегодным надзором — на первый круг реалистично три–шесть месяцев, поэтому начинать надо до первого заказа, а не вместе с ним."
+     },
+     {
+      "h": "Пошлина, НДС 7% и тайская этикетка",
+      "p": "Модули и их детали классифицируются в HS 9405.41 и 9405.42. С сертификатом происхождения Form E по ACFTA пошлина обычно нулевая; без него действует ставка РНБ, и разница стоит одного звонка брокеру. НДС — 7%, принимается к вычету по правильному налоговому счёту. Этикетка должна быть на тайском с именем импортёра, моделью, напряжением и мощностью."
+     },
+     {
+      "h": "Семь–двенадцать дней и корпус, который держит сезон дождей",
+      "p": "Море из Южного Китая до Лэм Чабанг — 7–12 дней с таможней; Клонг Той на день-два медленнее, но удобнее для доставки внутри Бангкока. Жара и влажность сезона дождей решают вопрос герметизации: минимум IP65 на улице, силиконовые прокладки, нержавеющие винты. 230 В при 50 Гц оставляют драйвер местной закупкой."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Нужна ли модулю на 12 В лицензия TISI?",
+      "a": "Лицензия привязана к готовому светильнику, который включается в сеть. Модуль, проданный как комплектующее вывесочному цеху, вне этой сферы, а короб, который цех делает и продаёт в Таиланде, — внутри. Определитесь заранее, по какую сторону линии ваш продукт."
+     },
+     {
+      "q": "Можно ли использовать отчёт CE для TIS?",
+      "a": "Как доказательство — да: TIS 2136 близок к IEC 60598-1, и отчёт по IEC сокращает типовые испытания. Но лицензию он не заменяет: аудит завода и заявка тайского держателя — отдельные шаги."
+     },
+     {
+      "q": "Сколько времени занимает первая лицензия?",
+      "a": "Закладывайте три–шесть месяцев: испытания образцов, аудит завода, затем лицензия и разрешение на импорт. После получения новая модель той же линейки добавляется заметно быстрее первой."
+     },
+     {
+      "q": "Какой порт для первого контейнера?",
+      "a": "Лэм Чабанг для объёма и восточного побережья; Клонг Той, если получатель в Бангкоке и партия небольшая. В обоих случаях к декларации прикладывается одно и то же импортное разрешение TISI."
+     }
+    ]
+   },
+   "de": {
+    "title": "LED-Module für thailändische Schilderhersteller — TIS 2136, 230 V, 7–12 Tage",
+    "desc": "230-V-Leuchtkästen für Thailand: Lizenz nach TIS 2136-2557 und TIS 2558-2557, thailändisches Etikett, HS 9405, 7% USt. und 7–12 Tage nach Laem Chabang oder Klong Toey.",
+    "h1": "Spritzgegossene LED-Module und Leuchtkastenleisten für thailändische Schilderhersteller",
+    "lead": "Eine netzbetriebene Leuchte braucht vor dem Verkauf in Thailand eine TISI-Lizenz, und Inhaber ist eine thailändische Gesellschaft. Wir liefern Modul und Prüfberichte; der Lizenzinhaber sitzt auf Ihrer Seite des Tisches.",
+    "sections": [
+     {
+      "h": "TIS 2136 und TIS 2558 — und wer die Lizenz hält",
+      "p": "LED-Leuchten mit 220–240 V fallen unter TIS 2136-2557 für Sicherheit und TIS 2558-2557 für EMV; Lampen und Röhren haben eigene Nummern. Die Lizenz folgt auf eine Typprüfung und ein Werksaudit, wird von einem thailändischen Importeur gehalten und durch jährliche Überwachung erhalten — für den ersten Durchlauf sind drei bis sechs Monate realistisch, also vor der ersten Bestellung starten und nicht mit ihr."
+     },
+     {
+      "h": "Zoll, 7% USt. und das thailändische Etikett",
+      "p": "Module und ihre Teile liegen unter HS 9405.41 und 9405.42. Mit Form E-Ursprungsnachweis im ACFTA-Rahmen geht der Zoll in der Regel auf null; ohne ihn gilt der MFN-Satz, und die Differenz ist ein Anruf beim Spediteur wert. Die USt. beträgt 7% und ist mit ordentlicher Rechnung verrechenbar. Das Etikett muss auf Thai sein, mit Importeur, Modell, Spannung und Leistung."
+     },
+     {
+      "h": "Sieben bis zwölf Tage und ein Gehäuse für den Monsun",
+      "p": "Seefracht von Südchina nach Laem Chabang dauert 7–12 Tage inklusive Verzollung; Klong Toey ist ein, zwei Tage langsamer, aber besser für Lieferungen in Bangkok. Hitze und Feuchte der Regenzeit entscheiden die Abdichtung: draußen mindestens IP65, Silikondichtungen, Edelstahlschrauben. 230 V bei 50 Hz halten das Netzteil als lokale Beschaffung."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Braucht ein 12-V-Modul eine TISI-Lizenz?",
+      "a": "Die Lizenz hängt an der fertigen Leuchte, die ans Netz geht. Ein als Bauteil an eine Schilderwerkstatt verkauftes Modul liegt außerhalb, der Kasten aber, den die Werkstatt baut und in Thailand verkauft, innerhalb — entscheiden Sie früh, auf welcher Seite der Linie Ihr Produkt steht."
+     },
+     {
+      "q": "Lässt sich ein CE-Bericht für TIS verwenden?",
+      "a": "Als Nachweis ja: TIS 2136 folgt IEC 60598-1 eng, ein IEC-Bericht verkürzt die Typprüfung. Die Lizenz ersetzt er nicht — Werksaudit und Antrag des thailändischen Inhabers bleiben eigene Schritte."
+     },
+     {
+      "q": "Wie lange dauert die erste Lizenz?",
+      "a": "Drei bis sechs Monate einplanen: Musterprüfung, Werksaudit, dann Lizenz und Einfuhrgenehmigung. Ist sie da, wird ein neues Modell derselben Familie deutlich schneller nachgetragen als das erste."
+     },
+     {
+      "q": "Welcher Hafen für den ersten Container?",
+      "a": "Laem Chabang für Volumen und die Ostküste; Klong Toey, wenn der Empfänger in Bangkok sitzt und die Sendung klein ist. Beide verlangen dieselbe TISI-Einfuhrgenehmigung zur Anmeldung."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Modules LED pour enseignistes thaïlandais — TIS 2136, 230 V, 7–12 jours",
+    "desc": "Caissons lumineux 230 V pour la Thaïlande : licence TIS 2136-2557 et TIS 2558-2557, étiquette en thaï, HS 9405, TVA de 7 % et 7–12 jours vers Laem Chabang ou Klong Toey.",
+    "h1": "Modules LED injectés et barres de caissons lumineux pour enseignistes thaïlandais",
+    "lead": "Un luminaire raccordé au secteur ne peut pas être vendu en Thaïlande sans licence TISI, et celle-ci est détenue par une entité thaïlandaise. Nous fournissons le module et les rapports ; le titulaire est de votre côté de la table.",
+    "sections": [
+     {
+      "h": "TIS 2136 et TIS 2558, et qui détient la licence",
+      "p": "Les luminaires LED en 220–240 V relèvent de la TIS 2136-2557 pour la sécurité et de la TIS 2558-2557 pour la CEM ; lampes et tubes ont leurs propres numéros. La licence suit un essai de type et un audit d'usine, est détenue par un importateur thaïlandais et se maintient par surveillance annuelle : trois à six mois est un délai réaliste pour la première, donc lancez avant la première commande et non avec elle."
+     },
+     {
+      "h": "Droits, TVA de 7 % et étiquette en thaï",
+      "p": "Les modules et leurs pièces relèvent des positions HS 9405.41 et 9405.42. Avec un certificat d'origine Form E au titre de l'ACFTA, le droit tombe généralement à zéro ; sans lui, le taux NPF s'applique et l'écart vaut un appel à votre transitaire. La TVA est de 7 % et récupérable sur facture conforme. L'étiquette doit être en thaï, avec le nom de l'importateur, le modèle, la tension et la puissance."
+     },
+     {
+      "h": "Sept à douze jours, et un boîtier qui tient la mousson",
+      "p": "Le fret maritime du sud de la Chine vers Laem Chabang prend 7–12 jours dédouanement inclus ; Klong Toey est un jour ou deux plus lent mais préférable pour livrer Bangkok. La chaleur et l'humidité de la saison des pluies décident de l'étanchéité : IP65 minimum en extérieur, joints silicone, vis inox. 230 V à 50 Hz garde le driver en achat local."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Un module 12 V a-t-il besoin d'une licence TISI ?",
+      "a": "La licence s'attache au luminaire fini raccordé au secteur. Un module vendu comme composant à un atelier d'enseignes sort de ce périmètre, mais le caisson que cet atelier fabrique et vend en Thaïlande y entre : tranchez tôt de quel côté de la ligne se situe votre produit."
+     },
+     {
+      "q": "Un rapport CE est-il réutilisable pour la TIS ?",
+      "a": "Comme preuve, oui : la TIS 2136 suit de près l'IEC 60598-1, donc un rapport basé sur l'IEC raccourcit l'essai de type. Il ne remplace pas la licence : l'audit d'usine et la demande du titulaire thaïlandais restent des étapes distinctes."
+     },
+     {
+      "q": "Combien de temps pour la première licence ?",
+      "a": "Comptez trois à six mois : essais sur échantillons, audit d'usine, puis la licence et le permis d'importation. Une fois obtenue, un nouveau modèle de la même famille s'ajoute bien plus vite que le premier."
+     },
+     {
+      "q": "Quel port pour un premier conteneur ?",
+      "a": "Laem Chabang pour le volume et la côte est ; Klong Toey si le destinataire est dans Bangkok et la commande petite. Les deux exigent le même permis d'importation TISI joint à la déclaration."
+     }
+    ]
+   },
+   "it": {
+    "title": "Moduli LED per insegne in Thailandia — TIS 2136, 230 V, 7–12 giorni",
+    "desc": "Cassonetti luminosi a 230 V per la Thailandia: licenza TIS 2136-2557 e TIS 2558-2557, etichetta in thai, HS 9405, IVA 7% e 7–12 giorni per Laem Chabang o Klong Toey.",
+    "h1": "Moduli LED a iniezione e barre per cassonetti luminosi per gli insegne thailandesi",
+    "lead": "Un apparecchio collegato alla rete non si vende in Thailandia senza licenza TISI, e la licenza è intestata a una società thailandese. Noi forniamo il modulo e i rapporti; il titolare resta dalla vostra parte del tavolo.",
+    "sections": [
+     {
+      "h": "TIS 2136 e TIS 2558, e chi detiene la licenza",
+      "p": "Gli apparecchi LED da 220–240 V ricadono nella TIS 2136-2557 per la sicurezza e nella TIS 2558-2557 per la compatibilità elettromagnetica; lampade e tubi hanno numeri propri. La licenza arriva dopo prova di tipo e audit di fabbrica, è intestata a un importatore thailandese e si mantiene con sorveglianza annuale: tre-sei mesi sono un tempo realistico per la prima, quindi si parte prima del primo ordine e non insieme a esso."
+     },
+     {
+      "h": "Dazio, IVA 7% ed etichetta in thai",
+      "p": "I moduli e le loro parti stanno nelle voci HS 9405.41 e 9405.42. Con un certificato di origine Form E in ambito ACFTA il dazio di norma va a zero; senza, si applica l'aliquota NPF e la differenza vale una telefonata allo spedizioniere. L'IVA è 7% e si detrae con fattura regolare. L'etichetta deve essere in thai con nome dell'importatore, modello, tensione e potenza."
+     },
+     {
+      "h": "Sette a dodici giorni, e una custodia che regge il monsone",
+      "p": "Il nolo marittimo dalla Cina meridionale a Laem Chabang richiede 7–12 giorni sdoganamento compreso; Klong Toey è uno o due giorni più lento ma migliore per le consegne dentro Bangkok. Caldo e umidità del monsone decidono la tenuta: IP65 minimo all'esterno, guarnizioni in silicone, viti inox. 230 V a 50 Hz tengono l'alimentatore come acquisto locale."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Un modulo a 12 V richiede la licenza TISI?",
+      "a": "La licenza si lega all'apparecchio finito collegato alla rete. Un modulo venduto come componente a un laboratorio di insegne è fuori da quel perimetro, ma il cassonetto che quel laboratorio costruisce e vende in Thailandia ci rientra: decidete presto da che lato della linea sta il vostro prodotto."
+     },
+     {
+      "q": "Un rapporto CE è riutilizzabile per la TIS?",
+      "a": "Come prova sì: la TIS 2136 segue da vicino la IEC 60598-1, quindi un rapporto basato sulla IEC accorcia la prova di tipo. Non sostituisce la licenza: audit di fabbrica e domanda del titolare thailandese restano passaggi separati."
+     },
+     {
+      "q": "Quanto dura la prima licenza?",
+      "a": "Mettete in conto tre-sei mesi: prove sui campioni, audit di fabbrica, poi licenza e permesso di importazione. Ottenuta quella, un nuovo modello della stessa famiglia si aggiunge molto più in fretta del primo."
+     },
+     {
+      "q": "Quale porto per il primo container?",
+      "a": "Laem Chabang per i volumi e la costa est; Klong Toey se il destinatario è dentro Bangkok e l'ordine è piccolo. Entrambi vogliono lo stesso permesso di importazione TISI allegato alla dichiarazione."
+     }
+    ]
+   },
+   "ja": {
+    "title": "タイの看板工場向け LED モジュール — TIS 2136、230 V、7〜12 日",
+    "desc": "タイ向け 230 V 灯箱：TIS 2136-2557 と TIS 2558-2557 のライセンス、タイ語ラベル、HS 9405、付加価値税 7%、レムチャバン／クロントイまで 7〜12 日。",
+    "h1": "タイの看板・灯箱メーカー向け 射出成型 LED モジュールと灯箱バー",
+    "lead": "電源に接続する灯具は、タイで販売する前に TISI のライセンスが必要で、その名義はタイの法人です。当方はモジュールと試験報告書を供給し、ライセンスの保有者はそちら側に立ちます。",
+    "sections": [
+     {
+      "h": "TIS 2136 と TIS 2558、ライセンスの名義",
+      "p": "220〜240 V の LED 灯具は安全が TIS 2136-2557、電磁両立性が TIS 2558-2557 の対象です。電球や管は別の番号を持ちます。ライセンスは形式試験と工場監査を経てタイの輸入者が取得し、毎年の監督で維持します。初回は 3〜6 か月を見込むのが現実的なので、最初の注文と同時ではなく、その前に動き出してください。"
+     },
+     {
+      "h": "関税、付加価値税 7%、タイ語ラベル",
+      "p": "モジュールとその部品は HS 9405.41／9405.42 に分類されます。ACFTA の原産地証明 Form E があれば関税は通常ゼロ、なければ最恵国税率が適用され、その差は通関業者への一本の電話に値します。付加価値税は 7% で、適正な税額請求書があれば控除できます。ラベルはタイ語で、輸入者名・型番・電圧・消費電力を記載します。"
+     },
+     {
+      "h": "7〜12 日、そして雨季に耐える筐体",
+      "p": "中国南部からレムチャバンまでは通関込み 7〜12 日、クロントイは 1〜2 日遅いもののバンコク市内への納品に向きます。雨季の高温多湿が密封を決めます。屋外は最低 IP65、シリコンガスケット、ステンレスねじ。230 V／50 Hz なので電源は現地調達のままにします。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "12 V モジュールに TISI ライセンスは必要ですか？",
+      "a": "ライセンスは電源につなぐ完成灯具に付きます。看板工場へ部品として売るモジュールは対象外ですが、その工場が組んでタイで販売する灯箱は対象内です。自社製品が線のどちら側かを早めに決めてください。"
+     },
+     {
+      "q": "CE の報告書は TIS に流用できますか？",
+      "a": "証拠としては可能です。TIS 2136 は IEC 60598-1 に近く、IEC ベースの報告書は形式試験を短くします。ただしライセンスの代わりにはならず、工場監査とタイ側名義人の申請は別工程です。"
+     },
+     {
+      "q": "初回ライセンスはどれくらいかかりますか？",
+      "a": "3〜6 か月を見てください。サンプル試験、工場監査、その後にライセンスと輸入許可です。取得後は、同系列の新型番の追加はずっと速く進みます。"
+     },
+     {
+      "q": "最初のコンテナはどの港がよいですか？",
+      "a": "量と東部臨海はレムチャバン、荷受人がバンコク市内で少量ならクロントイです。どちらも通関時に同じ TISI の輸入許可を添付します。"
+     }
+    ]
+   },
+   "ko": {
+    "title": "태국 간판 공장용 LED 모듈 — TIS 2136, 230 V, 7–12일",
+    "desc": "태국용 230 V 라이트박스: TIS 2136-2557과 TIS 2558-2557 라이선스, 태국어 라벨, HS 9405, 부가세 7%, 램차방/클롱토이 7–12일.",
+    "h1": "태국 간판·라이트박스 제작사를 위한 사출 LED 모듈과 라이트박스 바",
+    "lead": "전원에 연결하는 조명기구는 태국에서 판매하기 전에 TISI 라이선스가 필요하고, 그 명의는 태국 법인입니다. 저희는 모듈과 시험 성적서를 공급하고, 라이선스 보유자는 귀사 쪽에 있습니다.",
+    "sections": [
+     {
+      "h": "TIS 2136과 TIS 2558, 그리고 라이선스 명의",
+      "p": "220–240 V LED 조명기구는 안전이 TIS 2136-2557, 전자파 적합성이 TIS 2558-2557 대상입니다. 전구와 관은 별도 번호를 씁니다. 라이선스는 형식시험과 공장 심사를 거쳐 태국 수입자가 취득하고 매년 감독으로 유지됩니다. 첫 회차는 3–6개월로 잡아야 하므로 첫 주문과 동시에가 아니라 그 전에 시작해야 합니다."
+     },
+     {
+      "h": "관세, 부가세 7%, 태국어 라벨",
+      "p": "모듈과 부품은 HS 9405.41과 9405.42에 분류됩니다. ACFTA 원산지증명 Form E가 있으면 관세는 대개 0이 되고, 없으면 최혜국 세율이 적용되며 그 차이는 통관사에 전화할 값어치가 있습니다. 부가세는 7%이고 적법한 세금계산서로 공제됩니다. 라벨은 태국어로 수입자명, 모델, 전압, 소비전력을 표기해야 합니다."
+     },
+     {
+      "h": "7–12일, 그리고 우기에 견디는 하우징",
+      "p": "중국 남부에서 램차방까지 해상 운송은 통관 포함 7–12일, 클롱토이는 하루이틀 느리지만 방콕 시내 배송에 유리합니다. 우기의 고온다습이 밀봉 수준을 결정합니다. 옥외는 최소 IP65, 실리콘 개스킷, 스테인리스 나사. 230 V/50 Hz이므로 드라이버는 현지 조달로 두세요."
+     }
+    ],
+    "faq": [
+     {
+      "q": "12 V 모듈에도 TISI 라이선스가 필요한가요?",
+      "a": "라이선스는 전원에 연결하는 완성 조명기구에 붙습니다. 간판 공장에 부품으로 파는 모듈은 범위 밖이지만, 그 공장이 만들어 태국에서 파는 라이트박스는 범위 안입니다. 자사 제품이 선의 어느 쪽인지 일찍 정하세요."
+     },
+     {
+      "q": "CE 성적서를 TIS에 쓸 수 있나요?",
+      "a": "증거로는 가능합니다. TIS 2136은 IEC 60598-1에 가까워 IEC 기반 성적서가 형식시험을 줄여 줍니다. 다만 라이선스를 대체하지는 않으며, 공장 심사와 태국 명의인의 신청은 별도 절차입니다."
+     },
+     {
+      "q": "첫 라이선스는 얼마나 걸리나요?",
+      "a": "3–6개월로 보세요. 샘플 시험, 공장 심사, 그다음 라이선스와 수입 허가입니다. 취득 후에는 같은 계열의 신모델 추가가 첫 모델보다 훨씬 빠릅니다."
+     },
+     {
+      "q": "첫 컨테이너는 어느 항구가 좋나요?",
+      "a": "물량과 동부 해안은 램차방, 화주가 방콕 시내이고 소량이면 클롱토이입니다. 두 곳 모두 통관 시 같은 TISI 수입 허가를 첨부해야 합니다."
+     }
+    ]
+   },
+   "pt": {
+    "title": "Módulos LED para fábricas de letreiros na Tailândia — TIS 2136, 230 V, 7–12 dias",
+    "desc": "Caixas de luz de 230 V para a Tailândia: licença TIS 2136-2557 e TIS 2558-2557, rótulo em tailandês, HS 9405, IVA de 7% e 7–12 dias para Laem Chabang ou Klong Toey.",
+    "h1": "Módulos LED injetados e barras para caixas de luz de fabricantes de letreiros na Tailândia",
+    "lead": "Uma luminária ligada à rede não pode ser vendida na Tailândia sem licença TISI, e a licença fica em nome de uma empresa tailandesa. Nós fornecemos o módulo e os relatórios; o titular está do seu lado da mesa.",
+    "sections": [
+     {
+      "h": "TIS 2136 e TIS 2558, e quem detém a licença",
+      "p": "Luminárias LED de 220–240 V entram na TIS 2136-2557 para segurança e na TIS 2558-2557 para compatibilidade eletromagnética; lâmpadas e tubos têm números próprios. A licença vem depois de ensaio de tipo e auditoria de fábrica, fica com um importador tailandês e se mantém por vigilância anual: três a seis meses é prazo realista para a primeira, então comece antes do primeiro pedido e não junto com ele."
+     },
+     {
+      "h": "Imposto, IVA de 7% e rótulo em tailandês",
+      "p": "Módulos e suas peças ficam nas posições HS 9405.41 e 9405.42. Com certificado de origem Form E do ACFTA o imposto costuma zerar; sem ele vale a alíquota NMF e a diferença merece um telefonema ao despachante. O IVA é de 7% e se credita com nota fiscal regular. O rótulo precisa estar em tailandês, com importador, modelo, tensão e potência."
+     },
+     {
+      "h": "Sete a doze dias, e uma carcaça que aguenta a monção",
+      "p": "O frete marítimo do sul da China a Laem Chabang leva 7–12 dias com desembaraço; Klong Toey é um ou dois dias mais lento, mas melhor para entregas dentro de Bangcoc. Calor e umidade da monção decidem a vedação: IP65 no mínimo em área externa, juntas de silicone, parafusos inox. 230 V a 50 Hz mantêm o driver como compra local."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Um módulo de 12 V precisa de licença TISI?",
+      "a": "A licença se prende à luminária pronta ligada à rede. Um módulo vendido como componente a uma fábrica de letreiros fica fora desse escopo, mas a caixa que essa fábrica monta e vende na Tailândia fica dentro: decida cedo de que lado da linha está o seu produto."
+     },
+     {
+      "q": "Um relatório CE serve para a TIS?",
+      "a": "Como evidência, sim: a TIS 2136 segue de perto a IEC 60598-1, então um relatório baseado em IEC encurta o ensaio de tipo. Não substitui a licença: auditoria de fábrica e o pedido do titular tailandês continuam etapas separadas."
+     },
+     {
+      "q": "Quanto tempo leva a primeira licença?",
+      "a": "Conte de três a seis meses: ensaio de amostras, auditoria de fábrica, depois a licença e a permissão de importação. Depois de obtida, um modelo novo da mesma família entra bem mais rápido que o primeiro."
+     },
+     {
+      "q": "Qual porto para o primeiro contêiner?",
+      "a": "Laem Chabang para volume e o litoral leste; Klong Toey se o consignatário estiver em Bangcoc e o pedido for pequeno. Os dois exigem a mesma permissão de importação TISI anexada ao despacho."
+     }
+    ]
+   },
+   "vi": {
+    "title": "Module LED cho xưởng biển hiệu Thái Lan — TIS 2136, 230 V, 7–12 ngày",
+    "desc": "Hộp đèn 230 V cho Thái Lan: giấy phép TIS 2136-2557 và TIS 2558-2557, nhãn tiếng Thái, HS 9405, thuế GTGT 7% và 7–12 ngày đến Laem Chabang hoặc Klong Toey.",
+    "h1": "Module LED đúc và thanh hộp đèn cho xưởng biển hiệu Thái Lan",
+    "lead": "Bộ đèn nối điện lưới phải có giấy phép TISI trước khi bán tại Thái Lan, và giấy phép đứng tên một pháp nhân Thái. Chúng tôi cấp module và báo cáo; bên giữ giấy phép nằm ở phía bạn.",
+    "sections": [
+     {
+      "h": "TIS 2136 và TIS 2558, và ai đứng tên giấy phép",
+      "p": "Đèn LED 220–240 V thuộc TIS 2136-2557 về an toàn và TIS 2558-2557 về tương thích điện từ; bóng và ống có số hiệu riêng. Giấy phép cấp sau khi thử kiểu và đánh giá nhà máy, do nhà nhập khẩu Thái Lan giữ và duy trì bằng giám sát hằng năm — lần đầu nên tính ba đến sáu tháng, vì vậy phải khởi động trước đơn hàng đầu tiên chứ không phải cùng lúc."
+     },
+     {
+      "h": "Thuế, GTGT 7% và nhãn tiếng Thái",
+      "p": "Module và linh kiện thuộc HS 9405.41 và 9405.42. Có giấy chứng nhận xuất xứ Form E theo ACFTA thì thuế thường về 0; không có thì áp mức MFN và khoản chênh đáng để gọi một cuộc cho đại lý hải quan. Thuế GTGT 7% và được khấu trừ khi có hóa đơn thuế hợp lệ. Nhãn phải bằng tiếng Thái, ghi tên nhà nhập khẩu, model, điện áp và công suất."
+     },
+     {
+      "h": "Bảy đến mười hai ngày, và vỏ chịu được mùa mưa",
+      "p": "Đường biển từ miền Nam Trung Quốc đến Laem Chabang mất 7–12 ngày gồm thông quan; Klong Toey chậm hơn một hai ngày nhưng tiện giao trong nội đô Bangkok. Nắng nóng và ẩm của mùa mưa quyết định mức kín: ngoài trời tối thiểu IP65, gioăng silicone, vít inox. 230 V, 50 Hz nghĩa là bộ nguồn vẫn mua tại chỗ."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Module 12 V có cần giấy phép TISI không?",
+      "a": "Giấy phép gắn với bộ đèn hoàn chỉnh nối điện lưới. Module bán làm linh kiện cho xưởng biển hiệu nằm ngoài phạm vi đó, nhưng hộp đèn mà xưởng đó làm và bán tại Thái Lan thì nằm trong. Hãy xác định sớm sản phẩm của bạn ở bên nào của ranh giới."
+     },
+     {
+      "q": "Báo cáo CE có dùng lại cho TIS được không?",
+      "a": "Như bằng chứng thì được: TIS 2136 bám sát IEC 60598-1 nên báo cáo theo IEC rút ngắn phần thử kiểu. Nhưng nó không thay giấy phép: đánh giá nhà máy và hồ sơ của bên giữ giấy phép Thái vẫn là bước riêng."
+     },
+     {
+      "q": "Giấy phép đầu tiên mất bao lâu?",
+      "a": "Tính ba đến sáu tháng: thử mẫu, đánh giá nhà máy, rồi cấp phép và giấy phép nhập khẩu. Khi đã có, thêm model mới cùng dòng nhanh hơn nhiều so với chiếc đầu tiên."
+     },
+     {
+      "q": "Container đầu tiên nên đi cảng nào?",
+      "a": "Laem Chabang cho hàng khối lượng và bờ biển phía đông; Klong Toey nếu người nhận ở nội đô Bangkok và đơn nhỏ. Cả hai đều cần cùng một giấy phép nhập khẩu TISI kèm tờ khai."
+     }
+    ]
+   },
+   "id": {
+    "title": "Modul LED untuk Produsen Reklame Thailand — TIS 2136, 230 V, 7–12 Hari",
+    "desc": "Light box 230 V untuk Thailand: lisensi TIS 2136-2557 dan TIS 2558-2557, label berbahasa Thai, HS 9405, PPN 7%, dan 7–12 hari ke Laem Chabang atau Klong Toey.",
+    "h1": "Modul LED injeksi dan bar light box untuk pembuat reklame di Thailand",
+    "lead": "Luminer yang tersambung ke listrik harus punya lisensi TISI sebelum dijual di Thailand, dan lisensi itu dipegang badan hukum Thailand. Kami memasok modul dan laporannya; pemegang lisensi ada di sisi Anda.",
+    "sections": [
+     {
+      "h": "TIS 2136 dan TIS 2558, dan siapa pemegang lisensinya",
+      "p": "Luminer LED 220–240 V masuk TIS 2136-2557 untuk keselamatan dan TIS 2558-2557 untuk kompatibilitas elektromagnetik; lampu dan tabung punya nomor sendiri. Lisensi keluar setelah uji tipe dan audit pabrik, dipegang importir Thailand, dan dijaga melalui pengawasan tahunan — tiga sampai enam bulan realistis untuk putaran pertama, jadi mulailah sebelum pesanan pertama, bukan bersamaan."
+     },
+     {
+      "h": "Bea masuk, PPN 7%, dan label berbahasa Thai",
+      "p": "Modul dan komponennya berada di HS 9405.41 dan 9405.42. Dengan surat keterangan asal Form E dalam skema ACFTA bea biasanya nol; tanpa itu berlaku tarif MFN dan selisihnya layak satu telepon ke forwarder. PPN 7% dan dapat dikreditkan dengan faktur pajak yang benar. Label wajib berbahasa Thai berisi nama importir, model, tegangan dan daya."
+     },
+     {
+      "h": "Tujuh sampai dua belas hari, dan rumah yang tahan musim hujan",
+      "p": "Pengapalan dari Tiongkok selatan ke Laem Chabang 7–12 hari termasuk pengeluaran barang; Klong Toey satu dua hari lebih lambat tetapi lebih baik untuk pengiriman dalam kota Bangkok. Panas dan lembap musim hujan menentukan penyekatan: minimal IP65 di luar ruang, gasket silikon, sekrup stainless. 230 V pada 50 Hz membuat driver tetap pembelian lokal."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Apakah modul 12 V perlu lisensi TISI?",
+      "a": "Lisensi melekat pada luminer jadi yang tersambung ke listrik. Modul yang dijual sebagai komponen ke bengkel reklame di luar lingkup itu, tetapi light box yang dibuat bengkel tersebut dan dijual di Thailand masuk di dalamnya — putuskan sejak awal produk Anda ada di sisi mana."
+     },
+     {
+      "q": "Bisakah laporan CE dipakai untuk TIS?",
+      "a": "Sebagai bukti bisa: TIS 2136 mengikuti IEC 60598-1, jadi laporan berbasis IEC memperpendek uji tipe. Tetapi tidak menggantikan lisensi: audit pabrik dan permohonan pemegang lisensi Thailand tetap langkah terpisah."
+     },
+     {
+      "q": "Berapa lama lisensi pertama?",
+      "a": "Siapkan tiga sampai enam bulan: uji sampel, audit pabrik, lalu lisensi dan izin impor. Setelah dipegang, model baru dalam keluarga yang sama ditambahkan jauh lebih cepat daripada yang pertama."
+     },
+     {
+      "q": "Pelabuhan mana untuk kontainer pertama?",
+      "a": "Laem Chabang untuk volume dan pesisir timur; Klong Toey bila penerima di dalam Bangkok dan pesanan kecil. Keduanya memerlukan izin impor TISI yang sama pada pemberitahuan pabean."
+     }
+    ]
+   },
+   "th": {
+    "title": "โมดูล LED สำหรับโรงป้ายไทย — TIS 2136, 230 V, 7–12 วัน",
+    "desc": "กล่องไฟ 230 V สำหรับตลาดไทย: ใบอนุญาต มอก. ตาม TIS 2136-2557 และ TIS 2558-2557 ฉลากภาษาไทย HS 9405 ภาษีมูลค่าเพิ่ม 7% และ 7–12 วันถึงแหลมฉบังหรือคลองเตย",
+    "h1": "โมดูล LED ฉีดและบาร์กล่องไฟสำหรับโรงป้ายไทย",
+    "lead": "โคมไฟที่ต่อไฟบ้านต้องมีใบอนุญาต มอก. ก่อนขายในไทย และใบอนุญาตต้องอยู่กับนิติบุคคลไทย เราจัดหาโมดูลพร้อมรายงานทดสอบ ส่วนผู้ถือใบอนุญาตอยู่ฝั่งคุณ",
+    "sections": [
+     {
+      "h": "TIS 2136 กับ TIS 2558 และใครถือใบอนุญาต",
+      "p": "โคมไฟ LED ที่ใช้ 220–240 V อยู่ในขอบ TIS 2136-2557 ด้านความปลอดภัย และ TIS 2558-2557 ด้านความเข้ากันได้ทางแม่เหล็กไฟฟ้า ส่วนหลอดและท่อมีเลขมาตรฐานของตัวเอง ใบอนุญาตออกหลังทดสอบแบบและตรวจโรงงาน ผู้ถือคือผู้นำเข้าไทย และรักษาไว้ด้วยการตรวจติดตามทุกปี งานครั้งแรกเผื่อ 3–6 เดือน จึงควรเริ่มก่อนออเดอร์แรก ไม่ใช่เริ่มพร้อมออเดอร์"
+     },
+     {
+      "h": "ภาษีนำเข้า PPN 7% และฉลากภาษาไทย",
+      "p": "โมดูลและชิ้นส่วนอยู่ในพิกัด HS 9405.41 และ 9405.42 หากมีหนังสือรับรองถิ่นกำเนิด Form E ในกรอบ ACFTA ภาษีนำเข้ามักเป็นศูนย์ หากไม่มีจะใช้อัตรา MFN และส่วนต่างนั้นคุ้มที่จะโทรหาตัวแทนออกของหนึ่งครั้ง ภาษีมูลค่าเพิ่ม 7% ขอคืนได้เมื่อมีใบกำกับภาษีที่ถูกต้อง ฉลากต้องเป็นภาษาไทย ระบุชื่อผู้นำเข้า รุ่น แรงดัน และกำลังไฟ"
+     },
+     {
+      "h": "เจ็ดถึงสิบสองวัน และตัวเรือนที่ทนฤดูฝน",
+      "p": "ค่าขนส่งทางเรือจากจีนตอนใต้ถึงแหลมฉบังใช้ 7–12 วันรวมพิธีการ คลองเตยช้ากว่าหนึ่งถึงสองวันแต่ส่งเข้าในกรุงเทพฯ สะดวกกว่า ความร้อนและความชื้นช่วงฤดูฝนเป็นตัวกำหนดระดับการกันน้ำ: ภายนอกอย่างน้อย IP65 ปะเก็นซิลิโคน สกรูสแตนเลส ระบบ 230 V 50 Hz ทำให้ตัวจ่ายไฟยังควรซื้อในประเทศ"
+     }
+    ],
+    "faq": [
+     {
+      "q": "โมดูล 12 V ต้องมีใบอนุญาต มอก. ไหม",
+      "a": "ใบอนุญาตผูกกับโคมไฟสำเร็จรูปที่ต่อไฟบ้าน โมดูลที่ขายเป็นชิ้นส่วนให้โรงป้ายอยู่นอกขอบเขตนั้น แต่กล่องไฟที่โรงป้ายประกอบและขายในไทยอยู่ในขอบเขต จึงควรตัดสินแต่เนิ่น ๆ ว่าสินค้าของคุณอยู่ฝั่งไหน"
+     },
+     {
+      "q": "ใช้รายงาน CE กับ TIS ได้ไหม",
+      "a": "ในฐานะหลักฐานใช้ได้ เพราะ TIS 2136 ใกล้เคียง IEC 60598-1 รายงานที่อิง IEC จึงย่นเวลาทดสอบแบบได้ แต่ใช้แทนใบอนุญาตไม่ได้ การตรวจโรงงานและคำขอของผู้ถือใบอนุญาตไทยยังเป็นขั้นแยกกัน"
+     },
+     {
+      "q": "ใบอนุญาตครั้งแรกใช้เวลานานเท่าไร",
+      "a": "เผื่อ 3–6 เดือน: ทดสอบตัวอย่าง ตรวจโรงงาน แล้วจึงออกใบอนุญาตและใบอนุญาตนำเข้า เมื่อได้แล้ว การเพิ่มรุ่นใหม่ในตระกูลเดียวกันเร็วกว่ารุ่นแรกมาก"
+     },
+     {
+      "q": "ตู้แรกควรเข้าท่าไหน",
+      "a": "แหลมฉบังสำหรับปริมาณมากและชายฝั่งตะวันออก คลองเตยหากผู้รับอยู่ในกรุงเทพฯ และออเดอร์เล็ก ทั้งสองท่าต้องแนบใบอนุญาตนำเข้าจาก มอก. ฉบับเดียวกันกับใบขนสินค้า"
+     }
+    ]
+   },
+   "tr": {
+    "title": "Tayland tabela atölyeleri için LED modüller — TIS 2136, 230 V, 7–12 gün",
+    "desc": "Tayland için 230 V ışıklı kutu: TIS 2136-2557 ve TIS 2558-2557 lisansı, Tayca etiket, HS 9405, %7 KDV ve Laem Chabang veya Klong Toey'e 7–12 gün.",
+    "h1": "Taylandlı tabela üreticileri için enjeksiyon LED modüller ve ışıklı kutu barları",
+    "lead": "Şebekeye bağlanan bir armatür Tayland'da satılmadan önce TISI lisansı gerektirir ve lisans bir Tayland tüzel kişisi adına düzenlenir. Modülü ve raporları biz veriyoruz; lisans sahibi masanın sizin tarafınızda.",
+    "sections": [
+     {
+      "h": "TIS 2136 ve TIS 2558, lisansı kim tutar",
+      "p": "220–240 V LED armatürler güvenlikte TIS 2136-2557, elektromanyetik uyumlulukta TIS 2558-2557 kapsamına girer; ampullerin ve tüplerin kendi numaraları var. Lisans tip deneyi ve fabrika denetiminden sonra Taylandlı ithalatçı adına verilir ve yıllık gözetimle korunur — ilk tur için üç ile altı ay gerçekçi, bu yüzden ilk siparişle birlikte değil ondan önce başlayın."
+     },
+     {
+      "h": "Gümrük, %7 KDV ve Tayca etiket",
+      "p": "Modüller ve parçaları HS 9405.41 ile 9405.42 altında. ACFTA kapsamında Form E menşe belgesiyle gümrük genellikle sıfıra iner; yoksa MFN oranı uygulanır ve fark acentenize bir telefon etmeye değer. KDV %7 ve düzgün vergi faturasıyla indirilebilir. Etiket Tayca olmalı; ithalatçı adı, model, gerilim ve güç yazılmalı."
+     },
+     {
+      "h": "Yedi ila on iki gün ve musona dayanan gövde",
+      "p": "Güney Çin'den Laem Chabang'a deniz taşıması gümrükleme dahil 7–12 gün; Klong Toey bir iki gün yavaş ama Bangkok içi teslimatta daha iyi. Muson sıcaklığı ve nemi sızdırmazlığı belirler: dış mekânda en az IP65, silikon conta, paslanmaz vida. 230 V 50 Hz, sürücünün yerel alım kalması demek."
+     }
+    ],
+    "faq": [
+     {
+      "q": "12 V modül TISI lisansı gerektirir mi?",
+      "a": "Lisans şebekeye bağlanan bitmiş armatüre bağlıdır. Tabela atölyesine bileşen olarak satılan modül bu kapsam dışında, ama o atölyenin yapıp Tayland'da sattığı kutu kapsam içinde: ürününüzün çizginin hangi tarafında olduğuna erken karar verin."
+     },
+     {
+      "q": "CE raporu TIS için kullanılabilir mi?",
+      "a": "Kanıt olarak evet: TIS 2136, IEC 60598-1'e yakındır, IEC tabanlı rapor tip deneyini kısaltır. Ancak lisansın yerini tutmaz; fabrika denetimi ve Taylandlı sahibin başvurusu ayrı adımlardır."
+     },
+     {
+      "q": "İlk lisans ne kadar sürer?",
+      "a": "Üç ile altı ay ayırın: numune deneyi, fabrika denetimi, sonra lisans ve ithalat izni. Alındıktan sonra aynı aileden yeni model ilkinden çok daha hızlı eklenir."
+     },
+     {
+      "q": "İlk konteyner için hangi liman?",
+      "a": "Hacim ve doğu kıyısı için Laem Chabang; alıcı Bangkok içindeyse ve sipariş küçükse Klong Toey. İkisi de beyannameye aynı TISI ithalat iznini eklemeyi ister."
+     }
+    ]
+   },
+   "nl": {
+    "title": "LED-modules voor Thaise schildermakers — TIS 2136, 230 V, 7–12 dagen",
+    "desc": "Lichtbakken op 230 V voor Thailand: licentie volgens TIS 2136-2557 en TIS 2558-2557, Thais etiket, HS 9405, 7% btw en 7–12 dagen naar Laem Chabang of Klong Toey.",
+    "h1": "Injectie-LED-modules en lichtbakprofielen voor Thaise schildermakers",
+    "lead": "Een armatuur op het net mag in Thailand niet worden verkocht zonder TISI-licentie, en die licentie staat op naam van een Thaise entiteit. Wij leveren de module en de rapporten; de licentiehouder zit aan uw kant van de tafel.",
+    "sections": [
+     {
+      "h": "TIS 2136 en TIS 2558, en wie de licentie houdt",
+      "p": "LED-armaturen op 220–240 V vallen onder TIS 2136-2557 voor veiligheid en TIS 2558-2557 voor EMC; lampen en buizen hebben eigen nummers. De licentie volgt op een typekeuring en een fabrieksaudit, staat op naam van een Thaise importeur en blijft geldig door jaarlijks toezicht — drie tot zes maanden is voor de eerste ronde realistisch, dus begin vóór de eerste order en niet ermee."
+     },
+     {
+      "h": "Invoerrecht, 7% btw en het Thaise etiket",
+      "p": "Modules en hun onderdelen vallen onder HS 9405.41 en 9405.42. Met een Form E-oorsprongsbewijs onder ACFTA gaat het recht meestal naar nul; zonder geldt het MFN-tarief en dat verschil is een telefoontje naar uw agent waard. De btw is 7% en verrekenbaar met een correcte factuur. Het etiket moet in het Thai zijn, met importeur, model, spanning en wattage."
+     },
+     {
+      "h": "Zeven tot twaalf dagen, en een behuizing die de moesson doorstaat",
+      "p": "Zeefracht van Zuid-China naar Laem Chabang duurt 7–12 dagen inclusief douane; Klong Toey is een dag of twee trager maar beter voor leveringen in Bangkok. Hitte en vochtigheid in de regentijd bepalen de afdichting: buiten minimaal IP65, siliconen pakkingen, RVS-schroeven. 230 V bij 50 Hz houdt de driver een lokale aankoop."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Heeft een module van 12 V een TISI-licentie nodig?",
+      "a": "De licentie hangt aan het afgewerkte armatuur dat op het net wordt aangesloten. Een module die als component aan een schilderijenmaker wordt verkocht valt daarbuiten, maar de bak die die werkplaats bouwt en in Thailand verkoopt valt erbinnen: bepaal vroeg aan welke kant van de lijn uw product staat."
+     },
+     {
+      "q": "Is een CE-rapport bruikbaar voor TIS?",
+      "a": "Als bewijs wel: TIS 2136 volgt IEC 60598-1 nauw, dus een IEC-rapport verkort de typekeuring. De licentie vervangt het niet: fabrieksaudit en de aanvraag van de Thaise houder blijven aparte stappen."
+     },
+     {
+      "q": "Hoe lang duurt de eerste licentie?",
+      "a": "Reken op drie tot zes maanden: monsterkeuring, fabrieksaudit, dan de licentie en de invoervergunning. Eenmaal in bezit gaat een nieuw model uit dezelfde familie veel sneller dan het eerste."
+     },
+     {
+      "q": "Welke haven voor een eerste container?",
+      "a": "Laem Chabang voor volume en de oostkust; Klong Toey als de ontvanger in Bangkok zit en de order klein is. Beide vragen dezelfde TISI-invoervergunning bij de aangifte."
+     }
+    ]
+   },
+   "pl": {
+    "title": "Moduły LED dla wytwórni szyldów w Tajlandii — TIS 2136, 230 V, 7–12 dni",
+    "desc": "Skrzynki świetlne 230 V dla Tajlandii: licencja TIS 2136-2557 i TIS 2558-2557, etykieta w języku tajskim, HS 9405, VAT 7% i 7–12 dni do Laem Chabang lub Klong Toey.",
+    "h1": "Wtryskowe moduły LED i listwy do skrzynek świetlnych dla tajskich producentów szyldów",
+    "lead": "Oprawa zasilana z sieci nie może być sprzedawana w Tajlandii bez licencji TISI, a licencja stoi na tajskim podmiocie. My dostarczamy moduł i raporty; posiadacz licencji siedzi po Waszej stronie stołu.",
+    "sections": [
+     {
+      "h": "TIS 2136 i TIS 2558, i kto trzyma licencję",
+      "p": "Oprawy LED na 220–240 V podlegają TIS 2136-2557 w zakresie bezpieczeństwa i TIS 2558-2557 w zakresie kompatybilności elektromagnetycznej; żarówki i świetlówki mają własne numery. Licencja powstaje po badaniach typu i audycie fabryki, należy do tajskiego importera i utrzymuje się corocznym nadzorem — na pierwsze podejście realne są trzy do sześciu miesięcy, więc startujcie przed pierwszym zamówieniem, a nie razem z nim."
+     },
+     {
+      "h": "Cło, VAT 7% i tajska etykieta",
+      "p": "Moduły i ich części mieszczą się w HS 9405.41 i 9405.42. Ze świadectwem pochodzenia Form E w ramach ACFTA cło zwykle spada do zera; bez niego obowiązuje stawka MFN, a różnica jest warta telefonu do agenta. VAT wynosi 7% i podlega odliczeniu przy prawidłowej fakturze. Etykieta musi być po tajsku, z nazwą importera, modelem, napięciem i mocą."
+     },
+     {
+      "h": "Siedem do dwunastu dni i obudowa odporna na monsun",
+      "p": "Fraht morski z południowych Chin do Laem Chabang to 7–12 dni z odprawą; Klong Toey jest o dzień lub dwa wolniejszy, ale lepszy dla dostaw w Bangkoku. Upał i wilgoć pory deszczowej decydują o uszczelnieniu: na zewnątrz minimum IP65, uszczelki silikonowe, wkręty nierdzewne. 230 V przy 50 Hz zostawia zasilacz zakupem lokalnym."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Czy moduł 12 V potrzebuje licencji TISI?",
+      "a": "Licencja wiąże się z gotową oprawą podłączaną do sieci. Moduł sprzedawany jako komponent do wytwórni szyldów jest poza tym zakresem, ale skrzynka, którą ta wytwórnia zbuduje i sprzeda w Tajlandii, jest w środku — zdecydujcie wcześnie, po której stronie linii leży Wasz produkt."
+     },
+     {
+      "q": "Czy raport CE da się wykorzystać do TIS?",
+      "a": "Jako dowód tak: TIS 2136 jest bliski IEC 60598-1, więc raport oparty na IEC skraca badania typu. Nie zastępuje jednak licencji: audyt fabryki i wniosek tajskiego posiadacza to osobne kroki."
+     },
+     {
+      "q": "Ile trwa pierwsza licencja?",
+      "a": "Załóżcie trzy do sześciu miesięcy: badania próbek, audyt fabryki, potem licencja i pozwolenie importowe. Po jej uzyskaniu nowy model z tej samej rodziny dodaje się znacznie szybciej niż pierwszy."
+     },
+     {
+      "q": "Który port na pierwszy kontener?",
+      "a": "Laem Chabang dla wolumenu i wschodniego wybrzeża; Klong Toey, jeśli odbiorca jest w Bangkoku, a zamówienie małe. Oba wymagają tego samego pozwolenia importowego TISI przy zgłoszeniu."
+     }
+    ]
+   },
+   "cs": {
+    "title": "LED moduly pro thajské výrobce nápisů — TIS 2136, 230 V, 7–12 dní",
+    "desc": "Světelné boxy na 230 V pro Thajsko: licence TIS 2136-2557 a TIS 2558-2557, etiketa v thajštině, HS 9405, DPH 7 % a 7–12 dní do Laem Chabang nebo Klong Toey.",
+    "h1": "Vstřikované LED moduly a lišty do světelných boxů pro thajské výrobce nápisů",
+    "lead": "Svítidlo připojené k síti nelze v Thajsku prodávat bez licence TISI a licence je vedena na thajský subjekt. My dodáváme modul a protokoly; držitel licence sedí na vaší straně stolu.",
+    "sections": [
+     {
+      "h": "TIS 2136 a TIS 2558 a kdo drží licenci",
+      "p": "LED svítidla na 220–240 V spadají pod TIS 2136-2557 v bezpečnosti a TIS 2558-2557 v elektromagnetické kompatibilitě; žárovky a trubice mají vlastní čísla. Licence vzniká po typové zkoušce a auditu továrny, drží ji thajský dovozce a udržuje se každoročním dohledem — na první kolo jsou realistické tři až šest měsíců, takže začněte před první objednávkou, ne s ní."
+     },
+     {
+      "h": "Clo, DPH 7 % a thajská etiketa",
+      "p": "Moduly a jejich díly patří do HS 9405.41 a 9405.42. S osvědčením o původu Form E v rámci ACFTA jde clo obvykle na nulu; bez něj platí sazba MFN a rozdíl stojí za jeden telefon deklarantovi. DPH je 7 % a lze ji odečíst při správné faktuře. Etiketa musí být v thajštině s dovozcem, modelem, napětím a příkonem."
+     },
+     {
+      "h": "Sedm až dvanáct dní a kryt, který vydrží monzun",
+      "p": "Námořní přeprava z jižní Číny do Laem Chabang trvá 7–12 dní včetně odbavení; Klong Toey je o den či dva pomalejší, ale vhodnější pro dodávky do Bangkoku. Horko a vlhkost období dešťů rozhodují o těsnění: venku minimálně IP65, silikonová těsnění, nerezové šrouby. 230 V při 50 Hz drží driver jako místní nákup."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Potřebuje modul 12 V licenci TISI?",
+      "a": "Licence se váže k hotovému svítidlu připojenému k síti. Modul prodávaný jako komponent výrobci nápisů je mimo tento rozsah, ale box, který tato dílna vyrobí a prodá v Thajsku, je uvnitř — rozhodněte brzy, na které straně linie váš produkt leží."
+     },
+     {
+      "q": "Lze protokol CE použít pro TIS?",
+      "a": "Jako důkaz ano: TIS 2136 je blízká IEC 60598-1, takže protokol podle IEC zkracuje typovou zkoušku. Licenci však nenahrazuje: audit továrny a žádost thajského držitele zůstávají samostatnými kroky."
+     },
+     {
+      "q": "Jak dlouho trvá první licence?",
+      "a": "Počítejte tři až šest měsíců: zkoušky vzorků, audit továrny, pak licence a dovozní povolení. Po získání se nový model stejné řady přidává mnohem rychleji než první."
+     },
+     {
+      "q": "Který přístav pro první kontejner?",
+      "a": "Laem Chabang pro objem a východní pobřeží; Klong Toey, pokud je příjemce v Bangkoku a objednávka malá. Oba vyžadují stejné dovozní povolení TISI u celního prohlášení."
+     }
+    ]
+   },
+   "ro": {
+    "title": "Module LED pentru atelierele de firmă din Thailanda — TIS 2136, 230 V, 7–12 zile",
+    "desc": "Casete de lumină la 230 V pentru Thailanda: licență TIS 2136-2557 și TIS 2558-2557, etichetă în thai, HS 9405, TVA 7% și 7–12 zile până la Laem Chabang sau Klong Toey.",
+    "h1": "Module LED injectate și bare pentru casete de lumină pentru producătorii thailandezi de firmă",
+    "lead": "Un corp de iluminat racordat la rețea nu poate fi vândut în Thailanda fără licență TISI, iar licența este deținută de o entitate thailandeză. Noi livrăm modulul și rapoartele; titularul licenței stă de partea dumneavoastră a mesei.",
+    "sections": [
+     {
+      "h": "TIS 2136 și TIS 2558, și cine deține licența",
+      "p": "Corpurile LED la 220–240 V intră sub TIS 2136-2557 pentru siguranță și TIS 2558-2557 pentru compatibilitate electromagnetică; becurile și tuburile au numere proprii. Licența vine după încercarea de tip și auditul fabricii, este deținută de un importator thailandez și se menține prin supraveghere anuală — trei până la șase luni este realist pentru prima rundă, așa că începeți înainte de prima comandă, nu odată cu ea."
+     },
+     {
+      "h": "Taxa vamală, TVA 7% și eticheta în thai",
+      "p": "Modulele și piesele lor stau la HS 9405.41 și 9405.42. Cu certificat de origine Form E în cadrul ACFTA taxa ajunge de obicei la zero; fără el se aplică cota MFN, iar diferența merită un telefon la agent. TVA este 7% și se deduce cu factură fiscală corectă. Eticheta trebuie să fie în thai, cu importatorul, modelul, tensiunea și puterea."
+     },
+     {
+      "h": "Șapte până la douăsprezece zile și o carcasă rezistentă la muson",
+      "p": "Transportul maritim din sudul Chinei la Laem Chabang durează 7–12 zile cu vămuire; Klong Toey este cu o zi-două mai lent, dar mai bun pentru livrări în Bangkok. Căldura și umezeala musonului decid etanșarea: minimum IP65 afară, garnituri de silicon, șuruburi inox. 230 V la 50 Hz păstrează driverul o achiziție locală."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Un modul de 12 V are nevoie de licență TISI?",
+      "a": "Licența se leagă de corpul de iluminat finit racordat la rețea. Un modul vândut ca piesă unui atelier de firmă iese din acest domeniu, dar caseta pe care atelierul o construiește și o vinde în Thailanda intră în el — decideți devreme de ce parte a liniei stă produsul dumneavoastră."
+     },
+     {
+      "q": "Se poate refolosi un raport CE pentru TIS?",
+      "a": "Ca dovadă, da: TIS 2136 urmează îndeaproape IEC 60598-1, așa că un raport bazat pe IEC scurtează încercarea de tip. Nu înlocuiește însă licența: auditul fabricii și cererea titularului thailandez rămân pași separați."
+     },
+     {
+      "q": "Cât durează prima licență?",
+      "a": "Socotiți trei până la șase luni: încercări pe eșantioane, audit de fabrică, apoi licența și autorizația de import. Odată obținută, un model nou din aceeași familie se adaugă mult mai repede decât primul."
+     },
+     {
+      "q": "Ce port pentru primul container?",
+      "a": "Laem Chabang pentru volum și litoralul estic; Klong Toey dacă destinatarul este în Bangkok și comanda este mică. Ambele cer aceeași autorizație de import TISI atașată declarației."
+     }
+    ]
+   },
+   "he": {
+    "title": "מודולי LED לבתי מלאכה לשלטים בתאילנד — TIS 2136, 230V, 7–12 ימים",
+    "desc": "תיבות אור 230V לתאילנד: רישיון TIS 2136-2557 ו-TIS 2558-2557, תווית בתאית, HS 9405, מע\"מ 7% ו-7–12 ימים ללאם צ'באנג או קלונג טוי.",
+    "h1": "מודולי LED מוזרקים ופסים לתיבות אור ליצרני שלטים בתאילנד",
+    "lead": "גוף תאורה המחובר לרשת אינו נמכר בתאילנד בלי רישיון TISI, והרישיון רשום על ישות תאית. אנחנו מספקים את המודול ואת הדוחות; בעל הרישיון יושב בצד שלכם.",
+    "sections": [
+     {
+      "h": "TIS 2136 ו-TIS 2558, ומי מחזיק ברישיון",
+      "p": "גופי LED ב-220–240V נכנסים תחת TIS 2136-2557 לבטיחות ו-TIS 2558-2557 לתאימות אלקטרומגנטית; לנורות ולצינורות יש מספרים משלהם. הרישיון ניתן לאחר בדיקת טיפוס וביקורת מפעל, מוחזק בידי יבואן תאי ומוחזק באמצעות פיקוח שנתי — שלושה עד שישה חודשים הוא טווח ריאלי לסבב הראשון, ולכן מתחילים לפני ההזמנה הראשונה ולא יחד איתה."
+     },
+     {
+      "h": "מכס, מע\"מ 7% ותווית בתאית",
+      "p": "המודולים וחלקיהם נמצאים ב-HS 9405.41 ו-9405.42. עם תעודת מקור Form E במסגרת ACFTA המכס בדרך כלל מתאפס; בלעדיה חל שיעור MFN והפער שווה שיחת טלפון אחת לעמיל. המע\"מ 7% וניתן לניכוי בחשבונית מס תקינה. התווית חייבת להיות בתאית עם שם היבואן, הדגם, המתח וההספק."
+     },
+     {
+      "h": "שבעה עד שנים עשר ימים, ומארז שעומד במונסון",
+      "p": "הובלה ימית מדרום סין ללאם צ'באנג נמשכת 7–12 ימים כולל שחרור; קלונג טוי איטי ביום-יומיים אך עדיף לאספקה בתוך בנגקוק. החום והלחות של עונת הגשמים קובעים את האטימות: לפחות IP65 בחוץ, אטמי סיליקון, ברגי נירוסטה. 230V ב-50Hz משאירים את הדרייבר כרכישה מקומית."
+     }
+    ],
+    "faq": [
+     {
+      "q": "האם מודול 12V צריך רישיון TISI?",
+      "a": "הרישיון נצמד לגוף התאורה המוגמר המחובר לרשת. מודול הנמכר כרכיב לבית מלאכה לשלטים נמצא מחוץ לתחום, אך התיבה שסב המלאכה הזה בונה ומוכר בתאילנד נמצאת בפנים — החליטו מוקדם באיזה צד של הקו נמצא המוצר שלכם."
+     },
+     {
+      "q": "אפשר להשתמש בדוח CE ל-TIS?",
+      "a": "כראיה כן: TIS 2136 קרוב ל-IEC 60598-1, ולכן דוח מבוסס IEC מקצר את בדיקת הטיפוס. אבל הוא אינו מחליף את הרישיון: ביקורת המפעל והבקשה של בעל הרישיון התאי נשארים שלבים נפרדים."
+     },
+     {
+      "q": "כמה זמן לוקח הרישיון הראשון?",
+      "a": "הקצו שלושה עד שישה חודשים: בדיקת דגמים, ביקורת מפעל, ואז הרישיון והיתר היבוא. לאחר קבלתו, הוספת דגם חדש באותה משפחה מהירה בהרבה מהראשון."
+     },
+     {
+      "q": "לאיזה נמל לשלוח מכולה ראשונה?",
+      "a": "לאם צ'באנג לנפחים ולחוף המזרחי; קלונג טוי אם המקבל בבנגקוק וההזמנה קטנה. בשניהם יש לצרף להצהרה את אותו היתר יבוא TISI."
+     }
+    ]
+   },
+   "el": {
+    "title": "Μονάδες LED για βιοτεχνίες πινακίδων στην Ταϊλάνδη — TIS 2136, 230 V, 7–12 ημέρες",
+    "desc": "Φωτεινά κουτιά 230 V για την Ταϊλάνδη: άδεια TIS 2136-2557 και TIS 2558-2557, ετικέτα στα ταϊλανδέζικα, HS 9405, ΦΠΑ 7% και 7–12 ημέρες έως Laem Chabang ή Klong Toey.",
+    "h1": "Μονάδες LED με έγχυση και ράβδοι φωτεινών κουτιών για κατασκευαστές πινακίδων στην Ταϊλάνδη",
+    "lead": "Ένα φωτιστικό συνδεδεμένο στο δίκτυο δεν πωλείται στην Ταϊλάνδη χωρίς άδεια TISI, και η άδεια ανήκει σε ταϊλανδική οντότητα. Εμείς παρέχουμε τη μονάδα και τις εκθέσεις· ο κάτοχος της άδειας κάθεται στη δική σας πλευρά.",
+    "sections": [
+     {
+      "h": "TIS 2136 και TIS 2558, και ποιος κρατά την άδεια",
+      "p": "Τα φωτιστικά LED 220–240 V εμπίπτουν στο TIS 2136-2557 για ασφάλεια και στο TIS 2558-2557 για ηλεκτρομαγνητική συμβατότητα· οι λαμπτήρες και οι σωλήνες έχουν δικούς τους αριθμούς. Η άδεια εκδίδεται μετά από δοκιμή τύπου και επιθεώρηση εργοστασίου, ανήκει σε ταϊλανδό εισαγωγέα και διατηρείται με ετήσια εποπτεία — τρεις έως έξι μήνες είναι ρεαλιστικό για τον πρώτο κύκλο, οπότε ξεκινήστε πριν την πρώτη παραγγελία και όχι μαζί της."
+     },
+     {
+      "h": "Δασμός, ΦΠΑ 7% και ταϊλανδική ετικέτα",
+      "p": "Οι μονάδες και τα μέρη τους βρίσκονται στις θέσεις HS 9405.41 και 9405.42. Με πιστοποιητικό καταγωγής Form E στο πλαίσιο ACFTA ο δασμός συνήθως μηδενίζεται· χωρίς αυτό ισχύει ο συντελεστής MFN και η διαφορά αξίζει ένα τηλεφώνημα στον εκτελωνιστή. Ο ΦΠΑ είναι 7% και εκπίπτει με σωστό φορολογικό τιμολόγιο. Η ετικέτα πρέπει να είναι στα ταϊλανδέζικα με εισαγωγέα, μοντέλο, τάση και ισχύ."
+     },
+     {
+      "h": "Επτά έως δώδεκα ημέρες, και περίβλημα που αντέχει τον μουσώνα",
+      "p": "Η θαλάσσια μεταφορά από τη νότια Κίνα στο Laem Chabang διαρκεί 7–12 ημέρες μαζί με τον εκτελωνισμό· το Klong Toey είναι μία-δύο ημέρες πιο αργό αλλά καλύτερο για παραδόσεις μέσα στην Μπανγκόκ. Η ζέστη και η υγρασία της περιόδου των βροχών καθορίζουν τη στεγανότητα: τουλάχιστον IP65 έξω, παρεμβύσματα σιλικόνης, βίδες inox. 230 V στα 50 Hz κρατούν το τροφοδοτικό τοπική αγορά."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Χρειάζεται μια μονάδα 12 V άδεια TISI;",
+      "a": "Η άδεια συνδέεται με το έτοιμο φωτιστικό που συνδέεται στο δίκτυο. Μια μονάδα που πωλείται ως εξάρτημα σε βιοτεχνία πινακίδων είναι εκτός αυτού του πεδίου, αλλά το κουτί που φτιάχνει και πουλά η βιοτεχνία στην Ταϊλάνδη είναι μέσα — αποφασίστε νωρίς σε ποια πλευρά της γραμμής βρίσκεται το προϊόν σας."
+     },
+     {
+      "q": "Μπορεί έκθεση CE να χρησιμοποιηθεί για TIS;",
+      "a": "Ως αποδεικτικό, ναι: το TIS 2136 ακολουθεί στενά το IEC 60598-1, οπότε έκθεση βασισμένη σε IEC συντομεύει τη δοκιμή τύπου. Δεν αντικαθιστά όμως την άδεια: η επιθεώρηση εργοστασίου και η αίτηση του ταϊλανδού κατόχου μένουν ξεχωριστά βήματα."
+     },
+     {
+      "q": "Πόσο διαρκεί η πρώτη άδεια;",
+      "a": "Υπολογίστε τρεις έως έξι μήνες: δοκιμές δειγμάτων, επιθεώρηση εργοστασίου, μετά η άδεια και η άδεια εισαγωγής. Μόλις εκδοθεί, ένα νέο μοντέλο της ίδιας οικογένειας προστίθεται πολύ γρηγορότερα από το πρώτο."
+     },
+     {
+      "q": "Ποιο λιμάνι για το πρώτο κοντέινερ;",
+      "a": "Laem Chabang για όγκους και την ανατολική ακτή· Klong Toey αν ο παραλήπτης είναι μέσα στην Μπανγκόκ και η παραγγελία μικρή. Και τα δύο απαιτούν την ίδια άδεια εισαγωγής TISI στη διασάφηση."
+     }
+    ]
+   },
+   "ms": {
+    "title": "Modul LED untuk Kilang Papan Tanda Thailand — TIS 2136, 230 V, 7–12 Hari",
+    "desc": "Kotak cahaya 230 V untuk Thailand: lesen TIS 2136-2557 dan TIS 2558-2557, label bahasa Thai, HS 9405, VAT 7% dan 7–12 hari ke Laem Chabang atau Klong Toey.",
+    "h1": "Modul LED suntikan dan bar kotak cahaya untuk pembuat papan tanda Thailand",
+    "lead": "Luminair yang disambung ke bekalan utama tidak boleh dijual di Thailand tanpa lesen TISI, dan lesen itu dipegang entiti Thai. Kami membekalkan modul dan laporannya; pemegang lesen berada di pihak anda.",
+    "sections": [
+     {
+      "h": "TIS 2136 dan TIS 2558, dan siapa memegang lesen",
+      "p": "Luminair LED 220–240 V tertakluk pada TIS 2136-2557 untuk keselamatan dan TIS 2558-2557 untuk keserasian elektromagnet; mentol dan tiub ada nombor sendiri. Lesen keluar selepas ujian jenis dan audit kilang, dipegang oleh pengimport Thai, dan dikekalkan melalui pengawasan tahunan — tiga hingga enam bulan realistik untuk pusingan pertama, jadi mulakan sebelum pesanan pertama, bukan serentak dengannya."
+     },
+     {
+      "h": "Duti, VAT 7% dan label bahasa Thai",
+      "p": "Modul dan komponennya berada di HS 9405.41 dan 9405.42. Dengan sijil asal Form E di bawah ACFTA duti biasanya sifar; tanpanya kadar MFN dikenakan dan jurangnya berbaloi satu panggilan kepada ejen kastam. VAT 7% dan boleh dituntut dengan invois cukai yang betul. Label mesti dalam bahasa Thai dengan nama pengimport, model, voltan dan kuasa."
+     },
+     {
+      "h": "Tujuh hingga dua belas hari, dan perumah yang tahan monsun",
+      "p": "Penghantaran laut dari selatan China ke Laem Chabang mengambil 7–12 hari termasuk pelepasan kastam; Klong Toey sehari dua lebih perlahan tetapi lebih baik untuk penghantaran dalam Bangkok. Panas dan lembap musim hujan menentukan pengedapan: sekurang-kurangnya IP65 di luar, gasket silikon, skru stainless. 230 V pada 50 Hz mengekalkan pemacu sebagai pembelian tempatan."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Adakah modul 12 V perlukan lesen TISI?",
+      "a": "Lesen terikat pada luminair siap yang disambung ke bekalan utama. Modul yang dijual sebagai komponen kepada kilang papan tanda di luar skop itu, tetapi kotak yang dibina dan dijual kilang itu di Thailand berada di dalamnya — tentukan awal produk anda di sebelah mana garisan."
+     },
+     {
+      "q": "Bolehkah laporan CE digunakan untuk TIS?",
+      "a": "Sebagai bukti boleh: TIS 2136 hampir mengikut IEC 60598-1, jadi laporan berasaskan IEC memendekkan ujian jenis. Namun ia tidak menggantikan lesen: audit kilang dan permohonan pemegang Thai kekal langkah berasingan."
+     },
+     {
+      "q": "Berapa lama lesen pertama?",
+      "a": "Sediakan tiga hingga enam bulan: ujian sampel, audit kilang, kemudian lesen dan permit import. Setelah dipegang, model baharu dalam keluarga sama ditambah jauh lebih cepat daripada yang pertama."
+     },
+     {
+      "q": "Pelabuhan mana untuk kontena pertama?",
+      "a": "Laem Chabang untuk jumlah besar dan pantai timur; Klong Toey jika penerima di dalam Bangkok dan pesanan kecil. Kedua-duanya memerlukan permit import TISI yang sama pada pengisytiharan."
+     }
+    ]
+   },
+   "hi": {
+    "title": "थाईलैंड के साइन शॉप के लिए LED मॉड्यूल — TIS 2136, 230 V, 7–12 दिन",
+    "desc": "थाईलैंड के लिए 230 V लाइट बॉक्स: TIS 2136-2557 और TIS 2558-2557 लाइसेंस, थाई भाषा का लेबल, HS 9405, 7% वैट और लैम चबांग या क्लोंग तोए तक 7–12 दिन।",
+    "h1": "थाई साइन निर्माताओं के लिए इंजेक्शन LED मॉड्यूल और लाइट बॉक्स बार",
+    "lead": "मेन्स से जुड़ने वाले ल्यूमिनेयर को थाईलैंड में बेचने से पहले TISI लाइसेंस चाहिए, और लाइसेंस थाई इकाई के नाम पर होता है। हम मॉड्यूल और रिपोर्ट देते हैं; लाइसेंस धारक आपकी तरफ बैठता है।",
+    "sections": [
+     {
+      "h": "TIS 2136 और TIS 2558, और लाइसेंस किसके पास",
+      "p": "220–240 V के LED ल्यूमिनेयर सुरक्षा के लिए TIS 2136-2557 और विद्युत चुम्बकीय अनुरूपता के लिए TIS 2558-2557 के दायरे में आते हैं; बल्ब और ट्यूब के अपने नंबर हैं। लाइसेंस टाइप टेस्ट और फैक्टरी ऑडिट के बाद थाई आयातक के नाम जारी होता है और सालाना निगरानी से बना रहता है — पहली बार के लिए तीन से छह महीने यथार्थवादी हैं, इसलिए पहले ऑर्डर से पहले शुरू करें, उसके साथ नहीं।"
+     },
+     {
+      "h": "सीमा शुल्क, 7% वैट और थाई लेबल",
+      "p": "मॉड्यूल और उसके पुर्ज़े HS 9405.41 और 9405.42 में हैं। ACFTA के तहत Form E मूल प्रमाणपत्र से शुल्क आमतौर पर शून्य हो जाता है; बिना उसके MFN दर लगती है और अंतर कस्टम एजेंट को एक कॉल के लायक है। वैट 7% है और सही कर चालान पर समायोज्य है। लेबल थाई में होना चाहिए — आयातक का नाम, मॉडल, वोल्टेज और वाट।"
+     },
+     {
+      "h": "सात से बारह दिन, और मानसून सहने वाला हाउसिंग",
+      "p": "दक्षिण चीन से लैम चबांग तक समुद्री माल ढुलाई क्लीयरेंस सहित 7–12 दिन; क्लोंग तोए एक-दो दिन धीमा है पर बैंकॉक शहर में डिलीवरी के लिए बेहतर। बारिश के मौसम की गर्मी और नमी सीलिंग तय करती है: बाहर कम से कम IP65, सिलिकॉन गैसकेट, स्टेनलेस स्क्रू। 230 V पर 50 Hz ड्राइवर को स्थानीय खरीद बनाए रखता है।"
+     }
+    ],
+    "faq": [
+     {
+      "q": "क्या 12 V मॉड्यूल को TISI लाइसेंस चाहिए?",
+      "a": "लाइसेंस मेन्स से जुड़ने वाले तैयार ल्यूमिनेयर से बंधा है। साइन शॉप को कंपोनेंट के रूप में बेचा गया मॉड्यूल इस दायरे से बाहर है, पर वह बॉक्स जो वह शॉप थाईलैंड में बनाकर बेचती है, दायरे में है — जल्दी तय करें कि आपका उत्पाद रेखा के किस तरफ है।"
+     },
+     {
+      "q": "क्या CE रिपोर्ट TIS के लिए चल सकती है?",
+      "a": "साक्ष्य के रूप में हाँ: TIS 2136, IEC 60598-1 के काफी करीब है, इसलिए IEC आधारित रिपोर्ट टाइप टेस्ट छोटा कर देती है। पर वह लाइसेंस की जगह नहीं लेती — फैक्टरी ऑडिट और थाई धारक का आवेदन अलग चरण हैं।"
+     },
+     {
+      "q": "पहला लाइसेंस कितना समय लेता है?",
+      "a": "तीन से छह महीने रखें: नमूना परीक्षण, फैक्टरी ऑडिट, फिर लाइसेंस और आयात परमिट। मिलने के बाद उसी श्रेणी का नया मॉडल पहले से कहीं तेज़ जुड़ता है।"
+     },
+     {
+      "q": "पहले कंटेनर के लिए कौन सा बंदरगाह?",
+      "a": "मात्रा और पूर्वी तट के लिए लैम चबांग; अगर प्राप्तकर्ता बैंकॉक में है और ऑर्डर छोटा है तो क्लोंग तोए। दोनों में घोषणा के साथ वही TISI आयात परमिट लगाना होता है।"
+     }
+    ]
+   }
+  }
  }
 ]
