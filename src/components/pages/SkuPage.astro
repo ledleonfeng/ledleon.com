@@ -28,6 +28,7 @@ const seriesName = seriesEntry.data.name[lang] ?? seriesEntry.data.name.en;
 const LOCALES: Record<string, string> = {
   en: 'en-US',
   zh: 'zh-CN',
+  'zh-TW': 'zh-TW',
   ar: 'ar-EG-u-nu-latn',
   es: 'es-ES',
   ru: 'ru-RU',
@@ -35,6 +36,20 @@ const LOCALES: Record<string, string> = {
   fr: 'fr-FR',
   ja: 'ja-JP',
   ko: 'ko-KR',
+  pt: 'pt-BR',
+  it: 'it-IT',
+  vi: 'vi-VN',
+  id: 'id-ID',
+  th: 'th-TH',
+  pl: 'pl-PL',
+  nl: 'nl-NL',
+  tr: 'tr-TR',
+  cs: 'cs-CZ',
+  hi: 'hi-IN',
+  ms: 'ms-MY',
+  ro: 'ro-RO',
+  he: 'he-IL',
+  el: 'el-GR',
 };
 const locale = LOCALES[lang] ?? 'en-US';
 /** Two decimals so 0.36 W stays 0.36 W instead of rounding to 0.4 W. */
@@ -52,6 +67,36 @@ const dash = (v: string | null | undefined) => (v && v.length ? v : na);
 
 const fmtInt = (v: number | null | undefined) => (v === null || v === undefined ? null : intFmt.format(v));
 
+/** Range word for datasheet pairs like "-10 to +50". The degrees sign is normalised to
+   the typographic "°C" every language writes; "℃" is a CJK compatibility glyph and looks
+   wrong beside Latin text. */
+const RANGE_WORD: Record<string, string> = {
+  en: ' to ', zh: ' 至 ', 'zh-TW': ' 至 ', ja: '〜', ko: '~', ar: ' إلى ', he: ' עד ',
+  ru: ' до ', de: ' bis ', fr: ' à ', es: ' a ', pt: ' a ', it: ' a ', nl: ' t/m ',
+  pl: ' do ', cs: ' až ', ro: ' până la ', el: ' έως ', tr: '–', vi: ' đến ',
+  id: ' hingga ', ms: ' hingga ', th: ' ถึง ', hi: ' से ',
+};
+const temp = (v: string | null | undefined): string | null => {
+  if (!v) return null;
+  const word = RANGE_WORD[lang] ?? ' to ';
+  return v.replace(/℃/g, ' °C').replace(/\s+to\s+/gi, word).replace(/\s+/g, ' ').trim();
+};
+
+/** "max" is a datasheet abbreviation, not a term — every language has its own. */
+const MAX_WORD: Record<string, string> = {
+  en: 'max', zh: '最多', 'zh-TW': '最多', ja: '最大', ko: '최대', ar: 'حد أقصى', he: 'מקס׳',
+  ru: 'макс.', de: 'max.', fr: 'max.', es: 'máx.', pt: 'máx.', it: 'max.', nl: 'max.',
+  pl: 'maks.', cs: 'max.', ro: 'max.', el: 'μέγ.', tr: 'maks.', vi: 'tối đa',
+  id: 'maks.', ms: 'maks.', th: 'สูงสุด', hi: 'अधिकतम',
+};
+const maxWord = MAX_WORD[lang] ?? 'max';
+
+/** Dimensions are stored as "49*14*7.2 mm" in the datasheet. The asterisk is a
+   spreadsheet habit; a page writes "×", and the decimal point follows the locale. */
+const DEC_SEP = (1.5).toLocaleString(locale).includes(',') ? ',' : '.';
+const dim = (v: string | null | undefined): string | null =>
+  v ? v.replace(/\*/g, '×').replace(/(\d)\.(\d)/g, (_m, a, b) => `${a}${DEC_SEP}${b}`) : null;
+
 const power = n(s.powerW);
 const flux =
   s.lumensLow !== null && s.lumensLow !== undefined && s.lumensHigh !== null && s.lumensHigh !== undefined
@@ -61,7 +106,7 @@ const flux =
     : null;
 const efficacy = n(s.efficacyLmW) ? `${n(s.efficacyLmW)} ${sk(lang, 'sku.unit.lmw')}` : null;
 const beam = s.beamDeg ?? null;
-const size = s.dimensionsMm ?? null;
+const size = dim(s.dimensionsMm);
 const ip = d.specs.ip.length ? d.specs.ip.join(' / ') : null;
 
 const vars = {
@@ -71,8 +116,8 @@ const vars = {
   size: size ?? na,
   l70: fmtInt(s.l70Hours) ?? na,
   warranty: n(s.warrantyYears, 0) ?? na,
-  optemp: s.operatingTemp ?? na,
-  stemp: s.storageTemp ?? na,
+  optemp: temp(s.operatingTemp) ?? na,
+  stemp: temp(s.storageTemp) ?? na,
 };
 
 const summaryLine = skt(lang, 'sku.summary', vars);
@@ -108,8 +153,8 @@ const specRows: Array<[string, string]> = [
   [sk(lang, 'sku.lbl.weight'), s.weightG ? `${n(s.weightG)} ${sk(lang, 'sku.unit.g')}` : na],
   [sk(lang, 'sku.lbl.l70'), s.l70Hours ? `${fmtInt(s.l70Hours)} ${sk(lang, 'sku.unit.h')}` : na],
   [sk(lang, 'sku.lbl.warranty'), s.warrantyYears ? `${n(s.warrantyYears, 0)} ${sk(lang, 'sku.unit.y')}` : na],
-  [sk(lang, 'sku.lbl.optemp'), dash(s.operatingTemp)],
-  [sk(lang, 'sku.lbl.stemp'), dash(s.storageTemp)],
+  [sk(lang, 'sku.lbl.optemp'), dash(temp(s.operatingTemp))],
+  [sk(lang, 'sku.lbl.stemp'), dash(temp(s.storageTemp))],
   [sk(lang, 'sku.lbl.colors'), dash(d.colors.join(' · '))],
   [
     sk(lang, 'sku.lbl.scope'),
@@ -117,7 +162,7 @@ const specRows: Array<[string, string]> = [
   ],
   [
     sk(lang, 'sku.lbl.cascade'),
-    d.cascade ? `${d.cascade.std} · max ${d.cascade.max} ${sk(lang, 'sku.unit.pcs')}` : na,
+    d.cascade ? `${d.cascade.std} · ${maxWord} ${d.cascade.max} ${sk(lang, 'sku.unit.pcs')}` : na,
   ],
 ];
 
@@ -134,8 +179,8 @@ const bodyCascade = d.cascade
 const bodyQuality = skt(lang, 'sku.bodyQuality', {
   l70: fmtInt(s.l70Hours) ?? na,
   warranty: n(s.warrantyYears, 0) ?? na,
-  optemp: s.operatingTemp ?? na,
-  stemp: s.storageTemp ?? na,
+  optemp: temp(s.operatingTemp) ?? na,
+  stemp: temp(s.storageTemp) ?? na,
 });
 
 const faq = [

@@ -611,7 +611,7 @@ export const skuUi: Record<Lang, Dict> = {
       "sku.unit.w": "W",
       "sku.unit.lm": "lm",
       "sku.unit.lmw": "lm/W",
-      "sku.unit.h": "h",
+      "sku.unit.h": "ώρες",
       "sku.unit.g": "g",
       "sku.unit.y": "ans",
       "sku.unit.cm": "cm",
