@@ -76,6 +76,7 @@ const ways = [
     <div hidden data-pagefind-ignore>
       <span data-ui="count">{sq(lang, 'search.count')}</span>
       <span data-ui="one">{sq(lang, 'search.one')}</span>
+      <span data-ui="shown">{sq(lang, 'search.shown')}</span>
       <span data-ui="empty">{sq(lang, 'search.empty')}</span>
       <span data-ui="loading">{sq(lang, 'search.loading')}</span>
       <span data-ui="error">{sq(lang, 'search.error')}</span>
@@ -135,7 +136,7 @@ const ways = [
     return path.startsWith(prefix);
   };
 
-  const render = (q: string, hits: Hit[]) => {
+  const render = (q: string, hits: Hit[], total: number) => {
     if (!statusEl || !listEl) return;
     listEl.innerHTML = '';
     waysEl?.toggleAttribute('hidden', hits.length > 0);
@@ -143,8 +144,13 @@ const ways = [
       statusEl.textContent = ui('empty').replace('{q}', q);
       return;
     }
+    /* Past the cap the count alone would understate the index: name both numbers. */
     statusEl.textContent =
-      hits.length === 1 ? ui('one').replace('{q}', q) : ui('count').replace('{n}', String(hits.length)).replace('{q}', q);
+      total > hits.length
+        ? ui('shown').replace('{n}', String(hits.length)).replace('{total}', String(total))
+        : hits.length === 1
+          ? ui('one').replace('{q}', q)
+          : ui('count').replace('{n}', String(hits.length)).replace('{q}', q);
     for (const hit of hits) {
       const li = document.createElement('li');
       li.className = 'search-hit';
@@ -161,12 +167,17 @@ const ways = [
     }
   };
 
+  /* Two characters is the floor for Latin scripts, but a single Han, Kana or Hangul
+     character is a whole word: 灯 / 電 / 등. Requiring two made the box look broken —
+     no results, no message, nothing at all. */
+  const minChars = (q: string) => (/[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]/.test(q) ? 1 : 2);
+
   let seq = 0;
   const run = async (raw: string) => {
     if (!statusEl || !input) return;
     const q = raw.trim();
     const mine = ++seq;
-    if (q.length < 2) {
+    if (q.length < minChars(q)) {
       statusEl.textContent = '';
       listEl && (listEl.innerHTML = '');
       waysEl?.setAttribute('hidden', '');
@@ -176,6 +187,7 @@ const ways = [
     try {
       const pf = await ensure();
       const res = await pf.search(q);
+      const total = res.results.length;
       const hits: Hit[] = [];
       for (const r of res.results) {
         if (hits.length >= MAX) break;
@@ -188,7 +200,7 @@ const ways = [
         });
       }
       if (mine !== seq) return;
-      render(q, hits);
+      render(q, hits, total);
     } catch (err) {
       if (mine === seq) statusEl.textContent = ui('error');
     }
@@ -202,9 +214,20 @@ const ways = [
 
   const url = new URL(window.location.href);
   const initial = url.searchParams.get('q') || '';
+  /* An IME fires input on every keystroke of the romanised buffer, so "dengxiang"
+     would search d, de, den, deng… before the reader has chosen a character. Wait
+     for the composition to end, then search the real string. */
+  let composing = false;
   if (input) {
     input.value = initial;
-    input.addEventListener('input', () => schedule(input.value));
+    input.addEventListener('compositionstart', () => { composing = true; });
+    input.addEventListener('compositionend', () => {
+      composing = false;
+      schedule(input.value);
+    });
+    input.addEventListener('input', () => {
+      if (!composing) schedule(input.value);
+    });
     form?.addEventListener('submit', (e) => {
       e.preventDefault();
       const q = input.value.trim();

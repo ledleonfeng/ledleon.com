@@ -393,3 +393,38 @@ const SEARCH_ERR: Record<Lang, string> = {
 (Object.keys(SEARCH_ERR) as Lang[]).forEach((l) => {
   searchUi[l] = { ...(searchUi[l] ?? {}), 'search.error': SEARCH_ERR[l] };
 });
+
+/* The list is capped at twelve, but the index usually holds far more: "module" matches
+   over a hundred pages. Saying "12 results" when a hundred exist is a quiet lie, so when
+   the cap bites the page states both numbers. Only English needs no number agreement
+   juggling; the others are phrased around it ("showing the first N of T"). */
+const SEARCH_SHOWN: Record<Lang, string> = {
+  en: 'Showing the first {n} of {total} matches',
+  zh: '共 {total} 条结果，先显示前 {n} 条',
+  'zh-TW': '共 {total} 筆結果，先顯示前 {n} 筆',
+  ar: 'عرض أول {n} من {total} نتيجة',
+  es: 'Se muestran los primeros {n} de {total} resultados',
+  pt: 'A mostrar os primeiros {n} de {total} resultados',
+  fr: 'Les {n} premiers résultats sur {total} sont affichés',
+  de: 'Die ersten {n} von {total} Treffern werden angezeigt',
+  it: 'Mostrati i primi {n} di {total} risultati',
+  ru: 'Показаны первые {n} из {total} результатов',
+  ja: '全 {total} 件のうち、先頭 {n} 件を表示しています',
+  ko: '전체 {total}건 중 {n}건을 표시합니다',
+  vi: 'Đang hiển thị {n} trên {total} kết quả',
+  id: 'Menampilkan {n} dari {total} hasil',
+  th: 'แสดง {n} รายการแรกจากทั้งหมด {total} รายการ',
+  pl: 'Pokazano pierwsze {n} z {total} wyników',
+  nl: 'De eerste {n} van {total} resultaten worden getoond',
+  tr: '{total} sonuçtan ilk {n} tanesi gösteriliyor',
+  cs: 'Zobrazeno prvních {n} z {total} výsledků',
+  ro: 'Se afișează primele {n} din {total} rezultate',
+  he: 'מוצגים {n} מתוך {total} תוצאות',
+  el: 'Εμφανίζονται τα πρώτα {n} από {total} αποτελέσματα',
+  hi: 'कुल {total} में से पहले {n} परिणाम दिखाए जा रहे हैं',
+  ms: 'Memaparkan {n} daripada {total} hasil',
+};
+
+(Object.keys(SEARCH_SHOWN) as Lang[]).forEach((l) => {
+  searchUi[l] = { ...(searchUi[l] ?? {}), 'search.shown': SEARCH_SHOWN[l] };
+});
