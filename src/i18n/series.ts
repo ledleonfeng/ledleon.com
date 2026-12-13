@@ -650,3 +650,34 @@ const RO_SERIESV: Record<string, string> = {
   "series.ctaLead": "Spune-ne aplicația, piața și cantitatea. Răspundem cu două-trei modele, MOQ și o estimare a costului livrat, în aceeași zi lucrătoare.",
 };
 seriesUi.ro = { ...(seriesUi.ro ?? {}), ...RO_SERIESV };
+
+/* HE_WAVE */
+const HE_SERIES: Record<string, string> = {
+  "crumbs.home": "בית",
+  "crumbs.products": "מוצרים",
+  "series.eyebrow": "סדרת מוצרים",
+  "series.introCta": "בקשת הצעת מחיר",
+  "series.overviewEyebrow": "סקירה",
+  "series.overviewTitle": "למה הסדרה הזאת מתאימה",
+  "series.hlEyebrow": "הנדסה",
+  "series.hlTitle": "מה קובע את התוצאה",
+  "series.specEyebrow": "טווח טכני",
+  "series.specTitle": "ערכים לאורך הסדרה",
+  "series.specNote": "הנתונים מתארים את הסדרה כולה. לכל דגם גיליון נתונים משלו — בקשו את הגיליון של הדגם שאתם מפרטים.",
+  "series.appEyebrow": "יישומים",
+  "series.appTitle": "איפה מפרטים אותה",
+  "series.faqEyebrow": "שאלות קונים",
+  "series.faqTitle": "שלוש השאלות שמכריעות את ההזמנה",
+  "series.nextEyebrow": "עוד בקטלוג",
+  "series.nextTitle": "סדרות נוספות",
+  "series.allProducts": "← כל סדרות המוצרים",
+  "spec.power": "הספק",
+  "spec.voltage": "מתח",
+  "spec.efficacy": "יעילות / סוג",
+  "spec.beam": "אלומה",
+  "spec.ip": "אטימות למים ואבק",
+  "spec.cct": "טמפרטורת צבע",
+  "series.ctaTitle": "שלחו את השרטוט, תקבלו רשימת דגמים",
+  "series.ctaLead": "ספרו לנו את היישום, השוק והכמות. נחזור עם שניים־שלושה דגמים, כמות מינימום והערכת מחיר עד ליעד בתוך יום עסקים אחד.",
+};
+seriesUi.he = { ...(seriesUi.he ?? {}), ...HE_SERIES };

@@ -119,3 +119,10 @@ homeMeta.ro = {
   description:
     "Module LED turnate prin injecție pentru litere volumetrice și casete luminoase. IP65–IP68, până la 180 lm/W, L70 > 50 000 h. Nouă hale de fabrică, peste 100 de linii, UL / CE / RoHS.",
 };
+
+/* HE_META_WAVE */
+homeMeta.he = {
+  title: "LEDLEON — מודולי LED בהזרקה ותאורה לשילוט",
+  description:
+    "מודולי LED בהזרקה לאותיות תלת־ממד ולתיבות אור. IP65–IP68, עד 180 lm/W, L70 מעל 50,000 שעות. תשעה מבני מפעל, יותר מ־100 קווי ייצור, UL / CE / RoHS.",
+};

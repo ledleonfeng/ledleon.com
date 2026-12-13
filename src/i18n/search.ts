@@ -325,3 +325,20 @@ const RO_SEARCHV: Record<string, string> = {
   "search.nojs": "Căutarea are nevoie de JavaScript. Fiecare serie este accesibilă și din meniul Produse.",
 };
 searchUi.ro = { ...(searchUi.ro ?? {}), ...RO_SEARCHV };
+
+/* HE_WAVE */
+const HE_SEARCH: Record<string, string> = {
+  "search.eyebrow": "חיפוש",
+  "search.title": "מצאו דגם, סדרה או יישום",
+  "search.lead": "האינדקס מכסה כל עמוד דגם, עמוד סדרה ועמוד יישום, כולל נתוני גיליון כמו דרגת IP, הספק וזווית אלומה.",
+  "search.aria": "חיפוש באתר",
+  "search.placeholder": "TH-A4514, פסים לתיבות אור, IP68, אותיות תלת־ממד…",
+  "search.submit": "חיפוש",
+  "search.loading": "מחפש…",
+  "search.count": "{n} תוצאות עבור „{q}”",
+  "search.one": "תוצאה אחת עבור „{q}”",
+  "search.empty": "לא נמצאה התאמה ל„{q}”. נסו מספר דגם (TH-A4514), שם סדרה, או יישום כמו „אותיות תלת־ממד”.",
+  "search.hint": "התחילו ממספר דגם, מסדרה או מסוג השלט שאתם בונים. התוצאות מובילות ישר לעמוד עם הנתונים.",
+  "search.nojs": "החיפוש דורש JavaScript. כל הסדרות זמינות גם מתפריט המוצרים.",
+};
+searchUi.he = { ...(searchUi.he ?? {}), ...HE_SEARCH };

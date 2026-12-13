@@ -181,6 +181,37 @@ RAW_CALC_FAQ[0].a.hi = 'पिच गहराई के पीछे चलत�
 RAW_CALC_FAQ[1].q.hi = 'क्या नतीजे में ड्राइवर और केबल शामिल हैं?';
 RAW_CALC_FAQ[1].a.hi = 'लोड वाली पंक्ति 20% हेडरूम के साथ ड्राइवर का साइज़ देती है; केबल, कनेक्टर और प्रति बॉक्स कितने ड्राइवर — यह प्रोजेक्ट के हिसाब से कोट होता है, क्योंकि रन की लंबाई केबल का साइज़ तय करती है।';
 
+/* HE_CALC */
+const HE_CALC: Record<string, string> = {
+  "calc.crumb": "מחשבונים",
+  "calc.title": "כמה מודולי LED אני צריך? — מחשבון מרווח וכמות",
+  "calc.desc": "הזינו רוחב, גובה ועומק תיבה: קבלו את המרווח, מספר המודולים, מספר המקטעים, העומס בוואט וגודל הספק. נקודת פתיחה לאופטיקה של 160°, מרווח ניתן לעריכה.",
+  "calc.h1": "מרווח, כמות ועומס — משלושה מספרים",
+  "calc.lead": "כלל המרווח שלמטה תקף לעדשות של 160°: התחילו במרווח במילימטרים ששווה לעומק התיבה במילימטרים. אופטיקה צרה יותר מאפשרת מרווח רחב יותר — ערכו את המרווח והכמות תעקוב.",
+  "calc.w": "רוחב תיבה (מ״מ)",
+  "calc.h": "גובה תיבה (מ״מ)",
+  "calc.depth": "עומק (מ״מ)",
+  "calc.watt": "וואט למודול",
+  "calc.pitch": "מרווח (מ״מ)",
+  "calc.results": "תוצאה",
+  "calc.rPitch": "מרווח בשימוש",
+  "calc.rModules": "מודולים",
+  "calc.rStrings": "מקטעים של 30",
+  "calc.rWatts": "עומס",
+  "calc.rPsu": "ספק ב־80% מרווח",
+  "calc.note": "זו כמות, לא תכנון תאורה. רמת הלוקס על האקריליק תלויה במפזר ובחומר הפנים; אם הפנים צריך לעמוד במספר לוקס של לקוח, שלחו את הגאומטריה ונבדוק אותה מול גיליון הנתונים.",
+  "calc.cta": "לבדוק איתנו",
+  "calc.faqTitle": "שני דברים שהמחשבון לא יכול לדעת",
+  "calc.related": "החישוב שמאחורי הכלל: העומק קובע את המרווח",
+  "q": "למה הכמות קופצת כשאני משנה את העומק?",
+  "a": "המרווח עוקב אחרי העומק, והכמות עוקבת אחרי ריבוע המרווח: חצי עומק מביא לפי ארבעה מודולים לאותו שטח. זו החשבונאות שתיבה דקה גובה.",
+};
+Object.keys(HE_CALC).forEach((k) => { ((DICT[k] ?? {}) as Record<string, string>).he = HE_CALC[k]; });
+RAW_CALC_FAQ[0].q.he = "למה הכמות קופצת כשאני משנה את העומק?";
+RAW_CALC_FAQ[0].a.he = "המרווח עוקב אחרי העומק, והכמות עוקבת אחרי ריבוע המרווח: חצי עומק מביא לפי ארבעה מודולים לאותו שטח. זו החשבונאות שתיבה דקה גובה.";
+RAW_CALC_FAQ[1].q.he = "האם התוצאה כוללת ספקים וכבל?";
+RAW_CALC_FAQ[1].a.he = "שורת העומס נותנת גודל ספק עם 20% מרווח; כבל, מחברים ומספר הספקים לתיבה מתומחרים לפי פרויקט, כי אורך הקו קובע את חתך הכבל.";
+
 export const CALC_FAQ = cleanDictList(RAW_CALC_FAQ) as { q: Record<Lang, string>; a: Record<Lang, string> }[];
 const ID_CALC_FAQ: { q: string; a: string }[] = [
   { q: 'Mengapa jumlahnya melonjak saat kedalaman saya ubah?', a: 'Pitch mengikuti kedalaman, dan jumlah mengikuti kuadrat pitch: kedalaman dipotong setengah membuat jumlah modul pada muka yang sama kurang lebih empat kali lipat. Itulah aritmetika yang harus dibayar oleh kotak yang tipis.' },

@@ -321,3 +321,18 @@ const RO_GL: Record<string, string> = {
   "gl.indexDesc": "Șaisprezece termeni de iluminat pentru reclamă într-o pagină: modul, unghi de emisie, pas, eficacitate, CCT, CRI, bin, IP, L70, surse CV/CC, cădere de tensiune și adâncimea literei — fiecare într-o frază practică.",
 };
 for (const k of Object.keys(RO_GL)) { ((DICT[k] ?? {}) as Record<string, string>).ro = RO_GL[k]; }
+
+/* HE_GLOSS */
+const HE_GL: Record<string, string> = {
+  "gl.crumb": "מילון מונחים",
+  "gl.title": "מילון שילוט LED — המילים שקונים ומפקחים משתמשים בהן",
+  "gl.desc": "שישה־עשר מונחים שמכריעים הזמנת תאורת שילוט: מודול, SMD, COB, עדשה, זווית אלומה, מרווח, יעילות, טמפרטורת צבע, CRI, דירוג צבע, IP, L70, ספק CV ו־CC, נפילת מתח ועומק דופן.",
+  "gl.lead": "כל ערך הוא משפט אחד שאפשר לשים בהצעת מחיר או במייל למפקח. כשהמספר תלוי בגאומטריה שלכם, הערך אומר זאת במקום לצטט נתון אוניברסלי.",
+  "gl.more": "לקריאת ההערה",
+  "gl.g1": "מודול ואופטיקה",
+  "gl.g2": "אור וצבע",
+  "gl.g3": "אטימות ואורך חיים",
+  "gl.g4": "חשמל והתקנה",
+  "gl.indexDesc": "שישה־עשר מונחי תאורת שילוט בעמוד אחד: מודול, זווית אלומה, מרווח, יעילות, טמפרטורת צבע, CRI, דירוג צבע, IP, L70, ספקי CV/CC, נפילת מתח ועומק דופן — כל אחד במשפט מעשי אחד.",
+};
+Object.keys(HE_GL).forEach((k) => { ((DICT[k] ?? {}) as Record<string, string>).he = HE_GL[k]; });

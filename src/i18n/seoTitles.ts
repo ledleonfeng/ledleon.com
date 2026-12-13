@@ -466,6 +466,17 @@ RAW_HUB_SEO.products.ro = { title: "Module LED pentru reclamă: module, bare, be
 RAW_HUB_SEO.applications.ro = { title: "Module LED pentru casete luminoase, litere volumetrice și vitrine", desc: "Patru ghiduri de aplicare: ce modul, ce pas și ce adâncime pentru casete luminoase, litere volumetrice, vitrine de retail și iluminat arhitectural — cu cifrele din spatele fiecărei alegeri." };
 RAW_HUB_SEO.tools.ro = { title: "Calculatoare LED: număr de module, cădere de tensiune, sursă, cablu", desc: "Patru calculatoare fără cont și fără e-mail: câte module cere o reclamă, ce cădere apare pe traseu, dimensionarea sursei cu rezervă și cel mai mic cablu care ține 5 %." };
 
+/* HE_WAVE_SEO */
+RAW_SERIES_TAIL["led-modules"].he = "12/24V, זווית 160°, 0,36–4W";
+RAW_SERIES_TAIL["light-box-bars"].he = "DC24V, אופטיקה מפזרת 170°";
+RAW_SERIES_TAIL["led-strips"].he = "COB, RGB וניאון, IP20–IP67";
+RAW_SERIES_TAIL["power-supplies"].he = "מוטבעים ובתיבה, 12/24V";
+RAW_SERIES_TAIL["lenses-accessories"].he = "זוויות, קליפסים ואטמים";
+RAW_SERIES_TAIL["custom-oem"].he = "CCT, מארז ותווית משלכם";
+RAW_HUB_SEO.products.he = { title: "מודולי LED לשילוט: מודולים, פסים, סרטים וספקים", desc: "שישה קווים ממקום ייצור אחד: מודולי LED מוטבעים ב־12/24V, פסים לתיבות אור, סרטים וניאון, ספקים אטומים, עדשות וקווי OEM בהתאמה." };
+RAW_HUB_SEO.applications.he = { title: "מודולי LED לתיבות אור, אותיות נפח וחלונות ראווה", desc: "ארבעה מדריכים לפי יישום: איזה מודול, איזה מרווח ואיזה עומק לתיבת אור, לאותיות נפח, לחלון ראווה ולצורכי תאורה אדריכלית — עם המספרים שמאחורי כל בחירה." };
+RAW_HUB_SEO.tools.he = { title: "מחשבוני LED: מספר מודולים, נפילת מתח, ספק וכבל", desc: "ארבעה מחשבונים בלי חשבון ובלי דוא״ל: כמה מודולים דורש שלט, איזו נפילה נוצרת לאורך הקו, בחירת ספק עם מרווח, והחתך הקטן שמחזיק 5%." };
+
 export const SERIES_TAIL: Record<string, Record<Lang, string>> = cleanDictMap(RAW_SERIES_TAIL);
 export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> =
   cleanDictMap(RAW_HUB_SEO) as Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>>;

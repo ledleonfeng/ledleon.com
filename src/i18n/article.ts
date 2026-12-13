@@ -263,3 +263,17 @@ Object.assign(articleUi, { ro: { ...(articleUi.ro ?? {}), ...{
   "art.more": "Mai multe note tehnice",
   "art.moreLead": "O întrebare pe notă, cu răspuns din standard și din desen, nu din catalog.",
 } } });
+
+/* HE_ARTICLE */
+const HE_ART: Record<string, string> = {
+  "art.crumbs": "הערות טכניות",
+  "art.inShort": "בקצרה",
+  "art.faq": "שאלות שהמאמר עונה עליהן",
+  "art.related": "הולך יחד עם",
+  "art.relatedLead": "העמודים שבהם הנתונים האלה מפורטים.",
+  "art.min": "דקות קריאה",
+  "art.back": "לכל השאלות הטכניות",
+  "art.more": "הערות טכניות נוספות",
+  "art.moreLead": "שאלה אחת לכל הערה, נענית מהתקן ומהשרטוט ולא מקטלוג.",
+};
+articleUi.he = { ...(articleUi.he ?? {}), ...HE_ART };

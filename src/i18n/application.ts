@@ -570,3 +570,30 @@ const RO_AP: Record<string, string> = {
   "ap.ctaQuote": "Trimite o cerere",
 };
 appUi.ro = { ...(appUi.ro ?? {}), ...RO_AP };
+
+/* HE_APP */
+const HE_AP: Record<string, string> = {
+  "ap.eyebrow": "יישום",
+  "ap.indexEyebrow": "יישומים",
+  "ap.indexTitle": "איפה מפרטים את המודולים האלה",
+  "ap.indexLead": "ארבעה מצבים מכסים את רוב העבודה: תיבה שצריך למלא באור אחיד, אות שצריך לעמוד במזג אוויר, חזית חנות שנשפטת לפי צבע, וחזית בניין שבה החיבור צריך להיעלם. כל עמוד אומר מה קובע את התוצאה ומאילו דגמים נתחיל.",
+  "ap.factsTitle": "נתונים שנכונים לכל הטווח",
+  "ap.sectionEyebrow": "איך מפרטים",
+  "ap.sectionTitle": "מה קובע את התוצאה",
+  "ap.modelsEyebrow": "נקודות פתיחה",
+  "ap.modelsTitle": "דגמים שנתמחר ראשונים",
+  "ap.modelsNote": "כל כרטיס מציין את ערך הגיליון שהופך את הדגם לנקודת פתיחה ראויה. זו התחלה ולא האפשרות היחידה — השרטוט מכריע.",
+  "ap.viewModel": "לצפייה בדגם",
+  "ap.faqEyebrow": "שאלות מעשיות",
+  "ap.faqTitle": "מה קונים שואלים לפני שמפרטים",
+  "ap.otherEyebrow": "יישומים נוספים",
+  "ap.otherTitle": "עוד שלושה מצבים",
+  "ap.allApplications": "← כל היישומים",
+  "ap.seriesEyebrow": "סדרות מוצרים שבשימוש כאן",
+  "ap.crumbHome": "בית",
+  "ap.crumbApplications": "יישומים",
+  "ap.notSureTitle": "לא בטוחים מה מתאים?",
+  "ap.notSureBody": "שלחו את השרטוט, השוק והכמות. נחזור עם שניים־שלושה דגמים, מספר המודולים לגאומטריה הזאת והערכת מחיר עד ליעד בתוך יום עסקים אחד.",
+  "ap.ctaQuote": "שליחת בקשה",
+};
+appUi.he = { ...(appUi.he ?? {}), ...HE_AP };

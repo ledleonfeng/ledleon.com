@@ -586,3 +586,30 @@ DICT['mk.note'].pl = 'Napięcie, cło i czas transportu są orientacyjne i zmien
 ((DICT['mk.factPorts'] ?? {}) as Record<string, string>).ro = "Porturi principale";
 ((DICT['mk.factDuty'] ?? {}) as Record<string, string>).ro = "Cod de import";
 ((DICT['mk.note'] ?? {}) as Record<string, string>).ro = "Tensiunea, taxele și tranzitul sunt orientative și se schimbă cu tariful vamal și cu cursa — confirmă cu brokerul înainte să dai un preț clientului.";
+
+/* HE_MARKET */
+const HE_MK: Record<string, string> = {
+  "mk.crumb": "שווקים",
+  "mk.eyebrow": "שוק",
+  "mk.cta": "בקשת הצעת מחיר",
+  "mk.factsEyebrow": "תנאים מקומיים",
+  "mk.buyEyebrow": "איך קונים כאן",
+  "mk.faqEyebrow": "שאלות קונים",
+  "mk.faqTitle": "מה קונים בשוק הזה באמת שואלים",
+  "mk.otherTitle": "שווקים נוספים",
+  "mk.allMarkets": "כל השווקים",
+  "mk.indexTitle": "השווקים שאנחנו שולחים אליהם",
+  "mk.indexLead": "שמונה שווקים, שמונה מערכי כללים. כל עמוד מביא את מה שמכריע הזמנת שלט שם: מתח הרשת והתקע, האישור שהבודק ידרוש, קוד היבוא וזמן האספקה הריאלי מדלת לדלת.",
+  "mk.indexDesc": "אספקת מודולי LED לפי שוק: מתח רשת ותקע, התקינה שהבודק מבקש, קוד ייבוא, מכס וזמן שילוח ריאלי לארה״ב, בריטניה, קנדה, אוסטרליה, איחוד האמירויות, גרמניה, ערב הסעודית ומקסיקו.",
+  "mk.indexSeo": "שווקי יצוא: רשת, תקינה, מכס וזמני שילוח",
+  "mk.view": "לעמוד השוק",
+  "mk.days": "ימים עד הנמל",
+  "mk.factCurrency": "מטבע",
+  "mk.factVoltage": "רשת / תקע",
+  "mk.factCerts": "האישור הנדרש",
+  "mk.factTransit": "זמן שילוח ימי",
+  "mk.factPorts": "נמלים עיקריים",
+  "mk.factDuty": "קוד ייבוא",
+  "mk.note": "מתח, מכס וזמני שילוח הם להערכה בלבד ומשתנים עם תעריף המכס ועם ההפלגה — אמתו מול העמלן לפני שאתם נותנים מחיר ללקוח.",
+};
+Object.keys(HE_MK).forEach((k) => { ((DICT[k] ?? {}) as Record<string, string>).he = HE_MK[k]; });

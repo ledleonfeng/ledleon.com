@@ -435,3 +435,24 @@ const RO_RES: Record<string, string> = {
   "res.count": "întrebări",
 };
 resourcesUi.ro = { ...(resourcesUi.ro ?? {}), ...RO_RES };
+
+/* HE_RES */
+const HE_RES: Record<string, string> = {
+  "crumbs.home": "בית",
+  "crumbs.resources": "שאלות טכניות",
+  "res.eyebrow": "שאלות טכניות",
+  "res.title": "כל שאלות הקונים באתר, במקום אחד",
+  "res.lead": "שאלות שנאספו מעמודי הסדרות והיישומים — אלה שמכריעות מפרט עוד לפני שמדברים על מחיר. כל תשובה מחזירה לעמוד שאליו היא שייכת, עם השרטוט, הגיליון וטופס הבקשה לצידה.",
+  "res.seriesEyebrow": "לפי סדרה",
+  "res.seriesTitle": "שאלות על המוצר",
+  "res.seriesLead": "הספק, העומק, האלומה והאטימות — ארבעת המספרים שעליהם סובבת עבודת שילוט.",
+  "res.appEyebrow": "לפי יישום",
+  "res.appTitle": "שאלות על ההתקנה",
+  "res.appLead": "מה משתנה כשהמודול הזה נכנס לתיבת אור, לאות תלת־ממד, לחזית חנות או לחזית בניין.",
+  "res.view": "לפתיחת העמוד",
+  "res.ctaTitle": "השאלה לא נענתה כאן?",
+  "res.ctaLead": "שלחו את השרטוט, השוק והכמות. נענה עם שניים־שלושה דגמים והערכת מחיר עד ליעד בתוך יום עסקים אחד.",
+  "res.ctaBtn": "שליחת בקשה",
+  "res.count": "שאלות",
+};
+resourcesUi.he = { ...(resourcesUi.he ?? {}), ...HE_RES };
