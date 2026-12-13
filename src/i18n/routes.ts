@@ -67,10 +67,10 @@ export type PageKind = 'home' | 'products' | 'site' | 'notes';
  * must be mirrored in the READY table in astro.config.mjs so the sitemap agrees.
  */
 export const READY: Record<PageKind, Lang[]> = {
-  home: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW', 'hi', 'tr', 'ms', 'nl', 'pl', 'cs'],
-  products: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW', 'hi', 'tr', 'ms', 'nl', 'pl', 'cs'],
-  site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW', 'hi', 'tr', 'ms', 'nl', 'pl', 'cs'],
-  notes: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'it', 'pt', 'vi', 'id', 'th', 'zh-TW', 'hi', 'tr', 'ms', 'nl', 'pl', 'cs'],
+  home: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW', 'hi', 'tr', 'ms', 'nl', 'pl', 'cs', 'ro'],
+  products: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW', 'hi', 'tr', 'ms', 'nl', 'pl', 'cs', 'ro'],
+  site: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'pt', 'it', 'vi', 'id', 'th', 'zh-TW', 'hi', 'tr', 'ms', 'nl', 'pl', 'cs', 'ro'],
+  notes: ['en', 'zh', 'ar', 'es', 'ru', 'de', 'fr', 'ja', 'ko', 'it', 'pt', 'vi', 'id', 'th', 'zh-TW', 'hi', 'tr', 'ms', 'nl', 'pl', 'cs', 'ro'],
 };
 
 export function readyLangs(kind: PageKind): Lang[] {
@@ -218,3 +218,4 @@ export const LANG_GROUPS: { id: string; langs: Lang[] }[] = [
   { id: 'mea', langs: ['ar', 'he'] },
   { id: 'apac', langs: ['zh', 'zh-TW', 'ja', 'ko', 'vi', 'th', 'id', 'ms', 'hi'] },
 ];
+

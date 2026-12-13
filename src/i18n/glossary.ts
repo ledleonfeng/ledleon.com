@@ -306,3 +306,18 @@ for (const key of Object.keys(CS_GLOSS)) {
   if (row) row.cs = CS_GLOSS[key];
 }
 /* CS_SAFE */
+
+/* RO_GL_WAVE */
+const RO_GL: Record<string, string> = {
+  "gl.crumb": "Glosar",
+  "gl.title": "Glosar de reclamă LED — cuvintele pe care le folosesc cumpărătorii și inspectorii",
+  "gl.desc": "Șaisprezece termeni care decid o comandă de iluminat pentru reclamă: modul, SMD, COB, lentilă, unghi de emisie, pas, eficacitate, CCT, CRI, bin, IP, L70, surse CV și CC, cădere de tensiune, adâncimea literei.",
+  "gl.lead": "Fiecare intrare este o frază pe care o poți pune într-o ofertă sau într-un e-mail către un inspector. Acolo unde cifra depinde de geometria ta, intrarea spune asta, în loc să dea o valoare universală.",
+  "gl.more": "Citește nota",
+  "gl.g1": "Modul și optică",
+  "gl.g2": "Lumină și culoare",
+  "gl.g3": "Etanșare și durată de viață",
+  "gl.g4": "Electric și montaj",
+  "gl.indexDesc": "Șaisprezece termeni de iluminat pentru reclamă într-o pagină: modul, unghi de emisie, pas, eficacitate, CCT, CRI, bin, IP, L70, surse CV/CC, cădere de tensiune și adâncimea literei — fiecare într-o frază practică.",
+};
+for (const k of Object.keys(RO_GL)) { ((DICT[k] ?? {}) as Record<string, string>).ro = RO_GL[k]; }

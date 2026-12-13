@@ -455,6 +455,17 @@ RAW_HUB_SEO.products.cs = { title: "LED produkty pro reklamu: moduly, lišty, p�
 RAW_HUB_SEO.applications.cs = { title: "LED moduly do světelných skříní, prostorových písem a výloh", desc: "Čtyři průvodce aplikacemi: který modul, jaká rozteč a hloubka pro světelné skříně, prostorová písma, výlohy a architektonické osvětlení — s čísly za každou volbou." };
 RAW_HUB_SEO.tools.cs = { title: "LED kalkulačky: počet modulů, úbytek napětí, zdroj, kabel", desc: "Čtyři kalkulačky bez registrace a bez e-mailu: kolik modulů reklama potřebuje, jaký úbytek vznikne na vedení, dimenzování zdroje s rezervou a nejmenší kabel, který udrží 5 %." };
 
+/* RO_WAVE_SEO */
+RAW_SERIES_TAIL["led-modules"].ro = "12/24 V, unghi 160°, 0,36–4 W";
+RAW_SERIES_TAIL["light-box-bars"].ro = "DC24V, optică difuză 170°";
+RAW_SERIES_TAIL["led-strips"].ro = "COB, RGB și neon, IP20–IP67";
+RAW_SERIES_TAIL["power-supplies"].ro = "capsulate și tip cutie, 12/24 V";
+RAW_SERIES_TAIL["lenses-accessories"].ro = "unghiuri, cleme și etanșări";
+RAW_SERIES_TAIL["custom-oem"].ro = "CCT, carcasă și etichetă proprie";
+RAW_HUB_SEO.products.ro = { title: "Module LED pentru reclamă: module, bare, benzi și surse", desc: "Șase serii dintr-o singură fabrică: module LED turnate prin injecție la 12/24 V, bare pentru casete luminoase, benzi și neon, surse etanșe, optică și serii OEM personalizate." };
+RAW_HUB_SEO.applications.ro = { title: "Module LED pentru casete luminoase, litere volumetrice și vitrine", desc: "Patru ghiduri de aplicare: ce modul, ce pas și ce adâncime pentru casete luminoase, litere volumetrice, vitrine de retail și iluminat arhitectural — cu cifrele din spatele fiecărei alegeri." };
+RAW_HUB_SEO.tools.ro = { title: "Calculatoare LED: număr de module, cădere de tensiune, sursă, cablu", desc: "Patru calculatoare fără cont și fără e-mail: câte module cere o reclamă, ce cădere apare pe traseu, dimensionarea sursei cu rezervă și cel mai mic cablu care ține 5 %." };
+
 export const SERIES_TAIL: Record<string, Record<Lang, string>> = cleanDictMap(RAW_SERIES_TAIL);
 export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> =
   cleanDictMap(RAW_HUB_SEO) as Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>>;
@@ -488,3 +499,4 @@ for (const k of Object.keys(PL_HUB_SEO)) {
   (RAW_HUB_SEO as Record<string, Partial<Record<Lang, { title: string; desc: string }>>>)[k].pl =
     (PL_HUB_SEO as Record<string, { title: string; desc: string }>)[k];
 }
+

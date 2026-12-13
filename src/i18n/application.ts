@@ -544,3 +544,29 @@ const CS_AP: Record<string, string> = {
 };
 appUi.cs = { ...(appUi.cs ?? {}), ...CS_AP };
 
+/* RO_AP_WAVE */
+const RO_AP: Record<string, string> = {
+  "ap.eyebrow": "Aplicație",
+  "ap.indexEyebrow": "Aplicații",
+  "ap.indexTitle": "Unde se specifică aceste module",
+  "ap.indexLead": "Patru situații acoperă majoritatea lucrărilor: o casetă de umplut cu lumină uniformă, o literă care trebuie să reziste vremii, o vitrină judecată după culoare și o fațadă la care prinderea trebuie să dispară. Fiecare pagină spune ce decide rezultatul și de la ce modele am porni.",
+  "ap.factsTitle": "Cifre valabile în toată gama",
+  "ap.sectionEyebrow": "Cum se specifică",
+  "ap.sectionTitle": "Ce decide rezultatul",
+  "ap.modelsEyebrow": "Puncte de plecare",
+  "ap.modelsTitle": "Modelele pe care le-am cotiza primele",
+  "ap.modelsNote": "Fiecare card numește valoarea din fișa tehnică ce face modelul bun de pornire. Este un punct de plecare, nu singura opțiune — desenul decide.",
+  "ap.viewModel": "Vezi modelul",
+  "ap.faqEyebrow": "Întrebări practice",
+  "ap.faqTitle": "Ce întreabă cumpărătorii înainte să specifice",
+  "ap.otherEyebrow": "Alte aplicații",
+  "ap.otherTitle": "Încă trei situații",
+  "ap.allApplications": "← Toate aplicațiile",
+  "ap.seriesEyebrow": "Game de produse folosite aici",
+  "ap.crumbHome": "Acasă",
+  "ap.crumbApplications": "Aplicații",
+  "ap.notSureTitle": "Nu ești sigur care se potrivește?",
+  "ap.notSureBody": "Trimite desenul, piața și cantitatea. Răspundem cu două-trei modele, numărul de module pentru acea geometrie și o estimare a costului livrat, în aceeași zi lucrătoare.",
+  "ap.ctaQuote": "Trimite o cerere",
+};
+appUi.ro = { ...(appUi.ro ?? {}), ...RO_AP };

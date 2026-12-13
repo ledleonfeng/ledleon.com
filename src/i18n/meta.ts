@@ -112,3 +112,10 @@ homeMeta.cs = {
   description:
     "Vstřikované LED moduly pro prostorová písma a světelné skříně. IP65–IP68, až 180 lm/W, L70 nad 50 000 h. Devět výrobních hal, více než 100 linek, UL / CE / RoHS.",
 };
+
+/* RO_META_WAVE */
+homeMeta.ro = {
+  title: "LEDLEON — Module LED turnate prin injecție și iluminat pentru reclamă",
+  description:
+    "Module LED turnate prin injecție pentru litere volumetrice și casete luminoase. IP65–IP68, până la 180 lm/W, L70 > 50 000 h. Nouă hale de fabrică, peste 100 de linii, UL / CE / RoHS.",
+};

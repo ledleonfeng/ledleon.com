@@ -562,3 +562,27 @@ DICT['mk.note'].pl = 'Napięcie, cło i czas transportu są orientacyjne i zmien
 ((DICT['mk.factDuty'] ?? {}) as Record<string, string>).cs = 'Celní kód';
 ((DICT['mk.note'] ?? {}) as Record<string, string>).cs = 'Napětí, clo i doba přepravy jsou orientační a mění se s celním sazebníkem i s plavbou — před nabídkou klientovi si je potvrďte u svého deklaranta.';
 /* CS_SAFE */
+
+/* RO_MARKET_WAVE */
+((DICT['mk.crumb'] ?? {}) as Record<string, string>).ro = "Piețe";
+((DICT['mk.eyebrow'] ?? {}) as Record<string, string>).ro = "Piață";
+((DICT['mk.cta'] ?? {}) as Record<string, string>).ro = "Cere o ofertă";
+((DICT['mk.factsEyebrow'] ?? {}) as Record<string, string>).ro = "Condiții locale";
+((DICT['mk.buyEyebrow'] ?? {}) as Record<string, string>).ro = "Cum se cumpără aici";
+((DICT['mk.faqEyebrow'] ?? {}) as Record<string, string>).ro = "Întrebările cumpărătorilor";
+((DICT['mk.faqTitle'] ?? {}) as Record<string, string>).ro = "Ce întreabă de fapt cumpărătorii din această piață";
+((DICT['mk.otherTitle'] ?? {}) as Record<string, string>).ro = "Alte piețe";
+((DICT['mk.allMarkets'] ?? {}) as Record<string, string>).ro = "Toate piețele";
+((DICT['mk.indexTitle'] ?? {}) as Record<string, string>).ro = "Piețele în care livrăm";
+((DICT['mk.indexLead'] ?? {}) as Record<string, string>).ro = "Opt piețe, opt seturi de reguli. Fiecare pagină are ce decide de fapt o comandă de reclamă acolo: tensiunea și ștecherul, certificarea cerută de inspector, codul de import și termenul realist ușă-în-ușă.";
+((DICT['mk.indexDesc'] ?? {}) as Record<string, string>).ro = "Furnizare de module LED pe piețe: tensiune și ștecher, certificarea cerută de inspector, cod de import, taxe vamale și tranzit realist pentru SUA, Marea Britanie, Canada, Australia, EAU, Germania, Arabia Saudită și Mexic.";
+((DICT['mk.indexSeo'] ?? {}) as Record<string, string>).ro = "Piețe de export: tensiune, certificare, taxe și tranzit";
+((DICT['mk.view'] ?? {}) as Record<string, string>).ro = "Deschide pagina pieței";
+((DICT['mk.days'] ?? {}) as Record<string, string>).ro = "zile până în port";
+((DICT['mk.factCurrency'] ?? {}) as Record<string, string>).ro = "Monedă";
+((DICT['mk.factVoltage'] ?? {}) as Record<string, string>).ro = "Tensiune / ștecher";
+((DICT['mk.factCerts'] ?? {}) as Record<string, string>).ro = "Certificare cerută";
+((DICT['mk.factTransit'] ?? {}) as Record<string, string>).ro = "Tranzit maritim";
+((DICT['mk.factPorts'] ?? {}) as Record<string, string>).ro = "Porturi principale";
+((DICT['mk.factDuty'] ?? {}) as Record<string, string>).ro = "Cod de import";
+((DICT['mk.note'] ?? {}) as Record<string, string>).ro = "Tensiunea, taxele și tranzitul sunt orientative și se schimbă cu tariful vamal și cu cursa — confirmă cu brokerul înainte să dai un preț clientului.";

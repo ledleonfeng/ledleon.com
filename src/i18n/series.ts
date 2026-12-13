@@ -620,3 +620,33 @@ const CS_SERIES: Record<string, string> = {
 };
 seriesUi.cs = { ...(seriesUi.cs ?? {}), ...CS_SERIES };
 
+/* RO_WAVE */
+const RO_SERIESV: Record<string, string> = {
+  "crumbs.home": "Acasă",
+  "crumbs.products": "Produse",
+  "series.eyebrow": "Seria de produse",
+  "series.introCta": "Cere o ofertă",
+  "series.overviewEyebrow": "Prezentare generală",
+  "series.overviewTitle": "Pentru ce este gama aceasta",
+  "series.hlEyebrow": "Inginerie",
+  "series.hlTitle": "Ce decide rezultatul",
+  "series.specEyebrow": "Interval tehnic",
+  "series.specTitle": "Valori în întreaga serie",
+  "series.specNote": "Cifrele descriu seria în ansamblu. Fiecare model are fișa lui tehnică — cere fișa modelului pe care îl specifici.",
+  "series.appEyebrow": "Aplicații",
+  "series.appTitle": "Unde se specifică",
+  "series.faqEyebrow": "Întrebările cumpărătorilor",
+  "series.faqTitle": "Cele trei întrebări care decid comanda",
+  "series.nextEyebrow": "Tot în catalog",
+  "series.nextTitle": "Alte serii",
+  "series.allProducts": "← Toate seriile de produse",
+  "spec.power": "Putere",
+  "spec.voltage": "Tensiune",
+  "spec.efficacy": "Eficacitate / tip",
+  "spec.beam": "Unghi",
+  "spec.ip": "Grad de protecție",
+  "spec.cct": "Temperatura de culoare",
+  "series.ctaTitle": "Trimite desenul, primești lista de modele",
+  "series.ctaLead": "Spune-ne aplicația, piața și cantitatea. Răspundem cu două-trei modele, MOQ și o estimare a costului livrat, în aceeași zi lucrătoare.",
+};
+seriesUi.ro = { ...(seriesUi.ro ?? {}), ...RO_SERIESV };

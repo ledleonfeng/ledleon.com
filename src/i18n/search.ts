@@ -309,3 +309,19 @@ const CS_SEARCH: Record<string, string> = {
 };
 searchUi.cs = { ...(searchUi.cs ?? {}), ...CS_SEARCH };
 
+/* RO_WAVE */
+const RO_SEARCHV: Record<string, string> = {
+  "search.eyebrow": "Căutare",
+  "search.title": "Găsește un model, o serie sau o aplicație",
+  "search.lead": "Indexul acoperă fiecare pagină de model, de serie și de aplicație, inclusiv valori din fișa tehnică precum gradul IP, puterea și unghiul.",
+  "search.aria": "Caută pe site",
+  "search.placeholder": "TH-A4514, bare pentru casete luminoase, IP68, litere volumetrice…",
+  "search.submit": "Caută",
+  "search.loading": "Se caută…",
+  "search.count": "{n} rezultate pentru „{q}”",
+  "search.one": "1 rezultat pentru „{q}”",
+  "search.empty": "Nimic nu s-a potrivit cu „{q}”. Încearcă un cod de model (TH-A4514), numele unei serii sau o aplicație precum „litere volumetrice”.",
+  "search.hint": "Începe cu un cod de piesă, o serie sau tipul de reclamă pe care îl construiești. Rezultatele duc direct la pagina cu cifrele.",
+  "search.nojs": "Căutarea are nevoie de JavaScript. Fiecare serie este accesibilă și din meniul Produse.",
+};
+searchUi.ro = { ...(searchUi.ro ?? {}), ...RO_SEARCHV };

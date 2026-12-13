@@ -251,3 +251,15 @@ const CS_ART: Record<string, string> = {
 };
 Object.assign(articleUi, { cs: { ...(articleUi.cs ?? {}), ...CS_ART } });
 
+/* RO_ART_WAVE */
+Object.assign(articleUi, { ro: { ...(articleUi.ro ?? {}), ...{
+  "art.crumbs": "Note tehnice",
+  "art.inShort": "Pe scurt",
+  "art.faq": "Întrebările la care răspunde",
+  "art.related": "Merge cu",
+  "art.relatedLead": "Paginile unde se specifică aceste cifre.",
+  "art.min": "min de citit",
+  "art.back": "Toate întrebările tehnice",
+  "art.more": "Mai multe note tehnice",
+  "art.moreLead": "O întrebare pe notă, cu răspuns din standard și din desen, nu din catalog.",
+} } });

@@ -23,7 +23,8 @@
       "ms": "Modul LED Suntikan",
       "nl": "LED-injectiemodules",
       "pl": "Moduły LED wtryskowe",
-      "cs": "Vstřikované LED moduly"
+      "cs": "Vstřikované LED moduly",
+      "ro": "Module LED turnate prin injecție"
     },
     "tagline": {
       "en": "Seven series from 0.36 W to 4 W. Full encapsulation, 160°+ beam, IP65–IP68.",
@@ -46,7 +47,8 @@
       "ms": "Tujuh siri dari 0.36 W hingga 4 W. Enkapsulasi penuh, pancaran 160°+, IP65–IP68.",
       "nl": "Zeven series van 0,36 W tot 4 W. Volledig volgegoten, bundel vanaf 160°, IP65–IP68.",
       "pl": "Siedem serii od 0,36 W do 4 W. Pełne zalanie, wiązka 160°+, IP65–IP68.",
-      "cs": "Sedm řad od 0,36 W do 4 W. Plné zalití, úhel 160° a více, IP65–IP68."
+      "cs": "Sedm řad od 0,36 W do 4 W. Plné zalití, úhel 160° a více, IP65–IP68.",
+      "ro": "Șapte serii de la 0,36 W la 4 W. Încapsulare completă, unghi 160°+, IP65–IP68."
     },
     "featured": "TH-A4514",
     "applications": [
@@ -74,7 +76,8 @@
       "ms": "Tujuh siri acuan suntikan dari 0.36 W hingga 4 W — julat yang benar-benar membina huruf timbul dan kotak cahaya. Setiap modul keluar dari acuan dalam keadaan tertutup sepenuhnya: kanta, PCB dan keluar kabel menjadi satu bahagian termeterai, bukan tiga keping yang dilekatkan.",
       "nl": "Zeven injectiegegoten series van 0,36 W tot 4 W — precies het bereik waaruit doosletters en lichtbakken echt worden gebouwd. Elke module komt volgegoten uit de matrijs: lens, printplaat en kabeluitgang zijn één gesloten deel, niet drie gelijmde.",
       "pl": "Siedem serii formowanych wtryskowo, od 0,36 W do 4 W — zakres, który realnie buduje litery przestrzenne i kasetony. Każdy moduł wychodzi z formy w pełni zalany: soczewka, płytka i wyjście przewodu to jedna uszczelniona część, a nie trzy klejone.",
-      "cs": "Sedm vstřikovaných řad od 0,36 W do 4 W — přesně rozsah, ze kterého se staví prostorová písma a světelné skříně. Každý modul opouští formu zcela zalitý: optika, deska i vývod kabelu jsou jeden těsný díl, ne tři lepené."
+      "cs": "Sedm vstřikovaných řad od 0,36 W do 4 W — přesně rozsah, ze kterého se staví prostorová písma a světelné skříně. Každý modul opouští formu zcela zalitý: optika, deska i vývod kabelu jsou jeden těsný díl, ne tři lepené.",
+      "ro": "Șapte serii turnate prin injecție, de la 0,36 W la 4 W — gama care construiește efectiv litere volumetrice și casete luminoase. Fiecare modul iese din matriță complet încapsulat: lentila, placa și ieșirea cablului sunt o singură piesă etanșă, nu trei lipite."
     },
     "overview": {
       "en": "The matrix is built on SMD 2835 chips at 12 V or 24 V constant voltage, with beam angles from 160° upward and 3000 K, 4000 K and 6500 K as standard colours at CRI 80. Because we mould the lens and pot the housing in the same building, a colour shift between batches is caught at the mould rather than on your assembly line. IP65 to IP68 covers everything from an indoor light box to a pylon sign standing in monsoon rain.",
@@ -97,7 +100,8 @@
       "ms": "Matriks ini dibina atas cip SMD 2835 pada 12 V atau 24 V voltan tetap, dengan sudut pancaran dari 160° ke atas dan 3000 K, 4000 K serta 6500 K sebagai warna piawai pada CRI 80. Kerana kanta diawalkan dan selongsong disaluti dalam bangunan yang sama, anjakan warna antara kelompok ditangkap di acuan, bukan di barisan pemasangan anda. IP65 hingga IP68 meliputi segalanya, dari kotak cahaya dalam bangunan hingga papan pilon yang berdiri dalam hujan monsun.",
       "nl": "De matrix is gebouwd op SMD 2835-chips op 12 V of 24 V constante spanning, met bundelhoeken vanaf 160° en 3000 K, 4000 K en 6500 K als standaardkleuren bij CRI 80. Omdat we lens en behuizing in hetzelfde gebouw gieten en vullen, wordt kleurverschil tussen batches bij de matrijs gevonden en niet op uw montagelijn. IP65 tot IP68 dekt alles, van een lichtbak binnen tot een pylon die in de moessonregen staat.",
       "pl": "Matryca opiera się na chipach SMD 2835 przy stałym napięciu 12 V lub 24 V, z kątami świecenia od 160° i barwami 3000 K, 4000 K oraz 6500 K jako standardem przy CRI 80. Ponieważ soczewkę formujemy, a obudowę zalewamy w tej samej fabryce, przesunięcie barwy między partiami łapiemy na formie, a nie na Twojej linii montażowej. IP65 do IP68 pokrywa wszystko: od kasetonu wewnątrz po pylon stojący w monsunowym deszczu.",
-      "cs": "Matrice stojí na čipech SMD 2835 při konstantním napětí 12 V nebo 24 V, s vyzařovacími úhly od 160° a s 3000 K, 4000 K a 6500 K jako standardními barvami při CRI 80. Protože optiku lisujeme a korpus zaléváme ve stejné hale, barevný posun mezi šaržemi zachytíme na formě, ne na vaší montážní lince. IP65 až IP68 pokrývá všechno od vnitřní světelné skříně po pilon stojící v monzunovém dešti."
+      "cs": "Matrice stojí na čipech SMD 2835 při konstantním napětí 12 V nebo 24 V, s vyzařovacími úhly od 160° a s 3000 K, 4000 K a 6500 K jako standardními barvami při CRI 80. Protože optiku lisujeme a korpus zaléváme ve stejné hale, barevný posun mezi šaržemi zachytíme na formě, ne na vaší montážní lince. IP65 až IP68 pokrývá všechno od vnitřní světelné skříně po pilon stojící v monzunovém dešti.",
+      "ro": "Matricea se bazează pe cipuri SMD 2835 la 12 V sau 24 V în tensiune constantă, cu unghiuri de la 160° în sus și 3000 K, 4000 K și 6500 K ca standard la CRI 80. Pentru că turnăm lentila și capsăm corpul în aceeași hală, o derivă de culoare între loturi este prinsă la matriță, nu pe linia ta de montaj. IP65 până la IP68 acoperă tot, de la o casetă de interior la un panou pe stâlp."
     },
     "highlights": [
       {
@@ -122,7 +126,8 @@
           "ms": "Enkapsulasi penuh",
           "nl": "Volledig volgegoten",
           "pl": "Pełne zalanie",
-          "cs": "Plné zalití"
+          "cs": "Plné zalití",
+          "ro": "Încapsulare completă"
         },
         "text": {
           "en": "Lens, PCB and cable exit potted as one part. No capillary path for water, no adhesive line to fail after two summers.",
@@ -145,7 +150,8 @@
           "ms": "Kanta, PCB dan keluar kabel disaluti sebagai satu bahagian. Tiada laluan kapilari untuk air, tiada garis pelekat yang gagal selepas dua musim panas.",
           "nl": "Lens, printplaat en kabeluitgang als één deel gevuld. Geen capillaire weg voor water, geen lijmnaad die na twee zomers bezwijkt.",
           "pl": "Soczewka, płytka i wyjście przewodu zalane jako jedna część. Ani kapilarnej drogi dla wody, ani linii kleju, która puści po dwóch sezonach.",
-          "cs": "Optika, deska i vývod kabelu zalité jako jeden díl. Žádná kapilára pro vodu, žádná lepená spára, která povolí po dvou létech."
+          "cs": "Optika, deska i vývod kabelu zalité jako jeden díl. Žádná kapilára pro vodu, žádná lepená spára, která povolí po dvou létech.",
+          "ro": "Lentilă, placă și ieșirea cablului turnate ca o singură piesă. Fără cale capilară pentru apă, fără linie de adeziv care cedează după două veri."
         }
       },
       {
@@ -170,7 +176,8 @@
           "ms": "Pancaran 160°+, tanpa titik panas",
           "nl": "Bundel vanaf 160°, geen hotspot",
           "pl": "Wiązka 160°+, bez hotspotu",
-          "cs": "Úhel 160° a více, bez horké skvrny"
+          "cs": "Úhel 160° a více, bez horké skvrny",
+          "ro": "Unghi 160°+, fără punct fierbinte"
         },
         "text": {
           "en": "The moulded lens spreads light across the letter face instead of projecting a bright circle onto it.",
@@ -193,7 +200,8 @@
           "ms": "Kanta acuan menyebarkan cahaya ke seluruh muka huruf, bukan memancarkan bulatan terang ke atasnya.",
           "nl": "De gegoten lens verdeelt het licht over het lettervlak in plaats van er een felle cirkel op te projecteren.",
           "pl": "Formowana soczewka rozkłada światło po licu litery, zamiast rzucać na nie jasny okrąg.",
-          "cs": "Lisovaná optika rozvádí světlo po čele písmene, místo aby na něj promítala jasný kruh."
+          "cs": "Lisovaná optika rozvádí světlo po čele písmene, místo aby na něj promítala jasný kruh.",
+          "ro": "Lentila turnată împrăștie lumina pe fața literei, în loc să proiecteze un cerc luminos pe ea."
         }
       },
       {
@@ -218,7 +226,8 @@
           "ms": "Warna kekal antara kelompok",
           "nl": "Kleur vast van batch tot batch",
           "pl": "Barwa trzymana partia po partii",
-          "cs": "Barva drží mezi šaržemi"
+          "cs": "Barva drží mezi šaržemi",
+          "ro": "Culoare ținută lot după lot"
         },
         "text": {
           "en": "Bins are selected against a fixed reference, so a re-order in March matches the sign you shipped in November.",
@@ -241,7 +250,8 @@
           "ms": "Bin dipilih terhadap rujukan tetap, jadi pesanan semula pada Mac sepadan dengan papan tanda yang anda hantar pada November.",
           "nl": "Bins worden tegen een vaste referentie geselecteerd, zodat een herbestelling in maart past bij de reclame die u in november leverde.",
           "pl": "Biny dobierane do stałego wzorca, więc zamówienie z marca pasuje do znaku wysłanego w listopadzie.",
-          "cs": "Biny se vybírají proti pevné referenci, takže dodatečná objednávka v březnu sedí k reklamě, kterou jste odeslali v listopadu."
+          "cs": "Biny se vybírají proti pevné referenci, takže dodatečná objednávka v březnu sedí k reklamě, kterou jste odeslali v listopadu.",
+          "ro": "Binurile sunt selectate față de o referință fixă, așa că o recomandă la martie se potrivește cu reclama livrată în noiembrie."
         }
       },
       {
@@ -266,7 +276,8 @@
           "ms": "L70 > 50,000 jam",
           "nl": "L70 > 50.000 uur",
           "pl": "L70 > 50 000 h",
-          "cs": "L70 nad 50 000 h"
+          "cs": "L70 nad 50 000 h",
+          "ro": "L70 > 50 000 h"
         },
         "text": {
           "en": "Rated to 50,000 hours at 70 % lumen maintenance, with a three-year warranty behind it.",
@@ -289,7 +300,8 @@
           "ms": "Dinilai pada 50,000 jam dengan 70 % penyelenggaraan lumen, disokong waranti tiga tahun.",
           "nl": "Gespecificeerd op 50.000 uur bij 70 % lumenbehoud, met drie jaar garantie erachter.",
           "pl": "Katalogowo 50 000 godzin przy utrzymaniu 70 % strumienia, z trzyletnią gwarancją.",
-          "cs": "Jmenovitě 50 000 hodin při 70 % světelného toku, se tříletou zárukou."
+          "cs": "Jmenovitě 50 000 hodin při 70 % světelného toku, se tříletou zárukou.",
+          "ro": "Nominal 50 000 de ore la 70 % din flux, cu garanție de trei ani în spate."
         }
       }
     ],
@@ -324,7 +336,8 @@
           "ms": "Siri mana yang sesuai untuk huruf timbul sedalam 60 mm?",
           "nl": "Welke serie past in een doosletter van 60 mm diep?",
           "pl": "Która seria pasuje do litery o głębokości 60 mm?",
-          "cs": "Která řada se hodí do prostorového písmene hlubokého 60 mm?"
+          "cs": "Která řada se hodí do prostorového písmene hlubokého 60 mm?",
+          "ro": "Ce serie se potrivește unei litere volumetrice de 60 mm adâncime?"
         },
         "a": {
           "en": "Depth is set by the beam, not the wattage. Tell us the letter depth and face material and we will return two or three models to test in that cavity.",
@@ -347,7 +360,8 @@
           "ms": "Kedalaman ditentukan oleh pancaran, bukan watt. Beritahu kedalaman huruf dan bahan muka, kami pulangkan dua atau tiga model untuk diuji dalam rongga itu.",
           "nl": "De diepte wordt bepaald door de bundel, niet door het wattage. Geef ons de letterdiepte en het vlakmateriaal, dan sturen we twee of drie modellen om in die holte te testen.",
           "pl": "Głębokość wyznacza wiązka, nie moc. Podaj głębokość litery i materiał lica, a wrócimy z dwoma lub trzema modelami do testu w tej wnęce.",
-          "cs": "Hloubku určuje úhel, ne příkon. Napište hloubku písmene a materiál čela a vrátíme dva až tři modely k vyzkoušení v této dutině."
+          "cs": "Hloubku určuje úhel, ne příkon. Napište hloubku písmene a materiál čela a vrátíme dva až tři modely k vyzkoušení v této dutině.",
+          "ro": "Adâncimea este dată de unghi, nu de putere. Spune-ne adâncimea literei și materialul feței și îți trimitem două-trei modele de încercat în cavitatea aceea."
         }
       },
       {
@@ -372,7 +386,8 @@
           "ms": "Bolehkah saya campur 12 V dan 24 V pada satu papan tanda?",
           "nl": "Kan ik 12 V en 24 V op één reclame combineren?",
           "pl": "Czy mogę mieszać 12 V i 24 V w jednym znaku?",
-          "cs": "Mohu na jedné reklamě smíchat 12 V a 24 V?"
+          "cs": "Mohu na jedné reklamě smíchat 12 V a 24 V?",
+          "ro": "Pot amesteca 12 V și 24 V pe aceeași reclamă?"
         },
         "a": {
           "en": "Not on the same driver circuit. 24 V halves the current for the same wattage, which is why long runs and large letters are usually specified at 24 V.",
@@ -395,7 +410,8 @@
           "ms": "Tidak pada litar pemacu yang sama. 24 V memotong separuh arus untuk watt yang sama, sebab itu larian panjang dan huruf besar biasanya ditetapkan pada 24 V.",
           "nl": "Niet op hetzelfde drivercircuit. 24 V halveert de stroom bij hetzelfde vermogen; daarom worden lange lijnen en grote letters meestal op 24 V gespecificeerd.",
           "pl": "Nie na tym samym obwodzie zasilacza. 24 V zmniejsza prąd o połowę przy tej samej mocy, dlatego długie odcinki i duże litery projektuje się zwykle na 24 V.",
-          "cs": "Ne na stejném okruhu zdroje. 24 V při stejném příkonu půlí proud, a proto se dlouhá vedení a velká písmena obvykle specifikují na 24 V."
+          "cs": "Ne na stejném okruhu zdroje. 24 V při stejném příkonu půlí proud, a proto se dlouhá vedení a velká písmena obvykle specifikují na 24 V.",
+          "ro": "Nu pe același circuit de sursă. 24 V înjumătățește curentul la aceeași putere, de aceea traseele lungi și literele mari se specifică de obicei la 24 V."
         }
       },
       {
@@ -420,7 +436,8 @@
           "ms": "Apakah kuantiti minimum pesanan?",
           "nl": "Wat is de minimale afname?",
           "pl": "Jakie jest minimum zamówienia?",
-          "cs": "Jaké je minimální množství?"
+          "cs": "Jaké je minimální množství?",
+          "ro": "Care este comanda minimă?"
         },
         "a": {
           "en": "Standard modules start at 1,000 pcs per model. Mixed-model orders are counted together, and small quantities can be quoted from stock.",
@@ -443,7 +460,8 @@
           "ms": "Modul piawai bermula pada 1,000 keping setiap model. Pesanan campur model dikira bersama, dan kuantiti kecil boleh disebut harga dari stok.",
           "nl": "Standaardmodules beginnen bij 1.000 stuks per model. Orders met gemengde modellen tellen samen, en kleine aantallen kunnen uit voorraad worden geoffreerd.",
           "pl": "Standardowe moduły startują od 1000 szt. na model. Zamówienia mieszane liczymy razem, a małe ilości możemy wycenić z magazynu.",
-          "cs": "Standardní moduly začínají na 1 000 ks na model. Smíšené objednávky se počítají dohromady a malá množství lze nabídnout ze skladu."
+          "cs": "Standardní moduly začínají na 1 000 ks na model. Smíšené objednávky se počítají dohromady a malá množství lze nabídnout ze skladu.",
+          "ro": "Modulele standard pornesc de la 1 000 buc pe model. Comenzile cu mai multe modele se numără împreună, iar cantitățile mici pot fi cotizate din stoc."
         }
       }
     ]
@@ -472,7 +490,8 @@
       "ms": "Bar Kotak Cahaya",
       "nl": "Lichtbakbalken",
       "pl": "Listwy do kasetonów",
-      "cs": "Lišty do světelných skříní"
+      "cs": "Lišty do světelných skříní",
+      "ro": "Bare pentru casete luminoase"
     },
     "tagline": {
       "en": "Diffused secondary optics, 178° output, DC24V constant voltage.",
@@ -495,7 +514,8 @@
       "ms": "Optik sekunder tersebar, keluaran 178°, DC24V voltan tetap.",
       "nl": "Diffuse secundaire optiek, 178° uitstraling, DC24V constante spanning.",
       "pl": "Rozpraszająca optyka wtórna, wyjście 178°, stałe napięcie DC24V.",
-      "cs": "Difuzní sekundární optika, výstup 178°, konstantní napětí DC 24 V."
+      "cs": "Difuzní sekundární optika, výstup 178°, konstantní napětí DC 24 V.",
+      "ro": "Optică secundară difuză, ieșire 178°, DC24V în tensiune constantă."
     },
     "applications": [
       "light-boxes"
@@ -521,7 +541,8 @@
       "ms": "Bar untuk kotak cahaya di mana muka berada dekat dengan sumber cahaya dan modul titik akan mencetak bayangnya sendiri pada akrilik. Optik sekunder tersebar dan keluaran 178° menyebarkan cahaya, bukan menghalakannya.",
       "nl": "Balken voor lichtbakken waarvan het vlak dicht bij de lichtbron zit en een puntmodule zijn eigen schaduw op het acryl zou drukken. Diffuse secundaire optiek en 178° uitstraling verdelen het licht in plaats van het te richten.",
       "pl": "Listwy do kasetonów, w których lico leży blisko źródła światła, a moduł punktowy odbiłby na akrylu własny cień. Rozpraszająca optyka wtórna i wyjście 178° rozkładają światło, zamiast je kierować.",
-      "cs": "Lišty pro světelné skříně, kde čelo leží blízko zdroje a bodový modul by na akrylát vytiskl vlastní stín. Difuzní sekundární optika a výstup 178° světlo rozvádějí, místo aby ho mířily."
+      "cs": "Lišty pro světelné skříně, kde čelo leží blízko zdroje a bodový modul by na akrylát vytiskl vlastní stín. Difuzní sekundární optika a výstup 178° světlo rozvádějí, místo aby ho mířily.",
+      "ro": "Bare pentru casetele luminoase în care fața stă aproape de sursa de lumină și un modul punctual și-ar imprima propria umbră pe acrilat. Optica secundară difuză și ieșirea de 178° împrăștie lumina, în loc să o direcționeze."
     },
     "overview": {
       "en": "Two families: TH-BG-T1 for single-sided boxes, TH-BG-T4 for double-sided boxes that must read the same on both faces. DC24V constant voltage means a long run can share one supply instead of carrying a driver per bar. The diffuser and the housing come from our own moulds, which is why the fall-off at the frame edge stays soft rather than banded.",
@@ -544,7 +565,8 @@
       "ms": "Dua keluarga: TH-BG-T1 untuk kotak satu muka, TH-BG-T4 untuk kotak dua muka yang perlu dibaca sama pada kedua-dua belah. DC24V voltan tetap bermakna satu larian panjang boleh berkongsi satu bekalan, bukan membawa pemacu pada setiap bar. Penyebar dan selongsong datang dari acuan kami sendiri, sebab itu susutan di tepi bingkai kekal lembut dan tidak berjalur.",
       "nl": "Twee families: TH-BG-T1 voor enkelzijdige bakken, TH-BG-T4 voor dubbelzijdige bakken die aan beide zijden gelijk moeten lezen. DC24V constante spanning betekent dat een lange lijn één voeding kan delen in plaats van per balk een driver te dragen. Diffuser en behuizing komen uit eigen matrijzen; daarom blijft de afval bij de rand zacht in plaats van gebandeerd.",
       "pl": "Dwie rodziny: TH-BG-T1 do kasetonów jednostronnych, TH-BG-T4 do dwustronnych, które muszą czytać się tak samo po obu stronach. Stałe napięcie DC24V pozwala jednemu zasilaczowi obsłużyć długi odcinek, zamiast wozić driver na każdą listwę. Dyfuzor i obudowa pochodzą z naszych form, dlatego spadek przy krawędzi ramy pozostaje miękki, a nie pasem.",
-      "cs": "Dvě rodiny: TH-BG-T1 pro jednostranné skříně, TH-BG-T4 pro oboustranné, které musí na obou plochách číst stejně. Konstantní napětí DC 24 V znamená, že dlouhé vedení může sdílet jeden zdroj, místo aby každá lišta vozila vlastní driver. Difuzor i korpus pocházejí z našich forem, a proto zůstává pokles u rámu měkký, ne pásový."
+      "cs": "Dvě rodiny: TH-BG-T1 pro jednostranné skříně, TH-BG-T4 pro oboustranné, které musí na obou plochách číst stejně. Konstantní napětí DC 24 V znamená, že dlouhé vedení může sdílet jeden zdroj, místo aby každá lišta vozila vlastní driver. Difuzor i korpus pocházejí z našich forem, a proto zůstává pokles u rámu měkký, ne pásový.",
+      "ro": "Două familii: TH-BG-T1 pentru casete cu o față, TH-BG-T4 pentru casete cu două fețe care trebuie să se citească la fel pe amândouă. DC24V în tensiune constantă înseamnă că un traseu lung poate împărți o singură sursă, în loc să care o sursă pe bară. Difuzorul și carcasa ies din matrițele noastre, de aceea căderea la marginea ramei rămâne moale, nu în benzi."
     },
     "highlights": [
       {
@@ -569,7 +591,8 @@
           "ms": "Keluaran 178°",
           "nl": "178° uitstraling",
           "pl": "Wyjście 178°",
-          "cs": "Výstup 178°"
+          "cs": "Výstup 178°",
+          "ro": "Ieșire 178°"
         },
         "text": {
           "en": "Light reaches the frame edge without a bright band across the middle of the face.",
@@ -592,7 +615,8 @@
           "ms": "Cahaya sampai ke tepi bingkai tanpa jalur terang melintang di tengah muka.",
           "nl": "Het licht haalt de rand van het kader zonder felle band over het midden van het vlak.",
           "pl": "Światło dochodzi do krawędzi ramy bez jasnego pasa przez środek lica.",
-          "cs": "Světlo dojde až k rámu, aniž by uprostřed čela vznikla světlá páska."
+          "cs": "Světlo dojde až k rámu, aniž by uprostřed čela vznikla světlá páska.",
+          "ro": "Lumina ajunge la marginea ramei fără o bandă luminoasă peste mijlocul feței."
         }
       },
       {
@@ -617,7 +641,8 @@
           "ms": "Sekata pada kotak cetek",
           "nl": "Egaal in ondiepe bakken",
           "pl": "Równo w płytkich kasetonach",
-          "cs": "Rovnoměrně i v mělkých skříních"
+          "cs": "Rovnoměrně i v mělkých skříních",
+          "ro": "Uniformă și în casete subțiri"
         },
         "text": {
           "en": "Diffused secondary optics keep the face uniform at depths where bare modules would show.",
@@ -640,7 +665,8 @@
           "ms": "Optik sekunder tersebar memastikan muka sekata pada kedalaman yang akan menampakkan modul kosong.",
           "nl": "Diffuse secundaire optiek houdt het vlak egaal op dieptes waar kale modules zichtbaar zouden worden.",
           "pl": "Rozpraszająca optyka wtórna utrzymuje lico jednolite na głębokościach, na których gołe moduły byłyby widoczne.",
-          "cs": "Difuzní sekundární optika udrží čelo stejné v hloubkách, kde by holé moduly byly vidět."
+          "cs": "Difuzní sekundární optika udrží čelo stejné v hloubkách, kde by holé moduly byly vidět.",
+          "ro": "Optica secundară difuză ține fața uniformă la adâncimi la care modulele goale s-ar vedea."
         }
       },
       {
@@ -665,7 +691,8 @@
           "ms": "Satu bekalan setiap larian",
           "nl": "Eén voeding per lijn",
           "pl": "Jeden zasilacz na odcinek",
-          "cs": "Jeden zdroj na vedení"
+          "cs": "Jeden zdroj na vedení",
+          "ro": "O sursă pe traseu"
         },
         "text": {
           "en": "DC24V constant voltage lets a long bar run share a single supply, cutting driver count and junction boxes.",
@@ -688,7 +715,8 @@
           "ms": "DC24V voltan tetap membolehkan larian bar panjang berkongsi satu bekalan, mengurangkan bilangan pemacu dan kotak simpang.",
           "nl": "DC24V constante spanning laat een lange balklijn één voeding delen, wat het aantal drivers en lasdozen verlaagt.",
           "pl": "Stałe napięcie DC24V pozwala obsłużyć długi odcinek listew z jednego zasilacza, co zmniejsza liczbę driverów i puszek.",
-          "cs": "DC 24 V umožní, aby dlouhá lišta jela z jednoho zdroje — méně driverů i méně spojovacích krabic."
+          "cs": "DC 24 V umožní, aby dlouhá lišta jela z jednoho zdroje — méně driverů i méně spojovacích krabic.",
+          "ro": "DC24V în tensiune constantă permite unui traseu lung de bare să împartă o singură sursă, reducând numărul de surse și de cutii de derivație."
         }
       },
       {
@@ -713,7 +741,8 @@
           "ms": "Diawalkan sendiri",
           "nl": "In eigen huis gegoten",
           "pl": "Formowane u nas",
-          "cs": "Lisováno u nás"
+          "cs": "Lisováno u nás",
+          "ro": "Turnate în interior"
         },
         "text": {
           "en": "Diffuser and housing come from our own moulds, so optical performance does not drift between production lots.",
@@ -736,7 +765,8 @@
           "ms": "Penyebar dan selongsong datang dari acuan kami, jadi prestasi optik tidak terpesong antara lot pengeluaran.",
           "nl": "Diffuser en behuizing komen uit eigen matrijzen, zodat de optische prestatie niet wegdrijft tussen productiepartijen.",
           "pl": "Dyfuzor i obudowa z własnych form, więc parametry optyczne nie dryfują między partiami.",
-          "cs": "Difuzor i korpus z vlastních forem, takže optické vlastnosti neujíždějí mezi výrobními dávkami."
+          "cs": "Difuzor i korpus z vlastních forem, takže optické vlastnosti neujíždějí mezi výrobními dávkami.",
+          "ro": "Difuzorul și carcasa ies din matrițele noastre, așa că performanța optică nu derivează între loturi."
         }
       }
     ],
@@ -768,7 +798,8 @@
           "ms": "Bolehkah bar ini menggantikan modul dalam kotak sedia ada?",
           "nl": "Kunnen deze balken modules in een bestaande bak vervangen?",
           "pl": "Czy zastąpią moduły w istniejącym kasetonie?",
-          "cs": "Mohou nahradit moduly ve stávající skříni?"
+          "cs": "Mohou nahradit moduly ve stávající skříni?",
+          "ro": "Pot înlocui modulele într-o casetă existentă?"
         },
         "a": {
           "en": "Usually yes, if the box runs on 24 V. Send the internal depth and the face material — bar spacing changes with both.",
@@ -791,7 +822,8 @@
           "ms": "Biasanya boleh, jika kotak berjalan pada 24 V. Hantar kedalaman dalam dan bahan muka — jarak bar berubah mengikut kedua-duanya.",
           "nl": "Meestal wel, als de bak op 24 V draait. Stuur de inwendige diepte en het vlakmateriaal; de balkafstand verandert met beide.",
           "pl": "Zwykle tak, jeśli kaseton pracuje na 24 V. Podaj głębokość wewnętrzną i materiał lica — rozstaw listew zmienia się wraz z oboma.",
-          "cs": "Většinou ano, pokud skříň jezdí na 24 V. Pošlete vnitřní hloubku a materiál čela — rozteč lišt se mění s obojím."
+          "cs": "Většinou ano, pokud skříň jezdí na 24 V. Pošlete vnitřní hloubku a materiál čela — rozteč lišt se mění s obojím.",
+          "ro": "De obicei da, dacă caseta merge la 24 V. Trimite adâncimea interioară și materialul feței — pasul barelor se schimbă cu amândouă."
         }
       },
       {
@@ -816,7 +848,8 @@
           "ms": "Satu muka atau dua muka?",
           "nl": "Enkelzijdig of dubbelzijdig?",
           "pl": "Jednostronne czy dwustronne?",
-          "cs": "Jednostranné, nebo oboustranné?"
+          "cs": "Jednostranné, nebo oboustranné?",
+          "ro": "Cu o față sau cu două?"
         },
         "a": {
           "en": "T1 for single-face boxes, T4 where both faces must match. Mixing them in one box leaves one face visibly brighter.",
@@ -839,7 +872,8 @@
           "ms": "T1 untuk kotak satu muka, T4 apabila kedua-dua muka perlu sepadan. Mencampur keduanya dalam satu kotak membuatkan satu muka jelas lebih terang.",
           "nl": "T1 voor enkelzijdige bakken, T4 waar beide vlakken moeten kloppen. Ze in één bak mengen laat één vlak zichtbaar helderder.",
           "pl": "T1 do kasetonów jednolicowych, T4 tam, gdzie oba lica muszą być identyczne. Wymieszanie ich w jednym kasetonie zostawia jedno lico wyraźnie jaśniejsze.",
-          "cs": "T1 pro jednostranné skříně, T4 tam, kde musí obě plochy ladit. Smícháním v jedné skříni zůstane jedna plocha viditelně světlejší."
+          "cs": "T1 pro jednostranné skříně, T4 tam, kde musí obě plochy ladit. Smícháním v jedné skříni zůstane jedna plocha viditelně světlejší.",
+          "ro": "T1 pentru casete cu o față, T4 acolo unde ambele fețe trebuie să fie la fel. Amestecate într-o casetă lasă o față vizibil mai luminoasă."
         }
       },
       {
@@ -864,7 +898,8 @@
           "ms": "Adakah anda membekalkan pemacu?",
           "nl": "Leveren jullie de voeding?",
           "pl": "Czy dostarczacie zasilacz?",
-          "cs": "Dodáváte i zdroj?"
+          "cs": "Dodáváte i zdroj?",
+          "ro": "Furnizați și sursa?"
         },
         "a": {
           "en": "Yes. 24 V rainproof and waterproof supplies are in the same catalogue, so the bar run and the driver are sized together before shipping.",
@@ -887,7 +922,8 @@
           "ms": "Ya. Bekalan kalis hujan dan kalis air 24 V ada dalam katalog yang sama, jadi larian bar dan pemacu disaizkan bersama sebelum dihantar.",
           "nl": "Ja. 24 V spatwaterdichte en waterdichte voedingen zitten in dezelfde catalogus, zodat balklijn en driver samen worden berekend voordat er wordt verzonden.",
           "pl": "Tak. Zasilacze 24 V bryzgoodporne i wodoodporne są w tym samym katalogu, więc odcinek i zasilacz dobieramy razem przed wysyłką.",
-          "cs": "Ano. Zdroje 24 V s krytím proti dešti i vodotěsné jsou ve stejném katalogu, takže lišty a zdroj dimenzujeme společně ještě před odesláním."
+          "cs": "Ano. Zdroje 24 V s krytím proti dešti i vodotěsné jsou ve stejném katalogu, takže lišty a zdroj dimenzujeme společně ještě před odesláním.",
+          "ro": "Da. Sursele de 24 V rezistente la ploaie și etanșe sunt în același catalog, așa că traseul de bare și sursa se dimensionează împreună înainte de expediere."
         }
       }
     ]
@@ -916,7 +952,8 @@
       "ms": "Jalur & Neon LED",
       "nl": "LED-strips & neon",
       "pl": "Taśmy LED i neon",
-      "cs": "LED pásky a neon"
+      "cs": "LED pásky a neon",
+      "ro": "Benzi LED și neon flexibil"
     },
     "tagline": {
       "en": "Single colour, RGB, COB dot-free and flexible neon. IP20 to IP67.",
@@ -939,7 +976,8 @@
       "ms": "Satu warna, RGB, COB tanpa titik dan neon fleksibel. IP20 hingga IP67.",
       "nl": "Eén kleur, RGB, COB zonder puntjes en flexibele neon. IP20 tot IP67.",
       "pl": "Jednobarwne, RGB, COB bez kropek i neon giętki. IP20 do IP67.",
-      "cs": "Jednobarevné, RGB, COB bez teček a ohebný neon. IP20 až IP67."
+      "cs": "Jednobarevné, RGB, COB bez teček a ohebný neon. IP20 až IP67.",
+      "ro": "O singură culoare, RGB, COB fără puncte și neon flexibil. IP20 până la IP67."
     },
     "applications": [
       "facade-lighting",
@@ -966,7 +1004,8 @@
       "ms": "Satu warna, RGB, COB tanpa titik dan neon fleksibel, IP20 hingga IP67. Dipilih apabila cahaya itu sendiri menjadi elemen yang dilihat: lurah siling, tepi, garis luar dan huruf yang dibina dengan tiub terdedah.",
       "nl": "Eén kleur, RGB, COB zonder puntjes en flexibele neon, IP20 tot IP67. Gespecificeerd waar het licht zelf zichtbaar is: nissen, randen, contouren en letters met een zichtbare buis.",
       "pl": "Jednobarwne, RGB, COB bez kropek i neon giętki, IP20 do IP67. Wybierane wtedy, gdy światło jest widocznym elementem: wnęki, krawędzie, obrysy i litery z odkrytą rurą.",
-      "cs": "Jednobarevné, RGB, COB bez teček a ohebný neon, IP20 až IP67. Specifikuje se tam, kde je světlo samo viditelným prvkem: kapsy, hrany, obrysy a písmena stavěná z odkryté trubice."
+      "cs": "Jednobarevné, RGB, COB bez teček a ohebný neon, IP20 až IP67. Specifikuje se tam, kde je světlo samo viditelným prvkem: kapsy, hrany, obrysy a písmena stavěná z odkryté trubice.",
+      "ro": "O singură culoare, RGB, COB fără puncte și neon flexibil, IP20 până la IP67. Se specifică atunci când lumina însăși este elementul vizibil: nișe, muchii, contururi și litere construite cu tub la vedere."
     },
     "overview": {
       "en": "The range splits by what the eye sees. Standard strips go inside a box where they are never looked at directly. COB is for continuous lines that must show no dots at close range. Flexible neon is where the light is the sign, outdoors, and has to survive cleaning and weather. Cut marks, adhesive backing and connectors share the same pitch as the strip, so a run can be extended on site without soldering.",
@@ -989,7 +1028,8 @@
       "ms": "Julat ini terbahagi mengikut apa yang dilihat mata. Jalur piawai masuk ke dalam kotak dan tidak pernah dilihat terus. COB untuk garisan berterusan yang tidak boleh menampakkan titik pada jarak dekat. Neon fleksibel pula apabila cahaya itu adalah papan tandanya, di luar bangunan, dan perlu tahan dicuci serta cuaca. Tanda potong, lapisan pelekat dan penyambung berkongsi pic yang sama dengan jalur, jadi larian boleh dipanjangkan di tapak tanpa pematerian.",
       "nl": "Het bereik splitst zich naar wat het oog ziet. Standaardstrips gaan in een bak waar nooit direct naar gekeken wordt. COB is voor doorgaande lijnen die van dichtbij geen puntjes mogen tonen. Flexibele neon is waar het licht de reclame is, buiten, en tegen reiniging en weer bestand moet zijn. Knippunten, kleeflaag en connectoren delen dezelfde steek als de strip, zodat een lijn op locatie kan worden verlengd zonder soldeerbout.",
       "pl": "Zakres dzieli się według tego, co widzi oko. Taśmy standardowe idą do wnętrza kasetonu, gdzie nikt nie patrzy na nie wprost. COB jest do linii ciągłych, które z bliska nie mogą pokazywać kropek. Neon giętki to przypadek, w którym światło jest znakiem, na zewnątrz, i musi przetrwać mycie oraz pogodę. Znaczniki cięcia, klej i złącza mają ten sam podział, więc odcinek można przedłużyć na budowie bez lutowania.",
-      "cs": "Rozsah se dělí podle toho, co vidí oko. Standardní pásky jdou dovnitř skříně, kde se na ně nikdy nekouká přímo. COB je pro souvislé linie, které zblízka nesmějí ukázat tečky. Ohebný neon je tam, kde světlo je reklamou, venku, a musí přežít mytí i počasí. Značky střihu, lepicí podložka i konektory mají stejnou rozteč jako páska, takže vedení lze na stavbě prodloužit bez pájení."
+      "cs": "Rozsah se dělí podle toho, co vidí oko. Standardní pásky jdou dovnitř skříně, kde se na ně nikdy nekouká přímo. COB je pro souvislé linie, které zblízka nesmějí ukázat tečky. Ohebný neon je tam, kde světlo je reklamou, venku, a musí přežít mytí i počasí. Značky střihu, lepicí podložka i konektory mají stejnou rozteč jako páska, takže vedení lze na stavbě prodloužit bez pájení.",
+      "ro": "Gama se împarte după ce vede ochiul. Benzile standard intră într-o casetă unde nu sunt privite niciodată direct. COB este pentru linii continue care nu trebuie să arate puncte de aproape. Neonul flexibil este acolo unde lumina este reclama, afară, și trebuie să reziste la spălare și la vreme. Marcajele de tăiere, adezivul și conectorii au același pas ca banda, așa că un traseu poate fi extins pe șantier fără letcon."
     },
     "highlights": [
       {
@@ -1014,7 +1054,8 @@
           "ms": "COB tanpa titik",
           "nl": "COB zonder puntjes",
           "pl": "COB bez kropek",
-          "cs": "COB bez teček"
+          "cs": "COB bez teček",
+          "ro": "COB fără puncte"
         },
         "text": {
           "en": "A continuous phosphor layer instead of discrete chips — no dots at close viewing distance.",
@@ -1037,7 +1078,8 @@
           "ms": "Lapisan fosfor berterusan menggantikan cip berasingan — tiada titik walaupun dilihat dekat.",
           "nl": "Een doorlopende fosforlaag in plaats van losse chips: geen puntjes op korte kijkafstand.",
           "pl": "Ciągła warstwa luminoforu zamiast pojedynczych chipów — żadnych kropek z bliska.",
-          "cs": "Souvislá vrstva luminoforu místo jednotlivých čipů — z blízka žádné tečky."
+          "cs": "Souvislá vrstva luminoforu místo jednotlivých čipů — z blízka žádné tečky.",
+          "ro": "Un strat continuu de luminofor în loc de cipuri separate — fără puncte la distanță mică de privire."
         }
       },
       {
@@ -1062,7 +1104,8 @@
           "ms": "IP20 hingga IP67",
           "nl": "IP20 tot IP67",
           "pl": "IP20 do IP67",
-          "cs": "IP20 až IP67"
+          "cs": "IP20 až IP67",
+          "ro": "IP20 până la IP67"
         },
         "text": {
           "en": "Indoor coves and outdoor neon from one supplier, so colour matches across a project instead of across three vendors.",
@@ -1085,7 +1128,8 @@
           "ms": "Lurah dalam bangunan dan neon luar dari satu pembekal, jadi warna sepadan merentas projek, bukan merentas tiga vendor.",
           "nl": "Binnennissen en buitenneon bij één leverancier, zodat kleur binnen een project klopt en niet tussen drie leveranciers.",
           "pl": "Wnęki wewnętrzne i neon zewnętrzny od jednego dostawcy, więc barwa zgadza się w całym projekcie, a nie między trzema dostawcami.",
-          "cs": "Vnitřní kapsy i venkovní neon od jednoho dodavatele, takže barva ladí v rámci projektu, ne mezi třemi dodavateli."
+          "cs": "Vnitřní kapsy i venkovní neon od jednoho dodavatele, takže barva ladí v rámci projektu, ne mezi třemi dodavateli.",
+          "ro": "Nișe de interior și neon de exterior de la un singur furnizor, așa că culoarea se potrivește pe tot proiectul, nu între trei furnizori."
         }
       },
       {
@@ -1110,7 +1154,8 @@
           "ms": "Potong dan sambung di tapak",
           "nl": "Knippen en verbinden op locatie",
           "pl": "Cięcie i łączenie na budowie",
-          "cs": "Střih a spojení na stavbě"
+          "cs": "Střih a spojení na stavbě",
+          "ro": "Tai și conectezi pe șantier"
         },
         "text": {
           "en": "Cut marks and connectors share one pitch, so installers extend runs without a soldering iron.",
@@ -1133,7 +1178,8 @@
           "ms": "Tanda potong dan penyambung berkongsi satu pic, jadi pemasang boleh memanjangkan larian tanpa besi pemateri.",
           "nl": "Knippunten en connectoren delen één steek, zodat monteurs lijnen verlengen zonder soldeerbout.",
           "pl": "Znaczniki cięcia i złącza w jednym podziale, więc monter przedłuża odcinek bez lutownicy.",
-          "cs": "Značky střihu a konektory mají jednu rozteč, takže montážníci prodlužují vedení bez páječky."
+          "cs": "Značky střihu a konektory mají jednu rozteč, takže montážníci prodlužují vedení bez páječky.",
+          "ro": "Marcajele de tăiere și conectorii au un singur pas, așa că montatorii prelungesc traseele fără letcon."
         }
       },
       {
@@ -1158,7 +1204,8 @@
           "ms": "RGB dan satu warna",
           "nl": "RGB en één kleur",
           "pl": "RGB i jednobarwne",
-          "cs": "RGB i jednobarevné"
+          "cs": "RGB i jednobarevné",
+          "ro": "RGB și o singură culoare"
         },
         "text": {
           "en": "Both built on the same PCB width, so a mixed scheme uses one profile and one clip set.",
@@ -1181,7 +1228,8 @@
           "ms": "Kedua-duanya dibina atas lebar PCB yang sama, jadi skema campuran menggunakan satu profil dan satu set klip.",
           "nl": "Beide op dezelfde printbreedte, zodat een gemengd schema één profiel en één clipset gebruikt.",
           "pl": "Oba na tej samej szerokości płytki, więc mieszany układ używa jednego profilu i jednego zestawu klipsów.",
-          "cs": "Obě varianty na stejné šířce desky, takže smíšené schéma použije jeden profil a jednu sadu klipů."
+          "cs": "Obě varianty na stejné šířce desky, takže smíšené schéma použije jeden profil a jednu sadu klipů.",
+          "ro": "Ambele pe aceeași lățime de placă, așa că o schemă mixtă folosește un singur profil și un singur set de cleme."
         }
       }
     ],
@@ -1213,7 +1261,8 @@
           "ms": "COB atau jalur piawai untuk lurah siling?",
           "nl": "COB of standaardstrip voor een nis?",
           "pl": "COB czy taśma standardowa do wnęki?",
-          "cs": "COB, nebo standardní páska do kapsy?"
+          "cs": "COB, nebo standardní páska do kapsy?",
+          "ro": "COB sau bandă standard pentru o nișă?"
         },
         "a": {
           "en": "If the cove is deep enough that you only see reflected light, standard strip is the cheaper choice. If the strip face is visible, use COB — dots are the first thing a client notices.",
@@ -1236,7 +1285,8 @@
           "ms": "Jika lurah cukup dalam sehingga anda hanya nampak cahaya pantulan, jalur piawai lebih murah. Jika muka jalur kelihatan, guna COB — titik ialah perkara pertama yang pelanggan perasan.",
           "nl": "Is de nis zo diep dat u alleen gereflecteerd licht ziet, dan is standaardstrip de goedkopere keuze. Is het stripoppervlak zichtbaar, neem COB — puntjes zijn het eerste dat een klant opvalt.",
           "pl": "Jeśli wnęka jest dość głęboka i widzisz tylko odbite światło, taśma standardowa jest tańszym wyborem. Jeśli lico taśmy jest widoczne, użyj COB — kropki klient zauważa pierwsze.",
-          "cs": "Pokud je kapsa dost hluboká a vidíte jen odražené světlo, standardní páska je levnější volba. Když je plocha pásky vidět, vezměte COB — tečky si klient všimne první."
+          "cs": "Pokud je kapsa dost hluboká a vidíte jen odražené světlo, standardní páska je levnější volba. Když je plocha pásky vidět, vezměte COB — tečky si klient všimne první.",
+          "ro": "Dacă nișa este destul de adâncă încât vezi doar lumină reflectată, banda standard este alegerea mai ieftină. Dacă fața benzii se vede, folosește COB — punctele sunt primul lucru pe care îl observă clientul."
         }
       },
       {
@@ -1261,7 +1311,8 @@
           "ms": "Bolehkah neon fleksibel dibengkokkan di tapak?",
           "nl": "Kan flexibele neon op locatie worden gebogen?",
           "pl": "Czy neon giętki można zginać na budowie?",
-          "cs": "Lze ohebný neon ohýbat na stavbě?"
+          "cs": "Lze ohebný neon ohýbat na stavbě?",
+          "ro": "Se poate îndoi neonul flexibil pe șantier?"
         },
         "a": {
           "en": "It bends in one plane down to the radius on the datasheet. Tight corners are better made with a moulded corner piece than forced.",
@@ -1284,7 +1335,8 @@
           "ms": "Ia boleh dibengkokkan dalam satu satah hingga jejari pada helaian data. Sudut tajam lebih baik dibuat dengan kepingan sudut acuan daripada dipaksa.",
           "nl": "Hij buigt in één vlak tot de radius uit de datasheet. Krappe hoeken kunt u beter met een gegoten hoekstuk maken dan forceren.",
           "pl": "Gnie się w jednej płaszczyźnie do promienia podanego w karcie. Ciasne narożniki lepiej zrobić formowanym narożnikiem niż na siłę.",
-          "cs": "Ohýbá se v jedné rovině až do poloměru z datového listu. Ostré rohy je lepší řešit lisovaným rohovým dílem než silou."
+          "cs": "Ohýbá se v jedné rovině až do poloměru z datového listu. Ostré rohy je lepší řešit lisovaným rohovým dílem než silou.",
+          "ro": "Se îndoaie într-un singur plan până la raza din fișa tehnică. Colțurile strânse se fac mai bine cu o piesă de colț turnată decât forțat."
         }
       },
       {
@@ -1309,7 +1361,8 @@
           "ms": "Adakah IP67 boleh ditenggelami?",
           "nl": "Is IP67 onderwater te gebruiken?",
           "pl": "Czy IP67 oznacza zanurzenie?",
-          "cs": "Je IP67 určeno k ponoření?"
+          "cs": "Je IP67 určeno k ponoření?",
+          "ro": "Este IP67 bun pentru imersie?"
         },
         "a": {
           "en": "IP67 survives temporary immersion. For permanent underwater use, specify IP68 and tell us the depth so the seal is chosen for it.",
@@ -1332,7 +1385,8 @@
           "ms": "IP67 tahan rendaman sementara. Untuk kegunaan kekal di bawah air, tetapkan IP68 dan beritahu kedalaman supaya kedap dipilih untuknya.",
           "nl": "IP67 doorstaat tijdelijke onderdompeling. Voor permanent onderwatergebruik specificeren we IP68 en geeft u de diepte door, zodat de afdichting daarop wordt gekozen.",
           "pl": "IP67 wytrzymuje zanurzenie chwilowe. Do stałej pracy pod wodą wybierz IP68 i podaj głębokość, żeby uszczelnienie było dobrane do niej.",
-          "cs": "IP67 zvládne krátkodobé ponoření. Pro trvalé použití pod vodou specifikujte IP68 a sdělte hloubku, aby se těsnění volilo pro ni."
+          "cs": "IP67 zvládne krátkodobé ponoření. Pro trvalé použití pod vodou specifikujte IP68 a sdělte hloubku, aby se těsnění volilo pro ni.",
+          "ro": "IP67 rezistă la imersie temporară. Pentru utilizare permanentă sub apă, specifică IP68 și spune-ne adâncimea, ca etanșarea să fie aleasă pentru ea."
         }
       }
     ]
@@ -1361,7 +1415,8 @@
       "ms": "Bekalan Kuasa",
       "nl": "Voedingen",
       "pl": "Zasilacze",
-      "cs": "Napájecí zdroje"
+      "cs": "Napájecí zdroje",
+      "ro": "Surse de alimentare"
     },
     "tagline": {
       "en": "Waterproof, rainproof and box-type drivers. 12V/24V, 300–400 W.",
@@ -1384,7 +1439,8 @@
       "ms": "Pemacu kalis air, kalis hujan dan jenis kotak. 12V/24V, 300–400 W.",
       "nl": "Waterdichte, spatwaterdichte en kastuitvoeringen. 12V/24V, 300–400 W.",
       "pl": "Wodoodporne, bryzgoodporne i w obudowie. 12 V/24 V, 300–400 W.",
-      "cs": "Vodotěsné, proti dešti i skříňové zdroje. 12/24 V, 300–400 W."
+      "cs": "Vodotěsné, proti dešti i skříňové zdroje. 12/24 V, 300–400 W.",
+      "ro": "Surse etanșe, rezistente la ploaie și tip cutie. 12V/24V, 300–400 W."
     },
     "applications": [
       "channel-letters",
@@ -1411,7 +1467,8 @@
       "ms": "Pemacu kalis air, kalis hujan dan jenis kotak pada 12 V dan 24 V, 300 W hingga 400 W. Dibekalkan sebagai sebahagian daripada sistem yang sama dengan modul, jadi beban dikira sebelum pesanan dihantar, bukan selepas berlaku kegagalan.",
       "nl": "Waterdichte, spatwaterdichte en kastuitvoeringen op 12 V en 24 V, 300 W tot 400 W. Geleverd als deel van hetzelfde systeem als de modules, zodat de belasting wordt berekend voordat de order vertrekt en niet na een uitval.",
       "pl": "Zasilacze wodoodporne, bryzgoodporne i w obudowie, 12 V i 24 V, od 300 W do 400 W. Dostarczane jako część tego samego systemu co moduły, więc obciążenie liczymy przed wysyłką, a nie po awarii.",
-      "cs": "Vodotěsné, dešťi odolné i skříňové zdroje na 12 V a 24 V, od 300 W do 400 W. Dodáváme je jako součást stejného systému jako moduly, takže zátěž se spočítá před odesláním objednávky, ne po poruše."
+      "cs": "Vodotěsné, dešťi odolné i skříňové zdroje na 12 V a 24 V, od 300 W do 400 W. Dodáváme je jako součást stejného systému jako moduly, takže zátěž se spočítá před odesláním objednávky, ne po poruše.",
+      "ro": "Surse etanșe, rezistente la ploaie și tip cutie, la 12 V și 24 V, de la 300 W la 400 W. Se livrează ca parte a aceluiași sistem cu modulele, așa că sarcina este calculată înainte de expediere, nu după o defecțiune."
     },
     "overview": {
       "en": "Three housings for three installation realities: fully potted for exterior signs where rain hits the housing directly, rainproof for sheltered canopies, and ventilated box type for plant rooms where heat has somewhere to go. Output is constant voltage. Because the driver and the module come from one supplier, a warranty claim cannot be passed between two companies.",
@@ -1434,7 +1491,8 @@
       "ms": "Tiga selongsong untuk tiga realiti pemasangan: disaluti sepenuhnya untuk papan tanda luar yang terkena hujan terus, kalis hujan untuk kanopi berlindung, dan jenis kotak berventilasi untuk bilik utiliti yang ada tempat haba keluar. Output ialah voltan tetap. Kerana pemacu dan modul datang dari satu pembekal, tuntutan waranti tidak boleh dilempar antara dua syarikat.",
       "nl": "Drie behuizingen voor drie installatierealiteiten: volledig volgegoten voor buitenreclame waar regen de behuizing direct raakt, spatwaterdicht onder een luifel, en geventileerde kastuitvoering voor technische ruimtes waar warmte weg kan. De uitgang is constante spanning. Omdat driver en module bij één leverancier vandaan komen, kan een garantieclaim niet tussen twee bedrijven heen en weer worden geschoven.",
       "pl": "Trzy obudowy dla trzech realiów montażu: w pełni zalana do znaków zewnętrznych, gdzie deszcz pada wprost na obudowę; bryzgoodporna pod zadaszeniem; i wentylowana skrzynkowa do pomieszczeń technicznych, gdzie ciepło ma gdzie ujść. Wyjście jest stałonapięciowe. Ponieważ driver i moduł pochodzą od jednego dostawcy, roszczenie gwarancyjne nie jest przerzucane między dwiema firmami.",
-      "cs": "Tři korpusy pro tři instalační reality: plně zalitý pro venkovní reklamy, kde déšť dopadá přímo na korpus, odolný dešti pro kryté přístřešky a větraný skříňový pro technické místnosti, kde má teplo kam odejít. Výstup je konstantní napětí. Protože zdroj i modul pocházejí od jednoho dodavatele, reklamaci nelze přehazovat mezi dvěma firmami."
+      "cs": "Tři korpusy pro tři instalační reality: plně zalitý pro venkovní reklamy, kde déšť dopadá přímo na korpus, odolný dešti pro kryté přístřešky a větraný skříňový pro technické místnosti, kde má teplo kam odejít. Výstup je konstantní napětí. Protože zdroj i modul pocházejí od jednoho dodavatele, reklamaci nelze přehazovat mezi dvěma firmami.",
+      "ro": "Trei carcase pentru trei realități de montaj: complet capsată pentru reclamele exterioare bătute direct de ploaie, rezistentă la ploaie pentru copertine adăpostite și tip cutie ventilată pentru încăperi tehnice unde căldura are unde să plece. Ieșirea este în tensiune constantă. Pentru că sursa și modulul vin de la un singur furnizor, o reclamație de garanție nu poate fi pasată între două firme."
     },
     "highlights": [
       {
@@ -1459,7 +1517,8 @@
           "ms": "300–400 W",
           "nl": "300–400 W",
           "pl": "300–400 W",
-          "cs": "300–400 W"
+          "cs": "300–400 W",
+          "ro": "300–400 W"
         },
         "text": {
           "en": "One supply carries a full sign face, reducing driver count and the junction boxes that go with them.",
@@ -1482,7 +1541,8 @@
           "ms": "Satu bekalan menampung satu muka papan tanda penuh, mengurangkan bilangan pemacu dan kotak simpangnya.",
           "nl": "Eén voeding draagt een compleet reclamevlak, wat het aantal drivers en bijbehorende lasdozen verlaagt.",
           "pl": "Jeden zasilacz obsługuje całe lico znaku, co zmniejsza liczbę driverów i towarzyszących im puszek.",
-          "cs": "Jeden zdroj uživí celé čelo reklamy — méně zdrojů a méně spojovacích krabic."
+          "cs": "Jeden zdroj uživí celé čelo reklamy — méně zdrojů a méně spojovacích krabic.",
+          "ro": "O sursă duce o față întreagă de reclamă, reducând numărul de surse și cutiile de derivație aferente."
         }
       },
       {
@@ -1507,7 +1567,8 @@
           "ms": "12 V dan 24 V",
           "nl": "12 V en 24 V",
           "pl": "12 V i 24 V",
-          "cs": "12 V i 24 V"
+          "cs": "12 V i 24 V",
+          "ro": "12 V și 24 V"
         },
         "text": {
           "en": "Match the module voltage exactly. 24 V halves the current for the same wattage on long runs.",
@@ -1530,7 +1591,8 @@
           "ms": "Padankan voltan modul dengan tepat. 24 V memotong separuh arus untuk watt yang sama pada larian panjang.",
           "nl": "Kies exact de module-spanning. 24 V halveert de stroom bij hetzelfde vermogen op lange lijnen.",
           "pl": "Napięcie dopasowane dokładnie do modułu. 24 V zmniejsza prąd o połowę przy tej samej mocy na długich odcinkach.",
-          "cs": "Přesné sladění s napětím modulů. 24 V půlí proud při stejném příkonu na dlouhém vedení."
+          "cs": "Přesné sladění s napětím modulů. 24 V půlí proud při stejném příkonu na dlouhém vedení.",
+          "ro": "Potrivește exact tensiunea modulelor. 24 V înjumătățește curentul la aceeași putere pe traseele lungi."
         }
       },
       {
@@ -1555,7 +1617,8 @@
           "ms": "Tiga selongsong",
           "nl": "Drie behuizingen",
           "pl": "Trzy obudowy",
-          "cs": "Tři korpusy"
+          "cs": "Tři korpusy",
+          "ro": "Trei carcase"
         },
         "text": {
           "en": "Potted, rainproof and box type for exterior, canopy and plant-room installation.",
@@ -1578,7 +1641,8 @@
           "ms": "Disaluti, kalis hujan dan jenis kotak untuk pemasangan luar, kanopi dan bilik utiliti.",
           "nl": "Volgegoten, spatwaterdicht en kastuitvoering voor montage buiten, onder een luifel of in een technische ruimte.",
           "pl": "Zalana, bryzgoodporna i skrzynkowa — do montażu zewnętrznego, pod zadaszeniem i w pomieszczeniu technicznym.",
-          "cs": "Zalitý, proti dešti a skříňový pro venkovní montáž, přístřešek i technickou místnost."
+          "cs": "Zalitý, proti dešti a skříňový pro venkovní montáž, přístřešek i technickou místnost.",
+          "ro": "Capsată, rezistentă la ploaie și tip cutie pentru exterior, copertină și încăpere tehnică."
         }
       },
       {
@@ -1603,7 +1667,8 @@
           "ms": "Saiz mengikut beban",
           "nl": "Berekend op de belasting",
           "pl": "Dobierany do obciążenia",
-          "cs": "Dimenzováno na zátěž"
+          "cs": "Dimenzováno na zátěž",
+          "ro": "Dimensionate pe sarcină"
         },
         "text": {
           "en": "We size the driver against the actual module count and leave headroom for inrush at switch-on.",
@@ -1626,7 +1691,8 @@
           "ms": "Kami saizkan pemacu mengikut bilangan modul sebenar dan tinggalkan ruang untuk arus masuk semasa dihidupkan.",
           "nl": "Wij dimensioneren de driver op het werkelijke aantal modules en houden ruimte voor inschakelstroom.",
           "pl": "Zasilacz dobieramy do faktycznej liczby modułów i zostawiamy zapas na prąd załączenia.",
-          "cs": "Zdroj počítáme podle skutečného počtu modulů a necháváme rezervu na náběhový proud při zapnutí."
+          "cs": "Zdroj počítáme podle skutečného počtu modulů a necháváme rezervu na náběhový proud při zapnutí.",
+          "ro": "Dimensionăm sursa pe numărul real de module și lăsăm rezervă pentru curentul de pornire."
         }
       }
     ],
@@ -1658,7 +1724,8 @@
           "ms": "Berapa banyak ruang lebih yang perlu saya tinggalkan?",
           "nl": "Hoeveel marge moet ik aanhouden?",
           "pl": "Ile zapasu zostawić?",
-          "cs": "Jakou rezervu nechat?"
+          "cs": "Jakou rezervu nechat?",
+          "ro": "Câtă rezervă să las?"
         },
         "a": {
           "en": "Plan for about 20 % above the connected load. Drivers dislike running at 100 % in a closed box, and inrush on switch-on is higher than the steady figure.",
@@ -1681,7 +1748,8 @@
           "ms": "Rancang kira-kira 20 % melebihi beban bersambung. Pemacu tidak suka berjalan pada 100 % dalam kotak tertutup, dan arus masuk semasa dihidupkan lebih tinggi daripada angka mantap.",
           "nl": "Reken op ongeveer 20 % boven de aangesloten belasting. Drivers draaien niet graag op 100 % in een gesloten kast, en de inschakelstroom ligt hoger dan de stationaire waarde.",
           "pl": "Planuj około 20 % powyżej podłączonego obciążenia. Zasilacze nie lubią pracy na 100 % w zamkniętej skrzynce, a prąd załączenia jest wyższy od wartości ustalonej.",
-          "cs": "Počítejte zhruba 20 % nad připojenou zátěží. Zdroje nerady běží na 100 % v uzavřené skříni a náběhový proud při zapnutí je vyšší než ustálený."
+          "cs": "Počítejte zhruba 20 % nad připojenou zátěží. Zdroje nerady běží na 100 % v uzavřené skříni a náběhový proud při zapnutí je vyšší než ustálený.",
+          "ro": "Planifică aproximativ 20 % peste sarcina conectată. Surselor nu le place să lucreze la 100 % într-o casetă închisă, iar curentul de pornire este mai mare decât cel de regim."
         }
       },
       {
@@ -1706,7 +1774,8 @@
           "ms": "Kalis air atau kalis hujan?",
           "nl": "Waterdicht of spatwaterdicht?",
           "pl": "Wodoodporny czy bryzgoodporny?",
-          "cs": "Vodotěsný, nebo proti dešti?"
+          "cs": "Vodotěsný, nebo proti dešti?",
+          "ro": "Etanșă sau rezistentă la ploaie?"
         },
         "a": {
           "en": "Waterproof where rain can hit the housing directly. Rainproof only under a canopy — the difference is the gasket and the potted output.",
@@ -1729,7 +1798,8 @@
           "ms": "Kalis air apabila hujan boleh terkena selongsong terus. Kalis hujan hanya di bawah kanopi — bezanya pada gasket dan output yang disaluti.",
           "nl": "Waterdicht waar regen de behuizing direct kan raken. Spatwaterdicht alleen onder een luifel — het verschil zit in de pakking en de volgegoten uitgang.",
           "pl": "Wodoodporny tam, gdzie deszcz może padać wprost na obudowę. Bryzgoodporny tylko pod zadaszeniem — różnica jest w uszczelce i zalanych wyjściach.",
-          "cs": "Vodotěsný tam, kde déšť může dopadnout přímo na korpus. Proti dešti jen pod přístřešek — rozdíl je v těsnění a zalitém výstupu."
+          "cs": "Vodotěsný tam, kde déšť může dopadnout přímo na korpus. Proti dešti jen pod přístřešek — rozdíl je v těsnění a zalitém výstupu.",
+          "ro": "Etanșă acolo unde ploaia poate lovi direct carcasa. Rezistentă la ploaie doar sub copertină — diferența este garnitura și ieșirea capsată."
         }
       },
       {
@@ -1754,7 +1824,8 @@
           "ms": "Bolehkah saya guna unit 220 V di pasaran 110 V?",
           "nl": "Kan ik een 220 V-unit in een 110 V-markt gebruiken?",
           "pl": "Czy mogę użyć wersji 220 V na rynku 110 V?",
-          "cs": "Mohu použít jednotku 220 V na trhu se 110 V?"
+          "cs": "Mohu použít jednotku 220 V na trhu se 110 V?",
+          "ro": "Pot folosi o unitate de 220 V într-o piață de 110 V?"
         },
         "a": {
           "en": "No. Input voltage is fixed at order time and cannot be converted in the field, so state the destination market when you request the quotation.",
@@ -1777,7 +1848,8 @@
           "ms": "Tidak. Voltan masukan ditetapkan semasa pesanan dan tidak boleh ditukar di tapak, jadi nyatakan pasaran destinasi semasa meminta sebut harga.",
           "nl": "Nee. De ingangsspanning staat bij bestelling vast en is in het veld niet om te bouwen; noem daarom de bestemmingsmarkt bij de offerteaanvraag.",
           "pl": "Nie. Napięcie wejściowe ustalamy przy zamówieniu i nie da się go zmienić w terenie, więc podaj rynek docelowy, prosząc o wycenę.",
-          "cs": "Ne. Vstupní napětí se určuje při objednávce a v terénu se přepojit nedá, proto při poptávce uveďte cílový trh."
+          "cs": "Ne. Vstupní napětí se určuje při objednávce a v terénu se přepojit nedá, proto při poptávce uveďte cílový trh.",
+          "ro": "Nu. Tensiunea de intrare este fixată la comandă și nu poate fi convertită pe teren, așa că declară piața de destinație când ceri oferta."
         }
       }
     ]
@@ -1806,7 +1878,8 @@
       "ms": "Kanta & Aksesori",
       "nl": "Lenzen & toebehoren",
       "pl": "Soczewki i akcesoria",
-      "cs": "Optika a příslušenství"
+      "cs": "Optika a příslušenství",
+      "ro": "Lentile și accesorii"
     },
     "tagline": {
       "en": "Optical lenses moulded in-house, plus harnesses, adhesive backing and mounting kits.",
@@ -1829,7 +1902,8 @@
       "ms": "Kanta optik diawalkan sendiri, serta berkas wayar, lapisan pelekat dan kit pemasangan.",
       "nl": "Optische lenzen in eigen huis gegoten, plus kabelbomen, kleeflaag en montagesets.",
       "pl": "Soczewki optyczne formowane u nas, plus wiązki przewodów, klej dwustronny i zestawy montażowe.",
-      "cs": "Optické čočky lisované u nás, plus kabelové svazky, lepicí podložky a montážní sady."
+      "cs": "Optické čočky lisované u nás, plus kabelové svazky, lepicí podložky a montážní sady.",
+      "ro": "Lentile optice turnate în interior, plus cablaje, adeziv și kituri de montaj."
     },
     "applications": [
       "channel-letters"
@@ -1855,7 +1929,8 @@
       "ms": "Kanta optik diawalkan sendiri, serta berkas wayar, lapisan pelekat dan kit pemasangan. Inilah bahagian yang menentukan sama ada modul kelihatan sebagai komponen atau sebagai lampu siap.",
       "nl": "Optische lenzen in eigen huis gegoten, plus kabelbomen, kleeflaag en montagesets. Dit zijn de onderdelen die bepalen of een module als component of als afgewerkt licht leest.",
       "pl": "Soczewki optyczne formowane u nas, plus wiązki przewodów, klej dwustronny i zestawy montażowe. To te części, które decydują, czy moduł czyta się jako podzespół, czy jako gotowe światło.",
-      "cs": "Optické čočky lisované u nás, plus kabelové svazky, lepicí podložky a montážní sady. Právě tyto díly rozhodují, zda modul působí jako komponenta, nebo jako hotové světlo."
+      "cs": "Optické čočky lisované u nás, plus kabelové svazky, lepicí podložky a montážní sady. Právě tyto díly rozhodují, zda modul působí jako komponenta, nebo jako hotové světlo.",
+      "ro": "Lentile optice turnate în interior, plus cablaje, adeziv și kituri de montaj. Acestea sunt piesele care decid dacă un modul se citește ca o componentă sau ca o lumină finită."
     },
     "overview": {
       "en": "A lens is designed around the chip, not around a catalogue number: beam angle, uniformity and the cut-off at the edge of a letter face are all set by the profile. Because the mould is ours, a custom angle is a tooling decision rather than a sourcing project. Harnesses, connectors, double-sided backing and clip sets come from the same building, so a kit arrives complete and nobody stops the line for a missing bracket.",
@@ -1878,7 +1953,8 @@
       "ms": "Kanta direka mengelilingi cip, bukan nombor katalog: sudut pancaran, kesekataan dan potongan di tepi muka huruf semuanya ditentukan oleh profil. Kerana acuan itu milik kami, sudut tersuai ialah keputusan perkakasan, bukan projek mendapatkan pembekal. Berkas wayar, penyambung, lapisan dua belah dan set klip datang dari bangunan yang sama, jadi kit tiba lengkap dan tiada siapa menghentikan barisan kerana pendakap hilang.",
       "nl": "Een lens wordt rond de chip ontworpen, niet rond een catalogusnummer: bundelhoek, gelijkmatigheid en de afval aan de rand van een lettervlak worden alle door het profiel bepaald. Omdat de matrijs van ons is, is een afwijkende hoek een gereedschapsbeslissing en geen inkooptraject. Kabelbomen, connectoren, dubbelzijdige kleeflaag en clipsets komen uit hetzelfde gebouw, zodat een set compleet aankomt en niemand de lijn stopt voor een ontbrekend beugeltje.",
       "pl": "Soczewkę projektuje się pod chip, a nie pod numer katalogowy: kąt świecenia, równomierność i odcięcie na krawędzi lica litery wynikają z profilu. Ponieważ forma jest nasza, nietypowy kąt to decyzja oprzyrządowania, a nie projekt zakupowy. Wiązki, złącza, klej dwustronny i zestawy klipsów wychodzą z tego samego budynku, więc zestaw przychodzi kompletny i nikt nie zatrzymuje linii z powodu brakującego wspornika.",
-      "cs": "Čočka se navrhuje kolem čipu, ne kolem katalogového čísla: vyzařovací úhel, rovnoměrnost i odříznutí na okraji čela písmene určuje profil. Protože forma je naše, jiný úhel je rozhodnutí o nástroji, ne nákupní projekt. Svazky, konektory, oboustranné lepicí podložky i sady klipů pocházejí ze stejné haly, takže sada dorazí kompletní a nikdo nezastaví linku kvůli chybějícímu držáku."
+      "cs": "Čočka se navrhuje kolem čipu, ne kolem katalogového čísla: vyzařovací úhel, rovnoměrnost i odříznutí na okraji čela písmene určuje profil. Protože forma je naše, jiný úhel je rozhodnutí o nástroji, ne nákupní projekt. Svazky, konektory, oboustranné lepicí podložky i sady klipů pocházejí ze stejné haly, takže sada dorazí kompletní a nikdo nezastaví linku kvůli chybějícímu držáku.",
+      "ro": "O lentilă este proiectată în jurul cipului, nu al unui număr de catalog: unghiul, uniformitatea și tăierea la marginea feței literei sunt date de profil. Pentru că matrița este a noastră, un unghi personalizat este o decizie de sculă, nu un proiect de aprovizionare. Cablajele, conectorii, adezivul dublu și seturile de cleme vin din aceeași hală, așa că un kit ajunge complet și nimeni nu oprește linia."
     },
     "highlights": [
       {
@@ -1903,7 +1979,8 @@
           "ms": "Acuan sendiri",
           "nl": "Eigen matrijzen",
           "pl": "Własne formy",
-          "cs": "Vlastní formy"
+          "cs": "Vlastní formy",
+          "ro": "Matrițe proprii"
         },
         "text": {
           "en": "A beam angle change is a mould change here, not a supplier negotiation.",
@@ -1926,7 +2003,8 @@
           "ms": "Perubahan sudut pancaran di sini ialah perubahan acuan, bukan rundingan dengan pembekal.",
           "nl": "Een andere bundelhoek is hier een matrijsaanpassing, geen onderhandeling met een leverancier.",
           "pl": "Zmiana kąta świecenia to u nas zmiana formy, a nie negocjacja z dostawcą.",
-          "cs": "Změna vyzařovacího úhlu je tady změnou formy, ne vyjednáváním s dodavatelem."
+          "cs": "Změna vyzařovacího úhlu je tady změnou formy, ne vyjednáváním s dodavatelem.",
+          "ro": "Schimbarea unghiului este aici o schimbare de matriță, nu o negociere cu furnizorul."
         }
       },
       {
@@ -1951,7 +2029,8 @@
           "ms": "Kit lengkap",
           "nl": "Complete set",
           "pl": "Kompletny zestaw",
-          "cs": "Kompletní sada"
+          "cs": "Kompletní sada",
+          "ro": "Kit complet"
         },
         "text": {
           "en": "Lens, harness, backing and clips ship together — no missing part on the assembly line.",
@@ -1974,7 +2053,8 @@
           "ms": "Kanta, berkas wayar, lapisan pelekat dan klip dihantar bersama — tiada bahagian hilang di barisan pemasangan.",
           "nl": "Lens, kabelboom, kleeflaag en clips gaan samen op transport — geen ontbrekend onderdeel op de montagelijn.",
           "pl": "Soczewka, wiązka, klej i klipsy idą razem — żadnej brakującej części na linii montażowej.",
-          "cs": "Optika, svazek, podložka i klipy jdou společně — žádný chybějící díl na lince."
+          "cs": "Optika, svazek, podložka i klipy jdou společně — žádný chybějící díl na lince.",
+          "ro": "Lentilă, cablaj, adeziv și cleme pleacă împreună — nicio piesă lipsă pe linia de montaj."
         }
       },
       {
@@ -1999,7 +2079,8 @@
           "ms": "Sekata di tepi",
           "nl": "Gelijkmatig aan de rand",
           "pl": "Równomierność przy krawędzi",
-          "cs": "Rovnoměrnost na okraji"
+          "cs": "Rovnoměrnost na okraji",
+          "ro": "Uniformitate la margine"
         },
         "text": {
           "en": "Profiles tuned for letter faces, where the fall-off at the return is what the eye catches first.",
@@ -2022,7 +2103,8 @@
           "ms": "Profil ditala untuk muka huruf, di mana susutan pada dinding tepi ialah perkara pertama yang ditangkap mata.",
           "nl": "Profielen afgestemd op lettervlakken, waar de afval bij de zijkant is wat het oog het eerst ziet.",
           "pl": "Profile strojone pod lica liter, gdzie spadek przy powrocie oko łapie najpierw.",
-          "cs": "Profily laděné pro čela písmen, kde oko nejdřív zachytí pokles u bočnice."
+          "cs": "Profily laděné pro čela písmen, kde oko nejdřív zachytí pokles u bočnice.",
+          "ro": "Profiluri reglate pentru fețele literelor, unde căderea spre boșnică este ce prinde ochiul primul."
         }
       },
       {
@@ -2047,7 +2129,8 @@
           "ms": "Sudut tersuai",
           "nl": "Hoek op maat",
           "pl": "Nietypowy kąt",
-          "cs": "Zakázkový úhel"
+          "cs": "Zakázkový úhel",
+          "ro": "Unghi personalizat"
         },
         "text": {
           "en": "From a drawing to a sample without leaving the factory.",
@@ -2070,7 +2153,8 @@
           "ms": "Dari lukisan hingga sampel tanpa keluar dari kilang.",
           "nl": "Van tekening naar sample zonder de fabriek te verlaten.",
           "pl": "Od rysunku do próbki bez wychodzenia z fabryki.",
-          "cs": "Od výkresu ke vzorku, aniž bychom opustili výrobu."
+          "cs": "Od výkresu ke vzorku, aniž bychom opustili výrobu.",
+          "ro": "De la desen la mostră fără să ieși din fabrică."
         }
       }
     ],
@@ -2102,7 +2186,8 @@
           "ms": "Bolehkah anda padankan kanta dengan modul sedia ada kami?",
           "nl": "Kunnen jullie een lens op onze bestaande module afstemmen?",
           "pl": "Czy dopasujecie soczewkę do naszego modułu?",
-          "cs": "Dokážete sladit optiku s naším stávajícím modulem?"
+          "cs": "Dokážete sladit optiku s naším stávajícím modulem?",
+          "ro": "Puteți potrivi o lentilă la modulul nostru existent?"
         },
         "a": {
           "en": "Send the module footprint and the chip position. If an existing mould is close we adjust the profile; if not, we quote a new tool.",
@@ -2125,7 +2210,8 @@
           "ms": "Hantar tapak modul dan kedudukan cip. Jika acuan sedia ada hampir, kami laraskan profil; jika tidak, kami sebut harga acuan baharu.",
           "nl": "Stuur de footprint van de module en de positie van de chip. Ligt een bestaande matrijs dichtbij, dan passen we het profiel aan; zo niet, dan offreren we een nieuwe matrijs.",
           "pl": "Prześlij obrys modułu i położenie chipa. Jeśli istniejąca forma jest blisko, korygujemy profil; jeśli nie, wyceniamy nową formę.",
-          "cs": "Pošlete půdorys modulu a polohu čipu. Pokud je některá forma blízko, upravíme profil; pokud ne, naceníme nový nástroj."
+          "cs": "Pošlete půdorys modulu a polohu čipu. Pokud je některá forma blízko, upravíme profil; pokud ne, naceníme nový nástroj.",
+          "ro": "Trimite amprenta modulului și poziția cipului. Dacă o matriță existentă este apropiată, ajustăm profilul; dacă nu, cotăm o sculă nouă."
         }
       },
       {
@@ -2150,7 +2236,8 @@
           "ms": "Adakah anda menjual kanta sahaja?",
           "nl": "Verkopen jullie lenzen los?",
           "pl": "Czy sprzedajecie soczewki osobno?",
-          "cs": "Prodáváte optiku samostatně?"
+          "cs": "Prodáváte optiku samostatně?",
+          "ro": "Vindeți lentile separat?"
         },
         "a": {
           "en": "Yes, as spares or to customers who assemble elsewhere. A minimum quantity applies because they are moulded in runs.",
@@ -2173,7 +2260,8 @@
           "ms": "Ya, sebagai alat ganti atau kepada pelanggan yang memasang di tempat lain. Kuantiti minimum dikenakan kerana ia diawalkan dalam kelompok.",
           "nl": "Ja, als reserveonderdeel of aan klanten die elders assembleren. Er geldt een minimumaantal omdat ze in series worden gegoten.",
           "pl": "Tak, jako części zamienne lub klientom, którzy montują gdzie indziej. Obowiązuje minimum, bo formujemy je seriami.",
-          "cs": "Ano, jako náhradní díl i zákazníkům, kteří montují jinde. Platí minimální množství, protože se lisuje v dávkách."
+          "cs": "Ano, jako náhradní díl i zákazníkům, kteří montují jinde. Platí minimální množství, protože se lisuje v dávkách.",
+          "ro": "Da, ca piese de schimb sau către clienți care montează în altă parte. Se aplică o cantitate minimă, pentru că se turnă în serii."
         }
       },
       {
@@ -2198,7 +2286,8 @@
           "ms": "Berapa lama kanta baharu diambil?",
           "nl": "Hoe lang duurt een nieuwe lens?",
           "pl": "Ile trwa nowa soczewka?",
-          "cs": "Jak dlouho trvá nová optika?"
+          "cs": "Jak dlouho trvá nová optika?",
+          "ro": "Cât durează o lentilă nouă?"
         },
         "a": {
           "en": "A new mould is quoted with its own sample schedule — it runs longer than a production order and is priced as tooling, separately from the parts.",
@@ -2221,7 +2310,8 @@
           "ms": "Acuan baharu disebut harga dengan jadual sampelnya sendiri — ia lebih lama daripada pesanan pengeluaran dan dikira sebagai perkakasan, berasingan daripada bahagian.",
           "nl": "Een nieuwe matrijs wordt met eigen sampleplanning geoffreerd — dat duurt langer dan een productieorder en wordt als gereedschap geprijsd, los van de onderdelen.",
           "pl": "Nowa forma ma własny harmonogram próbek — trwa dłużej niż zamówienie produkcyjne i jest wyceniana jako oprzyrządowanie, osobno od części.",
-          "cs": "Nová forma se cení s vlastním harmonogramem vzorků — běží déle než produkční objednávka a účtuje se jako nástroj, odděleně od dílů."
+          "cs": "Nová forma se cení s vlastním harmonogramem vzorků — běží déle než produkční objednávka a účtuje se jako nástroj, odděleně od dílů.",
+          "ro": "O matriță nouă se cotă cu propriul calendar de mostre — durează mai mult decât o comandă de producție și se prețuiește ca sculă, separat de piese."
         }
       }
     ]
@@ -2250,7 +2340,8 @@
       "ms": "OEM / ODM Tersuai",
       "nl": "OEM / ODM op maat",
       "pl": "OEM / ODM na zamówienie",
-      "cs": "Zakázkové OEM / ODM"
+      "cs": "Zakázkové OEM / ODM",
+      "ro": "OEM / ODM personalizat"
     },
     "tagline": {
       "en": "Private label silkscreen, custom CCT and wattage, bespoke packaging.",
@@ -2273,7 +2364,8 @@
       "ms": "Cetakan label sendiri, CCT dan watt tersuai, pembungkusan mengikut permintaan.",
       "nl": "Zeefdruk onder eigen merk, eigen CCT en wattage, verpakking op maat.",
       "pl": "Nadruk private label, barwa i moc na zamówienie, opakowanie dedykowane.",
-      "cs": "Sítotisk s vaší značkou, vlastní CCT a příkon, vlastní obal."
+      "cs": "Sítotisk s vaší značkou, vlastní CCT a příkon, vlastní obal.",
+      "ro": "Serigrafie cu marcă proprie, CCT și putere personalizate, ambalaj dedicat."
     },
     "applications": [
       "channel-letters",
@@ -2300,7 +2392,8 @@
       "ms": "Cetakan label sendiri, CCT dan watt tersuai, pembungkusan mengikut permintaan. Untuk pengedar dan syarikat papan tanda yang mahu produk membawa nama mereka, bukan nama kami.",
       "nl": "Zeefdruk onder eigen merk, eigen CCT en wattage, verpakking op maat. Voor distributeurs en reclamebedrijven die willen dat het product hun naam draagt, niet de onze.",
       "pl": "Nadruk private label, barwa i moc na zamówienie, opakowanie dedykowane. Dla dystrybutorów i firm reklamowych, które potrzebują, by produkt nosił ich nazwę, a nie naszą.",
-      "cs": "Sítotisk s vaší značkou, vlastní CCT a příkon, vlastní obal. Pro distributory a reklamní firmy, kteří potřebují, aby výrobek nesl jejich jméno, ne naše."
+      "cs": "Sítotisk s vaší značkou, vlastní CCT a příkon, vlastní obal. Pro distributory a reklamní firmy, kteří potřebují, aby výrobek nesl jejich jméno, ne naše.",
+      "ro": "Serigrafie cu marcă proprie, CCT și putere personalizate, ambalaj dedicat. Pentru distribuitori și firme de reclamă care au nevoie ca produsul să poarte numele lor, nu al nostru."
     },
     "overview": {
       "en": "OEM work starts with the drawing, not the catalogue: a housing, a chip, an angle and a label. Tooling is quoted separately from production, so the cost of a custom part is visible instead of buried in the unit price. Packaging, manuals and barcodes are produced to your artwork, and a pre-production sample is approved before the run starts. Your brand appears on the part; ours does not.",
@@ -2323,7 +2416,8 @@
       "ms": "Kerja OEM bermula dengan lukisan, bukan katalog: selongsong, cip, sudut dan label. Perkakasan disebut harga berasingan daripada pengeluaran, jadi kos bahagian tersuai kelihatan dan tidak tertimbus dalam harga seunit. Pembungkusan, manual dan kod bar dihasilkan mengikut seni anda, dan sampel pra-pengeluaran diluluskan sebelum kelompok bermula. Jenama anda muncul pada bahagian itu; jenama kami tidak.",
       "nl": "OEM-werk begint bij de tekening, niet bij de catalogus: een behuizing, een chip, een hoek en een label. Gereedschap wordt apart van productie geoffreerd, zodat de kosten van een maatdeel zichtbaar zijn in plaats van verstopt in de stukprijs. Verpakking, handleidingen en barcodes worden volgens uw artwork gemaakt, en een pre-productiesample wordt goedgekeurd voordat de serie start. Uw merk staat op het onderdeel; het onze niet.",
       "pl": "Praca OEM zaczyna się od rysunku, nie od katalogu: obudowa, chip, kąt i etykieta. Oprzyrządowanie wyceniamy osobno od produkcji, więc koszt nietypowej części jest widoczny, a nie schowany w cenie jednostkowej. Opakowania, instrukcje i kody kreskowe powstają według Twojej grafiki, a próbka przedprodukcyjna jest zatwierdzana przed startem serii. Twoja marka jest na części; naszej nie ma.",
-      "cs": "OEM práce začíná výkresem, ne katalogem: korpus, čip, úhel a etiketa. Nástroje se cení odděleně od výroby, takže cena zakázkového dílu je vidět a neskrývá se v jednotkové ceně. Obaly, manuály i čárové kódy vznikají podle vašich podkladů a před zahájením série se schvaluje předvýrobní vzorek. Na dílu je vaše značka, naše ne."
+      "cs": "OEM práce začíná výkresem, ne katalogem: korpus, čip, úhel a etiketa. Nástroje se cení odděleně od výroby, takže cena zakázkového dílu je vidět a neskrývá se v jednotkové ceně. Obaly, manuály i čárové kódy vznikají podle vašich podkladů a před zahájením série se schvaluje předvýrobní vzorek. Na dílu je vaše značka, naše ne.",
+      "ro": "Lucrul OEM începe cu desenul, nu cu catalogul: o carcasă, un cip, un unghi și o etichetă. Sculăria se cotă separat de producție, așa că costul unei piese personalizate este vizibil, nu ascuns în prețul unitar. Ambalajul, manualele și codurile de bare se produc după grafica ta, iar o mostră de preproducție se aprobă înainte de pornirea seriei. Brandul tău apare pe piesă; al nostru nu."
     },
     "highlights": [
       {
@@ -2348,7 +2442,8 @@
           "ms": "Nama anda pada bahagian itu",
           "nl": "Uw naam op het onderdeel",
           "pl": "Twoja nazwa na części",
-          "cs": "Vaše jméno na dílu"
+          "cs": "Vaše jméno na dílu",
+          "ro": "Numele tău pe piesă"
         },
         "text": {
           "en": "Silkscreen, label and packaging carry your brand. Ours does not appear anywhere on the product.",
@@ -2371,7 +2466,8 @@
           "ms": "Cetakan, label dan pembungkusan membawa jenama anda. Jenama kami tidak muncul di mana-mana pada produk.",
           "nl": "Zeefdruk, label en verpakking dragen uw merk. Het onze staat nergens op het product.",
           "pl": "Nadruk, etykieta i opakowanie noszą Twoją markę. Nasza nie pojawia się nigdzie na produkcie.",
-          "cs": "Sítotisk, etiketa i obal nesou vaši značku. Naše se na výrobku neobjeví."
+          "cs": "Sítotisk, etiketa i obal nesou vaši značku. Naše se na výrobku neobjeví.",
+          "ro": "Serigrafia, eticheta și ambalajul poartă brandul tău. Al nostru nu apare nicăieri pe produs."
         }
       },
       {
@@ -2396,7 +2492,8 @@
           "ms": "CCT dan watt tersuai",
           "nl": "CCT en wattage op maat",
           "pl": "Barwa i moc na zamówienie",
-          "cs": "Vlastní CCT a příkon"
+          "cs": "Vlastní CCT a příkon",
+          "ro": "CCT și putere personalizate"
         },
         "text": {
           "en": "A specific Kelvin or a specific wattage, built to the drawing rather than to the nearest catalogue item.",
@@ -2419,7 +2516,8 @@
           "ms": "Kelvin tertentu atau watt tertentu, dibina mengikut lukisan dan bukan mengikut item katalog yang paling hampir.",
           "nl": "Een specifieke Kelvin of een specifiek wattage, gebouwd naar tekening in plaats van naar het dichtstbijzijnde catalogusartikel.",
           "pl": "Konkretna barwa w kelwinach lub konkretna moc, zbudowane według rysunku, a nie pod najbliższą pozycję katalogową.",
-          "cs": "Konkrétní Kelvin nebo konkrétní watty, postavené podle výkresu, ne podle nejbližší položky v katalogu."
+          "cs": "Konkrétní Kelvin nebo konkrétní watty, postavené podle výkresu, ne podle nejbližší položky v katalogu.",
+          "ro": "Un Kelvin anume sau o putere anume, construite după desen, nu după cel mai apropiat articol din catalog."
         }
       },
       {
@@ -2444,7 +2542,8 @@
           "ms": "Perkakasan disebut secara terbuka",
           "nl": "Gereedschap open geoffreerd",
           "pl": "Oprzyrządowanie jawnie wycenione",
-          "cs": "Nástroje otevřeně"
+          "cs": "Nástroje otevřeně",
+          "ro": "Sculă cotată deschis"
         },
         "text": {
           "en": "Mould cost is its own line, so the unit price stays comparable with the standard part.",
@@ -2467,7 +2566,8 @@
           "ms": "Kos acuan ialah baris tersendiri, jadi harga seunit kekal setanding dengan bahagian piawai.",
           "nl": "Matrijskosten staan op een eigen regel, zodat de stukprijs vergelijkbaar blijft met het standaarddeel.",
           "pl": "Koszt formy to osobna pozycja, więc cena jednostkowa pozostaje porównywalna z częścią standardową.",
-          "cs": "Cena formy je samostatná položka, takže jednotková cena zůstává srovnatelná se standardním dílem."
+          "cs": "Cena formy je samostatná položka, takže jednotková cena zůstává srovnatelná se standardním dílem.",
+          "ro": "Costul matriței este o linie separată, așa că prețul unitar rămâne comparabil cu piesa standard."
         }
       },
       {
@@ -2492,7 +2592,8 @@
           "ms": "Sampel sebelum kelompok",
           "nl": "Sample voor de serie",
           "pl": "Próbka przed serią",
-          "cs": "Vzorek před sérií"
+          "cs": "Vzorek před sérií",
+          "ro": "Mostră înainte de serie"
         },
         "text": {
           "en": "A pre-production sample is approved in writing before mass production starts.",
@@ -2515,7 +2616,8 @@
           "ms": "Sampel pra-pengeluaran diluluskan secara bertulis sebelum pengeluaran besar-besaran bermula.",
           "nl": "Een pre-productiesample wordt schriftelijk goedgekeurd voordat massaproductie start.",
           "pl": "Próbka przedprodukcyjna jest zatwierdzana na piśmie przed startem produkcji.",
-          "cs": "Předvýrobní vzorek se schvaluje písemně před zahájením výroby."
+          "cs": "Předvýrobní vzorek se schvaluje písemně před zahájením výroby.",
+          "ro": "O mostră de preproducție se aprobă în scris înainte de producția de masă."
         }
       }
     ],
@@ -2548,7 +2650,8 @@
           "ms": "Apakah minimum untuk label sendiri?",
           "nl": "Wat is het minimum voor private label?",
           "pl": "Jakie jest minimum dla private label?",
-          "cs": "Jaké je minimum pro privátní značku?"
+          "cs": "Jaké je minimum pro privátní značku?",
+          "ro": "Care este minimul pentru marcă proprie?"
         },
         "a": {
           "en": "Silkscreen on a standard module starts at the standard MOQ. A new housing or a new lens is a tooling project with its own minimum.",
@@ -2571,7 +2674,8 @@
           "ms": "Cetakan pada modul piawai bermula pada MOQ piawai. Selongsong atau kanta baharu ialah projek perkakasan dengan minimum tersendiri.",
           "nl": "Zeefdruk op een standaardmodule begint bij de standaard-MOQ. Een nieuwe behuizing of lens is een gereedschapsproject met een eigen minimum.",
           "pl": "Nadruk na module standardowym startuje od standardowego MOQ. Nowa obudowa lub nowa soczewka to projekt oprzyrządowania z własnym minimum.",
-          "cs": "Sítotisk na standardní modul začíná na standardním MOQ. Nový korpus nebo nová optika je projekt nástroje s vlastním minimem."
+          "cs": "Sítotisk na standardní modul začíná na standardním MOQ. Nový korpus nebo nová optika je projekt nástroje s vlastním minimem.",
+          "ro": "Serigrafia pe un modul standard pornește de la MOQ-ul standard. O carcasă nouă sau o lentilă nouă este un proiect de sculă, cu minimul lui."
         }
       },
       {
@@ -2596,7 +2700,8 @@
           "ms": "Adakah anda menandatangani NDA?",
           "nl": "Tekenen jullie een NDA?",
           "pl": "Czy podpisujecie NDA?",
-          "cs": "Podepíšete NDA?"
+          "cs": "Podepíšete NDA?",
+          "ro": "Semnăm NDA?"
         },
         "a": {
           "en": "Yes, before any drawings are exchanged. Your artwork and drawings are not shown to other customers.",
@@ -2619,7 +2724,8 @@
           "ms": "Ya, sebelum apa-apa lukisan ditukar. Seni dan lukisan anda tidak ditunjukkan kepada pelanggan lain.",
           "nl": "Ja, voordat er tekeningen worden uitgewisseld. Uw artwork en tekeningen worden niet aan andere klanten getoond.",
           "pl": "Tak, przed wymianą jakichkolwiek rysunków. Twoja grafika i rysunki nie są pokazywane innym klientom.",
-          "cs": "Ano, ještě před výměnou jakýchkoli výkresů. Vaše podklady a výkresy neukazujeme jiným zákazníkům."
+          "cs": "Ano, ještě před výměnou jakýchkoli výkresů. Vaše podklady a výkresy neukazujeme jiným zákazníkům.",
+          "ro": "Da, înainte de orice schimb de desene. Grafica și desenele tale nu sunt arătate altor clienți."
         }
       },
       {
@@ -2644,7 +2750,8 @@
           "ms": "Siapa pemilik acuan?",
           "nl": "Wie is eigenaar van de matrijs?",
           "pl": "Do kogo należy forma?",
-          "cs": "Komu patří forma?"
+          "cs": "Komu patří forma?",
+          "ro": "Cui aparține matrița?"
         },
         "a": {
           "en": "Agreed at quotation. Tooling can be customer-owned, in which case it is never used for another buyer.",
@@ -2667,7 +2774,8 @@
           "ms": "Dipersetujui semasa sebut harga. Perkakasan boleh dimiliki pelanggan, dan dalam kes itu ia tidak pernah digunakan untuk pembeli lain.",
           "nl": "Dat wordt bij de offerte afgesproken. Gereedschap kan eigendom van de klant zijn; in dat geval wordt het nooit voor een andere koper gebruikt.",
           "pl": "Ustalamy to przy wycenie. Oprzyrządowanie może należeć do klienta — wtedy nigdy nie jest użyte dla innego odbiorcy.",
-          "cs": "Dohodne se při nabídce. Nástroj může být váš, a pak se nikdy nepoužije pro jiného odběratele."
+          "cs": "Dohodne se při nabídce. Nástroj může být váš, a pak se nikdy nepoužije pro jiného odběratele.",
+          "ro": "Se stabilește la ofertă. Scula poate fi a clientului, caz în care nu este folosită niciodată pentru alt cumpărător."
         }
       }
     ]

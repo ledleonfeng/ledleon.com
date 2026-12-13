@@ -142,6 +142,20 @@ const RAW_CERT_USE: Record<string, Partial<Record<Lang, string>>> = {
   iso9001: { en: 'Supplier audits and tenders', zh: '供应商审核与投标', ar: 'تدقيق الموردين والمناقصات', es: 'Auditorías de proveedor y licitaciones', ru: 'Аудиты поставщиков и тендеры', de: 'Lieferantenaudits und Ausschreibungen', fr: 'Audits fournisseurs et appels d’offres', ja: 'サプライヤー監査・入札', ko: '공급사 심사와 입찰' },
 };
 withTW(RAW_CERT_USE);
+/* RO_WAVE_CERTTBL */
+RAW_CERT_SCOPE.eea.ro = "Spațiul Economic European";
+RAW_CERT_SCOPE.usca.ro = "Statele Unite / Canada";
+RAW_CERT_SCOPE.us.ro = "Statele Unite";
+RAW_CERT_SCOPE.qms.ro = "Toate piețele — sistem de calitate";
+RAW_CERT_ISSUER.nb.ro = "Organism notificat";
+RAW_CERT_ISSUER.lab.ro = "Laborator de încercări";
+RAW_CERT_ISSUER.ul.ro = "UL Solutions";
+RAW_CERT_ISSUER.cb.ro = "Organism de certificare";
+RAW_CERT_USE.ce.ro = "Germania și dosarul de conformitate al fiecărui cumpărător din UE";
+RAW_CERT_USE.rohs.ro = "Orice declarație de import în UE";
+RAW_CERT_USE.ul.ro = "Autorizații din SUA și Canada; în Canada se cere cUL";
+RAW_CERT_USE.fcc.ro = "Surse și controllere pentru SUA";
+RAW_CERT_USE.iso9001.ro = "Audituri de furnizor și licitații";
 
 const RAW_BUY_FAQ: { q: Partial<Record<Lang, string>>; a: Partial<Record<Lang, string>> }[] = [
   {
@@ -770,6 +784,28 @@ RAW_CERT_FAQ[0].a.pl = 'Tak. Poproś o dokument dla kodu modelu, który rozważa
 RAW_CERT_FAQ[1].q.pl = 'Czy deklaracja CE obejmuje UL?';
 RAW_CERT_FAQ[1].a.pl = 'Nie. Każdy rynek ma własny system: deklaracja CE nic nie mówi o UL 8750, a dokument UL nic nie mówi o EN 62031. Dostawca, który odpowiada „tak”, zdradza, jakich dokumentów nie ma.';
 
+/* RO_WAVE_BUY_STEPS */
+RAW_BUY_STEPS[0].t.ro = "Trimite geometria";
+RAW_BUY_STEPS[0].d.ro = "Casetă sau literă, lățime, înălțime și adâncime, plus materialul feței. O fotografie a secțiunii răspunde mai mult decât un paragraf de descriere.";
+RAW_BUY_STEPS[1].t.ro = "Primește model, pas și număr";
+RAW_BUY_STEPS[1].d.ro = "Într-o zi lucrătoare, cu seria, pasul calculat din adâncimea ta, numărul de module, mărimea sursei și o estimare de cost la destinație pentru piața ta.";
+RAW_BUY_STEPS[2].t.ro = "Aprinde o față înainte de serie";
+RAW_BUY_STEPS[2].d.ro = "Un carton la cost plus transport, ca pasul și culoarea să fie judecate pe acrilat real, nu pe o carte de culori.";
+RAW_BUY_STEPS[3].t.ro = "Producție cu rapoarte foto";
+RAW_BUY_STEPS[3].d.ro = "Fotografii la început, la 70 % și la ambalare; apoi rezervare pe ruta pe care o descrie pagina pieței tale. Tranzitul maritim se cotează pe port, nu ca o singură cifră globală.";
+RAW_BUY_PREP.ro = ["Un desen de secțiune sau o schiță cotată: formă, lățime, înălțime, adâncime.", "Materialul și grosimea feței, plus dacă este clar, opal sau colorat.", "Tensiunea de alimentare disponibilă la fața locului: 12 V, 24 V sau rețea.", "Cantitatea pe model și termenul în care reclama trebuie să fie sus.", "Țara de destinație și portul, ca tranzitul și actele să fie cotate corect."];
+RAW_BUY_DOCS.ro = ["Factura comercială și lista de ambalare, cu codul de model și codul de lot.", "Declarația de conformitate și rapoartele de încercare pentru modelul facturat.", "Eticheta de produs și eticheta de carton, în limba pieței tale.", "Instrucțiuni de montaj și de întreținere, în limba pieței tale.", "Fișa de lot cu binul de culoare, pentru comenzile repetate."];
+RAW_BUY_FAQ[0].q.ro = "Cât durează până am o ofertă?";
+RAW_BUY_FAQ[0].a.ro = "O zi lucrătoare de la un desen de secțiune lizibil. Fără adâncime și fără materialul feței, orice cifră ar fi o presupunere, iar noi preferăm să cerem o fotografie decât să ghicim.";
+RAW_BUY_FAQ[1].q.ro = "Pot comanda o mostră înainte de serie?";
+RAW_BUY_FAQ[1].a.ro = "Da. Un carton la cost plus transport, ca pasul și culoarea să fie judecate pe acrilatul tău, la adâncimea ta, într-o cameră întunecată.";
+RAW_BUY_FAQ[2].q.ro = "Cât este comanda minimă?";
+RAW_BUY_FAQ[2].a.ro = "Modulele standard pornesc de la 1 000 de bucăți pe model, iar comenzile cu mai multe modele se numără împreună. Seriile personalizate se cotează separat, cu scula pe o linie proprie.";
+RAW_CERT_FAQ[0].q.ro = "Pot vedea certificatul înainte de comandă?";
+RAW_CERT_FAQ[0].a.ro = "Da. Cere documentul pentru codul de model pe care îl ai în vedere și verifică dacă codul din raport se potrivește cu codul din factură — exact această verificare este rostul cererii.";
+RAW_CERT_FAQ[1].q.ro = "O declarație CE acoperă UL?";
+RAW_CERT_FAQ[1].a.ro = "Nu. Fiecare piață are propria schemă: o declarație CE nu spune nimic despre UL 8750, iar un dosar UL nu spune nimic despre EN 62031. Cine răspunde „da” la această întrebare îți arată ce document îi lipsește.";
+
 export const BUY_STEPS = cleanDictList(RAW_BUY_STEPS) as { t: Record<Lang, string>; d: Record<Lang, string> }[];
 export const BUY_PREP = cleanDict(RAW_BUY_PREP) as Record<Lang, string[]>;
 export const BUY_DOCS = cleanDict(RAW_BUY_DOCS) as Record<Lang, string[]>;
@@ -953,3 +989,62 @@ CERT_FAQ[0].a.cs = 'Ano. Vyžádejte dokument ke kódu, o kterém uvažujete, a 
 CERT_FAQ[1].q.cs = 'Kryje prohlášení CE i UL?';
 CERT_FAQ[1].a.cs = 'Ne. Každý trh má vlastní režim: prohlášení CE neříká nic o UL 8750 a dokument UL nic o EN 62031. Dodavatel, který na to odpoví „ano“, vám říká, které dokumenty nemá.';
 /* CS_SAFE */
+
+/* RO_WAVE_COMMERCE */
+((DICT['buy.crumb'] ?? {}) as Record<string, string>).ro = "Cum se cumpără";
+((DICT['buy.title'] ?? {}) as Record<string, string>).ro = "Cum cumperi module LED: întâi geometria, oferta într-o zi";
+((DICT['buy.desc'] ?? {}) as Record<string, string>).ro = "Patru pași de la un desen de secțiune la un carton ambalat: geometrie, model și număr, mostră, apoi producție cu rapoarte foto. Certificare și tranzit pe piață.";
+((DICT['buy.h1'] ?? {}) as Record<string, string>).ro = "Trimite un desen de secțiune, primești model și număr";
+((DICT['buy.lead'] ?? {}) as Record<string, string>).ro = "Majoritatea primelor e-mailuri cer un preț fără adâncime, iar răspunsul ar trebui ghicit. Cei patru pași de mai jos sunt calea cea mai scurtă spre o cifră pe care o poți da mai departe clientului tău.";
+((DICT['buy.stepsEyebrow'] ?? {}) as Record<string, string>).ro = "Traseul comenzii";
+((DICT['buy.stepsTitle'] ?? {}) as Record<string, string>).ro = "De la desen la carton ambalat";
+((DICT['buy.prepEyebrow'] ?? {}) as Record<string, string>).ro = "Pregătește acestea";
+((DICT['buy.docsEyebrow'] ?? {}) as Record<string, string>).ro = "Ce călătorește cu marfa";
+((DICT['buy.faqEyebrow'] ?? {}) as Record<string, string>).ro = "Înainte să scrii";
+((DICT['buy.faqTitle'] ?? {}) as Record<string, string>).ro = "Cele trei întrebări din fiecare prim e-mail";
+((DICT['buy.cta'] ?? {}) as Record<string, string>).ro = "Trimite geometria";
+((DICT['cert.crumb'] ?? {}) as Record<string, string>).ro = "Certificări";
+((DICT['cert.title'] ?? {}) as Record<string, string>).ro = "Certificări — ce deținem și ce trimitem cu marfa";
+((DICT['cert.desc'] ?? {}) as Record<string, string>).ro = "CE, RoHS, UL 8750, FCC Part 15 și ISO 9001 — domeniu, emitent și ce acoperă de fapt dosarul. Nicio insignă nu este publicată fără un document în spate.";
+((DICT['cert.h1'] ?? {}) as Record<string, string>).ro = "Ce este certificat, de cine și pentru ce modele";
+((DICT['cert.lead'] ?? {}) as Record<string, string>).ro = "Un certificat nu valorează nimic dacă nu-ți numește modelul. Cere dosarul pentru exact codul de model pe care îl cumperi și compară codul din raport cu codul din factură.";
+((DICT['cert.note'] ?? {}) as Record<string, string>).ro = "Numerele certificatelor și lista modelelor acoperite se dau împreună cu oferta, pentru că numărul înseamnă ceva doar lângă un cod de model. Nimic pe acest site nu este prezentat ca insignă fără un document în spate.";
+((DICT['cert.colStd'] ?? {}) as Record<string, string>).ro = "Standard";
+((DICT['cert.colScope'] ?? {}) as Record<string, string>).ro = "Piață";
+((DICT['cert.colIssuer'] ?? {}) as Record<string, string>).ro = "Emis de";
+((DICT['cert.colUse'] ?? {}) as Record<string, string>).ro = "Unde se cere";
+((DICT['cert.faqEyebrow'] ?? {}) as Record<string, string>).ro = "Întrebările cumpărătorilor";
+((DICT['cert.faqTitle'] ?? {}) as Record<string, string>).ro = "Două întrebări care decid dosarul";
+RAW_BUY_STEPS[0].t.ro = "Trimite geometria";
+RAW_BUY_STEPS[0].d.ro = "Casetă sau literă, lățime, înălțime și adâncime, plus materialul feței. O fotografie a secțiunii spune mai mult decât un paragraf de descriere.";
+RAW_BUY_STEPS[1].t.ro = "Primești model, pas și număr";
+RAW_BUY_STEPS[1].d.ro = "O zi lucrătoare, cu seria, pasul dedus din adâncimea ta, numărul de module, mărimea sursei și o estimare a costului livrat pentru piața ta.";
+RAW_BUY_STEPS[2].t.ro = "Aprinde o față înainte de serie";
+RAW_BUY_STEPS[2].d.ro = "Un carton la cost plus transport, ca spațierea și culoarea să fie judecate pe acrilat real, nu pe o mostră de culoare.";
+RAW_BUY_STEPS[3].t.ro = "Producție cu rapoarte foto";
+RAW_BUY_STEPS[3].d.ro = "Fotografii la start, la 70 % și la ambalare; apoi rezervare pe ruta pe care o descrie pagina pieței tale. Tranzitul maritim se cotizează pe port, nu ca o cifră globală.";
+RAW_BUY_PREP.ro = ["Aplicația — casetă luminoasă, literă volumetrică sau traseu de bandă — și materialul feței.", "Piața, pentru că certificarea și ștecherul decid modelul.", "Cantitatea pe model și data la care reclama trebuie să fie sus."];
+RAW_BUY_DOCS.ro = ["Fișa tehnică pentru exact codul de model: putere, flux, unghi, IP și L70.", "Rapoartele de încercare pentru standardele cerute de piața ta — CE, UL, RCM, ECAS.", "Lista de ambalare cu module pe carton și lungimea ramurii."];
+RAW_CERT_SCOPE['eea'].ro = "Spațiul Economic European";
+RAW_CERT_SCOPE['usca'].ro = "Statele Unite / Canada";
+RAW_CERT_SCOPE['us'].ro = "Statele Unite";
+RAW_CERT_SCOPE['qms'].ro = "Toate piețele — sistem de calitate";
+RAW_CERT_ISSUER['nb'].ro = "Organism notificat";
+RAW_CERT_ISSUER['lab'].ro = "Laborator de încercări";
+RAW_CERT_ISSUER['ul'].ro = "UL Solutions";
+RAW_CERT_ISSUER['cb'].ro = "Organism de certificare";
+RAW_CERT_USE['ce'].ro = "Germania și dosarul de conformitate al oricărui cumpărător din UE";
+RAW_CERT_USE['rohs'].ro = "Orice declarație de import în UE";
+RAW_CERT_USE['ul'].ro = "Autorizații în SUA și Canada; în Canada se cere cUL";
+RAW_CERT_USE['fcc'].ro = "Surse și controlere pentru SUA";
+RAW_CERT_USE['iso9001'].ro = "Audituri de furnizor și licitații";
+RAW_BUY_FAQ[0].q.ro = "Care este comanda minimă?";
+RAW_BUY_FAQ[0].a.ro = "Un carton pentru mostră. Cantitățile de producție se cotizează pe model și pe piață, iar numărul stă în ofertă lângă codul modelului — nu pe această pagină, unde ar fi greșit pentru jumătate dintre cumpărătorii care o citesc.";
+RAW_BUY_FAQ[1].q.ro = "Cât durează de la comandă la expediere?";
+RAW_BUY_FAQ[1].a.ro = "Modelele din stoc pleacă în șapte până la zece zile; o CCT personalizată, o etichetă proprie sau un carton dedicat adaugă cincisprezece până la douăzeci de zile la serie. Tranzitul maritim este pe pagina pieței țării tale.";
+RAW_BUY_FAQ[2].q.ro = "Pot folosi casa mea de expediții?";
+RAW_BUY_FAQ[2].a.ro = "Da — FOB Shenzhen este oferta implicită, iar DDP este disponibil printr-un expeditor dacă preferi o singură cifră. Spune-ne înainte de rezervare, nu după.";
+RAW_CERT_FAQ[0].q.ro = "Pot vedea certificatul înainte de comandă?";
+RAW_CERT_FAQ[0].a.ro = "Da. Cere dosarul pentru codul de model pe care îl ai în vedere și verifică dacă codul din raport corespunde celui din factură — această verificare este tot rostul întrebării.";
+RAW_CERT_FAQ[1].q.ro = "Acoperă o declarație CE și UL?";
+RAW_CERT_FAQ[1].a.ro = "Nu. Fiecare piață are propria schemă: o declarație CE nu spune nimic despre UL 8750, iar un dosar UL nu spune nimic despre EN 62031. Un furnizor care răspunde „da” la asta îți spune ce documente nu are.";

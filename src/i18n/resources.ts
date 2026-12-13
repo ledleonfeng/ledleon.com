@@ -415,3 +415,23 @@ const CS_RES: Record<string, string> = {
 };
 resourcesUi.cs = { ...(resourcesUi.cs ?? {}), ...CS_RES };
 
+/* RO_RES_WAVE */
+const RO_RES: Record<string, string> = {
+  "crumbs.home": "Acasă",
+  "crumbs.resources": "Întrebări tehnice",
+  "res.eyebrow": "Întrebări tehnice",
+  "res.title": "Toate întrebările cumpărătorilor de pe site, într-un singur loc",
+  "res.lead": "Întrebări adunate din paginile de serie și de aplicație — cele care decid o specificație înainte de a se discuta prețul. Fiecare răspuns trimite înapoi la pagina lui, cu desenul, fișa tehnică și formularul de cerere alături.",
+  "res.seriesEyebrow": "După serie",
+  "res.seriesTitle": "Întrebări despre produs",
+  "res.seriesLead": "Putere, adâncime, unghi și etanșare — cele patru cifre de care depinde o lucrare de reclamă.",
+  "res.appEyebrow": "După aplicație",
+  "res.appTitle": "Întrebări despre montaj",
+  "res.appLead": "Ce se schimbă când același modul ajunge într-o casetă luminoasă, într-o literă volumetrică, într-o vitrină sau pe o fațadă.",
+  "res.view": "Deschide pagina",
+  "res.ctaTitle": "Întrebarea nu are răspuns aici?",
+  "res.ctaLead": "Trimite desenul, piața și cantitatea. Răspundem cu două-trei modele și o estimare a costului livrat, în aceeași zi lucrătoare.",
+  "res.ctaBtn": "Trimite o cerere",
+  "res.count": "întrebări",
+};
+resourcesUi.ro = { ...(resourcesUi.ro ?? {}), ...RO_RES };

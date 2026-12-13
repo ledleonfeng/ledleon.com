@@ -330,3 +330,29 @@ CALC_FAQ[0].a.cs = 'Rozteč sleduje hloubku a počet sleduje druhou mocninu rozt
 CALC_FAQ[1].q.cs = 'Je ve výsledku zdroj i kabel?';
 CALC_FAQ[1].a.cs = 'Řádek zátěže vám dá velikost zdroje s 20 % rezervou; kabel, konektory a počet zdrojů na skříň se cení podle projektu, protože průřez určuje délka vedení.';
 /* CS_SAFE */
+
+/* RO_WAVE_CALC */
+((DICT['calc.crumb'] ?? {}) as Record<string, string>).ro = "Instrumente";
+((DICT['calc.title'] ?? {}) as Record<string, string>).ro = "Câte module LED îmi trebuie? — calculator de pas și număr";
+((DICT['calc.desc'] ?? {}) as Record<string, string>).ro = "Introdu lățimea, înălțimea și adâncimea casetei: primești pasul, numărul de module, numărul de ramuri, sarcina în wați și mărimea sursei. Punct de plecare pentru optică de 160°, pas editabil.";
+((DICT['calc.h1'] ?? {}) as Record<string, string>).ro = "Pas, număr și sarcină — din trei numere";
+((DICT['calc.lead'] ?? {}) as Record<string, string>).ro = "Regula de pas de mai jos este valabilă pentru lentile de 160°: pornește cu pasul în milimetri egal cu adâncimea casetei în milimetri. Optica mai îngustă permite spațiere mai mare — editează pasul, iar numărul urmează.";
+((DICT['calc.w'] ?? {}) as Record<string, string>).ro = "Lățime casetă (mm)";
+((DICT['calc.h'] ?? {}) as Record<string, string>).ro = "Înălțime casetă (mm)";
+((DICT['calc.depth'] ?? {}) as Record<string, string>).ro = "Adâncime (mm)";
+((DICT['calc.watt'] ?? {}) as Record<string, string>).ro = "Wați pe modul";
+((DICT['calc.pitch'] ?? {}) as Record<string, string>).ro = "Pas (mm)";
+((DICT['calc.results'] ?? {}) as Record<string, string>).ro = "Rezultat";
+((DICT['calc.rPitch'] ?? {}) as Record<string, string>).ro = "Pasul folosit";
+((DICT['calc.rModules'] ?? {}) as Record<string, string>).ro = "Module";
+((DICT['calc.rStrings'] ?? {}) as Record<string, string>).ro = "Ramuri de 30";
+((DICT['calc.rWatts'] ?? {}) as Record<string, string>).ro = "Sarcina";
+((DICT['calc.rPsu'] ?? {}) as Record<string, string>).ro = "Sursă la 80 % rezervă";
+((DICT['calc.note'] ?? {}) as Record<string, string>).ro = "Un număr, nu un studiu de iluminat. Luxii pe acrilat depind de difuzor și de materialul feței; dacă fața trebuie să atingă cifra de lux a clientului, trimite geometria și o verificăm față de fișa tehnică.";
+((DICT['calc.cta'] ?? {}) as Record<string, string>).ro = "Verifică împreună cu noi";
+((DICT['calc.faqTitle'] ?? {}) as Record<string, string>).ro = "Două lucruri pe care calculatorul nu le poate ști";
+((DICT['calc.related'] ?? {}) as Record<string, string>).ro = "Aritmetica din spatele regulii: adâncimea dă pasul";
+CALC_FAQ[0].q.ro = "De ce sare numărul când schimb adâncimea?";
+CALC_FAQ[0].a.ro = "Pasul urmează adâncimea, iar numărul urmează pătratul pasului: înjumătățind adâncimea, pentru aceeași față ai de aproximativ patru ori mai multe module. Este aritmetica pe care o casetă subțire o pedepsește.";
+CALC_FAQ[1].q.ro = "Rezultatul include sursele și cablul?";
+CALC_FAQ[1].a.ro = "Linia de sarcină îți dă mărimea sursei cu 20 % rezervă; cablul, conectorii și numărul de surse pe casetă se cotizează pe proiect, pentru că lungimea traseului decide secțiunea.";

@@ -23,7 +23,8 @@
       "ms": "Amerika Syarikat",
       "nl": "Verenigde Staten",
       "pl": "Stany Zjednoczone",
-      "cs": "Spojené státy"
+      "cs": "Spojené státy",
+      "ro": "Statele Unite"
     },
     "currency": "USD",
     "mains": "120 V · 60 Hz · NEMA 5-15",
@@ -829,6 +830,44 @@
             "a": "Ze skladu v Číně tři až pět dní letecky u malého kartonu. Z náhrad ve vaší první zásilce hned — a proto trváme na 2 až 3 % náhrad."
           }
         ]
+      },
+      "ro": {
+        "title": "Module LED pentru atelierele de reclamă din SUA — UL 8750, 120 V, 30–35 zile",
+        "desc": "Casete de 120 V, module UL 8750, surse UL 1310, FCC Part 15, HTS 9405.42 și 30–35 de zile până la Los Angeles sau New York. Cere certificarea, nu broșura.",
+        "h1": "Module LED turnate prin injecție și bare pentru casete luminoase pentru piața americană",
+        "lead": "Un atelier american cumpără pe două lucruri: dacă modulul are o certificare pe care inspectorul o acceptă și dacă fața va rămâne uniformă după o vară în Phoenix. Ambele se răspund cu documente, nu cu o fotografie de mostră.",
+        "sections": [
+          {
+            "h": "120 V vine din sursă, nu din modul",
+            "p": "Modulele noastre lucrează la 12 sau 24 V DC; partea de 120 V 60 Hz este o sursă certificată în interiorul casetei. UL 8750 acoperă modulul, iar UL 1310 o sursă de clasă 2 — cere ambele fișe. Un modul vândut fără fișa sursei este piesa care pică inspecția."
+          },
+          {
+            "h": "Ce trebuie să spună dosarul vamal",
+            "p": "Modulele pentru reclamă și piesele lor stau sub HTS 9405.42, iar taxa se mișcă cu Secțiunea 301 și cu tariful anual, așa că pune brokerul să confirme codul înainte să dai prețul. Factura comercială trebuie să descrie marfa la fel ca declarația, altfel containerul stă."
+          },
+          {
+            "h": "Treizeci și cinci de zile până la Los Angeles, apoi uscat",
+            "p": "Planifică 30–35 de zile port-port și încă 5–7 pe uscat. Pune piese de schimb în primul container: 2–3 % module plus o sursă pe casetă costă o fracțiune din înlocuirea pe calea aerului în luna a treia."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Am nevoie de module certificate UL pentru o reclamă în SUA?",
+            "a": "Majoritatea inspectorilor cer o componentă recunoscută conform UL 8750 și o sursă certificată înainte să dea avizul unei reclame autorizate. Modulele necertificate pot trece în unele jurisdicții, dar răspunderea rămâne la montator."
+          },
+          {
+            "q": "Puteți livra module de 120 V direct?",
+            "a": "Modulele sunt de 12 sau 24 V DC. Pentru o casetă de 120 V livrăm o sursă certificată în tensiune constantă, dimensionată pe sarcină, astfel încât ansamblul este 120 V la ștecher și joasă tensiune după el."
+          },
+          {
+            "q": "Ce taxă plătesc la modulele pentru reclamă?",
+            "a": "HTS 9405.42 plus ce măsură din Secțiunea 301 este în vigoare la import. Declarăm valoarea reală a tranzacției și trimitem factura comercială cu linia HTS pe ea."
+          },
+          {
+            "q": "Cât de repede puteți înlocui un modul defect?",
+            "a": "Din stoc, din China, trei până la cinci zile pe calea aerului pentru un carton mic. Din piesele de schimb din prima livrare, în aceeași zi — de aceea insistăm pe 2–3 % rezervă."
+          }
+        ]
       }
     }
   },
@@ -856,7 +895,8 @@
       "ms": "United Kingdom",
       "nl": "Verenigd Koninkrijk",
       "pl": "Wielka Brytania",
-      "cs": "Velká Británie"
+      "cs": "Velká Británie",
+      "ro": "Regatul Unit"
     },
     "currency": "GBP",
     "mains": "230 V · 50 Hz · BS 1363",
@@ -1662,6 +1702,44 @@
             "a": "IP65 je praktické minimum pro skříň s osvětleným čelem; u přímořských zakázek nebo deště hnaného větrem jděte na IP67. První selhává průchodka kabelu, ne optika."
           }
         ]
+      },
+      "ro": {
+        "title": "Module LED pentru producătorii de reclamă din Regatul Unit — CE/UKCA, 230 V, 28–32 zile",
+        "desc": "Casete de 230 V 50 Hz pentru piața britanică: documentație CE sau UKCA, BS EN 62031, RoHS, Felixstowe sau Southampton în 28–32 de zile, EORI și TVA la import prin brokerul tău.",
+        "h1": "Module LED turnate prin injecție și bare pentru casete luminoase pentru producătorii britanici",
+        "lead": "După Brexit, întrebarea cu actele nu mai este „are CE“, ci „ce marcaj folosește dosarul clientului meu“. Asta, plus 230 V și un grad IP de litoral, este ce decide de fapt un atelier britanic.",
+        "sections": [
+          {
+            "h": "230 V, 50 Hz și o casetă care cere împământare sau izolație dublă",
+            "p": "O casetă metalică la 230 V are nevoie fie de o împământare corectă, fie de o sursă de clasă II; o casetă metalică alimentată cu două fire și fără împământare este cea mai frecventă problemă de dosar în UK. Cere clasa sursei înainte să proiectezi carcasa."
+          },
+          {
+            "h": "CE sau UKCA — decide după dosarul clientului",
+            "p": "Marea Britanie acceptă încă marcajul CE pentru majoritatea produselor de iluminat, iar UKCA este ruta paralelă; Irlanda de Nord folosește UKNI. Trimite și declarația, și rapoartele de încercare, și ține lista de modele din declarație identică cu cea din factură."
+          },
+          {
+            "h": "Felixstowe și Southampton, apoi 28–32 de zile",
+            "p": "Planifică 28–32 de zile până la Felixstowe sau Southampton. EORI-ul este necesar înainte ca vasul să plece, TVA la import este 20 % și se recuperează dacă ești înregistrat, iar Tariful Global Britanic decide linia vamală sub 9405."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Se mai acceptă marcajul CE în Regatul Unit?",
+            "a": "Pentru majoritatea produselor de iluminat, Marea Britanie continuă să accepte marcajul CE, cu UKCA pe ruta paralelă; Irlanda de Nord este din nou alt caz. Dosarul de conformitate al importatorului decide ce set trimiți — noi livrăm oricare."
+          },
+          {
+            "q": "Plătesc TVA la modulele importate?",
+            "a": "Da, 20 % TVA la frontieră, recuperabil în decontul de TVA dacă ești înregistrat. Taxa vamală depinde de linia din Tariful Global Britanic, de obicei sub 9405 pentru reclame iluminate și părți."
+          },
+          {
+            "q": "Puteți livra DDP în Regatul Unit?",
+            "a": "Putem cota DDP printr-un expeditor, dar majoritatea cumpărătorilor britanici preferă DAP cu propriul EORI, ca TVA-ul să intre în decontul lor. Ambele merg; spune-ne înainte de rezervare."
+          },
+          {
+            "q": "Ce grad IP cere o reclamă exterioară în UK?",
+            "a": "IP65 este pragul practic pentru o casetă cu față iluminată; treci la IP67 pe lucrări de litoral sau unde ploaia este purtată de vânt. Piesa care cedează prima este intrarea cablului, nu lentila."
+          }
+        ]
       }
     }
   },
@@ -1689,7 +1767,8 @@
       "ms": "Kanada",
       "nl": "Canada",
       "pl": "Kanada",
-      "cs": "Kanada"
+      "cs": "Kanada",
+      "ro": "Canada"
     },
     "currency": "CAD",
     "mains": "120 V · 60 Hz · CSA plug",
@@ -2495,6 +2574,44 @@
             "a": "Zhruba 32 až 38 dní do Vancouveru plus 4 až 6 vlakem, tedy 38 až 45 dní od dveří ke dveřím. Letecky 5 až 7 dní, pokud zakázka nemůže čekat."
           }
         ]
+      },
+      "ro": {
+        "title": "Module LED pentru atelierele de reclamă din Canada — cUL/CSA, 120 V, 32–38 zile",
+        "desc": "Casete de 120 V 60 Hz cu componente cUL sau CSA C22.2 No. 250.0, surse ICES-003, HTS 9405.42, GST 5 % și 32–38 de zile până la Vancouver, Prince Rupert sau Montreal.",
+        "h1": "Module LED turnate prin injecție și bare pentru casete luminoase pentru piața canadiană",
+        "lead": "Canada arată ca SUA pe perete și se comportă altfel la frontieră: un marcaj canadian, o etichetă bilingvă și o etapă maritimă mai lungă. Aceste trei decid mai multe comenzi decât prețul.",
+        "sections": [
+          {
+            "h": "cUL sau CSA — un marcaj doar pentru SUA nu ajunge",
+            "p": "Provincia inspectează conform Codului Electric Canadian, deci modulul are nevoie de marcaj cUL sau CSA, nu doar UL. Livrăm fișa modulului cu numărul de dosar cUL și certificatul CSA al sursei ca un singur pachet; împărțite între doi furnizori, inspecția se blochează."
+          },
+          {
+            "h": "Etichete bilingve și dosar în franceză dacă vinzi în Quebec",
+            "p": "Cartoanele și instrucțiunile au nevoie de engleză și franceză. În Quebec, cumpărătorul va cere și fișa tehnică în franceză, nu doar eticheta. Tipărim ambele limbi pe carton și ținem codul de model identic între limbi."
+          },
+          {
+            "h": "Treizeci și opt de zile până la Vancouver, apoi tren",
+            "p": "Planifică 32–38 de zile până la Vancouver sau Prince Rupert și 4–6 zile cu trenul până la Toronto. GST este 5 %, HST este 13 % în Ontario și 15 % în provinciile maritime, iar ambele se recuperează dacă ești înregistrat."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Trece un modul certificat UL în Canada?",
+            "a": "Nu de unul singur. Codul Electric Canadian cere marcaj cUL sau CSA, așa că cere o componentă cu dublă certificare și numărul dosarului cUL pe fișă."
+          },
+          {
+            "q": "Etichetele trebuie să fie bilingve?",
+            "a": "Pentru ambalajul destinat consumatorului, da: engleză și franceză. Pentru mărfurile profesionale, cumpărătorul le vrea de obicei pe amândouă, iar clienții din Quebec cer și fișa în franceză."
+          },
+          {
+            "q": "Ce taxă plătesc la frontieră?",
+            "a": "GST 5 %, sau HST unde se aplică (13 % Ontario, 15 % provinciile maritime). Ambele sunt credite de taxă recuperabile dacă ești înregistrat pentru GST."
+          },
+          {
+            "q": "Cât durează de la Shenzhen la Toronto, ușă în ușă?",
+            "a": "Aproximativ 32–38 de zile până la Vancouver plus 4–6 cu trenul, deci 38–45 de zile ușă în ușă. Calea aerului înseamnă 5–7 zile dacă lucrarea nu poate aștepta."
+          }
+        ]
       }
     }
   },
@@ -2522,7 +2639,8 @@
       "ms": "Australia",
       "nl": "Australië",
       "pl": "Australia",
-      "cs": "Austrálie"
+      "cs": "Austrálie",
+      "ro": "Australia"
     },
     "currency": "AUD",
     "mains": "230 V · 50 Hz · AS/NZS 3112",
@@ -3328,6 +3446,44 @@
             "a": "Přímé spoje ze Šen-čenu a Ningbo do Sydney a Melbourne jedou 16 až 20 dní s málo překládkami. Evropa přidává překládku a delší úsek, a z toho jsou ty dva týdny navíc."
           }
         ]
+      },
+      "ro": {
+        "title": "Module LED pentru producătorii de reclamă din Australia — RCM, 230 V, 16–20 zile",
+        "desc": "Casete de 230 V 50 Hz pentru Australia: marcaj RCM, dovezi AS/NZS 60598 și 61347, lemn ISPM 15, GST 10 % și 16–20 de zile până la Sydney, Melbourne sau Brisbane.",
+        "h1": "Module LED turnate prin injecție și bare pentru casete luminoase pentru producătorii australieni",
+        "lead": "Australia este cea mai rapidă rută maritimă pe care o operăm și cea mai strictă în port: RCM înainte de descărcare, ISPM 15 pe palet și un inspector fitosanitar care deschide un carton pentru un așchiu.",
+        "sections": [
+          {
+            "h": "RCM este o afirmație pe care trebuie să o poți susține",
+            "p": "Marcajul RCM se autodeclară, dar importatorul ține dovezile: AS/NZS 60598 pentru corpul de iluminat, AS/NZS 61347 pentru sursă și un raport EMC. Trimitem rapoartele de încercare împreună cu marfa, ca dosarul să existe înainte să îl ceară un retailer sau un certificator."
+          },
+          {
+            "h": "ISPM 15 și un palet curat",
+            "p": "Ambalajul din lemn are nevoie de ștampila ISPM 15, iar DAFF taxează fumigația dacă găsește pământ sau scoarță. Livrăm pe paleți tratați termic și fotografiem ștampila; costul unei rețineri este mai mare decât un an de paleți conformi."
+          },
+          {
+            "h": "Douăzeci de zile până la Sydney, cea mai ieftină rută pe care o operăm",
+            "p": "Planifică 16–20 de zile până la Sydney, Melbourne sau Brisbane. GST este 10 % la frontieră, taxa sub 9405 este de obicei zero, iar transportul mic face ca o primă comandă mixtă — module, surse, cablu — să coste mai puțin decât trei livrări separate."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Am nevoie de RCM pentru module LED în Australia?",
+            "a": "Pentru corpul de iluminat asamblat, da: RCM plus dovezi AS/NZS 60598. Modulul și sursa intră în acea afirmație, așa că cere și raportul AS/NZS 61347 al sursei."
+          },
+          {
+            "q": "Îmi vor fi refuzați paleții în port?",
+            "a": "Doar dacă lemnul nu are ștampila ISPM 15 sau are scoarță și pământ. Livrăm paleți tratați termic cu ștampila fotografiată, ceea ce verifică DAFF primul."
+          },
+          {
+            "q": "Ce taxe se aplică?",
+            "a": "GST 10 % la frontieră, recuperabil dacă ești înregistrat. Majoritatea liniilor 9405 intră fără taxă vamală conform Tarifului Australian, dar confirmă articolul concesional cu brokerul."
+          },
+          {
+            "q": "De ce este Australia mai rapidă decât Europa?",
+            "a": "Serviciile directe din Shenzhen și Ningbo către Sydney și Melbourne fac 16–20 de zile cu puține transbordări. Europa adaugă o transbordare și o etapă mai lungă, de aici cele două săptămâni în plus."
+          }
+        ]
       }
     }
   },
@@ -3355,7 +3511,8 @@
       "ms": "Emiriah Arab Bersatu",
       "nl": "Verenigde Arabische Emiraten",
       "pl": "Zjednoczone Emiraty Arabskie",
-      "cs": "Spojené arabské emiráty"
+      "cs": "Spojené arabské emiráty",
+      "ro": "Emiratele Arabe Unite"
     },
     "currency": "AED",
     "mains": "230 V · 50 Hz · G type",
@@ -4161,6 +4318,44 @@
             "a": "Arabština a angličtina na kartonu i na typovém štítku, s modelem, napětím a třídou IP. Kartony jen arabské nebo jen anglické se při kontrole zadržují častěji než dvojjazyčné."
           }
         ]
+      },
+      "ro": {
+        "title": "Module LED pentru reclama din EAU — ECAS, 230 V, 18–22 zile",
+        "desc": "Module pentru EAU: conformitate ECAS/EQM, marcaj G, 230 V 50 Hz, Jebel Ali în 18–22 de zile, taxă vamală 5 % și TVA 5 %, plus avizul municipal de care o casetă luminoasă are nevoie înainte de montaj.",
+        "h1": "Module LED turnate prin injecție și bare pentru casete luminoase pentru antreprenorii din EAU",
+        "lead": "În Emirate problema nu este aproape niciodată modulul, ci dosarul. O casetă luminoasă are nevoie de un certificat de conformitate ca să treacă vama și de un aviz municipal ca să fie montată, iar cele două nu sunt același document.",
+        "sections": [
+          {
+            "h": "Întâi ECAS, apoi municipalitatea",
+            "p": "ECAS sau EQM acoperă produsul; avizul municipal acoperă montajul și fiecare emirat are al lui. Întreabă clientul în ce emirat ajunge reclama înainte să dai prețul — Dubai și Abu Dhabi nu acceptă actele celuilalt."
+          },
+          {
+            "h": "230 V, 50 Hz și ștecher tip G",
+            "p": "Rețeaua este 230 V 50 Hz cu ștecher G, deci aceeași sursă ca în UK, cu alt cablu de alimentare. Casetele exterioare lucrează la 50 °C ambient vara: deratează sursa cu 20 % sau specifică una pentru 60 °C, altfel prima vară o găsește."
+          },
+          {
+            "h": "Jebel Ali în douăzeci de zile și 5 % de două ori",
+            "p": "Planifică 18–22 de zile până la Jebel Ali sau Khalifa. Taxa vamală este 5 % conform tarifului GCC, TVA încă 5 %, iar eticheta în arabă de pe carton este verificată mai des decât cea în engleză."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Au nevoie modulele LED de ECAS în EAU?",
+            "a": "Produsele din domeniul reglementat al iluminatului au nevoie de conformitate ECAS sau EQM, iar pentru GCC de marcajul G. Cere numărul certificatului și verifică dacă acoperă exact modelul, nu doar familia."
+          },
+          {
+            "q": "Poate un singur aviz municipal acoperi toate emiratele?",
+            "a": "Nu. Fiecare emirat emite propriul aviz de reclamă, așa că o casetă aprobată în Dubai are nevoie de dosar și în Abu Dhabi sau Sharjah."
+          },
+          {
+            "q": "Cum tratez verile de 50 °C?",
+            "a": "Deratează sursa cu 20 % sau specifică una pentru 50–60 °C ambient și ține sursa departe de partea cea mai caldă a casetei. Majoritatea defectărilor de vară sunt termice la sursă, nu la LED."
+          },
+          {
+            "q": "Ce etichete sunt obligatorii?",
+            "a": "Arabă și engleză pe carton și pe eticheta de produs, cu modelul, tensiunea și clasa IP. Cartoanele doar într-o limbă sunt reținute mai des la inspecție decât cele bilingve."
+          }
+        ]
       }
     }
   },
@@ -4188,7 +4383,8 @@
       "ms": "Jerman",
       "nl": "Duitsland",
       "pl": "Niemcy",
-      "cs": "Německo"
+      "cs": "Německo",
+      "ro": "Germania"
     },
     "currency": "EUR",
     "mains": "230 V · 50 Hz · Schuko",
@@ -4994,6 +5190,44 @@
             "a": "Návod a bezpečnostní pokyny musí být pro koncového uživatele v němčině a karton má nést jméno a adresu dovozce plus symbol WEEE. Obojí tiskneme na vyžádání."
           }
         ]
+      },
+      "ro": {
+        "title": "Module LED pentru constructorii germani de reclame — CE, 230 V, 28–32 zile",
+        "desc": "Casete de 230 V pentru Germania: declarație CE, rapoarte EN 62031 și EN 61347, înregistrare WEEE și ambalaje LUCID, TARIC 9405, TVA 19 % și 28–32 de zile până la Hamburg sau Bremerhaven.",
+        "h1": "Module LED turnate prin injecție și bare pentru casete luminoase pentru constructorii germani",
+        "lead": "Un cumpărător german nu începe cu prețul. Cere Konformitätserklärung, raportul EN 61347, numărul WEEE și înregistrarea LUCID — iar dacă lipsește unul, discuția se oprește acolo.",
+        "sections": [
+          {
+            "h": "CE fără raport este o coală de hârtie",
+            "p": "Trimite declarația de conformitate, raportul EN 62031 pentru modul și EN 61347 pentru sursă, toate cu același model. O declarație care listează o familie, în timp ce factura listează o variantă, este cel mai frecvent motiv pentru care un cumpărător german returnează dosarul."
+          },
+          {
+            "h": "WEEE, LUCID și legea ambalajelor",
+            "p": "Din 2022 importatorul are nevoie de înregistrare LUCID conform Verpackungsgesetz înainte de primul carton și de o înregistrare WEEE pentru produsul electric. Ambele sunt obligația cumpărătorului, dar livrarea este reținută dacă numerele lipsesc — cere-le înainte de rezervare."
+          },
+          {
+            "h": "Hamburg în treizeci de zile, TVA 19 %",
+            "p": "Planifică 28–32 de zile până la Hamburg sau Bremerhaven, plus vămuire. Se aplică TARIC 9405, TVA este 19 % și se recuperează, iar EORI și un agent vamal trebuie să fie gata înainte de sosirea navei, nu după."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Ce documente cere un constructor german de la noi?",
+            "a": "Declarația de conformitate, raportul EN 62031 pentru modul, raportul EN 61347 pentru sursă, declarația RoHS și lista de modele identică cu factura. Numerele WEEE și LUCID aparțin importatorului, dar tipărim simbolurile cerute."
+          },
+          {
+            "q": "Este ENEC obligatoriu în Germania?",
+            "a": "Legal nu — cerința legală este CE. ENEC este un marcaj voluntar de terță parte pe care cumpărătorii germani îl preferă uneori; putem cotiza module deja acoperite de o licență ENEC dacă volumul o justifică."
+          },
+          {
+            "q": "Cât este TVA la import și îl pot recupera?",
+            "a": "19 % la frontieră, recuperabil integral ca Vorsteuer dacă ești înregistrat în Germania. Taxa sub TARIC 9405 este de obicei în intervalul mic de o cifră și depinde de subpoziția exactă."
+          },
+          {
+            "q": "Cartoanele trebuie să fie în germană?",
+            "a": "Instrucțiunile și notele de siguranță trebuie să fie în germană pentru utilizatorul final, iar cartonul să poarte numele și adresa importatorului plus simbolul WEEE. Le tipărim pe amândouă la cerere."
+          }
+        ]
       }
     }
   },
@@ -5021,7 +5255,8 @@
       "ms": "Arab Saudi",
       "nl": "Saoedi-Arabië",
       "pl": "Arabia Saudyjska",
-      "cs": "Saúdská Arábie"
+      "cs": "Saúdská Arábie",
+      "ro": "Arabia Saudită"
     },
     "currency": "SAR",
     "mains": "230 V · 60 Hz · type G",
@@ -5827,6 +6062,44 @@
             "a": "Nejdéle trvá registrace certifikátu, ne výroba. Na PCoC dejte dva až tři týdny před sérií, pak 18 až 22 dní na moři. Opakované objednávky první krok přeskakují."
           }
         ]
+      },
+      "ro": {
+        "title": "Module LED pentru reclama din Arabia Saudită — SABER, 230 V, 18–22 zile",
+        "desc": "Certificate SABER de produs și de livrare, 230 V 60 Hz, 50 °C ambient, etichetare în arabă și 18–22 de zile până la Jeddah sau Dammam. Ce are nevoie dosarul vamal înainte ca containerul să plece.",
+        "h1": "Module LED turnate prin injecție pentru antreprenorii de reclamă din Arabia Saudită",
+        "lead": "Arabia Saudită nu este o piață greu de intrat; este o piață greu de intrat târziu. Certificatul se depune înainte de producție, nu după, iar eticheta este în arabă înainte de a închide cartonul.",
+        "sections": [
+          {
+            "h": "SABER sunt două certificate, nu unul",
+            "p": "Certificatul de produs (PCoC) se înregistrează pe produs și pe importator și trebuie să existe înainte de emiterea certificatului de livrare (SCoC). Marfa fără SCoC nu se vămuiește. Pentru că PCoC numește importatorul, schimbarea distribuitorului înseamnă reînregistrare — planifică asta înainte de prima comandă, nu în timpul ei."
+          },
+          {
+            "h": "60 Hz, 50 °C și ce înseamnă asta pentru un modul",
+            "p": "Frecvența rețelei nu ajunge la un modul DC, așa că un proiect de 50 Hz funcționează la 60 Hz. Ambientul da: o fațadă din Riyadh în iulie stă bine peste 50 °C în casetă, iar fluxul și durata de viață scad cu temperatura carcasei. Cere curba de derating, nu o cifră de flux în condiții de laborator."
+          },
+          {
+            "h": "Etichetare în arabă și avizul local",
+            "p": "Cartonul și eticheta poartă arabă alături de engleză — denumirea produsului, modelul, tensiunea, puterea, importatorul. Avizul de reclamă este emis de municipalitate sau de autoritatea care administrează locul și este un dosar separat de SABER. Bugetează 18–22 de zile până la Jeddah sau Dammam, apoi uscat până la Riyadh."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Am nevoie de SABER pentru module LED?",
+            "a": "Iluminatul pentru reclamă și sursele lui intră în domeniul produselor electrice reglementate de SASO, deci da: un PCoC pentru produs și un SCoC pe livrare. Confirmă domeniul exact cu importatorul saudit, pentru că platforma alocă reglementarea tehnică pe familie de produs."
+          },
+          {
+            "q": "Schimbă 60 Hz modulul sau sursa?",
+            "a": "Modulul merge la 12 sau 24 V DC, deci frecvența nu îl privește. Sursa vede rețeaua; vrei o sursă în tensiune constantă cu intrare largă, marcată 50/60 Hz, iar dosarul SABER ar trebui să arate acel marcaj."
+          },
+          {
+            "q": "Poate cartonul să rămână în engleză?",
+            "a": "Nu. Bilingv arabă-engleză este standardul de lucru pentru produsele electrice destinate consumatorului, iar numele importatorului trebuie să apară. Tipărim cartonul după grafica ta odată ce importatorul este numit."
+          },
+          {
+            "q": "Cât durează prima comandă?",
+            "a": "Înregistrarea certificatului este partea lungă, nu producția. Lasă două-trei săptămâni pentru PCoC înainte de serie, apoi 18–22 de zile pe mare. Comenzile repetate sar primul pas."
+          }
+        ]
       }
     }
   },
@@ -5854,7 +6127,8 @@
       "ms": "Mexico",
       "nl": "Mexico",
       "pl": "Meksyk",
-      "cs": "Mexiko"
+      "cs": "Mexiko",
+      "ro": "Mexic"
     },
     "currency": "MXN",
     "mains": "127 V · 60 Hz · type A / B",
@@ -6658,6 +6932,44 @@
           {
             "q": "Je možné DDP?",
             "a": "Jen přes mexického celního zástupce a IVA se z dovozu platí stejně. Většina prvních objednávek jde FOB Šen-čen přes zástupce dovozce; obojí naceníme, jakmile je znám přístav."
+          }
+        ]
+      },
+      "ro": {
+        "title": "Module LED pentru reclama din Mexic — NOM, 127 V, 22–26 zile",
+        "desc": "Siguranță NOM-003-SCFI cu etichetare spaniolă NOM-024-SCFI, 127 V 60 Hz, un importator mexican care deține certificatul și 22–26 de zile până la Manzanillo sau Veracruz.",
+        "h1": "Module LED turnate prin injecție pentru atelierele de reclamă din Mexic",
+        "lead": "Mexic este o piață de acte, cu o etapă maritimă scurtă și o factură foarte lungă. Certificatul îl deține importatorul, așa că importatorul face parte din specificație.",
+        "sections": [
+          {
+            "h": "NOM aparține importatorului, nu nouă",
+            "p": "Un certificat NOM pentru produs electric se emite unei persoane juridice domiciliate în Mexic, testat de un laborator aprobat. Asta înseamnă că îl deține importatorul tău, nu fabrica, iar eticheta trebuie să poarte numele și RFC-ul lui. Dacă schimbi importatorul, certificatul se reatribuie — include asta în negociere, nu după."
+          },
+          {
+            "h": "127 V, 60 Hz și trasee lungi într-o casetă fierbinte",
+            "p": "Monofazatul mexican este 127 V, deci o sursă de 120 V lucrează în toleranță, dar verifică marcajul. Mai des, defectarea nu vine din tensiune, ci din căldură și cădere de tensiune pe o față lungă: la 24 V căderea pe 20 m este un sfert din cea de la 12 V, de aceea casetele lungi se specifică la 24 V."
+          },
+          {
+            "h": "Etichetă în spaniolă, iar etapa maritimă este scurtă",
+            "p": "Informația comercială NOM-024 trebuie să fie în spaniolă: importator, RFC, model, tensiune, putere, instrucțiuni, garanție. Manzanillo sau Veracruz este la 22–26 de zile din Shenzhen, apoi uscat cu camionul. Linia vamală este HS 9405 cu tratament T-MEC și 16 % IVA pe valoarea CIF."
+          }
+        ],
+        "faq": [
+          {
+            "q": "Cine depune certificatul NOM?",
+            "a": "Importatorul, ca persoană juridică mexicană, printr-un laborator de încercări aprobat. Noi furnizăm mostre, dosarul tehnic, schemele și certificatele sursei; importatorul semnează și deține NOM-ul."
+          },
+          {
+            "q": "Le pasă modulelor de 12/24 V de 127 V?",
+            "a": "Modulului nu; sursei da. Specifică o sursă în tensiune constantă cu intrare largă, marcată 100–240 V, și verifică dacă marcajul de pe etichetă corespunde dosarului NOM."
+          },
+          {
+            "q": "Ce trebuie să fie pe eticheta în spaniolă?",
+            "a": "Numele importatorului și RFC-ul, țara de origine, modelul, valorile electrice, luna și anul, instrucțiunile și garanția în spaniolă. O etichetă doar în engleză se blochează la frontieră sau la retailer."
+          },
+          {
+            "q": "Este posibil DDP?",
+            "a": "Doar printr-un broker vamal mexican, iar IVA se plătește tot la import. Majoritatea primelor comenzi merg FOB Shenzhen cu brokerul importatorului; cotăm ambele variante odată ce portul este cunoscut."
           }
         ]
       }
