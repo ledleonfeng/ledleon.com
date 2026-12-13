@@ -2,22 +2,50 @@
 import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { localizePath, type Lang, readyLangs } from '../i18n/routes';
+import { t } from '../i18n/ui';
+import { sq } from '../i18n/search';
+import { nf } from '../i18n/notFound';
 
+/* Cloudflare serves one file for a missing URL whatever language the visitor was reading, so the
+   page is built in English and re-labelled in the browser from the first path segment. The labels
+   themselves are the ones already used everywhere else on the site — only the heading and the
+   explanation are new copy (see i18n/notFound.ts). */
 const lang: Lang = 'en';
+const langs = readyLangs('site');
 const home = localizePath('/', lang);
 const products = localizePath('/products/', lang);
 
 const series = (await getCollection('series'))
   .sort((a, b) => a.data.order - b.data.order)
   .map((s) => ({
+    id: s.id,
     href: `${products}${s.id}/`,
     label: s.data.name[lang] ?? s.data.name.en,
   }));
+
+const payload = Object.fromEntries(
+  langs.map((l) => [
+    l,
+    {
+      h1: nf(l, 'h1'),
+      body: nf(l, 'body'),
+      products: t(l, 'nav.products'),
+      productsHref: localizePath('/products/', l),
+      quote: t(l, 'nav.quote'),
+      quoteHref: `${localizePath('/', l)}#rfq`,
+      ph: sq(l, 'search.placeholder'),
+      submit: sq(l, 'search.submit'),
+      aria: sq(l, 'search.aria'),
+      search: localizePath('/search/', l),
+      dir: l === 'ar' || l === 'he' ? 'rtl' : 'ltr',
+    },
+  ]),
+);
 ---
 
 <BaseLayout
   lang={lang}
-  langs={readyLangs('site')}
+  langs={langs}
   title="Page not found — LEDLEON"
   description="That address is not on this site. Product ranges and the enquiry form are one click away."
   path="/"
@@ -28,23 +56,74 @@ const series = (await getCollection('series'))
   <section class="s-hero nf">
     <div class="wrap nf-wrap">
       <span class="eyebrow">404</span>
-      <h1>This page isn’t here.</h1>
-      <p class="s-tagline">
+      <h1 data-nf="h1">This page isn’t here.</h1>
+      <p class="s-tagline" data-nf="body">
         The link may be an old address, or a model code we no longer list. Start from a product range, or send the model
         code and we will confirm it.
       </p>
       <div class="hero-cta">
-        <a class="btn btn-gold" href={products}>Product ranges →</a>
-        <a class="btn btn-ghost" href={`${home}#rfq`}>Send an enquiry</a>
+        <a class="btn btn-gold" data-nf="products" href={products}>Product ranges →</a>
+        <a class="btn btn-ghost" data-nf="quote" href={`${home}#rfq`}>Send an enquiry</a>
       </div>
-      <form class="search-form nf-search" action="/search/" method="get" role="search">
-        <label class="sr-only" for="nf-q">Search models, series and applications</label>
-        <input id="nf-q" name="q" type="search" placeholder="Model code, e.g. TH-A4514" autocomplete="off" />
-        <button class="btn btn-gold" type="submit">Search</button>
+      <form class="search-form nf-search" action="/search/" method="get" role="search" data-nf="form">
+        <label class="sr-only" for="nf-q" data-nf="aria">Search models, series and applications</label>
+        <input
+          id="nf-q"
+          name="q"
+          type="search"
+          placeholder="Model code, e.g. TH-A4514"
+          autocomplete="off"
+          data-nf="ph"
+        />
+        <button class="btn btn-gold" type="submit" data-nf="submit">Search</button>
       </form>
       <ul class="nf-list">
-        {series.map((s) => <li><a href={s.href}>{s.label}</a></li>)}
+        {series.map((s) => <li><a href={s.href} data-s={s.id}>{s.label}</a></li>)}
       </ul>
     </div>
   </section>
+
+  <script is:inline type="application/json" id="nf-data" set:html={JSON.stringify(payload)} />
+  <script is:inline>
+    (() => {
+      const node = document.getElementById('nf-data');
+      if (!node) return;
+      const data = JSON.parse(node.textContent || '{}');
+      const lang = (location.pathname.split('/')[1] || '').toLowerCase();
+      const d = data[lang];
+      if (!d) return;
+
+      const root = document.documentElement;
+      root.lang = lang;
+      if (d.dir === 'rtl') root.dir = 'rtl';
+      document.title = d.h1 + ' — LEDLEON';
+
+      const set = (key, text) => {
+        document.querySelectorAll('[data-nf="' + key + '"]').forEach((el) => {
+          el.textContent = text;
+        });
+      };
+      set('h1', d.h1);
+      set('body', d.body);
+      set('aria', d.aria);
+      set('submit', d.submit);
+
+      document.querySelectorAll('[data-nf="products"]').forEach((a) => {
+        a.textContent = d.products + ' →';
+        a.href = d.productsHref;
+      });
+      document.querySelectorAll('[data-nf="quote"]').forEach((a) => {
+        a.textContent = d.quote;
+        a.href = d.quoteHref;
+      });
+      const form = document.querySelector('[data-nf="form"]');
+      if (form) form.setAttribute('action', d.search);
+      document.querySelectorAll('[data-nf="ph"]').forEach((i) => {
+        i.setAttribute('placeholder', d.ph);
+      });
+      document.querySelectorAll('[data-s]').forEach((a) => {
+        a.href = d.productsHref + a.getAttribute('data-s') + '/';
+      });
+    })();
+  </script>
 </BaseLayout>
