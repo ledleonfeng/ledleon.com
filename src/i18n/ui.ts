@@ -1952,7 +1952,7 @@ const HOME_EXTRA: Partial<Record<Lang, Dict>> = {
     'products.eyebrow': '產品矩陣',
     'products.title': '整套招牌照明，一個來源',
     'products.lead': '模組、燈條、燈帶、電源與透鏡全部自製，公差、色差與交期都在同一個屋簷下。',
-    'products.more': '查看系列',
+    'products.more': '檢視系列',
     'countries.eyebrow': '在地市場',
     'countries.title': '對應市場的認證，當地貨幣的報價',
     'countries.lead': '每個市場頁都列出該地需要的認證、進口稅、交期與實際專案案例。',

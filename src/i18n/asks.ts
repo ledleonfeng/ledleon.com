@@ -35,6 +35,18 @@ export const asksUi: Record<Lang, Dict> = {
     'ask.trade': '订单、索赔与单证',
     'ask.tradeLead': '这里定的是钱和单证，不是流明。',
   },
+  /* Written out rather than generated: s2twp leaves 部件 and 单证 alone, and Taiwan copy in
+     this market says 零件 and 單據. */
+  'zh-TW': {
+    'ask.eyebrow': '技術問答',
+    'ask.title': '站內所有問題，按主題排',
+    'ask.chip': '按問題找',
+    'ask.lead':
+      '每篇筆記只回答一個問題。這裡依問題所決定的那個零件分組——深度、電流、密封、顏色還是單據——你可以從手上真正的問題出發，直接落到回答它的那一篇。',
+    'ask.count': '個問題',
+    'ask.trade': '訂單、索賠與單據',
+    'ask.tradeLead': '這裡定的是錢和單據，不是流明。',
+  },
   ar: {
     'ask.eyebrow': 'أسئلة فنية',
     'ask.title': 'كل أسئلة الموقع، مرتّبة حسب الموضوع',

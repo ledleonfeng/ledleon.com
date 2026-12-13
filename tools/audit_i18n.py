@@ -31,8 +31,10 @@ I18N = os.path.join(ROOT, "src", "i18n")
 WORK = os.path.join(tempfile.gettempdir(), "pwaudit")
 
 RUNNER = r"""
+import { writeFileSync } from 'node:fs';
 const langs = %(langs)s;
 const mods = %(mods)s;
+const twSame = {};
 let bad = 0;
 for (const [name, spec] of Object.entries(mods)) {
   let mod;
@@ -59,8 +61,19 @@ for (const [name, spec] of Object.entries(mods)) {
     (missing.length ? `  MISSING: ${missing.join(',')}` : '') +
     (thin.length ? `  THIN: ${thin.map(([l, c]) => `${l}=${c}`).join(' ')}` : ''),
   );
+  /* zh-TW is generated from zh by a fixed map; a key added to zh but not regenerated
+     stays Simplified and nothing else in the pipeline notices. Hand the identical pairs
+     back so the Python side can ask OpenCC whether they should have changed. */
+  if (dict.zh && dict['zh-TW']) {
+    const same = [];
+    for (const [k, v] of Object.entries(dict.zh)) {
+      if (typeof v === 'string' && dict['zh-TW'][k] === v) same.push(v);
+    }
+    if (same.length) twSame[name] = same;
+  }
   if (missing.length) bad++;
 }
+writeFileSync('./tw_same.json', JSON.stringify(twSame));
 process.exit(bad ? 1 : 0);
 """
 
@@ -136,6 +149,39 @@ def audit_content():
     return problems
 
 
+def audit_tw():
+    """Traditional Chinese is generated, not written: a key added to `zh` and left out of the
+    map ships Simplified under a zh-Hant hreflang, which is a language claim the page then
+    breaks. OpenCC s2twp is the same converter the map was built with, so any identical
+    pair it would have changed is stale by definition.
+    """
+    import json
+
+    path = os.path.join(WORK, "tw_same.json")
+    if not os.path.exists(path):
+        return 0
+    same = json.load(io.open(path, encoding="utf-8"))
+    if not same:
+        print("-- zh-TW --\nidentical pairs 0")
+        return 0
+    try:
+        from opencc import OpenCC
+    except ImportError:
+        print("-- zh-TW --\nidentical pairs present but opencc is not installed: %s" % ", ".join("%s=%d" % (k, len(v)) for k, v in same.items()))
+        return 0
+    cc = OpenCC("s2twp")
+    stale = {}
+    for name, strings in same.items():
+        hits = [s for s in strings if cc.convert(s) != s]
+        if hits:
+            stale[name] = hits
+    total = sum(len(v) for v in stale.values())
+    print("-- zh-TW --\nidentical pairs %d, stale %d" % (sum(len(v) for v in same.values()), total))
+    for name, hits in stale.items():
+        print("   %s: %d e.g. %s" % (name, len(hits), hits[0][:60]))
+    return 1 if total else 0
+
+
 def main():
     os.makedirs(WORK, exist_ok=True)
     copy = os.path.join(WORK, "i18n_copy")
@@ -166,6 +212,7 @@ def main():
     code = subprocess.call(["node", "--experimental-strip-types", runner], cwd=WORK)
     print("\n-- content JSON --")
     problems = audit_content()
+    problems += audit_tw()
     return 1 if (code or problems) else 0
 
 
