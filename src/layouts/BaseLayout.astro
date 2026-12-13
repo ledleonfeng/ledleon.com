@@ -62,11 +62,22 @@ const robots = noindex || !live;
 /* A search result shows about 60 characters. The brand goes on only when it fits without
    touching the page phrase: cutting "…din Australia" down to "…din" to make room for the
    brand produced two markets sharing one title, which is worse than a title without the
-   brand. When the whole thing does not fit, the phrase alone is trimmed on a boundary. */
+   brand. When the whole thing does not fit, the phrase alone is trimmed on a boundary.
+
+   Most callers already paste "— LEDLEON" onto their title, so the suffix is lifted off
+   before measuring. Without that, the pre-baked brand made the string 10 characters too
+   long and the trimmer threw the brand away even when the phrase alone left room for it. */
 const TITLE_MAX = 60;
 const headTitle = (() => {
   const raw = title.trim();
   if (raw === '') return 'LEDLEON';
+  const stripped = raw.replace(/\s*[—–|·]\s*LEDLEON\s*$/i, '');
+  if (stripped !== raw) {
+    const sep = / [—–] /.test(stripped) ? ' · ' : ' — ';
+    return `${stripped}${sep}LEDLEON`.length <= TITLE_MAX
+      ? `${stripped}${sep}LEDLEON`
+      : metaTitle(stripped, TITLE_MAX);
+  }
   if (raw.includes('LEDLEON')) return metaTitle(raw, TITLE_MAX);
   const sep = / [—–] /.test(raw) ? ' · ' : ' — ';
   const withBrand = `${raw}${sep}LEDLEON`;
