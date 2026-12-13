@@ -2461,6 +2461,37 @@ span[id] {
   min-height: 18px;
 }
 
+/* The three examples named in the empty-state sentence, now clickable. Only rendered
+   when a query returns nothing, so they never compete with real hits. */
+.search-ways {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 4px;
+}
+
+.search-ways[hidden] {
+  display: none;
+}
+
+.search-ways a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 0 13px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 13px;
+  color: #c6d3e1;
+  text-decoration: none;
+}
+
+.search-ways a:hover,
+.search-ways a:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
 .search-results {
   list-style: none;
   margin: 18px 0 0;

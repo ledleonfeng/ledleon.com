@@ -96,6 +96,11 @@ const faqLd = {
       <ul class="buy-list">
         {BUY_DOCS[lang].map((p) => <li>{p}</li>)}
       </ul>
+      {/* The certifications page carries the standard, the scope and who issued each
+          certificate — exactly what a buyer asks after reading the document list. */}
+      <p class="buy-cert">
+        <a href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')} →</a>
+      </p>
     </div>
   </div>
 </section>
@@ -153,5 +158,26 @@ const faqLd = {
     width: 6px;
     height: 1px;
     background: var(--gold);
+  }
+  /* Sits directly under the document list, so it inherits that column's rhythm rather
+     than looking like a floating button. */
+  .buy-cert {
+    margin: 18px 0 0;
+  }
+  .buy-cert a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 183, 3, 0.35);
+  }
+  .buy-cert a:hover,
+  .buy-cert a:focus-visible {
+    border-bottom-color: var(--gold);
   }
 </style>

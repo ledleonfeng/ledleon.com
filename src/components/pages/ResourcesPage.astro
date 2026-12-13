@@ -4,6 +4,7 @@ import { localizePath, type Lang } from '../../i18n/routes';
 import { rz } from '../../i18n/resources';
 import { at } from '../../i18n/article';
 import { ask } from '../../i18n/asks';
+import { gl } from '../../i18n/glossary';
 import { t } from '../../i18n/ui';
 import { SITE } from '../../lib/seo';
 import { crumbLabel } from '../../i18n/a11y';
@@ -93,6 +94,10 @@ const jumps = [
   { href: '#app', label: rz(lang, 'res.appTitle') },
   { href: '#notes', label: at(lang, 'art.more') },
   { href: localizePath('/resources/questions/', lang), label: ask(lang, 'ask.chip') },
+  /* The glossary had no contextual inbound link anywhere on the site: readers only met it
+     through the header. It belongs here, next to "by question", as the other way to look
+     something up. */
+  { href: localizePath('/glossary/', lang), label: gl(lang, 'gl.crumb') },
 ];
 ---
 

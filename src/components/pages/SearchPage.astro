@@ -1,4 +1,5 @@
 ---
+import { getCollection } from 'astro:content';
 import { sq } from '../../i18n/search';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { t } from '../../i18n/ui';
@@ -9,6 +10,33 @@ interface Props {
 const { lang } = Astro.props;
 const home = localizePath('/', lang);
 const products = localizePath('/products/', lang);
+
+/* A query that matches nothing used to be a dead end: one sentence naming a model, a
+   series and an application, with nothing to click. These three links are those same
+   three examples, so the sentence becomes actionable without inventing new copy. */
+const seriesAll = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const appsAll = (await getCollection('applications')).sort((a, b) => a.data.order - b.data.order);
+const modelsAll = await getCollection('products');
+const sampleSeries = seriesAll[0];
+const sampleApp = appsAll.find((a) => a.data.id === 'signage') ?? appsAll[0];
+const sampleModel = modelsAll.find((m) => m.data.slug === 'th-a4514') ?? modelsAll[0];
+
+const ways = [
+  {
+    href: localizePath(`/products/${sampleModel.data.series}/${sampleModel.data.slug}/`, lang),
+    /* The model field carries its colour variants (TH-A4514-2835/5730); the empty-state
+       sentence names the bare part number, so the chip says the same thing. */
+    label: sampleModel.data.slug.toUpperCase(),
+  },
+  {
+    href: localizePath(`/products/${sampleSeries.data.id}/`, lang),
+    label: sampleSeries.data.name[lang] ?? sampleSeries.data.name.en,
+  },
+  {
+    href: localizePath(`/applications/${sampleApp.data.id}/`, lang),
+    label: sampleApp.data.name[lang] ?? sampleApp.data.name.en,
+  },
+];
 ---
 
 <section class="s-hero s-hero-index">
@@ -37,6 +65,13 @@ const products = localizePath('/products/', lang);
 <section class="sec search-sec" data-lang={lang}>
   <div class="wrap">
     <p class="search-status" data-search-status aria-live="polite"></p>
+    <div class="search-ways" data-search-ways hidden>
+      {
+        ways.map((w) => (
+          <a href={w.href}>{w.label}</a>
+        ))
+      }
+    </div>
     <ol class="search-results" data-search-results></ol>
     <div hidden data-pagefind-ignore>
       <span data-ui="count">{sq(lang, 'search.count')}</span>
@@ -60,6 +95,7 @@ const products = localizePath('/products/', lang);
   const input = document.getElementById('q') as HTMLInputElement | null;
   const statusEl = document.querySelector<HTMLElement>('[data-search-status]');
   const listEl = document.querySelector<HTMLOListElement>('[data-search-results]');
+  const waysEl = document.querySelector<HTMLElement>('[data-search-ways]');
   /* The route code, not a two-letter slice of <html lang>: Traditional Chinese is
      zh-Hant there but zh-TW in the path, and slicing gave it the Simplified tree. */
   const lang = document.querySelector<HTMLElement>('[data-lang]')?.dataset.lang || 'en';
@@ -102,6 +138,7 @@ const products = localizePath('/products/', lang);
   const render = (q: string, hits: Hit[]) => {
     if (!statusEl || !listEl) return;
     listEl.innerHTML = '';
+    waysEl?.toggleAttribute('hidden', hits.length > 0);
     if (!hits.length) {
       statusEl.textContent = ui('empty').replace('{q}', q);
       return;
@@ -132,6 +169,7 @@ const products = localizePath('/products/', lang);
     if (q.length < 2) {
       statusEl.textContent = '';
       listEl && (listEl.innerHTML = '');
+      waysEl?.setAttribute('hidden', '');
       return;
     }
     statusEl.textContent = ui('loading');
