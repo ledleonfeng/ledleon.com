@@ -98,3 +98,11 @@ homeMeta.nl = {
   description:
     'Injectiegegoten LED-modules voor doosletters en lichtbakken. IP65–IP68, tot 180 lm/W, L70 > 50.000 uur. Negen fabrieksgebouwen, 100+ lijnen, UL / CE / RoHS.',
 };
+
+/* PL_WAVE */
+const PL_HOME_META = {
+  title: "LEDLEON — moduły LED wtryskowe i oświetlenie do szyldów",
+  description: "Moduły LED wtryskowe do liter przestrzennych i kasetonów. IP65–IP68, do 180 lm/W, L70 ponad 50 000 h. Dziewięć hal, ponad 100 linii, UL / CE / RoHS.",
+};
+
+homeMeta.pl = PL_HOME_META;

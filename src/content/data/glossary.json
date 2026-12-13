@@ -22,7 +22,8 @@
       "hi": "LED मॉड्यूल",
       "tr": "LED modül",
       "ms": "Modul LED",
-      "nl": "LED-module"
+      "nl": "LED-module",
+      "pl": "Moduł LED"
     },
     "def": {
       "en": "A sealed unit carrying the LEDs, their lens and the terminals, made to be screwed into a light box or a channel letter. Its job is to keep the light even and the water out, not to be replaced often.",
@@ -42,7 +43,8 @@
       "hi": "एक सीलबंद यूनिट जिसमें LED, उनका लेंस और टर्मिनल होते हैं, और जिसे लाइट बॉक्स या चैनल लेटर में पेंच से लगाया जाता है। इसका काम रोशनी एक समान रखना और पानी बाहर रोकना है, बार-बार बदला जाना नहीं।",
       "tr": "LED'leri, lensini ve bağlantı uçlarını taşıyan, ışıklı kutuya veya kanal harfe vidalanmak üzere üretilmiş sızdırmaz bir birim. İşi ışığı düzgün ve suyu dışarıda tutmaktır, sık değiştirilmek değil.",
       "ms": "Unit tertutup yang membawa LED, kanta dan terminalnya, dibuat untuk diskru ke dalam kotak cahaya atau huruf kanal. Tugasnya menjaga cahaya sekata dan air di luar, bukan untuk sering diganti.",
-      "nl": "Een gesloten eenheid met de LED’s, hun lens en de klemmen, bedoeld om in een lichtbak of doosletter te worden geschroefd. Haar taak is het licht egaal houden en water buiten, niet vaak vervangen worden."
+      "nl": "Een gesloten eenheid met de LED’s, hun lens en de klemmen, bedoeld om in een lichtbak of doosletter te worden geschroefd. Haar taak is het licht egaal houden en water buiten, niet vaak vervangen worden.",
+      "pl": "Zamknięta jednostka z diodami, soczewką i zaciskami, przeznaczona do przykręcenia w kasetonie lub literze przestrzennej. Jej zadaniem jest utrzymać równy strumień i nie wpuścić wody — nie wymiana co sezon."
     }
   },
   {
@@ -68,7 +70,8 @@
       "hi": "SMD LED",
       "tr": "SMD LED",
       "ms": "LED SMD",
-      "nl": "SMD-LED"
+      "nl": "SMD-LED",
+      "pl": "Dioda SMD"
     },
     "def": {
       "en": "Surface-mount device: the chip is soldered onto the board face instead of being wired through it. SMD parts spread light wide and even, which is why most signage modules use them.",
@@ -88,7 +91,8 @@
       "hi": "सरफ़ेस-माउंट डिवाइस: चिप बोर्ड के किनारे से तार गुज़रने के बजाय बोर्ड की सतह पर सोल्डर होती है। SMD पार्ट्स रोशनी चौड़ी और एक समान फैलाते हैं, इसलिए ज़्यादातर साइनेज मॉड्यूल इन्हीं का इस्तेमाल करते हैं।",
       "tr": "Yüzeye monte bileşen: çip, kartın içinden kablolanmak yerine yüzüne lehimlenir. SMD parçalar ışığı geniş ve düzgün yayar; çoğu tabela modülünün bunları kullanmasının nedeni budur.",
       "ms": "Surface-mount device: cip dipateri pada permukaan papan, bukan dawai yang menembusinya. Bahagian SMD menyebarkan cahaya lebar dan sekata, sebab itu kebanyakan modul papan tanda menggunakannya.",
-      "nl": "Surface-mount device: de chip wordt op het boardoppervlak gesoldeerd in plaats van er doorheen bedraad. SMD-delen spreiden licht breed en egaal, daarom gebruiken de meeste reclamemodules ze."
+      "nl": "Surface-mount device: de chip wordt op het boardoppervlak gesoldeerd in plaats van er doorheen bedraad. SMD-delen spreiden licht breed en egaal, daarom gebruiken de meeste reclamemodules ze.",
+      "pl": "Element montowany powierzchniowo: chip jest przylutowany do lica płytki, a nie przewleczony przez nią. Elementy SMD rozkładają światło szeroko i równo, dlatego większość modułów do szyldów ich używa."
     }
   },
   {
@@ -114,7 +118,8 @@
       "hi": "COB",
       "tr": "COB",
       "ms": "COB",
-      "nl": "COB"
+      "nl": "COB",
+      "pl": "COB"
     },
     "def": {
       "en": "Chip-on-board: many small dies bonded directly to the board under one phosphor layer, so the light leaves from a single soft disc. It removes the dot pattern but concentrates heat in a small area.",
@@ -134,7 +139,8 @@
       "hi": "चिप-ऑन-बोर्ड: कई छोटी डाई एक ही फ़ॉस्फ़र परत के नीचे सीधे बोर्ड पर बॉन्ड होती हैं, इसलिए रोशनी एक मुलायम चक्र से निकलती है। यह बिंदुओं का पैटर्न हटा देता है, पर गर्मी छोटे क्षेत्र में जमा करता है।",
       "tr": "Chip-on-board: çok sayıda küçük die, tek bir fosfor katmanının altında doğrudan karta bağlanır; ışık tek ve yumuşak bir diskten çıkar. Nokta desenini kaldırır, ama ısıyı küçük bir alanda toplar.",
       "ms": "Chip-on-board: banyak die kecil dilekatkan terus pada papan di bawah satu lapisan fosfor, jadi cahaya keluar dari satu cakera lembut. Ia menghapuskan corak titik tetapi menumpukan haba di kawasan kecil.",
-      "nl": "Chip-on-board: veel kleine dies direct op de print gebond onder één fosforlaag, zodat het licht uit één zachte schijf komt. Het haalt het stippatroon weg maar concentreert de warmte op een klein vlak."
+      "nl": "Chip-on-board: veel kleine dies direct op de print gebond onder één fosforlaag, zodat het licht uit één zachte schijf komt. Het haalt het stippatroon weg maar concentreert de warmte op een klein vlak.",
+      "pl": "Chip-on-board: wiele małych struktur klejonych bezpośrednio do płytki pod jedną warstwą luminoforu, więc światło wychodzi z jednego miękkiego krążka. Znosi efekt kropek, ale skupia ciepło na małej powierzchni."
     }
   },
   {
@@ -160,7 +166,8 @@
       "hi": "लेंस",
       "tr": "Lens",
       "ms": "Kanta",
-      "nl": "Lens"
+      "nl": "Lens",
+      "pl": "Soczewka"
     },
     "def": {
       "en": "The moulded optical part over the LED that shapes the beam and closes the module. A lens is a design decision, not a cover — its angle sets the pitch you can use.",
@@ -180,7 +187,8 @@
       "hi": "LED के ऊपर का मोल्डेड ऑप्टिकल हिस्सा जो बीम को आकार देता है और मॉड्यूल को बंद करता है। लेंस डिज़ाइन का फ़ैसला है, ढक्कन नहीं — इसका कोण तय करता है कि आप कौन-सी पिच इस्तेमाल कर सकते हैं।",
       "tr": "LED'in üzerindeki, hüzmeyi biçimlendiren ve modülü kapatan döküm optik parça. Lens bir tasarım kararıdır, kapak değil — açısı kullanabileceğiniz aralığı belirler.",
       "ms": "Bahagian optik acuan di atas LED yang membentuk pancaran dan menutup modul. Kanta ialah keputusan reka bentuk, bukan penutup — sudutnya menetapkan jarak yang boleh anda pakai.",
-      "nl": "Het gegoten optische deel over de LED dat de bundel vormt en de module sluit. Een lens is een ontwerpbeslissing, geen kapje — haar hoek bepaalt welke steek u kunt gebruiken."
+      "nl": "Het gegoten optische deel over de LED dat de bundel vormt en de module sluit. Een lens is een ontwerpbeslissing, geen kapje — haar hoek bepaalt welke steek u kunt gebruiken.",
+      "pl": "Formowana część optyczna nad diodą, która kształtuje wiązkę i zamyka moduł. Soczewka to decyzja projektowa, nie osłonka — jej kąt wyznacza dopuszczalny rozstaw."
     }
   },
   {
@@ -206,7 +214,8 @@
       "hi": "बीम एंगल",
       "tr": "Hüzme açısı",
       "ms": "Sudut pancaran",
-      "nl": "Bundelhoek"
+      "nl": "Bundelhoek",
+      "pl": "Kąt świecenia"
     },
     "def": {
       "en": "The angle at which intensity falls to half its peak. A 160° module suits a shallow box, a 60° module throws further and needs fewer, more widely spaced modules.",
@@ -226,7 +235,8 @@
       "hi": "वह कोण जहाँ तीव्रता अपने शिखर से आधी रह जाती है। 160° मॉड्यूल कम गहराई के बॉक्स के लिए ठीक है, 60° मॉड्यूल दूर तक जाता है और कम, पर अधिक दूरी पर लगे मॉड्यूल माँगता है।",
       "tr": "Şiddetin tepe değerinin yarısına düştüğü açı. 160°'lik bir modül sığ kutuya uyar; 60°'lik modül daha uzağa atar ve daha az, daha seyrek modül ister.",
       "ms": "Sudut di mana keamatan turun kepada separuh puncaknya. Modul 160° sesuai untuk kotak cetek, modul 60° memancar lebih jauh dan memerlukan modul lebih sedikit serta lebih jarang.",
-      "nl": "De hoek waarop de intensiteit tot de helft van de piek zakt. Een module van 160° past bij een ondiepe bak; een module van 60° werpt verder en vraagt minder, wijder geplaatste modules."
+      "nl": "De hoek waarop de intensiteit tot de helft van de piek zakt. Een module van 160° past bij een ondiepe bak; een module van 60° werpt verder en vraagt minder, wijder geplaatste modules.",
+      "pl": "Kąt, przy którym natężenie spada do połowy wartości szczytowej. Moduł 160° pasuje do płytkiego kasetonu, 60° sięga dalej i pozwala użyć mniej modułów w większym rozstawie."
     }
   },
   {
@@ -252,7 +262,8 @@
       "hi": "मॉड्यूल पिच",
       "tr": "Modül aralığı",
       "ms": "Jarak modul",
-      "nl": "Steek"
+      "nl": "Steek",
+      "pl": "Rozstaw modułów"
     },
     "def": {
       "en": "The centre-to-centre distance between modules on a run. Depth and beam angle set it; as a starting point, pitch in millimetres equals box depth in millimetres for 160° optics.",
@@ -272,7 +283,8 @@
       "hi": "एक रन पर मॉड्यूल के केंद्र से केंद्र की दूरी। गहराई और बीम एंगल इसे तय करते हैं; शुरुआत के तौर पर 160° ऑप्टिक्स के लिए पिच के मिलीमीटर बॉक्स की गहराई के मिलीमीटर के बराबर लें।",
       "tr": "Bir hat üzerindeki modüllerin merkezden merkeze mesafesi. Derinlik ve hüzme açısı belirler; başlangıç olarak 160° optiklerde milimetre cinsinden aralık, milimetre cinsinden kutu derinliğine eşittir.",
       "ms": "Jarak pusat ke pusat antara modul pada satu untaian. Kedalaman dan sudut pancaran menetapkannya; sebagai titik mula, jarak dalam milimeter sama dengan kedalaman kotak dalam milimeter untuk optik 160°.",
-      "nl": "De hart-op-hart afstand tussen modules op een lijn. Diepte en bundelhoek bepalen haar; als startpunt geldt voor 160°-optiek: steek in millimeters gelijk aan bakdiepte in millimeters."
+      "nl": "De hart-op-hart afstand tussen modules op een lijn. Diepte en bundelhoek bepalen haar; als startpunt geldt voor 160°-optiek: steek in millimeters gelijk aan bakdiepte in millimeters.",
+      "pl": "Odległość między osiami modułów na odcinku. Ustala ją głębokość i kąt świecenia; punkt wyjścia dla optyki 160°: rozstaw w milimetrach równa się głębokości kasetonu w milimetrach."
     }
   },
   {
@@ -298,7 +310,8 @@
       "hi": "ल्यूमिनस एफिकेसी",
       "tr": "Işık verimi",
       "ms": "Kecekapan bercahaya",
-      "nl": "Lichtrendement"
+      "nl": "Lichtrendement",
+      "pl": "Skuteczność świetlna"
     },
     "def": {
       "en": "Lumens of output per watt drawn, in lm/W. The modules published here run 90 to 180 lm/W; what matters at the box is lumens after the lens and the diffuser.",
@@ -318,7 +331,8 @@
       "hi": "खपत हुए प्रति वाट पर निकले ल्यूमेन, lm/W में। यहाँ प्रकाशित मॉड्यूल 90 से 180 lm/W चलते हैं; बॉक्स पर मायने वे ल्यूमेन रखते हैं जो लेंस और डिफ्यूज़र के बाद बचते हैं।",
       "tr": "Çekilen vat başına lümen çıkışı, lm/W. Burada yayımlanan modüller 90–180 lm/W arasındadır; kutuda önemli olan, lensten ve difüzörden sonra kalan lümendir.",
       "ms": "Lumen keluaran bagi setiap watt yang ditarik, dalam lm/W. Modul yang diterbitkan di sini berjalan 90 hingga 180 lm/W; yang penting di kotak ialah lumen selepas kanta dan penyebar.",
-      "nl": "Lumen opbrengst per opgenomen watt, in lm/W. De hier gepubliceerde modules lopen van 90 tot 180 lm/W; wat in de bak telt zijn de lumen ná lens en diffuser."
+      "nl": "Lumen opbrengst per opgenomen watt, in lm/W. De hier gepubliceerde modules lopen van 90 tot 180 lm/W; wat in de bak telt zijn de lumen ná lens en diffuser.",
+      "pl": "Lumeny na wat pobrany, w lm/W. Publikowane tu moduły mają 90–180 lm/W; w kasetonie liczy się strumień po soczewce i dyfuzorze."
     }
   },
   {
@@ -344,7 +358,8 @@
       "hi": "कलर टेम्परेचर (CCT)",
       "tr": "Renk sıcaklığı (CCT)",
       "ms": "Suhu warna (CCT)",
-      "nl": "Kleurtemperatuur (CCT)"
+      "nl": "Kleurtemperatuur (CCT)",
+      "pl": "Temperatura barwowa (CCT)"
     },
     "def": {
       "en": "The warm-to-cool axis of white light, in kelvin. Whites here are binned WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K and CW above 10000 K.",
@@ -364,7 +379,8 @@
       "hi": "सफ़ेद रोशनी का गर्म-से-ठंडा अक्ष, केल्विन में। यहाँ सफ़ेद WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K और CW 10000 K से ऊपर बिन होते हैं।",
       "tr": "Beyaz ışığın sıcaktan soğuğa ekseni, kelvin cinsinden. Buradaki beyazlar WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K ve 10000 K üzeri CW olarak bölmelenir.",
       "ms": "Paksi hangat-ke-sejuk cahaya putih, dalam kelvin. Putih di sini dibin WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K dan CW melebihi 10000 K.",
-      "nl": "De warm-naar-koel as van wit licht, in kelvin. De witten hier zijn gebind als WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K en CW boven 10.000 K."
+      "nl": "De warm-naar-koel as van wit licht, in kelvin. De witten hier zijn gebind als WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K en CW boven 10.000 K.",
+      "pl": "Oś ciepłe–zimne białe w kelwinach. Biele tutaj są binowane: WW 2800–3200 K, NW 4000–4500 K, PW 6000–6500 K, CW powyżej 10 000 K."
     }
   },
   {
@@ -390,7 +406,8 @@
       "hi": "कलर रेंडरिंग (CRI)",
       "tr": "Renk geriverimi (CRI)",
       "ms": "Pemaparan warna (CRI)",
-      "nl": "Kleurweergave (CRI)"
+      "nl": "Kleurweergave (CRI)",
+      "pl": "Odwzorowanie barw (CRI)"
     },
     "def": {
       "en": "A number for how faithfully a white light shows colours against a reference. Above 80 is the practical floor for retail signage, where the brand colour is the product.",
@@ -410,7 +427,8 @@
       "hi": "एक संख्या कि सफ़ेद रोशनी रंगों को संदर्भ के मुक़ाबले कितनी सच्चाई से दिखाती है। रिटेल साइनेज के लिए 80 से ऊपर व्यवहारिक न्यूनतम है, जहाँ ब्रांड का रंग ही उत्पाद है।",
       "tr": "Beyaz bir ışığın renkleri referansa göre ne kadar sadık gösterdiğinin sayısı. Marka renginin ürün olduğu perakende tabelada pratik taban 80'in üzeridir.",
       "ms": "Angka bagi sejauh mana cahaya putih memaparkan warna berbanding rujukan. Melebihi 80 ialah lantai praktikal untuk papan tanda runcit, di mana warna jenama ialah produknya.",
-      "nl": "Een getal voor hoe trouw een wit licht kleuren toont ten opzichte van een referentie. Boven 80 is de praktische ondergrens voor retailreclame, waar de merkkleur het product is."
+      "nl": "Een getal voor hoe trouw een wit licht kleuren toont ten opzichte van een referentie. Boven 80 is de praktische ondergrens voor retailreclame, waar de merkkleur het product is.",
+      "pl": "Liczba mówiąca, jak wiernie białe światło pokazuje kolory względem wzorca. Powyżej 80 to praktyczne minimum dla szyldu sklepowego, gdzie kolor marki jest produktem."
     }
   },
   {
@@ -436,7 +454,8 @@
       "hi": "कलर बिन",
       "tr": "Renk bölmesi",
       "ms": "Bin warna",
-      "nl": "Kleurbin"
+      "nl": "Kleurbin",
+      "pl": "Bin barwowy"
     },
     "def": {
       "en": "A narrow box in colour space that a production batch is sorted into, often drawn as a MacAdam ellipse. Same CCT is not same colour: a face built from one bin and repaired from another shows the repair.",
@@ -456,7 +475,8 @@
       "hi": "रंग-अंतरिक्ष का एक संकरा बॉक्स जिसमें प्रोडक्शन बैच छाँटा जाता है, अक्सर मैकएडम इलिप्स के रूप में खींचा जाता है। एक ही CCT का मतलब एक ही रंग नहीं: एक बिन से बना फेस दूसरे बिन से मरम्मत पाने पर मरम्मत दिखा देता है।",
       "tr": "Bir üretim partisinin içine ayrıldığı, renk uzayındaki dar kutu; genelde MacAdam elipsi olarak çizilir. Aynı CCT aynı renk değildir: bir bölmeden kurulup başka bölmeden onarılan yüz, onarımı gösterir.",
       "ms": "Kotak sempit dalam ruang warna tempat satu kelompok pengeluaran diisih, sering dilukis sebagai elips MacAdam. CCT sama bukan warna sama: muka yang dibina daripada satu bin dan dibaiki daripada bin lain menunjukkan pembaikannya.",
-      "nl": "Een smalle doos in de kleurruimte waarin een productiebatch wordt gesorteerd, vaak als MacAdam-ellips getekend. Dezelfde CCT is niet dezelfde kleur: een vlak uit de ene bin en gerepareerd uit een andere toont de reparatie."
+      "nl": "Een smalle doos in de kleurruimte waarin een productiebatch wordt gesorteerd, vaak als MacAdam-ellips getekend. Dezelfde CCT is niet dezelfde kleur: een vlak uit de ene bin en gerepareerd uit een andere toont de reparatie.",
+      "pl": "Wąski prostokąt w przestrzeni barw, do którego sortuje się partię produkcyjną, często jako elipsa MacAdama. Ta sama CCT to nie ten sam kolor: lice zbudowane z jednego binu i naprawione z innego pokaże naprawę."
     }
   },
   {
@@ -482,7 +502,8 @@
       "hi": "IP रेटिंग",
       "tr": "IP koruma sınıfı",
       "ms": "Kelas IP",
-      "nl": "IP-classificatie"
+      "nl": "IP-classificatie",
+      "pl": "Klasa IP"
     },
     "def": {
       "en": "Two digits: solids first, water second. IP65 is dust-tight plus jet-resistant, IP67 adds short immersion, and passing the jet test does not imply passing immersion.",
@@ -502,7 +523,8 @@
       "hi": "दो अंक: पहले ठोस के लिए, फिर पानी के लिए। IP65 धूल-रोधी और जेट-रोधी है, IP67 में थोड़ी देर डुबकी जुड़ती है, और जेट टेस्ट पास करना डुबकी पास करना नहीं है।",
       "tr": "İki rakam: önce katı, sonra su. IP65 toz geçirmezlik artı jet dayanımıdır, IP67 kısa süreli daldırmayı ekler ve jet testini geçmek daldırma testini geçmek anlamına gelmez.",
       "ms": "Dua digit: pepejal dahulu, air kemudian. IP65 ialah kalis habuk serta kalis semburan, IP67 menambah rendaman singkat, dan lulus ujian semburan tidak bermakna lulus rendaman.",
-      "nl": "Twee cijfers: eerst vaste stoffen, dan water. IP65 is stofdicht plus straalbestendig, IP67 voegt korte onderdompeling toe, en slagen voor de straaltest zegt niets over de onderdompelingstest."
+      "nl": "Twee cijfers: eerst vaste stoffen, dan water. IP65 is stofdicht plus straalbestendig, IP67 voegt korte onderdompeling toe, en slagen voor de straaltest zegt niets over de onderdompelingstest.",
+      "pl": "Dwie cyfry: najpierw ciała stałe, potem woda. IP65 to pyłoszczelność i odporność na strumień, IP67 dodaje krótkie zanurzenie, a zdanie testu strumienia nie oznacza zdania zanurzenia."
     }
   },
   {
@@ -528,7 +550,8 @@
       "hi": "L70",
       "tr": "L70",
       "ms": "L70",
-      "nl": "L70"
+      "nl": "L70",
+      "pl": "L70"
     },
     "def": {
       "en": "The hours until output falls to 70% of its initial value, projected from LM-80 data rather than measured live. Rated 50,000 h here, and it depends on case temperature.",
@@ -548,7 +571,8 @@
       "hi": "वे घंटे जब तक आउटपुट अपनी शुरुआती रोशनी के 70% पर आ जाता है, LM-80 डेटा से अनुमानित, लाइव मापा नहीं। यहाँ 50,000 घंटे रेटेड, और यह केस के तापमान पर निर्भर है।",
       "tr": "Çıkışın başlangıç değerinin %70'ine düştüğü saate kadar süre; canlı ölçümle değil LM-80 verisinden projeksiyonla bulunur. Burada 50.000 saat olarak anma değerlidir ve gövde sıcaklığına bağlıdır.",
       "ms": "Jam sehingga keluaran turun kepada 70% nilai awal, diunjurkan daripada data LM-80 bukan diukur langsung. Dinilai 50,000 j di sini, dan ia bergantung pada suhu selongsong.",
-      "nl": "De uren tot de opbrengst op 70 % van de beginwaarde zakt, geprojecteerd uit LM-80-data in plaats van live gemeten. Hier 50.000 uur gespecificeerd, en dat hangt af van de behuizingstemperatuur."
+      "nl": "De uren tot de opbrengst op 70 % van de beginwaarde zakt, geprojecteerd uit LM-80-data in plaats van live gemeten. Hier 50.000 uur gespecificeerd, en dat hangt af van de behuizingstemperatuur.",
+      "pl": "Liczba godzin do spadku strumienia do 70 % wartości początkowej, szacowana z danych LM-80, a nie mierzona na żywo. Tu katalogowo 50 000 h i zależy od temperatury obudowy."
     }
   },
   {
@@ -574,7 +598,8 @@
       "hi": "कॉन्स्टेंट-वोल्टेज ड्राइवर",
       "tr": "Sabit gerilim sürücü",
       "ms": "Pemacu voltan tetap",
-      "nl": "Constante-spanningsvoeding"
+      "nl": "Constante-spanningsvoeding",
+      "pl": "Zasilacz stałonapięciowy"
     },
     "def": {
       "en": "A supply holding a fixed output voltage, usually 12 or 24 V, with the load deciding the current. Most signage modules are constant-voltage loads and need the supply sized to total wattage plus headroom.",
@@ -594,7 +619,8 @@
       "hi": "ऐसी सप्लाई जो आउटपुट वोल्टेज स्थिर रखती है, आमतौर पर 12 या 24 V, और करंट लोड तय करता है। ज़्यादातर साइनेज मॉड्यूल कॉन्स्टेंट-वोल्टेज लोड हैं और सप्लाई कुल वाट के साथ हेडरूम जोड़कर तय करनी पड़ती है।",
       "tr": "Çıkış gerilimini sabit tutan, genelde 12 veya 24 V olan ve akımı yükün belirlediği besleme. Çoğu tabela modülü sabit gerilim yüküdür ve beslemenin toplam vata artı paya göre boyutlandırılması gerekir.",
       "ms": "Bekalan yang mengekalkan voltan keluaran tetap, biasanya 12 atau 24 V, dengan beban menentukan arus. Kebanyakan modul papan tanda ialah beban voltan tetap dan memerlukan bekalan disaizkan kepada jumlah watt serta ruang lebih.",
-      "nl": "Een voeding die een vaste uitgangsspanning houdt, meestal 12 of 24 V, waarbij de last de stroom bepaalt. De meeste reclamemodules zijn constante-spanningslasten en vragen een voeding op totaal watt plus marge."
+      "nl": "Een voeding die een vaste uitgangsspanning houdt, meestal 12 of 24 V, waarbij de last de stroom bepaalt. De meeste reclamemodules zijn constante-spanningslasten en vragen een voeding op totaal watt plus marge.",
+      "pl": "Zasilacz trzymający stałe napięcie wyjściowe, zwykle 12 lub 24 V, a prąd ustala obciążenie. Większość modułów do szyldów to odbiory stałonapięciowe i wymaga zasilacza dobranego do sumy watów z zapasem."
     }
   },
   {
@@ -620,7 +646,8 @@
       "hi": "कॉन्स्टेंट-करंट ड्राइवर",
       "tr": "Sabit akım sürücü",
       "ms": "Pemacu arus tetap",
-      "nl": "Constante-stroomvoeding"
+      "nl": "Constante-stroomvoeding",
+      "pl": "Zasilacz stałoprądowy"
     },
     "def": {
       "en": "A supply holding a fixed current and letting the voltage float within a range. It suits bare strings without per-module resistors, and a CC and a CV part cannot share one rail.",
@@ -640,7 +667,8 @@
       "hi": "ऐसी सप्लाई जो करंट स्थिर रखती है और वोल्टेज को एक दायरे में तैरने देती है। यह बिना प्रति-मॉड्यूल रेज़िस्टर वाली सादी स्ट्रिंग के लिए ठीक है, और CC तथा CV पार्ट एक ही रेल साझा नहीं कर सकते।",
       "tr": "Akımı sabit tutup gerilimin bir aralıkta yüzmesine izin veren besleme. Modül başına direnç olmayan çıplak string'lere uyar ve CC ile CV bir rayı paylaşamaz.",
       "ms": "Bekalan yang mengekalkan arus tetap dan membiarkan voltan terapung dalam satu julat. Ia sesuai untuk untaian tanpa perintang setiap modul, dan bahagian CC serta CV tidak boleh berkongsi satu rel.",
-      "nl": "Een voeding die een vaste stroom houdt en de spanning binnen een bereik laat meelopen. Ze past bij kale strings zonder weerstand per module, en een CC- en een CV-deel kunnen niet op één rail."
+      "nl": "Een voeding die een vaste stroom houdt en de spanning binnen een bereik laat meelopen. Ze past bij kale strings zonder weerstand per module, en een CC- en een CV-deel kunnen niet op één rail.",
+      "pl": "Zasilacz trzymający stały prąd i pozwalający napięciu pływać w zakresie. Pasuje do gołych łańcuchów bez rezystorów, a części CC i CV nie mogą dzielić jednej linii."
     }
   },
   {
@@ -666,7 +694,8 @@
       "hi": "वोल्टेज ड्रॉप",
       "tr": "Gerilim düşümü",
       "ms": "Susutan voltan",
-      "nl": "Spanningsval"
+      "nl": "Spanningsval",
+      "pl": "Spadek napięcia"
     },
     "def": {
       "en": "The loss along a cable, proportional to current and length. At the same watts, doubling the voltage quarters the percentage drop — which is why 24 V runs reach further than 12 V.",
@@ -686,7 +715,8 @@
       "hi": "केबल पर हुई हानि, जो करंट और लंबाई के अनुपात में बढ़ती है। उतने ही वाट पर वोल्टेज दोगुना करने से प्रतिशत हानि चौथाई रह जाती है — इसीलिए 24 V के रन 12 V से दूर तक पहुँचते हैं।",
       "tr": "Kablo boyunca kayıp; akım ve uzunlukla orantılıdır. Aynı vatta gerilimi iki katına çıkarmak yüzde düşümü dörde indirir — 24 V hatların 12 V'tan daha uzağa gitmesinin nedeni budur.",
       "ms": "Kerugian sepanjang kabel, berkadar dengan arus dan panjang. Pada watt yang sama, menggandakan voltan membahagi empat peratusan susutan — sebab itu larian 24 V sampai lebih jauh daripada 12 V.",
-      "nl": "Het verlies over een kabel, evenredig met stroom en lengte. Bij hetzelfde wattage halveert dubbele spanning de stroom en zakt het procentuele verlies naar een kwart — daarom reiken 24 V-lijnen verder dan 12 V."
+      "nl": "Het verlies over een kabel, evenredig met stroom en lengte. Bij hetzelfde wattage halveert dubbele spanning de stroom en zakt het procentuele verlies naar een kwart — daarom reiken 24 V-lijnen verder dan 12 V.",
+      "pl": "Strata wzdłuż przewodu, proporcjonalna do prądu i długości. Przy tych samych watach podwojenie napięcia zmniejsza spadek procentowy czterokrotnie — dlatego odcinki 24 V sięgają dalej niż 12 V."
     }
   },
   {
@@ -712,7 +742,8 @@
       "hi": "रिटर्न डेप्थ",
       "tr": "Dönüş derinliği",
       "ms": "Kedalaman dinding",
-      "nl": "Zijkantdiepte"
+      "nl": "Zijkantdiepte",
+      "pl": "Głębokość kasetonu"
     },
     "def": {
       "en": "The depth of a channel letter’s side wall, measuring face to back. It decides how far the modules sit from the acrylic, and therefore which pitch and beam angle read as even.",
@@ -732,7 +763,8 @@
       "hi": "चैनल लेटर की बग़ल की दीवार की गहराई, फेस से पीछे तक नापी गई। यह तय करती है मॉड्यूल ऐक्रिलिक से कितनी दूर बैठते हैं, और इसलिए कौन-सी पिच और बीम एंगल एक समान दिखते हैं।",
       "tr": "Bir kanal harfin yan duvarının, yüzden arkaya ölçülen derinliği. Modüllerin akrilikten ne kadar uzakta duracağını, dolayısıyla hangi aralık ve hüzme açısının düzgün okunacağını belirler.",
       "ms": "Kedalaman dinding sisi huruf kanal, mengukur dari muka ke belakang. Ia menentukan berapa jauh modul duduk daripada akrilik, dan kerana itu jarak serta sudut pancaran mana yang kelihatan sekata.",
-      "nl": "De diepte van de zijwand van een doosletter, gemeten van vlak tot achterkant. Die bepaalt hoe ver de modules van het acryl zitten, en daarmee welke steek en bundelhoek egaal lezen."
+      "nl": "De diepte van de zijwand van een doosletter, gemeten van vlak tot achterkant. Die bepaalt hoe ver de modules van het acryl zitten, en daarmee welke steek en bundelhoek egaal lezen.",
+      "pl": "Głębokość ścianki bocznej litery, mierzona od lica do tyłu. Decyduje, jak daleko od akrylu siedzą moduły, a więc który rozstaw i kąt świecenia czyta się jako równy."
     }
   }
 ]

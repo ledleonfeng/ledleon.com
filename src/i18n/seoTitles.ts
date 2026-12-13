@@ -447,3 +447,33 @@ RAW_HUB_SEO.tools.nl = {
 export const SERIES_TAIL: Record<string, Record<Lang, string>> = cleanDictMap(RAW_SERIES_TAIL);
 export const HUB_SEO: Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>> =
   cleanDictMap(RAW_HUB_SEO) as Record<'applications' | 'tools' | 'products', Record<Lang, { title: string; desc: string }>>;
+
+/* PL_WAVE */
+const PL_TAIL: Record<string, string> = {
+  "led-modules": "12/24 V, kąt 160°, 0,36–4 W",
+  "light-box-bars": "24 V DC, optyka dyfuzyjna 170°",
+  "led-strips": "COB, RGB i neon, IP20–IP67",
+  "power-supplies": "zalewane i w obudowie, 12/24 V",
+  "lenses-accessories": "kąty świecenia, klipsy, uszczelki",
+  "custom-oem": "Twoja CCT, obudowa i etykieta",
+};
+const PL_HUB_SEO = {
+  products: {
+    title: "Produkty LED do szyldów: moduły, listwy, taśmy i zasilacze",
+    desc: "Sześć serii z jednej fabryki: moduły LED wtryskowe 12/24 V, listwy do kasetonów, taśmy i neon, zasilacze wodoodporne, soczewki oraz produkcja OEM.",
+  },
+  applications: {
+    title: "Moduły LED do kasetonów, liter przestrzennych i witryn",
+    desc: "Cztery przewodniki: jaki moduł, rozstaw i głębokość do kasetonu, liter przestrzennych, szyldu sklepowego i oświetlenia architektonicznego, z liczbami za każdym wyborem.",
+  },
+  tools: {
+    title: "Kalkulatory LED: liczba modułów, spadek napięcia, zasilacz, kabel",
+    desc: "Cztery kalkulatory bez rejestracji i bez podawania maila: ile modułów potrzebuje szyld, jaki jest spadek napięcia na odcinku, dobór zasilacza z obniżaniem i najmniejszy przekrój przy 5 % spadku.",
+  },
+};
+
+for (const k of Object.keys(PL_TAIL)) RAW_SERIES_TAIL[k].pl = PL_TAIL[k];
+for (const k of Object.keys(PL_HUB_SEO)) {
+  (RAW_HUB_SEO as Record<string, Partial<Record<Lang, { title: string; desc: string }>>>)[k].pl =
+    (PL_HUB_SEO as Record<string, { title: string; desc: string }>)[k];
+}

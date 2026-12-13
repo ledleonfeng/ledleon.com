@@ -489,3 +489,30 @@ const NL_AP: Dict = {
   'ap.ctaQuote': 'Aanvraag versturen',
 };
 appUi.nl = { ...(appUi.nl ?? {}), ...NL_AP };
+
+/* PL_WAVE */
+const PL_AP: Dict = {
+  "ap.eyebrow": "Zastosowanie",
+  "ap.indexEyebrow": "Zastosowania",
+  "ap.indexTitle": "Gdzie te moduły są specyfikowane",
+  "ap.indexLead": "Cztery sytuacje pokrywają większość pracy: kaseton do wypełnienia równym światłem, litera, która musi przetrwać pogodę, witryna oceniana za kolor i elewacja, na której mocowanie musi zniknąć. Każda strona mówi, co decyduje o wyniku, z liczbami.",
+  "ap.factsTitle": "Liczby, które trzymają się w całej serii",
+  "ap.sectionEyebrow": "Jak się to specyfikuje",
+  "ap.sectionTitle": "Co decyduje o wyniku",
+  "ap.modelsEyebrow": "Punkty wyjścia",
+  "ap.modelsTitle": "Modele, które wycenilibyśmy najpierw",
+  "ap.modelsNote": "Każda karta podaje wartość z karty katalogowej, dla której warto zacząć od tego modelu. To punkt wyjścia, nie jedyna opcja — decyduje rysunek.",
+  "ap.viewModel": "Zobacz model",
+  "ap.faqEyebrow": "Pytania praktyczne",
+  "ap.faqTitle": "O co pytają kupujący przed specyfikacją",
+  "ap.otherEyebrow": "Inne zastosowania",
+  "ap.otherTitle": "Trzy kolejne sytuacje",
+  "ap.allApplications": "← Wszystkie zastosowania",
+  "ap.seriesEyebrow": "Serie użyte tutaj",
+  "ap.crumbHome": "Start",
+  "ap.crumbApplications": "Zastosowania",
+  "ap.notSureTitle": "Nie wiesz, które pasuje?",
+  "ap.notSureBody": "Wyślij rysunek, rynek i ilość. Odpowiadamy dwoma–trzema modelami, liczbą modułów dla tej geometrii i szacunkiem kosztu z dostawą w ciągu jednego dnia roboczego.",
+  "ap.ctaQuote": "Wyślij zapytanie",
+};
+appUi.pl = { ...(appUi.pl ?? {}), ...PL_AP };

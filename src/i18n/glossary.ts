@@ -268,3 +268,22 @@ for (const key of Object.keys(NL_GLOSS)) {
   const row = DICT[key];
   if (row) row.nl = NL_GLOSS[key];
 }
+
+/* PL_WAVE */
+const PL_GLOSSARY: Record<string, string> = {
+  "gl.crumb": "Słowniczek",
+  "gl.title": "Słowniczek oświetlenia szyldów — słowa, których naprawdę używają kupujący i odbierający",
+  "gl.desc": "Szesnaście pojęć, które rozstrzygają zamówienie na oświetlenie szyldu: moduł, SMD, COB, soczewka, kąt świecenia, rozstaw, skuteczność, CCT, CRI, bin, IP, L70, zasilacze CV i CC, spadek napięcia, głębokość kasetonu.",
+  "gl.lead": "Każde hasło to jedno zdanie, które możesz wkleić do oferty albo w mailu do odbierającego. Tam, gdzie liczba zależy od Twojej geometrii, hasło to mówi, zamiast podawać uniwersalną wartość.",
+  "gl.more": "Przeczytaj notatkę",
+  "gl.g1": "Moduł i optyka",
+  "gl.g2": "Światło i barwa",
+  "gl.g3": "Szczelność i trwałość",
+  "gl.g4": "Zasilanie i montaż",
+  "gl.indexDesc": "Szesnaście pojęć oświetlenia szyldów na jednej stronie: moduł, kąt świecenia, rozstaw, skuteczność, CCT, CRI, bin, IP, L70, zasilacze CV/CC, spadek napięcia i głębokość kasetonu — każde w jednym praktycznym zdaniu.",
+};
+
+for (const key of Object.keys(PL_GLOSSARY)) {
+  const row = DICT[key];
+  if (row) row.pl = PL_GLOSSARY[key];
+}

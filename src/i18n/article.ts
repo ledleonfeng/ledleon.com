@@ -221,3 +221,18 @@ const NL_ART: Record<string, string> = {
   'art.moreLead': 'Eén vraag per notitie, beantwoord vanuit de norm en de tekening in plaats van vanuit een catalogus.',
 };
 Object.assign(articleUi, { nl: { ...(articleUi.nl ?? {}), ...NL_ART } });
+
+/* PL_WAVE */
+const PL_ART: Dict = {
+  "art.crumbs": "Notatki techniczne",
+  "art.inShort": "W skrócie",
+  "art.faq": "Na jakie pytania to odpowiada",
+  "art.related": "Pasuje do",
+  "art.relatedLead": "Strony, na których te liczby są wyspecyfikowane.",
+  "art.min": "min czytania",
+  "art.back": "Wszystkie pytania techniczne",
+  "art.more": "Więcej notatek technicznych",
+  "art.moreLead": "Jedno pytanie na notatkę, odpowiadane z normy i rysunku, a nie z katalogu.",
+};
+
+Object.assign(articleUi, { pl: { ...(articleUi.pl ?? {}), ...PL_ART } });

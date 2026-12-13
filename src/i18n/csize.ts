@@ -369,3 +369,53 @@ CS_FAQ[1].q.nl = NL_CS['cs.f2q'];
 CS_FAQ[1].a.nl = NL_CS['cs.f2a'];
 CS_FAQ[2].q.nl = NL_CS['cs.f3q'];
 CS_FAQ[2].a.nl = NL_CS['cs.f3a'];
+
+/* PL_WAVE */
+const PL_CS: Record<string, string> = {
+  'tools.t4name': 'Przekrój kabla przy założonym spadku',
+  'tools.t4desc': 'Wpisz napięcie, długość, prąd i dopuszczalny spadek — dostajesz najmniejszy standardowy przekrój, który to utrzyma.',
+  'cs.title': 'Kalkulator przekroju kabla — minimum dla linii 12 V lub 24 V',
+  'cs.desc': 'Podaj napięcie zasilania, długość w jedną stronę, prąd obciążenia i dopuszczalny spadek. Dostajesz minimalny przekrój miedzi, następny standardowy rozmiar i spadek, jaki ten rozmiar faktycznie daje.',
+  'cs.h1': 'Najmniejszy kabel, przy którym koniec zostaje uczciwy',
+  'cs.lead': 'Najpierw zdecyduj, jaki spadek jest do przyjęcia — 5 % to praktyczna granica dla linii stałonapięciowych — potem pozwól rachunkowi wskazać przekrój. Prawie nigdy nie wypadnie w rozmiarze, który można kupić, więc narzędzie zaokrągla w górę.',
+  'cs.voltage': 'Napięcie zasilania (V)',
+  'cs.length': 'Długość w jedną stronę (m)',
+  'cs.current': 'Prąd obciążenia (A)',
+  'cs.limit': 'Dopuszczalny spadek',
+  'cs.results': 'Wynik dla miedzi w 20 °C',
+  'cs.rMin': 'Minimalny przekrój',
+  'cs.rPick': 'Następny standardowy rozmiar',
+  'cs.rDrop': 'Spadek przy tym rozmiarze',
+  'cs.rPct': 'Udział napięcia zasilania',
+  'cs.rVerdict': 'Ocena',
+  'cs.badgeOk': 'Jest w ofercie',
+  'cs.badgeWarn': 'Ciężko',
+  'cs.badgeBad': 'Zmień projekt',
+  'cs.ok': 'Rozmiar, który kupisz od ręki, a spadek zostaje pod limitem.',
+  'cs.warn': 'Działa, ale powyżej 2,5 mm² miedź zaczyna kosztować więcej niż problem. Sprawdź długość odcinka i miejsce zasilacza, zanim zamówisz.',
+  'cs.bad': 'Żaden sensowny przekrój tego nie utrzyma przy tym napięciu. Przejdź na 24 V, przybliż zasilacz albo podziel lico — kabel to zły koniec do naprawiania.',
+  'cs.note': 'Czysta miedź w 20 °C, rezystywność 0,0172 Ω·mm²/m, pętla liczona podwójnie. Standardowe przekroje: 0,5 / 0,75 / 1,0 / 1,5 / 2,5 / 4,0 / 6,0 mm². Rezystancja złączy, kabel cynowany w temperaturze i CCA dodają do spadku, więc wynik traktuj jako dolne ograniczenie.',
+  'cs.related': 'Rozumowanie za tymi liczbami, z pełną tabelą: jaki przekrój potrzebuje linia 24 V',
+  'cs.cta': 'Wyślij układ, dostaniesz listę kabli',
+  'cs.faqTitle': 'Trzy pytania, które to nasuwa',
+  'cs.s1h': 'Dlaczego odpowiedzią jest minimum, a nie rozmiar',
+  'cs.s1p': 'Wzór daje dokładny przekrój, przy którym spadek mieści się w limicie — a ta liczba nic nie mówi dostawcy. Kable występują w skokach, więc użyteczna odpowiedź to pierwszy skok powyżej obliczenia, a potem spadek, jaki ten skok naprawdę daje.',
+  'cs.s2h': 'Kiedy odpowiedź brzmi „zmień projekt”',
+  'cs.s2p': 'Jeśli minimum wypada powyżej 4 mm², kabel przestał być tanią częścią. Dwa metry przy 12 V i 10 A mogą wymagać więcej miedzi, niż wart jest szyld. Wtedy 24 V zmniejsza prąd o połowę, przesunięcie zasilacza ćwiartuje długość, a podział lica znów zmniejsza prąd o połowę — wszystko tańsze niż miedź.',
+  'cs.f1q': 'Czy to zastępuje kalkulator spadku napięcia?',
+  'cs.f1a': 'Nie. Tamten liczy spadek dla znanego przekroju, ten idzie w drugą stronę — od dopuszczalnego spadku do najmniejszego przekroju. Używaj obu razem: jeden wybierze kabel, drugi sprawdzi, co zostaje na końcu linii.',
+  'cs.f2q': 'Dlaczego 5 %, a nie 3 %?',
+  'cs.f2a': 'Pięć procent to granica, przy której na długim licu nie widać jeszcze gradientu. Trzy procent oznacza o około 40 % więcej miedzi przy tym samym prądzie, a różnicy nie widać. Pięć procent to kompromis, który stosuje większość instalatorów.',
+  'cs.f3q': 'A przewód powrotny?',
+  'cs.f3a': 'Liczy się podwójnie — dlatego narzędzie mnoży długość przez dwa. To najczęstszy błąd na budowie: policzyć długość raz i zdziwić się ciemnym końcem.',
+};
+for (const key of Object.keys(PL_CS)) {
+  const row = DICT[key];
+  if (row) row.pl = PL_CS[key];
+}
+CS_FAQ[0].q.pl = PL_CS['cs.f1q'];
+CS_FAQ[0].a.pl = PL_CS['cs.f1a'];
+CS_FAQ[1].q.pl = PL_CS['cs.f2q'];
+CS_FAQ[1].a.pl = PL_CS['cs.f2a'];
+CS_FAQ[2].q.pl = PL_CS['cs.f3q'];
+CS_FAQ[2].a.pl = PL_CS['cs.f3a'];

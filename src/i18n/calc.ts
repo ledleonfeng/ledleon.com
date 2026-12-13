@@ -267,3 +267,39 @@ CALC_FAQ[0].q.nl = NL_CALC['calc.f1q'];
 CALC_FAQ[0].a.nl = NL_CALC['calc.f1a'];
 CALC_FAQ[1].q.nl = NL_CALC['calc.f2q'];
 CALC_FAQ[1].a.nl = NL_CALC['calc.f2a'];
+
+/* PL_WAVE */
+const PL_CALC: Record<string, string> = {
+  'calc.crumb': 'Narzędzia',
+  'calc.title': 'Ile modułów LED potrzebuję? — kalkulator rozstawu i liczby sztuk',
+  'calc.desc': 'Podaj szerokość, wysokość i głębokość kasetonu: dostajesz rozstaw, liczbę modułów, liczbę łańcuchów, obciążenie w watach i moc zasilacza. Punkt startowy dla optyki 160°, rozstaw do edycji.',
+  'calc.h1': 'Rozstaw, liczba i obciążenie — z trzech liczb',
+  'calc.lead': 'Reguła poniżej dotyczy soczewek 160°: zacznij od rozstawu w milimetrach równego głębokości kasetonu w milimetrach. Węższa optyka pozwala na większy odstęp — zmień rozstaw, a liczba pójdzie za nim.',
+  'calc.w': 'Szerokość kasetonu (mm)',
+  'calc.h': 'Wysokość kasetonu (mm)',
+  'calc.depth': 'Głębokość (mm)',
+  'calc.watt': 'Moc na moduł (W)',
+  'calc.pitch': 'Rozstaw (mm)',
+  'calc.results': 'Wynik',
+  'calc.rPitch': 'Użyty rozstaw',
+  'calc.rModules': 'Moduły',
+  'calc.rStrings': 'Łańcuchy po 30',
+  'calc.rWatts': 'Obciążenie',
+  'calc.rPsu': 'Zasilacz z 80 % zapasu',
+  'calc.note': 'To liczba sztuk, a nie projekt oświetlenia. Luksy na akrylu zależą od dyfuzora i materiału lica; jeśli lico ma osiągnąć luksy podane przez klienta, wyślij geometrię i sprawdzimy to z kartą katalogową.',
+  'calc.cta': 'Sprawdź to z nami',
+  'calc.faqTitle': 'Dwie rzeczy, których kalkulator nie wie',
+  'calc.faq1q': 'Dlaczego liczba skacze, gdy zmieniam głębokość?',
+  'calc.faq1a': 'Bo rozstaw startowy jest równy głębokości. Zmiana głębokości zmienia rozstaw, a przy stałej szerokości i wysokości zmienia się też liczba kolumn i wierszy. Rozstaw możesz nadpisać ręcznie i liczba pójdzie za nim.',
+  'calc.faq2q': 'Czy wynik uwzględnia zasilacze i kabel?',
+  'calc.faq2a': 'Tylko zasilacz — pokazujemy moc przy 80 % zapasu. Kabla nie liczymy: dobierz go osobno kalkulatorem przekroju, bo długość i prąd zależą od trasy, której to narzędzie nie zna.',
+  'calc.related': 'Rachunek stojący za regułą: głębokość ustala rozstaw',
+};
+for (const key of Object.keys(PL_CALC)) {
+  const row = DICT[key];
+  if (row) row.pl = PL_CALC[key];
+}
+CALC_FAQ[0].q.pl = PL_CALC['calc.faq1q'];
+CALC_FAQ[0].a.pl = PL_CALC['calc.faq1a'];
+CALC_FAQ[1].q.pl = PL_CALC['calc.faq2q'];
+CALC_FAQ[1].a.pl = PL_CALC['calc.faq2a'];

@@ -513,3 +513,27 @@ for (const key of Object.keys(NL_MARKET)) {
   const row = DICT[key];
   if (row) row.nl = NL_MARKET[key];
 }
+
+/* PL_WAVE */
+DICT['mk.crumb'].pl = 'Rynki';
+DICT['mk.eyebrow'].pl = 'Rynek';
+DICT['mk.cta'].pl = 'Poproś o wycenę';
+DICT['mk.factsEyebrow'].pl = 'Warunki lokalne';
+DICT['mk.buyEyebrow'].pl = 'Jak wygląda zakup na tym rynku';
+DICT['mk.faqEyebrow'].pl = 'Pytania kupujących';
+DICT['mk.faqTitle'].pl = 'O co naprawdę pytają kupujący na tym rynku';
+DICT['mk.otherTitle'].pl = 'Inne rynki';
+DICT['mk.allMarkets'].pl = 'Wszystkie rynki';
+DICT['mk.indexTitle'].pl = 'Rynki, do których wysyłamy';
+DICT['mk.indexLead'].pl = 'Osiem rynków, osiem zestawów zasad. Każda strona podaje to, co faktycznie decyduje o zamówieniu szyldu: napięcie i wtyczkę, certyfikat, o który zapyta inspektor, kod importowy i realny czas door-to-door.';
+DICT['mk.indexDesc'].pl = 'Dostawy modułów LED według rynku: napięcie i wtyczka, certyfikaty wymagane przez inspektora, kod importowy, cło i realny czas transportu dla USA, Wielkiej Brytanii, Kanady, Australii, ZEA, Niemiec, Arabii Saudyjskiej i Meksyku.';
+DICT['mk.indexSeo'].pl = 'Rynki eksportowe: zasilanie, certyfikaty, cło i transport';
+DICT['mk.view'].pl = 'Otwórz stronę rynku';
+DICT['mk.days'].pl = 'dni do portu';
+DICT['mk.factCurrency'].pl = 'Waluta';
+DICT['mk.factVoltage'].pl = 'Zasilanie / wtyczka';
+DICT['mk.factCerts'].pl = 'Wymagany certyfikat';
+DICT['mk.factTransit'].pl = 'Transport morski';
+DICT['mk.factPorts'].pl = 'Główne porty';
+DICT['mk.factDuty'].pl = 'Kod importowy';
+DICT['mk.note'].pl = 'Napięcie, cło i czas transportu są orientacyjne i zmieniają się wraz z taryfą i rejsem — potwierdź u swojego spedytora, zanim wycenisz klienta.';

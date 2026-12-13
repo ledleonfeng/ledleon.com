@@ -371,3 +371,25 @@ const NL_RES: Dict = {
   'res.count': 'vragen',
 };
 resourcesUi.nl = { ...resourcesUi.en, ...NL_RES };
+
+/* PL_WAVE */
+const PL_RES: Dict = {
+  "crumbs.home": "Start",
+  "crumbs.resources": "Pytania techniczne",
+  "res.eyebrow": "Pytania techniczne",
+  "res.title": "Wszystkie pytania kupujących z tej strony w jednym miejscu",
+  "res.lead": "Pytania zebrane ze stron serii i zastosowań — te, które rozstrzygają specyfikację, zanim padnie cena. Każda odpowiedź prowadzi z powrotem na swoją stronę, a obok są rysunek, karta katalogowa i formularz zapytania.",
+  "res.seriesEyebrow": "Według serii",
+  "res.seriesTitle": "Pytania o produkt",
+  "res.seriesLead": "Moc, głębokość, wiązka i szczelność — cztery liczby, na których stoi każdy szyld.",
+  "res.appEyebrow": "Według zastosowania",
+  "res.appTitle": "Pytania o montaż",
+  "res.appLead": "Co się zmienia, gdy ten sam moduł trafia do kasetonu, litery przestrzennej, witryny sklepu albo na elewację.",
+  "res.view": "Otwórz stronę",
+  "res.ctaTitle": "Nie ma tu Twojego pytania?",
+  "res.ctaLead": "Wyślij rysunek, rynek i ilość. Odpowiadamy dwoma–trzema modelami i szacunkiem kosztu z dostawą w ciągu jednego dnia roboczego.",
+  "res.ctaBtn": "Wyślij zapytanie",
+  "res.count": "pytań",
+};
+
+resourcesUi.pl = { ...(resourcesUi.pl ?? {}), ...PL_RES };
