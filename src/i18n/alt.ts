@@ -1,5 +1,8 @@
 import type { Lang } from './routes';
 
+/* Exported so tools/audit_i18n.py can prove every language has a pair; the page code
+   only ever calls imgAlt(). */
+
 /* Alt text describes what the photograph shows, not the page topic: the hero image is a
    single injection-moulded module, the trust image is a lit batch on the bench. Written
    per language rather than translated word for word, because Greek, Hebrew and Japanese
@@ -8,7 +11,7 @@ import type { Lang } from './routes';
 
 type Pair = { hero: string; lit: string };
 
-const ALT: Record<Lang, Pair> = {
+export const ALT: Record<Lang, Pair> = {
   en: {
     hero: 'LEDLEON injection-moulded LED module with SMD 2835 chips and a moulded lens',
     lit: 'LEDLEON LED modules lit during a production batch',
@@ -36,6 +39,10 @@ const ALT: Record<Lang, Pair> = {
   fr: {
     hero: 'Module LED injecté LEDLEON avec puces SMD 2835 et lentille moulée',
     lit: 'Modules LEDLEON allumés lors d’un lot de production',
+  },
+  ru: {
+    hero: 'Литой LED-модуль LEDLEON с кристаллами SMD 2835 и линзой',
+    lit: 'Модули LEDLEON во включённом состоянии на производстве',
   },
   de: {
     hero: 'Spritzgegossenes LED-Modul von LEDLEON mit SMD-2835-Chips und Gusslinse',

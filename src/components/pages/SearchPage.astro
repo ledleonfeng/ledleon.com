@@ -34,7 +34,7 @@ const products = localizePath('/products/', lang);
   </div>
 </section>
 
-<section class="sec search-sec">
+<section class="sec search-sec" data-lang={lang}>
   <div class="wrap">
     <p class="search-status" data-search-status aria-live="polite"></p>
     <ol class="search-results" data-search-results></ol>
@@ -43,6 +43,7 @@ const products = localizePath('/products/', lang);
       <span data-ui="one">{sq(lang, 'search.one')}</span>
       <span data-ui="empty">{sq(lang, 'search.empty')}</span>
       <span data-ui="loading">{sq(lang, 'search.loading')}</span>
+      <span data-ui="error">{sq(lang, 'search.error')}</span>
     </div>
     <noscript>
       <p class="search-empty">
@@ -59,8 +60,15 @@ const products = localizePath('/products/', lang);
   const input = document.getElementById('q') as HTMLInputElement | null;
   const statusEl = document.querySelector<HTMLElement>('[data-search-status]');
   const listEl = document.querySelector<HTMLOListElement>('[data-search-results]');
-  const lang = (document.documentElement.lang || 'en').slice(0, 2);
+  /* The route code, not a two-letter slice of <html lang>: Traditional Chinese is
+     zh-Hant there but zh-TW in the path, and slicing gave it the Simplified tree. */
+  const lang = document.querySelector<HTMLElement>('[data-lang]')?.dataset.lang || 'en';
   const prefix = lang === 'en' ? '' : `/${lang}/`;
+  /* Every other language's prefix, read from the switcher already in the page, so the
+     English index does not hand back a Japanese or Greek result. */
+  const otherPrefixes = Array.from(document.querySelectorAll<HTMLAnchorElement>('.lang-list a'))
+    .map((a) => new URL(a.getAttribute('href') || '/', location.origin).pathname)
+    .filter((p) => p !== '/');
   const MAX = 12;
 
   const ui = (key: string): string => {
@@ -87,7 +95,7 @@ const products = localizePath('/products/', lang);
 
   const inLocale = (url: string) => {
     const path = url.replace(/^https?:\/\/[^/]+/, '');
-    if (lang === 'en') return !path.startsWith('/de/') && !path.startsWith('/es/');
+    if (lang === 'en') return !otherPrefixes.some((p) => path.startsWith(p));
     return path.startsWith(prefix);
   };
 
@@ -144,7 +152,7 @@ const products = localizePath('/products/', lang);
       if (mine !== seq) return;
       render(q, hits);
     } catch (err) {
-      if (mine === seq) statusEl.textContent = 'Search index unavailable.';
+      if (mine === seq) statusEl.textContent = ui('error');
     }
   };
 

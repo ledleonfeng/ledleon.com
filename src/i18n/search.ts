@@ -359,3 +359,37 @@ const EL_SEARCH: Record<string, string> = {
   "search.nojs": "Η αναζήτηση χρειάζεται JavaScript. Κάθε σειρά είναι επίσης προσβάσιμη από το μενού Προϊόντα.",
 };
 searchUi.el = { ...(searchUi.el ?? {}), ...EL_SEARCH };
+
+/* When the index cannot load — offline, a blocked CDN, a stale cache — the page has to
+   say so in its own language instead of dropping an English sentence into a Greek or
+   Japanese page. One short sentence, written per language rather than translated. */
+const SEARCH_ERR: Record<Lang, string> = {
+  en: 'The search index did not load. Check your connection and try again, or browse the products index.',
+  zh: '搜索索引未能加载。请检查网络后重试，或直接浏览产品总览。',
+  'zh-TW': '搜尋索引未能載入。請檢查網路後重試，或直接瀏覽產品總覽。',
+  ar: 'لم يتم تحميل فهرس البحث. تحقّق من الاتصال وأعد المحاولة، أو تصفّح فهرس المنتجات.',
+  es: 'No se pudo cargar el índice de búsqueda. Compruebe la conexión e inténtelo de nuevo, o consulte el índice de productos.',
+  pt: 'Não foi possível carregar o índice de pesquisa. Verifique a ligação e tente novamente, ou consulte o índice de produtos.',
+  fr: 'L’index de recherche n’a pas pu être chargé. Vérifiez votre connexion et réessayez, ou parcourez l’index des produits.',
+  de: 'Der Suchindex wurde nicht geladen. Prüfen Sie die Verbindung und versuchen Sie es erneut, oder sehen Sie sich die Produktübersicht an.',
+  it: 'Impossibile caricare l’indice di ricerca. Controlla la connessione e riprova, oppure sfoglia l’indice prodotti.',
+  ru: 'Индекс поиска не загрузился. Проверьте соединение и повторите попытку либо откройте каталог продукции.',
+  ja: '検索インデックスを読み込めませんでした。通信状況を確認して再試行するか、製品一覧をご覧ください。',
+  ko: '검색 색인을 불러오지 못했습니다. 연결을 확인한 뒤 다시 시도하거나 제품 목록을 이용해 주세요.',
+  vi: 'Không tải được chỉ mục tìm kiếm. Vui lòng kiểm tra kết nối và thử lại, hoặc xem danh mục sản phẩm.',
+  id: 'Indeks pencarian gagal dimuat. Periksa koneksi lalu coba lagi, atau buka daftar produk.',
+  th: 'โหลดดัชนีค้นหาไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง หรือเปิดหน้าสินค้าทั้งหมด',
+  pl: 'Nie udało się wczytać indeksu wyszukiwania. Sprawdź połączenie i spróbuj ponownie albo przejrzyj listę produktów.',
+  nl: 'De zoekindex is niet geladen. Controleer uw verbinding en probeer het opnieuw, of bekijk het productoverzicht.',
+  tr: 'Arama dizini yüklenemedi. Bağlantınızı kontrol edip yeniden deneyin ya da ürün listesine göz atın.',
+  cs: 'Index vyhledávání se nepodařilo načíst. Zkontrolujte připojení a zkuste to znovu, nebo si projděte přehled produktů.',
+  ro: 'Indexul de căutare nu s-a încărcat. Verificați conexiunea și încercați din nou sau răsfoiți lista de produse.',
+  he: 'אינדקס החיפוש לא נטען. בדקו את החיבור ונסו שוב, או עיינו ברשימת המוצרים.',
+  el: 'Το ευρετήριο αναζήτησης δεν φορτώθηκε. Ελέγξτε τη σύνδεση και δοκιμάστε ξανά ή δείτε τον κατάλογο προϊόντων.',
+  hi: 'खोज सूची लोड नहीं हो सकी। कनेक्शन जाँचकर फिर कोशिश करें, या उत्पाद सूची देखें।',
+  ms: 'Indeks carian gagal dimuatkan. Semak sambungan dan cuba lagi, atau layari senarai produk.',
+};
+
+(Object.keys(SEARCH_ERR) as Lang[]).forEach((l) => {
+  searchUi[l] = { ...(searchUi[l] ?? {}), 'search.error': SEARCH_ERR[l] };
+});

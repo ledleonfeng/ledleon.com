@@ -2335,3 +2335,41 @@ const EL_UI: Record<string, string> = {
   "footer.rights": "Με την επιφύλαξη παντός δικαιώματος.",
 };
 ui.el = { ...(ui.el ?? {}), ...EL_UI };
+
+/* Late additions. The Traditional copy and the eight original languages were written
+   before a handful of keys existed, so those pages fell back to English — the five
+   application chips and the certification chip on /zh-TW/, and the fallback banner on
+   the others. Merged here once instead of editing ten separate blocks, and written in
+   each language rather than converted from English. */
+const LATE_KEYS: Partial<Record<Lang, Dict>> = {
+  'zh-TW': {
+    'hero.note1': 'UL · CE · RoHS · FCC',
+    'app.channel-letters': '發光字',
+    'app.signage': '發光字',
+    'app.light-boxes': '燈箱',
+    'app.retail-signage': '門市招牌',
+    'app.pylon-signs': '立式廣告牌',
+    'app.facade-lighting': '建築立面照明',
+    'app.transit-signage': '交通標識',
+    'footer.slogan': 'Light of Trust Worldwide',
+  },
+};
+(Object.keys(LATE_KEYS) as Lang[]).forEach((l) => {
+  ui[l] = { ...(ui[l] ?? {}), ...(LATE_KEYS[l] ?? {}) };
+});
+
+/* Shown only on the one page family that is still English fallback; every language is
+   indexed today, so this stays dormant until a new wave starts. */
+const PREVIEW_NOTICE: Partial<Record<Lang, string>> = {
+  en: 'This language is still being translated — until the proofread is finished, the text below appears in English.',
+  zh: '此语种仍在翻译中——在校对完成前，下方内容以英文显示。',
+  ar: 'لا تزال هذه اللغة قيد الترجمة — إلى أن يكتمل التدقيق، يظهر النص أدناه بالإنجليزية.',
+  es: 'Este idioma todavía está en traducción: hasta terminar la revisión, el texto de abajo aparece en inglés.',
+  ru: 'Этот язык ещё переводится — до окончательной вычитки текст ниже показывается на английском.',
+  de: 'Diese Sprache wird noch übersetzt — bis zum Abschluss des Lektorats erscheint der Text unten auf Englisch.',
+  fr: 'Cette langue est encore en cours de traduction : jusqu’à la relecture finale, le texte ci-dessous s’affiche en anglais.',
+  ja: 'この言語は翻訳中です。校正が終わるまで、以下の本文は英語で表示されます。',
+};
+(Object.keys(PREVIEW_NOTICE) as Lang[]).forEach((l) => {
+  ui[l]['notice.preview'] = PREVIEW_NOTICE[l] as string;
+});
