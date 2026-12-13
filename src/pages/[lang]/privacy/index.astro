@@ -1,0 +1,24 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import LegalPage from '../../../components/pages/LegalPage.astro';
+import { LANGS, readyLangs, type Lang } from '../../../i18n/routes';
+import { LEGAL } from '../../../i18n/legal';
+
+/** English lives at /privacy/; every other registered language is prefixed. */
+export const getStaticPaths = (() =>
+  LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }))) satisfies GetStaticPaths;
+
+const { lang } = Astro.params as { lang: Lang };
+const block = LEGAL[lang].privacy;
+---
+
+<BaseLayout
+  lang={lang}
+  langs={readyLangs('site')}
+  title={`${block.h1} — LEDLEON`}
+  description={block.lead}
+  path="/privacy/"
+>
+  <LegalPage lang={lang} kind="privacy" />
+</BaseLayout>

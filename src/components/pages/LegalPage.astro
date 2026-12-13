@@ -1,0 +1,221 @@
+---
+import { LEGAL, LEGAL_FOOT } from '../../i18n/legal';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { cm } from '../../i18n/commerce';
+
+interface Props {
+  lang: Lang;
+  kind: 'privacy' | 'terms';
+}
+
+const { lang, kind } = Astro.props;
+const block = LEGAL[lang][kind];
+const home = localizePath('/', lang);
+const self = localizePath(`/${kind}/`, lang);
+---
+
+<section class="s-hero legal-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href={home}>LEDLEON</a>
+      <span class="sep">/</span>
+      <span aria-current="page">{block.crumb}</span>
+    </nav>
+
+    <h1 style="max-width:22ch">{block.h1}</h1>
+    <p class="s-intro" style="max-width:66ch">{block.lead}</p>
+    <p class="legal-stamp mono">{block.updated}</p>
+  </div>
+</section>
+
+<section class="sec legal-sec">
+  <div class="wrap">
+    <div class="legal-wrap">
+      <div class="legal-body">
+        {
+          block.s.map((s, i) => (
+            <section class="legal-block" id={`s${i + 1}`}>
+              <h2>
+                <span class="legal-n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                {s.h}
+              </h2>
+              {s.p.map((para) => (
+                <p>{para}</p>
+              ))}
+            </section>
+          ))
+        }
+      </div>
+
+      <nav class="legal-toc" aria-label={block.h1}>
+        <p class="legal-toc-h">{block.crumb}</p>
+        <ol>
+          {
+            block.s.map((s, i) => (
+              <li>
+                <a href={`#s${i + 1}`}>
+                  <span class="legal-n" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                  {s.h}
+                </a>
+              </li>
+            ))
+          }
+        </ol>
+      </nav>
+    </div>
+
+    <aside class="legal-foot">
+      <p>{LEGAL_FOOT[lang]}</p>
+      <div class="legal-links">
+        <a class="btn btn-ghost" href={localizePath('/how-to-buy/', lang)}>{cm(lang, 'buy.crumb')}</a>
+        <a class="btn btn-ghost" href={localizePath(kind === 'privacy' ? '/terms/' : '/privacy/', lang)}>
+          {LEGAL[lang][kind === 'privacy' ? 'terms' : 'privacy'].crumb}
+        </a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: 'LEDLEON', item: `https://ledleon.com${home}` },
+    { '@type': 'ListItem', position: 2, name: block.crumb, item: `https://ledleon.com${self}` },
+  ],
+})} />
+
+<style>
+  .legal-hero h1 {
+    font-size: clamp(30px, 4.4vw, 52px);
+  }
+  .legal-stamp {
+    margin: 22px 0 0;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .legal-sec {
+    padding-top: 8px;
+  }
+  .legal-wrap {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 244px;
+    gap: 56px;
+    align-items: start;
+  }
+  .legal-body {
+    max-width: 76ch;
+  }
+  .legal-toc {
+    position: sticky;
+    top: 96px;
+    display: none;
+  }
+  .legal-toc-h {
+    margin: 0 0 14px;
+    font-family: var(--font-mono);
+    font-size: 10px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .legal-toc ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+  .legal-toc a {
+    display: flex;
+    gap: 10px;
+    padding: 7px 0;
+    font-size: 12.5px;
+    line-height: 1.5;
+    color: #9fb0c4;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    transition: color 0.2s;
+  }
+  .legal-toc a:hover,
+  .legal-toc a:focus-visible {
+    color: var(--gold);
+  }
+  .legal-toc .legal-n {
+    opacity: 0.6;
+  }
+  @media (min-width: 1120px) {
+    .legal-toc {
+      display: block;
+    }
+  }
+  .legal-block {
+    scroll-margin-top: 96px;
+  }
+  .legal-block {
+    padding: 30px 0;
+    border-top: 1px solid var(--line);
+  }
+  .legal-block:first-child {
+    border-top: 0;
+    padding-top: 6px;
+  }
+  .legal-block h2 {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin: 0 0 14px;
+    font-size: clamp(18px, 1.6vw, 22px);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    color: #eef4fa;
+  }
+  .legal-n {
+    flex: none;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--gold);
+    opacity: 0.85;
+  }
+  .legal-block p {
+    margin: 0 0 12px;
+    font-size: 15px;
+    line-height: 1.85;
+    color: #b7c5d4;
+  }
+  .legal-block p:last-child {
+    margin-bottom: 0;
+  }
+  .legal-foot {
+    margin-top: 46px;
+    padding: 26px 28px;
+    border: 1px solid var(--gold-line);
+    border-radius: var(--radius);
+    max-width: 76ch;
+  }
+  .legal-foot p {
+    margin: 0 0 18px;
+    font-size: 13.5px;
+    line-height: 1.75;
+    color: #c9d6e2;
+  }
+  .legal-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  @media (max-width: 560px) {
+    .legal-block {
+      padding: 24px 0;
+    }
+    .legal-block h2 {
+      gap: 10px;
+    }
+    .legal-foot {
+      padding: 20px;
+    }
+  }
+</style>

@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LegalPage from '../../components/pages/LegalPage.astro';
+import { readyLangs, type Lang } from '../../i18n/routes';
+import { LEGAL } from '../../i18n/legal';
+
+const lang: Lang = 'en';
+const block = LEGAL[lang].terms;
+---
+
+<BaseLayout
+  lang={lang}
+  langs={readyLangs('site')}
+  title={`${block.h1} — LEDLEON`}
+  description={block.lead}
+  path="/terms/"
+>
+  <LegalPage lang={lang} kind="terms" />
+</BaseLayout>

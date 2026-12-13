@@ -2144,7 +2144,7 @@ span[id] {
   }
 }
 
-@media (max-width: 860px) {
+@media (max-width: 980px) {
   .menu {
     display: none;
   }
@@ -2222,6 +2222,9 @@ span[id] {
     height: auto;
   }
 
+}
+
+@media (max-width: 860px) {
   .nav-right .btn {
     display: none;
   }
@@ -2844,3 +2847,55 @@ li {
   }
 }
 
+
+/* ------------------------------------------------------------------------------------
+   Touch screens. A tapped element keeps :hover until the next tap, so a card stays lit
+   and the gold button keeps its 1px lift after the finger leaves. Undo only the
+   properties that carry state; colour and border hovers on links are harmless.
+   ------------------------------------------------------------------------------------ */
+@media (hover: none) {
+  .btn-gold:hover {
+    background: var(--gold);
+    transform: none;
+  }
+  .pcard:hover,
+  .a-card:hover,
+  .a-scene:hover,
+  .m-card:hover,
+  .m-rel-card:hover,
+  .s-next-card:hover {
+    background: var(--navy-800);
+  }
+  .ccard:hover {
+    background: rgba(255, 255, 255, 0.012);
+    border-color: var(--line);
+  }
+  .pcard:hover::after {
+    height: 0;
+  }
+  .pcard:hover .tag i,
+  [dir='rtl'] .pcard:hover .tag i {
+    opacity: 0;
+    transform: translateX(-6px);
+  }
+  [dir='rtl'] .pcard:hover .tag i {
+    transform: translateX(6px);
+  }
+  .search-hit a:hover {
+    padding-inline-start: 0;
+  }
+}
+/* Between the mobile menu and the wide desktop layout the 720px products flyout no
+   longer fits beside the nav item it hangs from, and its hidden box still counts toward
+   page width — two pixels of horizontal scrollbar at 1024. Anchor it to the header
+   instead: full width of the bar, still two columns. */
+@media (min-width: 981px) and (max-width: 1120px) {
+  .menu > li {
+    position: static;
+  }
+  .mega {
+    inset-inline-start: 0;
+    inset-inline-end: 0;
+    width: auto;
+  }
+}

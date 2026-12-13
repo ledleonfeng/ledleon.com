@@ -8,6 +8,7 @@ import { cl } from '../../i18n/calc';
 import { vd } from '../../i18n/vdrop';
 import { cs } from '../../i18n/csize';
 import { localizePath, type Lang } from '../../i18n/routes';
+import { LEGAL } from '../../i18n/legal';
 
 interface Props {
   lang: Lang;
@@ -68,6 +69,8 @@ const year = new Date().getFullYear();
           <li><a href="mailto:leon@ledleon.com">leon@ledleon.com</a></li>
           <li><a href="https://wa.me/12062269807">WhatsApp +1 206 226 9807</a></li>
           <li><a href={`${home}#about`}>{t(lang, 'nav.about')}</a></li>
+          <li><a href={localizePath('/privacy/', lang)}>{LEGAL[lang].privacy.crumb}</a></li>
+          <li><a href={localizePath('/terms/', lang)}>{LEGAL[lang].terms.crumb}</a></li>
         </ul>
       </div>
     </div>
