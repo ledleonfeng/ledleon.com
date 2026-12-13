@@ -265,6 +265,9 @@ span[id] {
   display: flex;
   align-items: center;
   gap: 14px;
+  /* The mark is 38 px tall, so the link measured 38 px on a phone — under the 44 px
+     touch target. The min-height costs nothing: the header row is 75 px. */
+  min-height: 44px;
 }
 
 .brand-mark {
