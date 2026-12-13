@@ -95,7 +95,7 @@ def audit_content():
 
     data_dir = os.path.join(ROOT, "src", "content", "data")
     problems = 0
-    for name in ("series", "applications", "markets", "glossary", "articles", "certifications"):
+    for name in ("series", "applications", "markets", "glossary", "articles", "certifications", "countries"):
         path = os.path.join(data_dir, name + ".json")
         if not os.path.exists(path):
             continue
