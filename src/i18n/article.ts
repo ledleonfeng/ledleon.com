@@ -20,6 +20,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'All technical Q&A',
     'art.more': 'More technical notes',
     'art.moreLead': 'One question per note, answered from the standard and the drawing rather than from a catalogue.',
+    'art.prev': 'Previous note',
+    'art.next': 'Next note',
   },
   zh: {
     'art.crumbs': '技术笔记',
@@ -31,6 +33,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': '回到技术问答总表',
     'art.more': '更多技术笔记',
     'art.moreLead': '一篇只解一个问题，答案来自标准与图纸，不是来自产品目录。',
+    'art.prev': '上一篇',
+    'art.next': '下一篇',
   },
   ar: {
     'art.crumbs': 'ملاحظات فنية',
@@ -42,6 +46,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'كل الأسئلة الفنية',
     'art.more': 'ملاحظات فنية أخرى',
     'art.moreLead': 'ملاحظة لكل سؤال، والجواب من المعيار والرسم لا من الكتالوج.',
+    'art.prev': 'الملاحظة السابقة',
+    'art.next': 'الملاحظة التالية',
   },
   es: {
     'art.crumbs': 'Notas técnicas',
@@ -53,6 +59,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'Todas las preguntas técnicas',
     'art.more': 'Más notas técnicas',
     'art.moreLead': 'Una pregunta por nota, respondida desde la norma y el plano, no desde un catálogo.',
+    'art.prev': 'Nota anterior',
+    'art.next': 'Nota siguiente',
   },
   ru: {
     'art.crumbs': 'Технические заметки',
@@ -64,6 +72,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'Все технические вопросы',
     'art.more': 'Другие технические заметки',
     'art.moreLead': 'Одна заметка — один вопрос, ответ из стандарта и чертежа, а не из каталога.',
+    'art.prev': 'Предыдущая заметка',
+    'art.next': 'Следующая заметка',
   },
   de: {
     'art.crumbs': 'Technische Notizen',
@@ -75,6 +85,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'Alle technischen Fragen',
     'art.more': 'Weitere technische Notizen',
     'art.moreLead': 'Eine Notiz, eine Frage — beantwortet aus Norm und Zeichnung, nicht aus dem Katalog.',
+    'art.prev': 'Vorherige Notiz',
+    'art.next': 'Nächste Notiz',
   },
   fr: {
     'art.crumbs': 'Notes techniques',
@@ -86,6 +98,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'Toutes les questions techniques',
     'art.more': 'Autres notes techniques',
     'art.moreLead': 'Une note par question, répondue depuis la norme et le plan, pas depuis un catalogue.',
+    'art.prev': 'Note précédente',
+    'art.next': 'Note suivante',
   },
   ja: {
     'art.crumbs': '技術ノート',
@@ -97,6 +111,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': '技術 Q&A 一覧へ',
     'art.more': '他の技術ノート',
     'art.moreLead': '1 本 1 問。答えはカタログではなく、規格と図面から。',
+    'art.prev': '前のノート',
+    'art.next': '次のノート',
   },
   ko: {
     'art.crumbs': '기술 노트',
@@ -108,6 +124,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': '기술 Q&A 전체',
     'art.more': '다른 기술 노트',
     'art.moreLead': '한 글에 한 질문. 답은 카탈로그가 아니라 규격과 도면에서 나옵니다.',
+    'art.prev': '이전 노트',
+    'art.next': '다음 노트',
   },
   it: {
     'art.crumbs': 'Note tecniche',
@@ -119,6 +137,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'Tutte le domande tecniche',
     'art.more': 'Altre note tecniche',
     'art.moreLead': 'Una nota per domanda: la risposta viene dalla norma e dal disegno, non dal catalogo.',
+    'art.prev': 'Nota precedente',
+    'art.next': 'Nota successiva',
   },
   pt: {
     'art.crumbs': 'Notas técnicas',
@@ -130,6 +150,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'Todas as perguntas técnicas',
     'art.more': 'Mais notas técnicas',
     'art.moreLead': 'Uma nota por pergunta: a resposta vem da norma e do desenho, não do catálogo.',
+    'art.prev': 'Nota anterior',
+    'art.next': 'Próxima nota',
   },
   vi: {
     'art.crumbs': 'Ghi chú kỹ thuật',
@@ -141,6 +163,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'Toàn bộ hỏi đáp kỹ thuật',
     'art.more': 'Ghi chú kỹ thuật khác',
     'art.moreLead': 'Mỗi bài một câu hỏi, trả lời từ tiêu chuẩn và bản vẽ chứ không từ danh mục sản phẩm.',
+    'art.prev': 'Ghi chú trước',
+    'art.next': 'Ghi chú tiếp theo',
   },
   id: {
     'art.crumbs': 'Catatan teknis',
@@ -152,6 +176,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'Semua tanya jawab teknis',
     'art.more': 'Catatan teknis lainnya',
     'art.moreLead': 'Satu catatan satu pertanyaan, dijawab dari standar dan gambar kerja, bukan dari katalog.',
+    'art.prev': 'Catatan sebelumnya',
+    'art.next': 'Catatan berikutnya',
   },  th: {
     'art.crumbs': 'บันทึกทางเทคนิค',
     'art.inShort': 'สรุปสั้น ๆ',
@@ -162,6 +188,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'ถาม-ตอบทางเทคนิคทั้งหมด',
     'art.more': 'บันทึกทางเทคนิคอื่น ๆ',
     'art.moreLead': 'หนึ่งบันทึกตอบหนึ่งคำถาม คำตอบมาจากมาตรฐานและแบบก่อสร้าง ไม่ใช่จากแคตตาล็อก',
+    'art.prev': 'บันทึกก่อนหน้า',
+    'art.next': 'บันทึกถัดไป',
   },
 
   hi: {
@@ -174,6 +202,8 @@ export const articleUi: Record<Lang, Dict> = {
     'art.back': 'सारे तकनीकी सवाल-जवाब',
     'art.more': 'दूसरे तकनीकी नोट्स',
     'art.moreLead': 'एक नोट, एक सवाल — जवाब मानक और ड्रॉइंग से, कैटलॉग से नहीं।',
+    'art.prev': 'पिछला नोट',
+    'art.next': 'अगला नोट',
   },
 };
 articleUi.tr = {
@@ -186,6 +216,8 @@ articleUi.tr = {
   'art.back': 'Tüm teknik sorular',
   'art.more': 'Diğer teknik notlar',
   'art.moreLead': 'Her notta tek soru; cevap katalogdan değil, standarttan ve çizimden.',
+  'art.prev': 'Önceki not',
+  'art.next': 'Sonraki not',
 };
 withTW(articleUi);
 
@@ -205,6 +237,8 @@ const MS_ART: Record<string, string> = {
   'art.back': 'Semua soal jawab teknikal',
   'art.more': 'Nota teknikal lain',
   'art.moreLead': 'Satu soalan satu nota, dijawab daripada piawaian dan lukisan, bukan daripada katalog.',
+  'art.prev': 'Nota sebelum',
+  'art.next': 'Nota seterusnya',
 };
 Object.assign(articleUi, { ms: { ...(articleUi.ms ?? {}), ...MS_ART } });
 
@@ -219,6 +253,8 @@ const NL_ART: Record<string, string> = {
   'art.back': 'Alle technische Q&A',
   'art.more': 'Meer technische notities',
   'art.moreLead': 'Eén vraag per notitie, beantwoord vanuit de norm en de tekening in plaats van vanuit een catalogus.',
+  'art.prev': 'Vorige notitie',
+  'art.next': 'Volgende notitie',
 };
 Object.assign(articleUi, { nl: { ...(articleUi.nl ?? {}), ...NL_ART } });
 
@@ -233,6 +269,8 @@ const PL_ART: Dict = {
   "art.back": "Wszystkie pytania techniczne",
   "art.more": "Więcej notatek technicznych",
   "art.moreLead": "Jedno pytanie na notatkę, odpowiadane z normy i rysunku, a nie z katalogu.",
+  "art.prev": "Poprzednia notatka",
+  "art.next": "Następna notatka",
 };
 
 Object.assign(articleUi, { pl: { ...(articleUi.pl ?? {}), ...PL_ART } });
@@ -248,6 +286,8 @@ const CS_ART: Record<string, string> = {
   "art.back": "Všechny technické dotazy",
   "art.more": "Další technické poznámky",
   "art.moreLead": "Jedna otázka na poznámku, odpovězená z normy a z výkresu, ne z katalogu.",
+  "art.prev": "Předchozí poznámka",
+  "art.next": "Další poznámka",
 };
 Object.assign(articleUi, { cs: { ...(articleUi.cs ?? {}), ...CS_ART } });
 
@@ -262,6 +302,8 @@ Object.assign(articleUi, { ro: { ...(articleUi.ro ?? {}), ...{
   "art.back": "Toate întrebările tehnice",
   "art.more": "Mai multe note tehnice",
   "art.moreLead": "O întrebare pe notă, cu răspuns din standard și din desen, nu din catalog.",
+  "art.prev": "Nota anterioară",
+  "art.next": "Nota următoare",
 } } });
 
 /* HE_ARTICLE */
@@ -275,6 +317,8 @@ const HE_ART: Record<string, string> = {
   "art.back": "לכל השאלות הטכניות",
   "art.more": "הערות טכניות נוספות",
   "art.moreLead": "שאלה אחת לכל הערה, נענית מהתקן ומהשרטוט ולא מקטלוג.",
+  "art.prev": "ההערה הקודמת",
+  "art.next": "ההערה הבאה",
 };
 articleUi.he = { ...(articleUi.he ?? {}), ...HE_ART };
 
@@ -289,5 +333,7 @@ const EL_ART: Record<string, string> = {
   "art.back": "Όλες οι τεχνικές ερωτήσεις",
   "art.more": "Περισσότερες τεχνικές σημειώσεις",
   "art.moreLead": "Μία ερώτηση ανά σημείωση, απαντημένη από το πρότυπο και το σχέδιο, όχι από κατάλογο.",
+  "art.prev": "Προηγούμενη σημείωση",
+  "art.next": "Επόμενη σημείωση",
 };
 articleUi.el = { ...(articleUi.el ?? {}), ...EL_ART };

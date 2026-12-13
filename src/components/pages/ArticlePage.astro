@@ -30,16 +30,26 @@ const codeOf = (c: string | Record<string, string>) =>
   typeof c === 'string' ? ratingCode(lang, c) : (c[lang] ?? ratingCode(lang, c.en ?? ''));
 
 const seriesAll = await getCollection('series');
-const otherNotes = (await getCollection('articles'))
-  .filter((a) => a.data.id !== article.id)
-  .sort((a, b) => a.data.order - b.data.order)
-  .map((a) => ({
-    id: a.data.id,
-    title: pick(a.data.title),
-    reading: a.data.reading,
-    href: localizePath(`/resources/${a.data.id}/`, lang),
-  }));
-const related = article.series
+const productIds = new Set(seriesAll.map((s) => s.id));
+
+/** Note tags are editorial (install, quality, logistics…); fold them onto product series so the
+ *  "related products" block is never empty and never links to a 404. */
+const TAG_ALIAS: Record<string, string[]> = {
+  install: ['led-modules'],
+  installation: ['led-modules'],
+  engineering: ['led-modules'],
+  field: ['led-modules'],
+  service: ['led-modules'],
+  quality: ['led-modules'],
+  qc: ['led-modules'],
+  commerce: ['custom-oem'],
+  logistics: ['custom-oem'],
+  oem: ['custom-oem'],
+};
+const resolvedSeries = [...new Set(article.series.flatMap((tag) => (productIds.has(tag) ? [tag] : (TAG_ALIAS[tag] ?? []))))];
+const seriesIds = resolvedSeries.length ? resolvedSeries : ['led-modules'];
+
+const related = seriesIds
   .map((id) => seriesAll.find((s) => s.id === id))
   .filter((s): s is NonNullable<typeof s> => Boolean(s))
   .map((s) => ({
@@ -48,6 +58,44 @@ const related = article.series
     tagline: pick(s.data.tagline),
     href: localizePath(`/products/${s.id}/`, lang),
   }));
+
+/* Six is the useful ceiling: enough to keep reading, few enough that the page does not
+   carry forty-fours links and dilute every one of them. Same-family notes come first. */
+const otherNotes = (await getCollection('articles'))
+  .filter((a) => a.data.id !== article.id)
+  .map((a) => ({
+    id: a.data.id,
+    order: a.data.order,
+    shared: a.data.series.filter((s) => article.series.includes(s)).length,
+    title: pick(a.data.title),
+    reading: a.data.reading,
+    href: localizePath(`/resources/${a.data.id}/`, lang),
+  }))
+  .sort((a, b) => b.shared - a.shared || b.order - a.order)
+  .slice(0, 6);
+
+/* Reading order, not publication order: a note that cites the previous one should sit
+   after it, so prev/next follows the `order` field the index page also sorts by. */
+const sequence = (await getCollection('articles')).slice().sort((a, b) => a.data.order - b.data.order);
+const at0 = sequence.findIndex((a) => a.data.id === article.id);
+const pager = [
+  at0 > 0
+    ? {
+        dir: 'prev',
+        label: at(lang, 'art.prev'),
+        title: pick(sequence[at0 - 1].data.title),
+        href: localizePath(`/resources/${sequence[at0 - 1].data.id}/`, lang),
+      }
+    : null,
+  at0 >= 0 && at0 < sequence.length - 1
+    ? {
+        dir: 'next',
+        label: at(lang, 'art.next'),
+        title: pick(sequence[at0 + 1].data.title),
+        href: localizePath(`/resources/${sequence[at0 + 1].data.id}/`, lang),
+      }
+    : null,
+].filter((x): x is NonNullable<typeof x> => Boolean(x));
 
 const home = localizePath('/', lang);
 const resHref = localizePath('/resources/', lang);
@@ -72,6 +120,8 @@ const articleSchema = {
   description: pick(article.standfirst),
   datePublished: article.date,
   dateModified: article.date,
+  articleSection: related.map((r) => r.name),
+  wordCount: article.sections.reduce((n, s) => n + pick(s.p).split(/\s+/).length, 0),
   mainEntityOfPage: `${SITE}${localizePath(`/resources/${article.id}/`, lang)}`,
   author: { '@type': 'Organization', name: 'LEDLEON', url: SITE },
   publisher: { '@type': 'Organization', name: 'LEDLEON', url: SITE },
@@ -86,6 +136,17 @@ const faqSchema = {
     '@type': 'Question',
     name: pick(f.q),
     acceptedAnswer: { '@type': 'Answer', text: pick(f.a) },
+  })),
+};
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.name,
+    item: `${SITE}${c.url}`,
   })),
 };
 ---
@@ -104,12 +165,21 @@ const faqSchema = {
         }
       </nav>
       <p class="art-meta mono">
-        <span>{dateText}</span>
+        <time datetime={article.date}>{dateText}</time>
         <span class="dot" aria-hidden="true">·</span>
         <span>{article.reading} {at(lang, 'art.min')}</span>
       </p>
       <h1>{pick(article.title)}</h1>
       <p class="art-stand">{pick(article.standfirst)}</p>
+      <ul class="art-tags">
+        {
+          related.map((r) => (
+            <li>
+              <a href={r.href}>{r.name}</a>
+            </li>
+          ))
+        }
+      </ul>
     </div>
   </header>
 
@@ -199,6 +269,19 @@ const faqSchema = {
         </section>
       )
     }
+
+    {
+      pager.length > 0 && (
+        <nav class="art-pager" aria-label={at(lang, 'art.more')}>
+          {pager.map((p) => (
+            <a class={`art-pager-link art-pager-${p.dir}`} href={p.href} rel={p.dir}>
+              <span class="art-pager-label mono">{p.label}</span>
+              <strong>{p.title}</strong>
+            </a>
+          ))}
+        </nav>
+      )
+    }
   </div>
 
   <section class="sec">
@@ -216,8 +299,23 @@ const faqSchema = {
 
 <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
 <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
 
 <style>
+  .art-hero {
+    position: relative;
+  }
+  /* A single hairline under the hero, brightest at the text edge and fading out — it gives the
+     long-form pages the same floor line the product pages have without adding a box. */
+  .art-hero::after {
+    content: '';
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(255, 183, 3, 0), rgba(255, 183, 3, 0.5) 18%, rgba(255, 183, 3, 0.12) 60%, rgba(255, 183, 3, 0));
+    pointer-events: none;
+  }
   .art-hero .crumbs {
     margin-bottom: 22px;
   }
@@ -249,16 +347,41 @@ const faqSchema = {
     line-height: 1.75;
     color: var(--muted);
   }
+  .art-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 22px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  .art-tags a {
+    display: inline-block;
+    padding: 5px 11px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--muted);
+    text-decoration: none;
+    transition: border-color 0.18s ease, color 0.18s ease;
+  }
+  .art-tags a:hover,
+  .art-tags a:focus-visible {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
   .art-body {
     padding-top: 10px;
   }
   .art-sec {
     max-width: 74ch;
-    padding: 30px 0;
+    padding: 32px 0;
     border-top: 1px solid var(--line);
   }
   .art-sec:first-child {
     border-top: 0;
+    padding-top: 22px;
   }
   .art-sec h2 {
     display: flex;
@@ -272,11 +395,17 @@ const faqSchema = {
     font-size: 12px;
     color: var(--gold);
     flex: 0 0 auto;
+    letter-spacing: 0.06em;
   }
   .art-sec p {
     margin: 0;
     font-size: 15.5px;
     line-height: 1.85;
+  }
+  /* Opening paragraph reads a touch larger: it is the one most people actually read. */
+  .art-body .art-sec:first-child p {
+    font-size: 16.5px;
+    color: var(--fg, inherit);
   }
   .art-table {
     width: 100%;
@@ -285,10 +414,19 @@ const faqSchema = {
   }
   .art-table th,
   .art-table td {
-    padding: 11px 14px;
+    padding: 12px 14px;
     border-bottom: 1px solid var(--line);
     text-align: start;
     vertical-align: top;
+  }
+  .art-table tr:last-child th,
+  .art-table tr:last-child td {
+    border-bottom: 0;
+  }
+  /* Zebra on the row, not the cell, so the gold label column keeps one continuous tint. */
+  .art-table tbody tr:nth-child(odd) th,
+  .art-table tbody tr:nth-child(odd) td {
+    background: rgba(255, 255, 255, 0.018);
   }
   .art-table th {
     width: 34%;
@@ -332,17 +470,35 @@ const faqSchema = {
     list-style: none;
   }
   .art-rel-list a {
+    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: center;
     height: 100%;
-    padding: 14px 16px;
+    padding: 15px 40px 15px 16px;
     border: 1px solid var(--line);
     border-radius: 6px;
     text-decoration: none;
+    transition: border-color 0.18s ease, transform 0.18s ease;
   }
-  .art-rel-list a:hover {
+  .art-rel-list a::after {
+    content: '→';
+    position: absolute;
+    inset-inline-end: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--gold);
+    opacity: 0;
+    transition: opacity 0.18s ease, inset-inline-end 0.18s ease;
+  }
+  .art-rel-list a:hover,
+  .art-rel-list a:focus-visible {
     border-color: var(--gold);
+  }
+  .art-rel-list a:hover::after,
+  .art-rel-list a:focus-visible::after {
+    opacity: 1;
+    inset-inline-end: 13px;
   }
   .art-rel-list strong {
     display: block;
@@ -369,16 +525,20 @@ const faqSchema = {
     padding: 0;
     list-style: none;
     display: grid;
-    gap: 8px;
+    gap: 0;
   }
   .art-more-list a {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     gap: 18px;
-    padding: 12px 0;
+    padding: 13px 2px;
     border-top: 1px solid var(--line);
     text-decoration: none;
+    transition: color 0.18s ease;
+  }
+  .art-more-list li:first-child a {
+    border-top: 0;
   }
   .art-more-list a:hover span {
     color: var(--gold);
@@ -388,6 +548,57 @@ const faqSchema = {
     font-style: normal;
     font-size: 12px;
     color: var(--muted);
+  }
+  /* Pager: two plates, previous anchored to the reading start, next to the far edge,
+     so the pair reads like a spread instead of two stacked links. */
+  .art-pager {
+    display: grid;
+    gap: 10px;
+    margin-top: 8px;
+    padding-top: 26px;
+    border-top: 1px solid var(--line);
+  }
+  .art-pager-link {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    padding: 16px 18px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: rgba(255, 255, 255, 0.015);
+    text-decoration: none;
+    transition: border-color 0.18s ease, background 0.18s ease;
+  }
+  .art-pager-link strong {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    color: var(--text);
+    transition: color 0.18s ease;
+  }
+  .art-pager-label {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+  .art-pager-link:hover,
+  .art-pager-link:focus-visible {
+    border-color: rgba(255, 183, 3, 0.55);
+    background: rgba(255, 183, 3, 0.04);
+  }
+  .art-pager-link:hover strong {
+    color: var(--gold);
+  }
+  @media (min-width: 760px) {
+    .art-pager {
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    /* Only the two-up layout needs the far edge: stacked rows read better flush start. */
+    .art-pager-next {
+      text-align: end;
+    }
   }
   @media (min-width: 900px) {
     .art-rel-list {

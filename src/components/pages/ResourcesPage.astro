@@ -1,9 +1,10 @@
 ---
-import { getCollection, type CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { rz } from '../../i18n/resources';
 import { at } from '../../i18n/article';
 import { t } from '../../i18n/ui';
+import { SITE } from '../../lib/seo';
 
 interface Props {
   lang: Lang;
@@ -17,6 +18,7 @@ const apps = (await getCollection('applications')).sort((a, b) => a.data.order -
 const notes = (await getCollection('articles')).sort((a, b) => a.data.order - b.data.order);
 
 const home = localizePath('/', lang);
+const resHref = localizePath('/resources/', lang);
 const pad = (n: number) => String(n).padStart(2, '0');
 
 const groups = [
@@ -70,7 +72,24 @@ const faqSchema = {
 
 const crumbs = [
   { name: t(lang, 'nav.home'), url: home },
-  { name: rz(lang, 'crumbs.resources'), url: localizePath('/resources/', lang) },
+  { name: rz(lang, 'crumbs.resources'), url: resHref },
+];
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.name,
+    item: `${SITE}${c.url}`,
+  })),
+};
+
+const jumps = [
+  { href: '#series', label: rz(lang, 'res.seriesTitle') },
+  { href: '#app', label: rz(lang, 'res.appTitle') },
+  { href: '#notes', label: at(lang, 'art.more') },
 ];
 ---
 
@@ -90,12 +109,19 @@ const crumbs = [
     <h1>{rz(lang, 'res.title')}</h1>
     <p class="s-tagline">{rz(lang, 'res.lead')}</p>
     <p class="rq-meta mono">{total} {rz(lang, 'res.count')}</p>
+    <nav class="rq-jump" aria-label={rz(lang, 'res.title')}>
+      {
+        jumps.map((j) => (
+          <a href={j.href}>{j.label}</a>
+        ))
+      }
+    </nav>
   </div>
 </section>
 
 {
   groups.map((g, gi) => (
-    <section class="sec">
+    <section class="sec" id={g.key}>
       <div class="wrap">
         <div class="sec-head">
           <div>
@@ -135,35 +161,33 @@ const crumbs = [
   ))
 }
 
-<section class="sec">
+<section class="sec" id="notes">
   <div class="wrap">
     <div class="sec-head">
       <div>
-        <span class="eyebrow">{at(lang, 'art.more')}</span>
+        <span class="eyebrow">{rz(lang, 'res.eyebrow')}</span>
         <h2>{at(lang, 'art.more')}</h2>
       </div>
       <p>{at(lang, 'art.moreLead')}</p>
     </div>
-    <div class="rq-groups">
+    <ol class="rq-notes">
       {
         notes.map((n) => (
-          <article class="rq-block">
-            <header class="rq-head">
-              <span class="rq-no mono">{String(n.data.order).padStart(2, '0')}</span>
-              <div>
-                <h3>
-                  <a href={localizePath(`/resources/${n.data.id}/`, lang)}>{pick(n.data.title)}</a>
-                </h3>
-                <p>{pick(n.data.standfirst)}</p>
-              </div>
-            </header>
-            <a class="rq-src mono" href={localizePath(`/resources/${n.data.id}/`, lang)}>
-              {n.data.reading} {at(lang, 'art.min')} <span aria-hidden="true">→</span>
+          <li>
+            <a href={localizePath(`/resources/${n.data.id}/`, lang)}>
+              <span class="rq-notes-no mono">{pad(n.data.order)}</span>
+              <span class="rq-notes-body">
+                <strong>{pick(n.data.title)}</strong>
+                <span class="rq-notes-stand">{pick(n.data.standfirst)}</span>
+              </span>
+              <span class="rq-notes-min mono">
+                {n.data.reading} {at(lang, 'art.min')}
+              </span>
             </a>
-          </article>
+          </li>
         ))
       }
-    </div>
+    </ol>
   </div>
 </section>
 
@@ -180,6 +204,7 @@ const crumbs = [
 </section>
 
 <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
 
 <style>
   .rq-hero .crumbs {
@@ -189,6 +214,27 @@ const crumbs = [
     margin-top: 14px;
     font-size: 12px;
     color: var(--muted);
+  }
+  .rq-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 24px;
+  }
+  .rq-jump a {
+    display: inline-block;
+    padding: 7px 13px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 12.5px;
+    color: var(--muted);
+    text-decoration: none;
+    transition: border-color 0.18s ease, color 0.18s ease;
+  }
+  .rq-jump a:hover,
+  .rq-jump a:focus-visible {
+    border-color: var(--gold);
+    color: var(--gold);
   }
   .rq-groups {
     display: grid;
@@ -208,6 +254,7 @@ const crumbs = [
     font-size: 12px;
     color: var(--gold);
     padding-top: 4px;
+    letter-spacing: 0.06em;
   }
   .rq-head h3 {
     margin: 0 0 4px;
@@ -239,6 +286,96 @@ const crumbs = [
     .rq-groups {
       grid-template-columns: 1fr 1fr;
       gap: 30px 46px;
+      align-items: start;
+    }
+  }
+
+  /* Notes: one ordered list instead of 45 stacked blocks. A hairline card per row keeps the
+     scan vertical and stops the standfirst from pushing the page to three screens. */
+  .rq-notes {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 0;
+    counter-reset: none;
+  }
+  .rq-notes li {
+    border-top: 1px solid var(--line);
+  }
+  .rq-notes li:first-child {
+    border-top: 0;
+  }
+  .rq-notes a {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    gap: 16px;
+    align-items: baseline;
+    padding: 16px 4px;
+    text-decoration: none;
+    transition: background-color 0.18s ease;
+  }
+  .rq-notes a:hover,
+  .rq-notes a:focus-visible {
+    background: rgba(255, 255, 255, 0.022);
+  }
+  .rq-notes-no {
+    font-size: 12px;
+    color: var(--gold);
+    letter-spacing: 0.06em;
+    padding-top: 2px;
+  }
+  .rq-notes-body {
+    display: block;
+    min-width: 0;
+  }
+  .rq-notes-body strong {
+    display: block;
+    font-size: 15.5px;
+    font-weight: 600;
+    line-height: 1.45;
+    transition: color 0.18s ease;
+  }
+  .rq-notes a:hover strong {
+    color: var(--gold);
+  }
+  .rq-notes-stand {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+    margin-top: 4px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--muted);
+  }
+  .rq-notes-min {
+    font-size: 12px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  /* Two columns only once each column can hold a title and its reading time on one line;
+     between 760 and 1023 px the meta column squeezed the title to three lines, so it stays single. */
+  @media (min-width: 1024px) {
+    .rq-notes {
+      grid-template-columns: 1fr 1fr;
+      column-gap: 46px;
+    }
+    /* With two columns the top hairline must reset on the first item of the second column. */
+    .rq-notes li:nth-child(2) {
+      border-top: 0;
+    }
+  }
+  @media (max-width: 560px) {
+    .rq-notes a {
+      grid-template-columns: auto 1fr;
+      gap: 10px 12px;
+    }
+    .rq-notes-min {
+      grid-column: 2;
+    }
+    .rq-notes-stand {
+      -webkit-line-clamp: 3;
     }
   }
 </style>
