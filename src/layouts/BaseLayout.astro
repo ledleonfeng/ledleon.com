@@ -114,6 +114,37 @@ const TO_TOP: Partial<Record<Lang, string>> = {
   el: 'Επιστροφή στην κορυφή',
 };
 const toTopLabel = TO_TOP[lang] ?? TO_TOP.en;
+
+/* The share card is one image for the whole site, but the alt text is read aloud in the
+   reader's own language, so each of the 24 keeps its own line rather than falling back
+   to English under a translated headline. */
+const OG_ALT: Partial<Record<Lang, string>> = {
+  en: 'LEDLEON — injection LED modules and signage lighting',
+  es: 'LEDLEON — módulos LED inyectados e iluminación para rótulos',
+  pt: 'LEDLEON — módulos LED injetados e iluminação para letreiros',
+  fr: 'LEDLEON — modules LED injectés et éclairage pour enseignes',
+  de: 'LEDLEON — spritzgegossene LED-Module und Leuchten für Werbeschilder',
+  ru: 'LEDLEON — литые светодиодные модули и освещение для вывесок',
+  ar: 'LEDLEON — وحدات LED محقونة وإضاءة للوحات الإعلانية',
+  it: 'LEDLEON — moduli LED a iniezione e illuminazione per insegne',
+  ja: 'LEDLEON — 射出成形LEDモジュールと看板照明',
+  ko: 'LEDLEON — 사출 성형 LED 모듈과 간판 조명',
+  vi: 'LEDLEON — mô-đun LED đúc và đèn chiếu sáng biển hiệu',
+  th: 'LEDLEON — โมดูล LED ฉีดขึ้นรูปและไฟส่องป้าย',
+  pl: 'LEDLEON — moduły LED formowane wtryskowo i oświetlenie reklam',
+  nl: 'LEDLEON — geïnjecteerde LED-modules en verlichting voor lichtreclame',
+  tr: 'LEDLEON — enjeksiyon LED modülleri ve tabela aydınlatması',
+  cs: 'LEDLEON — vstřikované LED moduly a osvětlení pro světelné reklamy',
+  id: 'LEDLEON — modul LED injeksi dan lampu papan nama',
+  hi: 'LEDLEON — इंजेक्शन LED मॉड्यूल और साइनेज लाइटिंग',
+  ms: 'LEDLEON — modul LED suntikan dan lampu papan tanda',
+  ro: 'LEDLEON — module LED injectate și iluminare pentru reclame',
+  he: 'LEDLEON — מודולי LED בהזרקה ותאורת שלטים',
+  el: 'LEDLEON — μονάδες LED έγχυσης και φωτισμός πινακίδων',
+  zh: 'LEDLEON — 注塑 LED 模组与招牌照明',
+  'zh-TW': 'LEDLEON — 射出成型 LED 模組與招牌照明',
+};
+const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
 ---
 
 <!doctype html>
@@ -136,12 +167,16 @@ const toTopLabel = TO_TOP[lang] ?? TO_TOP.en;
     <meta property="og:image" content={ogImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="LEDLEON — injection LED modules and signage lighting" />
+    <meta property="og:image:alt" content={ogAlt} />
     <meta name="theme-color" content="#08121f" />
+    {/* The site is dark-only; without this the browser paints light scrollbars and light
+        native selects against the navy, which reads as a broken theme on Windows. */}
+    <meta name="color-scheme" content="dark" />
     <meta property="og:locale" content={LANG_META[lang].ogLocale} />
     {alternateLocales.map((lc) => <meta property="og:locale:alternate" content={lc} />)}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogAlt} />
     <meta name="twitter:title" content={headTitle} />
     <meta name="twitter:description" content={headDescription} />
 

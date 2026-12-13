@@ -5,6 +5,9 @@
    Components may only reference these variables. Never hard-code hex values.
    ========================================================================== */
 :root {
+  /* Dark-only palette: this also tells the browser to draw scrollbars, form controls and
+     the caret in dark mode, so native widgets stop flashing white inside the navy. */
+  color-scheme: dark;
   --navy-900: #070f18;
   --navy-800: #0d1b2a;
   --navy-700: #122539;
@@ -2753,9 +2756,172 @@ li {
   }
 }
 
+/* Paper margin, not a CSS padding: the browser then keeps running text off the sheet edge
+   on A4 and Letter alike, and the reader gets a normal margin on every page. */
+@page {
+  margin: 16mm 15mm;
+}
+
 @media print {
   .to-top {
     display: none;
+  }
+
+  /* Terms and privacy notices get printed and filed, and spec sheets leave the site the
+     same way. On paper the navy background is a solid ink block with unreadable grey body
+     text, so print goes back to black on white and drops everything that is navigation
+     rather than content. */
+  /* White sits on html alone: a background on body propagates to the sheet itself, which
+     paints the page margins behind the paper edge. Body stays transparent so nothing tints
+     the sheet, and light form controls keep checkboxes and date pickers legible. */
+  html {
+    background: #fff !important;
+    color-scheme: light !important;
+  }
+
+  body {
+    background: transparent !important;
+    color: #111 !important;
+  }
+
+  /* The site paints cards, heroes and tables as navy panels. Left alone, a printed spec
+     sheet is a page of solid ink with grey-on-dark values. Everything drops to white with
+     black text; the hairlines stay so the tables keep their structure. */
+  body *,
+  body *::before,
+  body *::after {
+    background: transparent !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    color: #111 !important;
+    /* Several headings are gradient text (`background-clip: text` plus a transparent
+       fill). Killing the background without this leaves the words invisible on paper. */
+    -webkit-text-fill-color: #111 !important;
+    background-clip: border-box !important;
+    -webkit-background-clip: border-box !important;
+    border-color: #ccc !important;
+    /* Meta lines are dimmed with opacity on screen. On paper that reads as faded grey at
+       the edge of legibility, and scroll-reveal blocks are worth printing even if the
+       script never ran. */
+    opacity: 1 !important;
+  }
+
+  .site-header,
+  .site-footer,
+  .to-top,
+  .skip-link,
+  .lang-preview,
+  .legal-toc,
+  .rfq-sec,
+  .cta-band,
+  .hero-visual,
+  .burger,
+  .crumb-actions {
+    display: none !important;
+  }
+
+  main {
+    padding: 0 !important;
+  }
+
+  .wrap {
+    max-width: none !important;
+    padding: 0 !important;
+  }
+
+  .legal-wrap {
+    display: block !important;
+  }
+
+  .legal-body {
+    max-width: none !important;
+  }
+
+  h1,
+  h2,
+  h3 {
+    color: #111 !important;
+    break-after: avoid-page;
+  }
+
+  p,
+  li,
+  dd,
+  dt,
+  td,
+  th {
+    color: #222 !important;
+  }
+
+  a {
+    color: #111 !important;
+    text-decoration: underline;
+  }
+
+  /* A client citing a clause needs to see which page it came from, so the URL is printed
+     next to the link text in the body only — running headers and footers would repeat it. */
+  .legal-body a[href^="http"]::after,
+  .article-body a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 10px;
+    word-break: break-all;
+  }
+
+  table,
+  .s-spec-card,
+  .legal-block,
+  details {
+    break-inside: avoid;
+  }
+
+  .sec {
+    padding: 14px 0 !important;
+  }
+
+  /* Legal sections carry 30px of rhythm and a hairline top border on screen; on paper that
+     turns six short sections into three pages. Print packs them. */
+  .legal-sec {
+    padding: 0 !important;
+  }
+
+  .legal-block {
+    padding: 10px 0 !important;
+    border-top: 1px solid #ddd !important;
+  }
+
+  .legal-block:first-child {
+    padding-top: 0 !important;
+  }
+
+  .legal-block h2 {
+    margin-bottom: 6px !important;
+  }
+
+  .legal-block p,
+  .legal-body p,
+  .article-body p {
+    margin: 0 0 8px !important;
+  }
+
+  .s-tagline,
+  .s-lead,
+  .legal-stamp,
+  .subsection-lead,
+  p.lead,
+  .muted {
+    color: #444 !important;
+  }
+
+  .s-hero,
+  .pg-hero,
+  .legal-hero {
+    background: none !important;
+    padding: 0 0 12px !important;
+    border: 0 !important;
+  }
+
+  img {
+    max-width: 100% !important;
   }
 }
 

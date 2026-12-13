@@ -83,7 +83,7 @@ const breadcrumbLd = {
       </label>
     </form>
 
-    <div class="calc-out">
+    <div class="calc-out" aria-live="polite">
       <span class="eyebrow">{cl(lang, 'calc.results')}</span>
       <dl class="s-spec-card">
         <div class="s-spec-row">
@@ -146,9 +146,13 @@ const breadcrumbLd = {
 <script is:inline define:vars={{ loc: lang }}>
   (() => {
     const $ = (id) => document.getElementById(id);
-    const num = (id, dflt) => {
-      const v = parseFloat($(id).value);
-      return Number.isFinite(v) && v > 0 ? v : dflt;
+    /* Empty means default; a typed number is only lifted to the field floor, so a 0 is
+       never silently replaced by the default value. */
+    const num = (id, dflt, min) => {
+      const raw = $(id).value.trim();
+      if (raw === '') return dflt;
+      const v = parseFloat(raw);
+      return Number.isFinite(v) ? Math.max(min, v) : dflt;
     };
     const nf = new Intl.NumberFormat(loc, { maximumFractionDigits: 1 });
 
@@ -160,11 +164,11 @@ const breadcrumbLd = {
     };
 
     const calc = () => {
-      const w = num('cw', 1200);
-      const h = num('ch', 800);
-      const d = num('cd', 120);
-      const p = Math.max(10, num('cp', d));
-      const t = num('ct', 0.72);
+      const w = num('cw', 1200, 50);
+      const h = num('ch', 800, 50);
+      const d = num('cd', 120, 20);
+      const p = num('cp', d, 10);
+      const t = num('ct', 0.72, 0.05);
 
       const cols = Math.ceil(w / p);
       const rows = Math.ceil(h / p);

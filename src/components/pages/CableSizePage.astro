@@ -187,11 +187,20 @@ const breadcrumbLd = {
     const SIZES = [0.5, 0.75, 1, 1.5, 2.5, 4, 6];
     const nf = new Intl.NumberFormat(loc, { maximumFractionDigits: 2 });
 
+    /* Empty means default; a typed number is only lifted to the field floor, so a 0 is
+       never silently replaced by the default value. */
+    const num = (id, dflt, min) => {
+      const raw = $(id).value.trim();
+      if (raw === '') return dflt;
+      const v = parseFloat(raw);
+      return Number.isFinite(v) ? Math.max(min, v) : dflt;
+    };
+
     const calc = () => {
-      const v = parseFloat($('cv').value) || 24;
-      const l = Math.max(0.5, parseFloat($('cl').value) || 10);
-      const i = Math.max(0.1, parseFloat($('ci').value) || 3);
-      const limit = parseFloat($('cp').value) || 5;
+      const v = num('cv', 24, 1);
+      const l = num('cl', 10, 0.5);
+      const i = num('ci', 3, 0.1);
+      const limit = num('cp', 5, 0.5);
 
       const allowed = (v * limit) / 100;
       const min = (2 * RHO * l * i) / allowed;

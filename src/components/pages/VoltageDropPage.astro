@@ -172,11 +172,20 @@ const breadcrumbLd = {
     const RHO = 0.0172; // Ω·mm²/m, pure copper at 20 °C
     const nf = new Intl.NumberFormat(loc, { maximumFractionDigits: 2 });
 
+    /* Empty means default; a typed number is only lifted to the field floor, so a 0 is
+       never silently replaced by the default value. */
+    const num = (id, dflt, min) => {
+      const raw = $(id).value.trim();
+      if (raw === '') return dflt;
+      const v = parseFloat(raw);
+      return Number.isFinite(v) ? Math.max(min, v) : dflt;
+    };
+
     const calc = () => {
-      const v = parseFloat($('vv').value) || 24;
-      const a = parseFloat($('va').value) || 0.75;
-      const l = Math.max(0.5, parseFloat($('vl').value) || 10);
-      const i = Math.max(0.1, parseFloat($('vi').value) || 3);
+      const v = num('vv', 24, 1);
+      const a = num('va', 0.75, 0.1);
+      const l = num('vl', 10, 0.5);
+      const i = num('vi', 3, 0.1);
 
       const loop = (2 * RHO * l) / a;
       const drop = loop * i;

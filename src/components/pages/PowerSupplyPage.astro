@@ -188,11 +188,21 @@ const breadcrumbLd = {
     const $ = (id) => document.getElementById(id);
     const nf = new Intl.NumberFormat(loc, { maximumFractionDigits: 1 });
 
+    /* An empty box falls back to the default; a typed number is honoured and only lifted to
+       the field's own floor. `parseFloat(...) || 0.72` used to swallow a deliberate 0 and
+       quietly compute 0.72 W, which read as the calculator ignoring the input. */
+    const num = (id, dflt, min) => {
+      const raw = $(id).value.trim();
+      if (raw === '') return dflt;
+      const v = parseFloat(raw);
+      return Number.isFinite(v) ? Math.max(min, v) : dflt;
+    };
+
     const calc = () => {
-      const w = Math.max(0.05, parseFloat($('pw').value) || 0.72);
-      const n = Math.max(1, Math.round(parseFloat($('pn').value) || 1));
-      const d = parseFloat($('pd').value) || 300;
-      const e = parseFloat($('pe').value) || 0.65;
+      const w = num('pw', 0.72, 0.05);
+      const n = Math.round(num('pn', 400, 1));
+      const d = num('pd', 300, 1);
+      const e = num('pe', 0.65, 0.1);
 
       const load = w * n;
       const usable = d * e;
