@@ -61,7 +61,8 @@ const DANGLING = new RegExp(
     [
       // articles, prepositions, conjunctions across the shipped languages
       'a|an|the|and|or|of|to|from|in|on|for|with|at|by|as|per|into|over|under|than',
-      'der|die|das|den|dem|des|und|oder|von|zu|zum|zur|mit|für|im|am|auf|bei|aus|bis|nach|über',
+      'before|after|when|while|until|against|between|through|during|without|within|about|via|if|because|but|nor|yet|so',
+      'der|die|das|den|dem|des|und|oder|von|zu|zum|zur|mit|für|im|am|auf|bei|aus|bis|nach|über|vor|um|ohne|gegen|beim',
       'le|la|les|des|du|de|et|ou|pour|avec|sur|dans|au|aux|en|par|sans|vers',
       'el|los|las|y|o|para|con|sin|por|del|al|una|un|en',
       'il|lo|gli|e|o|per|con|senza|sul|sulla|nel|della|dei|delle|ad|da',
