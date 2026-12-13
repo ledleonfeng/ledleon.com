@@ -1,0 +1,292 @@
+---
+import { getCollection } from 'astro:content';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { rz } from '../../i18n/resources';
+import { at } from '../../i18n/article';
+import { ask } from '../../i18n/asks';
+import { t } from '../../i18n/ui';
+import { SITE } from '../../lib/seo';
+import { resolveFamilies } from '../../lib/tags';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en ?? '') : '');
+const pad = (n: number) => String(n).padStart(2, '0');
+
+const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const notes = (await getCollection('articles')).sort((a, b) => a.data.order - b.data.order);
+const productIds = new Set(series.map((s) => s.id));
+
+/* One question lives in one group, chosen by what the note argues about, in this order:
+   a product family named directly > an editorial tag that folds onto one (install, quality,
+   oem…) > the trade bucket. Folding a claim or a customs note onto "Custom OEM" would put
+   "the customer wants a refund" under private label, which is the wrong shelf. */
+type Row = { q: string; href: string; order: number; reading: number };
+const TECHNICAL = new Set(['install', 'installation', 'engineering', 'field', 'service', 'quality', 'qc', 'oem']);
+const primaryOf = (tags: string[]): string => {
+  const direct = tags.find((t) => productIds.has(t));
+  if (direct) return direct;
+  const tech = tags.find((t) => TECHNICAL.has(t));
+  if (tech) return resolveFamilies([tech], productIds)[0] ?? 'led-modules';
+  return 'trade';
+};
+
+const groups = series.map((s) => ({
+  id: s.id,
+  name: pick(s.data.name),
+  tagline: pick(s.data.tagline),
+  rows: [] as Row[],
+}));
+groups.push({ id: 'trade', name: ask(lang, 'ask.trade'), tagline: ask(lang, 'ask.tradeLead'), rows: [] });
+
+const byId = new Map(groups.map((g) => [g.id, g]));
+for (const n of notes) {
+  const target = byId.get(primaryOf(n.data.series)) ?? byId.get('trade')!;
+  for (const f of n.data.faq) {
+    target.rows.push({
+      q: pick(f.q),
+      href: localizePath(`/resources/${n.data.id}/`, lang),
+      order: n.data.order,
+      reading: n.data.reading,
+    });
+  }
+}
+const filled = groups.filter((g) => g.rows.length > 0);
+const total = filled.reduce((n, g) => n + g.rows.length, 0);
+
+const crumbs = [
+  { name: t(lang, 'nav.home'), url: localizePath('/', lang) },
+  { name: rz(lang, 'crumbs.resources'), url: localizePath('/resources/', lang) },
+  { name: ask(lang, 'ask.title'), url: localizePath('/resources/questions/', lang) },
+];
+
+const breadcrumbSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: crumbs.map((c, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.name,
+    item: `${SITE}${c.url}`,
+  })),
+};
+
+/* CollectionPage rather than FAQPage: these rows are links to the note that answers the
+   question, not the answer itself, and marking them up as answered questions would be a
+   claim the page does not make. */
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  inLanguage: lang,
+  name: ask(lang, 'ask.title'),
+  description: ask(lang, 'ask.lead'),
+  url: `${SITE}${localizePath('/resources/questions/', lang)}`,
+  isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+  about: filled.map((g) => ({ '@type': 'Thing', name: g.name })),
+};
+---
+
+<section class="s-hero s-hero-index ask-hero">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      {
+        crumbs.map((c, i) => (
+          <>
+            {i > 0 && <span class="sep">/</span>}
+            {i === crumbs.length - 1 ? (
+              <span aria-current="page">{c.name}</span>
+            ) : (
+              <a href={c.url}>{c.name}</a>
+            )}
+          </>
+        ))
+      }
+    </nav>
+    <span class="eyebrow">{ask(lang, 'ask.eyebrow')}</span>
+    <h1>{ask(lang, 'ask.title')}</h1>
+    <p class="s-tagline">{ask(lang, 'ask.lead')}</p>
+    <p class="ask-meta mono">{total} {ask(lang, 'ask.count')}</p>
+    <nav class="ask-jump" aria-label={ask(lang, 'ask.title')}>
+      {
+        filled.map((g) => (
+          <a href={`#f-${g.id}`}>{g.name}</a>
+        ))
+      }
+    </nav>
+  </div>
+</section>
+
+{
+  filled.map((g) => (
+    <section class="sec ask-sec" id={`f-${g.id}`}>
+      <div class="wrap">
+        <div class="ask-head">
+          <h2>{g.name}</h2>
+          <p>{g.tagline}</p>
+        </div>
+        <ol class="ask-list">
+          {g.rows.map((r) => (
+            <li>
+              <a href={r.href}>
+                <span class="ask-q">{r.q}</span>
+                <span class="ask-min mono">
+                  {r.reading} {at(lang, 'art.min')}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  ))
+}
+
+<section class="sec">
+  <div class="wrap">
+    <p class="ask-back">
+      <a class="mono" href={localizePath('/resources/', lang)}>
+        <span aria-hidden="true">←</span> {at(lang, 'art.back')}
+      </a>
+    </p>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="cta-band">
+      <div>
+        <h2>{rz(lang, 'res.ctaTitle')}</h2>
+        <p>{rz(lang, 'res.ctaLead')}</p>
+      </div>
+      <a class="btn btn-gold" href={`${localizePath('/', lang)}#rfq`}>{rz(lang, 'res.ctaBtn')} <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+<script type="application/ld+json" set:html={JSON.stringify(pageSchema)} />
+
+<style>
+  .ask-hero .crumbs {
+    margin-bottom: 26px;
+  }
+  /* Below 560 the three-part trail wraps and leaves a trailing slash with nothing after
+     it. The H1 repeats the last crumb immediately below, so drop it there. */
+  @media (max-width: 560px) {
+    .ask-hero .crumbs > span[aria-current='page'],
+    .ask-hero .crumbs > span:nth-last-child(2) {
+      display: none;
+    }
+  }
+  .ask-meta {
+    margin: 14px 0 0;
+    font-size: 12.5px;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    text-transform: uppercase;
+  }
+  .ask-jump {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 22px;
+  }
+  .ask-jump a {
+    padding: 8px 14px;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    font-size: 13px;
+    color: var(--muted);
+    text-decoration: none;
+    transition: border-color 0.18s ease, color 0.18s ease;
+  }
+  .ask-jump a:hover,
+  .ask-jump a:focus-visible {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  .ask-sec {
+    padding: 66px 0 0;
+  }
+  .ask-head {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+  }
+  .ask-head h2 {
+    margin: 0;
+    font-size: clamp(22px, 2.4vw, 30px);
+    line-height: 1.2;
+  }
+  .ask-head p {
+    margin: 0;
+    max-width: 62ch;
+    font-size: 14px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+
+  .ask-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .ask-list a {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    padding: 13px 2px;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+  }
+  .ask-q {
+    flex: 1 1 auto;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--text);
+    transition: color 0.16s ease;
+  }
+  .ask-min {
+    flex: 0 0 auto;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .ask-list a:hover .ask-q,
+  .ask-list a:focus-visible .ask-q {
+    color: var(--gold);
+  }
+
+  .ask-back {
+    margin: 0;
+    font-size: 13px;
+  }
+  .ask-back a {
+    color: var(--muted);
+  }
+  .ask-back a:hover {
+    color: var(--gold);
+  }
+
+  @media (min-width: 820px) {
+    .ask-head {
+      grid-template-columns: minmax(240px, 0.9fr) 1.1fr;
+      align-items: end;
+      gap: 28px;
+    }
+  }
+  @media (min-width: 1000px) {
+    .ask-list {
+      grid-template-columns: 1fr 1fr;
+      column-gap: 44px;
+    }
+  }
+</style>

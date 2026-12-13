@@ -6,6 +6,7 @@ import { ratingCode } from '../../i18n/ratingCodes';
 import { rz } from '../../i18n/resources';
 import { t } from '../../i18n/ui';
 import { SITE } from '../../lib/seo';
+import { resolveFamilies } from '../../lib/tags';
 
 interface Props {
   lang: Lang;
@@ -32,21 +33,7 @@ const codeOf = (c: string | Record<string, string>) =>
 const seriesAll = await getCollection('series');
 const productIds = new Set(seriesAll.map((s) => s.id));
 
-/** Note tags are editorial (install, quality, logistics…); fold them onto product series so the
- *  "related products" block is never empty and never links to a 404. */
-const TAG_ALIAS: Record<string, string[]> = {
-  install: ['led-modules'],
-  installation: ['led-modules'],
-  engineering: ['led-modules'],
-  field: ['led-modules'],
-  service: ['led-modules'],
-  quality: ['led-modules'],
-  qc: ['led-modules'],
-  commerce: ['custom-oem'],
-  logistics: ['custom-oem'],
-  oem: ['custom-oem'],
-};
-const resolvedSeries = [...new Set(article.series.flatMap((tag) => (productIds.has(tag) ? [tag] : (TAG_ALIAS[tag] ?? []))))];
+const resolvedSeries = resolveFamilies(article.series, productIds);
 const seriesIds = resolvedSeries.length ? resolvedSeries : ['led-modules'];
 
 const related = seriesIds

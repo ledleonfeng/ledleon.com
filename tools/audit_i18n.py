@@ -79,6 +79,7 @@ MODS = {
     "application": "application.ts:appUi",
     "resources": "resources.ts:resourcesUi",
     "article": "article.ts:articleUi",
+    "asks": "asks.ts:asksUi",
     "glossary": "glossary.ts",
     "meta": "meta.ts",
     "seoTitles": "seoTitles.ts",

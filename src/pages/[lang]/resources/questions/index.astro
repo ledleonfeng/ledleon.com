@@ -1,0 +1,51 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../../../layouts/BaseLayout.astro';
+import AskPage from '../../../../components/pages/AskPage.astro';
+import { LANGS, localizePath, type Lang, readyLangs } from '../../../../i18n/routes';
+import { rz } from '../../../../i18n/resources';
+import { ask } from '../../../../i18n/asks';
+import { SITE } from '../../../../lib/seo';
+
+export const getStaticPaths = (() =>
+  LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang }, props: { lang } }))) satisfies GetStaticPaths;
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const title = `${ask(lang, 'ask.title')} — LEDLEON`;
+const description = ask(lang, 'ask.lead');
+
+const breadcrumb = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [
+    { '@type': 'ListItem', position: 1, name: rz(lang, 'crumbs.home'), item: `${SITE}${localizePath('/', lang)}` },
+    {
+      '@type': 'ListItem',
+      position: 2,
+      name: rz(lang, 'crumbs.resources'),
+      item: `${SITE}${localizePath('/resources/', lang)}`,
+    },
+    {
+      '@type': 'ListItem',
+      position: 3,
+      name: ask(lang, 'ask.title'),
+      item: `${SITE}${localizePath('/resources/questions/', lang)}`,
+    },
+  ],
+};
+---
+
+<BaseLayout
+  lang={lang}
+  title={title}
+  description={description}
+  path="/resources/questions/"
+  langs={readyLangs('notes')}
+  schemaExtra={[breadcrumb]}
+>
+  <AskPage lang={lang} />
+</BaseLayout>
