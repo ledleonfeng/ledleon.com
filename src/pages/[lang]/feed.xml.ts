@@ -8,8 +8,7 @@ export function getStaticPaths() {
 
 export const GET: APIRoute = async ({ params }) =>
   new Response(await buildFeed(params.lang as Lang), {
-    headers: {
-      'Content-Type': 'application/rss+xml; charset=utf-8',
-      'Cache-Control': 'public, max-age=3600',
-    },
+    /* Caching is owned by public/_headers; setting Cache-Control here too made Pages
+       emit the header twice, which caches treat as an ambiguous max-age. */
+    headers: { 'Content-Type': 'application/rss+xml; charset=utf-8' },
   });
