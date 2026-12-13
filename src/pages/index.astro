@@ -1,10 +1,20 @@
 ---
+import { getImage } from 'astro:assets';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import heroImg from '../assets/products/modules-hero.jpg';
 import HomePage from '../components/pages/HomePage.astro';
 import { homeMeta } from '../i18n/meta';
 import { LANGS, readyLangs } from '../i18n/routes';
+const heroPreload = await getImage({
+  src: heroImg,
+  widths: [500, 900],
+  sizes: '(max-width: 860px) 90vw, 500px',
+  format: 'avif',
+});
+
 ---
 
-<BaseLayout lang="en" title={homeMeta.en.title} description={homeMeta.en.description} path="/" langs={readyLangs('home')}>
+<BaseLayout lang="en" title={homeMeta.en.title} description={homeMeta.en.description} path="/" langs={readyLangs('home')}
+  preload={{ href: heroPreload.src, srcset: (heroPreload.srcSet as unknown as { attribute: string }).attribute, sizes: '(max-width: 860px) 90vw, 500px' }}>
   <HomePage lang="en" />
 </BaseLayout>

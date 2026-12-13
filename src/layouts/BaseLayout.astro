@@ -22,6 +22,8 @@ interface Props {
   langs?: Lang[];
   /** Extra JSON-LD blocks appended after the site-wide Organization/WebSite pair. */
   schemaExtra?: Record<string, unknown>[];
+  /** Largest above-the-fold image, preloaded so the LCP request starts with the HTML. */
+  preload?: { href: string; srcset?: string; sizes?: string; type?: string };
 }
 
 const {
@@ -35,6 +37,7 @@ const {
   ogImage = 'https://ledleon.com/og-default.jpg',
   langs,
   schemaExtra = [] as Record<string, unknown>[],
+  preload = undefined as { href: string; srcset?: string; sizes?: string; type?: string } | undefined,
 } = Astro.props;
 
 /* A page exists for every language (24 routes, no 404s), but a page family is only
@@ -111,13 +114,24 @@ const toTopLabel = TO_TOP[lang] ?? TO_TOP.en;
     {alternateLocales.map((lc) => <meta property="og:locale:alternate" content={lc} />)}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={ogImage} />
-    <meta name="twitter:title" content={title} />
-    <meta name="twitter:description" content={description} />
+    <meta name="twitter:title" content={headTitle} />
+    <meta name="twitter:description" content={headDescription} />
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="apple-touch-icon" sizes="180x180" href="/icon-180.png" />
     <link rel="manifest" href="/site.webmanifest" />
     <meta name="apple-mobile-web-app-title" content="LEDLEON" />
+    {preload && (
+      <link
+        rel="preload"
+        as="image"
+        href={preload.href}
+        imagesrcset={preload.srcset}
+        imagesizes={preload.sizes}
+        type={preload.type ?? 'image/avif'}
+        fetchpriority="high"
+      />
+    )}
     <link rel="preload" href="/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
 
     {/* Chrome-only, ignored elsewhere: a hover of 200 ms on a link is treated as intent,
