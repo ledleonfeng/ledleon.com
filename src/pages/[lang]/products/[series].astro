@@ -30,9 +30,7 @@ const { entry, all, models, lang } = Astro.props;
 const d = entry.data;
 const name = d.name[lang] ?? d.name.en;
 const tagline = d.tagline[lang] ?? d.tagline.en;
-const description = [tagline, seriesSpecSentence(lang, entry.id, d.specs as Record<string, string>, d.tagline[lang] ?? d.tagline.en)]
-  .filter(Boolean)
-  .join(' ');
+const description = d.desc?.[lang] ?? d.desc?.en ?? tagline;
 ---
 
 <BaseLayout

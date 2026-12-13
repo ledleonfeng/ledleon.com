@@ -10,6 +10,8 @@ const series = defineCollection({
     order: z.number(),
     name: loc,
     tagline: loc,
+    /** Meta description for the series landing page. Longer than the tagline so the SERP snippet carries specs. */
+    desc: loc.optional(),
     featured: z.string().optional(),
     applications: z.array(z.string()).default([]),
     /** Long-form copy for the series landing page. Optional so a new series can ship before copy is written. */

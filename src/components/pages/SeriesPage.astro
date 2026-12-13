@@ -51,6 +51,7 @@ const selfPath = localizePath(`/products/${entry.id}/`, lang);
 const pad = (n: number) => String(n).padStart(2, '0');
 
 const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en) : '');
+const metaDesc = pick(d.desc) || pick(d.tagline);
 const intro = pick(d.intro);
 const overview = pick(d.overview);
 
@@ -106,7 +107,7 @@ const collectionLd = {
   '@context': 'https://schema.org',
   '@type': 'CollectionPage',
   name: pick(d.name),
-  description: pick(d.tagline),
+  description: metaDesc,
   url: `${SITE}${selfPath}`,
   inLanguage: lang,
   isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
