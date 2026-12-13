@@ -24,7 +24,7 @@ const productIds = new Set(series.map((s) => s.id));
    a product family named directly > an editorial tag that folds onto one (install, quality,
    oem…) > the trade bucket. Folding a claim or a customs note onto "Custom OEM" would put
    "the customer wants a refund" under private label, which is the wrong shelf. */
-type Row = { q: string; href: string; order: number; reading: number };
+type Row = { id: string; q: string; href: string; order: number; reading: number };
 const TECHNICAL = new Set(['install', 'installation', 'engineering', 'field', 'service', 'quality', 'qc', 'oem']);
 const primaryOf = (tags: string[]): string => {
   const direct = tags.find((t) => productIds.has(t));
@@ -45,14 +45,18 @@ groups.push({ id: 'trade', name: ask(lang, 'ask.trade'), tagline: ask(lang, 'ask
 const byId = new Map(groups.map((g) => [g.id, g]));
 for (const n of notes) {
   const target = byId.get(primaryOf(n.data.series)) ?? byId.get('trade')!;
-  for (const f of n.data.faq) {
+  /* The anchor is built from the note id and the question's position, never from its text:
+     the same `#q-customs-docs-2` has to resolve to the same question in all 24 languages,
+     so a link pasted into an Arabic email still lands on the Arabic row. */
+  n.data.faq.forEach((f, i) => {
     target.rows.push({
+      id: `q-${n.data.id}-${i + 1}`,
       q: pick(f.q),
       href: localizePath(`/resources/${n.data.id}/`, lang),
       order: n.data.order,
       reading: n.data.reading,
     });
-  }
+  });
 }
 const filled = groups.filter((g) => g.rows.length > 0);
 const total = filled.reduce((n, g) => n + g.rows.length, 0);
@@ -129,12 +133,15 @@ const pageSchema = {
         </div>
         <ol class="ask-list">
           {g.rows.map((r) => (
-            <li>
-              <a href={r.href}>
+            <li id={r.id}>
+              <a class="ask-link" href={r.href}>
                 <span class="ask-q">{r.q}</span>
                 <span class="ask-min mono">
                   {r.reading} {at(lang, 'art.min')}
                 </span>
+              </a>
+              <a class="ask-hash mono" href={`#${r.id}`} aria-label={r.q}>
+                #
               </a>
             </li>
           ))}
@@ -144,18 +151,13 @@ const pageSchema = {
   ))
 }
 
-<section class="sec">
+<section class="sec ask-end">
   <div class="wrap">
     <p class="ask-back">
       <a class="mono" href={localizePath('/resources/', lang)}>
         <span aria-hidden="true">←</span> {at(lang, 'art.back')}
       </a>
     </p>
-  </div>
-</section>
-
-<section class="sec">
-  <div class="wrap">
     <div class="cta-band">
       <div>
         <h2>{rz(lang, 'res.ctaTitle')}</h2>
@@ -240,12 +242,25 @@ const pageSchema = {
     padding: 0;
     list-style: none;
   }
-  .ask-list a {
+  /* `#q-…` is the share unit: a customer can be sent one row, and the row has to sit clear
+     of the sticky header rather than under it. */
+  .ask-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+    padding: 13px 2px;
+    border-bottom: 1px solid var(--line);
+    scroll-margin-top: 104px;
+    transition: background 0.3s ease;
+  }
+  .ask-list li:target {
+    background: rgba(255, 183, 3, 0.08);
+  }
+  .ask-link {
+    flex: 1 1 auto;
     display: flex;
     align-items: baseline;
     gap: 14px;
-    padding: 13px 2px;
-    border-bottom: 1px solid var(--line);
     text-decoration: none;
   }
   .ask-q {
@@ -260,13 +275,30 @@ const pageSchema = {
     font-size: 11.5px;
     color: var(--muted);
   }
-  .ask-list a:hover .ask-q,
-  .ask-list a:focus-visible .ask-q {
+  .ask-hash {
+    flex: 0 0 auto;
+    font-size: 12px;
+    line-height: 1;
+    color: var(--muted);
+    text-decoration: none;
+    opacity: 0;
+    transition: opacity 0.16s ease, color 0.16s ease;
+  }
+  /* Kept out of the resting state so the list stays a list; reveals on hover for pointing
+     devices and on keyboard focus, which is when someone actually wants the link. */
+  .ask-list li:hover .ask-hash,
+  .ask-hash:focus-visible {
+    opacity: 0.8;
+    color: var(--gold);
+  }
+  .ask-list li:target .ask-q,
+  .ask-link:hover .ask-q,
+  .ask-link:focus-visible .ask-q {
     color: var(--gold);
   }
 
   .ask-back {
-    margin: 0;
+    margin: 0 0 44px;
     font-size: 13px;
   }
   .ask-back a {

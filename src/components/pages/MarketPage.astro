@@ -3,7 +3,9 @@ import { mk } from '../../i18n/market';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import { marketCopy, type Market } from '../../lib/markets';
+import { MARKET_NOTES, DEFAULT_MARKET_NOTES } from '../../lib/notes';
 import CTABand from '../sections/CTABand.astro';
+import NoteLinks from '../sections/NoteLinks.astro';
 
 interface Props {
   lang: Lang;
@@ -34,6 +36,7 @@ const facts = [
 ];
 
 const others = all.filter((m) => m.slug !== market.slug);
+const noteIds = MARKET_NOTES[market.slug] ?? DEFAULT_MARKET_NOTES;
 
 const breadcrumbLd = {
   '@context': 'https://schema.org',
@@ -147,6 +150,8 @@ const faqLd = {
     </div>
   </div>
 </section>
+
+<NoteLinks lang={lang} ids={noteIds} />
 
 {
   others.length > 0 && (

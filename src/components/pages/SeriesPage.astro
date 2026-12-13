@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { getCollection } from 'astro:content';
 import { t } from '../../i18n/ui';
 import { st } from '../../i18n/series';
 import { sk, skt } from '../../i18n/sku';
@@ -8,7 +9,10 @@ import { sceneIdForTag } from '../../lib/scene';
 import { SITE } from '../../lib/seo';
 import { lensSpec } from '../../i18n/lensSpecs';
 import { seriesSpec } from '../../i18n/seriesSpecs';
+import { resolveFamilies } from '../../lib/tags';
+import { SERIES_NOTES } from '../../lib/notes';
 import CTABand from '../sections/CTABand.astro';
+import NoteLinks from '../sections/NoteLinks.astro';
 
 interface Props {
   lang: Lang;
@@ -73,6 +77,17 @@ const rawSpecs: Array<[string, string | undefined]> = [
 const specRows = rawSpecs.filter((row): row is [string, string] => Boolean(row[1]));
 
 const others = all.filter((s) => s.id !== entry.id);
+
+/* Hand-picked next reads where they exist (see lib/notes.ts); otherwise the newest three notes
+   that fold onto this family through the same alias table the notes themselves use. */
+const productIds = new Set(all.map((s) => s.id));
+const noteIds =
+  SERIES_NOTES[entry.id] ??
+  (await getCollection('articles'))
+    .filter((n) => resolveFamilies(n.data.series, productIds).includes(entry.id))
+    .sort((a, b) => b.data.order - a.data.order)
+    .slice(0, 3)
+    .map((n) => n.data.id);
 
 const crumbs = [
   { name: t(lang, 'nav.home'), url: localizePath('/', lang) },
@@ -310,6 +325,8 @@ const collectionLd = {
     </section>
   )
 }
+
+<NoteLinks lang={lang} ids={noteIds} />
 
 <section class="sec s-next-sec">
   <div class="wrap">

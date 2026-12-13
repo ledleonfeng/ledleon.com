@@ -1,0 +1,110 @@
+---
+/* Three technical notes at the foot of a product or market page.
+   The heading reuses `art.more` and the trailing link reuses `art.back`, both already written
+   in 24 languages — a new key here would mean 24 more hand-written strings to keep aligned
+   with the wording already used on /resources/, for no gain in meaning. */
+import { getCollection } from 'astro:content';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { at } from '../../i18n/article';
+
+interface Props {
+  lang: Lang;
+  ids: string[];
+}
+const { lang, ids } = Astro.props;
+
+const notes = await getCollection('articles');
+const byId = new Map(notes.map((n) => [n.data.id, n]));
+
+const rows = ids
+  .map((id) => byId.get(id))
+  .filter((n): n is NonNullable<typeof n> => Boolean(n))
+  .slice(0, 3)
+  .map((n) => ({
+    title: n.data.title[lang] ?? n.data.title.en,
+    min: n.data.reading,
+    href: localizePath(`/resources/${n.data.id}/`, lang),
+  }));
+---
+
+{
+  rows.length > 0 && (
+    <section class="sec note-links">
+      <div class="wrap">
+        <div class="note-head">
+          <span class="eyebrow">{at(lang, 'art.more')}</span>
+          <a class="mono note-all" href={localizePath('/resources/', lang)}>
+            {at(lang, 'art.back')}
+          </a>
+        </div>
+        <ol class="note-rows">
+          {rows.map((r) => (
+            <li>
+              <a href={r.href}>
+                <span class="note-t">{r.title}</span>
+                <span class="note-m mono">
+                  {r.min} {at(lang, 'art.min')}
+                </span>
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </section>
+  )
+}
+
+<style>
+  /* No padding of its own: the sections above and below already bring 92px (64 below 860),
+     and adding a third gap turned a three-line block into a hole in the page. */
+  .note-links {
+    padding: 0;
+  }
+  .note-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line);
+  }
+  .note-all {
+    font-size: 12px;
+    color: var(--muted);
+    text-decoration: none;
+    transition: color 0.16s ease;
+  }
+  .note-all:hover,
+  .note-all:focus-visible {
+    color: var(--gold);
+  }
+  .note-rows {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .note-rows a {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    padding: 13px 2px;
+    border-bottom: 1px solid var(--line);
+    text-decoration: none;
+  }
+  .note-t {
+    flex: 1 1 auto;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--text);
+    transition: color 0.16s ease;
+  }
+  .note-m {
+    flex: 0 0 auto;
+    font-size: 11.5px;
+    color: var(--muted);
+  }
+  .note-rows a:hover .note-t,
+  .note-rows a:focus-visible .note-t {
+    color: var(--gold);
+  }
+</style>
