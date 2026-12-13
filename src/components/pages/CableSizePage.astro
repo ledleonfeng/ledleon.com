@@ -1,5 +1,6 @@
 ---
 import { CS_FAQ, cs } from '../../i18n/csize';
+import { BCP47 } from '../../i18n/locale';
 import { vd } from '../../i18n/vdrop';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
@@ -181,7 +182,7 @@ const breadcrumbLd = {
 <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
 <script type="application/ld+json" set:html={JSON.stringify(howLd)} />
 
-<script is:inline define:vars={{ loc: lang, bOk: cs(lang, 'cs.badgeOk'), bWarn: cs(lang, 'cs.badgeWarn'), bBad: cs(lang, 'cs.badgeBad'), msgOk: cs(lang, 'cs.ok'), msgWarn: cs(lang, 'cs.warn'), msgBad: cs(lang, 'cs.bad') }}>
+<script is:inline define:vars={{ loc: BCP47[lang], bOk: cs(lang, 'cs.badgeOk'), bWarn: cs(lang, 'cs.badgeWarn'), bBad: cs(lang, 'cs.badgeBad'), msgOk: cs(lang, 'cs.ok'), msgWarn: cs(lang, 'cs.warn'), msgBad: cs(lang, 'cs.bad') }}>
   (() => {
     const $ = (id) => document.getElementById(id);
     const RHO = 0.0172;

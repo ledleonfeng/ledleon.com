@@ -1,5 +1,6 @@
 ---
 import { CALC_FAQ, cl } from '../../i18n/calc';
+import { BCP47 } from '../../i18n/locale';
 import { vd } from '../../i18n/vdrop';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
@@ -150,7 +151,7 @@ const breadcrumbLd = {
 <script type="application/ld+json" set:html={JSON.stringify(appLd)} />
 <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
 
-<script is:inline define:vars={{ loc: lang }}>
+<script is:inline define:vars={{ loc: BCP47[lang] }}>
   (() => {
     const $ = (id) => document.getElementById(id);
     /* Empty means default; a typed number is only lifted to the field floor, so a 0 is

@@ -1,5 +1,6 @@
 ---
 import { VD_FAQ, vd } from '../../i18n/vdrop';
+import { BCP47 } from '../../i18n/locale';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
@@ -167,7 +168,7 @@ const breadcrumbLd = {
 <script type="application/ld+json" set:html={JSON.stringify(appLd)} />
 <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />
 
-<script is:inline define:vars={{ loc: lang, bOk: vd(lang, 'vd.badgeOk'), bWarn: vd(lang, 'vd.badgeWarn'), bBad: vd(lang, 'vd.badgeBad'), msgOk: vd(lang, 'vd.ok'), msgWarn: vd(lang, 'vd.warn'), msgBad: vd(lang, 'vd.bad') }}>
+<script is:inline define:vars={{ loc: BCP47[lang], bOk: vd(lang, 'vd.badgeOk'), bWarn: vd(lang, 'vd.badgeWarn'), bBad: vd(lang, 'vd.badgeBad'), msgOk: vd(lang, 'vd.ok'), msgWarn: vd(lang, 'vd.warn'), msgBad: vd(lang, 'vd.bad') }}>
   (() => {
     const $ = (id) => document.getElementById(id);
     const RHO = 0.0172; // Ω·mm²/m, pure copper at 20 °C

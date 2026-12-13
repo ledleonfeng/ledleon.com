@@ -1,5 +1,6 @@
 ---
 import { PS_FAQ, ps } from '../../i18n/psu';
+import { BCP47 } from '../../i18n/locale';
 import { vd } from '../../i18n/vdrop';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
@@ -176,7 +177,7 @@ const breadcrumbLd = {
 <script
   is:inline
   define:vars={{
-    loc: lang,
+    loc: BCP47[lang],
     bLight: ps(lang, 'ps.badgeLight'),
     bBalanced: ps(lang, 'ps.badgeBalanced'),
     bTight: ps(lang, 'ps.badgeTight'),
