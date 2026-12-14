@@ -2371,6 +2371,21 @@ span[id] {
     min-height: 0;
     padding: 26px 22px 24px;
   }
+
+  /* Card blurbs, feature blurbs and FAQ answers were set at 12–13.5px for the desktop
+     panel rhythm. At phone width that is the only prose on the screen, and 13px below a
+     19px heading reads as fine print. Lift them to 15px so the copy clears the reading
+     floor; the heading-to-body contrast stays intact because only the body moves. Form
+     helper text keeps its smaller step — it is a label, not reading matter. */
+  .pcard p,
+  .hl p,
+  .faq p {
+    font-size: 15px;
+  }
+
+  .step p {
+    font-size: 13px;
+  }
 }
 
 @media (max-width: 640px) {
