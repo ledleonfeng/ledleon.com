@@ -173,9 +173,11 @@ const ways = [
   const draw = async () => {
     if (!listEl) return;
     const slice = pool.slice(drawn, drawn + PAGE);
-    for (const r of slice) {
-      drawn += 1;
-      const data = await r.data().catch(() => null);
+    /* One result's data is one request for its fragment. Twelve of those in a row meant
+       twelve round trips before the last row appeared; fetched together it is one wait. */
+    drawn += slice.length;
+    const datas = await Promise.all(slice.map((r) => r.data().catch(() => null)));
+    for (const data of datas) {
       if (!data || !inLocale(data.url)) continue;
       const li = document.createElement('li');
       li.className = 'search-hit';
