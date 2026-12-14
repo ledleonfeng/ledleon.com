@@ -4630,7 +4630,7 @@
    "cs": "COB, nebo SMD — který modul patří do vaší skříně",
    "ro": "COB sau SMD — care modul se potrivește casetei tale",
    "he": "COB או SMD — איזה מודול מתאים לתיבה שלכם",
-   "el": "COB ή SMD — η διαφορά είναι το τι βλέπει το μάτι από κοντά"
+   "el": "COB ή SMD — ποιο μοντούλ ταιριάζει στο κουτί σας"
   },
   "standfirst": {
    "en": "The two names describe how the die is mounted, and that single difference decides depth, evenness, repairability and what happens when one point dies.",
@@ -4656,7 +4656,7 @@
    "cs": "Obě jména popisují, jak je čip uchcen, a ten jediný rozdíl rozhoduje o hloubce, rovnoměrnosti, opravitelnosti i o tom, co se stane, když jeden bod umře.",
    "ro": "Cele două nume descriu felul în care este montat cipul, iar diferența aceea singură decide adâncimea, uniformitatea, posibilitatea de reparație și ce se întâmplă când moare un punct.",
    "he": "שני השמות מתארים איך השבב מורכב, וההבדל היחיד הזה קובע עומק, אחידות, יכולת תיקון ומה קורה כשנקודה אחת נכשלת.",
-   "el": "Το COB εξαφανίζει τις κουκκίδες και συγκεντρώνει τη θερμότητα. Το SMD είναι φθηνότερο και πιο ανθεκτικό στη θερμότητα. Η επιλογή εξαρτάται από την απόσταση θέασης."
+   "el": "Οι δύο ονομασίες περιγράφουν πώς στερεώνεται το die, και αυτή η μία διαφορά καθορίζει βάθος, ομοιομορφία, δυνατότητα επισκευής και το τι συμβαίνει όταν καεί ένα σημείο."
   },
   "sections": [
    {
@@ -4684,7 +4684,7 @@
      "cs": "Co ta dvě písmena skutečně popisují",
      "ro": "Ce descriu de fapt cele două litere",
      "he": "מה שתי האותיות באמת מתארות",
-     "el": "Τι είναι το καθένα"
+     "el": "Τι περιγράφουν στην πραγματικότητα τα δύο γράμματα"
     },
     "p": {
      "en": "SMD means the die is packaged first — a 2835 or 3030 body with its own phosphor and its own solder pads — and each package gets its own lens. COB means the dies are bonded straight onto the board, covered by one continuous phosphor layer and one lens or diffuser. Everything else follows: an SMD module has one optical centre per package, a COB bar has one optical centre in total.",
@@ -4710,7 +4710,7 @@
      "cs": "SMD znamená, že čip je nejdřív zapouzdřen — tělo 2835 nebo 3030 s vlastním luminoforem a vlastními pájecími ploškami — a každé pouzdro dostane vlastní optiku. COB znamená, že čipy jsou spojeny přímo s deskou, pod jednou souvislou vrstvou luminoforu a jednou optikou nebo difuzorem. Všechno ostatní plyne: SMD modul má jedno optické centrum na pouzdro, COB lišta má jedno optické centrum celkem.",
      "ro": "SMD înseamnă că cipul este împachetat întâi — un corp 2835 sau 3030 cu propriul luminofor și propriile pad-uri de lipire — și fiecare pachet primește propria lentilă. COB înseamnă că cipurile sunt lipite direct pe placă, acoperite de un singur strat continuu de luminofor și de o singură lentilă sau un singur difuzor. Restul decurge: un modul SMD are un centru optic pe pachet, o bară COB are un centru optic în total.",
      "he": "SMD פירושו שהשבב נארז קודם — גוף 2835 או 3030 עם זרחן משלו ומשטחי הלחמה משלו — וכל אריזה מקבלת עדשה משל עצמה. COB פירושו שהשבבים מודבקים ישירות לכרטיס, מכוסים בשכבת זרחן רציפה אחת ובעדשה או מפזר אחד. כל השאר נגזר מזה: למודול SMD יש מרכז אופטי אחד לכל אריזה, לפס COB יש מרכז אופטי אחד בסך הכול.",
-     "el": "Το SMD είναι μεμονωμένα τσιπ κολλημένα στην επιφάνεια της πλακέτας. Το COB είναι πολλά μικρά die bonded απευθείας στην πλακέτα κάτω από μία στρώση φωσφόρου, ώστε το φως να βγαίνει από έναν συνεχή δίσκο. Το πρώτο δίνει διακριτές πηγές· το δεύτερο δίνει επιφάνεια."
+     "el": "Το SMD σημαίνει ότι το die συσκευάζεται πρώτα — σώμα 2835 ή 3030 με δικό του φωσφόρο και δικά του pads συγκόλλησης — και κάθε πακέτο παίρνει τον δικό του φακό. Το COB σημαίνει ότι τα die κολλούνται απευθείας στην πλακέτα, καλυμμένα από ένα συνεχές στρώμα φωσφόρου και έναν φακό ή διαχύτη. Όλα τα υπόλοιπα έπονται: ένα μοντούλ SMD έχει ένα οπτικό κέντρο ανά πακέτο, μια μπάρα COB έχει ένα οπτικό κέντρο συνολικά."
     }
    },
    {
@@ -4738,7 +4738,7 @@
      "cs": "Kde vyhrává COB: mělká skříň, krátká rozteč, jeden stín",
      "ro": "Unde câștigă COB: casetă subțire, pas strâns, o singură umbră",
      "he": "איפה COB מנצח: תיבה רדודה, מרווח קצר, צל אחד",
-     "el": "Πού κερδίζει το COB"
+     "el": "Πού κερδίζει το COB: ρηχό κουτί, μικρό βήμα, μία σκιά"
     },
     "p": {
      "en": "In a 30 to 50 mm box, discrete points at 100 mm pitch still show as brighter spots behind thin acrylic, and each point throws its own shadow onto a letter’s return. A COB bar at the same wattage spreads the same flux over a continuous line, so the face evens out at a pitch no SMD layout can reach, and there are fewer solder joints to crack in a vibrating sign. What you give up is throw: the same flux leaves from a wider aperture, so a deep box gets less light on the face.",
@@ -4764,7 +4764,7 @@
      "cs": "Ve skříni 30 až 50 mm se diskrétní body při rozteči 100 mm za tenkým akrylátem pořád ukazují jako světlejší skvrny a každý bod vrhá vlastní stín na bočnici písmene. COB lišta při stejném příkonu rozloží stejný tok na souvislou linii, takže se čelo srovná v rozteči, na kterou se SMD rozvržení nedostane, a je méně pájených spojů, které mohou v chvějící se reklamě prasknout. Co ztrácíte, je dosah: stejný tok vychází z větší plochy, takže hluboká skříň dostane na čelo méně světla.",
      "ro": "Într-o casetă de 30–50 mm, punctele discrete la pas de 100 mm se văd încă drept pete mai luminoase în spatele acrilatului subțire, iar fiecare punct aruncă propria umbră pe returul literei. O bară COB la aceeași putere împrăștie același flux pe o linie continuă, așa că fața se uniformizează la un pas pe care niciun montaj SMD nu îl atinge, și sunt mai puține lipituri care să crape într-o reclamă care vibrează. Ce pierzi este bătaia: același flux pleacă dintr-o apertură mai largă, deci o casetă adâncă primește mai puțină lumină pe față.",
      "he": "בתיבה של 30 עד 50 מ״מ, נקודות בדידות במרווח 100 מ״מ עדיין נראות ככתמים בהירים מאחורי אקריליק דק, וכל נקודה מטילה צל משלה על דופן האות. פס COB באותו הספק מפזר את אותו שטף על קו רציף, כך שהפנים מתאחדים במרווח שאף פריסת SMD לא מגיעה אליו, ויש פחות חיבורי הלחמה להיסדק בשלט רועד. מה שמוותרים עליו הוא טווח: אותו שטף יוצא מפתח רחב יותר, ולכן תיבה עמוקה מקבלת פחות אור על הפנים.",
-     "el": "Σε κοντινή θέαση: γραμμές σε έπιπλο, γωνίες όπου ο πελάτης πλησιάζει, γράμματα με εκτεθειμένη ταινία. Όπου η απόσταση θέασης είναι μικρότερη από δύο μέτρα, οι κουκκίδες είναι το πρώτο που προσέχει ο πελάτης, και το COB τις αφαιρεί χωρίς να χρειάζεται πυκνότερος διαχύτης."
+     "el": "Σε κουτί 30 έως 50 mm, διακριτά σημεία με βήμα 100 mm φαίνονται ακόμη ως φωτεινές κηλίδες πίσω από λεπτό ακρυλικό, και κάθε σημείο ρίχνει τη δική του σκιά στο πλαϊνό ενός γράμματος. Μια μπάρα COB στην ίδια ισχύ απλώνει την ίδια φωτεινή ροή σε συνεχή γραμμή, οπότε η όψη ομοιομορφεί σε βήμα που καμία διάταξη SMD δεν φτάνει, και μένουν λιγότερες κολλήσεις να ραγίσουν σε πινακίδα που δονείται. Αυτό που χάνετε είναι η εμβέλεια: η ίδια ροή βγαίνει από ευρύτερο άνοιγμα, άρα ένα βαθύ κουτί παίρνει λιγότερο φως στην όψη."
     }
    },
    {
@@ -4792,7 +4792,7 @@
      "cs": "Kde vyhrává SMD: hluboká písmena, malý poloměr, servis jednoho bodu",
      "ro": "Unde câștigă SMD: litere adânci, rază strânsă, service pe un punct",
      "he": "איפה SMD מנצח: אותיות עמוקות, רדיוס צר, תיקון נקודתי",
-     "el": "Πού κερδίζει το SMD"
+     "el": "Πού κερδίζει το SMD: βαθιά γράμματα, μικρή ακτίνα, service ενός σημείου"
     },
     "p": {
      "en": "A 160° lens on a discrete package puts the flux where you aim it, so a 120 mm return depth is comfortable rather than marginal. Letters with a tight radius and a few centimetres of width need small bodies anyway. And when one point fails after two winters, an SMD module is unscrewed and replaced in five minutes; a COB bar fails as a segment, and replacing a segment on a face in service means the whole run comes down. For a sign shop that services its own installs, that is the deciding line.",
@@ -4818,7 +4818,7 @@
      "cs": "Optika 160° na diskrétním pouzdru dá tok tam, kam míříte, takže hloubka bočnice 120 mm je pohodlná, ne hraniční. Písmena s malým poloměrem a několika centimetry šířky potřebují malá těla tak jako tak. A když jeden bod po dvou létech vypoví, SMD modul se odšroubuje a vymění za pět minut; COB lišta selhává po segmentu a výměna segmentu na čele v provozu znamená sundat celé vedení. Pro firmu, která si své instalace servisuje sama, je to rozhodující věta.",
      "ro": "O lentilă de 160° pe un pachet discret pune fluxul unde îl îndrepți, așa că un retur de 120 mm este confortabil, nu la limită. Literele cu rază strânsă și câțiva centimetri lățime au oricum nevoie de corpuri mici. Iar când un punct cedează după două ierni, un modul SMD se deșurubează și se înlocuiește în cinci minute; o bară COB cedează ca segment, iar înlocuirea unui segment pe o față în funcțiune înseamnă că tot traseul coboară. Pentru un atelier care își întreține singur montajele, aceasta este linia care decide.",
      "he": "עדשת 160° על אריזה בדידה שמה את השטף לאן שמכוונים, כך שעומק דופן של 120 מ״מ נוח ולא גבולי. אותיות עם רדיוס צר ורוחב של כמה סנטימטרים צריכות גופים קטנים בכל מקרה. וכשנקודה אחת נכשלת אחרי שני קיצים, מודול SMD מפורק ומוחלף מהמלאי בחמש דקות; פס COB נכשל כמקטע, והחלפת מקטע על פנים בעבודה פירושה שכל הקו יורד. לחנות שלטים שמתחזקת את ההתקנות שלה, זה הקו המכריע.",
-     "el": "Σε πινακίδες που διαβάζονται από απόσταση, όπου η θερμότητα είναι ο περιορισμός και το κόστος μετρά. Το SMD απάγει καλύτερα τη θερμότητα ανά τεμάχιο και είναι φθηνότερο ανά αυλό σε πυκνή διάταξη. Σε κουτί με πυκνό πλέγμα, το COB μπορεί να ζεστάνει περισσότερο μια μικρή περιοχή."
+     "el": "Ένας φακός 160° σε διακριτό πακέτο βάζει τη ροή εκεί που τη στοχεύετε, ώστε βάθος γράμματος 120 mm να είναι άνετο και όχι οριακό. Γράμματα με μικρή ακτίνα και λίγα εκατοστά πλάτος χρειάζονται ούτως ή άλλως μικρά σώματα. Και όταν ένα σημείο πέσει μετά από δύο χειμώνες, το μοντούλ SMD ξεβιδώνεται και αντικαθίσταται σε πέντε λεπτά· μια μπάρα COB αστοχεί κατά τμήμα, και η αντικατάσταση τμήματος σε όψη εν λειτουργία σημαίνει ότι κατεβαίνει όλη η γραμμή. Για ένα εργαστήριο πινακίδων που συντηρεί τις δικές του εγκαταστάσεις, αυτή είναι η γραμμή που κρίνει."
     }
    },
    {
@@ -4846,7 +4846,7 @@
      "cs": "Číslo, které ani jeden datový list nedává na první místo: teplota pouzdra",
      "ro": "Numărul pe care nicio fișă nu îl pune primul: temperatura carcasei",
      "he": "המספר שאף גיליון לא שם ראשון: טמפרטורת המארז",
-     "el": "Το κριτήριο σε μία γραμμή"
+     "el": "Ο αριθμός που κανένα datasheet δεν βάζει πρώτο: θερμοκρασία σώματος"
     },
     "p": {
      "en": "COB packs the same watts into a smaller area, so the junction runs hotter for the same drive current, and the phosphor ages faster. That is why a COB bar needs a metal-core board and a real thermal path to the housing, and why the honest comparison is L70 at measured Tc, not lumens at 25 °C. Ask both suppliers for Tc and the L70 projection at that Tc; a COB that hits 60 °C on the bar is a different product from the one tested at 45 °C, and so is an SMD module at 75 °C.",
@@ -4872,7 +4872,7 @@
      "cs": "COB namačká stejné watty na menší plochu, takže přechod při stejném proudu běží tepleji a luminofor stárne rychleji. Proto COB lišta potřebuje desku s kovovým jádrem a skutečnou tepelnou cestu do korpusu, a proto je poctivé srovnání L70 při naměřené Tc, ne lumeny při 25 °C. Vyžádejte od obou dodavatelů Tc a projekci L70 při té Tc; COB, které na liště dosáhne 60 °C, je jiný výrobek než to testované při 45 °C, a stejně tak SMD modul při 75 °C.",
      "ro": "COB înghesuie aceiași wați într-o suprafață mai mică, deci joncțiunea merge mai fierbinte la același curent, iar luminoforul îmbătrânește mai repede. De aceea o bară COB are nevoie de o placă cu miez metalic și de o cale termică reală spre carcasă și de aceea comparația onestă este L70 la Tc măsurat, nu lumeni la 25 °C. Cere ambilor furnizori Tc și proiecția L70 la acel Tc; un COB care ajunge la 60 °C pe bară este alt produs decât cel testat la 45 °C, la fel cum un modul SMD la 75 °C este alt produs.",
      "he": "COB דוחס את אותם וואטים לשטח קטן יותר, כך שהצומת רצה חמה יותר לאותו זרם הפעלה, והזרחן מזדקן מהר יותר. לכן פס COB צריך כרטיס עם ליבת מתכת ונתיב תרמי אמיתי אל הבית, ולכן ההשוואה ההגונה היא L70 בטמפרטורת מארז נמדדת ולא לומן ב־25°C. בקשו משני הספקים את ה־Tc ואת השלכת ה־L70 באותה Tc; COB שמגיע ל־60°C על הפס הוא מוצר אחר מזה שנבדק ב־45°C, וכך גם מודול SMD ב־75°C.",
-     "el": "Αν ο πελάτης πλησιάζει κάτω από δύο μέτρα, COB. Αν η πινακίδα διαβάζεται από τον δρόμο και η θερμότητα είναι το ζήτημα, SMD. Αν δεν είστε σίγουρος, το SMD με καλό διαχύτη είναι η ασφαλέστερη επιλογή, γιατί το λάθος του φαίνεται λιγότερο."
+     "el": "Το COB συγκεντρώνει τα ίδια watt σε μικρότερη επιφάνεια, άρα η επαφή ζεσταίνεται περισσότερο για το ίδιο ρεύμα και ο φωσφόρος γερνά γρηγορότερα. Γι' αυτό μια μπάρα COB χρειάζεται πλακέτα μεταλλικού πυρήνα και πραγματική θερμική διαδρομή προς το σώμα, και γι' αυτό η έντιμη σύγκριση είναι L70 στη μετρημένη Tc, όχι lumens στους 25 °C. Ζητήστε από τους δύο προμηθευτές την Tc και την πρόβλεψη L70 σε αυτή την Tc· ένα COB που φτάνει 60 °C στη μπάρα είναι άλλο προϊόν από εκείνο που δοκιμάστηκε στους 45 °C, και το ίδιο ισχύει για ένα μοντούλ SMD στους 75 °C."
     }
    }
   ],
@@ -5032,7 +5032,7 @@
      "cs": "Je COB jasnější než SMD?",
      "ro": "COB este mai luminos decât SMD?",
      "he": "האם COB בהיר יותר מ־SMD?",
-     "el": "Το COB είναι πιο αποδοτικό;"
+     "el": "Είναι το COB φωτεινότερο από το SMD;"
     },
     "a": {
      "en": "Not per watt. Both run 90 to 180 lm/W in the same generation of dies. COB looks brighter because the flux leaves from a larger, evenly lit area; SMD looks brighter at a single point because the same flux leaves from a small lens. On a face, the eye reads evenness before it reads output.",
@@ -5058,7 +5058,7 @@
      "cs": "Ne na watt. Obě technologie dávají v téže generaci čipů 90 až 180 lm/W. COB vypadá jasnější, protože tok vychází z větší, rovnoměrně svítící plochy; SMD vypadá jasnější v jednom bodě, protože stejný tok vychází z malé optiky. Na čele oko čte rovnoměrnost dřív než výkon.",
      "ro": "Nu pe watt. Ambele merg 90–180 lm/W în aceeași generație de cipuri. COB pare mai luminos pentru că fluxul pleacă dintr-o suprafață mai mare, uniform luminată; SMD pare mai luminos într-un punct pentru că același flux pleacă dintr-o lentilă mică. Pe o față, ochiul citește uniformitatea înainte să citească fluxul.",
      "he": "לא לוואט. שניהם נעים 90 עד 180 lm/W באותו דור שבבים. COB נראה בהיר יותר כי השטף יוצא מאזור גדול ואחיד; SMD נראה בהיר יותר בנקודה אחת כי אותו שטף יוצא מעדשה קטנה. על פנים, העין קוראת קודם אחידות ואחר כך תפוקה.",
-     "el": "Όχι απαραίτητα. Η απόδοση εξαρτάται από το τσιπ και το ρεύμα, όχι από τη συσκευασία. Το COB κερδίζει σε ομοιομορφία, όχι αυτόματα σε lm/W."
+     "el": "Όχι ανά watt. Και τα δύο δίνουν 90 έως 180 lm/W στην ίδια γενιά die. Το COB φαίνεται φωτεινότερο γιατί η ροή βγαίνει από μεγαλύτερη, ομοιόμορφα φωτισμένη επιφάνεια· το SMD φαίνεται φωτεινότερο σε ένα σημείο γιατί η ίδια ροή βγαίνει από μικρό φακό. Σε μια όψη, το μάτι διαβάζει την ομοιομορφία πριν διαβάσει την απόδοση."
     }
    },
    {
@@ -5086,7 +5086,7 @@
      "cs": "Můžu v jedné skříni smíchat COB lišty a SMD moduly?",
      "ro": "Pot amesteca bare COB și module SMD într-o casetă?",
      "he": "אפשר לערבב פסי COB ומודולי SMD באותה תיבה?",
-     "el": "Μπορώ να κόψω ταινία COB;"
+     "el": "Μπορώ να αναμίξω μπάρες COB και μοντούλ SMD στο ίδιο κουτί;"
     },
     "a": {
      "en": "You can, and on a large face it is sometimes the right answer: COB for the wide flat field, SMD at the edges and inside narrow returns where reach matters. What you cannot do is mix them on the same constant-voltage run without checking colour: different binning and different phosphor geometry read as two whites in one face.",
@@ -5112,7 +5112,7 @@
      "cs": "Můžete a na velkém čele to někdy je správná odpověď: COB na širokou plochu, SMD na okraje a do úzkých bočnic, kde rozhoduje dosah. Co nemůžete, je míchat je na jednom vedení s konstantním napětím bez kontroly barvy: jiné binování a jiná geometrie luminoforu čtou jako dvě bílé na jednom čele.",
      "ro": "Poți, iar pe o față mare uneori este răspunsul corect: COB pentru câmpul lat și plat, SMD la margini și în retoururile înguste unde contează bătaia. Ce nu poți face este să le amesteci pe același traseu în tensiune constantă fără să verifici culoarea: binări diferite și geometrii diferite de luminofor se citesc ca două alburi într-o față.",
      "he": "אפשר, ובפנים גדול זו לפעמים התשובה הנכונה: COB לשדה הרחב והשטוח, SMD בקצוות ובדפנות צרות שבהן הטווח חשוב. מה שאסור הוא לערבב אותם על אותו קו מתח קבוע בלי לבדוק צבע: דירוג שונה וגאומטריית זרחן שונה נראים כשני לבנים בפנים אחד.",
-     "el": "Ναι, στα σημάδια κοπής, όπως τις ταινίες SMD. Προσοχή όμως: μετά την κοπή η στρώση φωσφόρου είναι ανοιχτή στο άκρο και χρειάζεται σφράγιση για εξωτερική χρήση."
+     "el": "Μπορείτε, και σε μεγάλη όψη είναι μερικές φορές η σωστή απάντηση: COB για το πλατύ επίπεδο πεδίο, SMD στις άκρες και μέσα σε στενά πλαϊνά όπου μετρά η εμβέλεια. Αυτό που δεν μπορείτε είναι να τα αναμίξετε στην ίδια γραμμή σταθερής τάσης χωρίς έλεγχο χρώματος: διαφορετικό binning και διαφορετική γεωμετρία φωσφόρου διαβάζονται ως δύο λευκά σε μία όψη."
     }
    },
    {
@@ -5140,7 +5140,7 @@
      "cs": "Moje skříň je hluboká 60 mm — které?",
      "ro": "Caseta mea are 60 mm adâncime — care dintre ele?",
      "he": "התיבה שלי בעומק 60 מ״מ — איזה מהם?",
-     "el": "Το COB ζεσταίνεται περισσότερο;"
+     "el": "Το κουτί μου έχει βάθος 60 mm — ποιο από τα δύο;"
     },
     "a": {
      "en": "At 60 mm both work, so the choice moves to service and face size. Small letters and a shop that services its own work: SMD at 50 to 60 mm pitch. A large flat face where evenness is the client’s complaint: COB bars, and accept that a failure takes a segment out. Send the section and we will give both counts.",
@@ -5166,7 +5166,7 @@
      "cs": "Při 60 mm fungují obě, takže volba přejde na servis a velikost čela. Malá písmena a firma, která si dílo servisuje sama: SMD s roztečí 50–60 mm. Velké ploché čelo, kde si klient stěžuje na rovnoměrnost: COB lišty, a smiřte se s tím, že porucha vyřadí segment. Pošlete řez a dáme vám oba počty.",
      "ro": "La 60 mm amândouă merg, așa că alegerea se mută la service și la dimensiunea feței. Litere mici și un atelier care își întreține lucrările: SMD la pas de 50–60 mm. O față mare și plată unde clientul se plânge de uniformitate: bare COB, și acceptă că o defecțiune ia un segment. Trimite secțiunea și îți dăm ambele numărători.",
      "he": "ב־60 מ״מ שניהם עובדים, ולכן הבחירה עוברת לתחזוקה ולגודל הפנים. אותיות קטנות וחנות שמתחזקת את העבודה שלה: SMD במרווח 50–60 מ״מ. פנים גדול ושטוח שהלקוח מתלונן על אחידותו: פסי COB, וקבלו שכשל מוציא מקטע. שלחו את החתך ונחזיר את שתי הכמויות.",
-     "el": "Ανά επιφάνεια, ναι: η ίδια ισχύς συγκεντρώνεται σε μικρότερη έκταση. Γι’ αυτό σε κλειστό προφίλ χρειάζεται καλύτερη επαφή με το αλουμίνιο και χαμηλότερο ρεύμα ανά μέτρο."
+     "el": "Στα 60 mm δουλεύουν και τα δύο, οπότε η επιλογή πάει στο service και στο μέγεθος της όψης. Μικρά γράμματα και συνεργείο που συντηρεί τη δουλειά του: SMD με βήμα 50 έως 60 mm. Μεγάλη επίπεδη όψη όπου ο πελάτης παραπονιέται για ομοιομορφία: μπάρες COB, και δεχτείτε ότι μια αστοχία βγάζει ένα τμήμα. Στείλτε τη διατομή και θα σας δώσουμε και τους δύο αριθμούς."
     }
    }
   ]
@@ -6924,7 +6924,7 @@
    "cs": "Zakázková CCT — co „přesně 3800 K“ skutečně stojí",
    "ro": "CCT personalizat — cât costă de fapt „exact 3800 K“",
    "he": "CCT בהתאמה — מה „בדיוק 3800K” באמת עולה",
-   "el": "Προσαρμοσμένη θερμοκρασία χρώματος: πότε αξίζει και πότε είναι παγίδα"
+   "el": "Προσαρμοσμένη CCT — τι κοστίζει πραγματικά το «ακριβώς 3800 K»"
   },
   "standfirst": {
    "en": "A standard bin is picked from a shelf; a custom CCT is a production run of phosphor. Between those two words sit a sample, a lead time, a minimum and a colour that only holds if you keep buying it.",
@@ -6950,7 +6950,7 @@
    "cs": "Standardní bin se vytáhne z regálu; zakázková CCT je výrobní dávka luminoforu. Mezi těmi dvěma slovy stojí vzorek, dodací doba, minimum a barva, která drží jen tehdy, když ji pořád kupujete.",
    "ro": "Un bin standard se ia de pe raft; un CCT personalizat este o serie de producție de luminofor. Între cele două cuvinte stau o mostră, un termen, un minim și o culoare care se ține doar dacă o cumperi în continuare.",
    "he": "דירוג תקני נבחר מהמדף; CCT בהתאמה הוא הרצת ייצור של זרחן. בין שתי המילים האלה יושבים דוגמה, זמן אספקה, מינימום וצבע שנשמר רק אם ממשיכים לקנות אותו.",
-   "el": "Η επιλογή CCT εκτός των τυπικών τιμών είναι δυνατή, αλλά κάθε απόκλιση φέρνει παρτίδα, χρόνο και κίνδυνο. Η σωστή ερώτηση είναι αν η διαφορά θα φαίνεται στο τελικό φως."
+   "el": "Ένα τυπικό bin διαλέγεται από ράφι· μια προσαρμοσμένη CCT είναι παρτίδα παραγωγής φωσφόρου. Ανάμεσα στις δύο λέξεις στέκονται ένα δείγμα, ένας χρόνος παράδοσης, ένα ελάχιστο και ένα χρώμα που κρατά μόνο αν συνεχίσετε να το αγοράζετε."
   },
   "sections": [
    {
@@ -6978,7 +6978,7 @@
      "cs": "Vybrat bin a namíchat luminofor nejsou stejná žádost",
      "ro": "A alege un bin și a amesteca un luminofor nu sunt aceeași cerere",
      "he": "בחירת דירוג וערבוב זרחן אינם אותה בקשה",
-     "el": "Τι σημαίνει «προσαρμοσμένο»"
+     "el": "Επιλογή bin και ανάμιξη φωσφόρου δεν είναι το ίδιο αίτημα"
     },
     "p": {
      "en": "Most projects that ask for 3800 K are served by a 4000 K bin and a diffuser, or by a 3500 K bin and a brighter layout. The bins that exist are 2800–3200, 4000–4500, 6000–6500 and above 10000 K. Ask for a CCT between those and the answer is either a blend — two phosphor loads mixed to land between bins, with a wider MacAdam spread — or a new phosphor run. The first is a selection; the second is a project.",
@@ -7004,7 +7004,7 @@
      "cs": "Většinu projektů, které chtějí 3800 K, obslouží bin 4000 K s difuzorem, nebo bin 3500 K s jasnějším rozvržením. Biny, které existují, jsou 2800–3200, 4000–4500, 6000–6500 a nad 10 000 K. Žádejte CCT mezi nimi a odpovědí je buď mix — dvě dávky luminoforu smíchané tak, aby přistály mezi biny, se širším rozptylem MacAdam — nebo nová dávka luminoforu. První je výběr, druhé je projekt.",
      "ro": "Majoritatea proiectelor care cer 3800 K se rezolvă cu un bin de 4000 K și un difuzor, sau cu un bin de 3500 K și un montaj mai luminos. Binurile care există sunt 2800–3200, 4000–4500, 6000–6500 și peste 10 000 K. Cere un CCT între ele și răspunsul este fie un amestec — două încărcături de luminofor combinate ca să cadă între binuri, cu o împrăștiere MacAdam mai largă — fie o serie nouă de luminofor. Prima este o selecție; a doua este un proiect.",
      "he": "רוב הפרויקטים שמבקשים 3800K מסופקים בדירוג 4000K ומפזר, או בדירוג 3500K ופריסה בהירה יותר. הדירוגים שקיימים הם 2800–3200, 4000–4500, 6000–6500 ומעל 10000K. בקשה ל־CCT בין אלה מקבלת או תערובת — שני עומסי זרחן שמערבבים כדי לנחות בין הדירוגים, עם פיזור MacAdam רחב יותר — או הרצת זרחן חדשה. הראשון הוא בחירה; השני הוא פרויקט.",
-     "el": "Συνήθως σημαίνει φωσφόρο σε ειδική σύνθεση ή επιλογή τσιπ από συγκεκριμένη κατηγορία, ώστε η ονομαστική τιμή να πέσει εκεί που θέλετε. Δεν είναι ρύθμιση σε λογισμικό· είναι υλικό, άρα απαιτεί ελάχιστη ποσότητα και χρόνο παραγωγής."
+     "el": "Τα περισσότερα έργα που ζητούν 3800 K εξυπηρετούνται από bin 4000 K και έναν διαχύτη, ή από bin 3500 K και πυκνότερη διάταξη. Τα bin που υπάρχουν είναι 2800–3200, 4000–4500, 6000–6500 και πάνω από 10000 K. Ζητήστε CCT ανάμεσα σε αυτά και η απάντηση είναι είτε ανάμιξη — δύο φορτία φωσφόρου αναμειγμένα ώστε να πέσουν ανάμεσα στα bin, με ευρύτερη διασπορά MacAdam — είτε νέα παρτίδα φωσφόρου. Το πρώτο είναι επιλογή· το δεύτερο είναι έργο."
     }
    },
    {
@@ -7032,7 +7032,7 @@
      "cs": "Co dávka přidá: vzorek, minimum a jeden krok navíc",
      "ro": "Ce adaugă o serie: mostră, minim și un pas în plus",
      "he": "מה הרצה מוסיפה: דוגמה, מינימום, ושלב נוסף",
-     "el": "Πότε αξίζει"
+     "el": "Τι προσθέτει μια παρτίδα: δείγμα, ελάχιστο και ένα επιπλέον βήμα"
     },
     "p": {
      "en": "A custom run starts with a phosphor sample you approve on a real acrylic face, not on a white card. Then the run itself: the minimum follows the batch size of that model, so it is quoted per model rather than as a number you can plan around, and the lead time grows by the sampling and the re-test. What does not change is the physics — the same die at the same current gives the same flux, whatever the CCT label says.",
@@ -7058,7 +7058,7 @@
      "cs": "Zakázková dávka začíná vzorkem luminoforu, který schválíte na skutečném akrylátovém čele, ne na bílé kartě. Pak přijde dávka: minimum plyne z velikosti šarže toho modelu, takže se cení po modelu, ne jako číslo, se kterým se dá plánovat, a dodací doba roste o vzorkování a přezkoušení. Co se nemění, je fyzika — stejný čip při stejném proudu dá stejný tok, ať etiketa CCT říká cokoli.",
      "ro": "O serie personalizată începe cu o mostră de luminofor pe care o aprobi pe o mască reală de acrilat, nu pe un carton alb. Apoi seria în sine: minimul urmează mărimea lotului acelui model, deci se cotează pe model, nu ca o cifră pe care să te poți planifica, iar termenul crește cu eșantionarea și retestarea. Ce nu se schimbă este fizica — același cip la același curent dă același flux, orice ar spune eticheta CCT.",
      "he": "הרצה מותאמת מתחילה בדוגמת זרחן שאתם מאשרים על פני אקריליק אמיתי, לא על כרטיס לבן. אחר כך ההרצה עצמה: המינימום הולך אחרי גודל האצווה של אותו דגם, ולכן הוא מתומחר לפי דגם ולא כמספר שאפשר לתכנן לפיו, וזמן האספקה גדל בגלל הדגימה והבדיקה החוזרת. מה שלא משתנה הוא הפיזיקה — אותו שבב באותו זרם נותן אותו שטף, יהיה מה שיהיה תווית ה־CCT.",
-     "el": "Όταν η επιφάνεια είναι μεγάλη και ομοιόμορφη, και το φως συγκρίνεται με υπάρχον φωτισμό δίπλα. Όταν ο αρχιτέκτονας έχει δείγμα υλικού και θέλει το φως να ταιριάζει. Όταν η πινακίδα είναι μέρος ενιαίας ταυτότητας και η απόκλιση θα φαίνεται σε φωτογραφία."
+     "el": "Μια προσαρμοσμένη παρτίδα ξεκινά με δείγμα φωσφόρου που εγκρίνετε πάνω σε πραγματικό ακρυλικό, όχι σε λευκή κάρτα. Μετά έρχεται η ίδια η παρτίδα: το ελάχιστο ακολουθεί το μέγεθος παρτίδας του μοντέλου, άρα δίνεται ανά μοντέλο και όχι ως νούμερο με το οποίο μπορείτε να σχεδιάσετε, και ο χρόνος παράδοσης μεγαλώνει κατά τη δειγματοληψία και την επαναδοκιμή. Αυτό που δεν αλλάζει είναι η φυσική — το ίδιο die στο ίδιο ρεύμα δίνει την ίδια ροή, ό,τι κι αν λέει η ετικέτα CCT."
     }
    },
    {
@@ -7086,7 +7086,7 @@
      "cs": "Barva je stálá jen tehdy, když bin zůstane otevřený",
      "ro": "Culoarea este stabilă doar dacă binul rămâne deschis",
      "he": "הצבע יציב רק אם הדירוג נשאר פתוח",
-     "el": "Πότε είναι παγίδα"
+     "el": "Το χρώμα μένει σταθερό μόνο αν το bin παραμείνει ανοιχτό"
     },
     "p": {
      "en": "Between two blends of the same nominal CCT there is usually a visible step, and between two years of production there is another one. A custom CCT is therefore a relationship, not a purchase order: someone has to keep that phosphor load, that bin, that test record. If you plan to buy once and reorder in three years, take a standard bin and keep spares instead — you will have a colour you can match rather than one you have to recreate.",
@@ -7112,7 +7112,7 @@
      "cs": "Mezi dvěma mixy stejné nominální CCT bývá viditelný schod a mezi dvěma roky výroby další. Zakázková CCT je proto vztah, ne objednávka: někdo musí držet tu dávku luminoforu, ten bin, ten záznam z měření. Plánujete-li koupit jednou a za tři roky doobjednat, vezměte standardní bin a nechte si náhrady — budete mít barvu, kterou umíte sladit, místo barvy, kterou musíte znovu vytvořit.",
      "ro": "Între două amestecuri de același CCT nominal există de obicei o treaptă vizibilă, iar între doi ani de producție încă una. Un CCT personalizat este deci o relație, nu o comandă: cineva trebuie să țină acea încărcătură de luminofor, acel bin, acea înregistrare de test. Dacă plănuiești să cumperi o dată și să recomanzi peste trei ani, ia un bin standard și ține rezerve — vei avea o culoare pe care o poți potrivi, nu una pe care trebuie să o recreezi.",
      "he": "בין שתי תערובות של אותו CCT נומינלי יש בדרך כלל מדרגה נראית, ובין שנתיים של ייצור יש עוד אחת. CCT בהתאמה הוא אפוא יחסים ולא הזמנת רכש: מישהו צריך לשמור את עומס הזרחן הזה, את הדירוג הזה, את רשומת הבדיקה הזאת. אם אתם מתכננים לקנות פעם אחת ולהזמין שוב בעוד שלוש שנים, קחו דירוג תקני והחזיקו חלפים — יהיה לכם צבע שאפשר להתאים ולא כזה שצריך לשחזר.",
-     "el": "Σε μικρή παραγγελία, όπου η ελάχιστη ποσότητα υπερβαίνει την ανάγκη. Σε έργο με αυστηρό χρονοδιάγραμμα, όπου ο χρόνος δοκιμής δεν υπάρχει. Και όταν το «προσαρμοσμένο» ζητείται χωρίς κατηγορία χρώματος — τότε παίρνετε μια τιμή στο χαρτί και μια διαφορετική στην πράξη."
+     "el": "Ανάμεσα σε δύο αναμίξεις της ίδιας ονομαστικής CCT υπάρχει συνήθως ορατό σκαλί, και ανάμεσα σε δύο χρονιές παραγωγής άλλο ένα. Μια προσαρμοσμένη CCT είναι επομένως σχέση, όχι παραγγελία: κάποιος πρέπει να κρατά αυτό το φορτίο φωσφόρου, αυτό το bin, αυτό το αρχείο δοκιμών. Αν σκοπεύετε να αγοράσετε μία φορά και να ξαναπαραγγείλετε σε τρία χρόνια, πάρτε τυπικό bin και κρατήστε ανταλλακτικά — θα έχετε χρώμα που μπορείτε να ταιριάξετε, όχι χρώμα που πρέπει να ξαναφτιάξετε."
     }
    },
    {
@@ -7140,7 +7140,7 @@
      "cs": "Čelo pohne barvou víc než etiketa",
      "ro": "Fața mută culoarea mai mult decât eticheta",
      "he": "הפנים מזיזים את הצבע יותר מהתווית",
-     "el": "Πώς το ζητάτε σωστά"
+     "el": "Η όψη μετακινεί το χρώμα περισσότερο από την ετικέτα"
     },
     "p": {
      "en": "A 3 mm opal acrylic with a UV stabiliser can shift the delivered CCT by a few hundred kelvin and pull CRI down a point or two; a tinted face shifts it much further. So the argument about 3700 or 3900 K is often settled by the face, not the bin. Approve the sample through the actual acrylic, at the actual depth, and measure the lit face — that is the colour your customer will see, and the only one worth specifying.",
@@ -7166,7 +7166,7 @@
      "cs": "Opálový akrylát 3 mm se stabilizátorem UV posune dodanou CCT o několik set kelvinů a stáhne CRI o bod nebo dva; tónované čelo posune mnohem víc. Spor o 3700 nebo 3900 K tak často rozhodne čelo, ne bin. Schvalujte vzorek přes skutečný akrylát, ve skutečné hloubce, a měřte osvícené čelo — to je barva, kterou zákazník uvidí, a jediná, kterou má cenu specifikovat.",
      "ro": "Un acrilat opal de 3 mm cu stabilizator UV poate muta CCT-ul livrat cu câteva sute de kelvin și poate trage CRI-ul în jos cu un punct sau două; o față colorată îl mută mult mai departe. Așa că discuția despre 3700 sau 3900 K se lămurește adesea prin față, nu prin bin. Aprobă mostra prin acrilatul real, la adâncimea reală, și măsoară fața aprinsă — aceea este culoarea pe care o va vedea clientul și singura care merită specificată.",
      "he": "אקריליק אופל בעובי 3 מ״מ עם מייצב UV יכול להזיז את ה־CCT המסופק בכמה מאות קלווין ולהוריד CRI בנקודה או שתיים; פנים עם גוון מזיז הרבה יותר. לכן הוויכוח על 3700 או 3900K נסגר לעיתים קרובות על ידי הפנים ולא על ידי הדירוג. אשרו את הדוגמה דרך האקריליק האמיתי, בעומק האמיתי, ומדדו את הפנים המוארים — זה הצבע שהלקוח שלכם יראה, והיחיד ששווה לפרט.",
-     "el": "Δώστε τρεις αριθμούς: CCT, κατηγορία χρώματος, και φωτεινή ροή. Ζητήστε δείγμα και μετρήστε το με φασματόμετρο ή, αν δεν έχετε, συγκρίνετε δίπλα σε γνωστή πηγή. Και γράψτε στην παραγγελία ότι όλη η ποσότητα προέρχεται από μία παρτίδα."
+     "el": "Ένα οπάλ ακρυλικό 3 mm με σταθεροποιητή UV μπορεί να μετακινήσει τη CCT κατά μερικές εκατοντάδες kelvin και να ρίξει το CRI μία ή δύο μονάδες· μια χρωματισμένη όψη τη μετακινεί πολύ περισσότερο. Έτσι, η συζήτηση για 3700 ή 3900 K κρίνεται συχνά από την όψη, όχι από το bin. Εγκρίνετε το δείγμα μέσα από το πραγματικό ακρυλικό, στο πραγματικό βάθος, και μετρήστε την αναμμένη όψη — αυτό είναι το χρώμα που θα δει ο πελάτης σας, και το μόνο που αξίζει να προσδιορίσετε."
     }
    }
   ],
@@ -7326,7 +7326,7 @@
      "cs": "Umíte udělat přesně 3000 K?",
      "ro": "Puteți face exact 3000 K?",
      "he": "אפשר לייצר בדיוק 3000K?",
-     "el": "Μπορώ να ζητήσω 3700 K;"
+     "el": "Μπορείτε να φτιάξετε ακριβώς 3000 K;"
     },
     "a": {
      "en": "3000 K sits inside the 2800–3200 K bin, so it is a selection rather than a custom run — with the caveat that any single module in that bin may read 2950 or 3100. If you need a tighter number, that is a narrower bin, and it is quoted as one, not as a colour name.",
@@ -7352,7 +7352,7 @@
      "cs": "3000 K leží uvnitř binu 2800–3200 K, takže je to výběr, ne zakázková dávka — s výhradou, že kterýkoli jednotlivý modul v tom binu může číst 2950 nebo 3100. Potřebujete-li těsnější číslo, je to užší bin a cení se jako bin, ne jako název barvy.",
      "ro": "3000 K stă în binul 2800–3200 K, deci este o selecție, nu o serie personalizată — cu rezerva că orice modul din acel bin poate citi 2950 sau 3100. Dacă ai nevoie de o cifră mai strânsă, acela este un bin mai îngust și se cotează ca atare, nu ca nume de culoare.",
      "he": "3000K יושב בתוך הדירוג 2800–3200K, ולכן זו בחירה ולא הרצה מותאמת — בכפוף לכך שכל מודול בודד בדירוג הזה יכול למדוד 2950 או 3100. אם צריך מספר הדוק יותר, זה דירוג צר יותר, והוא מתומחר ככזה ולא כשם צבע.",
-     "el": "Ναι, αλλά σπάνια έχει νόημα. Η διαφορά από 4000 K είναι ορατή μόνο δίπλα δίπλα. Αν το κριτήριο είναι η αίσθηση, δοκιμάστε πρώτα 3500 ή 4000 K πριν πληρώσετε προσαρμογή."
+     "el": "Τα 3000 K βρίσκονται μέσα στο bin 2800–3200 K, άρα είναι επιλογή και όχι προσαρμοσμένη παρτίδα — με την επιφύλαξη ότι οποιοδήποτε μεμονωμένο μοντούλ σε αυτό το bin μπορεί να μετρήσει 2950 ή 3100. Αν χρειάζεστε στενότερο νούμερο, αυτό είναι στενότερο bin, και κοστολογείται ως τέτοιο, όχι ως όνομα χρώματος."
     }
    },
    {
@@ -7380,7 +7380,7 @@
      "cs": "Mění difuzor barvu?",
      "ro": "Difuzorul schimbă culoarea?",
      "he": "האם המפזר משנה את הצבע?",
-     "el": "Πόσο χρόνο παίρνει;"
+     "el": "Ο διαχύτης αλλάζει το χρώμα;"
     },
     "a": {
      "en": "Yes, and usually more than a bin step does. Opal acrylic with UV stabiliser absorbs a little more blue, so the face reads warmer than the bare module; a tinted or printed face moves further. This is why the sample is approved lit, through the face, at the real depth — and why two suppliers quoting the same CCT can still deliver different walls.",
@@ -7406,7 +7406,7 @@
      "cs": "Ano, a obvykle víc než jeden krok binu. Opálový akrylát se stabilizátorem UV pohltí o něco víc modré, takže čelo čte tepleji než holý modul; tónované nebo potištěné čelo posune dál. Proto se vzorek schvaluje rozsvícený, přes čelo, ve skutečné hloubce — a proto dva dodavatelé se stejnou CCT mohou dodat různé stěny.",
      "ro": "Da, și de obicei mai mult decât o treaptă de bin. Acrilatul opal cu stabilizator UV absoarbe ceva mai mult albastru, așa că fața se citește mai caldă decât modulul gol; o față colorată sau imprimată se mută mai departe. De aceea mostra se aprobă aprinsă, prin față, la adâncimea reală — și de aceea doi furnizori care citează același CCT pot livra totuși pereți diferiți.",
      "he": "כן, ובדרך כלל יותר ממדרגת דירוג. אקריליק אופל עם מייצב UV סופג קצת יותר כחול, כך שהפנים נראה חם יותר מהמודול החשוף; פנים עם גוון או הדפסה מזיזים יותר. זו הסיבה שהדוגמה מאושרת דולקת, דרך הפנים, בעומק האמיתי — וזו הסיבה ששני ספקים עם אותו CCT יכולים לספק קירות שונים.",
-     "el": "Από λίγες εβδομάδες έως μήνες, ανάλογα με το τσιπ και τον φωσφόρο. Σχεδιάστε το στην αρχή του έργου, όχι όταν το κουτί είναι έτοιμο."
+     "el": "Ναι, και συνήθως περισσότερο από ένα σκαλί bin. Το οπάλ ακρυλικό με σταθεροποιητή UV απορροφά λίγο περισσότερο μπλε, άρα η όψη δείχνει θερμότερη από το γυμνό μοντούλ· μια χρωματισμένη ή εκτυπωμένη όψη μετακινεί περισσότερο. Γι' αυτό το δείγμα εγκρίνεται αναμμένο, μέσα από την όψη, στο πραγματικό βάθος — και γι' αυτό δύο προμηθευτές που δίνουν την ίδια CCT μπορούν να παραδώσουν διαφορετικούς τοίχους."
     }
    },
    {
@@ -7434,7 +7434,7 @@
      "cs": "Kolik náhrad má zakázková zakázka držet?",
      "ro": "Câte rezerve să țină o lucrare personalizată?",
      "he": "כמה חלפים עבודה מותאמת צריכה להחזיק?",
-     "el": "Η προσαρμοσμένη CCT είναι σταθερή στον χρόνο;"
+     "el": "Πόσα ανταλλακτικά πρέπει να κρατά μια προσαρμοσμένη δουλειά;"
     },
     "a": {
      "en": "Enough to replace the worst single face plus a few, kept in the same carton with the date and the bin written on it. On a shopfront that is often 5 to 10%; on a facade with many small runs, count the strings, not the percentage. The spare is what turns a custom colour from a one-off into something you can maintain.",
@@ -7460,7 +7460,7 @@
      "cs": "Dost na výměnu nejhoršího jednoho čela plus pár kusů, ve stejném kartonu s datem a binem. Na fasádě prodejny to bývá 5 až 10 %; na fasádě s mnoha krátkými vedeními počítejte větve, ne procenta. Náhrada je to, co ze zakázkové barvy udělá udržovatelnou věc, ne jednorázovku.",
      "ro": "Destule ca să înlocuiască cea mai rea față plus câteva, ținute în același carton, cu data și binul scrise pe el. Pe o vitrină înseamnă adesea 5–10 %; pe o fațadă cu multe trasee mici, numără lanțurile, nu procentul. Rezerva este ce transformă o culoare personalizată dintr-o unicat în ceva ce poți întreține.",
      "he": "מספיק כדי להחליף את הפנים הבודד ביותר ועוד כמה, באותו קרטון עם התאריך והדירוג כתובים עליו. בחזית חנות זה לרוב 5 עד 10%; בחזית עם הרבה קווים קטנים, ספרו מקטעים ולא אחוזים. החלף הוא מה שהופך צבע מותאם מחד־פעמי למשהו שאפשר לתחזק.",
-     "el": "Εξαρτάται από τον φωσφόρο και τη θερμοκρασία λειτουργίας. Ζητήστε δεδομένα γήρανσης· χωρίς αυτά, η προσαρμογή μπορεί να μετατοπιστεί περισσότερο από μια τυπική παρτίδα."
+     "el": "Αρκετά για να αντικαταστήσετε τη χειρότερη μεμονωμένη όψη συν λίγα, στο ίδιο κιβώτιο με την ημερομηνία και το bin γραμμένα πάνω. Σε βιτρίνα αυτό είναι συχνά 5 έως 10%· σε πρόσοψη με πολλές μικρές γραμμές, μετρήστε τις γραμμές, όχι το ποσοστό. Το ανταλλακτικό είναι αυτό που κάνει ένα προσαρμοσμένο χρώμα από μία φορά σε κάτι συντηρήσιμο."
     }
    }
   ]
