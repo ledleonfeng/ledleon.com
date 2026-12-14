@@ -169,7 +169,9 @@ const hrefFor = (l: Lang) => localizePath(safeInner, l);
   }
   @media (max-width: 900px) {
     .lang-switch summary {
-      min-height: 42px;
+      /* 44 px, matching the burger and every other header control: at 42 px the trigger
+         was the one target on the phone that sat under the thumb minimum. */
+      min-height: 44px;
       display: inline-flex;
       align-items: center;
     }

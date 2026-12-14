@@ -96,7 +96,8 @@ ul {
 /* anchors must clear the sticky header */
 section[id],
 div[id],
-span[id] {
+span[id],
+main[id] {
   scroll-margin-top: 96px;
 }
 
@@ -1027,8 +1028,10 @@ span[id] {
   color: var(--gold);
 }
 
+/* 2.2:1 on the night background made the slashes almost disappear; this sits at 3.7:1,
+   still clearly behind the crumb text (4.8:1) and the current page (12.7:1). */
 .crumbs .sep {
-  color: #3d4c5e;
+  color: #5b6d84;
 }
 
 .crumbs [aria-current] {
@@ -1052,6 +1055,15 @@ span[id] {
   /* Two lines, then stop. One line clipped the series label in French, Romanian and
      Russian and cut the model number to "TH-A4...", which is the one part of the trail a
      reader actually uses; unclamped wrapping put four lines of caps above the headline. */
+  /* The last sub-44 px controls on a phone: the burger was 40x38, the search icon and
+     the language summary sat at 42 px. Everything else in the header is already larger. */
+  .site-header .nav-search,
+  .site-header .nav-right summary,
+  .site-header .burger {
+    min-width: 44px;
+    min-height: 44px;
+  }
+
   .crumbs {
     flex-wrap: wrap;
     white-space: normal;
