@@ -7498,7 +7498,7 @@
    "cs": "Proč konec vedení ztmavne — a co to skutečně spraví",
    "ro": "De ce capătul îndepărtat al unui traseu se stinge — și ce îl repară de fapt",
    "he": "למה קצה הקו מתעמעם — ומה באמת מתקן את זה",
-   "el": "Σκοτεινές ζώνες: το πρόβλημα που λύνεται με γεωμετρία, όχι με ισχύ"
+   "el": "Γιατί θαμπώνει η απέναντι άκρη μιας γραμμής — και τι το διορθώνει"
   },
   "standfirst": {
    "en": "The last letters are not tired and the driver is not weak. Copper has resistance, and the drop is arithmetic you can do before you order the wrong power supply.",
@@ -7524,7 +7524,7 @@
    "cs": "Poslední písmena nejsou unavená a zdroj není slabý. Měď má odpor a úbytek je aritmetika, kterou uděláte dřív, než objednáte špatný zdroj.",
    "ro": "Ultimele litere nu sunt obosite, iar sursa nu este slabă. Cuprul are rezistență, iar căderea este o aritmetică pe care o poți face înainte să comanzi sursa greșită.",
    "he": "האותיות האחרונות לא עייפות והספק לא חלש. לנחושת יש התנגדות, והנפילה היא חשבון שאפשר לעשות לפני שמזמינים את הספק הלא נכון.",
-   "el": "Όταν μια περιοχή της επιφάνειας μένει σκούρα, η αύξηση της ισχύος φωτίζει τη φωτεινή ζώνη και αφήνει τη σκούρα όπως ήταν. Η αιτία είναι απόσταση, γωνία ή εμπόδιο."
+   "el": "Τα τελευταία γράμματα δεν κουράστηκαν και το τροφοδοτικό δεν είναι αδύναμο. Ο χαλκός έχει αντίσταση, και η πτώση είναι αριθμητική που μπορείτε να κάνετε πριν παραγγείλετε λάθος τροφοδοτικό."
   },
   "sections": [
    {
@@ -7552,7 +7552,7 @@
      "cs": "Aritmetika v jednom řádku",
      "ro": "Aritmetica, într-o singură linie",
      "he": "החשבון, בשורה אחת",
-     "el": "Οι τρεις αιτίες"
+     "el": "Η αριθμητική, σε μία γραμμή"
     },
     "p": {
      "en": "Copper at 20 °C: 0.5 mm² is about 0.035 Ω per metre per conductor, so a feed and return is 0.07 Ω per metre. At 2 A that is 0.14 V lost for every metre of cable. Ten metres out to the last letter costs 1.4 V — about 12% of a 12 V system and 6% of a 24 V one. Light output follows current, not voltage, but a 12% drop is enough to see as a step, and it is why the same product looks fine on a bench and uneven on a wall.",
@@ -7578,7 +7578,7 @@
      "cs": "Měď při 20 °C: 0,5 mm² je zhruba 0,035 Ω na metr na vodič, takže vedení tam a zpět je 0,07 Ω na metr. Při 2 A to je 0,14 V ztráty na každý metr kabelu. Deset metrů k poslednímu písmeni stojí 1,4 V — kolem 12 % u systému 12 V a 6 % u 24 V. Světelný výstup sleduje proud, ne napětí, ale 12 % stačí vidět jako schod, a proto stejný výrobek vypadá na stole dobře a na zdi ne.",
      "ro": "Cupru la 20 °C: 0,5 mm² înseamnă cam 0,035 Ω pe metru pe conductor, deci dus-întors 0,07 Ω pe metru. La 2 A asta înseamnă 0,14 V pierduți pentru fiecare metru de cablu. Zece metri până la ultima literă costă 1,4 V — cam 12 % dintr-un sistem de 12 V și 6 % dintr-unul de 24 V. Fluxul urmează curentul, nu tensiunea, dar o cădere de 12 % se vede ca treaptă, și de aceea același produs arată bine pe stand și inegal pe perete.",
      "he": "נחושת ב־20°C: 0.5 מ״מ² הוא כ־0.035Ω למטר למוליך, כך שהזנה וחזרה הן 0.07Ω למטר. ב־2A זה 0.14V שאבדים לכל מטר כבל. עשרה מטרים עד האות האחרונה עולים 1.4V — כ־12% ממערכת 12V ו־6% ממערכת 24V. תפוקת האור עוקבת אחרי הזרם ולא אחרי המתח, אבל 12% נפילה מספיקים כדי להיראות כמדרגה, ולכן אותו מוצר נראה מצוין על שולחן ולא אחיד על קיר.",
-     "el": "Πρώτη: το βήμα είναι μεγαλύτερο από όσο επιτρέπει το βάθος. Δεύτερη: το οπτικό είναι στενό και το φως δεν φτάνει στη γωνία. Τρίτη: κάτι μέσα στο κουτί — στήριγμα, καλώδιο, ενίσχυση — κόβει το φως. Και οι τρεις λύνονται πριν την παραγγελία, όχι μετά το άναμμα."
+     "el": "Χαλκός στους 20 °C: 0,5 mm² είναι περίπου 0,035 Ω ανά μέτρο ανά αγωγό, άρα τροφοδοσία και επιστροφή μαζί 0,07 Ω ανά μέτρο. Στα 2 A αυτό είναι 0,14 V χαμένα για κάθε μέτρο καλωδίου. Δέκα μέτρα ως το τελευταίο γράμμα κοστίζουν 1,4 V — περίπου 12% σε σύστημα 12 V και 6% σε 24 V. Η φωτεινή έξοδος ακολουθεί το ρεύμα, όχι την τάση, αλλά μια πτώση 12% φαίνεται ως σκαλί, και γι' αυτό το ίδιο προϊόν φαίνεται εντάξει στον πάγκο και άνισο στον τοίχο."
     }
    },
    {
@@ -7606,7 +7606,7 @@
      "cs": "Měřte na obou koncích, pod zátěží",
      "ro": "Măsoară la ambele capete, sub sarcină",
      "he": "מודדים בשני הקצוות, תחת עומס",
-     "el": "Γιατί η ισχύς δεν βοηθά"
+     "el": "Μετρήστε και στις δύο άκρες, υπό φορτίο"
     },
     "p": {
      "en": "A reading at the supply with nothing connected tells you almost nothing. Put the sign on, then measure volts at the driver terminals and again at the last module — the difference is the copper. If both read the same and the end is still dark, the problem is the modules or the joint, not the cable. If the driver terminal itself sags below its rated output under load, the supply is at fault. One meter and two readings separate three different repairs.",
@@ -7632,7 +7632,7 @@
      "cs": "Odečet na zdroji bez připojené zátěže neřekne téměř nic. Zapněte reklamu a změřte volty na svorkách zdroje a znovu na posledním modulu — rozdíl je měď. Pokud oba ukazují totéž a konec je pořád tmavý, problém je v modulech nebo ve spoji, ne v kabelu. Klesne-li pod zátěží i sama svorka zdroje pod jmenovitý výstup, je vadný zdroj. Jeden metr a dva odečty oddělí tři různé opravy.",
      "ro": "O citire la sursă cu nimic conectat nu îți spune aproape nimic. Aprinde reclama, apoi măsoară volții la bornele sursei și din nou la ultimul modul — diferența este cuprul. Dacă amândouă citesc la fel și capătul tot este întunecat, problema este la module sau la o îmbinare, nu la cablu. Dacă borna sursei scade sub ieșirea nominală sub sarcină, sursa este de vină. Un multimetru și două citiri separă trei reparații diferite.",
      "he": "קריאה אצל הספק כשאין חיבור לא מספרת כמעט כלום. הדליקו את השלט, ומדדו וולטים בהדקי הספק ואחר כך במודול האחרון — ההפרש הוא הנחושת. אם שתי הקריאות שוות והקצה עדיין כהה, הבעיה במודולים או בחיבור ולא בכבל. אם הדק הספק עצמו צונח מתחת ליציאה הנקובה תחת עומס, הספק אשם. מד אחד ושתי קריאות מפרידים בין שלושה תיקונים שונים.",
-     "el": "Η αύξηση ισχύος αυξάνει την ένταση παντού, αλλά η σκοτεινή ζώνη παραμένει σκοτεινή σε σχέση με τη γειτονιά της. Το μάτι βλέπει λόγο, όχι απόλυτη τιμή. Γι’ αυτό η λύση είναι να φτάσει φως εκεί που λείπει, όχι να προστεθεί φως εκεί που υπάρχει."
+     "el": "Μια μέτρηση στο τροφοδοτικό χωρίς τίποτα συνδεδεμένο δεν σας λέει σχεδόν τίποτα. Ανάψτε την πινακίδα, μετρήστε τάση στους ακροδέκτες του τροφοδοτικού και ξανά στο τελευταίο μοντούλ — η διαφορά είναι ο χαλκός. Αν και οι δύο δείχνουν το ίδιο και η άκρη μένει σκοτεινή, το πρόβλημα είναι στα μοντούλ ή στην ένωση, όχι στο καλώδιο. Αν ο ίδιος ο ακροδέκτης πέφτει κάτω από την ονομαστική έξοδο υπό φορτίο, φταίει το τροφοδοτικό. Ένα όργανο και δύο μετρήσεις ξεχωρίζουν τρεις διαφορετικές επισκευές."
     }
    },
    {
@@ -7660,7 +7660,7 @@
      "cs": "Čtyři opravy podle toho, co stojí",
      "ro": "Patru reparații, în ordinea a ce costă",
      "he": "ארבעה תיקונים, לפי סדר העלות",
-     "el": "Οι πρακτικές διορθώσεις"
+     "el": "Τέσσερις διορθώσεις, κατά σειρά κόστους"
     },
     "p": {
      "en": "First, feed both ends of the string: that halves the current in each path and cuts the drop to a quarter, at the cost of one extra cable. Second, go up a cable size — 0.75 mm² is about two-thirds the resistance of 0.5 mm². Third, move to 24 V, which quarters the drop for the same watts. Fourth, split the face into two runs with a supply near each. Buying a bigger driver fixes none of these, because the drop happens after the driver.",
@@ -7686,7 +7686,7 @@
      "cs": "Za prvé napájejte větev z obou konců: půlí to proud v každé cestě a sráží úbytek na čtvrtinu za cenu jednoho kabelu navíc. Za druhé o stupeň silnější kabel — 0,75 mm² má zhruba dvě třetiny odporu 0,5 mm². Za třetí přejděte na 24 V, což při stejném příkonu zmenší úbytek na čtvrtinu. Za čtvrté rozdělte čelo na dvě vedení se zdrojem u každého. Větší zdroj nespraví nic z toho, protože úbytek vzniká za zdrojem.",
      "ro": "Prima: alimentează ambele capete ale lanțului — asta înjumătățește curentul pe fiecare cale și taie căderea la un sfert, cu prețul unui cablu în plus. A doua: urcă o secțiune de cablu — 0,75 mm² are cam două treimi din rezistența lui 0,5 mm². A treia: treci la 24 V, ce sfertulește căderea la aceeași putere. A patra: împarte fața în două trasee cu o sursă aproape de fiecare. Cumpărarea unei surse mai mari nu rezolvă niciuna, pentru că scăderea se întâmplă după sursă.",
      "he": "ראשית, הזינו את שני קצות המקטע: זה חוצה את הזרם בכל נתיב ומוריד את הנפילה לרבע, במחיר כבל אחד נוסף. שנית, עלו מידה בכבל — 0.75 מ״מ² הוא כשני שלישים מההתנגדות של 0.5 מ״מ². שלישית, עברו ל־24V, שמרבע את הנפילה לאותם וואטים. רביעית, פצלו את הפנים לשני קווים עם ספק קרוב לכל אחד. קניית ספק גדול יותר לא מתקנת אף אחד מאלה, כי הנפילה קורית אחרי הספק.",
-     "el": "Πύκνωση μόνο στα άκρα και στις γωνίες, με φαρδύτερο οπτικό στα γειτονικά μοντούλ. Αλλαγή γωνίας τοποθέτησης ώστε το φως να πέφτει πλάγια στη γωνία. Αφαίρεση ή μετακίνηση εμποδίων. Και σε ρηχά κουτιά, μετάβαση σε μπάρα, που απλώνει το φως κατά μήκος."
+     "el": "Πρώτο, τροφοδοτήστε και τις δύο άκρες της γραμμής: αυτό μισάζει το ρεύμα σε κάθε διαδρομή και κόβει την πτώση στο ένα τέταρτο, με κόστος ένα επιπλέον καλώδιο. Δεύτερο, ανεβείτε μία διατομή — 0,75 mm² έχει περίπου τα δύο τρίτα της αντίστασης του 0,5 mm². Τρίτο, περάστε στα 24 V, που τετραπλασιάζει προς τα κάτω την πτώση για τα ίδια watt. Τέταρτο, χωρίστε την όψη σε δύο γραμμές με τροφοδοτικό κοντά στην καθεμία. Το μεγαλύτερο τροφοδοτικό δεν διορθώνει κανένα από αυτά, γιατί η πτώση γίνεται μετά το τροφοδοτικό."
     }
    },
    {
@@ -7714,7 +7714,7 @@
      "cs": "Který příznak ukazuje na kterou příčinu",
      "ro": "Ce simptom duce la ce cauză",
      "he": "איזה סימפטום מצביע על איזו סיבה",
-     "el": "Πώς το ελέγχετε πριν κολλήσετε"
+     "el": "Ποιο σύμπτωμα δείχνει ποια αιτία"
     },
     "p": {
      "en": "Whole sign uniformly dim, every letter the same: supply setting or a driver already at its limit — not copper. A gradient, brightest at the feed and dimmest at the far end: voltage drop, as above. One module dark inside a lit letter: that module, its connector or polarity. One colour missing across the sign: the controller channel or the common rail. Flicker on one circuit only: a joint, not the supply. Sorting the symptom before touching anything saves a second visit.",
@@ -7740,7 +7740,7 @@
      "cs": "Celá reklama rovnoměrně tmavá, každé písmeno stejné: nastavení zdroje nebo zdroj už na limitu — ne měď. Přechod, nejsvětlejší u napájení a nejtmavší na konci: úbytek napětí, viz výše. Jeden tmavý modul v osvíceném písmeni: ten modul, jeho konektor nebo polarita. Chybí jedna barva na celé reklamě: kanál ovladače nebo společná větev. Blikání jen na jednom okruhu: spoj, ne zdroj. Roztřídit příznak předtím, než na něco sáhnete, ušetří druhou návštěvu.",
      "ro": "Toată reclama uniform stinsă, fiecare literă la fel: reglajul sursei sau o sursă deja la limită — nu cuprul. Gradient, cel mai luminos lângă alimentare și cel mai stins la capăt: cădere de tensiune, ca mai sus. Un modul stins într-o literă aprinsă: acel modul, conectorul lui sau polaritatea. O culoare lipsă pe toată reclama: canalul controllerului sau bara comună. Pâlpâire doar pe un circuit: o îmbinare, nu sursa. Să sortezi simptomul înainte să atingi ceva economisește o a doua vizită.",
      "he": "שלט שלם עמום באופן אחיד, כל אות אותו דבר: כיוון הספק או ספק שכבר על הגבול — לא נחושת. גרדיאנט, בהיר בהזנה וכהה בקצה: נפילת מתח, כמתואר. מודול אחד כבוי בתוך אות מוארת: המודול, המחבר או הקוטביות שלו. צבע אחד חסר בכל השלט: ערוץ הבקר או המסילה המשותפת. הבהוב במעגל אחד בלבד: חיבור ולא הספק. מיון הסימפטום לפני שנוגעים במשהו חוסך ביקור שני.",
-     "el": "Στήστε τη γεωμετρία σε χαρτόνι, με τα πραγματικά μοντούλ και τον διαχύτη, και κοιτάξτε το βράδυ από την απόσταση του πελάτη. Φωτογραφήστε. Η φωτογραφία δείχνει τη ζώνη πιο καθαρά από το μάτι, γιατί ο φακός δεν προσαρμόζεται."
+     "el": "Ολόκληρη η πινακίδα ομοιόμορφα θαμπή, κάθε γράμμα το ίδιο: ρύθμιση τροφοδοσίας ή τροφοδοτικό ήδη στο όριό του — όχι χαλκός. Βαθμίδα, φωτεινότερη στην τροφοδοσία και θαμπότερη στην απέναντι άκρη: πτώση τάσης, όπως παραπάνω. Ένα μοντούλ σκοτεινό μέσα σε αναμμένο γράμμα: εκείνο το μοντούλ, ο σύνδεσμός του ή η πολικότητα. Ένα χρώμα που λείπει σε όλη την πινακίδα: το κανάλι του controller ή η κοινή γραμμή. Τρεμόπαιγμα σε ένα μόνο κύκλωμα: ένωση, όχι τροφοδοτικό. Το να ξεχωρίσετε το σύμπτωμα πριν αγγίξετε τίποτα γλιτώνει μια δεύτερη επίσκεψη."
     }
    }
   ],
@@ -7900,7 +7900,7 @@
      "cs": "Vyřeší tmavý konec větší zdroj?",
      "ro": "O sursă mai mare ar rezolva un capăt întunecat?",
      "he": "האם ספק גדול יותר יפתור קצה כהה?",
-     "el": "Μπορώ να λύσω τη σκοτεινή ζώνη με πιο δυνατό τροφοδοτικό;"
+     "el": "Θα διόρθωνε μια σκοτεινή άκρη ένα μεγαλύτερο τροφοδοτικό;"
     },
     "a": {
      "en": "No. The supply sets the voltage at its terminals; the cable decides what arrives at the far module. A bigger unit only helps if the old one was already dropping under load — which the two-reading test shows in a minute.",
@@ -7926,7 +7926,7 @@
      "cs": "Ne. Zdroj nastavuje napětí na svých svorkách; kabel rozhoduje, co dorazí k vzdálenému modulu. Větší jednotka pomůže jen tehdy, když už stará pod zátěží klesala — což zkouška dvěma odečty ukáže za minutu.",
      "ro": "Nu. Sursa fixează tensiunea la bornele ei; cablul decide ce ajunge la modulul îndepărtat. O unitate mai mare ajută doar dacă cea veche scădea deja sub sarcină — ce testul cu două citiri arată într-un minut.",
      "he": "לא. הספק קובע את המתח בהדקים שלו; הכבל קובע מה מגיע למודול הרחוק. יחידה גדולה עוזרת רק אם הקודמת כבר צנחה תחת עומס — וזה מה שמבחן שתי הקריאות מראה בדקה.",
-     "el": "Όχι. Το τροφοδοτικό δίνει ρεύμα, δεν αλλάζει γεωμετρία. Αν το μοντούλ είναι στο όριο, η αύξηση ρεύματος το ζεσταίνει και μειώνει τη ζωή του χωρίς να λύσει το πρόβλημα."
+     "el": "Όχι. Το τροφοδοτικό ορίζει την τάση στους ακροδέκτες του· το καλώδιο κρίνει τι φτάνει στο μακρινό μοντούλ. Μια μεγαλύτερη μονάδα βοηθά μόνο αν η παλιά έπεφτε ήδη υπό φορτίο — κάτι που η δοκιμή των δύο μετρήσεων δείχνει σε ένα λεπτό."
     }
    },
    {
@@ -7954,7 +7954,7 @@
      "cs": "Jak dlouhé může být vedení na 24 V?",
      "ro": "Cât de lung poate fi un traseu de 24 V?",
      "he": "כמה ארוך יכול להיות קו 24V?",
-     "el": "Τι κάνω σε γωνία 90 μοιρών;"
+     "el": "Πόσο μακριά μπορεί να πάει μια γραμμή 24 V;"
     },
     "a": {
      "en": "Set a limit in volts, not metres: keep the drop under about 5%, which for 24 V is 1.2 V. With 0.5 mm² and 2 A that is a little over eight metres one way; go to 0.75 mm² or feed both ends and it roughly triples. Compute with your actual current, not the nameplate maximum.",
@@ -7980,7 +7980,7 @@
      "cs": "Stanovte limit ve voltech, ne v metrech: držte úbytek pod zhruba 5 %, což je u 24 V 1,2 V. Při 0,5 mm² a 2 A to je o málo víc než osm metrů jedním směrem; s 0,75 mm² nebo napájením z obou stran zhruba trojnásobek. Počítejte se skutečným proudem, ne s maximem z etikety.",
      "ro": "Pune o limită în volți, nu în metri: ține căderea sub cam 5 %, ce la 24 V înseamnă 1,2 V. Cu 0,5 mm² și 2 A asta e ceva peste opt metri pe o direcție; treci la 0,75 mm² sau alimentează la ambele capete și cam triplează. Calculează cu curentul tău real, nu cu maximul din plăcuță.",
      "he": "קבעו גבול בוולטים ולא במטרים: החזיקו את הנפילה מתחת ל־5%, שב־24V זה 1.2V. עם 0.5 מ״מ² ו־2A זה קצת יותר משמונה מטרים לכיוון; עברו ל־0.75 מ״מ² או הזינו משני הקצוות וזה בערך משולש. חשבו עם הזרם האמיתי שלכם, לא עם המקסימום הנקוב.",
-     "el": "Βάλτε μοντούλ με φαρδύ οπτικό στη γωνία, ή δύο μικρά υπό γωνία. Σε κουτί μεγάλου βάθους, ένα μοντούλ στο κέντρο της γωνίας με φαρδύ φακό καλύπτει και τις δύο πλευρές."
+     "el": "Βάλτε όριο σε βολτ, όχι σε μέτρα: κρατήστε την πτώση κάτω από περίπου 5%, που για 24 V είναι 1,2 V. Με 0,5 mm² και 2 A αυτό είναι λίγο πάνω από οκτώ μέτρα μονόδρομα· με 0,75 mm² ή τροφοδοσία από τις δύο άκρες περίπου τριπλασιάζεται. Υπολογίστε με το πραγματικό σας ρεύμα, όχι με το μέγιστο της πινακίδας."
     }
    },
    {
@@ -8008,7 +8008,7 @@
      "cs": "Můžu prostě trochu zvednout napětí zdroje?",
      "ro": "Pot ridica puțin tensiunea sursei?",
      "he": "אפשר פשוט להעלות קצת את מתח הספק?",
-     "el": "Η σκοτεινή ζώνη μπορεί να είναι στο ακρυλικό;"
+     "el": "Μπορώ απλώς να ανεβάσω λίγο την τάση του τροφοδοτικού;"
     },
     "a": {
      "en": "Only within the trim range and only if the near end is not already at the module’s maximum. Raising 12 V to 13 V brightens the far end but overdrives the first metre, which is where the electrolytic in the module and the phosphor age fastest. Feeding both ends or a thicker cable does the same job without pushing anything past its rating.",
@@ -8034,7 +8034,7 @@
      "cs": "Jen v rozsahu trimru a jen když blízký konec už není na maximu modulu. Zvednutí 12 V na 13 V zjasní konec, ale přebudí první metr, a tam elektrolyt v modulu i luminofor stárnou nejrychleji. Napájení z obou stran nebo silnější kabel udělá totéž, aniž by cokoli tlačilo přes jmenovitou hodnotu.",
      "ro": "Doar în intervalul de reglaj și doar dacă capătul apropiat nu este deja la maximul modulului. Ridicarea de la 12 V la 13 V luminează capătul îndepărtat, dar suprasolicită primul metru, exact acolo unde electroliticul din modul și luminoforul îmbătrânesc cel mai repede. Alimentarea la ambele capete sau un cablu mai gros fac aceeași treabă fără să împingă nimic peste nominal.",
      "he": "רק בתוך טווח הטרימר ורק אם הקצה הקרוב עוד לא נמצא במקסימום של המודול. העלאה מ־12V ל־13V מאירה את הקצה הרחוק אבל מעמסה יתר את המטר הראשון, ושם האלקטרוליטי במודול והזרחן מזדקנים הכי מהר. הזנה משני הקצוות או כבל עבה יותר עושים את אותה עבודה בלי לדחוף משהו מעל הדירוג.",
-     "el": "Ναι, αν το ακρυλικό έχει παχύτερη βαφή ή μεμβράνη σε εκείνη την περιοχή. Ελέγξτε με φακό από πίσω πριν κατηγορήσετε τη γεωμετρία."
+     "el": "Μόνο μέσα στο εύρος ρύθμισης και μόνο αν η κοντινή άκρη δεν είναι ήδη στο μέγιστο του μοντούλ. Το 12 V στα 13 V φωτίζει την απέναντι άκρη αλλά υπερφορτίζει το πρώτο μέτρο, όπου ο ηλεκτρολυτικός μέσα στο μοντούλ και ο φωσφόρος γερνούν γρηγορότερα. Η τροφοδοσία από τις δύο άκρες ή ένα παχύτερο καλώδιο κάνουν την ίδια δουλειά χωρίς να σπρώξουν τίποτα πάνω από τα όριά του."
     }
    }
   ]
@@ -12664,7 +12664,7 @@
    "cs": "Těsnění těsní stlačením, ne tmelem",
    "ro": "O etanșare lucrează prin compresie, nu prin etanșant",
    "he": "אטם אוטם בלחיצה, לא בחומר איטום",
-   "el": "Φλάντζα και στυπιοθλίπτης: τα δύο σημεία που αποφασίζουν το IP"
+   "el": "Η σφράγιση δουλεύει με συμπίεση, όχι με στεγανωτικό"
   },
   "standfirst": {
    "en": "The gasket material, the groove, the screw order and the cable entry decide whether a housing stays dry for five years. Silicone around the lid decides nothing.",
@@ -12690,7 +12690,7 @@
    "cs": "Materiál těsnění, drážka, pořadí šroubů a vstup kabelu rozhodují, zda kryt zůstane pět let suchý. Silikon kolem víka nerozhoduje o ničem.",
    "ro": "Materialul garniturii, canalul, ordinea șuruburilor și intrarea cablului decid dacă o carcasă rămâne uscată cinci ani. Siliconul din jurul capacului nu decide nimic.",
    "he": "חומר האטם, החריץ, סדר הברגים וכניסת הכבל קובעים אם מארז יישאר יבש חמש שנים. סיליקון סביב המכסה לא קובע דבר.",
-   "el": "Ένα μοντούλ με άριστο σώμα και κακή φλάντζα αποτυγχάνει όπως ένα φθηνό. Η στεγανότητα δεν είναι ιδιότητα του πλαστικού — είναι ιδιότητα των τριών ενώσεων."
+   "el": "Το υλικό της φλάντζας, το αυλάκι, η σειρά των βιδών και η είσοδος του καλωδίου κρίνουν αν ένα περίβλημα μείνει στεγνό πέντε χρόνια. Η σιλικόνη γύρω από το καπάκι δεν κρίνει τίποτα."
   },
   "sections": [
    {
@@ -12718,7 +12718,7 @@
      "cs": "Spoj je pružina, ne výplň mezery",
      "ro": "Îmbinarea este un arc, nu un umplutură",
      "he": "המפרק הוא קפיץ, לא מלית",
-     "el": "Η φλάντζα δεν είναι λάστιχο"
+     "el": "Ο αρμός είναι ελατήριο, όχι γέμισμα κενού"
     },
     "p": {
      "en": "A gasket only seals while it is being squeezed — roughly a quarter of its thickness is the usual rule — and it keeps sealing only while it can push back. That is why the groove depth, the shore hardness and the screw torque matter more than the brand. Tighten in a cross pattern in two passes, keep the gasket dry and clean during assembly, and never stretch it into the groove: a stretched gasket is thinner at the corners, and the corners are where the water goes first.",
@@ -12744,7 +12744,7 @@
      "cs": "Těsnění těsní, jen dokud je stlačené — zhruba čtvrtina jeho tloušťky je obvyklé pravidlo — a těsní dál, jen dokud umí tlačit zpět. Proto je hloubka drážky, tvrdost a utahovací moment důležitější než značka. Utahujte křížem ve dvou průchodech, držte těsnění při montáži suché a čisté a nikdy ho nevytahujte do drážky: natažené těsnění je v rozích tenčí a do rohů jde voda první.",
      "ro": "O garnitură etanșează doar cât timp este comprimată — cam un sfert din grosimea ei este regula obișnuită — și ține doar cât timp poate împinge înapoi. De aceea adâncimea canalului, duritatea Shore și cuplul șuruburilor contează mai mult decât marca. Strânge în cruce, în două treceri, ține garnitura uscată și curată la asamblare și nu o întinde niciodată în canal: o garnitură întinsă este mai subțire în colțuri, iar colțurile sunt unde intră apa prima.",
      "he": "אטם אוטם רק כל עוד הוא נדחס — בערך רבע מעוביו הוא הכלל המקובל — וממשיך לאטום רק כל עוד הוא יכול לדחוף חזרה. לכן עומק החריץ, קשיות הגומי ומומנט הבורג קובעים, ולא רוחב פס הסיליקון. אטם שיושב בחריץ רדוד נמחץ עד הסוף ולא נשאר לו לאן לחזור; אטם שנמחץ יותר מדי מאבד את הזיכרון שלו תוך קיץ או שניים ומתחיל לדלוף דווקא במקום שנראה מהודק.",
-     "el": "Η φλάντζα πρέπει να συμπιέζεται ελεγχόμενα, να αντέχει στη θερμότητα και να μη γερνά. Το EPDM είναι κατάλληλο για εξωτερικό και για θερμοκρασίες πινακίδας· το φθηνό καουτσούκ σκληραίνει και χάνει την επαναφορά του. Όταν η φλάντζα σκληρύνει, η βίδα που τη σφίγγει δεν σφραγίζει πια, ακόμα κι αν είναι σφιγμένη."
+     "el": "Μια φλάντζα σφραγίζει μόνο όσο συμπιέζεται — περίπου το ένα τέταρτο του πάχους της είναι ο συνηθισμένος κανόνας — και συνεχίζει να σφραγίζει μόνο όσο μπορεί να σπρώξει πίσω. Γι' αυτό το βάθος του αυλακιού, η σκληρότητα shore και η ροπή των βιδών μετρούν περισσότερο από τη μάρκα. Σφίξτε σε σταυρό με δύο περάσματα, κρατήστε τη φλάντζα στεγνή και καθαρή κατά τη συναρμολόγηση, και μην την τεντώνετε μέσα στο αυλάκι: μια τεντωμένη φλάντζα είναι λεπτότερη στις γωνίες, και στις γωνίες πάει πρώτο το νερό."
     }
    },
    {
@@ -12772,7 +12772,7 @@
      "cs": "Vybírejte gumu pro třetí rok, ne pro první",
      "ro": "Alege cauciucul pentru al treilea an, nu pentru primul",
      "he": "בוחרים את הגומי לשנה השלישית, לא לראשונה",
-     "el": "Η πίεση της βίδας"
+     "el": "Διαλέξτε το λάστιχο για τον τρίτο χρόνο, όχι για τον πρώτο"
     },
     "p": {
      "en": "Silicone keeps its flexibility from deep cold to hot housings and is the safe default on a sun-facing sign. EPDM resists UV, ozone and water well and costs less, but it swells with oils and some cleaning agents. Neoprene sits in between and is the choice where grease and solvents are around. Whatever the material, the number that decides the third year is compression set: how much thickness the rubber fails to recover after a summer of being squeezed. Ask for it, and prefer a gasket that is a closed loop, moulded to the corner, over four straight strips glued at the ends.",
@@ -12798,7 +12798,7 @@
      "cs": "Silikon drží pružnost od hlubokého chladu po horké kryty a je bezpečnou výchozí volbou na čele obráceném ke slunci. EPDM dobře odolává UV, ozonu a vodě a stojí méně, ale bobtná v olejích a některých čisticích prostředcích. Neopren leží mezi tím a volí se tam, kde jsou kolem maziva a rozpouštědla. Ať je materiál jakýkoli, o třetím roce rozhoduje trvalá deformace: kolik tloušťky guma po létě stlačení nevrátí. Vyžádejte si to číslo a dejte přednost těsnění z uzavřené smyčky, lisovanému do rohu, před čtyřmi rovnými pásy lepenými na koncích.",
      "ro": "Siliconul își ține elasticitatea de la frig adânc la carcase fierbinți și este alegerea sigură pe o reclamă însorită. EPDM rezistă bine la UV, ozon și apă și costă mai puțin, dar se umflă cu uleiuri și cu unii agenți de curățare. Neoprenul stă între ele și este alegerea unde sunt grăsimi și solvenți. Orice material ar fi, cifra care decide al treilea an este deformarea remanentă la compresie: câtă grosime nu mai revine după o vară de strâns. Cere-o și preferă o garnitură într-o buclă închisă, turnată în colț, în locul a patru benzi drepte lipite la capete.",
      "he": "סיליקון שומר על גמישותו מקור עמוק ועד מארזים חמים והוא ברירת המחדל הבטוחה לפנים שרואה שמש. EPDM עמיד היטב ב־UV, באוזון ובמים ועולה פחות, אבל מתנפח משמנים ומחומרי ניקוי מסוימים. ניאופרן יושב בין השניים וטוב לשמן ולמזג אוויר אבל מזדקן פחות טוב בחום גבוה. אף אחד מהם לא ישרוד שוטף לחץ ישירות על התפר; מה שמחזיק שם הוא התפר עצמו והמיקום.",
-     "el": "Πολύ λίγη πίεση αφήνει κενό· πολλή παραμορφώνει τη φλάντζα και τη σπάει. Το σωστό είναι ομοιόμορφη πίεση σε όλη την περίμετρο, με βίδες σε ίσες αποστάσεις και σφίξιμο σε στάδια, όπως σε φλάντζα σωλήνα. Σε μεγάλο κουτί, η μέση της πλευράς είναι το σημείο που ανοίγει πρώτο."
+     "el": "Η σιλικόνη κρατά την ελαστικότητά της από το βαθύ κρύο ως τα ζεστά περιβλήματα και είναι η ασφαλής προεπιλογή σε πινακίδα που βλέπει ήλιο. Το EPDM αντέχει καλά σε UV, όζον και νερό και κοστίζει λιγότερο, αλλά διογκώνεται με λάδια και μερικά καθαριστικά. Το νεοπρένιο κάθεται ανάμεσα και είναι η επιλογή όπου υπάρχει γράσο και διαλύτες. Ό,τι κι αν είναι το υλικό, το νούμερο που κρίνει τον τρίτο χρόνο είναι το compression set: πόσο πάχος δεν ανακτά το λάστιχο μετά από ένα καλοκαίρι συμπίεσης. Ζητήστε το, και προτιμήστε φλάντζα που είναι κλειστός βρόχος, χυτή στη γωνία, από τέσσερις ευθείες λωρίδες κολλημένες στις άκρες."
     }
    },
    {
@@ -12826,7 +12826,7 @@
      "cs": "Voda vchází vstupem kabelu, ne víkem",
      "ro": "Apa intră pe la intrarea cablului, nu pe la capac",
      "he": "המים נכנסים בכניסת הכבל, לא במכסה",
-     "el": "Ο στυπιοθλίπτης και το καλώδιο"
+     "el": "Το νερό μπαίνει από την είσοδο του καλωδίου, όχι από το καπάκι"
     },
     "p": {
      "en": "Most wet signs we are asked about have a dry lid and a wet gland. The gland's sealing insert is sized to a cable range: a cable below that range cannot be gripped, and no amount of tightening will fix it. Get the outer diameter right, tighten the nut to the maker's torque, leave a drip loop below the entry, keep the entry facing down, and blank unused entries with a certified plug — silicone in an unused hole is not a seal, it is a funnel with a delay.",
@@ -12852,7 +12852,7 @@
      "cs": "Většina mokrých reklam, na které se ptají, má suché víko a mokrou průchodku. Vložka průchodky je dimenzovaná na rozsah průměrů: kabel pod tím rozsahem se nedá uchopit a utahování to nespraví. Treste průměr, utáhněte matici na moment výrobce, nechte pod vstupem smyčku, držte vstup otočený dolů a nepoužité vstupy zaslepte certifikovanou zátkou — silikon v nepoužitém otvoru není těsnění, je to trychtýř se zpožděním.",
      "ro": "Majoritatea reclamelor umede despre care suntem întrebați au capacul uscat și glanda udă. Insertul de etanșare al glandei este dimensionat pe un interval de cablu: un cablu sub acel interval nu poate fi prins, iar nicio strângere nu rezolvă. Ia diametrul exterior corect, strânge piulița la cuplul producătorului, lasă o buclă de picurare sub intrare, ține intrarea orientată în jos și astupă intrările nefolosite cu un dop certificat — siliconul într-o gaură nefolosită nu este etanșare, este o pâlnie cu întârziere.",
      "he": "רוב השלטים הרטובים שמגיעים אלינו עם מכסה יבש וגלנד רטוב. תוסף האיטום של הגלנד מדורג לטווח קוטר: כבל דק מהטווח לא נתפס, והדקה חזקה יותר לא מתקנת את זה — היא רק מוחצת את התוסף. מדדו את הקוטר החיצוני האמיתי, בחרו גלנד שהטווח שלו מכיל אותו, והדקו לפי המומנט של היצרן. כבל שמתנדנד בתוך גלנד מהודק הוא נתיב מים איטי, לא מחובר.",
-     "el": "Ο στυπιοθλίπτης σφραγίζει στον μανδύα του καλωδίου, όχι στον αγωγό. Αν η διάμετρος του καλωδίου είναι μικρότερη από την περιοχή σύσφιξης, η σφράγιση δεν γίνεται. Και αν το καλώδιο τραβιέται, η σφράγιση χαλαρώνει. Γι’ αυτό χρειάζεται ανακούφιση έλξης και λούπα διαρροής πριν την είσοδο."
+     "el": "Οι περισσότερες βρεγμένες πινακίδες που μας ρωτούν έχουν στεγνό καπάκι και βρεγμένο στυπιοθλίπτη. Το ένθετο σφράγισης του στυπιοθλίπτη είναι διαστασιολογημένο για ένα εύρος καλωδίων: καλώδιο κάτω από αυτό το εύρος δεν πιάνεται, και κανένα σφίξιμο δεν το διορθώνει. Βάλτε σωστή εξωτερική διάμετρο, σφίξτε το παξιμάδι στη ροπή του κατασκευαστή, αφήστε θηλιά σταξίματος κάτω από την είσοδο, κρατήστε την είσοδο προς τα κάτω, και κλείστε τις άχρηστες εισόδους με πιστοποιημένο πώμα — σιλικόνη σε άχρηστη τρύπα δεν είναι σφράγισμα, είναι χωνί με καθυστέρηση."
     }
    },
    {
@@ -12880,7 +12880,7 @@
      "cs": "Utěsněte to, a pak to nechte dýchat",
      "ro": "Etanșează, apoi lasă-l să respire",
      "he": "אטמו, ואז תנו לו לנשום",
-     "el": "Η σειρά που μετρά"
+     "el": "Σφραγίστε το, και μετά αφήστε το να αναπνέει"
     },
     "p": {
      "en": "A fully sealed box still breathes through its own materials, and every warm-up pushes air out while every cool-down pulls moist air in past the weakest point. A membrane vent equalises that pressure slowly, keeps liquid water out, and cuts condensation sharply. Fit it where splash cannot reach, in shade if possible, membrane facing down, and not next to a drain hole — a vent beside a puddle is a wick. This is the one part that turns a sealed sign into a dry one.",
@@ -12906,7 +12906,7 @@
      "cs": "Dokonale utěsněná skříň pořád dýchá vlastními materiály a každé ohřátí vytlačí vzduch ven, každé ochlazení vtáhne vlhký vzduch nejslabším místem dovnitř. Membránový ventil ten tlak vyrovnává pomalu, kapalnou vodu drží venku a kondenzaci výrazně sráží. Umístěte ho tam, kam nedosáhne stříkající voda, pokud možno do stínu, membránou dolů, a ne vedle odtoku — ventil vedle louže je knot. To je ten jeden díl, který z utěsněné reklamy udělá suchou.",
      "ro": "O cutie complet etanșă tot respiră prin propriile materiale, iar fiecare încălzire împinge aer afară, în timp ce fiecare răcire trage aer umed înăuntru pe la punctul cel mai slab. O ventilație cu membrană egalizează acea presiune încet, ține apa lichidă afară și taie condensul puternic. Montează-o unde nu ajunge stropul, la umbră dacă se poate, cu membrana în jos, și nu lângă o gaură de scurgere — o ventilație lângă o baltă este un fitil. Aceasta este piesa care transformă o reclamă etanșă într-una uscată.",
      "he": "תיבה אטומה לגמרי בכל זאת נושמת דרך החומרים שלה, וכל התחממות דוחפת אוויר החוצה בעוד כל התקררות מושכת אוויר לח פנימה דרך הנקודה החלשה. אוורור ממברנה מאזן את הלחץ לאט, מחזיק מים נוזליים בחוץ ומשאיר את העיבוי בחוץ. הרכיבו אותו אנכית, עם הממברנה הצידה או כלפי מטה. המפרק והכניסה הם מה שנשאר לבדוק פעם בשנה.",
-     "el": "Πρώτα η φλάντζα του σώματος, μετά η είσοδος του καλωδίου, μετά η ένωση με το κάλυμμα. Κάθε ένωση ελέγχεται χωριστά· μια καλή ένωση δεν σώζει μια κακή. Και η δοκιμή γίνεται με το καλώδιο τοποθετημένο όπως θα είναι στο έργο, όχι με άδεια είσοδο."
+     "el": "Ένα πλήρως σφραγισμένο κουτί αναπνέει ακόμη μέσα από τα ίδια του τα υλικά, και κάθε ζέσταμα σπρώχνει αέρα έξω όσο κάθε κρύωμα τραβά υγρό αέρα μέσα από το πιο αδύναμο σημείο. Μια βαλβίδα μεμβράνης εξισορροπεί αυτή την πίεση αργά, κρατά έξω το υγρό νερό, και κόβει απότομα τη συμπύκνωση. Τοποθετήστε την εκεί που δεν φτάνει το πιτσίλισμα, στη σκιά αν γίνεται, με τη μεμβράνη προς τα κάτω, και όχι δίπλα σε αποστράγγιση — βαλβίδα δίπλα σε λακκούβα γίνεται φιτίλι. Αυτό είναι το ένα εξάρτημα που κάνει μια σφραγισμένη πινακίδα στεγνή."
     }
    }
   ],
@@ -13066,7 +13066,7 @@
      "cs": "Nemůžu to prostě zalít silikonem kolem víka?",
      "ro": "Pot pune pur și simplu silicon în jurul capacului?",
      "he": "האם סיליקון על המכסה עוזר?",
-     "el": "Μπορώ να χρησιμοποιήσω σιλικόνη αντί φλάντζας;"
+     "el": "Μπορώ απλώς να βάλω σιλικόνη γύρω από το καπάκι;"
     },
     "a": {
      "en": "It hides the problem for one season. Sealant bonds to the surfaces, not to the compression, so the joint stops moving with the housing and cracks at the corners when the box heats and cools. It also makes the next service a scraping job. A gasket and the right torque are cheaper over five years.",
@@ -13092,7 +13092,7 @@
      "cs": "Schová problém na jednu sezónu. Tmel se váže na povrchy, ne na stlačení, takže spoj přestane s krytem pohybovat a v rozích popraská, když se skříň ohřívá a chladne. A další servis je škrabání. Těsnění a správný moment jsou za pět let levnější.",
      "ro": "Ascunde problema pentru un sezon. Etanșantul se leagă de suprafețe, nu de compresie, așa că îmbinarea nu mai mișcă odată cu carcasa și crapă în colțuri când cutia se încălzește și se răcește. Face și următorul service o operație de răzuit. O garnitură și cuplul corect costă mai puțin pe cinci ani.",
      "he": "רק כמעט כלום, ולפעמים מזיק — הוא לוכד מים ולא מאפשר ניקוז. אטם שנדחס נכון עושה את העבודה; שכבת סיליקון מעליו היא הודאה שהאטם לא נדחס.",
-     "el": "Όχι σε επισκευάσιμο προϊόν. Η σιλικόνη σφραγίζει μία φορά και μετά απαιτεί ξύσιμο, που χαλάει την επιφάνεια. Η φλάντζα είναι αφαιρούμενη και επαναχρησιμοποιήσιμη."
+     "el": "Κρύβει το πρόβλημα για μία σεζόν. Το στεγανωτικό κολλά στις επιφάνειες, όχι στη συμπίεση, άρα ο αρμός σταματά να κινείται με το περίβλημα και ραγίζει στις γωνίες όταν το κουτί ζεσταίνεται και κρυώνει. Κάνει επίσης το επόμενο service δουλειά με ξύστρα. Μια φλάντζα και η σωστή ροπή είναι φθηνότερες σε πέντε χρόνια."
     }
    },
    {
@@ -13120,7 +13120,7 @@
      "cs": "Těsní větší průchodka lépe?",
      "ro": "O glandă mai mare etanșează mai bine?",
      "he": "מה המומנט הנכון לבורג?",
-     "el": "Πόσο σφίγγω τη βίδα;"
+     "el": "Σφραγίζει καλύτερα ένας μεγαλύτερος στυπιοθλίπτης;"
     },
     "a": {
      "en": "No. The gland must match the cable's outer diameter within its stated range. Oversized, the insert cannot grip and water passes along the sheath; undersized, the cable will not enter and someone will force it. Both end in the same wet box.",
@@ -13146,7 +13146,7 @@
      "cs": "Ne. Průchodka musí odpovídat vnějšímu průměru kabelu ve svém uvedeném rozsahu. Předimenzovaná vložka kabel neuchopí a voda projde podél pláště; poddimenzovaná kabel nepustí dovnitř a někdo ho tam natlačí. Obojí končí stejně mokrou skříní.",
      "ro": "Nu. Glanda trebuie să se potrivească diametrului exterior al cablului în intervalul ei declarat. Supradimensionată, insertul nu poate prinde și apa trece pe lângă manta; subdimensionată, cablul nu intră și cineva îl va forța. Ambele se termină în aceeași cutie udă.",
      "he": "המומנט שהיצרן מציין לאטם ולחריץ הזה, בדרך כלל בסדר 0.5–0.9 ניוטון־מטר לברגי M4 בפלסטיק. הדקו בסדר נגדי, באמצע ובקצוות, ובשני מעברים — בורג אחד מהודק עד הסוף בזמן שהאחרים רופפים מפיל את הלחיצה בצד השני.",
-     "el": "Μέχρι η φλάντζα να συμπιεστεί ομοιόμορφα, όχι μέχρι να σταματήσει. Με ροπόμετρο, αν ο κατασκευαστής δίνει τιμή· αλλιώς, σε στάδια και με οπτικό έλεγχο της γραμμής."
+     "el": "Όχι. Ο στυπιοθλίπτης πρέπει να ταιριάζει στην εξωτερική διάμετρο του καλωδίου μέσα στο δηλωμένο εύρος του. Μεγαλύτερος, το ένθετο δεν πιάνει και το νερό περνά κατά μήκος του μανδύα· μικρότερος, το καλώδιο δεν μπαίνει και κάποιος θα το σπρώξει. Και τα δύο καταλήγουν στο ίδιο βρεγμένο κουτί."
     }
    },
    {
@@ -13174,7 +13174,7 @@
      "cs": "Proč se čelo v létě vyboulí?",
      "ro": "De ce se bombează lentila afară vara?",
      "he": "אפשר להחליף אטם באטם גנרי?",
-     "el": "Τι κάνω αν το καλώδιο είναι λεπτότερο;"
+     "el": "Γιατί το φύλλο κυρτώνει προς τα έξω το καλοκαίρι;"
     },
     "a": {
      "en": "The air inside expands with heat and a sealed box has nowhere to put it, so the face takes the strain. A vent solves it at the source and also stops the reverse effect at night, when the cooling box pulls moist air in through the weakest joint.",
@@ -13200,7 +13200,7 @@
      "cs": "Vzduch uvnitř se teplem roztahuje a utěsněná skříň ho nemá kam dát, takže napětí vezme čelo. Ventil to řeší u zdroje a zároveň zastaví opačný jev v noci, kdy chladnoucí skříň táhne vlhký vzduch nejslabším spojem.",
      "ro": "Aerul din interior se dilată cu căldura, iar o cutie etanșă nu are unde să îl pună, așa că fața ia efortul. O ventilație rezolvă la sursă și oprește și efectul invers noaptea, când cutia care se răcește trage aer umed prin cea mai slabă îmbinare.",
      "he": "אם החתך והקשיות מתאימים לחריץ, כן. אם הוא עבה מדי, המכסה לא ייסגר עד הסוף; אם דק מדי, הוא לא יידחס. החתך, הקשיות והעומק הם שלושה מספרים שחייבים לבוא יחד — גומי „דומה” הוא לא מפרט.",
-     "el": "Χρησιμοποιήστε ένθετο ή στυπιοθλίπτη με μικρότερη περιοχή σύσφιξης. Μην προσθέτετε ταινία για πάχος — είναι προσωρινή λύση που αποτυγχάνει με τη θερμότητα."
+     "el": "Ο αέρας μέσα διαστέλλεται με τη θερμότητα και ένα σφραγισμένο κουτί δεν έχει πού να τον βάλει, άρα η όψη παίρνει την τάση. Μια βαλβίδα το λύνει στην πηγή και σταματά και το αντίστροφο τη νύχτα, όταν το κουτί κρυώνει και τραβά υγρό αέρα από τον πιο αδύναμο αρμό."
     }
    }
   ]
