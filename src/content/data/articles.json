@@ -10368,7 +10368,7 @@
    "cs": "Proč zdroj 300 W není 300 W uvnitř reklamy",
    "ro": "De ce o sursă de 300 W nu este 300 W în interiorul unei reclame",
    "he": "למה ספק 300W הוא לא 300W בתוך שלט",
-   "el": "Απομείωση οδηγού: γιατί τα 100 W δεν είναι 100 W μέσα σε κουτί"
+   "el": "Γιατί ένα τροφοδοτικό 300 W δεν είναι 300 W μέσα σε μια πινακίδα"
   },
   "standfirst": {
    "en": "The rating has a temperature and a mounting condition attached. Take both away and the usable number is about two thirds of the label.",
@@ -10394,7 +10394,7 @@
    "cs": "Jmenovitá hodnota má u sebe teplotu a způsob montáže. Odeberte obojí a použitelné číslo je zhruba dvě třetiny etikety.",
    "ro": "Nominalul are atașată o temperatură și o condiție de montaj. Ia-le pe amândouă și cifra utilizabilă este cam două treimi din etichetă.",
    "he": "לדירוג יש טמפרטורה ותנאי התקנה. הסירו את שניהם והמספר השמיש הוא כשני שלישים מהתווית.",
-   "el": "Κάθε τροφοδοτικό έχει καμπύλη απομείωσης: πάνω από μια θερμοκρασία, η ισχύς εξόδου πέφτει. Αγνοήστε την και το προϊόν δουλεύει έξω από την προδιαγραφή από την πρώτη μέρα."
+   "el": "Η ονομαστική τιμή έχει θερμοκρασία και τρόπο στήριξης προσαρτημένα. Αν αφαιρέσετε και τα δύο, το χρησιμοποιήσιμο νούμερο είναι περίπου τα δύο τρίτα της ετικέτας."
   },
   "sections": [
    {
@@ -10422,7 +10422,7 @@
      "cs": "Etiketa předpokládá okolí, a to není to ve skříni",
      "ro": "Eticheta presupune un ambient, și nu cel din casetă",
      "he": "התווית מניחה טמפרטורת סביבה, וזו לא זאת שבתיבה",
-     "el": "Τι λέει η καμπύλη"
+     "el": "Η ετικέτα υποθέτει ένα περιβάλλον, και δεν είναι αυτό του κουτιού"
     },
     "p": {
      "en": "Most constant-voltage supplies are rated at 40 °C ambient and derate to 60 °C, where the output is often half. That ambient is the air around the supply, not the weather outside. Inside a closed sign the air sits roughly 15–20 °C above the outside on a summer afternoon, so a 40 °C day means 55–60 °C at the driver — already at the bottom of its curve.",
@@ -10448,7 +10448,7 @@
      "cs": "Většina zdrojů s konstantním napětím je jmenovitá při okolí 40 °C a nad ním se snižuje, při 60 °C často na polovinu. To okolí je vzduch kolem zdroje, ne počasí venku. V uzavřené reklamě sedí vzduch letního odpoledne zhruba 15–20 °C nad venkovní teplotou, takže den s 40 °C znamená u zdroje 55–60 °C — už na dně jeho křivky.",
      "ro": "Majoritatea surselor în tensiune constantă sunt cotate la 40 °C ambient și deratează spre 60 °C, unde ieșirea este adesea jumătate. Ambientul acela este aerul din jurul sursei, nu vremea de afară. Într-o reclamă închisă, aerul stă cam cu 15–20 °C peste exterior într-o după-amiază de vară, așa că o zi de 40 °C înseamnă 55–60 °C la sursă — deja în partea de jos a curbei.",
      "he": "רוב ספקי המתח הקבוע מדורגים ב־40°C סביבה ומפחיתים עד 60°C, שם היציאה היא לעיתים חצי. טמפרטורת הסביבה הזו היא האוויר סביב הספק, לא מזג האוויר בחוץ. בתוך שלט סגור האוויר יושב בערך 15–20°C מעל החוץ אחר צהריים בקיץ, כך שיום של 40°C פירושו 55–60°C אצל הספק — כבר בתחתית העקומה שלו.",
-     "el": "Το φύλλο δεδομένων δίνει μέγιστη ισχύ σε θερμοκρασία περιβάλλοντος, και μετά μια κλίση. Συνήθως από τους 40 ή 50 °C και πάνω, η επιτρεπόμενη ισχύς μειώνεται. Μέσα σε κλειστό κουτί, η θερμοκρασία περιβάλλοντος του οδηγού δεν είναι η εξωτερική — είναι 10 έως 20 °C υψηλότερη."
+     "el": "Τα περισσότερα τροφοδοτικά σταθερής τάσης δίνονται στα 40 °C περιβάλλοντος και κάνουν derating ως τους 60 °C, όπου η έξοδος είναι συχνά η μισή. Αυτό το περιβάλλον είναι ο αέρας γύρω από το τροφοδοτικό, όχι ο καιρός έξω. Μέσα σε κλειστή πινακίδα ο αέρας κάθεται περίπου 15–20 °C πάνω από το εξωτερικό ένα καλοκαιρινό απόγευμα, άρα μια μέρα 40 °C σημαίνει 55–60 °C στο τροφοδοτικό — ήδη στο κάτω άκρο της καμπύλης του."
     }
    },
    {
@@ -10476,7 +10476,7 @@
      "cs": "Utěsněná skříň vezme třetinu, než se zátěž vůbec počítá",
      "ro": "O casetă etanșă ia cam o treime înainte să numeri sarcina",
      "he": "תיבה אטומה מורידה כשליש לפני שסופרים את העומס",
-     "el": "Το διπλό λάθος"
+     "el": "Ένα σφραγισμένο κουτί παίρνει περίπου το ένα τρίτο πριν μετρηθεί το φορτίο"
     },
     "p": {
      "en": "Two working factors keep the arithmetic honest: about 0.8 of the label for a supply in open air, about 0.65 in a sealed enclosure. A 300 W unit therefore gives roughly 240 W open and 195 W sealed. At 0.72 W per module that is 333 modules open and 270 sealed — before any margin for ageing and for the cold-start surge.",
@@ -10502,7 +10502,7 @@
      "cs": "Aritmetiku drží poctivou dva pracovní faktory: zhruba 0,8 z etikety pro zdroj na volném vzduchu a 0,65 v uzavřeném krytu. Jednotka 300 W tedy dá kolem 240 W volně a 195 W uzavřená. Při 0,72 W na modul to je 333 modulů volně a 270 uzavřená — a to před jakoukoli rezervou na stárnutí a na náběh.",
      "ro": "Doi factori de lucru țin aritmetica onestă: cam 0,8 din etichetă pentru o sursă în aer liber, cam 0,65 într-o carcasă etanșă. O unitate de 300 W dă deci aproximativ 240 W în aer liber și 195 W etanș. La 0,72 W pe modul, asta înseamnă 333 de module în aer liber și 270 etanș — înainte de orice marjă pentru îmbătrânire și pentru vârful de pornire la rece.",
      "he": "שני מקדמי עבודה שומרים על החשבון הגון: כ־0.8 מהתווית לספק באוויר פתוח, כ־0.65 במארז אטום. יחידת 300W נותנת אפוא כ־240W פתוח ו־195W אטום. ב־0.72W למודול זה 333 מודולים פתוח ו־270 אטום — לפני כל מרווח להזדקנות ולזרם ההתנעה.",
-     "el": "Πολλές εγκαταστάσεις παίρνουν τη μέγιστη ισχύ στην καλύτερη θερμοκρασία και την τοποθετούν σε κλειστό κουτί στον ήλιο. Το αποτέλεσμα είναι ένα τροφοδοτικό που δουλεύει στο 100% της ονομαστικής του σε θερμοκρασία όπου επιτρέπεται το 60%. Η ζωή του μετριέται σε μήνες."
+     "el": "Δύο πρακτικοί συντελεστές κρατούν την αριθμητική έντιμη: περίπου 0,8 της ετικέτας για τροφοδοτικό σε ανοιχτό αέρα, περίπου 0,65 μέσα σε σφραγισμένο περίβλημα. Μια μονάδα 300 W δίνει επομένως περίπου 240 W ανοιχτά και 195 W σφραγισμένα. Στα 0,72 W ανά μοντούλ αυτό είναι 333 μοντούλ ανοιχτά και 270 σφραγισμένα — πριν από οποιοδήποτε περιθώριο για γήρανση και για το ρεύμα εκκίνησης."
     }
    },
    {
@@ -10530,7 +10530,7 @@
      "cs": "Teplo stárne zdroj pomalu, pak naráz",
      "ro": "Căldura îmbătrânește sursa încet, apoi dintr-o dată",
      "he": "החום מזקין את הספק לאט, ואז בבת אחת",
-     "el": "Πώς υπολογίζετε"
+     "el": "Η θερμότητα γερνά το τροφοδοτικό αργά, και μετά όλο μαζί"
     },
     "p": {
      "en": "The parts that fail first are the electrolytic capacitors, and their ageing roughly doubles for every 10 °C. A supply quoted at 30,000–50,000 hours means hours at a stated case temperature — without that case temperature the number says nothing. Run it at the bottom of its derating curve and the same unit can lose half its expected life before the first module fails.",
@@ -10556,7 +10556,7 @@
      "cs": "První odcházejí elektrolytické kondenzátory a jejich stárnutí se zhruba zdvojnásobí na každých 10 °C. Zdroj deklarovaný na 30 000–50 000 hodin znamená hodiny při uvedené teplotě pouzdra — bez ní to číslo neříká nic. Provozujte ho na dně odlehčovací křivky a stejná jednotka může ztratit polovinu očekávané životnosti dřív, než odejde první modul.",
      "ro": "Piesele care cedează primele sunt condensatoarele electrolitice, iar îmbătrânirea lor cam se dublează la fiecare 10 °C. O sursă cotată la 30 000–50 000 de ore înseamnă ore la o temperatură declarată a carcasei — fără acea temperatură, cifra nu spune nimic. Ținută în partea de jos a curbei de derating, aceeași unitate poate pierde jumătate din viața estimată înainte să cedeze primul modul.",
      "he": "החלקים שנכשלים ראשונים הם הקבלים האלקטרוליטיים, והזדקנותם מוכפלת בערך בכל 10°C. ספק שמצוין ב־30,000–50,000 שעות פירושו שעות בטמפרטורת מארז מוצהרת — בלי אותה טמפרטורה המספר לא אומר דבר. הפעילו אותו בתחתית עקומת ההפחתה ואותה יחידה יכולה לאבד חצי מאורך החיים הצפוי לפני שהמודול הראשון נכשל.",
-     "el": "Πρώτα η θερμοκρασία μέσα στο κουτί, με μέτρηση ή με εκτίμηση. Μετά η επιτρεπόμενη ισχύς από την καμπύλη σε αυτή τη θερμοκρασία. Μετά το φορτίο με περιθώριο. Αν το φορτίο ξεπερνά το 80% της επιτρεπόμενης, αλλάξτε μέγεθος ή αερίστε το κουτί."
+     "el": "Τα μέρη που πέφτουν πρώτα είναι οι ηλεκτρολυτικοί πυκνωτές, και η γήρανσή τους περίπου διπλασιάζεται για κάθε 10 °C. Ένα τροφοδοτικό που δηλώνει 30.000–50.000 ώρες εννοεί ώρες σε δηλωμένη θερμοκρασία σώματος — χωρίς εκείνη τη θερμοκρασία το νούμερο δεν λέει τίποτα. Δουλέψτε το στο κάτω άκρο της καμπύλης derating και η ίδια μονάδα μπορεί να χάσει τη μισή αναμενόμενη ζωή της πριν πέσει το πρώτο μοντούλ."
     }
    },
    {
@@ -10584,7 +10584,7 @@
      "cs": "Rezerva, která udrží nabídku mimo potíže",
      "ro": "Marja care ține o ofertă departe de necazuri",
      "he": "המרווח ששומר על הצעת מחיר מצרות",
-     "el": "Η λύση της αερίωσης"
+     "el": "Το περιθώριο που κρατά μια προσφορά έξω από μπελάδες"
     },
     "p": {
      "en": "Keep the load at 50–70% of the derated capacity, not of the label. Mount the supply vertically with 50 mm of clear air above and below, keep it out of the hottest corner of the box if the drawing allows, and never put two supplies face to face. If the load lands above 70% of derated capacity, go up a size: the price difference is smaller than one service trip.",
@@ -10610,7 +10610,7 @@
      "cs": "Držte zátěž na 50–70 % odlehčené kapacity, ne etikety. Montujte zdroj svisle s 50 mm volného vzduchu nad i pod, držte ho mimo nejteplejší roh skříně, pokud to výkres dovolí, a nikdy nedávejte dva zdroje proti sobě. Padne-li zátěž nad 70 % odlehčené kapacity, jděte o stupeň výš: rozdíl v ceně je menší než jeden servisní výjezd.",
      "ro": "Ține sarcina la 50–70 % din capacitatea deratată, nu din etichetă. Montează sursa vertical, cu 50 mm de aer liber deasupra și dedesubt, ține-o departe de colțul cel mai cald al casetei dacă desenul permite și nu pune niciodată două surse față în față. Dacă sarcina ajunge peste 70 % din capacitatea deratată, urcă o mărime: diferența de preț este mai mică decât o deplasare de service.",
      "he": "החזיקו את העומס ב־50–70% מהקיבולת המופחתת, לא מהתווית. הרכיבו את הספק אנכית עם 50 מ״מ אוויר פנוי מעל ומתחת, הרחיקו אותו מהפינה החמה ביותר אם השרטוט מאפשר, ואף פעם אל תצמידו שני ספקים פנים אל פנים. אם העומס נוחת מעל 70% מהקיבולת המופחתת, עלו מידה: הפרש המחיר קטן מביקור שירות אחד.",
-     "el": "Ένα κουτί με αεραγωγούς και φίλτρο μπορεί να μειώσει τη θερμοκρασία αρκετά ώστε να επιτραπεί μεγαλύτερο φορτίο. Αλλά η αερίωση φέρνει σκόνη και υγρασία, που είναι δικά τους προβλήματα. Σε εξωτερική πινακίδα, συχνά είναι φθηνότερο να αγοράσετε μεγαλύτερο τροφοδοτικό παρά να αερίσετε."
+     "el": "Κρατήστε το φορτίο στο 50–70% της ικανότητας μετά το derating, όχι της ετικέτας. Στηρίξτε το τροφοδοτικό κάθετα με 50 mm καθαρό αέρα πάνω και κάτω, κρατήστε το έξω από την πιο ζεστή γωνία του κουτιού αν το σχέδιο το επιτρέπει, και μη βάζετε ποτέ δύο τροφοδοτικά πρόσωπο με πρόσωπο. Αν το φορτίο πέσει πάνω από το 70% της διορθωμένης ικανότητας, ανεβείτε ένα μέγεθος: η διαφορά τιμής είναι μικρότερη από μία επίσκεψη service."
     }
    }
   ],
@@ -10770,7 +10770,7 @@
      "cs": "Můžu zdroj 100 W provozovat na 100 W?",
      "ro": "Pot ține o sursă de 100 W la 100 W?",
      "he": "אפשר להריץ ספק 100W ב־100W?",
-     "el": "Μπορώ να βάλω ανεμιστήρα;"
+     "el": "Μπορώ να δουλέψω τροφοδοτικό 100 W στα 100 W;"
     },
     "a": {
      "en": "Only in the conditions the datasheet names: stated ambient, open mounting, and usually not continuously. In a sealed sign the honest ceiling is about 65 W. The label is a limit, not a working point.",
@@ -10796,7 +10796,7 @@
      "cs": "Jen v podmínkách, které uvádí datový list: dané okolí, volná montáž a obvykle ne trvale. V utěsněné reklamě je poctivý strop kolem 65 W. Etiketa je limit, ne pracovní bod.",
      "ro": "Doar în condițiile pe care le numește fișa: ambient declarat, montaj în aer liber și de obicei nu continuu. Într-o reclamă etanșă, plafonul onest este cam 65 W. Eticheta este o limită, nu un punct de lucru.",
      "he": "רק בתנאים שהגיליון מציין: סביבה מוצהרת, התקנה פתוחה, ובדרך כלל לא ברציפות. בשלט אטום התקרה ההגונה היא כ־65W. התווית היא גבול, לא נקודת עבודה.",
-     "el": "Μπορείτε, αλλά ο ανεμιστήρας είναι κινούμενο μέρος που αποτυγχάνει και τραβά σκόνη. Σε κρίσιμη εγκατάσταση, προτιμήστε μεγαλύτερο τροφοδοτικό χωρίς ανεμιστήρα."
+     "el": "Μόνο στις συνθήκες που ονομάζει το datasheet: δηλωμένο περιβάλλον, ανοιχτή στήριξη, και συνήθως όχι συνεχώς. Σε σφραγισμένη πινακίδα το έντιμο όριο είναι περίπου 65 W. Η ετικέτα είναι όριο, όχι σημείο εργασίας."
     }
    },
    {
@@ -10824,7 +10824,7 @@
      "cs": "Vyřeší to ventilátor?",
      "ro": "Un ventilator rezolvă?",
      "he": "האם מאוורר פותר את זה?",
-     "el": "Η απομείωση ισχύει και για τα 24 V;"
+     "el": "Λύνει το πρόβλημα ένας ανεμιστήρας;"
     },
     "a": {
      "en": "It buys back most of the derating, and adds a part that fails in dusty air and a hole in a box that was sealed. In outdoor signage the fan usually loses: its bearing goes before the capacitors would have. Better to size up and keep the enclosure closed.",
@@ -10850,7 +10850,7 @@
      "cs": "Většinu odlehčení vrátí a přidá díl, který v prašném vzduchu odejde, a díru ve skříni, která byla utěsněná. Ve venkovní reklamě ventilátor obvykle prohrává: jeho ložisko odejde dřív, než by odešly kondenzátory. Lepší je jít o stupeň výš a kryt nechat zavřený.",
      "ro": "Recuperează cea mai mare parte din derating și adaugă o piesă care cedează în aer prăfuit și o gaură într-o casetă care era etanșă. În reclama exterioară ventilatorul pierde de obicei: rulmentul lui cedează înaintea condensatoarelor. Mai bine urcă o mărime și ține carcasa închisă.",
      "he": "הוא מחזיר את רוב ההפחתה, ומוסיף חלק שנכשל באוויר מאובק וחור בתיבה שהייתה אטומה. בשילוט חוץ המאוורר בדרך כלל מפסיד: המיסב שלו הולך לפני שהקבלים היו הולכים. עדיף לעלות מידה ולהשאיר את המארז סגור.",
-     "el": "Ναι, η καμπύλη είναι ανεξάρτητη από την τάση εξόδου· εξαρτάται από την κατασκευή και την ψύξη. Διαβάστε την για το συγκεκριμένο μοντέλο."
+     "el": "Επιστρέφει το μεγαλύτερο μέρος του derating, και προσθέτει ένα εξάρτημα που χαλά σε σκονισμένο αέρα και μια τρύπα σε κουτί που ήταν σφραγισμένο. Σε εξωτερική σήμανση ο ανεμιστήρας συνήθως χάνει: το ρουλεμάν του φεύγει πριν θα έφευγαν οι πυκνωτές. Καλύτερα ανεβείτε μέγεθος και κρατήστε το περίβλημα κλειστό."
     }
    },
    {
@@ -10878,7 +10878,7 @@
      "cs": "Odlehčuje se 24 V méně než 12 V?",
      "ro": "Deratează 24 V mai puțin decât 12 V?",
      "he": "האם 24V מפחית פחות מ־12V?",
-     "el": "Πόσο περιθώριο να αφήσω;"
+     "el": "Το 24 V κάνει λιγότερο derating από το 12 V;"
     },
     "a": {
      "en": "The thermal derating is the same. What changes is the current: half the amps for the same watts, so thinner cable, less drop and less heat in the wiring. That is why 24 V runs further on the same copper.",
@@ -10904,7 +10904,7 @@
      "cs": "Tepelné odlehčení je stejné. Mění se proud: polovina ampérů při stejném příkonu, tedy tenčí kabel, menší úbytek a méně tepla v rozvodu. Proto 24 V dojde po stejné mědi dál.",
      "ro": "Deratingul termic este același. Ce se schimbă este curentul: jumătate din amperi la aceeași putere, deci cablu mai subțire, mai puțină cădere și mai puțină căldură în cablaj. De aceea 24 V ajunge mai departe pe același cupru.",
      "he": "ההפחתה התרמית זהה. מה שמשתנה הוא הזרם: חצי אמפר לאותם וואטים, כלומר כבל דק יותר, פחות נפילה ופחות חום בחיווט. זו הסיבה ש־24V מגיע רחוק יותר על אותה נחושת.",
-     "el": "Στο 80% της επιτρεπόμενης ισχύος στη θερμοκρασία λειτουργίας. Σε σφραγισμένο κουτί και θερμό κλίμα, στο 60–65%. Το περιθώριο είναι φθηνότερο από την αντικατάσταση."
+     "el": "Το θερμικό derating είναι το ίδιο. Αυτό που αλλάζει είναι το ρεύμα: μισά αμπέρ για τα ίδια watt, άρα λεπτότερο καλώδιο, λιγότερη πτώση και λιγότερη θερμότητα στην καλωδίωση. Γι' αυτό το 24 V φτάνει πιο μακριά με τον ίδιο χαλκό."
     }
    }
   ]
@@ -10942,7 +10942,7 @@
    "cs": "Difuzor je druhý výrobek, ne tabule",
    "ro": "Difuzorul este un al doilea produs, nu o foaie",
    "he": "המפזר הוא מוצר שני, לא יריעה",
-   "el": "Ποιότητα ακρυλικού: η διαφορά φαίνεται στον τρίτο χρόνο"
+   "el": "Ο διαχύτης είναι δεύτερο προϊόν, όχι ένα φύλλο"
   },
   "standfirst": {
    "en": "Acrylic or polystyrene, cast or extruded, 3 mm or 5 mm — three choices that decide transmission, haze and how long the face stays white.",
@@ -10968,7 +10968,7 @@
    "cs": "Akrylát, nebo polystyren, lité, nebo extrudované, 3 mm, nebo 5 mm — tři volby, které rozhodují o propustnosti, zákalu a o tom, jak dlouho čelo zůstane bílé.",
    "ro": "Acrilat sau polistiren, turnat sau extrudat, 3 mm sau 5 mm — trei alegeri care decid transmisia, ceața și cât rămâne fața albă.",
    "he": "אקריליק או פוליסטירן, יצוק או extruded, 3 או 5 מ״מ — שלוש בחירות שקובעות העברה, ערפול וכמה זמן הפנים נשאר לבן.",
-   "el": "Δύο πινακίδες με το ίδιο φως και διαφορετικό ακρυλικό δείχνουν ίδιες τον πρώτο χρόνο. Μετά, η μία κιτρινίζει και η άλλη όχι — και το φως δεν φταίει."
+   "el": "Ακρυλικό ή πολυστυρένιο, cast ή εξηλασμένο, 3 mm ή 5 mm — τρεις επιλογές που κρίνουν διαπερατότητα, θολούρα και πόσο καιρό μένει λευκή η όψη."
   },
   "sections": [
    {
@@ -10996,7 +10996,7 @@
      "cs": "Světlo nastavuje dřív než modul",
      "ro": "El fixează lumina înainte de modul",
      "he": "הוא קובע את האור לפני המודול",
-     "el": "Τι είναι το ακρυλικό στην πινακίδα"
+     "el": "Ορίζει το φως πριν το μοντούλ"
     },
     "p": {
      "en": "The face is where the customer looks, and every property they judge it by — evenness, whiteness, how well the modules hide, how wide the viewing cone feels — is set by the sheet, not by the LED. A good module behind a cheap diffuser reads as a cheap sign. Put the diffuser into the quotation as a specified part with a grade and a thickness, not as 'white acrylic'.",
@@ -11022,7 +11022,7 @@
      "cs": "Čelo je místo, kam se zákazník dívá, a všechny vlastnosti, podle kterých ho soudí — rovnoměrnost, bělost, jak dobře se moduly skryjí, jak široký úhel pohledu — určuje tabule, ne LED. Dobrý modul za levným difuzorem čte jako levná reklama. Dejte difuzor do nabídky jako specifikovaný díl s jakostí a tloušťkou, ne jako „bílý akrylát“.",
      "ro": "Fața este locul în care se uită clientul, iar fiecare proprietate după care o judecă — uniformitate, alb, cât de bine se ascund modulele, cât de larg se simte conul de vizualizare — este dată de foaie, nu de LED. Un modul bun în spatele unui difuzor ieftin se citește ca o reclamă ieftină. Pune difuzorul în ofertă ca piesă specificată, cu un grad și o grosime, nu ca „acrilat alb“.",
      "he": "הפנים הוא המקום שהלקוח מסתכל בו, וכל תכונה שהוא שופט לפיה — אחידות, לבנות, כמה טוב המודולים מוסתרים, כמה רחב מרגיש חרוט הצפייה — נקבעת ביריעה ולא ב־LED. מודול טוב מאחורי מפזר זול נראה כשלט זול. הכניסו את המפזר להצעה כפריט מפורט עם דרגה ועובי, ולא כ„אקריליק לבן”.",
-     "el": "Είναι η επιφάνεια που διαχέει το φως και δέχεται το βλέμμα. Η ποιότητά του κρίνεται από τρία πράγματα: τη διαπερατότητα, την αντοχή στην υπεριώδη ακτινοβολία και τη σταθερότητα στο χρώμα με τον χρόνο. Το φθηνό ακρυλικό μπορεί να είναι καλό στα δύο πρώτα και κακό στο τρίτο."
+     "el": "Η όψη είναι εκεί που κοιτά ο πελάτης, και κάθε ιδιότητα με την οποία την κρίνει — ομοιομορφία, λευκότητα, πόσο κρύβονται τα μοντούλ, πόσο φαρδύς δείχνει ο κώνος θέασης — ορίζεται από το φύλλο, όχι από το LED. Ένα καλό μοντούλ πίσω από φθηνό διαχύτη διαβάζεται ως φθηνή πινακίδα. Βάλτε τον διαχύτη στην προσφορά ως προσδιορισμένο εξάρτημα με ποιότητα και πάχος, όχι ως «λευκό ακρυλικό»."
     }
    },
    {
@@ -11050,7 +11050,7 @@
      "cs": "Akrylát, nebo polystyren, a lité, nebo extrudované",
      "ro": "Acrilat sau polistiren, turnat sau extrudat",
      "he": "אקריליק או פוליסטירן, ויצוק או extruded",
-     "el": "Το κιτρίνισμα"
+     "el": "Ακρυλικό ή πολυστυρένιο, και cast ή εξηλασμένο"
     },
     "p": {
      "en": "Polystyrene is cheaper and, in an outdoor face, yellows sooner under UV and heat; it also goes brittle in cold. Acrylic (PMMA) costs more and keeps its colour far longer, which is why it is the default for anything the sun reaches. Within acrylic, cast sheet is optically more even and resists solvents and cleaning agents; extruded sheet is cheaper and usually good enough indoors. Ask which one is in the quote — the price difference is real, and so is the difference in five years.",
@@ -11076,7 +11076,7 @@
      "cs": "Polystyren je levnější a na venkovním čele žloutne dřív pod UV a teplem; v zimě taky křehne. Akrylát (PMMA) stojí víc a drží barvu mnohem déle, proto je výchozí volbou pro všechno, na co dosáhne slunce. U akrylátu je lité deska opticky rovnoměrnější a odolnější vůči rozpouštědlům a čisticím prostředkům; extrudovaná je levnější a v interiéru obvykle stačí. Ptejte se, která je v nabídce — rozdíl v ceně je skutečný a rozdíl za pět let taky.",
      "ro": "Polistirenul este mai ieftin și, pe o față exterioară, îngălbenește mai repede sub UV și căldură; devine și casant la frig. Acrilatul (PMMA) costă mai mult și își ține culoarea mult mai mult, de aceea este alegerea implicită pentru orice ajunge la soare. În interiorul acrilatului, foaia turnată este optic mai uniformă și rezistă la solvenți și agenți de curățare; foaia extrudată este mai ieftină și de obicei destul de bună la interior. Întreabă care dintre ele este în ofertă — diferența de preț este reală, la fel și cea de peste cinci ani.",
      "he": "פוליסטירן זול יותר, ובפנים חוץ מצהיב מהר יותר תחת UV וחום; הוא גם נהיה פריך בקור. אקריליק (PMMA) עולה יותר ושומר על צבעו הרבה יותר זמן, ולכן הוא ברירת המחדל לכל מה שהשמש מגיעה אליו. בתוך אקריליק, יריעה יצוקה אחידה יותר אופטית ועמידה בממיסים ובחומרי ניקוי; יריעה extruded זולה יותר ובדרך כלל מספיקה בפנים. שאלו איזו מהן בהצעה — הפער במחיר אמיתי, וכך גם הפער בעוד חמש שנים.",
-     "el": "Η υπεριώδης ακτινοβολία και η θερμότητα από τα μοντούλ επιταχύνουν την υποβάθμιση του πολυμερούς. Το ακρυλικό με καλή προστασία UV κιτρινίζει αργά· το φθηνό κιτρινίζει σε δύο με τρία χρόνια, και τότε η πινακίδα φαίνεται παλιά παρόλο που το φως είναι καλό."
+     "el": "Το πολυστυρένιο είναι φθηνότερο και, σε εξωτερική όψη, κιτρινίζει νωρίτερα κάτω από UV και θερμότητα· γίνεται επίσης εύθραυστο στο κρύο. Το ακρυλικό (PMMA) κοστίζει περισσότερο και κρατά το χρώμα του πολύ περισσότερο, γι' αυτό είναι η προεπιλογή για ό,τι βλέπει ήλιο. Μέσα στο ακρυλικό, το cast φύλλο είναι οπτικά πιο ομοιόμορφο και αντιστέκεται σε διαλύτες και καθαριστικά· το εξηλασμένο είναι φθηνότερο και συνήθως αρκετά καλό σε εσωτερικό. Ρωτήστε ποιο είναι στην προσφορά — η διαφορά τιμής είναι πραγματική, και το ίδιο και η διαφορά σε πέντε χρόνια."
     }
    },
    {
@@ -11104,7 +11104,7 @@
      "cs": "Co kupuje tloušťka a co stojí",
      "ro": "Ce cumpără grosimea și ce costă",
      "he": "מה העובי קונה ומה הוא עולה",
-     "el": "Η διαπερατότητα δεν είναι όλα"
+     "el": "Τι αγοράζει το πάχος και τι κοστίζει"
     },
     "p": {
      "en": "Thicker sheet hides the modules better, spreads each hot spot wider, and holds a large face flatter. It also eats light: every extra millimetre and every point of pigment load takes a few percent off transmission, and the module has to make it back. Three millimetres is the common light-box face; five is for wide spans, deep boxes and faces that must stay flat in the sun. Going thicker to fix a pitch problem is the expensive way round — fix the pitch first.",
@@ -11130,7 +11130,7 @@
      "cs": "Silnější deska lépe skryje moduly, rozloží každou světlou skvrnu šíř, a udrží velké čelo plošší. Také ale jí světlo: každý milimetr navíc a každý bod pigmentu ubere pár procent propustnosti a modul to musí dohnat. Tři milimetry jsou běžné čelo světelné skříně, pět je pro široké rozpony, hluboké skříně a čela, která musí v slunci zůstat plochá. Zesilovat kvůli problému s roztečí je ta drahá cesta — opravte nejdřív rozteč.",
      "ro": "O foaie mai groasă ascunde mai bine modulele, lărgește fiecare punct fierbinte și ține o față mare mai plată. Mănâncă și lumină: fiecare milimetru în plus și fiecare treaptă de pigment iau câteva procente din transmisie, iar modulul trebuie să le recupereze. Trei milimetri este grosimea obișnuită pentru o casetă luminoasă; cinci este pentru deschideri mari, casete adânci și fețe care trebuie să rămână plate la soare. Să îngroși ca să repari o problemă de pas este calea scumpă — repară întâi pasul.",
      "he": "יריעה עבה מסתירה את המודולים טוב יותר, מפזרת כל נקודה חמה רחב יותר, ושומרת פנים גדול שטוח יותר. היא גם אוכלת אור: כל מילימטר נוסף וכל נקודת פיגמנט מורידים כמה אחוזי העברה, והמודול צריך להחזיר אותם. שלושה מילימטרים הם פני תיבת האור הנפוצים; חמישה לפתחים רחבים, תיבות עמוקות ופנים שחייב להישאר שטוח בשמש. מעבר לעובי כדי לתקן בעיית מרווח הוא הדרך היקרה — תקנו קודם את המרווח.",
-     "el": "Ένα ακρυλικό με υψηλή διαπερατότητα αλλά κακή διάχυση δίνει φωτεινή πινακίδα με ορατές κουκκίδες. Το αντίθετο δίνει ομοιόμορφη αλλά θαμπή επιφάνεια. Η σωστή επιλογή είναι συνδυασμός: αρκετή διαπερατότητα για φωτεινότητα, αρκετή διάχυση για ομοιομορφία."
+     "el": "Το παχύτερο φύλλο κρύβει καλύτερα τα μοντούλ, απλώνει ευρύτερα κάθε κηλίδα, και κρατά μια μεγάλη όψη πιο επίπεδη. Τρώει όμως φως: κάθε επιπλέον χιλιοστό και κάθε βαθμός φόρτισης χρωστικής κόβει μερικά τοις εκατό της διαπερατότητας, και το μοντούλ πρέπει να το αναπληρώσει. Τρία χιλιοστά είναι η συνηθισμένη όψη φωτεινού κουτιού· τα πέντε είναι για φαρδιά ανοίγματα, βαθιά κουτιά και όψεις που πρέπει να μένουν επίπεδες στον ήλιο. Το πάχος για να διορθώσεις πρόβλημα βήματος είναι ο ακριβός δρόμος — διορθώστε πρώτα το βήμα."
     }
    },
    {
@@ -11158,7 +11158,7 @@
      "cs": "Tři věci, které patří do poptávky",
      "ro": "Cele trei lucruri de pus în cerere",
      "he": "שלושת הדברים לשים בבירור",
-     "el": "Πώς το ελέγχετε"
+     "el": "Τα τρία που μπαίνουν στο αίτημα"
     },
     "p": {
      "en": "Grade (PMMA or PS, cast or extruded), thickness, and measured transmission and haze on that thickness. Add whether it is UV-stabilised if the face sees sun, and whether it ships with masking film on both sides. A supplier who can answer all four is selling a diffuser; one who answers 'white, 3 mm' is selling a sheet, and the difference shows up on the wall at night.",
@@ -11184,7 +11184,7 @@
      "cs": "Jakost (PMMA nebo PS, lité, nebo extrudované), tloušťku a měřenou propustnost a zákal na té tloušťce. Přidejte, zda je stabilizovaný UV, vidí-li čelo slunce, a zda jde s ochrannou fólií na obou stranách. Dodavatel, který odpoví na všechny čtyři, prodává difuzor; ten, který odpoví „bílý, 3 mm“, prodává tabuli, a rozdíl je v noci vidět na zdi.",
      "ro": "Gradul (PMMA sau PS, turnat sau extrudat), grosimea și transmisia și ceața măsurate pe acea grosime. Adaugă dacă este stabilizat la UV, dacă fața vede soare, și dacă vine cu folie de protecție pe ambele fețe. Un furnizor care răspunde la toate patru vinde un difuzor; unul care răspunde „alb, 3 mm“ vinde o foaie, iar diferența se vede pe perete noaptea.",
      "he": "דרגה (PMMA או PS, יצוק או extruded), עובי, והעברה וערפול נמדדים בעובי הזה. הוסיפו אם היא מיוצבת UV אם הפנים רואה שמש, ואם היא מגיעה עם סרט הגנה משני הצדדים. ספק שיודע לענות על כל ארבעת אלה מוכר מפזר; זה שעונה „לבן, 3 מ״מ” מוכר יריעה, וההבדל נראה על הקיר בלילה.",
-     "el": "Ζητήστε το φύλλο δεδομένων με τιμές διαπερατότητας, διάχυσης και αντοχής UV. Δείγμα σε σύγκριση με δείγμα: τοποθετήστε δύο κομμάτια δίπλα δίπλα πάνω σε λευκό χαρτί και συγκρίνετε το χρώμα. Και ρωτήστε αν το υλικό είναι κατασκευασμένο για εξωτερική χρήση ή για εσωτερική — η διαφορά είναι στην πρόσθετη προστασία."
+     "el": "Ποιότητα (PMMA ή PS, cast ή εξηλασμένο), πάχος, και μετρημένη διαπερατότητα και θολούρα σε αυτό το πάχος. Προσθέστε αν είναι σταθεροποιημένο σε UV όταν η όψη βλέπει ήλιο, και αν έρχεται με προστατευτική μεμβράνη και στις δύο πλευρές. Ένας προμηθευτής που απαντά και στα τέσσερα πουλά διαχύτη· ένας που απαντά «λευκό, 3 mm» πουλά ένα φύλλο, και η διαφορά φαίνεται στον τοίχο τη νύχτα."
     }
    }
   ],
@@ -11344,7 +11344,7 @@
      "cs": "Ztmaví silnější akrylát reklamu?",
      "ro": "Acrilatul mai gros face reclama mai stinsă?",
      "he": "האם אקריליק עבה יותר מחשיך את השלט?",
-     "el": "Το ακρυλικό μπορεί να γυαλιστεί;"
+     "el": "Κάνει το παχύτερο ακρυλικό την πινακίδα πιο θαμπή;"
     },
     "a": {
      "en": "Yes, by a few percent per millimetre, and the pigment load matters as much as the thickness. It is rarely the reason a face looks dim — a wrong pitch or an under-sized module usually is. Measure both before blaming the sheet.",
@@ -11370,7 +11370,7 @@
      "cs": "Ano, o pár procent na milimetr, a podíl pigmentu váží stejně jako tloušťka. Málokdy je to důvod, proč čelo vypadá tmavě — obvykle je to špatná rozteč nebo poddimenzovaný modul. Změřte obojí, než budete vinit tabuli.",
      "ro": "Da, cu câteva procente pe milimetru, iar încărcătura de pigment contează la fel de mult ca grosimea. Rareori este motivul pentru care o față arată stinsă — de obicei este un pas greșit sau un modul subdimensionat. Măsoară-le pe amândouă înainte să dai vina pe foaie.",
      "he": "כן, בכמה אחוזים למילימטר, ועומס הפיגמנט חשוב כמו העובי. זה רק לעיתים רחוקות הסיבה שפנים נראה עמום — מרווח שגוי או מודול קטן מדי הם בדרך כלל הסיבה. מדדו את שניהם לפני שאתם מאשימים את היריעה.",
-     "el": "Ναι, με ειδικά προϊόντα, αλλά η γυάλινση αφαιρεί τη στρώση προστασίας UV και επιταχύνει το κιτρίνισμα. Σε εξωτερική πινακίδα, προτιμήστε αντικατάσταση αντί γυαλίσματος."
+     "el": "Ναι, κατά μερικά τοις εκατό ανά χιλιοστό, και η φόρτιση χρωστικής μετρά όσο και το πάχος. Σπάνια είναι ο λόγος που μια όψη δείχνει θαμπή — συνήθως είναι λάθος βήμα ή υποδιαστασιολογημένο μοντούλ. Μετρήστε και τα δύο πριν κατηγορήσετε το φύλλο."
     }
    },
    {
@@ -11398,7 +11398,7 @@
      "cs": "Můžu použít polykarbonát?",
      "ro": "Pot folosi policarbonat?",
      "he": "אפשר להשתמש בפוליקרבונט במקום?",
-     "el": "Πόσο διαρκεί;"
+     "el": "Μπορώ να χρησιμοποιήσω πολυανθρακικό;"
     },
     "a": {
      "en": "For vandal resistance, yes — it takes an impact acrylic does not. But it yellows faster, costs more, and its optical grade is harder to specify. Use it where the face will be hit; do not use it where the colour has to stay white for years.",
@@ -11424,7 +11424,7 @@
      "cs": "Kvůli odolnosti proti vandalismu ano — vydrží náraz, který akrylát nevydrží. Ale žloutne rychleji, stojí víc a jeho optickou jakost je těžší specifikovat. Použijte ho tam, kde se do čela bude bouchat; ne tam, kde má barva zůstat roky bílá.",
      "ro": "Pentru rezistență la vandalism, da — ia un impact pe care acrilatul nu îl ia. Dar îngălbenește mai repede, costă mai mult, iar gradul lui optic este mai greu de specificat. Folosește-l acolo unde fața va fi lovită; nu îl folosi acolo unde culoarea trebuie să rămână albă ani de zile.",
      "he": "לעמידות בוונדליזם, כן — הוא סופג מכה שאקריליק לא. אבל הוא מצהיב מהר יותר, עולה יותר, והדרגה האופטית שלו קשה יותר לפירוט. השתמשו בו במקום שהפנים ייחבט; אל תשתמשו בו במקום שהצבע חייב להישאר לבן שנים.",
-     "el": "Από τρία έως δέκα χρόνια, ανάλογα με την ποιότητα, την έκθεση στον ήλιο και τη θερμοκρασία. Σε σκιασμένη θέση, διαρκεί περισσότερο· σε νότιο προσανατολισμό, λιγότερο."
+     "el": "Για αντοχή σε βανδαλισμό, ναι — δέχεται χτύπημα που το ακρυλικό δεν δέχεται. Κιτρινίζει όμως γρηγορότερα, κοστίζει περισσότερο, και η οπτική του ποιότητα είναι δυσκολότερο να προσδιοριστεί. Χρησιμοποιήστε το εκεί που η όψη θα δεχτεί χτύπημα· μη το χρησιμοποιείτε εκεί που το χρώμα πρέπει να μείνει λευκό για χρόνια."
     }
    },
    {
@@ -11452,7 +11452,7 @@
      "cs": "Jak posoudit vzorek bez laboratoře?",
      "ro": "Cum judec o mostră fără laborator?",
      "he": "איך שופטים דוגמה בלי מעבדה?",
-     "el": "Μπορώ να χρησιμοποιήσω πολυανθρακικό;"
+     "el": "Πώς κρίνω ένα δείγμα χωρίς εργαστήριο;"
     },
     "a": {
      "en": "Put one module of the real type behind it at the real depth, in a dark room, and photograph both grades side by side with the same exposure. Then leave both in the sun for two weeks and compare again. Two samples and one camera settle more than a datasheet.",
@@ -11478,7 +11478,7 @@
      "cs": "Dejte za něj jeden modul skutečného typu ve skutečné hloubce, v temné místnosti, a vyfoťte obě jakosti vedle sebe se stejnou expozicí. Pak je nechte dva týdny na slunci a srovnejte znovu. Dva vzorky a jeden foťák rozhodnou víc než datový list.",
      "ro": "Pune un modul de tipul real în spatele ei, la adâncimea reală, într-o cameră întunecată, și fotografiază ambele grade alături, cu aceeași expunere. Apoi lasă-le pe amândouă la soare două săptămâni și compară din nou. Două mostre și o cameră lămuresc mai mult decât o fișă.",
      "he": "שימו מודול אחד מהסוג האמיתי מאחוריה בעומק האמיתי, בחדר חשוך, וצלמו את שתי הדרגות זו לצד זו באותו חשיפה. אחר כך השאירו את שתיהן בשמש שבועיים והשוו שוב. שתי דוגמאות ומצלמה אחת מכריעות יותר מגיליון.",
-     "el": "Ναι, είναι πιο ανθεκτικό σε χτύπημα αλλά κιτρινίζει επίσης και είναι πιο ακριβό. Για πινακίδες με κίνδυνο βανδαλισμού, το πολυανθρακικό είναι λογικό· για καθαρή εμφάνιση, το ακρυλικό είναι συνήθως καλύτερο."
+     "el": "Βάλτε ένα μοντούλ του πραγματικού τύπου πίσω του, στο πραγματικό βάθος, σε σκοτεινό δωμάτιο, και φωτογραφίστε τις δύο ποιότητες δίπλα δίπλα με την ίδια έκθεση. Μετά αφήστε και τις δύο στον ήλιο δύο εβδομάδες και συγκρίνετε ξανά. Δύο δείγματα και μία φωτογραφική μηχανή κρίνουν περισσότερα από ένα datasheet."
     }
    }
   ]
