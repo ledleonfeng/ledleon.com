@@ -26,7 +26,7 @@
      own system is most likely to resolve them: CJK, Arabic, Hebrew, Thai, Devanagari,
      Greek, Cyrillic. No extra webfont request — these resolve from the OS, so the 24
      languages cost nothing until a language gets a dedicated display face. */
-  --font-sans: 'Inter', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans', 'Yu Gothic',
+  --font-sans: 'Inter', 'Noto Script', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans', 'Yu Gothic',
     'Malgun Gothic', 'Noto Sans JP', 'Noto Sans KR', 'Noto Sans TC', 'Microsoft JhengHei',
     'Noto Sans Arabic', 'Geeza Pro', 'Noto Sans Hebrew', 'Arial Hebrew',
     'Noto Sans Thai', 'Leelawadee UI', 'Thonburi', 'Noto Sans Devanagari', 'Nirmala UI',
@@ -3614,3 +3614,4 @@ li {
     grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   }
 }
+

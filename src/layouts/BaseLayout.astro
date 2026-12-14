@@ -8,6 +8,20 @@ import { t } from '../i18n/ui';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
 
+/* Which extra font file each language needs, on top of the Latin core. Kept as data so the
+   preload list and the CSS unicode-ranges cannot drift apart unnoticed. */
+const SCRIPT_FONTS: Partial<Record<Lang, string[]>> = {
+  el: ['inter-greek-var.woff2'],
+  ru: ['inter-cyrillic-var.woff2'],
+  he: ['noto-hebrew-var.woff2'],
+  th: ['noto-thai-var.woff2'],
+  vi: ['inter-latin-ext-sub.woff2', 'inter-vi-sub.woff2'],
+  pl: ['inter-latin-ext-sub.woff2'],
+  cs: ['inter-latin-ext-sub.woff2'],
+  tr: ['inter-latin-ext-sub.woff2'],
+  ro: ['inter-latin-ext-sub.woff2'],
+};
+
 interface Props {
   lang: Lang;
   title: string;
@@ -205,6 +219,12 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
       />
     )}
     <link rel="preload" href="/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+    {/* The script font this language actually needs ships with the HTML, so the swap
+        happens before first paint instead of moving text 100 ms later. Languages on the
+        Latin core pay nothing extra; CJK, Arabic and Devanagari stay on system faces. */}
+    {SCRIPT_FONTS[lang]?.map((file) => (
+      <link rel="preload" href={`/fonts/${file}`} as="font" type="font/woff2" crossorigin />
+    ))}
 
     {/* Chrome-only, ignored elsewhere: a hover of 200 ms on a link is treated as intent,
         so the next page is already in memory by the click. Conservative on purpose — no

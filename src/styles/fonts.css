@@ -1,5 +1,17 @@
-/* Self-hosted variable font, latin subset. The monospace face is the system's own —
-   see --font-mono in global.css — so a page load costs one font, not two. */
+/* Self-hosted, split by script. One family (Inter) carries Latin, Latin Extended — the
+   Polish/Czech/Turkish/Romanian/Vietnamese letters — plus Greek and Cyrillic, so a line
+   mixing a model code with local words stays in a single typeface instead of jumping to
+   whatever the operating system happens to have. Hebrew and Thai come from Noto, because
+   Inter has no glyphs for them.
+   CJK, Arabic and Devanagari deliberately stay on the system face: their webfont files run
+   120–170 KB, which is more than the entire rest of the page, and every target platform
+   already ships a native face for those scripts.
+   Every face carries a unicode-range, so a page downloads only the script it renders:
+   an English page still fetches one font file.
+
+   The ranges must stay disjoint — a browser that matches a range but finds no glyph does
+   not try another face of the same family, it gives up and goes down the stack. That is
+   why Vietnamese gets its own face instead of being folded into latin-ext. */
 
 @font-face {
   font-family: 'Inter';
@@ -10,15 +22,63 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-/* Latin Extended and Vietnamese (ạ ả ấ ầ ẩ ẫ ậ ắ ằ ẳ ẵ ặ ẹ ẻ ẽ ế ề ể ễ ệ ỉ ị ọ ỏ ố ồ ổ ỗ ộ
-   ớ ờ ở ỡ ợ ụ ủ ứ ừ ử ữ ự ỳ ỵ ỷ ỹ) all sit above U+00FF. The same file is declared a second
-   time with the wider range: where the subset carries those glyphs they render in Inter,
-   and where it does not the browser falls back per character instead of per run. */
+/* 110 glyphs, not the 85 KB Google ships: subset to the characters these 24 languages
+   actually use (ą ć ę ł ń ś ź ż / č ď ě ň ř š ť ů ž / ğ ı İ ş / ă â î ș ț / œ). Anything
+   outside lands on a per-character fallback instead of drawing tofu. */
 @font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 100 900;
   font-display: swap;
-  src: url('/fonts/inter-latin-var.woff2') format('woff2');
-  unicode-range: U+0100-024F, U+1E00-1EFF, U+2C60-2C7F, U+A720-A7FF;
+  src: url('/fonts/inter-latin-ext-sub.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Vietnamese tone stack: 90 precomposed letters (ạ ả ấ ầ ẩ ẫ ậ ắ ằ ẳ ẵ ặ ẹ ẻ ẽ ế ề ể ễ ệ ỉ ị
+   ọ ỏ ố ồ ổ ỗ ộ ớ ờ ở ỡ ợ ụ ủ ứ ừ ử ữ ự ỳ ỷ ỹ …). 7 KB on the 105 Vietnamese pages. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-vi-sub.woff2') format('woff2');
+  unicode-range: U+1EA0-1EF9;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-greek-var.woff2') format('woff2');
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+}
+
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/inter-cyrillic-var.woff2') format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+
+/* Noto Script, not 'Noto Sans Hebrew': a local family name keeps these two files separate
+   from the system Noto the stack names further down. */
+@font-face {
+  font-family: 'Noto Script';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/noto-hebrew-var.woff2') format('woff2');
+  unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+
+@font-face {
+  font-family: 'Noto Script';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/fonts/noto-thai-var.woff2') format('woff2');
+  unicode-range: U+02D7, U+0303, U+0331, U+0E01-0E5B, U+200C-200D, U+25CC;
 }

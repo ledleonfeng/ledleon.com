@@ -92,9 +92,17 @@ const hrefFor = (l: Lang) => localizePath(safeInner, l);
   .lang-switch summary::-webkit-details-marker {
     display: none;
   }
+  /* A closed <details> still lays its content out when that content is absolutely
+     positioned, so the 24 native names were being measured on every page: six font files
+     downloaded for scripts the reader never sees, and 24 links in the reading order before
+     the panel is opened. Hiding it outright while closed costs nothing when it opens. */
+  .lang-switch:not([open]) .lang-panel {
+    display: none;
+  }
   .lang-panel {
     position: absolute;
     /* anchored to the physical right edge in both directions: in RTL the trigger sits
+       near the left edge, so a logical-end anchor would push the list into the header */
        near the left edge, so a logical-end anchor would push the list into the header */
     inset-inline-end: auto;
     right: 0;
