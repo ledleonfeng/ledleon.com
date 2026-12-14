@@ -607,7 +607,7 @@
    "cs": "12 V, nebo 24 V — kde se to skutečně rozhoduje",
    "ro": "12 V sau 24 V — unde se ia de fapt decizia",
    "he": "12V או 24V — היכן ההחלטה באמת מתקבלת",
-   "el": "12 V ή 24 V — η τάση αποφασίζεται στο σχέδιο, όχι στο ράφι"
+   "el": "12 V ή 24 V — πού κρίνεται πραγματικά η επιλογή"
   },
   "standfirst": {
    "en": "The two voltages light the same module to the same brightness. What changes is the current in the feed, and therefore how far a run can go before the last module goes dim.",
@@ -633,7 +633,7 @@
    "cs": "Obě napětí rozsvítí stejný modul stejně. Mění se proud ve vedení, a tím i to, jak daleko vedení dojde, než poslední modul ztmavne.",
    "ro": "Cele două tensiuni aprind același modul la aceeași luminozitate. Ce se schimbă este curentul pe alimentare și, prin el, cât de lung poate fi un traseu până când ultimul modul se vede mai stins.",
    "he": "שני המתחים מאירים את אותו מודול באותה בהירות. מה שמשתנה הוא הזרם בהזנה, ולכן גם כמה רחוק יכול קו להגיע לפני שהמודול האחרון מתעמעם.",
-   "el": "Στα ίδια βατ, τα 24 V μειώνουν το ρεύμα στο μισό και την πτώση στο ένα τέταρτο. Η διαφορά δεν φαίνεται σε μικρό κουτί· φαίνεται σε κάθε επιφάνεια μεγαλύτερη από δύο μέτρα."
+   "el": "Οι δύο τάσεις ανάβουν το ίδιο μοντούλ στην ίδια φωτεινότητα. Αυτό που αλλάζει είναι το ρεύμα στην τροφοδοσία, άρα και το πόσο μακριά μπορεί να φτάσει μια γραμμή πριν θαμπώσει το τελευταίο μοντούλ."
   },
   "sections": [
    {
@@ -661,7 +661,7 @@
      "cs": "Stejné watty, poloviční proud",
      "ro": "Aceeași putere, jumătate din curent",
      "he": "אותם וואטים, חצי זרם",
-     "el": "Το ρεύμα μισό, η πτώση τέταρτο"
+     "el": "Ίδια watt, μισό ρεύμα"
     },
     "p": {
      "en": "Power is voltage times current, so doubling the voltage halves the current for the same wattage. A 100 W run draws about 8.3 A at 12 V and about 4.2 A at 24 V. Nothing about the light changes — the same module, driven at its rated power, produces the same flux on either voltage. What changes is what the cable has to carry and what the driver has to deliver.",
@@ -687,7 +687,7 @@
      "cs": "Příkon je napětí krát proud, takže dvojnásobné napětí při stejném příkonu půlí proud. Vedení 100 W bere při 12 V zhruba 8,3 A a při 24 V zhruba 4,2 A. Na světle se nemění nic — stejný modul na jmenovitém příkonu dá při obou napětích stejný tok. Mění se to, co musí přenést kabel a dodat zdroj.",
      "ro": "Puterea este tensiune ori curent, deci dublarea tensiunii înjumătățește curentul la aceeași putere. Un traseu de 100 W trage cam 8,3 A la 12 V și cam 4,2 A la 24 V. Nimic din lumină nu se schimbă — același modul, la puterea lui nominală, dă același flux la oricare dintre tensiuni. Se schimbă ce trebuie să ducă cablul și ce trebuie să livreze sursa.",
      "he": "הספק הוא מתח כפול זרם, ולכן הכפלת המתח חוצה את הזרם לאותו הספק. קו של 100W צורך כ־8.3A ב־12V וכ־4.2A ב־24V. שום דבר באור לא משתנה — אותו מודול, בהספק הנקוב, נותן אותו שטף בשני המתחים. מה שמשתנה הוא מה שהכבל צריך לשאת ומה שהספק צריך לתת.",
-     "el": "Η πτώση είναι ρεύμα επί αντίσταση. Διπλάσια τάση για ίδια βατ σημαίνει μισό ρεύμα, άρα μισή πτώση σε βολτ — και ως ποσοστό της τροφοδοσίας πέφτει στο ένα τέταρτο. Γι’ αυτό μια γραμμή 20 m που «δουλεύει» στα 24 V σκοτεινιάζει στα 12 V με το ίδιο καλώδιο και τα ίδια μοντούλ."
+     "el": "Η ισχύς είναι τάση επί ρεύμα, άρα ο διπλασιασμός της τάσης μισάζει το ρεύμα για την ίδια ισχύ. Μια γραμμή 100 W τραβά περίπου 8,3 A στα 12 V και περίπου 4,2 A στα 24 V. Τίποτα στο φως δεν αλλάζει — το ίδιο μοντούλ, οδηγημένο στην ονομαστική του ισχύ, δίνει την ίδια ροή και στις δύο τάσεις. Αυτό που αλλάζει είναι τι πρέπει να κουβαλήσει το καλώδιο και τι πρέπει να δώσει το τροφοδοτικό."
     }
    },
    {
@@ -715,7 +715,7 @@
      "cs": "Limit není zdroj, ale úbytek na kabelu",
      "ro": "Limita nu este sursa, ci căderea pe cablu",
      "he": "המגבלה היא לא הספק, אלא הנפילה לאורך הכבל",
-     "el": "Πότε τα 12 V είναι η σωστή απάντηση"
+     "el": "Το όριο δεν είναι το τροφοδοτικό, είναι η πτώση κατά μήκος του καλωδίου"
     },
     "p": {
      "en": "Copper has resistance, and every metre of feed loses voltage in proportion to the current through it. A module designed for 24 V still lights at 21 V, just dimmer, and dimming at the far end of a run is the most common complaint on a finished sign. With the same cable and the same total wattage, the percentage drop at 24 V is roughly a quarter of the drop at 12 V — which is why a long facade run can be fed from one end at 24 V and cannot at 12 V. Calculate at the farthest module, not at the driver terminals, and use the current of the whole downstream load.",
@@ -741,7 +741,7 @@
      "cs": "Měď má odpor a každý metr vedení ztrácí napětí úměrně proudu. Modul pro 24 V svítí i na 21 V, jen slabší, a ztmavnutí na konci vedení je nejčastější stížnost na hotovou reklamu. Při stejném kabelu a stejném příkonu je procentní úbytek na 24 V zhruba čtvrtinový proti 12 V — proto se dlouhá fasáda dá na 24 V napájet z jednoho konce a na 12 V ne. Počítejte na nejvzdálenějším modulu, ne na svorkách zdroje, a s proudem celé navazující zátěže.",
      "ro": "Cuprul are rezistență, iar fiecare metru de alimentare pierde tensiune proporțional cu curentul prin el. Un modul proiectat pentru 24 V luminează și la 21 V, doar mai stins, iar stingerea la capătul îndepărtat al unui traseu este cea mai frecventă reclamație pe o reclamă finalizată. Cu același cablu și aceeași putere totală, căderea procentuală la 24 V este cam un sfert din cea de la 12 V — de aceea un traseu lung de fațadă poate fi alimentat dintr-un capăt la 24 V și nu poate la 12 V. Calculează la modulul cel mai îndepărtat, nu la bornele sursei, și folosește curentul întregii sarcini din aval.",
      "he": "לנחושת יש התנגדות, וכל מטר הזנה מאבד מתח ביחס לזרם שעובר בו. מודול שנועד ל־24V עדיין מאיר ב־21V, רק חלש יותר, ועמעום בקצה הרחוק הוא התלונה הנפוצה ביותר על שלט מוגמר. באותו כבל ובאותו הספק כולל, אחוז הנפילה ב־24V הוא כרבע מהנפילה ב־12V — ולכן קו חזית ארוך יכול להיות מוזן מקצה אחד ב־24V ולא ב־12V. חשבו במודול הרחוק ביותר ולא בהדקי הספק, והשתמשו בזרם של כל העומס במורד.",
-     "el": "Σε μικρό κουτί, με τροφοδοτικό μέσα ή δίπλα, και σε συστήματα όπου όλα τα άλλα είναι 12 V — αυτοκίνητο, σκάφος, υπάρχουσα υποδομή. Εκεί η επιπλέον πολυπλοκότητα των 24 V δεν αγοράζει τίποτα. Η διανομή 12 V που έγινε για τρεις μπάρες δεν κλιμακώνεται σε πρόσοψη δώδεκα μέτρων."
+     "el": "Ο χαλκός έχει αντίσταση, και κάθε μέτρο τροφοδοσίας χάνει τάση αναλογικά με το ρεύμα που το διαρρέει. Ένα μοντούλ σχεδιασμένο για 24 V ανάβει ακόμη στα 21 V, απλώς πιο θαμπά, και το θάμπωμα στην απέναντι άκρη είναι το συνηθέστερο παράπονο σε μια τελειωμένη πινακίδα. Με το ίδιο καλώδιο και την ίδια συνολική ισχύ, η ποσοστιαία πτώση στα 24 V είναι περίπου το ένα τέταρτο της πτώσης στα 12 V — γι' αυτό μια μακριά γραμμή πρόσοψης τροφοδοτείται από τη μία άκρη στα 24 V και δεν τροφοδοτείται στα 12 V. Υπολογίστε στο πιο μακρινό μοντούλ, όχι στους ακροδέκτες του τροφοδοτικού, και χρησιμοποιήστε το ρεύμα όλου του φορτίου πιο κάτω."
     }
    },
    {
@@ -769,7 +769,7 @@
      "cs": "Co vás 24 V stojí",
      "ro": "Ce te costă 24 V",
      "he": "מה 24V עולה לכם",
-     "el": "Το κόστος που δεν φαίνεται στην προσφορά"
+     "el": "Τι σας κοστίζει το 24 V"
     },
     "p": {
      "en": "Drivers are specified per voltage and a 24 V driver will not run a 12 V string, so a site that already has 12 V drivers stays at 12 V unless the driver is replaced as well. Voltages cannot be mixed on one feed either: a 24 V module in a 12 V run stays dark, and a 12 V module in a 24 V run is overdriven. Because 24 V drivers carry the same wattage at half the current, they are often the cheaper way to reach a high total load on one power supply — but the supply still has to sit somewhere dry and within its rated ambient.",
@@ -795,7 +795,7 @@
      "cs": "Zdroje se specifikují na napětí a zdroj 24 V nespustí 12V větev, takže stavba, která už 12V zdroje má, zůstane na 12 V, dokud se zdroj nevymění. Napětí se nedají míchat ani na jednom vedení: 24V modul na 12 V zůstane tmavý a 12V modul na 24 V je přebuzený. Protože 24V zdroje nesou stejný příkon při polovičním proudu, bývají levnější cestou k vysoké zátěži z jednoho zdroje — zdroj ale pořád musí být na suchu a v deklarovaném okolí.",
      "ro": "Sursele se specifică pe tensiune, iar o sursă de 24 V nu duce un lanț de 12 V, așa că un șantier care are deja surse de 12 V rămâne la 12 V dacă nu se înlocuiește și sursa. Nici tensiunile nu se amestecă pe o alimentare: un modul de 24 V într-un traseu de 12 V rămâne stins, iar un modul de 12 V într-un traseu de 24 V este suprasolicitat. Pentru că sursele de 24 V duc aceeași putere la jumătate din curent, sunt adesea calea mai ieftină de a ajunge la o sarcină totală mare pe o singură sursă — dar sursa tot trebuie să stea undeva uscat și în ambientul ei nominal.",
      "he": "ספקים מפורטים לפי מתח, וספק 24V לא יריץ מקטע 12V, כך שאתר שכבר יש בו ספקי 12V נשאר ב־12V אלא אם מחליפים גם את הספק. גם אי אפשר לערבב מתחים על הזנה אחת: מודול 24V בקו 12V נשאר כבוי, ומודול 12V בקו 24V מועמס יתר על המידה. מכיוון שספקי 24V נושאים אותו הספק בחצי זרם, הם לרוב הדרך הזולה להגיע לעומס כולל גבוה על ספק אחד — אבל הספק עדיין צריך לשבת במקום יבש ובטמפרטורת הסביבה הנקובה.",
-     "el": "Τα 24 V επιτρέπουν λεπτότερο καλώδιο, λιγότερα τροφοδοτικά και λιγότερα κουτιά διακλάδωσης στην ίδια απόσταση. Η διαφορά τιμής στα μοντούλ είναι συνήθως μηδενική· η διαφορά βρίσκεται στον χαλκό, στα εξαρτήματα και στις ώρες εγκατάστασης. Γι’ αυτό η επιλογή τάσης γίνεται όταν μετράτε την επιφάνεια, όχι όταν παραγγέλνετε το κουτί."
+     "el": "Τα τροφοδοτικά ορίζονται ανά τάση και ένα τροφοδοτικό 24 V δεν θα δουλέψει γραμμή 12 V, άρα ένα έργο που έχει ήδη τροφοδοτικά 12 V μένει στα 12 V εκτός αν αλλάξει και το τροφοδοτικό. Οι τάσεις δεν αναμιγνύονται στην ίδια τροφοδοσία: ένα μοντούλ 24 V σε γραμμή 12 V μένει σκοτεινό, και ένα μοντούλ 12 V σε γραμμή 24 V υπερφορτίζεται. Επειδή τα τροφοδοτικά 24 V δίνουν την ίδια ισχύ με το μισό ρεύμα, είναι συχνά ο φθηνότερος τρόπος να φτάσετε μεγάλο συνολικό φορτίο σε ένα τροφοδοτικό — αλλά το τροφοδοτικό πρέπει ακόμη να κάθεται σε στεγνό σημείο και μέσα στο ονομαστικό του περιβάλλον."
     }
    },
    {
@@ -823,7 +823,7 @@
      "cs": "Jak rozhodujeme na zakázce",
      "ro": "Cum decidem pe o lucrare",
      "he": "איך מחליטים בעבודה",
-     "el": "Τι δεν επιτρέπεται να αναμειχθεί"
+     "el": "Πώς αποφασίζουμε σε ένα έργο"
     },
     "p": {
      "en": "We start from the farthest module and work back: run length, total watts, allowable drop, then the cable that keeps the drop inside it. Short runs and small boxes on an existing 12 V supply stay at 12 V. Runs longer than roughly ten metres, facades fed from one end, and any job that wants one power supply for a large load go to 24 V. On either voltage we keep the driver below its rated load rather than at the limit, and we write the calculated voltage at the last module into the drawing so nobody discovers it on site.",
@@ -849,7 +849,7 @@
      "cs": "Začínáme od nejvzdálenějšího modulu a jdeme zpět: délka vedení, celkové watty, povolený úbytek, pak kabel, který úbytek udrží. Krátká vedení a malé skříně na stávajícím 12V zdroji zůstávají na 12 V. Vedení nad zhruba deset metrů, fasády napájené z jednoho konce a každá zakázka, která chce jeden zdroj pro velkou zátěž, jdou na 24 V. U obou napětí držíme zdroj pod jmenovitou zátěží, ne na limitu, a vypočtené napětí na posledním modulu píšeme do výkresu, aby to nikdo neobjevoval na stavbě.",
      "ro": "Pornim de la modulul cel mai îndepărtat și mergem înapoi: lungimea traseului, wații totali, căderea admisă, apoi cablul care ține căderea în interiorul ei. Traseele scurte și casetele mici pe o sursă de 12 V existentă rămân la 12 V. Traseele mai lungi de vreo zece metri, fațadele alimentate dintr-un capăt și orice lucrare care vrea o singură sursă pentru o sarcină mare trec la 24 V. La oricare tensiune ținem sursa sub sarcina nominală, nu la limită, și scriem tensiunea calculată la ultimul modul pe desen, ca nimeni să nu o descopere pe șantier.",
      "he": "מתחילים מהמודול הרחוק ובונים אחורה: אורך הקו, סך הוואטים, הנפילה המותרת, ואז הכבל שמחזיק את הנפילה בתוכה. קווים קצרים ותיבות קטנות על ספק 12V קיים נשארים ב־12V. קווים ארוכים מכ־עשרה מטרים, חזיתות מוזנות מקצה אחד, וכל עבודה שרוצה ספק אחד לעומס גדול עוברים ל־24V. בשני המתחים אנחנו משאירים את הספק מתחת לעומס הנקוב ולא על הגבול, וכותבים את המתח המחושב במודול האחרון על השרטוט כדי שאיש לא יגלה אותו בשטח.",
-     "el": "Ποτέ 12 V και 24 V στην ίδια γραμμή, ούτε στην ίδια έξοδο τροφοδοτικού. Μια πινακίδα με δύο τάσεις χρειάζεται δύο ξεχωριστές γραμμές και δύο τροφοδοτικά, ή ένα τροφοδοτικό με δύο εξόδους. Η ανάμειξη δίνει ασύμμετρη φωτεινότητα και, συχνότερα, ένα τροφοδοτικό που δουλεύει στο όριο."
+     "el": "Ξεκινάμε από το πιο μακρινό μοντούλ και γυρίζουμε πίσω: μήκος γραμμής, συνολικά watt, επιτρεπτή πτώση, και μετά το καλώδιο που κρατά την πτώση μέσα σε αυτό το όριο. Κοντές γραμμές και μικρά κουτιά σε υπάρχον τροφοδοτικό 12 V μένουν στα 12 V. Γραμμές πάνω από περίπου δέκα μέτρα, προσόψεις τροφοδοτούμενες από τη μία άκρη, και κάθε έργο που θέλει ένα τροφοδοτικό για μεγάλο φορτίο πάνε στα 24 V. Και στις δύο τάσεις κρατάμε το τροφοδοτικό κάτω από το ονομαστικό φορτίο και όχι στο όριο, και γράφουμε την υπολογισμένη τάση στο τελευταίο μοντούλ στο σχέδιο, ώστε να μην την ανακαλύψει κανείς στο έργο."
     }
    }
   ],
@@ -1009,7 +1009,7 @@
      "cs": "Můžu dát 12V a 24V moduly na jeden zdroj?",
      "ro": "Pot pune module de 12 V și 24 V pe aceeași sursă?",
      "he": "אפשר לחבר מודולי 12V ו־24V לאותו ספק?",
-     "el": "Μπορώ να αλλάξω τάση σε υπάρχουσα πινακίδα;"
+     "el": "Μπορώ να βάλω μοντούλ 12 V και 24 V στο ίδιο τροφοδοτικό;"
     },
     "a": {
      "en": "No. One feed is one voltage. A 24 V module on a 12 V feed stays dark; a 12 V module on a 24 V feed runs at four times its rated power and will not survive. Split the job into two feeds.",
@@ -1035,7 +1035,7 @@
      "cs": "Ne. Jedno vedení je jedno napětí. 24V modul na 12 V zůstane tmavý; 12V modul na 24 V jede na čtyřnásobku jmenovitého příkonu a nepřežije. Rozdělte zakázku na dvě vedení.",
      "ro": "Nu. O alimentare este o tensiune. Un modul de 24 V pe o alimentare de 12 V rămâne stins; un modul de 12 V pe o alimentare de 24 V merge la de patru ori puterea nominală și nu va supraviețui. Împarte lucrarea în două alimentări.",
      "he": "לא. הזנה אחת היא מתח אחד. מודול 24V בהזנת 12V נשאר כבוי; מודול 12V בהזנת 24V עובד פי ארבעה מהספק הנקוב ולא ישרוד. פצלו את העבודה לשתי הזנות.",
-     "el": "Μόνο αν αλλάξετε και τα μοντούλ ή τα τροφοδοτικά — δεν υπάρχει μετατροπέας που να έχει νόημα σε αυτή την κλίμακα. Σε ανακαίνιση, τα 24 V αξίζουν όταν η επιφάνεια είναι μακριά ή το καλώδιο δεν αλλάζει."
+     "el": "Όχι. Μία τροφοδοσία είναι μία τάση. Ένα μοντούλ 24 V σε τροφοδοσία 12 V μένει σκοτεινό· ένα μοντούλ 12 V σε τροφοδοσία 24 V δουλεύει στα τετραπλάσια της ονομαστικής του ισχύος και δεν θα επιβιώσει. Χωρίστε το έργο σε δύο τροφοδοσίες."
     }
    },
    {
@@ -1063,7 +1063,7 @@
      "cs": "Vydrží 24 V déle?",
      "ro": "24 V ține mai mult?",
      "he": "האם 24V מחזיק יותר?",
-     "el": "Τα 12 V είναι ασφαλέστερα;"
+     "el": "Το 24 V διαρκεί περισσότερο;"
     },
     "a": {
      "en": "Not by itself. Life comes from junction temperature, and that comes from the drive current the module is designed for. What 24 V buys is less drop at the end of a run — a dimmer last module is also a cooler one, but the gain is in evenness, not in a longer life for the modules near the driver.",
@@ -1089,7 +1089,7 @@
      "cs": "Samo o sobě ne. Životnost plyne z teploty přechodu a ta z budicího proudu, na který je modul navržený. 24 V kupuje menší úbytek na konci vedení — slabší poslední modul je i chladnější, ale zisk je v rovnoměrnosti, ne v delším životě modulů u zdroje.",
      "ro": "Nu de la sine. Durata de viață vine din temperatura joncțiunii, iar aceasta din curentul pentru care este proiectat modulul. Ce cumpără 24 V este o cădere mai mică la capătul traseului — un ultim modul mai stins este și mai rece, dar câștigul este în uniformitate, nu într-o viață mai lungă pentru modulele de lângă sursă.",
      "he": "לא בעצמו. אורך החיים נובע מטמפרטורת הצומת, וזו נובעת מזרם ההפעלה שהמודול תוכנן לו. מה ש־24V קונה הוא פחות נפילה בקצה הקו — מודול אחרון עמום הוא גם קריר יותר, אבל הרווח הוא באחידות ולא באורך חיים למודולים ליד הספק.",
-     "el": "Και τα δύο είναι χαμηλή τάση ασφαλείας (SELV). Η ασφάλεια εξαρτάται από το τροφοδοτικό και τη γείωση, όχι από τη διαφορά 12 έναντι 24. Το πραγματικό πλεονέκτημα των 24 V είναι ηλεκτρικό: λιγότερο ρεύμα, λιγότερη πτώση, λιγότερη θερμότητα στο καλώδιο."
+     "el": "Όχι από μόνο του. Η ζωή προέρχεται από τη θερμοκρασία επαφής, και αυτή από το ρεύμα για το οποίο σχεδιάστηκε το μοντούλ. Αυτό που αγοράζει το 24 V είναι λιγότερη πτώση στο τέλος της γραμμής — ένα πιο θαμπό τελευταίο μοντούλ είναι και πιο κρύο, αλλά το κέρδος είναι στην ομοιομορφία, όχι σε μεγαλύτερη ζωή για τα μοντούλ κοντά στο τροφοδοτικό."
     }
    },
    {
@@ -1117,7 +1117,7 @@
      "cs": "Může 24V modul jet na 12 V?",
      "ro": "Poate un modul de 24 V merge la 12 V?",
      "he": "אפשר להריץ מודול 24V ב־12V?",
-     "el": "Πόσο μακριά φτάνει μια γραμμή 24 V;"
+     "el": "Μπορεί μοντούλ 24 V να δουλέψει στα 12 V;"
     },
     "a": {
      "en": "No. Below its rated voltage the module either does not strike or runs at a fraction of its flux, and the driver sees a load it was not set for. Choose the voltage first, then the module.",
@@ -1143,7 +1143,7 @@
      "cs": "Ne. Pod jmenovitým napětím se modul buď vůbec nerozsvítí, nebo jede na zlomku toku, a zdroj vidí zátěž, na kterou nebyl nastaven. Nejdřív zvolte napětí, potom modul.",
      "ro": "Nu. Sub tensiunea nominală modulul fie nu pornește, fie merge la o fracțiune din flux, iar sursa vede o sarcină pentru care nu a fost reglată. Alege întâi tensiunea, apoi modulul.",
      "he": "לא. מתחת למתח הנקוב המודול או לא נדלק או עובד בשבריר מהשטף, והספק רואה עומס שהוא לא כויל אליו. בחרו קודם מתח, אחר כך מודול.",
-     "el": "Μέχρι την πτώση των 5%, όχι μέχρι έναν αριθμό μέτρων. Με 0,75 mm² και 3 A, περίπου δέκα μέτρα μονόδρομα· με 1,5 mm², περίπου είκοσι. Υπολογίστε με το πραγματικό σας ρεύμα."
+     "el": "Όχι. Κάτω από την ονομαστική του τάση το μοντούλ είτε δεν ανάβει είτε δουλεύει σε κλάσμα της ροής του, και το τροφοδοτικό βλέπει φορτίο για το οποίο δεν ρυθμίστηκε. Διαλέξτε πρώτα την τάση, μετά το μοντούλ."
     }
    }
   ]
@@ -6351,7 +6351,7 @@
    "cs": "Hliník, nebo FR4 — o teplotě pouzdra rozhoduje deska",
    "ro": "Aluminiu sau FR4 — placa decide temperatura carcasei",
    "he": "אלומיניום או FR4 — הכרטיס קובע את טמפרטורת המארז",
-   "el": "MCPCB ή FR4: η πλακέτα κρίνει τη ζωή πριν το τσιπ"
+   "el": "Αλουμίνιο ή FR4 — η πλακέτα κρίνει τη θερμοκρασία σώματος"
   },
   "standfirst": {
    "en": "The die does not care what the board is called; it cares how many degrees sit between it and the air. That number is set by the stack-up, not by the word “aluminium” on the quote.",
@@ -6377,7 +6377,7 @@
    "cs": "Čipu je jedno, jak se deska jmenuje; zajímá ho, kolik stupňů leží mezi ním a vzduchem. To číslo určuje skladba, ne slovo „hliník“ v nabídce.",
    "ro": "Cipului nu îi pasă cum se numește placa; îi pasă câți grade stau între el și aer. Cifra aceea este dată de structura plăcii, nu de cuvântul „aluminiu“ din ofertă.",
    "he": "לשבב לא אכפת איך קוראים לכרטיס; אכפת לו כמה מעלות יש בינו לבין האוויר. את המספר הזה קובע מבנה השכבות, לא המילה „אלומיניום” בהצעת המחיר.",
-   "el": "Δύο μοντούλ με το ίδιο LED και διαφορετική πλακέτα δεν έχουν την ίδια διάρκεια ζωής. Το FR4 είναι φθηνό και κακός αγωγός θερμότητας· το MCPCB είναι το αντίθετο. Η διαφορά φαίνεται στη θερμοκρασία ένωσης, όχι στο φύλλο δεδομένων."
+   "el": "Το die δεν ενδιαφέρεται πώς λέγεται η πλακέτα· ενδιαφέρεται πόσοι βαθμοί στέκονται ανάμεσα σε αυτό και στον αέρα. Αυτό το νούμερο το ορίζει η δομή, όχι η λέξη «αλουμίνιο» στην προσφορά."
   },
   "sections": [
    {
@@ -6405,7 +6405,7 @@
      "cs": "Jeden watt, dvě desky, jeden měřitelný rozdíl",
      "ro": "Un watt, două plăci, o diferență măsurabilă",
      "he": "וואט אחד, שני כרטיסים, הבדל מדיד",
-     "el": "Γιατί η θερμότητα πρέπει να φύγει γρήγορα"
+     "el": "Ένα watt, δύο πλακέτες, μία μετρήσιμη διαφορά"
     },
     "p": {
      "en": "Heat leaves a module through solder, copper, dielectric and base, in that order. FR4’s resin-glass dielectric conducts around 0.1 to 0.3 W/mK; an aluminium-backed board’s dielectric is typically 1 to 3 W/mK, with the metal underneath spreading sideways. At a third of a watt per module the gap is small. At one watt and above it shows up as a case temperature ten degrees or more higher on the FR4 part, which is the number that shortens L70.",
@@ -6431,7 +6431,7 @@
      "cs": "Teplo odchází z modulu pájkou, mědí, dielektrikem a základnou, v tom pořadí. Dielektrikum FR4 vede kolem 0,1 až 0,3 W/mK; u desky s hliníkovou základnou bývá 1 až 3 W/mK a kov pod ním teplo rozvádí do stran. Při třetině wattu na modul je rozdíl malý. Při jednom wattu a výš se projeví jako teplota pouzdra o deset a víc stupňů vyšší u FR4, a to je číslo, které krátí L70.",
      "ro": "Căldura iese dintr-un modul prin lipitură, cupru, dielectric și bază, în ordinea asta. Dielectricul din rășină-sticlă al FR4 conduce cam 0,1–0,3 W/mK; dielectricul unei plăci cu suport de aluminiu este de obicei 1–3 W/mK, iar metalul de dedesubt împrăștie lateral. La o treime de watt pe modul diferența este mică. La un watt și peste, apare ca o temperatură a carcasei cu zece grade sau mai mult mai mare pe piesa FR4, iar cifra aceea scurtează L70.",
      "he": "החום יוצא מהמודול דרך הלחמה, נחושת, דיאלקטרי ובסיס, בסדר הזה. הדיאלקטרי של FR4 (שרף־זכוכית) מוליך כ־0.1 עד 0.3 W/mK; הדיאלקטרי של כרטיס עם גב אלומיניום הוא בדרך כלל 1 עד 3 W/mK, והמתכת שמתחת מפזרת הצידה. בשליש וואט למודול הפער קטן. בוואט ומעלה הוא מופיע כטמפרטורת מארז גבוהה בעשר מעלות או יותר ב־FR4 — וזה המספר שמקצר את ה־L70.",
-     "el": "Το LED μετατρέπει μέρος της ισχύος σε θερμότητα σε μια ένωση μερικών τετραγωνικών χιλιοστών. Αν η θερμότητα δεν φύγει, η ένωση θερμαίνεται, η απόδοση πέφτει και ο φωσφόρος γερνά γρηγορότερα. Η πλακέτα είναι το πρώτο σκαλί της διαδρομής· αν είναι κακός αγωγός, όλα τα επόμενα σκαλιά δουλεύουν με υψηλότερη θερμοκρασία."
+     "el": "Η θερμότητα φεύγει από το μοντούλ μέσα από την κόλληση, τον χαλκό, το διηλεκτρικό και τη βάση, με αυτή τη σειρά. Το διηλεκτρικό ρητίνης-γυαλιού του FR4 άγει περίπου 0,1 έως 0,3 W/mK· σε πλακέτα με βάση αλουμινίου το διηλεκτρικό δίνει συνήθως 1 έως 3 W/mK, με το μέταλλο από κάτω να απλώνει πλάγια. Στο ένα τρίτο του watt ανά μοντούλ η διαφορά είναι μικρή. Στο ένα watt και πάνω εμφανίζεται ως θερμοκρασία σώματος δέκα βαθμούς ή περισσότερο υψηλότερη στο FR4, και αυτό είναι το νούμερο που κονταίνει το L70."
     }
    },
    {
@@ -6459,7 +6459,7 @@
      "cs": "Kdy je FR4 správná odpověď",
      "ro": "Când FR4 este răspunsul corect",
      "he": "מתי FR4 הוא התשובה הנכונה",
-     "el": "Τι κάνει το MCPCB"
+     "el": "Πότε το FR4 είναι η σωστή απάντηση"
     },
     "p": {
      "en": "Below roughly half a watt per module, with generous copper and open air behind the face, FR4 does the job and costs less. It is also the practical choice for shapes an aluminium board cannot be routed into cheaply, and for low-duty signage that runs six hours a night. The mistake is taking an FR4 design made for 12 V strips at 0.2 W and scaling the current up because the LED can take it — the die will survive while the board quietly cooks the phosphor.",
@@ -6485,7 +6485,7 @@
      "cs": "Pod zhruba půl wattu na modul, s velkorysou mědí a volným vzduchem za čelem, FR4 stačí a je levnější. Je to také praktická volba pro tvary, do kterých hliníkovou desku levně nevyfrézujete, a pro nenáročnou reklamu, která svítí šest hodin za noc. Chyba je vzít návrh FR4 pro 12V pásky na 0,2 W a zvednout proud, protože čip to snese — čip přežije, zatímco deska tiše upeče luminofor.",
      "ro": "Sub cam jumătate de watt pe modul, cu cupru generos și aer liber în spatele feței, FR4 face treaba și costă mai puțin. Este și alegerea practică pentru forme în care o placă de aluminiu nu se poate freza ieftin și pentru reclame cu regim redus, care merg șase ore pe noapte. Greșeala este să iei un proiect FR4 făcut pentru benzi de 12 V la 0,2 W și să urci curentul pentru că LED-ul suportă — cipul va supraviețui în timp ce placa prăjește încet luminoforul.",
      "he": "מתחת לחצי וואט למודול בערך, עם נחושת נדיבה ואוויר פתוח מאחורי הפנים, FR4 עושה את העבודה ועולה פחות. הוא גם הבחירה המעשית לצורות שאי אפשר לכרסם אלומיניום אליהן בזול, ולשילוט בעומס נמוך שרץ שש שעות בלילה. הטעות היא לקחת תכנון FR4 שנעשה לפסי 12V ב־0.2W ולהעלות את הזרם כי ה־LED יכול לשאת — השבב ישרוד בזמן שהכרטיס מבשל בשקט את הזרחן.",
-     "el": "Το μέταλλο (συνήθως αλουμίνιο) κάτω από το διηλεκτρικό άγει τη θερμότητα πλαγίως και την απλώνει σε όλη την επιφάνεια. Το διηλεκτρικό στρώμα είναι λεπτό, ώστε η ροή να περνά χωρίς μεγάλη διαφορά θερμοκρασίας. Το αποτέλεσμα: η ένωση μένει πιο δροσερή με την ίδια ισχύ και το ίδιο περίβλημα."
+     "el": "Κάτω από περίπου μισό watt ανά μοντούλ, με άφθονο χαλκό και ανοιχτό αέρα πίσω από την όψη, το FR4 κάνει τη δουλειά και κοστίζει λιγότερο. Είναι επίσης η πρακτική επιλογή για σχήματα όπου μια πλακέτα αλουμινίου δεν κόβεται φθηνά, και για πινακίδες χαμηλής χρήσης που δουλεύουν έξι ώρες τη νύχτα. Το λάθος είναι να πάρετε σχέδιο FR4 φτιαγμένο για ταινίες 12 V στα 0,2 W και να ανεβάσετε το ρεύμα επειδή το LED το αντέχει — το die θα επιβιώσει όσο η πλακέτα ψήνει ήσυχα τον φωσφόρο."
     }
    },
    {
@@ -6513,7 +6513,7 @@
      "cs": "Slovo „hliník“ skrývá proměnné",
      "ro": "Cuvântul „aluminiu“ ascunde variabilele",
      "he": "המילה „אלומיניום” מסתירה את המשתנים",
-     "el": "Τι κάνει το FR4"
+     "el": "Η λέξη «αλουμίνιο» κρύβει τις μεταβλητές"
     },
     "p": {
      "en": "Two boards both sold as aluminium can differ by more than an FR4 and an aluminium board do. What matters: dielectric thickness (75 µm versus 150 µm changes the path), copper weight (1 oz versus 2 oz spreads heat before it dives through the dielectric), and whether the thermal pad under each die is actually connected. A thin-dielectric, one-ounce board is often fine — but ask for the stack-up drawing, because the quote will not show it.",
@@ -6539,7 +6539,7 @@
      "cs": "Dvě desky prodávané jako hliníkové se mohou lišit víc než FR4 a hliníková deska. Rozhoduje tloušťka dielektrika (75 µm proti 150 µm mění cestu), hmotnost mědi (1 oz proti 2 oz rozvádí teplo dřív, než projde dielektrikem) a to, zda je teplá ploška pod každým čipem skutečně připojená. Tenké dielektrikum s uncí mědi často stačí — ale vyžádejte výkres skladby, protože v nabídce nebude.",
      "ro": "Două plăci vândute amândouă ca aluminiu pot diferi mai mult decât o placă FR4 și una de aluminiu. Ce contează: grosimea dielectricului (75 µm față de 150 µm schimbă drumul), greutatea cuprului (1 oz față de 2 oz împrăștie căldura înainte să se ducă prin dielectric) și dacă pad-ul termic de sub fiecare cip este chiar conectat. O placă cu dielectric subțire și un oz este adesea bună — dar cere desenul structurii, pentru că oferta nu îl arată.",
      "he": "שני כרטיסים שנמכרים כאלומיניום יכולים להיות שונים זה מזה יותר מ־FR4 מכרטיס אלומיניום. מה שקובע: עובי הדיאלקטרי (75 מול מול 150 מול משנה את הנתיב), משקל הנחושת (1oz מול 2oz מפזר חום לפני שהוא צולל דרך הדיאלקטרי), והאם משטח תרמי מתחת לכל שבב באמת מחובר. כרטיס דק־דיאלקטרי עם אונקיה אחת הוא לרוב בסדר — אבל בקשו את שרטוט השכבות, כי הצעת המחיר לא תראה אותו.",
-     "el": "Το FR4 είναι εποξικό με υαλονήματα, φθηνό και τυπωμένο σε μεγάλες ποσότητες. Άγει τη θερμότητα περίπου δέκα φορές χειρότερα από το αλουμίνιο, άρα η θερμότητα συγκεντρώνεται γύρω από το τσιπ. Σε χαμηλή ισχύ και σε εσωτερική χρήση είναι επαρκές· σε πυκνό μοντούλ για εξωτερικό, είναι ο λόγος που το προϊόν χάνει το χρώμα του στον δεύτερο χρόνο."
+     "el": "Δύο πλακέτες που πουλιούνται και οι δύο ως αλουμίνιο μπορούν να διαφέρουν περισσότερο από ό,τι ένα FR4 και μια πλακέτα αλουμινίου. Τι μετρά: το πάχος του διηλεκτρικού (75 µm έναντι 150 µm αλλάζει τη διαδρομή), το βάρος του χαλκού (1 oz έναντι 2 oz απλώνει τη θερμότητα πριν αυτή βουτήξει μέσα από το διηλεκτρικό), και αν το θερμικό pad κάτω από κάθε die είναι πράγματι συνδεδεμένο. Μια πλακέτα με λεπτό διηλεκτρικό και ένα ουγγιά χαλκό είναι συχνά εντάξει — αλλά ζητήστε το σχέδιο της δομής, γιατί η προσφορά δεν θα το δείχνει."
     }
    },
    {
@@ -6567,7 +6567,7 @@
      "cs": "Jak to rozhodnout bez teplené laboratoře",
      "ro": "Cum lămurești fără laborator termic",
      "he": "איך מכריעים בלי מעבדה תרמית",
-     "el": "Πώς το ελέγχετε χωρίς εργαστήριο"
+     "el": "Πώς το κρίνετε χωρίς θερμικό εργαστήριο"
     },
     "p": {
      "en": "Run both samples for thirty minutes at the rated current in the ambient the sign will see, then read the case with a contact probe at the marked Tc point. Compare that number with the L70 basis on the datasheet — if the datasheet was measured at 25 °C ambient and your box sits at 45 °C, the hours are an extrapolation, not a promise. A ten-degree rise roughly halves the projected life, which is why this reading is worth more than the board’s name.",
@@ -6593,7 +6593,7 @@
      "cs": "Nechte oba vzorky třicet minut běžet na jmenovitém proudu v okolí, které reklama zažije, a odečtěte teplotu pouzdra kontaktní sondou v označeném bodě Tc. Porovnejte to číslo se základem L70 v datovém listu — byl-li měřen při okolí 25 °C a vaše skříň sedí na 45 °C, jsou hodiny extrapolace, ne slib. Nárůst o deset stupňů zhruba půlí projektovanou životnost, a proto má ten odečet větší cenu než jméno desky.",
      "ro": "Rulează ambele mostre treizeci de minute la curentul nominal, în ambientul pe care îl va vedea reclama, apoi citește carcasa cu o sondă de contact în punctul Tc marcat. Compară cifra cu baza L70 din fișă — dacă fișa a fost măsurată la 25 °C ambient și caseta ta stă la 45 °C, orele sunt o extrapolare, nu o promisiune. O creștere de zece grade cam înjumătățește durata proiectată, de aceea citirea aceasta valorează mai mult decât numele plăcii.",
      "he": "הריצו את שתי הדוגמאות שלושים דקות בזרם הנקוב בטמפרטורת הסביבה שהשלט יראה, ואז קראו את המארז עם גשש מגע בנקודת Tc המסומנת. השוו את המספר לבסיס ה־L70 בגיליון — אם הגיליון נמדד ב־25°C והתיבה שלכם ב־45°C, השעות הן השלכה ולא הבטחה. עלייה של עשר מעלות מחצה בערך את אורך החיים הצפוי, ולכן הקריאה הזאת שווה יותר משם הכרטיס.",
-     "el": "Κοιτάξτε την άκρη της πλακέτας: το MCPCB έχει μεταλλικό πυρήνα, το FR4 είναι διάφανο-πρασινωπό. Ζητήστε τη θερμική αντίσταση από την ένωση στο περίβλημα και συγκρίνετε με το μέγεθος. Και μετρήστε: μετά από τριάντα λεπτά λειτουργίας, η διαφορά θερμοκρασίας σε σχέση με το περιβάλλον λέει περισσότερα από κάθε φυλλάδιο."
+     "el": "Δουλέψτε και τα δύο δείγματα για τριάντα λεπτά στο ονομαστικό ρεύμα, στο περιβάλλον που θα δει η πινακίδα, και μετά διαβάστε το σώμα με αισθητήρα επαφής στο σημασμένο σημείο Tc. Συγκρίνετε το νούμερο με τη βάση του L70 στο datasheet — αν το datasheet μετρήθηκε σε περιβάλλον 25 °C και το κουτί σας κάθεται στους 45 °C, οι ώρες είναι προέκταση, όχι υπόσχεση. Μια άνοδος δέκα βαθμών περίπου μισάζει την προβλεπόμενη ζωή, γι' αυτό αυτή η ανάγνωση αξίζει περισσότερο από το όνομα της πλακέτας."
     }
    }
   ],
@@ -6753,7 +6753,7 @@
      "cs": "Může 12V páska na FR4?",
      "ro": "Poate o bandă de 12 V să meargă pe FR4?",
      "he": "אפשר להריץ פס 12V על FR4?",
-     "el": "Είναι το FR4 πάντα λάθος;"
+     "el": "Μπορεί ταινία 12 V να δουλέψει σε FR4;"
     },
     "a": {
      "en": "Yes, and most low-power strips are. Per-metre density is what matters: 60 diodes a metre at low current is a different thermal case from 120 diodes at full drive. If the strip runs sealed inside an aluminium profile with a diffuser, the profile is doing the spreading anyway.",
@@ -6779,7 +6779,7 @@
      "cs": "Ano a většina nízkovýkonových pásků je. Rozhoduje hustota na metr: 60 diod na metr při nízkém proudu je jiný tepelný případ než 120 diod na plný budicí proud. Pokud páska jede uzavřená v hliníkovém profilu s difuzorem, rozvádí teplo stejně profil.",
      "ro": "Da, și majoritatea benzilor de putere mică merg. Contează densitatea pe metru: 60 de diode pe metru la curent mic este alt caz termic decât 120 de diode la comandă plină. Dacă banda merge etanș într-un profil de aluminiu cu difuzor, oricum profilul face împrăștierea.",
      "he": "כן, ורוב הפסים בעלי ההספק הנמוך כאלה. מה שקובע הוא הצפיפות למטר: 60 דיודות במטר בזרם נמוך הן מקרה תרמי אחר מ־120 דיודות בהפעלה מלאה. אם הפס רץ אטום בתוך פרופיל אלומיניום עם מפזר, הפרופיל עושה את הפיזור בכל מקרה.",
-     "el": "Όχι. Σε μικρή ισχύ, σε εσωτερικό, και σε προϊόντα με μεγάλη επιφάνεια απαγωγής, το FR4 είναι οικονομικά σωστό. Το λάθος είναι να χρησιμοποιείται σε πυκνό εξωτερικό μοντούλ."
+     "el": "Ναι, και οι περισσότερες ταινίες χαμηλής ισχύος έτσι είναι. Μετρά η πυκνότητα ανά μέτρο: 60 δίοδοι το μέτρο σε χαμηλό ρεύμα είναι άλλη θερμική περίπτωση από 120 διόδους σε πλήρη οδήγηση. Αν η ταινία δουλεύει σφραγισμένη μέσα σε προφίλ αλουμινίου με διαχύτη, το προφίλ κάνει ούτως ή άλλως την απαγωγή."
     }
    },
    {
@@ -6807,7 +6807,7 @@
      "cs": "Pomůže silnější hliníková základna?",
      "ro": "Ajută o bază de aluminiu mai groasă?",
      "he": "האם בסיס אלומיניום עבה יותר עוזר?",
-     "el": "Πόσο πιο ακριβό είναι το MCPCB;"
+     "el": "Βοηθά μια παχύτερη βάση αλουμινίου;"
     },
     "a": {
      "en": "Less than the dielectric and the copper do. Thickness spreads heat sideways over a longer distance, which matters on a long narrow module and hardly at all on a 30 mm square. Going from 1.0 to 1.6 mm is normal for stiffness; going to 3 mm buys spreading and weight, not a cooler die on its own.",
@@ -6833,7 +6833,7 @@
      "cs": "Méně než dielektrikum a měď. Tloušťka rozvádí teplo do stran na delší vzdálenost, což má význam u dlouhého úzkého modulu a téměř žádný u čtverce 30 mm. Z 1,0 na 1,6 mm se jde kvůli tuhosti; 3 mm kupují rozvod a hmotnost, ne chladnější čip samy o sobě.",
      "ro": "Mai puțin decât dielectricul și cuprul. Grosimea împrăștie căldura lateral pe o distanță mai mare, ce contează pe un modul lung și îngust și aproape deloc pe un pătrat de 30 mm. Trecerea de la 1,0 la 1,6 mm este normală pentru rigiditate; la 3 mm cumperi împrăștiere și greutate, nu un cip mai rece de la sine.",
      "he": "פחות מהדיאלקטרי ומהנחושת. העובי מפזר חום הצידה על פני מרחק גדול יותר, וזה חשוב במודול ארוך וצר וכמעט לא במודול של 30 מ״מ מרובע. מעבר מ־1.0 ל־1.6 מ״מ הוא נורמלי לקשיחות; מעבר ל־3 מ״מ קונה פיזור ומשקל, לא שבב קר יותר בעצמו.",
-     "el": "Συνήθως 15 έως 30% πάνω στην πλακέτα, που είναι μικρό μέρος του κόστους του μοντούλ. Σε σχέση με τη ζωή που προσθέτει, είναι από τις φθηνότερες αναβαθμίσεις."
+     "el": "Λιγότερο από το διηλεκτρικό και τον χαλκό. Το πάχος απλώνει τη θερμότητα πλάγια σε μεγαλύτερη απόσταση, κάτι που μετρά σε μακρύ στενό μοντούλ και σχεδόν καθόλου σε τετράγωνο 30 mm. Από 1,0 σε 1,6 mm είναι φυσιολογικό για ακαμψία· στα 3 mm κερδίζετε απλώσιμο και βάρος, όχι ψυχρότερο die από μόνο του."
     }
    },
    {
@@ -6861,7 +6861,7 @@
      "cs": "Můžou se v jedné skříni míchat moduly FR4 a hliníkové?",
      "ro": "Pot amesteca module FR4 și de aluminiu într-o casetă?",
      "he": "אפשר לערבב מודולי FR4 ואלומיניום בתיבה אחת?",
-     "el": "Χρειάζομαι και πάστα θερμότητας;"
+     "el": "Μπορώ να αναμίξω μοντούλ FR4 και αλουμινίου στο ίδιο κουτί;"
     },
     "a": {
      "en": "Physically yes, and the two will run at different case temperatures for the same current — which means different dimming rates over years. If they sit on the same face, the mixed board is the reason one end of the box drifts first. Mix series and wattage freely; mix board types only on faces nobody will compare side by side.",
@@ -6887,7 +6887,7 @@
      "cs": "Fyzicky ano, a oba poběží při stejném proudu na různých teplotách pouzdra — tedy s různou rychlostí stmívání v letech. Sedí-li na stejném čele, smíšená deska je důvod, proč jeden konec skříně ujede první. Míchejte řady a příkony klidně; typy desek jen na čelech, která nikdo nebude srovnávat vedle sebe.",
      "ro": "Fizic da, iar cele două vor rula la temperaturi diferite ale carcasei pentru același curent — deci cu ritmuri diferite de scădere a fluxului de-a lungul anilor. Dacă stau pe aceeași față, placa amestecată este motivul pentru care un capăt al casetei derivează primul. Amestecă liber serii și puteri; amestecă tipuri de placă doar pe fețe pe care nimeni nu le va compara alături.",
      "he": "פיזית כן, והשניים ירוצו בטמפרטורות מארז שונות באותו זרם — כלומר בקצבי עמעום שונים לאורך שנים. אם הם על אותו פנים, הכרטיס המעורב הוא הסיבה שקצה אחד של התיבה נסחף ראשון. ערבבו סדרות והספקים בחופשיות; ערבבו סוגי כרטיס רק בפנים שאיש לא ישווה זה לצד זה.",
-     "el": "Ναι, μεταξύ πλακέτας και περιβλήματος. Χωρίς καλή επαφή, το MCPCB απλώνει τη θερμότητα αλλά δεν τη δίνει στο μέταλλο, και το όφελος χάνεται."
+     "el": "Φυσικά ναι, και τα δύο θα δουλέψουν σε διαφορετικές θερμοκρασίες σώματος για το ίδιο ρεύμα — που σημαίνει διαφορετικούς ρυθμούς υποβάθμισης στα χρόνια. Αν κάθονται στην ίδια όψη, η ανάμιξη είναι ο λόγος που η μία άκρη του κουτιού ξεφεύγει πρώτη. Αναμίξτε ελεύθερα σειρές και ισχύ· αναμίξτε τύπους πλακέτας μόνο σε όψεις που κανείς δεν θα συγκρίνει δίπλα δίπλα."
     }
    }
   ]
