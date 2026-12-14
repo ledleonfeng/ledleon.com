@@ -1757,7 +1757,7 @@
    "cs": "Rozteč určuje hloubka — jak nadimenzovat světelnou skříň před volbou modulu",
    "ro": "Adâncimea dă pasul — dimensionarea unei casete înainte de a alege modulul",
    "he": "העומק קובע את המרווח — תכנון תיבת אור לפני בחירת מודול",
-   "el": "Το βάθος ορίζει το βήμα — και το βήμα ορίζει το πλήθος"
+   "el": "Το βάθος ορίζει το βήμα — διαστασιολόγηση κουτιού πριν από την επιλογή μοντούλ"
   },
   "standfirst": {
    "en": "Most dark-corner complaints are geometry, not wattage. The distance from the lens to the acrylic decides how far apart the modules can sit, and that number is set before any model is picked.",
@@ -1783,7 +1783,7 @@
    "cs": "Většina stížností na tmavé rohy je geometrie, ne příkon. Vzdálenost optiky od akrylátu rozhoduje o tom, jak daleko od sebe moduly mohou být, a to číslo je dané dřív, než vyberete model.",
    "ro": "Majoritatea reclamațiilor despre colțuri întunecate sunt geometrie, nu putere. Distanța de la lentilă la acrilat decide cât de departe pot sta modulele, iar cifra aceea este fixată înainte de a alege vreun model.",
    "he": "רוב תלונות הפינות הכהות הן גאומטריה, לא הספק. המרחק בין העדשה לאקריליק קובע כמה רחוק יכולים המודולים לשבת, והמספר הזה נקבע לפני שבוחרים דגם.",
-   "el": "Δύο κουτιά ίδιου μεγέθους με διαφορετικό βάθος θέλουν διαφορετικό αριθμό μοντούλ. Όποιος κοστολογεί με τετραγωνικά μέτρα αντί με βάθος θα βρει το λάθος στο πρώτο άναμμα."
+   "el": "Τα περισσότερα παράπονα για σκοτεινές γωνίες είναι γεωμετρία, όχι βατ. Η απόσταση από τον φακό στο ακρυλικό κρίνει πόσο μακριά μπορούν να κάθονται τα μοντούλ, και αυτό το νούμερο ορίζεται πριν διαλεχτεί οποιοδήποτε μοντέλο."
   },
   "sections": [
    {
@@ -1811,7 +1811,7 @@
      "cs": "Světlo vychází z optiky v kuželu a kužel se vzdáleností rozšiřuje",
      "ro": "Lumina pleacă din lentilă într-un con, iar conul se lărgește cu distanța",
      "he": "האור יוצא מהעדשה בחרוט, והחרוט מתרחב עם המרחק",
-     "el": "Ο κανόνας που δουλεύει ως εκκίνηση"
+     "el": "Το φως φεύγει από τον φακό σε κώνο, και ο κώνος φαρδαίνει με την απόσταση"
     },
     "p": {
      "en": "A module with a 160° optic throws a cone whose footprint grows with every millimetre between lens and acrylic. At 60 mm the circle is small; at 120 mm it is roughly twice as wide. Uniformity comes from those circles overlapping: each point on the face should be lit by at least two neighbours, not by one module directly underneath. That is why a deeper box tolerates a wider pitch, and a shallow one does not — the shallow box never gets the overlap, no matter how many watts you push into it.",
@@ -1837,7 +1837,7 @@
      "cs": "Modul s optikou 160° vrhá kužel, jehož stopa roste s každým milimetrem mezi optikou a akrylátem. Při 60 mm je kruh malý, při 120 mm zhruba dvakrát širší. Rovnoměrnost vzniká překryvem těch kruhů: každý bod čela má osvětlit nejméně dva sousedé, ne jeden modul přímo pod ním. Proto hlubší skříň snese širší rozteč a mělká ne — mělká se k překryvu nedostane, ať do ní tlačíte sebevíc wattů.",
      "ro": "Un modul cu optică de 160° aruncă un con a cărui amprentă crește cu fiecare milimetru între lentilă și acrilat. La 60 mm cercul este mic; la 120 mm este cam de două ori mai lat. Uniformitatea vine din suprapunerea acestor cercuri: fiecare punct de pe față ar trebui luminat de cel puțin doi vecini, nu de un modul direct dedesubt. De aceea o casetă mai adâncă tolerează un pas mai larg, iar una subțire nu — caseta subțire nu obține niciodată suprapunerea, oricâți wați ai împinge în ea.",
      "he": "מודול עם אופטיקה של 160° מטיל חרוט שטביעת הרגל שלו גדלה עם כל מילימטר בין העדשה לאקריליק. ב־60 מ״מ המעגל קטן; ב־120 מ״מ הוא רחב בערך פי שניים. האחידות נובעת מחפיפת המעגלים האלה: כל נקודה על הפנים צריכה להיות מוארת על ידי לפחות שני שכנים, ולא על ידי מודול אחד שמתחתיה. זו הסיבה שתיבה עמוקה סובלת מרווח רחב יותר ורדודה לא — התיבה הרדודה לא מקבלת את החפיפה, לא משנה כמה וואט תדחפו לתוכה.",
-     "el": "Για οπτικά 160°, ξεκινήστε με βήμα σε χιλιοστά ίσο με το βάθος σε χιλιοστά. Κουτί 60 mm βάθος: βήμα 60 mm. Στενότερο οπτικό επιτρέπει μεγαλύτερο βήμα· φαρδύτερο απαιτεί πυκνότερο. Ο κανόνας δεν είναι νόμος, είναι σημείο εκκίνησης που αποτυγχάνει με ασφάλεια προς την πυκνή πλευρά."
+     "el": "Ένα μοντούλ με οπτικό 160° ρίχνει κώνο του οποίου το αποτύπωμα μεγαλώνει με κάθε χιλιοστό ανάμεσα σε φακό και ακρυλικό. Στα 60 mm ο κύκλος είναι μικρός· στα 120 mm είναι περίπου διπλάσιος. Η ομοιομορφία έρχεται από την επικάλυψη αυτών των κύκλων: κάθε σημείο της όψης πρέπει να φωτίζεται από τουλάχιστον δύο γείτονες, όχι από ένα μοντούλ ακριβώς από κάτω. Γι' αυτό ένα βαθύτερο κουτί ανέχεται φαρδύτερο βήμα, και ένα ρηχό όχι — το ρηχό κουτί δεν αποκτά ποτέ την επικάλυψη, όσα βατ κι αν του δώσετε."
     }
    },
    {
@@ -1865,7 +1865,7 @@
      "cs": "Poměr, od kterého začínáme",
      "ro": "Raportul de plecare pe care îl folosim",
      "he": "יחס הפתיחה שאנחנו משתמשים בו",
-     "el": "Γιατί το μισό βάθος τετραπλασιάζει τα μοντούλ"
+     "el": "Ο λόγος εκκίνησης που χρησιμοποιούμε"
     },
     "p": {
      "en": "For a white interior and a 160° module, we start with a pitch in millimetres roughly equal to the depth in millimetres: 80 mm deep, about 80–100 mm pitch; 120 mm deep, about 110–140 mm pitch. Narrower optics change it — a 120° module needs a tighter grid for the same depth because its cone is smaller. Dark or mirrored interiors eat light and want a tighter pitch as well. Treat the ratio as a starting point for the drawing, then confirm on a mock-up: one metre of the actual profile, the actual acrylic and the actual module, photographed in a dark room, settles more arguments than any table.",
@@ -1891,7 +1891,7 @@
      "cs": "Pro bílý interiér a modul 160° začínáme roztečí v milimetrech zhruba rovnou hloubce v milimetrech: 80 mm hluboká skříň, rozteč kolem 80–100 mm; 120 mm hluboká, rozteč kolem 110–140 mm. Užší optika to mění — modul 120° potřebuje při stejné hloubce hustší síť, protože má menší kužel. Tmavé nebo zrcadlové vnitřky světlo pohlcují a chtějí hustší rozteč také. Poměr berte jako výchozí bod pro výkres a pak ho potvrďte na maketě: metr skutečného profilu, skutečný akrylát a skutečný modul, vyfotografované v tmavé místnosti, vyřeší víc sporů než jakákoli tabulka.",
      "ro": "Pentru un interior alb și un modul de 160°, pornim cu un pas în milimetri aproximativ egal cu adâncimea în milimetri: 80 mm adâncime, pas de circa 80–100 mm; 120 mm adâncime, pas de circa 110–140 mm. Opticile mai înguste îl schimbă — un modul de 120° cere o grilă mai deasă la aceeași adâncime, pentru că conul lui este mai mic. Interioarele închise sau oglindite mânâncă lumină și cer și ele un pas mai strâns. Tratează raportul ca punct de plecare pentru desen, apoi confirmă pe un mock-up: un metru din profilul real, acrilatul real și modulul real, fotografiate într-o cameră întunecată, lămuresc mai multe certuri decât orice tabel.",
      "he": "לפנים לבן ומודול 160°, אנחנו מתחילים במרווח במילימטרים ששווה בערך לעומק במילימטרים: 80 מ״מ עומק, מרווח של כ־80–100 מ״מ; 120 מ״מ עומק, מרווח של כ־110–140 מ״מ. אופטיקה צרה יותר משנה את זה — מודול 120° צריך רשת צפופה יותר לאותו עומק כי החרוט שלו קטן יותר. פנים כהים או מראה אוכלים אור ורוצים מרווח צפוף יותר גם כן. התייחסו ליחס כנקודת פתיחה לשרטוט, ואשרו אותו על מוקאפ: מטר מהפרופיל האמיתי, האקריליק האמיתי והמודול האמיתי, מצולם בחדר חשוך, מכריע יותר מכל טבלה.",
-     "el": "Το πλήθος ακολουθεί το τετράγωνο του βήματος, γιατί η επιφάνεια γεμίζει σε δύο διαστάσεις. Κόψτε το βάθος στο μισό και το βήμα πέφτει στο μισό, άρα χρειάζεστε περίπου τέσσερις φορές περισσότερα τεμάχια για την ίδια επιφάνεια. Αυτό είναι το κόστος ενός λεπτού κουτιού, και εμφανίζεται μετά την απόφαση για το περίβλημα."
+     "el": "Για λευκό εσωτερικό και μοντούλ 160°, ξεκινάμε με βήμα σε χιλιοστά περίπου ίσο με το βάθος σε χιλιοστά: 80 mm βάθος, βήμα περίπου 80–100 mm· 120 mm βάθος, βήμα περίπου 110–140 mm. Στενότερα οπτικά το αλλάζουν — ένα μοντούλ 120° χρειάζεται πιο πυκνό πλέγμα στο ίδιο βάθος γιατί ο κώνος του είναι μικρότερος. Σκούρα ή καθρεφτιστά εσωτερικά τρώνε φως και θέλουν επίσης πιο πυκνό βήμα. Αντιμετωπίστε τον λόγο ως αφετηρία για το σχέδιο, και μετά επιβεβαιώστε σε μακέτο: ένα μέτρο από το πραγματικό προφίλ, το πραγματικό ακρυλικό και το πραγματικό μοντούλ, φωτογραφημένο σε σκοτεινό δωμάτιο, λύνει περισσότερες διαφωνίες από κάθε πίνακα."
     }
    },
    {
@@ -1919,7 +1919,7 @@
      "cs": "Nejdřív počet, potom watty",
      "ro": "Numără modulele, apoi wații",
      "he": "סופרים מודולים, אחר כך וואטים",
-     "el": "Τα όρια του κανόνα"
+     "el": "Μετράμε μοντούλ, μετά βατ"
     },
     "p": {
      "en": "Area divided by pitch squared gives a first count: a 3 m × 1 m face at 110 mm pitch is 27 columns by 9 rows, 243 modules. Multiply by the module's wattage and you have the load — at 0.72 W that is about 175 W for the face. Then check the two things that decide whether the drawing survives: the number of modules per power feed (the datasheet states the standard and maximum string length) and the voltage drop at the farthest module. The count is geometry; the wattage is a consequence. Doing it the other way round — picking a bright module and hoping — is how a box ends up with hotspots and a dark centre line.",
@@ -1945,7 +1945,7 @@
      "cs": "Plocha dělená druhou mocninou rozteče dá první počet: čelo 3 × 1 m při rozteči 110 mm je 27 sloupců po 9 řadách, 243 modulů. Vynásobte příkonem modulu a máte zátěž — při 0,72 W zhruba 175 W na čelo. Pak zkontrolujte dvě věci, které rozhodnou, zda výkres přežije: počet modulů na jedno napájení (datový list uvádí standardní a maximální délku větve) a úbytek na nejvzdálenějším modulu. Počet je geometrie, watty jsou důsledek. Opačný postup — vybrat jasný modul a doufat — je způsob, jak skříň skončí s horkými skvrnami a tmavou středovou linií.",
      "ro": "Aria împărțită la pasul la pătrat dă un prim număr: o față de 3 m × 1 m la pas de 110 mm înseamnă 27 de coloane pe 9 rânduri, 243 de module. Înmulțește cu puterea modulului și ai sarcina — la 0,72 W înseamnă circa 175 W pentru față. Verifică apoi cele două lucruri care decid dacă desenul rezistă: numărul de module pe o alimentare (fișa dă lungimea standard și maximă a lanțului) și căderea de tensiune la modulul cel mai îndepărtat. Numărul este geometrie; puterea este o consecință. Făcut invers — alegi un modul luminos și speri — așa ajunge o casetă cu puncte fierbinți și cu o linie întunecată pe mijloc.",
      "he": "שטח חלקי מרווח בריבוע נותן כמות ראשונה: פנים של 3×1 מ׳ במרווח 110 מ״מ הם 27 עמודות על 9 שורות, 243 מודולים. הכפילו בהספק המודול ותקבלו את העומס — ב־0.72W מדובר בכ־175W לפני השטח. אחר כך בדקו את שני הדברים שמכריעים אם השרטוט ישרוד: מספר המודולים להזנה (הגיליון מציין אורך מקטע תקני ומקסימלי) ואת נפילת המתח במודול הרחוק. הכמות היא גאומטריה; ההספק הוא תוצאה. עשייה הפוכה — בחירת מודול בהיר ותקווה — היא הדרך לתיבה עם נקודות חמות וקו אמצע כהה.",
-     "el": "Ο κανόνας ισχύει για λευκό όπαλ ακρυλικό μεσαίας διαπερατότητας. Με καθαρό ακρυλικό και βαθύτερο χρώμα, το φως περνά περισσότερο και το βήμα μπορεί να ανοίξει. Με πυκνό όπαλ ή με τυπωμένη επιφάνεια, κλείνει. Γι’ αυτό η σωστή ερώτηση δεν είναι «ποιο βήμα» αλλά «ποιο βήμα με ποιον διαχύτη και ποιο βάθος»."
+     "el": "Εμβαδόν διά βήμα στο τετράγωνο δίνει πρώτο αριθμό: όψη 3 m × 1 m με βήμα 110 mm είναι 27 στήλες επί 9 σειρές, 243 μοντούλ. Πολλαπλασιάστε με τα βατ του μοντούλ και έχετε το φορτίο — στα 0,72 W είναι περίπου 175 W για την όψη. Μετά ελέγξτε τα δύο που κρίνουν αν το σχέδιο αντέξει: τον αριθμό μοντούλ ανά τροφοδοσία (το φύλλο δεδομένων δηλώνει το τυπικό και το μέγιστο μήκος σειράς) και την πτώση τάσης στο πιο απομακρυσμένο μοντούλ. Ο αριθμός είναι γεωμετρία· τα βατ είναι συνέπεια. Το αντίστροφο — διαλέγω φωτεινό μοντούλ και ελπίζω — είναι ο τρόπος που ένα κουτί καταλήγει με κηλίδες και σκοτεινή κεντρική γραμμή."
     }
    },
    {
@@ -1973,7 +1973,7 @@
      "cs": "Co s výpočtem udělá okraj",
      "ro": "Ce face marginea calculului",
      "he": "מה הקצה עושה לחשבון",
-     "el": "Πώς το ελέγχετε πριν την παραγγελία"
+     "el": "Τι κάνει η άκρη στον υπολογισμό"
     },
     "p": {
      "en": "The outer row carries half the light of an inner row — there is no neighbour on the outside to overlap it — so a box that looks even in the middle goes dim along the return. We hold the first row at least half a pitch in from the return, sometimes a third of a pitch on deep boxes, and accept a slightly tighter ring of modules near the perimeter. On thin boxes the alternative is a lens with a wider spread on the edge rows. Either way the fix belongs in the drawing, not in the driver: turning up the current lifts the middle faster than the edge and makes the gradient worse.",
@@ -1999,7 +1999,7 @@
      "cs": "Vnější řada nese polovinu světla vnitřní — zvenku nemá souseda, který by ji překryl — takže skříň, která vypadá uprostřed rovnoměrně, u bočnice ztmavne. První řadu držíme nejméně půl rozteče od bočnice, u hlubokých skříní někdy třetinu, a přijímáme o něco hustší prstenec modulů u obvodu. U tenkých skříní je alternativou optika se širším rozptylem na okrajových řadách. V obou případech patří oprava do výkresu, ne do zdroje: zvednutí proudu zvedne střed rychleji než okraj a přechod zhorší.",
      "ro": "Rândul exterior poartă jumătate din lumina unui rând interior — nu are un vecin în afară care să îl suprapună — așa că o casetă care arată uniform la mijloc se stinge spre retur. Ținem primul rând la cel puțin jumătate de pas de retur, uneori la o treime de pas pe casetele adânci, și acceptăm un inel ceva mai strâns de module lângă perimetru. Pe casetele subțiri alternativa este o lentilă cu deschidere mai mare pe rândurile de margine. În ambele cazuri reparația stă în desen, nu în sursă: ridicarea curentului ridică mijlocul mai repede decât marginea și face gradientul mai rău.",
      "he": "השורה החיצונית נושאת חצי מהאור של שורה פנימית — אין שכן מבחוץ לחפוף אותה — ולכן תיבה שנראית אחידה במרכז מתעמעמת לאורך הדופן. אנחנו מחזיקים את השורה הראשונה לפחות חצי מרווח מהדופן, לפעמים שליש מרווח בתיבות עמוקות, ומקבלים טבעת מודולים צפופה יותר ליד ההיקף. בתיבות דקות החלופה היא עדשה עם פיזור רחב יותר בשורות הקצה. כך או כך התיקון שייך לשרטוט ולא לספק: העלאת הזרם מרימה את המרכז מהר יותר מהקצה ומחמירה את הגרדיאנט.",
-     "el": "Στήστε ένα μέτρο επί ένα μέτρο με τον πραγματικό διαχύτη και δύο σειρές μοντούλ στο υποψήφιο βήμα, ανάψτε το βράδυ και κοιτάξτε από την απόσταση του πελάτη. Αν δείτε κουκκίδες, το βήμα είναι πολύ ανοιχτό· αν δείτε σκούρες γραμμές, είναι πολύ πυκνό για το οπτικό. Το τεστ κοστίζει λιγότερο από μια λάθος παρτίδα."
+     "el": "Η εξωτερική σειρά κουβαλά το μισό φως μιας εσωτερικής — δεν έχει γείτονα απέξω για να την επικαλύψει — άρα κουτί που δείχνει ομοιόμορφο στη μέση σκοτεινιάζει κατά μήκος του πλαϊνού. Κρατάμε την πρώτη σειρά τουλάχιστον μισό βήμα μέσα από το πλαϊνό, μερικές φορές ένα τρίτο του βήματος σε βαθιά κουτιά, και δεχόμαστε ελαφρώς πιο πυκνό δακτύλιο μοντούλ κοντά στην περίμετρο. Σε λεπτά κουτιά η εναλλακτική είναι φακός με φαρδύτερη διασπορά στις ακραίες σειρές. Και στις δύο περιπτώσεις η διόρθωση ανήκει στο σχέδιο, όχι στο τροφοδοτικό: το ανέβασμα του ρεύματος σηκώνει τη μέση γρηγορότερα από την άκρη και χειροτερεύει τη διαβάθμιση."
     }
    }
   ],
@@ -2159,7 +2159,7 @@
      "cs": "Nestačí vzít jasnější modul?",
      "ro": "Nu pot folosi pur și simplu un modul mai luminos?",
      "he": "אי אפשר פשוט להשתמש במודול בהיר יותר?",
-     "el": "Μπορώ να χρησιμοποιήσω τον κανόνα για γράμματα;"
+     "el": "Δεν μπορώ απλώς να βάλω πιο φωτεινό μοντούλ;"
     },
     "a": {
      "en": "Brightness raises the spots as well as the gaps. A tighter pitch costs modules; a brighter module costs contrast. On a shallow box the second one turns the face into a dot pattern at the same total lumens, which is why the ratio exists.",
@@ -2185,7 +2185,7 @@
      "cs": "Jas zvedá i skvrny, i mezery. Hustší rozteč stojí moduly, jasnější modul stojí kontrast. V mělké skříni to druhé udělá z čela tečkovaný vzor při stejném celkovém toku — a proto ten poměr existuje.",
      "ro": "Luminozitatea ridică și punctele, și golurile. Un pas mai strâns costă module; un modul mai luminos costă contrast. Pe o casetă subțire, al doilea transformă fața într-un model punctat la aceiași lumeni totali, de aceea există raportul.",
      "he": "בהירות מרימה גם את הכתמים וגם את הרווחים. מרווח צפוף יותר עולה מודולים; מודול בהיר יותר עולה קונטרסט. בתיבה רדודה השני הופך את הפנים לתבנית נקודות באותו לומן כולל, ולכן היחס קיים.",
-     "el": "Ναι, με την επιστροφή ως βάθος. Σε γράμμα με επιστροφή 30 mm το βήμα πέφτει τόσο πολύ που συχνά συμφέρει φαρδύτερο οπτικό ή μπάρες αντί για μοντούλ."
+     "el": "Η φωτεινότητα σηκώνει τις κουκκίδες όσο και τα κενά. Πιο πυκνό βήμα κοστίζει μοντούλ· πιο φωτεινό μοντούλ κοστίζει αντίθεση. Σε ρηχό κουτί το δεύτερο μετατρέπει την όψη σε μοτίβο κουκκίδων με τα ίδια συνολικά lumen, γι' αυτό υπάρχει ο λόγος."
     }
    },
    {
@@ -2213,7 +2213,7 @@
      "cs": "Potřebuje hlubší skříň méně modulů?",
      "ro": "O casetă mai adâncă cere mai puține module?",
      "he": "האם תיבה עמוקה צריכה פחות מודולים?",
-     "el": "Το βήμα μετριέται σε μία ή δύο διευθύνσεις;"
+     "el": "Χρειάζεται ένα βαθύτερο κουτί λιγότερα μοντούλ;"
     },
     "a": {
      "en": "Usually yes, at the same face size: a wider pitch means fewer units. The saving in modules is partly spent on a deeper frame and longer returns, so compare the whole box, not the module count.",
@@ -2239,7 +2239,7 @@
      "cs": "Obvykle ano, při stejné velikosti čela: širší rozteč znamená méně kusů. Úspora na modulech se ale částí utratí za hlubší rám a delší bočnice, takže srovnávejte celou skříň, ne počet modulů.",
      "ro": "De obicei da, la aceeași dimensiune a feței: un pas mai larg înseamnă mai puține bucăți. Economia de module se cheltuie parțial pe o ramă mai adâncă și retoururi mai lungi, așa că compară caseta întreagă, nu numărul de module.",
      "he": "בדרך כלל כן, באותו גודל פנים: מרווח רחב פירושו פחות יחידות. החיסכון במודולים מתבזבז חלקית על מסגרת עמוקה יותר ודפנות ארוכות, לכן השוו את התיבה כולה ולא את מספר המודולים.",
-     "el": "Και στις δύο. Σε μακριά και στενή επιφάνεια μπορείτε να αραιώσετε κατά μήκος και να πυκνώσετε κατά πλάτος — αλλά μόνο αν το οπτικό είναι αρκετά φαρδύ ώστε η αραίωση να μη δείχνει γραμμές."
+     "el": "Συνήθως ναι, στο ίδιο μέγεθος όψης: φαρδύτερο βήμα σημαίνει λιγότερες μονάδες. Η οικονομία σε μοντούλ ξοδεύεται εν μέρει σε βαθύτερο σκελετό και μακρύτερα πλαϊνά, άρα συγκρίνετε ολόκληρο το κουτί, όχι τον αριθμό των μοντούλ."
     }
    },
    {
@@ -2267,7 +2267,7 @@
      "cs": "A co optika 30°?",
      "ro": "Și o lentilă de 30°?",
      "he": "ומה עם עדשת 30°?",
-     "el": "Τι γίνεται με τις γωνίες;"
+     "el": "Και με φακό 30°;"
     },
     "a": {
      "en": "That is a spotlight, not a light box optic. Narrow lenses suit deep letters where the beam has to travel a long way down a tube; on a flat face they give a hard dot whatever the pitch. Match the optic to the geometry, not to the datasheet's best number.",
@@ -2293,7 +2293,7 @@
      "cs": "To je reflektor, ne optika do světelné skříně. Úzké optiky sedí hlubokým písmenům, kde svazek letí dlouho trubicí; na plochém čele udělají tvrdou tečku při jakékoli rozteči. Optiku párujte s geometrií, ne s nejlepším číslem v datovém listu.",
      "ro": "Aceea este un spot, nu o optică de casetă luminoasă. Lentilele înguste se potrivesc literelor adânci, unde fasciculul trebuie să călătorească mult pe un tub; pe o față plată dau un punct tare, oricare ar fi pasul. Potrivește optica geometriei, nu celei mai bune cifre din fișă.",
      "he": "זה ספוט ולא אופטיקה של תיבת אור. עדשות צרות מתאימות לאותיות עמוקות שבהן האלומה צריכה לעבור דרך ארוכה בצינור; על פנים שטוח נותנות נקודה קשה בכל מרווח. התאימו את האופטיקה לגאומטריה, לא למספר הטוב בגיליון.",
-     "el": "Οι γωνίες είναι το πρώτο που σκοτεινιάζει. Σε ρηχά κουτιά προσθέστε σειρά στα άκρα ή χρησιμοποιήστε φαρδύτερο οπτικό αντί να πυκνώσετε όλη την επιφάνεια για χάρη τεσσάρων γωνιών."
+     "el": "Αυτό είναι προβολέας, όχι οπτικό φωτεινού κουτιού. Οι στενοί φακοί ταιριάζουν σε βαθιά γράμματα όπου η δέσμη πρέπει να ταξιδέψει πολύ μέσα σε σωλήνα· σε επίπεδη όψη δίνουν σκληρή κουκκίδα ό,τι βήμα κι αν βάλετε. Ταιριάξτε το οπτικό με τη γεωμετρία, όχι με το καλύτερο νούμερο του φύλλου δεδομένων."
     }
    }
   ]
@@ -14960,7 +14960,7 @@
    "cs": "Etiketa je jediné vodítko, které dostanete",
    "ro": "Eticheta este singura prindere pe care o primești",
    "he": "התווית היא הידית היחידה שתהיה לכם",
-   "el": "Ιχνηλασιμότητα παρτίδας: το χαρτί που σώζει μια αξίωση"
+   "el": "Η ετικέτα είναι η μόνη λαβή που έχετε"
   },
   "standfirst": {
    "en": "Lot code, bin, date, quantity. If they are not printed, a failure in year three cannot be traced to a batch, a reel or a machine — and it becomes an argument instead of an analysis.",
@@ -14986,7 +14986,7 @@
    "cs": "Kód šarže, bin, datum, množství. Pokud nejsou vytištěné, poruchu ve třetím roce nelze dohledat k dávce, cívce ani stroji — a stane se z ní hádka místo analýzy.",
    "ro": "Cod de lot, bin, dată, cantitate. Dacă nu sunt tipărite, o defectare din al treilea an nu poate fi urmărită până la un lot, o rolă sau o mașină — și devine o ceartă în loc de o analiză.",
    "he": "קוד אצווה, דירוג, תאריך, כמות. אם הם לא מודפסים, כשל בשנה השלישית לא ניתן לייחוס לאצווה, לגליל או למכונה — והוא הופך לוויכוח במקום לניתוח.",
-   "el": "Στον τρίτο χρόνο, κανείς δεν θυμάται ποια παρτίδα μπήκε πού. Ένα φύλλο με τέσσερα πεδία κάνει τη διαφορά μεταξύ ανάλυσης και διαπραγμάτευσης."
+   "el": "Κωδικός παρτίδας, bin, ημερομηνία, ποσότητα. Αν δεν είναι τυπωμένα, μια αστοχία στο τρίτο έτος δεν ανάγεται σε παρτίδα, σε καρούλι ή σε μηχανή — και γίνεται διαφωνία αντί για ανάλυση."
   },
   "sections": [
    {
@@ -15014,7 +15014,7 @@
      "cs": "Co musí být na cívce",
      "ro": "Ce trebuie să fie pe rolă",
      "he": "מה חייב להיות על הגליל",
-     "el": "Τι πρέπει να συνδέεται"
+     "el": "Τι πρέπει να είναι στο καρούλι"
     },
     "p": {
      "en": "A lot or batch code, a production date, the bin code, the quantity and the model. That is the minimum that lets one failed module be connected to the reels used on that face, the day they were made, and the machine that ran them. Without it, a complaint can only be phrased as 'some of them failed', which is a sentence no engineer can act on. Ask for the code scheme in Latin letters and digits even when the label is otherwise in Chinese — a code nobody can retype is not a code.",
@@ -15040,7 +15040,7 @@
      "cs": "Kód šarže nebo dávky, datum výroby, kód binu, množství a model. To je minimum, které dovolí spojit jeden vadný modul s cívkami použitými na tom čele, se dnem, kdy vznikly, a se strojem, který je provedl. Bez toho lze stížnost vyslovit jen jako „některé odešly“, což je věta, se kterou žádný technik nic neudělá. Žádejte systém kódu v latince a číslicích, i když je etiketa jinak čínská — kód, který nikdo nepřepíše, není kód.",
      "ro": "Un cod de lot sau de serie, o dată de producție, codul de bin, cantitatea și modelul. Acesta este minimul care permite ca un modul defect să fie legat de rolele folosite pe fața aceea, de ziua în care au fost făcute și de mașina care le-a rulat. Fără el, o reclamație poate fi formulată doar ca „unele au cedat“, o frază pe care niciun inginer nu poate acționa. Cere schema de coduri în litere latine și cifre chiar dacă eticheta este altfel în chineză — un cod pe care nimeni nu îl poate retasta nu este un cod.",
      "he": "קוד אצווה או מנה, תאריך ייצור, קוד דירוג, הכמות והדגם. זה המינימום שמאפשר לקשור מודול כשל אחד לגלילים ששימשו על הפנים האלה, ליום שבו יוצרו ולמכונה שהריצה אותם. בלי זה, כל מה שאפשר לעשות עם מודול כושל הוא להחליף אותו, וכל מה שאפשר לעשות עם עשרה כושלים הוא להחליף את כל הפנים.",
-     "el": "Κωδικός παρτίδας, ημερομηνία παραγωγής, κωδικός προϊόντος, και παραγγελία. Αν το μοντούλ έχει ετικέτα με κωδικό, η σύνδεση γίνεται με ανάγνωση· αν δεν έχει, η σύνδεση γίνεται με το κουτί και τη θέση στην πινακίδα."
+     "el": "Κωδικός παρτίδας, ημερομηνία παραγωγής, κωδικός bin, ποσότητα και μοντέλο. Αυτό είναι το ελάχιστο που επιτρέπει σε ένα χαλασμένο μοντούλ να συνδεθεί με τα καρούλια που χρησιμοποιήθηκαν σε εκείνη την όψη, με τη μέρα που φτιάχτηκαν και με τη μηχανή που τα έτρεξε. Χωρίς αυτό, ένα παράπονο μπορεί να διατυπωθεί μόνο ως «μερικά χάλασαν», που είναι φράση πάνω στην οποία κανένας μηχανικός δεν μπορεί να δράσει. Ζητήστε το σχήμα κωδικού σε λατινικά γράμματα και ψηφία ακόμη κι όταν η ετικέτα είναι κατά τα άλλα στα κινεζικά — κωδικός που δεν μπορεί κανείς να ξαναπληκτρολογήσει δεν είναι κωδικός."
     }
    },
    {
@@ -15068,7 +15068,7 @@
      "cs": "Co si nechat a do kdy",
      "ro": "Ce să păstrezi și până când",
      "he": "מה שומרים, ועד מתי",
-     "el": "Γιατί χρειάζεται"
+     "el": "Τι κρατάτε, και μέχρι πότε"
     },
     "p": {
      "en": "One golden module taped to its own label, one square of the actual face material, a photograph of the reel label, a commissioning record with voltage, current and colour measured at the far end, and the signed specification. Keep them until the warranty ends plus one year, in a dry drawer, not on a shelf in the workshop where the sun reaches. The whole set costs less than one replacement module and it is the only thing that answers 'what did we actually install' two years later.",
@@ -15094,7 +15094,7 @@
      "cs": "Jeden zlatý modul přilepený páskou k vlastní etiketě, jeden čtverec skutečného materiálu čela, fotografii etikety cívky, protokol o uvedení do provozu s napětím, proudem a barvou změřenými na vzdáleném konci, a podepsanou specifikaci. Držte je do konce záruky plus jeden rok, v suché zásuvce, ne na polici v dílně, kam dosáhne slunce. Celý soubor stojí méně než jeden náhradní modul a je to jediná věc, která po dvou letech odpoví na „co jsme to vlastně namontovali“.",
      "ro": "Un modul de aur lipit de propria etichetă, un pătrat din materialul real al feței, o fotografie a etichetei rolei, o fișă de punere în funcțiune cu tensiunea, curentul și culoarea măsurate la capătul îndepărtat, și specificația semnată. Ține-le până la sfârșitul garanției plus un an, într-un sertar uscat, nu pe un raft în atelier unde ajunge soarele. Tot setul costă mai puțin decât un modul de schimb și este singurul lucru care răspunde la „ce am montat de fapt“ doi ani mai târziu.",
      "he": "מודול זהב אחד מודבק לתווית שלו, ריבוע אחד מחומר הפנים האמיתי, צילום של תווית הגליל, פרוטוקול הפעלה עם מתח, זרם וצבע שנמדדו בקצה הרחוק, והמפרט החתום. שמרו אותם כל משך האחריות ועוד שנה — התביעה שמגיעה בחודש האחרון היא בדיוק זו שזקוקה לפרוטוקול ההפעלה, כי בלעדיו אי אפשר להראות שהשלט מעולם לא רץ מעל הדירוג.",
-     "el": "Όταν ένα μοντούλ αποτυγχάνει, η πρώτη ερώτηση είναι αν το πρόβλημα είναι μεμονωμένο ή παρτίδας. Με ιχνηλασιμότητα, απαντάτε σε λεπτά· χωρίς, απαντάτε με αντικατάσταση όλων ή με καμία. Το κόστος της αμφιβολίας είναι μεγαλύτερο από το κόστος του χαρτιού."
+     "el": "Ένα μοντούλ αναφοράς κολλημένο στην ετικέτα του, ένα τετράγωνο από το πραγματικό υλικό της όψης, φωτογραφία της ετικέτας του καρουλιού, αρχείο θέσης σε λειτουργία με τάση, ρεύμα και χρώμα μετρημένα στην απέναντι άκρη, και την υπογεγραμμένη προδιαγραφή. Κρατήστε τα μέχρι τη λήξη της εγγύησης συν ένα έτος, σε στεγνό συρτάρι, όχι σε ράφι του συνεργείου όπου φτάνει ο ήλιος. Το σύνολο κοστίζει λιγότερο από ένα ανταλλακτικό μοντούλ και είναι το μόνο που απαντά «τι εγκαταστήσαμε πραγματικά» δύο χρόνια μετά."
     }
    },
    {
@@ -15122,7 +15122,7 @@
      "cs": "Jak kód zkrátí reklamaci",
      "ro": "Cum un cod scurtează o reclamație",
      "he": "איך קוד מקצר תלונה",
-     "el": "Τι κρατάτε στο έργο"
+     "el": "Πώς ένας κωδικός συντομεύει ένα παράπονο"
     },
     "p": {
      "en": "With a lot code the supplier can check what else went out from that batch, whether the complaint repeats, and whether the failure is in the module or upstream of it. Without one, the only safe answer is to replace everything, which either wastes good stock or leaves the real cause in place. A code also protects you from the opposite: condemning a whole order because of one bad cable joint that happened to be in the first box opened.",
@@ -15148,7 +15148,7 @@
      "cs": "S kódem dávky může dodavatel zkontrolovat, co dalšího z té dávky odešlo, zda se stížnost opakuje a zda je porucha v modulu, nebo před ním. Bez něj je jediná bezpečná odpověď vyměnit všechno, což buď vyhodí dobré zboží, nebo nechá skutečnou příčinu na místě. Kód vás chrání i před opakem: odsoudit celou objednávku kvůli jednomu špatnému spoji kabelu, který zrovna byl v první otevřené krabici.",
      "ro": "Cu un cod de lot, furnizorul poate verifica ce altceva a ieșit din lotul acela, dacă reclamația se repetă și dacă defectul este în modul sau în amonte de el. Fără cod, singurul răspuns sigur este să înlocuiești tot, ce fie irosește stoc bun, fie lasă cauza reală pe loc. Un cod te apără și de invers: să condamni o comandă întreagă din cauza unei singure îmbinări de cablu proaste care s-a întâmplat să fie în prima cutie deschisă.",
      "he": "עם קוד אצווה הספק יכול לבדוק מה עוד יצא מאותה אצווה, אם התלונה חוזרת, ואם הכשל במודול או במעלה הזרם ממנו. בלי קוד, התשובה הבטוחה היחידה היא להחליף הכול, וזו התשובה היקרה — ולכן ספק בלי ייחוס מגן על עצמו בהחלפה גורפת ובמחיר גבוה יותר, לא בהודאה.",
-     "el": "Ένα φύλλο ανά πινακίδα: ποια μοντούλ, ποια παρτίδα, πόσα, ημερομηνία εγκατάστασης, ποιο τροφοδοτικό. Και ένα δεύτερο αντίγραφο στο κουτί του έργου. Σε επισκευή, το φύλλο λέει ποια παρτίδα να χρησιμοποιήσετε για να μη φαίνεται η διαφορά."
+     "el": "Με κωδικό παρτίδας ο προμηθευτής μπορεί να ελέγξει τι άλλο βγήκε από εκείνη την παρτίδα, αν το παράπονο επαναλαμβάνεται, και αν η αστοχία είναι στο μοντούλ ή ανάντη. Χωρίς κωδικό, η μόνη ασφαλής απάντηση είναι να αντικατασταθούν όλα, που είτε σπαταλά καλό απόθεμα είτε αφήνει την πραγματική αιτία στη θέση της. Ο κωδικός σας προστατεύει και από το αντίθετο: να καταδικάσετε ολόκληρη παραγγελία για μία κακή κόλληση καλωδίου που έτυχε να είναι στο πρώτο κουτί που ανοίχτηκε."
     }
    },
    {
@@ -15176,7 +15176,7 @@
      "cs": "Udělejte z toho zvyk na stavbě",
      "ro": "Fă din asta un obicei pe șantier",
      "he": "הפכו את זה להרגל באתר",
-     "el": "Το ελάχιστο αποδεκτό"
+     "el": "Κάντε το συνήθεια στο έργο"
     },
     "p": {
      "en": "Four habits cover almost everything: photograph the reel label before the first module goes up, mark module positions on the drawing by lot, keep the empty reel label in the project folder, and write the measured numbers down on the day of commissioning. None of them takes more than a minute, and together they turn a future argument into a lookup. If your supplier cannot print a usable code, that is itself information about how a claim will go.",
@@ -15202,7 +15202,7 @@
      "cs": "Čtyři zvyky pokryjí téměř všechno: vyfoťte etiketu cívky, než jde nahoru první modul, označte pozice modulů ve výkresu podle šarže, uložte prázdnou etiketu cívky do složky projektu a zapište naměřená čísla v den uvedení do provozu. Žádný nezabere víc než minutu a dohromady promění budoucí hádku v dohledání. Nedokáže-li váš dodavatel vytisknout použitelný kód, je to samo informace o tom, jak reklamace dopadne.",
      "ro": "Patru obiceiuri acoperă aproape tot: fotografiază eticheta rolei înainte ca primul modul să urce, marchează pe desen pozițiile modulelor pe lot, păstrează eticheta rolei goale în dosarul proiectului și scrie cifrele măsurate în ziua punerii în funcțiune. Niciunul nu ia mai mult de un minut, iar împreună transformă o ceartă viitoare într-o căutare. Dacă furnizorul tău nu poate tipări un cod utilizabil, asta este ea însăși o informație despre cum va merge o reclamație.",
      "he": "ארבעה הרגלים מכסים כמעט הכול: לצלם את תווית הגליל לפני שהמודול הראשון עולה, לסמן בשרטוט את מיקומי המודולים לפי אצווה, לשמור את תווית הגליל הריקה בתיקיית הפרויקט, ולכתוב את המספרים הנמדדים ביום ההפעלה. ארבע הפעולות לוקחות חצי שעה בפרויקט רגיל וחוסכות ויכוח של חודש.",
-     "el": "Αν δεν μπορείτε να κρατήσετε πλήρες αρχείο, κρατήστε το κουτί με την ετικέτα και τη φωτογραφία της ετικέτας. Αυτά τα δύο καλύπτουν τις περισσότερες αξιώσεις, γιατί συνδέουν το τεμάχιο με την παραγωγή."
+     "el": "Τέσσερις συνήθειες καλύπτουν σχεδόν τα πάντα: φωτογραφήστε την ετικέτα του καρουλιού πριν ανέβει το πρώτο μοντούλ, σημειώστε τις θέσεις των μοντούλ στο σχέδιο κατά παρτίδα, κρατήστε την άδεια ετικέτα του καρουλιού στον φάκελο του έργου, και γράψτε τις μετρημένες τιμές την ημέρα της θέσης σε λειτουργία. Καμία δεν παίρνει πάνω από ένα λεπτό, και μαζί μετατρέπουν μια μελλοντική διαφωνία σε αναζήτηση. Αν ο προμηθευτής σας δεν μπορεί να τυπώσει χρησιμοποιήσιμο κωδικό, αυτό είναι από μόνο του πληροφορία για το πώς θα πάει μια απαίτηση."
     }
    }
   ],
@@ -15362,7 +15362,7 @@
      "cs": "Musím si opravdu nechat vzorek roky?",
      "ro": "Chiar trebuie să păstrez o mostră ani de zile?",
      "he": "מה אם התווית נמחקה בניקוי?",
-     "el": "Πόσο καιρό κρατάμε αρχεία;"
+     "el": "Χρειάζεται πραγματικά να κρατήσω δείγμα για χρόνια;"
     },
     "a": {
      "en": "One module and one square of face material, in a drawer, costs almost nothing and settles 'this is not what we approved' instantly. Without it, both sides argue from memory, and memory always favours the person who is speaking.",
@@ -15388,7 +15388,7 @@
      "cs": "Jeden modul a jeden čtverec materiálu čela v zásuvce nestojí téměř nic a okamžitě vyřeší „tohle není to, co jsme schválili“. Bez nich obě strany argumentují z paměti a paměť vždycky fandí tomu, kdo právě mluví.",
      "ro": "Un modul și un pătrat de material de față, într-un sertar, costă aproape nimic și lămuresc instant „asta nu este ce am aprobat“. Fără ele, ambele părți discută din memorie, iar memoria favorizează mereu persoana care vorbește.",
      "he": "זו הסיבה שהצילום נעשה לפני ההתקנה. אם בכל זאת נמחקה, קוד האצווה יכול להופיע גם על האריזה או בחשבונית — בקשו מהספק את רשומת המשלוח לפני שאתם מגישים תביעה.",
-     "el": "Όσο διαρκεί η εγγύηση συν ένα έτος. Μετά την εγγύηση, η ιχνηλασιμότητα έχει μικρότερη αξία, αλλά η ετικέτα στο προϊόν μένει."
+     "el": "Ένα μοντούλ και ένα τετράγωνο υλικού όψης, σε συρτάρι, κοστίζουν σχεδόν τίποτα και λύνουν αμέσως το «αυτό δεν είναι αυτό που εγκρίναμε». Χωρίς αυτά, και οι δύο πλευρές διαφωνούν από μνήμης, και η μνήμη πάντα ευνοεί αυτόν που μιλά."
     }
    },
    {
@@ -15416,7 +15416,7 @@
      "cs": "Etiketa je jen čínsky — je to problém?",
      "ro": "Eticheta este doar în chineză — este o problemă?",
      "he": "האם קוד אצווה נדרש בכל הזמנה?",
-     "el": "Χρειάζομαι σύστημα ή αρκεί χαρτί;"
+     "el": "Η ετικέτα είναι μόνο στα κινεζικά — είναι πρόβλημα;"
     },
     "a": {
      "en": "Not if the code itself is Latin letters and digits, and you have a photo of it. What breaks traceability is a code that cannot be retyped into an email or a spreadsheet. Ask for the code scheme once, write it into the spec, and photograph every reel label instead of transcribing it.",
@@ -15442,7 +15442,7 @@
      "cs": "Ne, pokud je kód sám v latince a číslicích a máte z něj fotografii. Sledovatelnost rozbije kód, který nelze přepsat do e-mailu nebo tabulky. Vyžádejte si systém kódu jednou, napište ho do specifikace a etiketu vždy foťte, místo abyste ji přepisovali.",
      "ro": "Nu dacă codul în sine este în litere latine și cifre și ai o fotografie a lui. Ce rupe trasabilitatea este un cod care nu poate fi retastat într-un e-mail sau într-un tabel. Cere schema de coduri o dată, scrie-o în specificație și fotografiază fiecare etichetă de rolă în loc să o transcrii.",
      "he": "כן, גם בהזמנה קטנה. העלות היא דיו; התועלת היא היכולת להשוות בין משלוחים כשהצבע נסחף או כשמודול אחד כבה. בלי קוד, כל השוואה היא בזיכרון.",
-     "el": "Για μικρό έργο, χαρτί και φωτογραφία αρκούν. Για πολλά έργα, ένα απλό φύλλο υπολογιστή με τέσσερα πεδία είναι αρκετό· το σύστημα δεν είναι ο στόχος, η σύνδεση είναι."
+     "el": "Όχι αν ο ίδιος ο κωδικός είναι λατινικά γράμματα και ψηφία, και έχετε φωτογραφία του. Αυτό που σπάει την ιχνηλασιμότητα είναι κωδικός που δεν μπορεί να ξαναγραφτεί σε email ή σε λογιστικό φύλλο. Ζητήστε το σχήμα κωδικού μία φορά, γράψτε το στην προδιαγραφή, και φωτογραφίστε κάθε ετικέτα καρουλιού αντί να τη μεταγράψετε."
     }
    },
    {
@@ -15470,7 +15470,7 @@
      "cs": "Pomůže to, když se reklama dál prodá?",
      "ro": "Ajută când reclama este revândută?",
      "he": "כמה זמן שומרים דוגמת זהב?",
-     "el": "Τι γίνεται αν ο προμηθευτής δεν δίνει παρτίδα;"
+     "el": "Βοηθά όταν η πινακίδα πουλιέται μετά;"
     },
     "a": {
      "en": "Yes. A folder with the spec, the batch codes and the commissioning numbers is what lets a warranty transfer or a second owner make a claim at all. Most warranties die in a move, not in a failure.",
@@ -15496,7 +15496,7 @@
      "cs": "Ano. Složka se specifikací, kódy dávek a čísly z uvádění do provozu je to, co vůbec dovolí převod záruky nebo reklamaci druhého vlastníka. Většina záruk umře při stěhování, ne při poruše.",
      "ro": "Da. Un dosar cu specificația, codurile de lot și cifrele de punere în funcțiune este ce permite ca o garanție să se transfere sau ca un al doilea proprietar să facă o reclamație. Majoritatea garanțiilor mor într-o mutare, nu într-un defect.",
      "he": "כל משך האחריות ועוד שנה, במקום חשוך ולא חם. דוגמת זהב שהצהיבה בארון אינה ייחוס; היא רק מודול ישן עם תווית.",
-     "el": "Ζητήστε τουλάχιστον ημερομηνία παραγωγής και κωδικό παραγγελίας. Αν δεν δίνει κανένα, η αξίωση θα κριθεί με φωτογραφίες — λιγότερο ακριβές, αλλά όχι αδύνατο."
+     "el": "Ναι. Φάκελος με την προδιαγραφή, τους κωδικούς παρτίδας και τα νούμερα θέσης σε λειτουργία είναι αυτό που επιτρέπει σε μεταβίβαση εγγύησης ή σε δεύτερο ιδιοκτήτη να κάνει απαίτηση. Οι περισσότερες εγγυήσεις πεθαίνουν σε μια μετακόμιση, όχι σε μια αστοχία."
     }
    }
   ]
