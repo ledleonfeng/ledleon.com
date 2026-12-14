@@ -4057,7 +4057,7 @@
    "cs": "Zapojení RGB: společná anoda, společná katoda a proč konec vedení změní barvu",
    "ro": "Cablaj RGB: anod comun, catod comun și de ce coada unui traseu se colorează greșit",
    "he": "חיווט RGB: אנודה משותפת, קתודה משותפת, ולמה קצה הקו מקבל צבע שגוי",
-   "el": "Καλωδίωση RGB: η κοινή γραμμή είναι ο πραγματικός ένοχος"
+   "el": "Καλωδίωση RGB: κοινή άνοδος, κοινή κάθοδος, και γιατί η ουρά μιας γραμμής γίνεται λάθος χρώμα"
   },
   "standfirst": {
    "en": "An RGB module has three channels and one shared rail. Which rail is shared decides how the controller drives it, and the shared rail is also the one that carries the sum of all three currents — which is where most colour faults come from.",
@@ -4083,7 +4083,7 @@
    "cs": "RGB modul má tři kanály a jednu společnou větev. Která větev je společná, určuje, jak ho budí ovladač, a právě ta nese součet všech tří proudů — a odtud plyne většina barevných závad.",
    "ro": "Un modul RGB are trei canale și o singură bară comună. Care bară este comună decide cum o comandă controllerul, iar bara comună este și cea care duce suma celor trei curenți — de aici vin majoritatea defectelor de culoare.",
    "he": "למודול RGB יש שלושה ערוצים ומסילה משותפת אחת. איזו מסילה משותפת קובע איך הבקר מפעיל אותו, והמסילה המשותפת היא גם זו שנושאת את סכום שלושת הזרמים — ומשם מגיעים רוב כשלי הצבע.",
-   "el": "Τα περισσότερα προβλήματα χρώματος σε πινακίδες RGB δεν είναι στα LEDs αλλά στη διαδρομή του ρεύματος πίσω. Τέσσερις συνδέσεις, μία από τις οποίες τα χαλάει όλα."
+   "el": "Ένα μοντούλ RGB έχει τρία κανάλια και μία κοινή γραμμή. Ποια γραμμή είναι κοινή κρίνει πώς το οδηγεί ο controller, και η κοινή γραμμή κουβαλά το άθροισμα των τριών ρευμάτων — από εκεί έρχονται τα περισσότερα σφάλματα χρώματος."
   },
   "sections": [
    {
@@ -4111,7 +4111,7 @@
      "cs": "Společná anoda a společná katoda nejsou zaměnitelné",
      "ro": "Anodul comun și catodul comun nu sunt interschimbabile",
      "he": "אנודה משותפת וקתודה משותפת אינן ניתנות להחלפה",
-     "el": "Κοινή άνοδος, κοινή κάθοδος, και τι αλλάζει"
+     "el": "Κοινή άνοδος και κοινή κάθοδος δεν είναι εναλλάξιμες"
     },
     "p": {
      "en": "Common anode shares the positive rail: the module sits at +12 V or +24 V, and the controller pulls each channel's negative down to switch it on. Common cathode shares the negative, and the controller feeds +V into each channel. Wire a common-cathode module to a common-anode controller and every channel is permanently connected through the controller's output stage: the face lights at full white with the controller off, or shows two channels that will not switch. This is a purchasing decision, not a field fix — a module cannot be converted by swapping two wires.",
@@ -4137,7 +4137,7 @@
      "cs": "Společná anoda sdílí kladnou větev: modul sedí na +12 V nebo +24 V a ovladač stahuje záporný pól každého kanálu, aby ho zapnul. Společná katoda sdílí záporný pól a ovladač přivádí +V do každého kanálu. Zapojte modul se společnou katodou na ovladač se společnou anodou a každý kanál je trvale spojený přes výstupní stupeň ovladače: čelo svítí plnou bílou i s vypnutým ovladačem, nebo dva kanály nereagují. To je rozhodnutí při nákupu, ne oprava v terénu — přehozením dvou vodičů modul nepředěláte.",
      "ro": "Anodul comun împarte bara pozitivă: modulul stă la +12 V sau +24 V, iar controllerul coboară negativul fiecărui canal ca să îl aprindă. Catodul comun împarte negativul, iar controllerul bagă +V în fiecare canal. Cablează un modul cu catod comun la un controller cu anod comun și fiecare canal rămâne conectat permanent prin etajul de ieșire al controllerului: fața se aprinde în alb plin cu controllerul oprit, sau arată două canale care nu vor să se stingă. Este o decizie de achiziție, nu o reparație pe teren — un modul nu se convertește inversând două fire.",
      "he": "אנודה משותפת חולקת את מסילת הפלוס: המודול יושב על ‎+12V או ‎+24V, והבקר מושך את המינוס של כל ערוץ למטה כדי להדליק אותו. קתודה משותפת חולקת את המינוס, והבקר מזין ‎+V לכל ערוץ. חיבור מודול קתודה משותפת לבקר אנודה משותפת מחזיק כל ערוץ מחובר דרך שלב המוצא של הבקר: הפנים נדלקים בלבן מלא כשהבקר כבוי, או מציגים שני ערוצים שלא נדלקים. זו החלטת רכש ולא תיקון בשטח — אי אפשר להמיר מודול בהחלפת שני גידים.",
-     "el": "Σε κοινή άνοδο το συν τροφοδοτείται σε όλα τα κανάλια και το τροφοδοτικό ελέγχει την κάθοδο κάθε χρώματος· σε κοινή κάθοδο ισχύει το αντίθετο. Δεν είναι ισοδύναμα: ο ελεγκτής πρέπει να ταιριάζει, και τα δύο δεν αναμειγνύονται σε μία γραμμή. Ο λόγος που η κοινή άνοδος επικρατεί είναι ότι οι περισσότεροι ελεγκτές 12/24 V είναι σχεδιασμένοι γι’ αυτή."
+     "el": "Η κοινή άνοδος μοιράζεται τη θετική γραμμή: το μοντούλ κάθεται στο +12 V ή +24 V, και ο controller τραβά την αρνητική κάθε καναλιού προς τα κάτω για να το ανάψει. Η κοινή κάθοδος μοιράζεται την αρνητική, και ο controller τροφοδοτεί +V σε κάθε κανάλι. Συνδέστε μοντούλ κοινής καθόδου σε controller κοινής ανόδου και κάθε κανάλι μένει μόνιμα συνδεδεμένο μέσα από το στάδιο εξόδου του controller: η όψη ανάβει σε πλήρες λευκό με τον controller σβηστό, ή δείχνει δύο κανάλια που δεν σβήνουν. Είναι απόφαση αγοράς, όχι διόρθωση στο έργο — ένα μοντούλ δεν μετατρέπεται αλλάζοντας δύο καλώδια."
     }
    },
    {
@@ -4165,7 +4165,7 @@
      "cs": "Hodnota ovladače je proud, ne počet modulů",
      "ro": "Curentul nominal al controllerului este un curent, nu un număr de module",
      "he": "דירוג הבקר הוא זרם, לא מספר מודולים",
-     "el": "Γιατί το λευκό βγαίνει ροζ ή πράσινο"
+     "el": "Η ονομαστική του controller είναι ρεύμα, όχι αριθμός μοντούλ"
     },
     "p": {
      "en": "Every channel draws its own current, and white is all three at once, so the white current is the sum of red, green and blue. A controller rated 6 A per channel is not 6 A total: with white at 2 A per channel it is already carrying 6 A on the shared rail. Size by the sum, at the colour you will actually show — a warm white mix is not the same load as full white, and a face that spends most of its life on one colour heats that channel's driver hardest. Ask for per-channel current at the module's real drive level, not at a nominal 20 mA.",
@@ -4191,7 +4191,7 @@
      "cs": "Každý kanál bere svůj proud a bílá jsou všechny tři naráz, takže bílý proud je součet červené, zelené a modré. Ovladač na 6 A na kanál není 6 A celkem: při bílé 2 A na kanál už nese 6 A na společné větvi. Dimenzujte na součet, v barvě, kterou budete skutečně svítit — teplý bílý mix není stejná zátěž jako plná bílá a čelo, které žije většinou v jedné barvě, hřeje driver toho kanálu nejvíc. Ptejte se po proudu na kanál při skutečné úrovni buzení modulu, ne při nominálních 20 mA.",
      "ro": "Fiecare canal trage propriul curent, iar albul este toate trei deodată, deci curentul pe alb este suma roșu, verde și albastru. Un controller nominal 6 A pe canal nu înseamnă 6 A în total: cu albul la 2 A pe canal, duce deja 6 A pe bara comună. Dimensionează după sumă, la culoarea pe care o vei arăta de fapt — un amestec de alb cald nu este aceeași sarcină ca albul plin, iar o față care stă majoritatea timpului pe o culoare încălzește cel mai tare driverul acelui canal. Cere curentul pe canal la nivelul real de comandă al modulului, nu la un 20 mA nominal.",
      "he": "כל ערוץ מושך את הזרם שלו, ולבן הוא שלושתם יחד, כך שזרם הלבן הוא סכום אדום, ירוק וכחול. בקר מדורג 6A לערוץ אינו 6A בסך הכול: עם לבן של 2A לערוץ הוא כבר נושא 6A על המסילה המשותפת. תכננו לפי הסכום, בצבע שתראו בפועל — תערובת לבן חם אינה אותו עומס כמו לבן מלא, ופנים שמבלים את רוב חייהם על צבע אחד מחממים את הדרייבר של הערוץ הזה הכי חזק. בקשו את הזרם לערוץ ברמת ההפעלה האמיתית של המודול, לא ב־20mA נומינלי.",
-     "el": "Όταν τα τρία κανάλια δεν παίρνουν το ίδιο ρεύμα, η ισορροπία σπάει και το λευκό αποκλίνει. Αυτό συμβαίνει όταν η κοινή γραμμή είναι πολύ λεπτή και η πτώση της αλλάζει με το πόσα κανάλια είναι ανοιχτά: ανάβεις κόκκινο και το μπλε πέφτει. Η λύση δεν είναι ρύθμιση στο χρώμα, είναι χωριστή επιστροφή ή μεγαλύτερη κοινή διατομή."
+     "el": "Κάθε κανάλι τραβά το δικό του ρεύμα, και το λευκό είναι και τα τρία μαζί, άρα το ρεύμα του λευκού είναι το άθροισμα κόκκινου, πράσινου και μπλε. Ένας controller με 6 A ανά κανάλι δεν είναι 6 A συνολικά: με λευκό στα 2 A ανά κανάλι κουβαλά ήδη 6 A στην κοινή γραμμή. Διαστασιολογήστε με το άθροισμα, στο χρώμα που θα δείχνετε πραγματικά — μια θερμή ανάμιξη λευκού δεν είναι το ίδιο φορτίο με το πλήρες λευκό, και μια όψη που περνά το μεγαλύτερο μέρος της ζωής της σε ένα χρώμα ζεσταίνει περισσότερο εκείνο το κανάλι. Ζητήστε ρεύμα ανά κανάλι στο πραγματικό επίπεδο οδήγησης, όχι σε ονομαστικά 20 mA."
     }
    },
    {
@@ -4219,7 +4219,7 @@
      "cs": "Úbytek napětí se projeví jako barva, ne jako stmívání",
      "ro": "Căderea de tensiune apare ca culoare, nu ca scădere de luminozitate",
      "he": "נפילת מתח מופיעה כצבע, לא כעמעום",
-     "el": "Το πρόβλημα του μακριού κοινού αγωγού"
+     "el": "Η πτώση τάσης φαίνεται ως χρώμα, όχι ως θάμπωμα"
     },
     "p": {
      "en": "On a long run the shared rail carries the sum of three currents, so it drops more than any single-channel rail would. The far end then gets less voltage, each channel's current falls unevenly because the three colours have different forward voltages, and the mix shifts: often toward red at the tail, sometimes toward green. Re-inject power every few metres on the shared rail — and in a common-anode system, inject into the positive rail, not into the controller's output. If the tail shifts colour, adding modules or a bigger supply will not fix it; the rail is what is short of volts.",
@@ -4245,7 +4245,7 @@
      "cs": "Na dlouhém vedení nese společná větev součet tří proudů, takže ztrácí víc než kterákoli jednokanálová. Vzdálený konec pak dostane nižší napětí, proud každého kanálu klesne nerovnoměrně, protože tři barvy mají různé propustné napětí, a mix se posune: často do červena na konci, někdy do zelena. Přistřikujte napájení po několika metrech do společné větve — a u společné anody do kladné větve, ne do výstupu ovladače. Když konec mění barvu, přidání modulů nebo větší zdroj to nespraví; větvi chybí volty.",
      "ro": "Pe un traseu lung bara comună duce suma celor trei curenți, deci cade mai mult decât ar cădea orice bară de un singur canal. Capătul îndepărtat primește atunci mai puțină tensiune, curentul fiecărui canal scade inegal pentru că cele trei culori au tensiuni directe diferite, iar amestecul se mută: des spre roșu la coadă, uneori spre verde. Re-injectează alimentarea la fiecare câțiva metri pe bara comună — iar într-un sistem cu anod comun, injectează în bara pozitivă, nu în ieșirea controllerului. Dacă coada își schimbă culoarea, module în plus sau o sursă mai mare nu rezolvă; bara este cea care duce lipsă de volți.",
      "he": "בקו ארוך המסילה המשותפת נושאת את סכום שלושת הזרמים, ולכן היא נופלת יותר מכל מסילה חד־ערוצית. הקצה הרחוק מקבל פחות מתח, הזרם בכל ערוץ יורד במידה שונה כי שלושת הצבעים בעלי מתח קדמי שונה, והתערובת זזה: לרוב לאדום בקצה, לפעמים לירוק. הזרימו מתח מחדש כל כמה מטרים על המסילה המשותפת — ובמערכת אנודה משותפת, הזרימו למסילת הפלוס ולא למוצא הבקר. אם הקצה משנה צבע, הוספת מודולים או ספק גדול יותר לא תתקן את זה; למסילה חסר מתח.",
-     "el": "Όσο πιο μακριά τρέχει η κοινή γραμμή, τόσο μεγαλύτερη η αντίσταση και τόσο πιο έντονη η αλληλεπίδραση. Σε επιφάνεια μεγαλύτερη από τρία μέτρα, η πρακτική λύση είναι να τροφοδοτήσετε και από τα δύο άκρα ή να χωρίσετε την επιφάνεια σε ζώνες με δικό τους τροφοδοτικό. Αυτό αλλάζει τη συμπεριφορά περισσότερο από οποιαδήποτε ρύθμιση ελεγκτή."
+     "el": "Σε μακριά γραμμή η κοινή γραμμή κουβαλά το άθροισμα τριών ρευμάτων, άρα πέφτει περισσότερο από ό,τι θα έπεφτε μια γραμμή ενός καναλιού. Η απέναντι άκρη παίρνει τότε λιγότερη τάση, το ρεύμα κάθε καναλιού πέφτει άνισα γιατί τα τρία χρώματα έχουν διαφορετικές τάσεις ορθής πόλωσης, και η ανάμιξη μετατοπίζεται: συχνά προς το κόκκινο στην ουρά, μερικές φορές προς το πράσινο. Επανατροφοδοτήστε ανά λίγα μέτρα στην κοινή γραμμή — και σε σύστημα κοινής ανόδου, τροφοδοτήστε τη θετική γραμμή, όχι την έξοδο του controller. Αν η ουρά αλλάζει χρώμα, περισσότερα μοντούλ ή μεγαλύτερο τροφοδοτικό δεν το λύνουν· η γραμμή στερείται βολτ."
     }
    },
    {
@@ -4273,7 +4273,7 @@
      "cs": "Míchání do bílé a lem, který na vzorku nevidíte",
      "ro": "Amestecul spre alb și franja pe care nu o vezi pe o mostră",
      "he": "ערבוב ללבן, והשוליים שלא רואים על דוגמה",
-     "el": "Τι γράφετε στο σχέδιο"
+     "el": "Ανάμιξη σε λευκό, και το περίγραμμα που δεν βλέπετε σε δείγμα"
     },
     "p": {
      "en": "White from RGB is set by PWM duty cycle, so the white you approve on a bench at one brightness can drift warmer or cooler at another, and the three channels age at different rates. If white is the main colour of the face, use RGBW or a dedicated white channel rather than asking RGB to fake it. Separately, the three dies sit a few millimetres apart inside one lens; with a shallow box or a wide viewing angle, each colour projects slightly offset and the edge of a lit area shows a coloured fringe. Deeper boxes and diffusers hide it; nothing in the wiring removes it.",
@@ -4299,7 +4299,7 @@
      "cs": "Bílá z RGB se nastavuje střídou PWM, takže bílá, kterou schválíte na stole při jednom jasu, může při jiném ujet tepleji nebo studeněji, a tři kanály stárnou různou rychlostí. Je-li bílá hlavní barvou čela, použijte RGBW nebo samostatný bílý kanál, místo abyste po RGB chtěli, aby ji předstírala. A tři čipy sedí pár milimetrů od sebe v jedné optice; v mělké skříni nebo při širokém úhlu pohledu se každá barva promítá mírně posunutá a okraj osvětlené plochy ukáže barevný lem. Hlubší skříně a difuzory ho schovají; zapojení ho neodstraní.",
      "ro": "Albul din RGB se fixează prin ciclul de umplere PWM, așa că albul pe care îl aprobi pe un stand la o luminozitate poate aluneca mai cald sau mai rece la alta, iar cele trei canale îmbătrânesc în ritmuri diferite. Dacă albul este culoarea principală a feței, folosește RGBW sau un canal alb dedicat, în loc să ceri RGB-ului să îl imite. Separat, cele trei cipuri stau la câțiva milimetri unul de altul în aceeași lentilă; cu o casetă subțire sau un unghi mare de vizualizare, fiecare culoare se proiectează ușor deplasat, iar marginea unei zone luminate arată o franjă colorată. Casetele mai adânci și difuzoarele o ascund; nimic din cablaj nu o înlătură.",
      "he": "לבן מ־RGB נקבע על ידי מחזור העבודה ב־PWM, כך שהלבן שאישרתם על שולחן בבהירות אחת יכול לסחוף חם או קר מדי בבהירות אחרת, ושלושת הערוצים מזדקנים בקצבים שונים. אם לבן הוא הצבע העיקרי של הפנים, השתמשו ב־RGBW או בערוץ לבן ייעודי במקום לבקש מ־RGB לזייף אותו. בנפרד, שלושת השבבים יושבים כמה מילימטרים זה מזה בתוך עדשה אחת; בתיבה רדודה או בזווית צפייה רחבה כל צבע מוקרן בהזחה קלה וקצה האזור המואר מראה שוליים צבעוניים. תיבות עמוקות ומפזרים מסתירים את זה; שום דבר בחיווט לא מסיר את זה.",
-     "el": "Σημειώστε κοινή άνοδο ή κάθοδο, διατομή κάθε αγωγού, μήκος μέχρι το τελευταίο μοντούλ, και πού μπαίνει ο επαναληπτής ή το δεύτερο τροφοδοτικό. Τέσσερα στοιχεία που κάνουν την εγκατάσταση επαναλήψιμη και την επισκευή δυνατή χωρίς μάντεμα."
+     "el": "Το λευκό από RGB ορίζεται με κύκλο εργασίας PWM, άρα το λευκό που εγκρίνετε στον πάγκο σε μία φωτεινότητα μπορεί να ξεφύγει θερμότερα ή ψυχρότερα σε άλλη, και τα τρία κανάλια γερνούν με διαφορετικούς ρυθμούς. Αν το λευκό είναι το κύριο χρώμα της όψης, χρησιμοποιήστε RGBW ή ξεχωριστό λευκό κανάλι αντί να ζητάτε από το RGB να το προσποιηθεί. Ξεχωριστά, τα τρία die κάθονται λίγα χιλιοστά μακριά μέσα σε έναν φακό· με ρηχό κουτί ή φαρδιά γωνία θέασης, κάθε χρώμα προβάλλεται ελαφρώς μετατοπισμένο και το άκρο μιας φωτισμένης περιοχής δείχνει χρωματιστό περίγραμμα. Τα βαθύτερα κουτιά και οι διαχύτες το κρύβουν· τίποτα στην καλωδίωση δεν το αφαιρεί."
     }
    }
   ],
@@ -4459,7 +4459,7 @@
      "cs": "Může modul se společnou katodou na ovladač se společnou anodou?",
      "ro": "Poate un modul cu catod comun merge cu un controller cu anod comun?",
      "he": "האם מודול קתודה משותפת יעבוד עם בקר אנודה משותפת?",
-     "el": "Μπορώ να αναμείξω κοινή άνοδο και κοινή κάθοδο;"
+     "el": "Μπορεί μοντούλ κοινής καθόδου να δουλέψει με controller κοινής ανόδου;"
     },
     "a": {
      "en": "No. The channels end up permanently connected through the controller's output stage: full white with the controller off, or channels that will not switch. Fix it at purchase — match the module's common rail to the controller's type, and keep one type across the whole face and its spare modules.",
@@ -4485,7 +4485,7 @@
      "cs": "Ne. Kanály zůstanou trvale spojené přes výstupní stupeň ovladače: plná bílá při vypnutém ovladači, nebo kanály, které nereagují. Řešte to při nákupu — sladte společnou větev modulu s typem ovladače a držte jeden typ na celém čele i v náhradách.",
      "ro": "Nu. Canalele ajung conectate permanent prin etajul de ieșire al controllerului: alb plin cu controllerul oprit, sau canale care nu vor să se stingă. Rezolvă la achiziție — potrivește bara comună a modulului cu tipul controllerului și ține un singur tip pe toată fața și pe modulele de rezervă.",
      "he": "לא. הערוצים נשארים מחוברים דרך שלב המוצא: לבן מלא כשהבקר כבוי, או ערוצים שלא נדלקים. תקנו את זה בקנייה — התאימו את המסילה המשותפת של המודול לסוג הבקר, ושמרו על סוג אחד בכל הפנים ובמודולי החלפים.",
-     "el": "Όχι στην ίδια έξοδο. Χρειάζονται ξεχωριστοί ελεγκτές ή ξεχωριστές γραμμές. Η ανάμειξη δίνει κανάλια που δεν σβήνουν ή που μένουν μισοαναμμένα."
+     "el": "Όχι. Τα κανάλια καταλήγουν μόνιμα συνδεδεμένα μέσα από το στάδιο εξόδου του controller: πλήρες λευκό με τον controller σβηστό, ή κανάλια που δεν σβήνουν. Διορθώστε το στην αγορά — ταιριάξτε την κοινή γραμμή του μοντούλ με τον τύπο του controller, και κρατήστε έναν τύπο σε όλη την όψη και στα ανταλλακτικά της."
     }
    },
    {
@@ -4513,7 +4513,7 @@
      "cs": "Kolik modulů uživí jeden ovladač?",
      "ro": "Câte module poate comanda un controller?",
      "he": "כמה מודולים בקר אחד יכול להפעיל?",
-     "el": "Γιατί το λευκό αλλάζει όταν ανάβω άλλο χρώμα;"
+     "el": "Πόσα μοντούλ μπορεί να οδηγήσει ένας controller;"
     },
     "a": {
      "en": "Divide its per-channel current rating by the module's current per channel at your drive level, and take the smallest of the three results. Then check the shared rail: at white it carries the sum, and the rail and connectors must be rated for that, not for one channel.",
@@ -4539,7 +4539,7 @@
      "cs": "Vydělte jeho proud na kanál proudem modulu na kanál při vaší úrovni buzení a vezměte nejmenší ze tří výsledků. Pak zkontrolujte společnou větev: při bílé nese součet a větev i konektory musí být dimenzované na něj, ne na jeden kanál.",
      "ro": "Împarte curentul lui nominal pe canal la curentul modulului pe canal la nivelul tău de comandă și ia cea mai mică dintre cele trei valori. Verifică apoi bara comună: pe alb duce suma, iar bara și conectorii trebuie dimensionate pentru asta, nu pentru un canal.",
      "he": "חלקו את דירוג הזרם לערוץ בזרם המודול לערוץ ברמת ההפעלה שלכם, וקחו את הקטן מבין שלוש התוצאות. אחר כך בדקו את המסילה המשותפת: בלבן היא נושאת את הסכום, והמסילה והמחברים חייבים להיות מדורגים לזה, לא לערוץ אחד.",
-     "el": "Είναι πτώση τάσης στην κοινή γραμμή. Όταν περισσότερα κανάλια τραβούν ρεύμα, η κοινή πέφτει και τα υπόλοιπα χάνουν ένταση. Λύση: χωριστή επιστροφή ή μεγαλύτερη διατομή."
+     "el": "Διαιρέστε την ονομαστική του ανά κανάλι με το ρεύμα ανά κανάλι του μοντούλ στο επίπεδο οδήγησής σας, και πάρτε το μικρότερο από τα τρία αποτελέσματα. Μετά ελέγξτε την κοινή γραμμή: στο λευκό κουβαλά το άθροισμα, και η γραμμή και οι σύνδεσμοι πρέπει να είναι ονομαστικά για αυτό, όχι για ένα κανάλι."
     }
    },
    {
@@ -4567,7 +4567,7 @@
      "cs": "Proč vypadá konec mého RGB vedení víc dočervena?",
      "ro": "De ce arată coada traseului meu RGB mai roșiatică?",
      "he": "למה הקצה הרחוק של קו ה־RGB שלי נראה אדום יותר?",
-     "el": "Χρειάζομαι επαναλήπτη σήματος;"
+     "el": "Γιατί η απέναντι άκρη της γραμμής RGB μου δείχνει πιο κόκκινη;"
     },
     "a": {
      "en": "The shared rail carries three currents, so it loses more volts than a single-channel rail; at the far end each colour's current drops by a different amount because the forward voltages differ, and red usually keeps more of its current. Re-inject on the shared rail every few metres — bigger supplies or more modules do not help.",
@@ -4593,7 +4593,7 @@
      "cs": "Společná větev nese tři proudy, takže ztrácí víc voltů než jednokanálová; na konci klesne proud každé barvy o jinou hodnotu, protože propustná napětí se liší, a červená si obvykle udrží víc. Přistřikujte do společné větve po několika metrech — větší zdroje ani moduly navíc nepomohou.",
      "ro": "Bara comună duce trei curenți, deci pierde mai mulți volți decât o bară de un canal; la capătul îndepărtat curentul fiecărei culori scade cu altă valoare pentru că tensiunile directe diferă, iar roșul își păstrează de obicei mai mult curent. Re-injectează pe bara comună la fiecare câțiva metri — sursele mai mari sau mai multe module nu ajută.",
      "he": "המסילה המשותפת נושאת שלושה זרמים, ולכן מאבדת יותר מתח ממסילה חד־ערוצית; בקצה הרחוק הזרם של כל צבע יורד במידה שונה כי המתחים הקדמיים שונים, והאדום שומר בדרך כלל יותר מהזרם שלו. הזרימו מחדש על המסילה המשותפת כל כמה מטרים — ספק גדול או עוד מודולים לא עוזרים.",
-     "el": "Σε μακριές γραμμές με πολλά μοντούλ, συνήθως ναι, γιατί το σήμα εξασθενεί πριν φτάσει στο τέλος. Ο επαναλήπτης μπαίνει στο μισό της γραμμής, όχι στο τέλος."
+     "el": "Η κοινή γραμμή κουβαλά τρία ρεύματα, άρα χάνει περισσότερα βολτ από μια γραμμή ενός καναλιού· στην απέναντι άκρη το ρεύμα κάθε χρώματος πέφτει με διαφορετικό ποσοστό γιατί οι τάσεις ορθής πόλωσης διαφέρουν, και το κόκκινο συνήθως κρατά περισσότερο ρεύμα. Επανατροφοδοτήστε στην κοινή γραμμή ανά λίγα μέτρα — μεγαλύτερα τροφοδοτικά ή περισσότερα μοντούλ δεν βοηθούν."
     }
    }
   ]
@@ -17830,7 +17830,7 @@
    "cs": "Úhel optiky, hloubka a rozteč: jak vybrat optiku pro světelnou skříň",
    "ro": "Unghi, adâncime și pas: alegerea opticii pentru o casetă luminoasă",
    "he": "זווית עדשה, עומק ומרווח: בחירת אופטיקה לתיבת אור",
-   "el": "Επιλογή φακού: η γωνία είναι γεωμετρία, όχι προτίμηση"
+   "el": "Γωνία φακού, βάθος και βήμα: πώς διαλέγετε οπτικά για φωτεινό κουτί"
   },
   "standfirst": {
    "en": "A 15° lens in a 40 mm box makes bright dots; a 160° lens in a 200 mm box makes a dull panel. The angle is only half the decision — depth and pitch decide the rest.",
@@ -17856,7 +17856,7 @@
    "cs": "Optika 15° ve skříni 40 mm udělá světlé tečky; optika 160° ve skříni 200 mm udělá mdlý panel. Úhel je jen půlka rozhodnutí — zbytek určí hloubka a rozteč.",
    "ro": "O lentilă de 15° într-o casetă de 40 mm face puncte luminoase; una de 160° într-o casetă de 200 mm face un panou stins. Unghiul este doar jumătate din decizie — adâncimea și pasul decid restul.",
    "he": "עדשת 15° בתיבה של 40 מ״מ מייצרת נקודות בהירות; עדשת 160° בתיבה של 200 מ״מ מייצרת פאנל עמום. הזווית היא רק חצי מההחלטה — העומק והמרווח מחליטים את השאר.",
-   "el": "Ο φακός καθορίζει πόσο μακριά φτάνει το φως και πόσο ομοιόμορφα γεμίζει. Η επιλογή γίνεται με το βάθος του κουτιού και το βήμα, όχι με τον κατάλογο."
+   "el": "Ένας φακός 15° σε κουτί 40 mm κάνει φωτεινές κουκκίδες· ένας 160° σε κουτί 200 mm κάνει θαμπή επιφάνεια. Η γωνία είναι μόνο η μισή απόφαση — βάθος και βήμα κρίνουν τα υπόλοιπα."
   },
   "sections": [
    {
@@ -17884,7 +17884,7 @@
      "cs": "Úhel v listu je číslo v polovině maxima",
      "ro": "Unghiul din fișă este o cifră la jumătate de putere",
      "he": "הזווית בגיליון היא מספר חצי־הספק",
-     "el": "Τι κάνει ο φακός"
+     "el": "Η γωνία στο φύλλο είναι νούμερο ημίσειας ισχύος"
     },
     "p": {
      "en": "Beam angle means full width at half maximum: the angle between the two directions where intensity has fallen to 50% of peak. It says nothing about the light outside that cone, and nothing about how evenly the inside is filled. Two lenses both marked 120° can look different on the same module, because one has a flat top and the other a sharp peak with long tails. That is why an angle alone cannot be compared across suppliers — ask for the distribution curve, or put samples on the same diffuser and photograph both.",
@@ -17910,7 +17910,7 @@
      "cs": "Úhel svazku znamená plnou šířku v polovině maxima: úhel mezi dvěma směry, kde intenzita klesla na 50 % špičky. O světle mimo ten kužel neříká nic a nic o tom, jak rovnoměrně je vyplněný uvnitř. Dvě optiky obě značené 120° mohou na stejném modulu vypadat různě, protože jedna má plochou špičku a druhá ostrý vrchol s dlouhými ocasy. Proto se úhel sám mezi dodavateli srovnávat nedá — žádejte křivku vyzařování, nebo dejte vzorky na stejný difuzor a oba vyfoťte.",
      "ro": "Unghiul de emisie înseamnă lățimea totală la jumătate de maxim: unghiul dintre cele două direcții în care intensitatea a scăzut la 50 % din vârf. Nu spune nimic despre lumina din afara conului și nimic despre cât de uniform este umplut interiorul. Două lentile marcate amândouă 120° pot arăta diferit pe același modul, pentru că una are un vârf plat și cealaltă un vârf ascuțit cu cozi lungi. De aceea unghiul singur nu poate fi comparat între furnizori — cere curba de distribuție sau pune mostre pe același difuzor și fotografiază-le pe amândouă.",
      "he": "זווית אלומה פירושה הרוחב המלא בחצי מקסימום: הזווית בין שני הכיוונים שבהם העוצמה ירדה ל־50% מהשיא. היא לא אומרת דבר על האור מחוץ לחרוט, ולא דבר על כמה מלא החרוט בפנים. שתי עדשות שמצוינות 60° יכולות להיות שונות לגמרי בשוליים — וזה ההבדל שנראה על הפאנל ולא בגיליון.",
-     "el": "Ο φακός μοιράζει το φως σε γωνία. Στενός φακός δίνει περισσότερη ένταση σε μικρή περιοχή· φαρδύς φακός δίνει ομοιομορφία σε μεγαλύτερη επιφάνεια με χαμηλότερη ένταση. Η επιλογή εξαρτάται από την απόσταση από τον διαχύτη και το βήμα των μοντούλ."
+     "el": "Γωνία δέσμης σημαίνει πλήρες πλάτος στο ήμισυ του μεγίστου: η γωνία ανάμεσα στις δύο διευθύνσεις όπου η ένταση έχει πέσει στο 50% της κορυφής. Δεν λέει τίποτα για το φως έξω από αυτόν τον κώνο και τίποτα για το πόσο ομοιόμορφα γεμίζει το εσωτερικό του. Δύο φακοί και οι δύο 120° μπορούν να δείχνουν διαφορετικοί στο ίδιο μοντούλ, γιατί ο ένας έχει επίπεδη κορυφή και ο άλλος αιχμηρή κορυφή με μακριές ουρές. Γι' αυτό μια γωνία μόνη της δεν συγκρίνεται μεταξύ προμηθευτών — ζητήστε την καμπύλη κατανομής, ή βάλτε δείγματα στον ίδιο διαχύτη και φωτογραφίστε και τα δύο."
     }
    },
    {
@@ -17938,7 +17938,7 @@
      "cs": "Hloubka určuje nejužší použitelný úhel",
      "ro": "Adâncimea dă cel mai îngust unghi pe care îl poți folosi",
      "he": "העומק קובע את הזווית הצרה ביותר האפשרית",
-     "el": "Η σχέση με το βήμα"
+     "el": "Το βάθος ορίζει τη στενότερη γωνία που μπορείτε να χρησιμοποιήσετε"
     },
     "p": {
      "en": "A module sits at the back of the box and the diffuser is the front face. The light has to travel the depth and still overlap its neighbour before it reaches the acrylic, or the panel shows discrete bright dots. For a starting point, set module pitch roughly equal to box depth, then check a sample. Deep boxes — 120 mm and up for large letters — tolerate 15–30° lenses, which is what gets light into the returns of a channel letter without spilling. Shallow boxes, 40–60 mm, need 120–160° so the cone has widened enough by the time it hits the diffuser.",
@@ -17964,7 +17964,7 @@
      "cs": "Modul sedí v zadní části skříně a difuzor je čelní plocha. Světlo musí urazit hloubku a ještě se překrýt se sousedem, než dojde k akrylátu, jinak panel ukáže jednotlivé světlé tečky. Pro začátek nastavte rozteč zhruba rovnou hloubce skříně a pak zkontrolujte vzorek. Hluboké skříně — 120 mm a víc u velkých písmen — snesou optiky 15–30°, což je to, co dostane světlo do bočnic prostorového písmene, aniž by přetékalo. Mělké skříně 40–60 mm potřebují 120–160°, aby se kužel do dopadu na difuzor dost rozšířil.",
      "ro": "Modulul stă în spatele casetei, iar difuzorul este fața dinainte. Lumina trebuie să parcurgă adâncimea și tot să se suprapună cu vecinul înainte să atingă acrilatul, altfel panoul arată puncte luminoase discrete. Ca punct de plecare, pune pasul modulelor aproximativ egal cu adâncimea casetei, apoi verifică pe o mostră. Casetele adânci — 120 mm și peste la literele mari — tolerează lentile de 15–30°, ce este ce duce lumina în retoururile unei litere volumetrice fără să o verse. Casetele subțiri, 40–60 mm, cer 120–160°, ca conul să se fi lărgit destul până ajunge la difuzor.",
      "he": "המודול יושב בגב התיבה והמפזר הוא הפנים. האור צריך לעבור את העומק ועדיין לחפוף את שכנו לפני שהוא מגיע לאקריליק, אחרת הפאנל מראה נקודות נפרדות. ככלל פתיחה: האלומה צריכה לכסות בערך פי 1.5 מהמרווח עד שהיא פוגעת במפזר. בתיבה רדודה זה מכריח זווית רחבה ובמרווח צמוד; בתיבה עמוקה אפשר זווית צרה ומרווח גדול.",
-     "el": "Σε μεγάλο βήμα, ο φαρδύς φακός γεμίζει το κενό· σε μικρό βήμα, ο στενός αποφεύγει την υπερβολική επικάλυψη. Το λάθος συνηθισμένο: φαρδύς φακός σε πυκνό πλέγμα, που δίνει φωτεινές κηλίδες πάνω από τις πηγές και σκοτεινές ανάμεσα."
+     "el": "Ένα μοντούλ κάθεται στο πίσω μέρος του κουτιού και ο διαχύτης είναι η μπροστινή όψη. Το φως πρέπει να διανύσει το βάθος και να επικαλυφθεί με τον γείτονά του πριν φτάσει στο ακρυλικό, αλλιώς η επιφάνεια δείχνει διακριτές φωτεινές κουκκίδες. Ως σημείο εκκίνησης, βάλτε το βήμα των μοντούλ περίπου ίσο με το βάθος του κουτιού και μετά ελέγξτε δείγμα. Τα βαθιά κουτιά — 120 mm και πάνω για μεγάλα γράμματα — ανέχονται φακούς 15–30°, που είναι αυτό που βάζει φως στα πλαϊνά ενός γράμματος καναλιού χωρίς διαρροή. Τα ρηχά κουτιά, 40–60 mm, χρειάζονται 120–160° ώστε ο κώνος να έχει ανοίξει αρκετά μέχρι να χτυπήσει τον διαχύτη."
     }
    },
    {
@@ -17992,7 +17992,7 @@
      "cs": "Rozteč a úhel se hýbou spolu, měňte jednu věc",
      "ro": "Pasul și unghiul se mișcă împreună, o variabilă pe rând",
      "he": "מרווח וזווית זזים יחד, משתנה אחד בכל פעם",
-     "el": "Η απόσταση από τον διαχύτη"
+     "el": "Βήμα και γωνία κινούνται μαζί, μία μεταβλητή τη φορά"
     },
     "p": {
      "en": "Widening the lens does not add light. The same lumens spread over a wider area give a lower reading on a meter and a flatter panel — useful in a shallow box, useless if the box is deep and the walls are close. Narrowing the lens raises the centre reading and the risk of a hot spot. When a panel looks wrong, change one of the three — angle, pitch, depth — and re-shoot the same white card at the diffuser plane. Two changes at once and you will not know which one helped.",
@@ -18018,7 +18018,7 @@
      "cs": "Rozšíření optiky nepřidá světlo. Stejné lumeny rozložené na větší plochu dají nižší odečet na měřáku a plošší panel — užitečné v mělké skříni, k ničemu, je-li skříně hluboká a stěny blízko. Zúžení optiky zvedá odečet ve středu i riziko světlé skvrny. Když panel vypadá špatně, změňte jednu ze tří věcí — úhel, rozteč, hloubku — a znovu vyfoťte stejnou bílou kartu v rovině difuzoru. Dvě změny naráz a nebudete vědět, která pomohla.",
      "ro": "Lărgirea lentilei nu adaugă lumină. Aceiași lumeni împrăștiați pe o suprafață mai mare dau o citire mai mică pe multimetru și un panou mai plat — util într-o casetă subțire, inutil dacă caseta este adâncă și pereții aproape. Îngustarea lentilei ridică citirea în centru și riscul unui punct fierbinte. Când un panou arată greșit, schimbă una dintre cele trei — unghi, pas, adâncime — și refotografiază același carton alb în planul difuzorului. Două schimbări deodată și nu vei ști care a ajutat.",
      "he": "הרחבת העדשה לא מוסיפה אור. אותם לומנים פרוסים על שטח גדול יותר נותנים קריאה נמוכה יותר במד ופאנל שטוח יותר — שימושי בתיבה רדודה, חסר תועלת בתיבה עמוקה עם קירות קרובים. צמצום הזווית מעלה את הבהירות על הפנים ומוריד את האחידות, ולכן הוא בדרך כלל הפיתוי שמייצר שלט מנוקד. שנו עדשה, מדדו, ואז שנו מרווח — לא את שניהם בבת אחת.",
-     "el": "Όσο πιο κοντά είναι ο φακός στον διαχύτη, τόσο πιο έντονη είναι η κηλίδα. Σε ρηχό κουτί, ο φαρδύς φακός είναι απαραίτητος· σε βαθύ, ο στενός επιτρέπει μεγαλύτερο βήμα. Η γεωμετρία είναι το πρώτο κριτήριο, η φωτεινότητα το δεύτερο."
+     "el": "Το άνοιγμα του φακού δεν προσθέτει φως. Τα ίδια lumen απλωμένα σε μεγαλύτερη επιφάνεια δίνουν χαμηλότερη ένδειξη στο όργανο και πιο επίπεδη επιφάνεια — χρήσιμο σε ρηχό κουτί, άχρηστο αν το κουτί είναι βαθύ και τα τοιχώματα κοντά. Το κλείσιμο του φακού ανεβάζει την κεντρική ένδειξη και τον κίνδυνο κηλίδας. Όταν μια επιφάνεια δείχνει λάθος, αλλάξτε ένα από τα τρία — γωνία, βήμα, βάθος — και ξαναφωτογραφίστε την ίδια λευκή κάρτα στο επίπεδο του διαχύτη. Δύο αλλαγές μαζί και δεν θα ξέρετε ποια βοήθησε."
     }
    },
    {
@@ -18046,7 +18046,7 @@
      "cs": "Co napsat do objednávky",
      "ro": "Ce să pui pe comandă",
      "he": "מה לכתוב בהזמנה",
-     "el": "Πώς δοκιμάζετε"
+     "el": "Τι γράφεται στην παραγγελία"
     },
     "p": {
      "en": "Write the lens angle in degrees, the module pitch in millimetres, the internal depth, the diffuser grade and the target: either a centre-to-edge ratio you have accepted before, or the illuminance at the face. Keep the lens part number with the module part number — a lens is matched to a specific holder, and swapping holders between series usually loses the seal. Do not mix two angles inside one box: the panel will show two zones, and under a camera the seam is obvious even when the eye forgives it.",
@@ -18072,7 +18072,7 @@
      "cs": "Napište úhel optiky ve stupních, rozteč modulů v milimetrech, vnitřní hloubku, jakost difuzoru a cíl: buď poměr střed–okraj, který jste už přijali, nebo osvětlenost na čele. Držte číslo optiky u čísla modulu — optika je sladěná s konkrétním držákem a výměna držáku mezi řadami obvykle ztratí těsnění. Nemíchejte dva úhly v jedné skříni: panel ukáže dvě zóny a na kameře je šev zřejmý i tehdy, když mu oko odpustí.",
      "ro": "Scrie unghiul lentilei în grade, pasul modulelor în milimetri, adâncimea interioară, gradul difuzorului și ținta: fie un raport centru-margine pe care l-ai acceptat înainte, fie iluminarea pe față. Ține codul lentilei împreună cu codul modulului — o lentilă este potrivită unui suport anume, iar schimbarea suportului între serii pierde de obicei etanșarea. Nu amesteca două unghiuri într-o casetă: panoul va arăta două zone, iar sub cameră îmbinarea este evidentă chiar când ochiul o iartă.",
      "he": "כתבו את זווית העדשה במעלות, את המרווח במ״מ, את העומק הפנימי, את דרגת המפזר ואת היעד: יחס מרכז־לקצה שקיבלתם בעבר, או עוצמת ההארה על הפנים. שמרו את מק״ט העדשה ללא שינוי, כי אותו מק״ט אצל ספק אחר הוא לרוב אלומה אחרת. חמישה שדות הופכים את הבחירה הנראית לבדיקה חוזרת.",
-     "el": "Στήστε ένα τμήμα με τον πραγματικό διαχύτη και δύο φακούς, και κοιτάξτε από την απόσταση του πελάτη. Η διαφορά φαίνεται στο βράδυ. Αν δεν μπορείτε να δοκιμάσετε, επιλέξτε φαρδύτερο από ό,τι νομίζετε — το λάθος προς την ομοιομορφία είναι λιγότερο ορατό από το λάθος προς την κηλίδα."
+     "el": "Γράψτε τη γωνία του φακού σε μοίρες, το βήμα των μοντούλ σε χιλιοστά, το εσωτερικό βάθος, την ποιότητα του διαχύτη και τον στόχο: είτε λόγο κέντρου προς άκρη που έχετε δεχτεί στο παρελθόν, είτε φωτισμό στην όψη. Κρατήστε τον κωδικό του φακού μαζί με τον κωδικό του μοντούλ — ο φακός ταιριάζει με συγκεκριμένη υποδοχή, και η αλλαγή υποδοχής μεταξύ σειρών συνήθως χάνει τη σφράγιση. Μην αναμίξετε δύο γωνίες στο ίδιο κουτί: η επιφάνεια θα δείξει δύο ζώνες, και σε φωτογραφία ο αρμός είναι προφανής ακόμη κι όταν το μάτι τον συγχωρεί."
     }
    }
   ],
@@ -18232,7 +18232,7 @@
      "cs": "Můžu použít optiku 15° ve světelné skříni 40 mm?",
      "ro": "Pot folosi o lentilă de 15° într-o casetă de 40 mm?",
      "he": "האם זווית רחבה יותר תמיד אחידה יותר?",
-     "el": "Μπορώ να αλλάξω φακό σε υπάρχον μοντούλ;"
+     "el": "Μπορώ να χρησιμοποιήσω φακό 15° σε φωτεινό κουτί 40 mm;"
     },
     "a": {
      "en": "No. At 40 mm the cone has not widened enough to overlap its neighbour, so the panel shows bright dots behind the acrylic. Use 120–160° at that depth, or increase the depth.",
@@ -18258,7 +18258,7 @@
      "cs": "Ne. Ve 40 mm se kužel nerozšířil dost, aby se překryl se sousedem, takže panel ukáže za akrylátem světlé tečky. V té hloubce použijte 120–160°, nebo hloubku zvyšte.",
      "ro": "Nu. La 40 mm conul nu s-a lărgit destul ca să se suprapună cu vecinul, așa că panoul arată puncte luminoase în spatele acrilatului. Folosește 120–160° la acea adâncime sau crește adâncimea.",
      "he": "עד גבול. הרחבה מפזרת את האור אבל מחלישה את השוליים, ובמרווח גדול היא יוצרת הילה. האחידות מגיעה משילוב של זווית, מרווח ועומק — לא מזווית לבדה.",
-     "el": "Συνήθως όχι χωρίς εργαλείο· ο φακός είναι ενσωματωμένος. Σε προϊόν με αφαιρούμενο φακό, ναι, αλλά η σφράγιση πρέπει να αποκατασταθεί."
+     "el": "Όχι. Στα 40 mm ο κώνος δεν έχει ανοίξει αρκετά ώστε να επικαλυφθεί με τον γείτονα, άρα η επιφάνεια δείχνει φωτεινές κουκκίδες πίσω από το ακρυλικό. Χρησιμοποιήστε 120–160° σε αυτό το βάθος, ή αυξήστε το βάθος."
     }
    },
    {
@@ -18286,7 +18286,7 @@
      "cs": "Udělá širší optika reklamu jasnější?",
      "ro": "O lentilă mai largă face reclama mai luminoasă?",
      "he": "מה עדיף לתיבה של 40 מ״מ?",
-     "el": "Ο φαρδύς φακός μειώνει τη φωτεινότητα;"
+     "el": "Κάνει ένας φαρδύτερος φακός την πινακίδα φωτεινότερη;"
     },
     "a": {
      "en": "No. It spreads the same lumens over a larger area: the meter reads lower and the panel looks more even. Brightness comes from module count and drive current, not from the lens.",
@@ -18312,7 +18312,7 @@
      "cs": "Ne. Rozprostře stejné lumeny na větší plochu: měřák ukáže méně a panel vypadá rovnoměrněji. Jas plyne z počtu modulů a budicího proudu, ne z optiky.",
      "ro": "Nu. Împrăștie aceiași lumeni pe o suprafață mai mare: multimetrul citește mai puțin, iar panoul arată mai uniform. Luminozitatea vine din numărul de module și din curentul de comandă, nu din lentilă.",
      "he": "עדשה רחבה ומרווח צמוד, או תאורה מהצד. עדשה צרה בתיבה רדודה תיתן נקודות מפורשות, וזה נראה גרוע יותר מכל פאנל עמום.",
-     "el": "Τη μειώνει σε ένταση ανά σημείο, αλλά την αυξάνει σε κάλυψη. Η συνολική ροή είναι ίδια· η κατανομή αλλάζει. Γι’ αυτό η σύγκριση γίνεται σε cd/m² της επιφάνειας, όχι σε lumens."
+     "el": "Όχι. Απλώνει τα ίδια lumen σε μεγαλύτερη επιφάνεια: το όργανο δείχνει χαμηλότερα και η επιφάνεια δείχνει πιο ομοιόμορφη. Η φωτεινότητα έρχεται από τον αριθμό των μοντούλ και το ρεύμα, όχι από τον φακό."
     }
    },
    {
@@ -18340,7 +18340,7 @@
      "cs": "Jsou optiky mezi vašimi řadami zaměnitelné?",
      "ro": "Lentilele sunt interschimbabile între seriile voastre?",
      "he": "האם העדשה משנה את הצבע?",
-     "el": "Τι γίνεται με τις γωνίες;"
+     "el": "Είναι οι φακοί εναλλάξιμοι μεταξύ των σειρών σας;"
     },
     "a": {
      "en": "Only where the module was designed for that lens. Each lens is matched to a holder and a seal; the part number on the module tells you which. Ask before substituting.",
@@ -18366,7 +18366,7 @@
      "cs": "Jen tam, kde byl modul pro tu optiku navržený. Každá optika je sladěná s držákem a těsněním; číslo na modulu vám řekne které. Zeptejte se, než ji vyměníte.",
      "ro": "Doar unde modulul a fost proiectat pentru acea lentilă. Fiecare lentilă este potrivită unui suport și unei etanșări; codul de pe modul îți spune care. Întreabă înainte să înlocuiești.",
      "he": "היא יכולה, במידה קטנה, אם היא עשויה מפלסטיק לא מיוצב. עדשת PMMA טובה שומרת על הגוון. אם רואים שינוי גוון בין מרכז לשוליים, זה לרוב המפזר ולא העדשה.",
-     "el": "Οι γωνίες θέλουν φαρδύτερο φακό ή πρόσθετο μοντούλ. Ένας στενός φακός σε γωνία αφήνει σκιά στην απέναντι πλευρά."
+     "el": "Μόνο όπου το μοντούλ σχεδιάστηκε για εκείνον τον φακό. Κάθε φακός ταιριάζει με υποδοχή και σφράγιση· ο κωδικός στο μοντούλ σας λέει ποια. Ρωτήστε πριν αντικαταστήσετε."
     }
    }
   ]
