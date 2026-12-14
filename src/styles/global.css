@@ -357,8 +357,10 @@ span[id] {
 .mega {
   position: absolute;
   top: calc(100% + 12px);
-  left: -30px;
+  /* Logical anchor: in RTL the panel must grow to the left of its trigger, not off the right edge. */
+  inset-inline-start: -30px;
   width: 720px;
+  max-width: calc(100vw - 24px);
   background: #0b1725;
   border: 1px solid var(--line);
   border-radius: 6px;
