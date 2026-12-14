@@ -5204,7 +5204,7 @@
    "cs": "Modul, nebo lišta — dva způsoby, jak osvítit stejné čelo",
    "ro": "Modul sau bară — două feluri de a lumina aceeași față",
    "he": "מודול או פס — שתי דרכים להאיר את אותו פנים",
-   "el": "Μοντούλ ή μπάρα: το κουτί αποφασίζει"
+   "el": "Μοντούλ ή μπάρα — δύο τρόποι να φωτίσετε την ίδια όψη"
   },
   "standfirst": {
    "en": "Both put the same diodes behind the same acrylic. What separates them is the number of optical centres, and that decides depth, corners, wiring and how a repair goes.",
@@ -5230,7 +5230,7 @@
    "cs": "Obě vsadí stejné diody za stejný akrylát. Rozděluje je počet optických center, a ten rozhoduje o hloubce, rozích, zapojení i o tom, jak proběhne oprava.",
    "ro": "Amândouă pun aceleași diode în spatele aceluiași acrilat. Ce le separă este numărul de centre optice, iar acesta decide adâncimea, colțurile, cablajul și felul în care merge o reparație.",
    "he": "שניהם שמים את אותן דיודות מאחורי אותו אקריליק. מה שמבדיל ביניהם הוא מספר המרכזים האופטיים, וזה קובע עומק, פינות, חיווט ואיך נראית תיקון.",
-   "el": "Μια μπάρα είναι μοντούλ σε σειρά με οπτικό που απλώνει. Σε ρηχό κουτί κερδίζει· σε βαθύ κουτί μπορεί να κοστίζει περισσότερο από όσο προσθέτει."
+   "el": "Και τα δύο βάζουν τις ίδιες διόδους πίσω από το ίδιο ακρυλικό. Αυτό που τα χωρίζει είναι ο αριθμός των οπτικών κέντρων, και αυτός κρίνει βάθος, γωνίες, καλωδίωση και το πώς γίνεται μια επισκευή."
   },
   "sections": [
    {
@@ -5258,7 +5258,7 @@
      "cs": "Modul je bod, lišta je linie",
      "ro": "Un modul este un punct, o bară este o linie",
      "he": "מודול הוא נקודה, פס הוא קו",
-     "el": "Τι λύνει η μπάρα"
+     "el": "Το μοντούλ είναι σημείο, η μπάρα είναι γραμμή"
     },
     "p": {
      "en": "A module carries three to six diodes in a small moulded body with its own lens, and you place as many as the pitch demands. A bar carries twenty to forty emitters on a rigid board along a metre or so, spaced by the factory. Nothing about the light is different; what changes is how much control you keep. With modules you choose every position; with bars you choose the run and the distance to the face.",
@@ -5284,7 +5284,7 @@
      "cs": "Modul nese tři až šest diod v malém lisovaném těle s vlastní optikou a umístíte jich tolik, kolik žádá rozteč. Lišta nese dvacet až čtyřicet zářičů na tuhé desce po zhruba metru, s rozestupy od výroby. Na světle se neliší nic; mění se, kolik kontroly si ponecháte. U modulů volíte každou pozici, u lišt volíte vedení a vzdálenost od čela.",
      "ro": "Un modul duce trei până la șase diode într-un corp mic turnat, cu propria lentilă, și pui atâtea câte cere pasul. O bară duce douăzeci până la patruzeci de emitenți pe o placă rigidă de circa un metru, spațiate de fabrică. Nimic din lumină nu este diferit; se schimbă cât control păstrezi. Cu module alegi fiecare poziție; cu bare alegi traseul și distanța până la față.",
      "he": "מודול נושא שלוש עד שש דיודות בגוף יצוק קטן עם עדשה משלו, ואתם מציבים כמה שהמרווח דורש. פס נושא עשרים עד ארבעים פולטים על כרטיס קשיח לאורך מטר בערך, במרווח שקבע המפעל. שום דבר באור לא שונה; מה שמשתנה הוא כמה שליטה נשארת לכם. במודולים אתם בוחרים כל מיקום; בפסים אתם בוחרים את הקו ואת המרחק לפני השטח.",
-     "el": "Η μπάρα βάζει το φως σε γραμμή, με δευτερεύον οπτικό που το απλώνει πλαγίως. Σε κουτί με μικρό βάθος, όπου ένα σημειακό μοντούλ θα τύπωνε τη σκιά του στο ακρυλικό, η μπάρα δίνει ομοιομορφία με λιγότερα τεμάχια και λιγότερες συνδέσεις."
+     "el": "Ένα μοντούλ κουβαλά τρεις έως έξι διόδους σε μικρό χυτό σώμα με δικό του φακό, και τοποθετείτε όσα απαιτεί το βήμα. Μια μπάρα κουβαλά είκοσι έως σαράντα πομπούς σε άκαμπτη πλακέτα κατά μήκος περίπου ενός μέτρου, με απόσταση ορισμένη από το εργοστάσιο. Τίποτα στο φως δεν διαφέρει· αυτό που αλλάζει είναι πόσο έλεγχο κρατάτε. Με τα μοντούλ διαλέγετε κάθε θέση· με τις μπάρες διαλέγετε τη γραμμή και την απόσταση από την όψη."
     }
    },
    {
@@ -5312,7 +5312,7 @@
      "cs": "Hloubka a materiál čela rozhodují dřív než cena",
      "ro": "Adâncimea și materialul feței decid înainte de preț",
      "he": "עומק וחומר פנים מכריעים לפני המחיר",
-     "el": "Πότε το μοντούλ κερδίζει"
+     "el": "Βάθος και υλικό όψης κρίνουν πριν την τιμή"
     },
     "p": {
      "en": "A bar needs 60 to 80 mm to stop reading as a line behind diffused acrylic; below that the pattern faintly repeats. Modules at 100 to 130 mm pitch read as individual points until the acrylic is at least 80 mm away. Channel letters with a 100 mm return and 3 cm strokes take modules, because a rigid bar cannot turn a corner or fit a narrow stem. A flat 2 by 4 m face takes bars, because forty modules to lace and sixty joints to keep watertight is a different job.",
@@ -5338,7 +5338,7 @@
      "cs": "Lišta potřebuje 60 až 80 mm, aby za rozptýleným akrylátem přestala číst jako čára; pod tím se vzor slabě opakuje. Moduly s roztečí 100 až 130 mm čtou jako jednotlivé body, dokud akrylát není aspoň 80 mm daleko. Prostorová písmena s bočnicí 100 mm a tahem 3 cm chtějí moduly, protože tuhá lišta nezatáčí a do úzkého tahu se nevejde. Ploché čelo 2 × 4 m chce lišty, protože čtyřicet modulů k proplétání a šedesát spojů k utěsnění je jiná práce.",
      "ro": "O bară are nevoie de 60–80 mm ca să nu se mai citească drept linie în spatele acrilatului difuz; sub asta modelul se repetă vag. Modulele la pas de 100–130 mm se citesc ca puncte individuale până când acrilatul este la cel puțin 80 mm distanță. Literele volumetrice cu retur de 100 mm și bare de 3 cm cer module, pentru că o bară rigidă nu poate lua un colț și nu intră pe un braț îngust. O față plată de 2 × 4 m cere bare, pentru că patruzeci de module de înșirat și șaizeci de îmbinări de ținut etanșe sunt altă meserie.",
      "he": "פס צריך 60 עד 80 מ״מ כדי להפסיק להיראות כקו מאחורי אקריליק מפוזר; מתחת לזה התבנית חוזרת קלות. מודולים במרווח 100–130 מ״מ נראים כנקודות עד שהאקריליק רחוק לפחות 80 מ״מ. אותיות תלת־ממד עם דופן 100 מ״מ וקווים של 3 ס״מ מקבלות מודולים, כי פס קשיח לא יכול לפנות פינה או להיכנס לגזע צר. פנים שטוח של 2×4 מ׳ מקבל פסים, כי ארבעים מודולים להשחיל ושישים חיבורים לאטום זו עבודה אחרת.",
-     "el": "Σε βαθύ κουτί, το μοντούλ με φαρδύ φακό φτάνει παντού και κοστίζει λιγότερο ανά αυλό. Σε γράμματα με περίεργο σχήμα, το μοντούλ ακολουθεί την πινελιά· η μπάρα κόβεται μόνο σε ευθείες και αφήνει κενά στις καμπύλες. Σε επισκευή, η αλλαγή ενός μοντούλ είναι απλούστερη από την αλλαγή τμήματος μπάρας."
+     "el": "Μια μπάρα χρειάζεται 60 έως 80 mm για να πάψει να διαβάζεται ως γραμμή πίσω από διαχεόμενο ακρυλικό· πιο κάτω το μοτίβο επαναλαμβάνεται αμυδρά. Μοντούλ με βήμα 100 έως 130 mm διαβάζονται ως μεμονωμένα σημεία ώσπου το ακρυλικό να απέχει τουλάχιστον 80 mm. Γράμματα καναλιού με πλαϊνό 100 mm και πάχος 3 cm παίρνουν μοντούλ, γιατί μια άκαμπτη μπάρα δεν στρίβει σε γωνία ούτε χωρά σε στενό στέλεχος. Μια επίπεδη όψη 2 επί 4 m παίρνει μπάρες, γιατί σαράντα μοντούλ να περαστούν και εξήντα ενώσεις να μείνουν στεγανές είναι άλλη δουλειά."
     }
    },
    {
@@ -5366,7 +5366,7 @@
      "cs": "Zapojení: větve po třiceti, napájení z obou stran",
      "ro": "Cablaj: lanțuri de treizeci, alimentare la ambele capete",
      "he": "חיווט: מקטעים של שלושים, הזנה משני הקצוות",
-     "el": "Το θέμα των συνδέσεων"
+     "el": "Καλωδίωση: γραμμές των τριάντα, τροφοδοσία στις δύο άκρες"
     },
     "p": {
      "en": "Modules chain thirty to a string, ninety on a double-ended feed, because the copper in a 0.5 mm² harness gives out before the driver does. A bar is one continuous conductor: a 1.2 m bar at 24 V loses about 3% over its length, so runs beyond two bars get fed from both ends rather than from one. Count your feeds before you count your modules — a box with four separate strings needs four runs back to the supply, and that is the part installers forget to price.",
@@ -5392,7 +5392,7 @@
      "cs": "Moduly jdou po třiceti do větve, devadesát při napájení z obou stran, protože měď v kabelu 0,5 mm² povolí dřív než zdroj. Lišta je jeden souvislý vodič: lišta 1,2 m na 24 V ztratí po délce zhruba 3 %, takže vedení nad dvě lišty se napájí z obou konců, ne z jednoho. Spočítejte napájení dřív než moduly — skříň se čtyřmi samostatnými větvemi potřebuje čtyři trasy zpět ke zdroji, a na to montážníci při ceně zapomínají.",
      "ro": "Modulele se înlanțuiesc câte treizeci, nouăzeci cu alimentare la ambele capete, pentru că cuprul dintr-un cablaj de 0,5 mm² cedează înaintea sursei. O bară este un conductor continuu: o bară de 1,2 m la 24 V pierde cam 3 % pe lungimea ei, așa că traseele peste două bare se alimentează de la ambele capete, nu de la unul. Numără alimentările înainte să numeri modulele — o casetă cu patru lanțuri separate are nevoie de patru trasee înapoi la sursă, și asta este partea pe care montatorii uită să o pună în preț.",
      "he": "מודולים משתרשרים שלושים למקטע, תשעים בהזנה דו־כיוונית, כי הנחושת בצמה של 0.5 מ״מ² נכנעת לפני הספק. פס הוא מוליך רציף אחד: פס של 1.2 מ׳ ב־24V מאבד כ־3% לאורכו, כך שקווים מעל שני פסים מקבלים הזנה משני הקצוות ולא מאחד. ספרו את ההזנות לפני שאתם סופרים מודולים — תיבה עם ארבעה מקטעים נפרדים צריכה ארבעה קווים חזרה לספק, וזה החלק שמתקינים שוכחים לתמחר.",
-     "el": "Κάθε σύνδεση είναι σημείο αστοχίας. Μια μπάρα μειώνει τον αριθμό τους, και σε μεγάλη επιφάνεια αυτό μετρά στην αξιοπιστία. Από την άλλη, μια μπάρα που καίγεται παίρνει μαζί της μεγαλύτερο τμήμα της επιφάνειας — και η αντικατάσταση απαιτεί ίδιο μοντέλο, όχι οποιοδήποτε μοντούλ."
+     "el": "Τα μοντούλ αλυσιδώνουν τριάντα ανά γραμμή, ενενήντα με τροφοδοσία από τις δύο άκρες, γιατί ο χαλκός σε δεσμίδα 0,5 mm² εξαντλείται πριν το τροφοδοτικό. Μια μπάρα είναι ένας συνεχής αγωγός: μια μπάρα 1,2 m στα 24 V χάνει περίπου 3% κατά μήκος της, άρα γραμμές πάνω από δύο μπάρες τροφοδοτούνται από τις δύο άκρες αντί από τη μία. Μετρήστε τις τροφοδοσίες σας πριν μετρήσετε τα μοντούλ — ένα κουτί με τέσσερις ξεχωριστές γραμμές θέλει τέσσερις διαδρομές πίσω στο τροφοδοτικό, και αυτό είναι το κομμάτι που ξεχνούν να κοστολογήσουν οι εγκαταστάτες."
     }
    },
    {
@@ -5420,7 +5420,7 @@
      "cs": "Servis: jeden bod, nebo jeden metr",
      "ro": "Service: un punct sau un metru",
      "he": "תחזוקה: נקודה אחת או מטר אחד",
-     "el": "Το κριτήριο του βάθους"
+     "el": "Service: ένα σημείο ή ένα μέτρο"
     },
     "p": {
      "en": "A failed module is unscrewed, unclipped and replaced from stock in minutes. A failed bar takes its whole metre with it, and matching a two-year-old bar against a new batch is a colour problem, not a stock problem. On a face that will be serviced from a ladder in a shopping street, modules usually win on that alone. On a factory-lit ceiling where nobody will ever open it, the bar’s fewer joints win. Choose by who has to climb, not by price per lumen.",
@@ -5446,7 +5446,7 @@
      "cs": "Vadný modul se odšroubuje, vycvakne a vymění ze skladu za minuty. Vadná lišta si vezme celý svůj metr a sladit dvouletou lištu s novou dávkou je problém barvy, ne skladu. Na čele, které se bude servisovat ze žebříku v nákupní ulici, obvykle vyhrají moduly už kvůli tomu. Na stropě v hale, který nikdo nikdy neotevře, vyhrají méně spoje lišty. Vybírejte podle toho, kdo bude lézt nahoru, ne podle ceny za lumen.",
      "ro": "Un modul defect se deșurubează, se descleștează și se înlocuiește din stoc în câteva minute. O bară defectă ia cu ea tot metrul, iar potrivirea unei bare vechi de doi ani cu un lot nou este o problemă de culoare, nu de stoc. Pe o față la care se ajunge cu o scară, într-o stradă comercială, modulele câștigă de obicei doar pe asta. Pe un tavan de hală, unde nu va deschide nimeni niciodată, câștigă bara, cu mai puține îmbinări. Alege după cine trebuie să se urce, nu după prețul pe lumen.",
      "he": "מודול שנכשל מפורק, מוצמד ומוחלף מהמלאי בדקות. פס שנכשל לוקח איתו את כל המטר שלו, והתאמת פס בן שנתיים לאצווה חדשה היא בעיית צבע ולא בעיית מלאי. על פנים שיתוחזקו מסולם ברחוב מסחרי, מודולים בדרך כלל מנצחים רק בגלל זה. בתקרת מפעל שבה איש לא יפתח לעולם, הפס עם פחות החיבורים מנצח. בחרו לפי מי שצריך לטפס, לא לפי מחיר ללומן.",
-     "el": "Ως πρακτικός κανόνας: βάθος κάτω από 60 mm, εξετάστε μπάρα. Πάνω από 100 mm, το μοντούλ με φαρδύ οπτικό είναι συνήθως φθηνότερο και πιο ευέλικτο. Μεταξύ των δύο, το σχήμα της επιφάνειας και η δυνατότητα επισκευής κρίνουν."
+     "el": "Ένα μοντούλ που πέφτει ξεβιδώνεται, ξεκουμπώνεται και αντικαθίσταται από στοκ σε λεπτά. Μια μπάρα που πέφτει παίρνει μαζί της όλο της το μέτρο, και το ταίριασμα μπάρας δύο ετών με νέα παρτίδα είναι πρόβλημα χρώματος, όχι στοκ. Σε όψη που θα τη σερβίρει κάποιος από σκάλα σε εμπορικό δρόμο, τα μοντούλ συνήθως κερδίζουν μόνο με αυτό. Σε οροφή φωτισμένη από εργοστάσιο όπου κανείς δεν θα την ανοίξει ποτέ, οι λιγότερες ενώσεις της μπάρας κερδίζουν. Διαλέξτε με κριτήριο ποιος πρέπει να ανέβει, όχι με την τιμή ανά lumen."
     }
    }
   ],
@@ -5606,7 +5606,7 @@
      "cs": "Co je levnější na metr čtvereční?",
      "ro": "Care este mai ieftin pe metru pătrat?",
      "he": "מה זול יותר למ״ר?",
-     "el": "Μπορώ να αναμείξω μπάρα και μοντούλ στο ίδιο κουτί;"
+     "el": "Ποιο είναι φθηνότερο ανά τετραγωνικό μέτρο;"
     },
     "a": {
      "en": "On a large flat face, bars: fewer parts, fewer joints, less labour. On irregular shapes and narrow letters, modules, because a bar either does not fit or has to be cut, and a cut bar loses its end seal. The material difference is small next to the labour difference, which is why the geometry decides.",
@@ -5632,7 +5632,7 @@
      "cs": "Na velkém plochém čele lišty: méně dílů, méně spojů, méně práce. Na nepravidelných tvarech a úzkých písmenech moduly, protože lišta se buď nevejde, nebo se musí stříhat, a střižená lišta ztrácí koncové těsnění. Rozdíl v materiálu je malý proti rozdílu v práci, a proto rozhoduje geometrie.",
      "ro": "Pe o față mare și plată, barele: mai puține piese, mai puține îmbinări, mai puțină manoperă. Pe forme neregulate și litere înguste, modulele, pentru că o bară fie nu intră, fie trebuie tăiată, iar o bară tăiată își pierde etanșarea de capăt. Diferența de material este mică lângă diferența de manoperă, de aceea decide geometria.",
      "he": "בפנים גדול ושטוח, פסים: פחות חלקים, פחות חיבורים, פחות עבודה. בצורות לא שגרתיות ובאותיות צרות, מודולים, כי פס או לא נכנס או צריך לחתוך, ופס חתוך מאבד את אטימת הקצה. הפער בחומר קטן לעומת הפער בעבודה, ולכן הגאומטריה מכריעה.",
-     "el": "Μπορείτε, αλλά θα φαίνεται: διαφορετικό οπτικό, διαφορετικό βήμα, διαφορετική απόδοση. Αν το κάνετε, βάλτε τη διαφορά εκεί όπου ένα χώρισμα την κρύβει."
+     "el": "Σε μεγάλη επίπεδη όψη, οι μπάρες: λιγότερα εξαρτήματα, λιγότερες ενώσεις, λιγότερη εργασία. Σε ακανόνιστα σχήματα και στενά γράμματα, τα μοντούλ, γιατί η μπάρα είτε δεν χωρά είτε πρέπει να κοπεί, και μια κομμένη μπάρα χάνει τη σφράγιση της άκρης. Η διαφορά υλικού είναι μικρή δίπλα στη διαφορά εργασίας, γι' αυτό κρίνει η γεωμετρία."
     }
    },
    {
@@ -5660,7 +5660,7 @@
      "cs": "Může lišta do prostorového písmene?",
      "ro": "Poate intra o bară într-o literă volumetrică?",
      "he": "אפשר להכניס פס לאות תלת־ממד?",
-     "el": "Η μπάρα είναι πιο ακριβή;"
+     "el": "Μπορεί μπάρα να μπει μέσα σε γράμμα καναλιού;"
     },
     "a": {
      "en": "Only in the long straight strokes of large letters, and then it has to be a short cut piece with a sealed end, not a stock length. For a 3 cm stroke or any corner, modules. If you are unsure, send the letter outline and the return depth; it takes one drawing to settle.",
@@ -5686,7 +5686,7 @@
      "cs": "Jen do dlouhých rovných tahů velkých písmen, a i tam musí jít o krátký střižený kus se zapečetěným koncem, ne o skladovou délku. Na tah 3 cm nebo jakýkoli roh moduly. Nejste-li si jistí, pošlete obrys písmene a hloubku bočnice; rozhodne jeden výkres.",
      "ro": "Doar pe barele lungi și drepte ale literelor mari, și atunci trebuie să fie o bucată scurtă, tăiată, cu capăt etanșat, nu o lungime de stoc. Pentru un braț de 3 cm sau orice colț, module. Dacă nu ești sigur, trimite conturul literei și adâncimea returului; un desen lămurește.",
      "he": "רק בקווים ישרים ארוכים של אותיות גדולות, ואז זה חייב להיות חתיכה קצרה עם קצה אטום ולא אורך מהמלאי. לקו של 3 ס״מ או לכל פינה, מודולים. אם לא בטוחים, שלחו את קווי האות ואת עומק הדופן; שרטוט אחד מספיק כדי להכריע.",
-     "el": "Ανά τεμάχιο ναι, ανά επιφάνεια συχνά όχι, γιατί λύνει την ομοιομορφία με λιγότερα κομμάτια. Συγκρίνετε με βάση το κόστος ανά τετραγωνικό της τελικής επιφάνειας, όχι ανά τεμάχιο."
+     "el": "Μόνο στα μακριά ευθύγραμμα τμήματα μεγάλων γραμμάτων, και τότε πρέπει να είναι κοντό κομμένο κομμάτι με σφραγισμένη άκρη, όχι μήκος στοκ. Για πάχος 3 cm ή οποιαδήποτε γωνία, μοντούλ. Αν δεν είστε σίγουρος, στείλτε το περίγραμμα του γράμματος και το βάθος του πλαϊνού· ένα σχέδιο αρκεί για να κριθεί."
     }
    },
    {
@@ -5714,7 +5714,7 @@
      "cs": "Potřebují lišty difuzor navíc?",
      "ro": "Au nevoie barele de un difuzor peste ele?",
      "he": "האם פסים צריכים מפזר מעליהם?",
-     "el": "Ποια είναι καλύτερη για διπλή όψη;"
+     "el": "Χρειάζονται οι μπάρες διαχύτη από πάνω;"
     },
     "a": {
      "en": "Not a separate one — the acrylic face is the diffuser, and that is exactly why the 60 to 80 mm gap matters. Bars with their own opal cover exist for exposed mounting, where the cover becomes the visible surface; they cost more per metre and lose about 8% of the flux.",
@@ -5740,7 +5740,7 @@
      "cs": "Ne samostatný — difuzorem je akrylátové čelo, a právě proto záleží na mezeře 60 až 80 mm. Lišty s vlastním opálovým krytem existují pro odkrytou montáž, kde se kryt stane viditelnou plochou; stojí víc na metr a ztratí zhruba 8 % toku.",
      "ro": "Nu de unul separat — masca de acrilat este difuzorul, și exact de aceea contează golul de 60–80 mm. Bare cu capac opal propriu există pentru montaj la vedere, unde capacul devine suprafața vizibilă; costă mai mult pe metru și pierd cam 8 % din flux.",
      "he": "לא מפזר נפרד — פני האקריליק הם המפזר, וזה בדיוק למה המרווח של 60–80 מ״מ חשוב. פסים עם כיסוי אופל משלהם קיימים להתקנה חשופה, שבה הכיסוי הוא המשטח הנראה; הם עולים יותר למטר ומאבדים כ־8% מהשטף.",
-     "el": "Μπάρα διπλής όψης, σχεδιασμένη να φωτίζει και τις δύο επιφάνειες. Ένα μονόπλευρο μοντέλο τοποθετημένο στο κέντρο δίνει δύο διαφορετικές εντάσεις."
+     "el": "Όχι ξεχωριστό — η ακρυλική όψη είναι ο διαχύτης, και γι' αυτό ακριβώς μετρά το κενό των 60 έως 80 mm. Μπάρες με δικό τους οπάλ κάλυμμα υπάρχουν για εκτεθειμένη τοποθέτηση, όπου το κάλυμμα γίνεται η ορατή επιφάνεια· κοστίζουν περισσότερο ανά μέτρο και χάνουν περίπου 8% της ροής."
     }
    }
   ]
@@ -13238,7 +13238,7 @@
    "cs": "3000 K je etiketa, ne bod",
    "ro": "3000 K este o etichetă, nu un punct",
    "he": "3000K הוא תווית, לא נקודה",
-   "el": "Κατηγορία χρώματος: γιατί το «4000 K» δεν αρκεί"
+   "el": "Τα 3000 K είναι ετικέτα, όχι σημείο"
   },
   "standfirst": {
    "en": "Every reel labelled 3000 K sits somewhere inside a tolerance box. On a two-metre white face, that box is wide enough to see — unless the bin is written down.",
@@ -13264,7 +13264,7 @@
    "cs": "Každá cívka s etiketou 3000 K sedí někde uvnitř tolerančního obdélníku. Na dvoumetrovém bílém čele je ten obdélník dost široký na to, aby byl vidět — pokud není zapsaný bin.",
    "ro": "Fiecare rolă etichetată 3000 K stă undeva într-o casetă de toleranță. Pe o față albă de doi metri, caseta aceea este destul de lată ca să se vadă — dacă binul nu este scris.",
    "he": "כל גליל שמסומן 3000K יושב אי־שם בתוך תיבת סבילות. על פנים לבן באורך שני מטרים התיבה רחבה מספיק כדי לראות — אלא אם הדירוג כתוב.",
-   "el": "Η ονομαστική θερμοκρασία χρώματος είναι ένα κέντρο· η κατηγορία είναι το κουτί γύρω του. Δύο προϊόντα με την ίδια ονομασία μπορεί να διαφέρουν ορατά, και η κατηγορία είναι ο μόνος τρόπος να το ελέγξετε."
+   "el": "Κάθε καρούλι με ετικέτα 3000 K κάθεται κάπου μέσα σε ένα κουτί ανοχής. Σε λευκή όψη δύο μέτρων, αυτό το κουτί είναι αρκετά φαρδύ για να φαίνεται — εκτός αν το bin είναι γραμμένο."
   },
   "sections": [
    {
@@ -13292,7 +13292,7 @@
      "cs": "Teplota chromatičnosti je čára s šířkou",
      "ro": "Temperatura de culoare este o linie cu lățime",
      "he": "טמפרטורת צבע היא קו עם רוחב",
-     "el": "Τι είναι η κατηγορία"
+     "el": "Η θερμοκρασία χρώματος είναι γραμμή με πλάτος"
     },
     "p": {
      "en": "Colour temperature is defined on a curve, and a real LED sits near it, not on it. Manufacturing spread in the phosphor moves each reel a little, and the datasheet tolerance is what admits it. Two reels can both be correct at 3000 K and still differ enough that a customer sees the join on a large white face. The label describes the target; it does not describe the distance from the target.",
@@ -13318,7 +13318,7 @@
      "cs": "Teplota chromatičnosti je definovaná na křivce a skutečná LED sedí blízko ní, ne na ní. Výrobní rozptyl luminoforu posune každou cívku trochu a tolerance v datovém listu to připouští. Dvě cívky mohou být obě správně na 3000 K a přesto se lišit natolik, že zákazník na velkém bílém čele uvidí spoj. Etiketa popisuje cíl; nepopisuje vzdálenost od cíle.",
      "ro": "Temperatura de culoare este definită pe o curbă, iar un LED real stă aproape de ea, nu pe ea. Împrăștierea de fabricație a luminoforului mută fiecare rolă puțin, iar toleranța din fișă este ce admite asta. Două role pot fi amândouă corecte la 3000 K și tot să difere destul încât clientul să vadă îmbinarea pe o față albă mare. Eticheta descrie ținta; nu descrie distanța față de țintă.",
      "he": "טמפרטורת הצבע מוגדרת על עקומה, ו־LED אמיתי יושב לידה ולא עליה. פיזור הייצור בזרחן מזיז כל גליל קצת, וסבילות גיליון הנתונים היא מה שמתיר את זה. שני גלילים יכולים להיות נכונים שניהם ב־3000K ובכל זאת להיראות שונים זה מזה בקיר לבן — כי „נכון” פירושו בתוך אליפסה, לא על נקודה.",
-     "el": "Η CCT ορίζεται πάνω σε καμπύλη, και η παραγωγή απλώνει κάθε παρτίδα γύρω από το σημείο. Η κατηγορία (bin) ορίζει τα όρια μέσα στα οποία επιτρέπεται να πέσει. Χωρίς κατηγορία, το «4000 K» σημαίνει «κάπου κοντά», και το «κοντά» μπορεί να είναι διαφορά που φαίνεται σε λευκή επιφάνεια."
+     "el": "Η θερμοκρασία χρώματος ορίζεται πάνω σε καμπύλη, και ένα πραγματικό LED κάθεται κοντά της, όχι πάνω της. Η διασπορά παραγωγής στον φωσφόρο μετακινεί κάθε καρούλι λίγο, και η ανοχή του datasheet είναι αυτό που το παραδέχεται. Δύο καρούλια μπορούν και τα δύο να είναι σωστά στα 3000 K και να διαφέρουν αρκετά ώστε ο πελάτης να δει την ένωση σε μεγάλη λευκή όψη. Η ετικέτα περιγράφει τον στόχο· δεν περιγράφει την απόσταση από τον στόχο."
     }
    },
    {
@@ -13346,7 +13346,7 @@
      "cs": "Biny, elipsy, kroky — jediná slova, která pomohou",
      "ro": "Binuri, elipse, trepte — singurele cuvinte care ajută",
      "he": "דירוגים, אליפסות, מדרגות — רק המילים שעוזרות",
-     "el": "Οι μονάδες που χρησιμοποιούνται"
+     "el": "Bins, ελλείψεις, βήματα — οι μόνες λέξεις που βοηθούν"
     },
     "p": {
      "en": "Around the target point the industry draws small ellipses, and a bin is a box drawn inside one of them. A three-step bin is tighter than a five-step; the number is the size of the allowed ellipse, so smaller is better and harder to buy. Two reels from the same bin, the same production batch and the same voltage bin will match on a face; two reels that only share the 3000 K label may not. Ask for the bin code printed on the reel label, not promised in an email.",
@@ -13372,7 +13372,7 @@
      "cs": "Kolem cílového bodu kreslí obor malé elipsy a bin je obdélník nakreslený uvnitř jedné z nich. Tříkrokový bin je těsnější než pětikrokový; číslo je velikost povolené elipsy, takže menší je lepší a hůř dostupné. Dvě cívky ze stejného binu, stejné výrobní dávky a stejného napěťového binu si na čele sednou; dvě cívky, které sdílejí jen etiketu 3000 K, nemusí. Žádejte kód binu vytištěný na etiketě cívky, ne slibovaný v e-mailu.",
      "ro": "În jurul punctului țintă industria desenează elipse mici, iar un bin este o casetă desenată în interiorul uneia dintre ele. Un bin de trei trepte este mai strâns decât unul de cinci; cifra este mărimea elipsei admise, deci mai mic înseamnă mai bun și mai greu de cumpărat. Două role din același bin, din aceeași serie de producție și din același bin de tensiune se vor potrivi pe o față; două role care împart doar eticheta 3000 K, posibil nu. Cere codul de bin tipărit pe eticheta rolei, nu promis într-un e-mail.",
      "he": "סביב נקודת היעד משרטטת התעשייה אליפסות קטנות, ודירוג (bin) הוא תיבה שבתוך אחת מהן. דירוג של שלוש מדרגות הדוק מזה של חמש; המספר הוא גודל האליפסה המותרת, ולכן קטן יותר טוב יותר וקשה יותר להשגה. „3000K” בהצעה בלי מספר מדרגות הוא בקשה, לא מפרט. אם הפנים גדול, בקשו שלוש מדרגות וכתבו את זה בהזמנה.",
-     "el": "Οι κατηγορίες μετρώνται σε βήματα MacAdam: 5 βήματα είναι ευρύ, 3 είναι στενό, 2 είναι πολύ στενό. Σε μεγάλη λευκή επιφάνεια, το 5 βήματα γίνεται ορατό ως διαφορά μεταξύ παρτίδων· το 3 είναι συνήθως αρκετό· το 2 χρησιμοποιείται όπου η ομοιομορφία είναι κρίσιμη."
+     "el": "Γύρω από το σημείο-στόχο η βιομηχανία σχεδιάζει μικρές ελλείψεις, και ένα bin είναι κουτί ζωγραφισμένο μέσα σε μία από αυτές. Ένα bin τριών βημάτων είναι στενότερο από ένα πέντε· το νούμερο είναι το μέγεθος της επιτρεπτής έλλειψης, άρα μικρότερο είναι καλύτερο και δυσκολότερο να αγοραστεί. Δύο καρούλια από το ίδιο bin, την ίδια παρτίδα παραγωγής και το ίδιο bin τάσης θα ταιριάξουν σε μια όψη· δύο καρούλια που μοιράζονται μόνο την ετικέτα 3000 K μπορεί να μη ταιριάξουν. Ζητήστε τον κωδικό bin τυπωμένο στην ετικέτα του καρουλιού, όχι υποσχεμένο σε email."
     }
    },
    {
@@ -13400,7 +13400,7 @@
      "cs": "Kde se nesoulad ukáže první",
      "ro": "Unde se vede prima dată nepotrivirea",
      "he": "איפה אי־ההתאמה נראית ראשונה",
-     "el": "Πού φαίνεται η διαφορά"
+     "el": "Πού φαίνεται πρώτα η ασυμφωνία"
     },
     "p": {
      "en": "On the biggest uninterrupted white face you have, at the seam between two reels, and in the evening when the ambient light stops helping. It also shows when two modules from different batches sit side by side and one is driven a little harder than the other, because current shifts colour as well as output. Check the face at night with the sign lit and no other light on, and check adjacent units at the same time — a single module on a bench tells you almost nothing.",
@@ -13426,7 +13426,7 @@
      "cs": "Na největším souvislém bílém čele, které máte, ve švu mezi dvěma cívkami, a večer, kdy okolní světlo přestane pomáhat. Ukáže se i tehdy, když vedle sebe sedí dva moduly z různých dávek a jeden je buzen o málo víc než druhý, protože proud posouvá barvu stejně jako výkon. Zkontrolujte čelo v noci s rozsvícenou reklamou a bez jiného světla a zkontrolujte sousední jednotky současně — jediný modul na stole neřekne téměř nic.",
      "ro": "Pe cea mai mare față albă neîntreruptă pe care o ai, la îmbinarea dintre două role și seara, când lumina ambientului nu mai ajută. Se vede și când două module din loturi diferite stau alături și unul este condus ceva mai tare decât celălalt, pentru că curentul mută și culoarea, nu doar fluxul. Verifică fața noaptea, cu reclama aprinsă și nicio altă lumină pornită, și verifică unități vecine în același timp — un singur modul pe un stand nu îți spune aproape nimic.",
      "he": "על הפנים הלבן הגדול והרציף ביותר שיש לכם, בתפר בין שני גלילים, ובערב כשהאור הסביבתי מפסיק לעזור. היא נראית גם כששני מודולים מאצוות שונות יושבים זה לצד זה ואחד מונע בזרם קצת אחר, וגם כשהפנים מואר מהצד והמרחק לפנים משתנה. שלושת המקרים חולקים פתרון אחד: אצווה אחת, דירוג אחד, זרם אחד.",
-     "el": "Στη μεγαλύτερη αδιάσπαστη επιφάνεια, στην ένωση δύο παρτίδων, και δίπλα σε άλλη πηγή. Δεν φαίνεται σε μικρό δείγμα, γι’ αυτό οι δοκιμές σε κουτί 30 εκατοστών δεν προβλέπουν το αποτέλεσμα σε πρόσοψη έξι μέτρων."
+     "el": "Στη μεγαλύτερη αδιάκοπη λευκή όψη που έχετε, στην ένωση δύο καρουλιών, και το βράδυ όταν το περιβάλλον φως σταματά να βοηθά. Φαίνεται επίσης όταν δύο μοντούλ από διαφορετικές παρτίδες κάθονται δίπλα δίπλα και το ένα οδηγείται λίγο πιο δυνατά, γιατί το ρεύμα μετακινεί το χρώμα όσο και την έξοδο. Ελέγξτε την όψη τη νύχτα με την πινακίδα αναμμένη και κανένα άλλο φως, και ελέγξτε γειτονικές μονάδες την ίδια στιγμή — ένα μοντούλ στον πάγκο δεν σας λέει σχεδόν τίποτα."
     }
    },
    {
@@ -13454,7 +13454,7 @@
      "cs": "Jak to zafixovat v objednávce",
      "ro": "Cum o fixezi într-o comandă",
      "he": "איך נועלים את זה בהזמנה",
-     "el": "Τι ζητάτε"
+     "el": "Πώς το κλειδώνετε σε μια παραγγελία"
     },
     "p": {
      "en": "Four lines on the purchase order: colour temperature, bin (three-step if the face is big), flux bin and voltage bin, plus one sentence that the whole face comes from a single production batch. Keep a golden sample of the approved colour and photograph it against the reel label. When the second order arrives warmer than the first, those four lines are the difference between a claim and a conversation.",
@@ -13480,7 +13480,7 @@
      "cs": "Čtyři řádky v objednávce: teplota chromatičnosti, bin (tříkrokový, je-li čelo velké), tok v binu a napěťový bin, plus jedna věta, že celé čelo je z jedné výrobní dávky. Nechte si zlatý vzorek schválené barvy a vyfoťte ho vedle etikety cívky. Když druhá objednávka přijde teplejší než první, ty čtyři řádky jsou rozdíl mezi reklamací a rozhovorem.",
      "ro": "Patru linii pe comanda de achiziție: temperatura de culoare, binul (de trei trepte dacă fața este mare), binul de flux și binul de tensiune, plus o frază că toată fața vine dintr-o singură serie de producție. Ține o mostră de aur a culorii aprobate și fotografiaz-o lângă eticheta rolei. Când a doua comandă vine mai caldă decât prima, acele patru linii sunt diferența dintre o reclamație și o discuție.",
      "he": "ארבע שורות בהזמנת רכש: טמפרטורת צבע, דירוג (שלוש מדרגות אם הפנים גדול), דירוג שטף ודירוג מתח, ועוד משפט אחד שהפנים כולו מגיע מאצוות ייצור אחת. שמרו דוגמת זהב של הפנים המאושר, עם התווית והתאריך, כדי שכל משלוח עתידי יושווה למשהו ולא לזיכרון.",
-     "el": "Την κατηγορία σε βήματα MacAdam, την κατηγορία φωτεινής ροής, και δέσμευση ότι η ποσότητα προέρχεται από μία παρτίδα. Αν ο προμηθευτής δεν δίνει κατηγορία, δίνει μόνο ονομαστική τιμή — και η ονομαστική τιμή δεν είναι υπόσχεση ομοιομορφίας."
+     "el": "Τέσσερις γραμμές στην παραγγελία: θερμοκρασία χρώματος, bin (τρία βήματα αν η όψη είναι μεγάλη), bin ροής και bin τάσης, συν μία φράση ότι όλη η όψη προέρχεται από μία παρτίδα παραγωγής. Κρατήστε δείγμα αναφοράς του εγκεκριμένου χρώματος και φωτογραφίστε το δίπλα στην ετικέτα του καρουλιού. Όταν η δεύτερη παραγγελία έρθει θερμότερη από την πρώτη, αυτές οι τέσσερις γραμμές είναι η διαφορά ανάμεσα σε αξίωση και σε κουβέντα."
     }
    }
   ],
@@ -13640,7 +13640,7 @@
      "cs": "Můžu na jedné reklamě smíchat 3000 K a 4000 K?",
      "ro": "Pot amesteca 3000 K și 4000 K într-o reclamă?",
      "he": "האם 3000K משני ספקים ייראה אותו דבר?",
-     "el": "Μπορώ να αναμείξω 4000 K από δύο προμηθευτές;"
+     "el": "Μπορώ να αναμίξω 3000 K και 4000 K σε μία πινακίδα;"
     },
     "a": {
      "en": "Only on purpose, as a design: a warm body with a cooler accent line reads as intentional, while a random split reads as a mistake. If it is intentional, treat it as two separate specifications and two separate batches, and mock it up before production.",
@@ -13666,7 +13666,7 @@
      "cs": "Jen záměrně, jako návrh: teplé tělo se studenější akcentní linkou čte jako úmysl, náhodné rozdělení čte jako chyba. Pokud je to úmysl, berte to jako dvě samostatné specifikace a dvě dávky a udělejte maketu před výrobou.",
      "ro": "Doar intenționat, ca proiect: un corp cald cu o linie de accent mai rece se citește ca intenție, în timp ce o împărțire întâmplătoare se citește ca greșeală. Dacă este intenționat, tratează-le ca două specificații separate și două loturi separate și fă un mock-up înainte de producție.",
      "he": "רק אם שני הדירוגים קרובים. שני ספקים שכותבים 3000K יכולים לשבת בשתי אליפסות שונות, ובפנים גדול ההבדל נראה בתפר. השוו דירוגים, ואם אין — השוו דוגמאות על אותו אקריליק.",
-     "el": "Θα το δείτε. Δύο προμηθευτές με την ίδια ονομασία σπάνια πέφτουν στο ίδιο κουτί. Αν η ανάμειξη είναι αναπόφευκτη, χωρίστε τις παρτίδες με αρχιτεκτονικό στοιχείο."
+     "el": "Μόνο σκόπιμα, ως σχέδιο: ένα θερμό σώμα με ψυχρότερη γραμμή έμφασης διαβάζεται ως πρόθεση, ενώ ένα τυχαίο σπάσιμο διαβάζεται ως λάθος. Αν είναι σκόπιμο, αντιμετωπίστε το ως δύο ξεχωριστές προδιαγραφές και δύο ξεχωριστές παρτίδες, και κάντε μακέτα πριν την παραγωγή."
     }
    },
    {
@@ -13694,7 +13694,7 @@
      "cs": "Proč druhá objednávka vypadala tepleji?",
      "ro": "De ce a doua comandă a arătat mai caldă?",
      "he": "האם דירוג הדוק יותר יקר?",
-     "el": "Η στενότερη κατηγορία είναι πάντα καλύτερη;"
+     "el": "Γιατί η δεύτερη παραγγελία έδειχνε θερμότερη;"
     },
     "a": {
      "en": "Because nothing in the order pinned it: a different phosphor batch, a different bin, or a different voltage bin with the same 3000 K label. It is not a defect, it is an unspecified purchase. Fix it by specifying the bin and the batch, and by keeping the golden sample both sides can look at.",
@@ -13720,7 +13720,7 @@
      "cs": "Protože ji nic nepřipoutalo: jiná dávka luminoforu, jiný bin, nebo jiný napěťový bin se stejnou etiketou 3000 K. Není to vada, je to nespecifikovaný nákup. Spravte to zadáním binu a dávky a udržením zlatého vzorku, na který se obě strany mohou podívat.",
      "ro": "Pentru că nimic din comandă nu o fixa: alt lot de luminofor, alt bin sau alt bin de tensiune cu aceeași etichetă 3000 K. Nu este un defect, este o achiziție nespecificată. Repară specificând binul și lotul și ținând mostra de aur la care ambele părți se pot uita.",
      "he": "בדרך כלל כן, ובצורה לא לינארית: שלוש מדרגות דורשות מיון, ולכן מלאי וזמן. בפנים קטן זה לרוב לא מצדיק את התוספת; בפנים של שישה מטרים זה זול מביקור תיקון.",
-     "el": "Κοστίζει περισσότερο και μειώνει τη διαθεσιμότητα. Σε μικρή επιφάνεια, το 5 βήματα είναι αρκετό· σε μεγάλη, το 3 αποδίδει. Το 2 χρησιμοποιείται όπου η απαίτηση είναι συμβατική."
+     "el": "Επειδή τίποτα στην παραγγελία δεν το είχε καρφώσει: άλλη παρτίδα φωσφόρου, άλλο bin, ή άλλο bin τάσης με την ίδια ετικέτα 3000 K. Δεν είναι ελάττωμα, είναι απροσδιόριστη αγορά. Διορθώνεται προσδιορίζοντας bin και παρτίδα, και κρατώντας το δείγμα αναφοράς που βλέπουν και οι δύο πλευρές."
     }
    },
    {
@@ -13748,7 +13748,7 @@
      "cs": "Mění zdroj barvu?",
      "ro": "Sursa schimbă culoarea?",
      "he": "האם הדירוג משתנה בין אצוות?",
-     "el": "Το χρώμα αλλάζει με τη θερμοκρασία;"
+     "el": "Αλλάζει το χρώμα το τροφοδοτικό;"
     },
     "a": {
      "en": "Yes, a little. Driving a module above its rated current shifts the colour and shortens life; deep PWM dimming can shift it slightly too. That is why adjacent modules on one face should sit on the same driver setting as well as the same bin.",
@@ -13774,7 +13774,7 @@
      "cs": "Ano, trochu. Buzení modulu nad jmenovitý proud posouvá barvu a krátí život; hluboké PWM stmívání ji může mírně posunout taky. Proto by sousední moduly na jednom čele měly mít stejný bin i stejné nastavení zdroje.",
      "ro": "Da, puțin. Conducerea unui modul peste curentul nominal mută culoarea și scurtează viața; un PWM adânc poate muta și el culoarea ușor. De aceea modulele vecine pe o față ar trebui să stea la același reglaj al sursei, nu doar în același bin.",
      "he": "כן, ולכן „אצווה אחת לפני הפנים” שווה יותר מהצהרת דירוג בלבד. אצווה אחת מבטיחה שהגלילים נבחרו יחד; דירוג זהה בשתי אצוות מבטיח רק שהן בתוך אותה אליפסה.",
-     "el": "Ναι, και με το ρεύμα. Ένα μοντούλ που δουλεύει πιο ζεστό μετατοπίζεται. Γι’ αυτό η κατηγορία μετράται σε συνθήκες λειτουργίας, όχι σε πάγκο."
+     "el": "Ναι, λίγο. Η οδήγηση μοντούλ πάνω από το ονομαστικό του ρεύμα μετακινεί το χρώμα και κονταίνει τη ζωή· και το βαθύ dimming PWM μπορεί να το μετακινήσει ελαφρώς. Γι' αυτό γειτονικά μοντούλ στην ίδια όψη πρέπει να κάθονται στην ίδια ρύθμιση τροφοδοτικού όσο και στο ίδιο bin."
     }
    }
   ]
