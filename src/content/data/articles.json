@@ -1182,7 +1182,7 @@
    "cs": "Lisované, nebo zalévané — těsnění rozhoduje optika, ne etiketa",
    "ro": "Turnat prin injecție sau capsulat în rășină — lentila, nu eticheta, decide etanșarea",
    "he": "יצוק או מוטבע — העדשה, לא התווית, קובעת את האטימה",
-   "el": "Χυτό ή εμποτισμένο — η διαφορά φαίνεται στον τρίτο χρόνο"
+   "el": "Χυτό ή εγκιβωτισμένο — ο φακός, όχι η ετικέτα, κρίνει τη σφράγιση"
   },
   "standfirst": {
    "en": "Both routes can print IP67 on the box. They age differently, they fail differently, and only one of them lets you replace a lens without throwing the module away.",
@@ -1208,7 +1208,7 @@
    "cs": "Obě cesty umí napsat na krabici IP67. Stárnou jinak, selhávají jinak a jen u jedné z nich vyměníte optiku, aniž byste modul vyhodili.",
    "ro": "Ambele rute pot tipări IP67 pe cutie. Îmbătrânesc diferit, cedează diferit, iar doar una îți permite să schimbi o lentilă fără să arunci modulul.",
    "he": "שתי הדרכים יכולות להדפיס IP67 על הקופסה. הן מזדקנות אחרת, נכשלות אחרת, ורק באחת מהן אפשר להחליף עדשה בלי לזרוק את המודול.",
-   "el": "Και τα δύο ονομάζονται «στεγανά». Το ένα είναι ένα εξάρτημα από το καλούπι, το άλλο συναρμολόγηση με κόλλα και ρητίνη. Η διαφορά δεν φαίνεται στο κουτί, φαίνεται στο πρώτο κύκλο θερμοκρασίας."
+   "el": "Και οι δύο δρόμοι μπορούν να γράψουν IP67 στο κουτί. Γερνούν διαφορετικά, αποτυγχάνουν διαφορετικά, και μόνο ο ένας από τους δύο σας αφήνει να αλλάξετε φακό χωρίς να πετάξετε το μοντούλ."
   },
   "sections": [
    {
@@ -1236,7 +1236,7 @@
      "cs": "Dva způsoby, jak postavit stejný díl",
      "ro": "Două feluri de a construi aceeași piesă",
      "he": "שתי דרכים לבנות את אותו חלק",
-     "el": "Δύο κατασκευές, δύο τρόποι αποτυχίας"
+     "el": "Δύο τρόποι να φτιαχτεί το ίδιο εξάρτημα"
     },
     "p": {
      "en": "In a moulded module the lens and the housing are one shot of optical plastic: the LED board is fixed inside, the cable exits through the same moulded body, and the only openings are closed by the mould itself. In a potted module the electronics sit in a shell and a resin — epoxy or polyurethane — is poured over them and cured, so the board, the joints and the cable entry are all buried in one block. Both are legitimate. They differ in what happens at the interfaces: plastic-to-plastic welds in one, resin-to-shell adhesion in the other.",
@@ -1262,7 +1262,7 @@
      "cs": "U lisovaného modulu jsou optika i korpus jeden cyklus optického plastu: deska s LED je uvnitř, kabel vychází týmž lisovaným tělem a jediné otvory uzavírá sama forma. U zalévaného modulu sedí elektronika ve skořepině a přes ni se lije a vytvrzuje pryskyřice — epoxid nebo polyuretan — takže deska, spoje i vstup kabelu jsou v jednom bloku. Obě cesty jsou legitimní. Liší se v rozhraních: svar plast–plast u jedné, přilnavost pryskyřice ke skořepině u druhé.",
      "ro": "Într-un modul turnat prin injecție lentila și carcasa sunt o singură bucată de plastic optic: placa LED este fixată în interior, cablul iese prin același corp turnat, iar singurele deschideri sunt închise de matriță. Într-un modul capsulat, electronica stă într-o carcasă și o rășină — epoxidică sau poliuretanică — se toarnă peste ea și se întărește, așa că placa, lipiturile și intrarea cablului sunt îngropate într-un bloc. Ambele sunt legitime. Diferă în ce se întâmplă la interfețe: sudură plastic-plastic într-un caz, aderență rășină-carcasă în celălalt.",
      "he": "במודול יצוק העדשה והבית הם הזרקה אחת של פלסטיק אופטי: כרטיס ה־LED מקובע בפנים, הכבל יוצא דרך אותו גוף יצוק, והפתחים היחידים נסגרים על ידי התבנית עצמה. במודול מוטבע האלקטרוניקה יושבת בתוך מעטפת ושרף — אפוקסי או פוליאוריתן — נשפך עליה ומתקשה, כך שהכרטיס, החיבורים וכניסת הכבל קבורים בגוש אחד. שתיהן לגיטימיות. הן נבדלות במה שקורה בממשקים: ריתוך פלסטיק לפלסטיק באחת, הידבקות שרף למעטפת בשנייה.",
-     "el": "Στο χυτό μοντούλ ο φακός και το περίβλημα σχηματίζονται σε ένα χτύπημα και η πλακέτα εγκλείεται μέσα. Στο εμποτισμένο, φακός, φορέας και πλακέτα συναρμολογούνται και γεμίζονται με ρητίνη. Το πρώτο αποτυγχάνει μόνο αν το υλικό γεράσει· το δεύτερο μπορεί να αποτύχει σε κάθε διεπιφάνεια κόλλας, και το κάνει συνήθως μετά από δύο καλοκαίρια."
+     "el": "Σε ένα χυτό μοντούλ ο φακός και το περίβλημα είναι ένα χτύπημα οπτικού πλαστικού: η πλακέτα LED στερεώνεται μέσα, το καλώδιο βγαίνει από το ίδιο χυτό σώμα, και τα μόνα ανοίγματα κλείνονται από το ίδιο το καλούπι. Σε ένα εγκιβωτισμένο μοντούλ τα ηλεκτρονικά κάθονται σε κέλυφος και μια ρητίνη — εποξική ή πολυουρεθάνη — χύνεται από πάνω τους και ωριμάζει, ώστε η πλακέτα, οι κολλήσεις και η είσοδος του καλωδίου θάβονται σε ένα σώμα. Και οι δύο είναι θεμιτοί. Διαφέρουν σε αυτό που συμβαίνει στις διεπιφάνειες: συγκόλληση πλαστικού με πλαστικό στον ένα, πρόσφυση ρητίνης με κέλυφος στον άλλο."
     }
    },
    {
@@ -1290,7 +1290,7 @@
      "cs": "Co každá dělá, když stárne",
      "ro": "Ce face fiecare pe măsură ce îmbătrânește",
      "he": "מה כל אחת עושה כשהן מזדקנות",
-     "el": "Τι κάνει ο κύκλος θερμοκρασίας"
+     "el": "Τι κάνει το καθένα καθώς γερνά"
     },
     "p": {
      "en": "Optical plastics for lenses are chosen for clarity and UV stability; a moulded lens keeps its transmission and its beam shape because the optical surface is the mould surface, formed once and never touched again. A potting resin is a structural material first and an optical one second: under heat and UV many formulations drift toward amber, and the drift is gradual, so nobody notices until two adjacent modules no longer match. Resin also shrinks as it cures, and that shrinkage pulls on solder joints; a module that passed at the factory can open a joint after a few hundred thermal cycles. Neither failure is visible on a label.",
@@ -1316,7 +1316,7 @@
      "cs": "Optické plasty na čočky se vybírají kvůli čirosti a UV stálosti; lisovaná optika drží propustnost i tvar svazku, protože optická plocha je plochou formy, vytvořená jednou a už se jí nikdo nedotkne. Zalévací pryskyřice je nejdřív konstrukční materiál a teprve potom optický: pod teplem a UV mnohé receptury žloutnou a posun je postupný, takže si ho nikdo nevšimne, dokud dva sousední moduly neladí. Pryskyřice také při vytvrzování smršťuje a smrštění táhne za spoje; modul, který prošel u výrobce, může po několika stovkách teplotních cyklů spoj otevřít. Ani jedna porucha není vidět na etiketě.",
      "ro": "Plasticele optice pentru lentile se aleg pentru claritate și stabilitate la UV; o lentilă turnată își ține transmisia și forma fasciculului pentru că suprafața optică este suprafața matriței, formată o dată și neatinsă niciodată. O rășină de capsulare este întâi un material structural și abia apoi unul optic: sub căldură și UV multe formulări alunecă spre chihlimbar, iar deriva este treptată, așa că nimeni nu o observă până când două module vecine nu se mai potrivesc. Rășina se și contractă la întărire, iar contracția trage de lipituri; un modul care a trecut la fabrică poate deschide o lipitură după câteva sute de cicluri termice. Niciuna dintre cele două defectări nu se vede pe o etichetă.",
      "he": "פלסטיקים אופטיים לעדשות נבחרים בשביל שקיפות ויציבות UV; עדשה יצוקה שומרת על ההעברה ועל צורת האלומה כי המשטח האופטי הוא משטח התבנית, שנוצר פעם אחת ולא נוגעים בו שוב. שרף הטבעה הוא חומר מבני קודם וחומר אופטי אחר כך: תחת חום ו־UV תבניות רבות נוטות לענבר, והסחף הדרגתי, כך שאיש לא מבחין עד ששני מודולים סמוכים כבר לא מתאימים. השרף גם מתכווץ בהתקשות, והכיווץ מושך בחיבורי הלחמה; מודול שעבר במפעל יכול לפתוח חיבור אחרי כמה מאות מחזורים תרמיים. אף אחד מהכשלים לא נראה על תווית.",
-     "el": "Κάθε μέρα το μοντούλ θερμαίνεται και κρυώνει, και τα υλικά διαστέλλονται με διαφορετικούς συντελεστές. Σε ένα χυτό σώμα η διεπιφάνεια είναι συνεχής. Σε ένα συναρμολογημένο, η κόλλα δουλεύει σαν άρθρωση, και μια τριχοειδής ρωγμή αρκεί για να περάσει υγρασία μέσα σε ένα χρόνο. Η ρητίνη εμποτίζει την πλακέτα· δεν σφραγίζει απαραίτητα το περίβλημα."
+     "el": "Τα οπτικά πλαστικά για φακούς διαλέγονται για διαύγεια και αντοχή στην υπεριώδη ακτινοβολία· ένας χυτός φακός κρατά τη διαπερατότητα και το σχήμα της δέσμης του γιατί η οπτική επιφάνεια είναι η επιφάνεια του καλουπιού, διαμορφωμένη μία φορά και ποτέ ξανά αγγιγμένη. Η ρητίνη εγκιβωτισμού είναι δομικό υλικό πρώτα και οπτικό δεύτερο: κάτω από θερμότητα και υπεριώδη ακτινοβολία πολλές συνθέσεις γέρνουν προς το κεχριμπάρι, και η μετατόπιση είναι βαθμιαία, ώστε κανείς να μην την προσέξει μέχρι δύο γειτονικά μοντούλ να μην ταιριάζουν πια. Η ρητίνη επίσης συρρικνώνεται καθώς ωριμάζει, και αυτή η συρρίκνωση τραβά τις κολλήσεις· ένα μοντούλ που πέρασε στο εργοστάσιο μπορεί να ανοίξει κόλληση μετά από μερικές εκατοντάδες θερμικούς κύκλους. Καμία από τις δύο αστοχίες δεν φαίνεται σε ετικέτα."
     }
    },
    {
@@ -1344,7 +1344,7 @@
      "cs": "Kde zalévání pořád vyhrává",
      "ro": "Unde capsularea câștigă totuși",
      "he": "איפה הטבעה עדיין מנצחת",
-     "el": "Πώς ξεχωρίζεις τα δύο χωρίς να τα κόψεις"
+     "el": "Πού κερδίζει ακόμη ο εγκιβωτισμός"
     },
     "p": {
      "en": "Potting needs no steel: a shell and a filling line, so it suits small batches, odd shapes and one-off lengths where a mould would never pay back. A fully filled block is also hard to beat where the module is buried — inside a wall, under a coping, in a fountain surround — and where nothing will ever be serviced. Deep immersion is usually easier to certify on a solid block than on a thin-walled moulding, because there is no internal air volume to compress and no second seal to test. If the job is 200 pieces of an unusual footprint, potting is the honest answer.",
@@ -1370,7 +1370,7 @@
      "cs": "Zalévání nepotřebuje formu: skořepinu a linku, takže sedí malým sériím, zvláštním tvarům a délkám na míru, kde by se forma nikdy nevrátila. Plný blok je také těžké porazit tam, kde je modul zahrabaný — ve zdi, pod parapetem, v obložení fontány — a kde se nikdy nebude servisovat. Trvalé ponoření se obvykle snáz certifikuje na plném bloku než na tenkostěnné lisované části, protože uvnitř není vzduch ke stlačení ani druhé těsnění ke zkoušení. Pokud jde o 200 kusů neobvyklého půdorysu, zalévání je poctivá odpověď.",
      "ro": "Capsularea nu are nevoie de oțel: o carcasă și o linie de umplere, deci se potrivește seriilor mici, formelor neobișnuite și lungimilor unice la care o matriță nu s-ar amortiza niciodată. Un bloc plin este greu de bătut și acolo unde modulul este îngropat — într-un perete, sub un glaf, în jurul unei fântâni — și unde nimic nu va fi niciodată întreținut. Imersia adâncă se certifică de obicei mai ușor pe un bloc solid decât pe o turnătură cu pereți subțiri, pentru că nu există volum de aer interior care să se comprime și nici o a doua etanșare de testat. Dacă lucrarea înseamnă 200 de bucăți cu o amprentă neobișnuită, capsularea este răspunsul onest.",
      "he": "הטבעה לא דורשת פלדה: מעטפת וקו מילוי, ולכן היא מתאימה לאצוות קטנות, לצורות מוזרות ולאורכים חד־פעמיים שבהם תבנית לא תחזיר את עצמה. גוש מלא גם קשה לנצח במקום שבו המודול קבור — בתוך קיר, מתחת לאבן שפה, בתוך מעטפת מזרקה — ובמקום שלא יתוחזק לעולם. טבילה עמוקה בדרך כלל קלה יותר להסמכה על גוש מלא מאשר על יציקה דקת דופן, כי אין נפח אוויר פנימי לדחוס ואין אטם שני לבדוק. אם העבודה היא 200 יחידות בתרשים לא שגרתי, הטבעה היא התשובה הכנה.",
-     "el": "Κοιτάξτε τη γραμμή ανάμεσα στον φακό και το σώμα: σε χυτό εξάρτημα δεν υπάρχει διακριτή ένωση, σε συναρμολογημένο υπάρχει ραφή, αυλάκι ή περίσσεια κόλλας. Ζυγίστε το: το χυτό είναι συνήθως βαρύτερο για το ίδιο μέγεθος. Και ρωτήστε πόσα μέρη απαρτίζουν το μοντούλ — «ένα» και «τρία» είναι διαφορετικές απαντήσεις."
+     "el": "Ο εγκιβωτισμός δεν χρειάζεται χάλυβα: ένα κέλυφος και μια γραμμή πλήρωσης, άρα ταιριάζει σε μικρές παρτίδες, παράξενα σχήματα και μεμονωμένα μήκη όπου ένα καλούπι δεν θα αποσβέσει ποτέ το κόστος του. Ένα πλήρως γεμάτο σώμα είναι επίσης δύσκολο να ξεπεραστεί όπου το μοντούλ θάβεται — μέσα σε τοίχο, κάτω από πέτρα, σε βάση σιντριβανιού — και όπου τίποτα δεν θα συντηρηθεί ποτέ. Η βαθιά βύθιση πιστοποιείται συνήθως ευκολότερα σε συμπαγές σώμα παρά σε χυτό με λεπτά τοιχώματα, γιατί δεν υπάρχει εσωτερικός όγκος αέρα να συμπιεστεί και δεύτερη σφράγιση να δοκιμαστεί. Αν η δουλειά είναι 200 τεμάχια σε ασυνήθιστο περίγραμμα, ο εγκιβωτισμός είναι η ειλικρινής απάντηση."
     }
    },
    {
@@ -1398,7 +1398,7 @@
      "cs": "Jak volíme a co tvrdit nebudeme",
      "ro": "Cum alegem și ce nu vom afirma",
      "he": "איך אנחנו בוחרים, ומה לא נצהיר",
-     "el": "Τι σημαίνει αυτό για την τιμή"
+     "el": "Πώς διαλέγουμε, και τι δεν ισχυριζόμαστε"
     },
     "p": {
      "en": "We use moulded bodies for the catalogue: the tooling is amortised over volume, the lens is a real optic rather than a cover, and the cable entry is closed by the same shot that forms the housing. Potting we reserve for custom OEM work where the shape or the quantity rules out a mould. What we do not claim is that either route is universally more waterproof: a moulded module with a badly potted cable entry leaks, and a potted module with an air pocket behind the board can crack in a freeze. The seal is a process, not a material.",
@@ -1424,7 +1424,7 @@
      "cs": "V katalogu používáme lisovaná těla: nástroj se amortizuje objemem, optika je skutečná optika, ne krytka, a vstup kabelu uzavírá tentýž cyklus, který tvoří korpus. Zalévání si necháváme na zakázkové OEM, kde tvar nebo množství formu vylučují. Co netvrdíme: že některá cesta je obecně vodotěsnější. Lisovaný modul se špatně zalitým vstupem teče a zalévaný modul se vzduchovou kapsou za deskou může v mrazu prasknout. Těsnění je proces, ne materiál.",
      "ro": "Folosim corpuri turnate pentru catalog: scula se amortizează pe volum, lentila este o optică reală, nu un capac, iar intrarea cablului este închisă de aceeași bucată care formează carcasa. Capsularea o păstrăm pentru lucrări OEM personalizate, unde forma sau cantitatea exclude o matriță. Ce nu afirmăm este că vreuna dintre rute este universal mai etanșă: un modul turnat cu o intrare de cablu prost capsulată pierde apă, iar un modul capsulat cu un buzunar de aer în spatele plăcii poate crăpa la îngheț. Etanșarea este un proces, nu un material.",
      "he": "אנחנו משתמשים בגופים יצוקים לקטלוג: הכלים נפרסים על נפח, העדשה היא אופטיקה אמיתית ולא כיסוי, וכניסת הכבל נסגרת באותה הזרקה שיוצרת את הבית. הטבעה שמורה לעבודות OEM שבהן הצורה או הכמות שוללות תבנית. מה שאנחנו לא מצהירים הוא שאחת הדרכים אטומה יותר באופן גורף: מודול יצוק עם כניסת כבל מוטבעת גרועה ידלוף, ומודול מוטבע עם כיס אוויר מאחורי הכרטיס יכול להיסדק בקפאון. האטימה היא תהליך, לא חומר.",
-     "el": "Το χυτό απαιτεί καλούπι, άρα μεγάλες ποσότητες· το εμποτισμένο είναι φθηνότερο σε μικρές παρτίδες. Σε μακροχρόνιο έργο η διαφορά τιμής μονάδας συχνά αντισταθμίζεται από μία επίσκεψη σέρβις. Αν το έργο είναι μικρό και βραχύβιο, το εμποτισμένο είναι λογικό· αν η πινακίδα πρέπει να μείνει πέντε χρόνια έξω, το χυτό είναι η επιλογή."
+     "el": "Χρησιμοποιούμε χυτά σώματα για τον κατάλογο: το εργαλείο αποσβένεται στον όγκο, ο φακός είναι πραγματικό οπτικό στοιχείο και όχι καπάκι, και η είσοδος του καλωδίου κλείνεται από το ίδιο χτύπημα που σχηματίζει το περίβλημα. Τον εγκιβωτισμό τον κρατάμε για προσαρμοσμένη εργασία OEM όπου το σχήμα ή η ποσότητα αποκλείει καλούπι. Αυτό που δεν ισχυριζόμαστε είναι ότι ο ένας δρόμος είναι παγκοσμίως πιο αδιάβροχος: ένα χυτό μοντούλ με κακή σφράγιση στην είσοδο του καλωδίου μπάζει νερά, και ένα εγκιβωτισμένο μοντούλ με θύλακα αέρα πίσω από την πλακέτα μπορεί να ραγίσει σε παγετό. Η σφράγιση είναι διαδικασία, όχι υλικό."
     }
    }
   ],
@@ -1584,7 +1584,7 @@
      "cs": "Je zalévaný modul vodotěsnější?",
      "ro": "Un modul capsulat este mai etanș?",
      "he": "האם מודול מוטבע אטום יותר למים?",
-     "el": "Είναι το εμποτισμένο κακό;"
+     "el": "Είναι ένα εγκιβωτισμένο μοντούλ πιο αδιάβροχο;"
     },
     "a": {
      "en": "Not automatically. A solid block removes one failure path — water travelling inside the housing — but adds another, the adhesion line between resin and shell, plus shrinkage stress on the joints. Ask for the test the rating came from, not just the rating.",
@@ -1610,7 +1610,7 @@
      "cs": "Ne automaticky. Plný blok odebere jednu cestu poruchy — vodu putující uvnitř korpusu — a přidá jinou: přilnavost mezi pryskyřicí a skořepinou plus pnutí ze smrštění ve spojích. Ptejte se po zkoušce, ze které krytí vzniklo, ne jen po krytí.",
      "ro": "Nu automat. Un bloc solid elimină o cale de defectare — apa care călătorește în interiorul carcasei — dar adaugă alta, linia de aderență dintre rășină și carcasă, plus efortul de contracție pe lipituri. Cere testul din care provine gradul, nu doar gradul.",
      "he": "לא אוטומטית. גוש מלא מסיר נתיב כשל אחד — מים שנעים בתוך הבית — אבל מוסיף אחר: קו ההידבקות בין השרף למעטפת, ועוד מאמץ כיווץ על החיבורים. בקשו את המבחן שממנו נגזר הדירוג, לא רק את הדירוג.",
-     "el": "Όχι, είναι κατάλληλο για εσωτερικό και για σύντομη ζωή. Το πρόβλημα αρχίζει όταν πωλείται ως ισοδύναμο του χυτού για εξωτερική χρήση πέντε ετών — εκεί η διαφορά κατασκευής γίνεται διαφορά εγγύησης."
+     "el": "Όχι αυτόματα. Ένα συμπαγές σώμα αφαιρεί έναν δρόμο αστοχίας — το νερό που ταξιδεύει μέσα στο περίβλημα — αλλά προσθέτει άλλον: τη γραμμή πρόσφυσης ανάμεσα σε ρητίνη και κέλυφος, και τη θλιπτική τάση της συρρίκνωσης στις κολλήσεις. Ζητήστε τη δοκιμή από την οποία προέκυψε η δήλωση, όχι μόνο τη δήλωση."
     }
    },
    {
@@ -1638,7 +1638,7 @@
      "cs": "Žloutne optika opravdu?",
      "ro": "Chiar îngălbenește lentila?",
      "he": "האם העדשה באמת מצהיבה?",
-     "el": "Μπορώ να δω τη διαφορά σε φωτογραφία;"
+     "el": "Κιτρινίζει πραγματικά ο φακός;"
     },
     "a": {
      "en": "Optical grades resist it far longer than general-purpose resin, but heat and UV do move both. The practical test is a 1,000-hour heat-and-light soak on two samples side by side, measured for colour shift — not a datasheet sentence.",
@@ -1664,7 +1664,7 @@
      "cs": "Optické třídy tomu odolávají mnohem déle než univerzální pryskyřice, ale teplo i UV posunou obojí. Praktická zkouška je 1 000 hodin tepla a světla na dvou vzorcích vedle sebe s měřením barevného posunu — ne věta v datovém listu.",
      "ro": "Gradele optice rezistă mult mai mult decât rășina de uz general, dar căldura și UV le mișcă pe amândouă. Testul practic este o ținere de 1 000 de ore la căldură și lumină pe două mostre alăturate, măsurată pe deplasare de culoare — nu o frază din fișă.",
      "he": "דרגות אופטיות עומדות בזה הרבה יותר משרף כללי, אבל חום ו־UV מזיזים את שתיהן. המבחן המעשי הוא השריה של 1,000 שעות בחום ובאור על שתי דוגמאות זו לצד זו, עם מדידת סטיית צבע — לא משפט בגיליון.",
-     "el": "Μερικές φορές: η ραφή φαίνεται. Αλλά η φωτογραφία δεν δείχνει την ποιότητα της κόλλας. Ζητήστε το φύλλο δεδομένων με τη μέθοδο κατασκευής και τον βαθμό IP μαζί· τα δύο πρέπει να ταιριάζουν."
+     "el": "Οι οπτικές ποιότητες το αντιστέκονται πολύ περισσότερο από μια ρητίνη γενικής χρήσης, αλλά θερμότητα και υπεριώδης ακτινοβολία κινούν και τις δύο. Η πρακτική δοκιμή είναι 1.000 ώρες θερμότητας και φωτός σε δύο δείγματα δίπλα δίπλα, με μέτρηση της μετατόπισης χρώματος — όχι μια φράση σε φύλλο δεδομένων."
     }
    },
    {
@@ -1692,7 +1692,7 @@
      "cs": "Co je levnější při 1 000 kusech?",
      "ro": "Care este mai ieftin la 1 000 de bucăți?",
      "he": "מה זול יותר ב־1,000 יחידות?",
-     "el": "Το χυτό είναι πάντα IP68;"
+     "el": "Ποιο είναι φθηνότερο στα 1.000 τεμάχια;"
     },
     "a": {
      "en": "At that volume the moulded body is usually the lower unit cost, because the tooling is spread over the run and the assembly steps disappear. Below a few hundred pieces the mould rarely pays back and potting wins. Ask for both quotations with the tooling shown as a separate line.",
@@ -1718,7 +1718,7 @@
      "cs": "Při tom objemu bývá lisované tělo levnější na kus, protože se nástroj rozloží do série a montážní kroky zmizí. Pod několik set kusů se forma málokdy vrátí a vyhrává zalévání. Vyžádejte si obě nabídky s nástrojem jako samostatnou položkou.",
      "ro": "La acel volum corpul turnat are de obicei costul unitar mai mic, pentru că scula se împarte pe serie, iar pașii de asamblare dispar. Sub câteva sute de bucăți matrița rareori se amortizează și capsularea câștigă. Cere ambele oferte cu scula trecută pe o linie separată.",
      "he": "בנפח הזה הגוף היצוק הוא בדרך כלל עלות היחידה הנמוכה, כי הכלים נפרסים על ההרצה ושלבי ההרכבה נעלמים. מתחת לכמה מאות יחידות התבנית כמעט לא מחזירה את עצמה והטבעה מנצחת. בקשו את שתי ההצעות כשהכלים בשורה נפרדת.",
-     "el": "Όχι. Το χυτό δίνει καλύτερη βάση για υψηλό IP, αλλά ο βαθμός εξαρτάται και από την είσοδο του καλωδίου. Ένα χυτό σώμα με κακή είσοδο αποτυγχάνει όπως κάθε άλλο."
+     "el": "Σε αυτόν τον όγκο το χυτό σώμα είναι συνήθως το χαμηλότερο κόστος ανά τεμάχιο, γιατί το εργαλείο απλώνεται στην παρτίδα και τα βήματα συναρμολόγησης εξαφανίζονται. Κάτω από μερικές εκατοντάδες τεμάχια το καλούπι σπάνια αποσβένει και κερδίζει ο εγκιβωτισμός. Ζητήστε και τις δύο προσφορές με το εργαλείο σε ξεχωριστή γραμμή."
     }
    }
   ]
@@ -13812,7 +13812,7 @@
    "cs": "Bílá jsou tři čísla, ne jedno",
    "ro": "Albul este trei cifre, nu una",
    "he": "לבן הוא שלושה מספרים, לא אחד",
-   "el": "CRI και λευκό: γιατί το υψηλό CRI δεν σώζει ένα κακό λευκό"
+   "el": "Το λευκό είναι τρία νούμερα, όχι ένα"
   },
   "standfirst": {
    "en": "Colour temperature says warm or cool, CRI says how honest colours look underneath, and tint decides whether the white reads clean or slightly ill. Order all three or you are ordering a surprise.",
@@ -13838,7 +13838,7 @@
    "cs": "Teplota chromatičnosti říká teplá, nebo studená, CRI říká, jak poctivě vypadají barvy pod ní, a odstín rozhoduje, zda bílá čte čistě, nebo mírně nemocně. Objednejte všechny tři, nebo objednáváte překvapení.",
    "ro": "Temperatura de culoare spune cald sau rece, CRI spune cât de onest arată culorile dedesubt, iar tenta decide dacă albul se citește curat sau ușor bolnav. Comandă-le pe toate trei sau comanzi o surpriză.",
    "he": "טמפרטורת צבע אומרת חם או קר, CRI אומר כמה נאמנים נראים הצבעים מתחתיו, והגוון מחליט אם הלבן נראה נקי או קצת חולני. הזמינו את שלושתם או שתקבלו הפתעה.",
-   "el": "Το CRI μετρά την πιστότητα σε δείγματα χρώματος, όχι την ομορφιά του λευκού. Ένα προϊόν με CRI 90 μπορεί να δείχνει πρασινωπό ή ροζ, και το αντίστροφο."
+   "el": "Η θερμοκρασία χρώματος λέει ζεστό ή ψυχρό, το CRI λέει πόσο ειλικρινή δείχνουν τα χρώματα από κάτω, και η απόχρωση κρίνει αν το λευκό διαβάζεται καθαρό ή ελαφρώς άρρωστο. Παραγγείλτε και τα τρία ή παραγγέλνετε έκπληξη."
   },
   "sections": [
    {
@@ -13866,7 +13866,7 @@
      "cs": "Tři čísla, tři různé práce",
      "ro": "Trei cifre, trei meserii diferite",
      "he": "שלושה מספרים, שלוש עבודות שונות",
-     "el": "Τι μετρά το CRI"
+     "el": "Τρία νούμερα, τρεις διαφορετικές δουλειές"
     },
     "p": {
      "en": "Colour temperature puts the light on the warm-to-cool axis and says nothing about quality. CRI describes how colours look under that light compared with a reference. Tint — the small green or magenta offset from the pure curve, written as a Duv value — is what makes a white face look clean, slightly green, or slightly pink. A sign can hit 3000 K exactly, have a decent CRI, and still look wrong because nobody specified the tint.",
@@ -13892,7 +13892,7 @@
      "cs": "Teplota chromatičnosti staví světlo na osu teplá–studená a o kvalitě neříká nic. CRI popisuje, jak barvy pod tím světlem vypadají proti referenci. Odstín — malý posun do zelena nebo do fialova od čisté křivky, zapisovaný jako Duv — rozhoduje, zda bílé čelo vypadá čistě, mírně dozelena, nebo mírně dorůžova. Reklama může trefit 3000 K přesně, mít slušné CRI, a přesto vypadat špatně, protože nikdo nezadal odstín.",
      "ro": "Temperatura de culoare pune lumina pe axa cald–rece și nu spune nimic despre calitate. CRI descrie cum arată culorile sub acea lumină față de o referință. Tenta — micul decalaj verde sau magenta față de curba pură, scris ca valoare Duv — este ce face o față albă să pară curată, ușor verde sau ușor roz. O reclamă poate atinge exact 3000 K, poate avea un CRI decent și tot poate arăta greșit pentru că nimeni nu a specificat tenta.",
      "he": "טמפרטורת צבע שמה את האור על ציר חם־קר ולא אומרת דבר על איכות. CRI מתאר איך נראים צבעים תחת האור הזה לעומת נורה ייחוס. גוון — הסטייה הקטנה לירוק או למג'נטה מהעקומה הטהורה — הוא מה שהעין מתארת כ„נקי” או „עכור”. פנים יכול להיות 4000K תקני לחלוטין ועדיין להיראות חולני, כי הגוון מעל העקומה ולא עליה.",
-     "el": "Το CRI συγκρίνει την απόδοση σε οκτώ δείγματα χρώματος με μια πηγή αναφοράς. Δεν μετρά την απόχρωση του λευκού, ούτε την ομοιομορφία, ούτε το κατά πόσο το λευκό ταιριάζει με το περιβάλλον. Γι’ αυτό δύο προϊόντα με CRI 90 μπορούν να δείχνουν διαφορετικά δίπλα δίπλα."
+     "el": "Η θερμοκρασία χρώματος βάζει το φως στον άξονα ζεστό-ψυχρό και δεν λέει τίποτα για την ποιότητα. Το CRI περιγράφει πώς δείχνουν τα χρώματα κάτω από αυτό το φως σε σύγκριση με αναφορά. Η απόχρωση — η μικρή απόκλιση προς πράσινο ή ματζέντα από την καθαρή καμπύλη, γραμμένη ως τιμή Duv — είναι αυτό που κάνει μια λευκή όψη να δείχνει καθαρή, ελαφρώς πράσινη ή ελαφρώς ροζ. Μια πινακίδα μπορεί να πετύχει ακριβώς 3000 K, να έχει αξιοπρεπές CRI, και παρόλα αυτά να δείχνει λάθος γιατί κανείς δεν όρισε την απόχρωση."
     }
    },
    {
@@ -13920,7 +13920,7 @@
      "cs": "Co Ra měří a co vynechává",
      "ro": "Ce măsoară Ra și ce sare peste",
      "he": "מה Ra מודד, ומה הוא מדלג עליו",
-     "el": "Το σημείο πάνω στην καμπύλη"
+     "el": "Τι μετρά το Ra, και τι παραλείπει"
     },
     "p": {
      "en": "Ra averages eight pastel test colours against a reference lamp, so it is a good general number and a poor judge of reds. Saturated red — R9 — is reported separately and is often low even when Ra reads 80. That is why food, skin and warm brand colours can look dull under a lamp with a respectable Ra. A Ra of 90 costs more and is worth it where the content is coloured; on a plain white face it is mostly invisible. The newer TM-30 method uses many more samples and reports fidelity and gamut separately, which is more informative but harder to compare across suppliers.",
@@ -13946,7 +13946,7 @@
      "cs": "Ra zprůměruje osm pastelových zkušebních barev proti referenčnímu světlu, takže je to dobré obecné číslo a špatný soudce červené. Sytá červená — R9 — se uvádí zvlášť a bývá nízká i tehdy, když Ra čte 80. Proto jídlo, pleť a teplé barvy značky mohou pod světlem se slušným Ra vypadat mdle. Ra 90 stojí víc a má cenu tam, kde je obsah barevný; na holém bílém čele je většinou nevidět. Novější metoda TM-30 bere mnohem víc vzorků a uvádí věrnost a barevný rozsah odděleně, což je výmluvnější, ale mezi dodavateli hůř srovnatelné.",
      "ro": "Ra mediază opt culori de test pastelate față de o lampă de referință, deci este o cifră generală bună și un judecător slab al roșurilor. Roșul saturat — R9 — se raportează separat și este adesea mic chiar când Ra citește 80. De aceea mâncarea, pielea și culorile calde de brand pot arăta șterse sub o lampă cu un Ra respectabil. Un Ra de 90 costă mai mult și merită unde conținutul este colorat; pe o față albă simplă este aproape invizibil. Metoda mai nouă TM-30 folosește mult mai multe mostre și raportează fidelitatea și gama separat, ce este mai informativ, dar mai greu de comparat între furnizori.",
      "he": "Ra ממצע שמונה צבעי בדיקה פסטליים מול נורת ייחוס, ולכן הוא מספר כללי טוב ושופט גרוע לאדומים. אדום רווי — R9 — מדווח בנפרד ולעיתים קרובות נמוך גם כש־Ra קורא 80. זו הסיבה שאוכל, עור ולוגו אדום נראים מתים מתחת ל־LED עם Ra גבוה ו־R9 נמוך, וזו הסיבה שדווקא שם מבקשים Ra 90 ומעלה עם R9 מסומן.",
-     "el": "Η CCT λέει πού βρίσκεται το λευκό στη θερμοκρασία, αλλά όχι αν είναι πάνω ή κάτω από τη γραμμή του μέλανος σώματος. Μια μικρή απόκλιση προς το πράσινο ή το ροζ είναι ορατή σε λευκή επιφάνεια, και γι’ αυτό μετράται ως Duv — η απόσταση από την καμπύλη."
+     "el": "Το Ra μέσος όρος οκτώ παστέλ χρωμάτων δοκιμής απέναντι σε λάμπα αναφοράς, άρα είναι καλό γενικό νούμερο και κακός κριτής των κόκκινων. Το κορεσμένο κόκκινο — R9 — αναφέρεται ξεχωριστά και είναι συχνά χαμηλό ακόμη κι όταν το Ra δείχνει 80. Γι' αυτό φαγητό, δέρμα και ζεστά χρώματα μάρκας μπορούν να δείχνουν θαμπά κάτω από λάμπα με αξιοσέβαστο Ra. Ένα Ra 90 κοστίζει περισσότερο και αξίζει όπου το περιεχόμενο είναι χρωματιστό· σε μια απλή λευκή όψη είναι ως επί το πλείστον αόρατο. Η νεότερη μέθοδος TM-30 χρησιμοποιεί πολύ περισσότερα δείγματα και αναφέρει χωριστά πιστότητα και γκάμα, που είναι πιο κατατοπιστικό αλλά δυσκολότερο να συγκριθεί μεταξύ προμηθευτών."
     }
    },
    {
@@ -13974,7 +13974,7 @@
      "cs": "Kde číslo rozhodne o práci",
      "ro": "Unde cifra decide lucrarea",
      "he": "איפה המספר מחליט את העבודה",
-     "el": "Πού μετρά το CRI"
+     "el": "Πού το νούμερο κρίνει τη δουλειά"
     },
     "p": {
      "en": "A plain white light box with no printed content: consistency between modules and the right CCT matter, and a CRI above 80 is rarely visible through the diffuser. A backlit graphic with faces, food or a brand red: Ra 90 and a stated R9 minimum are worth paying for. A jewellery or cosmetics counter: tint matters more than CRI, because a green-shifted white makes metal and skin look wrong before anyone notices colour fidelity. Decide which of the three cases you are in before the quotation, not after the install.",
@@ -14000,7 +14000,7 @@
      "cs": "Holá bílá světelná skříň bez potisku: rozhoduje soulad mezi moduly a správná CCT a CRI nad 80 přes difuzor málokdy uvidíte. Podsvícená grafika s tvářemi, jídlem nebo firemní červenou: Ra 90 a uvedené minimum R9 za to stojí. Pult se šperky nebo kosmetikou: odstín je důležitější než CRI, protože bílá posunutá do zelena udělá kov a pleť špatnými dřív, než si někdo všimne věrnosti barev. Rozhodněte, ve kterém ze tří případů jste, před nabídkou, ne po montáži.",
      "ro": "O casetă luminoasă albă, fără conținut imprimat: consistența între module și CCT-ul corect contează, iar un CRI peste 80 se vede rareori prin difuzor. O grafică luminată din spate cu fețe, mâncare sau un roșu de brand: Ra 90 și un minim R9 declarat merită plătite. O tejghea de bijuterii sau cosmetice: tenta contează mai mult decât CRI, pentru că un alb deplasat spre verde face metalul și pielea să arate greșit înainte ca cineva să observe fidelitatea culorii. Decide în care dintre cele trei cazuri ești înainte de ofertă, nu după montaj.",
      "he": "פנים לבן רגיל בלי תוכן מודפס: אחידות בין מודולים וה־CCT הנכון חשובים, ו־CRI מעל 80 נראה לעיתים רחוקות דרך המפזר. גרפיקה מוארת עם פנים, אוכל או אדום מותג: Ra 90 ו־R9 מוצהר, אחרת הבשר נראה אפור והלוגו יוצא כתום. תערוכה או חנות בגדים: גם גוון נקי, כי בגד לבן מתחת ל־LED ירוק־מעט נראה מלוכלך.",
-     "el": "Σε εφαρμογές όπου τα χρώματα των αντικειμένων πρέπει να φαίνονται σωστά: βιτρίδες με ρούχα, τρόφιμα, έργα τέχνης, φωτογραφία. Σε πινακίδα δρόμου, το CRI μετρά λιγότερο από τη φωτεινότητα και την ομοιομορφία· σε εσωτερική πινακίδα με πρόσωπα, μετρά περισσότερο."
+     "el": "Απλό λευκό φωτεινό κουτί χωρίς εκτυπωμένο περιεχόμενο: μετρά η συνέπεια μεταξύ των μοντούλ και το σωστό CCT, και ένα CRI πάνω από 80 σπάνια φαίνεται μέσα από τον διαχύτη. Οπίσθια φωτισμένο γραφικό με πρόσωπα, φαγητό ή κόκκινο μάρκας: Ra 90 και δηλωμένο ελάχιστο R9 αξίζουν το κόστος. Βιτρίνα κοσμημάτων ή καλλυντικών: η απόχρωση μετρά περισσότερο από το CRI, γιατί ένα λευκό με πράσινη κλίση κάνει μέταλλο και δέρμα να δείχνουν λάθος πριν κανείς προσέξει την πιστότητα χρώματος. Αποφασίστε σε ποια από τις τρεις περιπτώσεις είστε πριν από την προσφορά, όχι μετά την εγκατάσταση."
     }
    },
    {
@@ -14028,7 +14028,7 @@
      "cs": "Jak to napsat do objednávky",
      "ro": "Cum o scrii pe comandă",
      "he": "איך כותבים את זה בהזמנה",
-     "el": "Πώς το ελέγχετε"
+     "el": "Πώς γράφεται στην παραγγελία"
     },
     "p": {
      "en": "Temperature with its bin, Ra with a floor, R9 with a floor if colour matters, and a tint preference stated as neutral or a Duv limit. Then verify on the real face: measure at the actual current and temperature, photograph against a grey card, and keep that photo with the batch record. The last step is the one that settles arguments, because a spectrometer reading taken on the finished sign beats any number printed on a datasheet.",
@@ -14054,7 +14054,7 @@
      "cs": "Teplotu s binem, Ra se spodní hranicí, R9 se spodní hranicí, pokud záleží na barvě, a požadavek na odstín jako neutrální, nebo limit Duv. Pak to ověřte na skutečném čele: měřte při skutečném proudu a teplotě, foťte proti šedé kartě a tu fotografii uložte k záznamu dávky. Poslední krok rozhoduje spory, protože odečet spektrometrem na hotové reklamě přebije jakékoli číslo z datového listu.",
      "ro": "Temperatura cu binul ei, Ra cu un prag minim, R9 cu un prag minim dacă culoarea contează și o preferință de tentă declarată ca neutră sau ca limită Duv. Verifică apoi pe fața reală: măsoară la curentul și temperatura reale, fotografiază lângă un carton gri și ține fotografia cu înregistrarea lotului. Ultimul pas este cel care lămurește certurile, pentru că o citire de spectrometru făcută pe reclama terminată bate orice cifră tipărită într-o fișă.",
      "he": "טמפרטורה עם הדירוג שלה, Ra עם רצפה, R9 עם רצפה אם לצבע יש חשיבות, והעדפת גוון מנוסחת כניטרלי או כמגבלת Duv. אחר כך אמתו על הפנים האמיתיים: מדדו בזרם ובטמפרטורה האמיתיים, צלמו מול דוגמת ייחוס באותה חשיפה, והשוו דווקא את האדום. שלושת המספרים ביחד הם מפרט; אחד מהם הוא תקווה.",
-     "el": "Ζητήστε CRI, CCT, Duv και κατηγορία. Δείγμα δίπλα σε γνωστή πηγή: το μάτι βλέπει τη διαφορά πιο γρήγορα από το φύλλο δεδομένων. Και σε έργο με κριτήριο χρώματος, ζητήστε μέτρηση σε φασματόμετρο, όχι εκτίμηση από τον κατάλογο."
+     "el": "Θερμοκρασία με το bin της, Ra με κατώτατο όριο, R9 με κατώτατο όριο αν μετρά το χρώμα, και προτίμηση απόχρωσης δηλωμένη ως ουδέτερη ή ως όριο Duv. Μετά επαληθεύστε στην πραγματική όψη: μετρήστε στο πραγματικό ρεύμα και στη θερμοκρασία λειτουργίας, φωτογραφίστε απέναντι σε γκρι κάρτα, και κρατήστε τη φωτογραφία με το αρχείο της παρτίδας. Το τελευταίο βήμα είναι αυτό που λύνει τις διαφωνίες, γιατί μια μέτρηση φασματόμετρου στην τελειωμένη πινακίδα υπερισχύει κάθε νούμερου σε φύλλο δεδομένων."
     }
    }
   ],
@@ -14214,7 +14214,7 @@
      "cs": "Je vyšší CRI vždycky lepší?",
      "ro": "Un CRI mai mare este mereu mai bun?",
      "he": "האם Ra 90 תמיד נראה טוב יותר?",
-     "el": "Το CRI 90 είναι αρκετό για βιτρίδα;"
+     "el": "Είναι ένα υψηλότερο CRI πάντα καλύτερο;"
     },
     "a": {
      "en": "Not on a plain white face: you pay for something the diffuser hides. On coloured content it is worth it, and even then R9 matters as much as the average. Buy the CRI the content needs, not the one the brochure leads with.",
@@ -14240,7 +14240,7 @@
      "cs": "Na holém bílém čele ne: platíte za něco, co difuzor schová. Na barevném obsahu to cenu má, a i tam záleží na R9 stejně jako na průměru. Kupujte CRI, které obsah potřebuje, ne to, kterým se chlubí brožura.",
      "ro": "Nu pe o față albă simplă: plătești ceva ce difuzorul ascunde. Pe conținut colorat merită, și chiar și acolo R9 contează la fel de mult ca media. Cumpără CRI-ul pe care îl cere conținutul, nu pe cel cu care se laudă broșura.",
      "he": "בפני גרפיקה ובקרבה לאנשים, בדרך כלל כן. בשלט חוץ שנצפה ממרחק, לעומת זאת, אחידות חזקה ותפוקה גבוהה נראות לפני Ra. השאלה היא מה האדם מסתכל עליו ומאיזה מרחק.",
-     "el": "Συνήθως ναι, αν το Duv είναι κοντά στο μηδέν. Χωρίς έλεγχο Duv, το CRI 90 μπορεί να συνοδεύεται από πρασινωπή απόχρωση που φαίνεται σε λευκό ύφασμα."
+     "el": "Όχι σε απλή λευκή όψη: πληρώνετε κάτι που ο διαχύτης κρύβει. Σε χρωματιστό περιεχόμενο αξίζει, και ακόμη και εκεί το R9 μετρά όσο ο μέσος όρος. Αγοράστε το CRI που χρειάζεται το περιεχόμενο, όχι αυτό που προβάλλει το φυλλάδιο."
     }
    },
    {
@@ -14268,7 +14268,7 @@
      "cs": "Mění difuzor barvu?",
      "ro": "Difuzorul schimbă culoarea?",
      "he": "למה הלבן שלי נראה קצת ירוק?",
-     "el": "Τι είναι το R9;"
+     "el": "Αλλάζει ο διαχύτης το χρώμα;"
     },
     "a": {
      "en": "Somewhat. Every white diffuser absorbs unevenly across the spectrum, and thicker or more pigmented sheet shifts the tint more than the colour temperature. That is why the final check belongs on the finished face, not on a bare module on a bench.",
@@ -14294,7 +14294,7 @@
      "cs": "Trochu. Každý bílý difuzor pohlcuje napříč spektrem nerovnoměrně a silnější nebo víc pigmentovaná deska posune odstín víc než teplotu chromatičnosti. Proto finální kontrola patří na hotové čelo, ne na holý modul na stole.",
      "ro": "Oarecum. Fiecare difuzor alb absoarbe inegal pe spectru, iar o foaie mai groasă sau mai pigmentată mută tenta mai mult decât temperatura de culoare. De aceea verificarea finală aparține feței finite, nu unui modul gol pe un stand.",
      "he": "הגוון יושב מעל העקומה, כלומר Duv חיובי. זה קורה לעיתים קרובות בזרחן זול או כשה־LED מונע בזרם נמוך מדי. זה לא מופיע ב־CCT ולא ב־Ra; צריך לבקש מגבלת Duv.",
-     "el": "Ένα από τα ειδικά δείγματα, το κόκκινο βαθύ. Χαμηλό R9 κάνει τα κόκκινα να φαίνονται θαμπά, και γι’ αυτό ζητείται σε εφαρμογές τροφίμων και δέρματος."
+     "el": "Κάπως. Κάθε λευκός διαχύτης απορροφά άνισα στο φάσμα, και φύλλο παχύτερο ή με περισσότερη χρωστική μετατοπίζει την απόχρωση περισσότερο από τη θερμοκρασία χρώματος. Γι' αυτό ο τελικός έλεγχος ανήκει στην τελειωμένη όψη, όχι σε γυμνό μοντούλ στον πάγκο."
     }
    },
    {
@@ -14322,7 +14322,7 @@
      "cs": "Proč bílá vypadá mírně dozelena?",
      "ro": "De ce albul arată ușor verde?",
      "he": "האם המפזר מוריד את ה־CRI?",
-     "el": "Το CRI μετρά την ομοιομορφία;"
+     "el": "Γιατί το λευκό δείχνει ελαφρώς πράσινο;"
     },
     "a": {
      "en": "A positive Duv — the light sits above the pure curve, on the green side — and it is a phosphor and bin question, not a defect. Say neutral or a Duv limit in the order, and compare two reels under the same conditions before rejecting a whole batch.",
@@ -14348,7 +14348,7 @@
      "cs": "Kladné Duv — světlo sedí nad čistou křivkou, na zelené straně — a to je otázka luminoforu a binu, ne vada. Napište do objednávky neutrální, nebo limit Duv, a srovnejte dvě cívky za stejných podmínek, než zamítnete celou dávku.",
      "ro": "Un Duv pozitiv — lumina stă deasupra curbei pure, pe partea verde — și este o chestiune de luminofor și bin, nu un defect. Spune „neutru“ sau o limită Duv în comandă și compară două role în aceleași condiții înainte să respingi un lot întreg.",
      "he": "כן, בנקודה או שתיים, ולכן הדרגה חשובה. אקריליק עם מייצב UV סופג קצת יותר בכחול, והצבעים נראים חמים יותר ועם פחות הפרדה. אשרו את הדוגמה דרך הפנים, לא על השולחן.",
-     "el": "Όχι. Ένα προϊόν με υψηλό CRI μπορεί να έχει ανομοιομορφία χρώματος στην επιφάνεια. Τα δύο μεγέθη ελέγχονται χωριστά."
+     "el": "Θετικό Duv — το φως κάθεται πάνω από την καθαρή καμπύλη, στην πράσινη πλευρά — και είναι ζήτημα φωσφόρου και bin, όχι ελάττωμα. Γράψτε ουδέτερο ή όριο Duv στην παραγγελία, και συγκρίνετε δύο καρούλια στις ίδιες συνθήκες πριν απορρίψετε ολόκληρη παρτίδα."
     }
    }
   ]
