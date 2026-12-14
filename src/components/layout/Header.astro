@@ -136,6 +136,27 @@ const currentSeries = isProducts ? (bare.split('/')[2] || '') : '';
     setOpen(false);
     burger?.focus();
   });
+  /* The drawer covers the screen, so Tab stays inside it: without this the cursor
+     slips onto links behind the panel, which a sighted keyboard user cannot see. */
+  document.addEventListener('keydown', (event) => {
+    if (event.key !== 'Tab') return;
+    if (!menu?.classList.contains('open')) return;
+    const items = Array.from(
+      menu.querySelectorAll<HTMLElement>('a[href], button:not([disabled])')
+    ).filter((el) => el.offsetParent !== null);
+    if (!items.length) return;
+    const first = items[0];
+    const last = items[items.length - 1];
+    const active = document.activeElement as HTMLElement | null;
+    const inside = active ? menu.contains(active) : false;
+    if (!event.shiftKey && (active === last || !inside)) {
+      event.preventDefault();
+      first.focus();
+    } else if (event.shiftKey && (active === first || !inside)) {
+      event.preventDefault();
+      last.focus();
+    }
+  });
   /* A tap on the page behind the panel closes it, the same way it does on a phone menu
      anywhere else. The burger itself is excluded so its own handler is not run twice. */
   document.addEventListener('pointerdown', (event) => {
