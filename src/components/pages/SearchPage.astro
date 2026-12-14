@@ -74,7 +74,7 @@ const ways = [
     </div>
     <ol class="search-results" data-search-results></ol>
     <div class="search-more" data-search-more-box hidden>
-      <button class="btn btn-ghost" type="button" data-search-more></button>
+      <button class="btn btn-ghost" type="button" data-search-more>{sq(lang, 'search.more')}</button>
     </div>
     <div hidden data-pagefind-ignore>
       <span data-ui="count">{sq(lang, 'search.count')}</span>
@@ -273,7 +273,6 @@ const ways = [
     });
   }
   if (moreBtn) {
-    moreBtn.textContent = ui('more');
     moreBtn.addEventListener('click', async () => {
       moreBtn.disabled = true;
       await draw();
