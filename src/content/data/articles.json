@@ -8646,7 +8646,7 @@
    "cs": "Proč se utěsněná reklama mlží zevnitř",
    "ro": "De ce o reclamă etanșă tot se aburește pe dinăuntru",
    "he": "למה שלט אטום בכל זאת מתערפל מבפנים",
-   "el": "Υγρασία μέσα στην πινακίδα: πώς μπαίνει και πώς βγαίνει"
+   "el": "Γιατί μια σφραγισμένη πινακίδα θολώνει από μέσα"
   },
   "standfirst": {
    "en": "IP67 on the module says nothing about the box. What condenses, where the air gets in, and four fixes in the order that works.",
@@ -8672,7 +8672,7 @@
    "cs": "IP67 na modulu neříká nic o skříni. Co kondenzuje, kudy vzduch vchází a čtyři opravy v pořadí, které funguje.",
    "ro": "IP67 pe modul nu spune nimic despre casetă. Ce condensează, pe unde intră aerul și patru reparații în ordinea care funcționează.",
    "he": "IP67 על המודול לא אומר דבר על התיבה. מה מתעבה, איפה האוויר נכנס, וארבעה תיקונים בסדר שעובד.",
-   "el": "Ένα σφραγισμένο κουτί δεν είναι στεγνό κουτί. Ο αέρας που έκλεισε μέσα περιέχει υγρασία, και ο κύκλος θερμοκρασίας τη μετατρέπει σε νερό που δεν μπορεί να φύγει."
+   "el": "Το IP67 στο μοντούλ δεν λέει τίποτα για το κουτί. Τι συμπυκνώνεται, από πού μπαίνει ο αέρας, και τέσσερις διορθώσεις με τη σειρά που δουλεύουν."
   },
   "sections": [
    {
@@ -8700,7 +8700,7 @@
      "cs": "Kde se ta voda bere",
      "ro": "De unde vine apa",
      "he": "מאיפה מגיעים המים",
-     "el": "Η υγρασία που κλείνεται μέσα"
+     "el": "Από πού έρχεται το νερό"
     },
     "p": {
      "en": "Warm air carries water; cold air cannot. At 30 °C and 80% relative humidity a cubic metre holds about 24 g of vapour; cooled to 15 °C it holds about 13 g. The difference lands on the coldest surface inside — usually the aluminium back plate and the acrylic, not the module. A box closed on a humid afternoon starts with that water already inside.",
@@ -8726,7 +8726,7 @@
      "cs": "Teplý vzduch nese vodu, studený ne. Při 30 °C a 80 % relativní vlhkosti drží metr krychlový kolem 24 g páry; ochlazený na 15 °C drží kolem 13 g. Rozdíl přistane na nejchladnějším povrchu uvnitř — obvykle na hliníkové zadní stěně a na akrylátu, ne na modulu. Skříň zavřená vlhkého odpoledne začíná s tou vodou už uvnitř.",
      "ro": "Aerul cald duce apă; aerul rece nu poate. La 30 °C și 80 % umiditate relativă, un metru cub ține cam 24 g de vapori; răcit la 15 °C ține cam 13 g. Diferența se depune pe cea mai rece suprafață din interior — de obicei placa de aluminiu din spate și acrilatul, nu modulul. O casetă închisă într-o după-amiază umedă pornește cu apa aceea deja înăuntru.",
      "he": "אוויר חם נושא מים; אוויר קר לא יכול. ב־30°C ולחות יחסית של 80% מטר מעוקב מחזיק כ־24 גרם אדים; בקירור ל־15°C הוא מחזיק כ־13 גרם. ההפרש נוחת על המשטח הקר ביותר בפנים — בדרך כלל לוח הגב מאלומיניום והאקריליק, לא המודול. תיבה שנסגרה אחר צהריים לח מתחילה עם המים האלה בפנים.",
-     "el": "Όταν το κουτί σφραγίζεται σε υγρή μέρα, ο αέρας μέσα έχει υψηλή σχετική υγρασία. Το βράδυ η επιφάνεια κρυώνει πρώτη, η υγρασία συμπυκνώνεται πάνω της, και το νερό μαζεύεται στο χαμηλότερο σημείο. Δεν ήρθε από βροχή· ήταν ήδη εκεί."
+     "el": "Ο θερμός αέρας κουβαλά νερό· ο ψυχρός δεν μπορεί. Στους 30 °C με 80% σχετική υγρασία, ένα κυβικό μέτρο κρατά περίπου 24 g υδρατμών· στους 15 °C κρατά περίπου 13 g. Η διαφορά κάθεται στην ψυχρότερη επιφάνεια μέσα — συνήθως στη μεταλλική πλάτη και στο ακρυλικό, όχι στο μοντούλ. Ένα κουτί κλεισμένο ένα υγρό απόγευμα ξεκινά με αυτό το νερό ήδη μέσα."
     }
    },
    {
@@ -8754,7 +8754,7 @@
      "cs": "Proč vás IP67 nezachrání",
      "ro": "De ce IP67 nu te salvează",
      "he": "למה IP67 לא מציל אתכם",
-     "el": "Η υγρασία που μπαίνει από την είσοδο"
+     "el": "Γιατί το IP67 δεν σας σώζει"
     },
     "p": {
      "en": "IP67 rates the module against dust and temporary immersion. It does not rate the enclosure, and says nothing about the pressure cycle that pushes air in and out twice a day. Air enters through cable glands, gaskets that took a set, unsealed screw holes, and along the strands of a cable that ends in a wet junction box.",
@@ -8780,7 +8780,7 @@
      "cs": "IP67 hodnotí modul proti prachu a krátkodobému ponoření. Nehodnotí kryt a neříká nic o tlakovém cyklu, který dvakrát denně žene vzduch dovnitř a ven. Vzduch vchází průchodkami, těsněními, která si vzala trvalou deformaci, nezatěsněnými otvory po šroubech a podél žil kabelu, který končí ve vlhké spojovací krabici.",
      "ro": "IP67 cotează modulul la praf și imersie temporară. Nu cotează carcasa și nu spune nimic despre ciclul de presiune care împinge aer înăuntru și în afară de două ori pe zi. Aerul intră prin glande, prin garnituri care au luat formă, prin găuri de șurub neetanșate și de-a lungul firelor unui cablu care se termină într-o cutie umedă.",
      "he": "IP67 מדרג את המודול נגד אבק וטבילה זמנית. הוא לא מדרג את המארז, ולא אומר דבר על מחזור הלחץ שדוחף אוויר פנימה והחוצה פעמיים ביום. אוויר נכנס דרך גלנדים, אטמים שקיבלו סטייה, חורי בורג לא אטומים ולאורך גידי כבל שמסתיים בקופסת חיבור רטובה.",
-     "el": "Κάθε καλώδιο είναι δίοδος. Αν ο στυπιοθλίπτης δεν σφίγγει στον μανδύα και το νερό τρέχει κατά μήκος του καλωδίου, μπαίνει μέσα. Γι’ αυτό η λούπα διαρροής και η είσοδος προς τα κάτω είναι εξοπλισμός, όχι λεπτομέρεια."
+     "el": "Το IP67 βαθμολογεί το μοντούλ απέναντι σε σκόνη και προσωρινή βύθιση. Δεν βαθμολογεί το περίβλημα και δεν λέει τίποτα για τον κύκλο πίεσης που σπρώχνει αέρα μέσα και έξω δύο φορές τη μέρα. Ο αέρας μπαίνει από τα στυπιοθλίπτια, από φλάντζες που πήραν μόνιμη παραμόρφωση, από τρύπες βιδών χωρίς σφράγισμα, και κατά μήκος των ινών ενός καλωδίου που καταλήγει σε βρεγμένο κουτί."
     }
    },
    {
@@ -8808,7 +8808,7 @@
      "cs": "Čtyři opravy v tomto pořadí",
      "ro": "Patru reparații, în ordinea asta",
      "he": "ארבעה תיקונים, בסדר הזה",
-     "el": "Η υγρασία που δεν βγαίνει"
+     "el": "Τέσσερις διορθώσεις, με αυτή τη σειρά"
     },
     "p": {
      "en": "First, seal the entries: a gland with the insert that matches the cable diameter, and a gasket that is compressed, not crushed. Second, drill a 3–4 mm drain with a stainless mesh at the lowest point — water that gets in must get out. Third, fit a breathable ePTFE vent so pressure equalises without carrying droplets. Fourth, assemble and close in dry weather, or purge with dry air; desiccant is for the voyage, not for five years.",
@@ -8834,7 +8834,7 @@
      "cs": "Za prvé utěsněte vstupy: průchodka s vložkou odpovídající průměru kabelu a těsnění stlačené, ne rozdrcené. Za druhé vyvrtejte v nejnižším místě odtok 3–4 mm s nerezovým sítkem — voda, která se dostane dovnitř, musí ven. Za třetí osaďte prodyšný ePTFE ventil, aby se tlak vyrovnal bez přenosu kapek. Za čtvrté sestavujte a zavírejte v suchém počasí, nebo propláchněte suchým vzduchem; vysoušedlo je na cestu, ne na pět let.",
      "ro": "Întâi, etanșează intrările: o glandă cu insertul potrivit diametrului cablului și o garnitură comprimată, nu strivită. Al doilea, dă o gaură de scurgere de 3–4 mm cu sită inox în punctul cel mai jos — apa care intră trebuie să și iasă. Al treilea, montează o ventilație respirabilă ePTFE, ca presiunea să se egalizeze fără să care picături. Al patrulea, asamblează și închide pe vreme uscată sau suflă cu aer uscat; gelul desicant este pentru transport, nu pentru cinci ani.",
      "he": "ראשית, אטמו את הכניסות: גלנד עם תוספת שמתאימה לקוטר הכבל, ואטם שנדחס ולא נמחץ. שנית, קדחו ניקוז של 3–4 מ״מ עם רשת נירוסטה בנקודה הנמוכה — מים שנכנסו חייבים לצאת. שלישית, התקינו אוורור ePTFE נושם כדי שהלחץ יתאזן בלי לשאת טיפות. רביעית, הרכיבו וסגרו במזג אוויר יבש, או טהרו באוויר יבש; חומר ייבוש הוא להפלגה, לא לחמש שנים.",
-     "el": "Ένα κουτί χωρίς αναπνοή κρατά το νερό για χρόνια. Η λύση είναι αεραγωγός με μεμβράνη που αφήνει ατμό να φύγει και δεν αφήνει νερό να μπει, τοποθετημένος στο χαμηλό σημείο, ή σακουλάκι ξηραντικού σε επισκευάσιμη θέση. Και τα δύο είναι φθηνά· η απουσία τους είναι το πρόβλημα."
+     "el": "Πρώτο, σφραγίστε τις εισόδους: στυπιοθλίπτης με ένθετο που ταιριάζει στη διάμετρο του καλωδίου, και φλάντζα που συμπιέζεται, όχι συνθλίβεται. Δεύτερο, ανοίξτε αποστράγγιση 3–4 mm με ανοξείδωτο πλέγμα στο χαμηλότερο σημείο — το νερό που μπαίνει πρέπει να βγαίνει. Τρίτο, τοποθετήστε αναπνευστική βαλβίδα ePTFE ώστε η πίεση να εξισορροπείται χωρίς να περνούν σταγόνες. Τέταρτο, συναρμολογήστε και κλείστε σε ξηρό καιρό, ή καθαρίστε με ξηρό αέρα· το ξηραντικό είναι για το ταξίδι, όχι για πέντε χρόνια."
     }
    },
    {
@@ -8862,7 +8862,7 @@
      "cs": "Jak rozeznat jedno od druhého",
      "ro": "Cum le deosebești",
      "he": "איך מבדילים בין השניים",
-     "el": "Τι βλέπετε όταν ανοίγετε"
+     "el": "Πώς ξεχωρίζετε τα δύο"
     },
     "p": {
      "en": "Uniform haze across the face, heaviest at the top, is condensation: air and temperature, fixed with a vent. Distinct droplets, runs, or water standing at the bottom edge is ingress: fix the entry. If it only appears after a cold night and clears by noon, it is condensation and nothing is leaking.",
@@ -8888,7 +8888,7 @@
      "cs": "Rovnoměrný zákal po celém čele, nejhustší nahoře, je kondenzace: vzduch a teplota, řeší se ventilem. Zřetelné kapky, stopy po stékání nebo voda stojící u spodní hrany je vniknutí: opravte vstup. Pokud se objeví jen po studené noci a do poledne zmizí, je to kondenzace a nikde neteče.",
      "ro": "O aburire uniformă pe toată fața, mai densă sus, este condens: aer și temperatură, rezolvate cu o ventilație. Picături distincte, scurgeri sau apă adunată la marginea de jos înseamnă infiltrație: repară intrarea. Dacă apare doar după o noapte rece și dispare până la amiază, este condens și nu curge nimic.",
      "he": "ערפול אחיד על הפנים, הכבד ביותר למעלה, הוא עיבוי: אוויר וטמפרטורה, מתוקן באוורור. טיפות נפרדות, נזילות או מים עומדים בקצה התחתון הם חדירה: תקנו את הכניסה. אם זה מופיע רק אחרי לילה קר ומתבהר עד הצהריים, זה עיבוי ושום דבר לא דולף.",
-     "el": "Νερό στο κάτω μέρος, διάβρωση στις βίδες, λευκά ίχνη άλατος στην πλακέτα, θολό ακρυλικό. Κάθε ένα δείχνει διαφορετικό στάδιο: νερό σημαίνει ενεργή είσοδος, διάβρωση σημαίνει μακρά έκθεση, θολό ακρυλικό σημαίνει υγρασία παγιδευμένη σε δύο επιφάνειες."
+     "el": "Ομοιόμορφη θολούρα σε όλη την όψη, βαρύτερη ψηλά, είναι συμπύκνωση: αέρας και θερμοκρασία, διορθώνεται με βαλβίδα. Διακριτές σταγόνες, τρεξίματα, ή νερό στάσιμο στο κάτω άκρο είναι είσοδος νερού: διορθώστε την είσοδο. Αν εμφανίζεται μόνο μετά από κρύα νύχτα και φεύγει ως το μεσημέρι, είναι συμπύκνωση και δεν υπάρχει διαρροή."
     }
    }
   ],
@@ -9048,7 +9048,7 @@
      "cs": "Vyřeší to sáček vysoušedla?",
      "ro": "Rezolvă un plic de desicant?",
      "he": "האם שקית חומר ייבוש תפתור את זה?",
-     "el": "Μπορώ να ανοίξω τρύπα για να φύγει το νερό;"
+     "el": "Θα το λύσει ένα σακουλάκι ξηραντικού;"
     },
     "a": {
      "en": "For the container, yes; inside a sign, no. A bag saturates in weeks and then becomes a water source. Use it for the voyage and drop the habit for installed signs.",
@@ -9074,7 +9074,7 @@
      "cs": "V přepravce ano, uvnitř reklamy ne. Sáček se nasytí za týdny a pak se stane zdrojem vody. Používejte ho na cestu a u instalovaných reklam na ten zvyk zapomeňte.",
      "ro": "Pentru container, da; în interiorul unei reclame, nu. Un plic se saturează în câteva săptămâni și devine el însuși o sursă de apă. Folosește-l pentru transport și lasă obiceiul pentru reclamele montate.",
      "he": "במכולה כן; בתוך שלט לא. שקית מתמלאת תוך שבועות ואז הופכת למקור מים. השתמשו בה להפלגה וזנחו את ההרגל בשלטים מותקנים.",
-     "el": "Τρύπα στο κάτω μέρος βοηθά, αλλά είναι και δίοδος για έντομα και σκόνη. Η σωστή λύση είναι αεραγωγός με μεμβράνη, που αφήνει ατμό και όχι νερό."
+     "el": "Για το κοντέινερ, ναι· μέσα σε πινακίδα, όχι. Ένα σακουλάκι κορεσθεί σε εβδομάδες και μετά γίνεται πηγή νερού. Χρησιμοποιήστε το για το ταξίδι και εγκαταλείψτε τη συνήθεια για εγκατεστημένες πινακίδες."
     }
    },
    {
@@ -9102,7 +9102,7 @@
      "cs": "Nemůžu skříň utěsnit úplně?",
      "ro": "Pot etanșa caseta complet?",
      "he": "אפשר פשוט לאטום את התיבה לגמרי?",
-     "el": "Το ξηραντικό αρκεί;"
+     "el": "Μπορώ απλώς να σφραγίσω το κουτί εντελώς;"
     },
     "a": {
      "en": "You cannot. A 20 K swing changes internal pressure enough to flex the gasket, and air moves. Either give it a controlled path with a vent, or it will find an uncontrolled one.",
@@ -9128,7 +9128,7 @@
      "cs": "Nemůžete. Výkyv 20 K změní vnitřní tlak natolik, že ohne těsnění, a vzduch se pohne. Buď mu dejte řízenou cestu ventilem, nebo si najde neřízenou.",
      "ro": "Nu poți. O variație de 20 K schimbă destul presiunea internă ca să flexeze garnitura, iar aerul se mișcă. Fie îi dai o cale controlată cu o ventilație, fie își va găsi una necontrolată.",
      "he": "אי אפשר. תנודה של 20K משנה את הלחץ הפנימי מספיק כדי לכופף את האטם, והאוויר זז. או שתתנו לו נתיב מבוקר עם אוורור, או שהוא ימצא נתיב לא מבוקר.",
-     "el": "Βοηθά, αλλά κορεσμένο σταματά. Σε ερμητικό κουτί χρειάζεται συνδυασμός: σωστή σφράγιση, αεραγωγός και, αν η υγρασία είναι έντονη, ξηραντικό που αντικαθίσταται."
+     "el": "Δεν μπορείτε. Μια διακύμανση 20 K αλλάζει την εσωτερική πίεση αρκετά ώστε να λυγίσει τη φλάντζα, και ο αέρας κινείται. Είτε του δίνετε ελεγχόμενη διαδρομή με βαλβίδα, είτε θα βρει μη ελεγχόμενη."
     }
    },
    {
@@ -9156,7 +9156,7 @@
      "cs": "Pustí ventil vodu dovnitř?",
      "ro": "O ventilație lasă apa să intre?",
      "he": "האם אוורור מכניס מים?",
-     "el": "Γιατί θολώνει το ακρυλικό;"
+     "el": "Αφήνει νερό να μπει μια βαλβίδα;"
     },
     "a": {
      "en": "An ePTFE membrane passes vapour and air but not liquid water at the pressures a sign sees. Mount it on a vertical surface, membrane sideways or down, never facing up where it can pond.",
@@ -9182,7 +9182,7 @@
      "cs": "ePTFE membrána propustí páru a vzduch, ale kapalnou vodu při tlacích, které reklama zažije, ne. Montujte ji na svislou plochu, membránou do strany nebo dolů, nikdy nahoru, kde by se držela voda.",
      "ro": "O membrană ePTFE lasă vaporii și aerul să treacă, dar nu apa lichidă la presiunile pe care le vede o reclamă. Montează-o pe o suprafață verticală, cu membrana lateral sau în jos, niciodată în sus, unde poate face baltă.",
      "he": "ממברנת ePTFE מעבירה אדים ואוויר אבל לא מים נוזליים בלחצים ששלט רואה. הרכיבו אותה על משטח אנכי, כשהממברנה הצידה או כלפי מטה, ואף פעם לא כלפי מעלה במקום שיכול להצטבר בו מים.",
-     "el": "Υγρασία ανάμεσα στο ακρυλικό και το εσωτερικό, ή γήρανση του υλικού. Καθαρίστε πρώτα την εσωτερική επιφάνεια· αν η θολούρα μένει, είναι στο υλικό και δεν φεύγει."
+     "el": "Μια μεμβράνη ePTFE περνά υδρατμούς και αέρα αλλά όχι υγρό νερό στις πιέσεις που βλέπει μια πινακίδα. Τοποθετήστε την σε κάθετη επιφάνεια, με τη μεμβράνη πλάγια ή προς τα κάτω, ποτέ προς τα πάνω όπου μπορεί να λιμνάσει νερό."
     }
    }
   ]
@@ -9220,7 +9220,7 @@
    "cs": "Jak jasné musí být čelo — a co to světlo sní",
    "ro": "Cât de luminoasă trebuie să fie fața — și ce mănâncă lumina",
    "he": "כמה בהיר צריך להיות הפנים — ומה אוכל את האור",
-   "el": "Φωτεινότητα προσώπου: η μέτρηση που έχει νόημα είναι στο τελικό φως"
+   "el": "Πόσο φωτεινή πρέπει να είναι η όψη — και τι τρώει το φως"
   },
   "standfirst": {
    "en": "The lumen figure is measured at the LED. By the time the light leaves the acrylic, about half of it is gone. Three losses, three targets, one test for the datasheet.",
@@ -9246,7 +9246,7 @@
    "cs": "Údaj v lumenech se měří na LED. Než světlo opustí akrylát, je zhruba polovina pryč. Tři ztráty, tři cíle, jedna zkouška pro datový list.",
    "ro": "Cifra de lumeni se măsoară la LED. Până când lumina iese din acrilat, cam jumătate s-a dus. Trei pierderi, trei ținte, un singur test pentru fișă.",
    "he": "נתון הלומן נמדד ב־LED. עד שהאור יוצא מהאקריליק, בערך חצי ממנו נעלם. שלושה הפסדים, שלושה יעדים, מבחן אחד לגיליון.",
-   "el": "Τα lumens του μοντούλ δεν λένε τι βλέπει ο πελάτης. Αυτό που μετρά είναι η φωτεινότητα της επιφάνειας, μετά τον διαχύτη, μετά την απόσταση, μετά το περιβάλλον φως."
+   "el": "Το νούμερο των lumen μετριέται στο LED. Όταν το φως βγει από το ακρυλικό, περίπου το μισό έχει χαθεί. Τρεις απώλειες, τρεις στόχοι, μία δοκιμή για το datasheet."
   },
   "sections": [
    {
@@ -9274,7 +9274,7 @@
      "cs": "Tři ztráty před čelem",
      "ro": "Trei pierderi înainte de față",
      "he": "שלושה הפסדים לפני הפנים",
-     "el": "Από lumens σε φωτεινότητα"
+     "el": "Τρεις απώλειες πριν την όψη"
     },
     "p": {
      "en": "A module rated 160 lm/W at 0.72 W makes about 115 lm. Opal acrylic typically passes 40–55% of it, coloured or textured less. Overlap between modules wastes a little more, and a face that has been up for two years loses a few per cent to dirt. A realistic figure at the face is 45–60 lm from that 115.",
@@ -9300,7 +9300,7 @@
      "cs": "Modul s 160 lm/W při 0,72 W dá kolem 115 lm. Opálový akrylát jich obvykle propustí 40–55 %, tónovaný nebo strukturovaný méně. Překryv mezi moduly jich o něco málo promrhá a čelo, které visí dva roky, ztratí pár procent na špíně. Reálné číslo na čele je z těch 115 kolem 45–60 lm.",
      "ro": "Un modul cotat 160 lm/W la 0,72 W face cam 115 lm. Acrilatul opal lasă de obicei să treacă 40–55 % din ei, cel colorat sau texturat mai puțin. Suprapunerea între module mai pierde ceva, iar o față montată de doi ani pierde câteva procente din murdărie. O cifră realistă la față este 45–60 lm din acei 115.",
      "he": "מודול מדורג 160lm/W ב־0.72W נותן כ־115lm. אקריליק אופל מעביר בדרך כלל 40–55%, וצבעוני או בעל מרקם פחות. החפיפה בין מודולים מבזבזת עוד קצת, ופנים שתלויים שנתיים מאבדים כמה אחוזים ללכלוך. נתון ריאלי על הפנים הוא 45–60lm מתוך ה־115 האלה.",
-     "el": "Το μοντούλ δίνει ροή σε lumens. Ο διαχύτης χάνει ένα μέρος, το κουτί χάνει άλλο, και η επιφάνεια μοιράζει το υπόλοιπο. Η φωτεινότητα σε cd/m² είναι το μέγεθος που βλέπει το μάτι, και εξαρτάται από την ένταση ανά τετραγωνικό μέτρο της επιφάνειας, όχι από τη συνολική ροή."
+     "el": "Ένα μοντούλ με 160 lm/W στα 0,72 W δίνει περίπου 115 lm. Το οπάλ ακρυλικό περνά συνήθως 40–55%, τα χρωματισμένα ή υφαντά λιγότερο. Η επικάλυψη μεταξύ μοντούλ χάνει λίγο ακόμη, και μια όψη που στέκει δύο χρόνια χάνει μερικά τοις εκατό στη βρωμιά. Ρεαλιστικό νούμερο στην όψη: 45–60 lm από αυτά τα 115."
     }
    },
    {
@@ -9328,7 +9328,7 @@
      "cs": "Co oko skutečně potřebuje",
      "ro": "Ce are nevoie de fapt ochiul",
      "he": "מה העין באמת צריכה",
-     "el": "Το περιβάλλον αλλάζει τα πάντα"
+     "el": "Τι χρειάζεται στην πραγματικότητα το μάτι"
     },
     "p": {
      "en": "Starting points, not law: a retail interior face reads at 1,000–2,000 cd/m², a roadside sign in daylight needs 3,000–5,000, and a face in direct sun needs more. The client’s brand standard overrides all three. Luminance is measured on the lit face, not at the module, so a datasheet without a face reading is only half a specification.",
@@ -9354,7 +9354,7 @@
      "cs": "Výchozí body, ne zákon: čelo v prodejně čte 1 000–2 000 cd/m², reklama u silnice ve dne potřebuje 3 000–5 000 a čelo v přímém slunci víc. Standard značky zákazníka přebíjí všechny tři. Jas se měří na osvíceném čele, ne na modulu, takže datový list bez odečtu z čela je jen půlka specifikace.",
      "ro": "Puncte de plecare, nu lege: o față de interior comercial se citește la 1 000–2 000 cd/m², o reclamă de drum în lumină de zi are nevoie de 3 000–5 000, iar o față în soare direct mai mult. Standardul de brand al clientului le depășește pe toate trei. Luminanța se măsoară pe fața aprinsă, nu la modul, așa că o fișă fără o citire pe față este doar jumătate de specificație.",
      "he": "נקודות פתיחה, לא חוק: פנים קמעונאי בפנים נקרא ב־1,000–2,000 cd/m², שלט בצד דרך באור יום צריך 3,000–5,000, ופנים בשמש ישירה צריך יותר. תקן המותג של הלקוח גובר על שלושתם. בהירות נמדדת על הפנים המוארים ולא במודול, ולכן גיליון בלי קריאת פנים הוא רק חצי מפרט.",
-     "el": "Την ημέρα μια πινακίδα ανταγωνίζεται τον ήλιο· το βράδυ ανταγωνίζεται το σκοτάδι και τη γειτονική βιτρίνα. Η ίδια πινακίδα που φαίνεται δυνατή το βράδυ μπορεί να φαίνεται θαμπή το μεσημέρι. Γι’ αυτό η προδιαγραφή γίνεται για συνθήκη, όχι για τιμή."
+     "el": "Σημεία εκκίνησης, όχι νόμος: μια όψη σε κατάστημα διαβάζεται στα 1.000–2.000 cd/m², μια πινακίδα δρόμου στο φως της ημέρας θέλει 3.000–5.000, και μια όψη στον ήλιο θέλει περισσότερο. Το brand standard του πελάτη υπερισχύει και των τριών. Η λαμπρότητα μετριέται στην αναμμένη όψη, όχι στο μοντούλ, άρα ένα datasheet χωρίς μέτρηση όψης είναι μισή προδιαγραφή."
     }
    },
    {
@@ -9382,7 +9382,7 @@
      "cs": "Proč jsou moduly navíc ta drahá oprava",
      "ro": "De ce mai multe module este reparația scumpă",
      "he": "למה עוד מודולים הוא התיקון היקר",
-     "el": "Πώς μετράτε στο πεδίο"
+     "el": "Γιατί τα περισσότερα μοντούλ είναι η ακριβή λύση"
     },
     "p": {
      "en": "Doubling the modules doubles the watts, the heat under the acrylic and the load on the cable and driver — and heat is what shortens L70. Check the face material and the depth first: a denser opal can cost a fifth of the output for a look that a lighter grade delivers anyway. Change pitch second, power third.",
@@ -9408,7 +9408,7 @@
      "cs": "Zdvojnásobení modulů zdvojnásobí watty, teplo pod akrylátem i zátěž kabelu a zdroje — a teplo krátí L70. Zkontrolujte nejdřív materiál čela a hloubku: hustší opál může stát pětinu výstupu za vzhled, který lehčí jakost dodá tak jako tak. Rozteč měňte druhou, příkon třetí.",
      "ro": "Dublarea modulelor dublează wații, căldura de sub acrilat și sarcina pe cablu și sursă — iar căldura este ce scurtează L70. Verifică întâi materialul feței și adâncimea: un opal mai dens poate costa o cincime din flux pentru un aspect pe care un grad mai deschis îl dă oricum. Schimbă pasul al doilea, puterea al treilea.",
      "he": "הכפלת המודולים מכפילה את הוואטים, את החום מתחת לאקריליק ואת העומס על הכבל והספק — והחום הוא מה שמקצר את ה־L70. בדקו קודם את חומר הפנים ואת העומק: אופל צפוף יותר יכול לעלות חמישית מהתפוקה בשביל מראה שדרגה קלה יותר נותנת בכל מקרה. שנו מרווח שני, הספק שלישי.",
-     "el": "Με φωτόμετρο σε απόσταση ανάγνωσης, κάθετα στην επιφάνεια, με το περιβάλλον φως όπως είναι. Καταγράψτε ώρα και καιρό. Τρεις μετρήσεις — κέντρο, άκρη, γωνία — δείχνουν και την ομοιομορφία, που είναι εξίσου σημαντική με τη μέση τιμή."
+     "el": "Ο διπλασιασμός των μοντούλ διπλασιάζει τα watt, τη θερμότητα κάτω από το ακρυλικό και το φορτίο στο καλώδιο και στο τροφοδοτικό — και η θερμότητα είναι αυτό που κονταίνει το L70. Ελέγξτε πρώτα το υλικό της όψης και το βάθος: ένα πυκνότερο οπάλ μπορεί να κοστίσει το ένα πέμπτο της απόδοσης για μια εμφάνιση που μια ανοιχτότερη ποιότητα δίνει ούτως ή άλλως. Αλλάξτε βήμα δεύτερο, ισχύ τρίτο."
     }
    },
    {
@@ -9436,7 +9436,7 @@
      "cs": "Tři čísla, o která žádat",
      "ro": "Cele trei cifre pe care să le ceri",
      "he": "שלושת המספרים לבקש",
-     "el": "Πόσο χρειάζεται"
+     "el": "Τα τρία νούμερα που πρέπει να ζητήσετε"
     },
     "p": {
      "en": "Ask for flux at the drive current actually used, not at a laboratory current; the lens angle with its tolerance; and a luminance reading taken at a stated depth, through a stated acrylic. With those three, a comparison is arithmetic. Without them, the lumen figure is decoration and the brighter sheet usually just has a narrower lens.",
@@ -9462,7 +9462,7 @@
      "cs": "Žádejte tok při skutečně použitém budicím proudu, ne při laboratorním; úhel optiky s tolerancí; a odečet jasu ve zadané hloubce přes zadaný akrylát. S těmi třemi je srovnání aritmetika. Bez nich je číslo v lumenech dekorace a „jasnější“ list má obvykle jen užší optiku.",
      "ro": "Cere fluxul la curentul folosit de fapt, nu la un curent de laborator; unghiul lentilei cu toleranța lui; și o citire de luminanță făcută la o adâncime declarată, prin acrilatul declarat. Cu acestea trei, comparația este aritmetică. Fără ele, cifra de lumeni este decor, iar fișa mai luminoasă are de obicei doar o lentilă mai îngustă.",
      "he": "בקשו שטף בזרם ההפעלה שבאמת משתמשים בו, לא בזרם מעבדה; זווית עדשה עם הסובלנות שלה; וקריאת בהירות בעומק מוצהר, דרך אקריליק מוצהר. עם השלושה האלה ההשוואה היא חשבון. בלעדיהם נתון הלומן הוא קישוט, והגיליון הבהיר יותר הוא בדרך כלל רק עדשה צרה יותר.",
-     "el": "Δεν υπάρχει ένας αριθμός. Μια πινακίδα σε δρόμο ταχείας κυκλοφορίας χρειάζεται περισσότερο από μια βιτρίδα. Η πρακτική είναι να συγκρίνετε με υπάρχουσα πινακίδα που ο πελάτης θεωρεί σωστή, και να στοχεύσετε εκεί με περιθώριο."
+     "el": "Ζητήστε ροή στο ρεύμα που χρησιμοποιείτε πραγματικά, όχι σε ρεύμα εργαστηρίου· τη γωνία του φακού με την ανοχή της· και μέτρηση λαμπρότητας σε δηλωμένο βάθος, μέσα από δηλωμένο ακρυλικό. Με αυτά τα τρία, η σύγκριση είναι αριθμητική. Χωρίς αυτά, το νούμερο των lumen είναι διακόσμηση και το φωτεινότερο φύλλο συνήθως έχει απλώς στενότερο φακό."
     }
    }
   ],
@@ -9622,7 +9622,7 @@
      "cs": "Stačí 160 lm/W na reklamu u silnice?",
      "ro": "Ajung 160 lm/W pentru o reclamă de drum?",
      "he": "האם 160lm/W מספיק לשלט בצד דרך?",
-     "el": "Μπορώ να υπολογίσω από τα lumens;"
+     "el": "Αρκούν 160 lm/W για πινακίδα δρόμου;"
     },
     "a": {
      "en": "Depends on the acrylic, the depth and the pitch, not on the module alone. Through 45% opal at 60 mm depth, that module delivers well under 3,000 cd/m² at the far edge — the case where the datasheet number flatters the sign.",
@@ -9648,7 +9648,7 @@
      "cs": "Záleží na akrylátu, hloubce a rozteči, ne na modulu samotném. Přes opál s 45 % propustností v hloubce 60 mm dá ten modul na vzdáleném okraji hluboko pod 3 000 cd/m² — případ, kdy číslo z datového listu reklamu vylepšuje.",
      "ro": "Depinde de acrilat, de adâncime și de pas, nu doar de modul. Prin opal de 45 % la 60 mm adâncime, modulul acela dă bine sub 3 000 cd/m² la marginea îndepărtată — exact cazul în care cifra din fișă flatează reclama.",
      "he": "תלוי באקריליק, בעומק ובמרווח, לא במודול לבדו. דרך אופל של 45% בעומק 60 מ״מ, אותו מודול נותן הרבה פחות מ־3,000 cd/m² בקצה הרחוק — המקרה שבו נתון הגיליון מחמיא לשלט.",
-     "el": "Χονδρικά, αν ξέρετε την επιφάνεια και τις απώλειες. Η ακρίβεια είναι χαμηλή, γιατί η κατανομή δεν είναι ομοιόμορφη. Χρησιμοποιήστε το ως τάξη μεγέθους και επιβεβαιώστε με μέτρηση."
+     "el": "Εξαρτάται από το ακρυλικό, το βάθος και το βήμα, όχι από το μοντούλ μόνο. Μέσα από οπάλ 45% σε βάθος 60 mm, αυτό το μοντούλ δίνει αρκετά κάτω από 3.000 cd/m² στην απέναντι άκρη — η περίπτωση όπου το νούμερο του datasheet κολακεύει την πινακίδα."
     }
    },
    {
@@ -9676,7 +9676,7 @@
      "cs": "Dosáhne skříň 60 mm na 5 000 cd/m²?",
      "ro": "Poate o casetă de 60 mm să ajungă la 5 000 cd/m²?",
      "he": "האם תיבה של 60 מ״מ יכולה להגיע ל־5,000 cd/m²?",
-     "el": "Η υψηλότερη φωτεινότητα είναι πάντα καλύτερη;"
+     "el": "Μπορεί κουτί 60 mm να φτάσει 5.000 cd/m²;"
     },
     "a": {
      "en": "Only with a tight pitch, high-transmission acrylic and a lot of watts — and then heat becomes the limit, not light. At that point the honest answer is a deeper box or a different face material, not a bigger driver.",
@@ -9702,7 +9702,7 @@
      "cs": "Jen s hustou roztečí, akrylátem s vysokou propustností a spoustou wattů — a pak se limitem stane teplo, ne světlo. Poctivá odpověď je v tu chvíli hlubší skříň nebo jiný materiál čela, ne větší zdroj.",
      "ro": "Doar cu pas strâns, acrilat cu transmisie mare și multă putere — iar atunci căldura devine limita, nu lumina. În punctul acela răspunsul onest este o casetă mai adâncă sau alt material de față, nu o sursă mai mare.",
      "he": "רק במרווח צמוד, אקריליק בהעברה גבוהה והרבה וואטים — ואז החום הופך למגבלה, לא האור. בשלב הזה התשובה ההגונה היא תיבה עמוקה יותר או חומר פנים אחר, לא ספק גדול יותר.",
-     "el": "Όχι. Η υπερβολική φωτεινότητα τυφλώνει, αυξάνει την κατανάλωση και μειώνει τη ζωή. Το σωστό είναι η φωτεινότητα που διαβάζεται με άνεση στη συνθήκη του έργου."
+     "el": "Μόνο με πυκνό βήμα, ακρυλικό υψηλής διαπερατότητας και πολλά watt — και τότε το όριο γίνεται η θερμότητα, όχι το φως. Σε εκείνο το σημείο η έντιμη απάντηση είναι βαθύτερο κουτί ή άλλο υλικό όψης, όχι μεγαλύτερο τροφοδοτικό."
     }
    },
    {
@@ -9730,7 +9730,7 @@
      "cs": "Vypadá jasnější modul vždycky lépe?",
      "ro": "Un modul mai luminos arată mereu mai bine?",
      "he": "האם מודול בהיר יותר תמיד נראה טוב יותר?",
-     "el": "Πόσο χάνει ο διαχύτης;"
+     "el": "Ένα φωτεινότερο μοντούλ δείχνει πάντα καλύτερο;"
     },
     "a": {
      "en": "No. At night the eye judges evenness and colour long before it judges output. A hot spot in front of a lens reads worse than a face ten per cent dimmer and uniform, and it also photographs worse.",
@@ -9756,7 +9756,7 @@
      "cs": "Ne. V noci oko soudí rovnoměrnost a barvu dávno před výkonem. Světlá skvrna před optikou čte hůř než čelo o deset procent slabší a rovnoměrné, a také se hůř fotí.",
      "ro": "Nu. Noaptea ochiul judecă uniformitatea și culoarea mult înainte să judece fluxul. Un punct fierbinte în dreptul unei lentile arată mai rău decât o față cu zece procente mai stinsă și uniformă, și se și fotografiază mai rău.",
      "he": "לא. בלילה העין שופטת אחידות וצבע הרבה לפני שהיא שופטת תפוקה. נקודה חמה מול עדשה נראית גרוע יותר מפנים עמום בעשרה אחוזים ואחיד, וגם מצטלמת גרוע יותר.",
-     "el": "Εξαρτάται από το υλικό και το πάχος: από λίγα τοις εκατό έως πάνω από τριάντα. Ζητήστε την τιμή διαπερατότητας και υπολογίστε την στην πρόβλεψη."
+     "el": "Όχι. Τη νύχτα το μάτι κρίνει την ομοιομορφία και το χρώμα πολύ πριν κρίνει την απόδοση. Μια κηλίδα μπροστά από έναν φακό διαβάζεται χειρότερα από μια όψη δέκα τοις εκατό πιο θαμπή και ομοιόμορφη, και φωτογραφίζεται επίσης χειρότερα."
     }
    }
   ]
@@ -9794,7 +9794,7 @@
    "cs": "Jaký průřez kabelu vedení na 24 V skutečně potřebuje",
    "ro": "Ce secțiune de cablu cere de fapt un traseu de 24 V",
    "he": "איזה חתך כבל קו 24V באמת צריך",
-   "el": "Διατομή καλωδίου: ο πίνακας δεν αρκεί, χρειάζεται το μήκος"
+   "el": "Τι διατομή χρειάζεται πραγματικά μια γραμμή 24 V"
   },
   "standfirst": {
    "en": "Gauge is decided by drop, not by what fits the terminal. Five cross-sections, one table, and two numbers that settle the argument.",
@@ -9820,7 +9820,7 @@
    "cs": "Průřez neurčuje, co se vejde do svorky, ale úbytek. Pět průřezů, jedna tabulka a dvě čísla, která spor ukončí.",
    "ro": "Secțiunea se decide după cădere, nu după ce intră în bornă. Cinci secțiuni, un tabel și două cifre care lămuresc discuția.",
    "he": "החתך נקבע לפי נפילה, לא לפי מה שנכנס להדק. חמישה חתכים, טבלה אחת, ושני מספרים שמכריעים את הוויכוח.",
-   "el": "Η διατομή επιλέγεται με δύο κριτήρια: να μη ζεσταίνεται ο αγωγός και να μην πέφτει η τάση πάνω από το 5%. Το δεύτερο είναι συνήθως αυτό που καθορίζει."
+   "el": "Η διατομή κρίνεται από την πτώση, όχι από το τι χωρά ο ακροδέκτης. Πέντε διατομές, ένας πίνακας, και δύο νούμερα που κλείνουν τη συζήτηση."
   },
   "sections": [
    {
@@ -9848,7 +9848,7 @@
      "cs": "Úbytek sleduje délku a proud, ne watty",
      "ro": "Căderea urmează lungimea și curentul, nu wații",
      "he": "הנפילה עוקבת אחרי אורך וזרם, לא אחרי וואטים",
-     "el": "Το κριτήριο της θερμότητας"
+     "el": "Η πτώση ακολουθεί μήκος και ρεύμα, όχι watt"
     },
     "p": {
      "en": "The resistance of a copper loop is 2 × 0.0172 × length ÷ section: length in metres, section in mm², result in ohms. At 3 A over 10 m, 0.75 mm² loses 1.38 V, which is 5.7% of 24 V. The same run in 1.5 mm² loses 0.69 V, 2.9%. Watts never enter the formula; the current at the head of the run and the distance to the last module do.",
@@ -9874,7 +9874,7 @@
      "cs": "Odpor měděné smyčky je 2 × 0,0172 × délka ÷ průřez: délka v metrech, průřez v mm², výsledek v ohmech. Při 3 A na 10 m ztratí 0,75 mm² 1,38 V, což je 5,7 % z 24 V. Stejné vedení v 1,5 mm² ztratí 0,69 V, 2,9 %. Watty do vzorce nevstupují; vstupuje proud na začátku vedení a vzdálenost k poslednímu modulu.",
      "ro": "Rezistența unei bucle de cupru este 2 × 0,0172 × lungime ÷ secțiune: lungime în metri, secțiune în mm², rezultat în ohmi. La 3 A pe 10 m, 0,75 mm² pierde 1,38 V, adică 5,7 % din 24 V. Același traseu în 1,5 mm² pierde 0,69 V, adică 2,9 %. Wații nu intră niciodată în formulă; intră curentul din capul traseului și distanța până la ultimul modul.",
      "he": "ההתנגדות של לולאת נחושת היא 2×0.0172×אורך÷חתך: אורך במטרים, חתך במ״מ², תוצאה באוהם. ב־3A על 10 מ׳, 0.75 מ״מ² מאבד 1.38V, שהם 5.7% מ־24V. אותו קו ב־1.5 מ״מ² מאבד 0.69V, 2.9%. הוואטים לא נכנסים לנוסחה; הזרם בראש הקו והמרחק למודול האחרון כן.",
-     "el": "Κάθε αγωγός έχει μέγιστο ρεύμα για δεδομένη εγκατάσταση. Σε χαμηλή τάση, το ρεύμα είναι μεγάλο για την ίδια ισχύ, άρα η θερμότητα μετρά. Ένας πίνακας δίνει το ελάχιστο, αλλά δεν λαμβάνει υπόψη το μήκος."
+     "el": "Η αντίσταση ενός χάλκινου βρόχου είναι 2 × 0,0172 × μήκος ÷ διατομή: μήκος σε μέτρα, διατομή σε mm², αποτέλεσμα σε ohm. Στα 3 A σε 10 m, 0,75 mm² χάνει 1,38 V, δηλαδή 5,7% των 24 V. Η ίδια γραμμή σε 1,5 mm² χάνει 0,69 V, 2,9%. Τα watt δεν μπαίνουν ποτέ στον τύπο· μπαίνει το ρεύμα στην αρχή της γραμμής και η απόσταση ως το τελευταίο μοντούλ."
     }
    },
    {
@@ -9902,7 +9902,7 @@
      "cs": "Tabulka, která ten spor ukončí",
      "ro": "Tabelul care lămurește discuția",
      "he": "הטבלה שמכריעה את הוויכוח",
-     "el": "Το κριτήριο της πτώσης"
+     "el": "Ο πίνακας που κλείνει τη συζήτηση"
     },
     "p": {
      "en": "3 A, 10 m, 24 V: 0.5 mm² drops 2.06 V, 8.6%; 0.75 mm² 1.38 V, 5.7%; 1.0 mm² 1.03 V, 4.3%; 1.5 mm² 0.69 V, 2.9%; 2.5 mm² 0.41 V, 1.7%. Under 5% is the working limit for constant-voltage runs. Under 10% still lights, but the far end is visibly down and the driver runs hotter for the same output.",
@@ -9928,7 +9928,7 @@
      "cs": "3 A, 10 m, 24 V: 0,5 mm² ztratí 2,06 V, 8,6 %; 0,75 mm² 1,38 V, 5,7 %; 1,0 mm² 1,03 V, 4,3 %; 1,5 mm² 0,69 V, 2,9 %; 2,5 mm² 0,41 V, 1,7 %. Pod 5 % je pracovní limit pro vedení s konstantním napětím. Pod 10 % ještě svítí, ale vzdálený konec je viditelně níž a zdroj běží při stejném výstupu tepleji.",
      "ro": "3 A, 10 m, 24 V: 0,5 mm² cade 2,06 V, 8,6 %; 0,75 mm² 1,38 V, 5,7 %; 1,0 mm² 1,03 V, 4,3 %; 1,5 mm² 0,69 V, 2,9 %; 2,5 mm² 0,41 V, 1,7 %. Sub 5 % este limita de lucru pentru traseele în tensiune constantă. Sub 10 % încă luminează, dar capătul îndepărtat se vede mai stins, iar sursa merge mai fierbinte pentru aceeași ieșire.",
      "he": "3A, 10 מ׳, 24V: 0.5 מ״מ² נופל 2.06V, 8.6%; 0.75 מ״מ² 1.38V, 5.7%; 1.0 מ״מ² 1.03V, 4.3%; 1.5 מ״מ² 0.69V, 2.9%; 2.5 מ״מ² 0.41V, 1.7%. מתחת ל־5% היא המגבלה המעשית לקווי מתח קבוע. מתחת ל־10% עדיין מאיר, אבל הקצה הרחוק נראה עמום והספק רץ חם יותר לאותה תפוקה.",
-     "el": "Η πτώση είναι 2 × μήκος × ρεύμα × ειδική αντίσταση / διατομή. Στα 12 V, το 5% είναι 0,6 V· στα 24 V, 1,2 V. Γι’ αυτό η ίδια διατομή φτάνει διπλάσια απόσταση στα 24 V. Ο υπολογισμός γίνεται με το πραγματικό ρεύμα, όχι με το ονομαστικό του τροφοδοτικού."
+     "el": "3 A, 10 m, 24 V: 0,5 mm² πέφτει 2,06 V, 8,6%· 0,75 mm² 1,38 V, 5,7%· 1,0 mm² 1,03 V, 4,3%· 1,5 mm² 0,69 V, 2,9%· 2,5 mm² 0,41 V, 1,7%. Κάτω από 5% είναι το όριο εργασίας για γραμμές σταθερής τάσης. Κάτω από 10% ανάβει ακόμη, αλλά η απέναντι άκρη είναι ορατά πιο κάτω και το τροφοδοτικό δουλεύει θερμότερα για την ίδια έξοδο."
     }
    },
    {
@@ -9956,7 +9956,7 @@
      "cs": "Půlka voltů a tentýž kabel selže",
      "ro": "Înjumătățește volții și același cablu pică",
      "he": "חצו את המתח ואותו כבל נכשל",
-     "el": "Το λάθος του μισού μέτρου"
+     "el": "Κόψτε την τάση στη μέση και το ίδιο καλώδιο αποτυγχάνει"
     },
     "p": {
      "en": "The same wattage at 12 V draws twice the current. Four amps over 20 m on 0.75 mm² drops 3.67 V, which is 15.3% of 24 V and 30.6% of 12 V. That run still lights, and the customer sees half the sign dimmer. On 12 V the trunk usually goes one or two sections up, or the driver moves within a few metres of the first module.",
@@ -9982,7 +9982,7 @@
      "cs": "Stejný příkon na 12 V bere dvojnásobný proud. Čtyři ampéry na 20 m přes 0,75 mm² ztratí 3,67 V, což je 15,3 % z 24 V a 30,6 % z 12 V. To vedení pořád svítí a zákazník vidí půlku reklamy tmavší. Na 12 V jde hlavní vedení obvykle o jeden až dva průřezy výš, nebo se zdroj posune na několik metrů k prvnímu modulu.",
      "ro": "Aceeași putere la 12 V trage dublu curent. Patru amperi pe 20 m în 0,75 mm² cad 3,67 V, adică 15,3 % din 24 V și 30,6 % din 12 V. Traseul încă luminează, iar clientul vede jumătate de reclamă mai stinsă. La 12 V trunchiul urcă de obicei una-două secțiuni, sau sursa se mută la câțiva metri de primul modul.",
      "he": "אותו הספק ב־12V צורך כפול זרם. ארבעה אמפר על 20 מ׳ ב־0.75 מ״מ² נופל 3.67V, שהם 15.3% מ־24V ו־30.6% מ־12V. הקו הזה עדיין מאיר, והלקוח רואה חצי שלט עמום יותר. ב־12V הכבל הראשי בדרך כלל עולה חתך או שניים, או שהספק עובר לכמה מטרים מהמודול הראשון.",
-     "el": "Πολλές εγκαταστάσεις χρησιμοποιούν διατομή που επαρκεί για το ρεύμα αλλά όχι για το μήκος, και το αποτέλεσμα είναι μια πινακίδα που σκοτεινιάζει προς το τέλος. Το αντίθετο λάθος — υπερβολική διατομή — κοστίζει σε χαλκό και σε δυσκολία όδευσης. Ο υπολογισμός λύνει και τα δύο."
+     "el": "Η ίδια ισχύς στα 12 V τραβά διπλάσιο ρεύμα. Τέσσερα αμπέρ σε 20 m με 0,75 mm² πέφτουν 3,67 V, δηλαδή 15,3% των 24 V και 30,6% των 12 V. Η γραμμή ανάβει ακόμη, και ο πελάτης βλέπει τη μισή πινακίδα πιο θαμπή. Στα 12 V ο κορμός συνήθως ανεβαίνει μία ή δύο διατομές, ή το τροφοδοτικό μετακινείται σε λίγα μέτρα από το πρώτο μοντούλ."
     }
    },
    {
@@ -10010,7 +10010,7 @@
      "cs": "Co patří na výkres",
      "ro": "Ce trebuie să stea pe desen",
      "he": "מה שייך על השרטוט",
-     "el": "Τι γράφετε στο σχέδιο"
+     "el": "Τι γράφεται στο σχέδιο"
     },
     "p": {
      "en": "Write three things: cross-section, distance from the driver to the last module, and current at the head of the run. Keep one section for the whole run instead of stepping down at joints, because a thin tail undoes a thick trunk. If the numbers land between two sections, take the larger; the difference is cents per metre, and the alternative is a rewire on site.",
@@ -10036,7 +10036,7 @@
      "cs": "Napište tři věci: průřez, vzdálenost od zdroje k poslednímu modulu a proud na začátku vedení. Držte jeden průřez po celé délce, místo abyste na spojích ubírali, protože tenký ocásek zruší tlustý kmen. Padnou-li čísla mezi dva průřezy, vezměte větší; rozdíl jsou centy na metr a alternativa je přetahání na stavbě.",
      "ro": "Scrie trei lucruri: secțiunea, distanța de la sursă la ultimul modul și curentul din capul traseului. Ține o singură secțiune pe tot traseul, în loc să cobori la îmbinări, pentru că o coadă subțire anulează un trunchi gros. Dacă cifrele cad între două secțiuni, ia-o pe cea mare; diferența este de cenți pe metru, iar alternativa este o recablare pe șantier.",
      "he": "כתבו שלושה דברים: חתך, מרחק מהספק למודול האחרון, וזרם בראש הקו. החזיקו חתך אחד לכל הקו במקום לרדת בחתך בחיבורים, כי זנב דק מבטל כבל ראשי עבה. אם המספרים נופלים בין שני חתכים, קחו את הגדול; ההפרש הוא אגורות למטר, והחלופה היא חיווט מחדש באתר.",
-     "el": "Ρεύμα ανά γραμμή, μήκος μονόδρομο, διατομή, αναμενόμενη πτώση σε βολτ και ποσοστό. Τέσσερα νούμερα που επιτρέπουν σε άλλον τεχνικό να ελέγξει την επιλογή χωρίς να ξαναμετρήσει τα πάντα."
+     "el": "Γράψτε τρία πράγματα: διατομή, απόσταση από το τροφοδοτικό ως το τελευταίο μοντούλ, και ρεύμα στην αρχή της γραμμής. Κρατήστε μία διατομή σε όλη τη διαδρομή αντί να κατεβαίνετε στις ενώσεις, γιατί μια λεπτή ουρά ακυρώνει έναν χοντρό κορμό. Αν τα νούμερα πέφτουν ανάμεσα σε δύο διατομές, πάρτε τη μεγαλύτερη· η διαφορά είναι λεπτά ανά μέτρο, και η εναλλακτική είναι επανακαλωδίωση στο έργο."
     }
    }
   ],
@@ -10196,7 +10196,7 @@
      "cs": "Můžu dát silnější, než říká výpočet?",
      "ro": "Pot merge mai gros decât spune calculul?",
      "he": "אפשר לעבות יותר ממה שהחישוב אומר?",
-     "el": "Μπορώ να χρησιμοποιήσω 0,75 mm² για 5 A;"
+     "el": "Μπορώ να βάλω πιο χοντρό από ό,τι λέει ο υπολογισμός;"
     },
     "a": {
      "en": "Yes, up to what the terminal and gland accept. More copper only lowers drop and heat; it never harms the module. What harms is a thin tail at the end of a thick trunk.",
@@ -10222,7 +10222,7 @@
      "cs": "Ano, do toho, co přijme svorka a průchodka. Víc mědi jen snižuje úbytek a teplo a modulu nikdy neškodí. Škodí tenký ocásek na konci tlustého kmene.",
      "ro": "Da, până la ce acceptă borna și glanda. Mai mult cupru doar scade căderea și căldura; nu dăunează niciodată modulului. Ce dăunează este o coadă subțire la capătul unui trunchi gros.",
      "he": "כן, עד מה שההדק והגלנד מקבלים. יותר נחושת רק מורידה נפילה וחום; היא אף פעם לא מזיקה למודול. מה שמזיק הוא זנב דק בקצה כבל ראשי עבה.",
-     "el": "Για θερμότητα, οριακά. Για πτώση, μόνο σε πολύ μικρό μήκος. Σε 12 V και 5 A, τα 0,75 mm² δίνουν πτώση που γίνεται ορατή μετά από λίγα μέτρα."
+     "el": "Ναι, μέχρι το όριο που δέχονται ο ακροδέκτης και το στυπιοθλίπτιο. Περισσότερος χαλκός μειώνει μόνο πτώση και θερμότητα· ποτέ δεν βλάπτει το μοντούλ. Αυτό που βλάπτει είναι μια λεπτή ουρά στο τέλος ενός χοντρού κορμού."
     }
    },
    {
@@ -10250,7 +10250,7 @@
      "cs": "Dimenzuje se kabel podle proudové zatížitelnosti, nebo podle úbytku?",
      "ro": "Cablul se dimensionează după curentul admis sau după cădere?",
      "he": "האם הכבל נבחר לפי דירוג זרם או לפי נפילה?",
-     "el": "Το χάλκινο είναι πάντα καλύτερο;"
+     "el": "Το καλώδιο διαλέγεται με βάση το ρεύμα ή την πτώση;"
     },
     "a": {
      "en": "Both, but they answer different questions: ampacity keeps the copper from overheating, drop decides whether the far end still looks right. On 24 V runs of 10–30 m, drop usually binds first.",
@@ -10276,7 +10276,7 @@
      "cs": "Podle obojího, ale odpovídají na různé otázky: zatížitelnost brání přehřátí mědi, úbytek rozhoduje, zda vzdálený konec ještě vypadá správně. U vedení 24 V dlouhých 10–30 m obvykle rozhodne dřív úbytek.",
      "ro": "Ambele, dar răspund la întrebări diferite: curentul admis ține cuprul să nu se supraîncălzească, căderea decide dacă capătul îndepărtat încă arată bine. Pe traseele de 24 V de 10–30 m, căderea leagă de obicei prima.",
      "he": "שניהם, אבל הם עונים על שאלות שונות: דירוג הזרם מונע מהנחושת להתחמם, והנפילה קובעת אם הקצה הרחוק עדיין נראה נכון. בקווי 24V של 10–30 מ׳, הנפילה היא בדרך כלל המגבלה הראשונה.",
-     "el": "Στην αγωγιμότητα ναι, αλλά το επικαλυμμένο χάλκινο αντέχει καλύτερα τη διάβρωση σε υγρό περιβάλλον. Σε εξωτερική πινακίδα, η επίστρωση μετρά περισσότερο από τη μικρή διαφορά αγωγιμότητας."
+     "el": "Και με τα δύο, αλλά απαντούν σε διαφορετικές ερωτήσεις: η ικανότητα φόρτισης κρατά τον χαλκό από υπερθέρμανση, η πτώση κρίνει αν η απέναντι άκρη δείχνει σωστά. Σε γραμμές 24 V από 10–30 m, συνήθως δεσμεύει πρώτα η πτώση."
     }
    },
    {
@@ -10304,7 +10304,7 @@
      "cs": "Potřebuje 12 V jinou tabulku?",
      "ro": "12 V cere alt tabel?",
      "he": "האם 12V צריך טבלה אחרת?",
-     "el": "Τι γίνεται με πολλές γραμμές παράλληλα;"
+     "el": "Χρειάζεται άλλος πίνακας για 12 V;"
     },
     "a": {
      "en": "Same formula, half the volts: every percentage doubles for the same watts. A run that is fine on 24 V is often not acceptable on 12 V.",
@@ -10330,7 +10330,7 @@
      "cs": "Stejný vzorec, půlka voltů: každé procento se při stejném příkonu zdvojnásobí. Vedení, které je v pořádku na 24 V, často není přijatelné na 12 V.",
      "ro": "Aceeași formulă, jumătate din volți: fiecare procent se dublează la aceeași putere. Un traseu care e în regulă la 24 V nu este adesea acceptabil la 12 V.",
      "he": "אותה נוסחה, חצי מתח: כל אחוז מוכפל באותם וואטים. קו שמצוין ב־24V הוא לעיתים קרובות לא מקובל ב־12V.",
-     "el": "Κάθε γραμμή υπολογίζεται χωριστά. Η παράλληλη όδευση αυξάνει τη θερμότητα στο κανάλι, άρα χρειάζεται περιθώριο· και η κοινή επιστροφή, αν υπάρχει, πρέπει να υπολογιστεί με το άθροισμα των ρευμάτων."
+     "el": "Ίδιος τύπος, μισή τάση: κάθε ποσοστό διπλασιάζεται για τα ίδια watt. Μια γραμμή που είναι εντάξει στα 24 V συχνά δεν είναι αποδεκτή στα 12 V."
     }
    }
   ]
