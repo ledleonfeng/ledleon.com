@@ -17256,7 +17256,7 @@
    "cs": "Kde zdroj sedí, rozhoduje, jak dlouho vydrží",
    "ro": "Unde stă sursa decide cât ține",
    "he": "איפה הספק יושב מחליט כמה זמן הוא יחיה",
-   "el": "Θέση τροφοδοτικού: η απόσταση είναι καλώδιο, και το καλώδιο είναι πτώση"
+   "el": "Πού κάθεται ο οδηγός κρίνει πόσο θα κρατήσει"
   },
   "standfirst": {
    "en": "The same driver is a five-year part in one place and a two-year part in another, and nothing about the driver changes. Placement is four decisions — how hot, how far, how it is entered, how it is serviced — and the first two pull against each other, which is why the answer is rarely 'put it in the box'.",
@@ -17282,7 +17282,7 @@
    "cs": "Stejný zdroj je na jednom místě pětiletý díl a na jiném dvouletý, a na zdroji se nemění nic. Umístění jsou čtyři rozhodnutí — jak horko, jak daleko, kudy dovnitř, jak servisovat — a první dvě táhnou proti sobě, proto odpověď málokdy zní „dát ho do skříně“.",
    "ro": "Aceeași sursă este o piesă de cinci ani într-un loc și una de doi ani în altul, fără ca nimic la sursă să se schimbe. Amplasarea sunt patru decizii — cât de cald, cât de departe, cum intră cablul, cum se întreține — iar primele două trag în direcții opuse, de aceea răspunsul este rareori „pune-o în casetă“.",
    "he": "אותו ספק הוא חלק לחמש שנים במקום אחד ולשנתיים במקום אחר, ושום דבר בספק לא משתנה. המיקום הוא ארבע החלטות — כמה חם, כמה רחוק, איך נכנס, איך מטפלים — ושתי הראשונות מושכות זו מול זו, ולכן התשובה היא לעיתים רחוקות „לשים אותו בתיבה”.",
-   "el": "Το τροφοδοτικό τοποθετείται όσο πιο κοντά στο φορτίο επιτρέπει η πρόσβαση. Κάθε μέτρο επιπλέον είναι χαλκός, πτώση και θερμότητα."
+   "el": "Ο ίδιος οδηγός είναι εξάρτημα πέντε ετών σε ένα μέρος και δύο ετών σε άλλο, και τίποτα πάνω του δεν αλλάζει. Η τοποθέτηση είναι τέσσερις αποφάσεις — πόσο ζεστά, πόσο μακριά, πώς μπαίνει, πώς συντηρείται — και οι δύο πρώτες τραβούν αντίθετα, γι' αυτό η απάντηση σπάνια είναι «βάλ' το μέσα στο κουτί»."
   },
   "sections": [
    {
@@ -17310,7 +17310,7 @@
      "cs": "Čtyři otázky v tomto pořadí",
      "ro": "Patru întrebări, în ordinea asta",
      "he": "ארבע שאלות, בסדר הזה",
-     "el": "Το δίλημμα"
+     "el": "Τέσσερις ερωτήσεις, με αυτή τη σειρά"
     },
     "p": {
      "en": "First, what is the temperature where it will sit, in the worst week of the year. Second, how long is the low-voltage run from there to the last module, because that length is what the drop is calculated on. Third, how does the cable actually enter, and is there room for a gland and a drip loop. Fourth, can a person reach it with a screwdriver without removing the face. Answer them in that order and most placement arguments disappear; answer them in the order the drawings usually arrive, which is none, and the driver ends up wherever there was a gap.",
@@ -17336,7 +17336,7 @@
      "cs": "Za prvé, jaká je teplota tam, kde bude sedět, v nejhorším týdnu roku. Za druhé, jak dlouhé je nízkonapěťové vedení odtud k poslednímu modulu, protože na té délce se počítá úbytek. Za třetí, kudy kabel skutečně vchází a je-li místo na průchodku a smyčku. Za čtvrté, dostane se na něj člověk se šroubovákem, aniž by sundal čelo. Odpovězte v tom pořadí a většina sporů o umístění zmizí; odpovězte v pořadí, ve kterém obvykle přicházejí výkresy, tedy žádné, a zdroj skončí tam, kde byla mezera.",
      "ro": "Întâi, ce temperatură este acolo unde va sta, în cea mai rea săptămână a anului. Al doilea, cât de lung este traseul de joasă tensiune de acolo până la ultimul modul, pentru că pe lungimea aceea se calculează căderea. Al treilea, cum intră de fapt cablul și dacă este loc pentru o glandă și o buclă de picurare. Al patrulea, poate un om să ajungă la ea cu o șurubelniță fără să demonteze fața. Răspunde în ordinea asta și majoritatea certurilor despre amplasare dispar; răspunde în ordinea în care sosesc de obicei desenele, adică niciuna, și sursa ajunge unde a fost un gol.",
      "he": "ראשית, מה הטמפרטורה במקום שבו הוא ישב, בשבוע הגרוע של השנה. שנית, כמה ארוכה הריצה במתח נמוך משם למודול האחרון, כי האורך הזה הוא מה שמחשבים את הנפילה עליו. שלישית, איך הכבל נכנס ואיך מטפלים ביחידה בלי לפרק את השלט. רביעית, איזה מתח מגיע אליו ומי מנתק אותו. הסדר חשוב: כל תשובה משנה את הקודמת, והחלטה על מיקום לפני חישוב נפילה מובילה לחזרה.",
-     "el": "Κοντά στο φορτίο μειώνει την πτώση και το καλώδιο, αλλά δυσκολεύει την πρόσβαση για συντήρηση. Μακριά είναι προσβάσιμο, αλλά απαιτεί μεγαλύτερη διατομή και χάνει τάση. Η σωστή θέση είναι συμβιβασμός που υπολογίζεται, όχι επιλέγεται με το μάτι."
+     "el": "Πρώτη, ποια είναι η θερμοκρασία εκεί που θα κάθεται, στην χειρότερη εβδομάδα του χρόνου. Δεύτερη, πόσο μακριά είναι η διαδρομή χαμηλής τάσης από εκεί μέχρι το τελευταίο μοντούλ, γιατί πάνω σε εκείνο το μήκος υπολογίζεται η πτώση. Τρίτη, πώς μπαίνει στην πράξη το καλώδιο, και υπάρχει χώρος για στυπιοθλίπτη και θηλιά. Τέταρτη, μπορεί ένας άνθρωπος να το φτάσει με κατσαβίδι χωρίς να βγάλει την όψη. Απαντήστε με αυτή τη σειρά και οι περισσότερες διαφωνίες τοποθέτησης εξαφανίζονται· απαντήστε με τη σειρά που φτάνουν συνήθως τα σχέδια, δηλαδή καμία, και ο οδηγός καταλήγει όπου υπήρχε κενό."
     }
    },
    {
@@ -17364,7 +17364,7 @@
      "cs": "Uvnitř: krátký kabel, horký vzduch",
      "ro": "Înăuntru: cablu scurt, aer cald",
      "he": "בפנים: כבל קצר, אוויר חם",
-     "el": "Ο κανόνας του 5%"
+     "el": "Μέσα: κοντό καλώδιο, ζεστός αέρας"
     },
     "p": {
      "en": "Inside wins on the electrical side: the low-voltage run is as short as it can be, so the drop is small and the far end matches the near end. Inside loses on heat. A sealed box has no airflow, every watt the driver wastes becomes heat inside the same box that is already holding the module heat and absorbing sun on the back plate, and the temperature the driver sees can sit well above the air temperature the datasheet quotes. Two habits keep this honest: derate at the box temperature rather than at ambient, and do not fill the box — a driver mounted flat against a warm back plate, with its terminals pointing up, is being asked to last. If the box is small enough that the driver touches the modules' heat, it belongs outside.",
@@ -17390,7 +17390,7 @@
      "cs": "Uvnitř vyhrává po elektrické stránce: nízkonapěťové vedení je co nejkratší, takže úbytek je malý a vzdálený konec odpovídá blízkému. Prohrává na teple. Utěsněná skříň nemá proudění, každý watt, který zdroj promrhá, se stane teplem v téže skříni, která už drží teplo modulů a na zadní stěně pohlcuje slunce, a teplota, kterou zdroj vidí, může sedět výrazně nad teplotou vzduchu, kterou uvádí datový list. Dva zvyky to drží poctivé: odlehčovat při teplotě skříně, ne při okolí, a skříň nevyplňovat — zdroj přiložený naplocho k teplé zadní stěně, se svorkami nahoru, je žádán, aby vydržel.",
      "ro": "Înăuntru câștigă pe partea electrică: traseul de joasă tensiune este cât se poate de scurt, deci căderea este mică și capătul îndepărtat se potrivește cu cel apropiat. Înăuntru pierde la căldură. O casetă etanșă nu are circulație de aer, fiecare watt pe care sursa îl irosește devine căldură în aceeași casetă care ține deja căldura modulelor și absoarbe soarele pe placa din spate, iar temperatura pe care o vede sursa poate sta bine peste temperatura aerului din fișă. Două obiceiuri țin asta onest: deratează la temperatura casetei, nu la ambient, și nu umple caseta — o sursă montată plat pe o placă caldă, cu bornele în sus, este rugată să țină. Dacă caseta este destul de mică încât sursa atinge căldura modulelor, ea aparține exteriorului.",
      "he": "בפנים מנצח בצד החשמלי: הריצה במתח נמוך קצרה ככל האפשר, ולכן הנפילה קטנה והקצה הרחוק תואם את הקרוב. בפנים מפסיד בחום. לתיבה אטומה אין זרימת אוויר, כל ואט שהספק מבזבז הופך לחום שנשאר, והספק יושב בפינה שבה האוויר החם ביותר. התוצאה: הפחתה של שליש, והזדקנות קבלים בקצב כפול על כל עשר מעלות.",
-     "el": "Τοποθετήστε το τροφοδοτικό ώστε η πτώση από αυτό στο πιο μακρινό μοντούλ να μην ξεπερνά το 5%. Αν αυτό απαιτεί διατομή που δεν χωρά, χωρίστε σε δύο τροφοδοτικά ή ανεβείτε τάση. Το 5% είναι πρακτικό όριο, όχι νόμος."
+     "el": "Το μέσα κερδίζει στην ηλεκτρική πλευρά: η διαδρομή χαμηλής τάσης είναι όσο πιο κοντή γίνεται, άρα η πτώση μικρή και η απέναντι άκρη ταιριάζει με τη κοντινή. Το μέσα χάνει στη θερμότητα. Σφραγισμένο κουτί δεν έχει ροή αέρα, κάθε βατ που σπαταλά ο οδηγός γίνεται θερμότητα μέσα στο ίδιο κουτί που κρατά ήδη τη θερμότητα των μοντούλ και απορροφά ήλιο στην πίσω πλάκα, και η θερμοκρασία που βλέπει ο οδηγός μπορεί να κάθεται αρκετά πάνω από τη θερμοκρασία αέρα που δηλώνει το φύλλο δεδομένων. Δύο συνήθειες το κρατούν έντιμο: υποβαθμίστε με βάση τη θερμοκρασία κουτιού και όχι περιβάλλοντος, και μη γεμίζετε το κουτί — οδηγός τοποθετημένος επίπεδα πάνω σε ζεστή πίσω πλάκα, με τους ακροδέκτες προς τα πάνω, καλείται να κρατήσει. Αν το κουτί είναι τόσο μικρό που ο οδηγός αγγίζει τη θερμότητα των μοντούλ, ανήκει έξω."
     }
    },
    {
@@ -17418,7 +17418,7 @@
      "cs": "Venku: chladný vzduch, delší kabel",
      "ro": "Afară: aer rece, cablu mai lung",
      "he": "בחוץ: אוויר קר, כבל ארוך",
-     "el": "Η θερμότητα του τροφοδοτικού"
+     "el": "Έξω: δροσερός αέρας, μακρύτερο καλώδιο"
     },
     "p": {
      "en": "Moving the driver out buys temperature and pays in copper. That extra length goes into the same sum as the original run, so a placement decision made for thermal reasons can quietly turn a four percent drop into eight. Recalculate with the new total length, not by adding a guessed margin. Then give the enclosure what the box used to give it: a rating at least matching the sign, a sun shield with air behind it rather than a lid laid flat on top, glands entering from below with a drip loop, and fixings that hold the weight of the cable as well. A driver on a wall with its cable hanging from the terminals is a warranty claim with a date on it.",
@@ -17444,7 +17444,7 @@
      "cs": "Přesun zdroje ven kupuje teplotu a platí mědí. Ta délka navíc jde do stejného součtu jako původní vedení, takže rozhodnutí udělané kvůli teplu může tiše proměnit čtyřprocentní úbytek v osm. Přepočítejte s novou celkovou délkou, ne přidáním odhadnuté rezervy. Pak dejte krytu to, co dřív dávala skříň: krytí aspoň odpovídající reklamě, sluneční štít se vzduchem za ním, ne víko položené naplocho navrch, průchodky vstupující zespodu se smyčkou a upevnění, které unese i hmotnost kabelu. Zdroj na zdi s kabelem visícím ze svorek je záruční reklamace s datem.",
      "ro": "Mutarea sursei afară cumpără temperatură și plătește în cupru. Lungimea aceea în plus intră în aceeași sumă cu traseul original, așa că o decizie de amplasare luată din motive termice poate transforma în tăcere o cădere de patru procente într-una de opt. Recalculează cu lungimea totală nouă, nu adăugând o marjă ghicită. Dă apoi carcasei ce îi dădea caseta: un grad cel puțin egal cu al reclamei, un scut de soare cu aer în spate în locul unui capac culcat deasupra, glande care intră de jos cu buclă de picurare și fixări care țin și greutatea cablului. O sursă pe un perete cu cablul atârnând din borne este o reclamație de garanție cu dată pe ea.",
      "he": "העברת הספק החוצה קונה טמפרטורה ומשלמת בנחושת. האורך הנוסף נכנס לאותה נוסחת נפילה, ולכן החלטת מיקום מטעמים תרמיים יכולה להפוך בשקט נפילה של ארבעה אחוזים לשמונה. חשבו מחדש, ואם האורך עובר את הגבול — עברו חתך, או פצלו את הפנים לשני ספקים. מה שאסור הוא להעביר את הספק החוצה ולשכוח שהכבל התארך.",
-     "el": "Το τροφοδοτικό παράγει θερμότητα και την προσθέτει στο κουτί. Αν τοποθετηθεί δίπλα στα μοντούλ, τα θερμαίνει· αν σε ξεχωριστό χώρο με αερισμό, το φορτίο μένει δροσερότερο. Σε μεγάλη πινακίδα, ο διαχωρισμός αξίζει."
+     "el": "Η μετακίνηση του οδηγού έξω αγοράζει θερμοκρασία και πληρώνει σε χαλκό. Το επιπλέον μήκος μπαίνει στο ίδιο άθροισμα με την αρχική διαδρομή, άρα μια απόφαση τοποθέτησης παρμένη για θερμικούς λόγους μπορεί σιωπηρά να μετατρέψει πτώση τεσσάρων τοις εκατό σε οκτώ. Επαναϋπολογίστε με το νέο συνολικό μήκος, όχι προσθέτοντας μαντεμένο περιθώριο. Μετά δώστε στο κουτί ό,τι του έδινε το αρχικό: κλάση τουλάχιστον αντίστοιχη της πινακίδας, ηλιοπροστασία με αέρα πίσω της και όχι καπάκι απλωμένο πάνω, στυπιοθλίπτες που μπαίνουν από κάτω με θηλιά, και στηρίγματα που κρατούν και το βάρος του καλωδίου. Οδηγός σε τοίχο με το καλώδιο να κρέμεται από τους ακροδέκτες είναι απαίτηση εγγύησης με ημερομηνία."
     }
    },
    {
@@ -17472,7 +17472,7 @@
      "cs": "Co chce inspektor i technik",
      "ro": "Ce vor și inspectorul, și tehnicianul",
      "he": "מה גם הבודק וגם הטכנאי רוצים",
-     "el": "Η προσβασιμότητα"
+     "el": "Τι θέλει και ο επιθεωρητής και ο τεχνικός"
     },
     "p": {
      "en": "A supply that can be isolated, marked and reached. Isolated: a switch or a breaker that kills the low-voltage side without killing the street, and that is not behind a locked door nobody has the key to. Marked: a label on the enclosure saying what it feeds, at what voltage, and where the circuit starts. Reached: enough slack to pull the driver out and put a meter on its terminals without holding it in the air, and a mounting that comes off with two screws. Add a wiring diagram inside the lid, and one spare driver on the shelf for anything that is more than an hour away. None of this is engineering; all of it is the difference between a repair and a removal.",
@@ -17498,7 +17498,7 @@
      "cs": "Zdroj, který se dá vypnout, označit a dosáhnout. Vypnout: vypínač nebo jistič, který shodí nízkonapěťovou stranu, aniž by shodil ulici, a který není za zamčenými dveřmi, od kterých nikdo nemá klíč. Označit: štítek na krytu, co napájí, na jakém napětí a kde okruh začíná. Dosáhnout: dost vůle vytáhnout zdroj a přiložit měřák na svorky, aniž byste ho drželi ve vzduchu, a upevnění, které jde dolů dvěma šrouby. Přidejte schéma zapojení na vnitřní stranu víka a jeden náhradní zdroj na polici pro cokoli, co je víc než hodinu cesty. Nic z toho není inženýrství; všechno je to rozdíl mezi opravou a demontáží.",
      "ro": "O sursă care poate fi izolată, marcată și atinsă. Izolată: un întrerupător sau un disjunctor care taie partea de joasă tensiune fără să taie strada și care nu stă după o ușă încuiată la care nimeni nu are cheia. Marcată: o etichetă pe carcasă care spune ce alimentează, la ce tensiune și unde începe circuitul. Atinsă: destul joc ca să scoți sursa și să pui un multimetru pe borne fără să o ții în aer, și o fixare care iese cu două șuruburi. Adaugă o schemă de cablare în interiorul capacului și o sursă de rezervă pe raft pentru orice e la mai mult de o oră distanță. Nimic din toate astea nu este inginerie; totul este diferența dintre o reparație și o demontare.",
      "he": "הזנה שאפשר לנתק, לסמן ולהגיע אליה. לנתק: מפסק או מפסק אוטומטי שמפסיק את צד המתח הנמוך בלי לכבות את הרחוב, ושאינו מאחורי דלת נעולה שאין לה מפתח. לסמן: תווית על המארז עם הדגם, המתח, הזרם והתאריך, ועל השרטוט מיקום מדויק. להגיע: גישה בלי פירוק הפאנל, כי ספק שדורש פירוק פאנל הוא ספק שיוחלף רק כשהוא כבר שרוף — וזה בדיוק המקרה שבו הוא לוקח איתו את האחריות.",
-     "el": "Ένα τροφοδοτικό που αλλάζεται σε δέκα λεπτά είναι διαφορετικό προϊόν από ένα που απαιτεί ανύψωση. Σε πινακίδα σε ύψος, βάλτε το σε προσβάσιμη θέση με καλώδιο προς τα πάνω, ακόμα κι αν κοστίζει λίγο χαλκό. Η συντήρηση είναι μέρος του κόστους ζωής."
+     "el": "Τροφοδοτικό που απομονώνεται, σημαίνεται και προσεγγίζεται. Απομονώνεται: διακόπτης ή ασφάλεια που κόβει την πλευρά χαμηλής τάσης χωρίς να κόβει τον δρόμο, και που δεν είναι πίσω από κλειδωμένη πόρτα της οποίας κανείς δεν έχει κλειδί. Σημαίνεται: ετικέτα στο κουτί που λέει τι τροφοδοτεί, σε ποια τάση, και πού αρχίζει το κύκλωμα. Προσεγγίζεται: αρκετό περίσσευμα για να βγάλετε τον οδηγό και να βάλετε όργανο στους ακροδέκτες του χωρίς να τον κρατάτε στον αέρα, και στήριξη που βγαίνει με δύο βίδες. Προσθέστε διάγραμμα καλωδίωσης μέσα στο καπάκι, και έναν εφεδρικό οδηγό στο ράφι για ό,τι απέχει πάνω από μία ώρα. Τίποτα από αυτά δεν είναι μηχανική· όλα είναι η διαφορά ανάμεσα σε επισκευή και αφαίρεση."
     }
    }
   ],
@@ -17658,7 +17658,7 @@
      "cs": "Může zdroj dovnitř skříně reklamy?",
      "ro": "Poate sursa să stea în caseta reclamei?",
      "he": "אפשר לשים את הספק בתיבה אם היא גדולה?",
-     "el": "Μπορώ να βάλω το τροφοδοτικό έξω από το κουτί;"
+     "el": "Μπορεί ο οδηγός να μπει μέσα στο κουτί της πινακίδας;"
     },
     "a": {
      "en": "Yes, if you derate for the box temperature, leave the driver out of the modules' heat and mount it so air can move past it. No, if the box is sealed, small and already full — a driver that size in that space is being asked to fail early, and moving it outside costs less than the second visit. The decision is a temperature reading, not a preference.",
@@ -17684,7 +17684,7 @@
      "cs": "Ano, pokud ho odlehčíte na teplotu skříně, necháte ho mimo teplo modulů a namontujete tak, aby kolem něj mohl vzduch. Ne, pokud je skříň utěsněná, malá a už plná — zdroj té velikosti v tom prostoru je žádán, aby odešel brzy, a přesun ven stojí méně než druhý výjezd. Rozhoduje odečet teploty, ne preference.",
      "ro": "Da, dacă deratezi pentru temperatura casetei, ții sursa departe de căldura modulelor și o montezi astfel încât aerul să circule pe lângă ea. Nu, dacă caseta este etanșă, mică și deja plină — o sursă de mărimea aceea în spațiul acela este rugată să cedeze devreme, iar mutarea ei afară costă mai puțin decât a doua vizită. Decizia este o citire de temperatură, nu o preferință.",
      "he": "אם יש לה נפח אוויר, פתחי אוורור ו־50 מ״מ מעל ומתחת — כן, עם הפחתה. תיבה גדולה ואטומה אינה פתרון; היא רק מאריכה את הזמן עד שהאוויר בפנים יתחמם.",
-     "el": "Ναι, αν είναι σφραγισμένο για εξωτερικό και προστατευμένο από τον ήλιο. Το πλεονέκτημα είναι η ψύξη· το μειονέκτημα, το μήκος καλωδίου και η έκθεση."
+     "el": "Ναι, αν υποβαθμίσετε με βάση τη θερμοκρασία κουτιού, κρατήσετε τον οδηγό έξω από τη θερμότητα των μοντούλ και τον τοποθετήσετε ώστε να περνά αέρας δίπλα του. Όχι, αν το κουτί είναι σφραγισμένο, μικρό και ήδη γεμάτο — οδηγός αυτού του μεγέθους σε εκείνο τον χώρο καλείται να αστοχήσει νωρίς, και η μετακίνησή του έξω κοστίζει λιγότερο από τη δεύτερη επίσκεψη. Η απόφαση είναι μέτρηση θερμοκρασίας, όχι προτίμηση."
     }
    },
    {
@@ -17712,7 +17712,7 @@
      "cs": "Může na střechu?",
      "ro": "Poate sta pe acoperiș?",
      "he": "האם לשים את הספק למעלה או למטה?",
-     "el": "Πόσα τροφοδοτικά ανά πινακίδα;"
+     "el": "Μπορεί να μπει στην ταράτσα;"
     },
     "a": {
      "en": "It can, and roofs are among the hottest places a driver ever gets installed: full sun, no shade, and a surface that stores heat into the evening. If there is no alternative, use a shielded enclosure with air behind and above it, keep the load low, and plan the low-voltage run and its drop on the real length — a roof position usually adds tens of metres. Also check who is allowed up there, because a driver nobody can reach is a driver nobody will maintain.",
@@ -17738,7 +17738,7 @@
      "cs": "Může, a střechy patří k nejteplejším místům, kam se zdroj kdy instaluje: plné slunce, žádný stín a povrch, který drží teplo do večera. Není-li jiná možnost, použijte stíněný kryt se vzduchem za ním i nad ním, držte nízkou zátěž a naplánujte nízkonapěťové vedení i jeho úbytek na skutečnou délku — střecha obvykle přidá desítky metrů. Zkontrolujte taky, kdo tam smí, protože zdroj, na který nikdo nedosáhne, je zdroj, který nikdo nebude udržovat.",
      "ro": "Poate, iar acoperișurile sunt printre cele mai fierbinți locuri în care ajunge vreodată o sursă: soare plin, fără umbră și o suprafață care ține căldura până seara. Dacă nu există alternativă, folosește o carcasă ecranată cu aer în spate și deasupra, ține sarcina mică și planifică traseul de joasă tensiune și căderea lui pe lungimea reală — o poziție pe acoperiș adaugă de obicei zeci de metri. Verifică și cine are voie să urce, pentru că o sursă la care nu ajunge nimeni este o sursă pe care nu o întreține nimeni.",
      "he": "מעל המודולים, עם מרווח, אם המארז מאוורר; אחרת — בחוץ, בצד הצל. למטה בתיבה אטומה הוא מקבל את האוויר החם ביותר שעולה מהמודולים, וזה הכיוון הגרוע ביותר.",
-     "el": "Όσα χρειάζονται για να μείνει η πτώση κάτω από το 5% και το φορτίο κάτω από το 80%. Σε μεγάλη επιφάνεια, δύο ή τρία μικρά είναι συχνά καλύτερα από ένα μεγάλο."
+     "el": "Μπορεί, και οι ταράτσες είναι από τα θερμότερα μέρη όπου εγκαθίσταται ποτέ οδηγός: πλήρης ήλιος, καμία σκιά, και επιφάνεια που αποθηκεύει θερμότητα μέχρι το βράδυ. Αν δεν υπάρχει εναλλακτική, χρησιμοποιήστε θωρακισμένο κουτί με αέρα πίσω και πάνω του, κρατήστε χαμηλό το φορτίο, και υπολογίστε τη διαδρομή χαμηλής τάσης και την πτώση στο πραγματικό μήκος — θέση σε ταράτσα συνήθως προσθέτει δεκάδες μέτρα. Ελέγξτε επίσης ποιος επιτρέπεται να ανέβει εκεί, γιατί οδηγός που δεν τον φτάνει κανείς είναι οδηγός που δεν θα συντηρηθεί ποτέ."
     }
    },
    {
@@ -17766,7 +17766,7 @@
      "cs": "Můžu táhnout síť místo dlouhého nízkonapěťového kabelu?",
      "ro": "Pot duce rețeaua afară în loc de un cablu lung de joasă tensiune?",
      "he": "כמה ארוך יכול להיות הכבל מהספק למודול?",
-     "el": "Χρειάζεται ασφάλεια στο κύκλωμα;"
+     "el": "Μπορώ να τρέξω δίκτυο έξω αντί για μακρύ καλώδιο χαμηλής τάσης;"
     },
     "a": {
      "en": "Often yes, and it is usually the cheaper answer at distance, because the drop over a long run at mains voltage is negligible in comparison. What it buys in copper it pays in responsibility: the cable, its protection, its isolation and the enclosure all have to meet the local rules for mains outdoors, and the work is no longer something a sign fitter can sign off alone. Keep the driver near the sign, keep the mains run short enough to be inspected, and never mix the two voltages in one enclosure without a barrier and a label.",
@@ -17792,7 +17792,7 @@
      "cs": "Často ano, a na vzdálenost to bývá levnější odpověď, protože úbytek na dlouhém vedení při síťovém napětí je ve srovnání zanedbatelný. Co koupí na mědi, zaplatí odpovědností: kabel, jeho jištění, jeho odpojení i kryt musí splnit místní pravidla pro síť venku a práce už není něco, co montér reklam podepíše sám. Držte zdroj blízko reklamy, držte síťové vedení dost krátké na kontrolu a nikdy nemíchejte obě napětí v jednom krytu bez přepážky a štítku.",
      "ro": "Adesea da, și este de obicei răspunsul mai ieftin la distanță, pentru că la tensiunea de rețea căderea pe un traseu lung este neglijabilă prin comparație. Ce cumpără în cupru plătește în responsabilitate: cablul, protecția lui, izolarea și carcasa trebuie să respecte regulile locale pentru rețea în exterior, iar lucrarea nu mai este ceva ce un montator de reclame poate semna singur. Ține sursa lângă reclamă, ține traseul de rețea destul de scurt ca să fie inspectat și nu amesteca niciodată cele două tensiuni într-o carcasă fără o barieră și o etichetă.",
      "he": "עד לנפילה של חמישה אחוזים, לא עד מספר מטרים. ב־24V ו־3A זה בערך שמונה עד עשרה מטרים ב־0.75 מ״מ². חשבו עם הזרם האמיתי; ההמשך משתנה עם החתך.",
-     "el": "Ναι, σύμφωνα με τους τοπικούς κανονισμούς. Η ασφάλεια προστατεύει το καλώδιο, όχι το τροφοδοτικό· διαστασιολογείται με βάση τη διατομή και το ρεύμα."
+     "el": "Συχνά ναι, και είναι συνήθως η φθηνότερη απάντηση σε απόσταση, γιατί η πτώση σε μακριά διαδρομή σε τάση δικτύου είναι αμελητέα σε σύγκριση. Ό,τι κερδίζει σε χαλκό το πληρώνει σε ευθύνη: καλώδιο, προστασία, απομόνωση και κουτί πρέπει να πληρούν τους τοπικούς κανόνες για δίκτυο σε εξωτερικό χώρο, και η εργασία δεν είναι πια κάτι που υπογράφει μόνος του ένας τεχνικός πινακίδων. Κρατήστε τον οδηγό κοντά στην πινακίδα, κρατήστε τη διαδρομή δικτύου αρκετά κοντή ώστε να επιθεωρείται, και μην αναμειγνύετε ποτέ τις δύο τάσεις σε ένα κουτί χωρίς φράγμα και ετικέτα."
     }
    }
   ]
@@ -18404,7 +18404,7 @@
    "cs": "Reklamace je složka, ne stížnost",
    "ro": "O reclamație de garanție este un dosar, nu o plângere",
    "he": "תביעת אחריות היא תיק, לא תלונה",
-   "el": "Φύλλο αξίωσης εγγύησης: τα πεδία που κάνουν τη διαφορά"
+   "el": "Η απαίτηση εγγύησης είναι φάκελος, όχι παράπονο"
   },
   "standfirst": {
    "en": "The first forty-eight hours after a sign fails decide whether the claim can be assessed at all. Six fields, one label photo and two voltage readings settle most cases before anyone ships anything.",
@@ -18430,7 +18430,7 @@
    "cs": "Prvních osmačtyřicet hodin po poruše reklamy rozhoduje, zda se nárok dá vůbec posoudit. Šest polí, jedna fotografie etikety a dva odečty napětí vyřeší většinu případů, než se něco odešle.",
    "ro": "Primele patruzeci și opt de ore după ce o reclamă cedează decid dacă reclamația poate fi evaluată deloc. Șase câmpuri, o fotografie a etichetei și două citiri de tensiune lămuresc majoritatea cazurilor înainte ca cineva să expedieze ceva.",
    "he": "ארבעים ושמונה השעות הראשונות אחרי כשל של שלט מחליטות אם אפשר בכלל להעריך את התביעה. שישה שדות, צילום תווית אחד ושתי קריאות מתח פותרים את רוב המקרים לפני שמישהו שולח משהו.",
-   "el": "Μια αξίωση χωρίς στοιχεία είναι συζήτηση. Ένα φύλλο με οκτώ πεδία την κάνει τεχνικό θέμα, και τα τεχνικά θέματα λύνονται γρηγορότερα."
+   "el": "Οι πρώτες σαράντα οκτώ ώρες μετά την αστοχία πινακίδας κρίνουν αν η απαίτηση μπορεί να αξιολογηθεί καθόλου. Έξι πεδία, μία φωτογραφία ετικέτας και δύο μετρήσεις τάσης λύνουν τις περισσότερες υποθέσεις πριν σταλεί οτιδήποτε."
   },
   "sections": [
    {
@@ -18458,7 +18458,7 @@
      "cs": "Tři fakta zmizí v první hodině",
      "ro": "Trei fapte dispar în prima oră",
      "he": "שלוש עובדות נעלמות בשעה הראשונה",
-     "el": "Τα οκτώ πεδία"
+     "el": "Τρία γεγονότα εξαφανίζονται την πρώτη ώρα"
     },
     "p": {
      "en": "When a face goes dark, the instinct is to take the panel down and put a new module in. That single act usually destroys the claim: the failed part goes in the bin, the wiring is disturbed, and nobody writes down what the meter read. The three things that vanish first are the date the symptom started, the batch label on the failed module, and the measurements taken while the fault was still present. Photograph the label before touching anything, write the date and time, and measure the supply at the driver output and again at the far end of the run with the sign still lit. Ten minutes of work decides whether the next conversation is about a defect or about opinion.",
@@ -18484,7 +18484,7 @@
      "cs": "Když čelo ztmavne, instinkt je sundat panel a dát nový modul. Ten jediný úkon obvykle zničí reklamaci: vadný díl jde do koše, zapojení se rozhodí a nikdo nenapíše, co ukázal měřák. První tři věci, které zmizí, jsou datum, kdy příznak začal, etiketa dávky na vadném modulu a měření pořízená, dokud závada ještě byla. Vyfoťte etiketu, než se čehokoli dotknete, zapište datum a čas a změřte zdroj na výstupu a znovu na vzdáleném konci vedení, dokud reklama svítí. Deset minut práce rozhodne, zda další rozhovor bude o vadě, nebo o názoru.",
      "ro": "Când o față se stinge, instinctul este să dai panoul jos și să pui alt modul. Acel singur gest distruge de obicei reclamația: piesa defectă ajunge la gunoi, cablajul este deranjat și nimeni nu scrie ce a citit multimetrul. Cele trei lucruri care dispar primele sunt data la care a apărut simptomul, eticheta de lot de pe modulul defect și măsurătorile făcute cât timp defectul era încă prezent. Fotografiază eticheta înainte să atingi ceva, scrie data și ora și măsoară alimentarea la ieșirea sursei și din nou la capătul îndepărtat al traseului, cu reclama încă aprinsă. Zece minute de muncă decid dacă următoarea discuție este despre un defect sau despre o părere.",
      "he": "כשפנים כבה, האינסטינקט הוא להוריד את הפאנל ולהרכיב מודול חדש. הפעולה הבודדת הזאת בדרך כלל הורגת את התביעה: החלק הכושל הולך לפח, החיווט מופרע, ואיש לא כותב מה המד הראה. שלוש עובדות נעלמות יחד — מצב הכשל, הקריאה בזמן הכשל, וזהות האצווה. כבו, צלמו, מדדו, ורק אחר כך נגעו.",
-     "el": "Κωδικός προϊόντος και παρτίδα, ημερομηνία αγοράς, ημερομηνία εγκατάστασης, θέση και συνθήκες, μετρημένη τάση και ρεύμα, περιγραφή βλάβης, φωτογραφίες ετικέτας και σημείου βλάβης, και ποσότητα που επηρεάζεται. Οκτώ πεδία, μία σελίδα."
+     "el": "Όταν μια όψη σβήνει, το ένστικτο είναι να κατεβεί το πάνελ και να μπει νέο μοντούλ. Αυτή η μία πράξη συνήθως καταστρέφει την απαίτηση: το χαλασμένο εξάρτημα πάει στα σκουπίδια, η καλωδίωση αναστατώνεται, και κανείς δεν γράφει τι έδειξε το όργανο. Τα τρία που χάνονται πρώτα είναι η ημερομηνία έναρξης του συμπτώματος, η ετικέτα παρτίδας στο χαλασμένο μοντούλ, και οι μετρήσεις που πάρθηκαν όσο η βλάβη ήταν ακόμη παρούσα. Φωτογραφήστε την ετικέτα πριν αγγίξετε οτιδήποτε, γράψτε ημερομηνία και ώρα, και μετρήστε το τροφοδοτικό στην έξοδο του οδηγού και ξανά στην απέναντι άκρη της γραμμής με την πινακίδα ακόμη αναμμένη. Δέκα λεπτά δουλειάς κρίνουν αν η επόμενη συζήτηση αφορά ελάττωμα ή γνώμη."
     }
    },
    {
@@ -18512,7 +18512,7 @@
      "cs": "Šest polí, která udělají nárok posouditelným",
      "ro": "Șase câmpuri care fac o reclamație evaluabilă",
      "he": "שישה שדות שהופכים תביעה לברת הערכה",
-     "el": "Γιατί η μέτρηση είναι κρίσιμη"
+     "el": "Έξι πεδία που κάνουν μια απαίτηση αξιολογήσιμη"
     },
     "p": {
      "en": "One: the model code and the lot code, both read from the label, not from the invoice. Two: quantity affected against quantity installed, plus the installation date. Three: a photograph of the label, sharp, with the full code readable. Four: the symptom with an onset date and a pattern — every module on the run, one module, or a dark band at one end. Five: numbers, not adjectives — supply voltage at the driver output, supply voltage at the far end, current if you can clamp it, and the ambient or box temperature. Six: photographs at the same exposure, face on and face off, plus one close-up of the failed module. A claim with these six can be answered in one reply. A claim without them turns into a week of questions, and the reader starts to suspect the installation rather than the part.",
@@ -18538,7 +18538,7 @@
      "cs": "Jedna: kód modelu a kód šarže, oba přečtené z etikety, ne z faktury. Dvě: počet postižených kusů proti počtu namontovaných plus datum montáže. Tři: ostrá fotografie etikety s čitelným celým kódem. Čtyři: příznak s datem vzniku a vzorem — všechny moduly na vedení, jeden modul, nebo tmavý pruh na jednom konci. Pět: čísla, ne přídavná jména — napětí zdroje na výstupu, napětí na vzdáleném konci, proud, pokud ho umíte změřit kleštěmi, a teplota okolí nebo skříně. Šest: fotografie při stejné expozici, čelo rozsvícené a zhasnuté, plus jeden detail vadného modulu. Reklamace s těmito šesti se dá zodpovědět jednou odpovědí. Bez nich se promění v týden otázek a čtenář začne podezřívat montáž, ne díl.",
      "ro": "Unu: codul de model și codul de lot, citite amândouă de pe etichetă, nu din factură. Doi: cantitatea afectată față de cantitatea montată, plus data montajului. Trei: o fotografie a etichetei, clară, cu codul complet lizibil. Patru: simptomul, cu dată de apariție și un model — toate modulele de pe traseu, un modul sau o bandă întunecată la un capăt. Cinci: cifre, nu adjective — tensiunea la ieșirea sursei, tensiunea la capătul îndepărtat, curentul dacă poți pune o clemă și temperatura ambientului sau a casetei. Șase: fotografii la aceeași expunere, cu fața aprinsă și stinsă, plus un prim-plan al modulului defect. O reclamație cu aceste șase poate primi răspuns într-un singur mesaj. Fără ele devine o săptămână de întrebări, iar cel care citește începe să suspecteze montajul, nu piesa.",
      "he": "אחד: קוד הדגם וקוד האצווה, שניהם מהתווית ולא מהחשבונית. שתיים: הכמות הפגומה מול הכמות המותקנת, ותאריך ההתקנה. שלוש: צילום חד של התווית, עם הקוד המלא קריא. ארבע: שתי קריאות — מתח בהדקי הספק ומתח במודול האחרון — תחת עומס. חמש: תיאור של מה שקרה ומתי, כולל אם זה התחיל אחרי גשם, אחרי ניקוי או אחרי הפסקת חשמל. שש: צילום ההתקנה כפי שנבנתה. ששת השדות הם מה שמאפשר לספק לנתח במקום להחליף.",
-     "el": "Η τάση στο άκρο της γραμμής δείχνει αν το πρόβλημα είναι πτώση, υπέρταση ή φορτίο. Χωρίς μέτρηση, η συζήτηση γίνεται για την ποιότητα του προϊόντος γενικά· με μέτρηση, γίνεται για τη συγκεκριμένη αιτία. Και η αιτία καθορίζει αν η εγγύηση καλύπτει."
+     "el": "Ένα: ο κωδικός μοντέλου και ο κωδικός παρτίδας, και οι δύο διαβασμένοι από την ετικέτα, όχι από το τιμολόγιο. Δύο: ποσότητα που επηρεάστηκε ως προς ποσότητα που εγκαταστάθηκε, μαζί με την ημερομηνία εγκατάστασης. Τρία: φωτογραφία της ετικέτας, καθαρή, με πλήρη αναγνώσιμο κωδικό. Τέσσερα: το σύμπτωμα με ημερομηνία έναρξης και μοτίβο — κάθε μοντούλ της γραμμής, ένα μοντούλ, ή σκοτεινή ζώνη στη μία άκρη. Πέντε: νούμερα, όχι επίθετα — τάση τροφοδοσίας στην έξοδο του οδηγού, τάση τροφοδοσίας στην απέναντι άκρη, ρεύμα αν μπορείτε να το πιάσετε με αμπερόμετρο, και θερμοκρασία περιβάλλοντος ή κουτιού. Έξι: φωτογραφίες με την ίδια έκθεση, όψη αναμμένη και όψη σβηστή, μαζί με ένα κοντινό του χαλασμένου μοντούλ. Απαίτηση με αυτά τα έξι απαντιέται σε μία απάντηση. Απαίτηση χωρίς αυτά γίνεται εβδομάδα ερωτήσεων, και ο αναγνώστης αρχίζει να υποψιάζεται την εγκατάσταση αντί για το εξάρτημα."
     }
    },
    {
@@ -18566,7 +18566,7 @@
      "cs": "Náhrada, dobropis a přepracování jsou tři různé odpovědi",
      "ro": "Înlocuire, credit sau refacere sunt trei răspunsuri diferite",
      "he": "החלפה, זיכוי או תיקון הן שלוש תשובות שונות",
-     "el": "Οι φωτογραφίες που χρειάζονται"
+     "el": "Αντικατάσταση, πίστωση ή επανεργασία είναι τρεις διαφορετικές απαντήσεις"
     },
     "p": {
      "en": "A failed module inside its term is normally replaced piece for piece, and the freight question is settled by whoever is wrong. A credit suits a batch that is off in colour but still usable — the panel stays up and the discount is booked. Rework applies when the fault is in the installation: a driver sized without derating, a cable too thin for the run, a gland that lets water in. Sorting the claim into one of these three early stops the argument about money before it starts, because each has a different owner. Ask which one the customer actually wants before proposing: most sign shops would rather have four modules on Tuesday than a credit note next month.",
@@ -18592,7 +18592,7 @@
      "cs": "Vadný modul v záruce se obvykle mění kus za kus a otázku dopravy vyřeší ten, kdo byl vinen. Dobropis sedí na dávku, která je barevně mimo, ale ještě použitelná — panel zůstane a sleva se zaúčtuje. Přepracování platí, když je závada v montáži: zdroj dimenzovaný bez odlehčení, kabel tenký na tu délku, průchodka, která pustí vodu. Zařadit reklamaci do jedné z těch tří brzy ukončí hádku o peníze dřív, než začne, protože každá má jiného vlastníka. Zeptejte se, kterou z nich zákazník skutečně chce, než ji navrhnete: většina reklamních firem raději dostane čtyři moduly v úterý než dobropis příští měsíc.",
      "ro": "Un modul defect în termen se înlocuiește de obicei piesă cu piesă, iar problema transportului o lămurește cine a greșit. Un credit se potrivește unui lot cu culoarea deplasată, dar încă utilizabil — panoul rămâne sus și reducerea se înregistrează. Refacerea se aplică atunci când defectul este în montaj: o sursă dimensionată fără derating, un cablu prea subțire pentru traseu, o glandă care lasă apă. Să sortezi reclamația în unul dintre cele trei devreme oprește discuția despre bani înainte să înceapă, pentru că fiecare are alt proprietar. Întreabă ce vrea de fapt clientul înainte să propui: majoritatea atelierelor ar prefera patru module marți în locul unei note de credit luna viitoare.",
      "he": "מודול כושל בתוך התקופה מוחלף בדרך כלל חלק תמורת חלק, ושאלת ההובלה נסגרת לפי מי שטעה. זיכוי מתאים לאצווה שסטתה בצבע אבל עוד שמישה — הפאנל נשאר תלוי וההנחה מכסה את אי־הנוחות. תיקון מתאים כשהבעיה היא התקנה: גלנד, אטם, חיבור. שלושתם לגיטימיים, אבל הם לא אותו דבר בחוזה, ובחירה בהם אחרי הכשל היא משא ומתן ולא אחריות.",
-     "el": "Η ετικέτα με ευδιάκριτο κωδικό, το σημείο βλάβης, και η εγκατάσταση από απόσταση ώστε να φαίνεται η θέση και η είσοδος καλωδίου. Τρεις φωτογραφίες λένε περισσότερα από μία σελίδα περιγραφής."
+     "el": "Μοντούλ που αστόχησε μέσα στη διάρκεια συνήθως αντικαθίσταται τεμάχιο προς τεμάχιο, και το ζήτημα των μεταφορικών το λύνει όποιος έχει άδικο. Η πίστωση ταιριάζει σε παρτίδα που είναι εκτός χρώματος αλλά ακόμη χρησιμοποιήσιμη — το πάνελ μένει πάνω και η έκπτωση καταχωρείται. Η επανεργασία ισχύει όταν η βλάβη είναι στην εγκατάσταση: οδηγός διαστασιολογημένος χωρίς περιθώριο, καλώδιο πολύ λεπτό για τη διαδρομή, στυπιοθλίπτης που μπάζει νερό. Η ταξινόμηση της απαίτησης σε ένα από αυτά τα τρία νωρίς σταματά τη διαφωνία για τα χρήματα πριν αρχίσει, γιατί καθένα έχει διαφορετικό ιδιοκτήτη. Ρωτήστε τι θέλει πραγματικά ο πελάτης πριν προτείνετε: τα περισσότερα συνεργεία πινακίδων προτιμούν τέσσερα μοντούλ την Τρίτη παρά πιστωτικό τον επόμενο μήνα."
     }
    },
    {
@@ -18620,7 +18620,7 @@
      "cs": "Co reklamaci tiše zabije",
      "ro": "Ce ucide în tăcere o reclamație",
      "he": "מה הורג תביעה בשקט",
-     "el": "Τι απαντάτε στον πελάτη"
+     "el": "Τι σκοτώνει σιωπηρά μια απαίτηση"
     },
     "p": {
      "en": "No label, because the module was wiped with solvent and the print came off with the dust. Cut cables, because the panel had to come down fast. A driver swapped for whatever the van had, which changes the current and hides the original cause. Two batches mixed into one run, so the pattern can no longer be read. A claim filed in month thirteen with no maintenance record, on a sign that was never cleaned. None of these are dishonest; they are what a busy week looks like. The countermeasure is cheap: a label photo at installation, one line per sign in a maintenance sheet, and the rule that nothing is replaced before it is photographed.",
@@ -18646,7 +18646,7 @@
      "cs": "Žádná etiketa, protože modul byl otřený rozpouštědlem a potisk šel dolů se špínou. Přestřižené kabely, protože panel musel rychle dolů. Zdroj vyměněný za to, co bylo ve voze, což změní proud a schová původní příčinu. Dvě dávky smíchané na jedno vedení, takže vzor už nejde přečíst. Reklamace podaná ve třináctém měsíci bez servisního záznamu, na reklamě, která se nikdy nečistila. Nic z toho není nepoctivost; je to podoba rušného týdne. Protiopatření je levné: fotografie etikety při montáži, jeden řádek na reklamu v servisním listu a pravidlo, že se nic nemění, dokud to není vyfocené.",
      "ro": "Lipsa etichetei, pentru că modulul a fost șters cu solvent și tiparul a plecat cu praful. Cabluri tăiate, pentru că panoul a trebuit coborât repede. O sursă schimbată cu ce era în dubă, ce schimbă curentul și ascunde cauza originală. Două loturi amestecate într-un traseu, așa că modelul nu mai poate fi citit. O reclamație depusă în luna a treisprezecea fără nicio fișă de întreținere, pe o reclamă care nu a fost curățată niciodată. Niciuna nu este necinste; așa arată o săptămână aglomerată. Contramăsura este ieftină: o fotografie a etichetei la montaj, o linie pe reclamă în fișa de întreținere și regula că nimic nu se înlocuiește înainte de a fi fotografiat.",
      "he": "אין תווית, כי המודול נוקה בממס וההדפסה ירדה עם האבק. כבלים חתוכים, כי הפאנל היה צריך לרדת מהר. ספק שהוחלף במה שהיה ברכב, מה שמשנה את הזרם ומסתיר את הכשל המקורי. התקנה שמוטטה את השלט על המדרכה, כי „היה צריך לבדוק”. ארבע הפעולות האלה נראות הגיוניות בזמן אמת ומוחקות את הראיה — ולכן הן הדבר הראשון שכדאי לכתוב בהוראות התחזוקה שנמסרות ללקוח.",
-     "el": "Τρία πράγματα: τι θα ελεγχθεί, σε πόσο χρόνο, και τι θα γίνει αν επιβεβαιωθεί. Η σαφής διαδικασία μειώνει την πίεση περισσότερο από μια γρήγορη υπόσχεση. Και κρατήστε αντίγραφο της αξίωσης με το φύλλο παρτίδας."
+     "el": "Καμία ετικέτα, γιατί το μοντούλ σκουπίστηκε με διαλύτη και το τύπωμα έφυγε μαζί με τη σκόνη. Κομμένα καλώδια, γιατί το πάνελ έπρεπε να κατεβεί γρήγορα. Οδηγός αλλαγμένος με ό,τι είχε το βαν, που αλλάζει το ρεύμα και κρύβει την αρχική αιτία. Δύο παρτίδες αναμειγμένες σε μία γραμμή, ώστε το μοτίβο να μη διαβάζεται πια. Απαίτηση στον δέκατο τρίτο μήνα χωρίς αρχείο συντήρησης, σε πινακίδα που δεν καθαρίστηκε ποτέ. Κανένα από αυτά δεν είναι ανέντιμο· είναι το πώς δείχνει μια γεμάτη εβδομάδα. Το αντίμετρο είναι φθηνό: φωτογραφία ετικέτας στην εγκατάσταση, μία γραμμή ανά πινακίδα σε φύλλο συντήρησης, και ο κανόνας ότι τίποτα δεν αντικαθίσταται πριν φωτογραφηθεί."
     }
    }
   ],
@@ -18828,7 +18828,7 @@
      "cs": "Kolik času mám na podání reklamace?",
      "ro": "Cât timp am la dispoziție să depun o reclamație?",
      "he": "האם כדאי להחליף מודול לפני שמדווחים?",
-     "el": "Πόσο γρήγορα πρέπει να απαντήσω;"
+     "el": "Πόσο χρόνο έχω για να υποβάλω απαίτηση;"
     },
     "a": {
      "en": "The term runs from the invoice date, not from the day you noticed, so file as soon as the symptom appears — the delay is what makes a defect look like wear. Late claims are still read, but a missing record of when it started weakens them.",
@@ -18854,7 +18854,7 @@
      "cs": "Doba běží od data faktury, ne ode dne, kdy jste si všimli, takže ji podejte, jakmile se příznak objeví — právě zpoždění dělá z vady opotřebení. Pozdní reklamace se pořád čtou, ale chybějící záznam o tom, kdy to začalo, je oslabuje.",
      "ro": "Termenul curge de la data facturii, nu de la ziua în care ai observat, așa că depune cât apare simptomul — întârzierea este ce face un defect să pară uzură. Reclamațiile târzii sunt tot citite, dar lipsa unei înregistrări a momentului de start le slăbește.",
      "he": "לא, אלא אם מדובר בפנים קריטי שמחויב להישאר דולק. החלפה מהירה מצילה את השלט ומאבדת את הראיה. הפשרה המעשית: להחליף, אבל לשמור את החלק הכושל בשקית עם תאריך ומיקום, ולצלם לפני.",
-     "el": "Εντός δύο εργάσιμων ημερών με την πρώτη αξιολόγηση, ακόμα κι αν η απόφαση αργήσει. Η σιωπή διαβάζεται ως άρνηση."
+     "el": "Η διάρκεια τρέχει από την ημερομηνία τιμολογίου, όχι από τη μέρα που το προσέξατε, άρα υποβάλτε μόλις εμφανιστεί το σύμπτωμα — η καθυστέρηση είναι αυτό που κάνει ένα ελάττωμα να δείχνει φθορά. Οι εκπρόθεσμες απαιτήσεις διαβάζονται ακόμη, αλλά η έλλειψη αρχείου για το πότε άρχισε τις αποδυναμώνει."
     }
    },
    {
@@ -18882,7 +18882,7 @@
      "cs": "Musím vadný modul poslat zpět?",
      "ro": "Trebuie să trimit modulul defect înapoi?",
      "he": "מה אם אין קוד אצווה על המודול?",
-     "el": "Τι κάνω αν ο πελάτης δεν έχει μετρήσεις;"
+     "el": "Πρέπει να στείλω πίσω το χαλασμένο μοντούλ;"
     },
     "a": {
      "en": "Send it when the cause is disputed. Photos and two voltage readings settle most claims without freight; the part only has to travel when the question is why it failed rather than whether it did.",
@@ -18908,7 +18908,7 @@
      "cs": "Pošlete ho, když je příčina sporná. Fotografie a dva odečty napětí vyřeší většinu reklamací bez dopravy; díl musí cestovat jen tehdy, když je otázkou proč, ne zda.",
      "ro": "Trimite-l când cauza este contestată. Fotografiile și două citiri de tensiune lămuresc majoritatea reclamațiilor fără transport; piesa trebuie să călătorească doar când întrebarea este de ce a cedat, nu dacă a cedat.",
      "he": "בקשו מהספק את רשומת המשלוח לפי תאריך ההזמנה, וצרפו אותה. אם גם זה לא קיים, התביעה הופכת לתלונה כללית — ולכן קוד האצווה נדרש כבר בהזמנה, לא בתביעה.",
-     "el": "Ζητήστε τις με απλές οδηγίες ή στείλτε τεχνικό. Χωρίς μέτρηση, η αξίωση μπορεί να προχωρήσει μόνο με αντικατάσταση δείγματος για ανάλυση."
+     "el": "Στείλτε το όταν αμφισβητείται η αιτία. Φωτογραφίες και δύο μετρήσεις τάσης λύνουν τις περισσότερες απαιτήσεις χωρίς μεταφορικά· το εξάρτημα χρειάζεται να ταξιδέψει μόνο όταν το ερώτημα είναι γιατί αστόχησε και όχι αν αστόχησε."
     }
    },
    {
@@ -18936,7 +18936,7 @@
      "cs": "Vyměníte celou cívku za jeden vadný modul?",
      "ro": "Înlocuiți o rolă întreagă pentru un modul defect?",
      "he": "כמה זמן יש להגיש?",
-     "el": "Χρειάζεται να επιστρέψει το ελαττωματικό;"
+     "el": "Θα αντικαταστήσετε ολόκληρο καρούλι για ένα χαλασμένο μοντούλ;"
     },
     "a": {
      "en": "Replacement is per failed piece unless the pattern says otherwise. When failures cluster in one lot code or one production window, the answer changes and we look at the batch rather than the piece.",
@@ -18962,7 +18962,7 @@
      "cs": "Výměna je za vadný kus, pokud vzor neříká jiné. Když se poruchy shlukují v jednom kódu šarže nebo jednom výrobním okně, odpověď se mění a díváme se na dávku, ne na kus.",
      "ro": "Înlocuirea este pe piesă defectă, dacă modelul nu spune altceva. Când defectele se adună într-un cod de lot sau într-o fereastră de producție, răspunsul se schimbă și ne uităm la lot, nu la piesă.",
      "he": "בדרך כלל שבעה עד שלושים יום מהגילוי, לפי החוזה. אל תחכו לסוף העונה; תביעה שמגיעה עם צילומים טריים ועם הקריאות נראית אחרת מתביעה שמגיעה שלושה חודשים אחרי.",
-     "el": "Για ανάλυση, ναι, τουλάχιστον δείγμα. Για μικρή αξία, συχνά συμφέρει η πίστωση χωρίς επιστροφή. Γράψτε τον κανόνα στην παραγγελία πριν συμβεί."
+     "el": "Η αντικατάσταση είναι ανά χαλασμένο τεμάχιο εκτός αν το μοτίβο λέει άλλα. Όταν οι αστοχίες συγκεντρώνονται σε έναν κωδικό παρτίδας ή σε ένα παράθυρο παραγωγής, η απάντηση αλλάζει και κοιτάμε την παρτίδα αντί για το τεμάχιο."
     }
    }
   ]
