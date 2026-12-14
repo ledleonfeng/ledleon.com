@@ -16682,7 +16682,7 @@
    "cs": "Navrhujte na nejchladnější noc a nejteplejší odpoledne",
    "ro": "Proiectează pentru cea mai rece noapte și cea mai caldă după-amiază",
    "he": "תכננו ללילה הקר ביותר ולשעת הצהריים החמה ביותר",
-   "el": "Εποχιακή θερμική συμπεριφορά: το καλοκαίρι κρίνει τον σχεδιασμό"
+   "el": "Σχεδιάστε για την πιο κρύα νύχτα και το πιο ζεστό απόγευμα"
   },
   "standfirst": {
    "en": "Temperature moves two things in a sign: the resistance of the copper and the forward voltage of the modules. Both move by single-digit percentages, so neither explains a face that looks half as bright in January. What actually fails sits at the two ends — a driver that will not start at minus ten, and a sealed box that reaches sixty in the sun.",
@@ -16708,7 +16708,7 @@
    "cs": "Teplota ve reklamě hýbe dvěma věcmi: odporem mědi a propustným napětím modulů. Obě se hýbou o jednotky procent, takže ani jedno nevysvětlí čelo, které v lednu vypadá o polovinu slabší. Co skutečně selhává, sedí na obou koncích — zdroj, který při minus deseti nenaskočí, a utěsněná skříň, která na slunci dojde na šedesát.",
    "ro": "Temperatura mută două lucruri într-o reclamă: rezistența cuprului și tensiunea directă a modulelor. Ambele se mișcă în procente de o cifră, deci niciuna nu explică o față care pare pe jumătate mai stinsă în ianuarie. Ce cedează de fapt stă la cele două capete — o sursă care nu pornește la minus zece și o casetă etanșă care ajunge la șaizeci la soare.",
    "he": "הטמפרטורה מזיזה שני דברים בשלט: התנגדות הנחושת ומתח הפתיחה של המודולים. שניהם זזים באחוזים בודדים, ולכן אף אחד מהם לא מסביר פנים שנראה חצי בהיר בינואר. מה שנכשל באמת יושב בשני הקצוות — ספק שלא מניע במינוס עשר, ותיבה אטומה שמגיעה לשישים בשמש.",
-   "el": "Μια πινακίδα που δουλεύει τον χειμώνα μπορεί να αποτύχει τον Ιούλιο. Η θερμοκρασία μέσα στο κουτί δεν είναι η εξωτερική, και η διαφορά αυξάνεται με τον ήλιο."
+   "el": "Η θερμοκρασία κινεί δύο πράγματα σε μια πινακίδα: την αντίσταση του χαλκού και την τάση ορθής πόλωσης των μοντούλ. Και τα δύο κινούνται κατά μονοψήφια ποσοστά, άρα κανένα δεν εξηγεί όψη που δείχνει μισή φωτεινότητα τον Ιανουάριο. Αυτό που πραγματικά αστοχεί κάθεται στα δύο άκρα — οδηγός που δεν ξεκινά στους μείον δέκα, και σφραγισμένο κουτί που φτάνει εξήντα στον ήλιο."
   },
   "sections": [
    {
@@ -16736,7 +16736,7 @@
      "cs": "Dvě čísla se hýbou, obě málo",
      "ro": "Două cifre se mișcă, amândouă puțin",
      "he": "שני מספרים זזים, שניהם קצת",
-     "el": "Το φαινόμενο του θερμοκηπίου στο κουτί"
+     "el": "Δύο νούμερα κινούνται, και τα δύο λίγο"
     },
     "p": {
      "en": "Copper resistance rises about four tenths of a percent per degree, so a run calculated at twenty degrees sits roughly ten percent low at minus ten and fifteen percent high at sixty. Module forward voltage falls as the junction warms, which pulls the other way: a cold module draws a little less current, a hot one a little more. Both effects land in the single digits and they partly cancel, which is why a five percent drop designed at room temperature does not become a disaster in winter. Measure the face at both ends of the year once, and you will stop blaming the cable for what is really a dirty diffuser or a driver that has aged.",
@@ -16762,7 +16762,7 @@
      "cs": "Odpor mědi roste zhruba o čtyři desetiny procenta na stupeň, takže vedení počítané na dvacet stupňů sedí při minus deseti zhruba o deset procent nízko a při šedesáti o patnáct vysoko. Propustné napětí modulu s ohříváním přechodu klesá, což táhne opačně: studený modul bere o málo méně proudu, horký o málo víc. Oba jevy končí v jednotkách procent a částečně se vyruší, a proto z pětiprocentního úbytku navrženého při pokojové teplotě není v zimě katastrofa. Změřte čelo jednou na obou koncích roku a přestanete vinit kabel z toho, co je ve skutečnosti špinavý difuzor nebo zestárlý zdroj.",
      "ro": "Rezistența cuprului urcă cam patru zecimi de procent pe grad, așa că un traseu calculat la douăzeci de grade stă cam cu zece procente sub la minus zece și cu cincisprezece peste la șaizeci. Tensiunea directă a modulului scade pe măsură ce joncțiunea se încălzește, ce trage în sens invers: un modul rece trage ceva mai puțin curent, unul cald ceva mai mult. Ambele efecte cad în cifre simple și se anulează parțial, de aceea o cădere de cinci procente proiectată la temperatura camerei nu devine un dezastru iarna. Măsoară fața la ambele capete ale anului o dată și vei înceta să dai vina pe cablu pentru ce este de fapt un difuzor murdar sau o sursă îmbătrânită.",
      "he": "התנגדות הנחושת עולה כארבע עשיריות האחוז למעלה, ולכן קו שחושב בעשרים מעלות נמוך בכעשרה אחוז במינוס עשר וגבוה בחמישה עשר בשישים. מתח הפתיחה של המודול יורד ככל שהצומת מתחמם, כלומר אותה יחידה צורכת קצת פחות באוגוסט וקצת יותר בינואר. שני השינויים קטנים מכדי להסביר מדרגה גלויה; הם כן מסבירים למה קו שתוכנן על הגבול נראה עמום בקור.",
-     "el": "Το ακρυλικό περνά το φως αλλά κρατά τη θερμότητα, και το μέταλλο θερμαίνεται από τον ήλιο. Σε άμεση ηλιακή έκθεση, η θερμοκρασία μέσα στο κουτί μπορεί να είναι 15 έως 25 °C πάνω από τον αέρα. Αυτή είναι η θερμοκρασία που βλέπει το τροφοδοτικό, όχι η μετεωρολογική."
+     "el": "Η αντίσταση του χαλκού ανεβαίνει περίπου τέσσερα δέκατα του τοις εκατό ανά βαθμό, άρα διαδρομή υπολογισμένη στους είκοσι βαθμούς κάθεται περίπου δέκα τοις εκατό χαμηλά στους μείον δέκα και δεκαπέντε τοις εκατό ψηλά στους εξήντα. Η τάση ορθής πόλωσης του μοντούλ πέφτει καθώς ζεσταίνεται η επαφή, που τραβά προς την αντίθετη κατεύθυνση: κρύο μοντούλ τραβά λίγο λιγότερο ρεύμα, ζεστό λίγο περισσότερο. Και τα δύο φαινόμενα προσγειώνονται σε μονοψήφια και μερικώς αλληλοαναιρούνται, γι' αυτό μια πτώση πέντε τοις εκατό σχεδιασμένη σε θερμοκρασία δωματίου δεν γίνεται καταστροφή τον χειμώνα. Μετρήστε την όψη στα δύο άκρα του χρόνου μία φορά, και θα πάψετε να κατηγορείτε το καλώδιο για αυτό που είναι στην πραγματικότητα βρόμικος διαχύτης ή οδηγός που έχει γεράσει."
     }
    },
    {
@@ -16790,7 +16790,7 @@
      "cs": "Co skutečně selhává při minus deseti",
      "ro": "Ce cedează de fapt la minus zece",
      "he": "מה באמת נכשל במינוס עשר",
-     "el": "Τι κάνει η θερμότητα στα εξαρτήματα"
+     "el": "Τι αστοχεί πραγματικά στους μείον δέκα"
     },
     "p": {
      "en": "Cold start is the first one. Electrolytic capacitors lose capacitance and gain resistance as they cool, and a driver quoted for minus twenty may flicker or refuse at minus ten after two winters. Ask for the start-up temperature, not the storage range — they are different lines on the same datasheet. Second, condensation: a sealed box breathes through its vent, and the water that leaves at noon comes back at three in the morning as a film on the inside of the diffuser and on the driver board. Third, the materials: cable jackets stiffen, the gland insert pulls off axis when the cable is bent cold, and acrylic is more brittle, so the knock during installation is what cracks it, not the wind.",
@@ -16816,7 +16816,7 @@
      "cs": "První je studený start. Elektrolytické kondenzátory s chladem ztrácejí kapacitu a nabírají odpor a zdroj deklarovaný na minus dvacet může po dvou zimách při minus deseti blikat nebo odmítnout. Žádejte teplotu startu, ne rozsah skladování — jsou to různé řádky téhož datového listu. Druhá je kondenzace: utěsněná skříň dýchá ventilem a voda, která v poledne odejde, se ve tři ráno vrátí jako film na vnitřní straně difuzoru a na desce zdroje. Třetí jsou materiály: pláště kabelů tuhnou, vložka průchodky se při studeném ohnutí kabelu vychýlí z osy a akrylát je křehčí, takže ho praskne náraz při montáži, ne vítr.",
      "ro": "Pornirea la rece este prima. Condensatoarele electrolitice pierd capacitate și câștigă rezistență pe măsură ce se răcesc, iar o sursă cotată la minus douăzeci poate pâlpâi sau refuza la minus zece după două ierni. Cere temperatura de pornire, nu intervalul de depozitare — sunt linii diferite pe aceeași fișă. A doua, condensul: o casetă etanșă respiră prin ventilația ei, iar apa care pleacă la amiază se întoarce la trei dimineața ca peliculă pe interiorul difuzorului și pe placa sursei. A treia, materialele: mantiile cablurilor se înțepenesc, insertul glandei iese din axă când cablul este îndoit la rece, iar acrilatul este mai casant, așa că lovitura din timpul montajului îl crapă, nu vântul.",
      "he": "התנעת קור היא הראשונה. קבלים אלקטרוליטיים מאבדים קיבול וצוברים התנגדות כשהם מתקררים, וספק שמצוין למינוס עשרים יכול להבהיב או לסרב במינוס עשר אחרי שני חורפים. בקשו את טמפרטורת ההתנעה, לא את טמפרטורת העבודה, ובקשו אותה בכתב — אלה שני מספרים שונים בגיליון, ולעיתים קרובות רק אחד מהם מופיע בהצעה. בפועל, הוסף מרווח של חמש עד עשר מעלות על המינימום האמיתי באתר.",
-     "el": "Ο ηλεκτρολυτικός πυκνωτής χάνει ζωή με κάθε δέκα βαθμούς περίπου στο μισό. Ο φωσφόρος μετατοπίζει χρώμα. Η φλάντζα σκληραίνει. Το τροφοδοτικό μειώνει ισχύ ανάλογα με την καμπύλη του. Τέσσερα αποτελέσματα, μία αιτία."
+     "el": "Η κρύα εκκίνηση είναι η πρώτη. Οι ηλεκτρολυτικοί πυκνωτές χάνουν χωρητικότητα και κερδίζουν αντίσταση καθώς κρυώνουν, και οδηγός δηλωμένος για μείον είκοσι μπορεί να τρεμοπαίζει ή να αρνείται στους μείον δέκα μετά από δύο χειμώνες. Ζητήστε τη θερμοκρασία εκκίνησης, όχι το εύρος αποθήκευσης — είναι διαφορετικές γραμμές στο ίδιο φύλλο δεδομένων. Δεύτερο, η υγροποίηση: σφραγισμένο κουτί αναπνέει από την αναπνοή του, και το νερό που φεύγει το μεσημέρι γυρίζει στις τρεις τα ξημερώματα ως μεμβράνη στο εσωτερικό του διαχύτη και στην πλακέτα του οδηγού. Τρίτο, τα υλικά: τα μανδύα των καλωδίων σκληραίνουν, το ένθετο του στυπιοθλίπτη φεύγει από τον άξονα όταν το καλώδιο λυγίζει κρύο, και το ακρυλικό είναι πιο εύθραυστο, άρα το χτύπημα κατά την εγκατάσταση είναι αυτό που το ραγίζει, όχι ο άνεμος."
     }
    },
    {
@@ -16844,7 +16844,7 @@
      "cs": "Co skutečně selhává při plus padesáti",
      "ro": "Ce cedează de fapt la plus cincizeci",
      "he": "מה באמת נכשל בחמישים פלוס",
-     "el": "Ο σωστός υπολογισμός"
+     "el": "Τι αστοχεί πραγματικά στους συν πενήντα"
     },
     "p": {
      "en": "A sealed sign in the sun runs well above the air temperature: the modules add heat, the box holds it, and the back plate faces the wall. That is the temperature the driver actually sees, and it is the one on no drawing. A driver rated at forty ambient and installed where it reaches sixty is being asked for more than its label, and its electrolytics pay — roughly every ten degrees halves the life that the hours figure assumed. The modules pay too: hotter junctions mean lower efficacy and faster lumen depreciation, so the face that was correct at handover is dimmer in year three at exactly the hour the customer looks at it. The hottest afternoon is also when the far end of the run is weakest, because copper resistance is at its highest just as the driver is at its lowest.",
@@ -16870,7 +16870,7 @@
      "cs": "Utěsněná reklama na slunci běží výrazně nad teplotou vzduchu: moduly přidávají teplo, skříň ho drží a zadní stěna je obrácená ke zdi. To je teplota, kterou zdroj skutečně vidí, a je to ta, která není na žádném výkresu. Zdroj jmenovitý při okolí čtyřicet a instalovaný tam, kde dojde na šedesát, je žádán o víc než o svou etiketu, a platí to jeho elektrolyty — zhruba každých deset stupňů půlí životnost, kterou číslo hodin předpokládalo. Platí i moduly: teplejší přechody znamenají nižší účinnost a rychlejší pokles toku, takže čelo, které bylo v pořádku při předání, je ve třetím roce slabší přesně v hodinu, kdy se na ně zákazník dívá. A nejteplejší odpoledne je také chvíle, kdy je vzdálený konec nejslabší, protože odpor mědi je nejvyšší právě tehdy, když je zdroj nejníž.",
      "ro": "O reclamă etanșă la soare merge bine peste temperatura aerului: modulele adaugă căldură, caseta o ține, iar placa din spate stă cu fața la perete. Aceasta este temperatura pe care o vede de fapt sursa și este cea care nu apare pe niciun desen. O sursă cotată la patruzeci ambient și montată unde ajunge la șaizeci este cerută peste eticheta ei, iar electroliticele plătesc — cam fiecare zece grade înjumătățesc viața pe care o presupunea cifra de ore. Plătesc și modulele: joncțiuni mai fierbinți înseamnă eficacitate mai mică și depreciere mai rapidă a fluxului, așa că fața care era corectă la predare este mai stinsă în al treilea an, exact la ora la care se uită clientul. Cea mai caldă după-amiază este și momentul în care capătul îndepărtat al traseului este cel mai slab, pentru că rezistența cuprului este la maxim exact când sursa este la minim.",
      "he": "שלט אטום בשמש רץ הרבה מעל טמפרטורת האוויר: המודולים מוסיפים חום, התיבה מחזיקה אותו, ולוח הגב פונה לקיר. זו הטמפרטורה שהספק רואה בפועל, והיא זו שלא מופיעה באף שרטוט. ספק שמדורג לחמישים מעלות סביבה מאבד שליש ואף חצי מהיציאה בשישים — ולכן „300W” בתיבה הוא לעיתים 195W, כפי שמראה עקומת ההפחתה.",
-     "el": "Χρησιμοποιήστε τη θερμοκρασία μέσα στο κουτί το καλοκαίρι, όχι τη μέση ετήσια. Από εκεί, διαβάστε την καμπύλη του τροφοδοτικού, υπολογίστε το περιθώριο, και ελέγξτε τη θερμοκρασία ένωσης των μοντούλ. Αν δεν έχετε μέτρηση, υποθέστε 20 °C πάνω από τη μέγιστη εξωτερική."
+     "el": "Σφραγισμένη πινακίδα στον ήλιο τρέχει αρκετά πάνω από τη θερμοκρασία αέρα: τα μοντούλ προσθέτουν θερμότητα, το κουτί την κρατά, και η πίσω πλάκα βλέπει τον τοίχο. Αυτή είναι η θερμοκρασία που βλέπει πραγματικά ο οδηγός, και είναι αυτή που δεν υπάρχει σε κανένα σχέδιο. Οδηγός ονομαστικός για σαράντα περιβάλλοντος και τοποθετημένος εκεί που φτάνει εξήντα του ζητείται περισσότερο από την ετικέτα του, και οι ηλεκτρολυτικοί του πληρώνουν — περίπου κάθε δέκα βαθμοί μειώνουν στο μισό τη ζωή που υπέθετε το νούμερο ωρών. Πληρώνουν και τα μοντούλ: θερμότερες επαφές σημαίνουν χαμηλότερη απόδοση και ταχύτερη υποβάθμιση φωτεινής ροής, άρα η όψη που ήταν σωστή στην παράδοση είναι πιο θαμπή στο τρίτο έτος ακριβώς την ώρα που ο πελάτης κοιτά. Το πιο ζεστό απόγευμα είναι επίσης όταν η απέναντι άκρη της γραμμής είναι πιο αδύναμη, γιατί η αντίσταση του χαλκού είναι στο υψηλότερο σημείο της ακριβώς όταν ο οδηγός είναι στο χαμηλότερο."
     }
    },
    {
@@ -16898,7 +16898,7 @@
      "cs": "Kontrolujte oba konce, ne průměr",
      "ro": "Verifică cele două capete, nu media",
      "he": "בדקו את שני הקצוות, לא את הממוצע",
-     "el": "Οι λύσεις"
+     "el": "Ελέγξτε τα δύο άκρα, όχι τον μέσο όρο"
     },
     "p": {
      "en": "Run the numbers twice: once at the lowest start-up temperature you are willing to promise, once at the highest box temperature you can defend. On the cold side, ask for the start-up figure in writing and, for anything outdoors, insist on a vent so the water has an exit. On the hot side, take the driver derating at the real box temperature rather than the datasheet ambient, and keep the load in the lower half of what is left. For the cable, the slight extra resistance of a hot day is already covered by the ten percent margin you should be carrying; if it is not, the run was too tight at room temperature in the first place. Then measure the same face in February and in August, and write both numbers down — that pair of readings is what settles every argument about whether the sign got dimmer or the customer got used to it.",
@@ -16924,7 +16924,7 @@
      "cs": "Propočítejte to dvakrát: jednou při nejnižší startovní teplotě, kterou jste ochotni slíbit, jednou při nejvyšší teplotě skříně, kterou umíte obhájit. Na studené straně žádejte údaj o startu písemně a u všeho venkovního trvejte na ventilu, aby voda měla kam odejít. Na teplé straně vezměte odlehčení zdroje při skutečné teplotě skříně, ne při okolí z datového listu, a držte zátěž v dolní polovině toho, co zbylo. Pro kabel je mírně vyšší odpor horkého dne už pokrytý desetiprocentní rezervou, kterou byste měli vozit; pokud není, bylo vedení při pokojové teplotě těsné už na začátku. Pak změřte stejné čelo v únoru a v srpnu a obě čísla zapište — ta dvojice odečtů rozhodne každý spor o tom, zda reklama ztmavla, nebo si zákazník zvykl.",
      "ro": "Rulează cifrele de două ori: o dată la cea mai joasă temperatură de pornire pe care ești dispus să o promiți, o dată la cea mai înaltă temperatură de casetă pe care o poți susține. Pe partea rece, cere cifra de pornire în scris și, pentru orice e afară, insistă pe o ventilație ca apa să aibă ieșire. Pe partea caldă, ia deratingul sursei la temperatura reală a casetei, nu la ambientul din fișă, și ține sarcina în jumătatea de jos a ce rămâne. Pentru cablu, rezistența ceva mai mare a unei zile calde este deja acoperită de marja de zece procente pe care ar trebui să o cari; dacă nu este, traseul a fost prea strâns de la temperatura camerei. Măsoară apoi aceeași față în februarie și în august și scrie ambele cifre — perechea aceea de citiri lămurește orice ceartă despre dacă reclama s-a stins sau clientul s-a obișnuit.",
      "he": "הריצו את החישוב פעמיים: פעם בטמפרטורת ההתנעה הנמוכה שאתם מוכנים להבטיח, ופעם בטמפרטורת התיבה הגבוהה שאתם יכולים להגן עליה. בצד הקר בקשו את נתון ההתנעה בכתב, ובכל מה שבחוץ — גם את ההתנעה בפועל, לא רק את הדירוג. בצד החם חשבו את ההפחתה לפי טמפרטורת התיבה ולא לפי מזג האוויר, והחזיקו את העומס מתחת ל־70% מהיציאה המופחתת.",
-     "el": "Μεγαλύτερο τροφοδοτικό με περιθώριο, καλύτερη επαφή με το μέταλλο, χρώμα ανοιχτό στο εξωτερικό, σκίαση, και αεραγωγοί με μεμβράνη. Η πιο φθηνή είναι το περιθώριο· η πιο αποτελεσματική, η σκίαση."
+     "el": "Τρέξτε τα νούμερα δύο φορές: μία στη χαμηλότερη θερμοκρασία εκκίνησης που είστε διατεθειμένοι να υποσχεθείτε, μία στην υψηλότερη θερμοκρασία κουτιού που μπορείτε να υπερασπιστείτε. Στην κρύα πλευρά, ζητήστε το νούμερο εκκίνησης γραπτώς και, για οτιδήποτε εξωτερικό, επιμείνετε σε αναπνοή ώστε το νερό να έχει έξοδο. Στη ζεστή πλευρά, πάρτε την υποβάθμιση του οδηγού στην πραγματική θερμοκρασία κουτιού αντί για το περιβάλλον του φύλλου δεδομένων, και κρατήστε το φορτίο στο χαμηλότερο μισό όσου απομένει. Για το καλώδιο, η ελαφριά επιπλέον αντίσταση μιας ζεστής μέρας καλύπτεται ήδη από το περιθώριο δέκα τοις εκατό που πρέπει να κουβαλάτε· αν δεν καλύπτεται, η διαδρομή ήταν πολύ στενή σε θερμοκρασία δωματίου από την αρχή. Μετά μετρήστε την ίδια όψη τον Φεβρουάριο και τον Αύγουστο, και γράψτε και τα δύο νούμερα — αυτό το ζεύγος ενδείξεων λύνει κάθε διαφωνία για το αν η πινακίδα έχασε φως ή ο πελάτης συνήθισε."
     }
    }
   ],
@@ -17084,7 +17084,7 @@
      "cs": "Vzdálený konec je v zimě tmavší — je to úbytek?",
      "ro": "Capătul îndepărtat este mai întunecat iarna — este căderea de tensiune?",
      "he": "האם 24V עוזר לקור?",
-     "el": "Το λευκό κουτί είναι καλύτερο;"
+     "el": "Η απέναντι άκρη είναι πιο σκοτεινή τον χειμώνα — είναι η πτώση τάσης;"
     },
     "a": {
      "en": "Usually not. Cold lowers copper resistance, so the drop gets slightly better, not worse. What does get worse in winter is everything else: a dirty diffuser looks darker against a low grey sky, the driver may be starting weakly, and the eye adapts differently at dusk. Measure the far end and the near end on the same afternoon with a meter before changing anything — if both ends fell by the same proportion, the cause is upstream, not in the cable.",
@@ -17110,7 +17110,7 @@
      "cs": "Obvykle ne. Chlad snižuje odpor mědi, takže úbytek se mírně zlepší, ne zhorší. Co se v zimě zhoršuje, je všechno ostatní: špinavý difuzor vypadá tmavě proti šedé obloze, zdroj může startovat slabě a oko se za soumraku adaptuje jinak. Změřte vzdálený i blízký konec stejné odpoledne měřákem, než něco změníte — klesly-li oba konce o stejný podíl, příčina je proti proudu, ne v kabelu.",
      "ro": "De obicei nu. Frigul scade rezistența cuprului, deci căderea se îmbunătățește ușor, nu se înrăutățește. Ce se înrăutățește iarna este restul: un difuzor murdar arată mai închis pe un cer cenușiu, sursa poate porni slab, iar ochiul se adaptează altfel la amurg. Măsoară capătul îndepărtat și cel apropiat în aceeași după-amiază, cu multimetrul, înainte să schimbi ceva — dacă ambele au scăzut în aceeași proporție, cauza este în amonte, nu în cablu.",
      "he": "הוא עוזר לנפילה: חצי זרם לאותם וואטים, ולכן ירידת המתח בקור קטנה יותר. הוא לא עוזר להתנעת הספק, שזו הבעיה האמיתית במינוס עשר. שני התיקונים שונים.",
-     "el": "Ναι, απορροφά λιγότερη ηλιακή ακτινοβολία από το μαύρο. Η διαφορά μπορεί να είναι δέκα βαθμοί σε άμεση έκθεση, που μεταφράζεται σε ζωή."
+     "el": "Συνήθως όχι. Το κρύο χαμηλώνει την αντίσταση του χαλκού, άρα η πτώση γίνεται ελαφρώς καλύτερη, όχι χειρότερη. Αυτό που χειροτερεύει τον χειμώνα είναι όλα τα υπόλοιπα: βρόμικος διαχύτης δείχνει σκοτεινότερος απέναντι σε χαμηλό γκρι ουρανό, ο οδηγός μπορεί να ξεκινά αδύναμα, και το μάτι προσαρμόζεται διαφορετικά στο σούρουπο. Μετρήστε την απέναντι και την κοντινή άκρη το ίδιο απόγευμα με όργανο πριν αλλάξετε οτιδήποτε — αν και οι δύο έπεσαν κατά την ίδια αναλογία, η αιτία είναι ανάντη, όχι στο καλώδιο."
     }
    },
    {
@@ -17138,7 +17138,7 @@
      "cs": "Zdroj uvádí minus dvacet — stačí to?",
      "ro": "Sursa spune minus douăzeci — este destul?",
      "he": "האם שלט צריך חימום?",
-     "el": "Χρειάζομαι ανεμιστήρα;"
+     "el": "Ο οδηγός λέει μείον είκοσι — αρκεί;"
     },
     "a": {
      "en": "Only if that is the start-up figure and the driver is new. The number on most labels is the storage or operating range, not the temperature at which it will reliably strike after two winters, and electrolytics age. For anything that has to work in an unheated space, ask for start-up in writing, keep the load modest, and mount the driver where it is least cold — away from the face, off the metal that touches the outside.",
@@ -17164,7 +17164,7 @@
      "cs": "Jen je-li to údaj o startu a zdroj je nový. Číslo na většině etiket je rozsah skladování nebo provozu, ne teplota, při které po dvou zimách spolehlivě naskočí, a elektrolyty stárnou. U všeho, co musí fungovat v nevytápěném prostoru, žádejte start písemně, držte zátěž mírně a montujte zdroj tam, kde je nejméně zima — dál od čela, pryč od kovu, který se dotýká venku.",
      "ro": "Doar dacă aceea este cifra de pornire și sursa este nouă. Cifra de pe majoritatea eticetelor este intervalul de depozitare sau de lucru, nu temperatura la care va porni sigur după două ierni, iar electroliticele îmbătrânesc. Pentru orice trebuie să meargă într-un spațiu neîncălzit, cere pornirea în scris, ține sarcina modestă și montează sursa unde este cel mai puțin frig — departe de față, nu pe metalul care atinge exteriorul.",
      "he": "רק במקומות שבהם הספק לא מניע או שהאקריליק נסדק בקור. חימום מוסיף צרכן חשמל ונקודת כשל; ספק עם טמפרטורת התנעה מתאימה עולה פחות לאורך חמש שנים.",
-     "el": "Σε μεγάλη πινακίδα με πυκνό φορτίο, μπορεί. Αλλά ο ανεμιστήρας είναι κινούμενο μέρος και τραβά σκόνη. Προτιμήστε μεγαλύτερο τροφοδοτικό και καλύτερη επαφή πρώτα."
+     "el": "Μόνο αν αυτό είναι το νούμερο εκκίνησης και ο οδηγός είναι καινούργιος. Το νούμερο στις περισσότερες ετικέτες είναι το εύρος αποθήκευσης ή λειτουργίας, όχι η θερμοκρασία στην οποία θα ξεκινήσει αξιόπιστα μετά από δύο χειμώνες, και οι ηλεκτρολυτικοί γερνούν. Για οτιδήποτε πρέπει να δουλέψει σε μη θερμαινόμενο χώρο, ζητήστε εκκίνηση γραπτώς, κρατήστε το φορτίο μέτριο, και τοποθετήστε τον οδηγό εκεί που κάνει λιγότερο κρύο — μακριά από την όψη, έξω από το μέταλλο που αγγίζει το εξωτερικό."
     }
    },
    {
@@ -17192,7 +17192,7 @@
      "cs": "Proč je reklama nejtmavší v nejteplejší odpoledne?",
      "ro": "De ce este reclama cea mai stinsă în cea mai caldă după-amiază?",
      "he": "למה הפנים נראה בהיר יותר בקיץ?",
-     "el": "Πώς μετράτε τη θερμοκρασία μέσα;"
+     "el": "Γιατί η πινακίδα είναι πιο θαμπή το πιο ζεστό απόγευμα;"
     },
     "a": {
      "en": "Because three things peak together: the modules are hottest and so least efficient, the copper is at its highest resistance so the far end sags most, and the driver is closest to its thermal limit, which is where some types start folding back. If the sag is visible, the fix is usually electrical rather than optical — a shorter low-voltage run, a larger conductor, or a supply placed nearer the load.",
@@ -17218,7 +17218,7 @@
      "cs": "Protože tři věci vrcholí spolu: moduly jsou nejteplejší, a tedy nejméně účinné, měď má nejvyšší odpor, takže vzdálený konec klesá nejvíc, a zdroj je nejblíž svému tepelnému limitu, kde některé typy začínají stahovat výkon. Je-li pokles vidět, bývá oprava elektrická, ne optická — kratší nízkonapěťové vedení, větší vodič, nebo zdroj blíž zátěži.",
      "ro": "Pentru că trei lucruri ating vârful împreună: modulele sunt cele mai fierbinți și deci cele mai puțin eficiente, cuprul are rezistența maximă, deci capătul îndepărtat cade cel mai mult, iar sursa este cel mai aproape de limita termică, unde unele tipuri încep să reducă. Dacă scăderea se vede, reparația este de obicei electrică, nu optică — un traseu de joasă tensiune mai scurt, un conductor mai mare sau o sursă așezată mai aproape de sarcină.",
      "he": "כי הטמפרטורה משנה את היעילות, אבל בעיקר כי העין מסתגלת לאור הסביבה. ההבדל החשמלי הוא אחוזים בודדים; ההבדל הנתפס הוא גדול יותר, ואין לתקן אותו במודול חזק יותר.",
-     "el": "Με αισθητήρα σε επαφή με το τροφοδοτικό και με το μοντούλ, καταγεγραμμένο για μία ημέρα. Η μέγιστη τιμή είναι αυτή που μετρά, όχι η μέση."
+     "el": "Γιατί τρία πράγματα κορυφώνονται μαζί: τα μοντούλ είναι θερμότερα και άρα λιγότερο αποδοτικά, ο χαλκός είναι στην υψηλότερη αντίστασή του άρα η απέναντι άκρη υποφέρει περισσότερο, και ο οδηγός είναι πιο κοντά στο θερμικό του όριο, όπου μερικοί τύποι αρχίζουν να υποχωρούν. Αν η πτώση είναι ορατή, η διόρθωση είναι συνήθως ηλεκτρική και όχι οπτική — συντομότερη διαδρομή χαμηλής τάσης, μεγαλύτερος αγωγός, ή τροφοδοτικό πιο κοντά στο φορτίο."
     }
    }
   ]
