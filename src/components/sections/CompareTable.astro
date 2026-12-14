@@ -1,0 +1,570 @@
+---
+/**
+ * Dense spec table for a series whose range runs past a handful of models.
+ *
+ * Why it exists: `/products/led-modules/` carries 17 models. As cards that is five
+ * screens of scrolling before a buyer can answer "which one is 1.4 W and IP68?" — the
+ * question every LED module enquiry starts with. One table answers it in a glance.
+ * Rendered only from six models up (see SeriesPage); below that the cards already do
+ * the job and a second listing would just repeat them.
+ *
+ * Every figure is a datasheet value carried in the product frontmatter. A missing
+ * value prints an em dash — never a computed or rounded number, and never a price.
+ *
+ * Sorting is ~30 lines of vanilla JS at the end of the component: the table works
+ * without it (it is data, not a widget), and rows are only reordered on click.
+ */
+import { sk } from '../../i18n/sku';
+import { ct, ctt } from '../../i18n/compare';
+import type { Lang } from '../../i18n/routes';
+
+interface Row {
+  model: string;
+  href: string;
+  /** Numeric values for sorting; the visible text is built below. */
+  power: number | null;
+  fluxLow: number | null;
+  fluxHigh: number | null;
+  efficacy: number | null;
+  beam: string | null;
+  beamSort: number | null;
+  ip: string[];
+  size: string | null;
+}
+
+interface Props {
+  lang: Lang;
+  rows: Row[];
+}
+
+const { lang, rows } = Astro.props;
+
+const num = (v: number | null | undefined, digits = 1): string | null =>
+  v === null || v === undefined ? null : String(Number(v.toFixed(digits)));
+
+const fluxText = (r: Row): string | null => {
+  if (r.fluxLow === null || r.fluxHigh === null) return null;
+  return r.fluxLow === r.fluxHigh
+    ? (num(r.fluxLow) as string)
+    : `${num(r.fluxLow)}–${num(r.fluxHigh)}`;
+};
+
+const u = {
+  w: sk(lang, 'sku.unit.w'),
+  lm: sk(lang, 'sku.unit.lm'),
+  lpW: sk(lang, 'sku.unit.lmw'),
+};
+---
+
+<div class="cmp-frame">
+  <div class="cmp-scroll" role="region" aria-label={ct(lang, 'cmp.a11y')} tabindex="0">
+  <table class="cmp-table" data-cmp>
+    <thead>
+      <tr>
+        <th scope="col" class="cmp-c-model">{sk(lang, 'sku.lbl.model')}</th>
+        <th scope="col" aria-sort="descending">
+          <button type="button" data-sort="num" data-col="0" class="is-desc">
+            <span>{sk(lang, 'sku.lbl.power')}</span><i aria-hidden="true"></i>
+            <span class="cmp-sr">{ctt(lang, 'cmp.sortBy', { col: sk(lang, 'sku.lbl.power') })}</span>
+          </button>
+        </th>
+        <th scope="col" aria-sort="none">
+          <button type="button" data-sort="num" data-col="1">
+            <span>{sk(lang, 'sku.lbl.flux')}</span><i aria-hidden="true"></i>
+            <span class="cmp-sr">{ctt(lang, 'cmp.sortBy', { col: sk(lang, 'sku.lbl.flux') })}</span>
+          </button>
+        </th>
+        <th scope="col" aria-sort="none">
+          <button type="button" data-sort="num" data-col="2">
+            <span>{sk(lang, 'sku.lbl.efficacy')}</span><i aria-hidden="true"></i>
+            <span class="cmp-sr">{ctt(lang, 'cmp.sortBy', { col: sk(lang, 'sku.lbl.efficacy') })}</span>
+          </button>
+        </th>
+        <th scope="col" aria-sort="none">
+          <button type="button" data-sort="num" data-col="3">
+            <span>{sk(lang, 'sku.lbl.beam')}</span><i aria-hidden="true"></i>
+            <span class="cmp-sr">{ctt(lang, 'cmp.sortBy', { col: sk(lang, 'sku.lbl.beam') })}</span>
+          </button>
+        </th>
+        <th scope="col" aria-sort="none">
+          <button type="button" data-sort="text" data-col="4">
+            <span>{sk(lang, 'sku.lbl.ip')}</span><i aria-hidden="true"></i>
+            <span class="cmp-sr">{ctt(lang, 'cmp.sortBy', { col: sk(lang, 'sku.lbl.ip') })}</span>
+          </button>
+        </th>
+        <th scope="col">
+          <span>{sk(lang, 'sku.lbl.size')}</span>
+        </th>
+      </tr>
+    </thead>
+    <tbody>
+      {
+        rows.map((r) => (
+          <tr>
+            <th scope="row" class="cmp-c-model">
+              <a href={r.href} aria-label={ctt(lang, 'cmp.open', { model: r.model })}>
+                {r.model}
+              </a>
+            </th>
+            <td data-v={r.power ?? ''}>
+              {num(r.power) ? (
+                <>
+                  {num(r.power)}
+                  <span class="cmp-u">{u.w}</span>
+                </>
+              ) : (
+                <span class="cmp-dash" aria-hidden="true">—</span>
+              )}
+            </td>
+            <td data-v={r.fluxHigh ?? ''}>
+              {fluxText(r) ? (
+                <>
+                  {fluxText(r)}
+                  <span class="cmp-u">{u.lm}</span>
+                </>
+              ) : (
+                <span class="cmp-dash" aria-hidden="true">—</span>
+              )}
+            </td>
+            <td data-v={r.efficacy ?? ''}>
+              {num(r.efficacy) ? (
+                <>
+                  {num(r.efficacy)}
+                  <span class="cmp-u">{u.lpW}</span>
+                </>
+              ) : (
+                <span class="cmp-dash" aria-hidden="true">—</span>
+              )}
+            </td>
+            <td data-v={r.beamSort ?? ''}>{r.beam ?? <span class="cmp-dash" aria-hidden="true">—</span>}</td>
+            <td data-v={r.ip.length ? r.ip.join(' / ') : ''}>
+              {r.ip.length ? r.ip.join(' / ') : <span class="cmp-dash" aria-hidden="true">—</span>}
+            </td>
+            <td>{r.size ?? <span class="cmp-dash" aria-hidden="true">—</span>}</td>
+          </tr>
+        ))
+      }
+    </tbody>
+  </table>
+  </div>
+</div>
+
+<div class="cmp-hint" aria-hidden="true">
+  <span>{ct(lang, 'cmp.swipe')}</span>
+</div>
+
+<script>
+  const tables = document.querySelectorAll<HTMLTableElement>('table[data-cmp]');
+  for (const table of tables) {
+    const body = table.tBodies[0];
+    if (!body) continue;
+
+    const rowValue = (tr: HTMLTableRowElement, col: number, mode: string): number | string => {
+      const cell = tr.cells[col + 1];
+      const raw = cell?.getAttribute('data-v') ?? '';
+      if (mode === 'num') {
+        const n = Number.parseFloat(raw);
+        return Number.isFinite(n) ? n : Number.NEGATIVE_INFINITY;
+      }
+      return raw;
+    };
+
+    /* Rows are built power-descending, and the header says so; the first click on that
+       column must therefore flip to ascending instead of silently re-sorting nothing. */
+    let activeCol = 0;
+    let dir: 1 | -1 = -1;
+
+    table.querySelectorAll<HTMLButtonElement>('button[data-sort]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const col = Number(btn.dataset.col);
+        const mode = btn.dataset.sort === 'text' ? 'text' : 'num';
+        // Same column: flip. New column: numbers read best largest-first, text A–Z.
+        if (col === activeCol) dir = dir === 1 ? -1 : 1;
+        else {
+          activeCol = col;
+          dir = mode === 'num' ? -1 : 1;
+        }
+
+        const rows = Array.from(body.rows);
+        rows.sort((a, b) => {
+          const va = rowValue(a, col, mode);
+          const vb = rowValue(b, col, mode);
+          if (typeof va === 'number' && typeof vb === 'number') return (va - vb) * dir;
+          const cmp = String(va).localeCompare(String(vb), document.documentElement.lang || undefined, {
+            numeric: true,
+          });
+          return cmp * dir;
+        });
+        const frag = document.createDocumentFragment();
+        for (const r of rows) frag.appendChild(r);
+        body.appendChild(frag);
+
+        for (const th of table.querySelectorAll('th[aria-sort]')) {
+          const own = th.querySelector('button[data-sort]');
+          const isActive = own === btn;
+          th.setAttribute('aria-sort', isActive ? (dir === 1 ? 'ascending' : 'descending') : 'none');
+          own?.classList.toggle('is-asc', isActive && dir === 1);
+          own?.classList.toggle('is-desc', isActive && dir === -1);
+        }
+      });
+    });
+  }
+
+  /* The edge fade that says "there are more columns" only tells the truth while there
+     are. RTL scrolls the other way, so the check uses |scrollLeft| rather than its sign. */
+  for (const box of document.querySelectorAll<HTMLElement>('.cmp-scroll')) {
+    const frame = box.parentElement;
+    if (!frame?.classList.contains('cmp-frame')) continue;
+    const sync = () => {
+      // 12px of slack: Chrome clamps RTL scrollLeft a few pixels short of the true end.
+      const rest = Math.abs(box.scrollWidth - box.clientWidth - Math.abs(box.scrollLeft));
+      frame.dataset.fade = rest > 12 ? 'on' : 'off';
+    };
+    box.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync, { passive: true });
+    sync();
+  }
+</script>
+
+<style>
+  .cmp-frame {
+    position: relative;
+  }
+
+  /* "More columns this way": a 28px soft edge on the inline-end side, switched off by
+     the scroll handler once the table is scrolled to that end. */
+  .cmp-frame::after {
+    content: '';
+    position: absolute;
+    inset-block: 1px;
+    inset-inline-end: 1px;
+    width: 30px;
+    border-start-end-radius: var(--radius);
+    border-end-end-radius: var(--radius);
+    background: linear-gradient(to left, rgba(7, 15, 24, 0.94), rgba(7, 15, 24, 0));
+    opacity: 0;
+    transition: opacity 0.18s ease;
+    pointer-events: none;
+  }
+
+  .cmp-frame[data-fade='on']::after {
+    opacity: 1;
+  }
+
+  [dir='rtl'] .cmp-frame::after {
+    background: linear-gradient(to right, rgba(7, 15, 24, 0.94), rgba(7, 15, 24, 0));
+  }
+
+  .cmp-scroll {
+    overflow-x: auto;
+    overflow-y: hidden;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: rgba(255, 255, 255, 0.014);
+    /* Momentum scrolling and a stable scrollbar gutter on iOS. */
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+    scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
+    /* Without paint containment Chrome hands the wide table's scrollable overflow up to
+       the page, so <body> becomes 759px wide on a 390px phone: the page swipes sideways
+       into empty space and the fixed back-to-top button is pushed off-screen. overflow-x
+       alone does not stop it (measured on the built page at 390 and 320); paint
+       containment does, and it clips exactly where the border already is. */
+    contain: paint;
+  }
+
+  .cmp-scroll:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+
+  .cmp-table {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    font-size: 13.5px;
+  }
+
+  .cmp-table thead th {
+    text-align: start;
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 0;
+    border-bottom: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.03);
+    vertical-align: middle;
+    /* Headings may wrap to two lines, cells below never do. A single-line heading row
+       forced the whole table past 1200px on a 1024px laptop in fr/de/pl. */
+    hyphens: auto;
+  }
+
+  .cmp-table thead th > span {
+    display: block;
+    padding: 16px 18px;
+    /* Break inside a word only when there is no other option: `anywhere` shattered
+       "POWER PER MODULE" into one letter per line and made the header 319px tall. */
+    overflow-wrap: break-word;
+  }
+
+  .cmp-table thead th button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    min-width: 0;
+    min-height: 44px;
+    margin: 0;
+    padding: 12px 18px;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    text-transform: inherit;
+    cursor: pointer;
+    transition: color 0.16s ease;
+  }
+
+  .cmp-table thead th button > span:not(.cmp-sr) {
+    min-width: 0;
+    overflow-wrap: break-word;
+  }
+
+  .cmp-table thead th button:hover {
+    color: var(--gold);
+  }
+
+  .cmp-table thead th button:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: -2px;
+  }
+
+  /* Arrow slot keeps the label from shifting as the direction changes. */
+  .cmp-table thead th button i {
+    width: 9px;
+    height: 9px;
+    flex: 0 0 auto;
+    opacity: 0;
+    border-inline-start: 4px solid transparent;
+    border-inline-end: 4px solid transparent;
+    border-block-start: 5px solid var(--gold);
+    transition: transform 0.16s ease, opacity 0.16s ease;
+  }
+
+  .cmp-table thead th button.is-asc i,
+  .cmp-table thead th button.is-desc i {
+    opacity: 1;
+  }
+
+  .cmp-table thead th button.is-asc i {
+    transform: rotate(180deg);
+  }
+
+  .cmp-table tbody td {
+    min-width: 92px;
+  }
+
+  .cmp-table tbody td:last-child {
+    min-width: 132px;
+  }
+
+  .cmp-table tbody th,
+  .cmp-table tbody td {
+    padding: 13px 18px;
+    border-bottom: 1px solid var(--line);
+    text-align: start;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
+  .cmp-table tbody tr:last-child th,
+  .cmp-table tbody tr:last-child td {
+    border-bottom: 0;
+  }
+
+  .cmp-table tbody tr:hover th,
+  .cmp-table tbody tr:hover td {
+    background: rgba(255, 183, 3, 0.05);
+  }
+
+  /* Model code column: the one thing that must never scroll out of view. */
+  .cmp-c-model {
+    min-width: 150px;
+    position: sticky;
+    inset-inline-start: 0;
+    z-index: 1;
+  }
+
+  .cmp-table thead .cmp-c-model {
+    z-index: 2;
+  }
+
+  .cmp-table tbody .cmp-c-model {
+    background: #0b141f;
+    font-family: var(--font-sans);
+    font-size: 13px;
+    letter-spacing: 0.01em;
+    font-weight: 500;
+  }
+
+  .cmp-table thead .cmp-c-model {
+    background: #0f1a27;
+  }
+
+  .cmp-table tbody .cmp-c-model a {
+    color: var(--text);
+    text-decoration: none;
+    /* Extends the click target to the whole cell without a wrapper element. */
+    display: inline-block;
+    padding: 3px 0;
+    border-bottom: 1px solid transparent;
+  }
+
+  .cmp-table tbody .cmp-c-model a:hover,
+  .cmp-table tbody .cmp-c-model a:focus-visible {
+    color: var(--gold);
+    border-bottom-color: var(--line-gold);
+  }
+
+  .cmp-table tbody td {
+    font-variant-numeric: tabular-nums;
+    color: #dce5ef;
+  }
+
+  .cmp-u {
+    margin-inline-start: 3px;
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+
+  .cmp-dash {
+    color: rgba(255, 255, 255, 0.28);
+  }
+
+  .cmp-sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  /* The hint is a courtesy, not a warning: it rides along wherever the seven columns
+     still need a sideways nudge. German and Polish headings push the table past the
+     container up to about 1100px, so that is where it starts showing. */
+  .cmp-hint {
+    display: none;
+    margin-top: 10px;
+    font-size: 11.5px;
+    letter-spacing: 0.02em;
+    color: var(--muted);
+  }
+
+  @media (max-width: 1100px) {
+    .cmp-hint {
+      display: block;
+    }
+  }
+
+  /* 561-900px: portrait tablets. Fixed column widths instead of a sideways scroll:
+     the values wrap inside their column (a code stays on one line), so an iPad in
+     portrait sees all seven columns and no clipped heading. */
+  /* Below 900px the seven columns cannot all fit without breaking headings: the
+     uppercase micro-headings used site-wide refuse to hyphenate, so German
+     "ABSTRAHLWINKEL" split into "ABSTRA HLWINK EL" under fixed layout. Rather than
+     shrink type until it fits, the table keeps its scroll container and each heading
+     claims its longest word as a column minimum, so headings wrap only at spaces. */
+  /* A value cell mixes digits with a Latin unit inside an RTL page: without its own
+     bidi paragraph "510-550 lm" comes out as "550 n-510" in Arabic. plaintext takes
+     the direction from the first strong character of each cell, so values keep
+     their LTR order while Arabic headings and notes stay right-to-left. */
+  .cmp-table tbody td {
+    unicode-bidi: plaintext;
+    text-align: start;
+  }
+
+  /* plaintext flips the cell paragraph to LTR, which also flips what "start" means,
+     so RTL pages set the edge explicitly to keep numbers on the reading side. */
+  :global(html[dir='rtl']) .cmp-table tbody td {
+    text-align: right;
+  }
+
+  @media (max-width: 900px) {
+    /* Uppercase micro-headings are the site's house style and they cannot be
+       hyphenated, so "ABSTRAHLWINKEL" / "LICHTAUSBEUTE" splintered when the table
+       was forced to fit. Instead each heading claims its longest word as a column
+       minimum: the table scrolls by a column's worth on tablets (hint below says
+       so) and every heading stays a whole word in all 24 languages. */
+    .cmp-table thead th {
+      min-width: min-content;
+      font-size: 9px;
+      letter-spacing: 0.07em;
+    }
+
+    .cmp-table thead th > span,
+    .cmp-table thead th button {
+      padding-inline: 9px;
+    }
+
+    .cmp-table tbody th,
+    .cmp-table tbody td {
+      padding-inline: 9px;
+    }
+  }
+
+  @media (min-width: 561px) and (max-width: 1100px) {
+    .cmp-table thead th > span,
+    .cmp-table thead th button {
+      padding-inline: 10px;
+    }
+
+    .cmp-table tbody th,
+    .cmp-table tbody td {
+      padding-inline: 10px;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .cmp-table {
+      min-width: 560px;
+      font-size: 12.5px;
+    }
+
+    .cmp-table thead th > span,
+    .cmp-table thead th button {
+      padding-inline: 13px;
+    }
+
+    .cmp-table tbody th,
+    .cmp-table tbody td {
+      padding: 12px 13px;
+    }
+
+    /* Phone budget: 334px of visible table. The model code at 12px frees ~20px, which
+       is the difference between two and a bit columns and three. */
+    .cmp-table tbody .cmp-c-model {
+      min-width: 138px;
+      font-size: 12px;
+    }
+
+    .cmp-c-model {
+      min-width: 138px;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .cmp-table thead th button,
+    .cmp-table thead th button i,
+    .cmp-frame::after {
+      transition: none;
+    }
+  }
+</style>

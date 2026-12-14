@@ -13,6 +13,8 @@ import { resolveFamilies } from '../../lib/tags';
 import { SERIES_NOTES } from '../../lib/notes';
 import CTABand from '../sections/CTABand.astro';
 import NoteLinks from '../sections/NoteLinks.astro';
+import CompareTable from '../sections/CompareTable.astro';
+import { ct } from '../../i18n/compare';
 import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
@@ -28,10 +30,11 @@ const d = entry.data;
 const fmt = (v: number | null | undefined, digits = 1): string | null =>
   v === null || v === undefined ? null : String(Number(v.toFixed(digits)));
 
-const modelCards = models
+const sortedModels = models
   .slice()
-  .sort((a, b) => (b.data.specs.powerW ?? 1000) - (a.data.specs.powerW ?? 1000))
-  .map((m) => {
+  .sort((a, b) => (b.data.specs.powerW ?? 1000) - (a.data.specs.powerW ?? 1000));
+
+const modelCards = sortedModels.map((m) => {
     const p = m.data.specs;
     const flux =
       p.lumensLow !== null && p.lumensHigh !== null && p.lumensLow !== undefined && p.lumensHigh !== undefined
@@ -52,6 +55,32 @@ const modelCards = models
 
 const home = localizePath('/', lang);
 const productsIndex = localizePath('/products/', lang);
+
+/**
+ * From six models up the cards become five screens of scrolling, so the range is
+ * rendered as one sortable table instead (see CompareTable). Below that the cards
+ * are the better read and a table would only repeat them.
+ */
+const useCompare = modelCards.length >= 6;
+const gridClass = useCompare ? 'sec m-compare-sec' : 'sec m-models-sec';
+const compareRows = sortedModels.map((m) => {
+  const p = m.data.specs;
+  const beam = p.beamDeg ?? null;
+  // "50*20°" and "160°" both sort on their first number; the string stays as printed.
+  const beamNum = beam ? Number.parseFloat(beam.replace(/[^\d.]/g, ' ').trim()) : NaN;
+  return {
+    model: m.data.model,
+    href: localizePath(`/products/${m.data.series}/${m.data.slug}/`, lang),
+    power: p.powerW ?? null,
+    fluxLow: p.lumensLow ?? null,
+    fluxHigh: p.lumensHigh ?? null,
+    efficacy: p.efficacyLmW ?? null,
+    beam,
+    beamSort: Number.isFinite(beamNum) ? beamNum : null,
+    ip: p.ip ?? [],
+    size: p.dimensionsMm ?? null,
+  };
+});
 const selfPath = localizePath(`/products/${entry.id}/`, lang);
 const pad = (n: number) => String(n).padStart(2, '0');
 
@@ -253,54 +282,62 @@ const collectionLd = {
 
 {
   modelCards.length > 0 && (
-    <section class="sec m-models-sec">
+    <section class={gridClass}>
       <div class="wrap">
         <div class="sec-head">
           <div>
-            <span class="eyebrow">{sk(lang, 'models.eyebrow')}</span>
-            <h2>{sk(lang, 'models.title')}</h2>
+            <span class="eyebrow">
+              {useCompare ? ct(lang, 'cmp.eyebrow') : sk(lang, 'models.eyebrow')}
+            </span>
+            <h2>{useCompare ? ct(lang, 'cmp.title') : sk(lang, 'models.title')}</h2>
           </div>
           <p>
-            {skt(lang, 'models.count', { n: modelCards.length })} · {sk(lang, 'models.note')}
+            {useCompare
+              ? ct(lang, 'cmp.note')
+              : `${skt(lang, 'models.count', { n: modelCards.length })} · ${sk(lang, 'models.note')}`}
           </p>
         </div>
-        <div class="m-models">
-          {modelCards.map((m) => (
-            <a class="m-card" href={m.href}>
-              <div class="m-card-head">
-                <b>{m.model}</b>
-                {m.power && <span class="m-card-power">{m.power}</span>}
-              </div>
-              <dl>
-                {m.flux && (
-                  <>
-                    <dt>{sk(lang, 'sku.lbl.flux')}</dt>
-                    <dd>{m.flux}</dd>
-                  </>
-                )}
-                {m.beam && (
-                  <>
-                    <dt>{sk(lang, 'sku.lbl.beam')}</dt>
-                    <dd>{m.beam}</dd>
-                  </>
-                )}
-                {m.ip && (
-                  <>
-                    <dt>{sk(lang, 'sku.lbl.ip')}</dt>
-                    <dd>{m.ip}</dd>
-                  </>
-                )}
-                {m.size && (
-                  <>
-                    <dt>{sk(lang, 'sku.lbl.size')}</dt>
-                    <dd>{m.size}</dd>
-                  </>
-                )}
-              </dl>
-              <span class="m-card-go">{sk(lang, 'models.view')} →</span>
-            </a>
-          ))}
-        </div>
+        {useCompare ? (
+          <CompareTable lang={lang} rows={compareRows} />
+        ) : (
+          <div class="m-models">
+            {modelCards.map((m) => (
+              <a class="m-card" href={m.href}>
+                <div class="m-card-head">
+                  <b>{m.model}</b>
+                  {m.power && <span class="m-card-power">{m.power}</span>}
+                </div>
+                <dl>
+                  {m.flux && (
+                    <>
+                      <dt>{sk(lang, 'sku.lbl.flux')}</dt>
+                      <dd>{m.flux}</dd>
+                    </>
+                  )}
+                  {m.beam && (
+                    <>
+                      <dt>{sk(lang, 'sku.lbl.beam')}</dt>
+                      <dd>{m.beam}</dd>
+                    </>
+                  )}
+                  {m.ip && (
+                    <>
+                      <dt>{sk(lang, 'sku.lbl.ip')}</dt>
+                      <dd>{m.ip}</dd>
+                    </>
+                  )}
+                  {m.size && (
+                    <>
+                      <dt>{sk(lang, 'sku.lbl.size')}</dt>
+                      <dd>{m.size}</dd>
+                    </>
+                  )}
+                </dl>
+                <span class="m-card-go">{sk(lang, 'models.view')} →</span>
+              </a>
+            ))}
+          </div>
+        )}
       </div>
     </section>
   )
