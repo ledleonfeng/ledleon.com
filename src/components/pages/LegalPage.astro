@@ -152,6 +152,15 @@ const self = localizePath(`/${kind}/`, lang);
       display: block;
     }
   }
+  /* Below the TOC breakpoint the sidebar is display:none, but its 244px grid track would
+     still be reserved — which squeezed the body column to ~40px and broke every paragraph
+     into one word per line on phones. Drop the track whenever the TOC is not shown. */
+  @media (max-width: 1119px) {
+    .legal-wrap {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 0;
+    }
+  }
   .legal-block {
     scroll-margin-top: 96px;
   }
