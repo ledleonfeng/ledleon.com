@@ -1036,9 +1036,9 @@ span[id] {
 }
 
 /* Article pages repeat their headline as the closing crumb. On a phone that used to stack
-   four lines of small caps above the H1 and pushed the title off screen. Below the single
-   column breakpoint the trail stays on one line and the tail ellipses instead; the full
-   text stays in the DOM, so screen readers still announce the page title. */
+   four lines of small caps above the H1 and pushed the title off screen; forced onto one
+   line instead, translated series names ate the line and the page crumb vanished. It now
+   wraps to at most two lines, which is the room the trail actually needs. */
 @media (max-width: 860px) {
   /* German compounds ran past the viewport at 320 ("Schilderbauunternehmen" is one word
      and the column is sized by its longest word). Hyphenate where the language allows it,
@@ -1049,35 +1049,42 @@ span[id] {
     overflow-wrap: anywhere;
   }
 
+  /* Two lines, then stop. One line clipped the series label in French, Romanian and
+     Russian and cut the model number to "TH-A4...", which is the one part of the trail a
+     reader actually uses; unclamped wrapping put four lines of caps above the headline. */
   .crumbs {
-    flex-wrap: nowrap;
-    white-space: nowrap;
-    overflow: hidden;
-    gap: 7px;
+    flex-wrap: wrap;
+    white-space: normal;
+    gap: 4px 7px;
+    line-height: 1.5;
   }
 
   .crumbs > * {
     flex: 0 0 auto;
   }
 
-  /* The series label is the one part that varies in length by language: "Light Box Bars"
-     fits, "Barres pour caissons lumineux" does not, and in French, Romanian and Russian
-     it pushed the page crumb off the line entirely. It now gives up space first, so the
-     trail reads "… / Barres pour caiss… / TH-A4531-3030" instead of losing the page. */
-  .crumbs > a:nth-last-of-type(1) {
-    display: block;
-    flex: 0 1 auto;
-    min-width: 36px;
-    overflow: hidden;
-    text-overflow: ellipsis;
-  }
-
+  /* The closing crumb holds the model number on product pages and the headline on
+     articles, so it keeps one line and ellipses rather than climbing the page. */
   .crumbs > span[aria-current='page'] {
     display: block;
     flex: 0 1 auto;
-    min-width: 48px;
+    min-width: 0;
+    /* The 38px tap target further down applies to every crumb; on a block box it left the
+       text sitting at the top of a 38px row, a line above the rest of the trail. */
+    min-height: 0;
     overflow: hidden;
     text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+
+/* Three-deep trails (home / section / series / model) do not fit a phone in more than two
+   rows: the series name is the one part the reader can lose, because the H1 and the section
+   link both carry it. A tablet still has room for the whole trail, so this starts lower. */
+@media (max-width: 560px) {
+  .crumbs:has(> a:nth-of-type(3)) > a:nth-last-of-type(1),
+  .crumbs:has(> a:nth-of-type(3)) > a:nth-last-of-type(1) + .sep {
+    display: none;
   }
 }
 
