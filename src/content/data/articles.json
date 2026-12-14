@@ -3482,7 +3482,7 @@
    "cs": "Jak sladit napájecí zdroj: konstantní napětí, konstantní proud a jak velká rezerva je skutečná",
    "ro": "Potrivirea sursei: tensiune constantă, curent constant și câtă rezervă este reală",
    "he": "התאמת ספק כוח: מתח קבוע, זרם קבוע, וכמה מרווח הוא אמיתי",
-   "el": "Ταίριασμα τροφοδοτικού: το 80% και το 65% δεν είναι συντηρητισμός"
+   "el": "Ταιριάζοντας τροφοδοτικό: σταθερή τάση, σταθερό ρεύμα, και πόσο περιθώριο είναι πραγματικό"
   },
   "standfirst": {
    "en": "The most common field failure in a light box is not the module — it is a supply run at 100% in a sealed box for two summers. Two decisions set that up: which regulation the load needs, and what headroom the box actually demands.",
@@ -3508,7 +3508,7 @@
    "cs": "Nejčastější porucha ve světelné skříni není modul — je to zdroj na 100 % v uzavřené skříni přes dvě léta. Nastavují to dvě rozhodnutí: jakou regulaci zátěž potřebuje a jakou rezervu skříň opravdu žádá.",
    "ro": "Cea mai frecventă defecțiune pe teren într-o casetă luminoasă nu este modulul — este o sursă ținută la 100 % într-o casetă etanșă două veri la rând. Două decizii duc acolo: ce reglaj cere sarcina și ce rezervă cere de fapt caseta.",
    "he": "הכשל הנפוץ ביותר בתיבת אור אינו המודול — אלא ספק שרץ ב־100% בתיבה אטומה שני קיצים. שתי החלטות קובעות את זה: איזו ויסות דורש העומס, ואיזה מרווח התיבה באמת מחייבת.",
-   "el": "Ένα τροφοδοτικό στο 100% μέσα σε κλειστό κουτί δεν είναι στα όριά του — είναι έξω από αυτά. Οι δύο αριθμοί που κυκλοφορούν στα συνεργεία έχουν φυσική εξήγηση."
+   "el": "Η συνηθέστερη αστοχία στο έργο σε φωτεινό κουτί δεν είναι το μοντούλ — είναι τροφοδοτικό που τρέχει στο 100% μέσα σε σφραγισμένο κουτί για δύο καλοκαίρια. Δύο αποφάσεις το στηρίζουν: ποια ρύθμιση χρειάζεται το φορτίο, και πόσο περιθώριο απαιτεί στην πράξη το κουτί."
   },
   "sections": [
    {
@@ -3536,7 +3536,7 @@
      "cs": "Konstantní napětí, nebo proud — rozhoduje zátěž",
      "ro": "Tensiune constantă sau curent constant — decide sarcina",
      "he": "מתח קבוע או זרם קבוע — העומס מחליט",
-     "el": "Γιατί 80% σε ανοιχτό αέρα"
+     "el": "Σταθερή τάση ή σταθερό ρεύμα — το φορτίο αποφασίζει"
     },
     "p": {
      "en": "A constant-voltage supply holds 12 V or 24 V and lets the load draw what it will. That is correct for modules and strips that already carry their own resistors or on-board driver — the current is set inside the product. A constant-current supply fixes the amps and lets the voltage float, which is what a bare LED string or a COB needs, because there the current is what sets the light and the heat. Cross the two and you get the classic failures: a CV supply on a bare string lets current climb as the LEDs warm and the string cooks; a CC supply on a resistor module pushes voltage up until something gives. Read the load's label, not the supply's reputation.",
@@ -3562,7 +3562,7 @@
      "cs": "Zdroj s konstantním napětím drží 12 nebo 24 V a zátěž si bere, co chce. To je správně pro moduly a pásky, které už mají vlastní odpory nebo driver na desce — proud je nastaven uvnitř výrobku. Zdroj s konstantním proudem drží ampéry a nechává napětí plavat, což potřebuje holý LED řetěz nebo COB, protože tam světlo i teplo určuje proud. Když to zkřížíte, dostanete klasické poruchy: CV zdroj na holém řetězu nechá proud růst, jak LED hřejí, a řetěz se uvaří; CC zdroj na modulu s odporem zvedá napětí, dokud něco nepovolí. Čtěte etiketu zátěže, ne pověst zdroje.",
      "ro": "O sursă în tensiune constantă ține 12 V sau 24 V și lasă sarcina să tragă cât are nevoie. Este corect pentru modulele și benzile care au deja rezistențele lor sau driver pe placă — curentul este fixat în produs. O sursă în curent constant fixează amperii și lasă tensiunea să plutească, ce este ce trebuie unui lanț de LED-uri gol sau unui COB, pentru că acolo curentul dă lumina și căldura. Încrucișează-le și obții defectările clasice: o sursă CV pe un lanț gol lasă curentul să urce pe măsură ce LED-urile se încălzesc și lanțul se prăjește; o sursă CC pe un modul cu rezistențe ridică tensiunea până cedează ceva. Citește eticheta sarcinii, nu reputația sursei.",
      "he": "ספק מתח קבוע מחזיק 12V או 24V ונותן לעומס למשוך מה שהוא ימשוך. זה נכון למודולים ולפסים שכבר נושאים נגדים או דרייבר על הכרטיס — הזרם נקבע בתוך המוצר. ספק זרם קבוע מקבע את האמפר ונותן למתח לנוע, וזה מה שמקטע LED חשוף או COB צריכים, כי שם הזרם הוא שקובע את האור ואת החום. ערבוב בין השניים מייצר את הכשלים הקלאסיים: ספק CV על מקטע חשוף נותן לזרם לטפס כשהדיודות מתחממות והמקטע נשרף; ספק CC על מודול עם נגד דוחף מתח למעלה עד שמשהו נכנע. קראו את התווית של העומס, לא את המוניטין של הספק.",
-     "el": "Το τροφοδοτικό μετατρέπει, και η μετατροπή παράγει θερμότητα που πρέπει να φύγει από την επιφάνειά του. Σε ανοιχτό αέρα η επιφάνεια δουλεύει. Στο 80% μένει περιθώριο για ρεύμα εκκίνησης, για καυτό απόγευμα και για την ανοχή των εξαρτημάτων. Το 20% δεν είναι ασφάλεια — είναι διάρκεια ζωής."
+     "el": "Τροφοδοτικό σταθερής τάσης κρατά 12 V ή 24 V και αφήνει το φορτίο να τραβήξει ό,τι θέλει. Αυτό είναι σωστό για μοντούλ και ταινίες που κουβαλούν ήδη δικές τους αντιστάσεις ή ενσωματωμένο οδηγό — το ρεύμα ορίζεται μέσα στο προϊόν. Τροφοδοτικό σταθερού ρεύματος καρφώνει τα αμπέρ και αφήνει την τάση να πλέει, που είναι ό,τι χρειάζεται γυμνή σειρά LED ή COB, γιατί εκεί το ρεύμα ορίζει φως και θερμότητα. Περάστε το ένα στο άλλο και έχετε τις κλασικές αστοχίες: τροφοδοτικό σταθερής τάσης σε γυμνή σειρά αφήνει το ρεύμα να ανέβει καθώς οι LED ζεσταίνονται και ψήνει τη σειρά· τροφοδοτικό σταθερού ρεύματος σε μοντούλ με αντίσταση σπρώχνει την τάση ψηλά μέχρι να υποχωρήσει κάτι. Διαβάστε την ετικέτα του φορτίου, όχι τη φήμη του τροφοδοτικού."
     }
    },
    {
@@ -3590,7 +3590,7 @@
      "cs": "Rezerva není všude 20 %",
      "ro": "Rezerva nu este 20 % peste tot",
      "he": "מרווח הוא לא 20% בכל מקום",
-     "el": "Γιατί 65% σε σφραγισμένο κουτί"
+     "el": "Το περιθώριο δεν είναι 20% παντού"
     },
     "p": {
      "en": "Datasheet wattage is quoted at an ambient no box ever sees, and electrolytic capacitors lose capacity as they age, so a supply at 100% of nameplate is already at the edge on day one and past it in year three. Open air and a mild climate: keep the load at about 80% or less. Sealed box, sun on the housing, or a hot market: budget 60–70% and treat the supply as a wear item with a replacement interval. A 200 W supply carrying 150 W in a ventilated enclosure will outlive a 200 W supply carrying 195 W in a sealed one by years, for the price of one size up.",
@@ -3616,7 +3616,7 @@
      "cs": "Příkon z datového listu je uveden při okolí, které žádná skříň nevidí, a elektrolytické kondenzátory stárnutím ztrácejí kapacitu, takže zdroj na 100 % jmenovité hodnoty je na hraně hned první den a za hranou ve třetím roce. Volný vzduch a mírné klima: držte zátěž kolem 80 % a níž. Uzavřená skříň, slunce na korpusu nebo horký trh: počítejte 60–70 % a berte zdroj jako spotřební díl s intervalem výměny. Zdroj 200 W se zátěží 150 W ve větraném krytu přežije zdroj 200 W se 195 W v uzavřeném o roky, za cenu jednoho stupně navíc.",
      "ro": "Puterea din fișă este dată la un ambient pe care nicio casetă nu îl vede, iar condensatoarele electrolitice pierd capacitate pe măsură ce îmbătrânesc, așa că o sursă la 100 % din plăcuță este deja la limită din prima zi și dincolo de ea în al treilea an. Aer liber și climat blând: ține sarcina la circa 80 % sau mai puțin. Casetă etanșă, soare pe carcasă sau piață caldă: bugetează 60–70 % și tratează sursa ca piesă de consum, cu interval de înlocuire. O sursă de 200 W care duce 150 W într-o carcasă ventilată va supraviețui cu ani mai mult decât una de 200 W care duce 195 W într-una etanșă, la prețul unui singur pas de mărime.",
      "he": "הספק בגיליון נמדד בטמפרטורת סביבה שאף תיבה לא רואה, וקבלים אלקטרוליטיים מאבדים קיבולת עם הגיל, כך שספק ב־100% מהנקוב כבר על הקצה ביום הראשון ומעבר לו בשנה השלישית. אוויר פתוח ואקלים מתון: החזיקו את העומס על כ־80% ומטה. תיבה אטומה, שמש על הבית, או שוק חם: תקצבו 60–70% והתייחסו לספק כאל פריט מתכלה עם מרווח החלפה. ספק 200W שנושא 150W במארז מאוורר יחיה שנים יותר מספק 200W שנושא 195W באטום, במחיר של מידה אחת למעלה.",
-     "el": "Σε σφραγισμένο περίβλημα η θερμότητα φεύγει μόνο από τα τοιχώματα, και ο αέρας μέσα φτάνει 15 έως 20 °C πάνω από το περιβάλλον. Στο 65% η εσωτερική θερμοκρασία μένει κάτω από την κλάση των πυκνωτών· στο 100% την ξεπερνά, και ο ηλεκτρολυτικός είναι το πρώτο εξάρτημα που πεθαίνει. Η απομείωση αγοράζει ζωή πυκνωτών."
+     "el": "Τα βατ του φύλλου δεδομένων δηλώνονται σε περιβάλλον που κανένα κουτί δεν βλέπει, και οι ηλεκτρολυτικοί πυκνωτές χάνουν χωρητικότητα καθώς γερνούν, άρα τροφοδοτικό στο 100% της πινακίδας είναι ήδη στο όριο την πρώτη μέρα και πάνω από αυτό στο τρίτο έτος. Ανοιχτός αέρας και ήπιο κλίμα: κρατήστε το φορτίο περίπου στο 80% ή λιγότερο. Σφραγισμένο κουτί, ήλιος στο περίβλημα ή θερμή αγορά: υπολογίστε 60–70% και αντιμετωπίστε το τροφοδοτικό ως αναλώσιμο με διάστημα αντικατάστασης. Τροφοδοτικό 200 W που κουβαλά 150 W σε αεριζόμενο περίβλημα θα ζήσει χρόνια περισσότερο από τροφοδοτικό 200 W που κουβαλά 195 W σε σφραγισμένο, με κόστος ένα μέγεθος πάνω."
     }
    },
    {
@@ -3644,7 +3644,7 @@
      "cs": "Náběh, jističe a několik zdrojů na jednom okruhu",
      "ro": "Curent de pornire, disjunctoare și mai multe surse pe un circuit",
      "he": "זרם התנעה, מפסקים, וכמה ספקים על מעגל אחד",
-     "el": "Πώς μετράτε πόσο δουλεύει το δικό σας"
+     "el": "Ρεύμα εκκίνησης, ασφάλειες, και πολλά τροφοδοτικά σε ένα κύκλωμα"
     },
     "p": {
      "en": "Every switching supply pulls a short spike at power-on to charge its input capacitors, several times its running current for a few milliseconds. One supply is invisible to a breaker; twenty on one circuit, energised together, can trip a C-curve MCB that is correctly sized for the running load. That is not a fault, it is arithmetic — and it is why a large sign sometimes needs a staged start or a higher trip curve. If a job trips at switch-on but runs fine afterwards, look at inrush before you look at the wiring.",
@@ -3670,7 +3670,7 @@
      "cs": "Každý spínaný zdroj při zapnutí krátce trhne, aby nabyl vstupní kondenzátory — několikrát provozní proud po pár milisekund. Jeden zdroj jistič nevidí; dvacet na jednom okruhu spuštěných současně vyhodí i správně dimenzovaný jistič s křivkou C. To není závada, to je aritmetika — a proto velká reklama někdy potřebuje stupňovitý start nebo vyšší spínací křivku. Když zakázka vyhazuje při zapnutí a pak běží dobře, dívejte se po náběhu dřív než po zapojení.",
      "ro": "Fiecare sursă în comutație trage un vârf scurt la pornire ca să își încarce condensatoarele de intrare, de câteva ori curentul de regim, pentru câteva milisecunde. O sursă este invizibilă pentru un disjunctor; douăzeci pe un circuit, pornite împreună, pot declanșa un disjunctor automat cu curbă C dimensionat corect pentru sarcina de regim. Nu este un defect, este aritmetică — și de aceea o reclamă mare are uneori nevoie de o pornire etapizată sau de o curbă de declanșare mai înaltă. Dacă o lucrare declanșează la pornire, dar merge bine după, uită-te la curentul de pornire înainte să te uiți la cablaj.",
      "he": "כל ספק מיתוג מושך ספריק קצר בהדלקה כדי לטעון את קבלי הכניסה, פי כמה מהזרם השוטף לכמה אלפיות שנייה. ספק אחד בלתי נראה למפסק; עשרים על מעגל אחד, שנדלקים יחד, יכולים להפיל מפסק C שמכויל נכון לעומס השוטף. זה לא תקלה, זה חשבון — ולכן שלט גדול לפעמים צריך התנעה מדורגת או עקומת הפסקה גבוהה יותר. אם עבודה מפילה מפסק בהדלקה אבל רצה תקין אחר כך, בדקו זרם התנעה לפני שאתם בודקים את החיווט.",
-     "el": "Πάρτε τη συνολική ισχύ των μοντούλ, προσθέστε 5 έως 10% για απώλειες καλωδίου και ανοχή, και διαιρέστε με την ωφέλιμη ισχύ ανά τροφοδοτικό. Αν το αποτέλεσμα είναι πάνω από 0,75, ανεβείτε μέγεθος. Αν είναι κάτω από 0,4, ένα μικρότερο τροφοδοτικό θα κόστιζε λιγότερο και θα δούλευε πιο δροσερό."
+     "el": "Κάθε τροφοδοτικό μεταγωγής τραβά σύντομη αιχμή στο άναμμα για να φορτίσει τους πυκνωτές εισόδου του, αρκετές φορές το ρεύμα λειτουργίας του για λίγα χιλιοστά του δευτερολέπτου. Ένα τροφοδοτικό είναι αόρατο σε μια ασφάλεια· είκοσι σε ένα κύκλωμα, που ενεργοποιούνται μαζί, μπορούν να ρίξουν αυτόματο καμπύλης C σωστά διαστασιολογημένο για το ρεύμα λειτουργίας. Αυτό δεν είναι βλάβη, είναι αριθμητική — και γι' αυτό μια μεγάλη πινακίδα χρειάζεται μερικές φορές σταδιακή εκκίνηση ή υψηλότερη καμπύλη. Αν μια δουλειά πέφτει στο άναμμα αλλά τρέχει καλά μετά, κοιτάξτε το ρεύμα εκκίνησης πριν κοιτάξετε την καλωδίωση."
     }
    },
    {
@@ -3698,7 +3698,7 @@
      "cs": "Stmívání: část, která tiše vyřadí levné zdroje",
      "ro": "Reglajul de intensitate: partea care exclude în tăcere sursele ieftine",
      "he": "עמעום: החלק ששולל בשקט ספקים זולים",
-     "el": "Πολλά μικρά ή ένα μεγάλο"
+     "el": "Ρύθμιση: το σημείο που αποκλείει σιωπηρά τα φθηνά τροφοδοτικά"
     },
     "p": {
      "en": "If the sign will ever be dimmed, decide the protocol before buying: trailing-edge phase dimming needs a supply declared dimmable and a minimum load, 0–10 V and DALI need a control pair and a supply that accepts it, and PWM dimming at low frequency is what cameras see as banding. Most outdoor signage never dims, and that is a legitimate answer — but a supply bought as non-dimmable cannot be made dimmable later by adding a controller. For a face that must dim smoothly, specify DALI or 0–10 V from the start and skip the triac route entirely.",
@@ -3724,7 +3724,7 @@
      "cs": "Pokud se bude někdy stmívat, rozhodněte protokol před nákupem: fázové stmívání na sestupné hraně chce zdroj deklarovaný jako stmívatelný a minimální zátěž, 0–10 V a DALI chtějí řídicí pár a zdroj, který ho přijme, a PWM na nízké frekvenci je to, co kamery vidí jako pruhy. Většina venkovní reklamy nikdy nestmívá a to je legitimní odpověď — ale zdroj koupený jako nestmívatelný se nedá dodatečně stmívat přidáním ovladače. Pro čelo, které musí stmívat plynule, specifikujte DALI nebo 0–10 V od začátku a triakovou cestu úplně vynechejte.",
      "ro": "Dacă reclama va fi reglată vreodată, decide protocolul înainte de cumpărare: reglaj prin fază pe flancul descendent cere o sursă declarată reglabilă și o sarcină minimă, 0–10 V și DALI cer o pereche de comandă și o sursă care o acceptă, iar PWM la frecvență joasă este ce camerele văd ca benzi. Majoritatea reclamelor exterioare nu se reglează niciodată, și asta este un răspuns legitim — dar o sursă cumpărată nereglabilă nu poate fi făcută reglabilă mai târziu adăugând un controller. Pentru o față care trebuie să se regleze lin, specifică DALI sau 0–10 V de la început și sari peste ruta cu triac.",
      "he": "אם השלט יעומע אי פעם, החליטו על הפרוטוקול לפני הקנייה: עמעום פאזה בקצה נגרר צריך ספק מוצהר כדימבילי ועומס מינימלי, 0–10V ו־DALI צריכים זוג בקרה וספק שמקבל אותו, ועמעום PWM בתדר נמוך הוא מה שמצלמות רואות כפסים. רוב שילוט החוץ לא מתעמעם, וזו תשובה לגיטימית — אבל ספק שנקנה כלא־דימבילי לא יהפוך לדימבילי בהוספת בקר. לפני שטח שחייב להתעמעם בצורה חלקה, פרטו DALI או 0–10V מההתחלה ותדלגו לגמרי על מסלול הטריאק.",
-     "el": "Ανά βατ κερδίζουν συνήθως τα μεσαία μεγέθη. Ανά εγκατάσταση, μικρά τροφοδοτικά κοντά στο φορτίο γλιτώνουν χαλκό και κάνουν τη βλάβη τοπική: ένα τροφοδοτικό ανά ζώνη σημαίνει ότι μια αστοχία παίρνει ζώνη, όχι την πινακίδα. Κοστολογήστε το καλώδιο πριν αποφασίσετε."
+     "el": "Αν η πινακίδα πρόκειται ποτέ να ρυθμιστεί, αποφασίστε το πρωτόκολλο πριν αγοράσετε: ρύθμιση φάσης επόμενης ακμής θέλει τροφοδοτικό δηλωμένο ρυθμιζόμενο και ελάχιστο φορτίο· 0–10 V και DALI θέλουν ζεύγος ελέγχου και τροφοδοτικό που το δέχεται· και ρύθμιση PWM σε χαμηλή συχνότητα είναι αυτό που οι κάμερες βλέπουν ως ζώνες. Οι περισσότερες εξωτερικές πινακίδες δεν ρυθμίζονται ποτέ, και αυτό είναι νόμιμη απάντηση — αλλά τροφοδοτικό αγορασμένο ως μη ρυθμιζόμενο δεν γίνεται ρυθμιζόμενο αργότερα προσθέτοντας controller. Για όψη που πρέπει να ρυθμίζεται ομαλά, ορίστε DALI ή 0–10 V από την αρχή και παραλείψτε εντελώς τη διαδρομή triac."
     }
    }
   ],
@@ -3884,7 +3884,7 @@
      "cs": "Můžu zdroj provozovat na 100 % jmenovité hodnoty?",
      "ro": "Pot ține o sursă la 100 % din plăcuță?",
      "he": "אפשר להריץ ספק ב־100% מהנקוב?",
-     "el": "Μπορεί ένα τροφοδοτικό 400 W να σηκώσει 380 W;"
+     "el": "Μπορώ να τρέξω τροφοδοτικό στο 100% της πινακίδας;"
     },
     "a": {
      "en": "You can, and it will work — until the enclosure temperature and capacitor ageing catch up. Nameplate is a lab condition; in a sealed box the same supply is already over its real limit. Size for 80% open air, 60% to 70% sealed or in a hot market, and the failure moves out of the warranty window.",
@@ -3910,7 +3910,7 @@
      "cs": "Můžete a bude to fungovat — dokud se nesčítá teplota v krytu a stárnutí kondenzátorů. Jmenovitá hodnota je laboratorní podmínka; v uzavřené skříni je tentýž zdroj už nad svým skutečným limitem. Dimenzujte na 80 % volně, 60–70 % uzavřeně nebo v horkém trhu, a porucha se posune mimo záruční dobu.",
      "ro": "Poți, și va merge — până când temperatura din carcasă și îmbătrânirea condensatoarelor își spun cuvântul. Plăcuța este o condiție de laborator; într-o casetă etanșă aceeași sursă este deja peste limita ei reală. Dimensionează la 80 % în aer liber, 60–70 % etanș sau pe o piață caldă, și defectarea iese din fereastra de garanție.",
      "he": "אפשר, וזה יעבוד — עד שטמפרטורת המארז והזדקנות הקבל ישיגו אתכם. הנקוב הוא תנאי מעבדה; בתיבה אטומה אותו ספק כבר מעל הגבול האמיתי שלו. תכננו ל־80% באוויר פתוח, 60–70% באטום או בשוק חם, והכשל ייצא מחלון האחריות.",
-     "el": "Στον πάγκο, ναι. Σε σφραγισμένο κουτί μέσα στο καλοκαίρι, όχι — αυτό είναι 95% και ο ηλεκτρολυτικός θα είναι το πρώτο θύμα. Στο 65% το ίδιο τροφοδοτικό σηκώνει 260 W."
+     "el": "Μπορείτε, και θα δουλέψει — μέχρι να σας προλάβουν η θερμοκρασία του περιβλήματος και η γήρανση των πυκνωτών. Η πινακίδα είναι συνθήκη εργαστηρίου· σε σφραγισμένο κουτί το ίδιο τροφοδοτικό είναι ήδη πάνω από το πραγματικό του όριο. Διαστασιολογήστε για 80% σε ανοιχτό αέρα, 60% με 70% σε σφραγισμένο ή σε θερμή αγορά, και η αστοχία βγαίνει έξω από το παράθυρο εγγύησης."
     }
    },
    {
@@ -3938,7 +3938,7 @@
      "cs": "Jeden zdroj 200 W, nebo dva po 100 W?",
      "ro": "O sursă de 200 W sau două de 100 W?",
      "he": "ספק 200W אחד או שניים של 100W?",
-     "el": "Χρειάζομαι τροφοδοτικό με περιθώριο και για ζέστη;"
+     "el": "Ένα τροφοδοτικό 200 W ή δύο των 100 W;"
     },
     "a": {
      "en": "Two, if the face can be split into halves that still look even. Each supply runs cooler and further from its limit, a failure kills one half instead of the whole face, and the spare you carry is small. The cost is more cable and one more enclosure entry to seal properly.",
@@ -3964,7 +3964,7 @@
      "cs": "Dva, pokud se čelo dá rozdělit na poloviny, které ještě vypadají stejně. Každý zdroj běží chladněji a dál od limitu, porucha vyřadí jednu polovinu místo celého čela a náhrada, kterou vozíte, je malá. Cena je víc kabelu a jeden vstup do krytu navíc, který je třeba pořádně utěsnit.",
      "ro": "Două, dacă fața poate fi împărțită în jumătăți care arată încă uniform. Fiecare sursă merge mai rece și mai departe de limită, o defecțiune ucide o jumătate în loc de toată fața, iar rezerva pe care o cari este mică. Costul este mai mult cablu și încă o intrare de carcasă de etanșat corect.",
      "he": "שניים, אם אפשר לפצל את הפנים לחצאים שעדיין נראים אחיד. כל ספק רץ קר יותר ורחוק מהגבול, כשל מפיל חצי במקום את כל הפנים, והחליף שאתם מחזיקים קטן. המחיר הוא עוד כבל ועוד כניסה אחת לאטום כמו שצריך.",
-     "el": "Ναι, και είναι το ίδιο περιθώριο. Η απομείωση καλύπτει θερμοκρασία, όχι μόνο ρεύμα εκκίνησης. Σε εξωτερική πινακίδα σε θερμό κλίμα, υπολογίστε με 60% αντί 65%."
+     "el": "Δύο, αν η όψη χωρίζεται σε μισά που δείχνουν ακόμη ομοιόμορφα. Κάθε τροφοδοτικό τρέχει πιο δροσερά και πιο μακριά από το όριό του, μια αστοχία σκοτώνει το ένα μισό αντί για όλη την όψη, και το εφεδρικό που κρατάτε είναι μικρό. Το κόστος είναι περισσότερο καλώδιο και μία επιπλέον είσοδος περιβλήματος να σφραγιστεί σωστά."
     }
    },
    {
@@ -3992,7 +3992,7 @@
      "cs": "Jistič vyhazuje při zapnutí, ale reklama běží dobře. Co to je?",
      "ro": "Disjunctorul declanșează la pornire, dar reclama merge bine. Ce este?",
      "he": "המפסק נופל בהדלקה אבל השלט רץ תקין. מה זה?",
-     "el": "Τι γίνεται με το ρεύμα εκκίνησης;"
+     "el": "Η ασφάλεια πέφτει στο άναμμα αλλά η πινακίδα τρέχει καλά. Τι είναι;"
     },
     "a": {
      "en": "Almost always inrush: several supplies charging their input capacitors at the same instant. Check the number of supplies per circuit and the breaker curve before touching the wiring; a staged start or a C-curve rated for the inrush solves it without changing the load.",
@@ -4018,7 +4018,7 @@
      "cs": "Téměř vždy náběh: několik zdrojů nabíjí v tomtéž okamžiku vstupní kondenzátory. Zkontrolujte počet zdrojů na okruh a křivku jističe, než sáhnete na zapojení; stupňovitý start nebo křivka C dimenzovaná na náběh to vyřeší bez změny zátěže.",
      "ro": "Aproape întotdeauna curentul de pornire: mai multe surse care își încarcă condensatoarele în același moment. Verifică numărul de surse pe circuit și curba disjunctorului înainte să atingi cablajul; o pornire etapizată sau o curbă C dimensionată pentru vârf rezolvă fără să schimbi sarcina.",
      "he": "כמעט תמיד זרם התנעה: כמה ספקים שטוענים את קבלי הכניסה באותו רגע. בדקו את מספר הספקים למעגל ואת עקומת המפסק לפני שאתם נוגעים בחיווט; התנעה מדורגת או עקומת C מתאימה פותרת את זה בלי לשנות את העומס.",
-     "el": "Σε κρύα εκκίνηση μπορεί να είναι πολλαπλάσιο του ρεύματος λειτουργίας, γι’ αυτό ο διακόπτης υπολογίζεται διαφορετικά από το τροφοδοτικό. Το τροφοδοτικό διαστασιολογείται στο σταθερό φορτίο με περιθώριο· ο διακόπτης στην εκκίνηση."
+     "el": "Σχεδόν πάντα ρεύμα εκκίνησης: πολλά τροφοδοτικά φορτίζουν τους πυκνωτές εισόδου τους την ίδια στιγμή. Ελέγξτε τον αριθμό τροφοδοτικών ανά κύκλωμα και την καμπύλη της ασφάλειας πριν αγγίξετε την καλωδίωση· σταδιακή εκκίνηση ή καμπύλη C διαστασιολογημένη για το ρεύμα εκκίνησης το λύνει χωρίς να αλλάξετε το φορτίο."
     }
    }
   ]
@@ -8072,7 +8072,7 @@
    "cs": "Blikání: zdroj, stmívač, nebo povolený spoj",
    "ro": "Pâlpâire: sursă, variator sau o îmbinare slăbită",
    "he": "הבהוב: ספק, דימר או חיבור רופף",
-   "el": "Τρεμόπαιγμα: διάγνωση σε τέσσερα βήματα"
+   "el": "Τρεμόπαιγμα: τροφοδοτικό, ρυθμιστής ή χαλαρή ένωση"
   },
   "standfirst": {
    "en": "Three different faults look the same to the eye and completely different to a phone camera at 240 frames. Identify the frequency first; the repair follows from it.",
@@ -8098,7 +8098,7 @@
    "cs": "Tři různé závady vypadají pro oko stejně a pro telefon s 240 snímky úplně jinak. Nejdřív určete frekvenci; oprava z ní vyplyne.",
    "ro": "Trei defecte diferite arată la fel pentru ochi și complet diferit pentru o cameră de telefon la 240 de cadre pe secundă. Identifică întâi frecvența; reparația decurge din ea.",
    "he": "שלושה כשלים שונים נראים לעין אותו דבר ובמצלמת טלפון ב־240 פריימים לגמרי אחרת. זהו קודם את התדר; התיקון נגזר ממנו.",
-   "el": "Το τρεμόπαιγμα δεν είναι ένα πρόβλημα, είναι σύμπτωμα. Η σειρά ελέγχου είναι συγκεκριμένη και κάθε βήμα αποκλείει μια ομάδα αιτιών."
+   "el": "Τρεις διαφορετικές βλάβες δείχνουν ίδιες στο μάτι και εντελώς διαφορετικές στην κάμερα του κινητού στα 240 καρέ. Προσδιορίστε πρώτα τη συχνότητα· η επισκευή ακολουθεί από εκείνη."
   },
   "sections": [
    {
@@ -8126,7 +8126,7 @@
      "cs": "Tři frekvence, tři závady",
      "ro": "Trei frecvențe, trei defecte",
      "he": "שלושה תדרים, שלושה כשלים",
-     "el": "Πρώτο: το τροφοδοτικό ή το φορτίο"
+     "el": "Τρεις συχνότητες, τρεις βλάβες"
     },
     "p": {
      "en": "A 100 or 120 Hz ripple — twice mains — comes from the supply smoothing and is usually invisible until something moves fast on camera. A few hundred hertz to a few kilohertz is a dimmer’s PWM, seen as banding in video and as strobing on a spinning object. Slower, irregular blinking at a second or two is not frequency at all: it is a thermal or a contact problem — a driver folding back on over-temperature, or a connector that expands when warm.",
@@ -8152,7 +8152,7 @@
      "cs": "Zvlnění 100 nebo 120 Hz — dvojnásobek sítě — pochází z filtrace zdroje a bývá neviditelné, dokud se na kameru nehne něco rychle. Několik set hertzů až několik kilohertzů je PWM stmívače, vidět jako pruhy ve videu a jako stroboskop na rotujícím předmětu. Pomalejší, nepravidelné mrkání po jedné až dvou sekundách není frekvence: je to tepelný nebo kontaktní problém — zdroj, který se při přehřátí stahuje, nebo konektor, který se v teple roztáhne.",
      "ro": "O pulsație de 100 sau 120 Hz — dublul rețelei — vine din netezirea sursei și este de obicei invizibilă până când ceva se mișcă repede în fața camerei. De la câteva sute de herți la câțiva kiloherți este PWM-ul unui variator, văzut ca benzi în video și ca stroboscop pe un obiect care se rotește. O clipire mai lentă și neregulată, la una-două secunde, nu este deloc frecvență: este o problemă termică sau de contact — o sursă care intră în protecție la supratemperatură sau un conector care se dilată când se încălzește.",
      "he": "אדוות של 100 או 120Hz — פעמיים הרשת — מגיעה מהחלקת הספק ובדרך כלל בלתי נראית עד שמשהו זז מהר מול מצלמה. כמה מאות הרץ עד כמה קילוהרץ הוא PWM של דימר, שנראה כפסים בווידאו וכהבהוב על עצם מסתובב. הבהוב איטי ולא סדיר כל שנייה היא בכלל לא תדר: זו בעיה תרמית או מגע — ספק שמקפל הספק בגלל חום יתר, או מחבר שמתרחב כשחם.",
-     "el": "Αποσυνδέστε το μοντούλ από το τροφοδοτικό και δοκιμάστε το σε γνωστό καλό τροφοδοτικό ίδιας τάσης. Αν το τρεμόπαιγμα εξαφανιστεί, το πρόβλημα είναι στο τροφοδοτικό ή στη γραμμή. Αν μείνει, είναι στο μοντούλ ή στον ελεγκτή."
+     "el": "Κυματισμός 100 ή 120 Hz — διπλάσιο του δικτύου — έρχεται από την εξομάλυνση του τροφοδοτικού και είναι συνήθως αόρατος μέχρι να κινηθεί γρήγορα κάτι στην κάμερα. Από μερικές εκατοντάδες Hertz έως μερικά kilohertz είναι το PWM ενός ρυθμιστή, που φαίνεται ως ζώνες στο βίντεο και ως στροβοσκοπικό σε περιστρεφόμενο αντικείμενο. Πιο αργό, ακανόνιστο τρεμόπαιγμα στο ένα ή δύο δευτερόλεπτα δεν είναι συχνότητα καθόλου: είναι θερμικό ή επαφής πρόβλημα — τροφοδοτικό που υποχωρεί σε υπερθερμία, ή σύνδεσμος που διαστέλλεται όταν ζεσταίνεται."
     }
    },
    {
@@ -8180,7 +8180,7 @@
      "cs": "Zkouška telefonem nic nestojí",
      "ro": "Testul cu telefonul nu costă nimic",
      "he": "מבחן הטלפון לא עולה כלום",
-     "el": "Δεύτερο: η γραμμή και οι επαφές"
+     "el": "Η δοκιμή με το κινητό δεν κοστίζει τίποτα"
     },
     "p": {
      "en": "Film the lit face in slow motion — 240 frames per second if the phone offers it — and step through. Visible dark bands travelling down the frame mean PWM. A fine, even shimmer at twice mains means ripple. A single dropout every second or two means a thermal fold-back or a bad joint. This tells you which of the three you own before you open anything, and it also tells you whether the customer’s complaint is about the light or about the video they shot of it.",
@@ -8206,7 +8206,7 @@
      "cs": "Nahrajte osvícené čelo zpomaleně — 240 snímků za sekundu, pokud to telefon umí — a projděte záběr snímek po snímku. Viditelné tmavé pruhy putující obrazem znamenají PWM. Jemné, rovnoměrné chvění na dvojnásobku sítě znamená zvlnění. Jediný výpadek za sekundu nebo dvě znamená tepelné stažení nebo špatný spoj. To vám řekne, kterou ze tří věcí máte, ještě než něco otevřete, a také to, zda stížnost zákazníka míří na světlo, nebo na video, které z něj natočil.",
      "ro": "Filmează fața aprinsă în slow motion — 240 de cadre pe secundă dacă telefonul oferă — și derulează cadru cu cadru. Benzile întunecate care călătoresc pe imagine înseamnă PWM. O undă fină și uniformă la dublul rețelei înseamnă pulsație de netezire. O singură cădere la una-două secunde înseamnă protecție termică sau o lipitură proastă. Asta îți spune care dintre cele trei este înainte să deschizi ceva și îți spune și dacă reclamația clientului este despre lumină sau despre filmarea pe care a făcut-o.",
      "he": "צלמו את הפנים הדולקים בהילוך איטי — 240 פריימים לשנייה אם הטלפון מציע — ועברו פריים פריים. פסים כהים שנעים למטה על המסך פירושם PWM. נצנוץ עדין ואחיד בפעמיים הרשת פירושו אדווה. נפילה בודדת כל שנייה או שתיים פירושה קיפול תרמי או חיבור גרוע. זה אומר לכם איזה משלושת הכשלים יש לכם לפני שפתחתם משהו, וגם אם התלונה של הלקוח היא על האור או על הסרטון שהוא צילם.",
-     "el": "Ελέγξτε τις συνδέσεις, ειδικά τις κρύες. Μια χαλαρή βίδα ή ένας στυπιοθλίπτης που πιέζει τον αγωγό δημιουργεί διακοπή που εμφανίζεται με τη θερμότητα. Μετρήστε την πτώση τάσης στο άκρο της γραμμής· αν είναι μεγάλη, το τροφοδοτικό δουλεύει στο όριο και η προστασία μπαίνει και βγαίνει."
+     "el": "Βιντεοσκοπήστε τη φωτισμένη όψη σε αργή κίνηση — 240 καρέ το δευτερόλεπτο αν το προσφέρει το κινητό — και προχωρήστε καρέ καρέ. Ορατές σκοτεινές ζώνες που ταξιδεύουν στο κάδρο σημαίνουν PWM. Λεπτό, ομοιόμορφο ρίγος στο διπλάσιο του δικτύου σημαίνει κυματισμό. Μία πτώση κάθε ένα ή δύο δευτερόλεπτα σημαίνει θερμική υποχώρηση ή κακή ένωση. Αυτό σας λέει ποιο από τα τρία έχετε πριν ανοίξετε οτιδήποτε, και σας λέει επίσης αν το παράπονο του πελάτη αφορά το φως ή το βίντεο που τράβηξε από αυτό."
     }
    },
    {
@@ -8234,7 +8234,7 @@
      "cs": "Čtyři příčiny, které stojí za to zkontrolovat první",
      "ro": "Cele patru cauze care merită verificate primele",
      "he": "ארבע סיבות ששווה לבדוק ראשון",
-     "el": "Τρίτο: ο ελεγκτής"
+     "el": "Τα τέσσερα αίτια που αξίζει να ελεγχθούν πρώτα"
     },
     "p": {
      "en": "One: a dimmer not rated for constant voltage — most wall dimmers are leading or trailing edge for mains lamps and will chatter on a 12 V supply. Two: a supply run far below its rated load, where some units pulse instead of regulating. Three: a shared neutral or a common positive carrying three colours, so one channel’s current modulates another’s brightness. Four: a connector that is mechanically tight but electrically loose, usually the one at the end of the run where the cable was pulled hardest.",
@@ -8260,7 +8260,7 @@
      "cs": "Jedna: stmívač, který není určený pro konstantní napětí — většina nástěnných stmívačů je fázová pro síťové žárovky a na 12V zdroji bude kmitat. Dvě: zdroj provozovaný hluboko pod jmenovitou zátěží, kde některé jednotky pulzují, místo aby regulovaly. Tři: společný nulák nebo společný kladný pól nesoucí tři barvy, takže proud jednoho kanálu moduluje jas druhého. Čtyři: konektor, který je mechanicky pevný a elektricky volný, obvykle ten na konci vedení, kde se kabel tahal nejvíc.",
      "ro": "Unu: un variator necotat pentru tensiune constantă — majoritatea variatoarelor de perete sunt cu flanc pentru lămpi de rețea și clăpăne pe o sursă de 12 V. Doi: o sursă care merge mult sub sarcina nominală, unde unele unități pulsează în loc să regleze. Trei: un neutru comun sau un pozitiv comun care duce trei culori, așa că curentul unui canal modulează luminozitatea altuia. Patru: un conector strâns mecanic, dar slăbit electric, de obicei cel de la capătul traseului unde cablul a fost tras cel mai tare.",
      "he": "אחת: דימר שלא מדורג למתח קבוע — רוב דימרי הקיר הם פאזה מובילה או נגררת לנורות רשת ומפרפרים על ספק 12V. שתיים: ספק שרץ הרבה מתחת לעומס הנקוב, שבו יחידות מסוימות פועמות במקום לוסת. שלוש: נייטרל משותף או פלוס משותף שנושא שלושה צבעים, כך שהזרם של ערוץ אחד מאפנן את הבהירות של אחר. ארבע: מחבר שמהודק מכנית אבל רופף חשמלית, בדרך כלל זה שבקצה הקו שבו הכבל נמשך הכי חזק.",
-     "el": "Σε RGB και dimmable, το τρεμόπαιγμα μπορεί να είναι στο σήμα. Δοκιμάστε με βραχυκυκλωμένη είσοδο ή με σταθερό σήμα. Αν το πρόβλημα είναι στο χαμηλό επίπεδο φωτεινότητας, ο ελεγκτής δεν κρατά το κάτω άκρο της κλίμακας."
+     "el": "Πρώτο: ρυθμιστής που δεν είναι ονομαστικός για σταθερή τάση — οι περισσότεροι ρυθμιστές τοίχου είναι οδηγούσας ή επόμενης ακμής για λάμπες δικτύου και θα «πιπιλίζουν» σε τροφοδοτικό 12 V. Δεύτερο: τροφοδοτικό που τρέχει πολύ κάτω από το ονομαστικό του φορτίο, όπου μερικές μονάδες παλμοδοτούν αντί να ρυθμίζουν. Τρίτο: κοινός ουδέτερος ή κοινό θετικό που κουβαλά τρία χρώματα, ώστε το ρεύμα ενός καναλιού να διαμορφώνει τη φωτεινότητα άλλου. Τέταρτο: σύνδεσμος μηχανικά σφιχτός αλλά ηλεκτρικά χαλαρός, συνήθως αυτός στην άκρη της γραμμής όπου το καλώδιο τραβήχτηκε πιο δυνατά."
     }
    },
    {
@@ -8288,7 +8288,7 @@
      "cs": "Co změnit, v jakém pořadí",
      "ro": "Ce să schimbi, în ordine",
      "he": "מה להחליף, לפי הסדר",
-     "el": "Τέταρτο: το περιβάλλον"
+     "el": "Τι αλλάζετε, με ποια σειρά"
     },
     "p": {
      "en": "Replace the dimmer with one specified for constant voltage and the load range, or drop dimming and switch the primary. Run the supply between 60 and 80% of its rating, never at 5%. Give each colour its own return to the supply rather than a shared rail. Re-terminate the end connector and add a strain relief so the cable is not the thing holding the joint. If the flicker survives all four, put a meter on the supply and watch the DC rail while it blinks — that reading will name the culprit.",
@@ -8314,7 +8314,7 @@
      "cs": "Nahraďte stmívač kusem určeným pro konstantní napětí a daný rozsah zátěže, nebo stmívání vynechejte a spínejte na primáru. Provozujte zdroj mezi 60 a 80 % jmenovité hodnoty, nikdy na 5 %. Dejte každé barvě vlastní návrat ke zdroji, místo společné větve. Znovu zapojte koncový konektor a přidejte odlehčení, aby spoj nedržel kabel. Přežije-li blikání všechny čtyři kroky, dejte metr na zdroj a sledujte DC větev, když bliká — ten odečet viníka pojmenuje.",
      "ro": "Înlocuiește variatorul cu unul specificat pentru tensiune constantă și intervalul de sarcină, sau renunță la reglaj și comută primarul. Ține sursa între 60 și 80 % din nominal, niciodată la 5 %. Dă fiecărei culori propriul retur la sursă, nu o bară comună. Refă conectorul de capăt și adaugă o clemă de descărcare, ca să nu cablul țină îmbinarea. Dacă pâlpâirea supraviețuiește tuturor patru, pune un multimetru pe sursă și urmărește bara DC în timp ce clipește — citirea aceea îți numește vinovatul.",
      "he": "החליפו את הדימר באחד שמפורט למתח קבוע ולטווח העומס, או ותרו על עמעום והחליפו את הצד הראשוני. הריצו את הספק בין 60 ל־80% מהדירוג, אף פעם לא 5%. תנו לכל צבע חזרה משלו לספק במקום מסילה משותפת. חברו מחדש את מחבר הקצה והוסיפו שחרור מאמץ כדי שהכבל לא יהיה מה שמחזיק את החיבור. אם ההבהוב שורד את כל הארבעה, שימו מד על הספק וצפו במסילת ה־DC בזמן ההבהוב — הקריאה תצביע על האשם.",
-     "el": "Μοτέρ, θερμοστάτες, θυροτηλέφωνα και φωτοκύτταρα μπορούν να εγχύσουν θόρυβο στη γραμμή. Δοκιμάστε το μοντούλ σε άλλη πρίζα, σε άλλο κύκλωμα. Αν το πρόβλημα εξαφανιστεί, η λύση είναι φίλτρο ή ξεχωριστό κύκλωμα, όχι αλλαγή μοντούλ."
+     "el": "Αντικαταστήστε τον ρυθμιστή με έναν προδιαγεγραμμένο για σταθερή τάση και για το εύρος φορτίου, ή αφήστε τη ρύθμιση και διακόπτετε το πρωτεύον. Τρέξτε το τροφοδοτικό στο 60 με 80% της ονομαστικής του, ποτέ στο 5%. Δώστε σε κάθε χρώμα δική του επιστροφή προς το τροφοδοτικό αντί για κοινή γραμμή. Ξανατερματίστε τον ακριανό σύνδεσμο και προσθέστε ανακούφιση έλξης ώστε το καλώδιο να μην είναι αυτό που κρατά την ένωση. Αν το τρεμόπαιγμα επιβιώσει και από τα τέσσερα, βάλτε όργανο στο τροφοδοτικό και παρακολουθήστε τη γραμμή DC όσο αναβοσβήνει — αυτή η ένδειξη θα ονομάσει τον ένοχο."
     }
    }
   ],
@@ -8474,7 +8474,7 @@
      "cs": "Blikání je vidět jen na kameře. Je reklama vadná?",
      "ro": "Pâlpâirea apare doar pe cameră. Reclama este defectă?",
      "he": "ההבהוב מופיע רק במצלמה. האם השלט תקול?",
-     "el": "Είναι το τρεμόπαιγμα επικίνδυνο;"
+     "el": "Το τρεμόπαιγμα εμφανίζεται μόνο στην κάμερα. Είναι χαλασμένη η πινακίδα;"
     },
     "a": {
      "en": "Not necessarily. Ripple that the eye averages out becomes visible at a 1/1000 s shutter, and that is normal for a simple capacitive supply. It becomes a defect when the customer films the sign for social media, or when the flicker is deep enough to be seen directly. In that case specify a supply with lower ripple, not a different module.",
@@ -8500,7 +8500,7 @@
      "cs": "Ne nutně. Zvlnění, které oko zprůměruje, je při závěrce 1/1000 s vidět, a to je u jednoduchého kapacitního zdroje normální. Vadou se stane, když zákazník reklamu natáčí na sociální sítě, nebo když je blikání dost hluboké, aby bylo vidět přímo. Pak specifikujte zdroj s nižším zvlněním, ne jiný modul.",
      "ro": "Nu neapărat. O pulsație pe care ochiul o mediiază devine vizibilă la un timp de expunere de 1/1000 s, și asta este normal pentru o sursă capacitivă simplă. Devine defect când clientul filmează reclama pentru social media sau când pâlpâirea este destul de adâncă încât să se vadă direct. În cazul acela specifică o sursă cu pulsație mai mică, nu alt modul.",
      "he": "לא בהכרח. אדווה שהעין ממצעת הופכת גלויה בתריס של 1/1000 שנייה, וזה נורמלי לספק קיבולי פשוט. זה הופך לפגם כשהלקוח מצלם את השלט לרשתות, או כשההבהוב עמוק מספיק כדי להיראות ישירות. במקרה כזה פרטו ספק עם אדווה נמוכה, לא מודול אחר.",
-     "el": "Συνήθως όχι ηλεκτρικά, αλλά είναι ανεπιθύμητο και μπορεί να υποδηλώνει τροφοδοτικό στο όριο, που είναι θέμα αξιοπιστίας. Σε χώρους με ανθρώπους, το έντονο τρεμόπαιγμα είναι λόγος αντικατάστασης."
+     "el": "Όχι απαραίτητα. Κυματισμός που το μάτι μέσος όρος τον εξομαλύνει γίνεται ορατός σε κλείστρο 1/1000 s, και αυτό είναι κανονικό για απλό χωρητικό τροφοδοτικό. Γίνεται ελάττωμα όταν ο πελάτης βιντεοσκοπεί την πινακίδα για τα κοινωνικά δίκτυα, ή όταν το τρεμόπαιγμα είναι αρκετά βαθύ ώστε να φαίνεται άμεσα. Σε αυτή την περίπτωση ορίστε τροφοδοτικό με χαμηλότερο κυματισμό, όχι άλλο μοντούλ."
     }
    },
    {
@@ -8528,7 +8528,7 @@
      "cs": "Mohou dva zdroje na jedné reklamě bojovat proti sobě?",
      "ro": "Pot două surse de pe aceeași reclamă să se bată între ele?",
      "he": "האם שני ספקים על שלט אחד יכולים להפריע זה לזה?",
-     "el": "Το τρεμόπαιγμα φαίνεται μόνο στην κάμερα;"
+     "el": "Μπορούν δύο τροφοδοτικά σε μία πινακίδα να «παλέψουν» μεταξύ τους;"
     },
     "a": {
      "en": "Only if their outputs are paralleled without sharing. Keep the DC sides separate, each feeding its own strings, and tie only the protective earth. If a common controller drives both, its signal ground becomes the shared point — that is fine, but the supply outputs must not be bridged to make one bigger supply.",
@@ -8554,7 +8554,7 @@
      "cs": "Jen když se jejich výstupy spojí bez sdílení. Držte DC strany oddělené, každá napájí své větve, a spojte jen ochranné uzemnění. Pokud oba budí společný ovladač, jeho signálová zem se stane sdíleným bodem — to je v pořádku, ale výstupy zdrojů se nesmí propojit, aby vznikl jeden větší.",
      "ro": "Doar dacă ieșirile lor sunt puse în paralel fără partajare. Ține părțile DC separate, fiecare alimentându-și lanțurile, și leagă doar împământarea de protecție. Dacă un controller comun le comandă pe amândouă, masa lui de semnal devine punctul comun — este în regulă, dar ieșirile surselor nu trebuie puntea pentru a face o sursă mai mare.",
      "he": "רק אם היציאות שלהם מחוברות במקביל בלי שיתוף. החזיקו את צדי ה־DC נפרדים, כל אחד מזין את המקטעים שלו, וקשרו רק את הארקה המגנה. אם בקר משותף מפעיל את שניהם, הארקה של האות הופכת לנקודה המשותפת — זה בסדר, אבל יציאות הספק אסור שיגושרו כדי לעשות ספק אחד גדול.",
-     "el": "Αν φαίνεται μόνο στην κάμερα και όχι στο μάτι, είναι συχνότητα χαμηλή για την ταχύτητα κλείστρου. Δεν είναι απαραίτητα βλάβη, αλλά δείχνει ποιότητα οδήγησης που μπορεί να ενοχλεί σε βίντεο."
+     "el": "Μόνο αν οι έξοδοί τους παραλληλιστούν χωρίς μοίρασμα. Κρατήστε τις πλευρές DC ξεχωριστές, καθεμία να τροφοδοτεί τις δικές της σειρές, και συνδέστε μόνο τη γείωση προστασίας. Αν ένας κοινός controller οδηγεί και τα δύο, η γείωση σήματός του γίνεται το κοινό σημείο — αυτό είναι εντάξει, αλλά οι έξοδοι των τροφοδοτικών δεν πρέπει να γεφυρωθούν για να γίνουν ένα μεγαλύτερο."
     }
    },
    {
@@ -8582,7 +8582,7 @@
      "cs": "Zhoršuje delší kabel blikání?",
      "ro": "Un cablu mai lung înrăutățește pâlpâirea?",
      "he": "האם כבל ארוך מחמיר הבהוב?",
-     "el": "Πώς μετράτε το βάθος τρεμοπαίγματος;"
+     "el": "Κάνει ένα μακρύτερο καλώδιο το τρεμόπαιγμα χειρότερο;"
     },
     "a": {
      "en": "For ripple, no: the drop is mostly resistive and smooth. It matters for two other things — inrush, where a long thin run looks like a low impedance at switch-on, and coupling, where a signal or mains cable run alongside injects noise. Keep the supply close to the load and the dimmer signal away from mains where the cable is long.",
@@ -8608,7 +8608,7 @@
      "cs": "U zvlnění ne: úbytek je převážně odporový a hladký. Záleží u dvou jiných věcí — u náběhu, kdy dlouhé tenké vedení vypadá při zapnutí jako nízká impedance, a u vazby, kdy signálový nebo síťový kabel vedený vedle vnese šum. Držte zdroj blízko zátěže a signál stmívače daleko od sítě tam, kde je kabel dlouhý.",
      "ro": "Pentru pulsație, nu: căderea este mai ales rezistivă și lină. Contează pentru altceva — curentul de pornire, unde un traseu lung și subțire arată ca o impedanță mică la aprindere, și cuplajul, unde un cablu de semnal sau de rețea tras alături injectează zgomot. Ține sursa aproape de sarcină și semnalul variatorului departe de rețea acolo unde cablul este lung.",
      "he": "באדווה, לא: הנפילה בעיקרה התנגדותית וחלקה. זה חשוב לשני דברים אחרים — זרם התנעה, שבו קו ארוך ודק נראה כעכבה נמוכה בהדלקה, והצמדה, שבה כבל אות או רשת שרץ לצידו מחדיר רעש. החזיקו את הספק קרוב לעומס ואת אות הדימר רחוק מהרשת כהכבל ארוך.",
-     "el": "Με φωτόμετρο ή με κάμερα σε σταθερή έκθεση και ανάλυση διακύμανσης. Το ποσοστό διακύμανσης είναι το βάθος· πάνω από 8% γίνεται αντιληπτό σε ορισμένες συνθήκες."
+     "el": "Για τον κυματισμό, όχι: η πτώση είναι ως επί το πλείστον ωμική και ομαλή. Μετρά για δύο άλλα — το ρεύμα εκκίνησης, όπου μακριά λεπτή γραμμή δείχνει χαμηλή σύνθετη αντίσταση στο κλείσιμο, και τη σύζευξη, όπου καλώδιο σήματος ή δικτύου παράλληλα εγχέει θόρυβο. Κρατήστε το τροφοδοτικό κοντά στο φορτίο και το σήμα του ρυθμιστή μακριά από το δίκτυο όπου το καλώδιο είναι μακρύ."
     }
    }
   ]
