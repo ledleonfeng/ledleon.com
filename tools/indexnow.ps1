@@ -13,8 +13,6 @@ $body = @{
   keyLocation = "https://$Host_/$Key.txt"
   urlList = @($urls)
 } | ConvertTo-Json -Depth 4 -Compress
-$client = [System.Net.Http.HttpClient]::new()
-$client.DefaultRequestHeaders.Add('User-Agent', $ua)
-$content = [System.Net.Http.StringContent]::new($body, [System.Text.Encoding]::UTF8, 'application/json')
-$resp = $client.PostAsync('https://api.indexnow.org/indexnow', $content).Result
+$bytes = [System.Text.Encoding]::UTF8.GetBytes($body)
+$resp = Invoke-WebRequest -Uri 'https://api.indexnow.org/indexnow' -Method Post -ContentType 'application/json; charset=utf-8' -Body $bytes -Headers @{ 'User-Agent' = $ua } -UseBasicParsing
 Write-Host "indexnow status: $([int]$resp.StatusCode) $($resp.ReasonPhrase)"
