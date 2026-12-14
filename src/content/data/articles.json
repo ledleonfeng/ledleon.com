@@ -15534,7 +15534,7 @@
    "cs": "Rekonstrukce začíná metrem, ne katalogem",
    "ro": "Un retrofit începe cu un metru, nu cu un catalog",
    "he": "הסבה מתחילה בסרט מידה, לא בקטלוג",
-   "el": "Ανακαίνιση πινακίδας: τι κρατάτε και τι αλλάζετε"
+   "el": "Η ανακαίνιση αρχίζει με μεζούρα, όχι με κατάλογο"
   },
   "standfirst": {
    "en": "Before quoting new modules for an old box, four measurements decide everything: usable depth, the state of the face, where the driver can sit, and how the old light was actually spread. Skip them and the new light is either dimmer than the old one or visibly dotted.",
@@ -15560,7 +15560,7 @@
    "cs": "Než naceníte nové moduly do staré skříně, rozhodují čtyři míry: použitelná hloubka, stav čela, kde může sedět zdroj a jak bylo staré světlo skutečně rozložené. Vynechejte je a nové světlo je buď slabší než staré, nebo viditelně tečkované.",
    "ro": "Înainte să cotizezi module noi pentru o casetă veche, patru măsurători decid tot: adâncimea utilizabilă, starea feței, unde poate sta sursa și cum era răspândită de fapt lumina veche. Sari peste ele și lumina nouă este fie mai stinsă decât cea veche, fie vizibil punctată.",
    "he": "לפני שמציעים מודולים חדשים לתיבה ישנה, ארבע מדידות מכריעות הכול: עומק שמיש, מצב הפנים, איפה הספק יכול לשבת ואיך האור הישן התפזר בפועל. דלגו עליהן והאור החדש יהיה עמום מהישן או מנוקד לעין.",
-   "el": "Η ανακαίνιση δεν είναι αντικατάσταση όλων. Το κουτί, το ακρυλικό και η καλωδίωση έχουν διαφορετική διάρκεια ζωής, και η σωστή απόφαση εξαρτάται από την κατάσταση του καθενός."
+   "el": "Πριν κοστολογήσετε νέα μοντούλ για ένα παλιό κουτί, τέσσερις μετρήσεις κρίνουν τα πάντα: ωφέλιμο βάθος, κατάσταση της όψης, πού μπορεί να κάθεται το τροφοδοτικό, και πώς ήταν πραγματικά απλωμένο το παλιό φως. Παραλείψτε τες και το νέο φως είναι είτε πιο θαμπό από το παλιό είτε ορατά στίγματα."
   },
   "sections": [
    {
@@ -15588,7 +15588,7 @@
      "cs": "Čtyři čísla před katalogem",
      "ro": "Patru cifre înainte de catalog",
      "he": "ארבעה מספרים לפני הקטלוג",
-     "el": "Τι ελέγχετε πρώτα"
+     "el": "Τέσσερα νούμερα πριν από τον κατάλογο"
     },
     "p": {
      "en": "Usable depth from the back plate to the face; the material and age of the face; the route and cross-section of the existing cable; and the position of the old supply point. Depth sets how far the modules can sit from the diffuser and therefore the pitch. Face age matters because yellowed or hazed acrylic eats the extra light you are paying for. The cable decides whether 24 V still arrives at the far end. The supply point decides whether the driver fits inside the box at all, or needs an adjacent enclosure with a gland.",
@@ -15614,7 +15614,7 @@
      "cs": "Použitelná hloubka od zadní stěny k čelu; materiál a stáří čela; trasa a průřez stávajícího kabelu; a poloha starého napájecího bodu. Hloubka určuje, jak daleko od difuzoru moduly mohou sedět, a tím rozteč. Stáří čela vadí, protože zežloutlý nebo zakalený akrylát sní to světlo navíc, které platíte. Kabel rozhoduje, zda 24 V dojde na vzdálený konec. Napájecí bod rozhoduje, zda se zdroj do skříně vůbec vejde, nebo potřebuje sousední kryt s průchodkou.",
      "ro": "Adâncimea utilizabilă de la placa din spate la față; materialul și vârsta feței; traseul și secțiunea cablului existent; poziția vechiului punct de alimentare. Adâncimea dă cât de departe pot sta modulele de difuzor și deci pasul. Vârsta feței contează pentru că acrilatul îngălbenit sau mat mănâncă lumina în plus pe care o plătești. Cablul decide dacă 24 V mai ajung la capătul îndepărtat. Punctul de alimentare decide dacă sursa încape în casetă sau are nevoie de o carcasă alăturată, cu glandă.",
      "he": "עומק שמיש מלוח הגב ועד הפנים; החומר והגיל של הפנים; המסלול והחתך של הכבל הקיים; ומיקום נקודת ההזנה הישנה. העומק קובע כמה רחוק מהמפזר המודולים יכולים לשבת, כלומר איזו עדשה אפשרית; מצב הפנים קובע אם אפשר להאיר דרכו בכלל או שצריך להחליף אותו; המסלול קובע אם הכבל מספיק לזרם החדש; ונקודת ההזנה קובעת אם אפשר להשאיר את החיבור או שצריך לפתוח קו.",
-     "el": "Το κουτί για διάβρωση και παραμόρφωση, το ακρυλικό για κιτρίνισμα και ρωγμές, την καλωδίωση για σκληρότητα και ίχνη θερμότητας, τα τροφοδοτικά για ηλικία. Τέσσερα σημεία που καθορίζουν το εύρος της δουλειάς."
+     "el": "Ωφέλιμο βάθος από την πίσω πλάκα μέχρι την όψη· το υλικό και η ηλικία της όψης· η διαδρομή και η διατομή του υπάρχοντος καλωδίου· και η θέση του παλιού σημείου τροφοδοσίας. Το βάθος ορίζει πόσο μακριά από τον διαχύτη μπορούν να κάθονται τα μοντούλ και άρα το βήμα. Η ηλικία της όψης μετρά γιατί ακρυλικό κιτρινισμένο ή θαμπό τρώει το επιπλέον φως που πληρώνετε. Το καλώδιο κρίνει αν τα 24 V φτάνουν ακόμη στην απέναντι άκρη. Το σημείο τροφοδοσίας κρίνει αν το τροφοδοτικό χωρά καθόλου μέσα στο κουτί, ή χρειάζεται γειτονικό κουτί με στυπιοθλίπτη."
     }
    },
    {
@@ -15642,7 +15642,7 @@
      "cs": "Stary příkon není cíl",
      "ro": "Vechii wați nu sunt ținta",
      "he": "ההספק הישן אינו היעד",
-     "el": "Πότε κρατάτε το κουτί"
+     "el": "Τα παλιά βατ δεν είναι ο στόχος"
     },
     "p": {
      "en": "A box built around fluorescent tubes was sized by watts per square metre, not by light on the face. Those watts do not translate: the same face at the same brightness often needs less than half the electrical power in LED, which is why 'keep the same wattage' produces a box that is far too bright and a driver that runs hot. Measure the old face if it still works, or take the customer's 'about this bright' and write the multiplier into the quote. Then set the target in lumens per square metre and let the pitch follow it, not the other way round.",
@@ -15668,7 +15668,7 @@
      "cs": "Skříň postavená kolem zářivek byla dimenzovaná watty na metr čtvereční, ne světlem na čele. Ty watty se nepřevádějí: stejné čelo při stejném jasu často potřebuje méně než polovinu elektrického příkonu v LED, a proto „zachovat stejné watty“ vyrobí skříň daleko přesvícenou a zdroj, který se hřeje. Změřte staré čelo, pokud ještě svítí, nebo vezměte zákazníkovo „asi takhle jasné“ a napište násobek do nabídky. Pak cíl nastavte v lumenech na metr čtvereční a nechte rozteč, ať ho následuje, ne naopak.",
      "ro": "O casetă construită în jurul tuburilor fluorescente a fost dimensionată în wați pe metru pătrat, nu în lumină pe față. Wații aceia nu se traduc: aceeași față la aceeași luminozitate cere adesea mai puțin de jumătate din puterea electrică în LED, de aceea „păstrează aceeași putere“ produce o casetă mult prea luminoasă și o sursă care merge fierbinte. Măsoară fața veche dacă încă funcționează, sau ia „cam atât de luminos“ al clientului și scrie multiplicatorul în ofertă. Fixează apoi ținta în lumeni pe metru pătrat și lasă pasul să decurgă din ea, nu invers.",
      "he": "תיבה שנבנתה סביב נורות פלואורסצנטיות תוכננה לפי ואטים למ״ר, לא לפי אור על הפנים. הוואטים האלה לא מתורגמים: אותו פנים באותה בהירות צריך לעיתים קרובות פחות מחצי מההספק החשמלי ב־LED, ולכן החלפה „באותו ואט” מייצרת פנים בהיר פי שניים — ולפעמים גם חום כפול מאחורי אקריליק ישן שכבר איבד את המייצב שלו.",
-     "el": "Αν είναι ευθύ, στεγανό και χωρίς διάβρωση στις βίδες, το κουτί μένει. Η αλλαγή μοντούλ μέσα σε υπάρχον κουτί είναι συχνά το φθηνότερο και ταχύτερο. Ελέγξτε τη φλάντζα· αν είναι σκληρή, αλλάξτε την μαζί με τα μοντούλ."
+     "el": "Κουτί χτισμένο γύρω από λαμπτήρες φθορισμού διαστασιολογήθηκε σε βατ ανά τετραγωνικό μέτρο, όχι σε φως στην όψη. Αυτά τα βατ δεν μεταφράζονται: η ίδια όψη στην ίδια φωτεινότητα χρειάζεται συχνά λιγότερο από το μισό ηλεκτρικό φορτίο σε LED, γι' αυτό το «κρατήστε τα ίδια βατ» παράγει κουτί πολύ πιο φωτεινό και τροφοδοτικό που καίει. Μετρήστε την παλιά όψη αν δουλεύει ακόμη, ή πάρτε το «περίπου τόσο φωτεινό» του πελάτη και γράψτε τον πολλαπλασιαστή στην προσφορά. Μετά ορίστε τον στόχο σε lumen ανά τετραγωνικό μέτρο και αφήστε το βήμα να τον ακολουθήσει, όχι το αντίστροφο."
     }
    },
    {
@@ -15696,7 +15696,7 @@
      "cs": "Hloubka určuje rozteč, vzdálenost určuje tečky",
      "ro": "Adâncimea dă pasul, distanța dă punctele",
      "he": "העומק קובע את המרווח, המרחק קובע את הנקודות",
-     "el": "Πότε αλλάζετε όλα"
+     "el": "Το βάθος ορίζει το βήμα, η απόσταση ορίζει τις κουκκίδες"
     },
     "p": {
      "en": "Modules closer to the diffuser need a tighter pitch to look even; modules further away can be spread out, but only if the diffuser has enough separation to blend them. In a shallow box the honest options are a side-lit layout, a denser pitch, or accepting a slightly textured face. In a deep box the risk moves to the other side: too much spread, hot spots directly above each module and dark corners. Draw one cross-section at scale before ordering; most retrofit mistakes are visible in that drawing.",
@@ -15722,7 +15722,7 @@
      "cs": "Moduly blíž k difuzoru potřebují hustší rozteč, aby vypadaly rovnoměrně; vzdálenější se dají rozestoupit, ale jen když má difuzor dost odstupu, aby je smíchal. V mělké skříni jsou poctivé možnosti boční osvětlení, hustší rozteč, nebo přijetí mírně strukturovaného čela. V hluboké skříni se riziko přesune na druhou stranu: příliš velký rozptyl, světlé skvrny přímo nad moduly a tmavé rohy. Nakreslete před objednávkou jeden řez v měřítku; většina chyb při rekonstrukci je na tom výkresu vidět.",
      "ro": "Modulele mai aproape de difuzor cer un pas mai strâns ca să pară uniforme; cele mai departe pot fi rărite, dar doar dacă difuzorul are destulă separare ca să le amestece. Într-o casetă subțire opțiunile oneste sunt un montaj lateral, un pas mai des sau acceptarea unei fețe ușor texturate. Într-o casetă adâncă riscul se mută pe partea cealaltă: prea multă împrăștiere, puncte fierbinți direct deasupra fiecărui modul și colțuri întunecate. Desenează o secțiune la scară înainte de comandă; majoritatea greșelilor de retrofit se văd în acel desen.",
      "he": "מודולים קרובים למפזר צריכים מרווח צמוד יותר כדי להיראות אחיד; מודולים רחוקים יותר יכולים להיות מרווחים, אבל רק אם יש מספיק הפרדה כדי למזג אותם. בתיבה רדודה האפשרויות ההגונות הן תאורה מהצד, מפזר עבה יותר או מודולים עם עדשה רחבה מאוד — ולא מודולים צפופים שנשרפים בחום סגור.",
-     "el": "Αν το κουτί έχει νερό, διάβρωση ή στραβώματα, η ανακαίνιση γίνεται επισκευή σε κακή βάση. Το ίδιο αν το ακρυλικό είναι κίτρινο: το νέο φως θα φαίνεται θαμπό πίσω από παλιό υλικό, και ο πελάτης θα κατηγορήσει τα μοντούλ."
+     "el": "Μοντούλ πιο κοντά στον διαχύτη θέλουν πιο πυκνό βήμα για να δείχνουν ομοιόμορφα· πιο μακριά μπορούν να απλωθούν, αλλά μόνο αν ο διαχύτης έχει αρκετό διαχωρισμό να τα αναμείξει. Σε ρηχό κουτί οι έντιμες επιλογές είναι διάταξη πλευρικού φωτισμού, πυκνότερο βήμα, ή αποδοχή ελαφρώς ανάγλυφης όψης. Σε βαθύ κουτί ο κίνδυνος μεταφέρεται στην άλλη πλευρά: πολλή διασπορά, κηλίδες ακριβώς πάνω από κάθε μοντούλ και σκοτεινές γωνίες. Σχεδιάστε μία τομή σε κλίμακα πριν παραγγείλετε· τα περισσότερα λάθη ανακαίνισης φαίνονται σε εκείνο το σχέδιο."
     }
    },
    {
@@ -15750,7 +15750,7 @@
      "cs": "Čtyři díly, na které se zapomíná",
      "ro": "Cele patru piese pe care le uită toată lumea",
      "he": "ארבעת החלקים שכולם שוכחים",
-     "el": "Η ευκαιρία της ανακαίνισης"
+     "el": "Τα τέσσερα μέρη που όλοι ξεχνούν"
     },
     "p": {
      "en": "Where the driver sits and how it is cooled — a sealed box has no airflow, so a driver rated for open air has to be derated or moved outside. How the new cable enters — the old hole has no gland and no seal, and the first rain finds it. Whether the back plate is flat and rust-free enough to stick or screw to; a warped plate turns into a face with waves. And how the next person services it: leave a hatch or a removable panel, otherwise the first failure means removing the whole face.",
@@ -15776,7 +15776,7 @@
      "cs": "Kde zdroj sedí a jak se chladí — utěsněná skříň nemá proudění, takže zdroj jmenovitý pro volný vzduch se musí odlehčit, nebo jít ven. Kudy vchází nový kabel — starý otvor nemá průchodku ani těsnění a první déšť ho najde. Zda je zadní stěna dost plochá a bez rzi, aby se na ni dalo lepit nebo šroubovat; zkroucená stěna se promění v čelo s vlnami. A jak to bude servisovat příští člověk: nechte revizní otvor nebo odnímatelný panel, jinak první porucha znamená sundat celé čelo.",
      "ro": "Unde stă sursa și cum se răcește — o casetă etanșă nu are circulație de aer, așa că o sursă cotată pentru aer liber trebuie derată sau scoasă afară. Cum intră cablul nou — gaura veche nu are glandă și nici etanșare, iar prima ploaie o găsește. Dacă placa din spate este destul de plană și fără rugină ca să lipești sau să înșurubezi; o placă deformată devine o față cu valuri. Și cum o întreține următorul: lasă un capac sau un panou demontabil, altfel primul defect înseamnă demontarea întregii fețe.",
      "he": "איפה הספק יושב ואיך הוא מתקרר — לתיבה אטומה אין זרימת אוויר, ולכן ספק שמדורג לאוויר פתוח צריך הפחתה או מעבר לחוץ. איך הכבל החדש נכנס — לחור הישן אין גלנד ואין אטם, והגשם הראשון מוצא אותו. מה קורה לפנים הישן כשמפרקים אותו — אקריליק בן עשר שנים נסדק בקלות בפינות. ואיך מנטרלים את המערכת הישנה — שנאי או ספק שלא נותק לגמרי הוא מתח שמחכה למי שיגע.",
-     "el": "Μια ανακαίνιση είναι η στιγμή να αλλάξετε τάση, να μειώσετε τον αριθμό τροφοδοτικών, να βάλετε είσοδο με λούπα και να καταγράψετε παρτίδες. Κάντε αυτές τις αλλαγές τώρα, γιατί μετά το κουτί κλείνει για χρόνια."
+     "el": "Πού κάθεται το τροφοδοτικό και πώς ψύχεται — σφραγισμένο κουτί δεν έχει ροή αέρα, άρα τροφοδοτικό ονομαστικό για ανοιχτό αέρα πρέπει να υποβαθμιστεί ή να μετακινηθεί έξω. Πώς μπαίνει το νέο καλώδιο — η παλιά οπή δεν έχει στυπιοθλίπτη και σφράγιση, και η πρώτη βροχή τη βρίσκει. Αν η πίσω πλάκα είναι αρκετά επίπεδη και χωρίς σκουριά για κόλληση ή βίδωμα· πλάκα στραβή γίνεται όψη με κύματα. Και πώς θα το συντηρήσει ο επόμενος: αφήστε πορτάκι ή αφαιρούμενο πάνελ, αλλιώς η πρώτη αστοχία σημαίνει αφαίρεση ολόκληρης της όψης."
     }
    }
   ],
@@ -15936,7 +15936,7 @@
      "cs": "Můžu nechat starý zdroj?",
      "ro": "Pot păstra sursa veche?",
      "he": "אפשר להשאיר את הפנים הישן?",
-     "el": "Μπορώ να αναμείξω παλιά και νέα μοντούλ;"
+     "el": "Μπορώ να κρατήσω το παλιό τροφοδοτικό;"
     },
     "a": {
      "en": "Only if it is a constant-voltage driver with the right output and enough headroom for the new load, and only if it is not the age of the box. Old fluorescent ballasts cannot be reused at all; old LED drivers usually cannot either, because the new load and the old rating rarely match. Price a new driver in from the start — it is the cheapest part of the job and the most common cause of a callback.",
@@ -15962,7 +15962,7 @@
      "cs": "Jen pokud je to zdroj s konstantním napětím se správným výstupem a dost rezervou pro novou zátěž, a jen pokud není stejně starý jako skříň. Staré předřadníky k zářivkám znovu použít nelze vůbec; staré LED zdroje obvykle také ne, protože nová zátěž a stará jmenovitá hodnota málokdy sednou. Naceňte nový zdroj od začátku — je to nejlevnější část zakázky a nejčastější důvod opakovaného výjezdu.",
      "ro": "Doar dacă este o sursă în tensiune constantă cu ieșirea corectă și destulă rezervă pentru sarcina nouă, și doar dacă nu are vârsta casetei. Balasturile vechi de fluorescent nu pot fi refolosite deloc; sursele LED vechi de obicei nici ele, pentru că sarcina nouă și nominalul vechi rareori se potrivesc. Include o sursă nouă în preț de la început — este partea cea mai ieftină a lucrării și cea mai frecventă cauză de rechemare.",
      "he": "אם הוא לא הצהיב, לא נסדק ולא נחלש — כן, והוא חוסך את החלק היקר. בדקו אותו באור יום מאחור, והשוו פינה נקייה לפינה חשופה; אקריליק שהצהיב מחזיר פחות כחול, ולכן גם מודול חדש ייראה חם מהיעד.",
-     "el": "Θα φαίνεται, γιατί το παλιό έχει χάσει φωτεινότητα και ίσως χρώμα. Αν δεν αλλάζετε όλα, βάλτε τα νέα σε ξεχωριστή ζώνη και όχι διάσπαρτα."
+     "el": "Μόνο αν είναι οδηγός σταθερής τάσης με τη σωστή έξοδο και αρκετό περιθώριο για το νέο φορτίο, και μόνο αν δεν είναι στην ηλικία του κουτιού. Παλιά ballast φθορισμού δεν ξαναχρησιμοποιούνται καθόλου· παλιοί οδηγοί LED συνήθως ούτε, γιατί το νέο φορτίο και η παλιά ονομαστική σπάνια ταιριάζουν. Υπολογίστε νέο οδηγό από την αρχή — είναι το φθηνότερο μέρος της δουλειάς και η συνηθέστερη αιτία επανεπίσκεψης."
     }
    },
    {
@@ -15990,7 +15990,7 @@
      "cs": "Čelo zežloutlo — musí se vyměnit?",
      "ro": "Fața s-a îngălbenit — trebuie înlocuită?",
      "he": "האם אותם מודולים מתאימים לכל תיבה?",
-     "el": "Το παλιό τροφοδοτικό αντέχει το νέο φορτίο;"
+     "el": "Η όψη έχει κιτρινίσει — πρέπει να αντικατασταθεί;"
     },
     "a": {
      "en": "Measure it against a new sheet of the same thickness, or compare a cleaned corner with the middle. If the difference is visible in daylight, the new modules will be working through a filter, and the customer will judge the retrofit by the face, not by the module. Replacing the face is often what makes the job look new; leaving it makes even a correct installation look tired.",
@@ -16016,7 +16016,7 @@
      "cs": "Změřte ho proti nové desce stejné tloušťky, nebo srovnejte vyčištěný roh se středem. Je-li rozdíl vidět ve dne, nové moduly budou pracovat přes filtr a zákazník bude rekonstrukci soudit podle čela, ne podle modulu. Výměna čela je často to, co udělá zakázku novou; jeho ponechání udělá i správnou montáž unavenou.",
      "ro": "Măsoar-o lângă o foaie nouă de aceeași grosime sau compară un colț curățat cu mijlocul. Dacă diferența se vede la lumină de zi, modulele noi vor lucra printr-un filtru, iar clientul va judeca retrofitul după față, nu după modul. Înlocuirea feței este adesea ce face lucrarea să pară nouă; păstrată, face chiar și o instalare corectă să pară obosită.",
      "he": "לא. אותה סדרה בעומק אחר דורשת עדשה אחרת ובמרווח אחר. ההסבה הנכונה מתחילה במדידות ומסתיימת בבחירת עדשה, לא ההפך.",
-     "el": "Ελέγξτε την ισχύ και την ηλικία. Ένα τροφοδοτικό επτά ετών με νέο φορτίο στο 90% δεν είναι ανακαίνιση — είναι αναβολή βλάβης."
+     "el": "Μετρήστε τη απέναντι σε νέο φύλλο ίδιου πάχους, ή συγκρίνετε μια καθαρισμένη γωνία με τη μέση. Αν η διαφορά φαίνεται στο φως της ημέρας, τα νέα μοντούλ θα δουλεύουν μέσα από φίλτρο, και ο πελάτης θα κρίνει την ανακαίνιση από την όψη, όχι από το μοντούλ. Η αντικατάσταση της όψης είναι συχνά αυτό που κάνει τη δουλειά να δείχνει καινούργια· αν μείνει, ακόμη και σωστή εγκατάσταση δείχνει κουρασμένη."
     }
    },
    {
@@ -16044,7 +16044,7 @@
      "cs": "Zákazník řekne „jako dřív“ — jak to dostat do nabídky?",
      "ro": "Clientul spune „la fel ca înainte“ — cum intră asta în ofertă?",
      "he": "מה עושים עם החור הישן של הכבל?",
-     "el": "Πόσο χρόνο παίρνει;"
+     "el": "Ο πελάτης λέει «όπως πριν» — πώς μπαίνει αυτό σε προσφορά;"
     },
     "a": {
      "en": "As a number, or as a phrase with a stated multiplier. 'Same as existing, measured at a recorded lux value on the face on the day of survey' or 'one and a half times the existing brightness' are both workable. 'Same as before' on its own is not: it cannot be checked at handover and it will be renegotiated at handover.",
@@ -16070,7 +16070,7 @@
      "cs": "Jako číslo, nebo jako slovní spojení s uvedeným násobkem. „Jako stávající, změřené v zaznamenané hodnotě luxů na čele v den obhlídky“ nebo „jeden a půl násobek stávajícího jasu“ jsou obojí použitelné. Samotné „jako dřív“ ne: při předání se to nedá zkontrolovat a při předání se to bude znovu vyjednávat.",
      "ro": "Ca o cifră sau ca o frază cu multiplicator declarat. „La fel ca existentul, măsurat la o valoare de lux înregistrată pe față în ziua evaluării“ sau „o dată și jumătate luminozitatea existentă“ sunt amândouă utilizabile. „La fel ca înainte“ singur nu este: nu poate fi verificat la predare și va fi renegociat la predare.",
      "he": "אוטמים אותו בגלנד חדש בגודל הנכון, או מכסים בלוחית עם אטם. חור פתוח בתחתית תיבה הוא לא בעיה של אבק אלא של מים ושל חרקים, ושניהם מגיעים מהר.",
-     "el": "Η αλλαγή μοντούλ σε υπάρχον κουτί είναι συνήθως μία ημέρα για μικρή πινακίδα· η πλήρης αντικατάσταση είναι κατασκευή από την αρχή. Ο χρόνος εξαρτάται από την πρόσβαση, όχι από τα υλικά."
+     "el": "Ως νούμερο, ή ως φράση με δηλωμένο πολλαπλασιαστή. «Ίδιο με το υπάρχον, μετρημένο σε καταγεγραμμένη τιμή lux στην όψη την ημέρα της αποτύπωσης» ή «μιάμιση φορά η υπάρχουσα φωτεινότητα» είναι και τα δύο εφαρμόσιμα. Το «όπως πριν» μόνο του δεν είναι: δεν ελέγχεται στην παράδοση και θα επαναδιαπραγματευτεί στην παράδοση."
     }
    }
   ]
@@ -16108,7 +16108,7 @@
    "cs": "Jak čistit osvícené čelo, aniž si odnesete panel",
    "ro": "Cum cureți o față aprinsă fără să iei panoul cu tine",
    "he": "ניקוי פנים דולק בלי לקחת איתו את הפאנל",
-   "el": "Καθαρισμός μοντούλ: τι επιτρέπεται και τι καταστρέφει"
+   "el": "Καθαρίζοντας φωτισμένη όψη χωρίς να πάρετε μαζί το πάνελ"
   },
   "standfirst": {
    "en": "Most panel damage is done by the cloth, not by the dirt. Acrylic and polycarbonate are soft, they hold a static charge, and the solvents in ordinary glass cleaner attack them slowly enough that the crack appears weeks later, when the light is on and the customer is looking.",
@@ -16134,7 +16134,7 @@
    "cs": "Většinu škod na panelu udělá hadr, ne špína. Akrylát a polykarbonát jsou měkké, drží statický náboj a rozpouštědla v běžném čističi na sklo je napadají dost pomalu na to, aby prasklina přišla za týdny, když svítí světlo a zákazník se dívá.",
    "ro": "Cea mai mare parte a daunelor pe panou o face cârpa, nu murdăria. Acrilatul și policarbonatul sunt moi, țin sarcină electrostatică, iar solvenții din solutul obișnuit de geamuri le atacă destul de încet încât crăpătura apare săptămâni mai târziu, când lumina este aprinsă și clientul se uită.",
    "he": "רוב הנזק לפאנל נעשה על ידי המטלית, לא על ידי הלכלוך. אקריליק ופוליקרבונט רכים, מחזיקים מטען סטטי, והממסים בחומר ניקוי לחלונות רגיל תוקפים אותם לאט מספיק כדי שהסדק יופיע שבועות אחר כך, כשהאור דולק והלקוח מסתכל.",
-   "el": "Η σκόνη μειώνει τη φωτεινότητα, αλλά ο λάθος καθαρισμός μπορεί να σπάσει τη σφράγιση. Η σωστή σειρά είναι λιγότερο νερό, λιγότερη πίεση, λιγότερα χημικά."
+   "el": "Τη μεγαλύτερη ζημιά στο πάνελ την κάνει το πανί, όχι η βρωμιά. Το ακρυλικό και το πολυανθρακικό είναι μαλακά, κρατούν στατικό φορτίο, και οι διαλύτες του κοινού καθαριστικού τζαμιών τα προσβάλλουν αρκετά αργά ώστε η ρωγμή να εμφανιστεί εβδομάδες μετά, όταν το φως είναι αναμμένο και ο πελάτης κοιτά."
   },
   "sections": [
    {
@@ -16162,7 +16162,7 @@
      "cs": "Prach je nabitý a suchý hadr ho jen přemísťuje",
      "ro": "Praful este încărcat, iar o cârpă uscată doar îl mută",
      "he": "האבק טעון, ומטלית יבשה רק מזיזה אותו",
-     "el": "Τι κάνει η σκόνη"
+     "el": "Η σκόνη είναι φορτισμένη, και το στεγνό πανί απλώς τη μετακινεί"
     },
     "p": {
      "en": "A plastic face builds a static charge in dry weather and holds dust the way a screen does. Wiping it dry drags grit across a surface that is far softer than glass, so the first pass is where most fine scratches are made. Blow or brush first — a soft brush or a blower lifts what is loose. Then a microfibre cloth wrung almost dry, working top to bottom. A second dry microfibre takes the water film off. Two cloths and one bucket beat one cloth and a spray bottle, every time.",
@@ -16188,7 +16188,7 @@
      "cs": "Plastové čelo si v suchém počasí vytváří statický náboj a drží prach jako obrazovka. Třením nasucho taháte zrna po povrchu, který je mnohem měkčí než sklo, takže první tah je místo, kde vzniká většina jemných škrábanců. Nejdřív foukejte nebo kartáčujte — měkký kartáč nebo fukar zvedne, co je volné. Pak mikrovláknový hadr vyždímaný téměř dosucha, shora dolů. Druhý suchý mikrovláknový hadr sejme vodní film. Dva hadry a jedno vědro porazí jeden hadr a rozprašovač, pokaždé.",
      "ro": "O față de plastic adună sarcină electrostatică pe vreme uscată și ține praful cum o ține un ecran. Ștergerea uscată târăște nisip peste o suprafață mult mai moale decât sticla, așa că prima trecere este locul unde se fac cele mai multe zgârieturi fine. Suflă sau periază întâi — o perie moale sau un suflător ridică ce este desprins. Apoi o cârpă din microfibre stoarsă aproape uscată, de sus în jos. O a doua microfibră uscată ia pelicula de apă. Două cârpe și o găleată bat o cârpă și un spray, de fiecare dată.",
      "he": "פנים מפלסטיק צובר מטען סטטי במזג אוויר יבש ומחזיק אבק כמו מסך. ניגוב יבש גורר גרגיר חול על משטח רך הרבה יותר מזכוכית, ולכן המעבר הראשון הוא המקום שבו נעשות רוב השריטות העדינות. נפחו או נגבו בלחץ אוויר קודם, ואז שטפו — אחרת אתם מלטשים את האבק אל תוך הפאנל.",
-     "el": "Η σκόνη στην επιφάνεια του διαχύτη μειώνει τη διαπερατότητα και δημιουργεί ανομοιομορφία. Σε παράκτια ή βιομηχανική περιοχή, το λεπτό στρώμα μαζί με υγρασία γίνεται κρούστα που σκιάζει. Ο καθαρισμός είναι συντήρηση, όχι καλλωπισμός."
+     "el": "Μια πλαστική όψη χτίζει στατικό φορτίο σε ξηρό καιρό και κρατά σκόνη όπως μια οθόνη. Το στεγνό σκούπισμα σέρνει κόκκους πάνω σε επιφάνεια πολύ πιο μαλακή από το γυαλί, άρα στο πρώτο πέρασμα γίνονται οι περισσότερες λεπτές γρατσουνιές. Φυσήξτε ή βουρτσίστε πρώτα — ένα μαλακό πινέλο ή φυσητήρας σηκώνει ό,τι είναι χαλαρό. Μετά πανί microfibre στυμμένο σχεδόν στεγνό, από πάνω προς τα κάτω. Ένα δεύτερο στεγνό microfibre παίρνει τη μεμβράνη νερού. Δύο πανιά και ένας κουβάς νικούν ένα πανί και ένα μπουκάλι ψεκασμού, κάθε φορά."
     }
    },
    {
@@ -16216,7 +16216,7 @@
      "cs": "Co panel skutečně napadá",
      "ro": "Ce atacă de fapt panoul",
      "he": "מה באמת תוקף את הפאנל",
-     "el": "Τα τρία που δεν κάνετε"
+     "el": "Τι προσβάλλει πραγματικά το πάνελ"
     },
     "p": {
      "en": "Alcohol, acetone, ammonia and the detergent in ordinary glass cleaner are the usual suspects. On acrylic they relieve moulding stress and produce crazing — a web of fine cracks that is nearly invisible under room light and very visible the moment the modules behind it come on. Polycarbonate is attacked more by alkalis and by repeated wiping that wears its UV-hardened skin, after which it yellows faster than it should. High-pressure water is a separate problem: it does not clean a seal, it tests it, and it usually wins at the gland and at the joint.",
@@ -16242,7 +16242,7 @@
      "cs": "Alkohol, aceton, amoniak a saponát v běžném čističi na sklo jsou obvyklí podezřelí. Na akrylátu uvolňují vtisknuté pnutí a vytvářejí crazing — síť jemných trhlin, která je v denním světle téměř neviditelná a v okamžiku, kdy se za ní rozsvítí moduly, velmi viditelná. Polykarbonát víc napadají alkálie a opakované vytírání, které odírá jeho tvrzenou UV vrstvu, načež žloutne rychleji, než by měl. Tlaková voda je samostatný problém: netestuje čistotu, testuje těsnění, a u průchodky a spoje obvykle vyhraje.",
      "ro": "Alcoolul, acetona, amoniacul și detergentul din solutul obișnuit de geamuri sunt suspecții obișnuiți. Pe acrilat ei eliberează tensiunile din turnare și produc craquelarea — o rețea de crăpături fine aproape invizibilă la lumina camerei și foarte vizibilă în momentul în care se aprind modulele din spate. Policarbonatul este atacat mai mult de alcalii și de ștergerea repetată care îi uzează pelicula întărită la UV, după care îngălbenește mai repede decât ar trebui. Apa sub presiune este o problemă separată: nu curăță o etanșare, o testează, și de obicei câștigă la glandă și la îmbinare.",
      "he": "אלכוהול, אצטון, אמוניה והדטרגנט בחומר ניקוי לחלונות הם החשודים הרגילים. על אקריליק הם משחררים מאמצי יציקה ומייצרים crazing — רשת סדקים עדינים שכמעט לא נראית באור החדר ומאוד נראית באור השלט. על פוליקרבונט הם מייצרים עכירות שטח שמתפשטת. אף אחד מהם לא נראה ביום הניקוי; שניהם נראים בחודש שאחריו.",
-     "el": "Πίεση νερού υψηλή — μπορεί να περάσει από φλάντζα. Διαλυτικά — θολώνουν το ακρυλικό και σκληραίνουν το λάστιχο. Ξηρό πανί με σκόνη — γρατσουνά την επιφάνεια. Και τα τρία είναι συχνά και τα τρία κοστίζουν."
+     "el": "Αλκοόλη, ακετόνη, αμμωνία και το απορρυπαντικό του κοινού καθαριστικού τζαμιών είναι οι συνήθεις ύποπτοι. Στο ακρυλικό απελευθερώνουν τάσεις χυτεύσεως και προκαλούν μικρορηγμάτωση — ιστό λεπτών ρωγμών σχεδόν αόρατο στο φως του δωματίου και πολύ ορατό τη στιγμή που ανάβουν τα μοντούλ πίσω του. Το πολυανθρακικό προσβάλλεται περισσότερο από αλκάλια και από επαναλαμβανόμενο σκούπισμα που φθείρει το σκληρυμένο από UV δέρμα του, μετά το οποίο κιτρινίζει γρηγορότερα απ' ό,τι πρέπει. Το νερό υψηλής πίεσης είναι ξεχωριστό πρόβλημα: δεν καθαρίζει μια σφράγιση, τη δοκιμάζει, και συνήθως κερδίζει στον στυπιοθλίπτη και στον αρμό."
     }
    },
    {
@@ -16270,7 +16270,7 @@
      "cs": "Rutina, která se vejde na servisní list",
      "ro": "O rutină care încape pe o fișă de întreținere",
      "he": "שגרה שנכנסת לדף תחזוקה",
-     "el": "Η σωστή μέθοδος"
+     "el": "Ρουτίνα που χωρά σε φύλλο συντήρησης"
     },
     "p": {
      "en": "Switch off, let the modules cool, work in shade if possible. Brush or blow from the top down. Wash with a neutral soap and water, one panel section at a time, and rinse before the soap dries. Take the water off with a clean microfibre, not with a squeegee and not with a scraper. Never steam, never a scouring pad, never a cloth that has been dropped on the floor. If the inside of the box has to be cleaned, use a brush and a vacuum rather than a wet cloth, and do it in the dry season so moisture has somewhere to go.",
@@ -16296,7 +16296,7 @@
      "cs": "Vypněte, nechte moduly vychladnout, pracujte pokud možno ve stínu. Kartáčujte nebo foukejte shora dolů. Myjte neutrálním mýdlem a vodou, po jednom úseku panelu, a opláchněte dřív, než mýdlo uschne. Vodu sejměte čistým mikrovláknem, ne stěrkou a ne škrabkou. Nikdy párou, nikdy drátěnkou, nikdy hadrem, který spadl na zem. Má-li se čistit vnitřek skříně, použijte kartáč a vysavač, ne mokrý hadr, a dělejte to v suché sezóně, aby vlhkost měla kam jít.",
      "ro": "Oprește, lasă modulele să se răcească, lucrează la umbră dacă se poate. Periază sau suflă de sus în jos. Spală cu săpun neutru și apă, o porțiune de panou o dată, și clătește înainte ca săpunul să se usuce. Ia apa cu o microfibră curată, nu cu un ștergător și nu cu o raclă. Niciodată abur, niciodată burete abraziv, niciodată o cârpă căzută pe jos. Dacă interiorul casetei trebuie curățat, folosește o perie și un aspirator, nu o cârpă udă, și fă-o în sezonul uscat, ca umezeala să aibă unde să plece.",
      "he": "כבו, תנו למודולים להתקרר, עבדו בצל אם אפשר. מברשת או אוויר מלמעלה למטה. שטפו בסבון ניטרלי ובמים, מקטע פאנל אחד בכל פעם, ושטפו לפני שהסבון מתייבש. הסירו את המים במגבת מיקרופייבר נקייה או במגב גומי, לא בסמרטוט. אף פעם לא במטלית יבשה, אף פעם לא בממס, ואף פעם לא בשוטף לחץ על החיבורים.",
-     "el": "Ξεπλύνετε με νερό χαμηλής πίεσης για να φύγει η χαλαρή σκόνη, πλύνετε με διάλυμα ουδέτερου σαπουνιού και μαλακό σφουγγάρι, ξεπλύνετε, και στεγνώστε με μαλακό πανί. Σε κρούστα, αφήστε το νερό να μαλακώσει πρώτα — μη ξύσετε."
+     "el": "Σβήστε, αφήστε τα μοντούλ να κρυώσουν, δουλέψτε στη σκιά αν γίνεται. Βουρτσίστε ή φυσήξτε από πάνω προς τα κάτω. Πλύνετε με ουδέτερο σαπούνι και νερό, ένα τμήμα πάνελ τη φορά, και ξεπλύνετε πριν στεγνώσει το σαπούνι. Πάρτε το νερό με καθαρό microfibre, όχι με υαλοκαθαριστήρα και όχι με ξύστη. Ποτέ ατμός, ποτέ σφουγγάρι τριψίματος, ποτέ πανί που έπεσε στο πάτωμα. Αν πρέπει να καθαριστεί το εσωτερικό του κουτιού, χρησιμοποιήστε πινέλο και σκούπα αντί για βρεγμένο πανί, και κάντε το στην ξηρή εποχή ώστε η υγρασία να έχει πού να πάει."
     }
    },
    {
@@ -16324,7 +16324,7 @@
      "cs": "Kde se z čištění stane reklamace",
      "ro": "Unde curățenia devine reclamație",
      "he": "איפה ניקוי הופך לתביעה",
-     "el": "Πόσο συχνά"
+     "el": "Πού ο καθαρισμός γίνεται απαίτηση"
     },
     "p": {
      "en": "Scratches, crazing, a hazy patch where someone rubbed too hard, water inside after a wash: each of these ends in the same conversation, and the outcome depends on what was written before anyone picked up a cloth. Put the method, the products, the interval and the person responsible into the maintenance sheet, and have it signed with the handover. Coastal sites, food outlets and construction-adjacent faces need a shorter interval than an office street. A one-line cleaning log — date, who, what was used — costs nothing and settles most of these arguments in the first minute.",
@@ -16350,7 +16350,7 @@
      "cs": "Škrábance, crazing, zakalené místo, kde někdo třel moc, voda uvnitř po mytí: každé z toho skončí stejným rozhovorem a výsledek závisí na tom, co bylo napsané, než někdo vzal hadr do ruky. Metodu, prostředky, interval a odpovědnou osobu dejte do servisního listu a nechte ho podepsat při předání. Přímořská místa, provozovny jídla a čela u stavby potřebují kratší interval než kancelářská ulice. Jednořádkový protokol — datum, kdo, čím — nic nestojí a většinu těch sporů vyřeší v první minutě.",
      "ro": "Zgârieturi, craquelare, o pată mată unde cineva a frecat prea tare, apă în interior după o spălare: fiecare se termină în aceeași discuție, iar rezultatul depinde de ce a fost scris înainte ca cineva să pună mâna pe o cârpă. Pune metoda, produsele, intervalul și persoana responsabilă în fișa de întreținere și fă-o semnată la predare. Siturile de litoral, localurile de alimentație și fețele de lângă șantiere cer un interval mai scurt decât o stradă de birouri. Un jurnal de o linie — data, cine, cu ce — nu costă nimic și lămurește majoritatea acestor certuri din primul minut.",
      "he": "שריטות, crazing, כתם עכור במקום שמישהו שפשף חזק מדי, מים בפנים אחרי שטיפה: כל אלה נגמרים באותה שיחה, והתוצאה תלויה במה שנכתב לפני שמישהו הרים מטלית. כתבו את השיטה, את החומר ואת מי שמבצע בדף התחזוקה שמסרתם ללקוח — מסמך של חצי עמוד שמכריע תביעה של פאנל.",
-     "el": "Ανάλογα με το περιβάλλον: σε πόλη, δύο φορές τον χρόνο· σε βιομηχανική ή παράκτια περιοχή, τέσσερις. Η σωστή συχνότητα φαίνεται από τη μείωση φωτεινότητας, όχι από ημερολόγιο. Καταγράψτε μία μέτρηση μετά τον καθαρισμό και συγκρίνετε."
+     "el": "Γρατσουνιές, μικρορηγμάτωση, θαμπό σημείο όπου κάποιος έτριψε πολύ, νερό μέσα μετά από πλύσιμο: καθένα καταλήγει στην ίδια συζήτηση, και η έκβαση εξαρτάται από το τι γράφτηκε πριν πιάσει κανείς πανί. Βάλτε μέθοδο, προϊόντα, διάστημα και υπεύθυνο στο φύλλο συντήρησης, και υπογράψτε το με την παράδοση. Παράκτια σημεία, καταστήματα εστίασης και όψεις δίπλα σε εργοτάξια θέλουν μικρότερο διάστημα από έναν δρόμο γραφείων. Ένα ημερολόγιο καθαρισμού μιας γραμμής — ημερομηνία, ποιος, τι χρησιμοποιήθηκε — δεν κοστίζει τίποτα και λύνει τις περισσότερες από αυτές τις διαφωνίες στο πρώτο λεπτό."
     }
    }
   ],
@@ -16510,7 +16510,7 @@
      "cs": "Nemůžu prostě použít alkohol?",
      "ro": "Pot folosi doar alcool?",
      "he": "אפשר לנקות בחומר ניקוי לחלונות?",
-     "el": "Μπορώ να χρησιμοποιήσω πλυστικό;"
+     "el": "Μπορώ απλώς να χρησιμοποιήσω αλκοόλη;"
     },
     "a": {
      "en": "On polycarbonate, a quick wipe with a little alcohol is usually tolerated. On acrylic it is a gamble: it relieves stress and the crazing can appear weeks later, which means the damage lands after you have left the site. For everyday cleaning, neutral soap and water does the job at no risk. Keep solvent for removing adhesive residue, on a small area, and test on an off-cut first.",
@@ -16536,7 +16536,7 @@
      "cs": "Na polykarbonátu bývá rychlé setření s trochou alkoholu obvykle tolerované. Na akrylátu je to hazard: uvolní pnutí a crazing se může objevit za týdny, takže škoda přistane, až když jste ze stavby pryč. Na běžné čištění stačí neutrální mýdlo a voda bez rizika. Rozpouštědlo si nechte na odstranění zbytků lepidla, na malou plochu, a nejdřív ho vyzkoušejte na odřezku.",
      "ro": "Pe policarbonat, o ștergere rapidă cu puțin alcool este de obicei tolerată. Pe acrilat este un pariu: eliberează tensiuni, iar craquelarea poate apărea săptămâni mai târziu, adică dauna aterizează după ce ai plecat de pe șantier. Pentru curățarea de zi cu zi, săpunul neutru și apa fac treaba fără risc. Ține solventul pentru îndepărtarea resturilor de adeziv, pe o suprafață mică, și testează întâi pe un rest.",
      "he": "לא על אקריליק או פוליקרבונט. אמוניה ואלכוהול הם בדיוק מה שמייצר את הסדקים העדינים. מים וסבון ניטרלי עושים את העבודה, ובמקרה של שומן — סבון כלים מדולל היטב.",
-     "el": "Όχι σε εξωτερική πινακίδα. Η πίεση μπορεί να ξεπεράσει την πίεση της δοκιμής IP και να περάσει από φλάντζα ή στυπιοθλίπτη."
+     "el": "Στο πολυανθρακικό, ένα γρήγορο πέρασμα με λίγη αλκοόλη συνήθως γίνεται ανεκτό. Στο ακρυλικό είναι ρίσκο: απελευθερώνει τάσεις και η μικρορηγμάτωση μπορεί να εμφανιστεί εβδομάδες μετά, που σημαίνει ότι η ζημιά προσγειώνεται αφού έχετε φύγει από το έργο. Για καθημερινό καθαρισμό, ουδέτερο σαπούνι και νερό κάνουν τη δουλειά χωρίς κίνδυνο. Κρατήστε διαλύτη για υπολείμματα κόλλας, σε μικρή επιφάνεια, και δοκιμάστε πρώτα σε ρετάλι."
     }
    },
    {
@@ -16564,7 +16564,7 @@
      "cs": "Můžu to omýt tlakovou myčkou?",
      "ro": "Se poate spăla cu aparat sub presiune?",
      "he": "מה עושים עם שריטה שכבר יש?",
-     "el": "Το αλκοόλ είναι ασφαλές;"
+     "el": "Μπορεί να πλυθεί με πλυστικό;"
     },
     "a": {
      "en": "From a distance, with a wide fan and never aimed at a joint, a gland or a vent, it will usually survive. Aimed at a seal it becomes a test the seal was never certified for, and water finds the gland first because that is where the tolerance between cable and insert lives. If the face is near a road or a coast and needs real washing, budget for the seal replacement rather than promising it will not happen.",
@@ -16590,7 +16590,7 @@
      "cs": "Z dálky, širokým paprskem a nikdy namířenou na spoj, průchodku nebo ventil to obvykle přežije. Namířená na těsnění se z ní stane zkouška, na kterou těsnění nikdy nebylo certifikované, a voda najde nejdřív průchodku, protože tam je tolerance mezi kabelem a vložkou. Pokud je čelo u silnice nebo na pobřeží a potřebuje skutečné mytí, počítejte s výměnou těsnění, místo abyste slibovali, že se to nestane.",
      "ro": "De la distanță, cu jet lat și niciodată îndreptat spre o îmbinare, o glandă sau o ventilație, de obicei supraviețuiește. Îndreptat spre o etanșare, devine un test pentru care etanșarea nu a fost certificată, iar apa găsește glanda prima pentru că acolo trăiește toleranța dintre cablu și insert. Dacă fața este lângă un drum sau pe litoral și chiar are nevoie de spălare, bugetează înlocuirea etanșării în loc să promiți că nu se va întâmpla.",
      "he": "שריטה שטחית אפשר ללטש בעדינות עם פוליש לפלסטיק, אבל כל ליטוש משנה את העברה ומחזיר קצת עכירות. אם השריטה על פאנל גרפי, עדיף להחליף פאנל; ליטוש באזור אחד ייראה ככתם כשהאור דולק.",
-     "el": "Σε μικρή ποσότητα και σε γυαλί, ναι. Σε ακρυλικό, μπορεί να θολώσει ή να δημιουργήσει μικρορωγμές με τον χρόνο. Προτιμήστε ουδέτερο σαπούνι."
+     "el": "Από απόσταση, με φαρδύ ανεμιστήρα και ποτέ στραμμένο σε αρμό, στυπιοθλίπτη ή αναπνοή, συνήθως θα επιβιώσει. Στραμμένο σε σφράγιση γίνεται δοκιμή για την οποία η σφράγιση δεν πιστοποιήθηκε ποτέ, και το νερό βρίσκει πρώτα τον στυπιοθλίπτη γιατί εκεί ζει η ανοχή ανάμεσα σε καλώδιο και ένθετο. Αν η όψη είναι κοντά σε δρόμο ή ακτή και χρειάζεται πραγματικό πλύσιμο, υπολογίστε αντικατάσταση σφράγισης αντί να υποσχεθείτε ότι δεν θα συμβεί."
     }
    },
    {
@@ -16618,7 +16618,7 @@
      "cs": "Jak často čistit?",
      "ro": "Cât de des trebuie curățată?",
      "he": "כמה פעמים בשנה?",
-     "el": "Τι κάνω με σημάδια νερού;"
+     "el": "Πόσο συχνά πρέπει να καθαρίζεται;"
     },
     "a": {
      "en": "Judge by what settles on it, not by a calendar. A face under trees collects sap and pollen; one over a kitchen flue collects grease that turns into a dull film; a coastal face collects salt that holds moisture. In those places a monthly rinse may be right, and in a clean inland street twice a year is enough. What matters more than the number is that the interval is written into the maintenance sheet, so cleaning stops being someone's decision on the day.",
@@ -16644,7 +16644,7 @@
      "cs": "Soudte podle toho, co na to sedá, ne podle kalendáře. Čelo pod stromy chytá mízu a pyl; čelo nad kuchyňskou digestoří chytá mastnotu, která se mění v matný film; přímořské čelo chytá sůl, která drží vlhkost. Tam může být správné měsíční opláchnutí, v čisté vnitrozemské ulici stačí dvakrát ročně. Víc než číslo rozhoduje, že interval je napsaný v servisním listu, takže čištění přestane být něčím rozhodnutím dne.",
      "ro": "Judecă după ce se depune, nu după calendar. O față sub copaci adună sevă și polen; una deasupra unui coș de bucătărie adună grăsime care devine o peliculă mată; una pe litoral adună sare care ține umezeala. În locurile acelea o clătire lunară poate fi corectă, iar pe o stradă curată de interior de două ori pe an este destul. Ce contează mai mult decât cifra este ca intervalul să fie scris în fișa de întreținere, ca curățarea să nu mai fie decizia cuiva din ziua respectivă.",
      "he": "בפנים עירוני — פעמיים. באזור חוף או אבק תעשייתי — ארבע. התדירות קובעת פחות מהשיטה: ניקוי אגרסיבי פעם בשנה הורג פאנל מהר יותר מניקוי עדין ארבע פעמים.",
-     "el": "Συνήθως είναι άλατα. Διάλυμα νερού με λίγο ξίδι σε ήπια αναλογία, γρήγορο ξέπλυμα. Αν το σημάδι είναι μέσα στο υλικό, δεν φεύγει."
+     "el": "Κρίνετε από το τι κάθεται πάνω της, όχι από ημερολόγιο. Όψη κάτω από δέντρα μαζεύει ρετσίνι και γύρη· πάνω από καπνοδόχο κουζίνας μαζεύει λίπος που γίνεται θαμπή μεμβράνη· παράκτια όψη μαζεύει αλάτι που κρατά υγρασία. Σε αυτά τα μέρη ένα μηνιαίο ξέπλυμα μπορεί να είναι σωστό, και σε καθαρό δρόμο της ενδοχώρας δύο φορές τον χρόνο αρκούν. Αυτό που μετρά περισσότερο από το νούμερο είναι το διάστημα να γράφεται στο φύλλο συντήρησης, ώστε ο καθαρισμός να πάψει να είναι απόφαση κάποιου την ημέρα."
     }
    }
   ]
