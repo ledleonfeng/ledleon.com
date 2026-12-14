@@ -73,6 +73,9 @@ const ways = [
       }
     </div>
     <ol class="search-results" data-search-results></ol>
+    <div class="search-more" data-search-more-box hidden>
+      <button class="btn btn-ghost" type="button" data-search-more></button>
+    </div>
     <div hidden data-pagefind-ignore>
       <span data-ui="count">{sq(lang, 'search.count')}</span>
       <span data-ui="one">{sq(lang, 'search.one')}</span>
@@ -80,6 +83,7 @@ const ways = [
       <span data-ui="empty">{sq(lang, 'search.empty')}</span>
       <span data-ui="loading">{sq(lang, 'search.loading')}</span>
       <span data-ui="error">{sq(lang, 'search.error')}</span>
+      <span data-ui="more">{sq(lang, 'search.more')}</span>
     </div>
     <noscript>
       <p class="search-empty">
@@ -90,8 +94,6 @@ const ways = [
 </section>
 
 <script>
-  type Hit = { url: string; title: string; excerpt: string };
-
   const form = document.querySelector<HTMLFormElement>('.search-form');
   const input = document.getElementById('q') as HTMLInputElement | null;
   const statusEl = document.querySelector<HTMLElement>('[data-search-status]');
@@ -106,7 +108,19 @@ const ways = [
   const otherPrefixes = Array.from(document.querySelectorAll<HTMLAnchorElement>('.lang-list a'))
     .map((a) => new URL(a.getAttribute('href') || '/', location.origin).pathname)
     .filter((p) => p !== '/');
-  const MAX = 12;
+  /* A batch is drawn at a time, but every match stays reachable: the response already
+     carries all of them, and the old fixed cap of twelve simply stopped drawing. On a
+     site where "module" matches a hundred pages, that left ninety with no way to ask. */
+  const PAGE = 12;
+  const moreBox = document.querySelector<HTMLElement>('[data-search-more-box]');
+  const moreBtn = document.querySelector<HTMLButtonElement>('[data-search-more]');
+
+  /* Matches for the query on screen — one language only, because the index carries a
+     lang facet and the query is scoped to it before it runs — and how many have been
+     drawn so far. */
+  let pool: any[] = [];
+  let drawn = 0;
+  let queryNow = '';
 
   const ui = (key: string): string => {
     const el = document.querySelector<HTMLElement>(`[data-ui="${key}"]`);
@@ -136,35 +150,49 @@ const ways = [
     return path.startsWith(prefix);
   };
 
-  const render = (q: string, hits: Hit[], total: number) => {
-    if (!statusEl || !listEl) return;
-    listEl.innerHTML = '';
-    waysEl?.toggleAttribute('hidden', hits.length > 0);
-    if (!hits.length) {
-      statusEl.textContent = ui('empty').replace('{q}', q);
+  const status = () => {
+    if (!statusEl) return;
+    if (!pool.length) {
+      statusEl.textContent = ui('empty').replace('{q}', queryNow);
       return;
     }
-    /* Past the cap the count alone would understate the index: name both numbers. */
+    /* Until everything is drawn the count alone would understate the index, so name
+       both numbers; once it is all there, the plain count reads better. */
     statusEl.textContent =
-      total > hits.length
-        ? ui('shown').replace('{n}', String(hits.length)).replace('{total}', String(total))
-        : hits.length === 1
-          ? ui('one').replace('{q}', q)
-          : ui('count').replace('{n}', String(hits.length)).replace('{q}', q);
-    for (const hit of hits) {
+      drawn < pool.length
+        ? ui('shown').replace('{n}', String(drawn)).replace('{total}', String(pool.length))
+        : pool.length === 1
+          ? ui('one').replace('{q}', queryNow)
+          : ui('count').replace('{n}', String(pool.length)).replace('{q}', queryNow);
+  };
+
+  const syncMore = () => {
+    if (moreBox) moreBox.hidden = pool.length - drawn <= 0;
+  };
+
+  const draw = async () => {
+    if (!listEl) return;
+    const slice = pool.slice(drawn, drawn + PAGE);
+    for (const r of slice) {
+      drawn += 1;
+      const data = await r.data().catch(() => null);
+      if (!data || !inLocale(data.url)) continue;
       const li = document.createElement('li');
       li.className = 'search-hit';
       const a = document.createElement('a');
-      a.href = hit.url;
+      a.href = data.url;
       const t = document.createElement('b');
-      t.textContent = hit.title;
+      t.textContent = (data.meta && data.meta.title) || data.url;
       const p = document.createElement('span');
       p.className = 'search-excerpt';
-      p.innerHTML = clean(hit.excerpt);
+      p.innerHTML = clean(data.excerpt || '');
       a.append(t, p);
       li.append(a);
       listEl.append(li);
     }
+    waysEl?.toggleAttribute('hidden', pool.length > 0);
+    status();
+    syncMore();
   };
 
   /* Two characters is the floor for Latin scripts, but a single Han, Kana or Hangul
@@ -180,27 +208,31 @@ const ways = [
     if (q.length < minChars(q)) {
       statusEl.textContent = '';
       listEl && (listEl.innerHTML = '');
+      pool = [];
+      drawn = 0;
       waysEl?.setAttribute('hidden', '');
+      syncMore();
       return;
     }
     statusEl.textContent = ui('loading');
     try {
       const pf = await ensure();
-      const res = await pf.search(q);
-      const total = res.results.length;
-      const hits: Hit[] = [];
-      for (const r of res.results) {
-        if (hits.length >= MAX) break;
-        const data = await r.data();
-        if (!data || !inLocale(data.url)) continue;
-        hits.push({
-          url: data.url,
-          title: (data.meta && data.meta.title) || data.url,
-          excerpt: data.excerpt || '',
-        });
-      }
+      /* Scope the query to this language before it runs: the index carries a `lang`
+         filter on every page, so totals are this language's totals rather than the
+         site-wide ones, and English pages are never fetched just to be dropped. */
+      const res = await pf.search(q, { filters: { lang } });
       if (mine !== seq) return;
-      render(q, hits, total);
+      pool = res.results;
+      drawn = 0;
+      queryNow = q;
+      if (listEl) listEl.innerHTML = '';
+      if (!pool.length) {
+        waysEl?.setAttribute('hidden', '');
+        status();
+        syncMore();
+        return;
+      }
+      await draw();
     } catch (err) {
       if (mine === seq) statusEl.textContent = ui('error');
     }
@@ -236,6 +268,17 @@ const ways = [
       else next.searchParams.delete('q');
       history.replaceState(null, '', next);
       run(q);
+    });
+  }
+  if (moreBtn) {
+    moreBtn.textContent = ui('more');
+    moreBtn.addEventListener('click', async () => {
+      moreBtn.disabled = true;
+      await draw();
+      moreBtn.disabled = false;
+      /* Keep the reader where they were: the new rows land below the button, so hold
+         the button in place while it is still there to press. */
+      if (moreBox && !moreBox.hidden) moreBtn.focus();
     });
   }
   if (initial) run(initial);

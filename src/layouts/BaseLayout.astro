@@ -221,7 +221,17 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
         the 24-entry language menu instead of walking through them. Hidden until focused. */}
     <a class="skip-link" href="#main">{t(lang, 'a11y.skip')}</a>
     {!bare && <Header lang={lang} langs={[...LANGS]} />}
-    <main id="main" tabindex="-1" class:list={[{ 'no-header': bare }]} data-pagefind-body data-pagefind-ignore={robots ? '' : undefined}>
+    {/* The lang filter lets a search only look inside its own language tree. Without it
+        the result count on a Greek or Thai page included English hits that the page then
+        filtered out, so "showing 4 of 47" was really "4 of 6" with 41 strangers. */}
+    <main
+      id="main"
+      tabindex="-1"
+      class:list={[{ 'no-header': bare }]}
+      data-pagefind-body
+      data-pagefind-filter={`lang:${lang}`}
+      data-pagefind-ignore={robots ? '' : undefined}
+    >
       <slot />
     </main>
     {!bare && <Footer lang={lang} />}

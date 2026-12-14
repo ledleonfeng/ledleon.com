@@ -428,3 +428,36 @@ const SEARCH_SHOWN: Record<Lang, string> = {
 (Object.keys(SEARCH_SHOWN) as Lang[]).forEach((l) => {
   searchUi[l] = { ...(searchUi[l] ?? {}), 'search.shown': SEARCH_SHOWN[l] };
 });
+
+/* One more batch, named plainly. The verb is what a reader expects on a results list,
+   not a button label invented for the page. */
+const SEARCH_MORE: Record<Lang, string> = {
+  en: 'Show more results',
+  zh: '显示更多结果',
+  'zh-TW': '顯示更多結果',
+  ja: 'さらに結果を表示',
+  ko: '결과 더 보기',
+  ar: 'عرض مزيد من النتائج',
+  he: 'הצג תוצאות נוספות',
+  el: 'Περισσότερα αποτελέσματα',
+  es: 'Ver más resultados',
+  pt: 'Ver mais resultados',
+  fr: 'Afficher plus de résultats',
+  de: 'Weitere Ergebnisse anzeigen',
+  it: 'Mostra altri risultati',
+  nl: 'Meer resultaten tonen',
+  pl: 'Pokaż więcej wyników',
+  cs: 'Zobrazit další výsledky',
+  ro: 'Arată mai multe rezultate',
+  ru: 'Показать ещё результаты',
+  tr: 'Daha fazla sonuç göster',
+  vi: 'Xem thêm kết quả',
+  id: 'Tampilkan hasil lainnya',
+  ms: 'Tunjukkan hasil lain',
+  th: 'ดูผลลัพธ์เพิ่มเติม',
+  hi: 'और परिणाम दिखाएँ',
+};
+
+(Object.keys(SEARCH_MORE) as Lang[]).forEach((l) => {
+  searchUi[l] = { ...(searchUi[l] ?? {}), 'search.more': SEARCH_MORE[l] };
+});

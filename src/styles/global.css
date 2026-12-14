@@ -185,11 +185,15 @@ span[id] {
 }
 
 .btn-ghost {
+  /* Ghost means the page shows through. Anchors were already transparent, but a real
+     <button> (the "show more results" control) took the browser's grey button face. */
+  background: transparent;
   border-color: rgba(255, 255, 255, 0.18);
   color: #dce5ef;
 }
 
-.btn-ghost:hover {
+.btn-ghost:hover,
+.btn-ghost:focus-visible {
   border-color: var(--gold);
   color: var(--gold);
 }
@@ -2620,6 +2624,23 @@ span[id] {
   color: #ffd166;
   padding: 0 2px;
   border-radius: 2px;
+}
+
+/* The rest of the matches, one batch at a time. Sits on the list's own left edge so it
+   reads as the end of the list rather than a new section. */
+.search-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 22px;
+}
+
+.search-more[hidden] {
+  display: none;
+}
+
+.search-more .btn {
+  min-height: 44px;
+  padding: 0 22px;
 }
 
 .search-empty {
