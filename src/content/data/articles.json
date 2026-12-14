@@ -5778,7 +5778,7 @@
    "cs": "CE a UL — dvě složky, dvě otázky, žádné zastoupení",
    "ro": "CE și UL — două dosare, două întrebări, fără substituire",
    "he": "CE ו־UL — שני תיקים, שתי שאלות, בלי תחליף",
-   "el": "CE και UL: δύο συστήματα, καμία αμοιβαία αναγνώριση"
+   "el": "CE και UL — δύο φάκελοι, δύο ερωτήσεις, καμία αντικατάσταση"
   },
   "standfirst": {
    "en": "CE answers “may this be sold in the EU”. UL answers “will the American inspector accept it”. Different standards, different evidence, different people who sign.",
@@ -5804,7 +5804,7 @@
    "cs": "CE odpovídá na „smí se to prodávat v EU“. UL odpovídá na „přijme to americký inspektor“. Jiné normy, jiné důkazy, jiní lidé, kteří podepisují.",
    "ro": "CE răspunde la „se poate vinde în UE“. UL răspunde la „va accepta inspectorul american“. Standarde diferite, dovezi diferite, oameni diferiți care semnează.",
    "he": "CE עונה „האם מותר למכור את זה באיחוד האירופי”. UL עונה „האם המפקח האמריקאי יקבל את זה”. תקנים שונים, ראיות שונות, ואנשים שונים שחותמים.",
-   "el": "Μια δήλωση CE δεν λέει τίποτα για το UL 8750, και ένας φάκελος UL δεν λέει τίποτα για το EN 62031. Ο προμηθευτής που απαντά «ναι» σε αυτό σας λέει ποιο έγγραφο του λείπει."
+   "el": "Το CE απαντά «επιτρέπεται να πουληθεί στην ΕΕ». Το UL απαντά «θα το δεχτεί ο αμερικανός επιθεωρητής». Διαφορετικά πρότυπα, διαφορετικά αποδεικτικά, διαφορετικοί άνθρωποι που υπογράφουν."
   },
   "sections": [
    {
@@ -5832,7 +5832,7 @@
      "cs": "Prohlášení, nebo certifikát — rozdíl je v tom, kdo kontroluje",
      "ro": "O declarație sau un certificat — diferența este cine verifică",
      "he": "הצהרה או תעודה — ההבדל הוא מי בודק",
-     "el": "Τι είναι το καθένα"
+     "el": "Δήλωση ή πιστοποιητικό — η διαφορά είναι ποιος ελέγχει"
     },
     "p": {
      "en": "CE is a self-declaration: the manufacturer writes the declaration of conformity, keeps the technical file and applies the mark. A notified body enters only for certain directives — for a plain LED module under LVD and EMC, usually nobody outside your own file does. UL is a third-party certification: a Nationally Recognized Testing Laboratory tests to UL 8750 for the module and UL 1310 for the supply, then lists the product and puts you under a follow-up service that inspects the factory.",
@@ -5858,7 +5858,7 @@
      "cs": "CE je sebeProhlášení: výrobce sepíše prohlášení o shodě, vede technickou složku a umístí značku. Notifikovaná osoba vstupuje jen u některých směrnic — u běžného LED modulu podle LVD a EMC obvykle nikdo mimo vaši složku. UL je certifikace třetí stranou: uznávaná zkušebna testuje podle UL 8750 modul a podle UL 1310 zdroj, pak výrobek zapíše a zařadí vás do následného dozoru, který kontroluje výrobu.",
      "ro": "CE este o autodeclarație: producătorul scrie declarația de conformitate, ține dosarul tehnic și aplică marcajul. Un organism notificat intră doar pentru anumite directive — pentru un modul LED simplu sub LVD și EMC, de obicei nimeni din afara dosarului tău nu face asta. UL este o certificare de terță parte: un laborator de încercări recunoscut național testează după UL 8750 pentru modul și UL 1310 pentru sursă, apoi listează produsul și te pune sub un serviciu de urmărire care inspectează fabrica.",
      "he": "CE היא הצהרה עצמית: היצרן כותב את הצהרת התאימות, שומר את התיק הטכני ומצמיד את הסימון. גוף ממונה נכנס רק בתקנות מסוימות — למודול LED רגיל תחת LVD ו־EMC, בדרך כלל איש מחוץ לתיק שלכם לא בודק. UL הוא הסמכת צד שלישי: מעבדה מוכרת לאומית בודקת לפי UL 8750 למודול ו־UL 1310 לספק, ואז רושמת את המוצר ומכניסה אתכם לשירות מעקב שבודק את המפעל.",
-     "el": "Το CE είναι δήλωση του κατασκευαστή ότι το προϊόν συμμορφώνεται με τις ευρωπαϊκές οδηγίες, με τεκμηρίωση που κρατά ο ίδιος. Το UL είναι πιστοποίηση τρίτου μέρους με δοκιμή σε εργαστήριο και περιοδικούς ελέγχους παραγωγής. Το πρώτο είναι αυτοδήλωση με ευθύνη, το δεύτερο είναι έλεγχος από ανεξάρτητο φορέα."
+     "el": "Το CE είναι αυτοδήλωση: ο κατασκευαστής γράφει τη δήλωση συμμόρφωσης, κρατά τον τεχνικό φάκελο και βάζει το σήμα. Κοινοποιημένος οργανισμός μπαίνει μόνο σε ορισμένες οδηγίες — για απλό μοντούλ LED υπό LVD και EMC συνήθως κανείς έξω από τον δικό σας φάκελο δεν μπαίνει. Το UL είναι πιστοποίηση τρίτου: διαπιστευμένο εργαστήριο δοκιμάζει κατά UL 8750 για το μοντούλ και UL 1310 για το τροφοδοτικό, μετά καταχωρεί το προϊόν και σας βάζει σε υπηρεσία παρακολούθησης που επιθεωρεί το εργοστάσιο."
     }
    },
    {
@@ -5886,7 +5886,7 @@
      "cs": "Co každá složka skutečně obsahuje",
      "ro": "Ce conține de fapt fiecare dosar",
      "he": "מה באמת יש בכל תיק",
-     "el": "Ποια πρότυπα κρύβονται πίσω από τα σήματα"
+     "el": "Τι περιέχει στην πραγματικότητα κάθε φάκελος"
     },
     "p": {
      "en": "The CE file is a declaration on letterhead naming the product, the directives and the harmonised standards — for a module usually EN 62031 and EN 62471 — signed by someone with authority, plus test reports, a risk assessment, the label artwork and the instructions. The UL file is a number: a report with the tested construction, a listing entry and the follow-up procedure. A buyer can verify the UL number in UL’s public directory in ten seconds; there is no equivalent public register for a CE declaration, which is why a CE “certificate” from an unknown body is worth roughly the paper.",
@@ -5912,7 +5912,7 @@
      "cs": "Složka CE je prohlášení na hlavičkovém papíře se jménem výrobku, směrnicemi a harmonizovanými normami — u modulu obvykle EN 62031 a EN 62471 — podepsané osobou s pravomocí, plus protokoly, posouzení rizik, podklad etikety a návod. Složka UL je číslo: zpráva s testovanou konstrukcí, zápis a postup dozoru. Odběratel ověří číslo UL ve veřejném adresáři za deset sekund; pro prohlášení CE žádný veřejný registr není, a proto má „certifikát“ CE od neznámého subjektu cenu zhruba papíru.",
      "ro": "Dosarul CE este o declarație pe antet care numește produsul, directivele și standardele armonizate — pentru un modul de obicei EN 62031 și EN 62471 — semnată de cineva cu autoritate, plus rapoarte de încercare, o evaluare de risc, grafica etichetei și instrucțiunile. Dosarul UL este un număr: un raport cu construcția testată, o înregistrare de listare și procedura de urmărire. Un cumpărător poate verifica numărul UL în directorul public UL în zece secunde; nu există un registru public echivalent pentru o declarație CE, de aceea un „certificat“ CE de la un organism necunoscut valorează cam cât hârtia.",
      "he": "תיק CE הוא הצהרה על נייר מכתבים שמציינת את המוצר, את התקנות ואת התקנים ההרמוניים — למודול בדרך כלל EN 62031 ו־EN 62471 — חתומה בידי מי שמוסמך, ועוד דוחות בדיקה, הערכת סיכונים, ארטוורק התווית וההוראות. תיק UL הוא מספר: דוח עם המבנה שנבדק, רישום ומדיניות מעקב. קונה יכול לאמת את מספר ה־UL במדריך הציבורי של UL בעשר שניות; אין מקבילה ציבורית להצהרת CE, ולכן „תעודת” CE מגוף לא מוכר שווה בערך את הנייר.",
-     "el": "Στην Ευρώπη τα μοντούλ εμπίπτουν στο EN 62031 και τα τροφοδοτικά στο EN 61347, με RoHS και EMC δίπλα. Στις ΗΠΑ το UL 8750 καλύπτει μοντούλ και το UL 1310 τροφοδοτικά Class 2, με FCC Part 15 για ηλεκτρονικά. Ένα προϊόν μπορεί να έχει τα ευρωπαϊκά και όχι τα αμερικανικά, και αντίστροφα."
+     "el": "Ο φάκελος CE είναι δήλωση σε επιστολόχαρτο που ονομάζει το προϊόν, τις οδηγίες και τα εναρμονισμένα πρότυπα — για μοντούλ συνήθως EN 62031 και EN 62471 — υπογεγραμμένη από κάποιον με εξουσία, μαζί με εκθέσεις δοκιμών, εκτίμηση κινδύνου, το σχέδιο της ετικέτας και τις οδηγίες. Ο φάκελος UL είναι νούμερο: έκθεση με την κατασκευή που δοκιμάστηκε, καταχώριση και διαδικασία παρακολούθησης. Ένας αγοραστής επαληθεύει το νούμερο UL στον δημόσιο κατάλογο του UL σε δέκα δευτερόλεπτα· δεν υπάρχει αντίστοιχο δημόσιο μητρώο για δήλωση CE, γι' αυτό ένα «πιστοποιητικό» CE από άγνωστο οργανισμό αξίζει περίπου όσο το χαρτί του."
     }
    },
    {
@@ -5940,7 +5940,7 @@
      "cs": "Proč jedno nikdy nekryje druhé",
      "ro": "De ce unul nu îl acoperă niciodată pe celălalt",
      "he": "למה אחת לא מכסה את השנייה",
-     "el": "Τι ζητά ο ελεγκτής"
+     "el": "Γιατί το ένα δεν καλύπτει ποτέ το άλλο"
     },
     "p": {
      "en": "The standards differ in their assumptions, not just their numbering. EN 62031 works within a 230 V installation and the LVD’s creepage and clearance tables; UL 8750 assumes a Class 2 supply with limited energy and asks different questions about spacing and enclosure. A product designed to the stricter of both usually passes both, but the reports are separate and neither can be converted. When a supplier says “CE and UL are the same”, they are telling you which file they do not have.",
@@ -5966,7 +5966,7 @@
      "cs": "Normy se liší v předpokladech, ne jen v číslování. EN 62031 pracuje v instalaci 230 V a s tabulkami vzdáleností a povrchových cest podle LVD; UL 8750 předpokládá zdroj třídy 2 s omezenou energií a ptá se jinak na vzdálenosti a kryt. Výrobek navržený podle přísnějšího z obojího obvykle projde obojím, ale zprávy jsou oddělené a nedají se převést. Když dodavatel řekne „CE a UL je totéž“, sděluje vám, kterou složku nemá.",
      "ro": "Standarde diferă în ipoteze, nu doar în numerotare. EN 62031 lucrează într-o instalație de 230 V și cu tabelele de distanțe și linii de scurgere din LVD; UL 8750 presupune o sursă de clasă 2 cu energie limitată și pune alte întrebări despre spațieri și carcasă. Un produs proiectat după cel mai strict dintre amândouă trece de obicei amândouă, dar rapoartele sunt separate și niciunul nu se convertește. Când un furnizor spune „CE și UL sunt același lucru“, îți spune ce dosar nu are.",
      "he": "התקנים נבדלים בהנחות ולא רק במספור. EN 62031 עובד בתוך התקנת 230V ועם טבלאות המרווח והמרחק של LVD; UL 8750 מניח ספק Class 2 עם אנרגיה מוגבלת ושואל שאלות אחרות על מרווחים ומארז. מוצר שתוכנן לפי המחמיר מבין השניים בדרך כלל עובר את שניהם, אבל הדוחות נפרדים ואף אחד לא ניתן להמרה. כשספק אומר „CE ו־UL זה אותו דבר”, הוא מספר לכם איזה תיק אין לו.",
-     "el": "Στην Ευρώπη ο αγοραστής θέλει τη δήλωση συμμόρφωσης και τις εκθέσεις με το ίδιο μοντέλο. Στις ΗΠΑ ο AHJ θέλει αναγνωρισμένο εξάρτημα με αριθμό φακέλου και εγκεκριμένο τροφοδοτικό. Και στις δύο περιπτώσεις, ο αριθμός πρέπει να αντιστοιχεί στο τιμολόγιο — αυτός ο έλεγχος είναι όλο το νόημα."
+     "el": "Τα πρότυπα διαφέρουν στις παραδοχές τους, όχι μόνο στην αρίθμηση. Το EN 62031 κινείται μέσα σε εγκατάσταση 230 V και στους πίνακες ερπυσμού και αποστάσεων της LVD· το UL 8750 υποθέτει τροφοδοτικό Class 2 με περιορισμένη ενέργεια και θέτει άλλες ερωτήσεις για αποστάσεις και περίβλημα. Ένα προϊόν σχεδιασμένο με το αυστηρότερο και από τα δύο συνήθως περνά και τα δύο, αλλά οι εκθέσεις είναι ξεχωριστές και καμία δεν μετατρέπεται. Όταν ένας προμηθευτής λέει «CE και UL είναι το ίδιο», σας λέει ποιον φάκελο δεν έχει."
     }
    },
    {
@@ -5994,7 +5994,7 @@
      "cs": "Obě najednou: co to stojí a v jakém pořadí",
      "ro": "Să le duci pe amândouă: cât costă și în ce ordine",
      "he": "להריץ את שניהם: מה זה עולה ואיך לתזמן",
-     "el": "Πώς το χειρίζεστε σε εξαγωγή"
+     "el": "Και τα δύο μαζί: τι κοστίζει και με ποια σειρά"
     },
     "p": {
      "en": "Design to the stricter thermal and spacing numbers once, then test twice. In practice that means a metal-core board, a defined Tc point, 24 V distribution and a driver with a real Class 2 label — decisions that also help the EU file. Keep the two label artworks separate: CE marking on the carton of a UL-only product, or the UL mark on CE-only stock, is the mistake that ends a relationship with a distributor. Budget the UL follow-up as an annual cost, not a one-off.",
@@ -6020,7 +6020,7 @@
      "cs": "Navrhněte jednou podle přísnějších tepelných a vzdálenostních čísel, pak testujte dvakrát. V praxi to znamená desku s kovovým jádrem, definovaný bod Tc, rozvod 24 V a zdroj se skutečným označením třídy 2 — rozhodnutí, která pomohou i složce EU. Podklady etiket držte oddělené: značka CE na kartonu výrobku jen s UL, nebo značka UL na zboží jen s CE, je chyba, která ukončí vztah s distributorem. Dozor UL počítejte jako roční náklad, ne jednorázový.",
      "ro": "Proiectează o dată după cele mai stricte cifre termice și de spațiere, apoi testează de două ori. În practică asta înseamnă placă cu miez metalic, un punct Tc definit, distribuție la 24 V și o sursă cu etichetă reală de clasă 2 — decizii care ajută și dosarul european. Ține cele două grafice de etichetă separate: marcajul CE pe cartonul unui produs doar UL, sau marcajul UL pe stoc doar CE, este greșeala care încheie o relație cu un distribuitor. Bugetează urmărirea UL ca un cost anual, nu ca o taxă unică.",
      "he": "תכננו לפי המספרים התרמיים והמרווחים המחמירים פעם אחת, ואז בדקו פעמיים. בפועל זה כרטיס עם ליבת מתכת, נקודת Tc מוגדרת, חלוקת 24V וספק עם תווית Class 2 אמיתית — החלטות שעוזרות גם לתיק האירופי. החזיקו את שני הארטוורקים נפרדים: סימון CE על קרטון של מוצר עם UL בלבד, או סימון UL על מלאי עם CE בלבד, הם הטעות שמסיימת יחסים עם מפיץ. תקצבו את מעקב ה־UL כעלות שנתית ולא חד־פעמית.",
-     "el": "Ζητήστε τον φάκελο για τον ακριβή κωδικό, όχι για την οικογένεια. Αν ο κωδικός λείπει από τη λίστα, το πιστοποιητικό δεν καλύπτει αυτό που αγοράζετε. Και κρατήστε τα έγγραφα με την παρτίδα: σε έλεγχο δύο χρόνια μετά, ο φάκελος είναι το μόνο που μιλά."
+     "el": "Σχεδιάστε μία φορά με τα αυστηρότερα θερμικά νούμερα και αποστάσεις, μετά δοκιμάστε δύο φορές. Στην πράξη αυτό σημαίνει πλακέτα με μεταλλικό πυρήνα, ορισμένο σημείο Tc, διανομή 24 V και τροφοδοτικό με πραγματική σήμανση Class 2 — αποφάσεις που βοηθούν και τον ευρωπαϊκό φάκελο. Κρατήστε τα δύο σχέδια ετικέτας ξεχωριστά: σήμα CE στο κουτί προϊόντος μόνο με UL, ή σήμα UL σε απόθεμα μόνο με CE, είναι το λάθος που τελειώνει μια σχέση με διανομέα. Υπολογίστε την παρακολούθηση UL ως ετήσιο κόστος, όχι ως εφάπαξ."
     }
    }
   ],
@@ -6180,7 +6180,7 @@
      "cs": "Je certifikát CE totéž co prohlášení CE?",
      "ro": "Un certificat CE este același lucru cu o declarație CE?",
      "he": "האם תעודת CE זהה להצהרת CE?",
-     "el": "Μπορώ να πουλήσω με CE στις ΗΠΑ;"
+     "el": "Είναι πιστοποιητικό CE το ίδιο με δήλωση CE;"
     },
     "a": {
      "en": "No. The legally required document is the declaration of conformity, issued by the manufacturer. A “certificate” is something a test house sells you as supporting evidence, and it is only as good as the lab behind it. For most LED modules under LVD and EMC no notified body is required at all.",
@@ -6206,7 +6206,7 @@
      "cs": "Ne. Zákonně požadovaný dokument je prohlášení o shodě, které vydává výrobce. „Certifikát“ je něco, co vám zkušebna prodá jako podpůrný důkaz, a je jen tak dobrý jako laboratoř za ním. U většiny LED modulů podle LVD a EMC se notifikovaná osoba vůbec nevyžaduje.",
      "ro": "Nu. Documentul cerut legal este declarația de conformitate, emisă de producător. Un „certificat“ este ceva ce un laborator îți vinde ca dovadă suport, și valorează cât laboratorul din spate. Pentru majoritatea modulelor LED sub LVD și EMC nu este necesar niciun organism notificat.",
      "he": "לא. המסמך הנדרש בחוק הוא הצהרת התאימות, שמוציא היצרן. „תעודה” היא משהו שמעבדה מוכרת לכם כראיה תומכת, והיא טובה כמו המעבדה שמאחוריה. לרוב מודולי ה־LED תחת LVD ו־EMC לא נדרש גוף ממונה כלל.",
-     "el": "Όχι ως συμμόρφωση. Το CE δεν αναγνωρίζεται από τους AHJ, και οι περισσότερες πολιτείες ζητούν αναγνωρισμένο εξάρτημα. Η δήλωση CE μπορεί να συνοδεύει, αλλά δεν αντικαθιστά."
+     "el": "Όχι. Το νομικά απαιτούμενο έγγραφο είναι η δήλωση συμμόρφωσης, που εκδίδει ο κατασκευαστής. Το «πιστοποιητικό» είναι κάτι που σας πουλά ένα εργαστήριο ως υποστηρικτικό στοιχείο, και αξίζει όσο το εργαστήριο πίσω του. Για τα περισσότερα μοντούλ LED υπό LVD και EMC δεν απαιτείται καθόλου κοινοποιημένος οργανισμός."
     }
    },
    {
@@ -6234,7 +6234,7 @@
      "cs": "Přijme UL naše protokoly CE?",
      "ro": "Va accepta UL rapoartele noastre CE?",
      "he": "האם UL יקבל את דוחות ה־CE שלנו?",
-     "el": "Το UL ισχύει στην Ευρώπη;"
+     "el": "Θα δεχτεί το UL τις εκθέσεις CE μας;"
     },
     "a": {
      "en": "As background data, sometimes, if the lab is accredited and the report covers the same construction. Not as evidence of compliance: UL runs its own programme and its own follow-up. Budget a fresh test series, and treat any overlap as a discount on engineering time, not on the certificate.",
@@ -6260,7 +6260,7 @@
      "cs": "Jako podklad někdy ano, je-li laboratoř akreditovaná a zpráva kryje stejnou konstrukci. Jako důkaz shody ne: UL má vlastní program i vlastní dozor. Počítejte s novou sérií zkoušek a případný překryv berte jako slevu na inženýrském čase, ne na certifikátu.",
      "ro": "Ca date de context, uneori, dacă laboratorul este acreditat și raportul acoperă aceeași construcție. Nu ca dovadă de conformitate: UL are propriul program și propria urmărire. Bugetează o serie nouă de teste și tratează orice suprapunere ca o reducere de timp de inginerie, nu de certificat.",
      "he": "כנתוני רקע, לפעמים, אם המעבדה מוסמכת והדוח מכסה את אותו מבנה. לא כראיית עמידה: UL מריץ תוכנית משלו ומעקב משלו. תקצבו סדרת בדיקות חדשה, ותייחסו כל חפיפה כהנחה בזמן הנדסה ולא בתעודה.",
-     "el": "Όχι νομικά. Το UL είναι ένδειξη ποιότητας για πολλούς αγοραστές, αλλά η νομική απαίτηση είναι CE με τα ευρωπαϊκά πρότυπα. Σε δημόσιο διαγωνισμό, μερικές φορές ζητείται και το ένα και το άλλο."
+     "el": "Ως δεδομένα υπόβαθρου, μερικές φορές, αν το εργαστήριο είναι διαπιστευμένο και η έκθεση καλύπτει την ίδια κατασκευή. Όχι ως απόδειξη συμμόρφωσης: το UL τρέχει δικό του πρόγραμμα και δική του παρακολούθηση. Υπολογίστε νέα σειρά δοκιμών, και δείτε κάθε επικάλυψη ως έκπτωση σε χρόνο μηχανικού, όχι στο πιστοποιητικό."
     }
    },
    {
@@ -6288,7 +6288,7 @@
      "cs": "Může se jeden zdroj prodávat na obou trzích?",
      "ro": "Poate o sursă să fie vândută pe ambele piețe?",
      "he": "אפשר למכור ספק אחד בשני השווקים?",
-     "el": "Πόσο διαρκεί η διαδικασία UL;"
+     "el": "Μπορεί ένα τροφοδοτικό να πουληθεί και στις δύο αγορές;"
     },
     "a": {
      "en": "Yes, if it is built to Class 2 limits and carries both markings — and if the UL report names the exact model. Wide-input 100–240 V units are normal; what is not normal is a 230 V-only unit with a CE mark sold into a 120 V job, or a US-listed unit whose label never mentions the EU standards.",
@@ -6314,7 +6314,7 @@
      "cs": "Ano, je-li postavený na limity třídy 2 a nese obě označení — a pokud zpráva UL uvádí přesný model. Širokorozsahové jednotky 100–240 V jsou běžné; neběžná je jednotka jen na 230 V se značkou CE prodaná do 120V zakázky, nebo jednotka certifikovaná pro USA, jejíž etiketa evropské normy vůbec nezmiňuje.",
      "ro": "Da, dacă este construită la limitele clasei 2 și poartă ambele marcaje — și dacă raportul UL numește exact modelul. Unitățile cu intrare largă 100–240 V sunt normale; ce nu este normal este o unitate doar de 230 V cu marcaj CE vândută într-o lucrare de 120 V, sau o unitate listată în SUA a cărei etichetă nu pomenește standardele europene.",
      "he": "כן, אם הוא בנוי לגבולות Class 2 ונושא את שני הסימונים — ואם דוח ה־UL מציין את הדגם המדויק. יחידות עם כניסה רחבה 100–240V הן נורמליות; מה שלא נורמלי הוא יחידת 230V בלבד עם סימון CE שנמכרת לעבודת 120V, או יחידה מאושרת לארה״ב שתוויתה לא מזכירה את התקנים האירופיים.",
-     "el": "Για ένα υπάρχον μοντέλο με φάκελο, εβδομάδες για την προσθήκη. Για νέο σχέδιο, μήνες, με δείγματα και ελέγχους παραγωγής. Σχεδιάστε το πριν την παραγγελία, όχι μετά την πρώτη πώληση."
+     "el": "Ναι, αν είναι κατασκευασμένο στα όρια Class 2 και φέρει και τις δύο σημάνσεις — και αν η έκθεση UL ονομάζει το ακριβές μοντέλο. Μονάδες ευρείας εισόδου 100–240 V είναι κανονικές· αυτό που δεν είναι κανονικό είναι μονάδα μόνο 230 V με σήμα CE να πουλιέται σε εργασία 120 V, ή μονάδα καταχωρισμένη στις ΗΠΑ της οποίας η ετικέτα δεν αναφέρει ποτέ τα ευρωπαϊκά πρότυπα."
     }
    }
   ]
@@ -11516,7 +11516,7 @@
    "cs": "IP67 je výsledek z laboratoře, ne slib z terénu",
    "ro": "IP67 este un rezultat de laborator, nu o promisiune pe teren",
    "he": "IP67 הוא תוצאה במעבדה, לא הבטחה בשטח",
-   "el": "Δοκιμή IP: τι ελέγχει πραγματικά το πιστοποιητικό"
+   "el": "Το IP67 είναι αποτέλεσμα εργαστηρίου, όχι υπόσχεση στο έργο"
   },
   "standfirst": {
    "en": "The two digits describe one dust test and one water test on a new sample. Everything that kills a sign outdoors — sun, salt, heat cycling, a pressure washer — happens after the test ends.",
@@ -11542,7 +11542,7 @@
    "cs": "Dvě číslice popisují jednu prachovou a jednu vodní zkoušku na novém vzorku. Všechno, co venku reklamu zabije — slunce, sůl, teplotní cykly, tlaková myčka — přichází po konci zkoušky.",
    "ro": "Cele două cifre descriu un test de praf și un test de apă pe o mostră nouă. Tot ce ucide o reclamă afară — soare, sare, cicluri de căldură, un aparat de spălat cu presiune — se întâmplă după ce testul s-a terminat.",
    "he": "שתי הספרות מתארות מבחן אבק אחד ומבחן מים אחד על דגימה חדשה. כל מה שהורג שלט בחוץ — שמש, מלח, מחזורי חום, שוטף לחץ — קורה אחרי שהמבחן נגמר.",
-   "el": "Ένα πιστοποιητικό IP λέει ότι ένα δείγμα πέρασε μια δοκιμή σε ένα εργαστήριο. Δεν λέει ότι κάθε τεμάχιο της παραγωγής θα την περάσει, ούτε ότι η δοκιμή έγινε στο πραγματικό προϊόν."
+   "el": "Τα δύο ψηφία περιγράφουν μία δοκιμή σκόνης και μία δοκιμή νερού σε καινούργιο δείγμα. Ό,τι σκοτώνει μια πινακίδα έξω — ήλιος, αλάτι, θερμικοί κύκλοι, πλυστικό — συμβαίνει μετά το τέλος της δοκιμής."
   },
   "sections": [
    {
@@ -11570,7 +11570,7 @@
      "cs": "Čím ty číslice vzorek skutečně proženou",
      "ro": "Prin ce trece de fapt mostra",
      "he": "מה הספרות באמת מעבירות את הדגימה",
-     "el": "Τι γίνεται στη δοκιμή"
+     "el": "Τι περνά στην πραγματικότητα το δείγμα"
     },
     "p": {
      "en": "The first digit is dust: a six means the housing sat in a dust chamber with a vacuum pulling air through it, and no dust got in. The second is water, and each level is a different test, not a stronger version of the last. A six is a powerful jet from a twelve and a half millimetre nozzle at three metres for three minutes. A seven is immersion in fresh water at one metre for thirty minutes. Both are done on a clean, new, unaged sample, in a laboratory, once.",
@@ -11596,7 +11596,7 @@
      "cs": "První číslice je prach: šestka znamená, že kryt seděl v prachové komoře s podtlakem, který táhl vzduch skrz, a prach nevešel. Druhá je voda a každý stupeň je jiná zkouška, ne silnější verze předchozí. Šestka je silný paprsek z trysky 12,5 mm ze tří metrů po tři minuty. Sedmička je ponoření do sladké vody na metr na třicet minut. Obě se dělají na čistém, novém, nestárnutém vzorku, v laboratoři, jednou.",
      "ro": "Prima cifră este praful: un șase înseamnă că respectiva carcasă a stat într-o cameră de praf cu vid care trăgea aer prin ea și nu a intrat praf. A doua este apa, iar fiecare nivel este alt test, nu o versiune mai puternică a precedentului. Un șase este un jet puternic dintr-o duză de doisprezece milimetri și jumătate, de la trei metri, timp de trei minute. Un șapte este imersie în apă dulce la un metru, treizeci de minute. Ambele se fac pe o mostră curată, nouă, neîmbătrânită, în laborator, o dată.",
      "he": "הספרה הראשונה היא אבק: שש פירושה שהמארז ישב בתא אבק עם ואקום שמשך אוויר דרכו, ולא נכנס אבק. השנייה היא מים, וכל דרגה היא מבחן אחר ולא גרסה חזקה של הקודמת. שש היא התזה חזקה מפייה של 12.5 מ״מ ממרחק שלושה מטרים לשלוש דקות. שבע היא טבילה במים מתוקים בעומק מטר לשלושים דקות. שתיהן נעשות על דגימה נקייה, חדשה ולא מזדקנת, במעבדה, פעם אחת.",
-     "el": "Για το πρώτο ψηφίο, σκόνη σε θάλαμο για οκτώ ώρες. Για το δεύτερο, πίδακας ή βύθιση ανάλογα με τον βαθμό, με συγκεκριμένη πίεση, απόσταση και χρόνο. Το δείγμα ελέγχεται μετά για είσοδο νερού και για λειτουργία."
+     "el": "Το πρώτο ψηφίο είναι η σκόνη: το έξι σημαίνει ότι το περίβλημα κάθισε σε θάλαμο σκόνης με κενό που τραβά αέρα μέσα από αυτό, και καμία σκόνη δεν μπήκε. Το δεύτερο είναι το νερό, και κάθε επίπεδο είναι διαφορετική δοκιμή, όχι ισχυρότερη εκδοχή της προηγούμενης. Το έξι είναι ισχυρός πίδακας από ακροφύσιο δώδεκα και μισού χιλιοστού στα τρία μέτρα για τρία λεπτά. Το επτά είναι βύθιση σε γλυκό νερό στο ένα μέτρο για τριάντα λεπτά. Και τα δύο γίνονται σε καθαρό, καινούργιο δείγμα χωρίς γήρανση, σε εργαστήριο, μία φορά."
     }
    },
    {
@@ -11624,7 +11624,7 @@
      "cs": "Sedmička neznamená hlouběji, ale krátce",
      "ro": "Șapte nu înseamnă mai adânc, înseamnă scurt",
      "he": "שבע לא אומרת עמוק יותר, היא אומרת לזמן קצר",
-     "el": "Τα τρία κενά"
+     "el": "Το επτά δεν σημαίνει βαθύτερα, σημαίνει σύντομα"
     },
     "p": {
      "en": "Immersion at one metre for thirty minutes is the whole claim of a seven. A sign in a pit, a planter base that holds rain, a footing below the water table — all of those sit in water deeper and longer than the test. An eight is continuous immersion, but at the depth and duration the maker states, so the two digits alone tell you almost nothing: the number after them matters more. When a supplier writes IP68 with no conditions, there is no claim to check.",
@@ -11650,7 +11650,7 @@
      "cs": "Ponoření na metr na třicet minut je celý nárok sedmičky. Reklama v jímce, v základně květináče, která drží déšť, v patce pod hladinou spodní vody — všechny sedí ve vodě hlouběji a déle než zkouška. Osmička je trvalé ponoření, ale v hloubce a po dobu, kterou uvádí výrobce, takže dvě číslice samy neřeknou téměř nic: číslo za nimi rozhoduje víc. Když dodavatel napíše IP68 bez podmínek, není co ověřovat.",
      "ro": "Imersia la un metru pentru treizeci de minute este toată afirmația unui șapte. O reclamă într-o groapă, o bază de jardiniere care ține ploaia, o fundație sub nivelul apei — toate stau în apă mai adâncă și mai mult decât testul. Un opt este imersie continuă, dar la adâncimea și durata pe care le declară producătorul, așa că cele două cifre singure nu îți spun aproape nimic: cifra de după ele contează mai mult. Când un furnizor scrie IP68 fără condiții, nu există afirmație de verificat.",
      "he": "טבילה במטר לשלושים דקות היא כל ההצהרה של שבע. שלט בבור, בסיס עציץ שמחזיק גשם, יסוד מתחת למפלס המים — כל אלה יושבים במים עמוקים וארוכים יותר מהמבחן. שמונה היא טבילה מתמשכת, אבל בעומק ובמשך שהיצרן מצהיר, ולכן שתי הספרות לבדן כמעט לא אומרות דבר: המספר שאחריהן חשוב יותר. כשספק כותב IP68 בלי תנאים, אין הצהרה לבדוק.",
-     "el": "Πρώτο: το δείγμα μπορεί να είναι ειδικά προετοιμασμένο. Δεύτερο: η δοκιμή γίνεται σε ένα τεμάχιο, όχι σε παρτίδα. Τρίτο: η δοκιμή δεν αναπαράγει την εγκατάσταση — το καλώδιο, τη γωνία, τη βροχή με άνεμο. Γι’ αυτό ένα πιστοποιητικό είναι απαραίτητο αλλά όχι αρκετό."
+     "el": "Βύθιση στο ένα μέτρο για τριάντα λεπτά είναι ολόκληρος ο ισχυρισμός του επτά. Μια πινακίδα σε λάκκο, μια βάση γλάστρας που κρατά βροχή, ένα πέλμα κάτω από τον υδροφόρο ορίζοντα — όλα αυτά κάθονται σε νερό βαθύτερο και περισσότερο από τη δοκιμή. Το οκτώ είναι συνεχής βύθιση, αλλά στο βάθος και στη διάρκεια που δηλώνει ο κατασκευαστής, άρα τα δύο ψηφία μόνα τους δεν λένε σχεδόν τίποτα: το νούμερο πίσω τους μετρά περισσότερο. Όταν ένας προμηθευτής γράφει IP68 χωρίς συνθήκες, δεν υπάρχει ισχυρισμός να ελεγχθεί."
     }
    },
    {
@@ -11678,7 +11678,7 @@
      "cs": "Zkouška skončí dřív, než začne to těžké",
      "ro": "Testul se oprește înainte să înceapă partea grea",
      "he": "המבחן נגמר לפני שהחלק הקשה מתחיל",
-     "el": "Τι ζητάτε επιπλέον"
+     "el": "Η δοκιμή σταματά πριν αρχίσει το δύσκολο μέρος"
     },
     "p": {
      "en": "No IP test applies ultraviolet, salt spray, or a hundred thermal cycles. It does not age the gasket, it does not hang the module by its cable, and it does not fire a pressure washer at it — which is a jet far beyond a six and the most common way a sealed sign fills up on a cleaning day. And the failure people actually see is condensation: warm moist air gets in during the day, cools at night, water forms inside, and the sign is 'leaking' without any leak at all. That is why a breather vent and a proper gland torque do more for a five-year face than another digit on the label.",
@@ -11704,7 +11704,7 @@
      "cs": "Žádná IP zkouška nepřidá ultrafialové záření, solnou mlhu ani sto teplotních cyklů. Nestárne těsnění, nevěší modul za kabel a nestřílí na něj tlakovou myčkou — což je paprsek daleko za šestkou a nejčastější způsob, jak se utěsněná reklama naplní v den čištění. A porucha, kterou lidé skutečně vidí, je kondenzace: teplý vlhký vzduch vejde ve dne, v noci se ochladí, voda vznikne uvnitř, a reklama „teče“, aniž by kdekoli tekla. Proto prodyšný ventil a správný utahovací moment průchodky udělají pro pětileté čelo víc než další číslice na etiketě.",
      "ro": "Niciun test IP nu aplică ultraviolete, ceață sărată sau o sută de cicluri termice. Nu îmbătrânește garnitura, nu atârnă modulul de cablu și nu îndreaptă un aparat de spălat cu presiune spre el — care este un jet mult peste un șase și cea mai obișnuită cale prin care o reclamă etanșă se umple într-o zi de curățenie. Iar defectarea pe care o vede lumea este condensul: aer cald și umed intră ziua, se răcește noaptea, apa se formează în interior, iar reclama „pierde apă“ fără nicio pierdere. De aceea o ventilație respirabilă și cuplul corect la glandă fac pentru o față de cinci ani mai mult decât încă o cifră pe etichetă.",
      "he": "אף מבחן IP לא מיישם UV, התזת מלח או מאה מחזורים תרמיים. הוא לא מזקין את האטם, לא תולה את המודול בכבל שלו, ולא יורה עליו שוטף לחץ — שהוא התזה הרבה מעבר לשש והדרך הנפוצה ביותר שבה שלט אטום מתמלא ביום ניקוי. והכשל שאנשים באמת רואים הוא עיבוי: אוויר חם ולח נכנס ביום, מתקרר בלילה, נוצרים מים בפנים, והשלט „דולף” בלי שום דליפה. לכן אוורור נושם ומומנט גלנד נכון עושים לפי חמש שנים יותר מאשר ספרה נוספת על התווית.",
-     "el": "Τη μέθοδο σφράγισης της εισόδου καλωδίου, τον τύπο του στυπιοθλίπτη, και την οδηγία τοποθέτησης (είσοδος προς τα κάτω, λούπα διαρροής). Και αν η παραγωγή ελέγχεται δειγματοληπτικά για στεγανότητα — μια απλή δοκιμή αέρα ή νερού σε κάθε παρτίδα λέει περισσότερα από ένα πιστοποιητικό τριών ετών."
+     "el": "Καμία δοκιμή IP δεν εφαρμόζει υπεριώδη ακτινοβολία, άλας ή εκατό θερμικούς κύκλους. Δεν γερνά τη φλάντζα, δεν κρεμά το μοντούλ από το καλώδιό του, και δεν ρίχνει πλυστικό πάνω του — πίδακα πολύ πάνω από το έξι και τον συνηθέστερο τρόπο με τον οποίο μια σφραγισμένη πινακίδα γεμίζει νερό μια μέρα καθαρισμού. Και η αστοχία που βλέπουν πραγματικά οι άνθρωποι είναι η υγροποίηση: ζεστός υγρός αέρας μπαίνει τη μέρα, κρυώνει τη νύχτα, σχηματίζεται νερό μέσα, και η πινακίδα «μπάζει» χωρίς καμία διαρροή. Γι' αυτό μια αναπνοή και μια σωστή ροπή στον στυπιοθλίπτη κάνουν περισσότερα για μια πενταετία όψης από ένα ακόμη ψηφίο στην ετικέτα."
     }
    },
    {
@@ -11732,7 +11732,7 @@
      "cs": "O co žádat místo etikety",
      "ro": "Ce să ceri în locul etichetei",
      "he": "מה לבקש במקום התווית",
-     "el": "Το IP δεν είναι εγγύηση"
+     "el": "Τι να ζητήσετε αντί για την ετικέτα"
     },
     "p": {
      "en": "Four things: the test report, with depth, duration, laboratory and date, on a sample of the same construction; the gasket material, because silicone outlasts EPDM in sun and heat; the gland specification and the torque it was tightened to; and whether the housing has a breather vent. Then the mounting: gland down, a drip loop in the cable, nothing trapped where water stands. Those five items decide whether the number survives two winters, and none of them appear in the two digits.",
@@ -11758,7 +11758,7 @@
      "cs": "Čtyři věci: protokol se hloubkou, dobou, laboratoří a datem, na vzorku stejné konstrukce; materiál těsnění, protože silikon v slunci a teple přežije EPDM; specifikaci průchodky a moment, kterým byla utažena; a zda má kryt prodyšný ventil. Pak montáž: průchodkou dolů, smyčka v kabelu, nic uvězněného tam, kde stojí voda. Těch pět položek rozhoduje, zda číslo přežije dvě zimy, a žádná z nich není ve dvou číslicích.",
      "ro": "Patru lucruri: raportul de încercare, cu adâncime, durată, laborator și dată, pe o mostră de aceeași construcție; materialul garniturii, pentru că siliconul ține mai mult decât EPDM la soare și căldură; specificația glandei și cuplul la care a fost strânsă; și dacă respectiva carcasă are ventilație respirabilă. Apoi montajul: glanda în jos, o buclă de picurare în cablu, nimic prins acolo unde stă apa. Aceste cinci elemente decid dacă cifra supraviețuiește două ierni, iar niciunul nu apare în cele două cifre.",
      "he": "ארבעה דברים: דוח הבדיקה, עם עומק, משך, מעבדה ותאריך, על דגימה באותו מבנה; חומר האטם, כי סיליקון מחזיק יותר מ־EPDM בשמש ובחום; מפרט הגלנד והמומנט שאליו הודק; והאם למארז יש אוורור נושם. אחר כך ההתקנה: גלנד כלפי מטה, לולאת טפטוף בכבל, ושום דבר לא לכוד במקום שמים עומדים. חמשת הפריטים האלה קובעים אם המספר שורד שני קיצים, ואף אחד מהם לא מופיע בשתי הספרות.",
-     "el": "Η εγγύηση καλύπτει αστοχία, και συνήθως εξαιρεί είσοδο νερού από λάθος εγκατάσταση. Αν η πινακίδα γεμίσει νερό επειδή το καλώδιο έτρεχε κατά μήκος της εισόδου, η δοκιμή IP δεν βοηθά. Η σωστή εγκατάσταση είναι μέρος της στεγανότητας."
+     "el": "Τέσσερα πράγματα: την έκθεση δοκιμής, με βάθος, διάρκεια, εργαστήριο και ημερομηνία, σε δείγμα ίδιας κατασκευής· το υλικό της φλάντζας, γιατί το σιλικόνιο αντέχει περισσότερο από το EPDM στον ήλιο και στη ζέστη· την προδιαγραφή του στυπιοθλίπτη και τη ροπή με την οποία σφίχτηκε· και αν το περίβλημα έχει αναπνοή. Μετά η τοποθέτηση: στυπιοθλίπτης προς τα κάτω, θηλιά στο καλώδιο, τίποτα παγιδευμένο εκεί που στέκει νερό. Αυτά τα πέντε κρίνουν αν το νούμερο επιβιώνει δύο χειμώνες, και κανένα δεν εμφανίζεται στα δύο ψηφία."
     }
    }
   ],
@@ -11918,7 +11918,7 @@
      "cs": "Může reklama s IP67 stát ve stojaté vodě?",
      "ro": "Poate o reclamă IP67 sta în apă stătută?",
      "he": "האם שלט IP67 יכול לשבת במים עומדים?",
-     "el": "Μπορώ να εμπιστευτώ το IP68 χωρίς δεύτερο αριθμό;"
+     "el": "Μπορεί πινακίδα IP67 να κάθεται σε στάσιμο νερό;"
     },
     "a": {
      "en": "No. The claim is thirty minutes at one metre, in fresh water, once. Standing water is deeper, longer, and often not fresh. If the mounting can hold water, fix the mounting before buying a higher digit.",
@@ -11944,7 +11944,7 @@
      "cs": "Ne. Nárok je třicet minut na metru, ve sladké vodě, jednou. Stojatá voda je hlubší, delší a často ne sladká. Pokud montáž může držet vodu, opravte montáž, než koupíte vyšší číslici.",
      "ro": "Nu. Afirmația este treizeci de minute la un metru, în apă dulce, o dată. Apa stătută este mai adâncă, mai lungă și adesea nu este dulce. Dacă montajul poate ține apă, repară montajul înainte să cumperi o cifră mai mare.",
      "he": "לא. ההצהרה היא שלושים דקות במטר, במים מתוקים, פעם אחת. מים עומדים עמוקים יותר, ארוכים יותר, ולעיתים קרובות לא מתוקים. אם ההתקנה יכולה להחזיק מים, תקנו את ההתקנה לפני שקניתם ספרה גבוהה יותר.",
-     "el": "Όχι. Το IP68 απαιτεί δηλωμένο βάθος και χρόνο από τον κατασκευαστή. Χωρίς αυτά, είναι απλώς ένδειξη."
+     "el": "Όχι. Ο ισχυρισμός είναι τριάντα λεπτά στο ένα μέτρο, σε γλυκό νερό, μία φορά. Το στάσιμο νερό είναι βαθύτερο, περισσότερο, και συχνά όχι γλυκό. Αν η τοποθέτηση μπορεί να κρατήσει νερό, διορθώστε την τοποθέτηση πριν αγοράσετε υψηλότερο ψηφίο."
     }
    },
    {
@@ -11972,7 +11972,7 @@
      "cs": "Můžu utěsněnou reklamu omýt tlakovou myčkou?",
      "ro": "Pot spăla cu presiune o reclamă etanșă?",
      "he": "אפשר לשטוף שלט אטום בשוטף לחץ?",
-     "el": "Η δοκιμή γίνεται στο τελικό προϊόν;"
+     "el": "Μπορώ να πλύνω σφραγισμένη πινακίδα με πλυστικό;"
     },
     "a": {
      "en": "Assume it will get in. A pressure washer is far beyond a six, and the gland and gasket are the weak points. Wash by hand at low pressure, keep the nozzle off the joints, and check the gasket afterwards.",
@@ -11998,7 +11998,7 @@
      "cs": "Předpokládejte, že se dovnitř dostane. Tlaková myčka je daleko za šestkou a slabá místa jsou průchodka a těsnění. Mýt ručně při nízkém tlaku, tryskou mimo spoje, a těsnění pak zkontrolovat.",
      "ro": "Pornește de la ideea că va intra. Un aparat cu presiune este mult peste un șase, iar glanda și garnitura sunt punctele slabe. Spală manual, la presiune mică, ține duza departe de îmbinări și verifică garnitura după.",
      "he": "הניחו שזה ייכנס. שוטף לחץ הוא הרבה מעבר לשש, והגלנד והאטם הם נקודות התורפה. שטפו ביד בלחץ נמוך, הרחיקו את הפייה מהחיבורים, ובדקו את האטם אחר כך.",
-     "el": "Πρέπει. Αν έγινε σε άδειο περίβλημα ή σε πρωτότυπο, δεν καλύπτει την παραγωγή. Ζητήστε αναφορά με φωτογραφίες του δείγματος και του στησίματος."
+     "el": "Θεωρήστε ότι θα μπει νερό. Το πλυστικό είναι πολύ πάνω από το έξι, και ο στυπιοθλίπτης με τη φλάντζα είναι τα αδύναμα σημεία. Πλύνετε με το χέρι σε χαμηλή πίεση, κρατήστε το ακροφύσιο μακριά από τους αρμούς, και ελέγξτε τη φλάντζα μετά."
     }
    },
    {
@@ -12026,7 +12026,7 @@
      "cs": "Proč se utěsněná reklama po dvou zimách zamlžila?",
      "ro": "De ce s-a aburit o reclamă etanșă după două ierni?",
      "he": "למה שלט אטום התערפל אחרי שני קיצים?",
-     "el": "Πόσο συχνά πρέπει να επαναλαμβάνεται;"
+     "el": "Γιατί θάμπωσε σφραγισμένη πινακίδα μετά από δύο χειμώνες;"
     },
     "a": {
      "en": "Almost always condensation, not a leak: moist air entered, cooled, and gave the water back on the inside of the face. The fix is a vent plus a breathable path, not more sealant. The full diagnosis is in the note on why a sealed sign still fogs.",
@@ -12052,7 +12052,7 @@
      "cs": "Téměř vždy kondenzace, ne netěsnost: vlhký vzduch vešel, ochladil se a vrátil vodu na vnitřní stranu čela. Řešením je ventil a prodyšná cesta, ne víc tmelu. Celá diagnostika je v poznámce o tom, proč se utěsněná reklama pořád mlží.",
      "ro": "Aproape sigur condens, nu o scurgere: aerul umed a intrat, s-a răcit și a dat apa înapoi pe interiorul feței. Reparația este o ventilație plus o cale respirabilă, nu mai mult etanșant. Diagnoza completă este în nota despre de ce o reclamă etanșă tot se aburește.",
      "he": "כמעט תמיד עיבוי ולא דליפה: אוויר לח נכנס, התקרר, והחזיר את המים על הצד הפנימי של הפנים. התיקון הוא אוורור ונתיב נושם, לא עוד חומר איטום. האבחון המלא נמצא בהערה על שלט אטום שמתערפל.",
-     "el": "Αν αλλάξει υλικό, προμηθευτής ή μέθοδος σφράγισης, εκ νέου. Διαφορετικά, ανά διετία ή όταν αλλάξει η σειρά παραγωγής. Το πιστοποιητικό δεν είναι αιώνιο."
+     "el": "Σχεδόν πάντα υγροποίηση, όχι διαρροή: υγρός αέρας μπήκε, κρύωσε, και έδωσε το νερό πίσω στο εσωτερικό της όψης. Η λύση είναι αναπνοή και διαδρομή αναπνοής, όχι περισσότερο σφραγιστικό. Η πλήρης διάγνωση βρίσκεται στη σημείωση για το γιατί μια σφραγισμένη πινακίδα θολώνει ακόμη."
     }
    }
   ]
