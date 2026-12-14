@@ -2332,7 +2332,7 @@
    "cs": "Jedno čelo, jeden bin — jak se stálost barvy skutečně drží",
    "ro": "O față, un bin — cum se ține de fapt consistența culorii",
    "he": "פנים אחד, דירוג אחד — איך אחידות צבע באמת נשמרת",
-   "el": "Συνέπεια χρώματος: το ελάττωμα που όλοι βλέπουν και κανείς δεν φωτογραφίζει"
+   "el": "Μία όψη, ένα bin — πώς κρατιέται στην πράξη η συνέπεια χρώματος"
   },
   "standfirst": {
    "en": "Two modules can both be \"3000 K\" and still read as two different whites on the same acrylic. The number on the label is a nominal centre; what decides the face is the bin, and the bin is a region, not a point.",
@@ -2358,7 +2358,7 @@
    "cs": "Dva moduly mohou být oba „3000 K“ a přesto na stejném akrylátu číst jako dvě různé bílé. Číslo na etiketě je nominální střed; o čele rozhoduje bin, a bin je oblast, ne bod.",
    "ro": "Două module pot fi amândouă „3000 K“ și totuși se citesc ca două alburi diferite pe același acrilat. Cifra de pe etichetă este un centru nominal; ce decide fața este binul, iar binul este o regiune, nu un punct.",
    "he": "שני מודולים יכולים להיות „3000K” ובכל זאת להיראות כשני לבנים שונים על אותו אקריליק. המספר על התווית הוא מרכז נומינלי; מה שקובע את הפנים הוא הדירוג, והדירוג הוא אזור ולא נקודה.",
-   "el": "Δύο πινακίδες του ίδιου καταστήματος με ελαφρώς διαφορετικό λευκό είναι πιο ορατές από οποιαδήποτε ατέλεια φωτεινότητας. Η συνέπεια δεν είναι ιδιότητα του LED — είναι ιδιότητα της διαδικασίας επιλογής."
+   "el": "Δύο μοντούλ μπορούν να είναι και τα δύο «3000 K» και να διαβάζονται ως δύο διαφορετικά λευκά στο ίδιο ακρυλικό. Το νούμερο στην ετικέτα είναι ονομαστικό κέντρο· αυτό που κρίνει την όψη είναι το bin, και το bin είναι περιοχή, όχι σημείο."
   },
   "sections": [
    {
@@ -2386,7 +2386,7 @@
      "cs": "Bin je obdélník na barevné mapě a obdélníky mají rohy",
      "ro": "Un bin este o casetă pe harta culorii, iar casetele au colțuri",
      "he": "דירוג הוא תיבה על מפת הצבע, ולתיבות יש פינות",
-     "el": "Η CCT δεν είναι χρώμα"
+     "el": "Το bin είναι κουτί στον χάρτη χρώματος, και τα κουτιά έχουν γωνίες"
     },
     "p": {
      "en": "White LEDs are sorted by their chromaticity coordinates into bins: a bounded region on the CIE map, usually a quadrilateral a few steps wide and slightly taller than wide. Two modules in the same bin can sit in opposite corners of that box and still be called 3000 K — one slightly greener, one slightly pinker. Flux and forward voltage are binned the same way, which is why a reel can be colour-matched and still have a spread of brightness. The label states the bin family; only the bin code states the corner.",
@@ -2412,7 +2412,7 @@
      "cs": "Bílé LED se třídí podle souřadnic chromatičnosti do binů: ohraničená oblast na mapě CIE, obvykle čtyřúhelník o několika krocích, o málo vyšší než širší. Dva moduly ve stejném binu mohou sedět v protilehlých rozích toho obdélníku a pořád se jmenovat 3000 K — jeden mírně dozelena, druhý mírně dorůžova. Tok i propustné napětí se třídí stejně, a proto může mít cívka stejnou barvu a přesto rozptyl jasu. Etiketa uvádí rodinu binu; jen kód binu uvádí roh.",
      "ro": "LED-urile albe se sortează după coordonatele cromaticității în binuri: o regiune delimitată pe harta CIE, de obicei un patrulater lat de câteva trepte și ceva mai înalt decât lat. Două module din același bin pot sta în colțuri opuse ale acelei casete și tot se numesc 3000 K — unul ceva mai verde, altul ceva mai roz. Fluxul și tensiunea directă se sortează la fel, de aceea o rolă poate fi potrivită ca culoare și tot să aibă o împrăștiere de luminozitate. Eticheta spune familia de bin; doar codul de bin spune colțul.",
      "he": "מודי LED לבנים ממוינים לפי קואורדינטות הכרומטיות שלהם לדירוגים: אזור תחום על מפת CIE, בדרך כלל מרובע ברוחב כמה מדרגות וגבוה מעט מהרוחב. שני מודולים באותו דירוג יכולים לשבת בפינות מנוגדות של התיבה ועדיין להיקרא 3000K — אחד ירוק מעט, אחד ורוד מעט. שטף ומתח קדמי מדורגים באותה שיטה, ולכן סליל יכול להיות מותאם בצבע ועדיין לשאת פיזור בהירות. התווית מציינת את משפחת הדירוג; רק קוד הדירוג מציין את הפינה.",
-     "el": "Δύο μοντούλ στα 4000 K μπορούν να διαφέρουν ορατά, γιατί η CCT είναι σημείο σε καμπύλη και η παραγωγή απλώνει κάθε παρτίδα γύρω από αυτό. Η κατηγορία χρώματος (bin) είναι το κουτί μέσα στο οποίο επιτρέπεται να πέσει η παρτίδα. Χωρίς bin, το «4000 K» είναι επιθυμία."
+     "el": "Οι λευκές LED ταξινομούνται με βάση τις χρωματικές τους συντεταγμένες σε bin: φραγμένη περιοχή στον χάρτη CIE, συνήθως τετράπλευρο μερικά βήματα πλάτος και ελαφρώς ψηλότερο από φαρδύ. Δύο μοντούλ στο ίδιο bin μπορούν να κάθονται σε αντίθετες γωνίες αυτού του κουτιού και να λέγονται και τα δύο 3000 K — το ένα ελαφρώς πιο πράσινο, το άλλο ελαφρώς πιο ροζ. Η φωτεινή ροή και η τάση ορθής πόλωσης ταξινομούνται με τον ίδιο τρόπο, γι' αυτό ένα καρούλι μπορεί να είναι ταιριαστό σε χρώμα και να έχει ακόμη διασπορά φωτεινότητας. Η ετικέτα δηλώνει την οικογένεια bin· μόνο ο κωδικός bin δηλώνει τη γωνία."
     }
    },
    {
@@ -2440,7 +2440,7 @@
      "cs": "Posun odstínu je vidět víc než teplota chromatičnosti",
      "ro": "Deriva de nuanță se vede mai tare decât temperatura de culoare",
      "he": "סחף גוון נראה יותר מטמפרטורת צבע",
-     "el": "Πού φαίνεται πρώτα"
+     "el": "Η μετατόπιση απόχρωσης φαίνεται περισσότερο από τη θερμοκρασία χρώματος"
     },
     "p": {
      "en": "A buyer asked to compare two panels will forgive 200 K of difference and will point at a green patch immediately. The eye is far more sensitive to distance from the blackbody locus — the green–pink axis — than to position along it. That is why two reels can both measure 4000 K and still fail side by side. On a large white face, and especially at low dimming levels where colour shift is largest, adjacent modules from different duv regions read as stains rather than as light. Ask for the duv tolerance, not only the CCT.",
@@ -2466,7 +2466,7 @@
      "cs": "Odběratel, kterému dáte srovnat dva panely, odpustí 200 K rozdílu a na zelenou skvrnu ukáže hned. Oko je mnohem citlivější na vzdálenost od čáry černého tělesa — osu zelená–růžová — než na polohu po ní. Proto mohou dvě cívky obě měřit 4000 K a vedle sebe neprojít. Na velkém bílém čele, a zvlášť při nízkém stmívání, kde je barevný posun největší, sousední moduly z různých oblastí duv čtou jako skvrny, ne jako světlo. Ptejte se po toleranci duv, ne jen po CCT.",
      "ro": "Un cumpărător pus să compare două panouri iartă 200 K diferență și arată imediat o pată verde. Ochiul este mult mai sensibil la distanța față de curba corpului negru — axa verde–roz — decât la poziția de-a lungul ei. De aceea două role pot măsura amândouă 4000 K și tot nu se potrivesc puse alături. Pe o față albă mare, și mai ales la niveluri mici de reglaj, unde deplasarea de culoare este cea mai mare, module vecine din regiuni duv diferite se citesc ca pete, nu ca lumină. Cere toleranța duv, nu doar CCT-ul.",
      "he": "קונה שמתבקש להשוות שני פאנלים יסלח על 200K הפרש ויצביע מיד על כתם ירוק. העין רגישה הרבה יותר למרחק מקו הגוף השחור — ציר ירוק־ורוד — מאשר למיקום לאורכו. זו הסיבה ששני סלילים יכולים למדוד 4000K ובכל זאת להיכשל זה לצד זה. על פנים לבן גדול, ובמיוחד בעמעום נמוך שבו סטיית הצבע הגדולה ביותר, מודולים סמוכים מאזורי duv שונים נראים ככתמים ולא כאור. בקשו את סובלנות ה־duv, לא רק את ה־CCT.",
-     "el": "Στη μεγαλύτερη αδιάσπαστη λευκή επιφάνεια, στην ένωση μεταξύ δύο παρτίδων, και το βράδυ όταν το φως περιβάλλοντος σταματά να βοηθά. Φαίνεται επίσης όταν δύο μοντούλ από διαφορετικές παρτίδες μπαίνουν δίπλα δίπλα και το ένα τρέχει σε ελαφρώς άλλο ρεύμα, γιατί το χρώμα μετατοπίζεται και με το ρεύμα."
+     "el": "Ένας αγοραστής που του ζητούν να συγκρίνει δύο επιφάνειες θα συγχωρήσει 200 K διαφορά και θα δείξει αμέσως ένα πράσινο κομμάτι. Το μάτι είναι πολύ πιο ευαίσθητο στην απόσταση από τον άξονα του μέλανος σώματος — τον άξονα πράσινο-ροζ — παρά στη θέση κατά μήκος του. Γι' αυτό δύο καρούλια μπορούν να μετρούν και τα δύο 4000 K και να αποτυγχάνουν δίπλα δίπλα. Σε μεγάλη λευκή όψη, και ειδικά σε χαμηλά επίπεδα ρύθμισης όπου η μετατόπιση χρώματος είναι μεγαλύτερη, γειτονικά μοντούλ από διαφορετικές περιοχές duv διαβάζονται ως λεκέδες και όχι ως φως. Ζητήστε ανοχή duv, όχι μόνο CCT."
     }
    },
    {
@@ -2494,7 +2494,7 @@
      "cs": "Co děláme, aby čelo zůstalo stejné",
      "ro": "Ce facem ca o față să rămână uniformă",
      "he": "מה אנחנו עושים כדי לשמור על פנים אחיד",
-     "el": "Τι ζητάτε στην παραγγελία"
+     "el": "Τι κάνουμε για να μένει η όψη ομοιόμορφη"
     },
     "p": {
      "en": "One face gets one bin, one lot where the order allows it, and we state the bin code on the packing list rather than \"3000 K\". Where a job is too large for a single lot we measure and sort: modules are grouped by measured chromaticity before they go on the panel, and the groups are kept to separate letters or separate faces rather than mixed inside one. The acrylic is part of the colour: a diffuser with a slight tint shifts the whole face, so the mock-up uses the actual sheet, not a white sample.",
@@ -2520,7 +2520,7 @@
      "cs": "Jedno čelo dostane jeden bin, při možnosti objednávky jednu dávku, a kód binu uvádíme v packing listu, ne „3000 K“. Kde je zakázka větší než jedna dávka, měříme a třídíme: moduly se před osazením seskupí podle naměřené chromatičnosti a skupiny zůstanou v oddělených písmenech nebo na oddělených čelech, místo aby se míchaly v jednom. Akrylát je součást barvy: difuzor s lehkým tónem posune celé čelo, proto maketa používá skutečný list, ne bílý vzorek.",
      "ro": "O față primește un bin, un lot când comanda permite, și trecem codul de bin pe lista de ambalare, nu „3000 K“. Unde o lucrare este prea mare pentru un singur lot, măsurăm și sortăm: modulele se grupează după cromaticitatea măsurată înainte să intre pe panou, iar grupurile se țin pe litere separate sau pe fețe separate, nu amestecate într-una. Acrilatul face parte din culoare: un difuzor cu o ușoară tentă mută toată fața, așa că mock-up-ul folosește foaia reală, nu o mostră albă.",
      "he": "פנים אחד מקבל דירוג אחד, אצווה אחת כשההזמנה מאפשרת, ואנחנו מציינים את קוד הדירוג ברשימת האריזה ולא „3000K”. כשלעבודה גדולה מדי לאצווה אחת, אנחנו מודדים וממיינים: המודולים מקובצים לפי כרומטיות נמדדת לפני שהם עולים על הפאנל, והקבוצות נשמרות לאותיות נפרדות או לפנים נפרדים ולא מעורבבות בתוך אחד. האקריליק הוא חלק מהצבע: מפזר עם גוון קל מזיז את כל הפנים, ולכן המוקאפ משתמש ביריעה האמיתית ולא בדוגמת לבן.",
-     "el": "Τέσσερα πράγματα: CCT, κατηγορία χρώματος (τρεις μονάδες αν η επιφάνεια είναι μεγάλη), κατηγορία φωτεινής ροής, και μία πρόταση ότι ολόκληρη η επιφάνεια προέρχεται από μία παρτίδα παραγωγής. Η τελευταία πρόταση είναι η μόνη που δένει τα τρία πρώτα."
+     "el": "Μία όψη παίρνει ένα bin, μία παρτίδα όπου το επιτρέπει η παραγγελία, και δηλώνουμε τον κωδικό bin στο δελτίο αποστολής αντί για «3000 K». Όπου η δουλειά είναι πολύ μεγάλη για μία παρτίδα, μετράμε και ταξινομούμε: τα μοντούλ ομαδοποιούνται κατά μετρημένη χρωματικότητα πριν πάνε στην πινακίδα, και οι ομάδες κρατιούνται σε ξεχωριστά γράμματα ή ξεχωριστές όψεις αντί να αναμειχθούν μέσα σε μία. Το ακρυλικό είναι μέρος του χρώματος: ένας διαχύτης με ελαφριά απόχρωση μετατοπίζει ολόκληρη την όψη, γι' αυτό το μακέτο χρησιμοποιεί το πραγματικό φύλλο, όχι λευκό δείγμα."
     }
    },
    {
@@ -2548,7 +2548,7 @@
      "cs": "Co napsat do objednávky",
      "ro": "Ce să scrii în comanda de achiziție",
      "he": "מה לכתוב בהזמנת הרכש",
-     "el": "Το κόστος της συνέπειας"
+     "el": "Τι γράφεται στην παραγγελία αγοράς"
     },
     "p": {
      "en": "Write the bin code, the duv tolerance, the CCT and the CRI, and add one sentence: all modules for one face from a single lot. Ask for the chromaticity range in writing, not \"warm white\". If the job is a facade with several faces that will be seen together, say so at quoting stage — it changes how we pull material, and it is far cheaper to plan than to re-shoot. And keep a few spare modules from the same lot: a replacement from next year's production will not match, no matter whose module it is.",
@@ -2574,7 +2574,7 @@
      "cs": "Uveďte kód binu, toleranci duv, CCT a CRI a přidejte jednu větu: všechny moduly na jedno čelo z jedné dávky. Vyžádejte rozsah chromatičnosti písemně, ne „teplá bílá“. Jde-li o fasádu s více čely, která budou vidět společně, řekněte to už při nabídce — mění to, jak materiál vytahujeme, a naplánovat je mnohem levnější než přefotografovat. A nechte si pár náhradních modulů ze stejné dávky: náhrada z příští výroby nebude ladit, ať je od kohokoli.",
      "ro": "Scrie codul de bin, toleranța duv, CCT-ul și CRI-ul, și adaugă o frază: toate modulele pentru o față dintr-un singur lot. Cere intervalul de cromaticitate în scris, nu „alb cald“. Dacă lucrarea este o fațadă cu mai multe fețe care se vor vedea împreună, spune-o din faza de ofertă — schimbă felul în care tragem materialul și este mult mai ieftin de planificat decât de refăcut. Și păstrează câteva module de rezervă din același lot: o înlocuire din producția anului următor nu se va potrivi, ori al cui ar fi modulul.",
      "he": "כתבו את קוד הדירוג, סובלנות ה־duv, ה־CCT וה־CRI, והוסיפו משפט אחד: כל המודולים לפני שטח אחד מאצווה אחת. בקשו את טווח הכרומטיות בכתב, לא „לבן חם”. אם העבודה היא חזית עם כמה פנים שייראו יחד, אמרו זאת בשלב הצעת המחיר — זה משנה איך אנחנו מוציאים חומר, והרבה יותר זול לתכנן מאשר לצלם מחדש. והשאירו כמה מודולי חלפים מאותה אצווה: חלופה מייצור של השנה הבאה לא תתאים, לא משנה של מי המודול.",
-     "el": "Η στενή κατηγορία κοστίζει περισσότερο γιατί απαιτεί διαλογή, απόθεμα και χρόνο. Σε μικρή επιφάνεια δεν αξίζει· σε πρόσοψη έξι μέτρων είναι φθηνότερη από μία επίσκεψη επισκευής. Η απόφαση είναι γεωμετρική, όχι αισθητική."
+     "el": "Γράψτε τον κωδικό bin, την ανοχή duv, το CCT και το CRI, και προσθέστε μία φράση: όλα τα μοντούλ για μία όψη από μία παρτίδα. Ζητήστε το εύρος χρωματικότητας γραπτώς, όχι «ζεστό λευκό». Αν η δουλειά είναι πρόσοψη με πολλές όψεις που θα φανούν μαζί, πείτε το στο στάδιο της προσφοράς — αλλάζει τον τρόπο που παίρνουμε υλικό, και είναι πολύ φθηνότερο να το σχεδιάσεις παρά να το ξαναφωτογραφήσεις. Και κρατήστε μερικά εφεδρικά μοντούλ από την ίδια παρτίδα: αντικατάσταση από την παραγωγή του επόμενου χρόνου δεν θα ταιριάξει, ό,τι μάρκα κι αν είναι."
     }
    }
   ],
@@ -2734,7 +2734,7 @@
      "cs": "Můžu na jedno čelo smíchat dvě dávky?",
      "ro": "Pot amesteca două loturi pe o față?",
      "he": "אפשר לערבב שתי אצוות על פנים אחד?",
-     "el": "Μπορώ να αναμείξω παρτίδες αν είναι ίδια CCT;"
+     "el": "Μπορώ να αναμείξω δύο παρτίδες σε μία όψη;"
     },
     "a": {
      "en": "Not if the face will be seen as one surface. Different lots are different bins in practice even when both are labelled 3000 K. Split them by letter or by face, or measure and sort before mounting.",
@@ -2760,7 +2760,7 @@
      "cs": "Ne, pokud bude čelo vidět jako jedna plocha. Různé dávky jsou v praxi různé biny, i když obě nesou 3000 K. Rozdělte je po písmenech nebo po čelech, nebo před montáží změřte a roztřiďte.",
      "ro": "Nu dacă fața se vede ca o singură suprafață. Loturile diferite sunt în practică binuri diferite, chiar când amândouă sunt etichetate 3000 K. Împarte-le pe litere sau pe fețe, sau măsoară și sortează înainte de montaj.",
      "he": "לא אם הפנים ייראו כמשטח אחד. אצוות שונות הן דירוגים שונים בפועל גם כששתיהן מסומנות 3000K. פצלו אותן לאותיות או לפנים, או מדדו ומיינו לפני ההרכבה.",
-     "el": "Όχι με ασφάλεια. Ίδια CCT σημαίνει ίδιο κέντρο, όχι ίδιο κουτί. Αν η ανάμειξη είναι αναπόφευκτη, βάλτε τη διαφορά εκεί όπου ένα χώρισμα ή ένα γράμμα σπάει ήδη την επιφάνεια."
+     "el": "Όχι αν η όψη θα φανεί ως μία επιφάνεια. Διαφορετικές παρτίδες είναι στην πράξη διαφορετικά bin ακόμη κι όταν και οι δύο γράφουν 3000 K. Χωρίστε τες ανά γράμμα ή ανά όψη, ή μετρήστε και ταξινομήστε πριν την τοποθέτηση."
     }
    },
    {
@@ -2788,7 +2788,7 @@
      "cs": "Vyřeší to vysoké CRI?",
      "ro": "Un CRI mare rezolvă asta?",
      "he": "האם CRI גבוה פותר את זה?",
-     "el": "Τι είναι η έλλειψη MacAdam;"
+     "el": "Λύνει αυτό ένα υψηλό CRI;"
     },
     "a": {
      "en": "No. CRI describes how a light renders other colours, not where its own white sits. A 90 CRI module can be far off the locus and still be 90 CRI. The two numbers answer different questions and both belong in the specification.",
@@ -2814,7 +2814,7 @@
      "cs": "Ne. CRI popisuje, jak světlo podává jiné barvy, ne kde leží jeho vlastní bílá. Modul s CRI 90 může být daleko od čáry a pořád mít CRI 90. Ta dvě čísla odpovídají na různé otázky a do specifikace patří obě.",
      "ro": "Nu. CRI descrie cât de fidel redă o lumină alte culori, nu unde stă propriul ei alb. Un modul de CRI 90 poate fi departe de curbă și tot CRI 90. Cele două cifre răspund la întrebări diferite și amândouă au loc în specificație.",
      "he": "לא. CRI מתאר כמה נאמנה התאורה מציגה צבעים אחרים, לא היכן הלבן שלה עצמו יושב. מודול ב־90 CRI יכול להיות רחוק מהקו ועדיין להיות 90 CRI. שני המספרים עונים על שאלות שונות ושניהם שייכים למפרט.",
-     "el": "Το σχήμα μέσα στο οποίο η διαφορά χρώματος θεωρείται μη αντιληπτή για τους περισσότερους παρατηρητές. Οι κατηγορίες 3 και 5 βημάτων είναι μεγέθη αυτής της έλλειψης· μικρότερο είναι στενότερο."
+     "el": "Όχι. Το CRI περιγράφει πώς αποδίδει ένα φως άλλα χρώματα, όχι πού κάθεται το δικό του λευκό. Ένα μοντούλ 90 CRI μπορεί να είναι πολύ μακριά από τον άξονα και να είναι ακόμη 90 CRI. Τα δύο νούμερα απαντούν σε διαφορετικές ερωτήσεις και ανήκουν και τα δύο στην προδιαγραφή."
     }
    },
    {
@@ -2842,7 +2842,7 @@
      "cs": "Je 3000 K u každého dodavatele stejných?",
      "ro": "3000 K este la fel de la orice furnizor?",
      "he": "האם 3000K זהה אצל כל ספק?",
-     "el": "Το χρώμα αλλάζει με τον χρόνο;"
+     "el": "Είναι τα 3000 K ίδια από κάθε προμηθευτή;"
     },
     "a": {
      "en": "No. 3000 K is a nominal point; the bin around it, and the duv tolerance allowed inside that bin, are commercial choices. Two suppliers can both be accurate and still not match each other. Compare samples side by side, on the real acrylic.",
@@ -2868,7 +2868,7 @@
      "cs": "Ne. 3000 K je nominální bod; bin kolem něj a tolerance duv uvnitř binu jsou obchodní volby. Dva dodavatelé mohou být oba přesní a přesto si neladit. Srovnávejte vzorky vedle sebe, na skutečném akrylátu.",
      "ro": "Nu. 3000 K este un punct nominal; binul din jurul lui, și toleranța duv admisă în acel bin, sunt alegeri comerciale. Doi furnizori pot fi amândoi corecți și tot să nu se potrivească între ei. Compară mostre alături, pe acrilatul real.",
      "he": "לא. 3000K היא נקודה נומינלית; הדירוג סביבה, וסובלנות ה־duv שמותרת בו, הם בחירות מסחריות. שני ספקים יכולים להיות מדויקים ועדיין לא להתאים זה לזה. השוו דוגמאות זו לצד זו, על האקריליק האמיתי.",
-     "el": "Ναι, ο φωσφόρος και ο διαχύτης γερνούν με διαφορετικό ρυθμό ανάλογα με τη θερμοκρασία. Γι’ αυτό η θερμή λειτουργία μετράει: ένα μοντούλ που τρέχει δροσερό κρατά το χρώμα του περισσότερο."
+     "el": "Όχι. Τα 3000 K είναι ονομαστικό σημείο· το bin γύρω του, και η ανοχή duv που επιτρέπεται μέσα σε αυτό, είναι εμπορικές επιλογές. Δύο προμηθευτές μπορούν να είναι και οι δύο ακριβείς και να μην ταιριάζουν μεταξύ τους. Συγκρίνετε δείγματα δίπλα δίπλα, στο πραγματικό ακρυλικό."
     }
    }
   ]
@@ -2907,7 +2907,7 @@
    "cs": "L70 je projekce, záruka je slib — a nejsou to stejná čísla",
    "ro": "L70 este o proiecție, garanția este o promisiune — și nu sunt același număr",
    "he": "L70 הוא השלכה, אחריות היא הבטחה — ואלה לא אותו מספר",
-   "el": "L70 και εγγύηση: δύο διαφορετικές υποσχέσεις"
+   "el": "Το L70 είναι πρόβλεψη, η εγγύηση υπόσχεση — και δεν είναι το ίδιο νούμερο"
   },
   "standfirst": {
    "en": "\"L70 50,000 h\" on a datasheet is not a test that ran for six years, and a five-year warranty does not promise the face will still be bright at year five. Read the two numbers separately, and ask at what case temperature the first one was claimed.",
@@ -2933,7 +2933,7 @@
    "cs": "„L70 50 000 h“ v datovém listu není zkouška, která běžela šest let, a pětiletá záruka neslibuje, že čelo bude pátý rok stejně jasné. Čtěte ta dvě čísla odděleně a ptejte se, při jaké teplotě pouzdra bylo první z nich deklarováno.",
    "ro": "„L70 50 000 h“ pe o fișă nu este un test care a rulat șase ani, iar o garanție de cinci ani nu promite că fața va fi la fel de luminoasă în al cincilea an. Citește cele două cifre separat și întreabă la ce temperatură a carcasei a fost susținută prima.",
    "he": "„L70 50,000 שעות” בגיליון אינו מבחן שרץ שש שנים, ואחריות לחמש שנים אינה מבטיחה שהפנים יהיו בהירים גם בשנה החמישית. קראו את שני המספרים בנפרד, ושאלו באיזו טמפרטורת מארז הראשון נטען.",
-   "el": "Το L70 περιγράφει πότε η έξοδος πέφτει στο 70%. Η εγγύηση περιγράφει πότε ο προμηθευτής πληρώνει. Το ένα είναι μέτρηση, το άλλο σύμβαση, και δεν συμπίπτουν."
+   "el": "Το «L70 50.000 ώρες» σε φύλλο δεδομένων δεν είναι δοκιμή που κράτησε έξι χρόνια, και μια πενταετής εγγύηση δεν υπόσχεται ότι η όψη θα είναι ακόμη φωτεινή στο πέμπτο έτος. Διαβάστε τα δύο νούμερα ξεχωριστά, και ρωτήστε σε ποια θερμοκρασία περιβλήματος δηλώθηκε το πρώτο."
   },
   "sections": [
    {
@@ -2961,7 +2961,7 @@
      "cs": "Co L70 měří a co ne",
      "ro": "Ce măsoară L70 și ce nu",
      "he": "מה L70 מודד, ומה לא",
-     "el": "Τι σημαίνει πραγματικά το L70"
+     "el": "Τι μετρά το L70, και τι δεν μετρά"
     },
     "p": {
      "en": "L70 is the point where a module is projected to have fallen to 70% of its initial light output. It describes depreciation, not failure: a module at L70 still works, it is simply dimmer than the drawing assumed. That matters on a sign because the whole face ages together, so it stays even — the loss is brightness, not uniformity. Life claims also assume a case temperature; the same module run hotter will not reach the same figure. L70 tells you when to expect a face to look tired, not when something will break.",
@@ -2987,7 +2987,7 @@
      "cs": "L70 je bod, kde má modul podle projekce spadnout na 70 % počátečního světelného výstupu. Popisuje pokles, ne poruchu: modul na L70 pořád funguje, je jen slabší, než výkres předpokládal. Na reklamě to znamená, že čelo stárne celé, takže zůstane rovnoměrné — ztrácí jas, ne stejnost. Životnostní údaje také předpokládají teplotu pouzdra; stejný modul provozovaný tepleji se k témuž číslu nedostane. L70 říká, kdy čekat unavené čelo, ne kdy se něco rozbije.",
      "ro": "L70 este punctul în care se estimează că un modul a scăzut la 70 % din fluxul inițial. Descrie deprecierea, nu defectarea: un modul la L70 încă funcționează, este doar mai stins decât presupunea desenul. Asta contează la o reclamă pentru că toată fața îmbătrânește împreună, deci rămâne uniformă — pierderea este de luminozitate, nu de uniformitate. Afirmațiile de durată presupun și o temperatură a carcasei; același modul rulat mai fierbinte nu ajunge la aceeași cifră. L70 îți spune când să te aștepți ca o față să arate obosită, nu când se va strica ceva.",
      "he": "L70 היא הנקודה שבה מודול צפוי לרדת ל־70% מתפוקת האור ההתחלתית. היא מתארת דעיכה ולא כשל: מודול ב־L70 עדיין עובד, הוא פשוט עמום ממה שהשרטוט הניח. זה חשוב בשלט כי כל הפנים מזדקנים יחד, ולכן נשארים אחידים — ההפסד הוא בבהירות, לא באחידות. גם טענות אורך חיים מניחות טמפרטורת מארז; אותו מודול שרץ חם יותר לא יגיע לאותו מספר. L70 אומר לכם מתי לצפות שפנים ייראו עייפים, לא מתי משהו יתקלקל.",
-     "el": "Το L70 είναι ο χρόνος έως ότου η φωτεινή ροή πέσει στο 70% της αρχικής, προβλεπόμενος από δεδομένα LM-80 και όχι μετρημένος ζωντανά. Δεν σημαίνει ότι το μοντούλ σβήνει στις 50.000 ώρες· σημαίνει ότι τότε έχει χάσει το 30% της έντασης, και αυτό γίνεται αντιληπτό σε σύγκριση, όχι σε μεμονωμένη πινακίδα."
+     "el": "Το L70 είναι το σημείο όπου προβλέπεται ότι ένα μοντούλ έχει πέσει στο 70% της αρχικής φωτεινής ροής. Περιγράφει υποβάθμιση, όχι αστοχία: ένα μοντούλ στο L70 δουλεύει ακόμη, απλώς είναι πιο θαμπό από ό,τι υπολόγιζε το σχέδιο. Αυτό μετρά σε πινακίδα γιατί ολόκληρη η όψη γερνά μαζί, άρα μένει ομοιόμορφη — η απώλεια είναι φωτεινότητα, όχι ομοιομορφία. Οι δηλώσεις ζωής υποθέτουν επίσης θερμοκρασία περιβλήματος· το ίδιο μοντούλ που δουλεύει θερμότερα δεν θα φτάσει το ίδιο νούμερο. Το L70 σας λέει πότε να περιμένετε μια όψη να δείχνει κουρασμένη, όχι πότε θα σπάσει κάτι."
     }
    },
    {
@@ -3015,7 +3015,7 @@
      "cs": "Odkud se bere 50 000 hodin",
      "ro": "De unde vin cele 50 000 de ore",
      "he": "מאיפה מגיעות 50,000 השעות",
-     "el": "Η θερμοκρασία περιβλήματος είναι ο πραγματικός πολλαπλασιαστής"
+     "el": "Από πού έρχονται οι 50.000 ώρες"
     },
     "p": {
      "en": "Nobody runs a six-year test before printing a datasheet. The usual route is LM-80: a sample lot is aged for a defined number of hours at several case temperatures, with flux measured at intervals. TM-21 then fits that measured curve and extrapolates — and the method bounds how far it may extrapolate, which is why a 6,000-hour dataset supports a claim in the tens of thousands, not a hundred thousand. So the number is a model output. It is only as good as the samples, the temperatures and whether the production module matches the tested one.",
@@ -3041,7 +3041,7 @@
      "cs": "Nikdo před tiskem datového listu neběží šestiletou zkoušku. Obvyklá cesta je LM-80: vzorková dávka se stárne definovaný počet hodin při několika teplotách pouzdra a tok se měří v intervalech. TM-21 pak proloží naměřenou křivku a extrapoluje — a metoda omezuje, jak daleko smí, proto datová sada za 6 000 hodin podporuje tvrzení v desítkách tisíc, ne ve stovce tisíc. Číslo je tedy výstup modelu. Je tak dobré, jak dobré jsou vzorky, teploty a shoda produkčního modulu s testovaným.",
      "ro": "Nimeni nu rulează un test de șase ani înainte să tipărească o fișă. Ruta obișnuită este LM-80: un lot de mostre este îmbătrânit un număr definit de ore la mai multe temperaturi ale carcasei, cu fluxul măsurat la intervale. TM-21 potrivește apoi curba măsurată și extrapolează — iar metoda limitează cât de departe poate extrapola, de aceea un set de date de 6 000 de ore susține o afirmație de zeci de mii de ore, nu de o sută de mii. Cifra este deci rezultatul unui model. Este la fel de bună pe cât sunt mostrele, temperaturile și potrivirea dintre modulul de producție și cel testat.",
      "he": "איש לא מריץ מבחן של שש שנים לפני שמודפס גיליון. המסלול הרגיל הוא LM-80: אצוות דגימה מזדקנת למספר שעות מוגדר בכמה טמפרטורות מארז, עם מדידת שטף במרווחים. אחר כך TM-21 מתאים עקומה לנמדד ומשליך — והשיטה מגבילה עד כמה מותר להשליך, ולכן מערך של 6,000 שעות תומך בטענה של עשרות אלפים ולא של מאה אלף. כלומר המספר הוא פלט של מודל. הוא טוב כמו הדגימות, הטמפרטורות והשאלה אם מודול הייצור תואם לזה שנבדק.",
-     "el": "Το L70 δηλώνεται σε συγκεκριμένη θερμοκρασία. Σε κάθε δέκα βαθμούς παραπάνω, η ζωή των ημιαγωγών και των ηλεκτρολυτικών πέφτει περίπου στο μισό. Ένα μοντούλ που δηλώνει 50.000 ώρες στους 25 °C και τρέχει στους 55 °C μέσα σε κουτί δεν έχει 50.000 ώρες — έχει ένα κλάσμα. Γι’ αυτό το φύλλο δεδομένων χωρίς θερμοκρασία είναι η μισή πληροφορία."
+     "el": "Κανείς δεν τρέχει δοκιμή έξι ετών πριν τυπώσει φύλλο δεδομένων. Ο συνηθισμένος δρόμος είναι το LM-80: παρτίδα δειγμάτων γερνά για ορισμένο αριθμό ωρών σε διάφορες θερμοκρασίες περιβλήματος, με μέτρηση ροής κατά διαστήματα. Το TM-21 προσαρμόζει μετά τη μετρημένη καμπύλη και προεκτείνει — και η μέθοδος ορίζει πόσο μακριά επιτρέπεται να προεκτείνει, γι' αυτό ένα σύνολο 6.000 ωρών στηρίζει δήλωση δεκάδων χιλιάδων, όχι εκατό χιλιάδων. Άρα το νούμερο είναι έξοδος μοντέλου. Αξίζει όσο τα δείγματα, οι θερμοκρασίες και το αν το μοντούλ παραγωγής ταιριάζει με το δοκιμασμένο."
     }
    },
    {
@@ -3069,7 +3069,7 @@
      "cs": "Záruka kryje poruchu, ne stmívání",
      "ro": "Garanția acoperă defectarea, nu scăderea de flux",
      "he": "אחריות מכסה כשל, לא עמעום",
-     "el": "Τι καλύπτει συνήθως η εγγύηση"
+     "el": "Η εγγύηση καλύπτει αστοχία, όχι θάμπωμα"
     },
     "p": {
      "en": "Warranty terms are written around failures you can point at: a module that stops working, water inside the lens, a driver that dies, a batch that will not match. Gradual loss of brightness is normally excluded, because it is a design property rather than a defect — otherwise every mature installation would be a claim. Read the exclusions before comparing two warranties: whether labour and freight are covered matters more than the number of years. A five-year warranty on the module and a two-year one on the driver is a common, honest split; a five-year warranty that only replaces the part, on your freight, is worth less than it sounds.",
@@ -3095,7 +3095,7 @@
      "cs": "Záruční podmínky se píšou kolem poruch, na které se dá ukázat: modul přestal svítit, voda v optice, zdroj umřel, dávka neladí. Postupná ztráta jasu bývá vyloučena, protože je to vlastnost návrhu, ne vada — jinak by každá zralá instalace byla reklamace. Před srovnáním dvou záruk si přečtěte výluky: zda kryjí práci a dopravu rozhoduje víc než počet let. Pět let na modul a dva na zdroj je běžné a poctivé rozdělení; pětiletá záruka, která mění jen díl, a to na vaši dopravu, má menší cenu, než zní.",
      "ro": "Termenii de garanție se scriu în jurul defectărilor pe care le poți arăta cu degetul: un modul care nu mai funcționează, apă în lentilă, o sursă care moare, un lot care nu se potrivește. Pierderea treptată de luminozitate este de obicei exclusă, pentru că este o proprietate de proiect, nu un defect — altfel orice instalație matură ar fi o reclamație. Citește excluderile înainte să compari două garanții: dacă sunt acoperite manopera și transportul contează mai mult decât numărul de ani. O garanție de cinci ani pe modul și de doi pe sursă este o împărțire frecventă și onestă; o garanție de cinci ani care înlocuiește doar piesa, pe transportul tău, valorează mai puțin decât sună.",
      "he": "תנאי אחריות נכתבים סביב כשלים שאפשר להצביע עליהם: מודול שמפסיק לעבוד, מים בתוך העדשה, ספק שמת, אצווה שלא מתאימה. אובדן בהירות הדרגתי בדרך כלל מוחרג, כי זו תכונת תכנון ולא פגם — אחרת כל התקנה ותיקה הייתה תביעה. קראו את ההחרגות לפני השוואת שתי אחרויות: האם כוח אדם והובלה מכוסים חשוב יותר ממספר השנים. אחריות חמש שנים למודול ושתיים לספק היא פיצול נפוץ והגון; אחריות לחמש שנים שמחליפה רק את החלק, על ההובלה שלכם, שווה פחות ממה שזה נשמע.",
-     "el": "Συνήθως καλύπτει αστοχία εξαρτήματος εντός περιόδου, με αντικατάσταση ή πίστωση, και εξαιρεί κακή εγκατάσταση, υπέρταση, νερό από λάθος είσοδο και φυσικές ζημιές. Το κρίσιμο σημείο είναι η ημερομηνία έναρξης: συνήθως μετρά από την αποστολή, όχι από την εγκατάσταση, άρα ένα αργό έργο χάνει μήνες πριν ανάψει."
+     "el": "Οι όροι εγγύησης γράφονται γύρω από αστοχίες που μπορείτε να δείξετε: μοντούλ που σταματά να δουλεύει, νερό μέσα στον φακό, τροφοδοτικό που πεθαίνει, παρτίδα που δεν ταιριάζει. Η βαθμιαία απώλεια φωτεινότητας συνήθως εξαιρείται, γιατί είναι ιδιότητα σχεδίου και όχι ελάττωμα — αλλιώς κάθε ώριμη εγκατάσταση θα ήταν απαίτηση. Διαβάστε τις εξαιρέσεις πριν συγκρίνετε δύο εγγυήσεις: το αν καλύπτονται εργασία και μεταφορικά μετρά περισσότερο από τον αριθμό των ετών. Πενταετής εγγύηση στο μοντούλ και διετής στο τροφοδοτικό είναι κοινός, έντιμος διαχωρισμός· πενταετής που αντικαθιστά μόνο το ανταλλακτικό, με δικά σας μεταφορικά, αξίζει λιγότερο απ' ό,τι ακούγεται."
     }
    },
    {
@@ -3123,7 +3123,7 @@
      "cs": "Dvě věci, které život skutečně zkracují",
      "ro": "Cele două lucruri care scurtează de fapt viața",
      "he": "שני הדברים שבאמת מקצרים חיים",
-     "el": "Πώς τα χρησιμοποιείτε σε μια προσφορά"
+     "el": "Τα δύο πράγματα που πραγματικά κονταίνουν τη ζωή"
     },
     "p": {
      "en": "Heat and current. Lumen maintenance is driven by junction temperature, and junction temperature follows the current you drive the module at plus the air it sits in; industry rule of thumb is that roughly every 10 °C cooler doubles the time to a given depreciation — an approximation, not a specification. A sealed box with a driver inside runs hotter than the same parts in open air, and a box with no vent on a sunlit facade hotter still. So the practical move is unglamorous: keep the driver below its rated load, give the box a way to breathe, and if a job must be sealed, put the driver outside it.",
@@ -3149,7 +3149,7 @@
      "cs": "Teplo a proud. Údržba toku plyne z teploty přechodu a ta z proudu, kterým modul budíte, plus vzduchu, ve kterém sedí; průmyslové pravidlo je, že zhruba každých 10 °C chladu zdvojnásobí dobu k danému poklesu — aproximace, ne specifikace. Uzavřená skříň se zdrojem uvnitř běží tepleji než stejné díly na volném vzduchu a skříň bez odvětrání na osluněné fasádě tepleji ještě víc. Praktický krok je neokázalý: držte zdroj pod jmenovitou zátěží, dejte skříni možnost dýchat, a musí-li být zakázka uzavřená, dejte zdroj mimo ni.",
      "ro": "Căldura și curentul. Menținerea fluxului este condusă de temperatura joncțiunii, iar temperatura joncțiunii urmează curentul cu care este condus modulul plus aerul în care stă; regula practică din industrie este că fiecare 10 °C mai puțin cam dublează timpul până la o anumită depreciere — o aproximare, nu o specificație. O casetă etanșă cu sursa înăuntru rulează mai fierbinte decât aceleași piese în aer liber, iar una fără ventilație pe o fațadă însorită, mai fierbinte încă. Mișcarea practică este nespectaculoasă: ține sursa sub sarcina nominală, dă casetei o cale de respirație și, dacă lucrarea trebuie să fie etanșă, pune sursa în afara ei.",
      "he": "חום וזרם. שימור השטף נקבע על ידי טמפרטורת הצומת, וזו הולכת אחרי הזרם שבו מפעילים את המודול ועוד האוויר שסביבו; כלל אצבע בתעשייה הוא שכל 10°C קרים יותר מכפילים בערך את הזמן לדעיכה נתונה — קירוב, לא מפרט. תיבה אטומה עם ספק בפנים רצה חמה יותר מאותם חלקים באוויר פתוח, ותיבה בלי אוורור על חזית שטופת שמש חמה עוד יותר. לכן הצעד המעשי לא זוהר: החזיקו את הספק מתחת לעומס הנקוב, תנו לתיבה דרך לנשום, ואם העבודה חייבת להיות אטומה — הוציאו את הספק החוצה.",
-     "el": "Γράψτε τρία πράγματα χωριστά: το L70 με τη θερμοκρασία αναφοράς, τη διάρκεια εγγύησης, και τι καλύπτεται. Αν ένας προμηθευτής δίνει μόνο το ένα από τα τρία, η σύγκριση δεν είναι σύγκριση. Και κρατήστε το φύλλο παρτίδας — χωρίς αυτό, μια αξίωση στον τρίτο χρόνο δεν μπορεί να αποδοθεί σε παρτίδα."
+     "el": "Θερμότητα και ρεύμα. Η διατήρηση φωτεινής ροής οδηγείται από τη θερμοκρασία επαφής, και η θερμοκρασία επαφής ακολουθεί το ρεύμα με το οποίο οδηγείτε το μοντούλ συν τον αέρα στον οποίο κάθεται· ο εμπειρικός κανόνας του κλάδου λέει ότι περίπου κάθε 10 °C πιο δροσερά διπλασιάζει τον χρόνο μέχρι δεδομένη υποβάθμιση — προσέγγιση, όχι προδιαγραφή. Ένα σφραγισμένο κουτί με τροφοδοτικό μέσα τρέχει θερμότερα από τα ίδια εξαρτήματα σε ανοιχτό αέρα, και κουτί χωρίς αναπνοή σε ηλιόλουστη πρόσοψη ακόμη θερμότερα. Άρα η πρακτική κίνηση είναι άχαρη: κρατήστε το τροφοδοτικό κάτω από το ονομαστικό του φορτίο, δώστε στο κουτί τρόπο να αναπνέει, και αν μια δουλειά πρέπει να σφραγιστεί, βάλτε το τροφοδοτικό έξω από αυτό."
     }
    }
   ],
@@ -3309,7 +3309,7 @@
      "cs": "Znamená 50 000 h, že ve 50 000 h umře?",
      "ro": "50 000 h înseamnă că moare la 50 000 h?",
      "he": "האם 50,000 שעות אומר שהוא מת ב־50,000?",
-     "el": "Οι 50.000 ώρες είναι πέντε χρόνια;"
+     "el": "Σημαίνει 50.000 ώρες ότι πεθαίνει στις 50.000 ώρες;"
     },
     "a": {
      "en": "No. It means the module is projected to be at 70% of its first-day output. At 50,000 hours it is still lighting the sign, at about two-thirds of the brightness the drawing assumed. Plan the installation so that a dimmer face is acceptable, or plan a replacement.",
@@ -3335,7 +3335,7 @@
      "cs": "Ne. Znamená, že modul má podle projekce být na 70 % výstupu prvního dne. Po 50 000 hodinách pořád svítí, na zhruba dvou třetinách jasu, který výkres předpokládal. Naplánujte instalaci tak, aby slabší čelo bylo přijatelné, nebo naplánujte výměnu.",
      "ro": "Nu. Înseamnă că se estimează că modulul va fi la 70 % din fluxul din prima zi. La 50 000 de ore încă luminează reclama, la cam două treimi din luminozitatea presupusă de desen. Planifică instalația astfel încât o față mai stinsă să fie acceptabilă, sau planifică o înlocuire.",
      "he": "לא. זה אומר שהמודול צפוי להיות ב־70% מהתפוקה של היום הראשון. ב־50,000 שעות הוא עדיין מאיר את השלט, בשני שלישים מהבהירות שהשרטוט הניח. תכננו את ההתקנה כך שפנים עמום יותר יהיה מקובל, או תכננו החלפה.",
-     "el": "Μόνο αν η πινακίδα μένει αναμμένη είκοσι τέσσερις ώρες. Με δώδεκα ώρες τη νύχτα, πέντε χρόνια είναι περίπου 22.000 ώρες. Κάντε τον πολλαπλασιασμό πριν συγκρίνετε δύο προσφορές."
+     "el": "Όχι. Σημαίνει ότι το μοντούλ προβλέπεται στο 70% της απόδοσης της πρώτης μέρας. Στις 50.000 ώρες φωτίζει ακόμη την πινακίδα, περίπου στα δύο τρίτα της φωτεινότητας που υπολόγιζε το σχέδιο. Σχεδιάστε την εγκατάσταση ώστε μια πιο θαμπή όψη να είναι αποδεκτή, ή προγραμματίστε αντικατάσταση."
     }
    },
    {
@@ -3363,7 +3363,7 @@
      "cs": "Je pětiletá záruka totéž co L70?",
      "ro": "O garanție de cinci ani este același lucru cu L70?",
      "he": "האם אחריות חמש שנים זהה ל־L70?",
-     "el": "Η εγγύηση καλύπτει την πτώση φωτεινότητας;"
+     "el": "Είναι η πενταετής εγγύηση το ίδιο με το L70;"
     },
     "a": {
      "en": "No, and they are measured differently. The warranty covers failure within the term; L70 describes projected depreciation over tens of thousands of hours. A module can be inside warranty and already well below its original brightness, and a module out of warranty can still be running at 80%.",
@@ -3389,7 +3389,7 @@
      "cs": "Ne a měří se jinak. Záruka kryje poruchu v termínu; L70 popisuje projekci poklesu přes desítky tisíc hodin. Modul může být v záruce a dávno pod původním jasem, a modul po záruce může pořád jet na 80 %.",
      "ro": "Nu, și se măsoară diferit. Garanția acoperă defectarea în termen; L70 descrie deprecierea estimată pe zeci de mii de ore. Un modul poate fi în garanție și deja mult sub luminozitatea inițială, iar unul ieșit din garanție poate rula încă la 80 %.",
      "he": "לא, והן נמדדות אחרת. האחריות מכסה כשל בתוך התקופה; L70 מתאר דעיכה צפויה לאורך עשרות אלפי שעות. מודול יכול להיות בתוך אחריות וכבר הרבה מתחת לבהירות המקורית, ומודול מחוץ לאחריות יכול עדיין לעבוד ב־80%.",
-     "el": "Μόνο αν το γράφει ρητά, με ποσοστό και χρόνο. Οι περισσότερες εγγυήσεις καλύπτουν αστοχία, όχι υποβάθμιση. Αν η πτώση είναι σημαντική για το έργο, ζητήστε γραπτή δέσμευση ξεχωριστά."
+     "el": "Όχι, και μετριούνται διαφορετικά. Η εγγύηση καλύπτει αστοχία μέσα στη διάρκεια· το L70 περιγράφει προβλεπόμενη υποβάθμιση σε δεκάδες χιλιάδες ώρες. Ένα μοντούλ μπορεί να είναι εντός εγγύησης και ήδη πολύ κάτω από την αρχική φωτεινότητα, και ένα εκτός εγγύησης να δουλεύει ακόμη στο 80%."
     }
    },
    {
@@ -3417,7 +3417,7 @@
      "cs": "Kolik mě stojí horká skříň?",
      "ro": "Cât mă costă o casetă fierbinte?",
      "he": "כמה עולה לי תיבה חמה?",
-     "el": "Τι κάνω αν το μοντούλ σβήσει στον δεύτερο χρόνο;"
+     "el": "Πόσο μου κοστίζει ένα ζεστό κουτί;"
     },
     "a": {
      "en": "In projection, a lot: around every 10 °C of extra case temperature roughly halves the time to the same depreciation. In practice the cheapest fix is to keep the driver out of the sealed volume and leave a vent path, which usually costs less than one extra module per face.",
@@ -3443,7 +3443,7 @@
      "cs": "V projekci hodně: zhruba každých 10 °C navíc zhruba půlí dobu k danému poklesu. V praxi je nejlevnější oprava držet zdroj mimo uzavřený objem a nechat cestu vzduchu, což obvykle stojí méně než jeden modul navíc na čelo.",
      "ro": "În proiecție, mult: cam fiecare 10 °C de temperatură suplimentară a carcasei înjumătățește timpul până la aceeași depreciere. În practică, cea mai ieftină reparație este să ții sursa în afara volumului etanș și să lași o cale de ventilație, ce costă de obicei mai puțin decât un modul în plus pe față.",
      "he": "בהשלכה, הרבה: כ־10°C נוספים בטמפרטורת המארז מחצים בערך את הזמן לאותה דעיכה. בפועל התיקון הזול הוא להוציא את הספק מהנפח האטום ולהשאיר נתיב אוורור, שבדרך כלל עולה פחות ממודול נוסף לפני השטח.",
-     "el": "Κρατήστε το εξάρτημα, φωτογραφήστε την ετικέτα, μετρήστε τάση και ρεύμα στο άκρο, και στείλτε τα τρία. Χωρίς αυτά η αξίωση γίνεται διαπραγμάτευση· με αυτά γίνεται ανάλυση."
+     "el": "Σε πρόβλεψη, πολλά: περίπου κάθε 10 °C επιπλέον θερμοκρασίας περιβλήματος μειώνει στο μισό τον χρόνο μέχρι την ίδια υποβάθμιση. Στην πράξη η φθηνότερη διόρθωση είναι να κρατήσετε το τροφοδοτικό έξω από τον σφραγισμένο όγκο και να αφήσετε διαδρομή αναπνοής, που συνήθως κοστίζει λιγότερο από ένα επιπλέον μοντούλ ανά όψη."
     }
    }
   ]
