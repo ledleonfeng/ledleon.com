@@ -1040,6 +1040,15 @@ span[id] {
    column breakpoint the trail stays on one line and the tail ellipses instead; the full
    text stays in the DOM, so screen readers still announce the page title. */
 @media (max-width: 860px) {
+  /* German compounds ran past the viewport at 320 ("Schilderbauunternehmen" is one word
+     and the column is sized by its longest word). Hyphenate where the language allows it,
+     break anywhere only as a last resort. */
+  main h1,
+  main h2 {
+    hyphens: auto;
+    overflow-wrap: anywhere;
+  }
+
   .crumbs {
     flex-wrap: nowrap;
     white-space: nowrap;
@@ -1051,10 +1060,22 @@ span[id] {
     flex: 0 0 auto;
   }
 
+  /* The series label is the one part that varies in length by language: "Light Box Bars"
+     fits, "Barres pour caissons lumineux" does not, and in French, Romanian and Russian
+     it pushed the page crumb off the line entirely. It now gives up space first, so the
+     trail reads "… / Barres pour caiss… / TH-A4531-3030" instead of losing the page. */
+  .crumbs > a:nth-last-of-type(1) {
+    display: block;
+    flex: 0 1 auto;
+    min-width: 36px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
   .crumbs > span[aria-current='page'] {
     display: block;
     flex: 0 1 auto;
-    min-width: 0;
+    min-width: 48px;
     overflow: hidden;
     text-overflow: ellipsis;
   }
@@ -1346,6 +1367,14 @@ span[id] {
   .s-faq-grid {
     grid-template-columns: 1fr;
     gap: 34px;
+  }
+
+  /* A grid item's automatic minimum is its min-content, so one long German word widened
+     the single column past the viewport (306px of track inside a 264px container). */
+  .s-hero-grid > *,
+  .s-overview-grid > *,
+  .s-faq-grid > * {
+    min-width: 0;
   }
 
   .hl-grid {
