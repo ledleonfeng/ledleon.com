@@ -39,7 +39,7 @@ const ways = [
 ];
 ---
 
-<section class="s-hero s-hero-index">
+<section class="s-hero s-hero-index" data-pagefind-ignore>
   <div class="wrap">
     <span class="eyebrow">{sq(lang, 'search.eyebrow')}</span>
     <h1>{sq(lang, 'search.title')}</h1>
@@ -62,7 +62,7 @@ const ways = [
   </div>
 </section>
 
-<section class="sec search-sec" data-lang={lang}>
+<section class="sec search-sec" data-lang={lang} data-pagefind-ignore>
   <div class="wrap">
     <p class="search-status" data-search-status aria-live="polite"></p>
     <div class="search-ways" data-search-ways hidden>
@@ -104,10 +104,13 @@ const ways = [
   const lang = document.querySelector<HTMLElement>('[data-lang]')?.dataset.lang || 'en';
   const prefix = lang === 'en' ? '' : `/${lang}/`;
   /* Every other language's prefix, read from the switcher already in the page, so the
-     English index does not hand back a Japanese or Greek result. */
+     English index does not hand back a Japanese or Greek result. Only two-letter roots
+     count: taken raw, any link in that list whose path is not a language ("/search/"
+     among them) would be read as someone else's prefix and its own page would be
+     dropped from the English results while the count still said it was there. */
   const otherPrefixes = Array.from(document.querySelectorAll<HTMLAnchorElement>('.lang-list a'))
     .map((a) => new URL(a.getAttribute('href') || '/', location.origin).pathname)
-    .filter((p) => p !== '/');
+    .filter((p) => p !== '/' && /^\/[A-Za-z]{2}(-[A-Za-z]{2,4})?\/$/.test(p));
   /* A batch is drawn at a time, but every match stays reachable: the response already
      carries all of them, and the old fixed cap of twelve simply stopped drawing. On a
      site where "module" matches a hundred pages, that left ninety with no way to ask. */
