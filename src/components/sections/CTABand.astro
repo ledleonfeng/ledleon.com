@@ -7,8 +7,10 @@ interface Props {
   lang: Lang;
   /** When the band sits on a series page, pre-select that series in the form. */
   defaultSeries?: string;
+  /** On a model page, name the model above the fields and send it with the lead. */
+  defaultModel?: string;
 }
-const { lang, defaultSeries } = Astro.props;
+const { lang, defaultSeries, defaultModel } = Astro.props;
 
 const steps = [1, 2, 3].map((n) => ({
   n: `${t(lang, 'cta.stepLabel')} ${String(n).padStart(2, '0')}`,
@@ -40,7 +42,7 @@ const steps = [1, 2, 3].map((n) => ({
     </div>
 
     <div class="rfq-shell">
-      <RfqForm lang={lang} defaultSeries={defaultSeries} source={Astro.url.pathname} />
+      <RfqForm lang={lang} defaultSeries={defaultSeries} defaultModel={defaultModel} source={Astro.url.pathname} />
     </div>
   </div>
 </section>

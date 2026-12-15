@@ -43,6 +43,7 @@ type Fields = {
   product?: string;
   quantity?: string;
   message?: string;
+  model?: string;
   source?: string;
   locale?: string;
   intent?: string;
@@ -160,6 +161,7 @@ type Lead = {
   product: string;
   quantity: string;
   message: string;
+  model: string;
   source: string;
   locale: string;
   intent: string;
@@ -178,6 +180,7 @@ function feishuText(lead: Lead, id: string): string {
     `联系：${contact}`,
     `市场：${lead.country || lead.cfCountry || '-'}`,
     `产品线：${lead.product || '-'}`,
+    `型号：${lead.model || '-'}`,
     `数量：${lead.quantity || '-'}`,
     `来源页：${lead.source || '-'}`,
     `语言：${lead.locale || '-'}${lead.intent ? ` · 意图分 ${lead.intent}` : ''}`,
@@ -265,6 +268,8 @@ function validate(f: Fields): { errors: Record<string, string>; lead?: Omit<Lead
   const product = clean(f.product, 80);
   const quantity = clean(f.quantity, 40);
   const message = longText(f.message, 3000);
+  // Model pages send the exact part number so the reply can start from the datasheet.
+  const model = clean(f.model, 40);
 
   if (name.length < 2) errors.name = 'name_required';
   if (name.length > 120) errors.name = 'name_too_long';
@@ -291,6 +296,7 @@ function validate(f: Fields): { errors: Record<string, string>; lead?: Omit<Lead
       product,
       quantity,
       message,
+      model,
       source: clean(f.source, 300),
       locale: clean(f.locale, 12),
       intent: clean(f.intent, 10),
