@@ -54,11 +54,42 @@ const u = {
   lm: sk(lang, 'sku.unit.lm'),
   lpW: sk(lang, 'sku.unit.lmw'),
 };
+
+/* Ingress protection is the one column buyers filter on out loud ("only IP68"), and the
+   values are already Latin ("IP67") so the chips need no per-language formatting. Built
+   from the data, so a range that is all IP67 gets no filter bar at all. */
+const ipOptions = [...new Set(rows.flatMap((r) => r.ip))]
+  .filter(Boolean)
+  .sort((a, b) => (Number.parseInt(a.replace(/\D+/g, ''), 10) || 0) - (Number.parseInt(b.replace(/\D+/g, ''), 10) || 0));
+const showFilter = ipOptions.length > 1;
 ---
+
+<div class="cmp-block">
+{
+  showFilter && (
+    <div class="cmp-filters" role="group" aria-labelledby="cmp-flabel">
+      <span class="cmp-flabel" id="cmp-flabel">
+        {ct(lang, 'cmp.filter')}
+      </span>
+      <button type="button" class="cmp-chip is-on" data-fip="" aria-pressed="true">
+        {ct(lang, 'cmp.all')}
+      </button>
+      {ipOptions.map((v) => (
+        <button type="button" class="cmp-chip" data-fip={v} aria-pressed="false">
+          {v}
+        </button>
+      ))}
+      <span class="cmp-count" data-count aria-live="polite" aria-atomic="true">
+        {rows.length} / {rows.length}
+      </span>
+    </div>
+  )
+}
 
 <div class="cmp-frame">
   <div class="cmp-scroll" role="region" aria-label={ct(lang, 'cmp.a11y')} tabindex="0">
   <table class="cmp-table" data-cmp>
+    <caption class="cmp-sr">{ct(lang, 'cmp.title')}</caption>
     <thead>
       <tr>
         <th scope="col" class="cmp-c-model">{sk(lang, 'sku.lbl.model')}</th>
@@ -153,6 +184,11 @@ const u = {
   <span>{ct(lang, 'cmp.swipe')}</span>
 </div>
 
+<p class="cmp-empty" data-empty hidden>{ct(lang, 'cmp.none')}</p>
+{/* Guard rather than a normal state: every chip is derived from a row that exists, so a
+    filter can only come up empty if the data changes shape later. */}
+</div>
+
 <script>
   const tables = document.querySelectorAll<HTMLTableElement>('table[data-cmp]');
   for (const table of tables) {
@@ -208,6 +244,43 @@ const u = {
         }
       });
     });
+
+    /* Ingress-protection filter. Rows are hidden rather than removed, so sorting keeps
+       working on the whole set and a cleared filter restores the original order.
+       The count is announced politely: a screen reader hears "4 / 17" after each tap. */
+    const block = table.closest('.cmp-block');
+    const chips = Array.from(block?.querySelectorAll<HTMLButtonElement>('button[data-fip]') ?? []);
+    if (chips.length) {
+      const empty = block?.querySelector<HTMLElement>('[data-empty]');
+      const counter = block?.querySelector<HTMLElement>('[data-count]');
+      let active = '';
+
+      const apply = () => {
+        let shown = 0;
+        for (const tr of Array.from(body.rows)) {
+          const raw = tr.cells[5]?.getAttribute('data-v') ?? '';
+          const hit = !active || raw.split(' / ').includes(active);
+          tr.hidden = !hit;
+          if (hit) shown += 1;
+        }
+        if (empty) empty.hidden = shown > 0;
+        if (counter) counter.textContent = `${shown} / ${body.rows.length}`;
+        for (const chip of chips) {
+          const on = (chip.dataset.fip ?? '') === active;
+          chip.setAttribute('aria-pressed', String(on));
+          chip.classList.toggle('is-on', on);
+        }
+      };
+
+      for (const chip of chips) {
+        chip.addEventListener('click', () => {
+          // Tapping the active chip clears it, so there is no separate reset button.
+          const next = chip.dataset.fip ?? '';
+          active = next === active ? '' : next;
+          apply();
+        });
+      }
+    }
   }
 
   /* The edge fade that says "there are more columns" only tells the truth while there
@@ -227,6 +300,101 @@ const u = {
 </script>
 
 <style>
+  .cmp-block {
+    display: block;
+  }
+
+  /* Filter bar: the label is a real visible label (the group is named by it), the chips
+     are pill buttons and the count sits on the far end of the same row. */
+  .cmp-filters {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 8px;
+    margin-bottom: 16px;
+  }
+
+  .cmp-flabel {
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-inline-end: 4px;
+  }
+
+  .cmp-chip {
+    appearance: none;
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1;
+    color: var(--text);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 9px 14px;
+    min-height: 34px;
+    cursor: pointer;
+    transition:
+      background 0.15s ease,
+      border-color 0.15s ease,
+      color 0.15s ease;
+  }
+
+  .cmp-chip:hover {
+    border-color: var(--line-gold);
+  }
+
+  .cmp-chip.is-on {
+    color: #08111c;
+    background: var(--gold);
+    border-color: var(--gold);
+  }
+
+  .cmp-chip:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 2px;
+  }
+
+  .cmp-count {
+    margin-inline-start: auto;
+    font-size: 12px;
+    font-variant-numeric: tabular-nums;
+    color: var(--muted);
+  }
+
+  .cmp-empty {
+    margin: 0;
+    padding: 18px 20px;
+    border: 1px dashed var(--line);
+    border-radius: var(--radius);
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+
+  /* Fingers get the 44px target; a mouse does not need it and the row stays compact. */
+  @media (pointer: coarse) {
+    .cmp-chip {
+      min-height: 44px;
+    }
+  }
+
+  /* Phones: the label is the longest word in the bar and pushes the chips to three lines
+     in Arabic and Greek. It keeps naming the group for screen readers, but visually the
+     chips (and "all models") already say what they filter. */
+  @media (max-width: 560px) {
+    .cmp-flabel {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: 0;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+  }
+
   .cmp-frame {
     position: relative;
   }
@@ -565,6 +733,39 @@ const u = {
     .cmp-table thead th button i,
     .cmp-frame::after {
       transition: none;
+    }
+  }
+
+  /* Printing: the scroll box would clip the last columns and its paint containment has
+     no meaning on paper, so the table unwraps to full width and rows stay whole. */
+  @media print {
+    .cmp-scroll {
+      overflow: visible;
+      contain: none;
+      border-color: #c8c8c8;
+      background: none;
+    }
+
+    .cmp-table {
+      font-size: 9pt;
+    }
+
+    .cmp-table thead {
+      display: table-header-group;
+    }
+
+    .cmp-table tr {
+      break-inside: avoid;
+    }
+
+    .cmp-filters,
+    .cmp-hint,
+    .cmp-empty {
+      display: none;
+    }
+
+    .cmp-frame::after {
+      display: none;
     }
   }
 </style>

@@ -93,6 +93,7 @@ MODS = {
     "resources": "resources.ts:resourcesUi",
     "article": "article.ts:articleUi",
     "asks": "asks.ts:asksUi",
+    "compare": "compare.ts:CMP_UI",
     "glossary": "glossary.ts",
     "meta": "meta.ts",
     "seoTitles": "seoTitles.ts",

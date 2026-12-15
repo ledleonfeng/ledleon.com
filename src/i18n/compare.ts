@@ -29,6 +29,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Model comparison table. Scroll sideways to see the remaining columns.',
     'cmp.swipe': 'Swipe sideways for the remaining columns.',
     'cmp.open': 'Open the {model} page',
+    'cmp.filter': 'Filter by ingress protection',
+    'cmp.all': 'All models',
+    'cmp.none': 'No model has this ingress protection.',
   },
   de: {
     'cmp.eyebrow': 'Modellvergleich',
@@ -39,6 +42,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Modellvergleichstabelle. Seitlich scrollen, um die übrigen Spalten zu sehen.',
     'cmp.swipe': 'Seitlich wischen für die übrigen Spalten.',
     'cmp.open': 'Seite des {model} öffnen',
+    'cmp.filter': 'Nach Schutzart filtern',
+    'cmp.all': 'Alle Modelle',
+    'cmp.none': 'Kein Modell hat diese Schutzart.',
   },
   es: {
     'cmp.eyebrow': 'Comparativa de modelos',
@@ -49,6 +55,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Tabla comparativa de modelos. Desplácese en horizontal para ver el resto de columnas.',
     'cmp.swipe': 'Desliza en horizontal para ver el resto de columnas.',
     'cmp.open': 'Abrir la ficha del {model}',
+    'cmp.filter': 'Filtrar por protección IP',
+    'cmp.all': 'Todos los modelos',
+    'cmp.none': 'Ningún modelo tiene esta protección IP.',
   },
   pt: {
     'cmp.eyebrow': 'Comparativo de modelos',
@@ -59,6 +68,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Tabela comparativa de modelos. Role para o lado para ver as demais colunas.',
     'cmp.swipe': 'Deslize para o lado para ver as demais colunas.',
     'cmp.open': 'Abrir a página do {model}',
+    'cmp.filter': 'Filtrar por grau de proteção',
+    'cmp.all': 'Todos os modelos',
+    'cmp.none': 'Nenhum modelo tem este grau de proteção.',
   },
   fr: {
     'cmp.eyebrow': 'Comparatif des modèles',
@@ -69,6 +81,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Tableau comparatif des modèles. Faites défiler horizontalement pour voir les autres colonnes.',
     'cmp.swipe': 'Faites glisser sur le côté pour les autres colonnes.',
     'cmp.open': 'Ouvrir la page du {model}',
+    'cmp.filter': 'Filtrer par indice de protection',
+    'cmp.all': 'Tous les modèles',
+    'cmp.none': 'Aucun modèle ne porte cet indice de protection.',
   },
   it: {
     'cmp.eyebrow': 'Confronto modelli',
@@ -79,6 +94,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Tabella di confronto modelli. Scorri lateralmente per vedere le altre colonne.',
     'cmp.swipe': 'Scorri di lato per le altre colonne.',
     'cmp.open': 'Apri la pagina di {model}',
+    'cmp.filter': 'Filtra per grado di protezione',
+    'cmp.all': 'Tutti i modelli',
+    'cmp.none': 'Nessun modello ha questo grado di protezione.',
   },
   nl: {
     'cmp.eyebrow': 'Modellen vergelijken',
@@ -89,6 +107,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Vergelijkingstabel van modellen. Scroll zijwaarts voor de overige kolommen.',
     'cmp.swipe': 'Veeg zijwaarts voor de overige kolommen.',
     'cmp.open': 'Pagina van {model} openen',
+    'cmp.filter': 'Filteren op beschermingsgraad',
+    'cmp.all': 'Alle modellen',
+    'cmp.none': 'Geen model heeft deze beschermingsgraad.',
   },
   pl: {
     'cmp.eyebrow': 'Porównanie modeli',
@@ -99,6 +120,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Tabela porównawcza modeli. Przewiń w bok, aby zobaczyć pozostałe kolumny.',
     'cmp.swipe': 'Przesuń w bok, aby zobaczyć pozostałe kolumny.',
     'cmp.open': 'Otwórz stronę modelu {model}',
+    'cmp.filter': 'Filtruj według szczelności (IP)',
+    'cmp.all': 'Wszystkie modele',
+    'cmp.none': 'Żaden model nie ma tej szczelności.',
   },
   cs: {
     'cmp.eyebrow': 'Srovnání modelů',
@@ -109,6 +133,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Srovnávací tabulka modelů. Posunutím do strany zobrazíte další sloupce.',
     'cmp.swipe': 'Posunutím do strany zobrazíte další sloupce.',
     'cmp.open': 'Otevřít stránku modelu {model}',
+    'cmp.filter': 'Filtrovat podle krytí',
+    'cmp.all': 'Všechny modely',
+    'cmp.none': 'Žádný model nemá toto krytí.',
   },
   ro: {
     'cmp.eyebrow': 'Comparație de modele',
@@ -119,6 +146,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Tabel comparativ de modele. Glisați lateral pentru restul coloanelor.',
     'cmp.swipe': 'Glisați lateral pentru restul coloanelor.',
     'cmp.open': 'Deschide pagina {model}',
+    'cmp.filter': 'Filtrează după gradul de protecție',
+    'cmp.all': 'Toate modelele',
+    'cmp.none': 'Niciun model nu are acest grad de protecție.',
   },
   tr: {
     'cmp.eyebrow': 'Model karşılaştırma',
@@ -129,6 +159,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Model karşılaştırma tablosu. Kalan sütunlar için yana kaydırın.',
     'cmp.swipe': 'Diğer sütunlar için yana kaydırın.',
     'cmp.open': '{model} sayfasını aç',
+    'cmp.filter': 'Koruma sınıfına göre filtrele',
+    'cmp.all': 'Tüm modeller',
+    'cmp.none': 'Bu koruma sınıfında model yok.',
   },
   ru: {
     'cmp.eyebrow': 'Сравнение моделей',
@@ -139,6 +172,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Таблица сравнения моделей. Прокрутите по горизонтали, чтобы увидеть остальные столбцы.',
     'cmp.swipe': 'Прокрутите в сторону, чтобы увидеть остальные столбцы.',
     'cmp.open': 'Открыть страницу {model}',
+    'cmp.filter': 'Фильтр по степени защиты',
+    'cmp.all': 'Все модели',
+    'cmp.none': 'Ни у одной модели нет такой степени защиты.',
   },
   ar: {
     'cmp.eyebrow': 'مقارنة الطُرز',
@@ -149,6 +185,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'جدول مقارنة الطُرز. مرّر أفقيًا لعرض الأعمدة الباقية.',
     'cmp.swipe': 'مرّر أفقيًا لعرض الأعمدة الباقية.',
     'cmp.open': 'فتح صفحة {model}',
+    'cmp.filter': 'تصفية حسب درجة الحماية',
+    'cmp.all': 'كل الطُرز',
+    'cmp.none': 'لا يوجد طراز بهذه الدرجة من الحماية.',
   },
   he: {
     'cmp.eyebrow': 'השוואת דגמים',
@@ -159,6 +198,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'טבלת השוואת דגמים. גללו הצידה כדי לראות את שאר העמודות.',
     'cmp.swipe': 'גללו הצידה לשאר העמודות.',
     'cmp.open': 'פתיחת העמוד של {model}',
+    'cmp.filter': 'סינון לפי אטימות',
+    'cmp.all': 'כל הדגמים',
+    'cmp.none': 'אין דגם באטימות הזו.',
   },
   el: {
     'cmp.eyebrow': 'Σύγκριση μοντέλων',
@@ -169,6 +211,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Πίνακας σύγκρισης μοντέλων. Σύρετε στο πλάι για τις υπόλοιπες στήλες.',
     'cmp.swipe': 'Σύρετε στο πλάι για τις υπόλοιπες στήλες.',
     'cmp.open': 'Άνοιγμα της σελίδας {model}',
+    'cmp.filter': 'Φιλτράρισμα κατά στεγανότητα',
+    'cmp.all': 'Όλα τα μοντέλα',
+    'cmp.none': 'Κανένα μοντέλο δεν έχει αυτή τη στεγανότητα.',
   },
   ja: {
     'cmp.eyebrow': 'モデル比較',
@@ -179,6 +224,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'モデル比較表です。横にスクロールすると残りの列が表示されます。',
     'cmp.swipe': '横にスクロールすると残りの列が表示されます。',
     'cmp.open': '{model} のページを開く',
+    'cmp.filter': '保護等級で絞り込む',
+    'cmp.all': 'すべてのモデル',
+    'cmp.none': 'この保護等級のモデルはありません。',
   },
   ko: {
     'cmp.eyebrow': '모델 비교',
@@ -189,6 +237,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': '모델 비교표입니다. 옆으로 밀면 나머지 열이 보입니다.',
     'cmp.swipe': '옆으로 밀면 나머지 열이 보입니다.',
     'cmp.open': '{model} 페이지 열기',
+    'cmp.filter': '보호 등급으로 추리기',
+    'cmp.all': '모든 모델',
+    'cmp.none': '이 보호 등급에 해당하는 모델이 없습니다.',
   },
   vi: {
     'cmp.eyebrow': 'So sánh model',
@@ -199,6 +250,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Bảng so sánh model. Vuốt ngang để xem các cột còn lại.',
     'cmp.swipe': 'Vuốt ngang để xem các cột còn lại.',
     'cmp.open': 'Mở trang {model}',
+    'cmp.filter': 'Lọc theo cấp bảo vệ',
+    'cmp.all': 'Tất cả mẫu',
+    'cmp.none': 'Không có mẫu nào đạt cấp bảo vệ này.',
   },
   th: {
     'cmp.eyebrow': 'เปรียบเทียบรุ่น',
@@ -209,6 +263,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'ตารางเปรียบเทียบรุ่น เลื่อนไปด้านข้างเพื่อดูคอลัมน์ที่เหลือ',
     'cmp.swipe': 'เลื่อนไปด้านข้างเพื่อดูคอลัมน์ที่เหลือ',
     'cmp.open': 'เปิดหน้ารุ่น {model}',
+    'cmp.filter': 'กรองตามระดับการกันน้ำกันฝุ่น',
+    'cmp.all': 'ทุกรุ่น',
+    'cmp.none': 'ไม่มีรุ่นใดมีระดับการกันน้ำกันฝุ่นนี้',
   },
   id: {
     'cmp.eyebrow': 'Perbandingan model',
@@ -219,6 +276,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Tabel perbandingan model. Geser ke samping untuk melihat kolom lainnya.',
     'cmp.swipe': 'Geser ke samping untuk kolom lainnya.',
     'cmp.open': 'Buka halaman {model}',
+    'cmp.filter': 'Saring menurut kelas IP',
+    'cmp.all': 'Semua model',
+    'cmp.none': 'Tidak ada model dengan kelas IP ini.',
   },
   ms: {
     'cmp.eyebrow': 'Perbandingan model',
@@ -229,6 +289,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'Jadual perbandingan model. Leret ke sisi untuk melihat lajur selebihnya.',
     'cmp.swipe': 'Leret ke sisi untuk lajur selebihnya.',
     'cmp.open': 'Buka halaman {model}',
+    'cmp.filter': 'Tapis mengikut tahap perlindungan',
+    'cmp.all': 'Semua model',
+    'cmp.none': 'Tiada model dengan tahap perlindungan ini.',
   },
   hi: {
     'cmp.eyebrow': 'मॉडल तुलना',
@@ -239,6 +302,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': 'मॉडल तुलना तालिका। बाकी कॉलम देखने के लिए बगल में स्क्रॉल करें।',
     'cmp.swipe': 'बाकी कॉलम देखने के लिए बगल में स्क्रॉल करें।',
     'cmp.open': '{model} का पेज खोलें',
+    'cmp.filter': 'IP रेटिंग के अनुसार फ़िल्टर करें',
+    'cmp.all': 'सभी मॉडल',
+    'cmp.none': 'इस IP रेटिंग वाला कोई मॉडल नहीं है।',
   },
   zh: {
     'cmp.eyebrow': '型号对比',
@@ -248,6 +314,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': '型号对比表，可左右滑动查看其余列。',
     'cmp.swipe': '左右滑动查看其余列。',
     'cmp.open': '打开 {model} 页面',
+    'cmp.filter': '按防护等级筛选',
+    'cmp.all': '全部型号',
+    'cmp.none': '没有这个防护等级的型号。',
   },
   'zh-TW': {
     'cmp.eyebrow': '型號對比',
@@ -257,6 +326,9 @@ export const CMP_UI: Record<Lang, Dict> = {
     'cmp.a11y': '型號對比表，可左右滑動查看其餘欄位。',
     'cmp.swipe': '左右滑動查看其餘欄位。',
     'cmp.open': '開啟 {model} 頁面',
+    'cmp.filter': '依防護等級篩選',
+    'cmp.all': '全部型號',
+    'cmp.none': '沒有這個防護等級的型號。',
   },
 };
 
