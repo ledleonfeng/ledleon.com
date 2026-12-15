@@ -2368,6 +2368,13 @@ main[id] {
     grid-template-columns: repeat(3, 1fr);
   }
 
+  /* Sixteen markets at three across leave one card alone on the last row; it takes
+     the full row instead of sitting as a stub. At one column this resolves to the
+     single track, so it costs nothing on phones. */
+  .cgrid > .ccard:last-child:nth-child(3n + 1) {
+    grid-column: 1 / -1;
+  }
+
   .fgrid {
     grid-template-columns: 1fr 1fr;
   }

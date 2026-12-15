@@ -99,8 +99,7 @@ const marketCards = cards;
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    /* Thirteen markets leave one card on its own in the last row; it becomes a
-       full-width strip instead of a lone tile. */
+    /* A lone card in the last row becomes a full-width strip instead of a stray tile. */
     .mkt-grid > .mkt-card:last-child:nth-child(odd) {
       grid-column: 1 / -1;
       flex-direction: row;

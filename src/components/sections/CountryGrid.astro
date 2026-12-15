@@ -21,11 +21,11 @@ const hrefFor = (id: string) => {
 };
 
 /* Four across is the default; when the count divides by three but not by four
-   (eleven markets today: 4+4+3) three across would leave two stubs, so four stays
-   and the last card absorbs what is left. The span is handed to CSS through a
-   custom property because at ≤1099 px the grid is three or one column wide and a
-   span of two would create an implicit second track — that made the phone layout
-   two unequal columns instead of one. */
+   three across would leave stubs, so four stays and the last card absorbs what is
+   left. Sixteen markets divide by four and need neither. The span is handed to CSS
+   through a custom property because at ≤1099 px the grid is three or one column
+   wide and a span of two would create an implicit second track — that made the
+   phone layout two unequal columns instead of one. */
 const n = countries.length;
 const cols = n % 4 === 0 ? 4 : n % 3 === 0 ? 3 : 4;
 const rem = n % cols;

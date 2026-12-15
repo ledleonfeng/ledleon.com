@@ -12361,5 +12361,2858 @@
     ]
    }
   }
+ },
+ {
+  "id": "za",
+  "order": 14,
+  "slug": "south-africa",
+  "name": {
+   "en": "South Africa",
+   "es": "Sudáfrica",
+   "pt": "África do Sul",
+   "fr": "Afrique du Sud",
+   "de": "Südafrika",
+   "ru": "ЮАР",
+   "ar": "جنوب أفريقيا",
+   "it": "Sudafrica",
+   "ja": "南アフリカ",
+   "ko": "남아프리카 공화국",
+   "vi": "Nam Phi",
+   "th": "แอฟริกาใต้",
+   "pl": "RPA",
+   "nl": "Zuid-Afrika",
+   "tr": "Güney Afrika",
+   "cs": "JAR",
+   "id": "Afrika Selatan",
+   "hi": "दक्षिण अफ़्रीका",
+   "ms": "Afrika Selatan",
+   "ro": "Africa de Sud",
+   "he": "דרום אפריקה",
+   "el": "Νότια Αφρική",
+   "zh": "南非",
+   "zh-TW": "南非"
+  },
+  "currency": "ZAR",
+  "mains": "230 V · 50 Hz · Type M / N / C",
+  "certs": "NRCS LOA · SANS 60598-1 · VC 8055",
+  "transit": "25–32",
+  "ports": "Durban · Cape Town",
+  "duty": "HS 9405.42 · VAT 15%",
+  "copy": {
+   "en": {
+    "title": "LED Modules for South African Sign Makers — NRCS LOA, 230 V, 25–32 Days",
+    "desc": "230 V sign boxes, SANS 60598-1 modules, an NRCS Letter of Authority, HS 9405.42 and 25–32 days to Durban or Cape Town. Ask for the LOA number, not the brochure.",
+    "h1": "Injection LED modules and light box bars for the South African sign trade",
+    "lead": "A South African sign shop buys on two things: whether the NRCS will issue an LOA for the assembly, and whether the box still lights evenly after a Highveld storm and a year of load shedding. Both are answered by documents, not by a sample photo.",
+    "sections": [
+     {
+      "h": "The LOA is the gate, not the datasheet",
+      "p": "VC 8055 makes SANS 60598-1 compulsory for luminaires, and LED luminaires are named in it. Before the goods can be sold, the importer needs a Letter of Authority from the NRCS. A module sold loose into a sign is judged as part of the finished luminaire, so the file has to describe the assembly, not just the LED board."
+     },
+     {
+      "h": "230 V comes from the driver; the module is 12 or 24 V",
+      "p": "Our modules run at 12 or 24 V DC. The 230 V 50 Hz side is a driver inside the box, and that driver is where a South African install lives or dies: surge damage after a storm and repeated dips during load shedding are the two failures we see. Specify a wide-input driver and put an arrestor on the supply."
+     },
+     {
+      "h": "Durban in 25–32 days, then the inland leg",
+      "p": "Plan 25 to 32 days port to port to Durban, a few days more to Cape Town, then 3 to 5 days inland to Johannesburg or Pretoria. VAT is 15% on the customs value plus 10% plus duty, so landed cost is not CIF times 1.15 — have your clearing agent run the number before you quote."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Do I need an LOA for LED modules in South Africa?",
+      "a": "The LOA is issued for regulated apparatus, and a sign is assessed as a luminaire. Importers normally hold it; we supply the test reports and the SANS 60598-1 file the application needs."
+     },
+     {
+      "q": "Can you supply 230 V modules directly?",
+      "a": "The modules are 12 or 24 V DC. For a 230 V box we ship a constant-voltage driver with them, so the assembly is 230 V at the plug and low voltage inside."
+     },
+     {
+      "q": "What duty and VAT will I pay?",
+      "a": "HS 9405.42. Duty depends on the subheading — commonly 10% for LED subheadings, up to 20% for others — and VAT is 15% on the customs value plus 10% plus duty. Your clearing agent confirms the line."
+     },
+     {
+      "q": "What happens to failed modules after a surge?",
+      "a": "Send the batch code and a photo; we replace from the next shipment and report the failure mode. If surges keep recurring, the fix is the arrestor and the driver, not a higher-wattage module."
+     }
+    ]
+   },
+   "es": {
+    "title": "Módulos LED para rótulos en Sudáfrica — LOA del NRCS, 230 V, 25–32 días",
+    "desc": "Cajas de rótulo a 230 V, módulos conformes a SANS 60598-1, carta de autorización del NRCS, HS 9405.42 y 25–32 días a Durban o Ciudad del Cabo. Pida el número de LOA, no el folleto.",
+    "h1": "Módulos LED de inyección y barras para cajas de luz en el mercado sudafricano",
+    "lead": "Un taller de rótulos sudafricano compra por dos razones: si el NRCS emitirá la LOA para el conjunto y si la caja seguirá iluminando parejo tras una tormenta del Highveld y un año de cortes de carga. Ambas respuestas están en documentos, no en una foto de muestra.",
+    "sections": [
+     {
+      "h": "La LOA es la puerta, no la ficha técnica",
+      "p": "La VC 8055 hace obligatoria la SANS 60598-1 para luminarias, y las luminarias LED figuran en ella. Antes de vender, el importador necesita una carta de autorización del NRCS. Un módulo suelto dentro de un rótulo se evalúa como parte de la luminaria terminada: el expediente debe describir el conjunto, no solo la placa LED."
+     },
+     {
+      "h": "Los 230 V vienen del driver; el módulo es de 12 o 24 V",
+      "p": "Nuestros módulos trabajan a 12 o 24 V CC. El lado de 230 V 50 Hz es un driver dentro de la caja, y ahí se decide la instalación sudafricana: daño por sobretensión tras una tormenta y caídas repetidas durante los cortes de carga son las dos fallas que vemos. Exija driver de entrada amplia y protector de sobretensión."
+     },
+     {
+      "h": "Durban en 25–32 días, después el tramo interior",
+      "p": "Calcule 25 a 32 días puerto a puerto a Durban, algo más a Ciudad del Cabo y 3 a 5 días hacia Johannesburgo o Pretoria. El IVA es del 15 % sobre el valor aduanero más un 10 % más los derechos, así que el costo puesto en planta no es CIF por 1,15: pida el cálculo a su agente antes de cotizar."
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿Necesito una LOA para módulos LED en Sudáfrica?",
+      "a": "La LOA se emite para aparatos regulados y un rótulo se evalúa como luminaria. Normalmente la tiene el importador; nosotros aportamos los informes de ensayo y el expediente SANS 60598-1 que exige la solicitud."
+     },
+     {
+      "q": "¿Pueden suministrar módulos de 230 V directamente?",
+      "a": "Los módulos son de 12 o 24 V CC. Para una caja de 230 V enviamos un driver de tensión constante junto con ellos: el conjunto queda a 230 V en el enchufe y en baja tensión dentro."
+     },
+     {
+      "q": "¿Qué derechos e IVA pagaré?",
+      "a": "HS 9405.42. El derecho depende de la subpartida —habitualmente 10 % en las de LED y hasta 20 % en otras— y el IVA es del 15 % sobre el valor aduanero más 10 % más derechos. Su agente confirma la línea."
+     },
+     {
+      "q": "¿Qué pasa con los módulos fallados tras una sobretensión?",
+      "a": "Envíe el lote y una foto; reponemos en el siguiente embarque e informamos el modo de falla. Si las sobretensiones se repiten, la solución es el protector y el driver, no un módulo de más vatios."
+     }
+    ]
+   },
+   "pt": {
+    "title": "Módulos LED para letreiros na África do Sul — LOA do NRCS, 230 V, 25–32 dias",
+    "desc": "Caixas de letreiro a 230 V, módulos conformes à SANS 60598-1, carta de autorização do NRCS, HS 9405.42 e 25–32 dias para Durban ou Cidade do Cabo. Peça o número da LOA, não o folheto.",
+    "h1": "Módulos LED injetados e barras para caixas de luz no mercado sul-africano",
+    "lead": "Uma oficina de letreiros na África do Sul compra por dois motivos: se o NRCS emitirá a LOA para o conjunto e se a caixa continuará uniforme depois de uma tempestade do Highveld e de um ano de cortes de carga. As duas respostas estão em documentos, não numa foto de amostra.",
+    "sections": [
+     {
+      "h": "A LOA é o portão, não a ficha técnica",
+      "p": "A VC 8055 torna a SANS 60598-1 obrigatória para luminárias, e as luminárias LED estão nomeadas nela. Antes da venda, o importador precisa de uma carta de autorização do NRCS. Um módulo solto dentro de um letreiro é avaliado como parte da luminária acabada: o processo tem de descrever o conjunto, não apenas a placa LED."
+     },
+     {
+      "h": "Os 230 V vêm do driver; o módulo é de 12 ou 24 V",
+      "p": "Os nossos módulos trabalham a 12 ou 24 V DC. O lado de 230 V 50 Hz é um driver dentro da caixa, e é aí que a instalação sul-africana se aguenta ou falha: danos por sobretensão depois de uma trovoada e quedas repetidas durante os cortes de carga são as duas falhas que vemos. Peça driver de entrada ampla e protetor de sobretensão."
+     },
+     {
+      "h": "Durban em 25–32 dias, depois o trecho interior",
+      "p": "Conte 25 a 32 dias porta a porta até Durban, mais alguns até a Cidade do Cabo e 3 a 5 dias até Joanesburgo ou Pretória. O IVA é de 15% sobre o valor aduaneiro mais 10% mais os direitos, portanto o custo posto não é CIF vezes 1,15: peça o cálculo ao despachante antes de cotar."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Preciso de LOA para módulos LED na África do Sul?",
+      "a": "A LOA é emitida para aparelhos regulados e um letreiro é avaliado como luminária. Normalmente quem a detém é o importador; nós fornecemos os relatórios de ensaio e o processo SANS 60598-1 que o pedido exige."
+     },
+     {
+      "q": "Podem fornecer módulos de 230 V diretamente?",
+      "a": "Os módulos são de 12 ou 24 V DC. Para caixa de 230 V enviamos um driver de tensão constante junto: o conjunto fica a 230 V na tomada e em baixa tensão por dentro."
+     },
+     {
+      "q": "Que direitos e IVA vou pagar?",
+      "a": "HS 9405.42. O direito depende da subposição — habitualmente 10% nas de LED e até 20% noutras — e o IVA é de 15% sobre o valor aduaneiro mais 10% mais direitos. O despachante confirma a linha."
+     },
+     {
+      "q": "O que acontece aos módulos queimados após uma sobretensão?",
+      "a": "Envie o lote e uma foto; repomos no embarque seguinte e informamos o modo de falha. Se as sobretensões se repetirem, a solução é o protetor e o driver, não um módulo de mais watts."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Modules LED pour enseignistes en Afrique du Sud — LOA NRCS, 230 V, 25–32 jours",
+    "desc": "Caissons 230 V, modules conformes SANS 60598-1, lettre d'autorisation NRCS, HS 9405.42 et 25–32 jours vers Durban ou Le Cap. Demandez le numéro de LOA, pas la brochure.",
+    "h1": "Modules LED injectés et barres pour caissons lumineux sur le marché sud-africain",
+    "lead": "Un enseigniste sud-africain achète sur deux points : le NRCS délivrera-t-il la LOA pour l'ensemble, et le caisson éclairera-t-il encore uniformément après un orage du Highveld et une année de délestage. Les deux réponses sont dans des documents, pas sur une photo d'échantillon.",
+    "sections": [
+     {
+      "h": "La LOA est la porte, pas la fiche technique",
+      "p": "La VC 8055 rend la SANS 60598-1 obligatoire pour les luminaires, et les luminaires LED y sont nommés. Avant la vente, l'importateur doit obtenir une lettre d'autorisation du NRCS. Un module vendu seul dans un caisson est évalué comme partie du luminaire fini : le dossier doit décrire l'ensemble, pas seulement la plaque LED."
+     },
+     {
+      "h": "Le 230 V vient du driver ; le module est en 12 ou 24 V",
+      "p": "Nos modules fonctionnent en 12 ou 24 V DC. Le côté 230 V 50 Hz est un driver dans le caisson, et c'est là que l'installation sud-africaine tient ou lâche : dégâts de surtension après un orage et chutes répétées pendant le délestage sont les deux pannes que nous voyons. Prévoyez un driver à large plage d'entrée et un parafoudre."
+     },
+     {
+      "h": "Durban en 25–32 jours, puis le tronçon intérieur",
+      "p": "Comptez 25 à 32 jours port à port jusqu'à Durban, un peu plus pour Le Cap, puis 3 à 5 jours vers Johannesburg ou Pretoria. La TVA est de 15 % sur la valeur en douane majorée de 10 %, plus les droits : le coût rendu n'est pas CIF × 1,15. Faites chiffrer par votre transitaire avant de coter."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Faut-il une LOA pour des modules LED en Afrique du Sud ?",
+      "a": "La LOA est délivrée pour les appareils réglementés et un caisson est évalué comme luminaire. C'est normalement l'importateur qui la détient ; nous fournissons les rapports d'essai et le dossier SANS 60598-1 exigé."
+     },
+     {
+      "q": "Pouvez-vous fournir des modules 230 V directement ?",
+      "a": "Les modules sont en 12 ou 24 V DC. Pour un caisson 230 V, nous livrons un driver à tension constante avec les modules : l'ensemble est en 230 V à la prise et en basse tension à l'intérieur."
+     },
+     {
+      "q": "Quels droits et quelle TVA vais-je payer ?",
+      "a": "HS 9405.42. Le droit dépend de la sous-position — souvent 10 % pour les lignes LED, jusqu'à 20 % pour d'autres — et la TVA est de 15 % sur la valeur en douane + 10 % + droits. Votre transitaire confirme la ligne."
+     },
+     {
+      "q": "Que faire des modules grillés après une surtension ?",
+      "a": "Envoyez le numéro de lot et une photo ; nous remplaçons sur l'expédition suivante et documentons le mode de défaillance. Si les surtensions se répètent, la solution est le parafoudre et le driver, pas un module plus puissant."
+     }
+    ]
+   },
+   "de": {
+    "title": "LED-Module für südafrikanische Schilderhersteller — NRCS-LOA, 230 V, 25–32 Tage",
+    "desc": "230-V-Lichtkästen, Module nach SANS 60598-1, Letter of Authority der NRCS, HS 9405.42 und 25–32 Tage nach Durban oder Kapstadt. Fragen Sie nach der LOA-Nummer, nicht nach dem Prospekt.",
+    "h1": "Spritzguss-LED-Module und Lichtkastenleisten für den südafrikanischen Schildermarkt",
+    "lead": "Ein südafrikanischer Schilderhersteller kauft aus zwei Gründen: ob die NRCS die LOA für die Baugruppe erteilt und ob der Kasten nach einem Highveld-Gewitter und einem Jahr Lastabwurf noch gleichmäßig leuchtet. Beides beantworten Dokumente, kein Musterfoto.",
+    "sections": [
+     {
+      "h": "Die LOA ist das Tor, nicht das Datenblatt",
+      "p": "VC 8055 macht SANS 60598-1 für Leuchten verbindlich, und LED-Leuchten sind darin ausdrücklich genannt. Vor dem Verkauf braucht der Importeur eine Letter of Authority der NRCS. Ein einzeln in ein Schild eingebautes Modul wird als Teil der fertigen Leuchte bewertet — die Akte muss die Baugruppe beschreiben, nicht nur die LED-Platine."
+     },
+     {
+      "h": "230 V kommen vom Treiber, das Modul läuft mit 12 oder 24 V",
+      "p": "Unsere Module arbeiten mit 12 oder 24 V DC. Die 230-V/50-Hz-Seite ist ein Treiber im Kasten, und dort entscheidet sich die südafrikanische Installation: Überspannungsschaden nach einem Gewitter und wiederholte Einbrüche beim Lastabwurf sind die zwei Ausfälle, die wir sehen. Treiber mit weitem Eingangsbereich und Überspannungsschutz einplanen."
+     },
+     {
+      "h": "Durban in 25–32 Tagen, dann die Inlandsstrecke",
+      "p": "Rechnen Sie 25 bis 32 Tage Hafen zu Hafen nach Durban, etwas mehr nach Kapstadt, dann 3 bis 5 Tage nach Johannesburg oder Pretoria. Die VAT beträgt 15 % auf den Zollwert plus 10 % plus Zoll — die Landed Costs sind also nicht CIF × 1,15. Lassen Sie den Spediteur rechnen, bevor Sie kalkulieren."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Brauche ich für LED-Module in Südafrika eine LOA?",
+      "a": "Die LOA wird für regulierte Geräte erteilt, und ein Schild wird als Leuchte bewertet. In der Regel hält der Importeur sie; wir liefern Prüfberichte und die SANS-60598-1-Akte, die der Antrag verlangt."
+     },
+     {
+      "q": "Liefern Sie auch direkt 230-V-Module?",
+      "a": "Die Module sind 12 oder 24 V DC. Für einen 230-V-Kasten liefern wir einen Konstantspannungs-Treiber mit: die Baugruppe ist an der Dose 230 V und innen Kleinspannung."
+     },
+     {
+      "q": "Welche Zölle und welche VAT fallen an?",
+      "a": "HS 9405.42. Der Zoll hängt von der Unterposition ab — bei LED-Unterpositionen üblich 10 %, bei anderen bis 20 % — und die VAT beträgt 15 % auf Zollwert plus 10 % plus Zoll. Ihr Spediteur bestätigt die Tariflinie."
+     },
+     {
+      "q": "Was passiert mit Modulen, die nach einer Überspannung ausfallen?",
+      "a": " Chargennummer und Foto senden; wir ersetzen mit der nächsten Lieferung und dokumentieren das Fehlerbild. Wiederholen sich die Überspannungen, hilft der Ableiter und der Treiber — nicht ein stärkeres Modul."
+     }
+    ]
+   },
+   "ru": {
+    "title": "Светодиодные модули для вывесок ЮАР — LOA NRCS, 230 В, 25–32 дня",
+    "desc": "Световые короба 230 В, модули по SANS 60598-1, письмо-разрешение NRCS, HS 9405.42 и 25–32 дня до Дурбана или Кейптауна. Спрашивайте номер LOA, а не буклет.",
+    "h1": "Литой светодиодный модуль и линейки для световых коробов на рынке ЮАР",
+    "lead": "Южноафриканский производитель вывесок решает две вещи: выдаст ли NRCS разрешение LOA на изделие и сохранит ли короб равномерность после грозы на Хайвелде и года отключений нагрузки. Ответ на оба вопроса дают документы, а не фото образца.",
+    "sections": [
+     {
+      "h": "LOA — это вход, а не спецификация",
+      "p": "Стандарт VC 8055 делает SANS 60598-1 обязательным для светильников, и светодиодные светильники в нём прямо названы. До продажи импортёру нужно письмо-разрешение NRCS. Модуль, поставленный россыпью в вывеску, оценивают как часть готового светильника: в деле должно быть описано изделие, а не только плата."
+     },
+     {
+      "h": "230 В даёт драйвер, модуль работает на 12 или 24 В",
+      "p": "Наши модули — 12 или 24 В постоянного тока. Сторона 230 В / 50 Гц — это драйвер внутри короба, и именно там южноафриканский монтаж держится или выходит из строя: повреждение от перенапряжения после грозы и повторные просадки при отключениях нагрузки — две поломки, которые мы видим. Берите драйвер с широким входом и ставьте ограничитель перенапряжений."
+     },
+     {
+      "h": "Дурбан за 25–32 дня, затем доставка вглубь страны",
+      "p": "Планируйте 25–32 дня от порта до порта до Дурбана, чуть больше до Кейптауна, затем 3–5 дней до Йоханнесбурга или Претории. VAT — 15% от таможенной стоимости плюс 10% плюс пошлина, поэтому цена «на месте» не равна CIF × 1,15. Попросите брокера посчитать до того, как вы дадите цену."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Нужна ли LOA для светодиодных модулей в ЮАР?",
+      "a": "LOA выдают на регулируемое оборудование, а вывеску оценивают как светильник. Обычно её держит импортёр; мы передаём протоколы испытаний и дело по SANS 60598-1, которое требует заявка."
+     },
+     {
+      "q": "Можете поставлять модули сразу на 230 В?",
+      "a": "Модули — 12 или 24 В постоянного тока. Для короба на 230 В мы отгружаем с ними драйвер постоянного напряжения: на вилке 230 В, внутри низкое напряжение."
+     },
+     {
+      "q": "Какие пошлины и VAT я заплачу?",
+      "a": "HS 9405.42. Пошлина зависит от подсубпозиции — обычно 10% для светодиодных, до 20% для прочих, — а VAT 15% от таможенной стоимости плюс 10% плюс пошлина. Брокер подтвердит строку."
+     },
+     {
+      "q": "Что делать с модулями, вышедшими из строя после перенапряжения?",
+      "a": "Пришлите номер партии и фото; заменим следующей поставкой и опишем характер отказа. Если перенапряжения повторяются, помогают ограничитель и драйвер, а не модуль большей мощности."
+     }
+    ]
+   },
+   "ar": {
+    "title": "وحدات LED للافتات في جنوب أفريقيا — تصريح NRCS، 230 فولت، 25–32 يومًا",
+    "desc": "صناديق إضاءة 230 فولت، وحدات مطابقة لـ SANS 60598-1، خطاب تصريح من NRCS، رمز HS 9405.42، و25–32 يومًا إلى ديربان أو كيب تاون. اطلب رقم التصريح لا الكتيّب.",
+    "h1": "وحدات LED مصبوبة وشرائح لصناديق الإضاءة في سوق جنوب أفريقيا",
+    "lead": "ورشة اللافتات في جنوب أفريقيا تشتري بناءً على أمرين: هل يمنح NRCS خطاب التصريح للمجموعة، وهل يبقى الصندوق مضيئًا بالتساوي بعد عاصفة في الهايفيلد وعام من انقطاعات الكهرباء. الجوابان في المستندات، لا في صورة عيّنة.",
+    "sections": [
+     {
+      "h": "التصريح هو البوابة، لا ورقة البيانات",
+      "p": "تجعل المواصفة VC 8055 معيار SANS 60598-1 إلزاميًا على وحدات الإضاءة، ووحدات LED مذكورة فيه صراحة. قبل البيع يحتاج المستورد خطاب تصريح من NRCS. الوحدة التي تُباع منفصلة داخل لافتة تُقيَّم كجزء من وحدة الإضاءة النهائية، لذا يجب أن يصف الملف المجموعة كاملة لا لوح LED فقط."
+     },
+     {
+      "h": "الـ230 فولت من المُشغّل، والوحدة 12 أو 24 فولت",
+      "p": "وحداتنا تعمل على 12 أو 24 فولت تيارًا مستمرًا. جانب 230 فولت / 50 هرتز هو مُشغّل داخل الصندوق، وهناك تنجح التركيبات في جنوب أفريقيا أو تفشل: تلف الجهد الزائد بعد عاصفة، والانخفاضات المتكررة أثناء انقطاع الكهرباء، هما العطلان اللذان نراهما. اطلب مُشغّلًا بمدى دخل واسع ومانعة صواعق على التغذية."
+     },
+     {
+      "h": "ديربان في 25–32 يومًا ثم النقل الداخلي",
+      "p": "احسب 25 إلى 32 يومًا من ميناء إلى ميناء حتى ديربان، وأكثر قليلًا إلى كيب تاون، ثم 3 إلى 5 أيام إلى جوهانسبرغ أو بريتوريا. ضريبة القيمة المضافة 15% على القيمة الجمركية مضافًا إليها 10% ثم الرسوم، فالتكلفة الواصلة ليست CIF × 1.15: اطلب من المخلّص حسابها قبل أن تسعّر."
+     }
+    ],
+    "faq": [
+     {
+      "q": "هل أحتاج تصريح LOA لوحدات LED في جنوب أفريقيا؟",
+      "a": "يُمنح التصريح للأجهزة المنظّمة، واللافتة تُقيَّم كوحدة إضاءة. المستورد هو من يحمله عادةً، ونحن نوفّر تقارير الاختبار وملف SANS 60598-1 الذي يطلبه الطلب."
+     },
+     {
+      "q": "هل يمكنكم توريد وحدات 230 فولت مباشرة؟",
+      "a": "الوحدات 12 أو 24 فولت تيارًا مستمرًا. لصندوق 230 فولت نشحن معها مُشغّل جهد ثابت، فيكون المجموعة 230 فولت عند القابس وجهدًا منخفضًا في الداخل."
+     },
+     {
+      "q": "ما الرسوم وضريبة القيمة المضافة التي سأدفعها؟",
+      "a": "HS 9405.42. الرسوم تعتمد على البند الفرعي — عادةً 10% لبنود LED وحتى 20% لغيرها — وضريبة القيمة المضافة 15% على القيمة الجمركية مضافًا إليها 10% ثم الرسوم. المخلّص يؤكد البند."
+     },
+     {
+      "q": "ماذا يحدث للوحدات التالفة بعد ارتفاع الجهد؟",
+      "a": "أرسل رقم الدفعة وصورة، نستبدلها مع الشحنة التالية ونوثّق نمط العطل. إذا تكرر ارتفاع الجهد فالعلاج هو المانعة والمُشغّل، لا وحدة أعلى قدرة."
+     }
+    ]
+   },
+   "it": {
+    "title": "Moduli LED per insegne in Sudafrica — LOA NRCS, 230 V, 25–32 giorni",
+    "desc": "Cassoni a 230 V, moduli conformi a SANS 60598-1, lettera di autorizzazione NRCS, HS 9405.42 e 25–32 giorni per Durban o Città del Capo. Chiedete il numero di LOA, non il depliant.",
+    "h1": "Moduli LED a iniezione e barre per cassoni luminosi sul mercato sudafricano",
+    "lead": "Un'insegna sudafricana compra su due punti: se l'NRCS rilascerà la LOA per l'assieme e se il cassone resterà uniforme dopo un temporale dell'Highveld e un anno di distacchi di carico. Entrambe le risposte stanno nei documenti, non in una foto di campione.",
+    "sections": [
+     {
+      "h": "La LOA è il cancello, non la scheda tecnica",
+      "p": "La VC 8055 rende obbligatoria la SANS 60598-1 per gli apparecchi di illuminazione, e gli apparecchi LED vi sono nominati. Prima della vendita l'importatore deve ottenere una lettera di autorizzazione dall'NRCS. Un modulo venduto sfuso dentro un'insegna viene valutato come parte dell'apparecchio finito: il fascicolo deve descrivere l'assieme, non solo la scheda LED."
+     },
+     {
+      "h": "I 230 V arrivano dal driver; il modulo è a 12 o 24 V",
+      "p": "I nostri moduli lavorano a 12 o 24 V CC. Il lato 230 V 50 Hz è un driver dentro il cassone, ed è lì che l'impianto sudafricano tiene o cede: danni da sovratensione dopo un temporale e cali ripetuti durante i distacchi sono i due guasti che vediamo. Prevedete driver a ingresso ampio e scaricatore sulla linea."
+     },
+     {
+      "h": "Durban in 25–32 giorni, poi la tratta interna",
+      "p": "Calcolate 25–32 giorni porta a porta per Durban, qualcuno in più per Città del Capo, poi 3–5 giorni verso Johannesburg o Pretoria. L'IVA è al 15% sul valore doganale più 10% più i dazi: il costo reso non è CIF × 1,15. Fate calcolare dallo spedizioniere prima di quotare."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Serve una LOA per i moduli LED in Sudafrica?",
+      "a": "La LOA è rilasciata per apparecchi regolamentati e un'insegna è valutata come apparecchio di illuminazione. Di norma la detiene l'importatore; noi forniamo i rapporti di prova e il fascicolo SANS 60598-1 richiesto."
+     },
+     {
+      "q": "Potete fornire direttamente moduli a 230 V?",
+      "a": "I moduli sono a 12 o 24 V CC. Per un cassone a 230 V spediamo un driver a tensione costante insieme: l'assieme è a 230 V alla spina e a bassa tensione all'interno."
+     },
+     {
+      "q": "Quali dazi e IVA pagherò?",
+      "a": "HS 9405.42. Il dazio dipende dalla sottovoce — di solito 10% per le voci LED, fino al 20% per altre — e l'IVA è 15% sul valore doganale + 10% + dazi. Lo spedizioniere conferma la voce."
+     },
+     {
+      "q": "Cosa succede ai moduli guasti dopo una sovratensione?",
+      "a": "Inviate lotto e foto; sostituiamo con la spedizione successiva e documentiamo il modo di guasto. Se le sovratensioni si ripetono, la soluzione è lo scaricatore e il driver, non un modulo più potente."
+     }
+    ]
+   },
+   "ja": {
+    "title": "南アフリカの看板製作向けLEDモジュール — NRCS認可、230V、25〜32日",
+    "desc": "230V灯箱、SANS 60598-1準拠モジュール、NRCSの認可書（LOA）、HS 9405.42、ダーバン／ケープタウンまで25〜32日。パンフレットではなくLOA番号をご確認ください。",
+    "h1": "南アフリカの看板市場向け 射出成形LEDモジュールと灯箱バー",
+    "lead": "南アフリカの看板製作会社が判断するのは二点です。NRCSが組立品に認可書を出すか、ハイフェルドの雷雨と一年の負荷制限のあとも箱が均一に光るか。どちらも説明資料ではなく書類で答える話です。",
+    "sections": [
+     {
+      "h": "入口はデータシートではなく認可書",
+      "p": "VC 8055は灯具にSANS 60598-1を義務づけ、LED灯具も明記しています。販売前に輸入者はNRCSの認可書（LOA）を取得する必要があります。看板に単体で組み込まれるモジュールは完成灯具の一部として評価されるため、申請書類はLED基板ではなく組立品全体を説明しなければなりません。"
+     },
+     {
+      "h": "230Vは電源装置側、モジュールは12V／24V",
+      "p": "当社のモジュールは12Vまたは24Vの直流です。230V／50Hz側は箱の中の電源装置で、南アフリカの施工が成否を分けるのはここです。雷雨後のサージ破損と、負荷制限中の繰り返す電圧低下が、実際に見る二大故障です。広入力の電源とサージアレスタを前提にしてください。"
+     },
+     {
+      "h": "ダーバンまで25〜32日、そこから内陸へ",
+      "p": "港から港までダーバン25〜32日、ケープタウンは数日増、そこからヨハネスブルグやプレトリアへ3〜5日を見てください。VATは関税評価額に10%を加えた額と関税の合計に15%なので、陸揚げコストはCIF×1.15ではありません。見積前に通関業者に計算させてください。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "南アフリカでLEDモジュールにLOAは必要ですか。",
+      "a": "LOAは規制対象機器に対して発行され、看板は灯具として評価されます。通常は輸入者が保有し、当社は申請に必要な試験報告書とSANS 60598-1の書類を提出します。"
+     },
+     {
+      "q": "230Vのモジュールを直接供給できますか。",
+      "a": "モジュールは12V／24Vの直流です。230Vの箱には定電圧電源装置を同梱しますので、差込側が230V、内部は低圧になります。"
+     },
+     {
+      "q": "関税とVATはどのくらいですか。",
+      "a": "HS 9405.42です。関税は細分類により、LED向けで通常10%、その他は最大20%。VATは関税評価額＋10%＋関税に15%です。最終的な分類は通関業者が確認します。"
+     },
+     {
+      "q": "サージで故障したモジュールはどうなりますか。",
+      "a": "ロット番号と写真をお送りください。次回出荷分で交換し、故障形態を報告します。サージが繰り返す場合は、より高出力のモジュールではなくアレスタと電源装置の対策が必要です。"
+     }
+    ]
+   },
+   "ko": {
+    "title": "남아프리카 공화국 간판 제작사용 LED 모듈 — NRCS 승인, 230V, 25~32일",
+    "desc": "230V 라이트박스, SANS 60598-1 모듈, NRCS 승인서(LOA), HS 9405.42, 더반·케이프타운까지 25~32일. 브로슈어가 아니라 LOA 번호를 확인하세요.",
+    "h1": "남아프리카 공화국 간판 시장용 사출 LED 모듈과 라이트박스 바",
+    "lead": "남아공 간판 업체가 따지는 것은 두 가지입니다. NRCS가 조립품에 승인서를 내주는지, 그리고 하이펠트 뇌우와 1년치 부하 차단을 겪고도 박스가 고르게 빛나는지. 둘 다 사진이 아니라 서류로 답하는 문제입니다.",
+    "sections": [
+     {
+      "h": "관문은 데이터시트가 아니라 승인서",
+      "p": "VC 8055는 조명기구에 SANS 60598-1을 의무화하고 LED 조명기구를 명시합니다. 판매 전에 수입자는 NRCS 승인서(LOA)를 받아야 합니다. 간판에 단품으로 들어가는 모듈은 완성된 조명기구의 일부로 평가되므로, 서류는 LED 기판이 아니라 조립품 전체를 설명해야 합니다."
+     },
+     {
+      "h": "230V는 드라이버가 만들고, 모듈은 12V 또는 24V",
+      "p": "당사 모듈은 12V 또는 24V 직류입니다. 230V 50Hz 쪽은 박스 안 드라이버이고, 남아공 시공의 성패가 여기서 갈립니다. 뇌우 뒤 서지 손상과 부하 차단 중 반복되는 전압 강하가 저희가 보는 두 가지 고장입니다. 광범위 입력 드라이버와 서지 보호기를 전제로 하세요."
+     },
+     {
+      "h": "더반까지 25~32일, 그다음 내륙 구간",
+      "p": "더반은 항구에서 항구까지 25~32일, 케이프타운은 며칠 더, 요하네스버그나 프리토리아까지 3~5일을 잡으세요. VAT는 관세가격에 10%를 더한 금액과 관세의 합계에 15%이므로, 도착 원가는 CIF×1.15가 아닙니다. 견적 전에 통관 대행사에 계산을 맡기세요."
+     }
+    ],
+    "faq": [
+     {
+      "q": "남아공에서 LED 모듈에 LOA가 필요한가요?",
+      "a": "LOA는 규제 대상 기기에 발급되고 간판은 조명기구로 평가됩니다. 보통 수입자가 보유하며, 저희는 신청에 필요한 시험 성적서와 SANS 60598-1 서류를 제공합니다."
+     },
+     {
+      "q": "230V 모듈을 바로 공급할 수 있나요?",
+      "a": "모듈은 12V 또는 24V 직류입니다. 230V 박스에는 정전압 드라이버를 함께 보내므로, 플러그 쪽은 230V이고 내부는 저전압입니다."
+     },
+     {
+      "q": "관세와 VAT는 얼마인가요?",
+      "a": "HS 9405.42입니다. 관세는 세부 분류에 따라 LED 항목은 보통 10%, 그 외는 최대 20%이고, VAT는 관세가격+10%+관세에 15%입니다. 최종 분류는 통관 대행사가 확인합니다."
+     },
+     {
+      "q": "서지로 고장 난 모듈은 어떻게 처리하나요?",
+      "a": "로트 번호와 사진을 보내주세요. 다음 선적분으로 교체하고 고장 유형을 보고합니다. 서지가 반복되면 더 높은 출력의 모듈이 아니라 보호기와 드라이버를 손봐야 합니다."
+     }
+    ]
+   },
+   "vi": {
+    "title": "Module LED cho xưởng biển hiệu Nam Phi — LOA của NRCS, 230 V, 25–32 ngày",
+    "desc": "Hộp đèn 230 V, module đạt SANS 60598-1, thư uỷ quyền NRCS, HS 9405.42 và 25–32 ngày tới Durban hoặc Cape Town. Hãy hỏi số LOA, không phải catalogue.",
+    "h1": "Module LED đúc và thanh đèn cho hộp đèn tại thị trường Nam Phi",
+    "lead": "Xưởng biển hiệu Nam Phi quyết định dựa trên hai điều: NRCS có cấp LOA cho cụm đèn hay không, và hộp đèn còn sáng đều sau một trận giông Highveld cùng một năm cắt điện luân phiên hay không. Cả hai đều trả lời bằng giấy tờ, không phải ảnh mẫu.",
+    "sections": [
+     {
+      "h": "LOA là cửa vào, không phải datasheet",
+      "p": "VC 8055 bắt buộc SANS 60598-1 cho đèn chiếu sáng, trong đó có nêu rõ đèn LED. Trước khi bán, nhà nhập khẩu phải có thư uỷ quyền của NRCS. Module bán rời để lắp vào biển hiệu được đánh giá như một phần của bộ đèn hoàn chỉnh, nên hồ sơ phải mô tả cả cụm chứ không chỉ bản mạch LED."
+     },
+     {
+      "h": "230 V do driver tạo ra, module chạy 12 hoặc 24 V",
+      "p": "Module của chúng tôi chạy 12 hoặc 24 V DC. Phía 230 V 50 Hz là driver trong hộp, và đó là chỗ công trình Nam Phi đứng vững hay hỏng: hư do xung điện sau giông và sụt áp lặp lại khi cắt điện là hai lỗi chúng tôi thấy. Hãy chọn driver dải đầu vào rộng và lắp chống sét trên nguồn."
+     },
+     {
+      "h": "Durban 25–32 ngày, rồi chặng nội địa",
+      "p": "Tính 25 đến 32 ngày từ cảng đến cảng tới Durban, thêm vài ngày tới Cape Town, rồi 3 đến 5 ngày tới Johannesburg hoặc Pretoria. VAT là 15% trên trị giá hải quan cộng 10% cộng thuế nhập khẩu, nên giá đến tay không phải CIF × 1,15. Nhờ đại lý hải quan tính trước khi báo giá."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Module LED vào Nam Phi có cần LOA không?",
+      "a": "LOA cấp cho thiết bị thuộc diện quản lý, và biển hiệu được đánh giá như bộ đèn. Thường nhà nhập khẩu giữ LOA; chúng tôi cung cấp báo cáo thử nghiệm và hồ sơ SANS 60598-1 mà hồ sơ xin cấp cần."
+     },
+     {
+      "q": "Có cung cấp module 230 V trực tiếp không?",
+      "a": "Module là 12 hoặc 24 V DC. Với hộp 230 V chúng tôi gửi kèm driver ổn áp, nên phía phích là 230 V còn bên trong là điện áp thấp."
+     },
+     {
+      "q": "Thuế nhập khẩu và VAT bao nhiêu?",
+      "a": "HS 9405.42. Thuế tuỳ phân nhóm — thường 10% với nhóm LED, tới 20% với nhóm khác — và VAT 15% trên trị giá hải quan cộng 10% cộng thuế. Đại lý hải quan xác nhận mã."
+     },
+     {
+      "q": "Module hỏng sau xung điện thì sao?",
+      "a": "Gửi mã lô và ảnh; chúng tôi thay trong lô kế tiếp và ghi nhận kiểu hỏng. Nếu xung điện lặp lại thì phải xử lý bằng chống sét và driver, không phải module công suất cao hơn."
+     }
+    ]
+   },
+   "th": {
+    "title": "โมดูล LED สำหรับร้านป้ายในแอฟริกาใต้ — ใบรับรอง NRCS, 230 V, 25–32 วัน",
+    "desc": "กล่องไฟ 230 V โมดูลตาม SANS 60598-1 หนังสือรับรองจาก NRCS พิกัด HS 9405.42 และ 25–32 วันถึงเดอร์บันหรือเคปทาวน์ ขอเลขใบรับรอง ไม่ใช่แคตตาล็อก",
+    "h1": "โมดูล LED ฉีดขึ้นรูปและบาร์ไฟสำหรับกล่องไฟในตลาดแอฟริกาใต้",
+    "lead": "ร้านป้ายในแอฟริกาใต้ตัดสินใจจากสองเรื่อง คือ NRCS จะออกใบรับรองให้ชุดประกอบหรือไม่ และกล่องจะยังสว่างสม่ำเสมอหลังพายุฝนบนที่สูงและการตัดไฟหมุนเวียนตลอดปีหรือไม่ ทั้งสองข้อตอบด้วยเอกสาร ไม่ใช่ภาพตัวอย่าง",
+    "sections": [
+     {
+      "h": "ใบรับรองคือประตู ไม่ใช่สเปก",
+      "p": "VC 8055 บังคับใช้ SANS 60598-1 กับโคมไฟ และระบุโคม LED ไว้ชัดเจน ก่อนขาย ผู้นำเข้าต้องได้หนังสือรับรองจาก NRCS โมดูลที่ขายแยกไปติดในป้ายจะถูกประเมินเป็นส่วนหนึ่งของโคมสำเร็จรูป แฟ้มเอกสารจึงต้องอธิบายชุดประกอบทั้งหมด ไม่ใช่แค่แผ่น LED"
+     },
+     {
+      "h": "230 V มาจากไดรเวอร์ โมดูลเป็น 12 หรือ 24 V",
+      "p": "โมดูลของเราทำงานที่ 12 หรือ 24 V DC ด้าน 230 V 50 Hz คือไดรเวอร์ในกล่อง และนั่นคือจุดที่งานติดตั้งในแอฟริกาใต้จะอยู่รอดหรือพัง สองอาการที่เราเห็นคือเสียหายจากไฟกระชากหลังพายุ และไฟตกซ้ำระหว่างตัดไฟ ควรใช้ไดรเวอร์รับแรงดันกว้างและติดอุปกรณ์ป้องกันไฟกระชาก"
+     },
+     {
+      "h": "เดอร์บัน 25–32 วัน แล้วต่อด้วยช่วง inland",
+      "p": "เผื่อ 25 ถึง 32 วันจากท่าถึงท่าไปเดอร์บัน เคปทาวน์เพิ่มอีกเล็กน้อย แล้วต่อ 3 ถึง 5 วันไปโยฮันเนสเบิร์กหรือพริทอเรีย VAT 15% คิดบนมูลค่าศุลกากรบวก 10% บวกภาษีนำเข้า ต้นทุนถึงมือจึงไม่ใช่ CIF × 1.15 ให้ตัวแทนพิธีการคำนวณก่อนเสนอราคา"
+     }
+    ],
+    "faq": [
+     {
+      "q": "โมดูล LED ในแอฟริกาใต้ต้องมีใบรับรอง NRCS ไหม",
+      "a": "ใบรับรองออกให้กับอุปกรณ์ที่อยู่ในข่ายควบคุม และป้ายถูกประเมินเป็นโคมไฟ ปกติผู้นำเข้าเป็นผู้ถือ เราให้รายงานผลทดสอบและแฟ้ม SANS 60598-1 ที่ใช้ยื่นคำขอ"
+     },
+     {
+      "q": "ส่งโมดูล 230 V ได้เลยไหม",
+      "a": "โมดูลเป็น 12 หรือ 24 V DC สำหรับกล่อง 230 V เราส่งไดรเวอร์แรงดันคงที่ไปด้วย ชุดประกอบจึงเป็น 230 V ที่ปลั๊กและแรงดันต่ำภายใน"
+     },
+     {
+      "q": "ต้องจ่ายภาษีนำเข้าและ VAT เท่าไร",
+      "a": "HS 9405.42 ภาษีขึ้นกับพิกัดย่อย โดยทั่วไป 10% สำหรับพิกัด LED และสูงถึง 20% สำหรับกลุ่มอื่น VAT 15% คิดบนมูลค่าศุลกากรบวก 10% บวกภาษี ตัวแทนพิธีการยืนยันพิกัด"
+     },
+     {
+      "q": "โมดูลที่เสียจากไฟกระชากจัดการอย่างไร",
+      "a": "ส่งรหัสล็อตและภาพมา เราเปลี่ยนในล็อตถัดไปและรายงานลักษณะการเสีย หากเกิดซ้ำต้องแก้ที่อุปกรณ์ป้องกันและไดรเวอร์ ไม่ใช่เพิ่มวัตต์โมดูล"
+     }
+    ]
+   },
+   "pl": {
+    "title": "Moduły LED dla wytwórni reklam w RPA — zgoda NRCS, 230 V, 25–32 dni",
+    "desc": "Skrzynki 230 V, moduły zgodne z SANS 60598-1, pismo zatwierdzające NRCS, HS 9405.42 i 25–32 dni do Durbanu lub Kapsztadu. Proś o numer LOA, nie o folder.",
+    "h1": "Moduły LED z wtrysku i listwy do skrzyń świetlnych na rynek południowoafrykański",
+    "lead": "Wytwórnia reklam w RPA kupuje według dwóch rzeczy: czy NRCS wyda LOA na zespół i czy skrzynka nadal świeci równo po burzy na Highveldzie oraz roku wyłączeń obciążenia. Na oba pytania odpowiadają dokumenty, nie zdjęcie próbki.",
+    "sections": [
+     {
+      "h": "LOA to brama, nie karta katalogowa",
+      "p": "VC 8055 czyni SANS 60598-1 obowiązkową dla opraw, a oprawy LED są w niej wymienione. Przed sprzedażą importer musi mieć pismo zatwierdzające NRCS. Moduł sprzedany luzem do reklamy ocenia się jako część gotowej oprawy, więc akta muszą opisywać zespół, a nie tylko płytkę LED."
+     },
+     {
+      "h": "230 V daje zasilacz; moduł pracuje na 12 lub 24 V",
+      "p": "Nasze moduły pracują na 12 lub 24 V DC. Strona 230 V 50 Hz to zasilacz w skrzynce i tam instalacja w RPA trzyma się albo pada: uszkodzenie od przepięcia po burzy oraz powtarzające się zapady podczas wyłączeń obciążenia to dwa uszkodzenia, które widzimy. Wymagaj zasilacza o szerokim zakresie wejścia i ogranicznika przepięć."
+     },
+     {
+      "h": "Durban w 25–32 dni, potem odcinek lądowy",
+      "p": "Licz 25 do 32 dni port–port do Durbanu, kilka więcej do Kapsztadu, potem 3–5 dni do Johannesburgu lub Pretorii. VAT wynosi 15% od wartości celnej plus 10% plus cło, więc koszt dostarczony to nie CIF × 1,15 — poproś agenta celnego o wyliczenie przed wyceną."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Czy moduły LED w RPA wymagają LOA?",
+      "a": "LOA wydaje się na urządzenia regulowane, a reklama jest oceniana jako oprawa. Zwykle ma ją importer; my dostarczamy raporty z badań i akta SANS 60598-1 wymagane we wniosku."
+     },
+     {
+      "q": "Czy dostarczacie moduły 230 V bezpośrednio?",
+      "a": "Moduły są na 12 lub 24 V DC. Do skrzynki 230 V wysyłamy z nimi zasilacz stałonapięciowy: zespół ma 230 V na wtyczce i niskie napięcie w środku."
+     },
+     {
+      "q": "Jakie cło i VAT zapłacę?",
+      "a": "HS 9405.42. Cło zależy od podpozycji — zwykle 10% dla pozycji LED, do 20% dla innych — a VAT to 15% od wartości celnej plus 10% plus cło. Agent celny potwierdzi linię."
+     },
+     {
+      "q": "Co z modułami uszkodzonymi po przepięciu?",
+      "a": "Wyślij numer partii i zdjęcie; wymieniamy w kolejnej dostawie i opisujemy sposób awarii. Jeśli przepięcia się powtarzają, rozwiązaniem jest ogranicznik i zasilacz, nie mocniejszy moduł."
+     }
+    ]
+   },
+   "nl": {
+    "title": "LED-modules voor Zuid-Afrikaanse schildenbouwers — NRCS-goedkeuring, 230 V, 25–32 dagen",
+    "desc": "230 V-lichtbakken, modules volgens SANS 60598-1, een Letter of Authority van de NRCS, HS 9405.42 en 25–32 dagen naar Durban of Kaapstad. Vraag naar het LOA-nummer, niet naar de brochure.",
+    "h1": "Ingespoten LED-modules en lichtbakstrips voor de Zuid-Afrikaanse schildenmarkt",
+    "lead": "Een Zuid-Afrikaanse schildenbouwer beslist op twee punten: of de NRCS de LOA voor het samenstel afgeeft, en of de bak na een Highveld-onweer en een jaar load-shedding nog gelijkmatig brandt. Beide antwoorden staan in documenten, niet op een voorbeeldfoto.",
+    "sections": [
+     {
+      "h": "De LOA is de poort, niet het datablad",
+      "p": "VC 8055 maakt SANS 60598-1 verplicht voor armaturen, en LED-armaturen worden erin genoemd. Vóór verkoop heeft de importeur een Letter of Authority van de NRCS nodig. Een module die los in een schild wordt gebouwd, wordt beoordeeld als deel van het afgewerkte armatuur: het dossier moet het samenstel beschrijven, niet alleen de LED-print."
+     },
+     {
+      "h": "230 V komt uit de driver; de module is 12 of 24 V",
+      "p": "Onze modules werken op 12 of 24 V DC. De 230 V 50 Hz-zijde is een driver in de bak, en daar staat of valt de Zuid-Afrikaanse installatie: schade door overspanning na onweer en herhaalde dips tijdens load-shedding zijn de twee storingen die wij zien. Kies een driver met breed ingangsbereik en zet een overspanningsbeveiliging op de voeding."
+     },
+     {
+      "h": "Durban in 25–32 dagen, dan het binnenlandtraject",
+      "p": "Reken 25 tot 32 dagen haven tot haven naar Durban, iets meer naar Kaapstad, daarna 3 tot 5 dagen naar Johannesburg of Pretoria. De btw is 15% over de douanewaarde plus 10% plus invoerrechten, dus de landed cost is niet CIF × 1,15. Laat uw douaneagent rekenen voordat u offreert."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Heb ik een LOA nodig voor LED-modules in Zuid-Afrika?",
+      "a": "De LOA wordt afgegeven voor gereguleerde toestellen en een schild wordt als armatuur beoordeeld. Meestal houdt de importeur hem; wij leveren de testrapporten en het SANS 60598-1-dossier dat de aanvraag vraagt."
+     },
+     {
+      "q": "Kunnen jullie direct 230 V-modules leveren?",
+      "a": "De modules zijn 12 of 24 V DC. Voor een 230 V-bak sturen we een driver met constante spanning mee: het samenstel is 230 V bij de stekker en laagspanning binnen."
+     },
+     {
+      "q": "Welke invoerrechten en btw betaal ik?",
+      "a": "HS 9405.42. Het recht hangt af van de onderverdeling — meestal 10% voor LED-postjes, tot 20% voor andere — en de btw is 15% over douanewaarde + 10% + rechten. Uw agent bevestigt de tariefregel."
+     },
+     {
+      "q": "Wat gebeurt er met modules die na een overspanning uitvallen?",
+      "a": "Stuur het partijnummer en een foto; we vervangen bij de volgende zending en rapporteren het faalbeeld. Keren de overspanningen terug, dan is de oplossing de beveiliging en de driver, niet een zwaarder module."
+     }
+    ]
+   },
+   "tr": {
+    "title": "Güney Afrika tabela üreticileri için LED modüller — NRCS onayı, 230 V, 25–32 gün",
+    "desc": "230 V ışıklı kutu, SANS 60598-1 uyumlu modül, NRCS izin yazısı, HS 9405.42 ve Durban ya da Cape Town'a 25–32 gün. Broşürü değil LOA numarasını sorun.",
+    "h1": "Güney Afrika tabela pazarı için enjeksiyon LED modüller ve kutu barları",
+    "lead": "Güney Afrikalı bir tabela atölyesi iki şeye bakar: NRCS'nin montaj için LOA verip vermeyeceği ve kutu Highveld fırtınası ile bir yıllık yük atmasından sonra hâlâ homojen yanıyor mu. İkisinin cevabı da belgelerde, örnek fotoğrafta değil.",
+    "sections": [
+     {
+      "h": "Kapı datasheet değil, LOA'dır",
+      "p": "VC 8055, armatürler için SANS 60598-1'i zorunlu kılar ve LED armatürler orada açıkça sayılır. Satıştan önce ithalatçının NRCS'den izin yazısı alması gerekir. Tabelaya tek başına giren modül, tamamlanmış armatürün parçası olarak değerlendirilir; dosya yalnızca LED kartını değil montajı tarif etmelidir."
+     },
+     {
+      "h": "230 V sürücüden gelir, modül 12 veya 24 V",
+      "p": "Modüllerimiz 12 veya 24 V DC ile çalışır. 230 V 50 Hz tarafı kutunun içindeki sürücüdür ve Güney Afrika montajı burada ayakta kalır ya da düşer: fırtına sonrası aşırı gerilim hasarı ile yük atması sırasında tekrarlayan gerilim düşmeleri, gördüğümüz iki arıza. Geniş girişli sürücü ve beslemeye parafudr öngörün."
+     },
+     {
+      "h": "Durban 25–32 gün, sonra iç hat",
+      "p": "Liman-liman Durban için 25–32 gün, Cape Town için birkaç gün fazla, ardından Johannesburg veya Pretoria'ya 3–5 gün hesaplayın. KDV, gümrük kıymetine %10 eklenmiş tutar ile vergiler toplamı üzerinden %15'tir; yani teslim maliyeti CIF × 1,15 değildir. Fiyat vermeden önce gümrük müşavirinize hesaplatın."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Güney Afrika'da LED modüller için LOA gerekli mi?",
+      "a": "LOA düzenlemeye tabi cihazlar için verilir ve tabela bir armatür olarak değerlendirilir. Genelde ithalatçı elinde bulundurur; biz başvuru için gereken test raporlarını ve SANS 60598-1 dosyasını veririz."
+     },
+     {
+      "q": "230 V modülleri doğrudan verebilir misiniz?",
+      "a": "Modüller 12 veya 24 V DC'dir. 230 V kutu için yanlarında sabit gerilim sürücüsü gönderiyoruz; montaj fişte 230 V, içeride alçak gerilim olur."
+     },
+     {
+      "q": "Ne kadar gümrük ve KDV öderim?",
+      "a": "HS 9405.42. Gümrük alt pozisyona göre değişir — LED pozisyonlarında genelde %10, diğerlerinde %20'ye kadar — KDV ise gümrük kıymeti + %10 + vergiler üzerinden %15'tir. Müşaviriniz satırı teyit eder."
+     },
+     {
+      "q": "Aşırı gerilimden bozulan modüller ne olacak?",
+      "a": "Parti numarasını ve fotoğrafı gönderin; sonraki sevkiyatta değiştiririz ve arıza biçimini raporlarız. Aşırı gerilim tekrarlıyorsa çözüm parafudr ve sürücüdür, daha yüksek güçlü modül değil."
+     }
+    ]
+   },
+   "cs": {
+    "title": "LED moduly pro výrobce reklam v Jihoafrické republice — povolení NRCS, 230 V, 25–32 dní",
+    "desc": "Světelné boxy 230 V, moduly podle SANS 60598-1, písemné povolení NRCS, HS 9405.42 a 25–32 dní do Durbanu nebo Kapského Města. Ptejte se na číslo LOA, ne na katalog.",
+    "h1": "Vstřikované LED moduly a lišty do světelných boxů pro jihoafrický trh",
+    "lead": "Jihoafrická výrobna reklam rozhoduje podle dvou věcí: zda NRCS vydá LOA na sestavu a zda box po bouřce na Highveldu a roce odstavování zátěže stále svítí rovnoměrně. Na obojí odpovídají dokumenty, ne fotka vzorku.",
+    "sections": [
+     {
+      "h": "LOA je brána, ne datový list",
+      "p": "VC 8055 činí SANS 60598-1 povinnou pro svítidla a LED svítidla jsou v ní výslovně uvedena. Před prodejem musí dovozce získat písemné povolení NRCS. Modul prodaný volně do reklamy se posuzuje jako součást hotového svítidla, takže spis musí popsat sestavu, ne jen LED desku."
+     },
+     {
+      "h": "230 V dělá driver; modul je na 12 nebo 24 V",
+      "p": "Naše moduly pracují na 12 nebo 24 V DC. Strana 230 V / 50 Hz je driver v boxu a právě tam jihoafrická instalace drží nebo padá: poškození přepětím po bouřce a opakované poklesy při odstavování zátěže jsou dvě poruchy, které vidíme. Žádejte driver se širokým rozsahem vstupu a přepěťovou ochranu na přívodu."
+     },
+     {
+      "h": "Durban za 25–32 dní, pak vnitrozemský úsek",
+      "p": "Počítejte 25 až 32 dní přístav–přístav do Durbanu, o něco více do Kapského Města, pak 3–5 dní do Johannesburgu nebo Pretorie. DPH je 15 % z celní hodnoty plus 10 % plus clo, takže cena na místě není CIF × 1,15. Nechte si to spočítat od celního deklaranta, než dáte nabídku."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Potřebuji na LED moduly v JAR povolení LOA?",
+      "a": "LOA se vydává pro regulovaná zařízení a reklama se posuzuje jako svítidlo. Obvykle ji má dovozce; my dodáme zkušební protokoly a spis SANS 60598-1, který žádost vyžaduje."
+     },
+     {
+      "q": "Můžete dodat moduly přímo na 230 V?",
+      "a": "Moduly jsou na 12 nebo 24 V DC. K boxu na 230 V posíláme driver s konstantním napětím: sestava má 230 V v zásuvce a nízké napětí uvnitř."
+     },
+     {
+      "q": "Jaké clo a DPH zaplatím?",
+      "a": "HS 9405.42. Clo závisí na podpoložce — u LED položek obvykle 10 %, u jiných až 20 % — a DPH je 15 % z celní hodnoty plus 10 % plus clo. Celní deklarant potvrdí sazbu."
+     },
+     {
+      "q": "Co s moduly poškozenými přepětím?",
+      "a": "Pošlete číslo šarže a fotografii; vyměníme je v další zásilce a popíšeme způsob poruchy. Pokud se přepětí opakuje, řešením je ochrana a driver, ne silnější modul."
+     }
+    ]
+   },
+   "id": {
+    "title": "Modul LED untuk pembuat papan reklame Afrika Selatan — izin NRCS, 230 V, 25–32 hari",
+    "desc": "Kotak lampu 230 V, modul sesuai SANS 60598-1, surat izin NRCS, HS 9405.42, dan 25–32 hari ke Durban atau Cape Town. Minta nomor LOA, bukan brosur.",
+    "h1": "Modul LED cetak injeksi dan bar lampu untuk kotak lampu di pasar Afrika Selatan",
+    "lead": "Bengkel papan reklame di Afrika Selatan memutuskan dari dua hal: apakah NRCS menerbitkan LOA untuk rakitan itu, dan apakah kotak masih menyala rata setelah badai Highveld dan setahun pemadaman bergilir. Keduanya dijawab dokumen, bukan foto contoh.",
+    "sections": [
+     {
+      "h": "LOA adalah pintunya, bukan lembar data",
+      "p": "VC 8055 mewajibkan SANS 60598-1 untuk luminer, dan luminer LED disebut di dalamnya. Sebelum dijual, importir harus memegang surat izin NRCS. Modul yang dijual lepas ke dalam papan dinilai sebagai bagian dari luminer jadi, jadi berkasnya harus menjelaskan rakitan, bukan hanya papan LED."
+     },
+     {
+      "h": "230 V berasal dari driver; modul 12 atau 24 V",
+      "p": "Modul kami bekerja pada 12 atau 24 V DC. Sisi 230 V 50 Hz adalah driver di dalam kotak, dan di situ pemasangan di Afrika Selatan bertahan atau gagal: kerusakan akibat lonjakan setelah badai dan penurunan tegangan berulang saat pemadaman bergilir adalah dua kerusakan yang kami lihat. Pilih driver dengan rentang masukan lebar dan pasang penangkal lonjakan."
+     },
+     {
+      "h": "Durban 25–32 hari, lalu jalur darat",
+      "p": "Perhitungkan 25 sampai 32 hari pelabuhan ke pelabuhan ke Durban, sedikit lebih lama ke Cape Town, lalu 3 sampai 5 hari ke Johannesburg atau Pretoria. PPN 15% dihitung dari nilai pabean ditambah 10% ditambah bea, jadi biaya sampai gudang bukan CIF × 1,15. Minta agen bea cukai menghitung sebelum Anda memberi harga."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Apakah modul LED di Afrika Selatan perlu LOA?",
+      "a": "LOA diterbitkan untuk peralatan yang diatur, dan papan dinilai sebagai luminer. Biasanya dipegang importir; kami menyediakan laporan uji dan berkas SANS 60598-1 yang diminta permohonan."
+     },
+     {
+      "q": "Bisakah memasok modul 230 V langsung?",
+      "a": "Modulnya 12 atau 24 V DC. Untuk kotak 230 V kami kirim driver tegangan konstan bersamanya, jadi rakitan 230 V di colokan dan tegangan rendah di dalam."
+     },
+     {
+      "q": "Berapa bea dan PPN yang saya bayar?",
+      "a": "HS 9405.42. Bea tergantung subpos — umumnya 10% untuk pos LED, sampai 20% untuk lainnya — dan PPN 15% dari nilai pabean + 10% + bea. Agen bea cukai Anda memastikan posnya."
+     },
+     {
+      "q": "Bagaimana modul yang rusak setelah lonjakan?",
+      "a": "Kirim kode bets dan foto; kami mengganti pada pengiriman berikutnya dan melaporkan pola kerusakannya. Bila lonjakan berulang, solusinya penangkal dan driver, bukan modul berdaya lebih besar."
+     }
+    ]
+   },
+   "hi": {
+    "title": "दक्षिण अफ़्रीकी साइन निर्माताओं के लिए LED मॉड्यूल — NRCS अनुमति, 230 V, 25–32 दिन",
+    "desc": "230 V लाइट बॉक्स, SANS 60598-1 मॉड्यूल, NRCS की अनुमति पत्र, HS 9405.42 और डरबन या केप टाउन तक 25–32 दिन। ब्रोशर नहीं, LOA संख्या माँगें।",
+    "h1": "दक्षिण अफ़्रीकी साइन बाज़ार के लिए इंजेक्शन LED मॉड्यूल और लाइट बॉक्स बार",
+    "lead": "दक्षिण अफ़्रीका की साइन वर्कशॉप दो बातों पर खरीदती है: NRCS असेंबली को अनुमति देगा या नहीं, और हाईवेल्ड के तूफ़ान तथा साल भर लोड-शेडिंग के बाद बॉक्स एक समान जलता रहेगा या नहीं। दोनों का उत्तर दस्तावेज़ों में है, नमूने की तस्वीर में नहीं।",
+    "sections": [
+     {
+      "h": "दरवाज़ा डेटाशीट नहीं, LOA है",
+      "p": "VC 8055 ल्यूमिनेयर के लिए SANS 60598-1 अनिवार्य करता है, और LED ल्यूमिनेयर उसमें नामित हैं। बिक्री से पहले आयातक के पास NRCS का अनुमति पत्र होना चाहिए। साइन में अलग से लगाया गया मॉड्यूल तैयार ल्यूमिनेयर का हिस्सा माना जाता है, इसलिए फ़ाइल में पूरी असेंबली का विवरण होना चाहिए, केवल LED बोर्ड का नहीं।"
+     },
+     {
+      "h": "230 V ड्राइवर से आता है; मॉड्यूल 12 या 24 V का है",
+      "p": "हमारे मॉड्यूल 12 या 24 V DC पर चलते हैं। 230 V 50 Hz वाला हिस्सा बॉक्स के भीतर ड्राइवर है, और वहीं दक्षिण अफ़्रीकी इंस्टॉलेशन टिकता या गिरता है: तूफ़ान के बाद सर्ज से क्षति और लोड-शेडिंग के दौरान बार-बार वोल्टेज गिरना, ये दो खराबियाँ हम देखते हैं। चौड़ी इनपुट रेंज वाला ड्राइवर और सर्ज अरेस्टर रखें।"
+     },
+     {
+      "h": "डरबन 25–32 दिन, फिर अंदरूनी हिस्सा",
+      "p": "डरबन तक बंदरगाह से बंदरगाह 25 से 32 दिन, केप टाउन के लिए कुछ दिन अधिक, फिर जोहान्सबर्ग या प्रिटोरिया तक 3 से 5 दिन गिनें। VAT सीमा शुल्क मूल्य में 10% जोड़कर और शुल्क जोड़कर 15% है, इसलिए लैंडेड लागत CIF × 1.15 नहीं है। दाम देने से पहले क्लियरिंग एजेंट से गणना कराएँ।"
+     }
+    ],
+    "faq": [
+     {
+      "q": "क्या दक्षिण अफ़्रीका में LED मॉड्यूल के लिए LOA चाहिए?",
+      "a": "LOA नियंत्रित उपकरणों के लिए जारी होता है और साइन को ल्यूमिनेयर माना जाता है। सामान्यतः यह आयातक के पास होता है; हम परीक्षण रिपोर्ट और आवेदन में माँगी जाने वाली SANS 60598-1 फ़ाइल देते हैं।"
+     },
+     {
+      "q": "क्या आप सीधे 230 V मॉड्यूल दे सकते हैं?",
+      "a": "मॉड्यूल 12 या 24 V DC के हैं। 230 V बॉक्स के लिए हम साथ में कॉन्स्टेंट-वोल्टेज ड्राइवर भेजते हैं, इसलिए प्लग पर 230 V और भीतर लो वोल्टेज रहता है।"
+     },
+     {
+      "q": "कितना शुल्क और VAT देना होगा?",
+      "a": "HS 9405.42। शुल्क उपशीर्षक पर निर्भर है — LED शीर्षकों पर सामान्यतः 10%, अन्य पर 20% तक — और VAT सीमा शुल्क मूल्य + 10% + शुल्क पर 15% है। आपका एजेंट पंक्ति की पुष्टि करता है।"
+     },
+     {
+      "q": "सर्ज के बाद खराब हुए मॉड्यूल का क्या होता है?",
+      "a": "बैच कोड और फ़ोटो भेजें; हम अगली खेप में बदल देते हैं और खराबी का स्वरूप बताते हैं। सर्ज बार-बार हो तो समाधान अरेस्टर और ड्राइवर है, अधिक वाट का मॉड्यूल नहीं।"
+     }
+    ]
+   },
+   "ms": {
+    "title": "Modul LED untuk pembuat papan tanda Afrika Selatan — kelulusan NRCS, 230 V, 25–32 hari",
+    "desc": "Kotak lampu 230 V, modul menurut SANS 60598-1, surat kelulusan NRCS, HS 9405.42 dan 25–32 hari ke Durban atau Cape Town. Minta nombor LOA, bukan risalah.",
+    "h1": "Modul LED acuan suntikan dan bar lampu untuk kotak lampu di pasaran Afrika Selatan",
+    "lead": "Kedai papan tanda di Afrika Selatan membeli atas dua perkara: sama ada NRCS mengeluarkan LOA untuk pemasangan itu, dan sama ada kotak masih menyala sekata selepas badai Highveld dan setahun gangguan bekalan. Kedua-duanya dijawab oleh dokumen, bukan gambar sampel.",
+    "sections": [
+     {
+      "h": "LOA ialah pintu, bukan helaian data",
+      "p": "VC 8055 mewajibkan SANS 60598-1 bagi luminaire, dan luminaire LED disebut di dalamnya. Sebelum dijual, pengimport perlu surat kelulusan NRCS. Modul yang dijual berasingan untuk dipasang dalam papan tanda dinilai sebagai bahagian luminaire siap, jadi fail mesti menerangkan keseluruhan pemasangan, bukan papan LED sahaja."
+     },
+     {
+      "h": "230 V datang dari pemacu; modul 12 atau 24 V",
+      "p": "Modul kami beroperasi pada 12 atau 24 V DC. Bahagian 230 V 50 Hz ialah pemacu di dalam kotak, dan di situlah pemasangan di Afrika Selatan bertahan atau gagal: kerosakan lonjakan selepas badai dan kejatuhan voltan berulang semasa gangguan bekalan ialah dua kerosakan yang kami lihat. Pilih pemacu julat masukan lebar dan pasang penahan lonjakan."
+     },
+     {
+      "h": "Durban 25–32 hari, kemudian laluan darat",
+      "p": "Kira 25 hingga 32 hari pelabuhan ke pelabuhan ke Durban, beberapa hari lebih ke Cape Town, kemudian 3 hingga 5 hari ke Johannesburg atau Pretoria. VAT ialah 15% atas nilai kastam ditambah 10% ditambah duti, jadi kos sehingga gudang bukan CIF × 1.15. Minta ejen kastam mengira sebelum anda memberi sebut harga."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Adakah modul LED di Afrika Selatan memerlukan LOA?",
+      "a": "LOA dikeluarkan untuk peralatan terkawal, dan papan tanda dinilai sebagai luminaire. Biasanya pengimport memegangnya; kami membekalkan laporan ujian dan fail SANS 60598-1 yang diperlukan permohonan."
+     },
+     {
+      "q": "Bolehkah membekalkan modul 230 V terus?",
+      "a": "Modul ialah 12 atau 24 V DC. Untuk kotak 230 V kami hantar pemacu voltan malar bersamanya, jadi pemasangan 230 V di plag dan voltan rendah di dalam."
+     },
+     {
+      "q": "Berapa duti dan VAT yang saya bayar?",
+      "a": "HS 9405.42. Duti bergantung pada subpos — lazimnya 10% untuk pos LED, sehingga 20% untuk yang lain — dan VAT 15% atas nilai kastam + 10% + duti. Ejen kastam anda mengesahkan baris itu."
+     },
+     {
+      "q": "Bagaimana modul yang rosak selepas lonjakan?",
+      "a": "Hantar kod kelompok dan foto; kami ganti dalam penghantaran berikutnya dan laporkan corak kerosakan. Jika lonjakan berulang, penyelesaiannya penahan dan pemacu, bukan modul berwatt lebih tinggi."
+     }
+    ]
+   },
+   "ro": {
+    "title": "Module LED pentru producătorii de reclame din Africa de Sud — autorizare NRCS, 230 V, 25–32 zile",
+    "desc": "Casetede 230 V, module conform SANS 60598-1, scrisoare de autorizare NRCS, HS 9405.42 și 25–32 zile până la Durban sau Cape Town. Cereți numărul LOA, nu broșura.",
+    "h1": "Module LED injectate și bare pentru casete luminoase pe piața sud-africană",
+    "lead": "Un atelier de reclame din Africa de Sud cumpără pe două criterii: dacă NRCS emite LOA pentru ansamblu și dacă caseta luminează uniform după o furtună în Highveld și un an de deconectări de sarcină. Ambele răspunsuri stau în documente, nu într-o fotografie de mostră.",
+    "sections": [
+     {
+      "h": "LOA este poarta, nu fișa tehnică",
+      "p": "VC 8055 face SANS 60598-1 obligatoriu pentru corpuri de iluminat, iar corpurile LED sunt nominalizate în el. Înainte de vânzare, importatorul are nevoie de o scrisoare de autorizare de la NRCS. Un modul vândut separat într-o reclamă este evaluat ca parte a corpului finit, așa că dosarul trebuie să descrie ansamblul, nu doar placa LED."
+     },
+     {
+      "h": "230 V vin de la driver; modulul este de 12 sau 24 V",
+      "p": "Modulele noastre funcționează la 12 sau 24 V DC. Partea de 230 V 50 Hz este un driver în casetă, iar acolo rezistă sau cade instalația sud-africană: deteriorarea prin supratensiune după furtună și căderile repetate la deconectarea sarcinii sunt cele două defecte pe care le vedem. Cereți driver cu interval larg de intrare și descărcător de supratensiune."
+     },
+     {
+      "h": "Durban în 25–32 de zile, apoi traseul intern",
+      "p": "Socotiți 25–32 de zile port–port până la Durban, câteva în plus până la Cape Town, apoi 3–5 zile până la Johannesburg sau Pretoria. TVA este 15% din valoarea vamală plus 10% plus taxe, deci costul livrat nu este CIF × 1,15. Rugați comisionarul vamal să calculeze înainte de a cotiza."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Am nevoie de LOA pentru module LED în Africa de Sud?",
+      "a": "LOA se emite pentru aparate reglementate, iar reclama este evaluată ca corp de iluminat. De obicei o deține importatorul; noi furnizăm rapoartele de încercare și dosarul SANS 60598-1 cerut de cerere."
+     },
+     {
+      "q": "Puteți livra module de 230 V direct?",
+      "a": "Modulele sunt de 12 sau 24 V DC. Pentru o casetă de 230 V trimitem un driver cu tensiune constantă împreună: ansamblul are 230 V la ștecher și joasă tensiune în interior."
+     },
+     {
+      "q": "Ce taxe vamale și TVA voi plăti?",
+      "a": "HS 9405.42. Taxa depinde de subpoziție — de obicei 10% la pozițiile LED, până la 20% la altele — iar TVA este 15% din valoarea vamală + 10% + taxe. Comisionarul confirmă linia."
+     },
+     {
+      "q": "Ce se întâmplă cu modulele defecte după o supratensiune?",
+      "a": "Trimiteți lotul și o fotografie; înlocuim la următoarea expediere și raportăm modul de defectare. Dacă supratensiunile se repetă, soluția este descărcătorul și driverul, nu un modul mai puternic."
+     }
+    ]
+   },
+   "he": {
+    "title": "מודולי LED לשלטים בדרום אפריקה — אישור NRCS, 230V, 25–32 ימים",
+    "desc": "תיבות אור 230V, מודולים לפי SANS 60598-1, מכתב אישור של NRCS, HS 9405.42 ו-25–32 ימים לדרבן או לקייפטאון. בקשו את מספר ה-LOA, לא את החוברת.",
+    "h1": "מודולי LED יצוקים ופסי תאורה לתיבות אור בשוק השלטים בדרום אפריקה",
+    "lead": "סדנת שלטים בדרום אפריקה מחליטה לפי שני דברים: אם NRCS יוציא אישור LOA להרכבה, ואם התיבה תמשיך להאיר באופן אחיד אחרי סופת ברקים בהייוולד ושנה של ניתוקי עומס. שתי התשובות נמצאות במסמכים, לא בתמונת דוגמה.",
+    "sections": [
+     {
+      "h": "ה-LOA הוא השער, לא דף הנתונים",
+      "p": "תקן VC 8055 מחייב SANS 60598-1 לגופי תאורה, וגופי LED מוזכרים בו במפורש. לפני המכירה היבואן זקוק למכתב אישור מ-NRCS. מודול שנמכר בנפרד לתוך שלט נבחן כחלק מגוף התאורה המוגמר, ולכן התיק חייב לתאר את ההרכבה, לא רק את לוח ה-LED."
+     },
+     {
+      "h": "ה-230V מגיע מהדרייבר; המודול הוא 12 או 24V",
+      "p": "המודולים שלנו פועלים ב-12 או 24V DC. צד ה-230V / 50Hz הוא דרייבר בתוך התיבה, ושם ההתקנה בדרום אפריקה מחזיקה או נופלת: נזק מהתקף מתח אחרי סופה ונפילות מתח חוזרות בזמן ניתוקי עומס הם שני הכשלים שאנו רואים. דרשו דרייבר עם טווח כניסה רחב ומגן התקף על הקו."
+     },
+     {
+      "h": "דרבן ב-25–32 ימים, ואחר כך הקטע הפנימי",
+      "p": "חשבו 25 עד 32 ימים מנמל לנמל עד דרבן, מעט יותר לקייפטאון, ואז 3 עד 5 ימים ליוהנסבורג או פרטוריה. המע\"מ הוא 15% על שווי המכס בתוספת 10% ועוד המכס, ולכן העלות עד המחסן אינה CIF × 1.15. בקשו מעמיל המכס לחשב לפני שאתם נותנים מחיר."
+     }
+    ],
+    "faq": [
+     {
+      "q": "האם דרוש LOA למודולי LED בדרום אפריקה?",
+      "a": "ה-LOA מונפק לציוד מוסדר, ושלט נבחן כגוף תאורה. בדרך כלל היבואן מחזיק בו; אנחנו מספקים את דוחות הניסוי ואת תיק SANS 60598-1 שהבקשה דורשת."
+     },
+     {
+      "q": "אפשר לספק מודולי 230V ישירות?",
+      "a": "המודולים הם 12 או 24V DC. לתיבת 230V אנחנו שולחים איתם דרייבר מתח קבוע, כך שההרכבה היא 230V בשקע ומתח נמוך בפנים."
+     },
+     {
+      "q": "אילו מכס ומע\"מ אשלם?",
+      "a": "HS 9405.42. המכס תלוי בתת-סעיף — בדרך כלל 10% בסעיפי LED ועד 20% באחרים — והמע\"מ 15% על שווי המכס ועוד 10% ועוד המכס. עמיל המכס שלכם מאשר את השורה."
+     },
+     {
+      "q": "מה קורה למודולים שנשרפו אחרי התקף מתח?",
+      "a": "שלחו את מספר האצווה ותמונה; נחליף במשלוח הבא ונתעד את אופן הכשל. אם התקפי המתח חוזרים, הפתרון הוא המגן והדרייבר, לא מודול בהספק גבוה יותר."
+     }
+    ]
+   },
+   "el": {
+    "title": "Μονάδες LED για κατασκευαστές πινακίδων στη Νότια Αφρική — άδεια NRCS, 230 V, 25–32 ημέρες",
+    "desc": "Φωτεινά κουτιά 230 V, μονάδες κατά SANS 60598-1, έγγραφο άδειας NRCS, HS 9405.42 και 25–32 ημέρες προς Ντέρμπαν ή Κέιπ Τάουν. Ζητήστε τον αριθμό LOA, όχι το φυλλάδιο.",
+    "h1": "Μονάδες LED χυτεύσεως και μπάρες για φωτεινά κουτιά στην αγορά της Νότιας Αφρικής",
+    "lead": "Ένα εργαστήριο πινακίδων στη Νότια Αφρική αγοράζει με δύο κριτήρια: αν η NRCS θα εκδώσει LOA για το συγκρότημα και αν το κουτί θα φωτίζει ομοιόμορφα μετά από καταιγίδα στο Χάιφελντ και ένα χρόνο περικοπών φορτίου. Και τα δύο απαντώνται με έγγραφα, όχι με φωτογραφία δείγματος.",
+    "sections": [
+     {
+      "h": "Η πύλη είναι η LOA, όχι το φύλλο δεδομένων",
+      "p": "Η VC 8055 καθιστά υποχρεωτικό το SANS 60598-1 για φωτιστικά και τα φωτιστικά LED αναφέρονται ονομαστικά. Πριν από την πώληση, ο εισαγωγέας χρειάζεται έγγραφο άδειας από την NRCS. Μια μονάδα που πωλείται χωριστά μέσα σε πινακίδα αξιολογείται ως μέρος του έτοιμου φωτιστικού, άρα ο φάκελος πρέπει να περιγράφει το συγκρότημα, όχι μόνο την πλακέτα LED."
+     },
+     {
+      "h": "Τα 230 V έρχονται από το τροφοδοτικό· η μονάδα είναι 12 ή 24 V",
+      "p": "Οι μονάδες μας λειτουργούν στα 12 ή 24 V DC. Η πλευρά 230 V / 50 Hz είναι τροφοδοτικό μέσα στο κουτί και εκεί η εγκατάσταση στη Νότια Αφρική αντέχει ή αποτυγχάνει: ζημιά από υπέρταση μετά από καταιγίδα και επαναλαμβανόμενες βυθίσεις κατά τις περικοπές φορτίου είναι οι δύο βλάβες που βλέπουμε. Ζητήστε τροφοδοτικό με ευρύ εύρος εισόδου και αλεξικέραυνο στη γραμμή."
+     },
+     {
+      "h": "Ντέρμπαν σε 25–32 ημέρες, μετά το εσωτερικό σκέλος",
+      "p": "Υπολογίστε 25 έως 32 ημέρες από λιμάνι σε λιμάνι έως το Ντέρμπαν, λίγο περισσότερο έως το Κέιπ Τάουν, και 3 έως 5 ημέρες μετά προς Γιοχάνεσμπουργκ ή Πρετόρια. Ο ΦΠΑ είναι 15% στη δασμολογητέα αξία συν 10% συν δασμό, άρα το κόστος παράδοσης δεν είναι CIF × 1,15. Ζητήστε από τον εκτελωνιστή να το υπολογίσει πριν δώσετε τιμή."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Χρειάζομαι LOA για μονάδες LED στη Νότια Αφρική;",
+      "a": "Η LOA εκδίδεται για ρυθμιζόμενες συσκευές και η πινακίδα αξιολογείται ως φωτιστικό. Συνήθως την κατέχει ο εισαγωγέας· εμείς παρέχουμε τις εκθέσεις δοκιμών και τον φάκελο SANS 60598-1 που απαιτεί η αίτηση."
+     },
+     {
+      "q": "Μπορείτε να προμηθεύσετε μονάδες 230 V απευθείας;",
+      "a": "Οι μονάδες είναι 12 ή 24 V DC. Για κουτί 230 V στέλνουμε μαζί τροφοδοτικό σταθερής τάσης, ώστε το συγκρότημα να είναι 230 V στην πρίζα και χαμηλή τάση στο εσωτερικό."
+     },
+     {
+      "q": "Πόσο δασμό και ΦΠΑ θα πληρώσω;",
+      "a": "HS 9405.42. Ο δασμός εξαρτάται από τη διάκριση — συνήθως 10% στις θέσεις LED, έως 20% σε άλλες — και ο ΦΠΑ είναι 15% στη δασμολογητέα αξία + 10% + δασμό. Ο εκτελωνιστής σας επιβεβαιώνει τη γραμμή."
+     },
+     {
+      "q": "Τι γίνεται με μονάδες που καίγονται μετά από υπέρταση;",
+      "a": "Στείλτε τον κωδικό παρτίδας και φωτογραφία· αντικαθιστούμε στην επόμενη αποστολή και καταγράφουμε τον τρόπο βλάβης. Αν οι υπερτάσεις επαναλαμβάνονται, η λύση είναι το αλεξικέραυνο και το τροφοδοτικό, όχι μονάδα μεγαλύτερης ισχύος."
+     }
+    ]
+   },
+   "zh": {
+    "title": "南非招牌用 LED 模组 — NRCS 许可、230 V、25–32 天",
+    "desc": "230 V 灯箱、符合 SANS 60598-1 的模组、NRCS 授权书、HS 9405.42，到德班或开普敦 25–32 天。请索取 LOA 编号，而不是产品册。",
+    "h1": "面向南非招牌市场的注塑 LED 模组与灯箱硬灯条",
+    "lead": "南非招牌厂只看两件事：NRCS 会不会给这套灯箱发许可，以及灯箱在高原雷暴和一个雨季限电之后还能不能亮得均匀。这两个答案都在文件里，不在样品照片上。",
+    "sections": [
+     {
+      "h": "先过许可这道门，再谈参数表",
+      "p": "VC 8055 把 SANS 60598-1 定为灯具强制标准，LED 灯具明确在列。货要卖，进口商必须先拿到 NRCS 的授权书（LOA）。单独装进招牌的模组会按成品灯具的一部分来评，所以报批文件要写清整套装配，而不只是一块灯板。"
+     },
+     {
+      "h": "230 V 由驱动提供，模组本身是 12 或 24 V",
+      "p": "我们的模组走 12 或 24 V 直流。230 V 50 Hz 那一侧是灯箱里的驱动，南非工地成不成，就差在这里：雷暴后的浪涌击穿，以及限电期间反复的电压跌落，是我们见到最多的两种故障。选宽压输入驱动，并在进线加浪涌保护。"
+     },
+     {
+      "h": "德班 25–32 天，之后还有内陆段",
+      "p": "德班港到港算 25 到 32 天，开普敦再多几天，然后到约翰内斯堡或比勒陀利亚内陆 3 到 5 天。增值税是关税完税价加 10% 再加关税后按 15% 计，所以落地成本不是 CIF 乘 1.15——报价前先让清关行算一遍。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "南非的 LED 模组需要 LOA 吗？",
+      "a": "LOA 发给受管制器具，招牌按灯具评。通常由进口商持有；我们提供申请所需的检测报告和 SANS 60598-1 文件。"
+     },
+     {
+      "q": "能直接供 230 V 模组吗？",
+      "a": "模组是 12 或 24 V 直流。230 V 灯箱我们随货配恒压驱动，整套在插头处是 230 V，箱内是低压。"
+     },
+     {
+      "q": "关税和增值税大概多少？",
+      "a": "归 HS 9405.42。关税看子目，LED 相关子目通常 10%，其他最高 20%；增值税按完税价加 10% 再加关税计 15%。具体税号由清关行确认。"
+     },
+     {
+      "q": "浪涌打坏的模组怎么处理？",
+      "a": "把批次号和照片发来，下一批直接补，并回告失效形态。如果浪涌反复出现，要改的是保护和驱动，不是换个瓦数更高的模组。"
+     }
+    ]
+   },
+   "zh-TW": {
+    "title": "南非招牌用 LED 模組 — NRCS 許可、230 V、25–32 天",
+    "desc": "230 V 燈箱、符合 SANS 60598-1 的模組、NRCS 授權書、HS 9405.42，到德班或開普敦 25–32 天。請索取 LOA 編號，而不是產品型錄。",
+    "h1": "面向南非招牌市場的射出 LED 模組與燈箱硬燈條",
+    "lead": "南非招牌廠只看兩件事：NRCS 會不會給這套燈箱發許可，以及燈箱在高原雷暴和一個雨季限電之後還能不能亮得均勻。這兩個答案都在文件裡，不在樣品照片上。",
+    "sections": [
+     {
+      "h": "先過許可這道門，再談規格表",
+      "p": "VC 8055 把 SANS 60598-1 定為燈具強制標準，LED 燈具明確在列。貨要賣，進口商必須先拿到 NRCS 的授權書（LOA）。單獨裝進招牌的模組會按成品燈具的一部分來評，所以送審文件要寫清整套裝配，而不只是一塊燈板。"
+     },
+     {
+      "h": "230 V 由驅動器提供，模組本身是 12 或 24 V",
+      "p": "我們的模組走 12 或 24 V 直流。230 V 50 Hz 那一側是燈箱裡的驅動器，南非工地成不成，就差在這裡：雷暴後的突波擊穿，以及限電期間反覆的電壓驟降，是我們見到最多的兩種故障。選寬壓輸入驅動器，並在進線加突波保護。"
+     },
+     {
+      "h": "德班 25–32 天，之後還有內陸段",
+      "p": "德班港到港算 25 到 32 天，開普敦再多幾天，然後到約翰尼斯堡或普利托利亞內陸 3 到 5 天。加值稅是關稅完稅價加 10% 再加關稅後按 15% 計，所以落地成本不是 CIF 乘 1.15——報價前先讓報關行算一遍。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "南非的 LED 模組需要 LOA 嗎？",
+      "a": "LOA 發給受管制器具，招牌按燈具評。通常由進口商持有；我們提供申請所需的檢測報告和 SANS 60598-1 文件。"
+     },
+     {
+      "q": "能直接供 230 V 模組嗎？",
+      "a": "模組是 12 或 24 V 直流。230 V 燈箱我們隨貨配定電壓驅動器，整套在插頭處是 230 V，箱內是低壓。"
+     },
+     {
+      "q": "關稅和加值稅大概多少？",
+      "a": "歸 HS 9405.42。關稅看子目，LED 相關子目通常 10%，其他最高 20%；加值稅按完稅價加 10% 再加關稅計 15%。具體稅號由報關行確認。"
+     },
+     {
+      "q": "突波打壞的模組怎麼處理？",
+      "a": "把批號和照片發來，下一批直接補，並回報失效形態。如果突波反覆出現，要改的是保護和驅動器，不是換個瓦數更高的模組。"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "cl",
+  "order": 15,
+  "slug": "chile",
+  "name": {
+   "en": "Chile",
+   "es": "Chile",
+   "pt": "Chile",
+   "fr": "Chili",
+   "de": "Chile",
+   "ru": "Чили",
+   "ar": "تشيلي",
+   "it": "Cile",
+   "ja": "チリ",
+   "ko": "칠레",
+   "vi": "Chile",
+   "th": "ชิลี",
+   "pl": "Chile",
+   "nl": "Chili",
+   "tr": "Şili",
+   "cs": "Chile",
+   "id": "Chile",
+   "hi": "चिली",
+   "ms": "Chile",
+   "ro": "Chile",
+   "he": "צ'ילה",
+   "el": "Χιλή",
+   "zh": "智利",
+   "zh-TW": "智利"
+  },
+  "currency": "CLP",
+  "mains": "220 V · 50 Hz · Type L / C",
+  "certs": "SEC · DS 298 · sello SEC",
+  "transit": "32–38",
+  "ports": "San Antonio · Valparaíso",
+  "duty": "HS 9405.42 · 6% + 19% VAT",
+  "copy": {
+   "en": {
+    "title": "LED Modules for Chilean Sign Makers — SEC Certificate, 220 V, 32–38 Days",
+    "desc": "220 V sign boxes, SEC type approval under DS 298, the sello SEC with its QR code, HS 9405.42, 6% duty plus 19% IVA and 32–38 days to San Antonio or Valparaíso.",
+    "h1": "Injection LED modules and light box bars for the Chilean sign trade",
+    "lead": "In Chile the certificate is issued to the importer, not to the factory, and the finished box has to carry a sello SEC. That one fact reshapes how a signage order is quoted, and it is the first thing we ask about.",
+    "sections": [
+     {
+      "h": "The SEC certificate belongs to your company",
+      "p": "Under DS 298 a luminaire sold in Chile needs SEC type approval, and the certificate is granted to the Chilean importer or its local representative — a Chinese factory cannot hold it. Test reports from an accredited laboratory travel with the goods, but the application, the samples and the follow-up belong to the importer. Budget those weeks before the first shipment, not after it."
+     },
+     {
+      "h": "Sello SEC, and the plug that comes with 220 V",
+      "p": "Approved product carries the SEC seal with a QR code that resolves to the certificate. Mains is 220 V 50 Hz, type L in most installations and type C in older ones; the modules stay at 12 or 24 V DC and the driver takes the 220 V. On coastal jobs in Valparaíso or Antofagasta, specify a driver with conformal coating — salt air finds uncoated boards."
+     },
+     {
+      "h": "San Antonio in 32–38 days; 6% plus 19%",
+      "p": "San Antonio and Valparaíso run 32 to 38 days port to port, then 2 to 4 days to Santiago. Duty is 6% ad valorem on CIF and IVA is 19% on CIF plus duty — on a USD 10,000 shipment that is roughly USD 2,614 before forwarder fees. Get that number in writing before you quote your client."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Whose name goes on the SEC certificate?",
+      "a": "The Chilean importer's, or its local representative's. We supply the IEC 60598 test reports and the technical file the application needs; the certificate itself stays with your company."
+     },
+     {
+      "q": "Can the modules run on 220 V directly?",
+      "a": "No. The modules are 12 or 24 V DC; the 220 V side is a driver inside the box. We ship a constant-voltage driver matched to the module count."
+     },
+     {
+      "q": "Do modules inside a sign need an energy label?",
+      "a": "Labelling rules target lamps sold to end users. A module built into a luminaire is assessed with the luminaire, but confirm the reading with your certification body before the first shipment."
+     },
+     {
+      "q": "What is the sello SEC and where does it go?",
+      "a": "A seal with a QR code that resolves to the certificate. It goes on the product or the packaging as the certificate states; an unlabelled approved product is treated as unapproved at inspection."
+     }
+    ]
+   },
+   "es": {
+    "title": "Módulos LED para rótulos en Chile — certificado SEC, 220 V, 32–38 días",
+    "desc": "Cajas de rótulo a 220 V, homologación SEC según DS 298, sello SEC con código QR, HS 9405.42, 6 % de arancel más 19 % de IVA y 32–38 días a San Antonio o Valparaíso.",
+    "h1": "Módulos LED de inyección y barras para cajas de luz en el mercado chileno",
+    "lead": "En Chile el certificado se emite a nombre del importador, no de la fábrica, y la caja terminada debe llevar el sello SEC. Ese solo hecho cambia la forma de cotizar un pedido de rótulos, y es lo primero que preguntamos.",
+    "sections": [
+     {
+      "h": "El certificado SEC es de su empresa",
+      "p": "Según el DS 298, una luminaria que se vende en Chile requiere homologación SEC, y el certificado se otorga al importador chileno o a su representante local: una fábrica china no puede tenerlo. Los informes de un laboratorio acreditado viajan con la carga, pero la solicitud, las muestras y el seguimiento son del importador. Presupueste esas semanas antes del primer embarque, no después."
+     },
+     {
+      "h": "Sello SEC y el enchufe que acompaña a los 220 V",
+      "p": "El producto aprobado lleva el sello SEC con un código QR que resuelve al certificado. La red es 220 V 50 Hz, tipo L en la mayoría de las instalaciones y tipo C en las más antiguas; los módulos siguen en 12 o 24 V CC y el driver toma los 220 V. En obras costeras de Valparaíso o Antofagasta, exija driver con recubrimiento conformal: la sal marina encuentra las placas sin proteger."
+     },
+     {
+      "h": "San Antonio en 32–38 días; 6 % más 19 %",
+      "p": "San Antonio y Valparaíso toman 32 a 38 días puerto a puerto, y luego 2 a 4 días a Santiago. El arancel es 6 % ad valorem sobre CIF y el IVA es 19 % sobre CIF más arancel: en un embarque de USD 10.000 son unos USD 2.614 antes de gastos del agente. Pida esa cifra por escrito antes de cotizar a su cliente."
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿A nombre de quién va el certificado SEC?",
+      "a": "Del importador chileno o de su representante local. Nosotros aportamos los informes IEC 60598 y el expediente técnico que exige la solicitud; el certificado queda en su empresa."
+     },
+     {
+      "q": "¿Los módulos pueden ir directo a 220 V?",
+      "a": "No. Los módulos son de 12 o 24 V CC; el lado de 220 V es un driver dentro de la caja. Enviamos un driver de tensión constante dimensionado para la cantidad de módulos."
+     },
+     {
+      "q": "¿Los módulos dentro de un rótulo necesitan etiqueta energética?",
+      "a": "Las reglas de etiquetado apuntan a lámparas vendidas al usuario final. Un módulo incorporado a una luminaria se evalúa con la luminaria, pero confirme el criterio con su organismo certificador antes del primer embarque."
+     },
+     {
+      "q": "¿Qué es el sello SEC y dónde va?",
+      "a": "Un sello con código QR que resuelve al certificado. Se coloca en el producto o en el envase según indique el certificado; un producto aprobado sin etiqueta se trata como no aprobado en fiscalización."
+     }
+    ]
+   },
+   "pt": {
+    "title": "Módulos LED para letreiros no Chile — certificado SEC, 220 V, 32–38 dias",
+    "desc": "Caixas de letreiro a 220 V, homologação SEC conforme DS 298, selo SEC com código QR, HS 9405.42, 6% de direito mais 19% de IVA e 32–38 dias para San Antonio ou Valparaíso.",
+    "h1": "Módulos LED injetados e barras para caixas de luz no mercado chileno",
+    "lead": "No Chile o certificado sai em nome do importador, não da fábrica, e a caixa pronta tem de levar o selo SEC. Esse único fato muda a forma de cotar um pedido de letreiros, e é a primeira coisa que perguntamos.",
+    "sections": [
+     {
+      "h": "O certificado SEC é da sua empresa",
+      "p": "Pelo DS 298, uma luminária vendida no Chile exige homologação SEC, e o certificado é concedido ao importador chileno ou ao seu representante local — uma fábrica chinesa não pode detê-lo. Relatórios de laboratório acreditado viajam com a carga, mas o pedido, as amostras e o acompanhamento são do importador. Orce essas semanas antes do primeiro embarque, não depois."
+     },
+     {
+      "h": "Selo SEC e a tomada que acompanha os 220 V",
+      "p": "O produto aprovado leva o selo SEC com um código QR que remete ao certificado. A rede é 220 V 50 Hz, tipo L na maioria das instalações e tipo C nas mais antigas; os módulos seguem em 12 ou 24 V DC e o driver recebe os 220 V. Em obras litorâneas de Valparaíso ou Antofagasta, exija driver com verniz conformal: o salitre encontra as placas sem proteção."
+     },
+     {
+      "h": "San Antonio em 32–38 dias; 6% mais 19%",
+      "p": "San Antonio e Valparaíso levam 32 a 38 dias porta a porta, e depois 2 a 4 dias até Santiago. O direito é 6% ad valorem sobre o CIF e o IVA é 19% sobre CIF mais direito: num embarque de USD 10.000 são cerca de USD 2.614 antes das despesas do agente. Peça esse número por escrito antes de cotar ao cliente."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Em nome de quem fica o certificado SEC?",
+      "a": "Do importador chileno ou do seu representante local. Fornecemos os relatórios IEC 60598 e o dossiê técnico que o pedido exige; o certificado permanece com a sua empresa."
+     },
+     {
+      "q": "Os módulos podem ser ligados direto em 220 V?",
+      "a": "Não. Os módulos são 12 ou 24 V DC; o lado de 220 V é um driver dentro da caixa. Enviamos driver de tensão constante dimensionado para a quantidade de módulos."
+     },
+     {
+      "q": "Módulos dentro de um letreiro precisam de etiqueta energética?",
+      "a": "As regras de rotulagem visam lâmpadas vendidas ao consumidor final. Um módulo embutido numa luminária é avaliado com a luminária, mas confirme o entendimento com o seu organismo certificador antes do primeiro embarque."
+     },
+     {
+      "q": "O que é o selo SEC e onde vai?",
+      "a": "Um selo com código QR que remete ao certificado. Vai no produto ou na embalagem conforme o certificado; produto aprovado sem etiqueta é tratado como não aprovado na fiscalização."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Modules LED pour enseignistes au Chili — certificat SEC, 220 V, 32–38 jours",
+    "desc": "Caissons 220 V, homologation SEC selon le DS 298, sello SEC avec QR code, HS 9405.42, 6 % de droits plus 19 % de TVA et 32–38 jours vers San Antonio ou Valparaíso.",
+    "h1": "Modules LED injectés et barres pour caissons lumineux sur le marché chilien",
+    "lead": "Au Chili, le certificat est délivré à l'importateur, pas à l'usine, et le caisson fini doit porter le sello SEC. Ce seul fait change la façon de chiffrer une commande d'enseignes, et c'est la première question que nous posons.",
+    "sections": [
+     {
+      "h": "Le certificat SEC est au nom de votre société",
+      "p": "Selon le DS 298, un luminaire vendu au Chili exige une homologation SEC, et le certificat est accordé à l'importateur chilien ou à son représentant local — une usine chinoise ne peut pas le détenir. Les rapports d'un laboratoire accrédité voyagent avec la marchandise, mais la demande, les échantillons et le suivi appartiennent à l'importateur. Budgétez ces semaines avant la première expédition, pas après."
+     },
+     {
+      "h": "Sello SEC, et la prise qui va avec le 220 V",
+      "p": "Le produit homologué porte le sceau SEC avec un QR code qui renvoie au certificat. Le réseau est en 220 V 50 Hz, type L dans la plupart des installations et type C dans les plus anciennes ; les modules restent en 12 ou 24 V DC et le driver prend le 220 V. Sur les chantiers côtiers de Valparaíso ou Antofagasta, exigez un driver verni — l'air salin trouve les cartes non protégées."
+     },
+     {
+      "h": "San Antonio en 32–38 jours ; 6 % plus 19 %",
+      "p": "San Antonio et Valparaíso prennent 32 à 38 jours port à port, puis 2 à 4 jours jusqu'à Santiago. Le droit est de 6 % ad valorem sur le CIF et la TVA de 19 % sur CIF plus droit : sur une expédition de 10 000 USD, cela fait environ 2 614 USD avant les frais du transitaire. Obtenez ce chiffre par écrit avant de coter votre client."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Au nom de qui est établi le certificat SEC ?",
+      "a": "Celui de l'importateur chilien ou de son représentant local. Nous fournissons les rapports IEC 60598 et le dossier technique exigé ; le certificat reste chez vous."
+     },
+     {
+      "q": "Les modules peuvent-ils fonctionner en 220 V directement ?",
+      "a": "Non. Les modules sont en 12 ou 24 V DC ; le 220 V est un driver dans le caisson. Nous livrons un driver à tension constante dimensionné selon le nombre de modules."
+     },
+     {
+      "q": "Les modules dans une enseigne ont-ils besoin d'une étiquette énergie ?",
+      "a": "L'étiquetage vise les lampes vendues au consommateur final. Un module intégré à un luminaire est évalué avec le luminaire, mais faites confirmer la lecture par votre organisme certificateur."
+     },
+     {
+      "q": "Qu'est-ce que le sello SEC et où se pose-t-il ?",
+      "a": "Un sceau avec QR code renvoyant au certificat. Il se pose sur le produit ou l'emballage selon le certificat ; un produit homologué sans étiquette est traité comme non homologué en contrôle."
+     }
+    ]
+   },
+   "de": {
+    "title": "LED-Module für chilenische Schilderhersteller — SEC-Zertifikat, 220 V, 32–38 Tage",
+    "desc": "220-V-Lichtkästen, SEC-Zulassung nach DS 298, Sello SEC mit QR-Code, HS 9405.42, 6 % Zoll plus 19 % IVA und 32–38 Tage nach San Antonio oder Valparaíso.",
+    "h1": "Spritzguss-LED-Module und Lichtkastenleisten für den chilenischen Schildermarkt",
+    "lead": "In Chile wird das Zertifikat dem Importeur ausgestellt, nicht der Fabrik, und der fertige Kasten muss das Sello SEC tragen. Diese eine Tatsache verändert die Kalkulation eines Schilderauftrags — und sie ist unsere erste Frage.",
+    "sections": [
+     {
+      "h": "Das SEC-Zertifikat gehört Ihrer Firma",
+      "p": "Nach DS 298 braucht eine in Chile verkaufte Leuchte eine SEC-Zulassung, und das Zertifikat wird dem chilenischen Importeur oder seinem Vertreter erteilt — eine chinesische Fabrik kann es nicht halten. Prüfberichte eines akkreditierten Labors reisen mit der Ware, aber Antrag, Muster und Nachverfolgung liegen beim Importeur. Planen Sie diese Wochen vor der ersten Lieferung, nicht danach."
+     },
+     {
+      "h": "Sello SEC und der Stecker zu 220 V",
+      "p": "Zugelassene Ware trägt das SEC-Siegel mit QR-Code, der zum Zertifikat führt. Das Netz hat 220 V 50 Hz, Typ L in den meisten Anlagen und Typ C in älteren; die Module bleiben bei 12 oder 24 V DC, der Treiber nimmt die 220 V. Bei Küstenprojekten in Valparaíso oder Antofagasta einen Treiber mit Schutzlack verlangen — Salzluft findet unbeschichtete Platinen."
+     },
+     {
+      "h": "San Antonio in 32–38 Tagen; 6 % plus 19 %",
+      "p": "San Antonio und Valparaíso brauchen 32 bis 38 Tage Hafen zu Hafen, dann 2 bis 4 Tage nach Santiago. Der Zoll beträgt 6 % ad valorem auf CIF, die IVA 19 % auf CIF plus Zoll — bei 10.000 USD Sendungswert rund 2.614 USD vor Speditionskosten. Lassen Sie sich diese Zahl schriftlich geben, bevor Sie kalkulieren."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Auf welchen Namen läuft das SEC-Zertifikat?",
+      "a": "Auf den chilenischen Importeur oder seinen Vertreter. Wir liefern die IEC-60598-Prüfberichte und die technische Akte; das Zertifikat bleibt bei Ihrer Firma."
+     },
+     {
+      "q": "Können die Module direkt an 220 V laufen?",
+      "a": "Nein. Die Module sind 12 oder 24 V DC; die 220-V-Seite ist ein Treiber im Kasten. Wir liefern einen Konstantspannungs-Treiber passend zur Modulzahl."
+     },
+     {
+      "q": "Brauchen Module in einem Schild ein Energieetikett?",
+      "a": "Die Kennzeichnungspflicht zielt auf Lampen im Endkundenverkauf. Ein in eine Leuchte eingebautes Modul wird mit der Leuchte bewertet — klären Sie die Auslegung mit Ihrer Zertifizierungsstelle."
+     },
+     {
+      "q": "Was ist das Sello SEC und wo sitzt es?",
+      "a": "Ein Siegel mit QR-Code zum Zertifikat. Es sitzt am Produkt oder an der Verpackung, wie es das Zertifikat vorgibt; zugelassene Ware ohne Kennzeichnung gilt bei der Prüfung als nicht zugelassen."
+     }
+    ]
+   },
+   "ru": {
+    "title": "Светодиодные модули для вывесок в Чили — сертификат SEC, 220 В, 32–38 дней",
+    "desc": "Световые короба 220 В, допуск SEC по DS 298, знак sello SEC с QR-кодом, HS 9405.42, пошлина 6% плюс IVA 19% и 32–38 дней до Сан-Антонио или Вальпараисо.",
+    "h1": "Литой светодиодный модуль и линейки для световых коробов на чилийском рынке",
+    "lead": "В Чили сертификат выдают импортёру, а не заводу, и на готовом коробе должен стоять знак sello SEC. Одно это меняет расчёт заказа на вывески — и об этом мы спрашиваем первым делом.",
+    "sections": [
+     {
+      "h": "Сертификат SEC оформляется на вашу компанию",
+      "p": "По DS 298 светильник, продаваемый в Чили, требует допуска SEC, и сертификат выдаётся чилийскому импортёру или его местному представителю — китайский завод держать его не может. Протоколы аккредитованной лаборатории едут с грузом, но заявка, образцы и сопровождение — на импортёре. Заложите эти недели до первой поставки, а не после."
+     },
+     {
+      "h": "Sello SEC и вилка, которая идёт с 220 В",
+      "p": "На допущенном товаре стоит знак SEC с QR-кодом, ведущим к сертификату. Сеть — 220 В 50 Гц, тип L в большинстве установок и тип C в старых; модули остаются на 12 или 24 В постоянного тока, а 220 В принимает драйвер. На прибрежных объектах в Вальпараисо или Антофагасте берите драйвер с защитным лаком: соль находит платы без покрытия."
+     },
+     {
+      "h": "Сан-Антонио за 32–38 дней; 6% плюс 19%",
+      "p": "Сан-Антонио и Вальпараисо — 32–38 дней от порта до порта, затем 2–4 дня до Сантьяго. Пошлина 6% ad valorem от CIF, IVA 19% от CIF плюс пошлина: на партию 10 000 USD это около 2 614 USD до сборов экспедитора. Возьмите цифру письменно, прежде чем давать цену клиенту."
+     }
+    ],
+    "faq": [
+     {
+      "q": "На чьё имя оформляется сертификат SEC?",
+      "a": "На чилийского импортёра или его местного представителя. Мы передаём протоколы IEC 60598 и техническое дело для заявки; сам сертификат остаётся у вашей компании."
+     },
+     {
+      "q": "Можно ли питать модули напрямую от 220 В?",
+      "a": "Нет. Модули — 12 или 24 В постоянного тока, сторона 220 В — драйвер в коробе. Мы отгружаем драйвер постоянного напряжения под нужное число модулей."
+     },
+     {
+      "q": "Нужна ли энергоэтикетка модулям внутри вывески?",
+      "a": "Маркировка касается ламп, продаваемых конечному покупателю. Модуль внутри светильника оценивают вместе со светильником, но уточните трактовку в своём органе по сертификации."
+     },
+     {
+      "q": "Что такое sello SEC и куда его клеят?",
+      "a": "Знак с QR-кодом, ведущим к сертификату. Он ставится на изделие или упаковку так, как указано в сертификате; допущенный товар без знака при проверке считают недопущенным."
+     }
+    ]
+   },
+   "ar": {
+    "title": "وحدات LED للافتات في تشيلي — شهادة SEC، 220 فولت، 32–38 يومًا",
+    "desc": "صناديق إضاءة 220 فولت، اعتماد SEC وفق DS 298، ختم sello SEC مع رمز QR، رمز HS 9405.42، رسم 6% زائد ضريبة 19% و32–38 يومًا إلى سان أنطونيو أو فالبارايسو.",
+    "h1": "وحدات LED مصبوبة وشرائح لصناديق الإضاءة في السوق التشيلية",
+    "lead": "في تشيلي تُمنح الشهادة للمستورد لا للمصنع، وعلى الصندوق النهائي أن يحمل ختم sello SEC. هذه الحقيقة وحدها تغيّر طريقة تسعير طلب اللافتات، وهي أول ما نسأل عنه.",
+    "sections": [
+     {
+      "h": "شهادة SEC باسم شركتك",
+      "p": "بموجب DS 298 تحتاج وحدة الإضاءة المباعة في تشيلي اعتمادًا من SEC، وتُمنح الشهادة للمستورد التشيلي أو ممثله المحلي، إذ لا يمكن لمصنع صيني أن يحملها. تقارير المختبر المعتمد تسافر مع الشحنة، لكن الطلب والعيّنات والمتابعة على المستورد. احسب هذه الأسابيع قبل الشحنة الأولى لا بعدها."
+     },
+     {
+      "h": "ختم sello SEC والقابس المصاحب لـ220 فولت",
+      "p": "يحمل المنتج المعتمد ختم SEC مع رمز QR يؤدي إلى الشهادة. الشبكة 220 فولت 50 هرتز، من النوع L في معظم التركيبات وC في الأقدم؛ الوحدات تبقى 12 أو 24 فولت تيارًا مستمرًا والمُشغّل يستقبل 220 فولت. في مشاريع الساحل بفالبارايسو أو أنتوفاغاستا اطلب مُشغّلًا بطلاء واقٍ، فالهواء المالح يجد الألواح غير المطلية."
+     },
+     {
+      "h": "سان أنطونيو في 32–38 يومًا؛ 6% زائد 19%",
+      "p": "يستغرق الشحن إلى سان أنطونيو وفالبارايسو 32 إلى 38 يومًا من ميناء إلى ميناء، ثم 2 إلى 4 أيام إلى سانتياغو. الرسم 6% من قيمة CIF وضريبة القيمة المضافة 19% على CIF زائد الرسم: في شحنة بقيمة 10,000 دولار يكون ذلك نحو 2,614 دولارًا قبل أتعاب المخلّص. اطلب الرقم كتابةً قبل أن تسعّر لعميلك."
+     }
+    ],
+    "faq": [
+     {
+      "q": "باسم من تُصدر شهادة SEC؟",
+      "a": "باسم المستورد التشيلي أو ممثله المحلي. نوفّر تقارير IEC 60598 والملف الفني الذي يطلبه الطلب، وتبقى الشهادة لدى شركتك."
+     },
+     {
+      "q": "هل تعمل الوحدات على 220 فولت مباشرة؟",
+      "a": "لا. الوحدات 12 أو 24 فولت تيارًا مستمرًا، وجانب 220 فولت مُشغّل داخل الصندوق. نشحن مُشغّل جهد ثابت بحسب عدد الوحدات."
+     },
+     {
+      "q": "هل تحتاج الوحدات داخل اللافتة بطاقة طاقة؟",
+      "a": "قواعد البطاقة تستهدف المصابيح المباعة للمستخدم النهائي. الوحدة المدمجة في وحدة إضاءة تُقيَّم مع الوحدة، لكن أكّد التفسير مع جهة الاعتماد قبل الشحنة الأولى."
+     },
+     {
+      "q": "ما هو ختم sello SEC وأين يوضع؟",
+      "a": "ختم مع رمز QR يؤدي إلى الشهادة، يوضع على المنتج أو العبوة كما تنص الشهادة؛ والمنتج المعتمد بلا ختم يُعامل كغير معتمد عند التفتيش."
+     }
+    ]
+   },
+   "it": {
+    "title": "Moduli LED per insegne in Cile — certificato SEC, 220 V, 32–38 giorni",
+    "desc": "Cassoni a 220 V, omologazione SEC secondo DS 298, sello SEC con codice QR, HS 9405.42, 6% di dazio più 19% di IVA e 32–38 giorni per San Antonio o Valparaíso.",
+    "h1": "Moduli LED a iniezione e barre per cassoni luminosi sul mercato cileno",
+    "lead": "In Cile il certificato è rilasciato all'importatore, non alla fabbrica, e il cassone finito deve portare il sello SEC. Questo solo fatto cambia il modo di quotare un ordine di insegne, ed è la prima cosa che chiediamo.",
+    "sections": [
+     {
+      "h": "Il certificato SEC è della tua azienda",
+      "p": "Secondo il DS 298 un apparecchio venduto in Cile richiede l'omologazione SEC, e il certificato è rilasciato all'importatore cileno o al suo rappresentante locale: una fabbrica cinese non può detenerlo. I rapporti di un laboratorio accreditato viaggiano con la merce, ma domanda, campioni e follow-up sono dell'importatore. Mettere in conto quelle settimane prima della prima spedizione, non dopo."
+     },
+     {
+      "h": "Sello SEC e la spina che accompagna i 220 V",
+      "p": "Il prodotto omologato porta il sigillo SEC con un codice QR che rimanda al certificato. La rete è a 220 V 50 Hz, tipo L nella maggior parte degli impianti e tipo C nei più vecchi; i moduli restano a 12 o 24 V CC e il driver prende i 220 V. Nei cantieri costieri di Valparaíso o Antofagasta chiedete un driver con verniciatura protettiva: l'aria salmastra trova le schede non trattate."
+     },
+     {
+      "h": "San Antonio in 32–38 giorni; 6% più 19%",
+      "p": "San Antonio e Valparaíso richiedono 32–38 giorni porta a porta, poi 2–4 giorni fino a Santiago. Il dazio è 6% ad valorem sul CIF e l'IVA è 19% su CIF più dazio: su una spedizione da 10.000 USD sono circa 2.614 USD prima delle spese dello spedizioniere. Fatevi mettere il numero per iscritto prima di quotare."
+     }
+    ],
+    "faq": [
+     {
+      "q": "A nome di chi è intestato il certificato SEC?",
+      "a": "Dell'importatore cileno o del suo rappresentante locale. Noi forniamo i rapporti IEC 60598 e il fascicolo tecnico richiesto; il certificato resta alla tua azienda."
+     },
+     {
+      "q": "I moduli possono funzionare direttamente a 220 V?",
+      "a": "No. I moduli sono a 12 o 24 V CC; il lato 220 V è un driver dentro il cassone. Spediamo un driver a tensione costante dimensionato sul numero di moduli."
+     },
+     {
+      "q": "I moduli dentro un'insegna richiedono l'etichetta energetica?",
+      "a": "Le regole di etichettatura riguardano le lampade vendute all'utente finale. Un modulo inserito in un apparecchio si valuta con l'apparecchio, ma fate confermare l'interpretazione al vostro organismo."
+     },
+     {
+      "q": "Cos'è il sello SEC e dove si applica?",
+      "a": "Un sigillo con QR che rimanda al certificato. Va sul prodotto o sulla confezione come indica il certificato; un prodotto omologato senza etichetta in controllo è trattato come non omologato."
+     }
+    ]
+   },
+   "ja": {
+    "title": "チリの看板製作向けLEDモジュール — SEC認証、220V、32〜38日",
+    "desc": "220V灯箱、DS 298に基づくSEC認証、QRコード付きsello SEC、HS 9405.42、関税6%＋IVA19%、サンアントニオ／バルパライソまで32〜38日。",
+    "h1": "チリの看板市場向け 射出成形LEDモジュールと灯箱バー",
+    "lead": "チリでは証明書は工場ではなく輸入者に発行され、完成した箱にはsello SECを付けなければなりません。この一点が看板受注の見積り方を変えるため、最初に確認する項目です。",
+    "sections": [
+     {
+      "h": "SEC証明書は御社名義",
+      "p": "DS 298により、チリで販売する照明器具にはSECの型式承認が必要で、証明書はチリの輸入者または現地代理人に交付されます。中国の工場が保有することはできません。認定機関の試験報告書は貨物とともに渡せますが、申請・サンプル・フォローは輸入者の責任です。初回出荷の前にその週数を織り込んでください。"
+     },
+     {
+      "h": "sello SECと、220Vに付くプラグ",
+      "p": "承認品には証明書へ導くQRコード付きのSECシールが付きます。電源は220V 50Hz、多くはL型、古い設備ではC型です。モジュールは12V／24Vの直流のままで、220Vはドライバが受けます。バルパライソやアントファガスタの沿岸案件では、防湿コーティング付きドライバを指定してください。塩害は未処理の基板を見つけます。"
+     },
+     {
+      "h": "サンアントニオまで32〜38日、6%＋19%",
+      "p": "サンアントニオとバルパライソは港から港まで32〜38日、そこからサンティアゴまで2〜4日です。関税はCIFの6%、IVAはCIF＋関税に19%ですから、1万ドルの出荷なら、フォワーダー手数料を除いて約2,614ドルです。顧客に見積を出す前に、その数字を書面で取ってください。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "SEC証明書は誰の名義になりますか。",
+      "a": "チリの輸入者または現地代理人の名義です。当社はIEC 60598の試験報告書と技術ファイルを提供し、証明書は御社に残ります。"
+     },
+     {
+      "q": "モジュールを220Vで直接使えますか。",
+      "a": "いいえ。モジュールは12V／24Vの直流で、220V側は箱の中のドライバです。モジュール数に合わせた定電圧ドライバを同梱します。"
+     },
+     {
+      "q": "看板内のモジュールに省エネラベルは必要ですか。",
+      "a": "ラベル制度は最終消費者に販売するランプが対象です。照明器具に組み込まれたモジュールは器具として評価されますが、初回出荷前に認証機関へ解釈を確認してください。"
+     },
+     {
+      "q": "sello SECとは何で、どこに貼りますか。",
+      "a": "証明書に導くQRコード付きのシールです。証明書の指示どおり製品か梱包に貼ります。承認品でも表示がなければ検査では未承認扱いになります。"
+     }
+    ]
+   },
+   "ko": {
+    "title": "칠레 간판 제작사용 LED 모듈 — SEC 인증, 220V, 32~38일",
+    "desc": "220V 라이트박스, DS 298에 따른 SEC 인증, QR 코드가 있는 sello SEC, HS 9405.42, 관세 6%에 IVA 19%, 산안토니오·발파라이소까지 32~38일.",
+    "h1": "칠레 간판 시장용 사출 LED 모듈과 라이트박스 바",
+    "lead": "칠레에서는 인증서가 공장이 아니라 수입자에게 발급되고, 완성된 박스에는 sello SEC를 붙여야 합니다. 이 한 가지가 간판 주문 견적 방식을 바꾸기 때문에 저희가 가장 먼저 확인하는 항목입니다.",
+    "sections": [
+     {
+      "h": "SEC 인증서는 귀사 명의입니다",
+      "p": "DS 298에 따라 칠레에서 판매되는 조명기구는 SEC 형식 승인이 필요하고, 인증서는 칠레 수입자나 현지 대리인에게 발급됩니다. 중국 공장은 보유할 수 없습니다. 공인 시험소 성적서는 화물과 함께 갈 수 있지만 신청, 샘플, 사후 관리는 수입자 몫입니다. 첫 선적 전에 그 주수를 일정에 넣으세요."
+     },
+     {
+      "h": "sello SEC와 220V에 따르는 플러그",
+      "p": "승인 제품에는 인증서로 연결되는 QR 코드가 있는 SEC 마크가 붙습니다. 전원은 220V 50Hz이며 대부분 L형, 오래된 설비는 C형입니다. 모듈은 12V 또는 24V 직류로 남고 220V는 드라이버가 받습니다. 발파라이소나 안토파가스타 해안 현장에서는 방습 코팅 드라이버를 지정하세요. 염분은 코팅 없는 기판을 찾아냅니다."
+     },
+     {
+      "h": "산안토니오 32~38일, 6%에 19%",
+      "p": "산안토니오와 발파라이소는 항구에서 항구까지 32~38일, 이후 산티아고까지 2~4일입니다. 관세는 CIF의 6%, IVA는 CIF에 관세를 더한 금액의 19%이므로 1만 달러 선적이면 포워더 비용 전 약 2,614달러입니다. 고객에게 견적을 내기 전에 그 숫자를 서면으로 받으세요."
+     }
+    ],
+    "faq": [
+     {
+      "q": "SEC 인증서는 누구 명의인가요?",
+      "a": "칠레 수입자 또는 현지 대리인 명의입니다. 저희는 IEC 60598 시험 성적서와 기술 파일을 제공하고, 인증서는 귀사에 남습니다."
+     },
+     {
+      "q": "모듈을 220V로 직접 쓸 수 있나요?",
+      "a": "아니요. 모듈은 12V 또는 24V 직류이고 220V 쪽은 박스 안 드라이버입니다. 모듈 수에 맞춘 정전압 드라이버를 함께 보냅니다."
+     },
+     {
+      "q": "간판 안 모듈에 에너지 라벨이 필요한가요?",
+      "a": "라벨 제도는 최종 소비자에게 판매되는 램프를 대상으로 합니다. 조명기구에 내장된 모듈은 기구로 평가되지만, 첫 선적 전에 인증기관에 해석을 확인하세요."
+     },
+     {
+      "q": "sello SEC는 무엇이고 어디에 붙이나요?",
+      "a": "인증서로 연결되는 QR 코드가 있는 마크입니다. 인증서가 정한 대로 제품이나 포장에 붙입니다. 승인 제품이라도 표시가 없으면 검사에서 미승인으로 처리됩니다."
+     }
+    ]
+   },
+   "vi": {
+    "title": "Module LED cho xưởng biển hiệu Chile — chứng nhận SEC, 220 V, 32–38 ngày",
+    "desc": "Hộp đèn 220 V, phê duyệt SEC theo DS 298, dấu sello SEC kèm mã QR, HS 9405.42, thuế 6% cộng IVA 19% và 32–38 ngày tới San Antonio hoặc Valparaíso.",
+    "h1": "Module LED đúc và thanh đèn cho hộp đèn tại thị trường Chile",
+    "lead": "Ở Chile, chứng nhận được cấp cho nhà nhập khẩu chứ không phải nhà máy, và hộp đèn thành phẩm phải có dấu sello SEC. Chỉ riêng điều đó đã thay đổi cách báo giá một đơn biển hiệu, và là điều đầu tiên chúng tôi hỏi.",
+    "sections": [
+     {
+      "h": "Chứng nhận SEC đứng tên công ty bạn",
+      "p": "Theo DS 298, đèn bán tại Chile cần phê duyệt kiểu của SEC, và chứng nhận được cấp cho nhà nhập khẩu Chile hoặc đại diện tại chỗ — nhà máy Trung Quốc không thể đứng tên. Báo cáo từ phòng thử nghiệm được công nhận đi cùng lô hàng, nhưng hồ sơ, mẫu và theo dõi thuộc về nhà nhập khẩu. Hãy tính số tuần đó trước lô đầu tiên, không phải sau."
+     },
+     {
+      "h": "Dấu sello SEC và phích cắm đi với 220 V",
+      "p": "Sản phẩm được phê duyệt mang dấu SEC kèm mã QR dẫn tới chứng nhận. Lưới điện 220 V 50 Hz, phần lớn là phích L, công trình cũ là C; module vẫn 12 hoặc 24 V DC và driver nhận 220 V. Với công trình ven biển Valparaíso hay Antofagasta, chỉ định driver có lớp phủ bảo vệ — hơi muối tìm thấy bảng mạch không phủ."
+     },
+     {
+      "h": "San Antonio 32–38 ngày; 6% cộng 19%",
+      "p": "San Antonio và Valparaíso mất 32 đến 38 ngày từ cảng đến cảng, sau đó 2 đến 4 ngày tới Santiago. Thuế nhập khẩu 6% trên CIF và IVA 19% trên CIF cộng thuế: với lô 10.000 USD là khoảng 2.614 USD trước phí đại lý. Hãy lấy con số đó bằng văn bản trước khi báo giá cho khách."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Chứng nhận SEC đứng tên ai?",
+      "a": "Nhà nhập khẩu Chile hoặc đại diện tại chỗ. Chúng tôi cung cấp báo cáo IEC 60598 và hồ sơ kỹ thuật mà hồ sơ xin cấp cần; chứng nhận ở lại công ty bạn."
+     },
+     {
+      "q": "Module có dùng trực tiếp 220 V được không?",
+      "a": "Không. Module là 12 hoặc 24 V DC; phía 220 V là driver trong hộp. Chúng tôi gửi driver ổn áp theo đúng số module."
+     },
+     {
+      "q": "Module trong biển hiệu có cần nhãn năng lượng không?",
+      "a": "Quy định nhãn áp dụng cho bóng đèn bán cho người dùng cuối. Module lắp trong bộ đèn được đánh giá cùng bộ đèn, nhưng hãy xác nhận cách hiểu với tổ chức chứng nhận trước lô đầu."
+     },
+     {
+      "q": "sello SEC là gì và dán ở đâu?",
+      "a": "Là dấu kèm mã QR dẫn tới chứng nhận, dán trên sản phẩm hoặc bao bì theo nội dung chứng nhận; sản phẩm đã phê duyệt mà thiếu dấu sẽ bị coi là chưa phê duyệt khi kiểm tra."
+     }
+    ]
+   },
+   "th": {
+    "title": "โมดูล LED สำหรับร้านป้ายในชิลี — ใบรับรอง SEC, 220 V, 32–38 วัน",
+    "desc": "กล่องไฟ 220 V การรับรองแบบ SEC ตาม DS 298 ตรา sello SEC พร้อมคิวอาร์โค้ด HS 9405.42 ภาษี 6% บวก IVA 19% และ 32–38 วันถึงซานอันโตนีโอหรือบัลปาราอีโซ",
+    "h1": "โมดูล LED ฉีดขึ้นรูปและบาร์ไฟสำหรับกล่องไฟในตลาดชิลี",
+    "lead": "ในชิลี ใบรับรองออกให้ผู้นำเข้าไม่ใช่โรงงาน และกล่องสำเร็จต้องมีตรา sello SEC ข้อเดียวนี้เปลี่ยนวิธีคิดราคางานป้าย และเป็นสิ่งแรกที่เราถาม",
+    "sections": [
+     {
+      "h": "ใบรับรอง SEC เป็นชื่อบริษัทของคุณ",
+      "p": "ตาม DS 298 โคมไฟที่ขายในชิลีต้องได้รับการรับรองแบบจาก SEC และใบรับรองออกให้ผู้นำเข้าชิลีหรือตัวแทนในประเทศ โรงงานจีนถือไม่ได้ รายงานจากห้องทดลองที่ได้รับการรับรองเดินทางมากับสินค้าได้ แต่คำขอ ตัวอย่าง และการติดตามเป็นของผู้นำเข้า ควรกันเวลาหลายสัปดาห์นี้ไว้ก่อน shipment แรก ไม่ใช่หลัง"
+     },
+     {
+      "h": "ตรา sello SEC และปลั๊กที่มากับ 220 V",
+      "p": "สินค้าที่ได้รับอนุมัติมีตรา SEC พร้อมคิวอาร์โค้ดที่เชื่อมไปยังใบรับรอง ไฟฟ้าเป็น 220 V 50 Hz ปลั๊ก L ในงานติดตั้งส่วนใหญ่ และ C ในงานเก่า โมดูลยังเป็น 12 หรือ 24 V DC และไดรเวอร์รับ 220 V สำหรับงานชายฝั่งที่บัลปาราอีโซหรืออันโตฟากัสตา ให้ระบุไดรเวอร์ที่เคลือบกันความชื้น เพราะไอเค็มจะเจอแผงที่ไม่ได้เคลือบ"
+     },
+     {
+      "h": "ซานอันโตนีโอ 32–38 วัน และ 6% บวก 19%",
+      "p": "ซานอันโตนีโอและบัลปาราอีโซใช้เวลา 32 ถึง 38 วันจากท่าถึงท่า แล้วต่อ 2 ถึง 4 วันถึงซานติอาโก ภาษีนำเข้า 6% ของ CIF และ IVA 19% ของ CIF บวกภาษี ดังนั้นล็อต 10,000 ดอลลาร์จะอยู่ที่ราว 2,614 ดอลลาร์ก่อนค่าตัวแทน ขอตัวเลขนั้นเป็นลายลักษณ์อักษรก่อนเสนอราคาให้ลูกค้า"
+     }
+    ],
+    "faq": [
+     {
+      "q": "ใบรับรอง SEC เป็นชื่อใคร",
+      "a": "ชื่อผู้นำเข้าชิลีหรือตัวแทนในประเทศ เราจัดหารายงานทดสอบ IEC 60598 และแฟ้มเทคนิคที่ใช้ยื่นคำขอ ส่วนใบรับรองอยู่กับบริษัทของคุณ"
+     },
+     {
+      "q": "ใช้โมดูลกับ 220 V โดยตรงได้ไหม",
+      "a": "ไม่ได้ โมดูลเป็น 12 หรือ 24 V DC ด้าน 220 V คือไดรเวอร์ในกล่อง เราส่งไดรเวอร์แรงดันคงที่ให้พอดีกับจำนวนโมดูล"
+     },
+     {
+      "q": "โมดูลในป้ายต้องมีฉลากพลังงานไหม",
+      "a": "กฎฉลากมุ่งที่หลอดไฟที่ขายให้ผู้ใช้ปลายทาง โมดูลที่ประกอบในโคมจะถูกประเมินพร้อมโคม แต่ควรยืนยันแนวตีความกับหน่วยรับรองก่อน shipment แรก"
+     },
+     {
+      "q": "sello SEC คืออะไร ติดที่ไหน",
+      "a": "ตราพร้อมคิวอาร์โค้ดที่เชื่อมไปยังใบรับรอง ติดบนสินค้าหรือบรรจุภัณฑ์ตามที่ใบรับรองกำหนด สินค้าที่อนุมัติแล้วแต่ไม่มีตราจะถือว่ายังไม่อนุมัติเมื่อตรวจ"
+     }
+    ]
+   },
+   "pl": {
+    "title": "Moduły LED dla wytwórni reklam w Chile — certyfikat SEC, 220 V, 32–38 dni",
+    "desc": "Skrzynki 220 V, dopuszczenie SEC według DS 298, znak sello SEC z kodem QR, HS 9405.42, 6% cła plus 19% IVA i 32–38 dni do San Antonio lub Valparaíso.",
+    "h1": "Moduły LED z wtrysku i listwy do skrzyń świetlnych na rynku chilijskim",
+    "lead": "W Chile certyfikat dostaje importer, nie fabryka, a gotowa skrzynka musi mieć znak sello SEC. Ten jeden fakt zmienia sposób wyceny zamówienia na szyldy i jest pierwszą rzeczą, o którą pytamy.",
+    "sections": [
+     {
+      "h": "Certyfikat SEC jest na Twoją firmę",
+      "p": "Zgodnie z DS 298 oprawa sprzedawana w Chile wymaga dopuszczenia typu SEC, a certyfikat otrzymuje chilijski importer lub jego przedstawiciel — chińska fabryka nie może go mieć. Raporty z akredytowanego laboratorium jadą z ładunkiem, ale wniosek, próbki i nadzór należą do importera. Zaplanuj te tygodnie przed pierwszą dostawą, nie po niej."
+     },
+     {
+      "h": "Sello SEC i wtyczka, która idzie z 220 V",
+      "p": "Dopuszczony produkt nosi znak SEC z kodem QR prowadzącym do certyfikatu. Sieć to 220 V 50 Hz, typ L w większości instalacji i typ C w starszych; moduły pozostają na 12 lub 24 V DC, a 220 V bierze zasilacz. Na budowach nadmorskich w Valparaíso czy Antofagasta wymagaj zasilacza z lakierem ochronnym — słone powietrze znajduje niepokryte płytki."
+     },
+     {
+      "h": "San Antonio w 32–38 dni; 6% plus 19%",
+      "p": "San Antonio i Valparaíso to 32 do 38 dni port–port, potem 2–4 dni do Santiago. Cło wynosi 6% ad valorem od CIF, a IVA 19% od CIF plus cło: przy przesyłce 10 000 USD to około 2 614 USD przed opłatami spedytora. Weź tę kwotę na piśmie, zanim wycenisz klientowi."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Na czyje nazwisko wystawiany jest certyfikat SEC?",
+      "a": "Na chilijskiego importera lub jego przedstawiciela. Dostarczamy raporty IEC 60598 i dokumentację techniczną do wniosku; certyfikat zostaje w Twojej firmie."
+     },
+     {
+      "q": "Czy moduły mogą pracować bezpośrednio na 220 V?",
+      "a": "Nie. Moduły są na 12 lub 24 V DC; strona 220 V to zasilacz w skrzynce. Wysyłamy zasilacz stałonapięciowy dobrany do liczby modułów."
+     },
+     {
+      "q": "Czy moduły w szyldzie potrzebują etykiety energetycznej?",
+      "a": "Przepisy o etykietach dotyczą lamp sprzedawanych użytkownikowi końcowemu. Moduł wbudowany w oprawę ocenia się razem z oprawą, ale potwierdź wykładnię w swojej jednostce certyfikującej."
+     },
+     {
+      "q": "Czym jest sello SEC i gdzie się go umieszcza?",
+      "a": "Znak z kodem QR prowadzącym do certyfikatu. Umieszcza się go na produkcie lub opakowaniu zgodnie z certyfikatem; dopuszczony produkt bez oznaczenia jest przy kontroli traktowany jak niedopuszczony."
+     }
+    ]
+   },
+   "nl": {
+    "title": "LED-modules voor Chileense schildenbouwers — SEC-certificaat, 220 V, 32–38 dagen",
+    "desc": "220 V-lichtbakken, SEC-typegoedkeuring volgens DS 298, sello SEC met QR-code, HS 9405.42, 6% invoerrecht plus 19% IVA en 32–38 dagen naar San Antonio of Valparaíso.",
+    "h1": "Ingespoten LED-modules en lichtbakstrips voor de Chileense schildenmarkt",
+    "lead": "In Chili krijgt de importeur het certificaat, niet de fabriek, en de afgewerkte bak moet een sello SEC dragen. Dat ene feit verandert hoe een schilderopdracht wordt geoffreerd, en het is het eerste wat wij vragen.",
+    "sections": [
+     {
+      "h": "Het SEC-certificaat staat op uw bedrijf",
+      "p": "Volgens DS 298 heeft een armatuur die in Chili wordt verkocht SEC-typegoedkeuring nodig, en het certificaat wordt verleend aan de Chileense importeur of zijn vertegenwoordiger — een Chinese fabriek kan het niet houden. Testrapporten van een geaccrediteerd laboratorium reizen mee, maar de aanvraag, de monsters en de opvolging liggen bij de importeur. Plan die weken vóór de eerste zending, niet erna."
+     },
+     {
+      "h": "Sello SEC, en de stekker die bij 220 V hoort",
+      "p": "Goedgekeurd product draagt het SEC-zegel met een QR-code die naar het certificaat leidt. Het net is 220 V 50 Hz, type L in de meeste installaties en type C in oudere; de modules blijven op 12 of 24 V DC en de driver neemt de 220 V. Vraag bij kustprojecten in Valparaíso of Antofagasta een driver met beschermende lak — zoute lucht vindt onbedekte printplaten."
+     },
+     {
+      "h": "San Antonio in 32–38 dagen; 6% plus 19%",
+      "p": "San Antonio en Valparaíso duren 32 tot 38 dagen haven tot haven, daarna 2 tot 4 dagen naar Santiago. Het recht is 6% ad valorem over CIF en de IVA is 19% over CIF plus recht — bij een zending van 10.000 USD is dat ongeveer 2.614 USD vóór forwarderkosten. Laat dat bedrag schriftelijk vastleggen voordat u offreert."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Op wiens naam staat het SEC-certificaat?",
+      "a": "Op die van de Chileense importeur of zijn lokale vertegenwoordiger. Wij leveren de IEC 60598-rapporten en het technische dossier; het certificaat blijft bij uw bedrijf."
+     },
+     {
+      "q": "Kunnen de modules direct op 220 V?",
+      "a": "Nee. De modules zijn 12 of 24 V DC; de 220 V-zijde is een driver in de bak. We sturen een driver met constante spanning, afgestemd op het aantal modules."
+     },
+     {
+      "q": "Hebben modules in een schild een energielabel nodig?",
+      "a": "De etikettering geldt voor lampen die aan eindgebruikers worden verkocht. Een module in een armatuur wordt met het armatuur beoordeeld, maar bevestig de uitleg bij uw certificeringsinstelling."
+     },
+     {
+      "q": "Wat is het sello SEC en waar zit het?",
+      "a": "Een zegel met QR-code naar het certificaat. Het zit op het product of de verpakking zoals het certificaat voorschrijft; goedgekeurd product zonder markering geldt bij controle als niet-goedgekeurd."
+     }
+    ]
+   },
+   "tr": {
+    "title": "Şili tabela üreticileri için LED modüller — SEC sertifikası, 220 V, 32–38 gün",
+    "desc": "220 V ışıklı kutu, DS 298'e göre SEC onayı, QR kodlu sello SEC, HS 9405.42, %6 gümrük artı %19 IVA ve San Antonio ya da Valparaíso'ya 32–38 gün.",
+    "h1": "Şili tabela pazarı için enjeksiyon LED modüller ve kutu barları",
+    "lead": "Şili'de sertifika fabrikaya değil ithalatçıya verilir ve bitmiş kutuda sello SEC bulunmak zorundadır. Bu tek gerçek bir tabela siparişinin fiyatlanmasını değiştirir ve ilk sorduğumuz şey budur.",
+    "sections": [
+     {
+      "h": "SEC sertifikası şirketinizin adına",
+      "p": "DS 298 uyarınca Şili'de satılan armatür SEC tip onayı gerektirir ve sertifika Şilili ithalatçıya ya da yerel temsilcisine verilir; Çinli bir fabrika bunu elinde tutamaz. Akredite laboratuvar raporları yükle birlikte gider, ama başvuru, numuneler ve takip ithalatçının sorumluluğundadır. O haftaları ilk sevkiyattan önce planlayın, sonra değil."
+     },
+     {
+      "h": "Sello SEC ve 220 V ile gelen fiş",
+      "p": "Onaylı ürün, sertifikaya götüren QR kodlu SEC mührünü taşır. Şebeke 220 V 50 Hz; çoğu tesiste tip L, eski tesislerde tip C. Modüller 12 veya 24 V DC kalır, 220 V'u sürücü alır. Valparaíso veya Antofagasta kıyı şantiyelerinde koruyucu kaplamalı sürücü isteyin — tuzlu hava kaplamasız kartları bulur."
+     },
+     {
+      "h": "San Antonio 32–38 gün; %6 artı %19",
+      "p": "San Antonio ve Valparaíso liman-liman 32–38 gün, ardından Santiago'ya 2–4 gün. Gümrük CIF üzerinden %6, IVA ise CIF artı gümrük üzerinden %19; 10.000 dolarlık bir sevkiyatta bu, forwarder masrafları öncesi yaklaşık 2.614 dolar demek. Müşteriye fiyat vermeden bu rakamı yazılı alın."
+     }
+    ],
+    "faq": [
+     {
+      "q": "SEC sertifikası kimin adına düzenlenir?",
+      "a": "Şilili ithalatçı veya yerel temsilcisi adına. Biz IEC 60598 raporlarını ve başvuru için gereken teknik dosyayı veririz; sertifika şirketinizde kalır."
+     },
+     {
+      "q": "Modüller doğrudan 220 V ile çalışır mı?",
+      "a": "Hayır. Modüller 12 veya 24 V DC; 220 V tarafı kutudaki sürücüdür. Modül sayısına göre sabit gerilim sürücüsü gönderiyoruz."
+     },
+     {
+      "q": "Tabela içindeki modüller enerji etiketi ister mi?",
+      "a": "Etiket kuralları son kullanıcıya satılan lambaları hedefler. Armatüre gömülü modül armatürle birlikte değerlendirilir, ama yorumu ilk sevkiyattan önce belgelendirme kuruluşunuza doğrulatın."
+     },
+     {
+      "q": "Sello SEC nedir, nereye konur?",
+      "a": "Sertifikaya götüren QR kodlu bir mühür. Sertifikanın belirttiği gibi ürüne veya ambalaja konur; onaylı ama işaretsiz ürün denetimde onaysız sayılır."
+     }
+    ]
+   },
+   "cs": {
+    "title": "LED moduly pro výrobce reklam v Chile — certifikát SEC, 220 V, 32–38 dní",
+    "desc": "Světelné boxy 220 V, schválení SEC podle DS 298, znak sello SEC s QR kódem, HS 9405.42, 6 % cla plus 19 % IVA a 32–38 dní do San Antonia nebo Valparaísa.",
+    "h1": "Vstřikované LED moduly a lišty do světelných boxů pro chilský trh",
+    "lead": "V Chile dostává certifikát dovozce, ne továrna, a hotový box musí nést sello SEC. Tento jediný fakt mění způsob kalkulace zakázky na reklamu a je to první, na co se ptáme.",
+    "sections": [
+     {
+      "h": "Certifikát SEC je na vaši firmu",
+      "p": "Podle DS 298 potřebuje svítidlo prodávané v Chile schválení typu SEC a certifikát se vydává chilskému dovozci nebo jeho zástupci — čínská továrna ho mít nemůže. Protokoly akreditované laboratoře cestují s nákladem, ale žádost, vzorky a dohled patří dovozci. Naplánujte ty týdny před první zásilkou, ne po ní."
+     },
+     {
+      "h": "Sello SEC a zástrčka, která patří k 220 V",
+      "p": "Schválený výrobek nese znak SEC s QR kódem vedoucím k certifikátu. Síť je 220 V 50 Hz, typ L ve většině instalací a typ C ve starších; moduly zůstávají na 12 nebo 24 V DC a 220 V bere driver. Na pobřežních stavbách ve Valparaísu nebo Antofagastě žádejte driver s ochranným lakem — slaný vzduch najde nepotištěné desky."
+     },
+     {
+      "h": "San Antonio za 32–38 dní; 6 % plus 19 %",
+      "p": "San Antonio a Valparaíso trvají 32 až 38 dní přístav–přístav, pak 2–4 dny do Santiaga. Clo je 6 % ad valorem z CIF a IVA 19 % z CIF plus clo: u zásilky 10 000 USD to je zhruba 2 614 USD před poplatky spedice. Nechte si to číslo písemně potvrdit, než dáte klientovi nabídku."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Na czyje jméno se certifikát SEC vydává?",
+      "a": "Na chilského dovozce nebo jeho zástupce. Dodáme protokoly IEC 60598 a technický spis k žádosti; certifikát zůstává vaší firmě."
+     },
+     {
+      "q": "Mohou moduly pracovat přímo na 220 V?",
+      "a": "Ne. Moduly jsou 12 nebo 24 V DC; strana 220 V je driver v boxu. Posíláme driver s konstantním napětím podle počtu modulů."
+     },
+     {
+      "q": "Potřebují moduly v reklamě energetický štítek?",
+      "a": "Pravidla označování míří na lampy prodávané koncovému uživateli. Modul zabudovaný do svítidla se hodnotí se svítidlem, ale výklad si před první zásilkou potvrďte u certifikačního orgánu."
+     },
+     {
+      "q": "Co je sello SEC a kam patří?",
+      "a": "Znak s QR kódem vedoucím k certifikátu. Umísťuje se na výrobek nebo obal podle certifikátu; schválený výrobek bez označení se při kontrole bere jako neschválený."
+     }
+    ]
+   },
+   "id": {
+    "title": "Modul LED untuk pembuat papan reklame Chile — sertifikat SEC, 220 V, 32–38 hari",
+    "desc": "Kotak lampu 220 V, persetujuan tipe SEC menurut DS 298, sello SEC dengan kode QR, HS 9405.42, bea 6% plus IVA 19%, dan 32–38 hari ke San Antonio atau Valparaíso.",
+    "h1": "Modul LED cetak injeksi dan bar lampu untuk kotak lampu di pasar Chile",
+    "lead": "Di Chile sertifikat diterbitkan untuk importir, bukan pabrik, dan kotak jadi wajib memakai sello SEC. Satu fakta itu mengubah cara menghitung pesanan papan reklame, dan itulah hal pertama yang kami tanyakan.",
+    "sections": [
+     {
+      "h": "Sertifikat SEC atas nama perusahaan Anda",
+      "p": "Menurut DS 298, luminer yang dijual di Chile memerlukan persetujuan tipe SEC, dan sertifikatnya diberikan kepada importir Chile atau perwakilannya — pabrik Tiongkok tidak bisa memegangnya. Laporan laboratorium terakreditasi ikut bersama barang, tetapi permohonan, sampel, dan pemantauan menjadi tanggung jawab importir. Anggarkan minggu-minggu itu sebelum pengiriman pertama, bukan sesudahnya."
+     },
+     {
+      "h": "Sello SEC dan colokan yang menyertai 220 V",
+      "p": "Produk yang disetujui memakai segel SEC dengan kode QR yang mengarah ke sertifikat. Jaringan 220 V 50 Hz, tipe L pada sebagian besar instalasi dan tipe C pada yang lebih lama; modul tetap 12 atau 24 V DC dan driver menerima 220 V. Untuk proyek pesisir di Valparaíso atau Antofagasta, minta driver dengan lapisan pelindung — udara asin menemukan papan tanpa lapisan."
+     },
+     {
+      "h": "San Antonio 32–38 hari; 6% plus 19%",
+      "p": "San Antonio dan Valparaíso memakan 32 sampai 38 hari pelabuhan ke pelabuhan, lalu 2–4 hari ke Santiago. Bea 6% ad valorem atas CIF dan IVA 19% atas CIF plus bea: untuk kiriman 10.000 dolar sekitar 2.614 dolar sebelum biaya forwarder. Minta angka itu tertulis sebelum Anda memberi harga ke klien."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Sertifikat SEC atas nama siapa?",
+      "a": "Importir Chile atau perwakilan lokalnya. Kami menyediakan laporan IEC 60598 dan berkas teknis yang diminta permohonan; sertifikatnya tetap di perusahaan Anda."
+     },
+     {
+      "q": "Bisakah modul langsung 220 V?",
+      "a": "Tidak. Modul 12 atau 24 V DC; sisi 220 V adalah driver di dalam kotak. Kami mengirim driver tegangan konstan sesuai jumlah modul."
+     },
+     {
+      "q": "Apakah modul di dalam papan perlu label energi?",
+      "a": "Aturan label menyasar lampu yang dijual ke pengguna akhir. Modul yang tertanam di luminer dinilai bersama luminer, tetapi pastikan tafsirnya ke lembaga sertifikasi sebelum pengiriman pertama."
+     },
+     {
+      "q": "Apa itu sello SEC dan di mana ditempel?",
+      "a": "Segel dengan kode QR menuju sertifikat, ditempel pada produk atau kemasan sesuai isi sertifikat; produk disetujui tanpa tanda dianggap belum disetujui saat pemeriksaan."
+     }
+    ]
+   },
+   "hi": {
+    "title": "चिली के साइन निर्माताओं के लिए LED मॉड्यूल — SEC प्रमाणपत्र, 220 V, 32–38 दिन",
+    "desc": "220 V लाइट बॉक्स, DS 298 के अनुसार SEC प्रकार-स्वीकृति, QR कोड वाला sello SEC, HS 9405.42, 6% शुल्क और 19% IVA, सैन एंटोनियो या वालपराइसो तक 32–38 दिन।",
+    "h1": "चिली के साइन बाज़ार के लिए इंजेक्शन LED मॉड्यूल और लाइट बॉक्स बार",
+    "lead": "चिली में प्रमाणपत्र फ़ैक्टरी को नहीं, आयातक को मिलता है, और तैयार बॉक्स पर sello SEC होना ज़रूरी है। यही एक बात साइनेज ऑर्डर की कोटेशन का तरीका बदल देती है, और हम सबसे पहले यही पूछते हैं।",
+    "sections": [
+     {
+      "h": "SEC प्रमाणपत्र आपकी कंपनी के नाम",
+      "p": "DS 298 के तहत चिली में बिकने वाले ल्यूमिनेयर को SEC प्रकार-स्वीकृति चाहिए, और प्रमाणपत्र चिली के आयातक या उसके स्थानीय प्रतिनिधि को दिया जाता है — चीनी फ़ैक्टरी इसे नहीं रख सकती। मान्यता प्राप्त प्रयोगशाला की रिपोर्ट माल के साथ जाती हैं, पर आवेदन, नमूने और फ़ॉलो-अप आयातक के हैं। वे हफ़्ते पहली खेप से पहले गिनें, बाद में नहीं।"
+     },
+     {
+      "h": "sello SEC और 220 V के साथ आने वाला प्लग",
+      "p": "स्वीकृत उत्पाद पर SEC मुहर होती है जिसका QR कोड प्रमाणपत्र तक ले जाता है। सप्लाई 220 V 50 Hz है, अधिकांश इंस्टॉलेशन में L प्रकार और पुराने में C; मॉड्यूल 12 या 24 V DC पर रहते हैं और 220 V ड्राइवर लेता है। वालपराइसो या एंटोफ़ागास्टा के तटीय कामों में सुरक्षात्मक कोटिंग वाला ड्राइवर माँगें — नमकीन हवा बिना कोटिंग वाले बोर्ड ढूँढ लेती है।"
+     },
+     {
+      "h": "सैन एंटोनियो 32–38 दिन; 6% और 19%",
+      "p": "सैन एंटोनियो और वालपराइसो बंदरगाह से बंदरगाह 32 से 38 दिन, फिर सैंटियागो तक 2–4 दिन। शुल्क CIF पर 6% और IVA CIF+शुल्क पर 19% है: 10,000 डॉलर की खेप पर फ़ॉरवर्डर शुल्क से पहले लगभग 2,614 डॉलर। ग्राहक को दाम देने से पहले वह आँकड़ा लिखित में लें।"
+     }
+    ],
+    "faq": [
+     {
+      "q": "SEC प्रमाणपत्र किस नाम पर होता है?",
+      "a": "चिली के आयातक या उसके स्थानीय प्रतिनिधि के नाम पर। हम IEC 60598 रिपोर्ट और तकनीकी फ़ाइल देते हैं; प्रमाणपत्र आपकी कंपनी के पास रहता है।"
+     },
+     {
+      "q": "क्या मॉड्यूल सीधे 220 V पर चल सकते हैं?",
+      "a": "नहीं। मॉड्यूल 12 या 24 V DC हैं; 220 V वाला हिस्सा बॉक्स के भीतर ड्राइवर है। मॉड्यूल की संख्या के अनुसार कॉन्स्टेंट-वोल्टेज ड्राइवर भेजते हैं।"
+     },
+     {
+      "q": "पट्टिका के भीतर मॉड्यूल को ऊर्जा लेबल चाहिए?",
+      "a": "लेबल नियम अंतिम उपभोक्ता को बिकने वाले लैंप पर लागू हैं। ल्यूमिनेयर में लगा मॉड्यूल उसी के साथ आँका जाता है, पर पहली खेप से पहले अपने प्रमाणन निकाय से व्याख्या पक्की करें।"
+     },
+     {
+      "q": "sello SEC क्या है और कहाँ लगता है?",
+      "a": "प्रमाणपत्र तक जाने वाला QR कोड वाला सील, प्रमाणपत्र के अनुसार उत्पाद या पैकेजिंग पर लगता है; स्वीकृत उत्पाद बिना चिह्न के निरीक्षण में अस्वीकृत माना जाता है।"
+     }
+    ]
+   },
+   "ms": {
+    "title": "Modul LED untuk pembuat papan tanda Chile — sijil SEC, 220 V, 32–38 hari",
+    "desc": "Kotak lampu 220 V, kelulusan jenis SEC menurut DS 298, sello SEC dengan kod QR, HS 9405.42, duti 6% serta IVA 19% dan 32–38 hari ke San Antonio atau Valparaíso.",
+    "h1": "Modul LED acuan suntikan dan bar lampu untuk kotak lampu di pasaran Chile",
+    "lead": "Di Chile sijil dikeluarkan kepada pengimport, bukan kilang, dan kotak siap mesti membawa sello SEC. Fakta tunggal itu mengubah cara pesanan papan tanda dikuotakan, dan itulah perkara pertama yang kami tanya.",
+    "sections": [
+     {
+      "h": "Sijil SEC atas nama syarikat anda",
+      "p": "Di bawah DS 298, luminaire yang dijual di Chile memerlukan kelulusan jenis SEC, dan sijil diberikan kepada pengimport Chile atau wakil tempatannya — kilang China tidak boleh memegangnya. Laporan makmal bertauliah bergerak bersama barang, tetapi permohonan, sampel dan pemantauan menjadi tanggungjawab pengimport. Rancang minggu-minggu itu sebelum penghantaran pertama, bukan selepasnya."
+     },
+     {
+      "h": "Sello SEC dan palam yang menyertai 220 V",
+      "p": "Produk yang diluluskan membawa meterai SEC dengan kod QR yang mengarah ke sijil. Bekalan ialah 220 V 50 Hz, jenis L dalam kebanyakan pemasangan dan C dalam yang lebih lama; modul kekal 12 atau 24 V DC dan pemacu menerima 220 V. Untuk kerja pesisir di Valparaíso atau Antofagasta, minta pemacu bersalutan pelindung — udara masin menemui papan tanpa salutan."
+     },
+     {
+      "h": "San Antonio 32–38 hari; 6% serta 19%",
+      "p": "San Antonio dan Valparaíso mengambil 32 hingga 38 hari pelabuhan ke pelabuhan, kemudian 2–4 hari ke Santiago. Duti 6% ad valorem atas CIF dan IVA 19% atas CIF tambah duti: bagi kiriman 10,000 dolar, itu sekitar 2,614 dolar sebelum kos forwarder. Dapatkan angka itu secara bertulis sebelum anda mengutip pelanggan."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Sijil SEC atas nama siapa?",
+      "a": "Pengimport Chile atau wakil tempatannya. Kami membekalkan laporan IEC 60598 dan fail teknikal yang diperlukan permohonan; sijil kekal dengan syarikat anda."
+     },
+     {
+      "q": "Bolehkah modul beroperasi terus pada 220 V?",
+      "a": "Tidak. Modul ialah 12 atau 24 V DC; bahagian 220 V ialah pemacu dalam kotak. Kami hantar pemacu voltan malar mengikut bilangan modul."
+     },
+     {
+      "q": "Adakah modul dalam papan tanda perlu label tenaga?",
+      "a": "Peraturan label menyasarkan lampu yang dijual kepada pengguna akhir. Modul yang terbina dalam luminaire dinilai bersama luminaire, tetapi sahkan tafsiran dengan badan pensijilan sebelum penghantaran pertama."
+     },
+     {
+      "q": "Apa itu sello SEC dan di mana diletakkan?",
+      "a": "Meterai dengan kod QR menuju sijil, diletakkan pada produk atau pembungkusan seperti dinyatakan sijil; produk diluluskan tanpa tanda dianggap belum diluluskan semasa pemeriksaan."
+     }
+    ]
+   },
+   "ro": {
+    "title": "Module LED pentru producătorii de reclame din Chile — certificat SEC, 220 V, 32–38 zile",
+    "desc": "Casete 220 V, omologare SEC conform DS 298, sigiliul sello SEC cu cod QR, HS 9405.42, 6% taxă plus 19% IVA și 32–38 zile până la San Antonio sau Valparaíso.",
+    "h1": "Module LED injectate și bare pentru casete luminoase pe piața chiliană",
+    "lead": "În Chile certificatul se emite importatorului, nu fabricii, iar caseta finită trebuie să poarte sello SEC. Acest singur fapt schimbă felul în care se cotează o comandă de reclame și este primul lucru pe care îl întrebăm.",
+    "sections": [
+     {
+      "h": "Certificatul SEC este pe firma dumneavoastră",
+      "p": "Conform DS 298, un corp de iluminat vândut în Chile are nevoie de omologare de tip SEC, iar certificatul se acordă importatorului chilian sau reprezentantului său local — o fabrică din China nu îl poate deține. Rapoartele unui laborator acreditat călătoresc cu marfa, dar cererea, mostrele și urmărirea aparțin importatorului. Bugetați acele săptămâni înainte de prima expediere, nu după."
+     },
+     {
+      "h": "Sello SEC și ștecherul care vine cu 220 V",
+      "p": "Produsul omologat poartă sigiliul SEC cu un cod QR care duce la certificat. Rețeaua este 220 V 50 Hz, tip L în majoritatea instalațiilor și tip C în cele vechi; modulele rămân la 12 sau 24 V DC, iar driverul preia 220 V. La lucrările de coastă din Valparaíso sau Antofagasta, cereți driver cu lac de protecție — aerul sărat găsește plăcile neacoperite."
+     },
+     {
+      "h": "San Antonio în 32–38 de zile; 6% plus 19%",
+      "p": "San Antonio și Valparaíso durează 32 până la 38 de zile port–port, apoi 2–4 zile până la Santiago. Taxa vamală este 6% ad valorem din CIF, iar IVA este 19% din CIF plus taxă: la o expediere de 10.000 USD înseamnă circa 2.614 USD înainte de comisioanele comisionarului. Cereți cifra în scris înainte să cotizați clientul."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Pe numele cui se emite certificatul SEC?",
+      "a": "Al importatorului chilian sau al reprezentantului său local. Noi furnizăm rapoartele IEC 60598 și dosarul tehnic cerut; certificatul rămâne la firma dumneavoastră."
+     },
+     {
+      "q": "Modulele pot funcționa direct la 220 V?",
+      "a": "Nu. Modulele sunt la 12 sau 24 V DC; partea de 220 V este un driver în casetă. Trimitem un driver cu tensiune constantă dimensionat după numărul de module."
+     },
+     {
+      "q": "Modulele dintr-o reclamă au nevoie de etichetă energetică?",
+      "a": "Regulile de etichetare vizează lămpile vândute utilizatorului final. Un modul încorporat într-un corp de iluminat se evaluează împreună cu acesta, dar confirmați interpretarea la organismul de certificare."
+     },
+     {
+      "q": "Ce este sello SEC și unde se aplică?",
+      "a": "Un sigiliu cu cod QR care duce la certificat. Se aplică pe produs sau pe ambalaj conform certificatului; un produs omologat fără marcaj este tratat ca neomologat la control."
+     }
+    ]
+   },
+   "he": {
+    "title": "מודולי LED לשלטים בצ'ילה — תעודת SEC, 220V, 32–38 ימים",
+    "desc": "תיבות אור 220V, אישור טיפוס SEC לפי DS 298, חותם sello SEC עם קוד QR, HS 9405.42, מכס 6% ועוד IVA 19% ו-32–38 ימים לסן אנטוניו או ולפראיסו.",
+    "h1": "מודולי LED יצוקים ופסי תאורה לתיבות אור בשוק השלטים בצ'ילה",
+    "lead": "בצ'ילה התעודה ניתנת ליבואן ולא למפעל, והתיבה המוגמרת חייבת לשאת sello SEC. העובדה הזו לבדה משנה את דרך תמחור הזמנת שלט, והיא הדבר הראשון שאנו שואלים עליו.",
+    "sections": [
+     {
+      "h": "תעודת SEC רשומה על החברה שלכם",
+      "p": "לפי DS 298, גוף תאורה הנמכר בצ'ילה זקוק לאישור טיפוס של SEC, והתעודה ניתנת ליבואן הצ'יליאני או לנציגו המקומי — מפעל בסין אינו יכול להחזיק בה. דוחות ממעבדה מוסמכת נוסעים עם הסחורה, אך הבקשה, הדגימות והמעקב הם של היבואן. תקצבו את השבועות האלה לפני המשלוח הראשון, לא אחריו."
+     },
+     {
+      "h": "sello SEC והתקע שמגיע עם 220V",
+      "p": "מוצר מאושר נושא את חותם SEC עם קוד QR שמוביל לתעודה. הרשת היא 220V ב-50Hz, תקע L ברוב ההתקנות ו-C בישנות; המודולים נשארים ב-12 או 24V DC והדרייבר מקבל 220V. בעבודות חוף בוולפראיסו או אנטופגסטה דרשו דרייבר עם ציפוי מגן — אוויר מלוח מוצא לוחות לא מצופים."
+     },
+     {
+      "h": "סן אנטוניו ב-32–38 ימים; 6% ועוד 19%",
+      "p": "סן אנטוניו וולפראיסו אורכים 32 עד 38 ימים מנמל לנמל, ואחר כך 2–4 ימים לסנטיאגו. המכס הוא 6% ad valorem על CIF וה-IVA הוא 19% על CIF ועוד מכס: במשלוח של 10,000 דולר מדובר בכ-2,614 דולר לפני עמלות המשלח. בקשו את המספר בכתב לפני שאתם נותנים מחיר."
+     }
+    ],
+    "faq": [
+     {
+      "q": "על שם מי מונפקת תעודת SEC?",
+      "a": "על שם היבואן הצ'יליאני או נציגו המקומי. אנחנו מספקים את דוחות IEC 60598 ואת התיק הטכני שנדרש; התעודה נשארת אצל החברה שלכם."
+     },
+     {
+      "q": "אפשר להפעיל את המודולים ישירות ב-220V?",
+      "a": "לא. המודולים הם 12 או 24V DC; צד ה-220V הוא דרייבר בתוך התיבה. אנחנו שולחים דרייבר מתח קבוע בהתאם למספר המודולים."
+     },
+     {
+      "q": "האם מודולים בתוך שלט צריכים תווית אנרגיה?",
+      "a": "כללי התיווית מכוונים למנורות הנמכרות לצרכן הקצה. מודול המשולב בגוף תאורה נבחן יחד עם הגוף, אבל אשרו את הפרשנות מול גוף ההסמכה לפני המשלוח הראשון."
+     },
+     {
+      "q": "מהו sello SEC והיכן הוא מוצמד?",
+      "a": "חותם עם קוד QR שמוביל לתעודה. הוא מוצמד למוצר או לאריזה כפי שקובעת התעודה; מוצר מאושר בלי סימון נחשב לא מאושר בבדיקה."
+     }
+    ]
+   },
+   "el": {
+    "title": "Μονάδες LED για κατασκευαστές πινακίδων στη Χιλή — πιστοποιητικό SEC, 220 V, 32–38 ημέρες",
+    "desc": "Φωτεινά κουτιά 220 V, έγκριση τύπου SEC κατά DS 298, σφραγίδα sello SEC με κωδικό QR, HS 9405.42, δασμός 6% συν IVA 19% και 32–38 ημέρες σε Σαν Αντόνιο ή Βαλπαραΐσο.",
+    "h1": "Μονάδες LED χυτεύσεως και μπάρες για φωτεινά κουτιά στη χιλιανή αγορά",
+    "lead": "Στη Χιλή το πιστοποιητικό εκδίδεται στον εισαγωγέα, όχι στο εργοστάσιο, και το έτοιμο κουτί πρέπει να φέρει sello SEC. Αυτό το ένα γεγονός αλλάζει τον τρόπο κοστολόγησης μιας παραγγελίας πινακίδων, και είναι το πρώτο που ρωτάμε.",
+    "sections": [
+     {
+      "h": "Το πιστοποιητικό SEC είναι στο όνομα της εταιρείας σας",
+      "p": "Κατά το DS 298, φωτιστικό που πωλείται στη Χιλή χρειάζεται έγκριση τύπου SEC, και το πιστοποιητικό χορηγείται στον Χιλιανό εισαγωγέα ή στον τοπικό εκπρόσωπό του — εργοστάσιο στην Κίνα δεν μπορεί να το κατέχει. Εκθέσεις διαπιστευμένου εργαστηρίου ταξιδεύουν με το φορτίο, αλλά η αίτηση, τα δείγματα και η παρακολούθηση ανήκουν στον εισαγωγέα. Υπολογίστε αυτές τις εβδομάδες πριν από την πρώτη αποστολή, όχι μετά."
+     },
+     {
+      "h": "sello SEC και το φις που συνοδεύει τα 220 V",
+      "p": "Το εγκεκριμένο προϊόν φέρει τη σφραγίδα SEC με κωδικό QR που οδηγεί στο πιστοποιητικό. Το δίκτυο είναι 220 V 50 Hz, τύπου L στις περισσότερες εγκαταστάσεις και C στις παλαιότερες· οι μονάδες μένουν στα 12 ή 24 V DC και το 220 V το αναλαμβάνει το τροφοδοτικό. Σε παράκτια έργα στη Βαλπαραΐσο ή την Αντοφαγάστα ζητήστε τροφοδοτικό με προστατευτικό βερνίκι — ο αλμυρός αέρας βρίσκει τις ακάλυπτες πλακέτες."
+     },
+     {
+      "h": "Σαν Αντόνιο σε 32–38 ημέρες· 6% συν 19%",
+      "p": "Σαν Αντόνιο και Βαλπαραΐσο θέλουν 32 έως 38 ημέρες από λιμάνι σε λιμάνι, μετά 2–4 ημέρες ως το Σαντιάγο. Ο δασμός είναι 6% ad valorem στην CIF και ο IVA 19% στην CIF συν δασμό: σε αποστολή 10.000 δολαρίων είναι περίπου 2.614 δολάρια πριν από τα έξοδα του διαμεταφορέα. Ζητήστε το ποσό γραπτώς πριν δώσετε τιμή."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Σε ποιο όνομα εκδίδεται το πιστοποιητικό SEC;",
+      "a": "Στου Χιλιανού εισαγωγέα ή του τοπικού εκπροσώπου. Παρέχουμε τις εκθέσεις IEC 60598 και τον τεχνικό φάκελο που απαιτεί η αίτηση· το πιστοποιητικό μένει στην εταιρεία σας."
+     },
+     {
+      "q": "Μπορούν οι μονάδες να λειτουργήσουν απευθείας στα 220 V;",
+      "a": "Όχι. Οι μονάδες είναι 12 ή 24 V DC· η πλευρά 220 V είναι τροφοδοτικό μέσα στο κουτί. Στέλνουμε τροφοδοτικό σταθερής τάσης ανάλογα με τον αριθμό μονάδων."
+     },
+     {
+      "q": "Χρειάζονται οι μονάδες μέσα σε πινακίδα ενεργειακή ετικέτα;",
+      "a": "Οι κανόνες σήμανσης αφορούν λαμπτήρες που πωλούνται στον τελικό χρήστη. Μονάδα ενσωματωμένη σε φωτιστικό αξιολογείται μαζί με το φωτιστικό, αλλά επιβεβαιώστε την ερμηνεία στον φορέα πιστοποίησης."
+     },
+     {
+      "q": "Τι είναι το sello SEC και πού τοποθετείται;",
+      "a": "Σφραγίδα με κωδικό QR που οδηγεί στο πιστοποιητικό. Τοποθετείται στο προϊόν ή στη συσκευασία όπως ορίζει το πιστοποιητικό· εγκεκριμένο προϊόν χωρίς σήμανση θεωρείται μη εγκεκριμένο στον έλεγχο."
+     }
+    ]
+   },
+   "zh": {
+    "title": "智利招牌用 LED 模组 — SEC 认证、220 V、32–38 天",
+    "desc": "220 V 灯箱、按 DS 298 做 SEC 型式认证、带二维码的 sello SEC 标、HS 9405.42、6% 关税加 19% 增值税，到圣安东尼奥或瓦尔帕莱索 32–38 天。",
+    "h1": "面向智利招牌市场的注塑 LED 模组与灯箱硬灯条",
+    "lead": "在智利，证书是发给进口商的，不是发给工厂的，成品灯箱还必须贴 sello SEC 标。就这一条，决定了招牌订单该怎么报价，也是我们最先问的事。",
+    "sections": [
+     {
+      "h": "SEC 证书挂在你的公司名下",
+      "p": "按 DS 298，在智利销售的灯具需要 SEC 型式认证，证书发给智利进口商或其本地代表——中国工厂拿不到。认可实验室的检测报告可以随货走，但申请、送样和后续维护都归进口商。这几周要算在首批出货之前，而不是之后。"
+     },
+     {
+      "h": "sello SEC，以及 220 V 配的插头",
+      "p": "获证产品带 SEC 标，二维码能查到证书。市电 220 V 50 Hz，多数是 L 型插头，老房子还有 C 型；模组仍是 12 或 24 V 直流，220 V 由驱动承接。瓦尔帕莱索、安托法加斯塔这类沿海项目，要指定带三防漆的驱动——盐雾专找没做涂覆的板子。"
+     },
+     {
+      "h": "圣安东尼奥 32–38 天；6% 加 19%",
+      "p": "圣安东尼奥和瓦尔帕莱索港到港 32 到 38 天，再 2 到 4 天到圣地亚哥。关税按 CIF 征 6%，增值税按 CIF 加关税征 19%——一票一万美元的货，货代费用之前大约 2,614 美元。报价给客户前，先让对方把这个数写成文字。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "SEC 证书写谁的名字？",
+      "a": "智利进口商或其本地代表。我们提供 IEC 60598 检测报告和申请要的技术文件，证书本身留在你的公司。"
+     },
+     {
+      "q": "模组能直接接 220 V 吗？",
+      "a": "不能。模组是 12 或 24 V 直流，220 V 那一侧是灯箱里的驱动。我们按模组数量配恒压驱动一起发。"
+     },
+     {
+      "q": "灯箱里的模组要能效标签吗？",
+      "a": "标签规则针对卖给终端用户的灯泡。装进灯具的模组按灯具整体评，但首批出货前请跟认证机构把口径确认清楚。"
+     },
+     {
+      "q": "sello SEC 是什么，贴哪儿？",
+      "a": "带二维码、能查到证书的标。按证书要求在成品或包装上贴；获证却没贴标的货，查验时按未获证处理。"
+     }
+    ]
+   },
+   "zh-TW": {
+    "title": "智利招牌用 LED 模組 — SEC 認證、220 V、32–38 天",
+    "desc": "220 V 燈箱、依 DS 298 做 SEC 型式認證、帶 QR Code 的 sello SEC 標、HS 9405.42、6% 關稅加 19% 加值稅，到聖安東尼奧或瓦爾帕萊索 32–38 天。",
+    "h1": "面向智利招牌市場的射出 LED 模組與燈箱硬燈條",
+    "lead": "在智利，證書是發給進口商的，不是發給工廠的，成品燈箱還必須貼 sello SEC 標。就這一條，決定招牌訂單該怎麼報價，也是我們最先問的事。",
+    "sections": [
+     {
+      "h": "SEC 證書掛在你的公司名下",
+      "p": "依 DS 298，在智利銷售的燈具需要 SEC 型式認證，證書發給智利進口商或其本地代表——中國工廠拿不到。認可實驗室的檢測報告可以隨貨走，但申請、送樣與後續維護都歸進口商。這幾週要算在首批出貨之前，而不是之後。"
+     },
+     {
+      "h": "sello SEC，以及 220 V 配的插頭",
+      "p": "獲證產品帶 SEC 標，QR Code 能查到證書。市電 220 V 50 Hz，多數是 L 型插頭，老房子還有 C 型；模組仍是 12 或 24 V 直流，220 V 由驅動器承接。瓦爾帕萊索、安托法加斯塔這類沿海專案，要指定帶三防漆的驅動器——鹽霧專找沒做塗覆的板子。"
+     },
+     {
+      "h": "聖安東尼奧 32–38 天；6% 加 19%",
+      "p": "聖安東尼奧與瓦爾帕萊索港到港 32 到 38 天，再 2 到 4 天到聖地牙哥。關稅按 CIF 徵 6%，加值稅按 CIF 加關稅徵 19%——一票一萬美元的貨，貨代費用之前大約 2,614 美元。報價給客戶前，先讓對方把這個數寫成文字。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "SEC 證書寫誰的名字？",
+      "a": "智利進口商或其本地代表。我們提供 IEC 60598 檢測報告和申請要的技術文件，證書本身留在你的公司。"
+     },
+     {
+      "q": "模組能直接接 220 V 嗎？",
+      "a": "不能。模組是 12 或 24 V 直流，220 V 那一側是燈箱裡的驅動器。我們按模組數量配定電壓驅動器一起發。"
+     },
+     {
+      "q": "燈箱裡的模組要能源標籤嗎？",
+      "a": "標籤規則針對賣給終端使用者的燈泡。裝進燈具的模組按燈具整體評，但首批出貨前請跟認證機構把認定口徑確認清楚。"
+     },
+     {
+      "q": "sello SEC 是什麼，貼哪裡？",
+      "a": "帶 QR Code、能查到證書的標。依證書要求在成品或包裝上貼；獲證卻沒貼標的貨，查驗時按未獲證處理。"
+     }
+    ]
+   }
+  }
+ },
+ {
+  "id": "co",
+  "order": 16,
+  "slug": "colombia",
+  "name": {
+   "en": "Colombia",
+   "es": "Colombia",
+   "pt": "Colômbia",
+   "fr": "Colombie",
+   "de": "Kolumbien",
+   "ru": "Колумбия",
+   "ar": "كولومبيا",
+   "it": "Colombia",
+   "ja": "コロンビア",
+   "ko": "콜롬비아",
+   "vi": "Colombia",
+   "th": "โคลอมเบีย",
+   "pl": "Kolumbia",
+   "nl": "Colombia",
+   "tr": "Kolombiya",
+   "cs": "Kolumbie",
+   "id": "Kolombia",
+   "hi": "कोलंबिया",
+   "ms": "Colombia",
+   "ro": "Columbia",
+   "he": "קולומביה",
+   "el": "Κολομβία",
+   "zh": "哥伦比亚",
+   "zh-TW": "哥倫比亞"
+  },
+  "currency": "COP",
+  "mains": "110 V · 60 Hz · Type A / B",
+  "certs": "RETIE · Res. 40117/2024 · ONAC",
+  "transit": "30–36",
+  "ports": "Cartagena · Buenaventura",
+  "duty": "HS 9405.42 · VAT 19%",
+  "copy": {
+   "en": {
+    "title": "LED Modules for Colombian Sign Makers — RETIE Certificate, 110 V, 30–36 Days",
+    "desc": "110 V sign boxes, a RETIE certificate of conformity under Resolution 40117, HS 9405.42 with duty often at zero, IVA 19% and 30–36 days to Cartagena or Buenaventura.",
+    "h1": "Injection LED modules and light box bars for the Colombian sign trade",
+    "lead": "Colombia is not hard because of the tariff — lighting often enters at zero — but because no certificate, no import. The certificate is per product family and per factory, and that is the schedule you have to plan around.",
+    "sections": [
+     {
+      "h": "One certificate per family, per factory",
+      "p": "RETIE now runs on Resolution 40117 of 2024, adjusted by Resolution 40284 of 2026. Every product in scope needs a Certificado de Conformidad de Producto from an ONAC-accredited body, issued for a family of products and for the specific factory that makes them. Certificates under the old 90708 scheme stopped being issued after 31 December 2025, so a supplier quoting you an old certificate is quoting a problem."
+     },
+     {
+      "h": "110 V draws twice the current, and that changes the wiring",
+      "p": "Bogotá and most of the country run 110 V 60 Hz with type A or B plugs, and some commercial buildings have 220 V. At 110 V the same wattage pulls twice the current of a 220 V job, so voltage drop arrives earlier: keep the driver close to the modules, run 24 V inside the box, and size the feed for the real current rather than the nameplate wattage."
+     },
+     {
+      "h": "Cartagena in 30–36 days; duty often zero, IVA always 19%",
+      "p": "Cartagena runs 30 to 36 days port to port, Buenaventura about the same with more inland time to Bogotá. Lighting under HS 9405.42 commonly enters at 0% duty, but confirm the subheading on the day of clearance, and IVA is 19% regardless. The cost that hurts is not the tax — it is the months of certification before the first shipment."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Which RETIE resolution applies now?",
+      "a": "Resolution 40117 of 2024 as adjusted by Resolution 40284 of 2026. Certificates under 90708 of 2013 are no longer issued; existing ones follow the transition rules, which your inspector interprets."
+     },
+     {
+      "q": "Can a Chinese IEC 60598 report be used?",
+      "a": "It can be part of the evaluation, but the certificate must come from an ONAC-accredited body. Foreign certificates may be recognised through the SIC and VUCE equivalence route — ask your certificadora which path is faster for your family."
+     },
+     {
+      "q": "Should I order 110 V or 220 V versions?",
+      "a": "Tell us the site. Bogotá retail is usually 110 V; some commercial and industrial sites are 220 V. The modules are identical; only the driver and its labelling change."
+     },
+     {
+      "q": "Is duty really zero?",
+      "a": "For many lines under 9405.42 it is, but the rate depends on the subheading in force on the clearance date. IVA at 19% applies either way, and your broker confirms the line."
+     }
+    ]
+   },
+   "es": {
+    "title": "Módulos LED para rótulos en Colombia — certificado RETIE, 110 V, 30–36 días",
+    "desc": "Cajas de rótulo a 110 V, certificado de conformidad RETIE según la Resolución 40117, HS 9405.42 con arancel muchas veces en cero, IVA 19 % y 30–36 días a Cartagena o Buenaventura.",
+    "h1": "Módulos LED de inyección y barras para cajas de luz en el mercado colombiano",
+    "lead": "Colombia no es difícil por el arancel —la iluminación suele entrar en cero—, sino porque sin certificado no hay importación. El certificado es por familia de producto y por fábrica, y ese es el calendario que hay que planear.",
+    "sections": [
+     {
+      "h": "Un certificado por familia y por fábrica",
+      "p": "El RETIE se rige hoy por la Resolución 40117 de 2024, ajustada por la Resolución 40284 de 2026. Todo producto en su ámbito necesita un Certificado de Conformidad de Producto de un organismo acreditado por ONAC, expedido para una familia y para la fábrica concreta que la produce. Los certificados del esquema 90708 dejaron de tramitarse después del 31 de diciembre de 2025: quien le cotice con uno viejo le está cotizando un problema."
+     },
+     {
+      "h": "110 V toma el doble de corriente, y eso cambia el cableado",
+      "p": "Bogotá y la mayor parte del país funcionan a 110 V 60 Hz con enchufe tipo A o B, y algunos edificios comerciales tienen 220 V. A 110 V la misma potencia exige el doble de corriente que a 220 V, así que la caída de tensión llega antes: acerque el driver a los módulos, distribuya en 24 V dentro de la caja y dimensione la alimentación por corriente real, no por la potencia de placa."
+     },
+     {
+      "h": "Cartagena en 30–36 días; arancel a menudo cero, IVA siempre 19 %",
+      "p": "Cartagena toma 30 a 36 días puerto a puerto; Buenaventura, parecido, con más tramo terrestre a Bogotá. La iluminación bajo HS 9405.42 suele entrar con 0 % de arancel, pero confirme la subpartida el día del levante, y el IVA es 19 % igual. Lo que duele no es el impuesto: son los meses de certificación antes del primer embarque."
+     }
+    ],
+    "faq": [
+     {
+      "q": "¿Qué resolución del RETIE rige ahora?",
+      "a": "La Resolución 40117 de 2024, ajustada por la 40284 de 2026. Los certificados bajo la 90708 de 2013 ya no se tramitan; los existentes siguen las reglas de transición, que interpreta su inspector."
+     },
+     {
+      "q": "¿Sirve un informe IEC 60598 chino?",
+      "a": "Puede formar parte de la evaluación, pero el certificado debe venir de un organismo acreditado por ONAC. Los certificados extranjeros pueden reconocerse por la vía de equivalencia de la SIC y la VUCE: pregunte a su certificadora qué camino es más rápido para su familia."
+     },
+     {
+      "q": "¿Pido versión de 110 V o de 220 V?",
+      "a": "Díganos la obra. El comercio de Bogotá suele ser 110 V; algunas instalaciones comerciales e industriales son 220 V. Los módulos son los mismos; cambian el driver y su rotulado."
+     },
+     {
+      "q": "¿El arancel es realmente cero?",
+      "a": "En muchas partidas del 9405.42 sí, pero la tasa depende de la subpartida vigente el día del levante. El IVA del 19 % aplica igual, y su agente confirma la partida."
+     }
+    ]
+   },
+   "pt": {
+    "title": "Módulos LED para letreiros na Colômbia — certificado RETIE, 110 V, 30–36 dias",
+    "desc": "Caixas de letreiro a 110 V, certificado de conformidade RETIE pela Resolução 40117, HS 9405.42 com direito muitas vezes em zero, IVA 19% e 30–36 dias para Cartagena ou Buenaventura.",
+    "h1": "Módulos LED injetados e barras para caixas de luz no mercado colombiano",
+    "lead": "A Colômbia não é difícil pelo imposto — a iluminação costuma entrar com zero — mas porque sem certificado não há importação. O certificado é por família de produto e por fábrica, e é esse calendário que precisa ser planejado.",
+    "sections": [
+     {
+      "h": "Um certificado por família, por fábrica",
+      "p": "O RETIE hoje segue a Resolução 40117 de 2024, ajustada pela Resolução 40284 de 2026. Todo produto no escopo precisa de um Certificado de Conformidad de Producto de organismo acreditado pelo ONAC, emitido para uma família e para a fábrica específica que a produz. Certificados do esquema 90708 deixaram de ser emitidos após 31 de dezembro de 2025: quem cotar com um antigo está cotando um problema."
+     },
+     {
+      "h": "110 V puxa o dobro da corrente, e isso muda a fiação",
+      "p": "Bogotá e a maior parte do país operam em 110 V 60 Hz com tomada tipo A ou B, e alguns edifícios comerciais têm 220 V. A 110 V a mesma potência exige o dobro da corrente de um projeto em 220 V, então a queda de tensão chega antes: mantenha o driver perto dos módulos, distribua em 24 V dentro da caixa e dimensione a alimentação pela corrente real, não pela potência de placa."
+     },
+     {
+      "h": "Cartagena em 30–36 dias; direito muitas vezes zero, IVA sempre 19%",
+      "p": "Cartagena leva 30 a 36 dias porta a porta; Buenaventura, parecido, com mais trecho terrestre até Bogotá. Iluminação sob HS 9405.42 costuma entrar com 0% de direito, mas confirme a subposição no dia do desembaraço, e o IVA é 19% de qualquer forma. O que dói não é o imposto: são os meses de certificação antes do primeiro embarque."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Qual resolução do RETIE vale agora?",
+      "a": "A Resolução 40117 de 2024, ajustada pela 40284 de 2026. Certificados sob a 90708 de 2013 não são mais emitidos; os existentes seguem as regras de transição, interpretadas pelo seu inspetor."
+     },
+     {
+      "q": "Um laudo IEC 60598 chinês serve?",
+      "a": "Pode integrar a avaliação, mas o certificado tem de vir de organismo acreditado pelo ONAC. Certificados estrangeiros podem ser reconhecidos pela via de equivalência da SIC e da VUCE: pergunte à sua certificadora qual caminho é mais rápido para a sua família."
+     },
+     {
+      "q": "Peço versão 110 V ou 220 V?",
+      "a": "Diga a obra. O varejo de Bogotá costuma ser 110 V; algumas instalações comerciais e industriais são 220 V. Os módulos são os mesmos; mudam o driver e a rotulagem."
+     },
+     {
+      "q": "O direito é mesmo zero?",
+      "a": "Em muitas posições do 9405.42 sim, mas a alíquota depende da subposição vigente na data do desembaraço. O IVA de 19% se aplica de todo modo, e o despachante confirma a posição."
+     }
+    ]
+   },
+   "fr": {
+    "title": "Modules LED pour enseignistes en Colombie — certificat RETIE, 110 V, 30–36 jours",
+    "desc": "Caissons 110 V, certificat de conformité RETIE selon la résolution 40117, HS 9405.42 souvent à droit nul, TVA 19 % et 30–36 jours vers Carthagène ou Buenaventura.",
+    "h1": "Modules LED injectés et barres pour caissons lumineux sur le marché colombien",
+    "lead": "La Colombie n'est pas difficile à cause du droit de douane — l'éclairage entre souvent à zéro — mais parce que sans certificat, pas d'importation. Le certificat vaut par famille de produit et par usine, et c'est ce calendrier qu'il faut planifier.",
+    "sections": [
+     {
+      "h": "Un certificat par famille, par usine",
+      "p": "Le RETIE repose désormais sur la résolution 40117 de 2024, ajustée par la résolution 40284 de 2026. Tout produit du champ exige un Certificado de Conformidad de Producto délivré par un organisme accrédité ONAC, pour une famille et pour l'usine précise qui la fabrique. Les certificats du régime 90708 ne sont plus délivrés depuis le 31 décembre 2025 : un fournisseur qui vous en cite un vous cite un problème."
+     },
+     {
+      "h": "Le 110 V appelle le double du courant, et le câblage change",
+      "p": "Bogotá et la majeure partie du pays sont en 110 V 60 Hz avec prise type A ou B, et certains immeubles commerciaux en 220 V. À 110 V, la même puissance tire deux fois plus de courant qu'en 220 V : la chute de tension arrive plus tôt. Gardez le driver près des modules, distribuez en 24 V dans le caisson et dimensionnez l'alimentation sur le courant réel, pas sur la puissance plaque."
+     },
+     {
+      "h": "Carthagène en 30–36 jours ; droit souvent nul, TVA toujours 19 %",
+      "p": "Carthagène demande 30 à 36 jours port à port ; Buenaventura à peu près autant, avec plus de route jusqu'à Bogotá. L'éclairage sous HS 9405.42 entre souvent à 0 % de droit, mais faites confirmer la sous-position le jour du dédouanement ; la TVA reste à 19 %. Ce qui coûte, ce n'est pas la taxe : ce sont les mois de certification avant la première expédition."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Quelle résolution du RETIE s'applique aujourd'hui ?",
+      "a": "La résolution 40117 de 2024, ajustée par la 40284 de 2026. Les certificats 90708 de 2013 ne sont plus délivrés ; les existants suivent les règles de transition, que votre inspecteur interprète."
+     },
+     {
+      "q": "Un rapport IEC 60598 chinois est-il accepté ?",
+      "a": "Il peut nourrir l'évaluation, mais le certificat doit venir d'un organisme accrédité ONAC. Les certificats étrangers peuvent être reconnus via l'équivalence SIC et VUCE : demandez à votre certificadora la voie la plus rapide."
+     },
+     {
+      "q": "Faut-il commander en 110 V ou 220 V ?",
+      "a": "Indiquez le site. Le commerce de Bogotá est généralement en 110 V ; certains sites commerciaux et industriels en 220 V. Les modules sont identiques ; seuls le driver et son marquage changent."
+     },
+     {
+      "q": "Le droit est-il vraiment nul ?",
+      "a": "Pour beaucoup de lignes du 9405.42 oui, mais le taux dépend de la sous-position en vigueur le jour du dédouanement. La TVA de 19 % s'applique dans tous les cas, et votre transitaire confirme la ligne."
+     }
+    ]
+   },
+   "de": {
+    "title": "LED-Module für kolumbianische Schilderhersteller — RETIE-Zertifikat, 110 V, 30–36 Tage",
+    "desc": "110-V-Lichtkästen, RETIE-Konformitätszertifikat nach Resolution 40117, HS 9405.42 oft zollfrei, IVA 19 % und 30–36 Tage nach Cartagena oder Buenaventura.",
+    "h1": "Spritzguss-LED-Module und Lichtkastenleisten für den kolumbianischen Schildermarkt",
+    "lead": "Kolumbien ist nicht wegen des Zolls schwierig — Beleuchtung kommt oft mit null Prozent rein —, sondern weil ohne Zertifikat keine Einfuhr stattfindet. Das Zertifikat gilt je Produktfamilie und je Fabrik, und dieser Zeitplan muss stehen.",
+    "sections": [
+     {
+      "h": "Ein Zertifikat je Familie und je Fabrik",
+      "p": "RETIE stützt sich heute auf die Resolution 40117 von 2024, angepasst durch die Resolution 40284 von 2026. Jedes Produkt im Geltungsbereich braucht ein Certificado de Conformidad de Producto einer ONAC-akkreditierten Stelle, ausgestellt für eine Familie und für die konkrete Fabrik. Zertifikate nach dem alten 90708-Schema werden seit dem 31. Dezember 2025 nicht mehr erteilt — wer damit kalkuliert, kalkuliert ein Problem."
+     },
+     {
+      "h": "110 V ziehen den doppelten Strom, und das ändert die Verkabelung",
+      "p": "Bogotá und der größte Teil des Landes laufen mit 110 V 60 Hz und Stecker Typ A oder B, einige Geschäftsgebäude mit 220 V. Bei 110 V zieht dieselbe Leistung doppelt so viel Strom wie bei 220 V, der Spannungsfall kommt also früher: Treiber nah an die Module, im Kasten auf 24 V verteilen und die Zuleitung nach dem echten Strom dimensionieren, nicht nach der Typenschildleistung."
+     },
+     {
+      "h": "Cartagena in 30–36 Tagen; Zoll oft null, IVA immer 19 %",
+      "p": "Cartagena braucht 30 bis 36 Tage Hafen zu Hafen, Buenaventura ähnlich viel mit längerem Landweg nach Bogotá. Beleuchtung unter HS 9405.42 kommt häufig mit 0 % Zoll, aber die Unterposition gilt am Tag der Verzollung — und die IVA bleibt bei 19 %. Teuer ist nicht die Steuer, sondern die Monate der Zertifizierung vor der ersten Lieferung."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Welche RETIE-Resolution gilt jetzt?",
+      "a": "Resolution 40117 von 2024, angepasst durch 40284 von 2026. Zertifikate nach 90708 von 2013 werden nicht mehr erteilt; bestehende folgen den Übergangsregeln, die Ihr Prüfer auslegt."
+     },
+     {
+      "q": "Ist ein chinesischer IEC-60598-Bericht verwendbar?",
+      "a": "Er kann Teil der Bewertung sein, aber das Zertifikat muss von einer ONAC-akkreditierten Stelle kommen. Ausländische Zertifikate können über die Äquivalenzroute von SIC und VUCE anerkannt werden — fragen Sie Ihre Certificadora nach dem schnellsten Weg."
+     },
+     {
+      "q": "110 V oder 220 V bestellen?",
+      "a": "Nennen Sie das Objekt. Einzelhandel in Bogotá ist meist 110 V; manche Gewerbe- und Industrieobjekte haben 220 V. Die Module sind gleich, nur Treiber und Kennzeichnung ändern sich."
+     },
+     {
+      "q": "Ist der Zoll wirklich null?",
+      "a": "Bei vielen Positionen unter 9405.42 ja, aber der Satz hängt von der am Verzollungstag gültigen Unterposition ab. Die IVA von 19 % gilt in jedem Fall, Ihr Spediteur bestätigt die Position."
+     }
+    ]
+   },
+   "ru": {
+    "title": "Светодиодные модули для вывесок в Колумбии — сертификат RETIE, 110 В, 30–36 дней",
+    "desc": "Световые короба 110 В, сертификат соответствия RETIE по резолюции 40117, HS 9405.42 часто с нулевой пошлиной, IVA 19% и 30–36 дней до Картахены или Буэнавентуры.",
+    "h1": "Литой светодиодный модуль и линейки для световых коробов на колумбийском рынке",
+    "lead": "Колумбия сложна не пошлиной — светотехника часто входит по нулю — а тем, что без сертификата нет импорта. Сертификат выдаётся на семейство изделий и на конкретный завод, и под этот график нужно планировать поставку.",
+    "sections": [
+     {
+      "h": "Один сертификат на семейство и на завод",
+      "p": "Сейчас RETIE опирается на резолюцию 40117 от 2024 года с поправками резолюции 40284 от 2026 года. Каждому изделию из области действия нужен Certificado de Conformidad de Producto от органа, аккредитованного ONAC, — на семейство и на конкретный завод. Сертификаты по старой схеме 90708 перестали выдавать после 31 декабря 2025 года: поставщик, который ссылается на такой, предлагает вам проблему."
+     },
+     {
+      "h": "При 110 В ток вдвое больше, и проводка меняется",
+      "p": "Богота и большая часть страны работают на 110 В 60 Гц с вилкой типа A или B, часть коммерческих зданий — на 220 В. При 110 В та же мощность тянет вдвое больший ток, чем на 220 В, поэтому падение напряжения наступает раньше: держите драйвер ближе к модулям, разводите 24 В внутри короба и считайте питание по реальному току, а не по мощности на шильдике."
+     },
+     {
+      "h": "Картахена за 30–36 дней; пошлина часто ноль, IVA всегда 19%",
+      "p": "Картахена — 30–36 дней от порта до порта, Буэнавентура примерно столько же, но дольше по земле до Боготы. Светотехника по HS 9405.42 часто входит с 0% пошлины, но подтвердите подсубпозицию на дату выпуска, а IVA 19% остаётся всегда. Дорого стоит не налог, а месяцы сертификации до первой поставки."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Какая резолюция RETIE действует сейчас?",
+      "a": "Резолюция 40117 от 2024 года с поправками 40284 от 2026 года. Сертификаты по 90708 от 2013 года больше не выдаются; действующие идут по переходным правилам, которые толкует ваш инспектор."
+     },
+     {
+      "q": "Подойдёт ли китайский протокол IEC 60598?",
+      "a": "Он может быть частью оценки, но сертификат должен выдать орган, аккредитованный ONAC. Иностранные сертификаты могут признаваться по схеме эквивалентности SIC и VUCE — спросите свою certificadora, какой путь быстрее."
+     },
+     {
+      "q": "Заказывать версию на 110 В или 220 В?",
+      "a": "Скажите объект. Розница Боготы обычно 110 В; часть коммерческих и промышленных объектов — 220 В. Модули одинаковые, меняются драйвер и его маркировка."
+     },
+     {
+      "q": "Пошлина действительно ноль?",
+      "a": "По многим позициям 9405.42 — да, но ставка зависит от подсубпозиции на дату выпуска. IVA 19% действует в любом случае, а линию подтвердит ваш брокер."
+     }
+    ]
+   },
+   "ar": {
+    "title": "وحدات LED للافتات في كولومبيا — شهادة RETIE، 110 فولت، 30–36 يومًا",
+    "desc": "صناديق إضاءة 110 فولت، شهادة مطابقة RETIE وفق القرار 40117، رمز HS 9405.42 برسم كثيرًا ما يكون صفرًا، ضريبة 19% و30–36 يومًا إلى كارتاخينا أو بوينافينتورا.",
+    "h1": "وحدات LED مصبوبة وشرائح لصناديق الإضاءة في السوق الكولومبية",
+    "lead": "كولومبيا ليست صعبة بسبب الرسم — فالإضاءة تدخل كثيرًا برسم صفر — بل لأن الاستيراد بلا شهادة غير ممكن. الشهادة تُمنح لكل عائلة منتجات ولكل مصنع، وهذا هو الجدول الذي يجب التخطيط حوله.",
+    "sections": [
+     {
+      "h": "شهادة واحدة لكل عائلة ولكل مصنع",
+      "p": "يستند RETIE اليوم إلى القرار 40117 لعام 2024 بعد تعديله بالقرار 40284 لعام 2026. كل منتج داخل النطاق يحتاج Certificado de Conformidad de Producto من جهة معتمدة لدى ONAC، تصدر لعائلة منتجات وللمصنع المحدد الذي ينتجها. توقف إصدار شهادات مخطط 90708 بعد 31 ديسمبر 2025، فمن يعرض عليك شهادة قديمة يعرض عليك مشكلة."
+     },
+     {
+      "h": "110 فولت يسحب ضعف التيار، وهذا يغيّر التمديدات",
+      "p": "بوغوتا ومعظم البلاد تعمل على 110 فولت 60 هرتز بقابس A أو B، وبعض المباني التجارية على 220 فولت. عند 110 فولت تسحب القدرة نفسها ضعف تيار مشروع 220 فولت، فيأتي هبوط الجهد أبكر: قرّب المُشغّل من الوحدات، ووزّع 24 فولت داخل الصندوق، واحسب التغذية على التيار الفعلي لا على قدرة اللوحة."
+     },
+     {
+      "h": "كارتاخينا في 30–36 يومًا؛ الرسم كثيرًا صفر والضريبة 19% دائمًا",
+      "p": "كارتاخينا 30 إلى 36 يومًا من ميناء إلى ميناء، وبوينافينتورا مثلها تقريبًا مع نقل بري أطول إلى بوغوتا. تدخل الإضاءة تحت HS 9405.42 غالبًا برسم 0%، لكن أكّد البند الفرعي يوم التخليص، وضريبة القيمة المضافة 19% في كل حال. المكلف ليس الضريبة، بل أشهر الاعتماد قبل الشحنة الأولى."
+     }
+    ],
+    "faq": [
+     {
+      "q": "أي قرار RETIE ساري الآن؟",
+      "a": "القرار 40117 لعام 2024 المعدّل بالقرار 40284 لعام 2026. لا تُصدر شهادات بموجب 90708 لعام 2013، والقائمة تسير وفق قواعد انتقالية يفسرها المفتش."
+     },
+     {
+      "q": "هل يُقبل تقرير IEC 60598 صيني؟",
+      "a": "يمكن أن يكون جزءًا من التقييم، لكن الشهادة يجب أن تصدر من جهة معتمدة لدى ONAC. والشهادات الأجنبية قد تُعترف عبر مسار التكافؤ لدى SIC وVUCE — اسأل جهة الاعتماد عن أسرع مسار لعائلتك."
+     },
+     {
+      "q": "أطلب نسخة 110 فولت أم 220 فولت؟",
+      "a": "أخبرنا بالموقع. تجزئة بوغوتا عادةً 110 فولت، وبعض المواقع التجارية والصناعية 220 فولت. الوحدات نفسها، ويتغير المُشغّل وبياناته فقط."
+     },
+     {
+      "q": "هل الرسم صفر فعلًا؟",
+      "a": "في كثير من بنود 9405.42 نعم، لكن النسبة تعتمد على البند الفرعي الساري يوم التخليص. ضريبة 19% تُطبق في كل الأحوال، والمخلّص يؤكد البند."
+     }
+    ]
+   },
+   "it": {
+    "title": "Moduli LED per insegne in Colombia — certificato RETIE, 110 V, 30–36 giorni",
+    "desc": "Cassoni a 110 V, certificato di conformità RETIE secondo la risoluzione 40117, HS 9405.42 spesso a dazio zero, IVA 19% e 30–36 giorni per Cartagena o Buenaventura.",
+    "h1": "Moduli LED a iniezione e barre per cassoni luminosi sul mercato colombiano",
+    "lead": "La Colombia non è difficile per il dazio — l'illuminazione entra spesso a zero — ma perché senza certificato non c'è importazione. Il certificato vale per famiglia di prodotto e per stabilimento, ed è quel calendario che va pianificato.",
+    "sections": [
+     {
+      "h": "Un certificato per famiglia, per stabilimento",
+      "p": "Il RETIE oggi si basa sulla risoluzione 40117 del 2024, modificata dalla 40284 del 2026. Ogni prodotto nel campo richiede un Certificado de Conformidad de Producto rilasciato da un organismo accreditato ONAC, per una famiglia e per lo stabilimento che la produce. I certificati dello schema 90708 non vengono più emessi dopo il 31 dicembre 2025: chi ve ne cita uno vecchio vi sta quotando un problema."
+     },
+     {
+      "h": "A 110 V la corrente raddoppia, e il cablaggio cambia",
+      "p": "Bogotá e gran parte del Paese funzionano a 110 V 60 Hz con spina tipo A o B, e alcuni edifici commerciali a 220 V. A 110 V la stessa potenza assorbe il doppio della corrente rispetto a un impianto a 220 V, quindi la caduta di tensione arriva prima: tenete il driver vicino ai moduli, distribuite a 24 V dentro il cassone e dimensionate l'alimentazione sulla corrente reale, non sulla potenza di targa."
+     },
+     {
+      "h": "Cartagena in 30–36 giorni; dazio spesso zero, IVA sempre 19%",
+      "p": "Cartagena richiede 30–36 giorni porta a porta; Buenaventura più o meno lo stesso, con più trasferta terrestre fino a Bogotá. L'illuminazione sotto HS 9405.42 entra spesso a dazio 0%, ma fate confermare la sottovoce il giorno dello sdoganamento; l'IVA resta al 19%. Il costo che pesa non è la tassa: sono i mesi di certificazione prima della prima spedizione."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Quale risoluzione RETIE vale ora?",
+      "a": "La 40117 del 2024 modificata dalla 40284 del 2026. I certificati secondo la 90708 del 2013 non sono più emessi; quelli esistenti seguono le regole transitorie, interpretate dal vostro ispettore."
+     },
+     {
+      "q": "Un rapporto IEC 60598 cinese è utilizzabile?",
+      "a": "Può entrare nella valutazione, ma il certificato deve venire da un organismo accreditato ONAC. I certificati esteri possono essere riconosciuti tramite l'equivalenza SIC e VUCE: chiedete alla vostra certificadora quale via è più rapida."
+     },
+     {
+      "q": "Ordino la versione 110 V o 220 V?",
+      "a": "Diteci il sito. Il commercio di Bogotá è di solito 110 V; alcuni siti commerciali e industriali sono 220 V. I moduli sono identici, cambiano driver e marcatura."
+     },
+     {
+      "q": "Il dazio è davvero zero?",
+      "a": "Per molte voci del 9405.42 sì, ma l'aliquota dipende dalla sottovoce in vigore il giorno dello sdoganamento. L'IVA al 19% si applica comunque, e lo spedizioniere conferma la voce."
+     }
+    ]
+   },
+   "ja": {
+    "title": "コロンビアの看板製作向けLEDモジュール — RETIE認証、110V、30〜36日",
+    "desc": "110V灯箱、決議40117に基づくRETIE適合証明、HS 9405.42は関税ゼロのことが多く、IVA19%、カルタヘナ／ブエナベントゥーラまで30〜36日。",
+    "h1": "コロンビアの看板市場向け 射出成形LEDモジュールと灯箱バー",
+    "lead": "コロンビアが難しいのは関税のせいではありません。照明はしばしばゼロで入ります。難しいのは、証明書がなければ輸入できないことです。証明書は製品ファミリーごと、工場ごとに必要で、その日程を前提に組む必要があります。",
+    "sections": [
+     {
+      "h": "証明書はファミリーごと、工場ごとに1通",
+      "p": "RETIEは現在、2024年の決議40117と、それを調整した2026年の決議40284に基づきます。対象製品にはONAC認定機関が発行するCertificado de Conformidad de Productoが必要で、製品ファミリーと、それを製造する特定工場に対して発行されます。旧90708制度の証明書は2025年12月31日以降発行されていません。古い証明書を提示する供給者は、問題を提示しているのと同じです。"
+     },
+     {
+      "h": "110Vは電流が2倍になり、配線が変わる",
+      "p": "ボゴタと国土の大半は110V 60Hz、プラグはA型またはB型で、一部の商業ビルは220Vです。110Vでは同じワット数で220Vの2倍の電流が流れるため、電圧降下が早く来ます。ドライバをモジュールの近くに置き、箱内は24Vで配り、電源線は銘板のワット数ではなく実電流で選んでください。"
+     },
+     {
+      "h": "カルタヘナまで30〜36日、関税はゼロが多いがIVAは必ず19%",
+      "p": "カルタヘナは港から港まで30〜36日、ブエナベントゥーラもほぼ同じでボゴタまでの陸送が長くなります。HS 9405.42の照明は関税0%で入ることが多いですが、通関日時点の細分類を確認してください。IVAはどのみち19%です。効くのは税金ではなく、初回出荷前の認証に要する数か月です。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "現在有効なRETIEの決議はどれですか。",
+      "a": "2024年の決議40117を2026年の決議40284で調整したものです。2013年の90708に基づく証明書は発行されていません。既存分は経過措置に従い、解釈は検査官によります。"
+     },
+     {
+      "q": "中国のIEC 60598報告書は使えますか。",
+      "a": "評価の一部にはなりますが、証明書はONAC認定機関が発行する必要があります。外国の証明書はSICとVUCEの同等性ルートで認められる場合があります。ファミリーごとに最短ルートを認証機関に確認してください。"
+     },
+     {
+      "q": "110Vと220Vのどちらを発注すべきですか。",
+      "a": "設置先を教えてください。ボゴタの小売は通常110V、商業・工業施設の一部は220Vです。モジュールは同じで、変わるのはドライバと表示だけです。"
+     },
+     {
+      "q": "関税は本当にゼロですか。",
+      "a": "9405.42の多くの品目ではゼロですが、税率は通関日時点の細分類次第です。IVA19%はどちらでもかかり、通関業者が品目を確認します。"
+     }
+    ]
+   },
+   "ko": {
+    "title": "콜롬비아 간판 제작사용 LED 모듈 — RETIE 인증, 110V, 30~36일",
+    "desc": "110V 라이트박스, 결의 40117에 따른 RETIE 적합 인증, HS 9405.42는 관세가 0%인 경우가 많고 IVA 19%, 카르타헤나·부에나벤투라까지 30~36일.",
+    "h1": "콜롬비아 간판 시장용 사출 LED 모듈과 라이트박스 바",
+    "lead": "콜롬비아가 어려운 이유는 관세가 아닙니다. 조명은 흔히 0%로 들어옵니다. 인증이 없으면 수입이 안 된다는 점이 어렵습니다. 인증은 제품군별, 공장별로 필요하고, 그 일정을 전제로 계획해야 합니다.",
+    "sections": [
+     {
+      "h": "인증은 제품군마다, 공장마다 하나",
+      "p": "RETIE는 현재 2024년 결의 40117과 이를 조정한 2026년 결의 40284를 따릅니다. 대상 제품은 ONAC 인정 기관이 발급하는 Certificado de Conformidad de Producto가 필요하며, 제품군과 그를 만드는 특정 공장에 대해 발급됩니다. 구 90708 제도의 인증서는 2025년 12월 31일 이후 발급되지 않습니다. 옛 인증서를 내미는 공급자는 문제를 내미는 것입니다."
+     },
+     {
+      "h": "110V는 전류가 두 배, 배선이 달라집니다",
+      "p": "보고타와 대부분 지역은 110V 60Hz, 플러그는 A형 또는 B형이고 일부 상업 건물은 220V입니다. 110V에서는 같은 와트수에 220V의 두 배 전류가 흘러 전압 강하가 더 일찍 옵니다. 드라이버를 모듈 가까이 두고, 박스 안은 24V로 배분하고, 전원은 명판 와트가 아니라 실제 전류로 선정하세요."
+     },
+     {
+      "h": "카르타헤나 30~36일, 관세는 대개 0%지만 IVA는 반드시 19%",
+      "p": "카르타헤나는 항구에서 항구까지 30~36일, 부에나벤투라는 비슷하지만 보고타까지 육상 구간이 깁니다. HS 9405.42 조명은 관세 0%로 들어오는 경우가 많지만 통관일 기준 세부 분류를 확인해야 하고, IVA는 어차피 19%입니다. 비용은 세금이 아니라 첫 선적 전 인증에 걸리는 몇 달입니다."
+     }
+    ],
+    "faq": [
+     {
+      "q": "지금 유효한 RETIE 결의는 무엇인가요?",
+      "a": "2024년 결의 40117을 2026년 결의 40284로 조정한 것입니다. 2013년 90708 인증서는 더 이상 발급되지 않으며, 기존 인증서는 검사관이 해석하는 경과 규정을 따릅니다."
+     },
+     {
+      "q": "중국 IEC 60598 성적서를 쓸 수 있나요?",
+      "a": "평가의 일부가 될 수 있지만 인증서는 ONAC 인정 기관이 발급해야 합니다. 외국 인증서는 SIC와 VUCE의 동등성 경로로 인정될 수 있으니, 제품군별 최단 경로를 인증기관에 문의하세요."
+     },
+     {
+      "q": "110V와 220V 중 무엇을 주문해야 하나요?",
+      "a": "현장을 알려주세요. 보고타 소매는 보통 110V이고 일부 상업·산업 현장은 220V입니다. 모듈은 같고 드라이버와 표시만 달라집니다."
+     },
+     {
+      "q": "관세가 정말 0%인가요?",
+      "a": "9405.42의 많은 품목이 그렇지만 세율은 통관일 기준 세부 분류에 따릅니다. IVA 19%는 어느 경우든 적용되며, 통관 대행사가 품목을 확인합니다."
+     }
+    ]
+   },
+   "vi": {
+    "title": "Module LED cho xưởng biển hiệu Colombia — chứng nhận RETIE, 110 V, 30–36 ngày",
+    "desc": "Hộp đèn 110 V, chứng nhận hợp quy RETIE theo Nghị quyết 40117, HS 9405.42 thường có thuế 0%, IVA 19% và 30–36 ngày tới Cartagena hoặc Buenaventura.",
+    "h1": "Module LED đúc và thanh đèn cho hộp đèn tại thị trường Colombia",
+    "lead": "Colombia không khó vì thuế — đèn chiếu sáng thường vào với thuế 0% — mà vì không có chứng nhận thì không nhập được. Chứng nhận tính theo nhóm sản phẩm và theo nhà máy, và đó là lịch trình bạn phải tính trước.",
+    "sections": [
+     {
+      "h": "Mỗi nhóm, mỗi nhà máy một chứng nhận",
+      "p": "RETIE hiện dựa trên Nghị quyết 40117 năm 2024, điều chỉnh bởi Nghị quyết 40284 năm 2026. Mọi sản phẩm trong phạm vi cần Certificado de Conformidad de Producto do tổ chức được ONAC công nhận cấp, cho một nhóm sản phẩm và cho nhà máy cụ thể sản xuất nhóm đó. Chứng nhận theo chương trình 90708 đã ngừng cấp sau 31/12/2025, nên nhà cung cấp đưa chứng nhận cũ là đang đưa cho bạn một vấn đề."
+     },
+     {
+      "h": "110 V kéo gấp đôi dòng, và cách đi dây thay đổi",
+      "p": "Bogotá và phần lớn đất nước dùng 110 V 60 Hz với phích A hoặc B, một số toà nhà thương mại dùng 220 V. Ở 110 V, cùng công suất kéo dòng gấp đôi so với 220 V nên sụt áp đến sớm hơn: để driver gần module, phân phối 24 V trong hộp và chọn nguồn theo dòng thực, không theo công suất trên nhãn."
+     },
+     {
+      "h": "Cartagena 30–36 ngày; thuế thường 0%, IVA luôn 19%",
+      "p": "Cartagena mất 30 đến 36 ngày từ cảng đến cảng, Buenaventura tương đương nhưng thêm chặng bộ tới Bogotá. Đèn dưới HS 9405.42 thường vào với thuế 0%, nhưng hãy xác nhận phân nhóm vào ngày thông quan, còn IVA vẫn 19%. Cái tốn kém không phải thuế mà là mấy tháng chứng nhận trước lô đầu tiên."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Nghị quyết RETIE nào đang áp dụng?",
+      "a": "Nghị quyết 40117 năm 2024, điều chỉnh bởi 40284 năm 2026. Chứng nhận theo 90708 năm 2013 không còn được cấp; chứng nhận cũ theo quy định chuyển tiếp do thanh tra giải thích."
+     },
+     {
+      "q": "Báo cáo IEC 60598 của Trung Quốc có dùng được không?",
+      "a": "Có thể là một phần của đánh giá, nhưng chứng nhận phải do tổ chức được ONAC công nhận cấp. Chứng nhận nước ngoài có thể được công nhận qua đường tương đương SIC và VUCE — hỏi tổ chức chứng nhận con đường nhanh nhất cho nhóm của bạn."
+     },
+     {
+      "q": "Nên đặt bản 110 V hay 220 V?",
+      "a": "Cho chúng tôi biết công trình. Bán lẻ ở Bogotá thường 110 V; một số công trình thương mại và công nghiệp là 220 V. Module giống nhau, chỉ driver và nhãn thay đổi."
+     },
+     {
+      "q": "Thuế có thật sự 0%?",
+      "a": "Nhiều dòng 9405.42 là vậy, nhưng thuế suất phụ thuộc phân nhóm có hiệu lực ngày thông quan. IVA 19% luôn áp dụng, và đại lý hải quan xác nhận dòng hàng."
+     }
+    ]
+   },
+   "th": {
+    "title": "โมดูล LED สำหรับร้านป้ายในโคลอมเบีย — ใบรับรอง RETIE, 110 V, 30–36 วัน",
+    "desc": "กล่องไฟ 110 V ใบรับรองความสอดคล้อง RETIE ตามมติ 40117 HS 9405.42 ซึ่งภาษีมักเป็นศูนย์ IVA 19% และ 30–36 วันถึงการ์ตาเฮนาหรือบูเอนาเบนตูรา",
+    "h1": "โมดูล LED ฉีดขึ้นรูปและบาร์ไฟสำหรับกล่องไฟในตลาดโคลอมเบีย",
+    "lead": "โคลอมเบียไม่ได้ยากเพราะภาษี เพราะไฟส่องสว่างมักเข้าได้ด้วยอัตราศูนย์ แต่ยากเพราะไม่มีใบรับรองก็ไม่มีวันนำเข้า ใบรับรองออกเป็นรายกลุ่มผลิตภัณฑ์และรายโรงงาน และนั่นคือกำหนดการที่ต้องวางแผน",
+    "sections": [
+     {
+      "h": "หนึ่งใบรับรองต่อหนึ่งกลุ่ม ต่อหนึ่งโรงงาน",
+      "p": "RETIE ปัจจุบันอิงมติ 40117 ปี 2024 ซึ่งปรับโดยมติ 40284 ปี 2026 ทุกผลิตภัณฑ์ในขอบเขตต้องมี Certificado de Conformidad de Producto จากหน่วยรับรองที่ได้รับการรับรองจาก ONAC ออกให้กับกลุ่มผลิตภัณฑ์และโรงงานที่ผลิตกลุ่มนั้นโดยเฉพาะ ใบรับรองตามระบบ 90708 หยุดออกหลัง 31 ธันวาคม 2025 ผู้ขายที่อ้างใบเก่าคือกำลังเสนอปัญหาให้คุณ"
+     },
+     {
+      "h": "110 V ดึงกระแสสองเท่า และการเดินสายเปลี่ยน",
+      "p": "โบโกตาและพื้นที่ส่วนใหญ่ใช้ 110 V 60 Hz ปลั๊ก A หรือ B และอาคารพาณิชย์บางแห่งใช้ 220 V ที่ 110 V กำลังไฟเท่ากันดึงกระแสเป็นสองเท่าของงาน 220 V แรงดันตกจึงมาถึงเร็วกว่า ให้วางไดรเวอร์ใกล้โมดูล จ่าย 24 V ภายในกล่อง และเลือกสายป้อนตามกระแสจริงไม่ใช่วัตต์บนป้าย"
+     },
+     {
+      "h": "การ์ตาเฮนา 30–36 วัน ภาษีมักศูนย์แต่ IVA 19% เสมอ",
+      "p": "การ์ตาเฮนาใช้เวลา 30 ถึง 36 วันจากท่าถึงท่า บูเอนาเบนตูราใกล้เคียงแต่มีช่วงรถยาวกว่าถึงโบโกตา ไฟส่องสว่างภายใต้ HS 9405.42 มักเข้าได้ด้วยภาษี 0% แต่ต้องยืนยันพิกัดย่อย ณ วันผ่านพิธีการ และ IVA ยังเป็น 19% สิ่งที่แพงไม่ใช่ภาษี แต่เป็นเดือนของการรับรองก่อน shipment แรก"
+     }
+    ],
+    "faq": [
+     {
+      "q": "ปัจจุบันใช้มติ RETIE ฉบับใด",
+      "a": "มติ 40117 ปี 2024 ปรับโดยมติ 40284 ปี 2026 ใบรับรองตาม 90708 ปี 2013 ไม่ออกแล้ว ส่วนใบเดิมเป็นไปตามกฎเปลี่ยนผ่านที่ผู้ตรวจตีความ"
+     },
+     {
+      "q": "ใช้รายงาน IEC 60598 จากจีนได้ไหม",
+      "a": "ใช้เป็นส่วนหนึ่งของการประเมินได้ แต่ใบรับรองต้องมาจากหน่วยที่ ONAC รับรอง ใบรับรองต่างประเทศอาจได้รับการยอมรับผ่านเส้นทางความเท่าเทียมของ SIC และ VUCE ควรถามหน่วยรับรองว่ากลุ่มของคุณใช้ทางใดเร็วที่สุด"
+     },
+     {
+      "q": "ควรสั่งรุ่น 110 V หรือ 220 V",
+      "a": "บอกสถานที่ติดตั้ง ค้าปลีกในโบโกตามัก 110 V งานพาณิชย์และอุตสาหกรรมบางแห่งเป็น 220 V โมดูลเหมือนกัน เปลี่ยนเฉพาะไดรเวอร์และฉลาก"
+     },
+     {
+      "q": "ภาษีเป็นศูนย์จริงหรือ",
+      "a": "หลายพิกัดใน 9405.42 เป็นศูนย์ แต่อัตราขึ้นกับพิกัดย่อยที่บังคับใช้ ณ วันผ่านพิธีการ IVA 19% ใช้ทุกกรณี และตัวแทนพิธีการจะเป็นผู้ยืนยัน"
+     }
+    ]
+   },
+   "pl": {
+    "title": "Moduły LED dla wytwórni reklam w Kolumbii — certyfikat RETIE, 110 V, 30–36 dni",
+    "desc": "Skrzynki 110 V, certyfikat zgodności RETIE według rezolucji 40117, HS 9405.42 często z cłem zerowym, IVA 19% i 30–36 dni do Cartageny lub Buenaventury.",
+    "h1": "Moduły LED z wtrysku i listwy do skrzyń świetlnych na rynku kolumbijskim",
+    "lead": "Kolumbia nie jest trudna z powodu cła — oświetlenie często wchodzi z zerem — ale dlatego, że bez certyfikatu nie ma importu. Certyfikat jest na rodzinę produktów i na konkretną fabrykę, i pod ten kalendarz trzeba planować.",
+    "sections": [
+     {
+      "h": "Jeden certyfikat na rodzinę i na fabrykę",
+      "p": "RETIE opiera się dziś na rezolucji 40117 z 2024 r., dostosowanej rezolucją 40284 z 2026 r. Każdy produkt w zakresie potrzebuje Certificado de Conformidad de Producto od jednostki akredytowanej przez ONAC, wydanego na rodzinę produktów i na fabrykę, która ją wytwarza. Certyfikaty w starym schemacie 90708 przestano wydawać po 31 grudnia 2025 r. — dostawca, który podaje stary, podaje problem."
+     },
+     {
+      "h": "110 V bierze dwa razy większy prąd i zmienia okablowanie",
+      "p": "Bogota i większość kraju pracują przy 110 V 60 Hz z wtyczką typu A lub B, część budynków komercyjnych ma 220 V. Przy 110 V ta sama moc ciągnie dwa razy większy prąd niż przy 220 V, więc spadek napięcia przychodzi wcześniej: trzymaj zasilacz blisko modułów, rozprowadzaj 24 V w skrzynce i dobieraj zasilanie według rzeczywistego prądu, nie mocy z tabliczki."
+     },
+     {
+      "h": "Cartagena w 30–36 dni; cło często zero, IVA zawsze 19%",
+      "p": "Cartagena to 30–36 dni port–port, Buenaventura podobnie, ale z dłuższym odcinkiem lądowym do Bogoty. Oświetlenie pod HS 9405.42 często wchodzi z cłem 0%, ale potwierdź podpozycję w dniu odprawy, a IVA wynosi 19% niezależnie. Boli nie podatek, tylko miesiące certyfikacji przed pierwszą dostawą."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Która rezolucja RETIE obowiązuje teraz?",
+      "a": "Rezolucja 40117 z 2024 r. dostosowana rezolucją 40284 z 2026 r. Certyfikaty według 90708 z 2013 r. nie są już wydawane; istniejące podlegają przepisom przejściowym, które interpretuje inspektor."
+     },
+     {
+      "q": "Czy chiński raport IEC 60598 wystarczy?",
+      "a": "Może być częścią oceny, ale certyfikat musi wydać jednostka akredytowana przez ONAC. Certyfikaty zagraniczne mogą być uznane przez ścieżkę równoważności SIC i VUCE — zapytaj swoją certificadora, która droga jest szybsza."
+     },
+     {
+      "q": "Zamawiać wersję 110 V czy 220 V?",
+      "a": "Podaj obiekt. Handel w Bogocie to zwykle 110 V; część obiektów komercyjnych i przemysłowych ma 220 V. Moduły są identyczne, zmienia się zasilacz i jego oznakowanie."
+     },
+     {
+      "q": "Czy cło naprawdę jest zerowe?",
+      "a": "Dla wielu pozycji 9405.42 tak, ale stawka zależy od podpozycji obowiązującej w dniu odprawy. IVA 19% obowiązuje zawsze, a agent celny potwierdza linię."
+     }
+    ]
+   },
+   "nl": {
+    "title": "LED-modules voor Colombiaanse schildenbouwers — RETIE-certificaat, 110 V, 30–36 dagen",
+    "desc": "110 V-lichtbakken, RETIE-conformiteitscertificaat volgens resolutie 40117, HS 9405.42 vaak met nul invoerrecht, IVA 19% en 30–36 dagen naar Cartagena of Buenaventura.",
+    "h1": "Ingespoten LED-modules en lichtbakstrips voor de Colombiaanse schildenmarkt",
+    "lead": "Colombia is niet lastig door het recht — verlichting komt vaak met nul binnen — maar omdat er zonder certificaat geen invoer is. Het certificaat geldt per productfamilie en per fabriek, en op die planning moet u rekenen.",
+    "sections": [
+     {
+      "h": "Eén certificaat per familie, per fabriek",
+      "p": "RETIE steunt nu op resolutie 40117 van 2024, aangepast door resolutie 40284 van 2026. Elk product binnen het bereik heeft een Certificado de Conformidad de Producto nodig van een ONAC-geaccrediteerde instelling, afgegeven voor een familie en voor de fabriek die haar maakt. Certificaten onder het oude 90708-schema worden sinds 31 december 2025 niet meer afgegeven — wie u er een oud voorhoudt, houdt u een probleem voor."
+     },
+     {
+      "h": "110 V trekt dubbele stroom, en de bedrading verandert",
+      "p": "Bogotá en het grootste deel van het land draaien op 110 V 60 Hz met stekker type A of B, sommige commerciële gebouwen op 220 V. Bij 110 V trekt hetzelfde vermogen twee keer zoveel stroom als bij 220 V, dus spanningsval komt eerder: houd de driver dicht bij de modules, verdeel 24 V in de bak en dimensioneer de voeding op de werkelijke stroom, niet op het vermogen op het plaatje."
+     },
+     {
+      "h": "Cartagena in 30–36 dagen; recht vaak nul, IVA altijd 19%",
+      "p": "Cartagena duurt 30 tot 36 dagen haven tot haven, Buenaventura ongeveer even lang met meer binnenland naar Bogotá. Verlichting onder HS 9405.42 komt vaak binnen met 0% recht, maar bevestig de onderverdeling op de dag van de aangifte; de IVA blijft 19%. Duur is niet de belasting, maar de maanden certificering vóór de eerste zending."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Welke RETIE-resolutie geldt nu?",
+      "a": "Resolutie 40117 van 2024, aangepast door 40284 van 2026. Certificaten volgens 90708 van 2013 worden niet meer afgegeven; bestaande volgen de overgangsregels die uw inspecteur uitlegt."
+     },
+     {
+      "q": "Is een Chinees IEC 60598-rapport bruikbaar?",
+      "a": "Het kan deel van de beoordeling zijn, maar het certificaat moet van een ONAC-geaccrediteerde instelling komen. Buitenlandse certificaten kunnen via de equivalentieroute van SIC en VUCE worden erkend — vraag uw certificadora welke weg het snelst is."
+     },
+     {
+      "q": "110 V of 220 V bestellen?",
+      "a": "Noem het object. Detailhandel in Bogotá is meestal 110 V; sommige commerciële en industriële locaties zijn 220 V. De modules zijn gelijk, alleen driver en markering veranderen."
+     },
+     {
+      "q": "Is het recht echt nul?",
+      "a": "Voor veel posten onder 9405.42 wel, maar het tarief hangt af van de onderverdeling op de dag van aangifte. De IVA van 19% geldt altijd, en uw agent bevestigt de post."
+     }
+    ]
+   },
+   "tr": {
+    "title": "Kolombiya tabela üreticileri için LED modüller — RETIE sertifikası, 110 V, 30–36 gün",
+    "desc": "110 V ışıklı kutu, 40117 sayılı karara göre RETIE uygunluk sertifikası, HS 9405.42 çoğu zaman sıfır gümrükle, IVA %19 ve Cartagena ya da Buenaventura'ya 30–36 gün.",
+    "h1": "Kolombiya tabela pazarı için enjeksiyon LED modüller ve kutu barları",
+    "lead": "Kolombiya'yı zorlaştıran gümrük değil — aydınlatma çoğu zaman sıfırla giriyor — sertifikasız ithalatın mümkün olmaması. Sertifika ürün ailesi ve fabrika başına düzenleniyor; plan bu takvime göre yapılmalı.",
+    "sections": [
+     {
+      "h": "Her aile, her fabrika için bir sertifika",
+      "p": "RETIE bugün 2024 tarihli 40117 sayılı karara dayanıyor; 2026 tarihli 40284 sayılı kararla güncellendi. Kapsamdaki her ürün, ONAC tarafından akredite bir kuruluştan, ürün ailesi ve o aileyi üreten fabrika için düzenlenmiş Certificado de Conformidad de Producto gerektirir. Eski 90708 düzenindeki sertifikalar 31 Aralık 2025'ten sonra düzenlenmiyor; size eski sertifika gösteren tedarikçi size bir sorun gösteriyor."
+     },
+     {
+      "h": "110 V iki kat akım çeker ve kablolamayı değiştirir",
+      "p": "Bogota ve ülkenin büyük bölümü 110 V 60 Hz, fiş tip A veya B; bazı ticari binalarda 220 V var. 110 V'da aynı güç, 220 V'luk işin iki katı akım çeker; gerilim düşümü daha erken gelir. Sürücüyü modüllere yakın tutun, kutu içinde 24 V dağıtın ve beslemeyi etiket gücüne göre değil gerçek akıma göre seçin."
+     },
+     {
+      "h": "Cartagena 30–36 gün; gümrük çoğu zaman sıfır, IVA her zaman %19",
+      "p": "Cartagena liman-liman 30–36 gün, Buenaventura benzer ama Bogota'ya kara yolu daha uzun. HS 9405.42 altındaki aydınlatma çoğu zaman %0 gümrükle giriyor, ancak gümrükleme günündeki alt pozisyonu doğrulayın; IVA her hâlükârda %19. Pahalı olan vergi değil, ilk sevkiyat öncesi sertifikasyon ayları."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Şu anda hangi RETIE kararı geçerli?",
+      "a": "2024 tarihli 40117, 2026 tarihli 40284 ile güncellenmiş hâli. 2013 tarihli 90708 kapsamındaki sertifikalar artık düzenlenmiyor; mevcutlar denetçinin yorumladığı geçiş kurallarına tabi."
+     },
+     {
+      "q": "Çin kaynaklı IEC 60598 raporu işe yarar mı?",
+      "a": "Değerlendirmenin parçası olabilir, ama sertifikayı ONAC akrediteli bir kuruluş vermeli. Yabancı sertifikalar SIC ve VUCE denklik yoluyla tanınabilir; aileniz için en hızlı yolu sertifikasyon kuruluşunuza sorun."
+     },
+     {
+      "q": "110 V mi 220 V mu sipariş etmeliyim?",
+      "a": "Sahayı söyleyin. Bogota perakendesi genelde 110 V; bazı ticari ve endüstriyel sahalar 220 V. Modüller aynı, yalnızca sürücü ve etiketi değişiyor."
+     },
+     {
+      "q": "Gümrük gerçekten sıfır mı?",
+      "a": "9405.42 altındaki birçok satırda öyle, ama oran gümrükleme gününde geçerli alt pozisyona bağlı. IVA %19 her durumda geçerli, müşaviriniz satırı teyit eder."
+     }
+    ]
+   },
+   "cs": {
+    "title": "LED moduly pro výrobce reklam v Kolumbii — certifikát RETIE, 110 V, 30–36 dní",
+    "desc": "Světelné boxy 110 V, certifikát shody RETIE podle rezoluce 40117, HS 9405.42 často s nulovým clem, IVA 19 % a 30–36 dní do Cartageny nebo Buenaventury.",
+    "h1": "Vstřikované LED moduly a lišty do světelných boxů pro kolumbijský trh",
+    "lead": "Kolumbie není náročná kvůli clu — osvětlení často vstupuje s nulou — ale proto, že bez certifikátu není dovoz. Certifikát platí na rodinu výrobků a na konkrétní továrnu, a podle toho kalendáře se musí plánovat.",
+    "sections": [
+     {
+      "h": "Jeden certifikát na rodinu, na továrnu",
+      "p": "RETIE se dnes opírá o rezoluci 40117 z roku 2024, upravenou rezolucí 40284 z roku 2026. Každý výrobek v rozsahu potřebuje Certificado de Conformidad de Producto od subjektu akreditovaného ONAC, vydaný na rodinu výrobků a na továrnu, která ji vyrábí. Certifikáty podle starého schématu 90708 se po 31. prosinci 2025 nevydávají — kdo vám nabízí starý, nabízí problém."
+     },
+     {
+      "h": "110 V bere dvojnásobný proud a mění kabeláž",
+      "p": "Bogota a většina země pracují na 110 V 60 Hz se zástrčkou typu A nebo B, některé komerční budovy na 220 V. Při 110 V táhne stejný výkon dvojnásobný proud než při 220 V, takže úbytek napětí přijde dřív: držte driver blízko modulů, rozvádějte 24 V v boxu a dimenzujte přívod podle skutečného proudu, ne podle výkonu na štítku."
+     },
+     {
+      "h": "Cartagena za 30–36 dní; clo často nula, IVA vždy 19 %",
+      "p": "Cartagena trvá 30 až 36 dní přístav–přístav, Buenaventura podobně, ale s delší pozemní cestou do Bogoty. Osvětlení pod HS 9405.42 často vstupuje s clem 0 %, ale potvrďte podpoložku v den celního řízení; IVA zůstává 19 %. Drahé není clo, ale měsíce certifikace před první zásilkou."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Která rezoluce RETIE teď platí?",
+      "a": "Rezoluce 40117 z roku 2024 upravená rezolucí 40284 z roku 2026. Certifikáty podle 90708 z roku 2013 se už nevydávají; stávající se řídí přechodnými pravidly, která vykládá inspektor."
+     },
+     {
+      "q": "Použije se čínský protokol IEC 60598?",
+      "a": "Může být součástí posouzení, ale certifikát musí vydat subjekt akreditovaný ONAC. Zahraniční certifikáty lze uznat cestou ekvivalence SIC a VUCE — zeptejte se své certificadora, která cesta je rychlejší."
+     },
+     {
+      "q": "Objednat verzi 110 V, nebo 220 V?",
+      "a": "Sdělte objekt. Maloobchod v Bogotě bývá 110 V; některé komerční a průmyslové objekty mají 220 V. Moduly jsou stejné, mění se driver a jeho označení."
+     },
+     {
+      "q": "Je clo opravdu nulové?",
+      "a": "U mnoha položek 9405.42 ano, ale sazba závisí na podpoložce platné v den celního řízení. IVA 19 % platí vždy a celní deklarant položku potvrdí."
+     }
+    ]
+   },
+   "id": {
+    "title": "Modul LED untuk pembuat papan reklame Kolombia — sertifikat RETIE, 110 V, 30–36 hari",
+    "desc": "Kotak lampu 110 V, sertifikat kesesuaian RETIE menurut Resolusi 40117, HS 9405.42 sering bea nol, IVA 19% dan 30–36 hari ke Cartagena atau Buenaventura.",
+    "h1": "Modul LED cetak injeksi dan bar lampu untuk kotak lampu di pasar Kolombia",
+    "lead": "Kolombia tidak sulit karena bea — lampu sering masuk dengan nol — tetapi karena tanpa sertifikat tidak ada impor. Sertifikat berlaku per keluarga produk dan per pabrik, dan jadwal itulah yang harus direncanakan.",
+    "sections": [
+     {
+      "h": "Satu sertifikat per keluarga, per pabrik",
+      "p": "RETIE kini berlandaskan Resolusi 40117 tahun 2024, disesuaikan oleh Resolusi 40284 tahun 2026. Setiap produk dalam cakupan memerlukan Certificado de Conformidad de Producto dari lembaga terakreditasi ONAC, diterbitkan untuk satu keluarga produk dan untuk pabrik tertentu yang membuatnya. Sertifikat skema 90708 tidak lagi diterbitkan setelah 31 Desember 2025; pemasok yang mengutip yang lama sedang menawarkan masalah."
+     },
+     {
+      "h": "110 V menarik arus dua kali, dan pengkabelan berubah",
+      "p": "Bogotá dan sebagian besar negara memakai 110 V 60 Hz dengan colokan A atau B, sebagian gedung komersial 220 V. Pada 110 V daya yang sama menarik dua kali arus dibanding pekerjaan 220 V, jadi jatuh tegangan datang lebih awal: dekatkan driver ke modul, distribusikan 24 V di dalam kotak, dan pilih suplai berdasarkan arus nyata bukan watt di papan nama."
+     },
+     {
+      "h": "Cartagena 30–36 hari; bea sering nol, IVA selalu 19%",
+      "p": "Cartagena memakan 30 sampai 36 hari pelabuhan ke pelabuhan, Buenaventura mirip dengan jalur darat lebih panjang ke Bogotá. Lampu di bawah HS 9405.42 sering masuk dengan bea 0%, tetapi pastikan subpos pada hari pabean, dan IVA tetap 19%. Yang mahal bukan pajaknya, melainkan berbulan-bulan sertifikasi sebelum pengiriman pertama."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Resolusi RETIE mana yang berlaku sekarang?",
+      "a": "Resolusi 40117 tahun 2024 yang disesuaikan Resolusi 40284 tahun 2026. Sertifikat menurut 90708 tahun 2013 tidak diterbitkan lagi; yang lama mengikuti aturan peralihan yang ditafsirkan inspektur."
+     },
+     {
+      "q": "Apakah laporan IEC 60598 dari Tiongkok bisa dipakai?",
+      "a": "Bisa menjadi bagian penilaian, tetapi sertifikat harus dari lembaga terakreditasi ONAC. Sertifikat asing dapat diakui lewat jalur kesetaraan SIC dan VUCE — tanyakan ke lembaga sertifikasi Anda jalur tercepat untuk keluarga produk Anda."
+     },
+     {
+      "q": "Pesan versi 110 V atau 220 V?",
+      "a": "Sebutkan lokasinya. Ritel Bogotá biasanya 110 V; sebagian lokasi komersial dan industri 220 V. Modulnya sama, hanya driver dan penandanya berubah."
+     },
+     {
+      "q": "Apakah beanya benar-benar nol?",
+      "a": "Untuk banyak pos di 9405.42 ya, tetapi tarif bergantung subpos yang berlaku pada tanggal pabean. IVA 19% tetap berlaku, dan agen bea cukai Anda memastikan posnya."
+     }
+    ]
+   },
+   "hi": {
+    "title": "कोलंबिया के साइन निर्माताओं के लिए LED मॉड्यूल — RETIE प्रमाणपत्र, 110 V, 30–36 दिन",
+    "desc": "110 V लाइट बॉक्स, संकल्प 40117 के अनुसार RETIE अनुरूपता प्रमाणपत्र, HS 9405.42 पर अक्सर शून्य शुल्क, IVA 19% और कार्टागेना या बुएनावेंतुरा तक 30–36 दिन।",
+    "h1": "कोलंबिया के साइन बाज़ार के लिए इंजेक्शन LED मॉड्यूल और लाइट बॉक्स बार",
+    "lead": "कोलंबिया मुश्किल नहीं है शुल्क से — लाइटिंग अक्सर शून्य पर आती है — बल्कि इसलिए कि बिना प्रमाणपत्र आयात नहीं होता। प्रमाणपत्र हर उत्पाद-परिवार और हर फ़ैक्टरी के लिए होता है, और उसी समय-सारिणी के हिसाब से योजना बनानी पड़ती है।",
+    "sections": [
+     {
+      "h": "हर परिवार, हर फ़ैक्टरी के लिए एक प्रमाणपत्र",
+      "p": "RETIE अब 2024 के संकल्प 40117 पर आधारित है, जिसे 2026 के संकल्प 40284 ने समायोजित किया। दायरे के हर उत्पाद को ONAC-मान्यता प्राप्त संस्था से Certificado de Conformidad de Producto चाहिए, जो उत्पाद-परिवार और उसे बनाने वाली विशिष्ट फ़ैक्टरी के नाम जारी होता है। पुरानी 90708 योजना के प्रमाणपत्र 31 दिसंबर 2025 के बाद जारी नहीं होते; जो पुराना दिखाए, वह समस्या दिखा रहा है।"
+     },
+     {
+      "h": "110 V दोगुनी धारा लेता है, और वायरिंग बदल जाती है",
+      "p": "बोगोटा और देश का अधिकांश हिस्सा 110 V 60 Hz पर चलता है, प्लग A या B, कुछ व्यावसायिक भवनों में 220 V। 110 V पर वही वाट क्षमता 220 V के मुक़ाबले दोगुनी धारा खींचती है, इसलिए वोल्टेज ड्रॉप जल्दी आता है: ड्राइवर को मॉड्यूल के पास रखें, बॉक्स के भीतर 24 V पर बाँटें, और सप्लाई असली धारा से चुनें, नेमप्लेट वाट से नहीं।"
+     },
+     {
+      "h": "कार्टागेना 30–36 दिन; शुल्क अक्सर शून्य, IVA हमेशा 19%",
+      "p": "कार्टागेना बंदरगाह से बंदरगाह 30 से 36 दिन, बुएनावेंतुरा लगभग उतना ही पर बोगोटा तक ज़्यादा सड़क मार्ग। HS 9405.42 की लाइटिंग अक्सर 0% शुल्क पर आती है, पर क्लियरेंस के दिन उपशीर्षक पक्का करें, और IVA हर हाल में 19% है। महँगा टैक्स नहीं, पहली खेप से पहले के प्रमाणन के महीने हैं।"
+     }
+    ],
+    "faq": [
+     {
+      "q": "अब कौन सा RETIE संकल्प लागू है?",
+      "a": "2024 का संकल्प 40117, जिसे 2026 के 40284 ने समायोजित किया। 2013 के 90708 वाले प्रमाणपत्र अब जारी नहीं होते; मौजूदा संक्रमण नियमों पर चलते हैं जिनकी व्याख्या निरीक्षक करता है।"
+     },
+     {
+      "q": "क्या चीनी IEC 60598 रिपोर्ट काम आती है?",
+      "a": "मूल्यांकन का हिस्सा बन सकती है, पर प्रमाणपत्र ONAC-मान्यता प्राप्त संस्था से ही आना चाहिए। विदेशी प्रमाणपत्र SIC और VUCE की समतुल्यता प्रक्रिया से मान्य हो सकते हैं — अपने प्रमाणन निकाय से सबसे तेज़ रास्ता पूछें।"
+     },
+     {
+      "q": "110 V या 220 V संस्करण मँगाऊँ?",
+      "a": "साइट बताएँ। बोगोटा का रिटेल आमतौर पर 110 V है; कुछ व्यावसायिक और औद्योगिक साइट 220 V हैं। मॉड्यूल एक जैसे हैं, ड्राइवर और उसका लेबल बदलता है।"
+     },
+     {
+      "q": "क्या शुल्क सचमुच शून्य है?",
+      "a": "9405.42 की कई पंक्तियों पर हाँ, पर दर क्लियरेंस की तारीख़ पर लागू उपशीर्षक पर निर्भर है। IVA 19% हर स्थिति में लगता है, और एजेंट पंक्ति की पुष्टि करता है।"
+     }
+    ]
+   },
+   "ms": {
+    "title": "Modul LED untuk pembuat papan tanda Colombia — sijil RETIE, 110 V, 30–36 hari",
+    "desc": "Kotak lampu 110 V, sijil pematuhan RETIE menurut Resolusi 40117, HS 9405.42 sering duti sifar, IVA 19% dan 30–36 hari ke Cartagena atau Buenaventura.",
+    "h1": "Modul LED acuan suntikan dan bar lampu untuk kotak lampu di pasaran Colombia",
+    "lead": "Colombia tidak sukar kerana duti — lampu sering masuk dengan sifar — tetapi kerana tanpa sijil tiada import. Sijil adalah bagi setiap keluarga produk dan setiap kilang, dan jadual itulah yang perlu dirancang.",
+    "sections": [
+     {
+      "h": "Satu sijil bagi setiap keluarga, setiap kilang",
+      "p": "RETIE kini berasaskan Resolusi 40117 tahun 2024, diselaraskan oleh Resolusi 40284 tahun 2026. Setiap produk dalam skop memerlukan Certificado de Conformidad de Producto daripada badan bertauliah ONAC, dikeluarkan bagi satu keluarga produk dan bagi kilang tertentu yang menghasilkannya. Sijil skema 90708 tidak lagi dikeluarkan selepas 31 Disember 2025; pembekal yang memetik yang lama sedang menawarkan masalah."
+     },
+     {
+      "h": "110 V menarik dua kali arus, dan pendawaian berubah",
+      "p": "Bogotá dan sebahagian besar negara menggunakan 110 V 60 Hz dengan palam A atau B, sesetengah bangunan komersial 220 V. Pada 110 V kuasa yang sama menarik dua kali arus berbanding kerja 220 V, jadi susutan voltan datang lebih awal: letakkan pemacu dekat modul, agihkan 24 V dalam kotak, dan pilih bekalan mengikut arus sebenar bukan watt pada plat nama."
+     },
+     {
+      "h": "Cartagena 30–36 hari; duti sering sifar, IVA sentiasa 19%",
+      "p": "Cartagena mengambil 30 hingga 36 hari pelabuhan ke pelabuhan, Buenaventura hampir sama dengan laluan darat lebih panjang ke Bogotá. Lampu di bawah HS 9405.42 sering masuk dengan duti 0%, tetapi sahkan subpos pada hari kastam, dan IVA kekal 19%. Yang mahal bukan cukai, tetapi berbulan-bulan pensijilan sebelum penghantaran pertama."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Resolusi RETIE mana yang berkuat kuasa sekarang?",
+      "a": "Resolusi 40117 tahun 2024 yang diselaraskan oleh 40284 tahun 2026. Sijil menurut 90708 tahun 2013 tidak lagi dikeluarkan; yang sedia ada mengikut peraturan peralihan yang ditafsirkan pemeriksa."
+     },
+     {
+      "q": "Bolehkah laporan IEC 60598 dari China digunakan?",
+      "a": "Ia boleh menjadi sebahagian penilaian, tetapi sijil mesti daripada badan bertauliah ONAC. Sijil asing boleh diiktiraf melalui laluan kesetaraan SIC dan VUCE — tanya badan pensijilan anda laluan terpantas untuk keluarga anda."
+     },
+     {
+      "q": "Pesan versi 110 V atau 220 V?",
+      "a": "Beritahu tapak. Runcit Bogotá biasanya 110 V; sesetengah tapak komersial dan industri 220 V. Modul sama, hanya pemacu dan labelnya berubah."
+     },
+     {
+      "q": "Adakah duti benar-benar sifar?",
+      "a": "Bagi banyak pos di 9405.42 ya, tetapi kadar bergantung subpos yang berkuat kuasa pada tarikh kastam. IVA 19% tetap terpakai, dan ejen kastam anda mengesahkan pos itu."
+     }
+    ]
+   },
+   "ro": {
+    "title": "Module LED pentru producătorii de reclame din Columbia — certificat RETIE, 110 V, 30–36 zile",
+    "desc": "Casete 110 V, certificat de conformitate RETIE conform Rezoluției 40117, HS 9405.42 adesea cu taxă zero, IVA 19% și 30–36 zile până la Cartagena sau Buenaventura.",
+    "h1": "Module LED injectate și bare pentru casete luminoase pe piața columbiană",
+    "lead": "Columbia nu e grea din cauza taxei — iluminatul intră adesea cu zero — ci pentru că fără certificat nu există import. Certificatul se dă pe familie de produs și pe fabrică, iar acel calendar trebuie planificat.",
+    "sections": [
+     {
+      "h": "Un certificat pe familie, pe fabrică",
+      "p": "RETIE se bazează acum pe Rezoluția 40117 din 2024, ajustată de Rezoluția 40284 din 2026. Fiecare produs din domeniu are nevoie de un Certificado de Conformidad de Producto de la un organism acreditat ONAC, emis pentru o familie de produse și pentru fabrica exactă care o produce. Certificatele din vechea schemă 90708 nu se mai emit după 31 decembrie 2025; cine vă citează unul vechi vă oferă o problemă."
+     },
+     {
+      "h": "110 V trage dublu curent, iar cablajul se schimbă",
+      "p": "Bogotá și cea mai mare parte a țării funcționează la 110 V 60 Hz cu ștecher tip A sau B, iar unele clădiri comerciale la 220 V. La 110 V aceeași putere trage dublu curent față de un proiect la 220 V, deci căderea de tensiune apare mai devreme: țineți driverul aproape de module, distribuiți 24 V în casetă și dimensionați alimentarea după curentul real, nu după puterea de pe plăcuță."
+     },
+     {
+      "h": "Cartagena în 30–36 de zile; taxă adesea zero, IVA mereu 19%",
+      "p": "Cartagena durează 30 până la 36 de zile port–port, Buenaventura aproape la fel, cu mai mult drum până la Bogotá. Iluminatul sub HS 9405.42 intră adesea cu taxă 0%, dar confirmați subpoziția în ziua vămuirii; IVA rămâne 19%. Nu taxa costă, ci lunile de certificare dinaintea primei expedieri."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Ce rezoluție RETIE se aplică acum?",
+      "a": "Rezoluția 40117 din 2024, ajustată de 40284 din 2026. Certificatele conform 90708 din 2013 nu se mai emit; cele existente urmează regulile de tranziție interpretate de inspector."
+     },
+     {
+      "q": "Se acceptă un raport IEC 60598 chinezesc?",
+      "a": "Poate fi parte din evaluare, dar certificatul trebuie emis de un organism acreditat ONAC. Certificatele străine pot fi recunoscute pe ruta de echivalență SIC și VUCE — întrebați certificadora care e calea mai rapidă."
+     },
+     {
+      "q": "Comand versiunea de 110 V sau de 220 V?",
+      "a": "Spuneți locația. Retailul din Bogotá e de obicei 110 V; unele locații comerciale și industriale sunt 220 V. Modulele sunt identice, se schimbă doar driverul și marcarea."
+     },
+     {
+      "q": "Taxa chiar e zero?",
+      "a": "Pentru multe poziții din 9405.42 da, dar cota depinde de subpoziția în vigoare la data vămuirii. IVA de 19% se aplică oricum, iar comisionarul confirmă poziția."
+     }
+    ]
+   },
+   "he": {
+    "title": "מודולי LED לשלטים בקולומביה — תעודת RETIE, 110V, 30–36 ימים",
+    "desc": "תיבות אור 110V, תעודת התאמה RETIE לפי החלטה 40117, HS 9405.42 שלעיתים קרובות במכס אפס, IVA 19% ו-30–36 ימים לקרטחנה או בואנאוונטורה.",
+    "h1": "מודולי LED יצוקים ופסי תאורה לתיבות אור בשוק השלטים בקולומביה",
+    "lead": "קולומביה לא קשה בגלל המכס — תאורה נכנסת לעיתים קרובות באפס — אלא מפני שבלי תעודה אין יבוא. התעודה ניתנת לכל משפחת מוצרים ולכל מפעל, וזה לוח הזמנים שצריך לתכנן לפיו.",
+    "sections": [
+     {
+      "h": "תעודה אחת לכל משפחה, לכל מפעל",
+      "p": "RETIE נשען כיום על החלטה 40117 משנת 2024, כפי שתוקנה בהחלטה 40284 משנת 2026. כל מוצר בתחום צריך Certificado de Conformidad de Producto מגוף מוסמך ONAC, הניתן למשפחת מוצרים ולמפעל הספציפי שמייצר אותה. תעודות לפי תכנית 90708 הופסקו אחרי 31 בדצמבר 2025; ספק שמצטט תעודה ישנה מציע לכם בעיה."
+     },
+     {
+      "h": "110V מושך כפול זרם, והחיווט משתנה",
+      "p": "בוגוטה ורוב המדינה פועלות על 110V ב-60Hz עם תקע A או B, וחלק מהבניינים המסחריים על 220V. ב-110V אותה הספק מושך כפול זרם מאשר בעבודת 220V, ולכן נפילת מתח מגיעה מוקדם יותר: החזיקו את הדרייבר קרוב למודולים, חלקו 24V בתוך התיבה ובחרו הזנה לפי הזרם בפועל, לא לפי ההספק על הלוחית."
+     },
+     {
+      "h": "קרטחנה ב-30–36 ימים; מכס לעיתים אפס, IVA תמיד 19%",
+      "p": "קרטחנה אורכת 30 עד 36 ימים מנמל לנמל, בואנאוונטורה דומה עם יותר דרך יבשתית לבוגוטה. תאורה תחת HS 9405.42 נכנסת לעיתים קרובות במכס 0%, אבל אשרו את תת-הסעיף ביום השחרור, וה-IVA נשאר 19%. מה שיקר אינו המס אלא חודשי ההסמכה לפני המשלוח הראשון."
+     }
+    ],
+    "faq": [
+     {
+      "q": "איזו החלטת RETIE תקפה כיום?",
+      "a": "החלטה 40117 מ-2024 כפי שתוקנה ב-40284 מ-2026. תעודות לפי 90708 מ-2013 אינן מונפקות עוד; הקיימות כפופות לכללי מעבר שהבודק מפרש."
+     },
+     {
+      "q": "אפשר להשתמש בדוח IEC 60598 סיני?",
+      "a": "הוא יכול להיות חלק מההערכה, אבל התעודה חייבת להינתן על ידי גוף מוסמך ONAC. תעודות זרות עשויות להיות מוכרות במסלול השקילות של SIC ו-VUCE — שאלו את גוף ההסמכה איזה מסלול מהיר יותר."
+     },
+     {
+      "q": "להזמין גרסת 110V או 220V?",
+      "a": "אמרו את האתר. קמעונאות בבוגוטה היא בדרך כלל 110V; חלק מהאתרים המסחריים והתעשייתיים 220V. המודולים זהים, משתנים הדרייבר והסימון."
+     },
+     {
+      "q": "המכס באמת אפס?",
+      "a": "בהרבה סעיפים תחת 9405.42 כן, אבל השיעור תלוי בתת-הסעיף התקף ביום השחרור. IVA של 19% חל בכל מקרה, והמשלח מאשר את הסעיף."
+     }
+    ]
+   },
+   "el": {
+    "title": "Μονάδες LED για κατασκευαστές πινακίδων στην Κολομβία — πιστοποιητικό RETIE, 110 V, 30–36 ημέρες",
+    "desc": "Φωτεινά κουτιά 110 V, πιστοποιητικό συμμόρφωσης RETIE κατά την Απόφαση 40117, HS 9405.42 συχνά με μηδενικό δασμό, IVA 19% και 30–36 ημέρες σε Καρθαγένη ή Μπουεναβεντούρα.",
+    "h1": "Μονάδες LED χυτεύσεως και μπάρες για φωτεινά κουτιά στην κολομβιανή αγορά",
+    "lead": "Η Κολομβία δεν είναι δύσκολη λόγω δασμού — ο φωτισμός μπαίνει συχνά με μηδέν — αλλά επειδή χωρίς πιστοποιητικό δεν γίνεται εισαγωγή. Το πιστοποιητικό ισχύει ανά οικογένεια προϊόντος και ανά εργοστάσιο, και αυτό το χρονοδιάγραμμα πρέπει να σχεδιαστεί.",
+    "sections": [
+     {
+      "h": "Ένα πιστοποιητικό ανά οικογένεια, ανά εργοστάσιο",
+      "p": "Το RETIE βασίζεται σήμερα στην Απόφαση 40117 του 2024, όπως προσαρμόστηκε από την Απόφαση 40284 του 2026. Κάθε προϊόν στο πεδίο χρειάζεται Certificado de Conformidad de Producto από φορέα διαπιστευμένο από το ONAC, εκδομένο για μια οικογένεια προϊόντων και για το συγκεκριμένο εργοστάσιο που την παράγει. Πιστοποιητικά του παλιού σχήματος 90708 δεν εκδίδονται μετά τις 31 Δεκεμβρίου 2025· όποιος σας δείχνει παλιό, σας δείχνει πρόβλημα."
+     },
+     {
+      "h": "Τα 110 V τραβούν διπλάσιο ρεύμα και αλλάζουν τη καλωδίωση",
+      "p": "Η Μπογοτά και το μεγαλύτερο μέρος της χώρας λειτουργούν στα 110 V 60 Hz με φις τύπου A ή B, και ορισμένα εμπορικά κτίρια στα 220 V. Στα 110 V η ίδια ισχύς τραβά διπλάσιο ρεύμα από μια εγκατάσταση 220 V, άρα η πτώση τάσης έρχεται νωρίτερα: κρατήστε το τροφοδοτικό κοντά στις μονάδες, διανείμετε 24 V μέσα στο κουτί και διαστασιολογήστε την παροχή με το πραγματικό ρεύμα, όχι με τα βατ της πινακίδας."
+     },
+     {
+      "h": "Καρθαγένη σε 30–36 ημέρες· δασμός συχνά μηδέν, IVA πάντα 19%",
+      "p": "Η Καρθαγένη θέλει 30 έως 36 ημέρες από λιμάνι σε λιμάνι, η Μπουεναβεντούρα περίπου το ίδιο με περισσότερη στεριά ως την Μπογοτά. Ο φωτισμός υπό HS 9405.42 μπαίνει συχνά με δασμό 0%, αλλά επιβεβαιώστε τη διάκριση την ημέρα του εκτελωνισμού· ο IVA μένει 19%. Ακριβό δεν είναι ο φόρος, αλλά οι μήνες πιστοποίησης πριν από την πρώτη αποστολή."
+     }
+    ],
+    "faq": [
+     {
+      "q": "Ποια απόφαση RETIE ισχύει τώρα;",
+      "a": "Η 40117 του 2024 όπως προσαρμόστηκε από την 40284 του 2026. Πιστοποιητικά κατά το 90708 του 2013 δεν εκδίδονται πλέον· τα υπάρχοντα ακολουθούν μεταβατικούς κανόνες που ερμηνεύει ο ελεγκτής."
+     },
+     {
+      "q": "Χρησιμοποιείται κινεζική έκθεση IEC 60598;",
+      "a": "Μπορεί να αποτελέσει μέρος της αξιολόγησης, αλλά το πιστοποιητικό πρέπει να το εκδώσει φορέας διαπιστευμένος από το ONAC. Ξένα πιστοποιητικά μπορούν να αναγνωριστούν μέσω της οδού ισοδυναμίας SIC και VUCE — ρωτήστε τον φορέα σας ποια οδός είναι ταχύτερη."
+     },
+     {
+      "q": "Να παραγγείλω έκδοση 110 V ή 220 V;",
+      "a": "Πείτε μας το έργο. Το λιανικό της Μπογοτά είναι συνήθως 110 V· ορισμένα εμπορικά και βιομηχανικά είναι 220 V. Οι μονάδες είναι ίδιες, αλλάζει το τροφοδοτικό και η σήμανση."
+     },
+     {
+      "q": "Ο δασμός είναι πράγματι μηδέν;",
+      "a": "Σε πολλές θέσεις του 9405.42 ναι, αλλά ο συντελεστής εξαρτάται από τη διάκριση που ισχύει την ημέρα του εκτελωνισμού. Ο IVA 19% ισχύει έτσι κι αλλιώς, και ο εκτελωνιστής επιβεβαιώνει τη θέση."
+     }
+    ]
+   },
+   "zh": {
+    "title": "哥伦比亚招牌用 LED 模组 — RETIE 认证、110 V、30–36 天",
+    "desc": "110 V 灯箱、按 40117 号决议办 RETIE 合格证、HS 9405.42 多数为零关税、增值税 19%，到卡塔赫纳或布埃纳文图拉 30–36 天。",
+    "h1": "面向哥伦比亚招牌市场的注塑 LED 模组与灯箱硬灯条",
+    "lead": "哥伦比亚难的不是关税——灯具常常零关税进来——难在没有证书就不许进口。证书按产品族、按工厂发，出货节奏得围着这个排。",
+    "sections": [
+     {
+      "h": "一个产品族、一家工厂，各一张证",
+      "p": "RETIE 现在依据 2024 年第 40117 号决议，并由 2026 年第 40284 号决议调整。范围内的每个产品都要有 ONAC 认可机构发的产品合格证（Certificado de Conformidad de Producto），按产品族发、并且写明是哪家工厂生产的。旧 90708 体系的证书自 2025 年 12 月 31 日后停发，谁拿旧证跟你报价，就是给你埋问题。"
+     },
+     {
+      "h": "110 V 电流翻倍，线径和走线都得改",
+      "p": "波哥大和大部分地区是 110 V 60 Hz，插头 A 型或 B 型，部分商业楼有 220 V。同样瓦数在 110 V 下电流是 220 V 的两倍，压降来得更早：驱动尽量靠近模组，箱内走 24 V，进线按实际电流选，不按铭牌瓦数选。"
+     },
+     {
+      "h": "卡塔赫纳 30–36 天；关税多为零，增值税一律 19%",
+      "p": "卡塔赫纳港到港 30 到 36 天，布埃纳文图拉差不多，但到波哥大的陆运更长。HS 9405.42 的灯具常以 0% 关税进，但清关当天要确认子目；增值税无论怎样都是 19%。真正拖成本的是首批出货前那几个月认证，不是税。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "现在按哪个 RETIE 决议？",
+      "a": "2024 年第 40117 号决议，经 2026 年第 40284 号决议调整。2013 年第 90708 号体系已停发证书；存量证书走过渡条款，由验货方解释。"
+     },
+     {
+      "q": "中国的 IEC 60598 报告能用吗？",
+      "a": "可以作为评估材料的一部分，但证书必须由 ONAC 认可机构出。境外证书可走 SIC 与 VUCE 的等效认定，哪条路快，问你的认证机构。"
+     },
+     {
+      "q": "订 110 V 还是 220 V？",
+      "a": "告诉我们项目地点。波哥大零售多为 110 V，部分商业和工业场所是 220 V。模组一样，只换驱动和标签。"
+     },
+     {
+      "q": "关税真的是零？",
+      "a": "9405.42 下不少税目是零，但税率看清关当日生效的子目。增值税 19% 一律照收，具体税号由清关行确认。"
+     }
+    ]
+   },
+   "zh-TW": {
+    "title": "哥倫比亞招牌用 LED 模組 — RETIE 認證、110 V、30–36 天",
+    "desc": "110 V 燈箱、依 40117 號決議辦 RETIE 合格證、HS 9405.42 多數為零關稅、加值稅 19%，到卡塔赫納或布埃納文圖拉 30–36 天。",
+    "h1": "面向哥倫比亞招牌市場的射出 LED 模組與燈箱硬燈條",
+    "lead": "哥倫比亞難的不是關稅——燈具常常零關稅進來——難在沒有證書就不許進口。證書按產品族、按工廠發，出貨節奏得圍著這個排。",
+    "sections": [
+     {
+      "h": "一個產品族、一家工廠，各一張證",
+      "p": "RETIE 現在依 2024 年第 40117 號決議，並由 2026 年第 40284 號決議調整。範圍內的每個產品都要有 ONAC 認可機構發的產品合格證（Certificado de Conformidad de Producto），按產品族發、並寫明是哪家工廠生產。舊 90708 體系的證書自 2025 年 12 月 31 日後停發，誰拿舊證跟你報價，就是替你埋問題。"
+     },
+     {
+      "h": "110 V 電流加倍，線徑與走線都得改",
+      "p": "波哥大和大部分地區是 110 V 60 Hz，插頭 A 型或 B 型，部分商業樓有 220 V。同樣瓦數在 110 V 下電流是 220 V 的兩倍，壓降來得更早：驅動盡量靠近模組，箱內走 24 V，進線按實際電流選，不按銘牌瓦數選。"
+     },
+     {
+      "h": "卡塔赫納 30–36 天；關稅多為零，加值稅一律 19%",
+      "p": "卡塔赫納港到港 30 到 36 天，布埃納文圖拉差不多，但到波哥大的陸運更長。HS 9405.42 的燈具常以 0% 關稅進，但清關當天要確認子目；加值稅無論如何都是 19%。真正拖成本的是首批出貨前那幾個月認證，不是稅。"
+     }
+    ],
+    "faq": [
+     {
+      "q": "現在依哪個 RETIE 決議？",
+      "a": "2024 年第 40117 號決議，經 2026 年第 40284 號決議調整。2013 年第 90708 號體系已停發證書；存量證書走過渡條款，由驗貨方解釋。"
+     },
+     {
+      "q": "中國的 IEC 60598 報告能用嗎？",
+      "a": "可以作為評估材料的一部分，但證書必須由 ONAC 認可機構出。境外證書可走 SIC 與 VUCE 的等效認定，哪條路快，問你的認證機構。"
+     },
+     {
+      "q": "訂 110 V 還是 220 V？",
+      "a": "告訴我們專案地點。波哥大零售多為 110 V，部分商業與工業場所是 220 V。模組一樣，只換驅動器與標籤。"
+     },
+     {
+      "q": "關稅真的是零？",
+      "a": "9405.42 下不少稅目是零，但稅率看清關當日生效的子目。加值稅 19% 一律照收，具體稅號由報關行確認。"
+     }
+    ]
+   }
+  }
  }
 ]

@@ -118,28 +118,6 @@ const DICT: Record<string, Record<Lang, string>> = {
     ja: '出荷している市場',
     ko: '우리가 출하하는 시장',
   },
-  'mk.indexLead': {
-    en: 'Eight markets, eight sets of rules. Each page carries what actually decides a sign order there: the mains voltage and plug, the listing the inspector will ask for, the import code, and the realistic door-to-door time.',
-    zh: '八个市场，八套规则。每页只放真正决定当地招牌订单的东西：市电电压和插头、验收要看的那张认证、进口编码，以及实际的门到门时间。',
-    ar: 'ستة أسواق وست مجموعات من القواعد. كل صفحة تحمل ما يقرر طلب اللافتة هناك فعلًا: جهد الشبكة والقابس، والشهادة التي سيطلبها المفتش، ورمز الاستيراد، والزمن الواقعي من الباب إلى الباب.',
-    es: 'Seis mercados, seis juegos de reglas. Cada página lleva lo que de verdad decide un pedido de rótulo allí: la tensión de red y el enchufe, la certificación que pedirá el inspector, el código de importación y el plazo real de puerta a puerta.',
-    ru: 'Шесть рынков — шесть наборов правил. На каждой странице только то, что реально решает заказ на вывеску: напряжение сети и вилка, сертификат, который спросит инспектор, код импорта и реальный срок «от двери до двери».',
-    de: 'Sechs Märkte, sechs Regelwerke. Jede Seite trägt, was eine Schilderbestellung dort wirklich entscheidet: Netzspannung und Stecker, das Zertifikat, nach dem der Prüfer fragt, die Zolltarifnummer und die realistische Tür-zu-Tür-Zeit.',
-    fr: 'Six marchés, six jeux de règles. Chaque page porte ce qui décide vraiment une commande d’enseigne : la tension du réseau et la prise, la certification que demandera l’inspecteur, le code d’importation et le délai réel de porte à porte.',
-    ja: '6 つの市場、6 つのルール。各ページには、現地のサイン発注を実際に決めるものだけを載せています。電源電圧とプラグ、検査で求められる認証、輸入コード、そして現実的なドアツードアの日数です。',
-    ko: '여섯 시장, 여섯 가지 규칙. 각 페이지에는 현지 사인 주문을 실제로 결정하는 것만 담았습니다. 전원 전압과 플러그, 검사에서 요구하는 인증, 수입 코드, 그리고 현실적인 도어 투 도어 기간입니다.',
-  },
-  'mk.indexDesc': {
-    en: 'LED module supply by market: mains voltage and plug, certification the inspector asks for, import code, duty and realistic transit for the US, UK, Canada, Australia, the UAE, Germany, Saudi Arabia and Mexico.',
-    zh: '按市场看 LED 模组供应：美国、英国、加拿大、澳大利亚、阿联酋、德国、沙特、墨西哥的市电与插头、验收认证、进口编码、关税与实际运输时间。',
-    ar: 'توريد وحدات LED حسب السوق: جهد الشبكة والقابس، والشهادة التي يطلبها المفتش، ورمز الاستيراد، والرسوم، والزمن الواقعي للولايات المتحدة وبريطانيا وكندا وأستراليا والإمارات وألمانيا.',
-    es: 'Suministro de módulos LED por mercado: tensión y enchufe, certificación que pide el inspector, código de importación, aranceles y plazos reales para EE. UU., Reino Unido, Canadá, Australia, EAU y Alemania.',
-    ru: 'Поставка LED-модулей по рынкам: напряжение и вилка, сертификат для инспектора, код импорта, пошлина и реальные сроки для США, Великобритании, Канады, Австралии, ОАЭ и Германии.',
-    de: 'LED-Module nach Markt: Netzspannung und Stecker, Zertifikat für die Abnahme, Zolltarifnummer, Zoll und realistische Laufzeiten für USA, UK, Kanada, Australien, VAE und Deutschland.',
-    fr: 'Modules LED par marché : tension et prise, certification demandée à l’inspection, code d’importation, droits de douane et délais réels pour les États-Unis, le Royaume-Uni, le Canada, l’Australie, les EAU et l’Allemagne.',
-    ja: '市場別の LED モジュール供給。電源電圧とプラグ、検査で求められる認証、輸入コード、関税、現実的な輸送日数を米国・英国・カナダ・豪州・UAE・ドイツについて。',
-    ko: '시장별 LED 모듈 공급. 전원 전압과 플러그, 검사에서 요구하는 인증, 수입 코드, 관세, 현실적인 운송 기간을 미국·영국·캐나다·호주·UAE·독일 기준으로 정리했습니다.',
-  },
   /* Title tag for the hub. The H1 stays "Markets we ship to"; the tag carries the
      four things buyers search for per market, which the plain H1 does not. */
   'mk.indexSeo': {
@@ -270,8 +248,6 @@ const PT_DICT: Record<string, string> = {
   'mk.otherTitle': 'Outros mercados',
   'mk.allMarkets': 'Todos os mercados',
   'mk.indexTitle': 'Mercados para onde enviamos',
-  'mk.indexLead': 'Oito mercados, oito conjuntos de regras. Cada página traz o que realmente decide um pedido de letreiro ali: a tensão da rede e o plugue, a certificação que o inspetor vai pedir, o código de importação e o prazo real de porta a porta.',
-  'mk.indexDesc': 'Fornecimento de módulos LED por mercado: tensão e plugue, certificação exigida na inspeção, código de importação, imposto de importação e prazo real para EUA, Reino Unido, Canadá, Austrália, Emirados Árabes Unidos, Alemanha, Arábia Saudita e México.',
   'mk.view': 'Abrir a página do mercado',
   'mk.days': 'dias até o porto',
   'mk.factCurrency': 'Moeda',
@@ -292,8 +268,6 @@ const IT_DICT: Record<string, string> = {
   'mk.allMarkets': 'Tutti i mercati',
   'mk.indexTitle': 'I mercati a cui spediamo',
   'mk.indexSeo': 'Mercati di export: rete elettrica, certificazione, dazi e transito',
-  'mk.indexLead': 'Otto mercati, otto sistemi di regole. Ogni pagina porta ciò che decide davvero un ordine di insegne lì: tensione di rete e spina, la certificazione che chiederà l’ispettore, il codice di importazione e il tempo reale porta a porta.',
-  'mk.indexDesc': 'Fornitura di moduli LED per mercato: tensione e spina, certificazione richiesta all’ispezione, codice di importazione, dazi e transito reale per Stati Uniti, Regno Unito, Canada, Australia, Emirati, Germania, Arabia Saudita e Messico.',
   'mk.view': 'Apri la pagina del mercato',
   'mk.days': 'giorni al porto',
   'mk.factCurrency': 'Valuta',
@@ -325,8 +299,6 @@ const VI_DICT: Record<string, string> = {
   'mk.otherTitle': 'Thị trường khác',
   'mk.allMarkets': 'Tất cả thị trường',
   'mk.indexTitle': 'Những thị trường chúng tôi giao hàng',
-  'mk.indexLead': 'Tám thị trường, tám bộ quy định. Mỗi trang chỉ đưa những gì thực sự quyết định một đơn biển hiệu ở đó: điện áp lưới và phích cắm, chứng nhận mà bên kiểm tra sẽ hỏi, mã nhập khẩu và thời gian giao thực tế từ cửa đến cửa.',
-  'mk.indexDesc': 'Cung ứng mô-đun LED theo thị trường: điện áp và phích cắm, chứng nhận khi kiểm tra, mã nhập khẩu, thuế và thời gian vận chuyển thực tế cho Mỹ, Anh, Canada, Úc, UAE, Đức, Ả Rập Xê Út và Mexico.',
   'mk.indexSeo': 'Thị trường xuất khẩu: điện áp, chứng nhận, thuế và thời gian vận chuyển',
   'mk.view': 'Mở trang thị trường',
   'mk.days': 'ngày đến cảng',
@@ -353,8 +325,6 @@ const ID_DICT: Record<string, string> = {
   'mk.otherTitle': 'Pasar lain',
   'mk.allMarkets': 'Semua pasar',
   'mk.indexTitle': 'Pasar yang kami layani',
-  'mk.indexLead': 'Delapan pasar, delapan set aturan. Setiap halaman hanya memuat hal yang benar-benar menentukan pesanan signage di sana: tegangan jaringan dan colokan, sertifikasi yang akan ditanyakan inspektur, kode impor, dan waktu kirim pintu ke pintu yang realistis.',
-  'mk.indexDesc': 'Pasokan modul LED per pasar: tegangan dan colokan, sertifikasi saat pemeriksaan, kode impor, bea masuk, dan waktu kirim nyata untuk Amerika Serikat, Inggris, Kanada, Australia, UEA, Jerman, Arab Saudi, dan Meksiko.',
   'mk.indexSeo': 'Pasar ekspor: tegangan, sertifikasi, bea masuk, dan waktu kirim',
   'mk.view': 'Buka halaman pasar',
   'mk.days': 'hari ke pelabuhan',
@@ -381,8 +351,6 @@ const TH_DICT: Record<string, string> = {
   'mk.otherTitle': 'ตลาดอื่น ๆ',
   'mk.allMarkets': 'ตลาดทั้งหมด',
   'mk.indexTitle': 'ตลาดที่เราจัดส่ง',
-  'mk.indexLead': 'แปดตลาด แปดชุดกฎ แต่ละหน้ารวมเฉพาะสิ่งที่ตัดสินออเดอร์งานป้ายที่นั่นจริง ๆ: แรงดันไฟบ้านและปลั๊ก ใบรับรองที่ผู้ตรวจจะถาม รหัสนำเข้า และเวลาขนส่งจากประตูถึงประตูตามจริง',
-  'mk.indexDesc': 'การส่งมอบโมดูล LED แยกตามตลาด: แรงดันและปลั๊ก ใบรับรองตอนตรวจสอบ รหัสนำเข้า ภาษี และเวลาขนส่งจริงสำหรับสหรัฐฯ สหราชอาณาจักร แคนาดา ออสเตรเลีย สหรัฐอาหรับเอมิเรตส์ เยอรมนี ซาอุดีอาระเบีย และเม็กซิโก',
   'mk.indexSeo': 'ตลาดส่งออก: แรงดัน ใบรับรอง ภาษี และเวลาขนส่ง',
   'mk.view': 'เปิดหน้าตลาด',
   'mk.days': 'วันถึงท่าเรือ',
@@ -406,8 +374,6 @@ const HI_DICT: Record<string, string> = {
   'mk.otherTitle': 'दूसरे बाज़ार',
   'mk.allMarkets': 'सभी बाज़ार',
   'mk.indexTitle': 'जिन बाज़ारों में हम भेजते हैं',
-  'mk.indexLead': 'आठ बाज़ार, आठ नियम-सेट। हर पेज पर वही जो वहाँ साइनेज का ऑर्डर तय करता है: मेन्स वोल्टेज और प्लग, इंस्पेक्टर जो लिस्टिंग मांगेगा, इम्पोर्ट कोड, और असल दरवाज़े-से-दरवाज़े समय।',
-  'mk.indexDesc': 'बाज़ार के हिसाब से LED मॉड्यूल सप्लाई: मेन्स वोल्टेज और प्लग, इंस्पेक्टर की मांगी सर्टिफिकेशन, इम्पोर्ट कोड, ड्यूटी और असल ट्रांज़िट — अमेरिका, ब्रिटेन, कनाडा, ऑस्ट्रेलिया, यूएई, जर्मनी, सऊदी अरब और मेक्सिको।',
   'mk.indexSeo': 'निर्यात बाज़ार: मेन्स, सर्टिफिकेशन, ड्यूटी और ट्रांज़िट',
   'mk.view': 'बाज़ार पेज खोलें',
   'mk.days': 'दिन में बंदरगाह तक',
@@ -434,8 +400,6 @@ const TR_DICT: Record<string, string> = {
   'mk.otherTitle': 'Diğer pazarlar',
   'mk.allMarkets': 'Tüm pazarlar',
   'mk.indexTitle': 'Sevkiyat yaptığımız pazarlar',
-  'mk.indexLead': 'Sekiz pazar, sekiz kural seti. Her sayfa orada bir tabela siparişini gerçekten belirleyeni taşır: şebeke gerilimi ve fiş tipi, denetçinin isteyeceği sertifika, ithalat kodu ve gerçekçi kapıdan kapıya süre.',
-  'mk.indexDesc': 'Pazara göre LED modül tedariki: şebeke gerilimi ve fiş, denetçinin istediği sertifika, ithalat kodu, gümrük ve gerçekçi transit — ABD, BK, Kanada, Avustralya, BAE, Almanya, Suudi Arabistan ve Meksika.',
   'mk.indexSeo': 'İhracat pazarları: şebeke, sertifika, gümrük ve transit',
   'mk.view': 'Pazar sayfasını aç',
   'mk.days': 'limana gün',
@@ -467,10 +431,6 @@ const MS_MARKET: Record<string, string> = {
   'mk.otherTitle': 'Pasaran lain',
   'mk.allMarkets': 'Semua pasaran',
   'mk.indexTitle': 'Pasaran yang kami hantar',
-  'mk.indexLead':
-    'Lapan pasaran, lapan set peraturan. Setiap halaman membawa apa yang sebenarnya menentukan pesanan papan tanda di sana: voltan bekalan dan palam, penyenaraian yang akan diminta pemeriksa, kod import, dan masa dari pintu ke pintu yang realistik.',
-  'mk.indexDesc':
-    'Bekalan modul LED mengikut pasaran: voltan bekalan dan palam, perakuan yang diminta pemeriksa, kod import, duti dan transit realistik untuk AS, UK, Kanada, Australia, UAE, Jerman, Arab Saudi dan Mexico.',
   'mk.indexSeo': 'Pasaran eksport: bekalan utama, perakuan, duti dan transit',
   'mk.view': 'Buka halaman pasaran',
   'mk.days': 'hari ke pelabuhan',
@@ -497,8 +457,6 @@ const NL_MARKET: Record<string, string> = {
   'mk.otherTitle': 'Andere markten',
   'mk.allMarkets': 'Alle markten',
   'mk.indexTitle': 'Markten waar wij naartoe verschepen',
-  'mk.indexLead': 'Acht markten, acht sets regels. Elke pagina bevat wat daar een reclameorder echt bepaalt: de netspanning en stekker, de goedkeuring die de inspecteur vraagt, de invoercode en de realistische deur-tot-deur tijd.',
-  'mk.indexDesc': 'LED-modules per markt: netspanning en stekker, certificering die de inspecteur vraagt, invoercode, invoerrecht en realistische transittijd voor de VS, het VK, Canada, Australië, de VAE, Duitsland, Saoedi-Arabië en Mexico.',
   'mk.indexSeo': 'Exportmarkten: netspanning, certificering, invoerrecht en transit',
   'mk.view': 'Marktpagina openen',
   'mk.days': 'dagen tot haven',
@@ -526,8 +484,6 @@ DICT['mk.faqTitle'].pl = 'O co naprawdę pytają kupujący na tym rynku';
 DICT['mk.otherTitle'].pl = 'Inne rynki';
 DICT['mk.allMarkets'].pl = 'Wszystkie rynki';
 DICT['mk.indexTitle'].pl = 'Rynki, do których wysyłamy';
-DICT['mk.indexLead'].pl = 'Osiem rynków, osiem zestawów zasad. Każda strona podaje to, co faktycznie decyduje o zamówieniu szyldu: napięcie i wtyczkę, certyfikat, o który zapyta inspektor, kod importowy i realny czas door-to-door.';
-DICT['mk.indexDesc'].pl = 'Dostawy modułów LED według rynku: napięcie i wtyczka, certyfikaty wymagane przez inspektora, kod importowy, cło i realny czas transportu dla USA, Wielkiej Brytanii, Kanady, Australii, ZEA, Niemiec, Arabii Saudyjskiej i Meksyku.';
 DICT['mk.indexSeo'].pl = 'Rynki eksportowe: zasilanie, certyfikaty, cło i transport';
 DICT['mk.view'].pl = 'Otwórz stronę rynku';
 DICT['mk.days'].pl = 'dni do portu';
@@ -550,8 +506,6 @@ DICT['mk.note'].pl = 'Napięcie, cło i czas transportu są orientacyjne i zmien
 ((DICT['mk.otherTitle'] ?? {}) as Record<string, string>).cs = 'Další trhy';
 ((DICT['mk.allMarkets'] ?? {}) as Record<string, string>).cs = 'Všechny trhy';
 ((DICT['mk.indexTitle'] ?? {}) as Record<string, string>).cs = 'Trhy, kam dodáváme';
-((DICT['mk.indexLead'] ?? {}) as Record<string, string>).cs = 'Osm trhů, osm sad pravidel. Každá stránka nese to, co tam skutečně rozhoduje o zakázce na reklamu: síťové napětí a zástrčku, doklad, který bude chtít inspektor, celní kód a reálnou dobu od dveří ke dveřím.';
-((DICT['mk.indexDesc'] ?? {}) as Record<string, string>).cs = 'Dodávky LED modulů podle trhu: síťové napětí a zástrčka, certifikace požadovaná inspektorem, celní kód, clo a reálná přeprava pro USA, Velkou Británii, Kanadu, Austrálii, SAE, Německo, Saúdskou Arábii a Mexiko.';
 ((DICT['mk.indexSeo'] ?? {}) as Record<string, string>).cs = 'Exportní trhy: síť, certifikace, clo a přeprava';
 ((DICT['mk.view'] ?? {}) as Record<string, string>).cs = 'Otevřít stránku trhu';
 ((DICT['mk.days'] ?? {}) as Record<string, string>).cs = 'dní do přístavu';
@@ -575,8 +529,6 @@ DICT['mk.note'].pl = 'Napięcie, cło i czas transportu są orientacyjne i zmien
 ((DICT['mk.otherTitle'] ?? {}) as Record<string, string>).ro = "Alte piețe";
 ((DICT['mk.allMarkets'] ?? {}) as Record<string, string>).ro = "Toate piețele";
 ((DICT['mk.indexTitle'] ?? {}) as Record<string, string>).ro = "Piețele în care livrăm";
-((DICT['mk.indexLead'] ?? {}) as Record<string, string>).ro = "Opt piețe, opt seturi de reguli. Fiecare pagină are ce decide de fapt o comandă de reclamă acolo: tensiunea și ștecherul, certificarea cerută de inspector, codul de import și termenul realist ușă-în-ușă.";
-((DICT['mk.indexDesc'] ?? {}) as Record<string, string>).ro = "Furnizare de module LED pe piețe: tensiune și ștecher, certificarea cerută de inspector, cod de import, taxe vamale și tranzit realist pentru SUA, Marea Britanie, Canada, Australia, EAU, Germania, Arabia Saudită și Mexic.";
 ((DICT['mk.indexSeo'] ?? {}) as Record<string, string>).ro = "Piețe de export: tensiune, certificare, taxe și tranzit";
 ((DICT['mk.view'] ?? {}) as Record<string, string>).ro = "Deschide pagina pieței";
 ((DICT['mk.days'] ?? {}) as Record<string, string>).ro = "zile până în port";
@@ -600,8 +552,6 @@ const HE_MK: Record<string, string> = {
   "mk.otherTitle": "שווקים נוספים",
   "mk.allMarkets": "כל השווקים",
   "mk.indexTitle": "השווקים שאנחנו שולחים אליהם",
-  "mk.indexLead": "שמונה שווקים, שמונה מערכי כללים. כל עמוד מביא את מה שמכריע הזמנת שלט שם: מתח הרשת והתקע, האישור שהבודק ידרוש, קוד היבוא וזמן האספקה הריאלי מדלת לדלת.",
-  "mk.indexDesc": "אספקת מודולי LED לפי שוק: מתח רשת ותקע, התקינה שהבודק מבקש, קוד ייבוא, מכס וזמן שילוח ריאלי לארה״ב, בריטניה, קנדה, אוסטרליה, איחוד האמירויות, גרמניה, ערב הסעודית ומקסיקו.",
   "mk.indexSeo": "שווקי יצוא: רשת, תקינה, מכס וזמני שילוח",
   "mk.view": "לעמוד השוק",
   "mk.days": "ימים עד הנמל",
@@ -627,8 +577,6 @@ const EL_MK: Record<string, string> = {
   "mk.otherTitle": "Άλλες αγορές",
   "mk.allMarkets": "Όλες οι αγορές",
   "mk.indexTitle": "Αγορές στις οποίες αποστέλλουμε",
-  "mk.indexLead": "Οκτώ αγορές, οκτώ σύνολα κανόνων. Κάθε σελίδα φέρει ό,τι κρίνει μια παραγγελία πινακίδας εκεί: τάση δικτύου και φις, την έγκριση που θα ζητήσει ο ελεγκτής, τον κωδικό εισαγωγής και τον ρεαλιστικό χρόνο από πόρτα σε πόρτα.",
-  "mk.indexDesc": "Προμήθεια μοντούλ LED ανά αγορά: τάση δικτύου και φις, πιστοποίηση που ζητά ο ελεγκτής, κωδικός εισαγωγής, δασμός και ρεαλιστικός χρόνος για ΗΠΑ, Ηνωμένο Βασίλειο, Καναδά, Αυστραλία, ΗΑΕ, Γερμανία, Σαουδική Αραβία και Μεξικό.",
   "mk.indexSeo": "Αγορές εξαγωγής: δίκτυο, πιστοποίηση, δασμός και χρόνος",
   "mk.view": "Ανοίξτε τη σελίδα αγοράς",
   "mk.days": "ημέρες έως το λιμάνι",

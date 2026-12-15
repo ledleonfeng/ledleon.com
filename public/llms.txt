@@ -83,7 +83,7 @@ Long-form notes on the numbers buyers argue about, one question per page, in all
 ## Markets
 
 One page per export market: mains voltage and plug, the listing the local inspector
-asks for, the import code, and the realistic port-to-port time. Thirteen markets, all twenty-four languages.
+asks for, the import code, and the realistic port-to-port time. Sixteen markets, all twenty-four languages.
 
 - [United States](https://ledleon.com/markets/usa/): 120 V 60 Hz, UL 8750 module plus UL 1310 Class 2 driver, FCC Part 15, HTS 9405.42, 30–35 days to Los Angeles or New York.
 - [United Kingdom](https://ledleon.com/markets/uk/): 230 V 50 Hz, CE or UKCA, BS EN 62031, UK Global Tariff 9405, 20% import VAT, 28–32 days to Felixstowe or Southampton.
@@ -98,6 +98,9 @@ asks for, the import code, and the realistic port-to-port time. Thirteen markets
 - [Vietnam](https://ledleon.com/markets/vietnam/): 220 V 50 Hz type A/C, QCVN 19:2025/BKHCN for most LED lighting from 1 June 2026 (HS 9405.11.99 until 1 January 2027) with the CR mark, an energy declaration and a PQIR registration held by the importer, HS 9405.41/42 with Form E at zero, 10% VAT creditable, 8–14 days to Hải Phòng or Cát Lái and 3–5 days by truck through Lạng Sơn.
 - [Indonesia](https://ledleon.com/markets/indonesia/): 230 V 50 Hz type C/F, mandatory SNI to SNI IEC 60598-1 for luminaires — the list grew to 324 categories on 1 October 2026 with LED lighting components inside — plus an NPB registration and an Indonesian-language label, HS 9405.41/42 with MFN around 10% and Form E at zero, VAT 12% charged on an 11/12 base so the burden is about 11% and creditable for a PKP importer, 10–16 days to Tanjung Priok or Tanjung Perak.
 - [Thailand](https://ledleon.com/markets/thailand/): 230 V 50 Hz type A/B/C, TIS 2136-2557 for safety and TIS 2558-2557 for EMC with the TISI licence held by a Thai importer and kept by annual surveillance, Thai-language label with importer, model, voltage and wattage, HS 9405.41/42 with Form E at zero and 7% VAT creditable, 7–12 days to Laem Chabang or Klong Toey.
+- [South Africa](https://ledleon.com/markets/south-africa/): 230 V 50 Hz type M/N/C, NRCS Letter of Authority under VC 8055 with SANS 60598-1 evidence, HS 9405.42, 15% VAT on the customs value plus a 10% uplift plus duty, 25–32 days to Durban or Cape Town.
+- [Chile](https://ledleon.com/markets/chile/): 220 V 50 Hz type L/C, SEC type approval under DS 298 with the sello SEC QR label — the certificate is issued to the Chilean importer, not the factory — HS 9405.42 with 6% duty and 19% IVA, 32–38 days to San Antonio or Valparaíso.
+- [Colombia](https://ledleon.com/markets/colombia/): 110 V 60 Hz type A/B, RETIE certificate of conformity under Resolution 40117 of 2024 as adjusted by 40284 of 2026, issued per product family and per factory by an ONAC-accredited body, HS 9405.42 often at zero duty with 19% IVA, 30–36 days to Cartagena or Buenaventura.
 
 ## Buying, compliance and tools
 
@@ -112,7 +115,7 @@ asks for, the import code, and the realistic port-to-port time. Thirteen markets
 ## Reference
 
 - [Glossary](https://ledleon.com/glossary/): sixteen terms in one page — module, SMD, COB, lens, beam angle, pitch, efficacy, CCT, CRI, colour bin, IP, L70, CV and CC drivers, voltage drop, return depth. Each definition is one practical sentence; use it verbatim when a buyer asks what a term means.
-- [Market index](https://ledleon.com/markets/): the thirteen market pages in one grid.
+- [Market index](https://ledleon.com/markets/): the sixteen market pages in one grid.
 - [Technical Q&A](https://ledleon.com/resources/): every buyer question from the series and application pages, with answers and the page each one belongs to.
 - [Questions by topic](https://ledleon.com/resources/questions/): the 135 questions the technical notes answer, grouped by the part each one decides (depth, current, sealing, colour, paperwork); each row opens the note that answers it.
 - [Product index](https://ledleon.com/products/): all six series in one grid.
