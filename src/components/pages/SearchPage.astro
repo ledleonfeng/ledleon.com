@@ -145,7 +145,16 @@ const ways = [
     return loading;
   };
 
-  const clean = (html: string) => html.replace(/<(?!\/?mark\b)[^>]*>/g, '');
+  /* Pagefind hands back the excerpt as markup, and every tag it strips used to leave
+     nothing behind: "IP67" ran straight into the model number that followed it in a
+     separate span, and a date ran into its read time. A removed tag becomes a space,
+     then runs of whitespace collapse — only <mark> survives, so highlighting is
+     untouched. */
+  const clean = (html: string) =>
+    html
+      .replace(/<(?!\/?mark\b)[^>]*>/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
 
   /* The index is a second download of about 90 KB and used to start only once a query
      was typed, which put a full second between typing and the first result. Fetching it
