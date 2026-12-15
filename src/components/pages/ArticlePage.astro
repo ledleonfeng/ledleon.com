@@ -174,9 +174,40 @@ const breadcrumbSchema = {
   </header>
 
   <div class="wrap art-body">
+    <details class="art-toc">
+      <summary>
+        <span class="art-toc-k mono">{at(lang, 'art.toc')}</span>
+        <span class="art-toc-n mono">{String(article.sections.length + 2).padStart(2, '0')}</span>
+      </summary>
+      <ol>
+        {
+          article.sections.map((s, i) => (
+            <li>
+              <a href={`#sec-${i + 1}`}>
+                <span class="art-no mono">{String(i + 1).padStart(2, '0')}</span>
+                <span>{pick(s.h)}</span>
+              </a>
+            </li>
+          ))
+        }
+        <li>
+          <a href="#in-short">
+            <span class="art-no mono">{String(article.sections.length + 1).padStart(2, '0')}</span>
+            <span>{at(lang, 'art.inShort')}</span>
+          </a>
+        </li>
+        <li>
+          <a href="#faq">
+            <span class="art-no mono">{String(article.sections.length + 2).padStart(2, '0')}</span>
+            <span>{at(lang, 'art.faq')}</span>
+          </a>
+        </li>
+      </ol>
+    </details>
+
     {
       article.sections.map((s, i) => (
-        <section class="art-sec">
+        <section class="art-sec" id={`sec-${i + 1}`}>
           <h2>
             <span class="art-no mono">{String(i + 1).padStart(2, '0')}</span>
             {pick(s.h)}
@@ -186,7 +217,7 @@ const breadcrumbSchema = {
       ))
     }
 
-    <section class="art-sec art-short">
+    <section class="art-sec art-short" id="in-short">
       <h2>{at(lang, 'art.inShort')}</h2>
       <table class="art-table">
         <tbody>
@@ -204,7 +235,7 @@ const breadcrumbSchema = {
       </table>
     </section>
 
-    <section class="art-sec">
+    <section class="art-sec" id="faq">
       <h2>{at(lang, 'art.faq')}</h2>
       <div class="faq art-faq">
         {
@@ -295,3 +326,10 @@ const breadcrumbSchema = {
 <script type="application/ld+json" set:html={JSON.stringify(articleSchema)} />
 <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />
 <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
+
+<script>
+  // The table of contents stays collapsed on phones so it does not push the first
+  // paragraph off screen; on wide screens there is room, so open it up front.
+  const toc = document.querySelector('details.art-toc');
+  if (toc && window.matchMedia('(min-width: 900px)').matches) toc.open = true;
+</script>

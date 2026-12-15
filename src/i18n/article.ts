@@ -11,6 +11,7 @@ type Dict = Record<string, string>;
  */
 export const articleUi: Record<Lang, Dict> = {
   en: {
+  'art.toc': 'On this page',
     'art.crumbs': 'Technical notes',
     'art.inShort': 'In short',
     'art.faq': 'Questions this answers',
@@ -24,6 +25,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': 'Next note',
   },
   zh: {
+  'art.toc': '本页内容',
     'art.crumbs': '技术笔记',
     'art.inShort': '要点',
     'art.faq': '这篇回答的问题',
@@ -37,6 +39,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': '下一篇',
   },
   ar: {
+  'art.toc': 'في هذه الصفحة',
     'art.crumbs': 'ملاحظات فنية',
     'art.inShort': 'باختصار',
     'art.faq': 'الأسئلة التي يجيب عنها',
@@ -50,6 +53,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': 'الملاحظة التالية',
   },
   es: {
+  'art.toc': 'En esta página',
     'art.crumbs': 'Notas técnicas',
     'art.inShort': 'En breve',
     'art.faq': 'Preguntas que responde',
@@ -63,6 +67,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': 'Nota siguiente',
   },
   ru: {
+  'art.toc': 'На этой странице',
     'art.crumbs': 'Технические заметки',
     'art.inShort': 'Коротко',
     'art.faq': 'На какие вопросы отвечает',
@@ -76,6 +81,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': 'Следующая заметка',
   },
   de: {
+  'art.toc': 'Auf dieser Seite',
     'art.crumbs': 'Technische Notizen',
     'art.inShort': 'Kurz gesagt',
     'art.faq': 'Fragen, die hier beantwortet werden',
@@ -89,6 +95,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': 'Nächste Notiz',
   },
   fr: {
+  'art.toc': 'Sur cette page',
     'art.crumbs': 'Notes techniques',
     'art.inShort': 'En bref',
     'art.faq': 'Questions auxquelles cela répond',
@@ -102,6 +109,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': 'Note suivante',
   },
   ja: {
+  'art.toc': 'この記事の内容',
     'art.crumbs': '技術ノート',
     'art.inShort': '要点',
     'art.faq': 'この記事が答える質問',
@@ -115,6 +123,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': '次のノート',
   },
   ko: {
+  'art.toc': '이 문서의 목차',
     'art.crumbs': '기술 노트',
     'art.inShort': '요점',
     'art.faq': '이 글이 답하는 질문',
@@ -128,6 +137,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': '다음 노트',
   },
   it: {
+  'art.toc': 'In questa pagina',
     'art.crumbs': 'Note tecniche',
     'art.inShort': 'In breve',
     'art.faq': 'Le domande a cui risponde',
@@ -141,6 +151,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': 'Nota successiva',
   },
   pt: {
+  'art.toc': 'Nesta página',
     'art.crumbs': 'Notas técnicas',
     'art.inShort': 'Em resumo',
     'art.faq': 'Perguntas que este texto responde',
@@ -154,6 +165,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': 'Próxima nota',
   },
   vi: {
+  'art.toc': 'Trong bài này',
     'art.crumbs': 'Ghi chú kỹ thuật',
     'art.inShort': 'Tóm lại',
     'art.faq': 'Những câu hỏi bài này trả lời',
@@ -167,6 +179,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.next': 'Ghi chú tiếp theo',
   },
   id: {
+  'art.toc': 'Di halaman ini',
     'art.crumbs': 'Catatan teknis',
     'art.inShort': 'Singkatnya',
     'art.faq': 'Pertanyaan yang dijawab di sini',
@@ -179,6 +192,7 @@ export const articleUi: Record<Lang, Dict> = {
     'art.prev': 'Catatan sebelumnya',
     'art.next': 'Catatan berikutnya',
   },  th: {
+    'art.toc': 'ในหน้านี้',
     'art.crumbs': 'บันทึกทางเทคนิค',
     'art.inShort': 'สรุปสั้น ๆ',
     'art.faq': 'คำถามที่บทความนี้ตอบ',
@@ -193,6 +207,7 @@ export const articleUi: Record<Lang, Dict> = {
   },
 
   hi: {
+  'art.toc': 'इस पृष्ठ पर',
     'art.crumbs': 'तकनीकी नोट्स',
     'art.inShort': 'संक्षेप में',
     'art.faq': 'इस नोट के जवाब',
@@ -207,6 +222,7 @@ export const articleUi: Record<Lang, Dict> = {
   },
 };
 articleUi.tr = {
+  'art.toc': 'Bu sayfada',
   'art.crumbs': 'Teknik notlar',
   'art.inShort': 'Kısaca',
   'art.faq': 'Bu notun yanıtladığı sorular',
@@ -228,6 +244,7 @@ export function at(lang: Lang, key: string): string {
 /* Malay — article chrome. The 33 notes are merged one batch at a time into
    articles.json by tools/merge-lang.py so each one can be checked before it goes in. */
 const MS_ART: Record<string, string> = {
+  "art.toc": "Dalam halaman ini",
   'art.crumbs': 'Nota teknikal',
   'art.inShort': 'Ringkasnya',
   'art.faq': 'Soalan yang dijawab di sini',
@@ -244,6 +261,7 @@ Object.assign(articleUi, { ms: { ...(articleUi.ms ?? {}), ...MS_ART } });
 
 /* Dutch — article chrome. */
 const NL_ART: Record<string, string> = {
+  "art.toc": "Op deze pagina",
   'art.crumbs': 'Technische notities',
   'art.inShort': 'In het kort',
   'art.faq': 'Vragen die dit beantwoordt',
@@ -260,6 +278,7 @@ Object.assign(articleUi, { nl: { ...(articleUi.nl ?? {}), ...NL_ART } });
 
 /* PL_WAVE */
 const PL_ART: Dict = {
+  "art.toc": "Na tej stronie",
   "art.crumbs": "Notatki techniczne",
   "art.inShort": "W skrócie",
   "art.faq": "Na jakie pytania to odpowiada",
@@ -277,6 +296,7 @@ Object.assign(articleUi, { pl: { ...(articleUi.pl ?? {}), ...PL_ART } });
 
 /* CS_WAVE */
 const CS_ART: Record<string, string> = {
+  "art.toc": "Na této stránce",
   "art.crumbs": "Technické poznámky",
   "art.inShort": "Stručně",
   "art.faq": "Na co to odpovídá",
@@ -293,6 +313,7 @@ Object.assign(articleUi, { cs: { ...(articleUi.cs ?? {}), ...CS_ART } });
 
 /* RO_ART_WAVE */
 Object.assign(articleUi, { ro: { ...(articleUi.ro ?? {}), ...{
+  "art.toc": "Pe această pagină",
   "art.crumbs": "Note tehnice",
   "art.inShort": "Pe scurt",
   "art.faq": "Întrebările la care răspunde",
@@ -308,6 +329,7 @@ Object.assign(articleUi, { ro: { ...(articleUi.ro ?? {}), ...{
 
 /* HE_ARTICLE */
 const HE_ART: Record<string, string> = {
+  "art.toc": "בעמוד הזה",
   "art.crumbs": "הערות טכניות",
   "art.inShort": "בקצרה",
   "art.faq": "שאלות שהמאמר עונה עליהן",
@@ -324,6 +346,7 @@ articleUi.he = { ...(articleUi.he ?? {}), ...HE_ART };
 
 /* EL_ARTICLE */
 const EL_ART: Record<string, string> = {
+  "art.toc": "Σε αυτή τη σελίδα",
   "art.crumbs": "Τεχνικές σημειώσεις",
   "art.inShort": "Με λίγα λόγια",
   "art.faq": "Τι απαντά αυτό",

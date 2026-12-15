@@ -381,3 +381,28 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
     }
   }
 </style>
+
+<script>
+  /* A shared link to a section (#sec-3, a glossary letter, an FAQ row) lands a little
+     short: the browser scrolls while parsing, then the webfont swaps in and the headings
+     above grow, so the target drifts up under the fixed header. Re-anchor a couple of
+     times as the layout settles — unless the reader has already started scrolling.
+     `behavior: 'instant'` keeps the corrections from fighting the smooth-scroll setting. */
+  if (location.hash.length > 1) {
+    let taken = false;
+    const alone = () => (taken = true);
+    addEventListener('wheel', alone, { passive: true, once: true });
+    addEventListener('touchstart', alone, { passive: true, once: true });
+    const id = decodeURIComponent(location.hash.slice(1));
+    const anchor = document.getElementById(id);
+    const jump = () => {
+      if (!taken && anchor) anchor.scrollIntoView({ block: 'start', behavior: 'instant' });
+    };
+    document.fonts?.ready.then(jump);
+    addEventListener('load', () => {
+      jump();
+      setTimeout(jump, 400);
+      setTimeout(jump, 1200);
+    });
+  }
+</script>

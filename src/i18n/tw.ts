@@ -5,6 +5,7 @@
    Anything not in the map is already Traditional or has no Simplified counterpart. */
 
 const MAP: Record<string, string> = {
+  "本页内容": "本頁內容",
   "${models.length} 个型号的规格书数据全部公开——一个工作日内出报价。": "${models.length} 個型號的規格書資料全部公開——一個工作日內出報價。",
   "${models.length} 型番のデータシート値をすべて公開——1 営業日以内にお見積り。": "${models.length} 型番のデータシート値をすべて公開——1 営業日以內にお見積り。",
   "0.36 W、180 lm/W 的模组做出 0.6 W 件的视觉效果，留在亚克力背后的热更少。在密闭的门店灯箱里，这份热正是逐年把扩散板烤老的原因，所以效率首先是寿命决策，不只是电费决策。": "0.36 W、180 lm/W 的模組做出 0.6 W 件的視覺效果，留在亞克力背後的熱更少。在密閉的門店燈箱裡，這份熱正是逐年把擴散板烤老的原因，所以效率首先是壽命決策，不只是電費決策。",

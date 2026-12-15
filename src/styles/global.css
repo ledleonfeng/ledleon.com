@@ -2961,6 +2961,9 @@ textarea:focus-visible,
 
 /* Readers who ask the system to reduce motion get the end state, not the transition. */
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
   *,
   *::before,
   *::after {
@@ -3479,6 +3482,92 @@ html[lang^='ja'] .art-hero h1 {
 }
 .art-body {
   padding-top: 10px;
+}
+/* In-page navigation for the long technical notes: 12+ sections is too many to
+   scroll blind. Collapsed by default (phones), opened by script from 900px up. */
+.art-toc {
+  max-width: 74ch;
+  margin: 26px 0 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.02);
+}
+.art-toc summary {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px 16px;
+  cursor: pointer;
+  list-style: none;
+}
+.art-toc summary::-webkit-details-marker {
+  display: none;
+}
+.art-toc summary::after {
+  content: '';
+  width: 7px;
+  height: 7px;
+  margin-inline-start: auto;
+  border-right: 1.5px solid var(--muted);
+  border-bottom: 1.5px solid var(--muted);
+  transform: rotate(45deg) translateY(-2px);
+  transition: transform 0.18s ease;
+}
+.art-toc[open] summary::after {
+  transform: rotate(225deg) translateY(-2px);
+}
+.art-toc summary:hover .art-toc-k {
+  color: var(--gold);
+}
+.art-toc-k {
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+  transition: color 0.16s ease;
+}
+.art-toc-n {
+  font-size: 10px;
+  color: var(--gold);
+  opacity: 0.8;
+}
+.art-toc ol {
+  display: grid;
+  gap: 1px 26px;
+  margin: 0;
+  padding: 2px 16px 14px;
+  list-style: none;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 900px) {
+  .art-toc ol {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.art-toc a {
+  display: flex;
+  gap: 10px;
+  padding: 5px 0;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #b9c6d6;
+  text-decoration: none;
+}
+.art-toc a:hover,
+.art-toc a:focus-visible {
+  color: var(--gold);
+}
+.art-toc a .art-no {
+  flex: none;
+  padding-top: 2px;
+  font-size: 11px;
+  color: var(--gold);
+  opacity: 0.7;
+}
+/* The table of contents already closes with a rule; do not stack a second one. */
+.art-toc + .art-sec {
+  border-top: 0;
+  padding-top: 22px;
 }
 .art-sec {
   max-width: 74ch;
