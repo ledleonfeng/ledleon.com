@@ -29,8 +29,10 @@ const isProducts = first === 'products';
 const isApplications = first === 'applications';
 const isResources = RESOURCE_PATHS.includes(first);
 const isSearch = first === 'search';
-/* Inside a range page, that range also stays lit in the flyout. */
-const currentSeries = isProducts ? (bare.split('/')[2] || '') : '';
+/* Inside a range or model page, that range also stays lit in the flyout. The bare path
+   is /products/<series>/[model]/, so the series is the second segment on both layouts. */
+const productParts = bare.split('/').filter(Boolean);
+const currentSeries = isProducts ? (productParts[1] || '') : '';
 ---
 
 <header class="site-header">
