@@ -3,7 +3,6 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import SeriesPage from '../../components/pages/SeriesPage.astro';
-import { SITE } from '../../lib/seo';
 import { SERIES_TAIL } from '../../i18n/seoTitles';
 import { seriesSpecSentence } from '../../lib/seriesMeta';
 import { readyLangs, type Lang } from '../../i18n/routes';
@@ -36,7 +35,6 @@ const description = d.desc?.en ?? d.tagline.en;
   title={title}
   description={description}
   path={`/products/${entry.id}/`}
-  ogImage={`${SITE}/og-default.jpg`}
 >
   <SeriesPage lang={lang} entry={entry} all={all} models={models} />
 </BaseLayout>

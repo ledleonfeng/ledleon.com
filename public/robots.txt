@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+# Nothing that carries product data is ever blocked; /api/ is the only private prefix.
+Disallow: /api/
 
 # Search and answer engines — allowed so LEDLEON can be cited
 User-agent: GPTBot
@@ -16,8 +18,5 @@ Allow: /
 
 User-agent: Google-Extended
 Allow: /
-
-# Block nothing that carries product data; only private endpoints
-Disallow: /api/
 
 Sitemap: https://ledleon.com/sitemap-index.xml

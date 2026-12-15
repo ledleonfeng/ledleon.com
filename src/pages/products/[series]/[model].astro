@@ -3,7 +3,6 @@ import type { GetStaticPaths } from 'astro';
 import { getCollection, type CollectionEntry } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SkuPage from '../../../components/pages/SkuPage.astro';
-import { SITE } from '../../../lib/seo';
 import { readyLangs, type Lang } from '../../../i18n/routes';
 
 export const getStaticPaths = (async () => {
@@ -59,7 +58,6 @@ const description = [
   title={title}
   description={description}
   path={`/products/${d.series}/${d.slug}/`}
-  ogImage={`${SITE}/og-default.jpg`}
 >
   <SkuPage lang={lang} entry={entry} seriesEntry={seriesEntry} siblings={siblings} />
 </BaseLayout>

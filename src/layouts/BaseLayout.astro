@@ -51,12 +51,25 @@ const {
   alternates = undefined as Alternate[] | undefined,
   noindex = false,
   omitCanonical = false,
-  ogImage = 'https://ledleon.com/og-default.jpg',
+  ogImage = '',
   langs,
   schemaExtra = [] as Record<string, unknown>[],
   preload = undefined as { href: string; srcset?: string; sizes?: string; type?: string } | undefined,
   bare = false,
 } = Astro.props;
+
+/* One card per page family, so a shared link shows what the reader is actually opening
+   instead of the same image on all 2,600 pages. Each card is built from the site's own
+   photography; a page may still override it with an explicit ogImage. */
+const ogCard = ogImage
+  ? ogImage
+  : path.includes('/products/')
+    ? 'https://ledleon.com/og-products.jpg'
+    : path.includes('/markets/')
+      ? 'https://ledleon.com/og-markets.jpg'
+      : path.includes('/resources/') || path.includes('/glossary/') || path.includes('/certifications/')
+        ? 'https://ledleon.com/og-resources.jpg'
+        : 'https://ledleon.com/og-default.jpg';
 
 /* A page exists for every language (24 routes, no 404s), but a page family is only
    translated into some of them. When the page's language is missing from its `langs`
@@ -179,7 +192,7 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
     <meta property="og:title" content={headTitle} />
     <meta property="og:description" content={headDescription} />
     {!omitCanonical && <meta property="og:url" content={canonicalUrl} />}
-    <meta property="og:image" content={ogImage} />
+    <meta property="og:image" content={ogCard} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content={ogAlt} />
@@ -190,7 +203,7 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
     <meta property="og:locale" content={LANG_META[lang].ogLocale} />
     {alternateLocales.map((lc) => <meta property="og:locale:alternate" content={lc} />)}
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image" content={ogCard} />
     <meta name="twitter:image:alt" content={ogAlt} />
     <meta name="twitter:title" content={headTitle} />
     <meta name="twitter:description" content={headDescription} />
