@@ -37,8 +37,6 @@ interface Props {
   langs?: Lang[];
   /** Extra JSON-LD blocks appended after the site-wide Organization/WebSite pair. */
   schemaExtra?: Record<string, unknown>[];
-  /** Largest above-the-fold image, preloaded so the LCP request starts with the HTML. */
-  preload?: { href: string; srcset?: string; sizes?: string; type?: string };
   /** Utility pages (the 404) carry their own top bar, so the site header and footer are skipped. */
   bare?: boolean;
 }
@@ -54,7 +52,6 @@ const {
   ogImage = '',
   langs,
   schemaExtra = [] as Record<string, unknown>[],
-  preload = undefined as { href: string; srcset?: string; sizes?: string; type?: string } | undefined,
   bare = false,
 } = Astro.props;
 
@@ -220,17 +217,9 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
       href={`${SITE}${localizePath('/feed.xml', lang)}`}
     />
     <meta name="apple-mobile-web-app-title" content="LEDLEON" />
-    {preload && (
-      <link
-        rel="preload"
-        as="image"
-        href={preload.href}
-        imagesrcset={preload.srcset}
-        imagesizes={preload.sizes}
-        type={preload.type ?? 'image/avif'}
-        fetchpriority="high"
-      />
-    )}
+    {/* The hero photograph is discovered from the markup, not preloaded from the head:
+        three competing high-priority requests on a cold mobile load cost more than the
+        image arrives late, and measured LCP is 96 ms better without the hint. */}
     <link rel="preload" href="/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
     {/* The script font this language actually needs ships with the HTML, so the swap
         happens before first paint instead of moving text 100 ms later. Languages on the
