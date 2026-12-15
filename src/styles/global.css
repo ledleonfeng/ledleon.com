@@ -253,8 +253,11 @@ main[id] {
 
 @media (max-width: 900px) {
   .site-header {
+    /* Blur is off on phones, so there is nothing to frost the page behind the bar — a
+       3% see-through only left big digits from the page ghosting across the controls.
+       Without blur the bar is simply opaque. */
     backdrop-filter: none;
-    background: rgba(7, 15, 24, 0.97);
+    background: var(--navy-900);
   }
 }
 
