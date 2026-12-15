@@ -70,7 +70,10 @@ export default defineConfig({
     locales: LOCALES,
     routing: { prefixDefaultLocale: false },
   },
-  image: { service: { entrypoint: 'astro/assets/services/sharp' } },
+  /* The bundled no-op service keeps imported images as static local assets. The two
+     hero images are already small JPEGs; avoiding a build-time Sharp transform also keeps
+     the prerender bundle from depending on an optional native image module. */
+  image: { service: { entrypoint: 'astro/assets/services/noop' } },
   integrations: [
     mdx(),
     sitemap({

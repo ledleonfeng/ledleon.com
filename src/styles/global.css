@@ -3438,7 +3438,7 @@ li {
   text-wrap: balance;
 }
 /* Japanese has no word spaces, so balanced wrapping splits katakana mid-word; phrase-based breaking reads better. */
-:global(html[lang^='ja']) .art-hero h1 {
+html[lang^='ja'] .art-hero h1 {
   text-wrap: normal;
   max-width: 20ch;
   word-break: auto-phrase;
