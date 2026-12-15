@@ -516,9 +516,13 @@ const PL_HUB_SEO = {
   },
 };
 
-for (const k of Object.keys(PL_TAIL)) RAW_SERIES_TAIL[k].pl = PL_TAIL[k];
+/* These run after the exported maps are cleaned, so the Polish values have to be
+   assigned to the exported constants rather than the raw source records. */
+for (const k of Object.keys(PL_TAIL)) {
+  (SERIES_TAIL as Record<string, Record<string, string>>)[k].pl = PL_TAIL[k];
+}
 for (const k of Object.keys(PL_HUB_SEO)) {
-  (RAW_HUB_SEO as Record<string, Partial<Record<Lang, { title: string; desc: string }>>>)[k].pl =
+  (HUB_SEO as Record<string, Record<string, { title: string; desc: string }>>)[k].pl =
     (PL_HUB_SEO as Record<string, { title: string; desc: string }>)[k];
 }
 

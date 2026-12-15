@@ -254,6 +254,13 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
       data-pagefind-filter={`lang:${lang}`}
       data-pagefind-ignore={robots ? '' : undefined}
     >
+      {/* What the search result list prints under each hit. Pagefind only keeps the
+          page title on its own, so without this the list had to slice body text that
+          starts mid-sentence. This is the page's own description, in its own language,
+          kept out of the body index so nothing is counted twice. */}
+      {!robots && (
+        <span data-pagefind-meta="description" hidden>{description}</span>
+      )}
       <slot />
     </main>
     {!bare && <Footer lang={lang} />}

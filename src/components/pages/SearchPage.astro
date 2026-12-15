@@ -216,7 +216,11 @@ const ways = [
       t.textContent = (data.meta && data.meta.title) || data.url;
       const p = document.createElement('span');
       p.className = 'search-excerpt';
-      p.innerHTML = clean(data.excerpt || '');
+      /* The page's own description — the same hand-written sentence it gives search
+         engines, in the same language — so the list reads like the site instead of
+         starting mid-sentence. Pagefind's excerpt stays as the fallback, and goes in
+         as text, never as markup. */
+      p.textContent = (data.meta && data.meta.description) || clean(data.excerpt || '');
       a.append(t, p);
       li.append(a);
       listEl.append(li);

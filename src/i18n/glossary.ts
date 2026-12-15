@@ -230,6 +230,7 @@ const HI_DICT: Record<string, string> = {
   'gl.g2': 'रोशनी और रंग',
   'gl.g3': 'सीलिंग और उम्र',
   'gl.g4': 'इलेक्ट्रिकल और इंस्टॉल',
+  'gl.indexDesc': 'साइनेज लाइटिंग के सोलह शब्द एक ही पेज पर: मॉड्यूल, बीम एंगल, पिच, एफिकेसी, CCT, CRI, बिन, IP, L70, CV/CC ड्राइवर, वोल्टेज ड्रॉप और रिटर्न डेप्थ — हर एक एक व्यावहारिक वाक्य में।',
 };
 for (const key of Object.keys(HI_DICT)) DICT[key].hi = HI_DICT[key];
 
