@@ -71,14 +71,16 @@ const showFilter = ipOptions.length > 1;
       <span class="cmp-flabel" id="cmp-flabel">
         {ct(lang, 'cmp.filter')}
       </span>
-      <button type="button" class="cmp-chip is-on" data-fip="" aria-pressed="true">
-        {ct(lang, 'cmp.all')}
-      </button>
-      {ipOptions.map((v) => (
-        <button type="button" class="cmp-chip" data-fip={v} aria-pressed="false">
-          {v}
+      <div class="cmp-chips">
+        <button type="button" class="cmp-chip is-on" data-fip="" aria-pressed="true">
+          {ct(lang, 'cmp.all')}
         </button>
-      ))}
+        {ipOptions.map((v) => (
+          <button type="button" class="cmp-chip" data-fip={v} aria-pressed="false">
+            {v}
+          </button>
+        ))}
+      </div>
       <span class="cmp-count" data-count aria-live="polite" aria-atomic="true">
         {rows.length} / {rows.length}
       </span>
@@ -323,6 +325,15 @@ const showFilter = ipOptions.length > 1;
     margin-inline-end: 4px;
   }
 
+  /* The chips live in their own box so phones can scroll them sideways instead of
+     stacking them into three rows (Spanish, Portuguese and Polish do exactly that). */
+  .cmp-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    min-width: 0;
+  }
+
   .cmp-chip {
     appearance: none;
     font: inherit;
@@ -381,8 +392,9 @@ const showFilter = ipOptions.length > 1;
   }
 
   /* Phones: the label is the longest word in the bar and pushes the chips to three lines
-     in Arabic and Greek. It keeps naming the group for screen readers, but visually the
-     chips (and "all models") already say what they filter. */
+     in Greek. It keeps naming the group for screen readers, but visually the chips (and
+     "all models") already say what they filter. The chips then tighten up enough that all
+     four fit one row in every language; only the count drops to its own right-aligned line. */
   @media (max-width: 560px) {
     .cmp-flabel {
       position: absolute;
@@ -392,6 +404,27 @@ const showFilter = ipOptions.length > 1;
       overflow: hidden;
       clip-path: inset(50%);
       white-space: nowrap;
+    }
+
+    .cmp-filters {
+      gap: 10px 6px;
+    }
+
+    .cmp-chips {
+      gap: 6px;
+    }
+
+    .cmp-chip {
+      padding: 9px 12px;
+    }
+  }
+
+  /* 360px phones: Greek is the widest label of the twenty-four ("Όλα τα μοντέλα") and
+     needs a couple of pixels shaved so the four chips stay on one row. */
+  @media (max-width: 380px) {
+    .cmp-chip {
+      padding: 8px 10px;
+      font-size: 12px;
     }
   }
 
