@@ -45,13 +45,18 @@
   unicode-range: U+1EA0-1EF9;
 }
 
+/* The ohm sign is written with the Greek capital omega, so it used to drag this 17 KB
+   file into every calculator and every page that quotes a resistance — roughly a hundred
+   pages, for one symbol. U+03A9 is left out of the range on purpose: that single glyph
+   falls through to the system face (where an omega is identical at text sizes), and the
+   file is only fetched by pages that actually carry Greek words. */
 @font-face {
   font-family: 'Inter';
   font-style: normal;
   font-weight: 100 800;
   font-display: swap;
   src: url('/fonts/inter-greek-var.woff2') format('woff2');
-  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03FF;
+  unicode-range: U+0370-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03A8, U+03AA-03FF;
 }
 
 @font-face {
