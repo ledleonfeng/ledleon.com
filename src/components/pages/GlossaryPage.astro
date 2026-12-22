@@ -101,7 +101,7 @@ const band = art('pages', 'glossary', 1600, 680);
               <dd>
                 <p>{t.def[lang]}</p>
                 <a class="gl-more" href={`${localizePath(t.href, lang)}`}>
-                  {gl(lang, 'gl.more')} →
+                  {gl(lang, 'gl.more')} <span class="arw" aria-hidden="true">→</span>
                 </a>
               </dd>
             </div>

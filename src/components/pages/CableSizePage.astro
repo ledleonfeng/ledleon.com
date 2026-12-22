@@ -154,9 +154,9 @@ const band = art('pages', 'tools-cable-size', 1600, 680);
       <p class="calc-rel">
         <a href={localizePath('/resources/cable-gauge/', lang)}>{cs(lang, 'cs.related')}</a>
         <span class="rel-sep">·</span>
-        <a href={localizePath('/tools/voltage-drop/', lang)}>{vd(lang, 'tools.t2name')} {lang === "ar" ? "←" : "→"}</a>
+        <a href={localizePath('/tools/voltage-drop/', lang)}>{vd(lang, 'tools.t2name')} <span class="arw" aria-hidden="true">→</span></a>
       </p>
-      <a class="btn btn-gold" href="#rfq">{cs(lang, 'cs.cta')} →</a>
+      <a class="btn btn-gold" href="#rfq">{cs(lang, 'cs.cta')} <span class="arw" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>

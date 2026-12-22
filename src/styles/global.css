@@ -4818,6 +4818,10 @@ html[lang^='ja'] .art-hero h1 {
   }
 }
 
-
-
-
+/* Arrows typed straight into markup point forward in a left-to-right sentence, so a
+   mirrored page has to turn them round; arrows that arrive through the i18n tables are
+   already swapped in flipArrows(). */
+[dir='rtl'] .arw {
+  display: inline-block;
+  transform: scaleX(-1);
+}

@@ -80,7 +80,7 @@ const band = art('pages', 'about', 1600, 680);
     <h1>{ss(lang, 'ab.title')}</h1>
     <p class="s-intro" style="max-width:72ch">{ss(lang, 'ab.lead')}</p>
     <div class="hero-cta">
-      <a class="btn btn-gold" href="#rfq">{t(lang, 'nav.quote')} →</a>
+      <a class="btn btn-gold" href="#rfq">{t(lang, 'nav.quote')} <span class="arw" aria-hidden="true">→</span></a>
       <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">{t(lang, 'cta.whatsapp')}</a>
     </div>
   </div>
@@ -127,7 +127,7 @@ const band = art('pages', 'about', 1600, 680);
           <li>
             <a href={n.href}>
               <span class="ab-links-k">{n.k}</span>
-              <span class="ab-links-v">{n.v} →</span>
+              <span class="ab-links-v">{n.v} <span class="arw" aria-hidden="true">→</span></span>
             </a>
           </li>
         ))}

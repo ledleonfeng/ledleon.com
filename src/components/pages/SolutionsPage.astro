@@ -75,7 +75,7 @@ const band = art('pages', 'solutions', 1600, 680);
     <h1>{ss(lang, 'sol.title')}</h1>
     <p class="s-intro" style="max-width:74ch">{ss(lang, 'sol.lead')}</p>
     <div class="hero-cta">
-      <a class="btn btn-gold" href="#rfq">{t(lang, 'cta.button')} →</a>
+      <a class="btn btn-gold" href="#rfq">{t(lang, 'cta.button')} <span class="arw" aria-hidden="true">→</span></a>
       <a class="btn btn-ghost" href={localizePath('/applications/', lang)}>{ap(lang, 'ap.allApplications')}</a>
     </div>
   </div>
@@ -128,7 +128,7 @@ const band = art('pages', 'solutions', 1600, 680);
               <span class="pgs-app-no">{String(a.data.order).padStart(2, '0')}</span>
               <b>{pick(a.data.name)}</b>
               <span class="pgs-app-line">{pick(a.data.tagline)}</span>
-              <span class="pgs-app-go">{skt(lang, 'models.count', { n: a.data.models.length })} · <i aria-hidden="true">→</i></span>
+              <span class="pgs-app-go">{skt(lang, 'models.count', { n: a.data.models.length })} · <i class="arw" aria-hidden="true">→</i></span>
             </span>
           </a>
         ))
@@ -155,7 +155,7 @@ const band = art('pages', 'solutions', 1600, 680);
               <span class="pgs-list-no">{String(s.data.order).padStart(2, '0')}</span>
               <b>{pick(s.data.name)}</b>
               <span>{pick(s.data.tagline)}</span>
-              <i aria-hidden="true">→</i>
+              <i class="arw" aria-hidden="true">→</i>
             </a>
           </li>
         ))
@@ -171,7 +171,7 @@ const band = art('pages', 'solutions', 1600, 680);
       <h2>{mk(lang, 'mk.indexTitle')}</h2>
       <p class="muted">{mk(lang, 'mk.indexLead')}</p>
     </div>
-    <a class="btn btn-ghost" href={localizePath('/markets/', lang)}>{mk(lang, 'mk.crumb')} →</a>
+    <a class="btn btn-ghost" href={localizePath('/markets/', lang)}>{mk(lang, 'mk.crumb')} <span class="arw" aria-hidden="true">→</span></a>
   </div>
 </section>
 

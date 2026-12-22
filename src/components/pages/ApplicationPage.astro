@@ -149,7 +149,7 @@ const faqLd = d.faq.length
         <p class="s-tagline">{pick(d.tagline)}</p>
         <p class="s-intro">{pick(d.intro)}</p>
         <div class="hero-cta">
-          <a class="btn btn-gold" href={`${selfPath}#rfq`}>{ap(lang, 'ap.ctaQuote')} →</a>
+          <a class="btn btn-gold" href={`${selfPath}#rfq`}>{ap(lang, 'ap.ctaQuote')} <span class="arw" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href={index}>{ap(lang, 'ap.allApplications')}</a>
         </div>
       </div>
@@ -229,7 +229,7 @@ const faqLd = d.faq.length
               <b>{c.model}</b>
               <span class="a-card-spec"><bdi dir="ltr">{c.bits}</bdi></span>
               <p>{c.reason}</p>
-              <span class="a-card-go">{ap(lang, 'ap.viewModel')} →</span>
+              <span class="a-card-go">{ap(lang, 'ap.viewModel')} <span class="arw" aria-hidden="true">→</span></span>
             </a>
           ))}
         </div>

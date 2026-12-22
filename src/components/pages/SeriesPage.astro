@@ -187,7 +187,7 @@ const collectionLd = {
         <p class="s-tagline">{pick(d.tagline)}</p>
         {intro && <p class="s-intro">{intro}</p>}
         <div class="hero-cta">
-          <a class="btn btn-gold" href={`${home}#rfq`}>{st(lang, 'series.introCta')} →</a>
+          <a class="btn btn-gold" href={`${home}#rfq`}>{st(lang, 'series.introCta')} <span class="arw" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">WhatsApp · +1 206 226 9807</a>
         </div>
       </div>
@@ -360,7 +360,7 @@ const collectionLd = {
                     </>
                   )}
                 </dl>
-                <span class="m-card-go">{sk(lang, 'models.view')} →</span>
+                <span class="m-card-go">{sk(lang, 'models.view')} <span class="arw" aria-hidden="true">→</span></span>
               </a>
             ))}
           </div>

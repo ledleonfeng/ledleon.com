@@ -141,9 +141,9 @@ const band = art('pages', 'tools-voltage-drop', 1600, 680);
       <p class="calc-rel">
         <a href={localizePath('/resources/dark-stretch/', lang)}>{vd(lang, 'vd.related')}</a>
         <span class="rel-sep">·</span>
-        <a href={localizePath('/tools/cable-size/', lang)}>{vd(lang, 'tools.t4name')} {lang === "ar" ? "←" : "→"}</a>
+        <a href={localizePath('/tools/cable-size/', lang)}>{vd(lang, 'tools.t4name')} <span class="arw" aria-hidden="true">→</span></a>
       </p>
-      <a class="btn btn-gold" href="#rfq">{vd(lang, 'vd.cta')} →</a>
+      <a class="btn btn-gold" href="#rfq">{vd(lang, 'vd.cta')} <span class="arw" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>

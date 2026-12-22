@@ -77,7 +77,7 @@ const payload = Object.fromEntries(
         code and we will confirm it.
       </p>
       <div class="hero-cta">
-        <a class="btn btn-gold" data-nf="products" href={products}>Product ranges →</a>
+        <a class="btn btn-gold" data-nf="products" href={products}>Product ranges <span class="arw" aria-hidden="true">→</span></a>
         <a class="btn btn-ghost" data-nf="quote" href={`${home}#rfq`}>Send an enquiry</a>
       </div>
       <form class="search-form nf-search" action="/search/" method="get" role="search" data-nf="form">
@@ -137,7 +137,7 @@ const payload = Object.fromEntries(
         a.href = d.home;
       });
       document.querySelectorAll('[data-nf="products"]').forEach((a) => {
-        a.textContent = d.products + ' →';
+        a.textContent = d.products + (document.documentElement.dir === 'rtl' ? ' ←' : ' →');
         a.href = d.productsHref;
       });
       document.querySelectorAll('[data-nf="quote"]').forEach((a) => {

@@ -68,7 +68,7 @@ const band = art('pages', 'factory', 1600, 680);
     <h1>{ss(lang, 'fac.title')}</h1>
     <p class="s-intro" style="max-width:74ch">{ss(lang, 'fac.lead')}</p>
     <div class="hero-cta">
-      <a class="btn btn-gold" href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')} →</a>
+      <a class="btn btn-gold" href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')} <span class="arw" aria-hidden="true">→</span></a>
       <a class="btn btn-ghost" href={localizePath('/about/', lang)}>{t(lang, 'nav.about')}</a>
     </div>
   </div>
@@ -115,7 +115,7 @@ const band = art('pages', 'factory', 1600, 680);
               <span class="pgs-list-no">{String(s.data.order).padStart(2, '0')}</span>
               <b>{pick(s.data.name)}</b>
               <span>{pick(s.data.tagline)}</span>
-              <i aria-hidden="true">→</i>
+              <i class="arw" aria-hidden="true">→</i>
             </a>
           </li>
         ))
@@ -140,7 +140,7 @@ const band = art('pages', 'factory', 1600, 680);
     </div>
 
     <p class="pgs-more">
-      <a class="btn btn-ghost" href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')} →</a>
+      <a class="btn btn-ghost" href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')} <span class="arw" aria-hidden="true">→</span></a>
     </p>
   </div>
 </section>

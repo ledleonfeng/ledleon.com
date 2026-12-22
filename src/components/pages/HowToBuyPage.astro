@@ -57,7 +57,7 @@ const band = art('pages', 'how-to-buy', 1600, 680);
     <h1 style="max-width:24ch">{cm(lang, 'buy.h1')}</h1>
     <p class="s-intro" style="max-width:70ch">{cm(lang, 'buy.lead')}</p>
     <div class="hero-cta">
-      <a class="btn btn-gold" href={`${selfPath}#rfq`}>{cm(lang, 'buy.cta')} →</a>
+      <a class="btn btn-gold" href={`${selfPath}#rfq`}>{cm(lang, 'buy.cta')} <span class="arw" aria-hidden="true">→</span></a>
       <a class="btn btn-ghost" href={localizePath('/products/', lang)}>{t(lang, 'nav.products')}</a>
     </div>
   </div>
@@ -118,7 +118,7 @@ const band = art('pages', 'how-to-buy', 1600, 680);
       {/* The certifications page carries the standard, the scope and who issued each
           certificate — exactly what a buyer asks after reading the document list. */}
       <p class="buy-cert">
-        <a href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')} →</a>
+        <a href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')} <span class="arw" aria-hidden="true">→</span></a>
       </p>
     </div>
   </div>

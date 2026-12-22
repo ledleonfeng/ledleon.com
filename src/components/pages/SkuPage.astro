@@ -311,7 +311,7 @@ const faqLd = {
         <p class="m-summary" set:html={summaryHtml} />
         {highlight && <p class="m-highlight">{highlight}</p>}
         <div class="hero-cta">
-          <a class="btn btn-gold" href={`${selfPath}#rfq`}>{sk(lang, 'sku.datasheet')} →</a>
+          <a class="btn btn-gold" href={`${selfPath}#rfq`}>{sk(lang, 'sku.datasheet')} <span class="arw" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href={seriesPath}>{sk(lang, 'sku.backSeries')}</a>
         </div>
       </div>

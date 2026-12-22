@@ -37,7 +37,7 @@ const pad = (n: number) => String(n).padStart(2, '0');
                   ? s.data.applications.slice(0, 2).map((a) => t(lang, `app.${a}`)).join(' · ')
                   : 'OEM / ODM'}
               </span>
-              <i>→</i>
+              <i><span class="arw" aria-hidden="true">→</span></i>
             </span>
           </a>
         ))

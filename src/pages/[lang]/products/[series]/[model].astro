@@ -69,7 +69,10 @@ function sktDescription(): string {
     s.beamDeg,
     s.ip.join('/'),
   ].filter(Boolean);
-  return `${d.model}${bits.length ? ': ' + bits.join(', ') : ''} — ${seriesEntry.data.name[lang] ?? seriesEntry.data.name.en}. ${sk(lang, 'sku.metaTail')}`;
+  /* Chinese and Japanese close a sentence with 。 and put nothing after it, so the
+     spec line and the pitch cannot be joined with an English full stop. */
+  const stop = /^(zh|ja)/.test(lang) ? '。' : '. ';
+  return `${d.model}${bits.length ? ': ' + bits.join(', ') : ''} — ${seriesEntry.data.name[lang] ?? seriesEntry.data.name.en}${stop}${sk(lang, 'sku.metaTail')}`;
 }
 ---
 

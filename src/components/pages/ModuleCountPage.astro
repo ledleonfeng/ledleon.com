@@ -138,9 +138,9 @@ const band = art('pages', 'tools-module-count', 1600, 680);
       <p class="calc-rel">
         <a href={localizePath('/resources/depth-sets-pitch/', lang)}>{cl(lang, 'calc.related')}</a>
         <span class="rel-sep">·</span>
-        <a href={localizePath('/tools/power-supply/', lang)}>{vd(lang, 'tools.t3name')} {lang === "ar" ? "←" : "→"}</a>
+        <a href={localizePath('/tools/power-supply/', lang)}>{vd(lang, 'tools.t3name')} <span class="arw" aria-hidden="true">→</span></a>
       </p>
-      <a class="btn btn-gold" href="#rfq">{cl(lang, 'calc.cta')} →</a>
+      <a class="btn btn-gold" href="#rfq">{cl(lang, 'calc.cta')} <span class="arw" aria-hidden="true">→</span></a>
     </div>
   </div>
 </section>
