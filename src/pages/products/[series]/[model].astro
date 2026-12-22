@@ -65,6 +65,8 @@ const ogImage = d.images?.[0]?.src ? `https://ledleon.com${d.images[0].src}` : u
   description={description}
   path={`/products/${d.series}/${d.slug}/`}
   ogImage={ogImage}
+  ogImageWidth={ogImage ? 1200 : undefined}
+  ogImageHeight={ogImage ? 900 : undefined}
   ctaModel={d.model}
   ctaSpec={ctaSpec}
 >

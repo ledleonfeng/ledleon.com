@@ -80,6 +80,8 @@ function sktDescription(): string {
   path={`/products/${d.series}/${d.slug}/`}
   langs={readyLangs('products')}
   ogImage={ogImage}
+  ogImageWidth={ogImage ? 1200 : undefined}
+  ogImageHeight={ogImage ? 900 : undefined}
   ctaModel={d.model}
   ctaSpec={ctaSpec}
 >
