@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import { canonical, buildAlternates, organizationSchema, websiteSchema, SITE, type Alternate } from '../lib/seo';
-import { metaTitle, metaDescription } from '../lib/seoText';
+import { metaTitle, metaDescription, widthUnits } from '../lib/seoText';
 import { dirOf, LANGS, LANG_META, localizePath, type Lang } from '../i18n/routes';
 import { at } from '../i18n/article';
 import { t } from '../i18n/ui';
@@ -99,14 +99,14 @@ const headTitle = (() => {
   const stripped = raw.replace(/\s*[—–|·]\s*LEDLEON\s*$/i, '');
   if (stripped !== raw) {
     const sep = / [—–] /.test(stripped) ? ' · ' : ' — ';
-    return `${stripped}${sep}LEDLEON`.length <= TITLE_MAX
+    return widthUnits(`${stripped}${sep}LEDLEON`) <= TITLE_MAX
       ? `${stripped}${sep}LEDLEON`
       : metaTitle(stripped, TITLE_MAX);
   }
   if (raw.includes('LEDLEON')) return metaTitle(raw, TITLE_MAX);
   const sep = / [—–] /.test(raw) ? ' · ' : ' — ';
   const withBrand = `${raw}${sep}LEDLEON`;
-  return withBrand.length <= TITLE_MAX ? withBrand : metaTitle(raw, TITLE_MAX);
+  return widthUnits(withBrand) <= TITLE_MAX ? withBrand : metaTitle(raw, TITLE_MAX);
 })();
 const headDescription = metaDescription(description);
 

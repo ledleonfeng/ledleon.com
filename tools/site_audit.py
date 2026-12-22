@@ -21,6 +21,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 from collections import Counter, defaultdict
 
 DIST = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'dist')
@@ -55,9 +56,12 @@ MIN_LINKS = 3       # an indexable page should point at least this many other pa
 
 
 def width_units(s: str) -> int:
+    """SERP width in display units: East Asian wide glyphs and the em/en dash take two,
+    everything else one. The same rule lives in src/lib/seoText.ts, so a title this audit
+    accepts is a title the generator produced on purpose rather than cut by Google."""
     total = 0
     for ch in s:
-        total += 2 if ord(ch) > 0x1100 else 1
+        total += 2 if (unicodedata.east_asian_width(ch) in ('W', 'F') or ch in '—–') else 1
     return total
 
 

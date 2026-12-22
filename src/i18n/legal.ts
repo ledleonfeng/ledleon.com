@@ -543,7 +543,7 @@ export const LEGAL: Record<Lang, { privacy: LegalBlock; terms: LegalBlock }> = {
     privacy: {
       crumb: 'الخصوصية',
       h1: 'إشعار الخصوصية',
-      lead: 'ما نجمعه عند إرسال طلب عرض سعر، وسبب الاحتفاظ به، وكيفية طلب حذفه.',
+      lead: 'ما نجمعه عند إرسال طلب عرض سعر، وسبب الاحتفاظ به ومدة بقائه، وكيفية طلب نسخة منه أو حذفه.',
       updated: 'آخر تحديث: 13 ديسمبر 2026',
       s: [
         {
@@ -581,7 +581,7 @@ export const LEGAL: Record<Lang, { privacy: LegalBlock; terms: LegalBlock }> = {
     terms: {
       crumb: 'الشروط',
       h1: 'شروط البيع',
-      lead: 'كيف تسير عروض الأسعار والطلبات والدفع والضمان عند الشراء من LEDLEON.',
+      lead: 'كيف تسير عروض الأسعار والطلبات والدفع ومدة التسليم والضمان عند الشراء من LEDLEON، وكيف تُحل الخلافات.',
       updated: 'آخر تحديث: 13 ديسمبر 2026',
       s: [
         {
@@ -921,7 +921,7 @@ export const LEGAL: Record<Lang, { privacy: LegalBlock; terms: LegalBlock }> = {
     terms: {
       crumb: 'Điều khoản',
       h1: 'Điều khoản bán hàng',
-      lead: 'Báo giá, đơn hàng, thanh toán và bảo hành khi bạn mua từ LEDLEON.',
+      lead: 'Báo giá, đơn hàng, thanh toán, thời gian giao hàng và bảo hành khi bạn mua từ LEDLEON.',
       updated: 'Cập nhật lần cuối: 13/12/2026',
       s: [
         {
@@ -1773,7 +1773,7 @@ export const LEGAL: Record<Lang, { privacy: LegalBlock; terms: LegalBlock }> = {
     terms: {
       crumb: 'תנאים',
       h1: 'תנאי מכירה',
-      lead: 'כיצד פועלים הצעות מחיר, הזמנות, תשלום ואחריות כשאתם קונים מ-LEDLEON.',
+      lead: 'כיצד פועלים הצעות מחיר, הזמנות, תשלום, מועדי אספקה ואחריות כשאתם קונים מ-LEDLEON.',
       updated: 'עודכן לאחרונה: 13 בדצמבר 2026',
       s: [
         {
@@ -1906,7 +1906,7 @@ export const LEGAL: Record<Lang, { privacy: LegalBlock; terms: LegalBlock }> = {
     privacy: {
       crumb: '隐私',
       h1: '隐私说明',
-      lead: '您提交询盘时我们会收到什么、为什么保留，以及如何要求删除。',
+      lead: '您提交询盘时我们会收到什么、为什么保留、保存多久，以及如何索取副本或要求删除。',
       updated: '最后更新：2026年12月13日',
       s: [
         {
@@ -1944,7 +1944,7 @@ export const LEGAL: Record<Lang, { privacy: LegalBlock; terms: LegalBlock }> = {
     terms: {
       crumb: '条款',
       h1: '销售条款',
-      lead: '从 LEDLEON 采购时，报价、订单、付款与质保如何执行。',
+      lead: '从 LEDLEON 采购时，报价、订单、付款、交期与质保如何执行，出现争议按什么规则处理。',
       updated: '最后更新：2026年12月13日',
       s: [
         {
@@ -1991,7 +1991,7 @@ export const LEGAL: Record<Lang, { privacy: LegalBlock; terms: LegalBlock }> = {
     privacy: {
       crumb: '隱私',
       h1: '隱私說明',
-      lead: '您送出詢價時我們會收到什麼、為何保留，以及如何要求刪除。',
+      lead: '您送出詢價時我們會收到什麼、為何保留、保存多久，以及如何索取副本或要求刪除。',
       updated: '最後更新：2026年12月13日',
       s: [
         {
@@ -2029,7 +2029,7 @@ export const LEGAL: Record<Lang, { privacy: LegalBlock; terms: LegalBlock }> = {
     terms: {
       crumb: '條款',
       h1: '銷售條款',
-      lead: '向 LEDLEON 採購時，報價、訂單、付款與保固如何執行。',
+      lead: '向 LEDLEON 採購時，報價、訂單、付款、交期與保固如何執行，出現爭議按什麼規則處理。',
       updated: '最後更新：2026年12月13日',
       s: [
         {

@@ -18,14 +18,42 @@
 const CJK = /[\u0e00-\u0e7f\u3040-\u30ff\u3400-\u4dbf\u4e00-\u9fff\uf900-\ufaff\uac00-\ud7af]/;
 const SEPARATORS = [' — ', ' – ', ' | ', ': ', ' · ', ' — ', '، '];
 
+/* A search result is a pixel box, not a character count. A Han, Kana or Hangul glyph and a
+   full em dash occupy twice the width of a Latin letter, so a 60-character Japanese title
+   is really a 120-character Latin one and Google cut it in half. Every budget in this file
+   is measured in width units, where those wide glyphs count two. */
+const WIDE =
+  /[\u1100-\u115f\u2e80-\u303e\u3041-\u33ff\u3400-\u4dbf\u4e00-\u9fff\ua000-\ua4cf\uac00-\ud7a3\uf900-\ufaff\ufe30-\ufe4f\uff00-\uff60\uffe0-\uffe6\u2014\u2013]/;
+
+export function widthUnits(s: string): number {
+  let n = 0;
+  for (const ch of s) n += WIDE.test(ch) ? 2 : 1;
+  return n;
+}
+
+/** The character index at which the width budget runs out, so the boundary logic below can
+ *  keep slicing on string indices while the budget stays in pixels. */
+function charBudget(s: string, maxUnits: number): number {
+  let units = 0;
+  let i = 0;
+  for (const ch of s) {
+    const w = WIDE.test(ch) ? 2 : 1;
+    if (units + w > maxUnits) break;
+    units += w;
+    i += ch.length;
+  }
+  return Math.max(i, 20);
+}
+
 function tidy(s: string): string {
   return s.replace(/\s+/g, ' ').trim();
 }
 
-/** Title for <title> and og:title: at most `max` characters, cut on a boundary. */
-export function metaTitle(input: string, max = 62): string {
+/** Title for <title> and og:title: at most `max` width units, cut on a boundary. */
+export function metaTitle(input: string, max = 60): string {
   const s = tidy(input);
-  if (s.length <= max) return s;
+  if (widthUnits(s) <= max) return s;
+  max = charBudget(s, max);
 
   // 1. A natural prefix that ends inside the budget: keep the longest one, so a
   //    keyword phrase with its qualifier survives and only the brand suffix goes.
@@ -48,14 +76,19 @@ export function metaTitle(input: string, max = 62): string {
   const sentence = head.match(/^(.{20,}?[.!?。！？])(\s|$)/);
   if (sentence) return sentence[1].trim();
 
-  // 3. Character cut for scripts without spaces.
+  // 3. Word cut that still fills most of the box: Korean and Vietnamese are spaced even
+  //    though their glyphs are wide, so a character cut would break a word there.
+  const space = s.slice(0, max + 1).lastIndexOf(' ');
+  if (CJK.test(s) && space >= max * 0.6) return s.slice(0, space).trim();
+
+  // 4. Character cut for scripts without spaces.
   if (CJK.test(s)) return s.slice(0, max - 1).trim() + '…';
 
-  // 4. Word cut, then drop trailing fragments that read as cut-off ("from a 6 cm",
+  // 5. Word cut, then drop trailing fragments that read as cut-off ("from a 6 cm",
   //    "with", "and") so the visible part ends on a whole word.
   let cut = s.slice(0, max + 1);
-  const space = cut.lastIndexOf(' ');
-  if (space > 24) cut = cut.slice(0, space);
+  const wordAt = cut.lastIndexOf(' ');
+  if (wordAt > 24) cut = cut.slice(0, wordAt);
   return dropDangling(cut);
 }
 
@@ -91,10 +124,11 @@ function dropDangling(s: string): string {
   return out.replace(/[\s,;:.·—–\-]+$/, '');
 }
 
-/** Description for the meta tag: at most `max` characters, ending in a full clause. */
+/** Description for the meta tag: at most `max` width units, ending in a full clause. */
 export function metaDescription(input: string, max = 158): string {
   const s = tidy(input);
-  if (s.length <= max) return s;
+  if (widthUnits(s) <= max) return s;
+  max = charBudget(s, max);
 
   const head = s.slice(0, max + 1);
 
@@ -112,12 +146,19 @@ export function metaDescription(input: string, max = 158): string {
     if (i >= 90) return s.slice(0, i).trim() + '…';
   }
 
-  // 3. Character cut for scripts without spaces.
+  // 3. A word that ends inside the budget. Korean and Vietnamese are written with spaces
+  //    even though Hangul is as wide as Han, so cutting by character there breaks a word
+  //    ("있습…" instead of "있습니다…"). Only taken when the space is late enough that the
+  //    result still fills the snippet.
+  const space = head.lastIndexOf(' ');
+  if (space >= max * 0.6) return s.slice(0, space).trim().replace(/[\s,;:.·—–-]+$/, '') + '…';
+
+  // 4. Character cut for scripts without spaces.
   if (CJK.test(s)) return s.slice(0, max - 1).trim() + '…';
 
-  // 4. Word cut.
+  // 5. Last resort: cut at whatever space is left, then drop a trailing fragment.
   let cut = s.slice(0, max + 1);
-  const space = cut.lastIndexOf(' ');
-  if (space > 60) cut = cut.slice(0, space);
+  const lastSpace = cut.lastIndexOf(' ');
+  if (lastSpace > 60) cut = cut.slice(0, lastSpace);
   return cut.replace(/[\s,;:.şŞ]+$/, '') + '…';
 }

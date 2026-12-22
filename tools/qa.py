@@ -40,8 +40,11 @@ LANGS = [
     "zh", "zh-TW", "ar", "es", "ru", "de", "fr", "it", "ja", "ko", "pt", "vi",
     "id", "th", "hi", "tr", "ms", "pl", "nl", "cs", "ro", "he", "el",
 ]
+# Languages that actually ship. The list used to stop at tr, which silently excused the
+# seven waves added afterwards (ms, pl, nl, cs, ro, he, el) from the duplicate-title and
+# English-leftover checks — the two defects a new wave is most likely to introduce.
 INDEXED = ["zh", "zh-TW", "ar", "es", "ru", "de", "fr", "it", "ja", "ko", "pt",
-           "vi", "id", "th", "hi", "tr"]
+           "vi", "id", "th", "hi", "tr", "ms", "pl", "nl", "cs", "ro", "he", "el"]
 
 # Free-text series spec values that were once hard-coded in English.
 SPEC_PHRASES = [
