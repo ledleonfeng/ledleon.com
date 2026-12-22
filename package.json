@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist",
+    "build": "astro build && node tools/dist-hygiene.mjs && pagefind --site dist",
     "qa": "python tools/qa.py",
     "i18n": "python tools/i18n-status.py",
     "check": "npm run build && npm run qa",

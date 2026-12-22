@@ -1,65 +1,79 @@
-# LEDLEON 官网源码（R1）
+# A6.ledleon-site
 
-ledleon.com 的正式源码仓库。技术栈与硬性规则见上级目录：
-`D:\工作台\13.记忆库\03_战略智库\LEDLEON官网开发规格书_CodeBuddy执行版_V1.0.md`
+> 统一口径 v2.0 · 2026-12-21 · sys_readme.py v2.1 · 工作机 PC-20260420ADBD · L4 · `D:\工作台\12.设计室\04_编辑排版\A-独立站\A6.ledleon-site`
 
-## 快速开始
+## 本夹使命
 
-```bash
-npm install
-npm run dev      # http://localhost:4321
-npm run build    # 产出 dist/，并生成 Pagefind 搜索索引
-npm run preview  # 本地预览构建产物
-```
+- 归属：`工作台` → `A-独立站`
+- 本夹：`A6.ledleon-site` —— 该主题的过程文件与成品
+- 下游：见下级目录
 
-## 部署（Cloudflare Pages）
+## 位置
 
-首次：
+- 完整路径：`D:\工作台\12.设计室\04_编辑排版\A-独立站\A6.ledleon-site`
+- 层级：L4
+- 上级：[`A-独立站`](../README.md)
+- 根：[`工作台`](../../../../README.md)
 
-```bash
-npx wrangler pages project create ledleon-site --production-branch main
-npx wrangler pages deploy dist --project-name ledleon-site
-```
+## 放着什么
 
-之后接 Git：Cloudflare Pages → Connect to Git → 构建命令 `npm run build`，输出目录 `dist`。
-DNS：在 Cloudflare 里把 `ledleon.com` 与 `www` 指向 Pages 项目。
+- 主体用途：该主题的过程文件与成品。
+- 子夹分工：`.astro`、`.github`、`docs`、`functions` 等。
+- 直属文件：13 份。
 
-## 目录约定
+## 命名与解读口径
 
-| 路径 | 作用 |
-|---|---|
-| `src/content/data/*.json` | 结构化实体：产品线、国别、认证 |
-| `src/content/products/*.mdx` | 单个 SKU，一个文件一个型号 |
-| `src/i18n/routes.ts` | 语言/国别第一段解析的**唯一真源**（`/de/` 归语言站） |
-| `src/i18n/ui.ts` | 界面文案字典（en/de/es） |
-| `src/lib/seo.ts` | canonical / hreflang / Schema 生成器 |
-| `src/styles/global.css` | 设计令牌，组件只引用变量，禁止写死色值 |
-| `functions/api/rfq.ts` | 询盘接口（Cloudflare Pages Function，唯一运行时） |
-| `.pages.yml` | Pages CMS 配置：浏览器里改内容，保存即 commit |
+- 本层夹名：`Xn.中文名`（数字连续）或 `主题_YYYYMMDD[_客户][_V2]`
+- 文件名：`主题_YYYYMMDD[_客户][_V1].扩展名`；日期 8 位、版本 `_V1/_V2`；禁空格与 `\ / : * ? " < > |`、禁「副本」「(1)」；Word 系与图片音视频等配同名 `_解读.txt`，纯文本与数据文本免解读
+- 不合规件按「检查即修复」当轮改名留痕，不在 README 挂待办。
 
-## 内容怎么改：三条路，不建后台
+## 实况（2026-12-21 磁盘实测）
 
-1. **改文案 / 加 SKU / 调参数** → Pages CMS（app.pagescms.org，GitHub 授权后可视化表单，改完自动构建上线）。
-2. **批量改 / 结构调整** → CodeBuddy 或 AI 直接改仓库。
-3. **看询盘 / 跟客户** → 飞书多维表格（询盘落表 + 看板），GSC/GA4 看流量。
+- 直属子目录：7 个
+- 直属文件：13 个（不含 README 与解读件）
+- 递归目录：7 个
+- 递归文件：13 个
+- 总占用：439KB
+- 最近修改：2026-12-15
+- 扩展名 Top8：log×5 / json×3 / yml×1 / md×1 / mjs×1 / toml×1
 
-## 询盘接口的环境变量
+## 下级目录
 
-Cloudflare Pages → Settings → Environment variables 里至少配一项：
+| 子目录 | 子树规模 | 用途 |
+|---|---|---|
+| `.astro`（L5+，不设 README） | 0 目录 / 0 文件 | 该主题的过程文件与成品 |
+| `.github`（L5+，不设 README） | 0 目录 / 0 文件 | 该主题的过程文件与成品 |
+| `docs`（L5+，不设 README） | 0 目录 / 0 文件 | 该主题的过程文件与成品 |
+| `functions`（L5+，不设 README） | 0 目录 / 0 文件 | 该主题的过程文件与成品 |
+| `public`（L5+，不设 README） | 0 目录 / 0 文件 | 该主题的过程文件与成品 |
+| `src`（L5+，不设 README） | 0 目录 / 0 文件 | 该主题的过程文件与成品 |
+| `tools`（L5+，不设 README） | 0 目录 / 0 文件 | 该主题的过程文件与成品 |
 
-- `LARK_WEBHOOK_URL`：飞书群自定义机器人地址（最快，5 分钟可用）
-- 或 `LARK_APP_ID` / `LARK_APP_SECRET` / `LARK_BITABLE_APP_TOKEN` / `LARK_BITABLE_TABLE_ID`：写入多维表格
+## 直属文件
 
-未配置任何通道时，接口返回 500 并明确报错，**不会假装提交成功**。
+| 文件 | 大小 | 修改日期 | 类型 |
+|---|---|---|---|
+| .gitignore | 75B | 2026-12-11 | 文件 |
+| .pages.yml | 5KB | 2026-12-10 | 文件 |
+| LEDLEON_关键词地图_V1.0_20261211.md | 12KB | 2026-12-11 | 文本 |
+| astro.config.mjs | 4KB | 2026-12-15 | 文件 |
+| build.err.log | 0B | 2026-12-15 | 文件 |
+| build.log | 281KB | 2026-12-15 | 文件 |
+| package-lock.json | 135KB | 2026-12-10 | JSON |
+| package.json | 578B | 2026-12-13 | JSON |
+| pagefind-rerun.log | 691B | 2026-12-15 | 文件 |
+| preview.log | 184B | 2026-12-12 | 文件 |
+| preview2.log | 184B | 2026-12-12 | 文件 |
+| tsconfig.json | 109B | 2026-12-10 | JSON |
+| wrangler.toml | 138B | 2026-12-10 | 文件 |
 
+## 维护口径
 
-## 当前进度
+- 结构段（使命/位置/实况/下级目录）系统生成，勿手改；重生成会覆盖这几段。
+- 业务解释写文末「人工备注」，重生成时原样保留。
+- 一夹一份 README.md；出现 `README (1).md`／`README_副本.md`／`README.txt` 变体，脚本并备注后删变体。
+- README 只存在于五大根的根页与 L1–L4；更深处不设。
 
-- **R1 完成**：首页（en/de/es）、设计系统、Header/Footer、hreflang、Organization + WebSite Schema、AVIF 图片、Pagefind。
-- R2 待做：产品数据模型落地 + 20 个 SKU + 产品线页 + SKU 模板。
+## 人工备注
 
-## 内容红线
-
-- 参数、认证、产能一律以原件为准；无依据留空，不猜。
-- 型号、认证编号、品牌名永不翻译。
-- 不上线客户 Logo（未授权）、底价、供方信息。
+- （待补）

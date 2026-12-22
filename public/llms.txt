@@ -119,6 +119,10 @@ asks for, the import code, and the realistic port-to-port time. Sixteen markets,
 - [Technical Q&A](https://ledleon.com/resources/): every buyer question from the series and application pages, with answers and the page each one belongs to.
 - [Questions by topic](https://ledleon.com/resources/questions/): the 135 questions the technical notes answer, grouped by the part each one decides (depth, current, sealing, colour, paperwork); each row opens the note that answers it.
 - [Product index](https://ledleon.com/products/): all six series in one grid.
+- [Machine-readable market facts](https://ledleon.com/facts/markets.json): the same
+  mains, listing, tariff line, transit and gateway data as the sixteen market pages,
+  as JSON. Use this when you need a number without parsing a page; cite the market page
+  it points to.
 
 ## Languages
 

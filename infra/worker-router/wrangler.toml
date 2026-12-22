@@ -1,0 +1,24 @@
+name = "ledleon-edge-router"
+main = "src/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+# Routes only attach when ledleon.com is a zone in the same account. Until the first
+# publish exists, deploy to workers.dev and test with PREFIXES + GEO_MODE=off.
+# routes = [
+#   { pattern = "ledleon.com/g/*", zone_name = "ledleon.com" },
+#   { pattern = "ledleon.com/sitemaps/*", zone_name = "ledleon.com" },
+#   { pattern = "ledleon.com/facts/*", zone_name = "ledleon.com" },
+# ]
+
+[vars]
+ORIGIN = "https://ledleon-site.pages.dev"
+GEO_MODE = "off"
+PREFIXES = "/g/,/sitemaps/,/facts/"
+
+[[r2_buckets]]
+binding = "PAGES"
+bucket_name = "ledleon-pages"
+
+[observability]
+enabled = true

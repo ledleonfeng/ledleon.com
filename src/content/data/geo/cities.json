@@ -1,0 +1,86 @@
+[
+  {
+    "country": "us",
+    "region": "california",
+    "city": "los-angeles",
+    "names": { "en": "Los Angeles" },
+    "ports": ["Los Angeles", "Long Beach"],
+    "transitDays": [30, 35],
+    "verticals": ["sign-shops", "light-boxes"],
+    "climate": "coastal-humid",
+    "source": "markets/us",
+    "enabled": true
+  },
+  {
+    "country": "us",
+    "region": "new-york",
+    "city": "new-york",
+    "names": { "en": "New York" },
+    "ports": ["New York"],
+    "transitDays": [30, 35],
+    "verticals": ["sign-shops"],
+    "climate": "cold-continental",
+    "source": "markets/us",
+    "enabled": true
+  },
+  {
+    "country": "de",
+    "region": "hamburg",
+    "city": "hamburg",
+    "names": { "en": "Hamburg" },
+    "ports": ["Hamburg"],
+    "transitDays": [28, 32],
+    "verticals": ["sign-shops"],
+    "climate": "cold-continental",
+    "source": "markets/de",
+    "enabled": true
+  },
+  {
+    "country": "ae",
+    "region": "dubai",
+    "city": "dubai",
+    "names": { "en": "Dubai" },
+    "ports": ["Jebel Ali"],
+    "transitDays": [18, 22],
+    "verticals": ["light-boxes"],
+    "climate": "arid-hot",
+    "source": "markets/ae",
+    "enabled": true
+  },
+  {
+    "country": "br",
+    "region": "sao-paulo",
+    "city": "santos",
+    "names": { "en": "Santos" },
+    "ports": ["Santos"],
+    "transitDays": [32, 42],
+    "verticals": ["sign-shops"],
+    "climate": "coastal-humid",
+    "source": "markets/br",
+    "enabled": true
+  },
+  {
+    "country": "th",
+    "region": "bangkok",
+    "city": "bangkok",
+    "names": { "en": "Bangkok" },
+    "ports": ["Laem Chabang", "Klong Toey"],
+    "transitDays": [7, 12],
+    "verticals": ["sign-shops"],
+    "climate": "tropical-monsoon",
+    "source": "markets/th",
+    "enabled": true
+  },
+  {
+    "country": "in",
+    "region": "maharashtra",
+    "city": "mumbai",
+    "names": { "en": "Mumbai" },
+    "ports": ["Nhava Sheva"],
+    "transitDays": [18, 25],
+    "verticals": ["sign-shops"],
+    "climate": "tropical-monsoon",
+    "source": "markets/in",
+    "enabled": true
+  }
+]

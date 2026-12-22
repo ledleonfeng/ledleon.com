@@ -39,6 +39,12 @@
 /*.xml
   Cache-Control: public, max-age=3600
 
+# Machine-readable facts are meant to be fetched by answer engines and scripts, so they
+# are explicitly cross-origin readable and cached for an hour like the sitemaps.
+/facts/*
+  Cache-Control: public, max-age=3600
+  Access-Control-Allow-Origin: *
+
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

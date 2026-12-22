@@ -38,6 +38,16 @@ export function organizationSchema() {
       'Manufacturer of injection LED modules, light box bars and LED strips for signage. Factory direct, global delivery.',
     slogan: 'Light of Trust Worldwide',
     founder: { '@type': 'Person', name: 'Leon Feng' },
+    /* The markets the site actually publishes notes for. Stating them here lets an
+       answer engine connect "do they ship to Chile" to a page instead of inferring it
+       from a shipping table. Country names are the English canonical form; the
+       localized pages carry their own translations. */
+    areaServed: [
+      'United States', 'United Kingdom', 'Canada', 'Australia', 'United Arab Emirates',
+      'Germany', 'Saudi Arabia', 'Mexico', 'India', 'Brazil', 'Vietnam', 'Indonesia',
+      'Thailand', 'South Africa', 'Chile', 'Colombia',
+    ].map((name) => ({ '@type': 'Country', name })),
+    knowsLanguage: LANGS.map((l) => LANG_META[l].hreflang),
     sameAs: [
       'https://www.linkedin.com/company/ledleon',
       'https://www.tiktok.com/@ledleon',
