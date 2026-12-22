@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build && node tools/dist-hygiene.mjs && pagefind --site dist",
+    "postbuild": "node tools/nav-shots.mjs",
     "qa": "python tools/qa.py",
+    "nav": "node tools/nav-shots.mjs",
+    "nav:strict": "node tools/nav-shots.mjs --strict",
     "i18n": "python tools/i18n-status.py",
     "check": "npm run build && npm run qa",
     "preview": "astro preview"
