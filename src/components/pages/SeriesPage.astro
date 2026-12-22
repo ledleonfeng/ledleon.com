@@ -393,3 +393,25 @@ const collectionLd = {
 <script type="application/ld+json" set:html={JSON.stringify(breadcrumbLd)} />
 <script type="application/ld+json" set:html={JSON.stringify(collectionLd)} />
 {faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}
+
+<style>
+  /* The spec table pairs a 34% label column with mono values, and mono words do not
+     break: at 320px the widest Dutch label ("Aansluitwijze") pushed the table 33px
+     past the 264px of usable width, so the whole page scrolled sideways. Below 460px
+     the cells give up padding, the label column takes a little more room, and long
+     tokens are allowed to break. Only this table is affected. */
+  @media (max-width: 460px) {
+    .spec-table th,
+    .spec-table td {
+      padding: 12px 12px;
+      overflow-wrap: anywhere;
+    }
+    .spec-table th {
+      width: 40%;
+      letter-spacing: 0.1em;
+    }
+    .spec-table td {
+      font-size: 12.5px;
+    }
+  }
+</style>
