@@ -3211,6 +3211,373 @@ li {
   }
 }
 
+/* ---- Corner contact entry -------------------------------------------------------
+   Sits opposite the back-to-top button: inline-start here, inline-end there, so the
+   two never fight for the same thumb. On a phone the bubble is replaced by a bar
+   pinned to the bottom, because a bubble there sits exactly on the browser's own
+   bar and gets tapped by accident. Nothing here loads a third-party script. */
+
+.cc-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.cc-fab {
+  position: fixed;
+  inset-inline-start: 20px;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  z-index: 45;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  padding: 0;
+  border: 1px solid var(--line-gold);
+  border-radius: 50%;
+  background: rgba(8, 18, 31, 0.9);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.2s, background-color 0.2s;
+}
+
+.cc-fab svg {
+  width: 26px;
+  height: 26px;
+  fill: #25d366;
+  display: block;
+}
+
+.cc-fab .cc-dot {
+  position: absolute;
+  top: 2px;
+  inset-inline-end: 2px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #25d366;
+  border: 2px solid #08121f;
+}
+
+.cc-fab .cc-pip {
+  position: absolute;
+  inset-inline-start: calc(100% + 10px);
+  white-space: nowrap;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: rgba(13, 27, 42, 0.96);
+  color: var(--text);
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  pointer-events: none;
+}
+
+[dir='rtl'] .cc-fab .cc-pip {
+  inset-inline-start: auto;
+  inset-inline-end: calc(100% + 10px);
+  transform: translateX(4px);
+}
+
+.cc-fab:hover,
+.cc-fab:focus-visible {
+  border-color: var(--gold);
+  background: rgba(12, 26, 44, 0.98);
+  transform: translateY(-2px);
+}
+
+.cc-fab:hover .cc-pip,
+.cc-fab:focus-visible .cc-pip {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.cc-fab:focus-visible {
+  outline: 2px solid var(--gold-2);
+  outline-offset: 3px;
+}
+
+.cc-card {
+  position: fixed;
+  inset-inline-start: 20px;
+  bottom: calc(86px + env(safe-area-inset-bottom, 0px));
+  z-index: 46;
+  width: 340px;
+  max-width: calc(100vw - 40px);
+  border: 1px solid var(--line-gold);
+  border-radius: 8px;
+  background: rgba(10, 22, 36, 0.98);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+
+.cc-card[hidden] {
+  display: none;
+}
+
+.cc-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 14px 14px 0;
+}
+
+.cc-who {
+  margin: 0;
+  display: grid;
+  gap: 2px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.cc-who b {
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  color: var(--text);
+}
+
+.cc-x {
+  margin-inline-start: auto;
+  width: 28px;
+  height: 28px;
+  border: 1px solid transparent;
+  border-radius: var(--radius);
+  background: none;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.cc-x:hover {
+  color: var(--text);
+  border-color: var(--line);
+}
+
+.cc-body {
+  padding: 12px 14px 14px;
+}
+
+.cc-ctx {
+  margin: 0 0 10px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 12px;
+  color: var(--muted);
+  /* The model and the spec are Latin technical strings: isolate them so an Arabic or
+     Hebrew page does not reorder "0.6 W · IP68" into "IP68 · W 0.6". */
+  direction: ltr;
+  text-align: start;
+  unicode-bidi: isolate;
+}
+
+.cc-ctx b {
+  color: var(--gold-2);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.cc-ctx .cc-path {
+  display: block;
+  margin-top: 3px;
+  font-size: 11px;
+  opacity: 0.72;
+  word-break: break-all;
+}
+
+.cc-asks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.cc-ask {
+  padding: 6px 10px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: none;
+  color: var(--muted);
+  font-size: 12px;
+  cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, background-color 0.15s;
+}
+
+.cc-ask:hover {
+  color: var(--text);
+  border-color: rgba(255, 255, 255, 0.24);
+}
+
+.cc-ask[aria-pressed='true'] {
+  color: var(--gold-2);
+  border-color: var(--line-gold);
+  background: rgba(255, 183, 3, 0.12);
+}
+
+.cc-msg {
+  width: 100%;
+  min-height: 118px;
+  margin-bottom: 10px;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: rgba(4, 10, 18, 0.85);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 12.5px;
+  line-height: 1.55;
+  resize: vertical;
+}
+
+.cc-msg:focus-visible {
+  outline: 2px solid var(--line-gold);
+  outline-offset: 1px;
+}
+
+.cc-send,
+.cc-mail {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: var(--radius);
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.cc-send {
+  background: #25d366;
+  color: #04220f;
+  margin-bottom: 8px;
+}
+
+.cc-send svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+.cc-send:hover {
+  filter: brightness(1.06);
+}
+
+.cc-mail {
+  border: 1px solid var(--line);
+  color: var(--text);
+}
+
+.cc-mail:hover {
+  border-color: var(--line-gold);
+  color: var(--gold-2);
+}
+
+.cc-fine {
+  margin: 8px 0 0;
+  font-size: 11px;
+  color: var(--muted);
+  text-align: center;
+  direction: ltr;
+}
+
+/* The phone bar. Hidden above the breakpoint, where the bubble is used instead. */
+.cc-bar {
+  display: none;
+}
+
+@media (max-width: 860px) {
+  .cc-fab {
+    display: none;
+  }
+
+  /* On a phone the card is the sheet the bar opens: full width, sitting on top of the
+     bar, scrolling if the reader picks all three questions. */
+  .cc-card {
+    inset-inline: 12px;
+    bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+    width: auto;
+    max-width: none;
+    max-height: calc(100dvh - 110px);
+    overflow-y: auto;
+  }
+
+  .cc-bar {
+    position: fixed;
+    inset-inline: 0;
+    bottom: 0;
+    z-index: 45;
+    display: flex;
+    gap: 8px;
+    padding: 9px 12px calc(9px + env(safe-area-inset-bottom, 0px));
+    border-top: 1px solid var(--line);
+    background: rgba(7, 15, 24, 0.96);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+  }
+
+  .cc-bar-send,
+  .cc-bar-quote {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-height: 46px;
+    padding: 0 12px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    font-size: 13.5px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .cc-bar-send {
+    background: #25d366;
+    border-color: #25d366;
+    color: #04220f;
+  }
+
+  .cc-bar-send svg {
+    width: 17px;
+    height: 17px;
+    fill: currentColor;
+  }
+
+  .cc-bar-quote {
+    background: rgba(255, 183, 3, 0.12);
+    border-color: var(--line-gold);
+    color: var(--gold-2);
+  }
+
+  /* The bar owns the bottom of the screen now: the back-to-top button steps above it,
+     and the page keeps enough room that the footer is not covered. */
+  .to-top {
+    bottom: calc(76px + env(safe-area-inset-bottom, 0px));
+  }
+
+  body {
+    padding-bottom: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cc-fab,
+  .cc-fab .cc-pip {
+    transition: none;
+  }
+}
+
 /* Paper margin, not a CSS padding: the browser then keeps running text off the sheet edge
    on A4 and Letter alike, and the reader gets a normal margin on every page. */
 @page {
@@ -3937,4 +4304,5 @@ html[lang^='ja'] .art-hero h1 {
     grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   }
 }
+
 

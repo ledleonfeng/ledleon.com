@@ -7,6 +7,7 @@ import { at } from '../i18n/article';
 import { t } from '../i18n/ui';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
+import ContactCta from '../components/layout/ContactCta.astro';
 
 /* Which extra font file each language needs, on top of the Latin core. Kept as data so the
    preload list and the CSS unicode-ranges cannot drift apart unnoticed. */
@@ -37,6 +38,10 @@ interface Props {
   langs?: Lang[];
   /** Extra JSON-LD blocks appended after the site-wide Organization/WebSite pair. */
   schemaExtra?: Record<string, unknown>[];
+  /** Model shown in the contact card on a SKU page; empty on every other page. */
+  ctaModel?: string;
+  /** Short spec line that travels with the model, e.g. "0.6 W · IP68 · 170°". */
+  ctaSpec?: string;
   /** Utility pages (the 404) carry their own top bar, so the site header and footer are skipped. */
   bare?: boolean;
 }
@@ -52,6 +57,8 @@ const {
   ogImage = '',
   langs,
   schemaExtra = [] as Record<string, unknown>[],
+  ctaModel = '',
+  ctaSpec = '',
   bare = false,
 } = Astro.props;
 
@@ -264,6 +271,11 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
       <slot />
     </main>
     {!bare && <Footer lang={lang} />}
+
+    {/* The corner contact entry: one bubble on desktop, a bottom bar on a phone. It
+        carries the model and the path of whatever page is open, so the first message
+        a buyer sends already says which product they are looking at. */}
+    {!bare && <ContactCta lang={lang} path={path} model={ctaModel} spec={ctaSpec} />}
 
     {/* Revealed by the script below once the reader is in the last screens of the page.
         An anchor to #top works even if the script never runs. */}

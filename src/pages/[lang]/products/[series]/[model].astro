@@ -51,6 +51,9 @@ const parts = [
 ].filter(Boolean);
 const title = `${d.model} — ${parts.join(' · ')} | LEDLEON`;
 const description = sktDescription();
+/* The contact card asks with the reader's own model and the three figures they would
+   otherwise type before saying hello. */
+const ctaSpec = [power ? `${power} W` : null, s.ip.join('/'), s.beamDeg].filter(Boolean).join(' · ');
 
 function sktDescription(): string {
   const bits = [
@@ -73,6 +76,8 @@ function sktDescription(): string {
   description={description}
   path={`/products/${d.series}/${d.slug}/`}
   langs={readyLangs('products')}
+  ctaModel={d.model}
+  ctaSpec={ctaSpec}
 >
   <SkuPage lang={lang} entry={entry} seriesEntry={seriesEntry} siblings={siblings} />
 </BaseLayout>

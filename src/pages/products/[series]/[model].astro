@@ -50,6 +50,9 @@ const description = [
   .filter(Boolean)
   .join(', ')
   .concat(` — ${seriesEntry.data.name.en}. Datasheet, drawing and a quote within one business day.`);
+/* What the contact card carries: the model the reader is on, and the three figures they
+   would otherwise type out before asking anything. */
+const ctaSpec = [power ? `${power} W` : null, s.ip.join('/'), s.beamDeg].filter(Boolean).join(' · ');
 ---
 
 <BaseLayout
@@ -58,6 +61,8 @@ const description = [
   title={title}
   description={description}
   path={`/products/${d.series}/${d.slug}/`}
+  ctaModel={d.model}
+  ctaSpec={ctaSpec}
 >
   <SkuPage lang={lang} entry={entry} seriesEntry={seriesEntry} siblings={siblings} />
 </BaseLayout>

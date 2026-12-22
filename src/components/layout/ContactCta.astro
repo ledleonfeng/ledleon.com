@@ -1,0 +1,231 @@
+---
+/**
+ * The corner contact entry, on every page.
+ *
+ * It exists because the site is read by buyers who will not fill in a form but will
+ * open WhatsApp, and because the most expensive part of that conversation is the
+ * first message: "which model?". So the entry carries the model, the key specs and
+ * the page into the draft, and offers three questions that are the three questions
+ * buyers actually start with.
+ *
+ * Two shapes, one component: a corner bubble above the breakpoint, and a two-button
+ * bar pinned to the bottom of the screen below it — a bubble on a phone lands on the
+ * browser's own bottom bar and gets tapped by accident.
+ *
+ * No third-party script: the message is built here, the link is a plain wa.me URL.
+ */
+import { contactCopy } from '../../i18n/contact';
+import type { Lang } from '../../i18n/routes';
+
+interface Props {
+  lang: Lang;
+  /** Logical path of the page, e.g. "/products/led-modules/th-a2809/" */
+  path: string;
+  /** Model on a SKU page; empty everywhere else. */
+  model?: string;
+  /** Short spec line shown next to the model, e.g. "0.6 W · IP68 · 170°". */
+  spec?: string;
+}
+
+const { lang, path, model = '', spec = '' } = Astro.props;
+const c = contactCopy(lang);
+
+const PHONE = '12062269807';
+const PHONE_TEXT = '+1 206 226 9807';
+const MAIL = 'leon@ledleon.com';
+
+const ctx = model.trim();
+const isRtl = lang === 'ar' || lang === 'he';
+/* A parenthetical spec inside an Arabic or Hebrew sentence is where bidi goes wrong: the
+   Latin run gets reordered and the closing bracket lands on the wrong side of the number.
+   There the model stays in the sentence and the spec goes on its own isolated line. */
+const openerText = (withSpec: boolean) => {
+  let t = c.opener;
+  if (!withSpec) t = t.replace(/\s*\(\{spec\}\)/, '');
+  return t.replace('{model}', ctx).replace('{spec}', spec).trim();
+};
+const pathLine = `${c.page} \u2066${path}\u2069`;
+const compose = (picked: number[] = []) =>
+  [
+    ctx ? openerText(!isRtl && Boolean(spec)) : c.plain,
+    isRtl && spec ? `\u2066${spec}\u2069` : '',
+    pathLine,
+    ...picked.map((i) => c.lines[i]),
+  ]
+    .filter(Boolean)
+    .join('\n');
+const initialText = compose();
+const subject = c.subject.replace('{model}', ctx || 'LEDLEON');
+const waHref = `https://wa.me/${PHONE}?text=${encodeURIComponent(initialText)}`;
+const mailHref = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(initialText)}`;
+---
+
+<div
+  class="cc"
+  data-cc
+  data-opener={c.opener}
+  data-plain={c.plain}
+  data-page-label={c.page}
+  data-lines={JSON.stringify(c.lines)}
+  data-subject={c.subject}
+  data-model={ctx}
+  data-spec={spec}
+  data-path={path}
+  data-rtl={isRtl ? '1' : undefined}
+  data-phone={PHONE}
+  data-mail={MAIL}
+>
+  {/* One glyph for the three places it appears: rendered as a symbol, the mark costs the
+      page about 900 bytes instead of three copies of the same path. */}
+  <svg class="cc-defs" aria-hidden="true" focusable="false" width="0" height="0">
+    <symbol id="cc-wa" viewBox="0 0 32 32">
+      <path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.5c1.7.9 3.6 1.4 5.7 1.4C24.6 28.9 30 23.5 30 16.9 30 8.4 23.6 3 16 3zm0 23.4c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9.9 1-4.8-.2-.4c-1-1.6-1.5-3.4-1.5-5.3 0-6 4.9-10.9 11-10.9 5.9 0 10.5 4.6 10.5 10.4 0 6-4.4 11.7-10.5 11.7zm6-8.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.1-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.8-2-.9-2.3-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2 3.2 5 4.4 2.5 1 3 .8 3.5.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z" />
+    </symbol>
+  </svg>
+  <button class="cc-fab" type="button" aria-expanded="false" aria-controls="cc-card" aria-label={c.fab}>
+    <span class="cc-dot" aria-hidden="true"></span>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#cc-wa" /></svg>
+    <span class="cc-pip" aria-hidden="true">{c.fab}</span>
+  </button>
+
+  <div class="cc-card" id="cc-card" role="dialog" aria-modal="false" aria-labelledby="cc-title" hidden>
+    <div class="cc-head">
+      <p class="cc-who"><b id="cc-title">LEDLEON</b><span>{c.who}</span></p>
+      <button class="cc-x" type="button" aria-label={c.close}>✕</button>
+    </div>
+    <div class="cc-body">
+      {ctx && (
+        <p class="cc-ctx">
+          <b>{ctx}</b>{spec && <span> · {spec}</span>}
+          <span class="cc-path">{path}</span>
+        </p>
+      )}
+      <div class="cc-asks" role="group" aria-label={c.q.join(' / ')}>
+        {c.q.map((label, i) => (
+          <button class="cc-ask" type="button" data-ask={String(i)} aria-pressed="false">{label}</button>
+        ))}
+      </div>
+      <textarea class="cc-msg" rows="5" spellcheck="false" aria-label={c.msgLabel}>{initialText}</textarea>
+      <a class="cc-send" href={waHref} target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#cc-wa" /></svg>
+        <span>{c.send}</span>
+      </a>
+      <a class="cc-mail" href={mailHref}>{c.mail}</a>
+      <p class="cc-fine">{PHONE_TEXT} · {MAIL}</p>
+    </div>
+  </div>
+
+  <div class="cc-bar">
+    <a class="cc-bar-send" href={waHref} target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><use href="#cc-wa" /></svg>
+      <span>{c.bar}</span>
+    </a>
+    <button class="cc-bar-quote" type="button" data-cc-open>{c.quote}</button>
+  </div>
+</div>
+
+<script>
+  const root = document.querySelector('[data-cc]') as HTMLElement | null;
+  if (root) {
+    const card = root.querySelector('#cc-card') as HTMLElement;
+    const fab = root.querySelector('.cc-fab') as HTMLButtonElement;
+    const msg = root.querySelector('.cc-msg') as HTMLTextAreaElement;
+    const send = root.querySelector('.cc-send') as HTMLAnchorElement;
+    const mail = root.querySelector('.cc-mail') as HTMLAnchorElement;
+    const asks = Array.from(root.querySelectorAll<HTMLButtonElement>('.cc-ask'));
+
+    const opener = root.dataset.opener ?? '';
+    const plain = root.dataset.plain ?? '';
+    const pageLabel = root.dataset.pageLabel ?? '';
+    const lines = JSON.parse(root.dataset.lines ?? '[]') as string[];
+    const subjectTpl = root.dataset.subject ?? '';
+    const model = root.dataset.model ?? '';
+    const spec = root.dataset.spec ?? '';
+    const path = root.dataset.path ?? '';
+    const isolate = root.dataset.rtl === '1';
+    const phone = root.dataset.phone ?? '';
+    const address = root.dataset.mail ?? '';
+    const picked = new Set<number>();
+
+    function firstLine(): string {
+      if (!model) return plain;
+      let tpl = opener;
+      if (!spec || isolate) tpl = tpl.replace(/\s*\(\{spec\}\)/, '');
+      return tpl.replace('{model}', model).replace('{spec}', spec).trim();
+    }
+
+    function compose(): string {
+      /* Same order the server rendered: what the reader is looking at, then the spec on
+         its own line in a right-to-left page, then the page, then the chosen questions. */
+      const body = [
+        firstLine(),
+        isolate && spec ? `\u2066${spec}\u2069` : '',
+        `${pageLabel} \u2066${path}\u2069`,
+        ...Array.from(picked).map((i) => lines[i]),
+      ];
+      return body.filter(Boolean).join('\n');
+    }
+
+    function paint(): void {
+      const text = compose();
+      msg.value = text;
+      send.href = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+      mail.href = `mailto:${address}?subject=${encodeURIComponent(
+        subjectTpl.replace('{model}', model || 'LEDLEON'),
+      )}&body=${encodeURIComponent(text)}`;
+    }
+
+    function open(): void {
+      card.hidden = false;
+      fab.setAttribute('aria-expanded', 'true');
+      paint();
+    }
+
+    function close(): void {
+      card.hidden = true;
+      fab.setAttribute('aria-expanded', 'false');
+    }
+
+    fab.addEventListener('click', () => (card.hidden ? open() : close()));
+    root.querySelector('.cc-x')?.addEventListener('click', close);
+    root.querySelector('[data-cc-open]')?.addEventListener('click', open);
+
+    asks.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const i = Number(btn.dataset.ask);
+        if (picked.has(i)) {
+          picked.delete(i);
+          btn.setAttribute('aria-pressed', 'false');
+        } else {
+          picked.add(i);
+          btn.setAttribute('aria-pressed', 'true');
+        }
+        paint();
+      });
+    });
+
+    msg.addEventListener('input', () => {
+      send.href = `https://wa.me/${phone}?text=${encodeURIComponent(msg.value)}`;
+      mail.href = `mailto:${address}?subject=${encodeURIComponent(
+        subjectTpl.replace('{model}', model || 'LEDLEON'),
+      )}&body=${encodeURIComponent(msg.value)}`;
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !card.hidden) {
+        close();
+        fab.focus();
+      }
+    });
+
+    document.addEventListener('click', (e) => {
+      if (card.hidden) return;
+      const target = e.target as Node;
+      if (card.contains(target) || fab.contains(target)) return;
+      if ((e.target as HTMLElement).closest('[data-cc-open]')) return;
+      close();
+    });
+  }
+</script>
+
+
