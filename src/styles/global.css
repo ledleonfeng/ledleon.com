@@ -571,7 +571,7 @@ main[id] {
   display: flex;
   align-items: center;
   gap: 8px;
-  font-size: 12.5px;
+  font-size: 13px;
   color: #b9c6d6;
   padding: 7px 10px;
   border: 1px solid var(--line);
@@ -974,7 +974,7 @@ main[id] {
 
 .ccard .nm {
   display: block;
-  font-size: 12.5px;
+  font-size: 13px;
   margin-top: 6px;
 }
 
@@ -1556,7 +1556,7 @@ main[id] {
 
   .spec-table td {
     padding: 13px 14px;
-    font-size: 12.5px;
+    font-size: 13px;
   }
 }
 
@@ -2808,7 +2808,7 @@ main[id] {
 
 .search-hint {
   margin-top: 14px;
-  font-size: 12.5px;
+  font-size: 13px;
   color: #7d8fa4;
   max-width: 620px;
   line-height: 1.6;
@@ -3344,8 +3344,10 @@ li {
 
 .cc-x {
   margin-inline-start: auto;
-  width: 28px;
-  height: 28px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
   border: 1px solid transparent;
   border-radius: var(--radius);
   background: none;
@@ -3401,7 +3403,10 @@ li {
 }
 
 .cc-ask {
-  padding: 6px 10px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 4px 12px;
   border: 1px solid var(--line);
   border-radius: 999px;
   background: none;
@@ -3432,7 +3437,7 @@ li {
   background: rgba(4, 10, 18, 0.85);
   color: var(--text);
   font-family: inherit;
-  font-size: 12.5px;
+  font-size: 13px;
   line-height: 1.55;
   resize: vertical;
 }
@@ -3449,6 +3454,7 @@ li {
   justify-content: center;
   gap: 8px;
   width: 100%;
+  min-height: 44px;
   padding: 10px 14px;
   border-radius: var(--radius);
   font-size: 13px;
@@ -3502,6 +3508,22 @@ li {
 
   /* On a phone the card is the sheet the bar opens: full width, sitting on top of the
      bar, scrolling if the reader picks all three questions. */
+  .cc-ask {
+    min-height: 44px;
+    padding: 0 14px;
+  }
+
+  .cc-x {
+    width: 44px;
+    height: 44px;
+  }
+
+  /* 16px, or iOS Safari zooms the page the moment the buyer taps the message box. */
+  .cc-msg {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+
   .cc-card {
     inset-inline: 12px;
     bottom: calc(76px + env(safe-area-inset-bottom, 0px));
@@ -4210,7 +4232,7 @@ html[lang^='ja'] .art-hero h1 {
 }
 .art-back {
   margin-top: 20px;
-  font-size: 12.5px;
+  font-size: 13px;
 }
 .art-back a {
   color: var(--muted);
@@ -4304,5 +4326,7 @@ html[lang^='ja'] .art-hero h1 {
     grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
   }
 }
+
+
 
 
