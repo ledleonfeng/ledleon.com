@@ -50,6 +50,9 @@ const modelCards = sortedModels.map((m) => {
       beam: p.beamDeg,
       ip: p.ip.length ? p.ip.join(' / ') : null,
       size: p.dimensionsMm,
+      /* The 600 px rendition, not the hero file: a card is ~300 px wide and already
+         lazy-loaded, so the small one is the only size worth the bytes. */
+      img: m.data.images?.[0]?.src ? m.data.images[0].src.replace(/\.webp$/, '-600.webp') : null,
     };
   });
 
@@ -79,6 +82,7 @@ const compareRows = sortedModels.map((m) => {
     beamSort: Number.isFinite(beamNum) ? beamNum : null,
     ip: p.ip ?? [],
     size: p.dimensionsMm ?? null,
+    img: m.data.images?.[0]?.src ? m.data.images[0].src.replace(/\.webp$/, '-600.webp') : null,
   };
 });
 const selfPath = localizePath(`/products/${entry.id}/`, lang);
@@ -303,6 +307,11 @@ const collectionLd = {
           <div class="m-models">
             {modelCards.map((m) => (
               <a class="m-card" href={m.href}>
+                {m.img && (
+                  <span class="m-card-photo">
+                    <img src={m.img} alt="" width="600" height="450" loading="lazy" decoding="async" />
+                  </span>
+                )}
                 <div class="m-card-head">
                   <b>{m.model}</b>
                   {m.power && <span class="m-card-power">{m.power}</span>}

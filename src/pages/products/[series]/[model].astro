@@ -53,6 +53,9 @@ const description = [
 /* What the contact card carries: the model the reader is on, and the three figures they
    would otherwise type out before asking anything. */
 const ctaSpec = [power ? `${power} W` : null, s.ip.join('/'), s.beamDeg].filter(Boolean).join(' · ');
+/* The model's own shot becomes the share card, so a link dropped into WhatsApp shows the
+   module the buyer is asking about instead of the generic products banner. */
+const ogImage = d.images?.[0]?.src ? `https://ledleon.com${d.images[0].src}` : undefined;
 ---
 
 <BaseLayout
@@ -61,6 +64,7 @@ const ctaSpec = [power ? `${power} W` : null, s.ip.join('/'), s.beamDeg].filter(
   title={title}
   description={description}
   path={`/products/${d.series}/${d.slug}/`}
+  ogImage={ogImage}
   ctaModel={d.model}
   ctaSpec={ctaSpec}
 >

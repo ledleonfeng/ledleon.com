@@ -871,6 +871,27 @@ main[id] {
   background: #0f2135;
 }
 
+.pcard-photo {
+  display: block;
+  margin: -32px -28px 20px;
+  border-bottom: 1px solid var(--line);
+  background: #08131f;
+  overflow: hidden;
+}
+
+.pcard-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.pcard:hover .pcard-photo img {
+  transform: scale(1.03);
+}
+
 .pcard::after {
   content: '';
   position: absolute;
@@ -1896,6 +1917,22 @@ main[id] {
   min-width: 0;
 }
 
+/* With art in the second column the photo plus the stat strip run taller than the copy, so
+   bottom-aligning the grid left a screen of empty space above the model name. The copy starts
+   at the top, level with the photo, and the photo is cropped to 3:2 — a product shot on a
+   reflection table does not need the full 4:3 to read. */
+.m-hero-grid--art {
+  align-items: start;
+}
+
+.m-hero-grid--art .m-hero-media {
+  align-content: start;
+}
+
+.m-hero-grid--art .m-photo > img {
+  aspect-ratio: 3 / 2;
+}
+
 /* Model hero: the photo and the stat strip share one column so a model with no photo yet keeps
    the numbers in exactly the place they have always been. */
 .m-hero-media {
@@ -2131,6 +2168,28 @@ main[id] {
 
 .m-card:hover {
   background: #0f2135;
+}
+
+/* Card photo bleeds to the card edge so the product is not boxed inside the padding. */
+.m-card-photo {
+  display: block;
+  margin: -20px -18px 0;
+  border-bottom: 1px solid var(--line);
+  background: #08131f;
+  overflow: hidden;
+}
+
+.m-card-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+.m-card:hover .m-card-photo img {
+  transform: scale(1.03);
 }
 
 .m-card-head {

@@ -13,6 +13,17 @@ interface Props {
 
 const { lang } = Astro.props;
 const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const products = await getCollection('products');
+/** One picture per family, picked by power so the card shows the flagship rather than
+    whichever model happened to sort first. Families still without a shoot fall back to
+    the text-only card they have always been. */
+const repFor = (id: string): string | null => {
+  const withArt = products
+    .filter((p) => p.data.series === id && p.data.images?.length)
+    .sort((a, b) => (b.data.specs.powerW ?? 0) - (a.data.specs.powerW ?? 0));
+  const src = withArt[0]?.data.images?.[0]?.src;
+  return src ? src.replace(/\.webp$/, '-600.webp') : null;
+};
 const pad = (n: number) => String(n).padStart(2, '0');
 
 const selfPath = localizePath('/products/', lang);
@@ -76,6 +87,11 @@ const schemaLd = [
       {
         series.map((s) => (
           <a class="pcard" href={localizePath(`/products/${s.id}/`, lang)}>
+            {repFor(s.id) && (
+              <span class="pcard-photo">
+                <img src={repFor(s.id)} alt="" width="600" height="450" loading="lazy" decoding="async" />
+              </span>
+            )}
             <span class="pcard-no">{pad(s.data.order)}</span>
             <h2>{s.data.name[lang] ?? s.data.name.en}</h2>
             <p>{s.data.tagline[lang] ?? s.data.tagline.en}</p>

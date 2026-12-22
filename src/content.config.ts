@@ -115,7 +115,7 @@ const products = defineCollection({
       .array(
         z.object({
           src: z.string(),
-          alt: loc,
+          alt: loc.optional(),
         })
       )
       .default([]),

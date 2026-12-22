@@ -54,6 +54,9 @@ const description = sktDescription();
 /* The contact card asks with the reader's own model and the three figures they would
    otherwise type before saying hello. */
 const ctaSpec = [power ? `${power} W` : null, s.ip.join('/'), s.beamDeg].filter(Boolean).join(' · ');
+/* The model's own shot becomes the share card, so a link dropped into WhatsApp shows the
+   module the reader is asking about instead of the generic products banner. */
+const ogImage = d.images?.[0]?.src ? `https://ledleon.com${d.images[0].src}` : undefined;
 
 function sktDescription(): string {
   const bits = [
@@ -76,6 +79,7 @@ function sktDescription(): string {
   description={description}
   path={`/products/${d.series}/${d.slug}/`}
   langs={readyLangs('products')}
+  ogImage={ogImage}
   ctaModel={d.model}
   ctaSpec={ctaSpec}
 >

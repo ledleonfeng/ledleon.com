@@ -304,7 +304,7 @@ const faqLd = {
       }
     </nav>
 
-    <div class="m-hero-grid">
+    <div class={`m-hero-grid${photos.length ? ' m-hero-grid--art' : ''}`}>
       <div>
         <span class="eyebrow">{sk(lang, 'sku.eyebrow')} · {seriesName}</span>
         <h1>{d.model}</h1>
@@ -323,9 +323,10 @@ const faqLd = {
               <img
                 src={photos[0].src}
                 alt={photos[0].alt}
-                width="880"
-                height="660"
+                width="1200"
+                height="900"
                 loading="eager"
+                fetchpriority="high"
                 decoding="async"
               />
               {photos.length > 1 && (

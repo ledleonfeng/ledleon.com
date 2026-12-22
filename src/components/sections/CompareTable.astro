@@ -30,6 +30,7 @@ interface Row {
   beamSort: number | null;
   ip: string[];
   size: string | null;
+  img?: string | null;
 }
 
 interface Props {
@@ -136,7 +137,10 @@ const showFilter = ipOptions.length > 1;
           <tr>
             <th scope="row" class="cmp-c-model">
               <a href={r.href} aria-label={ctt(lang, 'cmp.open', { model: r.model })}>
-                {r.model}
+                {r.img && (
+                  <img class="cmp-thumb" src={r.img} alt="" width="600" height="450" loading="lazy" decoding="async" />
+                )}
+                <span>{r.model}</span>
               </a>
             </th>
             <td data-v={r.power ?? ''}>
@@ -628,6 +632,25 @@ const showFilter = ipOptions.length > 1;
   .cmp-table tbody .cmp-c-model a:focus-visible {
     color: var(--gold);
     border-bottom-color: var(--line-gold);
+  }
+
+  /* The row thumbnail sits above the model code: 56 px is enough to tell a two-lens
+     module from a three-lens one, and the row stays scannable. */
+  .cmp-table tbody .cmp-c-model a {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .cmp-thumb {
+    display: block;
+    width: 56px;
+    height: 42px;
+    object-fit: cover;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    background: #0a1624;
   }
 
   .cmp-table tbody td {
