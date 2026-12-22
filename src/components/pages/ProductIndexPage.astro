@@ -6,6 +6,7 @@ import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
 import { crumbLabel } from '../../i18n/a11y';
+import { art } from '../../lib/artwork';
 
 interface Props {
   lang: Lang;
@@ -22,7 +23,10 @@ const repFor = (id: string): string | null => {
     .filter((p) => p.data.series === id && p.data.images?.length)
     .sort((a, b) => (b.data.specs.powerW ?? 0) - (a.data.specs.powerW ?? 0));
   const src = withArt[0]?.data.images?.[0]?.src;
-  return src ? src.replace(/\.webp$/, '-600.webp') : null;
+  if (src) return src.replace(/\.webp$/, '-600.webp');
+  /* Families sold without a per-model shoot still get a plate, so the grid reads
+     as one set of cards instead of a mix of photo cards and blank ones. */
+  return art('series', id)?.src ?? null;
 };
 const pad = (n: number) => String(n).padStart(2, '0');
 

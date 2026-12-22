@@ -8,6 +8,7 @@ import { MARKET_NOTES, DEFAULT_MARKET_NOTES } from '../../lib/notes';
 import CTABand from '../sections/CTABand.astro';
 import NoteLinks from '../sections/NoteLinks.astro';
 import { crumbLabel } from '../../i18n/a11y';
+import { art } from '../../lib/artwork';
 
 interface Props {
   lang: Lang;
@@ -34,6 +35,8 @@ const facts = [
 
 const others = all.filter((m) => m.slug !== market.slug);
 const noteIds = MARKET_NOTES[market.slug] ?? DEFAULT_MARKET_NOTES;
+/** Country scene, when one has been shot for this market. */
+const scene = art('markets', market.slug, 1600, 680);
 
 const breadcrumbLd = {
   '@context': 'https://schema.org',
@@ -104,6 +107,23 @@ const faqLd = {
     </div>
   </div>
 </section>
+
+{
+  scene && (
+    <div class="wrap mkt-scene">
+      <img
+        src={scene.src}
+        srcset={scene.srcset}
+        sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
+        width={scene.width}
+        height={scene.height}
+        alt={name}
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  )
+}
 
 <section class="sec mkt-how">
   <div class="wrap">

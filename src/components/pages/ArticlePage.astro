@@ -9,6 +9,7 @@ import { SITE } from '../../lib/seo';
 import { resolveFamilies } from '../../lib/tags';
 import { crumbLabel } from '../../i18n/a11y';
 import { shortDate } from '../../i18n/locale';
+import { art } from '../../lib/artwork';
 
 interface Props {
   lang: Lang;
@@ -95,6 +96,8 @@ const resHref = localizePath('/resources/', lang);
 /** Breadcrumb label: the title up to its first dash, so a long headline does not wrap inside the trail. */
 const shortTitle = pick(article.title).split(/\s*[—–:：]\s*/)[0].trim();
 const dateText = shortDate(article.date, lang);
+/** Optional lead illustration; absent for notes that have not been shot yet. */
+const hero = art('notes', article.id);
 
 const crumbs = [
   { name: 'LEDLEON', url: home },
@@ -108,6 +111,7 @@ const articleSchema = {
   inLanguage: lang,
   headline: pick(article.title),
   description: pick(article.standfirst),
+  image: hero ? `${SITE}${hero.src}` : undefined,
   datePublished: article.date,
   dateModified: article.date,
   articleSection: related.map((r) => r.name),
@@ -172,6 +176,23 @@ const breadcrumbSchema = {
       </ul>
     </div>
   </header>
+
+  {
+    hero && (
+      <div class="wrap art-lead">
+        <img
+          src={hero.src}
+          srcset={hero.srcset}
+          sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
+          width={hero.width}
+          height={hero.height}
+          alt={pick(article.title)}
+          decoding="async"
+          fetchpriority="high"
+        />
+      </div>
+    )
+  }
 
   <div class="wrap art-body">
     <details class="art-toc">

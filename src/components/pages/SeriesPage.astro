@@ -16,6 +16,7 @@ import NoteLinks from '../sections/NoteLinks.astro';
 import CompareTable from '../sections/CompareTable.astro';
 import { ct } from '../../i18n/compare';
 import { crumbLabel } from '../../i18n/a11y';
+import { art } from '../../lib/artwork';
 
 interface Props {
   lang: Lang;
@@ -111,6 +112,8 @@ const rawSpecs: Array<[string, string | undefined]> = [
 const specRows = rawSpecs.filter((row): row is [string, string] => Boolean(row[1]));
 
 const others = all.filter((s) => s.id !== entry.id);
+/** Families without individual model shoots get one family plate in the hero. */
+const familyArt = models.length === 0 ? art('series', entry.id, 1600, 680) : null;
 
 /* Hand-picked next reads where they exist (see lib/notes.ts); otherwise the newest three notes
    that fold onto this family through the same alias table the notes themselves use. */
@@ -204,6 +207,21 @@ const collectionLd = {
         )
       }
     </div>
+    {
+      familyArt && (
+        <img
+          class="series-band"
+          src={familyArt.src}
+          srcset={familyArt.srcset}
+          sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
+          width={familyArt.width}
+          height={familyArt.height}
+          alt={pick(d.name)}
+          loading="lazy"
+          decoding="async"
+        />
+      )
+    }
   </div>
 </section>
 

@@ -2346,6 +2346,298 @@ main[id] {
   }
 }
 
+/* ---------- solutions / factory / about (stand-alone pages) ----------
+   These three used to be anchors on the home page. They now own a URL each, so they
+   need their own rhythm: a picture-led decision grid on /solutions/, a plain list of the
+   ranges on /factory/, and a contact block on /about/. Everything reuses the same
+   tokens as the rest of the site — no new colours, no new radii. */
+.pgs-apps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.pgs-app {
+  display: flex;
+  flex-direction: column;
+  background: var(--navy-800);
+  transition: background 0.22s;
+}
+
+.pgs-app:hover {
+  background: #0f2135;
+}
+
+.pgs-app-shot {
+  display: block;
+  aspect-ratio: 21 / 9;
+  overflow: hidden;
+  background: #0a1622;
+}
+
+.pgs-app-shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.pgs-app:hover .pgs-app-shot img {
+  transform: scale(1.03);
+}
+
+.pgs-app-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px 26px 26px;
+}
+
+.pgs-app-no {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+}
+
+.pgs-app-body b {
+  font-size: 22px;
+  line-height: 1.25;
+  color: #e8eff7;
+}
+
+.pgs-app-line {
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+
+.pgs-app-go {
+  margin-top: auto;
+  padding-top: 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+}
+
+.pgs-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.pgs-list li {
+  border-bottom: 1px solid var(--line);
+}
+
+.pgs-list a {
+  display: grid;
+  grid-template-columns: 52px minmax(170px, 1fr) minmax(0, 1.5fr) 22px;
+  align-items: center;
+  gap: 18px;
+  padding: 19px 4px;
+  transition: background 0.2s;
+}
+
+.pgs-list a:hover {
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.pgs-list-no {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: var(--gold);
+}
+
+.pgs-list b {
+  font-size: 15.5px;
+  font-weight: 600;
+  color: #e8eff7;
+}
+
+.pgs-list span:not(.pgs-list-no) {
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.55;
+}
+
+.pgs-list i {
+  font-style: normal;
+  font-size: 14px;
+  color: var(--gold);
+  opacity: 0.55;
+  transition: transform 0.2s, opacity 0.2s;
+}
+
+.pgs-list a:hover i {
+  opacity: 1;
+  transform: translateX(3px);
+}
+
+[dir='rtl'] .pgs-list i,
+[dir='rtl'] .pgs-app-go {
+  transform: scaleX(-1);
+}
+
+[dir='rtl'] .pgs-list a:hover i {
+  transform: scaleX(-1) translateX(3px);
+}
+
+.pgs-market {
+  background: var(--navy-800);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.pgs-market-in {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 34px;
+  flex-wrap: wrap;
+}
+
+.pgs-market-in h2 {
+  font-size: 26px;
+  margin: 12px 0 10px;
+}
+
+.pgs-market-in p {
+  margin: 0;
+  max-width: 62ch;
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+.pgs-wide {
+  margin: 32px 0 34px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--navy-800);
+}
+
+.pgs-wide img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.pgs-certs {
+  margin-top: 4px;
+}
+
+.pgs-more {
+  margin-top: 26px;
+}
+
+.ab-contact-sec {
+  background: var(--navy-800);
+  border-top: 1px solid var(--line);
+}
+
+.ab-contact {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 0.85fr);
+  gap: 48px;
+  align-items: start;
+}
+
+.ab-contact h2 {
+  font-size: 26px;
+  margin: 12px 0 12px;
+}
+
+.ab-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.ab-links li {
+  border-bottom: 1px solid var(--line);
+}
+
+.ab-links a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px 2px;
+}
+
+.ab-links-k {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.ab-links-v {
+  color: #e8eff7;
+  font-size: 15px;
+  text-align: end;
+}
+
+.ab-links a:hover .ab-links-v {
+  color: var(--gold);
+}
+
+@media (max-width: 900px) {
+  .ab-contact {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+}
+
+@media (max-width: 760px) {
+  .pgs-apps {
+    grid-template-columns: 1fr;
+  }
+
+  .pgs-list a {
+    grid-template-columns: 30px 1fr 16px;
+    grid-template-areas:
+      'no name go'
+      '. desc .';
+    row-gap: 6px;
+    gap: 10px;
+    padding: 16px 2px;
+  }
+
+  .pgs-list-no {
+    grid-area: no;
+  }
+
+  .pgs-list b {
+    grid-area: name;
+  }
+
+  .pgs-list span:not(.pgs-list-no) {
+    grid-area: desc;
+  }
+
+  .pgs-list i {
+    grid-area: go;
+    align-self: center;
+  }
+
+  .pgs-wide img {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+}
+
 .mkt-scene {
   margin: 34px 0 8px;
   border: 1px solid var(--line);
@@ -4127,8 +4419,70 @@ html[lang^='ja'] .art-hero h1 {
   border-color: var(--gold);
   color: var(--gold);
 }
+.series-band {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 20 / 9;
+  object-fit: cover;
+  margin-top: 34px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #0b1420;
+}
+
+.mkt-scene {
+  margin: -18px auto 8px;
+}
+.mkt-scene img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 20 / 9;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #0b1420;
+}
+@media (max-width: 760px) {
+  .mkt-scene {
+    padding-inline: 18px;
+  }
+  .mkt-scene img {
+    aspect-ratio: 16 / 10;
+    border-radius: 14px;
+  }
+}
+
 .art-body {
   padding-top: 10px;
+}
+/* Lead illustration under the note header: a wide 2:1 plate that reads as part of
+   the masthead rather than a body figure. Cropped with object-fit so the plate
+   keeps its proportions even if an image is delivered slightly off-ratio. */
+.art-lead {
+  margin: 30px auto 0;
+}
+.art-lead img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #0b1420;
+  box-shadow: 0 24px 60px -34px rgba(0, 0, 0, 0.9);
+}
+@media (max-width: 760px) {
+  .art-lead {
+    margin-top: 22px;
+    padding-inline: 18px;
+  }
+  .art-lead img {
+    aspect-ratio: 4 / 3;
+    border-radius: 14px;
+  }
 }
 /* In-page navigation for the long technical notes: 12+ sections is too many to
    scroll blind. Collapsed by default (phones), opened by script from 900px up. */
