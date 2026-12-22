@@ -5,6 +5,7 @@ import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
 import { crumbLabel } from '../../i18n/a11y';
+import { art } from '../../lib/artwork';
 
 interface Props {
   lang: Lang;
@@ -42,6 +43,7 @@ const faqLd = {
     acceptedAnswer: { '@type': 'Answer', text: f.a[lang] },
   })),
 };
+const band = art('pages', 'how-to-buy', 1600, 680);
 ---
 
 <section class="s-hero">
@@ -60,6 +62,23 @@ const faqLd = {
     </div>
   </div>
 </section>
+{
+  band && (
+    <div class="wrap page-band">
+      <img
+        src={band.src}
+        srcset={band.srcset}
+        sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
+        width={band.width}
+        height={band.height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  )
+}
+
 
 <section class="sec">
   <div class="wrap">

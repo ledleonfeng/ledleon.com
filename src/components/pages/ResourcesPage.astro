@@ -8,6 +8,7 @@ import { gl } from '../../i18n/glossary';
 import { t } from '../../i18n/ui';
 import { SITE } from '../../lib/seo';
 import { crumbLabel } from '../../i18n/a11y';
+import { art } from '../../lib/artwork';
 
 interface Props {
   lang: Lang;
@@ -99,6 +100,7 @@ const jumps = [
      something up. */
   { href: localizePath('/glossary/', lang), label: gl(lang, 'gl.crumb') },
 ];
+const band = art('pages', 'resources', 1600, 680);
 ---
 
 <section class="s-hero s-hero-index rq-hero">
@@ -126,6 +128,23 @@ const jumps = [
     </nav>
   </div>
 </section>
+{
+  band && (
+    <div class="wrap page-band">
+      <img
+        src={band.src}
+        srcset={band.srcset}
+        sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
+        width={band.width}
+        height={band.height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  )
+}
+
 
 {
   groups.map((g, gi) => (

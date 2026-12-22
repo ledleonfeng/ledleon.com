@@ -1,0 +1,154 @@
+---
+import { localizePath, type Lang } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+import { ss } from '../../i18n/site';
+import { cm } from '../../i18n/commerce';
+import { SITE } from '../../lib/seo';
+import { crumbLabel } from '../../i18n/a11y';
+import CTABand from '../sections/CTABand.astro';
+import { art } from '../../lib/artwork';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const home = localizePath('/', lang);
+const selfPath = localizePath('/about/', lang);
+const crumb = t(lang, 'nav.about');
+
+const crumbs = [
+  { name: 'LEDLEON', url: home },
+  { name: crumb, url: selfPath },
+];
+
+/* Deliberately no "three steps" block here: the quote band at the bottom of every page
+   already prints those three steps, and an About page that repeats them twice reads like
+   filler. What is left is what only this page can say: who answers, and where to go next. */
+const next = [
+  { href: localizePath('/solutions/', lang), k: t(lang, 'nav.solutions'), v: ss(lang, 'sol.byApp') },
+  { href: localizePath('/factory/', lang), k: t(lang, 'nav.factory'), v: ss(lang, 'fac.capacity') },
+  { href: localizePath('/certifications/', lang), k: cm(lang, 'cert.crumb'), v: t(lang, 'trust.patents') },
+];
+
+const schemaLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      item: `${SITE}${c.url}`,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: `${crumb} — LEDLEON`,
+    url: `${SITE}${selfPath}`,
+    description: ss(lang, 'ab.lead'),
+    mainEntity: {
+      '@type': 'Person',
+      name: 'Leon Feng',
+      alternateName: 'LED亮哥Leon',
+      jobTitle: 'Founder',
+      worksFor: { '@type': 'Organization', name: 'LEDLEON', url: SITE },
+      knowsLanguage: ['zh-Hans', 'en'],
+      email: 'mailto:leon@ledleon.com',
+      telephone: '+1-206-226-9807',
+    },
+    isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+  },
+];
+const band = art('pages', 'about', 1600, 680);
+---
+
+<section class="s-hero s-hero-index">
+  <div class="wrap">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
+      {
+        crumbs.map((c, i) => (
+          <>
+            {i > 0 && <span class="sep">/</span>}
+            {i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.url}>{c.name}</a>}
+          </>
+        ))
+      }
+    </nav>
+    <span class="eyebrow">{ss(lang, 'ab.eyebrow')}</span>
+    <h1>{ss(lang, 'ab.title')}</h1>
+    <p class="s-intro" style="max-width:72ch">{ss(lang, 'ab.lead')}</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href={`${home}#rfq`}>{t(lang, 'nav.quote')} →</a>
+      <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">{t(lang, 'cta.whatsapp')}</a>
+    </div>
+  </div>
+</section>
+{
+  band && (
+    <div class="wrap page-band">
+      <img
+        src={band.src}
+        srcset={band.srcset}
+        sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
+        width={band.width}
+        height={band.height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  )
+}
+
+
+<section class="sec ab-top">
+  <div class="wrap">
+    <figure class="pgs-wide ab-photo">
+      <img
+        src="/scenes/desk.webp"
+        srcset="/scenes/desk-sm.webp 1050w, /scenes/desk.webp 2100w"
+        sizes="(max-width: 860px) 100vw, 1280px"
+        alt={ss(lang, 'ab.how')}
+        width="2100"
+        height="760"
+        loading="lazy"
+        decoding="async"
+      />
+    </figure>
+
+    <div class="ab-contact">
+      <div>
+        <h2>{ss(lang, 'ab.how')}</h2>
+        <p class="muted" style="max-width:52ch">{t(lang, 'cta.lead')}</p>
+      </div>
+      <ul class="ab-links">
+        <li>
+          <a href="https://wa.me/12062269807" rel="noopener">
+            <span class="ab-links-k">{t(lang, 'cta.whatsapp')}</span>
+            <span class="ab-links-v" dir="ltr">+1 206 226 9807</span>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:leon@ledleon.com">
+            <span class="ab-links-k">E-mail</span>
+            <span class="ab-links-v" dir="ltr">leon@ledleon.com</span>
+          </a>
+        </li>
+        {next.map((n) => (
+          <li>
+            <a href={n.href}>
+              <span class="ab-links-k">{n.k}</span>
+              <span class="ab-links-v">{n.v} →</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(schemaLd)} />

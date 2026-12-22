@@ -1,0 +1,140 @@
+---
+import { getCollection } from 'astro:content';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+import { ss } from '../../i18n/site';
+import { cm } from '../../i18n/commerce';
+import { SITE } from '../../lib/seo';
+import { crumbLabel } from '../../i18n/a11y';
+import TrustBar from '../sections/TrustBar.astro';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en) : '');
+const home = localizePath('/', lang);
+const selfPath = localizePath('/factory/', lang);
+
+const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const certs = (await getCollection('certifications')).sort((a, b) => a.data.id.localeCompare(b.data.id));
+
+const crumb = t(lang, 'nav.factory');
+const crumbs = [
+  { name: 'LEDLEON', url: home },
+  { name: crumb, url: selfPath },
+];
+
+const schemaLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      item: `${SITE}${c.url}`,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'AboutPage',
+    name: `${crumb} — LEDLEON`,
+    url: `${SITE}${selfPath}`,
+    description: ss(lang, 'fac.lead'),
+    about: { '@type': 'Organization', name: 'LEDLEON', url: SITE },
+    isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+  },
+];
+---
+
+<section class="s-hero s-hero-index">
+  <div class="wrap">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
+      {
+        crumbs.map((c, i) => (
+          <>
+            {i > 0 && <span class="sep">/</span>}
+            {i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.url}>{c.name}</a>}
+          </>
+        ))
+      }
+    </nav>
+    <span class="eyebrow">{ss(lang, 'fac.eyebrow')}</span>
+    <h1>{ss(lang, 'fac.title')}</h1>
+    <p class="s-intro" style="max-width:74ch">{ss(lang, 'fac.lead')}</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')} →</a>
+      <a class="btn btn-ghost" href={localizePath('/about/', lang)}>{t(lang, 'nav.about')}</a>
+    </div>
+  </div>
+</section>
+
+<TrustBar lang={lang} />
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{ss(lang, 'fac.capacity')}</span>
+        <h2>{t(lang, 'trust.title')}</h2>
+      </div>
+      <p>{t(lang, 'trust.body')}</p>
+    </div>
+
+    <figure class="pgs-wide">
+      <img
+        src="/scenes/factory-line.webp"
+        srcset="/scenes/factory-line-sm.webp 1050w, /scenes/factory-line.webp 2100w"
+        sizes="(max-width: 860px) 100vw, 1280px"
+        alt={ss(lang, 'fac.capacity')}
+        width="2100"
+        height="900"
+        loading="lazy"
+        decoding="async"
+      />
+    </figure>
+
+    <ul class="pgs-list pgs-list--tight">
+      {
+        series.map((s) => (
+          <li>
+            <a href={localizePath(`/products/${s.id}/`, lang)}>
+              <span class="pgs-list-no">{String(s.data.order).padStart(2, '0')}</span>
+              <b>{pick(s.data.name)}</b>
+              <span>{pick(s.data.tagline)}</span>
+              <i aria-hidden="true">→</i>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{ss(lang, 'fac.certs')}</span>
+        <h2>{cm(lang, 'cert.crumb')}</h2>
+      </div>
+      <p>{cm(lang, 'cert.lead')}</p>
+    </div>
+
+    <div class="pgs-certs">
+      {certs.map((c) => <span class="cert">{c.data.name}</span>)}
+      <span class="cert">{t(lang, 'trust.patents')}</span>
+    </div>
+
+    <p class="pgs-more">
+      <a class="btn btn-ghost" href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')} →</a>
+    </p>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(schemaLd)} />

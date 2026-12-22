@@ -6,6 +6,7 @@ import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
 import { crumbLabel } from '../../i18n/a11y';
+import { art } from '../../lib/artwork';
 
 interface Props {
   lang: Lang;
@@ -47,6 +48,7 @@ const breadcrumbLd = {
     { '@type': 'ListItem', position: 3, name: vd(lang, 'tools.t3name'), item: `${SITE}${selfPath}` },
   ],
 };
+const band = art('pages', 'tools-power-supply', 1600, 680);
 ---
 
 <section class="s-hero">
@@ -63,6 +65,23 @@ const breadcrumbLd = {
     <p class="s-intro" style="max-width:70ch">{ps(lang, 'ps.lead')}</p>
   </div>
 </section>
+{
+  band && (
+    <div class="wrap page-band">
+      <img
+        src={band.src}
+        srcset={band.srcset}
+        sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
+        width={band.width}
+        height={band.height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  )
+}
+
 
 <section class="sec calc-sec">
   <div class="wrap calc-grid">

@@ -1,0 +1,161 @@
+---
+import { getCollection } from 'astro:content';
+import { localizePath, type Lang } from '../../i18n/routes';
+import { t } from '../../i18n/ui';
+import { ss } from '../../i18n/site';
+import { ap } from '../../i18n/application';
+import { mk } from '../../i18n/market';
+import { skt } from '../../i18n/sku';
+import { SITE } from '../../lib/seo';
+import { crumbLabel } from '../../i18n/a11y';
+import CTABand from '../sections/CTABand.astro';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+
+const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en) : '');
+const home = localizePath('/', lang);
+const selfPath = localizePath('/solutions/', lang);
+
+const apps = (await getCollection('applications')).sort((a, b) => a.data.order - b.data.order);
+const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const products = await getCollection('products');
+
+const crumb = t(lang, 'nav.solutions');
+const crumbs = [
+  { name: 'LEDLEON', url: home },
+  { name: crumb, url: selfPath },
+];
+
+const schemaLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: crumbs.map((c, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: c.name,
+      item: `${SITE}${c.url}`,
+    })),
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'CollectionPage',
+    name: `${crumb} — LEDLEON`,
+    url: `${SITE}${selfPath}`,
+    description: ss(lang, 'sol.lead'),
+    about: { '@type': 'Thing', name: ss(lang, 'sol.title') },
+    isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
+    hasPart: apps.map((a) => ({
+      '@type': 'WebPage',
+      name: pick(a.data.name),
+      url: `${SITE}${localizePath(`/applications/${a.data.id}/`, lang)}`,
+    })),
+  },
+];
+---
+
+<section class="s-hero s-hero-index">
+  <div class="wrap">
+    <nav class="crumbs" aria-label={crumbLabel(lang)}>
+      {
+        crumbs.map((c, i) => (
+          <>
+            {i > 0 && <span class="sep">/</span>}
+            {i === crumbs.length - 1 ? <span aria-current="page">{c.name}</span> : <a href={c.url}>{c.name}</a>}
+          </>
+        ))
+      }
+    </nav>
+    <span class="eyebrow">{ss(lang, 'sol.eyebrow')}</span>
+    <h1>{ss(lang, 'sol.title')}</h1>
+    <p class="s-intro" style="max-width:74ch">{ss(lang, 'sol.lead')}</p>
+    <div class="hero-cta">
+      <a class="btn btn-gold" href={`${home}#rfq`}>{t(lang, 'cta.button')} →</a>
+      <a class="btn btn-ghost" href={localizePath('/applications/', lang)}>{ap(lang, 'ap.allApplications')} →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{ss(lang, 'sol.byApp')}</span>
+        <h2>{ap(lang, 'ap.indexTitle')}</h2>
+      </div>
+      <p>{ap(lang, 'ap.indexLead')}</p>
+    </div>
+
+    <div class="pgs-apps">
+      {
+        apps.map((a) => (
+          <a class="pgs-app" href={localizePath(`/applications/${a.data.id}/`, lang)}>
+            <span class="pgs-app-shot">
+              <img
+                src={`/scenes/${a.data.id}-sm.webp`}
+                srcset={`/scenes/${a.data.id}-sm.webp 1050w, /scenes/${a.data.id}.webp 2100w`}
+                sizes="(max-width: 860px) 100vw, 620px"
+                alt={pick(a.data.name)}
+                width="1050"
+                height="450"
+                loading="lazy"
+                decoding="async"
+              />
+            </span>
+            <span class="pgs-app-body">
+              <span class="pgs-app-no">{String(a.data.order).padStart(2, '0')}</span>
+              <b>{pick(a.data.name)}</b>
+              <span class="pgs-app-line">{pick(a.data.tagline)}</span>
+              <span class="pgs-app-go">{skt(lang, 'models.count', { n: a.data.models.length })} · <i aria-hidden="true">→</i></span>
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{ss(lang, 'sol.bySeries')}</span>
+        <h2>{t(lang, 'products.title')}</h2>
+      </div>
+      <p>{t(lang, 'products.lead')}</p>
+    </div>
+
+    <ul class="pgs-list">
+      {
+        series.map((s) => (
+          <li>
+            <a href={localizePath(`/products/${s.id}/`, lang)}>
+              <span class="pgs-list-no">{String(s.data.order).padStart(2, '0')}</span>
+              <b>{pick(s.data.name)}</b>
+              <span>{pick(s.data.tagline)}</span>
+              <i aria-hidden="true">→</i>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="sec pgs-market">
+  <div class="wrap pgs-market-in">
+    <div>
+      <span class="eyebrow">{ss(lang, 'sol.byMarket')}</span>
+      <h2>{mk(lang, 'mk.indexTitle')}</h2>
+      <p class="muted">{mk(lang, 'mk.indexLead')}</p>
+    </div>
+    <a class="btn btn-ghost" href={localizePath('/markets/', lang)}>{mk(lang, 'mk.crumb')} →</a>
+  </div>
+</section>
+
+<CTABand lang={lang} />
+
+<script type="application/ld+json" set:html={JSON.stringify(schemaLd)} />

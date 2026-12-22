@@ -5,6 +5,7 @@ import { SITE } from '../../lib/seo';
 import { GROUPS, TERMS, termsOf } from '../../lib/glossary';
 import CTABand from '../sections/CTABand.astro';
 import { crumbLabel } from '../../i18n/a11y';
+import { art } from '../../lib/artwork';
 
 interface Props {
   lang: Lang;
@@ -41,6 +42,7 @@ const setLd = {
     termCode: t.id,
   })),
 };
+const band = art('pages', 'glossary', 1600, 680);
 ---
 
 <section class="s-hero gl-hero">
@@ -66,6 +68,23 @@ const setLd = {
     </nav>
   </div>
 </section>
+{
+  band && (
+    <div class="wrap page-band">
+      <img
+        src={band.src}
+        srcset={band.srcset}
+        sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
+        width={band.width}
+        height={band.height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  )
+}
+
 
 {
   GROUPS.map((g) => (

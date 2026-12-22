@@ -2417,6 +2417,10 @@ main[id] {
   line-height: 1.6;
 }
 
+.pgs-app-go i {
+  font-style: normal;
+}
+
 .pgs-app-go {
   margin-top: auto;
   padding-top: 10px;
@@ -2483,7 +2487,7 @@ main[id] {
 }
 
 [dir='rtl'] .pgs-list i,
-[dir='rtl'] .pgs-app-go {
+[dir='rtl'] .pgs-app-go i {
   transform: scaleX(-1);
 }
 
@@ -2542,6 +2546,21 @@ main[id] {
 .ab-contact-sec {
   background: var(--navy-800);
   border-top: 1px solid var(--line);
+}
+
+/* /about/ puts its only photograph above the contact rows, so the wide figure keeps the
+   page from being a wall of type without adding a second hero. */
+.ab-top {
+  padding-top: 44px;
+}
+
+.ab-photo {
+  margin: 0 0 44px;
+}
+
+.ab-photo img {
+  aspect-ratio: 2100 / 760;
+  object-fit: cover;
 }
 
 .ab-contact {
@@ -4419,6 +4438,26 @@ html[lang^='ja'] .art-hero h1 {
   border-color: var(--gold);
   color: var(--gold);
 }
+.page-band {
+  margin: 26px auto 0;
+}
+.page-band img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 20 / 9;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #0b1420;
+}
+@media (max-width: 760px) {
+  .page-band img {
+    aspect-ratio: 16 / 10;
+    border-radius: 14px;
+  }
+}
+
 .series-band {
   display: block;
   width: 100%;
