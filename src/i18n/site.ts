@@ -29,7 +29,8 @@ type Key =
   | "ab.title"
   | "ab.lead"
   | "ab.how"
-  | "ab.reach";
+  | "ab.reach"
+  | "ab.mail";
 
 const COPY: Record<Lang, Record<Key, string>> = {
   en: {
@@ -52,6 +53,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Behind LEDLEON there is one person you reach directly. I read the drawings, work out the quote and answer on WhatsApp myself — no call centre, no ticket number.",
     "ab.how": "How a project runs",
     "ab.reach": "No form maze, no ticket number. Write in your own words, in your own language — I answer myself.",
+    "ab.mail": "E-mail",
   },
   zh: {
     "sol.eyebrow": "解决方案",
@@ -73,6 +75,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "LEDLEON 背后是一个你能直接找到的人。图纸我自己看，报价我自己算，WhatsApp 上的消息我自己回——没有客服台，没有工单号。",
     "ab.how": "一个项目怎么走",
     "ab.reach": "没有冗长表单，也没有工单号。用你自己的话、你自己的语言写来就行，回复由我本人写。",
+    "ab.mail": "邮箱",
   },
   "zh-TW": {
     "sol.eyebrow": "解決方案",
@@ -94,6 +97,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "LEDLEON 背後是一個你能直接找到的人。圖紙我自己看，報價我自己算，WhatsApp 上的訊息我自己回——沒有客服台，沒有工單號。",
     "ab.how": "一個專案怎麼走",
     "ab.reach": "沒有冗長表單，也沒有工單號。用你自己的話、你自己的語言寫來就行，回覆由我本人寫。",
+    "ab.mail": "電郵",
   },
   ar: {
     "sol.eyebrow": "الحلول",
@@ -115,6 +119,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "خلف LEDLEON شخص واحد يمكنك الوصول إليه مباشرة. أقرأ الرسومات بنفسي، وأحسب العرض بنفسي، وأرد على واتساب بنفسي — لا مركز اتصال ولا رقم تذكرة.",
     "ab.how": "كيف يسير المشروع",
     "ab.reach": "لا نماذج طويلة ولا أرقام تذاكر. اكتب بكلماتك وبلغتك — وأنا من يرد بنفسه.",
+    "ab.mail": "البريد الإلكتروني",
   },
   es: {
     "sol.eyebrow": "Soluciones",
@@ -136,6 +141,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Detrás de LEDLEON hay una persona a la que puedes escribir directamente. Leo los planos, calculo la cotización y contesto yo mismo en WhatsApp: sin centralita ni número de ticket.",
     "ab.how": "Cómo avanza un proyecto",
     "ab.reach": "Sin formularios eternos ni números de ticket. Escribe como quieras, en tu idioma: respondo yo.",
+    "ab.mail": "Correo",
   },
   pt: {
     "sol.eyebrow": "Soluções",
@@ -157,6 +163,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Atrás da LEDLEON existe uma pessoa que você alcança direto. Leio os desenhos, faço a cotação e respondo no WhatsApp eu mesmo — sem call center, sem número de protocolo.",
     "ab.how": "Como um projeto anda",
     "ab.reach": "Sem formulário interminável nem número de ticket. Escreva como quiser, no seu idioma — eu mesmo respondo.",
+    "ab.mail": "E-mail",
   },
   fr: {
     "sol.eyebrow": "Solutions",
@@ -178,6 +185,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Derrière LEDLEON, il y a une personne que vous joignez directement. Je lis les plans, je calcule le devis et je réponds moi-même sur WhatsApp — sans centre d’appel, sans numéro de ticket.",
     "ab.how": "Comment se déroule un projet",
     "ab.reach": "Pas de formulaire interminable ni de numéro de ticket. Écrivez avec vos mots, dans votre langue : je réponds moi-même.",
+    "ab.mail": "E-mail",
   },
   de: {
     "sol.eyebrow": "Lösungen",
@@ -199,6 +207,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Hinter LEDLEON steht eine Person, die Sie direkt erreichen. Ich lese die Zeichnungen, rechne das Angebot und antworte selbst auf WhatsApp — keine Hotline, keine Ticketnummer.",
     "ab.how": "Wie ein Projekt läuft",
     "ab.reach": "Kein Endlosformular, keine Ticketnummer. Schreiben Sie in Ihren Worten, in Ihrer Sprache – ich antworte selbst.",
+    "ab.mail": "E-Mail",
   },
   ru: {
     "sol.eyebrow": "Решения",
@@ -220,6 +229,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "За LEDLEON стоит человек, до которого можно добраться напрямую. Чертежи читаю сам, цену считаю сам, в WhatsApp отвечаю сам — без колл-центра и номера заявки.",
     "ab.how": "Как идёт проект",
     "ab.reach": "Без длинных анкет и номеров заявок. Пишите своими словами, на своём языке — отвечаю я сам.",
+    "ab.mail": "Почта",
   },
   it: {
     "sol.eyebrow": "Soluzioni",
@@ -241,6 +251,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Dietro LEDLEON c’è una persona che raggiungi direttamente. Leggo i disegni, calcolo l’offerta e rispondo io su WhatsApp: niente call center, niente numero di ticket.",
     "ab.how": "Come procede un progetto",
     "ab.reach": "Nessun modulo infinito, nessun numero di ticket. Scrivi con parole tue, nella tua lingua: rispondo io.",
+    "ab.mail": "E-mail",
   },
   ja: {
     "sol.eyebrow": "ソリューション",
@@ -262,6 +273,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "LEDLEON の後ろにいるのは、直接連絡できる一人です。図面は自分で読み、見積は自分で出し、WhatsApp も自分で返します。コールセンターもチケット番号もありません。",
     "ab.how": "案件の進め方",
     "ab.reach": "長い入力フォームもチケット番号もありません。自分の言葉で、自国の言語で送ってください。返信は私が書きます。",
+    "ab.mail": "メール",
   },
   ko: {
     "sol.eyebrow": "솔루션",
@@ -283,6 +295,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "LEDLEON 뒤에는 직접 연락할 수 있는 한 사람이 있습니다. 도면은 제가 읽고, 견적은 제가 계산하고, WhatsApp도 제가 답합니다. 콜센터도 티켓 번호도 없습니다.",
     "ab.how": "프로젝트 진행 방식",
     "ab.reach": "긴 입력 양식도, 티켓 번호도 없습니다. 쓰시는 말로, 쓰시는 언어로 보내주세요. 답장은 제가 직접 씁니다.",
+    "ab.mail": "이메일",
   },
   vi: {
     "sol.eyebrow": "Giải pháp",
@@ -304,6 +317,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Sau LEDLEON là một người bạn liên hệ trực tiếp được. Tôi tự đọc bản vẽ, tự tính báo giá và tự trả lời WhatsApp — không tổng đài, không số ticket.",
     "ab.how": "Một dự án diễn ra thế nào",
     "ab.reach": "Không biểu mẫu dài dòng, không số ticket. Cứ viết theo cách của bạn, bằng ngôn ngữ của bạn — tôi trả lời trực tiếp.",
+    "ab.mail": "Email",
   },
   th: {
     "sol.eyebrow": "โซลูชัน",
@@ -325,6 +339,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "เบื้องหลัง LEDLEON คือคนหนึ่งคนที่คุณติดต่อได้โดยตรง ผมอ่านแบบเอง คิดราคาเอง และตอบ WhatsApp เอง ไม่มีคอลเซ็นเตอร์ ไม่มีเลขตั๋ว",
     "ab.how": "โปรเจกต์เดินอย่างไร",
     "ab.reach": "ไม่มีแบบฟอร์มยาว ๆ ไม่มีเลขตั๋ว เขียนตามที่คุณอยากเขียน ในภาษาของคุณ ผมตอบเอง",
+    "ab.mail": "อีเมล",
   },
   pl: {
     "sol.eyebrow": "Rozwiązania",
@@ -346,6 +361,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Za LEDLEON stoi jedna osoba, do której dodzwonisz się bezpośrednio. Rysunki czytam sam, wycenę liczę sam, na WhatsAppie odpowiadam sam — bez call center i numeru zgłoszenia.",
     "ab.how": "Jak przebiega projekt",
     "ab.reach": "Bez długich formularzy i numerów zgłoszeń. Pisz swoimi słowami, w swoim języku — odpowiadam osobiście.",
+    "ab.mail": "E-mail",
   },
   nl: {
     "sol.eyebrow": "Oplossingen",
@@ -367,6 +383,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Achter LEDLEON zit één persoon die je rechtstreeks bereikt. Ik lees de tekeningen, reken de prijs uit en antwoord zelf op WhatsApp — geen callcenter, geen ticketnummer.",
     "ab.how": "Hoe een project loopt",
     "ab.reach": "Geen eindeloos formulier, geen ticketnummer. Schrijf in je eigen woorden, in je eigen taal — ik antwoord zelf.",
+    "ab.mail": "E-mail",
   },
   tr: {
     "sol.eyebrow": "Çözümler",
@@ -388,6 +405,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "LEDLEON’un arkasında doğrudan ulaşabileceğiniz bir kişi var. Çizimleri kendim okur, fiyatı kendim hesaplar, WhatsApp’ta kendim yanıtlarım — çağrı merkezi yok, kayıt numarası yok.",
     "ab.how": "Bir proje nasıl yürür",
     "ab.reach": "Uzun form yok, talep numarası yok. Kendi cümlelerinizle, kendi dilinizde yazın — yanıtı ben veriyorum.",
+    "ab.mail": "E-posta",
   },
   cs: {
     "sol.eyebrow": "Řešení",
@@ -409,6 +427,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Za LEDLEON stojí jeden člověk, kterého zastihnete přímo. Výkresy čtu sám, cenu počítám sám a na WhatsAppu odpovídám sám — žádné call centrum, žádné číslo tiketu.",
     "ab.how": "Jak projekt probíhá",
     "ab.reach": "Žádný dlouhý formulář ani číslo tiketu. Pište svými slovy, ve svém jazyce — odpovídám sám.",
+    "ab.mail": "E-mail",
   },
   id: {
     "sol.eyebrow": "Solusi",
@@ -430,6 +449,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Di balik LEDLEON ada satu orang yang bisa Anda hubungi langsung. Gambar saya baca sendiri, harga saya hitung sendiri, WhatsApp saya jawab sendiri — tanpa call center, tanpa nomor tiket.",
     "ab.how": "Bagaimana proyek berjalan",
     "ab.reach": "Tanpa formulir panjang atau nomor tiket. Tulis dengan kata-kata Anda, dalam bahasa Anda — saya yang menjawab.",
+    "ab.mail": "Email",
   },
   hi: {
     "sol.eyebrow": "समाधान",
@@ -451,6 +471,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "LEDLEON के पीछे एक ही व्यक्ति है, जिससे आप सीधे जुड़ सकते हैं। ड्रॉइंग मैं खुद पढ़ता हूं, कोटेशन खुद निकालता हूं और WhatsApp पर खुद जवाब देता हूं — कोई कॉल सेंटर नहीं, कोई टिकट नंबर नहीं।",
     "ab.how": "प्रोजेक्ट कैसे चलता है",
     "ab.reach": "कोई लंबा फ़ॉर्म नहीं, कोई टिकट नंबर नहीं। अपने शब्दों में, अपनी भाषा में लिखिए — जवाब मैं खुद देता हूँ।",
+    "ab.mail": "ईमेल",
   },
   ms: {
     "sol.eyebrow": "Penyelesaian",
@@ -472,6 +493,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Di sebalik LEDLEON ada seorang yang boleh anda hubungi terus. Saya baca lukisan sendiri, kira sebut harga sendiri dan jawab WhatsApp sendiri — tiada pusat panggilan, tiada nombor tiket.",
     "ab.how": "Bagaimana projek berjalan",
     "ab.reach": "Tiada borang panjang atau nombor tiket. Tulis dengan kata-kata anda, dalam bahasa anda — saya sendiri yang membalas.",
+    "ab.mail": "E-mel",
   },
   ro: {
     "sol.eyebrow": "Soluții",
@@ -493,6 +515,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "În spatele LEDLEON este o persoană pe care o contactezi direct. Citesc desenele, calculez oferta și răspund eu pe WhatsApp — fără call center, fără număr de tichet.",
     "ab.how": "Cum merge un proiect",
     "ab.reach": "Fără formulare lungi, fără număr de tichet. Scrieți în cuvintele dumneavoastră, în limba dumneavoastră — răspund eu.",
+    "ab.mail": "E-mail",
   },
   he: {
     "sol.eyebrow": "פתרונות",
@@ -514,12 +537,13 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "מאחורי LEDLEON עומד אדם אחד שאפשר להגיע אליו ישירות. אני קורא את השרטוטים, מחשב את ההצעה ועונה בעצמי בוואטסאפ — בלי מוקד, בלי מספר קריאה.",
     "ab.how": "איך פרויקט מתנהל",
     "ab.reach": "בלי טופס ארוך ובלי מספר קריאה. כתבו במילים שלכם, בשפה שלכם — אני עונה בעצמי.",
+    "ab.mail": "דוא״ל",
   },
   el: {
     "sol.eyebrow": "Λύσεις",
     "sol.title": "Ξεκινήστε από αυτό που κατασκευάζετε",
     "sol.lead":
-      "Ένα module γίνεται λύση μόνο όταν χωρά στο κουτί, στο βάθος του γράμματος, στην αγορά και στην προθεσμία. Διαλέξτε την περίπτωσή σας — τα νούμερα είναι στις επόμενες σελίδες.",
+      "Ένα μοντούλ γίνεται λύση μόνο όταν χωρά στο κουτί, στο βάθος του γράμματος, στην αγορά και στην προθεσμία. Διαλέξτε την περίπτωσή σας — τα νούμερα είναι στις επόμενες σελίδες.",
     "sol.byApp": "Ανά κατασκευή",
     "sol.bySeries": "Ανά σειρά που το στηρίζει",
     "sol.byMarket": "Ανά αγορά αποστολής",
@@ -535,6 +559,7 @@ const COPY: Record<Lang, Record<Key, string>> = {
       "Πίσω από τη LEDLEON υπάρχει ένας άνθρωπος που τον βρίσκετε απευθείας. Διαβάζω τα σχέδια, υπολογίζω την προσφορά και απαντώ ο ίδιος στο WhatsApp — χωρίς τηλεφωνικό κέντρο, χωρίς αριθμό αιτήματος.",
     "ab.how": "Πώς προχωρά ένα έργο",
     "ab.reach": "Χωρίς μακροσκελή φόρμα ή αριθμό αιτήματος. Γράψτε με δικά σας λόγια, στη γλώσσα σας — απαντώ ο ίδιος.",
+    "ab.mail": "Email",
   },
 };
 

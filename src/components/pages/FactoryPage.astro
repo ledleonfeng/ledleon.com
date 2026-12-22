@@ -91,7 +91,11 @@ const band = art('pages', 'factory', 1600, 680);
 }
 
 
-<TrustBar lang={lang} />
+<!-- Full-bleed on the home page, where it closes a section. Here it follows a
+     constrained plate, so it has to sit on the same grid or the numbers look loose. -->
+<div class="wrap">
+  <TrustBar lang={lang} />
+</div>
 
 <section class="sec">
   <div class="wrap">

@@ -2469,7 +2469,7 @@ main[id] {
 
 .pgs-list span:not(.pgs-list-no) {
   color: var(--muted);
-  font-size: 13.5px;
+  font-size: 14px;
   line-height: 1.55;
 }
 
@@ -2524,6 +2524,15 @@ main[id] {
 
 .pgs-certs {
   margin-top: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* "ISO 9001" must never break across two lines — on a 390px screen the chip row
+   otherwise splits the number off and the badge reads as two entries. */
+.pgs-certs .cert {
+  white-space: nowrap;
 }
 
 .pgs-more {

@@ -44,6 +44,7 @@ const year = new Date().getFullYear();
               </li>
             ))
           }
+          <li><a href={localizePath('/applications/', lang)}>{t(lang, 'nav.applications')}</a></li>
         </ul>
       </div>
 
@@ -58,8 +59,6 @@ const year = new Date().getFullYear();
           <li><a href={localizePath('/tools/voltage-drop/', lang)}>{vd(lang, 'tools.t2name')}</a></li>
           <li><a href={localizePath('/tools/power-supply/', lang)}>{vd(lang, 'tools.t3name')}</a></li>
           <li><a href={localizePath('/tools/cable-size/', lang)}>{cs(lang, 'tools.t4name')}</a></li>
-          <li><a href={localizePath('/factory/', lang)}>{t(lang, 'nav.factory')}</a></li>
-          <li><a href={localizePath('/solutions/', lang)}>{t(lang, 'nav.solutions')}</a></li>
         </ul>
       </div>
 
@@ -69,6 +68,8 @@ const year = new Date().getFullYear();
           <li><a href="mailto:leon@ledleon.com">leon@ledleon.com</a></li>
           <li><a href="https://wa.me/12062269807">WhatsApp +1 206 226 9807</a></li>
           <li><a href={localizePath('/about/', lang)}>{t(lang, 'nav.about')}</a></li>
+          <li><a href={localizePath('/solutions/', lang)}>{t(lang, 'nav.solutions')}</a></li>
+          <li><a href={localizePath('/factory/', lang)}>{t(lang, 'nav.factory')}</a></li>
           <li><a href={`${home}#rfq`}>{t(lang, 'nav.quote')}</a></li>
           <li><a href={localizePath('/privacy/', lang)}>{LEGAL[lang].privacy.crumb}</a></li>
           <li><a href={localizePath('/terms/', lang)}>{LEGAL[lang].terms.crumb}</a></li>
