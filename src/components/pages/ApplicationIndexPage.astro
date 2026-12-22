@@ -88,6 +88,18 @@ const collectionLd = {
       {
         scenes.map((s) => (
           <a class="a-scene" href={s.href}>
+            <span class="a-scene-shot">
+              <img
+                src={`/scenes/${s.id}-sm.webp`}
+                srcset={`/scenes/${s.id}-sm.webp 1050w, /scenes/${s.id}.webp 2100w`}
+                sizes="(max-width: 860px) 100vw, 560px"
+                alt={s.name}
+                width="1050"
+                height="450"
+                loading="lazy"
+                decoding="async"
+              />
+            </span>
             <span class="a-scene-num">{pad(s.order)}</span>
             <h2>{s.name}</h2>
             <p>{s.tagline}</p>

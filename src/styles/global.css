@@ -2316,7 +2316,49 @@ main[id] {
 
 /* ---------- application scene pages (R2-E) ---------- */
 .a-hero-grid {
-  padding-bottom: 54px;
+  padding-bottom: 28px;
+}
+
+.a-photo {
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--navy-800);
+  box-shadow: 0 24px 60px -32px rgba(0, 0, 0, 0.75);
+}
+
+.a-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@media (max-width: 700px) {
+  .a-photo {
+    border-radius: 3px;
+  }
+
+  .a-photo img {
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+  }
+}
+
+.mkt-scene {
+  margin: 34px 0 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--navy-800);
+  box-shadow: 0 24px 60px -34px rgba(0, 0, 0, 0.75);
+}
+
+.mkt-scene img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .a-steps {
@@ -2470,6 +2512,26 @@ main[id] {
 
 .a-scene:hover {
   background: #0f2135;
+}
+
+.a-scene-shot {
+  display: block;
+  margin: -34px -28px 4px;
+  aspect-ratio: 21 / 9;
+  overflow: hidden;
+  background: #0a1622;
+}
+
+.a-scene-shot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.a-scene:hover .a-scene-shot img {
+  transform: scale(1.04);
 }
 
 .a-scene-num {
