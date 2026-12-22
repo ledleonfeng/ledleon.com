@@ -207,6 +207,9 @@ class Session {
 const PROBE = `
   const mega = document.getElementById('products-mega');
   const trig = document.getElementById('products-trigger');
+  /* A page served while dist/ is being rewritten (or one that 404s) has no header at all.
+     Say which page, instead of throwing on a null trigger and losing the whole run. */
+  if (!mega || !trig) return { missing: true, path: location.pathname };
   const li = trig.parentElement;
   const cs = getComputedStyle(mega);
   const r = mega.getBoundingClientRect();
@@ -255,6 +258,10 @@ async function desktop(page) {
   await page.viewport(1440, 900);
   await page.goto(BASE + '/products/');
   const rest = await page.evaluate(PROBE);
+  if (rest.missing) {
+    check('desktop header present', false, { page: rest.path });
+    return;
+  }
   check('closed before any pointer', !rest.visible, { visible: rest.visible });
 
   await page.move(rest.trigger.cx, rest.trigger.cy);

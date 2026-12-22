@@ -2521,19 +2521,6 @@ main[id] {
   line-height: 1.65;
 }
 
-.pgs-wide {
-  margin: 32px 0 34px;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  overflow: hidden;
-  background: var(--navy-800);
-}
-
-.pgs-wide img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
 
 .pgs-certs {
   margin-top: 4px;
@@ -2548,20 +2535,6 @@ main[id] {
   border-top: 1px solid var(--line);
 }
 
-/* /about/ puts its only photograph above the contact rows, so the wide figure keeps the
-   page from being a wall of type without adding a second hero. */
-.ab-top {
-  padding-top: 44px;
-}
-
-.ab-photo {
-  margin: 0 0 44px;
-}
-
-.ab-photo img {
-  aspect-ratio: 2100 / 760;
-  object-fit: cover;
-}
 
 .ab-contact {
   display: grid;
@@ -2649,11 +2622,6 @@ main[id] {
   .pgs-list i {
     grid-area: go;
     align-self: center;
-  }
-
-  .pgs-wide img {
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
   }
 }
 

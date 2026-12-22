@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import AboutPage from '../../components/pages/AboutPage.astro';
+import { readyLangs, type Lang } from '../../i18n/routes';
+import { ss } from '../../i18n/site';
+
+const lang: Lang = 'en';
+---
+
+<BaseLayout
+  lang={lang}
+  langs={readyLangs('site')}
+  title={`${ss(lang, 'ab.title')} — LEDLEON`}
+  description={ss(lang, 'ab.lead')}
+  path="/about/"
+  ctaTopic={ss(lang, 'ab.eyebrow')}
+>
+  <AboutPage lang={lang} />
+</BaseLayout>

@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FactoryPage from '../../components/pages/FactoryPage.astro';
+import { readyLangs, type Lang } from '../../i18n/routes';
+import { ss } from '../../i18n/site';
+
+const lang: Lang = 'en';
+---
+
+<BaseLayout
+  lang={lang}
+  langs={readyLangs('site')}
+  title={`${ss(lang, 'fac.title')} — LEDLEON`}
+  description={ss(lang, 'fac.lead')}
+  path="/factory/"
+  ctaTopic={ss(lang, 'fac.eyebrow')}
+>
+  <FactoryPage lang={lang} />
+</BaseLayout>

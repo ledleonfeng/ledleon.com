@@ -470,7 +470,7 @@ export const skuUi: Record<Lang, Dict> = {
       "models.eyebrow": "الطرازات",
       "models.title": "كل طراز ننشر أرقامه",
       "models.note": "بطاقة لكل طراز تحمل فقط القيم التي تذكرها صحيفته. افتح الطراز للجدول الكامل وخيارات اللون وحدود الخط.",
-      "models.count": "{n} طرازًا",
+      "models.count": "{n} موديلات",
       "models.view": "عرض الطراز"
   },
   ru:   {

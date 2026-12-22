@@ -8,6 +8,7 @@ import { SITE } from '../../lib/seo';
 import { crumbLabel } from '../../i18n/a11y';
 import TrustBar from '../sections/TrustBar.astro';
 import CTABand from '../sections/CTABand.astro';
+import { art } from '../../lib/artwork';
 
 interface Props {
   lang: Lang;
@@ -48,6 +49,7 @@ const schemaLd = [
     isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
   },
 ];
+const band = art('pages', 'factory', 1600, 680);
 ---
 
 <section class="s-hero s-hero-index">
@@ -71,6 +73,23 @@ const schemaLd = [
     </div>
   </div>
 </section>
+{
+  band && (
+    <div class="wrap page-band">
+      <img
+        src={band.src}
+        srcset={band.srcset}
+        sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
+        width={band.width}
+        height={band.height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  )
+}
+
 
 <TrustBar lang={lang} />
 
@@ -83,19 +102,6 @@ const schemaLd = [
       </div>
       <p>{t(lang, 'trust.body')}</p>
     </div>
-
-    <figure class="pgs-wide">
-      <img
-        src="/scenes/factory-line.webp"
-        srcset="/scenes/factory-line-sm.webp 1050w, /scenes/factory-line.webp 2100w"
-        sizes="(max-width: 860px) 100vw, 1280px"
-        alt={ss(lang, 'fac.capacity')}
-        width="2100"
-        height="900"
-        loading="lazy"
-        decoding="async"
-      />
-    </figure>
 
     <ul class="pgs-list pgs-list--tight">
       {

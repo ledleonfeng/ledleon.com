@@ -87,9 +87,9 @@ const currentSeries = isProducts ? (productParts[1] || '') : '';
           aria-current={isResources ? 'page' : undefined}
           href={innerPath('/resources/', lang)}>{t(lang, 'nav.resources')}</a>
       </li>
-      <li><a href={`${home}#solutions`}>{t(lang, 'nav.solutions')}</a></li>
-      <li><a href={`${home}#trust`}>{t(lang, 'nav.factory')}</a></li>
-      <li><a href={`${home}#about`}>{t(lang, 'nav.about')}</a></li>
+      <li><a href={innerPath('/solutions/', lang)}>{t(lang, 'nav.solutions')}</a></li>
+      <li><a href={innerPath('/factory/', lang)}>{t(lang, 'nav.factory')}</a></li>
+      <li><a href={innerPath('/about/', lang)}>{t(lang, 'nav.about')}</a></li>
       <li class="menu-search">
         <a
           class:list={[{ 'is-active': isSearch }]}

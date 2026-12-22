@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SolutionsPage from '../../components/pages/SolutionsPage.astro';
+import { readyLangs, type Lang } from '../../i18n/routes';
+import { ss } from '../../i18n/site';
+
+const lang: Lang = 'en';
+---
+
+<BaseLayout
+  lang={lang}
+  langs={readyLangs('site')}
+  title={`${ss(lang, 'sol.title')} — LEDLEON`}
+  description={ss(lang, 'sol.lead')}
+  path="/solutions/"
+  ctaTopic={ss(lang, 'sol.eyebrow')}
+>
+  <SolutionsPage lang={lang} />
+</BaseLayout>

@@ -1,0 +1,24 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import FactoryPage from '../../../components/pages/FactoryPage.astro';
+import { LANGS, type Lang, readyLangs } from '../../../i18n/routes';
+import { ss } from '../../../i18n/site';
+
+/** English lives at /factory/; every other registered language is prefixed. */
+export const getStaticPaths = (() =>
+  LANGS.filter((l) => l !== 'en').map((lang) => ({ params: { lang } }))) satisfies GetStaticPaths;
+
+const { lang } = Astro.params as { lang: Lang };
+---
+
+<BaseLayout
+  lang={lang}
+  langs={readyLangs('site')}
+  title={`${ss(lang, 'fac.title')} — LEDLEON`}
+  description={ss(lang, 'fac.lead')}
+  path="/factory/"
+  ctaTopic={ss(lang, 'fac.eyebrow')}
+>
+  <FactoryPage lang={lang} />
+</BaseLayout>
