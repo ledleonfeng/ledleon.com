@@ -4,15 +4,18 @@
  *
  * It exists because the site is read by buyers who will not fill in a form but will
  * open WhatsApp, and because the most expensive part of that conversation is the
- * first message: "which model?". So the entry carries the model, the key specs and
- * the page into the draft, and offers three questions that are the three questions
- * buyers actually start with.
+ * first message: "which model?". So the entry carries what the page is about — the
+ * model and its key figures on a SKU page, the series on a series page, the
+ * application or the market on theirs — and offers the three questions buyers
+ * actually start with.
  *
  * Two shapes, one component: a corner bubble above the breakpoint, and a two-button
  * bar pinned to the bottom of the screen below it — a bubble on a phone lands on the
  * browser's own bottom bar and gets tapped by accident.
  *
  * No third-party script: the message is built here, the link is a plain wa.me URL.
+ * Everything the script needs is already composed on the server, so the two can never
+ * disagree about the wording.
  */
 import { contactCopy } from '../../i18n/contact';
 import type { Lang } from '../../i18n/routes';
@@ -21,13 +24,16 @@ interface Props {
   lang: Lang;
   /** Logical path of the page, e.g. "/products/led-modules/th-a2809/" */
   path: string;
-  /** Model on a SKU page; empty everywhere else. */
+  /** Model on a SKU page. Beats `topic` when both are given. */
   model?: string;
   /** Short spec line shown next to the model, e.g. "0.6 W · IP68 · 170°". */
   spec?: string;
+  /** What a non-SKU page is about, in the page's own language: a series, an application,
+      a market. Empty on pages with nothing specific to name. */
+  topic?: string;
 }
 
-const { lang, path, model = '', spec = '' } = Astro.props;
+const { lang, path, model = '', spec = '', topic = '' } = Astro.props;
 const c = contactCopy(lang);
 
 const PHONE = '12062269807';
@@ -35,6 +41,7 @@ const PHONE_TEXT = '+1 206 226 9807';
 const MAIL = 'leon@ledleon.com';
 
 const ctx = model.trim();
+const subjectName = topic.trim();
 const isRtl = lang === 'ar' || lang === 'he';
 /* A parenthetical spec inside an Arabic or Hebrew sentence is where bidi goes wrong: the
    Latin run gets reordered and the closing bracket lands on the wrong side of the number.
@@ -44,33 +51,31 @@ const openerText = (withSpec: boolean) => {
   if (!withSpec) t = t.replace(/\s*\(\{spec\}\)/, '');
   return t.replace('{model}', ctx).replace('{spec}', spec).trim();
 };
-const pathLine = `${c.page} \u2066${path}\u2069`;
+const firstLine = ctx
+  ? openerText(!isRtl && Boolean(spec))
+  : subjectName
+    ? c.topicOpener.replace('{topic}', subjectName).trim()
+    : c.plain;
+const specLine = isRtl && spec ? `\u2066${spec}\u2069` : '';
+const pageLine = `${c.page} \u2066${path}\u2069`;
 const compose = (picked: number[] = []) =>
-  [
-    ctx ? openerText(!isRtl && Boolean(spec)) : c.plain,
-    isRtl && spec ? `\u2066${spec}\u2069` : '',
-    pathLine,
-    ...picked.map((i) => c.lines[i]),
-  ]
-    .filter(Boolean)
-    .join('\n');
+  [firstLine, specLine, pageLine, ...picked.map((i) => c.lines[i])].filter(Boolean).join('\n');
 const initialText = compose();
-const subject = c.subject.replace('{model}', ctx || 'LEDLEON');
+const subject = c.subject.replace('{model}', ctx || subjectName || 'LEDLEON');
 const waHref = `https://wa.me/${PHONE}?text=${encodeURIComponent(initialText)}`;
 const mailHref = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(initialText)}`;
+const shown = ctx || subjectName;
 ---
 
 <div
   class="cc"
   data-cc
-  data-opener={c.opener}
-  data-plain={c.plain}
-  data-page-label={c.page}
+  data-nosnippet
+  data-first={firstLine}
+  data-spec-line={specLine || undefined}
+  data-page-line={pageLine}
   data-lines={JSON.stringify(c.lines)}
-  data-subject={c.subject}
-  data-model={ctx}
-  data-spec={spec}
-  data-path={path}
+  data-subject={subject}
   data-rtl={isRtl ? '1' : undefined}
   data-phone={PHONE}
   data-mail={MAIL}
@@ -94,9 +99,9 @@ const mailHref = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${e
       <button class="cc-x" type="button" aria-label={c.close}>✕</button>
     </div>
     <div class="cc-body">
-      {ctx && (
+      {shown && (
         <p class="cc-ctx">
-          <b>{ctx}</b>{spec && <span> · {spec}</span>}
+          <b>{shown}</b>{ctx && spec && <span> · {spec}</span>}
           <span class="cc-path">{path}</span>
         </p>
       )}
@@ -111,7 +116,9 @@ const mailHref = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${e
         <span>{c.send}</span>
       </a>
       <a class="cc-mail" data-cta="mail-send" href={mailHref}>{c.mail}</a>
-      <p class="cc-fine">{PHONE_TEXT} · {MAIL}</p>
+      <p class="cc-fine">
+        <a href={`tel:+${PHONE}`}>{PHONE_TEXT}</a> · <a href={mailHref}>{MAIL}</a>
+      </p>
     </div>
   </div>
 
@@ -134,45 +141,32 @@ const mailHref = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${e
     const mail = root.querySelector('.cc-mail') as HTMLAnchorElement;
     const asks = Array.from(root.querySelectorAll<HTMLButtonElement>('.cc-ask'));
 
-    const opener = root.dataset.opener ?? '';
-    const plain = root.dataset.plain ?? '';
-    const pageLabel = root.dataset.pageLabel ?? '';
+    /* Every line below was composed on the server in the page's own language, so this
+       script only has to put them together again. */
+    const first = root.dataset.first ?? '';
+    const specLine = root.dataset.specLine ?? '';
+    const pageLine = root.dataset.pageLine ?? '';
     const lines = JSON.parse(root.dataset.lines ?? '[]') as string[];
-    const subjectTpl = root.dataset.subject ?? '';
-    const model = root.dataset.model ?? '';
-    const spec = root.dataset.spec ?? '';
-    const path = root.dataset.path ?? '';
-    const isolate = root.dataset.rtl === '1';
+    const subject = root.dataset.subject ?? '';
     const phone = root.dataset.phone ?? '';
     const address = root.dataset.mail ?? '';
     const picked = new Set<number>();
 
-    function firstLine(): string {
-      if (!model) return plain;
-      let tpl = opener;
-      if (!spec || isolate) tpl = tpl.replace(/\s*\(\{spec\}\)/, '');
-      return tpl.replace('{model}', model).replace('{spec}', spec).trim();
-    }
+    const compose = () =>
+      [first, specLine, pageLine, ...Array.from(picked).map((i) => lines[i])]
+        .filter(Boolean)
+        .join('\n');
 
-    function compose(): string {
-      /* Same order the server rendered: what the reader is looking at, then the spec on
-         its own line in a right-to-left page, then the page, then the chosen questions. */
-      const body = [
-        firstLine(),
-        isolate && spec ? `\u2066${spec}\u2069` : '',
-        `${pageLabel} \u2066${path}\u2069`,
-        ...Array.from(picked).map((i) => lines[i]),
-      ];
-      return body.filter(Boolean).join('\n');
+    function links(text: string) {
+      send.href = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
+      mail.href = `mailto:${address}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(text)}`;
+      const tel = root.querySelector('.cc-fine a');
+      if (tel) tel.setAttribute('href', `tel:+${phone}`);
     }
 
     function paint(): void {
-      const text = compose();
-      msg.value = text;
-      send.href = `https://wa.me/${phone}?text=${encodeURIComponent(text)}`;
-      mail.href = `mailto:${address}?subject=${encodeURIComponent(
-        subjectTpl.replace('{model}', model || 'LEDLEON'),
-      )}&body=${encodeURIComponent(text)}`;
+      msg.value = compose();
+      links(msg.value);
     }
 
     function open(): void {
@@ -204,12 +198,7 @@ const mailHref = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${e
       });
     });
 
-    msg.addEventListener('input', () => {
-      send.href = `https://wa.me/${phone}?text=${encodeURIComponent(msg.value)}`;
-      mail.href = `mailto:${address}?subject=${encodeURIComponent(
-        subjectTpl.replace('{model}', model || 'LEDLEON'),
-      )}&body=${encodeURIComponent(msg.value)}`;
-    });
+    msg.addEventListener('input', () => links(msg.value));
 
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape' && !card.hidden) {
@@ -227,6 +216,3 @@ const mailHref = `mailto:${MAIL}?subject=${encodeURIComponent(subject)}&body=${e
     });
   }
 </script>
-
-
-

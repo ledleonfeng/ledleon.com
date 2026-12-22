@@ -35,6 +35,7 @@ const description = d.desc?.en ?? d.tagline.en;
   title={title}
   description={description}
   path={`/products/${entry.id}/`}
+  ctaTopic={d.name.en}
 >
   <SeriesPage lang={lang} entry={entry} all={all} models={models} />
 </BaseLayout>

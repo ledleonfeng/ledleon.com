@@ -19,6 +19,7 @@ const c = marketCopy(market, lang);
 ---
 
 <BaseLayout lang={lang}
-  langs={readyLangs('site')} title={c.title} description={c.desc} path={`/markets/${market.slug}/`}>
+  langs={readyLangs('site')} title={c.title} description={c.desc} path={`/markets/${market.slug}/`}
+  ctaTopic={market.name[lang]}>
   <MarketPage lang={lang} market={market} all={MARKETS} />
 </BaseLayout>

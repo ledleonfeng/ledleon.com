@@ -23,16 +23,65 @@ TAG = re.compile(r"<(p|li|h1|h2|h3|h4|figcaption|blockquote)\b[^>]*>(.*?)</\1>",
 STRIP = re.compile(r"<[^>]+>")
 WS = re.compile(r"\s+")
 ENTITY = {"&amp;": "&", "&lt;": "<", "&gt;": ">", "&quot;": '"', "&#39;": "'", "&nbsp;": " "}
+# Contact details, URLs and the word WhatsApp are the same on every language page by
+# design — they are not "English left behind", and counting them made a fully
+# translated page look 87% done. They are normalised away before the comparison, on
+# both sides, so what is measured is prose only.
+CONTACT = re.compile(r"(?:\+\d[\d\s()./-]{6,}\d|\b\d{9,}\b|[\w.+-]+@[\w-]+\.[\w.]+|https?://\S+)")
+BRAND_WORD = re.compile(r"\bWhatsApp\b", re.I)
+# The language switcher prints every language in its own name — that is the point of it,
+# and it is identical on all 24 versions. Excluded here so it cannot mask a real gap.
+ENDONYM = {
+    "English", "Español", "Português", "Français", "Deutsch", "Русский", "العربية",
+    "Italiano", "日本語", "한국어", "Tiếng Việt", "ไทย", "Polski", "Nederlands",
+    "Türkçe", "Čeština", "Bahasa Indonesia", "हिन्दी", "Bahasa Melayu", "Română",
+    "עברית", "Ελληνικά", "中文", "繁體中文",
+}
+
+
+def prose(text):
+    text = CONTACT.sub(" ", text)
+    text = BRAND_WORD.sub(" ", text)
+    return WS.sub(" ", text).strip()
+
+
+# Part numbers, IP ratings and their unit strings read the same in every language. A
+# block made only of capitals, digits and units is an identifier, not prose.
+IDENTIFIER = re.compile(r"[A-Z0-9][A-Z0-9\s/.,:;+\-–—·()°%×*]*$")
+# Words that are the same in the target language as in English, so an exact match is a
+# correct translation and not a leftover ("Certifications" is French, "Canada" is French).
+SAME_BY_DESIGN = {"Certifications", "Certifications →", "Canada"}
+
+
+def switcher_row(text):
+    """True for a language-switcher row: either an endonym alone, or the two-letter code
+    in front of it ("NL Nederlands")."""
+    if text in ENDONYM:
+        return True
+    return any(text.endswith(" " + name) and len(text) - len(name) <= 4 for name in ENDONYM)
+
+
+MAIN = re.compile(r"(?s)<main\b[^>]*>(.*?)</main>")
 
 
 def nodes(html):
+    # What is measured is the page's own content. The header, the footer and the contact
+    # card are chrome: the same on every version by design, and left in they drown the
+    # signal in false positives.
+    region = MAIN.search(html)
     out = []
-    for _tag, inner in TAG.findall(html):
+    for _tag, inner in TAG.findall(region.group(1) if region else html):
         text = STRIP.sub(" ", inner)
         for k, v in ENTITY.items():
             text = text.replace(k, v)
-        text = WS.sub(" ", text).strip()
-        if len(text) > 12 and not text.startswith("Light of Trust"):
+        text = prose(WS.sub(" ", text))
+        if (
+            len(text) > 12
+            and not switcher_row(text)
+            and not IDENTIFIER.fullmatch(text)
+            and text not in SAME_BY_DESIGN
+            and not text.startswith("Light of Trust")
+        ):
             out.append(text)
     return out
 

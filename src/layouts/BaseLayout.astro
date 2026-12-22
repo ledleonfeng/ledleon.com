@@ -42,6 +42,9 @@ interface Props {
   ctaModel?: string;
   /** Short spec line that travels with the model, e.g. "0.6 W · IP68 · 170°". */
   ctaSpec?: string;
+  /** What a page without a model is about, in its own language: a series, an application,
+      a market. Shown in the contact card so the first message is never generic. */
+  ctaTopic?: string;
   /** Utility pages (the 404) carry their own top bar, so the site header and footer are skipped. */
   bare?: boolean;
 }
@@ -59,6 +62,7 @@ const {
   schemaExtra = [] as Record<string, unknown>[],
   ctaModel = '',
   ctaSpec = '',
+  ctaTopic = '',
   bare = false,
 } = Astro.props;
 
@@ -275,7 +279,7 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
     {/* The corner contact entry: one bubble on desktop, a bottom bar on a phone. It
         carries the model and the path of whatever page is open, so the first message
         a buyer sends already says which product they are looking at. */}
-    {!bare && <ContactCta lang={lang} path={path} model={ctaModel} spec={ctaSpec} />}
+    {!bare && <ContactCta lang={lang} path={path} model={ctaModel} spec={ctaSpec} topic={ctaTopic} />}
 
     {/* Revealed by the script below once the reader is in the last screens of the page.
         An anchor to #top works even if the script never runs. */}
@@ -418,3 +422,4 @@ const ogAlt = OG_ALT[lang] ?? OG_ALT.en;
     });
   }
 </script>
+

@@ -37,6 +37,7 @@ const seoTitle = d.seoTitle?.[lang] ?? d.seoTitle?.en ?? `${name} — ${tagline}
   title={seoTitle}
   description={d.intro[lang] ?? d.intro.en}
   path={`/applications/${entry.id}/`}
+  ctaTopic={name}
   langs={readyLangs('site')}
 >
   <ApplicationPage lang={lang} entry={entry} all={all} products={products} series={series} />

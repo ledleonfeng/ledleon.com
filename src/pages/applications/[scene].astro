@@ -32,6 +32,7 @@ const seoTitle = d.seoTitle?.en ?? `${name} — ${tagline}`;
   title={seoTitle}
   description={d.intro[lang] ?? d.intro.en}
   path={`/applications/${entry.id}/`}
+  ctaTopic={name}
 >
   <ApplicationPage lang={lang} entry={entry} all={all} products={products} series={series} />
 </BaseLayout>
