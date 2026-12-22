@@ -1,0 +1,493 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LEDLEON · 联系入口效果测试</title>
+<style>
+  /* ===== 基础与设计变量：沿用站点暗底 + 金属金 ===== */
+  :root{
+    --bg:#0a0b0d; --panel:#14161a; --panel-2:#1b1e23; --line:rgba(255,255,255,.09);
+    --ink:#eceae6; --muted:#9b9a97; --gold:#c8a04a; --gold-2:#e4c987;
+    --wa:#25d366; --radius:14px;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","Inter","Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink); font-family:var(--sans);
+    -webkit-font-smoothing:antialiased; line-height:1.6;
+  }
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+
+  /* ===== 顶部原型工具条（真实站点不会有） ===== */
+  .toolbar{
+    position:sticky; top:0; z-index:60; display:flex; flex-wrap:wrap; gap:8px; align-items:center;
+    padding:10px 16px; background:rgba(10,11,13,.92); backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line); font-size:13px;
+  }
+  .toolbar .tag{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);padding-inline-end:6px}
+  .toolbar .sep{flex:1 1 auto}
+  .tb{
+    padding:7px 12px; border:1px solid var(--line); border-radius:999px; color:var(--muted);
+    transition:.18s ease; white-space:nowrap;
+  }
+  .tb:hover{color:var(--ink); border-color:rgba(255,255,255,.22)}
+  .tb[aria-pressed="true"]{background:var(--gold); color:#141210; border-color:var(--gold); font-weight:600}
+  .hint{font-size:12px;color:var(--muted)}
+
+  /* ===== 舞台：桌面为整页，手机为限宽设备框 ===== */
+  .stage{position:relative; min-height:100vh}
+  body[data-scenario="mobile"] .stage{
+    width:390px; height:calc(100vh - 210px); min-height:520px; margin:20px auto 40px; overflow:auto;
+    border:1px solid rgba(255,255,255,.14); border-radius:30px;
+    box-shadow:0 40px 90px rgba(0,0,0,.55), inset 0 0 0 8px #0e0f11;
+    scrollbar-width:thin;
+  }
+
+  /* ===== 演示用的产品页内容（只求氛围真实，不复制站点全部结构） ===== */
+  .site-head{
+    display:flex; align-items:center; gap:22px; padding:16px 28px;
+    border-bottom:1px solid var(--line); position:relative; z-index:2;
+    background:rgba(10,11,13,.86); backdrop-filter:blur(8px);
+  }
+  body[data-scenario="mobile"] .site-head{padding:14px 16px; gap:12px}
+  .wordmark{font-weight:700; letter-spacing:.22em; font-size:15px}
+  .wordmark b{color:var(--gold)}
+  .site-nav{display:flex; gap:20px; font-size:13.5px; color:var(--muted)}
+  .site-nav a.active{color:var(--ink); position:relative}
+  .site-nav a.active::after{content:""; position:absolute; inset-inline:0; bottom:-20px; height:2px; background:var(--gold)}
+  body[data-scenario="mobile"] .site-nav{display:none}
+  .lang{margin-inline-start:auto; font-size:12px; border:1px solid var(--line); border-radius:999px; padding:5px 10px; color:var(--muted)}
+
+  .hero{max-width:1120px; margin:0 auto; padding:44px 28px 20px; display:grid; grid-template-columns:1.05fr .95fr; gap:42px; align-items:center}
+  body[data-scenario="mobile"] .hero{grid-template-columns:1fr; padding:26px 16px 12px; gap:20px}
+  .eyebrow{font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--gold); margin:0 0 12px}
+  h1{font-size:34px; line-height:1.2; margin:0 0 14px; letter-spacing:-.01em}
+  body[data-scenario="mobile"] h1{font-size:24px}
+  .lede{color:var(--muted); margin:0 0 20px; max-width:52ch}
+  .chips{display:flex; flex-wrap:wrap; gap:8px; margin-bottom:24px}
+  .chip{font-size:12.5px; color:var(--ink); border:1px solid var(--line); border-radius:8px; padding:6px 10px; background:var(--panel); direction:ltr}
+  .chip b{color:var(--gold-2); font-weight:600}
+  .btn-row{display:flex; flex-wrap:wrap; gap:10px; align-items:center}
+  .btn{display:inline-flex; align-items:center; gap:8px; padding:12px 20px; border-radius:10px; font-weight:600; font-size:14px}
+  .btn-primary{background:var(--gold); color:#15120c}
+  .btn-ghost{border:1px solid var(--line); color:var(--ink)}
+  .promise{font-size:12.5px; color:var(--muted)}
+  .promise b{color:var(--gold-2)}
+
+  .shot{
+    aspect-ratio:1/1; border-radius:var(--radius); border:1px solid var(--line);
+    background:
+      radial-gradient(120% 90% at 70% 15%, rgba(200,160,74,.16), transparent 60%),
+      linear-gradient(150deg,#191c21,#0f1114 70%);
+    display:grid; place-items:center; color:#5d6470; font-size:12px; letter-spacing:.16em; text-transform:uppercase;
+    position:relative; overflow:hidden;
+  }
+  .shot::after{content:""; position:absolute; inset:14px; border:1px dashed rgba(255,255,255,.08); border-radius:8px}
+
+  .specs{max-width:1120px; margin:8px auto 120px; padding:0 28px}
+  body[data-scenario="mobile"] .specs{padding:0 16px; margin-bottom:150px}
+  .specs h2{font-size:15px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin:26px 0 10px}
+  table{width:100%; border-collapse:collapse; font-size:13.5px}
+  td{padding:11px 0; border-bottom:1px solid var(--line); vertical-align:top}
+  td:first-child{color:var(--muted); width:38%}
+  /* 规格值是纯技术串：在 RTL 里必须按 LTR 排列，否则「0.6 W · 45–50 lm」会被倒成「lm 50–45 · W 0.6」 */
+  td:last-child{direction:ltr; text-align:start; unicode-bidi:isolate}
+  [dir="rtl"] td:last-child{text-align:right}
+
+  /* ===== 形态一：桌面右下（RTL 时左下）角标气泡 ===== */
+  .wa-fab{
+    position:fixed; z-index:70; inset-inline-start:20px; bottom:calc(20px + env(safe-area-inset-bottom,0px));
+    width:56px; height:56px; border-radius:50%;
+    display:grid; place-items:center;
+    background:linear-gradient(160deg,#1f2329,#12151a);
+    border:1px solid rgba(200,160,74,.5);
+    box-shadow:0 10px 30px rgba(0,0,0,.5), 0 0 0 0 rgba(200,160,74,.35);
+    transition:transform .18s ease, box-shadow .25s ease;
+  }
+  .wa-fab:hover{transform:translateY(-2px); box-shadow:0 14px 34px rgba(0,0,0,.55), 0 0 0 6px rgba(200,160,74,.12)}
+  .wa-fab:focus-visible{outline:2px solid var(--gold-2); outline-offset:3px}
+  .wa-fab svg{width:26px;height:26px;fill:var(--wa)}
+  .wa-fab .dot{
+    position:absolute; inset-inline-end:2px; top:2px; width:11px;height:11px;border-radius:50%;
+    background:var(--wa); border:2px solid #0f1114;
+  }
+  .wa-fab .pip{
+    position:absolute; inset-inline-start:calc(100% + 10px); white-space:nowrap;
+    background:var(--panel-2); border:1px solid var(--line); border-radius:8px;
+    font-size:12px; padding:6px 10px; color:var(--ink); opacity:0; transform:translateX(-4px);
+    transition:.2s ease; pointer-events:none;
+  }
+  .wa-fab:hover .pip{opacity:1; transform:translateX(0)}
+  [dir="rtl"] .wa-fab .pip{inset-inline-start:auto; inset-inline-end:calc(100% + 10px); transform:translateX(4px)}
+  [dir="rtl"] .wa-fab:hover .pip{transform:translateX(0)}
+
+  /* ===== 形态二：展开的联系卡片 ===== */
+  .cta-card{
+    position:fixed; z-index:71; inset-inline-start:20px; bottom:calc(88px + env(safe-area-inset-bottom,0px));
+    width:352px; max-width:calc(100vw - 40px);
+    background:linear-gradient(180deg,#181b20,#101317);
+    border:1px solid rgba(255,255,255,.12); border-radius:16px;
+    box-shadow:0 26px 60px rgba(0,0,0,.62);
+    overflow:hidden; transform-origin:bottom left;
+  }
+  [dir="rtl"] .cta-card{transform-origin:bottom right}
+  .cta-card[hidden]{display:none}
+  .cta-card header{display:flex; align-items:flex-start; gap:10px; padding:16px 16px 0}
+  .cta-card .who{font-size:13px; color:var(--muted)}
+  .cta-card .who b{color:var(--ink); font-size:14px; letter-spacing:.02em}
+  .cta-card .close{margin-inline-start:auto; width:28px;height:28px;border-radius:8px;color:var(--muted);display:grid;place-items:center}
+  .cta-card .close:hover{background:rgba(255,255,255,.06); color:var(--ink)}
+  .cta-body{padding:12px 16px 16px}
+  .ctx{
+    border:1px solid var(--line); border-radius:10px; background:rgba(255,255,255,.03);
+    padding:10px 12px; font-size:12.5px; color:var(--muted); margin-bottom:12px;
+    direction:ltr; text-align:start;
+  }
+  .ctx .m{color:var(--gold-2); font-weight:600; letter-spacing:.02em}
+  .ctx .p{display:block; margin-top:3px; font-size:11.5px; opacity:.75; word-break:break-all}
+  .asks{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:12px}
+  .ask{
+    font-size:12px; padding:6px 10px; border-radius:999px; border:1px solid var(--line);
+    color:var(--muted); transition:.15s ease;
+  }
+  .ask:hover{color:var(--ink); border-color:rgba(255,255,255,.24)}
+  .ask[aria-pressed="true"]{background:rgba(200,160,74,.16); border-color:rgba(200,160,74,.55); color:var(--gold-2)}
+  .preview{
+    width:100%; min-height:74px; resize:vertical; font:inherit; font-size:12.5px; line-height:1.55;
+    color:var(--ink); background:#0c0e11; border:1px solid var(--line); border-radius:10px; padding:10px 12px;
+    margin-bottom:12px;
+  }
+  .preview:focus-visible{outline:2px solid rgba(200,160,74,.6); outline-offset:1px}
+  .card-actions{display:grid; gap:8px}
+  .act{
+    display:flex; align-items:center; justify-content:center; gap:8px;
+    padding:11px 14px; border-radius:10px; font-size:13.5px; font-weight:600; width:100%;
+  }
+  .act-wa{background:var(--wa); color:#07240f}
+  .act-wa svg{width:17px;height:17px;fill:#07240f}
+  .act-mail{border:1px solid var(--line); color:var(--ink)}
+  .act-mail:hover{border-color:rgba(255,255,255,.26)}
+  .fine{font-size:11.5px; color:var(--muted); text-align:center; margin:8px 0 0; direction:ltr}
+
+  /* ===== 形态三：手机底部常驻条 ===== */
+  .mbar{
+    display:none; position:sticky; bottom:0; z-index:70; gap:8px;
+    padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));
+    background:rgba(10,11,13,.95); backdrop-filter:blur(12px); border-top:1px solid var(--line);
+  }
+  .mbar .act{flex:1}
+  body[data-scenario="mobile"] .mbar{display:flex}
+  body[data-scenario="mobile"] .wa-fab{display:none}
+  body[data-scenario="mobile"] .cta-card{
+    position:absolute; inset-inline:8px; bottom:8px; width:auto; max-width:none; border-radius:14px;
+  }
+
+  /* ===== 演示用的轻提示 ===== */
+  .toast{
+    position:fixed; z-index:80; left:50%; bottom:28px; transform:translate(-50%,10px);
+    background:#1d2127; border:1px solid var(--line); color:var(--ink); font-size:13px;
+    padding:10px 16px; border-radius:10px; opacity:0; pointer-events:none; transition:.25s ease;
+    max-width:min(560px, calc(100vw - 40px));
+  }
+  .toast.on{opacity:1; transform:translate(-50%,0)}
+
+  /* ===== 原型说明条（贴在卡片下方，交代这次测试什么） ===== */
+  .note{
+    max-width:1120px; margin:0 auto; padding:0 28px 90px; color:var(--muted); font-size:13px;
+  }
+  body[data-scenario="mobile"] .note{display:none}
+  .note h3{color:var(--ink); font-size:14px; margin:0 0 8px}
+  .note ul{margin:0; padding-inline-start:18px}
+  .note li{margin:4px 0}
+
+  @media (prefers-reduced-motion: reduce){
+    *{transition:none !important; animation:none !important}
+  }
+</style>
+</head>
+<body data-scenario="desktop" dir="ltr">
+
+<!-- ===== 原型工具条：切换四种形态 ===== -->
+<div class="toolbar">
+  <span class="tag">联系入口 · 效果测试</span>
+  <button class="tb" data-mode="desktop" aria-pressed="true">桌面 · 角标气泡</button>
+  <button class="tb" data-mode="open" aria-pressed="false">展开卡片</button>
+  <button class="tb" data-mode="mobile" aria-pressed="false">手机 · 底部条</button>
+  <button class="tb" data-mode="rtl" aria-pressed="false">RTL · 阿拉伯语</button>
+  <span class="sep"></span>
+  <span class="hint">角标在 inset-inline-start，RTL 自动镜像</span>
+</div>
+
+<div class="stage" id="stage">
+
+  <!-- ===== 被演示的产品页 ===== -->
+  <header class="site-head">
+    <span class="wordmark">LED<b>LEON</b></span>
+    <nav class="site-nav">
+      <a href="#" class="active" data-i18n="nav.products">Products</a>
+      <a href="#" data-i18n="nav.apps">Applications</a>
+      <a href="#" data-i18n="nav.markets">Markets</a>
+      <a href="#" data-i18n="nav.notes">Resources</a>
+    </nav>
+    <span class="lang" data-i18n="lang">EN · 24 languages</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow" data-i18n="eyebrow">Injection LED module · 2835</p>
+        <h1>TH-A2809-2835</h1>
+        <p class="lede" data-i18n="lede">A 0.6 W module for shallow light boxes: the lens sits in the housing, so the face stays even at 60 mm depth and the gasket is not the only thing between the LED and the rain.</p>
+        <div class="chips">
+          <span class="chip"><b>0.6 W</b></span>
+          <span class="chip"><b>IP68</b></span>
+          <span class="chip"><b>170°</b></span>
+          <span class="chip"><b>45–50 lm</b></span>
+          <span class="chip">2835</span>
+        </div>
+        <div class="btn-row">
+          <button class="btn btn-primary" data-open-cta data-i18n="cta.quote">Request a quotation</button>
+          <button class="btn btn-ghost" data-i18n="cta.sheet">Datasheet &amp; drawing</button>
+          <span class="promise" data-i18n="promise">Reply in <b>1 business day</b></span>
+        </div>
+      </div>
+      <div class="shot" data-i18n="shot">product photo</div>
+    </section>
+
+    <section class="specs">
+      <h2 data-i18n="spec.h">Key specifications</h2>
+      <table>
+        <tr><td data-i18n="s1k">Power / flux</td><td>0.6 W · 45–50 lm · 110 lm/W</td></tr>
+        <tr><td data-i18n="s2k">Optics</td><td>170° batwing · PMMA lens, UV stabilised</td></tr>
+        <tr><td data-i18n="s3k">Ingress</td><td>IP68 · potted lens, silicone gasket</td></tr>
+        <tr><td data-i18n="s4k">Colour</td><td>2700–6500 K · SDCM ≤ 3 on request</td></tr>
+        <tr><td data-i18n="s5k">Wiring</td><td>Two leads, 20 cm · 0.5 mm² · polarity marked</td></tr>
+      </table>
+    </section>
+
+    <section class="note">
+      <h3>这次测试的是四件事</h3>
+      <ul>
+        <li>入口是否「带上下文」：卡片里已经带好型号、关键参数和当前页面，买家不用再打一遍</li>
+        <li>一个入口出三条路：WhatsApp、邮件、按图纸报价，而不是挂一排社交图标</li>
+        <li>手机上换成底部常驻双按钮，不再让气泡压在浏览器底栏上</li>
+        <li>RTL 语种整块镜像：角标在右下、卡片从右侧展开、文字右对齐</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- ===== 形态一：角标气泡 ===== -->
+  <button class="wa-fab" id="fab" aria-expanded="false" aria-controls="cta" aria-label="在 WhatsApp 上询价">
+    <span class="dot" aria-hidden="true"></span>
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.5c1.7.9 3.6 1.4 5.7 1.4h.1C24.6 28.9 30 23.5 30 16.9 30 8.4 23.6 3 16 3zm0 23.5c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9.9 1-4.8-.2-.4c-1-1.6-1.5-3.4-1.5-5.3 0-6 4.9-10.9 11-10.9 5.9 0 10.5 4.6 10.5 10.4 0 6-4.4 11.7-10.5 11.7zm6-8.2c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.1-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.2-.8-2-.9-2.3-.2-.5-.5-.4-.7-.4h-.6c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.6s1.1 3 1.2 3.2c.2.2 2 3.2 5 4.4 2.5 1 3 .8 3.5.7.5-.1 1.7-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg>
+    <span class="pip" data-i18n="fab.pip">Ask on WhatsApp</span>
+  </button>
+
+  <!-- ===== 形态二：展开卡片 ===== -->
+  <div class="cta-card" id="cta" hidden role="dialog" aria-modal="false" aria-labelledby="cta-title">
+    <header>
+      <div class="who">
+        <b id="cta-title">LEDLEON</b><br>
+        <span data-i18n="card.who">Sales · Leon answers</span>
+      </div>
+      <button class="close" id="cta-close" aria-label="关闭">✕</button>
+    </header>
+    <div class="cta-body">
+      <div class="ctx">
+        <span class="m" id="ctx-model">TH-A2809-2835</span>
+        <span data-i18n="ctx.spec"> · 0.6 W · IP68 · 170°</span>
+        <span class="p" id="ctx-path">/products/led-modules/th-a2809/</span>
+      </div>
+      <div class="asks" role="group" aria-label="快捷问题">
+        <button class="ask" data-ask="quote" aria-pressed="false" data-i18n="ask.quote">Price &amp; MOQ</button>
+        <button class="ask" data-ask="sheet" aria-pressed="false" data-i18n="ask.sheet">Datasheet</button>
+        <button class="ask" data-ask="lead" aria-pressed="false" data-i18n="ask.lead">Lead time</button>
+      </div>
+      <textarea class="preview" id="msg" spellcheck="false" aria-label="将发送给你的消息"></textarea>
+      <div class="card-actions">
+        <a class="act act-wa" id="send-wa" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.5c1.7.9 3.6 1.4 5.7 1.4C24.6 28.9 30 23.5 30 16.9 30 8.4 23.6 3 16 3zm0 23c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9.9 1-4.8-.2-.4c-1-1.6-1.5-3.4-1.5-5.3 0-6 4.9-10.9 11-10.9 5.9 0 10.5 4.6 10.5 10.4 0 6-4.4 11.7-10.5 11.7z"/></svg>
+          <span data-i18n="send.wa">Send on WhatsApp</span>
+        </a>
+        <a class="act act-mail" id="send-mail" href="#">
+          <span data-i18n="send.mail">Send the same by email</span>
+        </a>
+      </div>
+      <p class="fine" data-i18n="fine">+1 206 226 9807 · leon@ledleon.com</p>
+    </div>
+  </div>
+
+  <!-- ===== 形态三：手机底部条 ===== -->
+  <div class="mbar">
+    <a class="act act-wa" href="#" data-demo="wa">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.5c1.7.9 3.6 1.4 5.7 1.4C24.6 28.9 30 23.5 30 16.9 30 8.4 23.6 3 16 3z"/></svg>
+      <span data-i18n="bar.wa">WhatsApp</span>
+    </a>
+    <button class="act act-mail" data-open-cta data-i18n="bar.quote">Quotation</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</div>
+
+<script>
+// ===== 演示数据：真实站点里由页面模板注入，这里写死一条 =====
+var CTX = { model: 'TH-A2809-2835', spec: '0.6 W / IP68 / 170°', path: '/products/led-modules/th-a2809/' };
+var PHONE = '12062269807';
+var MAIL = 'leon@ledleon.com';
+
+// ===== 24 语里的两条：英文与阿拉伯语，用来验 LTR / RTL 两套排版 =====
+var DICT = {
+  en: {
+    'nav.products': 'Products', 'nav.apps': 'Applications', 'nav.markets': 'Markets', 'nav.notes': 'Resources',
+    'lang': 'EN · 24 languages',
+    'eyebrow': 'Injection LED module · 2835',
+    'lede': 'A 0.6 W module for shallow light boxes: the lens sits in the housing, so the face stays even at 60 mm depth and the gasket is not the only thing between the LED and the rain.',
+    'cta.quote': 'Request a quotation', 'cta.sheet': 'Datasheet & drawing', 'promise': 'Reply in <b>1 business day</b>',
+    'shot': 'product photo', 'spec.h': 'Key specifications',
+    's1k': 'Power / flux', 's2k': 'Optics', 's3k': 'Ingress', 's4k': 'Colour', 's5k': 'Wiring',
+    'fab.pip': 'Ask on WhatsApp',
+    'card.who': 'Sales · Leon answers', 'ctx.spec': ' · 0.6 W · IP68 · 170°',
+    'ask.quote': 'Price & MOQ', 'ask.sheet': 'Datasheet', 'ask.lead': 'Lead time',
+    'send.wa': 'Send on WhatsApp', 'send.mail': 'Send the same by email',
+    'fine': '+1 206 226 9807 · leon@ledleon.com',
+    'bar.wa': 'WhatsApp', 'bar.quote': 'Quotation',
+    msg: 'Hello Leon, I am looking at TH-A2809-2835 (0.6 W / IP68 / 170°).\nPage: /products/led-modules/th-a2809/\n',
+    q: 'I need a price and the MOQ.\n', s: 'Please send the datasheet and the drawing.\n', l: 'What is the lead time for 2,000 pcs?\n'
+  },
+  ar: {
+    'nav.products': 'المنتجات', 'nav.apps': 'التطبيقات', 'nav.markets': 'الأسواق', 'nav.notes': 'الموارد',
+    'lang': 'AR · 24 لغة',
+    'eyebrow': 'وحدة LED محقونة · 2835',
+    'lede': 'وحدة بقدرة 0.6 واط لصناديق الإضاءة الرقيقة: العدسة داخل الهيكل، فيبقى الوجه متساويًا حتى عمق 60 مم، ولا يعتمد العزل على الحشية وحدها.',
+    'cta.quote': 'اطلب عرض سعر', 'cta.sheet': 'صحيفة البيانات والرسم', 'promise': 'الرد خلال <b>يوم عمل واحد</b>',
+    'shot': 'صورة المنتج', 'spec.h': 'المواصفات الأساسية',
+    's1k': 'القدرة والتدفق', 's2k': 'البصريات', 's3k': 'الإحكام', 's4k': 'اللون', 's5k': 'التوصيل',
+    'fab.pip': 'اسأل على واتساب',
+    'card.who': 'المبيعات · ليون يجيب', 'ctx.spec': ' · 0.6 واط · IP68 · 170°',
+    'ask.quote': 'السعر والحد الأدنى', 'ask.sheet': 'صحيفة البيانات', 'ask.lead': 'مدة التسليم',
+    'send.wa': 'أرسل على واتساب', 'send.mail': 'أرسل نفس الرسالة بالبريد',
+    'fine': '‎+1 206 226 9807 · leon@ledleon.com',
+    'bar.wa': 'واتساب', 'bar.quote': 'عرض سعر',
+    msg: 'مرحبًا ليون، أراجع الطراز TH-A2809-2835 (0.6 واط / IP68 / 170°).\nالصفحة: /products/led-modules/th-a2809/\n',
+    q: 'أحتاج السعر والحد الأدنى للطلب.\n', s: 'أرجو إرسال صحيفة البيانات والرسم.\n', l: 'ما مدة التسليم لكمية 2000 قطعة؟\n'
+  }
+};
+
+var lang = 'en';
+var picks = [];
+var card = document.getElementById('cta');
+var fab = document.getElementById('fab');
+var msg = document.getElementById('msg');
+var toastEl = document.getElementById('toast');
+var toastTimer;
+
+function t(key) { return DICT[lang][key]; }
+
+function renderLang() {
+  document.querySelectorAll('[data-i18n]').forEach(function (el) {
+    var v = t(el.getAttribute('data-i18n'));
+    if (v) el.innerHTML = v;
+  });
+  document.documentElement.lang = lang === 'ar' ? 'ar' : 'zh-CN';
+  compose();
+}
+
+function compose() {
+  var body = t('msg');
+  picks.forEach(function (k) { body += t(k); });
+  msg.value = body;
+  var url = 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(body);
+  document.getElementById('send-wa').href = url;
+  document.getElementById('send-mail').href =
+    'mailto:' + MAIL + '?subject=' + encodeURIComponent('Quotation · ' + CTX.model) +
+    '&body=' + encodeURIComponent(body);
+}
+
+function openCard() {
+  card.hidden = false;
+  fab.setAttribute('aria-expanded', 'true');
+  msg.focus({ preventScroll: true });
+}
+function closeCard() {
+  card.hidden = true;
+  fab.setAttribute('aria-expanded', 'false');
+}
+
+document.getElementById('fab').addEventListener('click', function () {
+  card.hidden ? openCard() : closeCard();
+});
+document.getElementById('cta-close').addEventListener('click', closeCard);
+document.querySelectorAll('[data-open-cta]').forEach(function (btn) {
+  btn.addEventListener('click', openCard);
+});
+document.querySelectorAll('.ask').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var k = btn.getAttribute('data-ask');
+    var on = btn.getAttribute('aria-pressed') === 'true';
+    btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+    var line = t(k === 'quote' ? 'q' : k === 'sheet' ? 's' : 'l');
+    if (on) picks = picks.filter(function (x) { return x !== line; });
+    else picks.push(line);
+    compose();
+  });
+});
+document.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape' && !card.hidden) { closeCard(); fab.focus(); }
+});
+document.addEventListener('click', function (e) {
+  if (card.hidden) return;
+  if (card.contains(e.target) || fab.contains(e.target)) return;
+  if (e.target.closest('[data-open-cta], .toolbar')) return;
+  closeCard();
+});
+
+// 演示里不真的跳转，只把「将要打开的链接」显示出来，方便看预填文案对不对
+document.getElementById('send-wa').addEventListener('click', function (e) {
+  e.preventDefault();
+  toast('演示：将打开 ' + this.href.slice(0, 96) + '…');
+});
+document.querySelectorAll('[data-demo="wa"]').forEach(function (el) {
+  el.addEventListener('click', function (e) { e.preventDefault(); toast('演示：手机端直接进 WhatsApp，预填文案与卡片内一致'); });
+});
+document.getElementById('send-mail').addEventListener('click', function (e) {
+  e.preventDefault();
+  toast('演示：将打开邮件客户端，主题与正文已按当前型号预填');
+});
+
+function toast(text) {
+  toastEl.textContent = text;
+  toastEl.classList.add('on');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function () { toastEl.classList.remove('on'); }, 3200);
+}
+
+// ===== 四种形态切换 =====
+var MODES = { desktop: 'ltr', open: 'ltr', mobile: 'ltr', rtl: 'rtl' };
+function setMode(mode) {
+  document.body.setAttribute('data-scenario', mode);
+  document.body.setAttribute('dir', MODES[mode]);
+  lang = MODES[mode] === 'rtl' ? 'ar' : 'en';
+  document.querySelectorAll('.tb').forEach(function (b) {
+    b.setAttribute('aria-pressed', String(b.getAttribute('data-mode') === mode));
+  });
+  closeCard();
+  renderLang();
+  if (mode === 'open' || mode === 'rtl') openCard();
+  if (mode === 'mobile') {
+    document.getElementById('stage').scrollTop = 0;
+  }
+}
+document.querySelectorAll('.tb').forEach(function (b) {
+  b.addEventListener('click', function () { setMode(b.getAttribute('data-mode')); });
+});
+
+renderLang();
+if (window.matchMedia('(max-width: 640px)').matches) {
+  setMode('mobile');
+}
+</script>
+</body>
+</html>
