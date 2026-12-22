@@ -354,3 +354,53 @@ const breadcrumbSchema = {
   const toc = document.querySelector('details.art-toc');
   if (toc && window.matchMedia('(min-width: 900px)').matches) toc.open = true;
 </script>
+
+<style>
+  /* Past 1120px the note is a single 74ch column with half the page empty to the
+     right. Rather than widen the text past a comfortable measure, the table of
+     contents moves into that space as a sticky rail: it stays in view while the
+     reader scrolls, and the column keeps its reading width. Below 1120px the
+     layout is untouched — the toc stays the collapsible strip above the text. */
+  @media (min-width: 1120px) {
+    .art-body {
+      display: grid;
+      grid-template-columns: minmax(0, 74ch) clamp(240px, 22vw, 300px);
+      justify-content: space-between;
+      align-items: start;
+      column-gap: 56px;
+    }
+
+    .art-body > :not(.art-toc) {
+      grid-column: 1;
+      min-width: 0;
+    }
+
+    .art-body > .art-toc {
+      grid-column: 2;
+      /* span enough rows that the rail owns a full-height column; the rows below
+         the last section simply collapse, so the number only has to be generous */
+      grid-row: 1 / span 80;
+      position: sticky;
+      top: 96px;
+      align-self: start;
+      max-width: none;
+      max-height: calc(100vh - 148px);
+      overflow-y: auto;
+      overscroll-behavior: contain;
+      margin: 26px 0 0;
+    }
+
+    .art-body > .art-toc ol {
+      border-top: 1px solid var(--line);
+      /* the wide layout gives the toc two columns; in a 300px rail that turns every
+         entry into a three-line stump, so the rail lists them one per row */
+      grid-template-columns: 1fr;
+      gap: 2px 0;
+    }
+
+    .art-body > .art-toc ol a {
+      font-size: 12.5px;
+      padding: 6px 0;
+    }
+  }
+</style>
