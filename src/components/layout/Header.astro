@@ -46,12 +46,19 @@ const currentSeries = isProducts ? (productParts[1] || '') : '';
     </a>
 
     <ul class="menu" id="menu">
-      <li>
+      <li class="has-mega">
         <a
-          class:list={[{ 'is-active': isProducts }]}
-          aria-current={isProducts ? 'page' : undefined}
-          href={`${home}#products`}>{t(lang, 'nav.products')} ▾</a>
-        <ul class="mega">
+          id="products-trigger"
+          class:list={['has-mega-trigger', { 'is-active': isProducts }]}
+          aria-current={isProducts ? 'true' : undefined}
+          aria-expanded="false"
+          aria-controls="products-mega"
+          href={`${home}#products`}
+        >
+          <span class="menu-label">{t(lang, 'nav.products')}</span>
+          <span class="caret" aria-hidden="true"></span>
+        </a>
+        <ul class="mega" id="products-mega">
           {
             series.map((s) => (
               <li>
@@ -170,13 +177,70 @@ const currentSeries = isProducts ? (productParts[1] || '') : '';
   });
   /* Rotating a phone or resizing to desktop leaves no panel to close: the desktop bar
      is CSS-only, so the class is dropped rather than left to reappear later. */
-  const wide = window.matchMedia('(min-width: 861px)');
+  /* Must match the stylesheet's breakpoint exactly (981px): one pixel lower and the
+     drawer's open class survives the trip to desktop, leaving the page scroll-locked. */
+  const wide = window.matchMedia('(min-width: 981px)');
   const dropMenu = () => {
     if (wide.matches) setOpen(false);
   };
   wide.addEventListener('change', dropMenu);
   /* Returning to a page from the back/forward cache must not restore a locked scroll. */
   window.addEventListener('pageshow', () => setOpen(false));
+
+  /* ---------- product flyout ----------
+     The panel is revealed by CSS hover, which is cheap but unforgiving: the pointer
+     leaves the label for a moment on the way down and the list is gone. Three things
+     keep it usable — an invisible bridge under the label in the stylesheet, a short
+     grace period here so a diagonal path still lands, and a first-tap-opens rule for
+     touch screens, where there is no hover to reveal anything at all. */
+  const megaLi = document.querySelector<HTMLElement>('.menu > li.has-mega');
+  const megaTrigger = document.getElementById('products-trigger');
+  if (megaLi && megaTrigger) {
+    let closeTimer = 0;
+    const openMega = () => {
+      window.clearTimeout(closeTimer);
+      megaLi.classList.add('is-open');
+      megaTrigger.setAttribute('aria-expanded', 'true');
+    };
+    const closeMega = () => {
+      megaLi.classList.remove('is-open');
+      megaTrigger.setAttribute('aria-expanded', 'false');
+    };
+    megaLi.addEventListener('pointerenter', (event) => {
+      if (event.pointerType === 'touch') return;
+      openMega();
+    });
+    megaLi.addEventListener('pointerleave', (event) => {
+      if (event.pointerType === 'touch') return;
+      window.clearTimeout(closeTimer);
+      closeTimer = window.setTimeout(closeMega, 180);
+    });
+    megaLi.addEventListener('focusin', openMega);
+    megaLi.addEventListener('focusout', (event) => {
+      const next = (event as FocusEvent).relatedTarget as Node | null;
+      if (next && megaLi.contains(next)) return;
+      closeMega();
+    });
+    /* Touch screens have no hover, so the first tap on a label reveals the panel and the
+       second one follows the link. Inside the drawer the panel is already laid out flat,
+       which means there is nothing to reveal there — the tap must navigate. */
+    const touchFlyout = window.matchMedia('(min-width: 981px) and (hover: none)');
+    megaTrigger.addEventListener('click', (event) => {
+      if (!touchFlyout.matches || megaLi.classList.contains('is-open')) return;
+      event.preventDefault();
+      openMega();
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape' || !megaLi.classList.contains('is-open')) return;
+      closeMega();
+      megaTrigger.focus();
+    });
+    document.addEventListener('pointerdown', (event) => {
+      if (!megaLi.classList.contains('is-open')) return;
+      if (megaLi.contains(event.target as Node)) return;
+      closeMega();
+    });
+  }
 
   /* The language menu is a native <details>: clicking anywhere else closes it, which
      native behaviour does not do on its own. */

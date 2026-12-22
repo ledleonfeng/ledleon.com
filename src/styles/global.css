@@ -201,13 +201,25 @@ main[id] {
 
 /* ---------- header ---------- */
 .site-header {
+  /* -webkit-sticky first: older WebKit shipped only the prefixed value, and a browser
+     that drops the declaration keeps the bar in flow rather than breaking it. */
+  position: -webkit-sticky;
   position: sticky;
   top: 0;
   z-index: 80;
   background: rgba(7, 15, 24, 0.88);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
   backdrop-filter: blur(18px) saturate(160%);
   border-bottom: 1px solid var(--line);
   transition: box-shadow 0.25s, border-color 0.25s;
+}
+
+/* No frosted glass in the engine: an 88% tint over a dark hero reads as a grey smudge,
+   so the bar goes fully solid instead. */
+@supports not ((backdrop-filter: blur(2px)) or (-webkit-backdrop-filter: blur(2px))) {
+  .site-header {
+    background: var(--navy-900);
+  }
 }
 
 /* Over content the bar gets a shadow, so the page slides under it instead of meeting
@@ -331,6 +343,7 @@ main[id] {
   padding: 10px 14px;
   font-size: 13.5px;
   font-weight: 500;
+  line-height: 1.25;
   color: #c7d2df;
   border-radius: 3px;
   transition: color 0.2s, background 0.2s;
@@ -341,54 +354,111 @@ main[id] {
   background: rgba(255, 255, 255, 0.03);
 }
 
-/* Current section: a 2px gold rule under the label. Colour and rule together, because
-   colour alone is easy to miss on a dark bar and is the only cue for some readers. */
+/* Current section: a gradient rule under the label, a faint gold wash behind it and a
+   touch more weight. Three cues instead of one, because on a dark bar colour alone is
+   easy to miss and is the only signal some readers get. */
 .menu > li > a.is-active {
-  color: #f4f8fc;
+  color: #f7fbff;
+  font-weight: 600;
+  background: rgba(255, 183, 3, 0.07);
 }
 
 .menu > li > a.is-active::after {
   content: '';
   position: absolute;
-  left: 14px;
-  right: 14px;
-  bottom: 3px;
+  inset-inline: 11px;
+  bottom: 2px;
   height: 2px;
-  border-radius: 1px;
-  background: var(--gold);
+  border-radius: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--gold) 18%,
+    var(--gold) 82%,
+    transparent
+  );
+  box-shadow: 0 0 12px rgba(255, 183, 3, 0.45);
 }
 
 .menu > li > a.is-active:hover {
   color: var(--gold);
 }
 
+/* ---------- product flyout ---------- */
+/* The label doubles as the panel's trigger. The caret is drawn with two borders rather
+   than the ▾ glyph: the character sizes and sits differently in every fallback font. */
+.menu > li > a.has-mega-trigger {
+  /* Block-level flex, not inline-flex: an inline-level box inside the row adds the parent
+     line-box strut and pushes the row taller, which moves the panel off the bar's edge. */
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.menu > li > a .caret {
+  flex: none;
+  width: 5px;
+  height: 5px;
+  margin-top: -3px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  opacity: 0.65;
+  transition: transform 0.22s ease, opacity 0.22s ease, margin 0.22s ease;
+}
+
+.menu > li.has-mega.is-open > a .caret,
+.menu > li.has-mega:hover > a .caret,
+.menu > li.has-mega:focus-within > a .caret {
+  margin-top: 2px;
+  transform: rotate(225deg);
+  opacity: 1;
+}
+
+/* The space between the label and the panel is the reason the list used to vanish under
+   the cursor: crossing it dropped :hover on the row. This invisible strip is part of the
+   trigger, so the row stays hovered the whole way down. It is a few px taller than the
+   gap on purpose, so a slightly taller label (larger system text) cannot reopen the hole. */
+.menu > li.has-mega > a::before {
+  content: '';
+  position: absolute;
+  top: 100%;
+  left: -20px;
+  right: -20px;
+  height: 34px;
+}
+
 .mega {
   position: absolute;
-  top: calc(100% + 12px);
+  /* The row box ends at 55 px and the bar's bottom border sits at 75 px, so +20 px puts
+     the panel's top edge exactly on that border at both label sizes. */
+  top: calc(100% + 20px);
   /* Logical anchor: in RTL the panel must grow to the left of its trigger, not off the right edge. */
   inset-inline-start: -30px;
   width: 720px;
   max-width: calc(100vw - 24px);
-  background: #0b1725;
+  background: linear-gradient(180deg, #0e1c2c 0%, #0a1623 100%);
   border: 1px solid var(--line);
+  border-top-color: rgba(255, 183, 3, 0.34);
   border-radius: 6px;
-  padding: 24px;
+  padding: 20px 20px 16px;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 6px 24px;
-  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 18px;
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(255, 255, 255, 0.03);
   list-style: none;
   /* Fades in instead of snapping. Kept out of the hit area and out of the accessibility
      tree until it opens, so nothing inside is focusable while it is invisible. */
   opacity: 0;
   visibility: hidden;
-  transform: translateY(6px);
+  transform: translateY(8px);
   pointer-events: none;
-  transition: opacity 0.18s ease, transform 0.18s ease, visibility 0.18s;
+  transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s;
 }
 
 .menu > li:hover .mega,
-.menu > li:focus-within .mega {
+.menu > li:focus-within .mega,
+.menu > li.is-open .mega {
   opacity: 1;
   visibility: visible;
   transform: none;
@@ -396,19 +466,56 @@ main[id] {
 }
 
 .mega a {
-  display: block;
-  padding: 9px 10px;
-  border-radius: 3px;
-  transition: background 0.2s;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  position: relative;
+  padding-block: 10px;
+  padding-inline: 12px 30px;
+  border-radius: 4px;
+  transition: background 0.18s;
 }
 
-.mega a:hover {
-  background: rgba(255, 183, 3, 0.08);
+/* A quiet chevron on the trailing edge, so a row reads as a destination rather than a
+   caption. Mirrored in RTL. */
+.mega a::after {
+  content: '';
+  position: absolute;
+  inset-inline-end: 14px;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  border-top: 1.5px solid var(--gold);
+  border-right: 1.5px solid var(--gold);
+  transform: translate(-4px, -50%) rotate(45deg);
+  opacity: 0;
+  transition: opacity 0.18s ease, transform 0.18s ease;
 }
 
-/* The range the reader is currently in, marked inside the flyout too. */
+[dir='rtl'] .mega a::after {
+  transform: translate(4px, -50%) rotate(225deg);
+}
+
+.mega a:hover,
+.mega a:focus-visible {
+  background: rgba(255, 183, 3, 0.09);
+}
+
+.mega a:hover::after,
+.mega a:focus-visible::after {
+  opacity: 1;
+  transform: translate(0, -50%) rotate(45deg);
+}
+
+[dir='rtl'] .mega a:hover::after,
+[dir='rtl'] .mega a:focus-visible::after {
+  transform: translate(0, -50%) rotate(225deg);
+}
+
+/* The range the reader is currently in, marked inside the flyout too: gold label, a
+   gold bar on the reading edge and the chevron held open. */
 .mega a.is-current {
-  background: rgba(255, 183, 3, 0.07);
+  background: rgba(255, 183, 3, 0.1);
   box-shadow: inset 2px 0 0 var(--gold);
 }
 
@@ -416,21 +523,36 @@ main[id] {
   color: var(--gold);
 }
 
+.mega a.is-current::after {
+  opacity: 1;
+  transform: translate(0, -50%) rotate(45deg);
+}
+
 [dir='rtl'] .mega a.is-current {
   box-shadow: inset -2px 0 0 var(--gold);
 }
 
+[dir='rtl'] .mega a.is-current::after {
+  transform: translate(0, -50%) rotate(225deg);
+}
+
 .mega b {
   display: block;
-  font-size: 13px;
+  font-size: 13.5px;
   font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: color 0.18s;
 }
 
 .mega em {
-  display: block;
+  display: -webkit-box;
   font-style: normal;
   font-size: 11.5px;
+  line-height: 1.45;
   color: var(--muted);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
 }
 
 .nav-right {
@@ -2411,6 +2533,7 @@ main[id] {
     padding: 12px;
     /* On a short phone the open menu is taller than the screen: it scrolls inside
        itself rather than pushing the page under the reader's thumb. */
+    max-height: calc(100vh - 74px);
     max-height: calc(100dvh - 74px);
     overflow-y: auto;
     overscroll-behavior: contain;
@@ -2425,6 +2548,17 @@ main[id] {
   .menu.open > li > a {
     padding: 11px 12px;
     text-align: start;
+  }
+
+  /* The hover bridge only exists to cross the 12 px gap under the desktop label. In the
+     stacked drawer it would sit over the row beneath it and swallow taps. */
+  .menu.open > li.has-mega > a::before {
+    display: none;
+  }
+
+  .menu.open > li > a.has-mega-trigger {
+    display: flex;
+    justify-content: space-between;
   }
 
   /* On a phone the flyout cannot be hovered, so the six series are shown as an indented
@@ -2459,10 +2593,13 @@ main[id] {
     left: auto;
     right: auto;
     inset-inline-start: 0;
+    inset-inline-end: auto;
     top: 10px;
     bottom: 10px;
     width: 2px;
     height: auto;
+    background: var(--gold);
+    box-shadow: none;
   }
 
 }
