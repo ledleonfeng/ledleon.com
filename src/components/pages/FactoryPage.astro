@@ -9,6 +9,7 @@ import { crumbLabel } from '../../i18n/a11y';
 import TrustBar from '../sections/TrustBar.astro';
 import CTABand from '../sections/CTABand.astro';
 import { art } from '../../lib/artwork';
+import HeroArt from '../sections/HeroArt.astro';
 
 interface Props {
   lang: Lang;
@@ -53,6 +54,7 @@ const band = art('pages', 'factory', 1600, 680);
 ---
 
 <section class="s-hero s-hero-index">
+  <HeroArt scene="factory" />
   <div class="wrap">
     <nav class="crumbs" aria-label={crumbLabel(lang)}>
       {

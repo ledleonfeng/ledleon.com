@@ -6,6 +6,7 @@ import { SITE } from '../../lib/seo';
 import { marketCopy, MARKETS, type Market } from '../../lib/markets';
 import CTABand from '../sections/CTABand.astro';
 import { crumbLabel } from '../../i18n/a11y';
+import HeroArt from '../sections/HeroArt.astro';
 
 interface Props {
   lang: Lang;
@@ -50,6 +51,7 @@ const marketCards = cards;
 ---
 
 <section class="s-hero s-hero-index">
+  <HeroArt scene="markets" />
   <div class="wrap">
     <nav class="crumbs" aria-label={crumbLabel(lang)}>
       <a href={home}>LEDLEON</a>

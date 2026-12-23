@@ -5,6 +5,7 @@ import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
 import { crumbLabel } from '../../i18n/a11y';
+import HeroArt from '../sections/HeroArt.astro';
 
 interface Props {
   lang: Lang;
@@ -65,6 +66,7 @@ const collectionLd = {
 ---
 
 <section class="s-hero s-hero-index">
+  <HeroArt scene="applications" />
   <div class="wrap">
     <nav class="crumbs" aria-label={crumbLabel(lang)}>
       {

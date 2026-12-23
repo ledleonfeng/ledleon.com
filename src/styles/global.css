@@ -1258,6 +1258,99 @@ main[id] {
   border-bottom: 1px solid var(--line);
 }
 
+/* Hero plate: one photograph per page subject, sunk under the copy. The scrim lives here,
+   not in the page files, so no page can ship an image without it. Stops are pinned to the
+   text column (solid to 30%, still 0.86 at the halfway mark) — white h1 over an
+   unmodified photo fails well before the picture stops being visible. */
+.hero-art {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.hero-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 78% 50%;
+  opacity: 0.8;
+}
+
+/* Stops are pinned to the text column and then fall away hard: solid to 30%, still 0.94 at
+   the halfway mark where the longest intro line ends (~47% of a 1440 viewport), 0.6 by 66%.
+   Inside that band white type measures well past 4.5:1 even on the brightest plate; to the
+   right of it the photograph is left almost alone, which is the point of having one. */
+.hero-art::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      90deg,
+      var(--navy-900) 0%,
+      rgba(7, 15, 24, 0.99) 30%,
+      rgba(7, 15, 24, 0.94) 48%,
+      rgba(7, 15, 24, 0.6) 66%,
+      rgba(7, 15, 24, 0.22) 85%,
+      rgba(7, 15, 24, 0.08) 100%
+    ),
+    linear-gradient(180deg, rgba(7, 15, 24, 0.5) 0%, rgba(7, 15, 24, 0) 28%, rgba(7, 15, 24, 0.55) 72%, var(--navy-900) 100%);
+}
+
+/* RTL: the copy sits on the right, so the plate is mirrored rather than reshuffled — every
+   scene was shot with its subject to one side and its empty space on the other. */
+[dir='rtl'] .hero-art img {
+  transform: scaleX(-1);
+}
+
+[dir='rtl'] .hero-art::after {
+  background:
+    linear-gradient(
+      270deg,
+      var(--navy-900) 0%,
+      rgba(7, 15, 24, 0.99) 30%,
+      rgba(7, 15, 24, 0.94) 48%,
+      rgba(7, 15, 24, 0.6) 66%,
+      rgba(7, 15, 24, 0.22) 85%,
+      rgba(7, 15, 24, 0.08) 100%
+    ),
+    linear-gradient(180deg, rgba(7, 15, 24, 0.5) 0%, rgba(7, 15, 24, 0) 28%, rgba(7, 15, 24, 0.55) 72%, var(--navy-900) 100%);
+}
+
+/* On a phone the copy fills the whole plate, so the side scrim has nothing left to protect:
+   the gradient turns vertical and the photo drops to a texture. */
+@media (max-width: 860px) {
+  .hero-art img {
+    object-position: 62% 40%;
+    opacity: 0.42;
+  }
+
+  .hero-art::after,
+  [dir='rtl'] .hero-art::after {
+    background: linear-gradient(
+      180deg,
+      rgba(7, 15, 24, 0.72) 0%,
+      rgba(7, 15, 24, 0.86) 46%,
+      var(--navy-900) 100%
+    );
+  }
+}
+
+/* Copy rides above the plate. */
+.s-hero > .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+/* The markets hub pulls its port photo up under the intro with -18px, which was harmless
+   while the intro ran two lines; the third line now ends below that edge and the photo
+   covered it. Inside a hero the figure simply starts where the text ends. */
+.s-hero .mkt-scene {
+  margin: 34px auto 8px;
+}
+
 .s-hero-index {
   padding-bottom: 56px;
 }
@@ -1369,6 +1462,13 @@ main[id] {
   font-weight: 800;
   letter-spacing: -0.035em;
   margin: 16px 0 14px;
+  /* A long headline can run past 70% of the viewport, where the scrim has already given
+     way to the plate. The shadow buys the glyphs their own contrast on the few bright
+     pixels that reach them (a light streak, a lit panel edge) instead of flattening the
+     whole right-hand side of every hero. */
+  text-shadow:
+    0 1px 2px rgba(7, 15, 24, 0.55),
+    0 10px 34px rgba(7, 15, 24, 0.45);
 }
 
 .s-tagline {

@@ -1,0 +1,48 @@
+---
+/**
+ * Ambient art for the interior page heroes.
+ *
+ * Before this, every landing page hero was the same flat navy panel: the only thing that
+ * told "Products" apart from "Factory" was the word in the h1. Each page now carries one
+ * photograph of its own subject, sunk under the copy so the h1 still owns the left edge.
+ *
+ * Rules that keep it from turning into a photo collage:
+ *  - decorative only (aria-hidden, empty alt) — the h1 above it is the real content;
+ *  - the scrim ships with the component, so no page can forget it and land white on white;
+ *  - the plate is mirrored for RTL instead of restacked, because every scene is composed
+ *    with its subject off to one side and its empty space on the other;
+ *  - it is the lowest-priority request on the page: the headline is the LCP, not this.
+ *
+ * Written as a plain <img> rather than <Image>: the component drops an empty alt on the
+ * floor (it renders as a valueless `alt`), which the QA gate — correctly — reads as a
+ * missing alt. A decorative image needs the attribute present and empty, so it is spelled
+ * out here.
+ */
+import { getImage } from 'astro:assets';
+import { HERO_SCENES, type HeroScene } from '../../lib/heroScenes';
+
+interface Props {
+  scene: HeroScene;
+}
+
+const { scene } = Astro.props;
+const widths = [720, 1280, 1920];
+const renditions = await Promise.all(
+  widths.map((width) => getImage({ src: HERO_SCENES[scene], width, format: 'webp', quality: 60 })),
+);
+const largest = renditions[renditions.length - 1];
+---
+
+<div class="hero-art" aria-hidden="true">
+  <img
+    src={largest.src}
+    srcset={renditions.map((r, i) => `${r.src} ${widths[i]}w`).join(', ')}
+    sizes="100vw"
+    alt=""
+    loading="eager"
+    fetchpriority="low"
+    decoding="async"
+    width={largest.attributes.width}
+    height={largest.attributes.height}
+  />
+</div>

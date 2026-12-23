@@ -10,6 +10,7 @@ import { cl } from '../../i18n/calc';
 import CTABand from '../sections/CTABand.astro';
 import { crumbLabel } from '../../i18n/a11y';
 import { art } from '../../lib/artwork';
+import HeroArt from '../sections/HeroArt.astro';
 
 interface Props {
   lang: Lang;
@@ -79,6 +80,7 @@ const schemaLd = [
 ---
 
 <section class="s-hero s-hero-index">
+  <HeroArt scene="products" />
   <div class="wrap">
     {/* Every other hub ends its trail with a current step; this page carried the schema
         but no visible trail, so the structured data promised a crumb visitors never saw. */}
