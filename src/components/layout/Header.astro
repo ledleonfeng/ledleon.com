@@ -28,6 +28,9 @@ const RESOURCE_PATHS = ['resources', 'markets', 'tools', 'glossary', 'certificat
 const isProducts = first === 'products';
 const isApplications = first === 'applications';
 const isResources = RESOURCE_PATHS.includes(first);
+const isSolutions = first === 'solutions';
+const isFactory = first === 'factory';
+const isAbout = first === 'about';
 const isSearch = first === 'search';
 /* Inside a range or model page, that range also stays lit in the flyout. The bare path
    is /products/<series>/[model]/, so the series is the second segment on both layouts. */
@@ -87,9 +90,24 @@ const currentSeries = isProducts ? (productParts[1] || '') : '';
           aria-current={isResources ? 'page' : undefined}
           href={innerPath('/resources/', lang)}>{t(lang, 'nav.resources')}</a>
       </li>
-      <li><a href={innerPath('/solutions/', lang)}>{t(lang, 'nav.solutions')}</a></li>
-      <li><a href={innerPath('/factory/', lang)}>{t(lang, 'nav.factory')}</a></li>
-      <li><a href={innerPath('/about/', lang)}>{t(lang, 'nav.about')}</a></li>
+      <li>
+        <a
+          class:list={[{ 'is-active': isSolutions }]}
+          aria-current={isSolutions ? 'page' : undefined}
+          href={innerPath('/solutions/', lang)}>{t(lang, 'nav.solutions')}</a>
+      </li>
+      <li>
+        <a
+          class:list={[{ 'is-active': isFactory }]}
+          aria-current={isFactory ? 'page' : undefined}
+          href={innerPath('/factory/', lang)}>{t(lang, 'nav.factory')}</a>
+      </li>
+      <li>
+        <a
+          class:list={[{ 'is-active': isAbout }]}
+          aria-current={isAbout ? 'page' : undefined}
+          href={innerPath('/about/', lang)}>{t(lang, 'nav.about')}</a>
+      </li>
       <li class="menu-search">
         <a
           class:list={[{ 'is-active': isSearch }]}

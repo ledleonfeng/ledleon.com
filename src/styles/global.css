@@ -3719,9 +3719,14 @@ li {
   border: 2px solid #08121f;
 }
 
+/* The hint opens above the button rather than beside it: the button sits 20px from the
+   inline edge, so a 90–120px wide label placed alongside ran off the viewport in RTL
+   where the pair is anchored to the right. Above the button it fits in every language. */
 .cc-fab .cc-pip {
   position: absolute;
-  inset-inline-start: calc(100% + 10px);
+  inset-inline-start: auto;
+  inset-inline-end: 0;
+  bottom: calc(100% + 8px);
   white-space: nowrap;
   font-size: 12px;
   padding: 6px 10px;
@@ -3730,15 +3735,15 @@ li {
   background: rgba(13, 27, 42, 0.96);
   color: var(--text);
   opacity: 0;
-  transform: translateX(-4px);
+  transform: translateY(4px);
   transition: opacity 0.2s ease, transform 0.2s ease;
   pointer-events: none;
 }
 
 [dir='rtl'] .cc-fab .cc-pip {
   inset-inline-start: auto;
-  inset-inline-end: calc(100% + 10px);
-  transform: translateX(4px);
+  inset-inline-end: 0;
+  transform: translateY(4px);
 }
 
 .cc-fab:hover,
@@ -3751,7 +3756,7 @@ li {
 .cc-fab:hover .cc-pip,
 .cc-fab:focus-visible .cc-pip {
   opacity: 1;
-  transform: translateX(0);
+  transform: translateY(0);
 }
 
 .cc-fab:focus-visible {
