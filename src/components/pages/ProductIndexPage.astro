@@ -4,6 +4,9 @@ import { t } from '../../i18n/ui';
 import { st } from '../../i18n/series';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
+import { cm } from '../../i18n/commerce';
+import { mk } from '../../i18n/market';
+import { cl } from '../../i18n/calc';
 import CTABand from '../sections/CTABand.astro';
 import { crumbLabel } from '../../i18n/a11y';
 import { art } from '../../lib/artwork';
@@ -32,6 +35,16 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
 const selfPath = localizePath('/products/', lang);
 const hubName = t(lang, 'nav.products');
+
+/* Where a buyer usually goes after the six ranges. Labels are the ones already published
+   for each section, so the bar needs no new copy in any of the twenty-four languages. */
+const nextLinks = [
+  { href: localizePath('/applications/', lang), label: t(lang, 'nav.applications') },
+  { href: localizePath('/tools/', lang), label: cl(lang, 'calc.crumb') },
+  { href: localizePath('/how-to-buy/', lang), label: cm(lang, 'buy.crumb') },
+  { href: localizePath('/certifications/', lang), label: cm(lang, 'cert.crumb') },
+  { href: localizePath('/markets/', lang), label: mk(lang, 'mk.crumb') },
+];
 
 const crumbs = [
   { name: 'LEDLEON', url: localizePath('/', lang) },
@@ -107,6 +120,19 @@ const schemaLd = [
               </span>
               <i><span class="arw" aria-hidden="true">→</span></i>
             </span>
+          </a>
+        ))
+      }
+    </div>
+
+    {/* The grid answers "what do you sell"; this bar answers "what now". Without it the
+        hub was a dead end for anyone who did not pick a range on the way in. */}
+    <div class="hub-next">
+      {
+        nextLinks.map((l) => (
+          <a href={l.href}>
+            <span>{l.label}</span>
+            <span class="arw" aria-hidden="true">→</span>
           </a>
         ))
       }

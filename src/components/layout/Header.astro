@@ -16,6 +16,9 @@ const searchLabel = sq(lang, 'search.aria');
 
 const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
 const home = localizePath('/', lang);
+/* "Products" is a page of its own, not a jump back to the home page: the label leads to
+   the catalogue hub, and the flyout opens beside it on hover. */
+const productsHref = localizePath('/products/', lang);
 
 /* Which section the reader is in, so the bar can show it. The English pages live at
    the root and every other language sits behind its prefix, so the prefix is stripped
@@ -53,10 +56,10 @@ const currentSeries = isProducts ? (productParts[1] || '') : '';
         <a
           id="products-trigger"
           class:list={['has-mega-trigger', { 'is-active': isProducts }]}
-          aria-current={isProducts ? 'true' : undefined}
+          aria-current={isProducts ? (currentSeries ? 'true' : 'page') : undefined}
           aria-expanded="false"
           aria-controls="products-mega"
-          href={`${home}#products`}
+          href={productsHref}
         >
           <span class="menu-label">{t(lang, 'nav.products')}</span>
           <span class="caret" aria-hidden="true"></span>
@@ -76,6 +79,17 @@ const currentSeries = isProducts ? (productParts[1] || '') : '';
               </li>
             ))
           }
+          {/* Closes the flyout with the catalogue itself, so the six ranges never look
+              like the whole of what is sold. On the hub it is the current page. */}
+          <li class="mega-all">
+            <a
+              class:list={[{ 'is-current': isProducts && !currentSeries }]}
+              aria-current={isProducts && !currentSeries ? 'page' : undefined}
+              href={productsHref}
+            >
+              <b>{t(lang, 'nav.productsAll')}</b>
+            </a>
+          </li>
         </ul>
       </li>
       <li>

@@ -22,7 +22,7 @@ const home = localizePath('/', lang);
       <p class="hero-lead">{t(lang, 'hero.lead')}</p>
       <div class="hero-cta">
         <a class="btn btn-gold" href={`${home}#rfq`}>{t(lang, 'hero.cta')} <span class="arw" aria-hidden="true">→</span></a>
-        <a class="btn btn-ghost" href={`${home}#products`}>{t(lang, 'hero.cta2')}</a>
+        <a class="btn btn-ghost" href={localizePath('/products/', lang)}>{t(lang, 'hero.cta2')}</a>
       </div>
       <div class="hero-note">
         <span><i class="dot"></i>{t(lang, 'hero.note1')}</span>

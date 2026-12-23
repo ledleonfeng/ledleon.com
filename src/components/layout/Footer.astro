@@ -38,7 +38,9 @@ const year = new Date().getFullYear();
         <h2><a href={localizePath('/products/', lang)}>{t(lang, 'footer.products')}</a></h2>
         <ul>
           {
-            series.slice(0, 5).map((s) => (
+            /* All six ranges, not the first five: the sixth (custom OEM) was being left
+               out of the footer on every language, with no "more" link standing in. */
+            series.map((s) => (
               <li>
                 <a href={localizePath(`/products/${s.id}/`, lang)}>{s.data.name[lang] ?? s.data.name.en}</a>
               </li>

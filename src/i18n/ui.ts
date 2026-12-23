@@ -949,7 +949,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'εμπιστοσύνης',
     'hero.title2': 'σε όλο τον κόσμο.',
     'hero.lead':
-      'Μοντελ LED με έγχυση για γράμματα και φωτεινά κουτιά. IP65–IP68, έως 180 lm/W, L70 > 50.000 ώρες — κατασκευάζονται στο δικό μας εργοστάσιο με εννέα κτίρια και αποστέλλονται σε περισσότερες από 40 χώρες.',
+      'Μοντούλ LED με έγχυση για γράμματα και φωτεινά κουτιά. IP65–IP68, έως 180 lm/W, L70 > 50.000 ώρες — κατασκευάζονται στο δικό μας εργοστάσιο με εννέα κτίρια και αποστέλλονται σε περισσότερες από 40 χώρες.',
     'hero.cta': 'Ζητήστε προσφορά',
     'hero.cta2': 'Δείτε τα μοντέλα',
     'hero.note2': 'Απάντηση εντός 24 ωρών',
@@ -961,7 +961,7 @@ export const ui: Record<Lang, Dict> = {
     'cta.button': 'Ξεκινήστε το αίτημα',
     'cta.whatsapp': 'Συνομιλία στο WhatsApp',
     'footer.about':
-      'Κατασκευαστής μοντελ LED έγχυσης, μπαρών για φωτεινά κουτιά και ταινιών LED για επιγραφές. Απευθείας από το εργοστάσιο, παγκόσμια παράδοση.',
+      'Κατασκευαστής μοντούλ LED έγχυσης, μπαρών για φωτεινά κουτιά και ταινιών LED για επιγραφές. Απευθείας από το εργοστάσιο, παγκόσμια παράδοση.',
     'footer.products': 'Προϊόντα',
     'footer.resources': 'Υλικό',
     'footer.company': 'Εταιρεία',
@@ -1647,7 +1647,7 @@ const HOME_EXTRA: Partial<Record<Lang, Dict>> = {
     'stat.countries': 'Χώρες εξυπηρέτησης',
     'products.eyebrow': 'Μήτρα προϊόντων',
     'products.title': 'Μία πηγή για όλο το φωτιστικό σύστημα της επιγραφής',
-    'products.lead': 'Μοντελ, μπάρες, ταινίες, τροφοδοτικά και φακοί — όλα από τη δική μας παραγωγή, ώστε ανοχή, χρώμα και χρόνος να μένουν κάτω από την ίδια στέγη.',
+    'products.lead': 'Μοντούλ, μπάρες, ταινίες, τροφοδοτικά και φακοί — όλα από τη δική μας παραγωγή, ώστε ανοχή, χρώμα και χρόνος να μένουν κάτω από την ίδια στέγη.',
     'products.more': 'Δείτε τη σειρά',
     'countries.eyebrow': 'Τοπικές αγορές',
     'countries.title': 'Πιστοποιημένα για την αγορά σας, σε τιμές στο νόμισμά σας',
@@ -1660,7 +1660,7 @@ const HOME_EXTRA: Partial<Record<Lang, Dict>> = {
     'trust.patents': '33 ΔΙΠΛΩΜΑΤΑ',
     'cta.stepLabel': 'ΒΗΜΑ',
     'cta.step1h': 'Τι χρειάζεστε',
-    'cta.step1p': 'Σειρά μοντελ ή «δεν ξέρω ακόμη» — προτείνουμε εμείς.',
+    'cta.step1p': 'Σειρά μοντούλ ή «δεν ξέρω ακόμη» — προτείνουμε εμείς.',
     'cta.step2h': 'Το έργο σας',
     'cta.step2p': 'Εφαρμογή, ποσότητα, αγορά προορισμού, απαιτούμενη πιστοποίηση.',
     'cta.step3h': 'Πώς να επικοινωνήσουμε',
@@ -2407,3 +2407,34 @@ const PREVIEW_NOTICE: Partial<Record<Lang, string>> = {
 (Object.keys(PREVIEW_NOTICE) as Lang[]).forEach((l) => {
   ui[l]['notice.preview'] = PREVIEW_NOTICE[l] as string;
 });
+
+/* The flyout's closing row: a link to the whole catalogue rather than one range.
+   Written per language — "all products" is exactly the kind of phrase that reads as
+   machine output when it is calqued from English. */
+const PRODUCTS_ALL: Record<Lang, string> = {
+  en: 'All product ranges',
+  zh: '全部系列',
+  'zh-TW': '全部系列',
+  ar: 'جميع مجموعات المنتجات',
+  es: 'Todas las gamas',
+  pt: 'Todas as gamas',
+  ru: 'Все серии',
+  de: 'Alle Baureihen',
+  fr: 'Toutes les gammes',
+  ja: '全シリーズ',
+  ko: '전체 시리즈',
+  it: 'Tutte le serie',
+  th: 'ซีรีส์ทั้งหมด',
+  nl: 'Alle series',
+  pl: 'Wszystkie serie',
+  cs: 'Všechny řady',
+  ro: 'Toate seriile',
+  el: 'Όλες οι σειρές',
+  tr: 'Tüm seriler',
+  vi: 'Tất cả dòng sản phẩm',
+  id: 'Semua seri',
+  ms: 'Semua siri',
+  hi: 'सभी श्रृंखलाएँ',
+  he: 'כל הסדרות',
+};
+for (const l of LANGS) ui[l]['nav.productsAll'] = PRODUCTS_ALL[l] ?? PRODUCTS_ALL.en;

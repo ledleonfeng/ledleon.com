@@ -555,6 +555,37 @@ main[id] {
   overflow: hidden;
 }
 
+/* The catalogue link under the six ranges. A hairline and a smaller, spaced label set it
+   apart from the destinations above: it is the same place the label in the bar leads to,
+   not a seventh range. */
+.mega-all {
+  grid-column: 1 / -1;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid var(--line);
+}
+
+.mega-all b {
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+/* Letter-spacing would pull a Chinese or Japanese label apart, and in Arabic or Hebrew
+   it opens gaps between letters that are meant to join. Dropped wherever the script
+   does not use tracking for emphasis. */
+:lang(zh) .mega-all b,
+:lang(ja) .mega-all b,
+:lang(ko) .mega-all b,
+:lang(ar) .mega-all b,
+:lang(he) .mega-all b,
+:lang(th) .mega-all b,
+:lang(hi) .mega-all b {
+  letter-spacing: 0.02em;
+}
+
 .nav-right {
   display: flex;
   align-items: center;
@@ -947,6 +978,65 @@ main[id] {
 .pcard:hover .tag i {
   opacity: 1;
   transform: none;
+}
+
+/* ---------- what to do next ----------
+   A five-cell strip under the range grid: applications, selection tools, buying, papers,
+   markets. Same hairline grid as the cards above, so it reads as part of the catalogue
+   rather than a banner dropped in after it. */
+.hub-next {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  /* The grid above already has a bottom border; a 1 px overlap shares it instead of
+     drawing a second hairline on top of it. */
+  margin-top: -1px;
+  border: 1px solid var(--line);
+  background: var(--line);
+  gap: 1px;
+}
+
+.hub-next a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px 18px;
+  background: var(--navy-900);
+  font-size: 12.5px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: #c8d5e4;
+  transition: background 0.2s, color 0.2s;
+}
+
+.hub-next a:hover,
+.hub-next a:focus-visible {
+  background: #0f2135;
+  color: var(--gold);
+}
+
+.hub-next .arw {
+  color: var(--gold);
+  /* Held at a low opacity rather than hidden: a row with nothing on its trailing edge
+     read as a label, not as a link. */
+  opacity: 0.32;
+  transform: translateX(-3px);
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.hub-next a:hover .arw,
+.hub-next a:focus-visible .arw {
+  opacity: 1;
+  transform: none;
+}
+
+[dir='rtl'] .hub-next .arw {
+  transform: translate(5px, 0) scaleX(-1);
+}
+
+[dir='rtl'] .hub-next a:hover .arw,
+[dir='rtl'] .hub-next a:focus-visible .arw {
+  transform: scaleX(-1);
 }
 
 /* ---------- country grid ---------- */
@@ -3089,6 +3179,16 @@ main[id] {
     grid-template-columns: 1fr;
   }
 
+  /* Five cells do not divide into two columns, so the last one takes the full width
+     instead of leaving a hole beside four. */
+  .hub-next {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hub-next a:last-child {
+    grid-column: 1 / -1;
+  }
+
   .hero-visual {
     min-height: auto;
     margin-top: 6px;
@@ -3125,6 +3225,21 @@ main[id] {
   .hl p,
   .faq p {
     font-size: 15px;
+  }
+
+  /* On a phone the strip is a stack of full-width rows; the two-column split would
+     leave the arrows hard to reach with a thumb. */
+  .hub-next {
+    grid-template-columns: 1fr;
+  }
+
+  .hub-next a:last-child {
+    grid-column: auto;
+  }
+
+  .hub-next a {
+    padding: 14px 16px;
+    font-size: 14px;
   }
 
   .step p {
