@@ -1957,9 +1957,12 @@ main[id] {
   object-fit: cover;
 }
 
+/* Thumb count varies (two shots today, three when a side view lands): let the row size itself
+   instead of reserving a fixed third column that would sit empty. */
 .m-photo-row {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
   gap: 1px;
   background: var(--line);
 }
@@ -1971,6 +1974,52 @@ main[id] {
   aspect-ratio: 4 / 3;
   object-fit: cover;
   background: #10131a;
+}
+
+/* Full-bleed group shot between spec table and colour block. The photo is deliberately dimmed and
+   vignetted into the page colour at both ends so the band reads as depth, not as a second gallery. */
+.m-band {
+  position: relative;
+  margin: 4px 0 0;
+  height: clamp(200px, 26vw, 380px);
+  overflow: hidden;
+  background: var(--navy-900);
+}
+
+/* Series pages sit the strip straight under a text-heavy hero, so it carries more height
+   and a centred crop — the group shot keeps its three modules whole. */
+.m-band.series {
+  height: clamp(230px, 31vw, 470px);
+}
+
+.m-band.series img {
+  object-position: center 50%;
+  opacity: 0.7;
+}
+
+.m-band img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  opacity: 0.62;
+}
+
+.m-band::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(180deg, var(--navy-900) 0%, rgba(7, 15, 24, 0) 26%, rgba(7, 15, 24, 0) 70%, var(--navy-900) 100%),
+    linear-gradient(90deg, rgba(7, 15, 24, 0.55) 0%, rgba(7, 15, 24, 0) 38%, rgba(7, 15, 24, 0) 62%, rgba(7, 15, 24, 0.55) 100%);
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .m-band {
+    height: 168px;
+  }
 }
 
 .m-hero .hero-cta {

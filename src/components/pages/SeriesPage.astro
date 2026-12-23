@@ -114,6 +114,9 @@ const specRows = rawSpecs.filter((row): row is [string, string] => Boolean(row[1
 const others = all.filter((s) => s.id !== entry.id);
 /** Families without individual model shoots get one family plate in the hero. */
 const familyArt = models.length === 0 ? art('series', entry.id, 1600, 680) : null;
+/* Families that do have model shoots get a full-bleed strip instead: the first model's group shot
+   (the third frame of its gallery) bled edge to edge under the hero. */
+const bandPhoto = models.length > 0 ? (sortedModels[0]?.data.images?.[2]?.src ?? null) : null;
 
 /* Hand-picked next reads where they exist (see lib/notes.ts); otherwise the newest three notes
    that fold onto this family through the same alias table the notes themselves use. */
@@ -224,6 +227,14 @@ const collectionLd = {
     }
   </div>
 </section>
+
+{
+  bandPhoto && (
+    <div class="m-band series" aria-hidden="true">
+      <img src={bandPhoto} alt="" width="1600" height="900" loading="lazy" decoding="async" />
+    </div>
+  )
+}
 
 {
   overview && (

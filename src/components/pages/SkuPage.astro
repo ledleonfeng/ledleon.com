@@ -1,5 +1,6 @@
 ---
 import type { CollectionEntry } from 'astro:content';
+import { existsSync } from 'node:fs';
 import { t } from '../../i18n/ui';
 import { sk, skt } from '../../i18n/sku';
 import { localizePath, innerPath, type Lang } from '../../i18n/routes';
@@ -274,8 +275,16 @@ const productLd: Record<string, unknown> = {
 
 /* Photos are shot per model and dropped into frontmatter; the gallery renders itself as soon as
    `images` is non-empty, so nothing here has to be revisited when the files arrive. */
+/* Every product shot ships a 600-wide sibling. Look for it once at build time so a model that only
+   has the 1200 master still renders instead of pointing the browser at a 404. */
+const halfOf = (src: string) => {
+  const small = src.replace(/\.webp$/, '-600.webp');
+  return existsSync(`${process.cwd()}/public${small}`) ? small : null;
+};
+
 const photos = (d.images ?? []).map((img) => ({
   src: img.src,
+  small: halfOf(img.src),
   alt: img.alt?.[lang] ?? img.alt?.en ?? `${d.model} — ${seriesName}`,
 }));
 if (photos.length) productLd.image = photos.map((p) => (p.src.startsWith('http') ? p.src : `${SITE}${p.src}`));
@@ -321,7 +330,9 @@ const faqLd = {
           photos.length > 0 && (
             <figure class="m-photo">
               <img
-                src={photos[0].src}
+                src={photos[0].small ?? photos[0].src}
+                srcset={photos[0].small ? `${photos[0].small} 600w, ${photos[0].src} 1200w` : undefined}
+                sizes="(max-width: 900px) 92vw, 520px"
                 alt={photos[0].alt}
                 width="1200"
                 height="900"
@@ -332,7 +343,16 @@ const faqLd = {
               {photos.length > 1 && (
                 <div class="m-photo-row">
                   {photos.slice(1, 4).map((p) => (
-                    <img src={p.src} alt={p.alt} width="280" height="210" loading="lazy" decoding="async" />
+                    <img
+                      src={p.small ?? p.src}
+                      srcset={p.small ? `${p.small} 600w` : undefined}
+                      sizes="180px"
+                      alt={p.alt}
+                      width="280"
+                      height="210"
+                      loading="lazy"
+                      decoding="async"
+                    />
                   ))}
                 </div>
               )}
@@ -407,6 +427,17 @@ const faqLd = {
     </table>
   </div>
 </section>
+
+{/* Full-bleed breather between the spec table and the colour block: the same part, shot as a
+    group, bled edge to edge so a long spec page never runs wall-to-wall text. Decorative only —
+    the gallery above already carries the alt text, so this one stays aria-hidden. */}
+{
+  photos.length > 2 && (
+    <div class="m-band" aria-hidden="true">
+      <img src={photos[2].src} alt="" width="1600" height="900" loading="lazy" decoding="async" />
+    </div>
+  )
+}
 
 {
   d.colorOptions.length > 0 && (
