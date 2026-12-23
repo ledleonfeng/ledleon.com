@@ -117,6 +117,13 @@ const familyArt = models.length === 0 ? art('series', entry.id, 1600, 680) : nul
 /* Families that do have model shoots get a full-bleed strip instead: the first model's group shot
    (the third frame of its gallery) bled edge to edge under the hero. */
 const bandPhoto = models.length > 0 ? (sortedModels[0]?.data.images?.[2]?.src ?? null) : null;
+/* Families that have no model records (strips, power supplies, lenses, OEM) carry their own
+   wide plate in series.json, so the page keeps the same full-bleed rhythm as the module families. */
+type Band = { src: string; small?: string; w: number; h: number };
+const ownBand = (d as { band?: Band }).band ?? null;
+const band: Band | null = bandPhoto
+  ? { src: bandPhoto, w: 1600, h: 900 }
+  : ownBand;
 
 /* Hand-picked next reads where they exist (see lib/notes.ts); otherwise the newest three notes
    that fold onto this family through the same alias table the notes themselves use. */
@@ -229,9 +236,18 @@ const collectionLd = {
 </section>
 
 {
-  bandPhoto && (
+  band && (
     <div class="m-band series" aria-hidden="true">
-      <img src={bandPhoto} alt="" width="1600" height="900" loading="lazy" decoding="async" />
+      <img
+        src={band.src}
+        srcset={band.small ? `${band.small} 800w, ${band.src} ${band.w}w` : undefined}
+        sizes="100vw"
+        alt=""
+        width={band.w}
+        height={band.h}
+        loading="lazy"
+        decoding="async"
+      />
     </div>
   )
 }
