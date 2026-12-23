@@ -1,15 +1,19 @@
 import type { Lang } from './routes';
 
 /**
- * Copy for the three stand-alone company pages: /solutions/, /factory/, /about/.
+ * Copy for the two stand-alone company pages: /solutions/ and /about/.
  *
- * They exist because "Solutions", "Factory" and "About" used to be anchors on the home
- * page — `#solutions` landed on the quote band and `#about` on an empty span inside the
- * factory section. An anchor cannot be titled, described or ranked on its own, and a
- * buyer who searches for the factory found the home page instead. Each page now has its
- * own URL, title, description and breadcrumb in all 24 languages.
+ * They exist because "Solutions" and "About" used to be anchors on the home page —
+ * `#solutions` landed on the quote band and `#about` on an empty span. An anchor cannot be
+ * titled, described or ranked on its own, and a buyer who searches for the plant found the
+ * home page instead. Each page now has its own URL, title, description and breadcrumb in
+ * all 24 languages.
  *
- * Kept in its own file so the three templates can grow without touching ui.ts, which the
+ * /factory/ was a third page until 2026-12-23; it is now the second half of /about/ under
+ * `id="factory"`, and the `fac.*` keys below still dress that section. The dictionary
+ * entries did not move, so the section needed no new translation when the pages merged.
+ *
+ * Kept in its own file so the two templates can grow without touching ui.ts, which the
  * header and footer read on every page. Values are written per language, not per key:
  * a page title has to sound like the language, not like a translated key name.
  */

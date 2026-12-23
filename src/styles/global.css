@@ -238,17 +238,15 @@ main[id] {
 
 /* Blur behind a sticky bar is one of the most expensive effects on a phone GPU.
    Below 900px the header sits over a solid section edge anyway, so it goes solid. */
-/* The bar holds seven labels only on a wide screen: measured across all twenty-four
-   languages, Dutch with all seven needs 1281 px, so 1366 gets them with room to spare
-   while 1280 does not. Below that the bar gives up the two trust pages first (Factory,
-   About — both in the footer of every page and on the home page), and below 1100 it also
-   gives up Resources, whose whole contents hang off the footer. Everything hidden here
-   is still in the drawer under 981 px, so no destination is lost on any screen. */
+/* The bar carries six labels now that Factory is the lower half of About. Measured
+   across all twenty-four languages with the spacing below switched off: the widest set
+   (Russian) needs 1280 px, so anything from 1366 up holds the full row on its natural
+   padding. Shrinking the gaps and the link padding is enough to keep all six down to
+   1100 px — every language still shows a 26 px gap to the search and quote cluster at
+   that width — so About no longer has to be dropped on a 1280 laptop. Below 1100 the bar
+   gives up Resources only; its whole contents hang off the footer, and the drawer under
+   981 px carries everything, so no destination is lost on any screen. */
 @media (max-width: 1365px) {
-  .menu > li.menu-opt {
-    display: none;
-  }
-
   .nav {
     gap: 12px;
   }
@@ -367,6 +365,11 @@ main[id] {
   color: #c7d2df;
   border-radius: 3px;
   transition: color 0.2s, background 0.2s;
+  /* Russian "База знаний" and "О нас" broke onto two lines at 1100 once About stayed in
+     the bar, which made the active pill taller than its neighbours and pushed the row off
+     centre. Measured with nowrap injected across twelve languages at 981–1366: no
+     horizontal overflow, bar height stays 74 px, minimum gap 26 px. */
+  white-space: nowrap;
 }
 
 .menu > li > a:hover {
@@ -2605,11 +2608,12 @@ main[id] {
   }
 }
 
-/* ---------- solutions / factory / about (stand-alone pages) ----------
-   These three used to be anchors on the home page. They now own a URL each, so they
-   need their own rhythm: a picture-led decision grid on /solutions/, a plain list of the
-   ranges on /factory/, and a contact block on /about/. Everything reuses the same
-   tokens as the rest of the site — no new colours, no new radii. */
+/* ---------- solutions / about (stand-alone pages) ----------
+   Both used to be anchors on the home page and now own a URL each, so they need their own
+   rhythm: a picture-led decision grid on /solutions/, and on /about/ a contact block for
+   the first half plus the plant — figures, six ranges and certificates — for the second.
+   /factory/ was its own page until 2026-12-23 and is now that second half. Everything
+   reuses the same tokens as the rest of the site — no new colours, no new radii. */
 .pgs-apps {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -2809,6 +2813,15 @@ main[id] {
   grid-template-columns: minmax(0, 1fr) minmax(320px, 0.85fr);
   gap: 48px;
   align-items: start;
+}
+
+/* The plant half of /about/. One hairline is the whole transition — without it the six
+   range rows and the certificate chips read as more contact details, because on a phone
+   the two halves sit in a single column and the picture band between them is only 200px
+   tall. The extra top padding keeps the rule away from both blocks. */
+.ab-fac {
+  border-top: 1px solid var(--line);
+  padding-top: clamp(46px, 6vw, 78px);
 }
 
 .ab-contact h2 {

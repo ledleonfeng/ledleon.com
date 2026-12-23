@@ -33,7 +33,6 @@ const isApplications = first === 'applications';
 const isHome = first === '';
 const isResources = RESOURCE_PATHS.includes(first);
 const isSolutions = first === 'solutions';
-const isFactory = first === 'factory';
 const isAbout = first === 'about';
 const isSearch = first === 'search';
 /* Inside a range or model page, that range also stays lit in the flyout. The bare path
@@ -56,7 +55,7 @@ const currentSeries = isProducts ? (productParts[1] || '') : '';
       {/* The wordmark already goes home, but on a page reached from a deep link the
           mark reads as a logo, not as a way back. The menu gets its own first item so
           the bar always offers a plain "home" — and so the reader can see the section
-          they are in is one of seven, not the first of six. */}
+          they are in is one of six, not the first of five. */}
       <li>
         <a
           class:list={[{ 'is-active': isHome }]}
@@ -121,15 +120,9 @@ const currentSeries = isProducts ? (productParts[1] || '') : '';
           aria-current={isSolutions ? 'page' : undefined}
           href={innerPath('/solutions/', lang)}>{t(lang, 'nav.solutions')}</a>
       </li>
-      {/* Marked, not positional: the narrow desktop bar drops these two, and a
-          :nth-child rule silently moved the cut onto Solutions the moment a seventh
-          item was added in front of them. */}
-      <li class="menu-opt">
-        <a
-          class:list={[{ 'is-active': isFactory }]}
-          aria-current={isFactory ? 'page' : undefined}
-          href={innerPath('/factory/', lang)}>{t(lang, 'nav.factory')}</a>
-      </li>
+      {/* Kept marked even though nothing drops it any more: the class is the hook the
+          drawer and the bar tests use to tell a secondary label from a primary one, and
+          the next time a label is added in the middle this one stays addressable. */}
       <li class="menu-opt">
         <a
           class:list={[{ 'is-active': isAbout }]}

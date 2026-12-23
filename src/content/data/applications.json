@@ -1874,7 +1874,7 @@
   ],
   "models": [
    {
-    "slug": "th-mz-g3-1x-plus",
+    "slug": "th-mz-g1-1x-plus",
     "reason": {
      "en": "0.36 W at 180 lm/W in a 20 mm body — the efficient starting point for a dense shopfront layout.",
      "de": "0,36 W bei 180 lm/W in einem 20-mm-Körper — der effiziente Startpunkt für ein dichtes Frontlayout.",
@@ -1932,7 +1932,7 @@
     }
    },
    {
-    "slug": "th-mz-g3-4x-plus",
+    "slug": "th-mz-g1-4x-plus",
     "reason": {
      "en": "1.44 W and 260 lm when the box is deeper and the pitch can open up again.",
      "de": "1,44 W und 260 lm, wenn der Kasten tiefer ist und der Abstand wieder größer werden darf.",

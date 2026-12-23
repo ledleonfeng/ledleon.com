@@ -1,10 +1,12 @@
 ---
+import { getCollection } from 'astro:content';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { t } from '../../i18n/ui';
 import { ss } from '../../i18n/site';
 import { cm } from '../../i18n/commerce';
 import { SITE } from '../../lib/seo';
 import { crumbLabel } from '../../i18n/a11y';
+import TrustBar from '../sections/TrustBar.astro';
 import CTABand from '../sections/CTABand.astro';
 import { art } from '../../lib/artwork';
 import HeroArt from '../sections/HeroArt.astro';
@@ -14,21 +16,33 @@ interface Props {
 }
 const { lang } = Astro.props;
 
+const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en) : '');
 const home = localizePath('/', lang);
 const selfPath = localizePath('/about/', lang);
 const crumb = t(lang, 'nav.about');
+
+const series = (await getCollection('series')).sort((a, b) => a.data.order - b.data.order);
+const certs = (await getCollection('certifications')).sort((a, b) => a.data.id.localeCompare(b.data.id));
 
 const crumbs = [
   { name: 'LEDLEON', url: home },
   { name: crumb, url: selfPath },
 ];
 
-/* Deliberately no "three steps" block here: the quote band at the bottom of every page
-   already prints those three steps, and an About page that repeats them twice reads like
-   filler. What is left is what only this page can say: who answers, and where to go next. */
+/* One page, two halves: who answers, and where it is made.
+ *
+ * They used to be /about/ and /factory/, which meant a reader who wanted to know both had
+ * to leave one page for the other, and the bar spent a slot on a page that was three
+ * photos and the same six ranges the footer already lists. The factory half keeps every
+ * block it had — the nine-building line, the numbers, the six ranges, the certificates —
+ * under an anchor, so links that pointed at the old URL land on the section rather than
+ * the top of a page. /factory/ 301s here in all 24 languages (public/_redirects).
+ *
+ * Deliberately no "three steps" block: the quote band at the bottom of every page already
+ * prints those three steps, and repeating them reads like filler. */
 const next = [
+  { href: '#factory', k: t(lang, 'nav.factory'), v: ss(lang, 'fac.capacity') },
   { href: localizePath('/solutions/', lang), k: t(lang, 'nav.solutions'), v: ss(lang, 'sol.byApp') },
-  { href: localizePath('/factory/', lang), k: t(lang, 'nav.factory'), v: ss(lang, 'fac.capacity') },
   { href: localizePath('/certifications/', lang), k: cm(lang, 'cert.crumb'), v: t(lang, 'trust.patents') },
 ];
 
@@ -59,10 +73,19 @@ const schemaLd = [
       email: 'mailto:leon@ledleon.com',
       telephone: '+1-206-226-9807',
     },
+    about: {
+      '@type': 'Organization',
+      name: 'LEDLEON',
+      url: SITE,
+      description: ss(lang, 'fac.lead'),
+      numberOfEmployees: { '@type': 'QuantitativeValue', value: 100 },
+      hasCredential: certs.map((c) => c.data.name),
+    },
     isPartOf: { '@type': 'WebSite', name: 'LEDLEON', url: SITE },
   },
 ];
 const band = art('pages', 'about', 1600, 680);
+const facBand = art('pages', 'factory', 1600, 680);
 ---
 
 <section class="s-hero s-hero-index">
@@ -83,7 +106,7 @@ const band = art('pages', 'about', 1600, 680);
     <p class="s-intro" style="max-width:72ch">{ss(lang, 'ab.lead')}</p>
     <div class="hero-cta">
       <a class="btn btn-gold" href="#rfq">{t(lang, 'nav.quote')} <span class="arw" aria-hidden="true">→</span></a>
-      <a class="btn btn-ghost" href="https://wa.me/12062269807" rel="noopener">{t(lang, 'cta.whatsapp')}</a>
+      <a class="btn btn-ghost" href="#factory">{t(lang, 'nav.factory')} <span class="arw" aria-hidden="true">↓</span></a>
     </div>
   </div>
 </section>
@@ -104,7 +127,7 @@ const band = art('pages', 'about', 1600, 680);
   )
 }
 
-
+<!-- Half one: who answers. Kept first because it is the promise; the plant is the proof. -->
 <section class="sec">
   <div class="wrap">
     <div class="ab-contact">
@@ -135,6 +158,86 @@ const band = art('pages', 'about', 1600, 680);
         ))}
       </ul>
     </div>
+  </div>
+</section>
+
+<!-- Half two: where it is made. Everything the old /factory/ page carried. -->
+<section class="sec ab-fac" id="factory">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{ss(lang, 'fac.eyebrow')}</span>
+        <h2>{ss(lang, 'fac.title')}</h2>
+      </div>
+      <p>{ss(lang, 'fac.lead')}</p>
+    </div>
+
+    <TrustBar lang={lang} />
+  </div>
+</section>
+
+{
+  facBand && (
+    <div class="wrap page-band">
+      <img
+        src={facBand.src}
+        srcset={facBand.srcset}
+        sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
+        width={facBand.width}
+        height={facBand.height}
+        alt=""
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+  )
+}
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{ss(lang, 'fac.capacity')}</span>
+        <h2>{t(lang, 'trust.title')}</h2>
+      </div>
+      <p>{t(lang, 'trust.body')}</p>
+    </div>
+
+    <ul class="pgs-list pgs-list--tight">
+      {
+        series.map((s) => (
+          <li>
+            <a href={localizePath(`/products/${s.id}/`, lang)}>
+              <span class="pgs-list-no">{String(s.data.order).padStart(2, '0')}</span>
+              <b>{pick(s.data.name)}</b>
+              <span>{pick(s.data.tagline)}</span>
+              <i class="arw" aria-hidden="true">→</i>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <span class="eyebrow">{ss(lang, 'fac.certs')}</span>
+        <h2>{cm(lang, 'cert.crumb')}</h2>
+      </div>
+      <p>{cm(lang, 'cert.lead')}</p>
+    </div>
+
+    <div class="pgs-certs">
+      {certs.map((c) => <span class="cert">{c.data.name}</span>)}
+      <span class="cert">{t(lang, 'trust.patents')}</span>
+    </div>
+
+    <p class="pgs-more">
+      <a class="btn btn-ghost" href={localizePath('/certifications/', lang)}>{cm(lang, 'cert.crumb')} <span class="arw" aria-hidden="true">→</span></a>
+    </p>
   </div>
 </section>
 

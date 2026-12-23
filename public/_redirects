@@ -105,5 +105,58 @@
 /zh-TW/products/led-modules/th-mz-g3-4x-plus /zh-TW/products/led-modules/th-mz-g1-4x-plus/ 301
 
 
+# Factory page folded into About (2026-12-23): the plant half now lives at /about/#factory.
+# Every old /factory/ URL 301s onto the About page, with and without the trailing slash,
+# and /en/factory/ is handled here rather than chaining through /en/*.
+/en/factory/ /about/ 301
+/en/factory /about/ 301
+/factory/ /about/ 301
+/factory /about/ 301
+/es/factory/ /es/about/ 301
+/es/factory /es/about/ 301
+/pt/factory/ /pt/about/ 301
+/pt/factory /pt/about/ 301
+/fr/factory/ /fr/about/ 301
+/fr/factory /fr/about/ 301
+/de/factory/ /de/about/ 301
+/de/factory /de/about/ 301
+/ru/factory/ /ru/about/ 301
+/ru/factory /ru/about/ 301
+/ar/factory/ /ar/about/ 301
+/ar/factory /ar/about/ 301
+/it/factory/ /it/about/ 301
+/it/factory /it/about/ 301
+/ja/factory/ /ja/about/ 301
+/ja/factory /ja/about/ 301
+/ko/factory/ /ko/about/ 301
+/ko/factory /ko/about/ 301
+/vi/factory/ /vi/about/ 301
+/vi/factory /vi/about/ 301
+/th/factory/ /th/about/ 301
+/th/factory /th/about/ 301
+/pl/factory/ /pl/about/ 301
+/pl/factory /pl/about/ 301
+/nl/factory/ /nl/about/ 301
+/nl/factory /nl/about/ 301
+/tr/factory/ /tr/about/ 301
+/tr/factory /tr/about/ 301
+/cs/factory/ /cs/about/ 301
+/cs/factory /cs/about/ 301
+/id/factory/ /id/about/ 301
+/id/factory /id/about/ 301
+/hi/factory/ /hi/about/ 301
+/hi/factory /hi/about/ 301
+/ms/factory/ /ms/about/ 301
+/ms/factory /ms/about/ 301
+/ro/factory/ /ro/about/ 301
+/ro/factory /ro/about/ 301
+/he/factory/ /he/about/ 301
+/he/factory /he/about/ 301
+/el/factory/ /el/about/ 301
+/el/factory /el/about/ 301
+/zh/factory/ /zh/about/ 301
+/zh/factory /zh/about/ 301
+/zh-TW/factory/ /zh-TW/about/ 301
+/zh-TW/factory /zh-TW/about/ 301
 /en/*   /:splat   301
 /en     /        301
