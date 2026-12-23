@@ -19,7 +19,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'Trust',
     'hero.title2': 'Worldwide.',
     'hero.lead':
-      'Injection-moulded LED modules for channel letters and light boxes. IP65–IP68, up to 180 lm/W, L70 > 50,000 h — built in our own nine-building factory, shipped to 60+ countries.',
+      'Injection-moulded LED modules for channel letters and light boxes. IP65–IP68, up to 180 lm/W, L70 > 50,000 h — built in our own nine-building factory, shipped to 40+ countries.',
     'hero.cta': 'Request a Quote',
     'hero.cta2': 'Browse Modules',
     'hero.note1': 'UL · CE · RoHS · FCC',
@@ -91,7 +91,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': '光',
     'hero.title2': '照向世界。',
     'hero.lead':
-      '用于发光字与灯箱的注塑 LED 模组。防护等级 IP65–IP68，光效最高 180 lm/W，L70 寿命 50,000 小时以上——自有九栋厂房生产，发往 60 多个国家。',
+      '用于发光字与灯箱的注塑 LED 模组。防护等级 IP65–IP68，光效最高 180 lm/W，L70 寿命 50,000 小时以上——自有九栋厂房生产，发往 40 多个国家。',
     'hero.cta': '获取报价',
     'hero.cta2': '浏览模组',
     'hero.note1': 'UL · CE · RoHS · FCC',
@@ -159,7 +159,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'الثقة',
     'hero.title2': 'حول العالم.',
     'hero.lead':
-      'وحدات LED مصنوعة بالحقن لحروف اللوحات والصناديق المضيئة. حماية IP65–IP68، كفاءة تصل إلى 180 lm/W، وعمر L70 يتجاوز 50,000 ساعة — تُصنع في مصنعنا المكوّن من تسعة مبانٍ وتُشحن إلى أكثر من 60 دولة.',
+      'وحدات LED مصنوعة بالحقن لحروف اللوحات والصناديق المضيئة. حماية IP65–IP68، كفاءة تصل إلى 180 lm/W، وعمر L70 يتجاوز 50,000 ساعة — تُصنع في مصنعنا المكوّن من تسعة مبانٍ وتُشحن إلى أكثر من 40 دولة.',
     'hero.cta': 'اطلب عرض سعر',
     'hero.cta2': 'استعرض الوحدات',
     'hero.note1': 'UL · CE · RoHS · FCC',
@@ -231,7 +231,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'confianza',
     'hero.title2': 'en todo el mundo.',
     'hero.lead':
-      'Módulos LED inyectados para letras corpóreas y cajas de luz. IP65–IP68, hasta 180 lm/W, L70 > 50.000 h — fabricados en nuestra propia planta de nueve naves y enviados a más de 60 países.',
+      'Módulos LED inyectados para letras corpóreas y cajas de luz. IP65–IP68, hasta 180 lm/W, L70 > 50.000 h — fabricados en nuestra propia planta de nueve naves y enviados a más de 40 países.',
     'hero.cta': 'Solicitar cotización',
     'hero.cta2': 'Ver módulos',
     'hero.note1': 'UL · CE · RoHS · FCC',
@@ -303,7 +303,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'доверия',
     'hero.title2': 'по всему миру.',
     'hero.lead':
-      'Литьевые LED-модули для объёмных букв и световых коробов. IP65–IP68, до 180 лм/Вт, ресурс L70 более 50 000 ч — производство на собственном заводе из девяти корпусов, поставки в более чем 60 стран.',
+      'Литьевые LED-модули для объёмных букв и световых коробов. IP65–IP68, до 180 лм/Вт, ресурс L70 более 50 000 ч — производство на собственном заводе из девяти корпусов, поставки в более чем 40 стран.',
     'hero.cta': 'Запросить цену',
     'hero.cta2': 'Смотреть модули',
     'hero.note1': 'UL · CE · RoHS · FCC',
@@ -375,7 +375,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'Vertrauens',
     'hero.title2': 'weltweit.',
     'hero.lead':
-      'Spritzgegossene LED-Module für Leuchtbuchstaben und Leuchtkästen. IP65–IP68, bis 180 lm/W, L70 > 50.000 h — gefertigt im eigenen Werk mit neun Gebäuden, geliefert in über 60 Länder.',
+      'Spritzgegossene LED-Module für Leuchtbuchstaben und Leuchtkästen. IP65–IP68, bis 180 lm/W, L70 > 50.000 h — gefertigt im eigenen Werk mit neun Gebäuden, geliefert in über 40 Länder.',
     'hero.cta': 'Angebot anfordern',
     'hero.cta2': 'Module ansehen',
     'hero.note1': 'UL · CE · RoHS · FCC',
@@ -447,7 +447,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'confiance',
     'hero.title2': 'dans le monde entier.',
     'hero.lead':
-      'Modules LED injectés pour lettres découpées et caissons lumineux. IP65–IP68, jusqu’à 180 lm/W, durée L70 > 50 000 h — fabriqués dans notre usine de neuf bâtiments, expédiés dans plus de 60 pays.',
+      'Modules LED injectés pour lettres découpées et caissons lumineux. IP65–IP68, jusqu’à 180 lm/W, durée L70 > 50 000 h — fabriqués dans notre usine de neuf bâtiments, expédiés dans plus de 40 pays.',
     'hero.cta': 'Demander un devis',
     'hero.cta2': 'Voir les modules',
     'hero.note1': 'UL · CE · RoHS · FCC',
@@ -519,7 +519,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': '光',
     'hero.title2': '世界へ。',
     'hero.lead':
-      'チャンネルレターや灯箱向けの射出成型 LED モジュール。IP65–IP68、最大 180 lm/W、L70 寿命 50,000 時間以上。自社 9 棟の工場で生産し、60 か国以上へ出荷しています。',
+      'チャンネルレターや灯箱向けの射出成型 LED モジュール。IP65–IP68、最大 180 lm/W、L70 寿命 50,000 時間以上。自社 9 棟の工場で生産し、40 か国以上へ出荷しています。',
     'hero.cta': '見積を依頼',
     'hero.cta2': 'モジュールを見る',
     'hero.note1': 'UL · CE · RoHS · FCC',
@@ -589,7 +589,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': '빛',
     'hero.title2': '세계로.',
     'hero.lead':
-      '채널 레터와 라이트박스용 사출 LED 모듈. IP65–IP68, 최대 180 lm/W, L70 수명 50,000시간 이상. 자체 9개 동 공장에서 생산해 60개국 이상에 공급합니다.',
+      '채널 레터와 라이트박스용 사출 LED 모듈. IP65–IP68, 최대 180 lm/W, L70 수명 50,000시간 이상. 자체 9개 동 공장에서 생산해 40개국 이상에 공급합니다.',
     'hero.cta': '견적 요청',
     'hero.cta2': '모듈 보기',
     'hero.note1': 'UL · CE · RoHS · FCC',
@@ -664,7 +664,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'confiança',
     'hero.title2': 'no mundo inteiro.',
     'hero.lead':
-      'Módulos LED injetados para letras caixa e caixas de luz. IP65–IP68, até 180 lm/W, L70 > 50.000 h — produzidos na nossa fábrica de nove galpões e enviados para mais de 60 países.',
+      'Módulos LED injetados para letras caixa e caixas de luz. IP65–IP68, até 180 lm/W, L70 > 50.000 h — produzidos na nossa fábrica de nove galpões e enviados para mais de 40 países.',
     'hero.cta': 'Pedir orçamento',
     'hero.cta2': 'Ver módulos',
     'hero.note2': 'Resposta em até 24 h',
@@ -708,7 +708,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'fiducia',
     'hero.title2': 'in tutto il mondo.',
     'hero.lead':
-      'Moduli LED a iniezione per lettere scatolate e cassoni luminosi. IP65–IP68, fino a 180 lm/W, L70 > 50.000 h — prodotti nei nostri nove capannoni e spediti in oltre 60 paesi.',
+      'Moduli LED a iniezione per lettere scatolate e cassoni luminosi. IP65–IP68, fino a 180 lm/W, L70 > 50.000 h — prodotti nei nostri nove capannoni e spediti in oltre 40 paesi.',
     'hero.cta': 'Richiedi un preventivo',
     'hero.cta2': 'Vedi i moduli',
     'hero.note2': 'Risposta entro 24 h',
@@ -778,7 +778,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'vertrouwen',
     'hero.title2': 'wereldwijd.',
     'hero.lead':
-      'Geïnjecteerde LED-modules voor lichtletters en lichtbakken. IP65–IP68, tot 180 lm/W, L70 > 50.000 uur — gemaakt in onze eigen fabriek met negen gebouwen en geleverd aan meer dan 60 landen.',
+      'Geïnjecteerde LED-modules voor lichtletters en lichtbakken. IP65–IP68, tot 180 lm/W, L70 > 50.000 uur — gemaakt in onze eigen fabriek met negen gebouwen en geleverd aan meer dan 40 landen.',
     'hero.cta': 'Offerte aanvragen',
     'hero.cta2': 'Bekijk modules',
     'hero.note2': 'Antwoord binnen 24 uur',
@@ -821,7 +821,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'zaufania',
     'hero.title2': 'na całym świecie.',
     'hero.lead':
-      'Wtryskiwane moduły LED do liter przestrzennych i lightboxów. IP65–IP68, do 180 lm/W, L70 > 50 000 h — produkowane w naszej fabryce z dziewięcioma halami i wysyłane do ponad 60 krajów.',
+      'Wtryskiwane moduły LED do liter przestrzennych i lightboxów. IP65–IP68, do 180 lm/W, L70 > 50 000 h — produkowane w naszej fabryce z dziewięcioma halami i wysyłane do ponad 40 krajów.',
     'hero.cta': 'Zapytaj o wycenę',
     'hero.cta2': 'Zobacz moduły',
     'hero.note2': 'Odpowiedź w ciągu 24 h',
@@ -864,7 +864,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'důvěry',
     'hero.title2': 'po celém světě.',
     'hero.lead':
-      'Vstřikované LED moduly pro prostorová písmena a světelné boxy. IP65–IP68, až 180 lm/W, L70 > 50 000 h — vyráběné v našem závodě s devíti halami, expedované do více než 60 zemí.',
+      'Vstřikované LED moduly pro prostorová písmena a světelné boxy. IP65–IP68, až 180 lm/W, L70 > 50 000 h — vyráběné v našem závodě s devíti halami, expedované do více než 40 zemí.',
     'hero.cta': 'Nezávazná poptávka',
     'hero.cta2': 'Prohlédnout moduly',
     'hero.note2': 'Odpověď do 24 h',
@@ -906,7 +906,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'încrederii',
     'hero.title2': 'în întreaga lume.',
     'hero.lead':
-      'Module LED injectate pentru litere volumetrice și casete luminoase. IP65–IP68, până la 180 lm/W, L70 > 50.000 h — produse în fabrica noastră cu nouă hale și livrate în peste 60 de țări.',
+      'Module LED injectate pentru litere volumetrice și casete luminoase. IP65–IP68, până la 180 lm/W, L70 > 50.000 h — produse în fabrica noastră cu nouă hale și livrate în peste 40 de țări.',
     'hero.cta': 'Cerere de ofertă',
     'hero.cta2': 'Vezi modulele',
     'hero.note2': 'Răspuns în 24 h',
@@ -949,7 +949,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'εμπιστοσύνης',
     'hero.title2': 'σε όλο τον κόσμο.',
     'hero.lead':
-      'Μοντελ LED με έγχυση για γράμματα και φωτεινά κουτιά. IP65–IP68, έως 180 lm/W, L70 > 50.000 ώρες — κατασκευάζονται στο δικό μας εργοστάσιο με εννέα κτίρια και αποστέλλονται σε περισσότερες από 60 χώρες.',
+      'Μοντελ LED με έγχυση για γράμματα και φωτεινά κουτιά. IP65–IP68, έως 180 lm/W, L70 > 50.000 ώρες — κατασκευάζονται στο δικό μας εργοστάσιο με εννέα κτίρια και αποστέλλονται σε περισσότερες από 40 χώρες.',
     'hero.cta': 'Ζητήστε προσφορά',
     'hero.cta2': 'Δείτε τα μοντέλα',
     'hero.note2': 'Απάντηση εντός 24 ωρών',
@@ -992,7 +992,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'ışığı',
     'hero.title2': 'dünyanın her yerinde.',
     'hero.lead':
-      'Kanal harf ve ışıklı kutu için enjeksiyon LED modülleri. IP65–IP68, 180 lm/W’a kadar, L70 > 50.000 saat — dokuz fabrika binamızda üretilir, 60’tan fazla ülkeye gönderilir.',
+      'Kanal harf ve ışıklı kutu için enjeksiyon LED modülleri. IP65–IP68, 180 lm/W’a kadar, L70 > 50.000 saat — dokuz fabrika binamızda üretilir, 40’tan fazla ülkeye gönderilir.',
     'hero.cta': 'Teklif alın',
     'hero.cta2': 'Modülleri görün',
     'hero.note2': '24 saat içinde yanıt',
@@ -1035,7 +1035,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'niềm tin',
     'hero.title2': 'trên toàn cầu.',
     'hero.lead':
-      'Mô-đun LED đúc phun cho chữ nổi và hộp đèn. IP65–IP68, tới 180 lm/W, L70 > 50.000 giờ — sản xuất tại nhà máy chín xưởng của chúng tôi, giao đến hơn 60 quốc gia.',
+      'Mô-đun LED đúc phun cho chữ nổi và hộp đèn. IP65–IP68, tới 180 lm/W, L70 > 50.000 giờ — sản xuất tại nhà máy chín xưởng của chúng tôi, giao đến hơn 40 quốc gia.',
     'hero.cta': 'Yêu cầu báo giá',
     'hero.cta2': 'Xem mô-đun',
     'hero.note2': 'Phản hồi trong 24 giờ',
@@ -1078,7 +1078,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'kepercayaan',
     'hero.title2': 'di seluruh dunia.',
     'hero.lead':
-      'Modul LED injeksi untuk huruf timbul dan light box. IP65–IP68, hingga 180 lm/W, L70 > 50.000 jam — dibuat di pabrik kami dengan sembilan gedung dan dikirim ke lebih dari 60 negara.',
+      'Modul LED injeksi untuk huruf timbul dan light box. IP65–IP68, hingga 180 lm/W, L70 > 50.000 jam — dibuat di pabrik kami dengan sembilan gedung dan dikirim ke lebih dari 40 negara.',
     'hero.cta': 'Minta penawaran',
     'hero.cta2': 'Lihat modul',
     'hero.note2': 'Balasan dalam 24 jam',
@@ -1121,7 +1121,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'kepercayaan',
     'hero.title2': 'seluruh dunia.',
     'hero.lead':
-      'Modul LED suntikan untuk huruf timbul dan kotak cahaya. IP65–IP68, sehingga 180 lm/W, L70 > 50,000 jam — dibuat di kilang kami yang mempunyai sembilan bangunan dan dihantar ke lebih 60 negara.',
+      'Modul LED suntikan untuk huruf timbul dan kotak cahaya. IP65–IP68, sehingga 180 lm/W, L70 > 50,000 jam — dibuat di kilang kami yang mempunyai sembilan bangunan dan dihantar ke lebih 40 negara.',
     'hero.cta': 'Minta sebut harga',
     'hero.cta2': 'Lihat modul',
     'hero.note2': 'Balasan dalam 24 jam',
@@ -1164,7 +1164,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'ความไว้วางใจ',
     'hero.title2': 'ทั่วโลก',
     'hero.lead':
-      'โมดูล LED ฉีดขึ้นรูปสำหรับตัวอักษรนูนและกล่องไฟ IP65–IP68 สูงสุด 180 lm/W อายุ L70 เกิน 50,000 ชั่วโมง ผลิตในโรงงาน 9 อาคารของเรา ส่งไปกว่า 60 ประเทศ',
+      'โมดูล LED ฉีดขึ้นรูปสำหรับตัวอักษรนูนและกล่องไฟ IP65–IP68 สูงสุด 180 lm/W อายุ L70 เกิน 50,000 ชั่วโมง ผลิตในโรงงาน 9 อาคารของเรา ส่งไปกว่า 40 ประเทศ',
     'hero.cta': 'ขอใบเสนอราคา',
     'hero.cta2': 'ดูโมดูล',
     'hero.note2': 'ตอบกลับภายใน 24 ชั่วโมง',
@@ -1237,7 +1237,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'रोशनी',
     'hero.title2': 'पूरी दुनिया में।',
     'hero.lead':
-      'चैनल लेटर और लाइट बॉक्स के लिए इंजेक्शन LED मॉड्यूल। IP65–IP68, 180 lm/W तक, L70 > 50,000 घंटे — हमारी नौ-भवन फैक्टरी में बने, 60 से अधिक देशों में भेजे जाते हैं।',
+      'चैनल लेटर और लाइट बॉक्स के लिए इंजेक्शन LED मॉड्यूल। IP65–IP68, 180 lm/W तक, L70 > 50,000 घंटे — हमारी नौ-भवन फैक्टरी में बने, 40 से अधिक देशों में भेजे जाते हैं।',
     'hero.cta': 'कोटेशन लें',
     'hero.cta2': 'मॉड्यूल देखें',
     'hero.note2': '24 घंटे में जवाब',
@@ -1280,7 +1280,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': 'אמון',
     'hero.title2': 'בכל העולם.',
     'hero.lead':
-      'מודולי LED בהזרקה לאותיות נפח ולתיבות תאורה. IP65–IP68, עד 180 lm/W, ‏L70 מעל 50,000 שעות — מיוצרים במפעל שלנו עם תשעה מבנים ונשלחים ליותר מ-60 מדינות.',
+      'מודולי LED בהזרקה לאותיות נפח ולתיבות תאורה. IP65–IP68, עד 180 lm/W, ‏L70 מעל 50,000 שעות — מיוצרים במפעל שלנו עם תשעה מבנים ונשלחים ליותר מ-40 מדינות.',
     'hero.cta': 'בקשת הצעת מחיר',
     'hero.cta2': 'לצפייה במודולים',
     'hero.note2': 'מענה בתוך 24 שעות',
@@ -1322,7 +1322,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.titleAccent': '之光',
     'hero.title2': '照亮全球。',
     'hero.lead':
-      '用於立體字與燈箱的注塑 LED 模組。IP65–IP68，光效最高 180 lm/W，L70 壽命超過 50,000 小時——在我們九棟廠房的工廠生產，出貨 60 多個國家。',
+      '用於立體字與燈箱的注塑 LED 模組。IP65–IP68，光效最高 180 lm/W，L70 壽命超過 50,000 小時——在我們九棟廠房的工廠生產，出貨 40 多個國家。',
     'hero.cta': '索取報價',
     'hero.cta2': '瀏覽模組',
     'hero.note2': '24 小時內回覆',
@@ -1368,7 +1368,7 @@ const NL_UI: Dict = {
   'hero.titleAccent': 'vertrouwen',
   'hero.title2': 'wereldwijd.',
   'hero.lead':
-    'Injectiegegoten LED-modules voor doosletters en lichtbakken. IP65–IP68, tot 180 lm/W, L70 > 50.000 uur — gemaakt in onze eigen fabriek met negen gebouwen, geleverd aan meer dan 60 landen.',
+    'Injectiegegoten LED-modules voor doosletters en lichtbakken. IP65–IP68, tot 180 lm/W, L70 > 50.000 uur — gemaakt in onze eigen fabriek met negen gebouwen, geleverd aan meer dan 40 landen.',
   'hero.cta': 'Offerte aanvragen',
   'hero.cta2': 'Bekijk modules',
   'hero.note1': 'UL · CE · RoHS · FCC',
@@ -2064,7 +2064,7 @@ const PL_UI: Dict = {
   'hero.title1': 'Światło',
   'hero.titleAccent': 'zaufania',
   'hero.title2': 'na całym świecie.',
-  'hero.lead': 'Moduły LED formowane wtryskowo do liter przestrzennych i kasetonów. IP65–IP68, do 180 lm/W, L70 > 50 000 h — produkowane we własnej fabryce z dziewięciu hal i wysyłane do ponad 60 krajów.',
+  'hero.lead': 'Moduły LED formowane wtryskowo do liter przestrzennych i kasetonów. IP65–IP68, do 180 lm/W, L70 > 50 000 h — produkowane we własnej fabryce z dziewięciu hal i wysyłane do ponad 40 krajów.',
   'hero.cta': 'Poproś o wycenę',
   'hero.cta2': 'Zobacz moduły',
   'hero.note1': 'UL · CE · RoHS · FCC',
@@ -2133,7 +2133,7 @@ const CS_UI: Record<string, string> = {
   "hero.title1": "Světlo",
   "hero.titleAccent": "důvěry",
   "hero.title2": "po celém světě.",
-  "hero.lead": "Vstřikované LED moduly pro prostorová písma a světelné skříně. IP65–IP68, až 180 lm/W, L70 nad 50 000 h — z vlastní devítihalové výroby, do více než 60 zemí.",
+  "hero.lead": "Vstřikované LED moduly pro prostorová písma a světelné skříně. IP65–IP68, až 180 lm/W, L70 nad 50 000 h — z vlastní devítihalové výroby, do více než 40 zemí.",
   "hero.cta": "Chci nabídku",
   "hero.cta2": "Prohlédnout moduly",
   "hero.note1": "UL · CE · RoHS · FCC",
@@ -2196,7 +2196,7 @@ const RO_UI: Record<string, string> = {
   "hero.title1": "Lumină",
   "hero.titleAccent": "de încredere",
   "hero.title2": "în întreaga lume.",
-  "hero.lead": "Module LED turnate prin injecție pentru litere volumetrice și casete luminoase. IP65–IP68, până la 180 lm/W, L70 > 50 000 h — produse în fabrica noastră cu nouă hale, livrate în peste 60 de țări.",
+  "hero.lead": "Module LED turnate prin injecție pentru litere volumetrice și casete luminoase. IP65–IP68, până la 180 lm/W, L70 > 50 000 h — produse în fabrica noastră cu nouă hale, livrate în peste 40 de țări.",
   "hero.cta": "Cere o ofertă",
   "hero.cta2": "Vezi modulele",
   "hero.note1": "UL · CE · RoHS · FCC",
@@ -2259,7 +2259,7 @@ const HE_UI: Record<string, string> = {
   "hero.title1": "אור של",
   "hero.titleAccent": "אמון",
   "hero.title2": "בכל העולם.",
-  "hero.lead": "מודולי LED בהזרקה לאותיות תלת־ממד ולתיבות אור. IP65–IP68, עד 180 lm/W, אורך חיים L70 מעל 50,000 שעות — מיוצרים במפעל שלנו בתשעה מבנים ונשלחים ליותר מ־60 מדינות.",
+  "hero.lead": "מודולי LED בהזרקה לאותיות תלת־ממד ולתיבות אור. IP65–IP68, עד 180 lm/W, אורך חיים L70 מעל 50,000 שעות — מיוצרים במפעל שלנו בתשעה מבנים ונשלחים ליותר מ־40 מדינות.",
   "hero.cta": "בקשו הצעת מחיר",
   "hero.cta2": "לכל המודולים",
   "hero.note1": "UL · CE · RoHS · FCC",
@@ -2322,7 +2322,7 @@ const EL_UI: Record<string, string> = {
   "hero.title1": "Φως",
   "hero.titleAccent": "Εμπιστοσύνης",
   "hero.title2": "σε όλο τον κόσμο.",
-  "hero.lead": "Μοντούλ LED χυτά με έγχυση για φωτεινά γράμματα και κουτιά φωτός. IP65–IP68, έως 180 lm/W, L70 > 50.000 h — από το δικό μας εργοστάσιο εννέα κτιρίων, με αποστολές σε 60+ χώρες.",
+  "hero.lead": "Μοντούλ LED χυτά με έγχυση για φωτεινά γράμματα και κουτιά φωτός. IP65–IP68, έως 180 lm/W, L70 > 50.000 h — από το δικό μας εργοστάσιο εννέα κτιρίων, με αποστολές σε 40+ χώρες.",
   "hero.cta": "Αίτημα προσφοράς",
   "hero.cta2": "Δείτε τα μοντούλ",
   "hero.note1": "UL · CE · RoHS · FCC",
