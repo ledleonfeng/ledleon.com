@@ -211,6 +211,13 @@ main[id] {
   -webkit-backdrop-filter: blur(18px) saturate(160%);
   backdrop-filter: blur(18px) saturate(160%);
   border-bottom: 1px solid var(--line);
+  /* The closed flyout is still laid out (it is hidden with visibility, not display), so
+     in the longest translations its panel can add a few pixels of page-wide horizontal
+     scroll while it is not even visible — Romanian at 1200 px did. Clipping only this
+     axis keeps that out of the document width; the panel itself is nudged back inside on
+     open by the header script, so nothing is cut when it is actually shown. `clip` rather
+     than `hidden` because hidden would force the vertical axis to scroll as well. */
+  overflow-x: clip;
   transition: box-shadow 0.25s, border-color 0.25s;
 }
 
@@ -231,10 +238,17 @@ main[id] {
 
 /* Blur behind a sticky bar is one of the most expensive effects on a phone GPU.
    Below 900px the header sits over a solid section edge anyway, so it goes solid. */
-/* 901-1199 px: long localised labels (it, de, fr) plus the quote button overflowed
-   a 1024 px screen. Tighten the bar and drop the two anchor shortcuts that the
-   footer and the home page itself already carry. */
-@media (min-width: 901px) and (max-width: 1199px) {
+/* The bar holds seven labels only on a wide screen: measured across all twenty-four
+   languages, Dutch with all seven needs 1281 px, so 1366 gets them with room to spare
+   while 1280 does not. Below that the bar gives up the two trust pages first (Factory,
+   About — both in the footer of every page and on the home page), and below 1100 it also
+   gives up Resources, whose whole contents hang off the footer. Everything hidden here
+   is still in the drawer under 981 px, so no destination is lost on any screen. */
+@media (max-width: 1365px) {
+  .menu > li.menu-opt {
+    display: none;
+  }
+
   .nav {
     gap: 12px;
   }
@@ -244,7 +258,7 @@ main[id] {
   }
 
   .menu > li > a {
-    padding: 10px 9px;
+    padding: 10px 10px;
     font-size: 13px;
   }
 
@@ -256,12 +270,18 @@ main[id] {
     padding-inline: 14px;
     font-size: 13px;
   }
+}
 
-  .menu > li:nth-child(5),
-  .menu > li:nth-child(6) {
+@media (max-width: 1099px) {
+  .menu > li.menu-res {
     display: none;
   }
+
+  .menu > li > a {
+    padding: 10px 8px;
+  }
 }
+
 
 @media (max-width: 900px) {
   .site-header {
