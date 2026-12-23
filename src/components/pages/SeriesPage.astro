@@ -12,11 +12,11 @@ import { seriesSpec } from '../../i18n/seriesSpecs';
 import { resolveFamilies } from '../../lib/tags';
 import { SERIES_NOTES } from '../../lib/notes';
 import CTABand from '../sections/CTABand.astro';
+import HeroPlate from '../sections/HeroPlate.astro';
 import NoteLinks from '../sections/NoteLinks.astro';
 import CompareTable from '../sections/CompareTable.astro';
 import { ct } from '../../i18n/compare';
 import { crumbLabel } from '../../i18n/a11y';
-import { art } from '../../lib/artwork';
 
 interface Props {
   lang: Lang;
@@ -91,7 +91,54 @@ const pad = (n: number) => String(n).padStart(2, '0');
 
 const pick = (rec: Record<string, string> | undefined) => (rec ? (rec[lang] ?? rec.en) : '');
 const metaDesc = pick(d.desc) || pick(d.tagline);
-const intro = pick(d.intro);
+const taglineRaw = pick(d.tagline);
+/* Four of the six series open their intro by repeating the tagline, so the teaser under the h1
+   says the same thing twice, two lines apart. Rather than editing ~96 translations by hand, the
+   repeat is removed at render time — but only when the evidence is strong, because a wrong cut
+   leaves a fragment in a language nobody here can proofread:
+
+   - the intro needs a sentence break to cut at (danda counts, Thai has none);
+   - the first sentence has to be built from the tagline's own character pairs. Bigrams rather
+     than words: re-worded across a language ("12V/24V, 100–400 W" becoming "12 V and 24 V,
+     100 W to 400 W") most bigrams survive, while an intro that opens on new information shares
+     almost none. Measured over all six series in all 24 languages, the duplicates land at 0.67
+     and above, everything else at 0.60 and below.
+
+   Thai has neither the break nor a script the cut can be aimed at, so there the teaser steps
+   aside instead of the paragraph: same one-time statement, and no text is truncated. */
+const squeeze = (s: string) =>
+  s
+    .toLowerCase()
+    .normalize('NFKD')
+    .replace(/\p{M}/gu, '')
+    .replace(/[^\p{L}\p{N}]+/gu, '');
+const bigrams = (s: string) => {
+  const out = new Set<string>();
+  for (let i = 0; i < s.length - 1; i += 1) out.add(s.slice(i, i + 2));
+  return out;
+};
+const firstSentence = (s: string) => {
+  const m = s.match(/^(.*?[。！？]|.*?[.!?؟।](?=\s|$))/u);
+  return m ? m[1] : s;
+};
+const sharedShare = (tag: string, head: string) => {
+  const T = bigrams(squeeze(tag));
+  if (!T.size) return 0;
+  const H = bigrams(squeeze(head));
+  let hit = 0;
+  for (const g of T) if (H.has(g)) hit += 1;
+  return hit / T.size;
+};
+const { intro, tagline } = (() => {
+  const full = pick(d.intro);
+  if (!full || !taglineRaw) return { intro: full, tagline: taglineRaw };
+  const head = firstSentence(full);
+  const oneSentence = head.length >= full.length;
+  if (sharedShare(taglineRaw, head) < 0.64) return { intro: full, tagline: taglineRaw };
+  return oneSentence
+    ? { intro: full, tagline: '' }
+    : { intro: full.slice(head.length).trim(), tagline: taglineRaw };
+})();
 const overview = pick(d.overview);
 
 const specText = (key: string, value?: string) => {
@@ -112,18 +159,18 @@ const rawSpecs: Array<[string, string | undefined]> = [
 const specRows = rawSpecs.filter((row): row is [string, string] => Boolean(row[1]));
 
 const others = all.filter((s) => s.id !== entry.id);
-/** Families without individual model shoots get one family plate in the hero. */
-const familyArt = models.length === 0 ? art('series', entry.id, 1600, 680) : null;
-/* Families that do have model shoots get a full-bleed strip instead: the first model's group shot
-   (the third frame of its gallery) bled edge to edge under the hero. */
-const bandPhoto = models.length > 0 ? (sortedModels[0]?.data.images?.[2]?.src ?? null) : null;
-/* Families that have no model records (strips, power supplies, lenses, OEM) carry their own
-   wide plate in series.json, so the page keeps the same full-bleed rhythm as the module families. */
+/* One lead photograph per family, used once.
+   The four families with their own wide plate in series.json (strips, power supplies, lenses,
+   OEM) promote it to the hero backdrop: it was previously a rounded 20:9 block floating inside
+   the navy hero with a full-bleed strip of the same product a screen below, which is what read
+   as pasted rather than designed.
+   The two module families do not get a backdrop: their only wide shot is a macro of a single
+   module, and blown up to 1440 the moulding turns into a grey blob behind the type. Their lead
+   photograph stays where it works — the full-bleed band under the hero. */
 type Band = { src: string; small?: string; w: number; h: number };
-const ownBand = (d as { band?: Band }).band ?? null;
-const band: Band | null = bandPhoto
-  ? { src: bandPhoto, w: 1600, h: 900 }
-  : ownBand;
+const plate: Band | null = models.length === 0 ? ((d as { band?: Band }).band ?? null) : null;
+const modelBandSrc = models.length > 0 ? (sortedModels[0]?.data.images?.[2]?.src ?? null) : null;
+const band: Band | null = modelBandSrc ? { src: modelBandSrc, w: 1600, h: 900 } : null;
 
 /* Hand-picked next reads where they exist (see lib/notes.ts); otherwise the newest three notes
    that fold onto this family through the same alias table the notes themselves use. */
@@ -178,6 +225,16 @@ const collectionLd = {
 ---
 
 <section class="s-hero">
+  {
+    plate && (
+      <HeroPlate
+        src={plate.src}
+        srcset={plate.small ? `${plate.small} 800w, ${plate.src} ${plate.w}w` : undefined}
+        width={plate.w}
+        height={plate.h}
+      />
+    )
+  }
   <div class="wrap">
     <nav class="crumbs" aria-label={crumbLabel(lang)}>
       {
@@ -194,7 +251,7 @@ const collectionLd = {
       <div>
         <span class="eyebrow">{st(lang, 'series.eyebrow')} {pad(d.order)}</span>
         <h1>{pick(d.name)}</h1>
-        <p class="s-tagline">{pick(d.tagline)}</p>
+        {tagline && <p class="s-tagline">{tagline}</p>}
         {intro && <p class="s-intro">{intro}</p>}
         <div class="hero-cta">
           <a class="btn btn-gold" href={`${home}#rfq`}>{st(lang, 'series.introCta')} <span class="arw" aria-hidden="true">→</span></a>
@@ -217,21 +274,6 @@ const collectionLd = {
         )
       }
     </div>
-    {
-      familyArt && (
-        <img
-          class="series-band"
-          src={familyArt.src}
-          srcset={familyArt.srcset}
-          sizes="(max-width: 760px) 100vw, (max-width: 1200px) 92vw, 1120px"
-          width={familyArt.width}
-          height={familyArt.height}
-          alt={pick(d.name)}
-          loading="lazy"
-          decoding="async"
-        />
-      )
-    }
   </div>
 </section>
 
@@ -469,3 +511,4 @@ const collectionLd = {
     }
   }
 </style>
+
