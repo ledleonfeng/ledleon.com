@@ -1,4 +1,5 @@
 import { LANGS, LANG_META, localizePath, hreflangOf, type Lang } from '../i18n/routes';
+import { SOCIAL_URLS } from '../i18n/social';
 
 export const SITE = 'https://ledleon.com';
 
@@ -48,11 +49,10 @@ export function organizationSchema() {
       'Thailand', 'South Africa', 'Chile', 'Colombia',
     ].map((name) => ({ '@type': 'Country', name })),
     knowsLanguage: LANGS.map((l) => LANG_META[l].hreflang),
-    sameAs: [
-      'https://www.linkedin.com/company/ledleon',
-      'https://www.tiktok.com/@ledleon',
-      'https://www.instagram.com/ledleon',
-    ],
+    /* Same handle everywhere — `ledleon_com` — so a crawler that meets the footer row and
+       a crawler that reads this block agree on one identity. The footer imports the same
+       list, which is why the profiles live in `i18n/social.ts` rather than here. */
+    sameAs: SOCIAL_URLS,
     contactPoint: [
       {
         '@type': 'ContactPoint',

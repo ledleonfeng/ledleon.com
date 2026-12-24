@@ -1161,6 +1161,63 @@ main[id] {
   border-bottom: 1px solid var(--line);
 }
 
+/* Two shapes share this class: the closing band of a page, which is a `.sec` and inherits
+   its 92px vertical padding, and a small in-page card on the Resources index, article
+   pages and the Ask page. The card had no padding of its own, so the heading sat on the
+   top rule and the button on the bottom one. `:not(.sec)` gives the card a box without
+   touching the full band. */
+.cta-band:not(.sec) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px 40px;
+  padding: 34px 40px;
+  border-inline-start: 1px solid var(--line);
+  border-inline-end: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.cta-band:not(.sec) > div {
+  min-width: 0;
+  /* 320px basis, not 420: with the wider basis the button was pushed to a second row on a
+     tablet and sat alone at the left, under a half-empty card. */
+  flex: 1 1 320px;
+}
+
+.cta-band:not(.sec) h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.cta-band:not(.sec) p {
+  margin: 10px 0 0;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--muted);
+  max-width: 66ch;
+}
+
+.cta-band:not(.sec) .btn {
+  flex: 0 0 auto;
+}
+
+@media (max-width: 700px) {
+  .cta-band:not(.sec) {
+    padding: 26px 22px;
+    gap: 20px;
+  }
+
+  .cta-band:not(.sec) h2 {
+    font-size: 20px;
+  }
+
+  .cta-band:not(.sec) .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
 .steps {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1237,6 +1294,77 @@ main[id] {
 
 .fcol a:hover {
   color: var(--gold);
+}
+
+/* ---- footer social row ----------------------------------------------------------
+   Six 34px circles under the brand blurb in the first column. Kept small on purpose:
+   the footer's job is navigation, and a row of saturated brand-coloured badges would
+   out-shout the four link columns beside it. Monochrome until hover, then gold. */
+.fsocial {
+  margin-top: 22px;
+}
+
+.fsocial-t {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #6f8095;
+  margin-bottom: 12px;
+}
+
+.fsocial ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 0;
+  padding: 0;
+}
+
+.fsocial li {
+  margin: 0;
+  list-style: none;
+}
+
+.fsocial a {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: #9fb0c4;
+  transition: color 0.2s, border-color 0.2s, background-color 0.2s, transform 0.2s;
+}
+
+.fsocial a svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+  display: block;
+}
+
+.fsocial a:hover,
+.fsocial a:focus-visible {
+  color: #08121f;
+  background: var(--gold);
+  border-color: var(--gold);
+  transform: translateY(-2px);
+}
+
+.fsoc-defs {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fsocial a:hover,
+  .fsocial a:focus-visible {
+    transform: none;
+  }
 }
 
 .fbot {
@@ -1574,16 +1702,24 @@ main[id] {
 .s-tagline {
   font-size: 16px;
   color: #b9c6d6;
-  max-width: 540px;
+  /* Was a fixed 540px, which left a third of the hero text column empty on the index
+     templates (1280px wrap) and clipped the series pages (654px column) into short
+     ragged lines. The block now fills whatever the column gives it, with only a
+     readability measure — 90ch at 16px ≈ 780px — as the ceiling on very wide screens. */
+  max-width: min(100%, 90ch);
   line-height: 1.6;
+  /* Two-line summaries broke as 700px + two words; balance evens them. Browsers abort it
+     past six lines, which is exactly where the phone layout starts needing normal wrap. */
+  text-wrap: balance;
 }
 
 .s-intro {
   font-size: 14.5px;
   color: var(--muted);
-  max-width: 560px;
+  max-width: min(100%, 84ch);
   margin-top: 16px;
   line-height: 1.75;
+  text-wrap: pretty;
 }
 
 .s-spec-card {
@@ -4043,13 +4179,27 @@ li {
   -webkit-backdrop-filter: blur(6px);
   backdrop-filter: blur(6px);
   cursor: pointer;
-  transition: transform 0.18s ease, border-color 0.2s, background-color 0.2s;
+  transition: transform 0.18s ease, border-color 0.2s, background-color 0.2s, opacity 0.25s ease;
 }
 
+/* Over the footer the bubble sat on the same line as the six social icons and read as a
+   seventh one. The footer has its own WhatsApp and e-mail links, so the bubble steps
+   aside while the footer is on screen instead of competing with them. */
+.cc.cc-over-footer .cc-fab {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(8px);
+  pointer-events: none;
+}
+
+/* Brand green was the one cool hue left in an otherwise navy-and-gold system, so the
+   bubble and the two send buttons now use the site's own highlight gold. The glyph and
+   dot sit on the dark bubble; on the flat gold buttons the label drops to near-black
+   (#141007 ≈ 11:1 on #ffd166) so it stays legible without a second accent colour. */
 .cc-fab svg {
   width: 26px;
   height: 26px;
-  fill: #25d366;
+  fill: var(--gold-2);
   display: block;
 }
 
@@ -4060,7 +4210,7 @@ li {
   width: 10px;
   height: 10px;
   border-radius: 50%;
-  background: #25d366;
+  background: var(--gold-2);
   border: 2px solid #08121f;
 }
 
@@ -4271,8 +4421,8 @@ li {
 }
 
 .cc-send {
-  background: #25d366;
-  color: #04220f;
+  background: var(--gold-2);
+  color: #141007;
   margin-bottom: 8px;
 }
 
@@ -4282,8 +4432,10 @@ li {
   fill: currentColor;
 }
 
+/* Brightness-up washed the gold out to cream; on a light fill the hover step has to go
+   down instead of up. */
 .cc-send:hover {
-  filter: brightness(1.06);
+  filter: brightness(0.94);
 }
 
 .cc-mail {
@@ -4373,9 +4525,9 @@ li {
   }
 
   .cc-bar-send {
-    background: #25d366;
-    border-color: #25d366;
-    color: #04220f;
+    background: var(--gold-2);
+    border-color: var(--gold-2);
+    color: #141007;
   }
 
   .cc-bar-send svg {
@@ -4773,22 +4925,28 @@ li {
 .art-meta .dot {
   color: var(--gold);
 }
+/* Headlines were capped at 30ch, so a 12-word title broke into three short lines while
+   300px of the article column sat empty. A headline can carry a wider measure than body
+   copy, so it now takes the column and balances itself instead. */
 .art-hero h1 {
-  max-width: 30ch;
+  max-width: none;
   text-wrap: balance;
 }
 /* Japanese has no word spaces, so balanced wrapping splits katakana mid-word; phrase-based breaking reads better. */
 html[lang^='ja'] .art-hero h1 {
-  text-wrap: normal;
-  max-width: 20ch;
+  text-wrap: wrap;
+  max-width: none;
   word-break: auto-phrase;
 }
+/* Matches the wider headline above it: at 64ch the standfirst ended on a four-word stub
+   under a full-width title, which read as a mistake rather than a measure. */
 .art-stand {
-  max-width: 64ch;
+  max-width: min(100%, 78ch);
   margin-top: 18px;
   font-size: 16px;
   line-height: 1.75;
   color: var(--muted);
+  text-wrap: pretty;
 }
 .art-tags {
   display: flex;

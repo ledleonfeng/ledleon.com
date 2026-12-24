@@ -214,5 +214,21 @@ const shown = ctx || subjectName;
       if ((e.target as HTMLElement).closest('[data-cc-open]')) return;
       close();
     });
+
+    /* The bubble floats over the bottom-left of whatever is behind it, and that is where
+       the footer's first column now ends — the social row. Fading it out while the footer
+       is on screen keeps the six profile icons reading as a set; the footer itself carries
+       WhatsApp and e-mail links, so the entry is not lost. No observer, no behaviour change. */
+    const footer = document.querySelector('.site-footer');
+    if (footer && 'IntersectionObserver' in window) {
+      new IntersectionObserver(
+        (entries) => {
+          const over = entries.some((e) => e.isIntersecting);
+          root.classList.toggle('cc-over-footer', over);
+          if (over && !card.hidden) close();
+        },
+        { rootMargin: '0px' },
+      ).observe(footer);
+    }
   }
 </script>
