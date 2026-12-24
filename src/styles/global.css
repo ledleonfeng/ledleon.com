@@ -1889,6 +1889,15 @@ main[id] {
   color: var(--gold);
 }
 
+/* Most index heroes put the crumbs, the eyebrow and the h1 in one flow, and with no margin
+   anywhere the eyebrow sat 7px under the breadcrumb — two labels stacked, reading as a
+   collision. Detail pages already had 30px of grid padding between them (37px total), so the
+   index pages were the odd ones out at less than a fifth of that. 24px brings the two patterns
+   within a few pixels of each other without touching the pages that were already right. */
+.s-hero .crumbs + .eyebrow {
+  margin-top: 24px;
+}
+
 /* 2.2:1 on the night background made the slashes almost disappear; this sits at 3.7:1,
    still clearly behind the crumb text (4.8:1) and the current page (12.7:1). */
 .crumbs .sep {
@@ -1969,7 +1978,9 @@ main[id] {
   grid-template-columns: 1.12fr 0.88fr;
   gap: 56px;
   align-items: start;
-  padding: 30px 0 0;
+  /* 17 + the 7px under the breadcrumb = the same 24px the single-column heroes use between
+     crumbs and eyebrow. At 30 this pattern sat 13px looser than its neighbours. */
+  padding: 17px 0 0;
 }
 
 .s-hero h1 {

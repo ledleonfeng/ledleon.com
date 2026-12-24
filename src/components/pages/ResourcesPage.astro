@@ -236,9 +236,8 @@ const band = art('pages', 'resources', 1600, 680);
 <script type="application/ld+json" set:html={JSON.stringify(breadcrumbSchema)} />
 
 <style>
-  .rq-hero .crumbs {
-    margin-bottom: 22px;
-  }
+  /* The gap under the crumbs is now one global rule (.s-hero .crumbs + .eyebrow, 24px). A local
+     margin here stacked on top of it and left this page at 46px against 24 everywhere else. */
   .rq-meta {
     margin-top: 14px;
     font-size: 12px;
