@@ -108,7 +108,7 @@ const schemaLd = [
           <a class="pcard" href={localizePath(`/products/${s.id}/`, lang)}>
             {repFor(s.id) && (
               <span class="pcard-photo">
-                <img src={repFor(s.id)} alt="" width="600" height="450" loading="lazy" decoding="async" />
+                <img src={repFor(s.id)} alt={s.data.name[lang] ?? s.data.name.en} width="600" height="450" loading="lazy" decoding="async" />
               </span>
             )}
             <span class="pcard-no">{pad(s.data.order)}</span>

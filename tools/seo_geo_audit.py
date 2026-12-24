@@ -239,9 +239,11 @@ def audit(dist: Path = DIST) -> dict:
         for tag in imgs:
             alt = ALT_ATTR_RE.search(tag)
             src = SRC_ATTR_RE.search(tag)
-            alt_v = (alt.group(2) or alt.group(3)) if alt else ""
+            alt_v = (alt.group(2) if alt.group(2) is not None else alt.group(3)) if alt else ""
+            alt_v = alt_v or ""
             if not alt_v.strip():
-                src_v = (src.group(2) or src.group(3)) if src else ""
+                src_v = (src.group(2) if src.group(2) is not None else src.group(3)) if src else ""
+                src_v = src_v or ""
                 if src_v.startswith("data:"):
                     continue
                 no_alt += 1
