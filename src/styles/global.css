@@ -714,44 +714,397 @@ main[id] {
   inset: -4px -3px;
 }
 
-/* ---------- hero ---------- */
-.hero {
+/* ---------- hero (home carousel) ---------- */
+/* Four photographs run full-bleed behind the copy. The section owns a floor height rather than
+   an aspect ratio: 16:9 crops the shopfront and retail interiors into letterbox slivers on a
+   laptop, while a phone needs the opposite, so both ends are clamped and the plate covers
+   whatever the clamp settles on. */
+.hcar {
   position: relative;
+  isolation: isolate;
   overflow: hidden;
-  padding: 76px 0 0;
-  background: radial-gradient(900px 480px at 78% 8%, rgba(10, 36, 99, 0.55), transparent 62%),
-    radial-gradient(700px 420px at 8% 92%, rgba(255, 183, 3, 0.07), transparent 60%);
+  display: flex;
+  align-items: center;
+  min-height: clamp(520px, 66vh, 700px);
+  padding: 84px 0 92px;
+  background: var(--navy-900);
 }
 
-.hero::before {
-  content: '';
+/* The stack. Each slide is a plain box holding one image; only the active one is opaque, so the
+   browser composites a maximum of two during a change and nothing at rest. */
+.hcar-track {
   position: absolute;
   inset: 0;
-  background-image: linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px);
-  background-size: 64px 64px;
-  mask-image: radial-gradient(circle at 50% 30%, #000 20%, transparent 78%);
-  pointer-events: none;
+  z-index: 0;
 }
 
-.hero-grid {
+.hcar-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.05s ease;
+}
+
+.hcar-slide.is-on {
+  opacity: 1;
+}
+
+.hcar-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: var(--pos, 66% 50%);
+  /* 2% of overscan on every edge: the drift below scales up, never down, so no edge can show. */
+  transform: scale(1.04);
+}
+
+/* A slow push on the slide that is on screen. It restarts each time the class is re-applied,
+   which is exactly once per turn; all of it disappears under prefers-reduced-motion. */
+.hcar-slide.is-on img {
+  animation: hcar-drift 18s ease-out both;
+}
+
+@keyframes hcar-drift {
+  from {
+    transform: scale(1.03);
+  }
+  to {
+    transform: scale(1.09);
+  }
+}
+
+/* Mirrored in RTL, like every other plate on the site: the room the copy needs moves to the
+   other side, and mirroring one architectural photograph is invisible while mirroring the wash
+   is not. The slide box is flipped, the image inside keeps its own transform. */
+[dir='rtl'] .hcar-slide {
+  transform: scaleX(-1);
+}
+
+/* Two washes: horizontal to hold the copy column solid, vertical to seat the hero into the
+   section above and below it. The horizontal one is generous on purpose — these are lit
+   photographs, not dark ones, and the retail interior at 0.34 was still too bright behind
+   16px copy. */
+.hcar-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(6, 13, 22, 0.98) 0%,
+      rgba(6, 13, 22, 0.95) 30%,
+      rgba(6, 13, 22, 0.84) 48%,
+      rgba(6, 13, 22, 0.46) 58%,
+      rgba(6, 13, 22, 0.14) 72%,
+      rgba(6, 13, 22, 0) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(6, 13, 22, 0.52) 0%,
+      rgba(6, 13, 22, 0) 24%,
+      rgba(6, 13, 22, 0) 64%,
+      rgba(6, 13, 22, 0.5) 88%,
+      var(--navy-900) 100%
+    );
+}
+
+[dir='rtl'] .hcar-scrim {
+  background:
+    linear-gradient(
+      270deg,
+      rgba(6, 13, 22, 0.98) 0%,
+      rgba(6, 13, 22, 0.95) 30%,
+      rgba(6, 13, 22, 0.84) 48%,
+      rgba(6, 13, 22, 0.46) 58%,
+      rgba(6, 13, 22, 0.14) 72%,
+      rgba(6, 13, 22, 0) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(6, 13, 22, 0.52) 0%,
+      rgba(6, 13, 22, 0) 24%,
+      rgba(6, 13, 22, 0) 64%,
+      rgba(6, 13, 22, 0.5) 88%,
+      var(--navy-900) 100%
+    );
+}
+
+.hcar-inner {
   position: relative;
-  display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 60px;
-  align-items: center;
+  z-index: 2;
+  width: 100%;
 }
 
-.hero h1 {
-  font-size: 58px;
+.hcar-copy {
+  /* Capped in percent as well as px: on a 1024 screen a fixed 720px let the last line run 77%
+     of the way across and land on the lit part of the photograph. 62% of the padded column
+     keeps the copy inside the scrim at every width, and at 1440 it still resolves to 720. */
+  max-width: min(720px, 62%);
+}
+
+.hcar h1 {
+  font-size: clamp(40px, 4.4vw, 62px);
   font-weight: 800;
+  line-height: 1.06;
   letter-spacing: -0.035em;
   margin: 22px 0 20px;
+  text-shadow: 0 2px 24px rgba(6, 13, 22, 0.55);
 }
 
-.hero h1 em {
+.hcar h1 em {
   font-style: normal;
   color: var(--gold);
+}
+
+/* Controls: dots for direct access, a counter for position, two arrows for the mouse. On a
+   phone the arrows go away — the photographs are swipeable, and two 44px circles over the
+   copy only compete with the CTA. */
+.hcar-ctl {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-top: 34px;
+}
+
+.hcar-dots {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.hcar-dots button {
+  position: relative;
+  width: 30px;
+  height: 20px;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+
+.hcar-dots button::before {
+  content: '';
+  position: absolute;
+  left: 2px;
+  right: 2px;
+  top: 50%;
+  height: 3px;
+  transform: translateY(-50%);
+  border-radius: 2px;
+  background: rgba(233, 240, 248, 0.28);
+  transition: background-color 0.25s ease;
+}
+
+.hcar-dots button.is-on::before {
+  background: var(--gold-2);
+}
+
+.hcar-dots button:focus-visible {
+  outline: 2px solid var(--gold-2);
+  outline-offset: 1px;
+  border-radius: 3px;
+}
+
+.hcar-count {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+  /* "01 / 04" is a left-to-right range even inside an RTL page — without this the run flips to
+     "04 / 01", which reads as the wrong count rather than as mirrored layout. */
+  direction: ltr;
+  unicode-bidi: isolate;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: #8b9cb0;
+}
+
+.hcar-count b {
+  font-weight: 600;
+  color: var(--gold-2);
+}
+
+.hcar-count i {
+  font-style: normal;
+  opacity: 0.5;
+}
+
+.hcar-arrows {
+  display: flex;
+  gap: 8px;
+  margin-inline-start: 6px;
+}
+
+.hcar-arrow {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid rgba(255, 209, 102, 0.28);
+  border-radius: 50%;
+  background: rgba(8, 18, 31, 0.5);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  color: var(--text);
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+}
+
+.hcar-arrow svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.hcar-arrow:hover,
+.hcar-arrow:focus-visible {
+  border-color: var(--gold);
+  background: rgba(8, 18, 31, 0.82);
+  color: var(--gold-2);
+}
+
+.hcar-arrow:focus-visible {
+  outline: 2px solid var(--gold-2);
+  outline-offset: 2px;
+}
+
+[dir='rtl'] .hcar-arrow svg {
+  transform: scaleX(-1);
+}
+
+/* The three numbers that used to float as chips over the old framed photograph. As a strip in
+   the lower-right corner they read as part of the photograph rather than as stickers on it, and
+   they are the only thing on the hero that is not the buyer's own copy. */
+.hcar-stats {
+  position: absolute;
+  z-index: 2;
+  inset-inline-end: max(28px, calc((100vw - 1280px) / 2));
+  bottom: 46px;
+  display: flex;
+  gap: 1px;
+  margin: 0;
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  background: rgba(212, 175, 55, 0.16);
+}
+
+.hcar-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 132px;
+  padding: 11px 15px 12px;
+  background: rgba(7, 15, 24, 0.82);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.hcar-stat dt {
+  order: 2;
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.hcar-stat dd {
+  order: 1;
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gold-2);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Below 1180 the copy column and the spec strip start to meet in the middle; the strip is the
+   one that goes, since the TrustBar repeats nothing and the numbers live on the product pages. */
+@media (max-width: 1180px) {
+  .hcar-stats {
+    display: none;
+  }
+}
+
+/* On a phone the photographs are a backdrop for the whole hero rather than a panel beside the
+   copy, so the wash turns vertical — the horizontal one would leave the copy sitting on the
+   brightest part of the retail interior. */
+@media (max-width: 860px) {
+  .hcar {
+    min-height: clamp(480px, 72vh, 640px);
+    padding: 56px 0 64px;
+    align-items: center;
+  }
+
+  .hcar-copy {
+    max-width: none;
+  }
+
+  .hcar h1 {
+    font-size: clamp(34px, 8.6vw, 44px);
+    margin: 18px 0 16px;
+  }
+
+  .hcar .hero-lead {
+    font-size: 15.5px;
+    max-width: none;
+  }
+
+  .hcar-ctl {
+    margin-top: 26px;
+    gap: 14px;
+  }
+
+  .hcar-arrows {
+    display: none;
+  }
+
+  .hcar-scrim,
+  [dir='rtl'] .hcar-scrim {
+    background: linear-gradient(
+      180deg,
+      rgba(6, 13, 22, 0.92) 0%,
+      rgba(6, 13, 22, 0.86) 30%,
+      rgba(6, 13, 22, 0.82) 58%,
+      rgba(6, 13, 22, 0.9) 84%,
+      var(--navy-900) 100%
+    );
+  }
+
+  .hcar-slide img {
+    object-position: var(--pos-sm, var(--pos, 70% 54%));
+  }
+}
+
+/* Two buttons of different widths, stacked left, read as a mistake on a small phone. Below 560
+   there is no room for the pair anyway, so both go full width and centred — this applies to every
+   hero on the site, not just the home carousel. */
+@media (max-width: 560px) {
+  .hero-cta {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    margin-top: 26px;
+  }
+
+  .hero-cta .btn {
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hcar-slide {
+    transition: none;
+  }
+
+  .hcar-slide.is-on img {
+    animation: none;
+  }
 }
 
 .hero-lead {
@@ -783,42 +1136,6 @@ main[id] {
   gap: 7px;
 }
 
-.hero-visual {
-  position: relative;
-  min-height: 420px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero-glow {
-  position: absolute;
-  width: 360px;
-  height: 360px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(255, 183, 3, 0.24), transparent 64%);
-  filter: blur(8px);
-}
-
-.hero-frame {
-  position: relative;
-  z-index: 2;
-  width: 100%;
-  max-width: 460px;
-  border: 1px solid var(--line-gold);
-  border-radius: 6px;
-  overflow: hidden;
-  box-shadow: 0 34px 70px rgba(0, 0, 0, 0.66);
-  background: #0b1725;
-}
-
-.hero-frame img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 1 / 1;
-  object-fit: cover;
-}
-
 .dot {
   width: 5px;
   height: 5px;
@@ -827,51 +1144,12 @@ main[id] {
   display: inline-block;
 }
 
-.chip {
-  position: absolute;
-  z-index: 3;
-  background: rgba(11, 23, 37, 0.92);
-  border: 1px solid var(--line-gold);
-  padding: 9px 14px;
-  border-radius: 3px;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  backdrop-filter: blur(8px);
-}
-
-.chip b {
-  color: var(--gold);
-  font-size: 14px;
-  font-family: var(--font-mono);
-}
-
-.chip small {
-  color: var(--muted);
-  font-size: 9.5px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.chip.c1 {
-  top: 6%;
-  right: -4%;
-}
-
-.chip.c2 {
-  bottom: 16%;
-  left: -6%;
-}
-
-.chip.c3 {
-  bottom: 2%;
-  right: 10%;
-}
-
 /* ---------- trust bar ---------- */
+/* The carousel above now owns the air below itself (92px, fading to navy), so the 56px the bar
+   used to add — a leftover from when the old hero ended flush — would read as a dead gap. */
 .trustbar {
   border-top: 1px solid var(--line);
-  margin-top: 56px;
+  margin-top: 0;
 }
 
 .trustbar-in {
@@ -1325,6 +1603,9 @@ main[id] {
 .fsocial li {
   margin: 0;
   list-style: none;
+  /* Never shrink: a flex row that runs out of room was squeezing these 34px circles into
+     ellipses before the row wrapped, which is the "distorted" the icons were being called. */
+  flex: 0 0 auto;
 }
 
 .fsocial a {
@@ -1332,6 +1613,7 @@ main[id] {
   place-items: center;
   width: 34px;
   height: 34px;
+  flex: 0 0 auto;
   border: 1px solid var(--line);
   border-radius: 50%;
   color: #9fb0c4;
@@ -1412,7 +1694,9 @@ main[id] {
   height: 100%;
   object-fit: cover;
   object-position: 78% 50%;
-  opacity: 0.8;
+  /* Was 0.8. That blend is what turned the lit face of a light box into flat grey: the gradient
+     already holds the copy side dark, so the photograph does not need to be dimmed on top of it. */
+  opacity: 0.92;
 }
 
 /* Stops are pinned to the text column and then fall away hard: solid to 30%, still 0.94 at
@@ -1733,7 +2017,9 @@ main[id] {
 
 .s-spec-card {
   border: 1px solid var(--line-gold);
-  background: rgba(11, 23, 37, 0.72);
+  /* Series pages still float this card over a plate. At .72 the plate's lit parts came through
+     and the mono figures lost their edge; .9 keeps the glass feel and the numbers solid. */
+  background: rgba(9, 19, 31, 0.9);
   border-radius: var(--radius);
   backdrop-filter: blur(6px);
 }
@@ -2806,36 +3092,71 @@ main[id] {
 }
 
 /* ---------- application scene pages (R2-E) ---------- */
-/* The scene photo used to be the last thing in the hero with 28px under it inside the grid;
-   the hero's own 44px now provides that air, so the grid stops at the photo. */
+/* The scene photograph is no longer a bordered block inside the hero: it is the hero's own
+   backdrop now (HeroPlate), the way the six product families do it. The block it replaced was
+   a 2.33:1 rectangle floating in a navy panel — a bright light box or a cream-lit shop interior
+   under a dark headline read as a picture pasted onto the page, and on the retail page it was
+   the brightest thing on the screen. Same file, once per page, behind the copy. */
 .a-hero-grid {
+  /* One column: the copy keeps a readable measure and the rest of the hero is the photograph.
+     With the old 1.12fr / 0.88fr split the right column held the spec card, so the plate had no
+     visible area at all between the copy and the card. */
+  grid-template-columns: minmax(0, 1fr);
   padding-bottom: 0;
 }
 
-.a-photo {
-  margin: 0;
-  padding: 0;
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  overflow: hidden;
-  background: var(--navy-800);
-  box-shadow: 0 24px 60px -32px rgba(0, 0, 0, 0.75);
+.a-hero-grid > div {
+  max-width: 720px;
 }
 
-.a-photo img {
-  display: block;
-  width: 100%;
-  height: auto;
+/* The four figures, as a strip rather than a card. Glass like the rest of the hero furniture,
+   but in flow at the bottom of the hero where nothing bright sits behind it. */
+.a-facts {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1px;
+  max-width: 900px;
+  margin: 32px 0 0;
+  padding: 0;
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  background: rgba(212, 175, 55, 0.16);
+}
+
+.a-fact {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 12px 16px 13px;
+  background: rgba(7, 15, 24, 0.84);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.a-fact dt {
+  font-size: 9.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.a-fact dd {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--gold-2);
+  font-variant-numeric: tabular-nums;
 }
 
 @media (max-width: 700px) {
-  .a-photo {
-    border-radius: 3px;
+  .a-facts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: none;
+    margin-top: 26px;
   }
 
-  .a-photo img {
-    aspect-ratio: 3 / 2;
-    object-fit: cover;
+  .a-fact {
+    padding: 10px 14px 11px;
   }
 }
 
@@ -3552,15 +3873,6 @@ main[id] {
   .hub-next a:last-child {
     grid-column: 1 / -1;
   }
-
-  .hero-visual {
-    min-height: auto;
-    margin-top: 6px;
-  }
-
-  .hero-glow {
-    display: none;
-  }
 }
 
 /* ---------- responsive hardening: narrow grids + touch targets ---------- */
@@ -3621,6 +3933,27 @@ main[id] {
     display: inline-flex;
     align-items: center;
     min-height: 38px;
+  }
+
+  /* ...but the social circles are not rows of text. That 38px minimum stretched a 34px circle
+     into a 34×38 oval and, because inline-flex replaced the grid centring, pushed the glyph off
+     centre — the "distorted on small screens" report. They get their own square, one step up
+     from the desktop size so the thumb still lands, and the gap tightens so six of them stay on
+     one row at 320px (6 × 38 + 5 × 6 = 258 inside the 264px column). */
+  .fsocial ul {
+    gap: 6px;
+  }
+
+  .fsocial li a {
+    display: grid;
+    width: 38px;
+    height: 38px;
+    min-height: 0;
+  }
+
+  .fsocial a svg {
+    width: 17px;
+    height: 17px;
   }
 
   /* The column headings double as links on phones. At 11 px they measured 14 px tall —
@@ -4212,21 +4545,26 @@ li {
   border: 2px solid #08121f;
 }
 
-/* The hint opens above the button rather than beside it: the button sits 20px from the
-   inline edge, so a 90–120px wide label placed alongside ran off the viewport in RTL
-   where the pair is anchored to the right. Above the button it fits in every language. */
+/* The hint opens above the button. It used to be right-aligned to the button's outer edge
+   (inset-inline-end: 0), which put a 117px pill on a button whose own edge is 20px from the
+   viewport: measured at -44px, i.e. two thirds of the label sat outside the screen. Aligning to
+   the button's *inner* edge makes it grow towards the middle of the page instead, in both
+   directions, and a max-width keeps the longest locale from reaching the other side. */
 .cc-fab .cc-pip {
   position: absolute;
-  inset-inline-start: auto;
-  inset-inline-end: 0;
+  inset-inline-start: 0;
+  inset-inline-end: auto;
   bottom: calc(100% + 8px);
-  white-space: nowrap;
+  width: max-content;
+  max-width: min(240px, calc(100vw - 40px));
   font-size: 12px;
+  line-height: 1.35;
   padding: 6px 10px;
   border-radius: var(--radius);
   border: 1px solid var(--line);
   background: rgba(13, 27, 42, 0.96);
   color: var(--text);
+  text-align: start;
   opacity: 0;
   transform: translateY(4px);
   transition: opacity 0.2s ease, transform 0.2s ease;
@@ -4234,8 +4572,8 @@ li {
 }
 
 [dir='rtl'] .cc-fab .cc-pip {
-  inset-inline-start: auto;
-  inset-inline-end: 0;
+  inset-inline-start: 0;
+  inset-inline-end: auto;
   transform: translateY(4px);
 }
 
@@ -4616,7 +4954,10 @@ li {
   .legal-toc,
   .rfq-sec,
   .cta-band,
-  .hero-visual,
+  .hcar-track,
+  .hcar-scrim,
+  .hcar-ctl,
+  .hcar-stats,
   .burger,
   .crumb-actions {
     display: none !important;

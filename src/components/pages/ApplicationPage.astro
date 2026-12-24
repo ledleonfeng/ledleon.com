@@ -4,6 +4,7 @@ import { ap } from '../../i18n/application';
 import { localizePath, type Lang } from '../../i18n/routes';
 import { SITE } from '../../lib/seo';
 import CTABand from '../sections/CTABand.astro';
+import HeroPlate from '../sections/HeroPlate.astro';
 import { crumbLabel } from '../../i18n/a11y';
 
 interface Props {
@@ -88,6 +89,19 @@ const seriesLinks = d.series
 
 const others = all.filter((a) => a.id !== entry.id);
 
+/* One purpose-shot per scene, used exactly once — as this hero's backdrop. The crops below put
+   the subject on the right, where the wash has already released the photograph; the narrow
+   value is the phone crop, where the plate is a full-width backdrop and the subject has to
+   clear the copy instead of sitting beside it. */
+const PLATE: Record<string, { pos: string; posSm: string; op?: number }> = {
+  'light-box': { pos: '74% 50%', posSm: '80% 56%' },
+  'signage': { pos: '58% 50%', posSm: '62% 54%' },
+  'retail': { pos: '66% 50%', posSm: '74% 54%', op: 0.9 },
+  'architecture': { pos: '72% 50%', posSm: '76% 52%' },
+};
+const plate = `/applications/hero-${entry.id}.webp`;
+const plateCrop = PLATE[entry.id] ?? { pos: '66% 50%', posSm: '72% 52%' };
+
 const crumbs = [
   { name: 'LEDLEON', url: home },
   { name: ap(lang, 'ap.crumbApplications'), url: index },
@@ -130,6 +144,15 @@ const faqLd = d.faq.length
 ---
 
 <section class="s-hero">
+  <HeroPlate
+    src={plate}
+    srcset={`/applications/hero-${entry.id}-800.webp 800w, ${plate} 2400w`}
+    width={2400}
+    height={800}
+    position={plateCrop.pos}
+    positionSm={plateCrop.posSm}
+    opacity={plateCrop.op}
+  />
   <div class="wrap">
     <nav class="crumbs" aria-label={crumbLabel(lang)}>
       {
@@ -153,35 +176,25 @@ const faqLd = d.faq.length
           <a class="btn btn-ghost" href={index}>{ap(lang, 'ap.allApplications')}</a>
         </div>
       </div>
-
-      {
-        d.facts.length > 0 && (
-          <aside class="s-spec-card">
-            <dl>
-              {d.facts.map((f) => (
-                <div class="s-spec-row">
-                  <dt>{pick(f.label)}</dt>
-                  <dd><bdi dir="ltr">{f.value}</bdi></dd>
-                </div>
-              ))}
-            </dl>
-          </aside>
-        )
-      }
     </div>
 
-    <figure class="a-photo">
-      <img
-        src={`/scenes/${entry.id}.webp`}
-        srcset={`/scenes/${entry.id}-sm.webp 1050w, /scenes/${entry.id}.webp 2100w`}
-        sizes="(max-width: 860px) 100vw, 1280px"
-        alt={pick(d.name)}
-        width="2100"
-        height="900"
-        loading="lazy"
-        decoding="async"
-      />
-    </figure>
+    {
+      /* The four figures used to sit in a glass card in the right-hand column. Over a photograph
+         that column is where the picture needs to be, and a card on top of it hid the subject
+         while making its own numbers hard to read against the bright parts — so the figures
+         moved to a strip under the copy, the way the home hero carries its three. The right
+         half of the hero now belongs to the photograph. */
+      d.facts.length > 0 && (
+        <dl class="a-facts">
+          {d.facts.map((f) => (
+            <div class="a-fact">
+              <dt>{pick(f.label)}</dt>
+              <dd><bdi dir="ltr">{f.value}</bdi></dd>
+            </div>
+          ))}
+        </dl>
+      )
+    }
   </div>
 </section>
 

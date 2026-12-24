@@ -1,20 +1,82 @@
 ---
-import { Image } from 'astro:assets';
-import heroImg from '../../assets/products/modules-hero.jpg';
+/**
+ * The home hero, as a full-bleed carousel.
+ *
+ * Before this the first screen was a two-column block: copy on the left, one square product
+ * photograph in a bordered frame on the right, three spec chips floating over its corners.
+ * Read on a 1440 screen it was calm but small — the largest thing on the site's front page was
+ * a 460px JPEG of a strip of modules, and the buyer's first impression of a nine-building
+ * factory was a picture that could have come from any trading company's About page.
+ *
+ * Now four photographs run edge to edge behind the copy: a lit module array, a light box at
+ * night, a lit retail interior, a facade of light lines. They cross-fade every 6.5s with a slow
+ * drift, and the copy sits on a left-hand wash so it stays solid over all four. The same three
+ * numbers that used to float as chips are now a quiet strip in the lower right, out of the way
+ * of the headline, and hidden below 1180px where there is no room for them.
+ *
+ * Behaviour, and why it is written the way it is:
+ *  - no autoplay under prefers-reduced-motion, and no drift either;
+ *  - autoplay stops on hover, on keyboard focus inside the hero, and while the tab is hidden —
+ *    a carousel that keeps moving while someone is reading it is a carousel they cannot read;
+ *  - arrows for the mouse, dots for direct access, swipe for touch, and ←/→ when the region has
+ *    focus; every one of them only ever calls show();
+ *  - the slide stack is aria-hidden and the photographs are alt="" — they are decoration, the
+ *    headline above is the content and the LCP.
+ */
 import { t } from '../../i18n/ui';
-import { imgAlt } from '../../i18n/alt';
 import { localizePath, type Lang } from '../../i18n/routes';
+import { carouselLabel, prevSlideLabel, nextSlideLabel } from '../../i18n/a11y';
 
 interface Props {
   lang: Lang;
 }
 const { lang } = Astro.props;
 const home = localizePath('/', lang);
+
+/* Order matters: the first slide is what most visitors see and what the header sits over. The
+   street scene leads — one lit box on wet stone says what the company sells more directly than a
+   macro of modules, which reads as texture at 2:1 and only resolves once someone knows the
+   product. The module array comes second, then the two interiors. */
+const slides = [
+  { src: '/applications/hero-light-box.webp', small: '/applications/hero-light-box-800.webp', pos: '66% 50%', posSm: '60% 52%' },
+  { src: '/products/band-led-modules.webp', small: '/products/band-led-modules-800.webp', pos: '74% 50%', posSm: '72% 58%' },
+  { src: '/applications/hero-retail.webp', small: '/applications/hero-retail-800.webp', pos: '66% 50%', posSm: '74% 54%' },
+  { src: '/applications/hero-architecture.webp', small: '/applications/hero-architecture-800.webp', pos: '72% 50%', posSm: '76% 52%' },
+];
+
+const stats = [
+  { v: '180 lm/W', k: 'chip.efficacy' },
+  { v: 'IP67', k: 'chip.protection' },
+  { v: '50,000 h', k: 'chip.lifetime' },
+];
 ---
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div>
+<section class="hcar" data-hcar aria-roledescription="carousel" aria-label={carouselLabel(lang)}>
+  <div class="hcar-track" aria-hidden="true">
+    {
+      slides.map((s, i) => (
+        <div class:list={['hcar-slide', { 'is-on': i === 0 }]} data-slide>
+          <img
+            src={s.src}
+            srcset={`${s.small} 800w, ${s.src} 2400w`}
+            sizes="100vw"
+            alt=""
+            width="2400"
+            height="800"
+            loading={i === 0 ? 'eager' : 'lazy'}
+            fetchpriority={i === 0 ? 'high' : 'low'}
+            decoding="async"
+            style={`--pos:${s.pos};--pos-sm:${s.posSm};`}
+          />
+        </div>
+      ))
+    }
+  </div>
+
+  <div class="hcar-scrim" aria-hidden="true"></div>
+
+  <div class="wrap hcar-inner">
+    <div class="hcar-copy">
       <span class="eyebrow">{t(lang, 'hero.eyebrow')}</span>
       <h1>
         {t(lang, 'hero.title1')}{' '}<em>{t(lang, 'hero.titleAccent')}</em><br />{t(lang, 'hero.title2')}
@@ -29,24 +91,140 @@ const home = localizePath('/', lang);
         <span><i class="dot"></i>{t(lang, 'hero.note2')}</span>
         <span><i class="dot"></i>{t(lang, 'hero.note3')}</span>
       </div>
-    </div>
 
-    <div class="hero-visual">
-      <span class="hero-glow"></span>
-      <div class="hero-frame">
-        <Image
-          src={heroImg}
-          alt={imgAlt(lang, 'hero')}
-          widths={[360, 500, 900]}
-          sizes="(max-width: 420px) 92vw, (max-width: 860px) 90vw, 500px"
-          format="avif"
-          loading="eager"
-          fetchpriority="high"
-        />
+      <div class="hcar-ctl">
+        <div class="hcar-dots">
+          {
+            slides.map((_, i) => (
+              <button
+                type="button"
+                data-dot
+                class:list={{ 'is-on': i === 0 }}
+                aria-label={`${i + 1} / ${slides.length}`}
+                aria-current={i === 0 ? 'true' : 'false'}
+              />
+            ))
+          }
+        </div>
+        <span class="hcar-count" aria-hidden="true"><b data-count>01</b><i>/</i>{String(slides.length).padStart(2, '0')}</span>
+        <div class="hcar-arrows">
+          <button class="hcar-arrow" type="button" data-prev aria-label={prevSlideLabel(lang)}>
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4.5 7 10l5.5 5.5" /></svg>
+          </button>
+          <button class="hcar-arrow" type="button" data-next aria-label={nextSlideLabel(lang)}>
+            <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M7.5 4.5 13 10l-5.5 5.5" /></svg>
+          </button>
+        </div>
       </div>
-      <div class="chip c1"><b>180 lm/W</b><small>{t(lang, 'chip.efficacy')}</small></div>
-      <div class="chip c2"><b>IP67</b><small>{t(lang, 'chip.protection')}</small></div>
-      <div class="chip c3"><b>50,000 h</b><small>{t(lang, 'chip.lifetime')}</small></div>
     </div>
   </div>
+
+  <dl class="hcar-stats" aria-hidden="true">
+    {
+      stats.map((s) => (
+        <div class="hcar-stat">
+          <dt>{t(lang, s.k)}</dt>
+          <dd>{s.v}</dd>
+        </div>
+      ))
+    }
+  </dl>
 </section>
+
+<script>
+  const root = document.querySelector<HTMLElement>('[data-hcar]');
+  if (root) {
+    const slides = Array.from(root.querySelectorAll<HTMLElement>('[data-slide]'));
+    const dots = Array.from(root.querySelectorAll<HTMLButtonElement>('[data-dot]'));
+    const count = root.querySelector<HTMLElement>('[data-count]');
+    const still = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let at = 0;
+    let timer = 0;
+
+    const show = (n: number) => {
+      at = (n + slides.length) % slides.length;
+      slides.forEach((s, k) => {
+        const on = k === at;
+        s.classList.toggle('is-on', on);
+        s.setAttribute('aria-hidden', on ? 'false' : 'true');
+      });
+      dots.forEach((d, k) => {
+        d.classList.toggle('is-on', k === at);
+        d.setAttribute('aria-current', k === at ? 'true' : 'false');
+      });
+      if (count) count.textContent = String(at + 1).padStart(2, '0');
+    };
+
+    const stop = () => {
+      if (timer) window.clearInterval(timer);
+      timer = 0;
+    };
+
+    const play = () => {
+      stop();
+      if (still.matches || slides.length < 2) return;
+      timer = window.setInterval(() => show(at + 1), 6500);
+    };
+
+    dots.forEach((d, k) =>
+      d.addEventListener('click', () => {
+        show(k);
+        play();
+      }),
+    );
+
+    root.querySelector('[data-prev]')?.addEventListener('click', () => {
+      show(at - 1);
+      play();
+    });
+    root.querySelector('[data-next]')?.addEventListener('click', () => {
+      show(at + 1);
+      play();
+    });
+
+    root.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        show(at - 1);
+        play();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        show(at + 1);
+        play();
+      }
+    });
+
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', play);
+    root.addEventListener('focusin', stop);
+    root.addEventListener('focusout', (e) => {
+      if (!root.contains(e.relatedTarget as Node)) play();
+    });
+    document.addEventListener('visibilitychange', () => (document.hidden ? stop() : play()));
+
+    let fromX = 0;
+    let fromY = 0;
+    root.addEventListener(
+      'pointerdown',
+      (e) => {
+        fromX = e.clientX;
+        fromY = e.clientY;
+      },
+      { passive: true },
+    );
+    root.addEventListener(
+      'pointerup',
+      (e) => {
+        const dx = e.clientX - fromX;
+        const dy = e.clientY - fromY;
+        if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.6) {
+          show(at + (dx < 0 ? 1 : -1));
+          play();
+        }
+      },
+      { passive: true },
+    );
+
+    play();
+  }
+</script>
