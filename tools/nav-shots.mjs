@@ -116,11 +116,15 @@ const BROWSERS = [
 const BROWSER = BROWSERS.find((p) => existsSync(p));
 const PROFILE = mkdtempSync(path.join(tmpdir(), 'navrun-'));
 const DEVPORT = 9410 + Math.floor(Math.random() * 300);
+/* The port actually in use, because a launch that dies leaves the first one unused. */
+let activePort = DEVPORT;
+let currentProc = null;
 
 async function devtoolsUrl() {
   for (let i = 0; i < 40; i++) {
+    if (currentProc && currentProc.exitCode !== null) return null;
     try {
-      const list = await (await fetch('http://127.0.0.1:' + DEVPORT + '/json/list')).json();
+      const list = await (await fetch('http://127.0.0.1:' + activePort + '/json/list')).json();
       const page = list.find((t) => t.type === 'page');
       if (page && page.webSocketDebuggerUrl) return page.webSocketDebuggerUrl;
     } catch {}
@@ -435,25 +439,42 @@ if (!BROWSER) {
   process.exit(STRICT ? 1 : 0);
 }
 
-chrome = spawn(
-  BROWSER,
-  [
-    '--headless=new',
-    '--remote-debugging-port=' + DEVPORT,
-    '--user-data-dir=' + PROFILE,
-    '--hide-scrollbars',
-    '--no-first-run',
-    '--no-default-browser-check',
-    '--disable-extensions',
-    '--disable-gpu',
-    '--force-device-scale-factor=1',
-    'about:blank',
-  ],
-  { stdio: 'ignore' }
-);
+/* A browser that is installed is not the same as a browser that runs: Chrome on this
+   workstation spawns and dies before it opens a DevTools port, which used to turn the whole
+   gate into a silent SKIP at the end of a five-minute build. Try each candidate in turn. */
+let page = null;
+for (const [i, candidate] of BROWSERS.filter((p) => existsSync(p)).entries()) {
+  chrome = spawn(
+    candidate,
+    [
+      '--headless=new',
+      '--remote-debugging-port=' + (DEVPORT + i),
+      '--user-data-dir=' + PROFILE + '-' + i,
+      '--hide-scrollbars',
+      '--no-first-run',
+      '--no-default-browser-check',
+      '--disable-extensions',
+      '--disable-gpu',
+      '--force-device-scale-factor=1',
+      'about:blank',
+    ],
+    { stdio: 'ignore' }
+  );
+  chrome.on('error', () => {});
+  activePort = DEVPORT + i;
+  currentProc = chrome;
+  page = await session();
+  if (page) {
+    if (i > 0) console.log('nav: using ' + candidate + ' (earlier candidates did not open a port)');
+    break;
+  }
+  try {
+    chrome.kill();
+  } catch {}
+  chrome = null;
+}
 
 try {
-  const page = await session();
   if (!page) {
     console.log('nav: SKIP — headless browser did not open a debug port here');
     if (server) server.close();

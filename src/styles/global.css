@@ -1255,7 +1255,13 @@ main[id] {
 .s-hero {
   position: relative;
   overflow: hidden;
-  padding: 34px 0 0;
+  /* The hero owns the air above and below its copy. Before this, twenty of the twenty-three
+     heroes ended flush against the 1px bottom border — measured botAir 1px against topAir 44px
+     on certifications, glossary, how-to-buy, the tools, the legal pages and the application
+     detail page — while six others added their own 56px and a few more padded inside
+     (.s-hero-grid 62px, .a-hero-grid 28px), so no two pages agreed. One number, here, at the
+     same 44px the crumb sits below the top edge; the inner blocks no longer pad the bottom. */
+  padding: 34px 0 44px;
   background: radial-gradient(760px 420px at 82% 0%, rgba(10, 36, 99, 0.5), transparent 60%),
     radial-gradient(520px 320px at 4% 96%, rgba(255, 183, 3, 0.06), transparent 62%);
   border-bottom: 1px solid var(--line);
@@ -1443,11 +1449,7 @@ main[id] {
    while the intro ran two lines; the third line now ends below that edge and the photo
    covered it. Inside a hero the figure simply starts where the text ends. */
 .s-hero .mkt-scene {
-  margin: 34px auto 8px;
-}
-
-.s-hero-index {
-  padding-bottom: 56px;
+  margin: 34px auto 0;
 }
 
 .s-hero-index h1 {
@@ -1544,12 +1546,15 @@ main[id] {
   }
 }
 
+/* Air below a hero belongs to .s-hero (44px, same as the crumb's 44px above). An interior
+   block that pads the bottom too made the total 62–102 depending on the page, which is why
+   the hero looked longer on some templates than others for no reason the reader can name. */
 .s-hero-grid {
   display: grid;
   grid-template-columns: 1.12fr 0.88fr;
   gap: 56px;
   align-items: start;
-  padding: 30px 0 62px;
+  padding: 30px 0 0;
 }
 
 .s-hero h1 {
@@ -1864,10 +1869,6 @@ main[id] {
   .s-hero h1,
   .s-hero-index h1 {
     font-size: 30px;
-  }
-
-  .s-hero-grid {
-    padding-bottom: 40px;
   }
 
   .s-overview-grid h2,
@@ -2210,12 +2211,14 @@ main[id] {
 }
 
 /* ---------- sku detail (R2-D) ---------- */
+/* Same rule as .s-hero-grid: the hero supplies the air. This grid used to add 46px of its own,
+   which stacked with the hero's 44 and left the model-photo 91px above the border. */
 .m-hero-grid {
   display: grid;
   grid-template-columns: 1.05fr 0.95fr;
   gap: 48px;
   align-items: end;
-  padding: 26px 0 46px;
+  padding: 26px 0 0;
 }
 
 .m-hero-grid > * {
@@ -2669,8 +2672,10 @@ main[id] {
 }
 
 /* ---------- application scene pages (R2-E) ---------- */
+/* The scene photo used to be the last thing in the hero with 28px under it inside the grid;
+   the hero's own 44px now provides that air, so the grid stops at the photo. */
 .a-hero-grid {
-  padding-bottom: 28px;
+  padding-bottom: 0;
 }
 
 .a-photo {
