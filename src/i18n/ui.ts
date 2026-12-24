@@ -373,7 +373,7 @@ export const ui: Record<Lang, Dict> = {
     'hero.eyebrow': 'Direkt vom Hersteller · OEM / ODM',
     'hero.title1': 'Licht des',
     'hero.titleAccent': 'Vertrauens',
-    'hero.title2': 'weltweit.',
+    'hero.title2': 'Weltweit.',
     'hero.lead':
       'Spritzgegossene LED-Module für Leuchtbuchstaben und Leuchtkästen. IP65–IP68, bis 180 lm/W, L70 > 50.000 h — gefertigt im eigenen Werk mit neun Gebäuden, geliefert in über 40 Länder.',
     'hero.cta': 'Angebot anfordern',

@@ -33,6 +33,10 @@ interface Props {
 const { lang } = Astro.props;
 const home = localizePath('/', lang);
 
+/* CJK and Thai set the emphasised word straight after the leading phrase — an inserted space there
+   reads as a typo ("信頼の 光"), so those four trees join without one. */
+const titleGap = ['ja', 'zh', 'zh-TW', 'th'].includes(lang) ? '' : ' ';
+
 /* Order matters: the first slide is what most visitors see and what the header sits over. The
    street scene leads — one lit box on wet stone says what the company sells more directly than a
    macro of modules, which reads as texture at 2:1 and only resolves once someone knows the
@@ -79,7 +83,7 @@ const stats = [
     <div class="hcar-copy">
       <span class="eyebrow">{t(lang, 'hero.eyebrow')}</span>
       <h1>
-        {t(lang, 'hero.title1')}{' '}<em>{t(lang, 'hero.titleAccent')}</em><br />{t(lang, 'hero.title2')}
+        {t(lang, 'hero.title1')}{titleGap}<em>{t(lang, 'hero.titleAccent')}</em><br />{t(lang, 'hero.title2')}
       </h1>
       <p class="hero-lead">{t(lang, 'hero.lead')}</p>
       <div class="hero-cta">
