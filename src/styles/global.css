@@ -1149,35 +1149,67 @@ main[id] {
    used to add — a leftover from when the old hero ended flush — would read as a dead gap. */
 .trustbar {
   border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   margin-top: 0;
 }
 
+/* Four figures across the whole viewport only read as a band on a laptop: at 2560 the cells are
+   640px wide and each number hugs its cell's start edge, so the row looked like four orphans
+   pushed to the left. The grid now caps at the page container and centres, and each cell centres
+   its number on the label — the same plate the rest of the site uses, at every width. */
 .trustbar-in {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  max-width: var(--max);
+  margin-inline: auto;
+  border-inline: 1px solid var(--line);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 1px;
   background: var(--line);
 }
 
+/* One step up from the page navy, so the four cells read as a plate across the rule instead of
+   four numbers floating in the same colour as the background. */
 .trust-cell {
-  background: var(--navy-900);
-  padding: 26px 22px;
+  background: var(--navy-800);
+  padding: 34px 22px 30px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  text-align: center;
 }
 
 .trust-cell b {
-  font-size: 26px;
+  font-size: 30px;
   font-weight: 700;
   letter-spacing: -0.02em;
   font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
 }
 
 .trust-cell span {
   font-size: 11.5px;
   color: var(--muted);
   letter-spacing: 0.06em;
+}
+
+/* Below 640 four centred cells become two columns of two, which is the only arrangement where
+   both the number and the label still fit on one line in every language. */
+@media (max-width: 640px) {
+  .trust-cell {
+    padding: 24px 12px 22px;
+    gap: 5px;
+  }
+
+  .trust-cell b {
+    font-size: 24px;
+  }
+
+  .trust-cell span {
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+  }
 }
 
 /* ---------- product grid ---------- */
@@ -2691,6 +2723,13 @@ main[id] {
   align-content: end;
 }
 
+/* The six figures belong with the name, not under the photograph. In the media column they made
+   the right-hand side 867px tall against 445px of copy, so the buttons ended in the middle of a
+   screen of empty navy. In the copy column the two halves of the hero now finish together. */
+.m-hero .m-stats {
+  margin-top: 28px;
+}
+
 .m-photo {
   margin: 0;
   border: 1px solid var(--line);
@@ -3068,12 +3107,13 @@ main[id] {
 }
 
 @media (max-width: 1080px) {
-  .m-hero-grid,
   .m-two-col {
     grid-template-columns: 1fr;
     gap: 30px;
   }
 
+  /* The model hero keeps its two columns down to 900: at 1024 the stacked version put a 968px
+     photograph straight after the buttons, which filled more than a screen. */
   .m-hero h1 {
     font-size: 30px;
   }
@@ -3099,6 +3139,38 @@ main[id] {
 
   .m-two-col > * {
     min-width: 0;
+  }
+}
+
+/* One column from 900 down. The copy comes first and the photograph follows at the full content
+   width — the 3:2 crop the desktop column already uses, so a tablet gets a 695px photograph
+   instead of the 968px square-cornered block the old breakpoint produced. */
+@media (max-width: 900px) {
+  .m-hero-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .m-hero .m-stats {
+    margin-top: 24px;
+  }
+}
+
+/* On a phone the six labels are the first thing to wrap, and "Ingress protection" broke into two
+   lines in a 140px cell. Smaller label, tighter cell, and both columns keep one line each. */
+@media (max-width: 480px) {
+  .m-hero .m-stats li {
+    padding: 13px 14px;
+    gap: 5px;
+  }
+
+  .m-hero .m-stats span {
+    font-size: 9px;
+    letter-spacing: 0.1em;
+  }
+
+  .m-hero .m-stats b {
+    font-size: 14px;
   }
 }
 

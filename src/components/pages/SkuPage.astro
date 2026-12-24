@@ -323,6 +323,18 @@ const faqLd = {
           <a class="btn btn-gold" href={`${selfPath}#rfq`}>{sk(lang, 'sku.datasheet')} <span class="arw" aria-hidden="true">→</span></a>
           <a class="btn btn-ghost" href={seriesPath}>{sk(lang, 'sku.backSeries')}</a>
         </div>
+        {
+          stats.length > 0 && (
+            <ul class="m-stats">
+              {stats.map((x) => (
+                <li>
+                  <span>{x.label}</span>
+                  <b set:html={iso(x.value)} />
+                </li>
+              ))}
+            </ul>
+          )
+        }
       </div>
 
       <div class="m-hero-media">
@@ -357,18 +369,6 @@ const faqLd = {
                 </div>
               )}
             </figure>
-          )
-        }
-        {
-          stats.length > 0 && (
-            <ul class="m-stats">
-              {stats.map((x) => (
-                <li>
-                  <span>{x.label}</span>
-                  <b set:html={iso(x.value)} />
-                </li>
-              ))}
-            </ul>
           )
         }
       </div>
