@@ -1707,13 +1707,19 @@ main[id] {
   color: #b9c6d6;
   /* Was a fixed 540px, which left a third of the hero text column empty on the index
      templates (1280px wrap) and clipped the series pages (654px column) into short
-     ragged lines. The block now fills whatever the column gives it, with only a
-     readability measure — 90ch at 16px ≈ 780px — as the ceiling on very wide screens. */
-  max-width: min(100%, 90ch);
+     ragged lines; then a 90ch ceiling, which still stopped 372px short of the 1280 wrap on
+     /resources/ while the h1 above it already ran the full width. The lead now takes the
+     column as given — the hero owns the measure — and carries the same thin shadow as the
+     h1, because on the index heroes it can reach the part of the plate the scrim has
+     already released. */
+  max-width: 100%;
   line-height: 1.6;
   /* Two-line summaries broke as 700px + two words; balance evens them. Browsers abort it
      past six lines, which is exactly where the phone layout starts needing normal wrap. */
   text-wrap: balance;
+  text-shadow:
+    0 1px 2px rgba(7, 15, 24, 0.45),
+    0 8px 26px rgba(7, 15, 24, 0.35);
 }
 
 .s-intro {
