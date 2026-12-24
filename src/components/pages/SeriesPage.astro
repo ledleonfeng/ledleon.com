@@ -160,17 +160,16 @@ const specRows = rawSpecs.filter((row): row is [string, string] => Boolean(row[1
 
 const others = all.filter((s) => s.id !== entry.id);
 /* One lead photograph per family, used once.
-   The four families with their own wide plate in series.json (strips, power supplies, lenses,
-   OEM) promote it to the hero backdrop: it was previously a rounded 20:9 block floating inside
-   the navy hero with a full-bleed strip of the same product a screen below, which is what read
-   as pasted rather than designed.
-   The two module families do not get a backdrop: their only wide shot is a macro of a single
-   module, and blown up to 1440 the moulding turns into a grey blob behind the type. Their lead
-   photograph stays where it works — the full-bleed band under the hero. */
-type Band = { src: string; small?: string; w: number; h: number };
-const plate: Band | null = models.length === 0 ? ((d as { band?: Band }).band ?? null) : null;
-const modelBandSrc = models.length > 0 ? (sortedModels[0]?.data.images?.[2]?.src ?? null) : null;
-const band: Band | null = modelBandSrc ? { src: modelBandSrc, w: 1600, h: 900 } : null;
+   Every family now carries a wide plate in series.json and promotes it to the hero backdrop.
+   It used to be a rounded 20:9 block floating inside the navy hero with a full-bleed strip of
+   the same product a screen below, which is what read as pasted rather than designed; then the
+   four families without a model grid were fixed and the two module families kept the band.
+   Their band was a 1600x900 macro cropped to a full-bleed 3:1 slot, so the mouldings were cut
+   top and bottom and hung between the hero and the copy. Both now have a purpose-shot plate
+   (bands on a bench, bars lighting an acrylic face) drawn from the catalogue photography, so the
+   band has no job left and the hero carries the picture with the scrim and the parallax drift. */
+type Band = { src: string; small?: string; w: number; h: number; pos?: string; posSm?: string };
+const plate: Band | null = (d as { band?: Band }).band ?? null;
 
 /* Hand-picked next reads where they exist (see lib/notes.ts); otherwise the newest three notes
    that fold onto this family through the same alias table the notes themselves use. */
@@ -232,6 +231,8 @@ const collectionLd = {
         srcset={plate.small ? `${plate.small} 800w, ${plate.src} ${plate.w}w` : undefined}
         width={plate.w}
         height={plate.h}
+        position={plate.pos}
+        positionSm={plate.posSm}
       />
     )
   }
@@ -276,23 +277,6 @@ const collectionLd = {
     </div>
   </div>
 </section>
-
-{
-  band && (
-    <div class="m-band series" aria-hidden="true">
-      <img
-        src={band.src}
-        srcset={band.small ? `${band.small} 800w, ${band.src} ${band.w}w` : undefined}
-        sizes="100vw"
-        alt=""
-        width={band.w}
-        height={band.h}
-        loading="lazy"
-        decoding="async"
-      />
-    </div>
-  )
-}
 
 {
   overview && (

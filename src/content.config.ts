@@ -38,14 +38,18 @@ const series = defineCollection({
         description: loc.optional(),
       })
       .optional(),
-    /** Wide plate for families with no model records, so their landing page keeps the same
-        full-bleed rhythm as the module families. Two widths keep the strip cheap on phones. */
+    /** The family's lead photograph, used once — as the hero backdrop (see HeroPlate), which is
+        why the same file is never printed again as a band. `pos` / `posSm` override the crop on
+        wide and narrow viewports when the default centre crop lands on the wrong end of the
+        picture. Two widths keep the plate cheap on phones. */
     band: z
       .object({
         src: z.string(),
         small: z.string().optional(),
         w: z.number(),
         h: z.number(),
+        pos: z.string().optional(),
+        posSm: z.string().optional(),
       })
       .optional(),
   }),

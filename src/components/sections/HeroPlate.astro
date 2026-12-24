@@ -14,7 +14,10 @@
  *
  * Not every page is a candidate. This takes a wide shot of the whole family; a macro of one
  * moulding blown up to 1440 becomes a grey blob behind the type, so the two module families
- * keep their photograph in the band under the hero instead.
+ * first went without a plate and kept a full-bleed band under the hero. That band was a macro
+ * cropped into a 3:1 slot, cut top and bottom, which read as pasted. Both now have their own
+ * purpose-shot plate — modules wired across a bench, bars lighting an acrylic face — shot at 3:1
+ * from catalogue photography, so the backdrop is a wide scene rather than a single part enlarged.
  *
  * Rules inherited from HeroArt, because the same failures apply:
  *  - decorative: aria-hidden, empty alt, lowest request priority — the h1 is the LCP;
@@ -30,12 +33,14 @@ interface Props {
   height: number;
   /** object-position for the crop; centred product shots sit well at 54% 50% */
   position?: string;
+  /** narrow-viewport crop, where the plate is a full-width backdrop rather than a side panel */
+  positionSm?: string;
   /** how much of the photograph survives the scrim, 0–1 */
   opacity?: number;
 }
 
-const { src, srcset, width, height, position = '54% 50%', opacity = 0.95 } = Astro.props;
-const style = `--plate-pos:${position};--plate-op:${opacity};`;
+const { src, srcset, width, height, position = '54% 50%', positionSm, opacity = 0.95 } = Astro.props;
+const style = `--plate-pos:${position};${positionSm ? `--plate-pos-sm:${positionSm};` : ''}--plate-op:${opacity};`;
 ---
 
 <div class="hero-art hero-art--plate" data-plate aria-hidden="true" style={style}>

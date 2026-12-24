@@ -2,6 +2,13 @@
   {
     "id": "led-modules",
     "order": 1,
+    "band": {
+      "src": "/products/band-led-modules.webp",
+      "small": "/products/band-led-modules-800.webp",
+      "w": 2400,
+      "h": 800,
+      "posSm": "76% 62%"
+    },
     "name": {
       "en": "LED Injection Modules",
       "de": "Spritzguss-LED-Module",
@@ -531,6 +538,13 @@
   {
     "id": "light-box-bars",
     "order": 2,
+    "band": {
+      "src": "/products/band-light-box-bars.webp",
+      "small": "/products/band-light-box-bars-800.webp",
+      "w": 2400,
+      "h": 800,
+      "posSm": "68% 58%"
+    },
     "name": {
       "en": "Light Box Bars",
       "de": "Leuchtkastenleisten",

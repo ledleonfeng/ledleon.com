@@ -1550,8 +1550,11 @@ main[id] {
    ground the whole hero sits on — darker, crop raised so the subject clears the CTA row. */
 @media (max-width: 860px) {
   .hero-art--plate img {
-    object-position: var(--plate-pos, 54% 38%);
-    opacity: 0.66;
+    object-position: var(--plate-pos-sm, var(--plate-pos, 54% 38%));
+    /* The plate is a full-width backdrop here rather than a side panel, so it has to fall back
+       to texture: a lit module array or a glowing light box at desktop strength reads as bright
+       blobs behind the copy. Just over half the desktop value keeps it as depth. */
+    opacity: calc(var(--plate-op, 0.95) * 0.55);
   }
 
   .hero-art--plate::after,
@@ -2428,17 +2431,6 @@ main[id] {
   height: clamp(200px, 26vw, 380px);
   overflow: hidden;
   background: var(--navy-900);
-}
-
-/* Series pages sit the strip straight under a text-heavy hero, so it carries more height
-   and a centred crop — the group shot keeps its three modules whole. */
-.m-band.series {
-  height: clamp(230px, 31vw, 470px);
-}
-
-.m-band.series img {
-  object-position: center 50%;
-  opacity: 0.7;
 }
 
 .m-band img {
