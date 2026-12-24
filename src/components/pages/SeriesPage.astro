@@ -83,7 +83,12 @@ const compareRows = sortedModels.map((m) => {
     beamSort: Number.isFinite(beamNum) ? beamNum : null,
     ip: p.ip ?? [],
     size: p.dimensionsMm ?? null,
-    img: m.data.images?.[0]?.src ? m.data.images[0].src.replace(/\.webp$/, '-600.webp') : null,
+    /* The 56 px row thumbnail cannot read a full-frame shot: at that size the module is a
+       few pixels wide and the row looks empty. `images[1]` is the detail crop, where one
+       lens and the cable exit fill the frame, so a 56 px tile still identifies the model. */
+    img: (m.data.images?.[1] ?? m.data.images?.[0])?.src
+      ? (m.data.images?.[1] ?? m.data.images[0]).src.replace(/\.webp$/, '-600.webp')
+      : null,
   };
 });
 const selfPath = localizePath(`/products/${entry.id}/`, lang);

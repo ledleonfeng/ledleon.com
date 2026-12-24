@@ -55,10 +55,10 @@ const rows = ids
 }
 
 <style>
-  /* No padding of its own: the sections above and below already bring 92px (64 below 860),
-     and adding a third gap turned a three-line block into a hole in the page. */
+  /* Top gap comes from the section above (92px / 64px under 860); the block adds only the
+     bottom gap so the last row does not sit against the footer. */
   .note-links {
-    padding: 0;
+    padding: 0 0 clamp(52px, 6.4vw, 92px);
   }
   .note-head {
     display: flex;
